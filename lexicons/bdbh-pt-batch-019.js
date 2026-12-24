@@ -218,7 +218,7 @@ window.ScripturaBDBHpt.batch019={
       "headword": "גלד",
       "ref": "BDB, גלד",
       "preview": "גלד: raiz: significado duvidoso.",
-      "html": "<big><big><span dir=\"rtl\">גלד</span></big></big>  <strong>(</strong>raiz do seguinte, significado duvidoso, talvez cf. etíope ገlለደ <em>obducere, inducere</em> (cobrir, revestir); árabe <span dir=\"rtl\">جَلَدَ</span> <em>flagelar</em><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">גלד</span></big></big>  <strong>(</strong>raiz do seguinte, significado duvidoso, talvez cf. etíope ገለደ <em>obducere, inducere</em> (cobrir, revestir); árabe <span dir=\"rtl\">جَلَدَ</span> <em>flagelar</em><strong>)</strong>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -227,8 +227,8 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01801-01815.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a grafia da palavra etíope, corrompida na fonte digital como 'ገlለደ'.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 162: A palavra etíope está impressa ገለደ.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

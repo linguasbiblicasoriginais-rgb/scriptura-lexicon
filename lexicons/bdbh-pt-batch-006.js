@@ -324,8 +324,8 @@ window.ScripturaBDBHpt.batch006={
       "source_blob_sha": "c19bfb26696892108cdb6ba2345bb9a7770d1f0e",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-18-ordinais-00501-00527.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma sabeia antes de (אלעז)."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 46: Traz Sab. אלעת (אלעז), com um pequeno sinal em v sobre o ת, que o texto atual representa por ת֡."
     },
     {
       "ordinal": 521,
@@ -1109,9 +1109,9 @@ window.ScripturaBDBHpt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c19bfb26696892108cdb6ba2345bb9a7770d1f0e",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-18-ordinais-00557-00574.md",
-      "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a segunda letra da forma samaritana e a vocalização de וַתְּאַלַצֵהוּ."
+      "review_status": "PENDENCIA_DOCUMENTADA",
+      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 49: a segunda letra samaritana tem a forma de resh, como na fonte digital; sob o lamed de ותאלצהו vê-se um traço e só um ponto isolado, sem definir patah ou hatef-patah."
     },
     {
       "ordinal": 570,

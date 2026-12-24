@@ -35,7 +35,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-02001-02012.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2003,
@@ -163,7 +163,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-02001-02012.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2011,
@@ -211,7 +211,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinal-02013.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2014,
@@ -227,7 +227,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02014-02022.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2015,
@@ -451,7 +451,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02023-02042.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2029,
@@ -483,7 +483,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02023-02042.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2031,
@@ -515,7 +515,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02023-02042.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2033,
@@ -707,7 +707,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02043-02065.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2045,
@@ -805,7 +805,7 @@ window.ScripturaBDBHpt.batch021={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02043-02065.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Na acepção 2, a sequência exata de citações de Gênesis e 1 Crônicas; na 1, o início de «south-Arabian tribe».",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2051,
@@ -997,7 +997,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02043-02065.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2063,
@@ -1077,7 +1077,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02066-02100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2068,
@@ -1157,7 +1157,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02066-02100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2073,
@@ -1513,7 +1513,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02066-02100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2095,
@@ -1609,7 +1609,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02066-02100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

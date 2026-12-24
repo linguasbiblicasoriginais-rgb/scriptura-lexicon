@@ -1,0 +1,187 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L056",
+   "quando": "2026-12-24T19:11:19+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 14
+   },
+   "artigos": [
+    {
+     "o": 2397,
+     "r": "C",
+     "nota": "citações dos cinco sentidos conferem; link de הַה׳ é falso",
+     "refs": [
+      {
+       "n": 27,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "הַה׳ abrevia הַהֵיכָל (Is 6:1); não remete ao verbete הָהּ"
+      }
+     ],
+     "fonte_sha": "c85b377d138b7289",
+     "pt_antes": "3305f9a0f9e16a86",
+     "pt_depois": "3305f9a0f9e16a86",
+     "links": 106
+    },
+    {
+     "o": 2398,
+     "r": "A",
+     "nota": "remissão de Is 14:12 a הלל confere",
+     "fonte_sha": "f6433d7378b25112",
+     "pt_antes": "0d01a14244df40a4",
+     "pt_depois": "0d01a14244df40a4",
+     "links": 2
+    },
+    {
+     "o": 2399,
+     "r": "A",
+     "nota": "remissão a הוּם confere",
+     "fonte_sha": "8d02bd994c820853",
+     "pt_antes": "8d02bd994c820853",
+     "pt_depois": "8d02bd994c820853",
+     "links": 1
+    },
+    {
+     "o": 2400,
+     "r": "A",
+     "nota": "nome próprio; remissão a הוֹמָם sob המם confere",
+     "fonte_sha": "530b7084d8d4e7e1",
+     "pt_antes": "47b7818a19ed8007",
+     "pt_depois": "47b7818a19ed8007",
+     "links": 2
+    },
+    {
+     "o": 2401,
+     "r": "A",
+     "nota": "nome próprio; remissão a אמן confere",
+     "fonte_sha": "97c5de0ba191f5eb",
+     "pt_antes": "6e4272266e5ee031",
+     "pt_depois": "6e4272266e5ee031",
+     "links": 1
+    },
+    {
+     "o": 2402,
+     "r": "C",
+     "nota": "medidas e frações conferem; Ez 46:6 corrigido para 46:7",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "Ezekiel 46:7",
+       "tipo": "emenda",
+       "por": "ושמן הין לאיפה está em 46:7; 46:6 não menciona o him"
+      }
+     ],
+     "fonte": [
+      "\"Ez 46:5, 6, 11, 14\": o him ocorre em 46:7, não em 46:6"
+     ],
+     "fonte_sha": "99c3bcb8b039a155",
+     "pt_antes": "e9e915a2ac8fc2dc",
+     "pt_depois": "e9e915a2ac8fc2dc",
+     "links": 43
+    },
+    {
+     "o": 2403,
+     "r": "A",
+     "nota": "conjecturas de Ol, Me e Siegf e grafias árabes com ه e ح conferem",
+     "fonte_sha": "a531aef62008ef40",
+     "pt_antes": "a1e1610e6a57d4e9",
+     "pt_depois": "a1e1610e6a57d4e9",
+     "links": 1
+    },
+    {
+     "o": 2404,
+     "r": "A",
+     "nota": "remissão de Is 3:9 a נכר confere",
+     "fonte_sha": "4ee55ab9a29439cd",
+     "pt_antes": "6051e55a809c3bc2",
+     "pt_depois": "6051e55a809c3bc2",
+     "links": 2
+    },
+    {
+     "o": 2405,
+     "r": "A",
+     "nota": "remissão de Dt 32:6 a הֲ, p. 210, confere",
+     "fonte_sha": "86db3546fa864db9",
+     "pt_antes": "cc2e6311f57392df",
+     "pt_depois": "cc2e6311f57392df",
+     "links": 2
+    },
+    {
+     "o": 2406,
+     "r": "A",
+     "nota": "remissão ao artigo seguinte confere",
+     "fonte_sha": "732db0f032fd9563",
+     "pt_antes": "2811a77137d04272",
+     "pt_depois": "2811a77137d04272",
+     "links": 0
+    },
+    {
+     "o": 2407,
+     "r": "A",
+     "nota": "sentidos de lugar e tempo conferem; parêntese aberto como na fonte",
+     "fonte": [
+      "parêntese de \"(lit. off the yonder side of; v. מִן 4 c\" sem fechamento"
+     ],
+     "fonte_sha": "20021a78dfb2d10f",
+     "pt_antes": "edcb425bd848081b",
+     "pt_depois": "edcb425bd848081b",
+     "links": 18
+    },
+    {
+     "o": 2408,
+     "r": "A",
+     "nota": "\"We proposes\" é verbo; conjecturas de We, Gr e Marti conferem",
+     "fonte_sha": "1ee9becb1ac74aff",
+     "pt_antes": "b2991160d2cde374",
+     "pt_depois": "b2991160d2cde374",
+     "links": 3
+    },
+    {
+     "o": 2409,
+     "r": "A",
+     "nota": "formas árabes e leitura de 1 S 20:19 conferem",
+     "fonte": [
+      "\"ususally\" por \"usually\""
+     ],
+     "fonte_sha": "5347bd172a91efb9",
+     "pt_antes": "8d07094590bdb25a",
+     "pt_depois": "8d07094590bdb25a",
+     "links": 9
+    },
+    {
+     "o": 2410,
+     "r": "A",
+     "nota": "gêneros e exemplos conferem; Ez 36:35 já corrigido na tabela",
+     "fonte": [
+      "\"Ex 36:35\" por Ez 36:35"
+     ],
+     "fonte_sha": "82b86bef793d7320",
+     "pt_antes": "ac50005ba547e996",
+     "pt_depois": "ac50005ba547e996",
+     "links": 3
+    },
+    {
+     "o": 2411,
+     "r": "A",
+     "nota": "citações de Ne 3:12 e 10:25 conferem",
+     "fonte_sha": "fa4459c6c6ac4399",
+     "pt_antes": "dc9fdbaeed4d4591",
+     "pt_depois": "dc9fdbaeed4d4591",
+     "links": 3
+    },
+    {
+     "o": 2412,
+     "r": "A",
+     "nota": "Ketiv de Jr 48:5 e remissão a לוּחִית conferem",
+     "fonte_sha": "9deb5bf510eb08c2",
+     "pt_antes": "641dfe26747578f0",
+     "pt_depois": "641dfe26747578f0",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

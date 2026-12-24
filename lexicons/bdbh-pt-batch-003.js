@@ -1018,7 +1018,7 @@ window.ScripturaBDBHpt.batch003={
       "headword": "אוֹרָה²",
       "ref": "BDB, אוֹרָה²",
       "preview": "אוֹרָה (II): substantivo feminino, erva; somente no plural אֹרֹת, ervas (2 Rs 4.39).",
-      "html": "† II. <big>[<span dir=\"rtl\">אוֹרָה</span>]</big>  <strong>substantivo feminino: erva (</strong>assim na Misná e em Ges; cf. <a data-ref=\"BDB, נצץ\" href=\"/BDB,_נצץ\", dir=\"rtl\">נצץ</a>; árabe <span dir=\"rtl\">اذوار</span> = <em>luzes</em> & <em>flores</em>; e samaritano <span dir=\"rtl\">יאר</span> = <span dir=\"rtl\">דֶּשֶׁא</span> de <a data-ref=\"Genesis 1:11\" href=\"/Genesis.1.11\">Gn 1:11</a>, <a data-ref=\"Genesis 1:12\" href=\"/Genesis.1.12\">12</a><strong>)</strong>; somente no plural <span dir=\"rtl\">אֹרֹת</span> <em>ervas</em> <a data-ref=\"II Kings 4:39\" href=\"/II_Kings.4.39\">2 K 4:39</a> (cf. <a data-ref=\"Isaiah 26:19\" href=\"/Isaiah.26.19\">Is 26:19</a> acima, sob I. <a data-ref=\"BDB, אוֹרָה\" href=\"/BDB,_אוֹרָה\", dir=\"rtl\">אוֹרָה</a>).",
+      "html": "† II. <big>[<span dir=\"rtl\">אוֹרָה</span>]</big>  <strong>substantivo feminino: erva (</strong>assim na Misná e em Ges; cf. <a data-ref=\"BDB, נצץ\" href=\"/BDB,_נצץ\", dir=\"rtl\">נצץ</a>; árabe <span dir=\"rtl\">انوار</span> = <em>luzes</em> & <em>flores</em>; e samaritano <span dir=\"rtl\">יאר</span> = <span dir=\"rtl\">דֶּשֶׁא</span> de <a data-ref=\"Genesis 1:11\" href=\"/Genesis.1.11\">Gn 1:11</a>, <a data-ref=\"Genesis 1:12\" href=\"/Genesis.1.12\">12</a><strong>)</strong>; somente no plural <span dir=\"rtl\">אֹרֹת</span> <em>ervas</em> <a data-ref=\"II Kings 4:39\" href=\"/II_Kings.4.39\">2 K 4:39</a> (cf. <a data-ref=\"Isaiah 26:19\" href=\"/Isaiah.26.19\">Is 26:19</a> acima, sob I. <a data-ref=\"BDB, אוֹרָה\" href=\"/BDB,_אוֹרָה\", dir=\"rtl\">אוֹרָה</a>).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1028,8 +1028,8 @@ window.ScripturaBDBHpt.batch003={
       "source_blob_sha": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00261-00280.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o árabe de “lights & flowers” (اذوار ou انوار)."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 21: Traz Ar. انوار = lights & flowers, com nun e sem vogais."
     },
     {
       "ordinal": 265,

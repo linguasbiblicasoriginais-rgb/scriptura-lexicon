@@ -1,6 +1,6 @@
 """BDB-H/PT: valida e aplica resultados de revisão.
 Uso: python3 -I scripts/bdbh-pt/aplicar.py <pasta> <resultado.json> --validar [--intervalo a-b | --lista a,b,c]
-     python3 -I scripts/bdbh-pt/aplicar.py <pasta> <resultado.json> --gravar <ficha.json> --fase revisao|auditoria --agente <nome>"""
+     python3 -I scripts/bdbh-pt/aplicar.py <pasta> <resultado.json> --gravar <ficha.json> --fase revisao|auditoria|impresso --agente <nome>"""
 import sys, os, hashlib, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import *
@@ -39,7 +39,11 @@ for x in R:
         if [l[0] for l in links(html)] != [l[0] for l in links(F[o - 1]['html'])]: raise ValueError('sequência de links alterada')
         r['html'] = html
         if x.get('resumo'): r['preview'] = x['resumo']
-        if 'impresso' in x:
+        if 'escaner' in x:  # conferência única no livro impresso
+            e = x['escaner']
+            if e.get('situacao') not in ('CONFERIDO', 'ILEGIVEL') or not isinstance(e.get('pagina'), int) or not e.get('leitura'): raise ValueError('escaner exige pagina, leitura e situacao')
+            r['printed_check_status'] = e['situacao'] + '_NO_IMPRESSO'; r['printed_check_note'] = f"BDB impresso, p. {e['pagina']}: {e['leitura']}"
+        elif 'impresso' in x:
             if x['impresso']: r['printed_check_status'] = 'CONFERIR_NO_IMPRESSO'; r['printed_check_note'] = x['impresso']
             else: r.pop('printed_check_status', None); r.pop('printed_check_note', None)
         elif x['r'] == 'P' and '--gravar' not in a: raise ValueError('pendência sem o campo impresso (texto do que conferir, ou "")')
@@ -71,7 +75,10 @@ if erros: print('INVALIDO'); print('\n'.join(erros)); sys.exit(1)
 if '--gravar' not in a: print('VALIDO', dict(c)); sys.exit()
 fase, ag = op('--fase'), op('--agente')
 for o, (r, x) in novos.items():
-    if fase == 'revisao': r['review_status'] = 'REVISAO_E_AUDITORIA_COMBINADAS' if x['r'] != 'P' else 'PENDENCIA_DOCUMENTADA'
+    if fase == 'impresso':
+        if x['r'] == 'P': r['review_status'] = 'PENDENCIA_DOCUMENTADA'
+        elif r.get('review_status') == 'PENDENCIA_DOCUMENTADA': r['review_status'] = 'REVISAO_E_AUDITORIA_COMBINADAS'
+    elif fase == 'revisao': r['review_status'] = 'REVISAO_E_AUDITORIA_COMBINADAS' if x['r'] != 'P' else 'PENDENCIA_DOCUMENTADA'
     else: r['review_status'] = 'AUDITORIA_INDEPENDENTE' if x['r'] != 'P' else 'PENDENCIA_DOCUMENTADA'
 for n, ob in mods.items(): salvar(n, ob)
 gravar_tab(cab, tab)

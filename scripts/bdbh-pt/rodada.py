@@ -1,5 +1,5 @@
 """BDB-H/PT: condução das rodadas de revisão (L) e auditoria separada (A).
-Uso: python3 -I scripts/bdbh-pt/rodada.py gravar <pasta> <NOME> [...]        aplica <pasta>/r/NOME.json
+Uso: python3 -I scripts/bdbh-pt/rodada.py gravar <pasta> <NOME> [...]        aplica <pasta>/r/NOME.json (L revisão, A auditoria, I impresso)
      python3 -I scripts/bdbh-pt/rodada.py preparar <pasta> <n>               gera os n próximos pacotes L e todos os A pendentes
      python3 -I scripts/bdbh-pt/rodada.py estado <pasta>                     atualiza os indicadores do progresso
 <pasta> contém dados.json (extrair.js); a rodada usa a subpasta r/."""
@@ -18,14 +18,15 @@ def fases():
 def situacao():
     rev, aud = {}, {}
     for nome, f in fases():
+        if f['fase'] == 'impresso': continue
         for x in f['artigos']: (aud if f['fase'] == 'auditoria' else rev).setdefault(x['o'], []).append(x['r'])
     return rev, aud
 if cmd == 'gravar':
     for nome in resto:
         p = os.path.join(FICHAS, nome + '.json')
         if os.path.exists(p): print(nome, 'já gravado'); continue
-        aud = nome[0] == 'A'
-        s = rodar('aplicar.py', pasta, os.path.join(R, nome + '.json'), '--gravar', p, '--fase', 'auditoria' if aud else 'revisao', '--agente', ('auditor-' if aud else 'revisor-') + nome)
+        fase, papel = {'A': ('auditoria', 'auditor-'), 'I': ('impresso', 'conferente-')}.get(nome[0], ('revisao', 'revisor-'))
+        s = rodar('aplicar.py', pasta, os.path.join(R, nome + '.json'), '--gravar', p, '--fase', fase, '--agente', papel + nome)
         print(nome, (s.stdout + s.stderr).strip()[-300:])
 elif cmd == 'preparar':
     D = json.load(open(os.path.join(pasta, 'dados.json'))); F, PT = D['fonte'], D['pt']; rev, aud = situacao()
@@ -70,7 +71,7 @@ elif cmd == 'estado':
     marc = pend = trad = 0; vistos = 0
     for arq in glob.glob(os.path.join(RAIZ, 'lexicons', 'bdbh-pt-batch-*.js')):
         for r in carregar(int(arq[-6:-3]))[3]['records']:
-            trad += 1; marc += 'printed_check_status' in r; pend += r.get('review_status') == 'PENDENCIA_DOCUMENTADA'
+            trad += 1; marc += r.get('printed_check_status') == 'CONFERIR_NO_IMPRESSO'; pend += r.get('review_status') == 'PENDENCIA_DOCUMENTADA'
     p = os.path.join(RAIZ, 'lexicons', 'bdbh-pt-progress.json'); J = json.load(open(p))
     planos = json.load(open(os.path.join(FICHAS, 'plano-retrospectiva.json'))); nomes = {n for n, _ in fases()}
     prox = next((q[0] for i, q in enumerate(planos, 1) if f'L{i:03d}' not in nomes), None)

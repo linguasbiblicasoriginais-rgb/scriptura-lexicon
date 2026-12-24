@@ -1,0 +1,131 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A30",
+   "quando": "2026-12-24T19:11:14+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 7
+   },
+   "artigos": [
+    {
+     "o": 2255,
+     "r": "C",
+     "nota": "texto íntegro nas acepções 1a–i, 2 e 3; corrigido só o destino de הַדָּבָר הַזֶּה",
+     "refs": [
+      {
+       "n": 287,
+       "alvo": "Genesis 20:10",
+       "tipo": "emenda",
+       "por": "Gn 20:1 não traz הדבר הזה; no capítulo 20 a expressão ocorre só em 20:10 (עשית את הדבר הזה): o algarismo final caiu"
+      }
+     ],
+     "fonte": [
+      "‹287 20:1› por 20:10",
+      "בַבְּלִמָּה em Is 45:16 por בַכְּלִמָּה (UXLC); a glosa \"in die Schmach\" confirma",
+      "\"hatchests\" por hatchets",
+      "\"inquity\" por iniquity"
+     ],
+     "fonte_sha": "bcd2d921aad96402",
+     "pt_antes": "ec1022647161558b",
+     "pt_depois": "ec1022647161558b",
+     "links": 393
+    },
+    {
+     "o": 2256,
+     "r": "A",
+     "nota": "perguntas diretas, disjuntivas e indiretas conferidas com os versículos; forma הַ repetida no cabeçalho",
+     "fonte": [
+      "cabeçalho \"הֲ, הַ, הַ, הֶ\" repete הַ; uma das duas pode ter perdido um sinal"
+     ],
+     "impresso": "No cabeçalho de הֲ interrogativo, ver se uma das duas formas הַ repetidas tem outro sinal (dagesh ou vogal).",
+     "fonte_sha": "7c526c3146af3bf1",
+     "pt_antes": "7d9e4958c1c5a54a",
+     "pt_depois": "7d9e4958c1c5a54a",
+     "links": 97
+    },
+    {
+     "o": 2263,
+     "r": "C",
+     "nota": "formas, siríaco e remissões conferem; Ec 2:14 não contém הבל",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Ecclesiastes 2:11",
+       "tipo": "emenda",
+       "por": "Ec 2:14 não traz הבל; entre 2:1 e 2:15 a única ocorrência é 2:11 (הכל הבל ורעות רוח)"
+      }
+     ],
+     "fonte": [
+      "‹34 14› em Ec 2 por 11"
+     ],
+     "fonte_sha": "ecc9081e5c2dd555",
+     "pt_antes": "12bb1d165aa093db",
+     "pt_depois": "12bb1d165aa093db",
+     "links": 61
+    },
+    {
+     "o": 2264,
+     "r": "A",
+     "nota": "Qal e Hifil, acusativo cognato em Jó 27:12 e glosas conferem",
+     "fonte_sha": "4556b0b432a376c1",
+     "pt_antes": "14ba821b8bc065a6",
+     "pt_depois": "14ba821b8bc065a6",
+     "links": 5
+    },
+    {
+     "o": 2268,
+     "r": "A",
+     "nota": "formas הֵגֵא, הֵגַי, הֵגָ֑י e citações de Ester 2 conferem",
+     "fonte_sha": "419a0c61e21f8284",
+     "pt_antes": "90007cca8fbb78fb",
+     "pt_depois": "90007cca8fbb78fb",
+     "links": 4
+    },
+    {
+     "o": 2272,
+     "r": "A",
+     "nota": "Qal, Poel, Hifil, sujeitos לָשׁוֹן, פֶּה, לֵב e regências conferem",
+     "fonte": [
+      "Is 59:11 citado como הָגוֹ na acepção 1b, mas הָגֹה na lista de formas e no UXLC"
+     ],
+     "fonte_sha": "b148dd06dc4d4a01",
+     "pt_antes": "bb88e95445195149",
+     "pt_depois": "bb88e95445195149",
+     "links": 35
+    },
+    {
+     "o": 2279,
+     "r": "A",
+     "nota": "glosa duvidosa, versões e conjectura de Co em Ez 42:12 conferem",
+     "fonte_sha": "c60d717ca67eb958",
+     "pt_antes": "a12182b5278a28c2",
+     "pt_depois": "a12182b5278a28c2",
+     "links": 1
+    },
+    {
+     "o": 2286,
+     "r": "A",
+     "nota": "clamor da vindima e do inimigo; Jr 48:33 e 25:30 conferem",
+     "fonte_sha": "1f9189d4fdfa7143",
+     "pt_antes": "7b6266151c63f8f5",
+     "pt_depois": "7b6266151c63f8f5",
+     "links": 9
+    },
+    {
+     "o": 2305,
+     "r": "A",
+     "nota": "formas com sufixo, paralelos com ‖ e propõe (Hoffm, Mq 2:9) corretos",
+     "fonte": [
+      "\"ZAW 182, 103\": ano do volume truncado, provavelmente 1882"
+     ],
+     "fonte_sha": "412f99e731317c80",
+     "pt_antes": "ece053f0e248a9f4",
+     "pt_depois": "ece053f0e248a9f4",
+     "links": 41
+    }
+   ]
+  }
+ ]
+}

@@ -106,7 +106,7 @@ window.ScripturaBDBHpt.batch018={
       "headword": "גֵּב⁴",
       "ref": "BDB, גֵּב⁴",
       "preview": "גֵּב⁴: substantivo: viga, caibro?",
-      "html": "† III. <big>[<span dir=\"rtl\">גֵּב</span>]</big>  <strong>substantivo.</strong>[<strong>masculino.</strong>] <strong>viga, caibro</strong>? <strong>(</strong>Thes sob <span dir=\"rtl\">גוב</span>, mas significado e raiz duvidosos.<strong>)</strong>, <span dir=\"rtl\">גֵּבִים</span> <a data-ref=\"I Kings 6:9\" href=\"/I_Kings.6.9\">1Rs 6.9</a>; mas Lag<sup>Armen. Stud. § 499, M i.212; BN 155</sup> lê <span dir=\"rtl\">גֻּבְּדִים</span> (persa <span dir=\"rtl\">گنبد</span>, armênio γμβεθ) <em>tetos abobadados</em>.",
+      "html": "† III. <big>[<span dir=\"rtl\">גֵּב</span>]</big>  <strong>substantivo.</strong>[<strong>masculino.</strong>] <strong>viga, caibro</strong>? <strong>(</strong>Thes sob <span dir=\"rtl\">גוב</span>, mas significado e raiz duvidosos.<strong>)</strong>, <span dir=\"rtl\">גֵּבִים</span> <a data-ref=\"I Kings 6:9\" href=\"/I_Kings.6.9\">1Rs 6.9</a>; mas Lag<sup>Armen. Stud. § 499, M i.212; BN 155</sup> lê <span dir=\"rtl\">גֻּבְּרִים</span> (persa <span dir=\"rtl\">گنبد</span>, armênio γμβεθ) <em>tetos abobadados</em>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -115,8 +115,8 @@ window.ScripturaBDBHpt.batch018={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c1b0fa7ad2820f8115f17d6f5c0705580243c717",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01701-01717.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a forma armênia após 'Armen.' (a fonte digital traz γμβεθ em letras gregas).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 155: A forma armênia está impressa em letras gregas, γμβεθ; a leitura de Lag está impressa גֻּבְּרִים, com resh.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -844,7 +844,7 @@ window.ScripturaBDBHpt.batch018={
       "headword": "גָּזָה",
       "ref": "BDB, גָּזָה",
       "preview": "גָּזָה: verbo: cortar, separar; Qal.",
-      "html": "† <big><big>[<span dir=\"rtl\">גָּזָה</span>]</big></big>  <strong>verbo. cortar</strong>, (cortar fora, separar), raiz de <span dir=\"rtl\">גָּזִית</span> <strong>(</strong>cf. Talmude <span dir=\"rtl\">גְּזָא</span> <em>cortar fora</em><strong>)</strong>; daí talvez<br><strong>Qal</strong>  particípio ativo com sufixo <span dir=\"rtl\">גּוֹזִי</span> <a data-ref=\"Psalms 71:6\" href=\"/Psalms.71.6\">Sl 71.6</a> tu és <em>aquele que me separou</em> do ventre de minha mãe (De Che; 𝔊 σκεπαστής, De propõe ἐκσπαστής, veja-se 𝔊 <a data-ref=\"Psalms 22:10\" href=\"/Psalms.22.10\">Sl 22.10</a>; 𝔙 <em>protetor</em> cf. 𝔊, Thes Ew Hup Pe <em>benfeitor</em>, cf. árabe <span dir=\"rtl\">جَزَا</span> <em>retribuir</em>, siríaco de Jerusalém <span dir=\"rtl\">ܓܙܐ</span>, Talmude <span dir=\"rtl\">גְּזָא</span> <em>idem</em>;—texto e significado duvidosos; o paralelo <a data-ref=\"Psalms 22:10\" href=\"/Psalms.22.10\">Sl 22.10</a> tem <span dir=\"rtl\">גֹּחִי</span>; veja-se Che<sup>crit. n. e OP 476</sup>; Du <span dir=\"rtl\">עֻוִּי</span>.",
+      "html": "† <big><big>[<span dir=\"rtl\">גָּזָה</span>]</big></big>  <strong>verbo. cortar</strong>, (cortar fora, separar), raiz de <span dir=\"rtl\">גָּזִית</span> <strong>(</strong>cf. Talmude <span dir=\"rtl\">גְּזָא</span> <em>cortar fora</em><strong>)</strong>; daí talvez<br><strong>Qal</strong>  particípio ativo com sufixo <span dir=\"rtl\">גּוֹזִי</span> <a data-ref=\"Psalms 71:6\" href=\"/Psalms.71.6\">Sl 71.6</a> tu és <em>aquele que me separou</em> do ventre de minha mãe (De Che; 𝔊 σκεπαστής, De propõe ἐκσπαστής, veja-se 𝔊 <a data-ref=\"Psalms 22:10\" href=\"/Psalms.22.10\">Sl 22.10</a>; 𝔙 <em>protetor</em> cf. 𝔊, Thes Ew Hup Pe <em>benfeitor</em>, cf. árabe <span dir=\"rtl\">جَزَا</span> <em>retribuir</em>, siríaco de Jerusalém <span dir=\"rtl\">ܓܙܐ</span>, Talmude <span dir=\"rtl\">גְּזָא</span> <em>idem</em>;—texto e significado duvidosos; o paralelo <a data-ref=\"Psalms 22:10\" href=\"/Psalms.22.10\">Sl 22.10</a> tem <span dir=\"rtl\">גֹּחִי</span>; veja-se Che<sup>crit. n. e OP 476</sup>; Du <span dir=\"rtl\">עֻזִּי</span>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -854,8 +854,8 @@ window.ScripturaBDBHpt.batch018={
       "source_blob_sha": "c1b0fa7ad2820f8115f17d6f5c0705580243c717",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01743-01761.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a forma hebraica atribuída a Du no fim do artigo: עֻוִּי ou עֻזִּי."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 159: Está impresso 'Du עֻזִּי', com zayin."
     },
     {
       "ordinal": 1754,

@@ -179,8 +179,8 @@ window.ScripturaBDBHpt.batch014={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "34a15e997d3ef90f3444bf39c90be60c1441e1cc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01301-01315.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em בַּת 1, \"begotten by a man\", confirmar se a citação é Lv 18:9.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 123: begotten by a man ... 28:2 Lv 19:9 Dt 27:22; o erro (Lv 18:9 está na lista anterior) é do próprio livro",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -300,7 +300,7 @@ window.ScripturaBDBHpt.batch014={
       "headword": "בָּנִי",
       "ref": "BDB, בָּנִי",
       "preview": "בָּנִי: nome próprio masculino: herói de Davi, levitas, chefes de família e outros israelitas.",
-      "html": "† <big><span dir=\"rtl\">בָּנִי</span></big>  <strong>nome próprio masculino </strong><br><strong>1.</strong>  um dos heróis de Davi <a data-ref=\"II Samuel 23:36\" href=\"/II_Samuel.23.36\">2Sm 23.36</a> <span dir=\"rtl\">בָּנִי הַגָּדִי</span> (‖ <a data-ref=\"I Chronicles 11:38\" href=\"/I_Chronicles.11.38\">1Cr 11.38</a> tem <span dir=\"rtl\">בֶּן־הַגְרִי</span>, mas ver Dr<sup>Sm</sup>).<br><strong>2.</strong>  levitas, <strong>a.</strong>  <a data-ref=\"I Chronicles 6:31\" href=\"/I_Chronicles.6.31\">1Cr 6.31</a>; <strong>b.</strong>  <a data-ref=\"Nehemiah 3:17\" href=\"/Nehemiah.3.17\">Ne 3.17</a> cf. <a data-ref=\"Nehemiah 8:7\" href=\"/Nehemiah.8.7\">Ne 8.7</a> (= <span dir=\"rtl\">בִּנּוּי</span> <a data-ref=\"Nehemiah 10:10\" href=\"/Nehemiah.10.10\">Ne 10.10</a>) <a data-ref=\"Nehemiah 9:4\" href=\"/Nehemiah.9.4\">Ne 9.4</a><sup>(×2)</sup> (repetido provavelmente por erro, cf. BeRy) versículo <a data-ref=\"Nehemiah 9:5\" href=\"/Nehemiah.9.5\">Ne 9.5</a> <a data-ref=\"Nehemiah 10:14\" href=\"/Nehemiah.10.14\">Ne 10.14</a>; <a data-ref=\"Nehemiah 11:22\" href=\"/Nehemiah.11.22\">Ne 11.22</a>. Sobre <a data-ref=\"Ezra 2:40\" href=\"/Ezra.2.40\">Ed 2.40</a> = <a data-ref=\"Nehemiah 7:42\" href=\"/Nehemiah.7.42\">Ne 7:43</a> cf. Gr<sup>Gesch. ii. 2, 389</sup>; ele lê <span dir=\"rtl\">קדמיאל בני</span> em lugar de <span dir=\"rtl\">קדמיאל לבני</span>, tomando <span dir=\"rtl\">בני</span> como nome próprio, como em 3 <a data-ref=\"Nehemiah 9:5\" href=\"/Nehemiah.9.5\">Ne 9.5</a> Καδμιηλου καὶ Βαννου.<br><strong>3.</strong>  um homem de Judá <a data-ref=\"I Chronicles 9:4\" href=\"/I_Chronicles.9.4\">1Cr 9.4</a> <span dir=\"rtl\">(מִן) בָּנִי</span> Qr (> Kt <span dir=\"rtl\">בנימן</span>).<br><strong>4.</strong>  <a data-ref=\"Ezra 2:10\" href=\"/Ezra.2.10\">Ed 2.10</a> leia-se <span dir=\"rtl\">בִּנּוּי</span> cf. ‖ <a data-ref=\"Nehemiah 7:15\" href=\"/Nehemiah.7.15\">Ne 7.15</a>.<br><strong>5.</strong>  chefes de famílias de Israel <strong>a.</strong>  <a data-ref=\"Ezra 10:29\" href=\"/Ezra.10.29\">Ed 10.29</a>; <strong>b.</strong>  <a data-ref=\"Nehemiah 10:15\" href=\"/Nehemiah.10.15\">Ne 10.15</a>; <strong>c.</strong>  <a data-ref=\"Ezra 10:34\" href=\"/Ezra.10.34\">Ed 10.34</a> mas talvez se leia <span dir=\"rtl\">בִּנּוּי</span> ou <span dir=\"rtl\">בִּגְוַי</span> cf. acima<br><strong>6.</strong>  um israelita <a data-ref=\"Ezra 10:38\" href=\"/Ezra.10.38\">Ed 10.38</a>.—<strong>(</strong><span dir=\"rtl\">בני</span> como nome próprio palmireno Vog<sup>No. 34</sup>.<strong>)</strong>",
+      "html": "† <big><span dir=\"rtl\">בָּנִי</span></big>  <strong>nome próprio masculino </strong><br><strong>1.</strong>  um dos heróis de Davi <a data-ref=\"II Samuel 23:36\" href=\"/II_Samuel.23.36\">2Sm 23.36</a> <span dir=\"rtl\">בָּנִי הַגָּדִי</span> (‖ <a data-ref=\"I Chronicles 11:38\" href=\"/I_Chronicles.11.38\">1Cr 11.38</a> tem <span dir=\"rtl\">בֶּן־הַגְרִי</span>, mas ver Dr<sup>Sm</sup>).<br><strong>2.</strong>  levitas, <strong>a.</strong>  <a data-ref=\"I Chronicles 6:31\" href=\"/I_Chronicles.6.31\">1Cr 6.31</a>; <strong>b.</strong>  <a data-ref=\"Nehemiah 3:17\" href=\"/Nehemiah.3.17\">Ne 3.17</a> cf. <a data-ref=\"Nehemiah 8:7\" href=\"/Nehemiah.8.7\">Ne 8.7</a> (= <span dir=\"rtl\">בִּנּוּי</span> <a data-ref=\"Nehemiah 10:10\" href=\"/Nehemiah.10.10\">Ne 10.10</a>) <a data-ref=\"Nehemiah 9:4\" href=\"/Nehemiah.9.4\">Ne 9.4</a><sup>(×2)</sup> (repetido provavelmente por erro, cf. BeRy) versículo <a data-ref=\"Nehemiah 9:5\" href=\"/Nehemiah.9.5\">Ne 9.5</a> <a data-ref=\"Nehemiah 10:14\" href=\"/Nehemiah.10.14\">Ne 10.14</a>; <a data-ref=\"Nehemiah 11:22\" href=\"/Nehemiah.11.22\">Ne 11.22</a>. Sobre <a data-ref=\"Ezra 2:40\" href=\"/Ezra.2.40\">Ed 2.40</a> = <a data-ref=\"Nehemiah 7:42\" href=\"/Nehemiah.7.42\">Ne 7:43</a> cf. Gr<sup>Gesch. ii. 2, 389</sup>; ele lê <span dir=\"rtl\">קדמיאל בני</span> em lugar de <span dir=\"rtl\">קדמיאל לבני</span>, tomando <span dir=\"rtl\">בני</span> como nome próprio, como em <a data-ref=\"Nehemiah 9:5\" href=\"/Nehemiah.9.5\">Ne 9.5</a> Καδμιηλου καὶ Βαννου.<br><strong>3.</strong>  um homem de Judá <a data-ref=\"I Chronicles 9:4\" href=\"/I_Chronicles.9.4\">1Cr 9.4</a> <span dir=\"rtl\">(מִן) בָּנִי</span> Qr (> Kt <span dir=\"rtl\">בנימן</span>).<br><strong>4.</strong>  <a data-ref=\"Ezra 2:10\" href=\"/Ezra.2.10\">Ed 2.10</a> leia-se <span dir=\"rtl\">בִּנּוּי</span> cf. ‖ <a data-ref=\"Nehemiah 7:15\" href=\"/Nehemiah.7.15\">Ne 7.15</a>.<br><strong>5.</strong>  chefes de famílias de Israel <strong>a.</strong>  <a data-ref=\"Ezra 10:29\" href=\"/Ezra.10.29\">Ed 10.29</a>; <strong>b.</strong>  <a data-ref=\"Nehemiah 10:15\" href=\"/Nehemiah.10.15\">Ne 10.15</a>; <strong>c.</strong>  <a data-ref=\"Ezra 10:34\" href=\"/Ezra.10.34\">Ed 10.34</a> mas talvez se leia <span dir=\"rtl\">בִּנּוּי</span> ou <span dir=\"rtl\">בִּגְוַי</span> cf. acima<br><strong>6.</strong>  um israelita <a data-ref=\"Ezra 10:38\" href=\"/Ezra.10.38\">Ed 10.38</a>.—<strong>(</strong><span dir=\"rtl\">בני</span> como nome próprio palmireno Vog<sup>No. 34</sup>.<strong>)</strong>",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -309,9 +309,9 @@ window.ScripturaBDBHpt.batch014={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "34a15e997d3ef90f3444bf39c90be60c1441e1cc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01316-01330.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em בָּנִי 2, ler a sigla e a citação que precedem Καδμιηλου καὶ Βαννου (Ne 9:5 ou 3 Esdras 5:26?).",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 125: taking בני as n.pr., as 3 Ezr 5:26 Καδμιηλου καὶ Βαννου; Ne 9:5 não aparece ali",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1320,
@@ -1422,7 +1422,7 @@ window.ScripturaBDBHpt.batch014={
       "headword": "בצל",
       "ref": "BDB, בצל",
       "preview": "בצל: raiz: despir, arrancar; comparações etimológicas.",
-      "html": "<big><big><span dir=\"rtl\">בצל</span></big></big>  <strong>(</strong><em>despir, arrancar</em>, etiópico በጸለ 1. 2; árabe <span dir=\"rtl\">بَصٌلَ</span> aparentemente denominativo<strong>)</strong>",
+      "html": "<big><big><span dir=\"rtl\">בצל</span></big></big>  <strong>(</strong><em>despir, arrancar</em>, etiópico በጸለ 1. 2; árabe <span dir=\"rtl\">بَصَّلَ</span> aparentemente denominativo<strong>)</strong>",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1431,8 +1431,8 @@ window.ScripturaBDBHpt.batch014={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "34a15e997d3ef90f3444bf39c90be60c1441e1cc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01376-01390.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "vocalização do árabe بصل (denominativo) logo após o etiópico",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 130: Ar. بَصَّلَ, com o sinal combinado de xadá e fatha sobre o ṣād, como em أَسَّسَ (p. 84), e fatha final",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

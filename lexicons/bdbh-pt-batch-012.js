@@ -170,7 +170,7 @@ window.ScripturaBDBHpt.batch012={
       "headword": "בֶּ֫זֶק",
       "ref": "BDB, בֶּ֫זֶק",
       "preview": "בֶּ֫זֶק: Bezeque, topônimo; local de reunião de Israel e terra de Adoni-Bezeque.",
-      "html": "† <big><span dir=\"rtl\">בֶּ֫זֶק</span></big>  <strong>nome próprio de lugar</strong> <a data-ref=\"I Samuel 11:8\" href=\"/I_Samuel.11.8\">1Sm 11.8</a> <span dir=\"rtl\">(בְּבָ֑זֶק)</span> local de reunião de Israel sob Saul e Samuel; <a data-ref=\"Judges 1:4\" href=\"/Judges.1.4\">Jz 1.4</a>, <a data-ref=\"Judges 1:5\" href=\"/Judges.1.5\">Jz 1.5</a> terra de Adoni-Bezeque; sobre a localização, cf. Eusébio, Lag<sup>Onom. 105, 2nd ed. 139</sup>; ver também Stu. sobre o erro em <a data-ref=\"Judges 1:4\" href=\"/Judges.1.4\">Jz 1.4</a>, <a data-ref=\"Judges 1:5\" href=\"/Judges.1.5\">Jz 1.5</a> (ver GFM). <a data-ref=\"Judges 1:4\" href=\"/Judges.1.4\">Jz 1.4</a>; <a data-ref=\"Judges 1:17\" href=\"/Judges.1.17\">17.º</a>.º marco miliário a partir de Neápolis em direção a Citópolis; atual <em>Ḫirbet Ibzîḳ</em>, a 14 milhas inglesas de Nâblus, Survey<sup>ii. 231</sup>. Nes<sup>AJSL xiii (1897), 176</sup> conjectura o sentido <em>cascalho</em>, cf. o atual <em>Ramle</em> = <em>areia</em>.",
+      "html": "† <big><span dir=\"rtl\">בֶּ֫זֶק</span></big>  <strong>nome próprio de lugar</strong> <a data-ref=\"I Samuel 11:8\" href=\"/I_Samuel.11.8\">1Sm 11.8</a> <span dir=\"rtl\">(בְּבָ֑זֶק)</span> local de reunião de Israel sob Saul e Samuel; <a data-ref=\"Judges 1:4\" href=\"/Judges.1.4\">Jz 1.4</a>, <a data-ref=\"Judges 1:5\" href=\"/Judges.1.5\">Jz 1.5</a> terra de Adoni-Bezeque; sobre a localização, cf. Eusébio, Lag<sup>Onom. 105, 2nd ed. 139</sup>; ver também Stu. (erro em <a data-ref=\"Judges 1:4\" href=\"/Judges.1.4\">Jz 1.4</a>, <a data-ref=\"Judges 1:5\" href=\"/Judges.1.5\">Jz 1.5</a>; ver GFM) <a data-ref=\"Judges 1:4\" href=\"/Judges.1.4\">Jz 1.4</a>; <a data-ref=\"Judges 1:17\" href=\"/Judges.1.17\">17.º</a>.º marco miliário a partir de Neápolis em direção a Citópolis; atual <em>Ḫirbet Ibzîḳ</em>, a 14 milhas inglesas de Nâblus, Survey<sup>ii. 231</sup>. Nes<sup>AJSL xiii (1897), 176</sup> conjectura o sentido <em>cascalho</em>, cf. o atual <em>Ramle</em> = <em>areia</em>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -179,9 +179,9 @@ window.ScripturaBDBHpt.batch012={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01111-01120.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a redação entre a citação de Lagarde e '17th (mile-)stone': Stu., GFM e a repetição de Jz 1.4.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 103: see also Stu. Ju 1:4; 17th (mile-)stone fr. Neapolis; a tiragem consultada não traz 'error in Ju 1:4, 5 (v. GFM)' nem a nota de Nestle",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1112,
@@ -357,9 +357,9 @@ window.ScripturaBDBHpt.batch012={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01121-01130.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Na acepção Qal 3.a, ver que versículo segue ψ 135:4 depois de Jacó.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 104: Jacob ψ 135:4.5; inheritance ψ 47:5",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1123,
@@ -727,9 +727,9 @@ window.ScripturaBDBHpt.batch012={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01141-01150.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "No cabeçalho de I. בֶּטֶן, ver o versículo de Números 5 em sobrescrito após n.f.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 105: n.f. com Nu 5:25 em sobrescrito",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1146,
@@ -1049,9 +1049,9 @@ window.ScripturaBDBHpt.batch012={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinal-01165.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em בַּיִת 5.a, lista de P depois de Nu 18:31: conferir a citação 'Jos 22:15'.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 109: P ... Nu 16:32 18:31 Jos 22:15; confirma a citação, ainda que o versículo não traga o lema",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1166,

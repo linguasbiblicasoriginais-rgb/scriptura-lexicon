@@ -186,7 +186,7 @@ window.ScripturaBDBHpt.batch022={
       "headword": "דַּי",
       "ref": "BDB, דַּי",
       "preview": "דַּי: substantivo: suficiência, bastante; locuções prepositivas e conjuntivas.",
-      "html": "† <big><big><span dir=\"rtl\">דַּי</span></big></big>  <strong>substantivo. suficiência, bastante (</strong>hebraico novo, mas não conhecido em outras línguas cognatas<strong>)</strong>—construto <span dir=\"rtl\">דֵּי</span>, com sufixo (ver abaixo) <span dir=\"rtl\">דַּיֶּ֑ךָּ</span>, <span dir=\"rtl\">דַּיָּם</span>—<br><strong>1.</strong>  absoluto somente três vezes <a data-ref=\"Malachi 3:10\" href=\"/Malachi.3.10\">Ml 3.10</a> derramarei sobre vós uma bênção <span dir=\"rtl\">עֵד־בְּלִי־דָֽי</span> até que não haja <em>suficiência</em>, isto é, até que minha abundância possa ser esgotada, ou, como isto jamais pode ocorrer, para sempre (cf. <a data-ref=\"Psalms 72:7\" href=\"/Psalms.72.7\">Sl 72.7</a>), <a data-ref=\"Esther 1:18\" href=\"/Esther.1.18\">Et 1.18</a> <span dir=\"rtl\">וּכְדַי בִּזָּיוֹן וָקָ֑צֶף</span> e (haverá) <em>como o bastante</em> (isto é, em abundância) desprezo e ira, <a data-ref=\"II Chronicles 30:3\" href=\"/II_Chronicles.30.3\">2Cr 30.3</a> <span dir=\"rtl\">לְמַדַּי</span> = <span dir=\"rtl\">לְמַה־דַּי</span> pelo que era <em>suficiente</em>. Com genitivo da pessoa ou coisa <em>para</em> a qual algo basta: <a data-ref=\"Exodus 36:5\" href=\"/Exodus.36.5\">Êx 36.5</a> <span dir=\"rtl\">מִדֵּי הָעֲבֹרָה</span> (mais) do que <em>o bastante para</em> a obra, <a data-ref=\"Leviticus 5:7\" href=\"/Leviticus.5.7\">Lv 5.7</a> e se sua mão não alcançar (se não dispuser de) <span dir=\"rtl\">דֵּי שֶׂה</span> <em>o bastante para</em> (isto é, comprar) um cordeiro, <a data-ref=\"Leviticus 12:8\" href=\"/Leviticus.12.8\">Lv 12.8</a>; <a data-ref=\"Leviticus 25:28\" href=\"/Leviticus.25.28\">Lv 25.28</a> <span dir=\"rtl\">דֵּי הָשִׁיב לוֹ</span> <em>o bastante para</em> resgatá-lo, <a data-ref=\"Deuteronomy 15:8\" href=\"/Deuteronomy.15.8\">Dt 15.8</a> <span dir=\"rtl\">דֵּי מַחְסֹרוֹ</span> <em>o bastante para</em> sua necessidade, <a data-ref=\"Isaiah 40:16\" href=\"/Isaiah.40.16\">Is 40.16</a><sup>(×2)</sup>. Com sufixo <a data-ref=\"Proverbs 25:16\" href=\"/Proverbs.25.16\">Pv 25.16</a> <span dir=\"rtl\">אֱכֹל דַּיּ֑ךָּ</span> come <em>aquilo que é suficiente para</em> ti; <span dir=\"rtl\">דַּיָּם</span> <a data-ref=\"Exodus 36:7\" href=\"/Exodus.36.7\">Êx 36.7</a> <a data-ref=\"Jeremiah 49:9\" href=\"/Jeremiah.49.9\">Jr 49.9</a> Ob v. <a data-ref=\"Obadiah 1:5\" href=\"/Obadiah.1.5\">Ob 1.5</a>. Uma vez com genitivo da coisa que é suficiente, <a data-ref=\"Proverbs 27:27\" href=\"/Proverbs.27.27\">Pv 27.27</a> <span dir=\"rtl\">דֵּי חֲלֵב עִזִּים</span> <em>o bastante de</em> leite de cabras.<br><strong>2.</strong>  Combinado com <span dir=\"rtl\">בְּ</span>, <span dir=\"rtl\">כְּ</span>, e especialmente <span dir=\"rtl\">מִן</span>, <span dir=\"rtl\">דַּי (דֵּי)</span> tende a formar preposições compostas, empregadas idiomaticamente em certos usos:— <strong>a.</strong>  <span dir=\"rtl\">בְּדֵי</span> (<em>a</em>) <em>por</em> (o <span dir=\"rtl\">בְּ</span> <em>pretii</em>) <em>aquilo que basta para:</em> <a data-ref=\"Nahum 2:13\" href=\"/Nahum.2.13\">Na 2.13</a> o leão despedaçava <span dir=\"rtl\">בְּדֵי גֹרוֹתָיו</span> <em>para a necessidade de</em> seus filhotes (‖ <span dir=\"rtl\">לְלִבְאֹתָיו</span>; mas? <span dir=\"rtl\">כְּדֵי</span>, ver <strong>b</strong>); ironicamente <a data-ref=\"Habakkuk 2:13\" href=\"/Habakkuk.2.13\">Hc 2.13</a> <a data-ref=\"Jeremiah 51:58\" href=\"/Jeremiah.51.58\">Jr 51.58</a> os povos trabalham <span dir=\"rtl\">בְּדֵי־אֵשׁ</span> <em>para</em> o fogo (somente para satisfazer o fogo), e as nações se fatigam <span dir=\"rtl\">בְּדֵי־רִיק</span> <em>por</em> aquilo que é vazio. (β <em>na abundância de</em>, isto é, <em>todas as vezes que</em> <a data-ref=\"Job 39:25\" href=\"/Job.39.25\">Jó 39.25</a> <span dir=\"rtl\">בְּדֵי שׁוֹפָר</span> <em>na abundância da</em> trombeta, isto é, todas as vezes que a trombeta soa (<span dir=\"rtl\">מִדֵּי</span> em outros lugares neste sentido). <strong>b.</strong>  <span dir=\"rtl\">כְּדֵי</span> <em>segundo a suficiência</em>, ou <em>abundância, de</em> <a data-ref=\"Leviticus 25:26\" href=\"/Leviticus.25.26\">Lv 25.26</a> e ache <span dir=\"rtl\">כְּדֵי גְאֻלָּתוֹ</span> segundo <em>a suficiência de</em> seu resgate, isto é, <em>tanto quanto</em> ele exige, <a data-ref=\"Deuteronomy 25:2\" href=\"/Deuteronomy.25.2\">Dt 25.2</a> <a data-ref=\"Nehemiah 5:8\" href=\"/Nehemiah.5.8\">Ne 5.8</a> <span dir=\"rtl\">כְּדֵי בָנוּ</span> (estado construto antes de <span dir=\"rtl\">בְּ</span>: Ges<sup>§ 130, 1</sup>) ‘quantum in nobis erat,’ segundo nossa capacidade, <a data-ref=\"Judges 6:5\" href=\"/Judges.6.5\">Jz 6.5</a> vieram <span dir=\"rtl\">כְּדֵי אַרְבֶּה לָרֹב</span> segundo <em>a abundância do</em> gafanhoto em multidão (para o que ordinariamente se diria <span dir=\"rtl\">כָּאַרְבֶּה לָרֹב</span>: cf. <a data-ref=\"Judges 7:12\" href=\"/Judges.7.12\">Jz 7.12</a>). <strong>c.</strong>  <span dir=\"rtl\">מִדֵּי</span> <em>da abundância de</em>, daí <em>todas as vezes que;</em>—(<em>a</em>) seguido de infinitivo <a data-ref=\"I Samuel 1:7\" href=\"/I_Samuel.1.7\">1Sm 1.7</a> <span dir=\"rtl\">מִדֵּי עֲלֹתָהּ</span> = <em>todas as vezes que</em> ela subia, <a data-ref=\"Judges 18:30\" href=\"/Judges.18.30\">Jz 18.30</a> <a data-ref=\"I Kings 14:28\" href=\"/I_Kings.14.28\">1Rs 14.28</a> (= <a data-ref=\"II Chronicles 12:11\" href=\"/II_Chronicles.12.11\">2Cr 12.11</a>) <a data-ref=\"II Kings 4:8\" href=\"/II_Kings.4.8\">2Rs 4.8</a> <a data-ref=\"Isaiah 28:19\" href=\"/Isaiah.28.19\">Is 28.19</a> <span dir=\"rtl\">מִדֵּי עָבְרוֹ</span> <em>todas as vezes que</em> ele passa, <a data-ref=\"Jeremiah 31:20\" href=\"/Jeremiah.31.20\">Jr 31.20</a>; (β) seguido de substantivo, <a data-ref=\"Jeremiah 48:27\" href=\"/Jeremiah.48.27\">Jr 48.27</a> <span dir=\"rtl\">מִדֵּי דְבָרֶיךָ בּוֹ</span> <em>todas as vezes que</em> tuas palavras (são) acerca dele; e nas expressões idiomáticas <span dir=\"rtl\">מִדֵּי שָׁנָה בְּשָׁנָה</span> = <em>anualmente</em> (combinação de <span dir=\"rtl\">מִדֵּי שָׁנָה</span> e <span dir=\"rtl\">שָׁנָה בְּשָׁנָה</span>: ver sob <a data-ref=\"BDB, שָׁנָה³\" href=\"/BDB,_שָׁנָה³\" dir=\"rtl\">שָׁנָה</a>) <a data-ref=\"I Samuel 7:16\" href=\"/I_Samuel.7.16\">1Sm 7.16</a> (ver Dr) <a data-ref=\"Zechariah 14:16\" href=\"/Zechariah.14.16\">Zc 14.16</a> <a data-ref=\"II Chronicles 24:5\" href=\"/II_Chronicles.24.5\">2Cr 24.5</a>; e <span dir=\"rtl\">מִדֵּי חֹדֶשׁ בְּחָדְשׁוֹ</span> <a data-ref=\"Isaiah 66:23\" href=\"/Isaiah.66.23\">Is 66.23</a> <em>todas as vezes que</em> o mês (vem) em seu mês (isto é, em seu próprio tempo: <span dir=\"rtl\">חֹדֶשׁ</span> tornado mais preciso pelo acréscimo de <span dir=\"rtl\">בְּחָדְשׁוֹ</span>; cf. a expressão <span dir=\"rtl\">דְּבַר יוֹם בְּיוֹמוֹ</span>): assim <span dir=\"rtl\">מִדֵּי שַׁבָּת בְּשַׁבַּתּוֹ</span> ibidem; (γ) como conjunção, com o verbo finito (<span dir=\"rtl\">אֲשֶׁר</span> subentendido: cf. <span dir=\"rtl\">בַּעֲבוּר</span> etc.), <a data-ref=\"Jeremiah 20:8\" href=\"/Jeremiah.20.8\">Jr 20.8</a> <span dir=\"rtl\">מִדֵּי אֲדַבֵּר</span> <em>todas as vezes que</em> falo.",
+      "html": "† <big><big><span dir=\"rtl\">דַּי</span></big></big>  <strong>substantivo. suficiência, bastante (</strong>hebraico novo, mas não conhecido em outras línguas cognatas<strong>)</strong>—construto <span dir=\"rtl\">דֵּי</span>, com sufixo (ver abaixo) <span dir=\"rtl\">דַּיֶּ֑ךָּ</span>, <span dir=\"rtl\">דַּיָּם</span>—<br><strong>1.</strong>  absoluto somente três vezes <a data-ref=\"Malachi 3:10\" href=\"/Malachi.3.10\">Ml 3.10</a> derramarei sobre vós uma bênção <span dir=\"rtl\">עֵד־בְּלִי־דָֽי</span> até que não haja <em>suficiência</em>, isto é, até que minha abundância possa ser esgotada, ou, como isto jamais pode ocorrer, para sempre (cf. <a data-ref=\"Psalms 72:7\" href=\"/Psalms.72.7\">Sl 72.7</a>), <a data-ref=\"Esther 1:18\" href=\"/Esther.1.18\">Et 1.18</a> <span dir=\"rtl\">וּכְדַי בִּזָּיוֹן וָקָ֑צֶף</span> e (haverá) <em>como o bastante</em> (isto é, em abundância) desprezo e ira, <a data-ref=\"II Chronicles 30:3\" href=\"/II_Chronicles.30.3\">2Cr 30.3</a> <span dir=\"rtl\">לְמַדַּי</span> = <span dir=\"rtl\">לְמַה־דַּי</span> pelo que era <em>suficiente</em>. Com genitivo da pessoa ou coisa <em>para</em> a qual algo basta: <a data-ref=\"Exodus 36:5\" href=\"/Exodus.36.5\">Êx 36.5</a> <span dir=\"rtl\">מִדֵּי הָעֲבֹרָה</span> (mais) do que <em>o bastante para</em> a obra, <a data-ref=\"Leviticus 5:7\" href=\"/Leviticus.5.7\">Lv 5.7</a> e se sua mão não alcançar (se não dispuser de) <span dir=\"rtl\">דֵּי שֶׂה</span> <em>o bastante para</em> (isto é, comprar) um cordeiro, <a data-ref=\"Leviticus 12:8\" href=\"/Leviticus.12.8\">Lv 12.8</a>; <a data-ref=\"Leviticus 25:28\" href=\"/Leviticus.25.28\">Lv 25.28</a> <span dir=\"rtl\">דֵּי הָשִׁיב לוֹ</span> <em>o bastante para</em> recuperá-lo, <a data-ref=\"Deuteronomy 15:8\" href=\"/Deuteronomy.15.8\">Dt 15.8</a> <span dir=\"rtl\">דֵּי מַחְסֹרוֹ</span> <em>o bastante para</em> sua necessidade, <a data-ref=\"Isaiah 40:16\" href=\"/Isaiah.40.16\">Is 40.16</a><sup>(×2)</sup>. Com sufixo <a data-ref=\"Proverbs 25:16\" href=\"/Proverbs.25.16\">Pv 25.16</a> <span dir=\"rtl\">אֱכֹל דַּיּ֑ךָּ</span> come <em>aquilo que é suficiente para</em> ti; <span dir=\"rtl\">דַּיָּם</span> <a data-ref=\"Exodus 36:7\" href=\"/Exodus.36.7\">Êx 36.7</a> <a data-ref=\"Jeremiah 49:9\" href=\"/Jeremiah.49.9\">Jr 49.9</a> Ob v. <a data-ref=\"Obadiah 1:5\" href=\"/Obadiah.1.5\">Ob 1.5</a>. Uma vez com genitivo da coisa que é suficiente, <a data-ref=\"Proverbs 27:27\" href=\"/Proverbs.27.27\">Pv 27.27</a> <span dir=\"rtl\">דֵּי חֲלֵב עִזִּים</span> <em>o bastante de</em> leite de cabras.<br><strong>2.</strong>  Combinado com <span dir=\"rtl\">בְּ</span>, <span dir=\"rtl\">כְּ</span>, e especialmente <span dir=\"rtl\">מִן</span>, <span dir=\"rtl\">דַּי (דֵּי)</span> tende a formar preposições compostas, empregadas idiomaticamente em certos usos:— <strong>a.</strong>  <span dir=\"rtl\">בְּדֵי</span> (<em>a</em>) <em>por</em> (o <span dir=\"rtl\">בְּ</span> <em>pretii</em>) <em>aquilo que basta para:</em> <a data-ref=\"Nahum 2:13\" href=\"/Nahum.2.13\">Na 2.13</a> o leão despedaçava <span dir=\"rtl\">בְּדֵי גֹרוֹתָיו</span> <em>para a necessidade de</em> seus filhotes (‖ <span dir=\"rtl\">לְלִבְאֹתָיו</span>; mas? <span dir=\"rtl\">כְּדֵי</span>, ver <strong>b</strong>); ironicamente <a data-ref=\"Habakkuk 2:13\" href=\"/Habakkuk.2.13\">Hc 2.13</a> <a data-ref=\"Jeremiah 51:58\" href=\"/Jeremiah.51.58\">Jr 51.58</a> os povos trabalham <span dir=\"rtl\">בְּדֵי־אֵשׁ</span> <em>para</em> o fogo (somente para satisfazer o fogo), e as nações se fatigam <span dir=\"rtl\">בְּדֵי־רִיק</span> <em>por</em> aquilo que é vazio. (β <em>na abundância de</em>, isto é, <em>todas as vezes que</em> <a data-ref=\"Job 39:25\" href=\"/Job.39.25\">Jó 39.25</a> <span dir=\"rtl\">בְּדֵי שׁוֹפָר</span> <em>na abundância da</em> trombeta, isto é, todas as vezes que a trombeta soa (<span dir=\"rtl\">מִדֵּי</span> em outros lugares neste sentido). <strong>b.</strong>  <span dir=\"rtl\">כְּדֵי</span> <em>segundo a suficiência</em>, ou <em>abundância, de</em> <a data-ref=\"Leviticus 25:26\" href=\"/Leviticus.25.26\">Lv 25.26</a> e ache <span dir=\"rtl\">כְּדֵי גְאֻלָּתוֹ</span> segundo <em>a suficiência de</em> seu resgate, isto é, <em>tanto quanto</em> ele exige, <a data-ref=\"Deuteronomy 25:2\" href=\"/Deuteronomy.25.2\">Dt 25.2</a> <a data-ref=\"Nehemiah 5:8\" href=\"/Nehemiah.5.8\">Ne 5.8</a> <span dir=\"rtl\">כְּדֵי בָנוּ</span> (estado construto antes de <span dir=\"rtl\">בְּ</span>: Ges<sup>§ 130, 1</sup>) ‘quantum in nobis erat,’ segundo nossa capacidade, <a data-ref=\"Judges 6:5\" href=\"/Judges.6.5\">Jz 6.5</a> vieram <span dir=\"rtl\">כְּדֵי אַרְבֶּה לָרֹב</span> segundo <em>a abundância do</em> gafanhoto em multidão (para o que ordinariamente se diria <span dir=\"rtl\">כָּאַרְבֶּה לָרֹב</span>: cf. <a data-ref=\"Judges 7:12\" href=\"/Judges.7.12\">Jz 7.12</a>). <strong>c.</strong>  <span dir=\"rtl\">מִדֵּי</span> <em>da abundância de</em>, daí <em>todas as vezes que;</em>—(<em>a</em>) seguido de infinitivo <a data-ref=\"I Samuel 1:7\" href=\"/I_Samuel.1.7\">1Sm 1.7</a> <span dir=\"rtl\">מִדֵּי עֲלֹתָהּ</span> = <em>todas as vezes que</em> ela subia, <a data-ref=\"Judges 18:30\" href=\"/Judges.18.30\">Jz 18.30</a> <a data-ref=\"I Kings 14:28\" href=\"/I_Kings.14.28\">1Rs 14.28</a> (= <a data-ref=\"II Chronicles 12:11\" href=\"/II_Chronicles.12.11\">2Cr 12.11</a>) <a data-ref=\"II Kings 4:8\" href=\"/II_Kings.4.8\">2Rs 4.8</a> <a data-ref=\"Isaiah 28:19\" href=\"/Isaiah.28.19\">Is 28.19</a> <span dir=\"rtl\">מִדֵּי עָבְרוֹ</span> <em>todas as vezes que</em> ele passa, <a data-ref=\"Jeremiah 31:20\" href=\"/Jeremiah.31.20\">Jr 31.20</a>; (β) seguido de substantivo, <a data-ref=\"Jeremiah 48:27\" href=\"/Jeremiah.48.27\">Jr 48.27</a> <span dir=\"rtl\">מִדֵּי דְבָרֶיךָ בּוֹ</span> <em>todas as vezes que</em> tuas palavras (são) acerca dele; e nas expressões idiomáticas <span dir=\"rtl\">מִדֵּי שָׁנָה בְּשָׁנָה</span> = <em>anualmente</em> (combinação de <span dir=\"rtl\">מִדֵּי שָׁנָה</span> e <span dir=\"rtl\">שָׁנָה בְּשָׁנָה</span>: ver sob <a data-ref=\"BDB, שָׁנָה³\" href=\"/BDB,_שָׁנָה³\" dir=\"rtl\">שָׁנָה</a>) <a data-ref=\"I Samuel 7:16\" href=\"/I_Samuel.7.16\">1Sm 7.16</a> (ver Dr) <a data-ref=\"Zechariah 14:16\" href=\"/Zechariah.14.16\">Zc 14.16</a> <a data-ref=\"II Chronicles 24:5\" href=\"/II_Chronicles.24.5\">2Cr 24.5</a>; e <span dir=\"rtl\">מִדֵּי חֹדֶשׁ בְּחָדְשׁוֹ</span> <a data-ref=\"Isaiah 66:23\" href=\"/Isaiah.66.23\">Is 66.23</a> <em>todas as vezes que</em> o mês (vem) em seu mês (isto é, em seu próprio tempo: <span dir=\"rtl\">חֹדֶשׁ</span> tornado mais preciso pelo acréscimo de <span dir=\"rtl\">בְּחָדְשׁוֹ</span>; cf. a expressão <span dir=\"rtl\">דְּבַר יוֹם בְּיוֹמוֹ</span>): assim <span dir=\"rtl\">מִדֵּי שַׁבָּת בְּשַׁבַּתּוֹ</span> ibidem; (γ) como conjunção, com o verbo finito (<span dir=\"rtl\">אֲשֶׁר</span> subentendido: cf. <span dir=\"rtl\">בַּעֲבוּר</span> etc.), <a data-ref=\"Jeremiah 20:8\" href=\"/Jeremiah.20.8\">Jr 20.8</a> <span dir=\"rtl\">מִדֵּי אֲדַבֵּר</span> <em>todas as vezes que</em> falo.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -195,7 +195,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02101-02122.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2113,
@@ -314,7 +314,7 @@ window.ScripturaBDBHpt.batch022={
       "headword": "דִּין",
       "ref": "BDB, דִּין",
       "preview": "דִּין: verbo: julgar, pleitear, fazer justiça, governar.",
-      "html": "† <big><big><span dir=\"rtl\">דִּין</span></big></big>  <strong>verbo. julgar (</strong>cf. árabe <span dir=\"rtl\">دَانَ</span> intransitivo <em>ser obediente, submisso</em>, transitivo <em>retribuir, compensar, reger, governar</em>, <span dir=\"rtl\">دِينٌ</span> <em>obediência, humilhação, recompensa</em>, <span dir=\"rtl\">دَيَّانٌ</span> <em>retribuidor, governador</em>, <span dir=\"rtl\">مَدِينَةٌ</span> <em>cidade;</em> assírio <em>dânu</em>, imperfeito <em>idı̂n</em>, <em>julgar</em>, aramaico <span dir=\"rtl\">דָּן</span> (<span dir=\"rtl\">יְדִין</span>, <span dir=\"rtl\">יְדוּן</span>) siríaco <span dir=\"rtl\">ܕܳܢ (ܢܕܽܘܢ)</span> <em>julgar, exercer juízo, punir</em>, <span dir=\"rtl\">דִּיָּינָא</span>, <span dir=\"rtl\">ܕܰܝܳܢܳܐ</span> <em>juiz</em>, <span dir=\"rtl\">דִּינָא</span>, <span dir=\"rtl\">ܕܝܻܢ</span> <em>juízo</em>, <span dir=\"rtl\">ܡܕܝܺܢܻܬܳܐ</span> <em>cidade;</em>—sobre raiz <span dir=\"rtl\">ע״י</span> ver Nö<sup>ZMG 1883, 533</sup><strong>)</strong>, sinônimo <span dir=\"rtl\">שָׁפַט</span>—<br><strong>Qal</strong>  Perfeito <span dir=\"rtl\">דָּן</span> <a data-ref=\"Jeremiah 22:16\" href=\"/Jeremiah.22.16\">Jr 22.16</a>, etc.; imperfeito <span dir=\"rtl\">יָדִין</span> <a data-ref=\"Genesis 49:16\" href=\"/Genesis.49.16\">Gn 49.16</a> + 9 vezes, <span dir=\"rtl\">יָדוֹן</span> <a data-ref=\"Genesis 6:3\" href=\"/Genesis.6.3\">Gn 6.3</a> cf. abaixo, etc.; imperativo <span dir=\"rtl\">דִּין</span> <a data-ref=\"Proverbs 31:9\" href=\"/Proverbs.31.9\">Pv 31.9</a> <a data-ref=\"Job 35:14\" href=\"/Job.35.14\">Jó 35.14</a>; <span dir=\"rtl\">דִּינוּ</span> <a data-ref=\"Jeremiah 21:12\" href=\"/Jeremiah.21.12\">Jr 21.12</a>; infinitivo <span dir=\"rtl\">לָדִין</span> <a data-ref=\"Psalms 50:4\" href=\"/Psalms.50.4\">Sl 50.4</a> + 2 vezes; particípio <span dir=\"rtl\">דָּן</span> <a data-ref=\"Genesis 15:14\" href=\"/Genesis.15.14\">Gn 15.14</a> <a data-ref=\"Jeremiah 30:13\" href=\"/Jeremiah.30.13\">Jr 30.13</a>;— <strong>1.</strong>  <em>agir como juiz, ministrar justiça</em>, de Deus <span dir=\"rtl\">ידין עמוֹ</span> <a data-ref=\"Deuteronomy 32:36\" href=\"/Deuteronomy.32.36\">Dt 32.36</a> (poético = <a data-ref=\"Psalms 135:14\" href=\"/Psalms.135.14\">Sl 135.14</a>) <a data-ref=\"Psalms 50:4\" href=\"/Psalms.50.4\">Sl 50.4</a>; <span dir=\"rtl\">דין עמים</span> <a data-ref=\"Psalms 7:9\" href=\"/Psalms.7.9\">Sl 7.9</a>; <a data-ref=\"Psalms 96:10\" href=\"/Psalms.96.10\">Sl 96.10</a> <a data-ref=\"Isaiah 3:13\" href=\"/Isaiah.3.13\">Is 3.13</a>; <span dir=\"rtl\">יָדִין לְאֻמִּים בְּמֵישָׁרִים</span> <a data-ref=\"Psalms 9:9\" href=\"/Psalms.9.9\">Sl 9.9</a>; rei messiânico <a data-ref=\"Psalms 72:2\" href=\"/Psalms.72.2\">Sl 72.2</a>. <strong>2.</strong>  <em>pleitear a causa</em>, <strong>a.</strong>  dos homens, geralmente com acusativo cognato, <span dir=\"rtl\">אֵין־דָּן דִּינֵךְ</span> <em>não há quem pleiteie tua causa</em> <a data-ref=\"Jeremiah 30:13\" href=\"/Jeremiah.30.13\">Jr 30.13</a>; <span dir=\"rtl\">ד׳ דִּין יָתוֹם</span> <em>pleitear a causa do órfão</em> <a data-ref=\"Jeremiah 5:28\" href=\"/Jeremiah.5.28\">Jr 5.28</a>; <span dir=\"rtl\">ד׳ דין עני ואביון</span> <a data-ref=\"Jeremiah 22:16\" href=\"/Jeremiah.22.16\">Jr 22.16</a>; também omitido o acusativo cognato, <a data-ref=\"Proverbs 31:9\" href=\"/Proverbs.31.9\">Pv 31.9</a>. <strong>b.</strong>  de Deus, <span dir=\"rtl\">דָּנַנִּי אֱלֹהִים</span> <em>Deus pleiteou minha causa</em> <a data-ref=\"Genesis 30:6\" href=\"/Genesis.30.6\">Gn 30.6</a> (E). <strong>3.</strong>  <em>executar juízo, vindicar</em>, em batalha contra inimigos, <span dir=\"rtl\">דָּן יָדִין עַמּוֹ</span> <em>Dã julgará</em> (vindicar como guerreiro) <em>seu povo</em> (ver Di) <a data-ref=\"Genesis 49:16\" href=\"/Genesis.49.16\">Gn 49.16</a> (poético); o rei messiânico <span dir=\"rtl\">בגוים</span> <a data-ref=\"Psalms 110:6\" href=\"/Psalms.110.6\">Sl 110.6</a>; Deus, <span dir=\"rtl\">בִּגְבוּרָֽתְךָ תְדִינֵנִי</span> <em>em teu poder julga-me</em> (vindica-me) <a data-ref=\"Psalms 54:3\" href=\"/Psalms.54.3\">Sl 54.3</a>. <strong>4.</strong>  <em>executar juízo, retribuir</em>, do homem, <span dir=\"rtl\">דִּינוּ לַבֹּקֶר מִשְׁפָּט</span> <em>executai juízo cada manhã</em> <a data-ref=\"Jeremiah 21:12\" href=\"/Jeremiah.21.12\">Jr 21.12</a>; de Deus, sobre o Egito <a data-ref=\"Genesis 15:14\" href=\"/Genesis.15.14\">Gn 15.14</a> (E); <span dir=\"rtl\">עמים</span> por meio das forças da natureza <a data-ref=\"Job 36:31\" href=\"/Job.36.31\">Jó 36.31</a>; <span dir=\"rtl\">אפסי ארץ</span> <a data-ref=\"I Samuel 2:10\" href=\"/I_Samuel.2.10\">1Sm 2.10</a> (poético) <strong>5.</strong>  <em>governar</em>, <span dir=\"rtl\">אַתָּה תָּדִין אֶת־בֵּיתִי</span> <em>governarás minha casa</em> <a data-ref=\"Zechariah 3:7\" href=\"/Zechariah.3.7\">Zc 3.7</a>. <strong>6.</strong>  <span dir=\"rtl\">לֹא־יוּכַל לָדִין עִם</span> <em>não pode contender com</em> alguém mais poderoso do que ele <a data-ref=\"Ecclesiastes 6:10\" href=\"/Ecclesiastes.6.10\">Ec 6.10</a>.<br><strong>Nifal.</strong>  <em>Particípio.</em> <span dir=\"rtl\">וַיְהִי כָל־הָעָם נָדוֹן בְּכָל־שִׁבְטֵי יִשְׂרָאֵל</span> <em>e todo o povo estava em contenda em todas as tribos de Israel</em> <a data-ref=\"II Samuel 19:10\" href=\"/II_Samuel.19.10\">2Sm 19.10</a> (recíproco, cf. Dr.)<br><em>Nota.</em> —<span dir=\"rtl\">לֹא־יָדוֹן רוּחִי בָֽאָדָם לְעֹלָם</span> <a data-ref=\"Genesis 6:3\" href=\"/Genesis.6.3\">Gn 6.3</a> compare-se talvez <span dir=\"rtl\">دان</span> <em>continuar, fazer</em> algo <em>continuamente</em>, no árabe egípcio moderno (So<sup>SK lxvii (1894), 211 f.</sup>). é difícil. (1) 𝔊 𝔙 𝔖 Onk leem <span dir=\"rtl\">ידור</span> ou (Kue) <span dir=\"rtl\">ילון</span> <em>permanecer em, habitar,—Meu espírito não permanecerá no homem para sempre;</em> isto se ajusta melhor ao contexto, mas <span dir=\"rtl\">ידור</span>, como aramaísmo, é duvidoso. (2) Kn De Schr RVm traduzem <em>reger em</em>, sustentado somente por <a data-ref=\"Zechariah 3:7\" href=\"/Zechariah.3.7\">Zc 3.7</a>. (3) Thes Ew Di traduzem <em>ser humilhado em</em>, sustentado pelo uso árabe, não hebraico. (4) <em>contender com</em> de AV RV (cf. <strong>6</strong> acima) não se justifica. <span dir=\"rtl\">יָדוֹן</span>",
+      "html": "† <big><big><span dir=\"rtl\">דִּין</span></big></big>  <strong>verbo. julgar (</strong>cf. árabe <span dir=\"rtl\">دَانَ</span> intransitivo <em>ser obediente, submisso</em>, transitivo <em>retribuir, compensar, reger, governar</em>, <span dir=\"rtl\">دِينٌ</span> <em>obediência, humilhação, recompensa</em>, <span dir=\"rtl\">دَيَّانٌ</span> <em>retribuidor, governador</em>, <span dir=\"rtl\">مَدِينَةٌ</span> <em>cidade;</em> assírio <em>dânu</em>, imperfeito <em>idı̂n</em>, <em>julgar</em>, aramaico <span dir=\"rtl\">דָּן</span> (<span dir=\"rtl\">יְדִין</span>, <span dir=\"rtl\">יְדוּן</span>) siríaco <span dir=\"rtl\">ܕܳܢ (ܢܕܽܘܢ)</span> <em>julgar, exercer juízo, punir</em>, <span dir=\"rtl\">דִּיָּינָא</span>, <span dir=\"rtl\">ܕܰܝܳܢܳܐ</span> <em>juiz</em>, <span dir=\"rtl\">דִּינָא</span>, <span dir=\"rtl\">ܕܝܻܢ</span> <em>juízo</em>, <span dir=\"rtl\">ܡܕܝܺܢܻܬܳܐ</span> <em>cidade;</em>—sobre raiz <span dir=\"rtl\">ע״י</span> ver Nö<sup>ZMG 1883, 533</sup><strong>)</strong>, sinônimo <span dir=\"rtl\">שָׁפַט</span>—<br><strong>Qal</strong>  Perfeito <span dir=\"rtl\">דָּן</span> <a data-ref=\"Jeremiah 22:16\" href=\"/Jeremiah.22.16\">Jr 22.16</a>, etc.; imperfeito <span dir=\"rtl\">יָדִין</span> <a data-ref=\"Genesis 49:16\" href=\"/Genesis.49.16\">Gn 49.16</a> + 9 vezes, <span dir=\"rtl\">יָדוֹן</span> <a data-ref=\"Genesis 6:3\" href=\"/Genesis.6.3\">Gn 6.3</a> cf. abaixo, etc.; imperativo <span dir=\"rtl\">דִּין</span> <a data-ref=\"Proverbs 31:9\" href=\"/Proverbs.31.9\">Pv 31.9</a> <a data-ref=\"Job 35:14\" href=\"/Job.35.14\">Jó 35.14</a>; <span dir=\"rtl\">דִּינוּ</span> <a data-ref=\"Jeremiah 21:12\" href=\"/Jeremiah.21.12\">Jr 21.12</a>; infinitivo <span dir=\"rtl\">לָדִין</span> <a data-ref=\"Psalms 50:4\" href=\"/Psalms.50.4\">Sl 50.4</a> + 2 vezes; particípio <span dir=\"rtl\">דָּן</span> <a data-ref=\"Genesis 15:14\" href=\"/Genesis.15.14\">Gn 15.14</a> <a data-ref=\"Jeremiah 30:13\" href=\"/Jeremiah.30.13\">Jr 30.13</a>;— <strong>1.</strong>  <em>agir como juiz, ministrar justiça</em>, de Deus <span dir=\"rtl\">ידין עמוֹ</span> <a data-ref=\"Deuteronomy 32:36\" href=\"/Deuteronomy.32.36\">Dt 32.36</a> (poético = <a data-ref=\"Psalms 135:14\" href=\"/Psalms.135.14\">Sl 135.14</a>) <a data-ref=\"Psalms 50:4\" href=\"/Psalms.50.4\">Sl 50.4</a>; <span dir=\"rtl\">דין עמים</span> <a data-ref=\"Psalms 7:9\" href=\"/Psalms.7.9\">Sl 7.9</a>; <a data-ref=\"Psalms 96:10\" href=\"/Psalms.96.10\">Sl 96.10</a> <a data-ref=\"Isaiah 3:13\" href=\"/Isaiah.3.13\">Is 3.13</a>; <span dir=\"rtl\">יָדִין לְאֻמִּים בְּמֵישָׁרִים</span> <a data-ref=\"Psalms 9:9\" href=\"/Psalms.9.9\">Sl 9.9</a>; rei messiânico <a data-ref=\"Psalms 72:2\" href=\"/Psalms.72.2\">Sl 72.2</a>. <strong>2.</strong>  <em>pleitear a causa</em>, <strong>a.</strong>  dos homens, geralmente com acusativo cognato, <span dir=\"rtl\">אֵין־דָּן דִּינֵךְ</span> <em>não há quem pleiteie tua causa</em> <a data-ref=\"Jeremiah 30:13\" href=\"/Jeremiah.30.13\">Jr 30.13</a>; <span dir=\"rtl\">ד׳ דִּין יָתוֹם</span> <em>pleitear a causa do órfão</em> <a data-ref=\"Jeremiah 5:28\" href=\"/Jeremiah.5.28\">Jr 5.28</a>; <span dir=\"rtl\">ד׳ דין עני ואביון</span> <a data-ref=\"Jeremiah 22:16\" href=\"/Jeremiah.22.16\">Jr 22.16</a>; também omitido o acusativo cognato, <a data-ref=\"Proverbs 31:9\" href=\"/Proverbs.31.9\">Pv 31.9</a>. <strong>b.</strong>  de Deus, <span dir=\"rtl\">דָּנַנִּי אֱלֹהִים</span> <em>Deus pleiteou minha causa</em> <a data-ref=\"Genesis 30:6\" href=\"/Genesis.30.6\">Gn 30.6</a> (E). <strong>3.</strong>  <em>executar juízo, vindicar</em>, em batalha contra inimigos, <span dir=\"rtl\">דָּן יָדִין עַמּוֹ</span> <em>Dã julgará</em> (vindicará como guerreiro) <em>seu povo</em> (ver Di) <a data-ref=\"Genesis 49:16\" href=\"/Genesis.49.16\">Gn 49.16</a> (poético); o rei messiânico <span dir=\"rtl\">בגוים</span> <a data-ref=\"Psalms 110:6\" href=\"/Psalms.110.6\">Sl 110.6</a>; Deus, <span dir=\"rtl\">בִּגְבוּרָֽתְךָ תְדִינֵנִי</span> <em>em teu poder julga-me</em> (vindica-me) <a data-ref=\"Psalms 54:3\" href=\"/Psalms.54.3\">Sl 54.3</a>. <strong>4.</strong>  <em>executar juízo, retribuir</em>, do homem, <span dir=\"rtl\">דִּינוּ לַבֹּקֶר מִשְׁפָּט</span> <em>executai juízo cada manhã</em> <a data-ref=\"Jeremiah 21:12\" href=\"/Jeremiah.21.12\">Jr 21.12</a>; de Deus, sobre o Egito <a data-ref=\"Genesis 15:14\" href=\"/Genesis.15.14\">Gn 15.14</a> (E); <span dir=\"rtl\">עמים</span> por meio das forças da natureza <a data-ref=\"Job 36:31\" href=\"/Job.36.31\">Jó 36.31</a>; <span dir=\"rtl\">אפסי ארץ</span> <a data-ref=\"I Samuel 2:10\" href=\"/I_Samuel.2.10\">1Sm 2.10</a> (poético) <strong>5.</strong>  <em>governar</em>, <span dir=\"rtl\">אַתָּה תָּדִין אֶת־בֵּיתִי</span> <em>governarás minha casa</em> <a data-ref=\"Zechariah 3:7\" href=\"/Zechariah.3.7\">Zc 3.7</a>. <strong>6.</strong>  <span dir=\"rtl\">לֹא־יוּכַל לָדִין עִם</span> <em>não pode contender com</em> alguém mais poderoso do que ele <a data-ref=\"Ecclesiastes 6:10\" href=\"/Ecclesiastes.6.10\">Ec 6.10</a>.<br><strong>Nifal.</strong>  <em>Particípio.</em> <span dir=\"rtl\">וַיְהִי כָל־הָעָם נָדוֹן בְּכָל־שִׁבְטֵי יִשְׂרָאֵל</span> <em>e todo o povo estava em contenda em todas as tribos de Israel</em> <a data-ref=\"II Samuel 19:10\" href=\"/II_Samuel.19.10\">2Sm 19.10</a> (recíproco, cf. Dr.)<br><em>Nota.</em> —<span dir=\"rtl\">לֹא־יָדוֹן רוּחִי בָֽאָדָם לְעֹלָם</span> <a data-ref=\"Genesis 6:3\" href=\"/Genesis.6.3\">Gn 6.3</a> é difícil. (1) 𝔊 𝔙 𝔖 Onk leem <span dir=\"rtl\">ידור</span> ou (Kue) <span dir=\"rtl\">ילון</span> <em>permanecer em, habitar,—Meu espírito não permanecerá no homem para sempre;</em> isto se ajusta melhor ao contexto, mas <span dir=\"rtl\">ידור</span>, como aramaísmo, é duvidoso. (2) Kn De Schr RVm traduzem <em>reger em</em>, sustentado somente por <a data-ref=\"Zechariah 3:7\" href=\"/Zechariah.3.7\">Zc 3.7</a>. (3) Thes Ew Di traduzem <em>ser humilhado em</em>, sustentado pelo uso árabe, não hebraico. (4) <em>contender com</em> de AV RV (cf. <strong>6</strong> acima) não se justifica. <span dir=\"rtl\">יָדוֹן</span> compare-se talvez <span dir=\"rtl\">دان</span> <em>continuar, fazer</em> algo <em>continuamente</em>, no árabe egípcio moderno (So<sup>SK lxvii (1894), 211 f.</sup>).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -324,8 +324,8 @@ window.ScripturaBDBHpt.batch022={
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02101-02122.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "ordem da nota final sobre Gn 6:3: lugar de \"is difficult\", de \"cp. perhaps دان\" e do יָדוֹן final",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "posição da frase \"cp. perhaps دان\" e do יָדוֹן final na nota sobre Gn 6:3",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2121,
@@ -373,7 +373,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02123-02147.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2124,
@@ -389,7 +389,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02123-02147.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2125,
@@ -487,7 +487,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02123-02147.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2131,
@@ -519,7 +519,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02123-02147.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2133,
@@ -599,7 +599,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02123-02147.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2138,
@@ -855,7 +855,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02148-02167.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2154,
@@ -871,7 +871,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02148-02167.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2155,
@@ -919,7 +919,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02148-02167.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2158,
@@ -1095,7 +1095,9 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02168-02177.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "PENDENCIA_DOCUMENTADA",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "2 f, em Ez 9:9: qual palavra hebraica o BDB dá como leitura de Baer (fonte digital: חָמָם); de passagem, Os 4:2 e Dt 32:14."
     },
     {
       "ordinal": 2169,
@@ -1111,7 +1113,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02168-02177.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2170,
@@ -1159,7 +1161,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02168-02177.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2173,
@@ -1191,7 +1193,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02168-02177.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2175,
@@ -1415,7 +1417,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02178-02200.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2189,
@@ -1511,7 +1513,7 @@ window.ScripturaBDBHpt.batch022={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02178-02200.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2195,
@@ -1592,7 +1594,7 @@ window.ScripturaBDBHpt.batch022={
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02178-02200.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "No Pual, ver se a emenda a Sl 118.12 atribuída a 𝔊 é בערו (com resh) e não בעדו.",
+      "printed_check_note": "Pual, Sl 118:12: se a emenda atribuída à Septuaginta é בערו ou בעדו.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

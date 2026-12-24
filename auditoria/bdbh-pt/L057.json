@@ -1,0 +1,144 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L057",
+   "quando": "2026-12-24T19:11:19+00:00",
+   "resultado": {
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2413,
+     "r": "P",
+     "nota": "1062 links conferidos; cinco destinos sem o verbo: 336, 666–667, 672, 720, 731",
+     "edicoes": [
+      {
+       "de": "; de uma montanha ‹292›",
+       "para": "; uma montanha ‹292›",
+       "por": "regência: a série depende de \"para\" (to … a mountain)"
+      },
+      {
+       "de": "tanto de עַל & אֶל;",
+       "para": "tanto de עַל quanto de אֶל;",
+       "por": "both … & sem correlação em português"
+      },
+      {
+       "de": "<i>vir a</i> o falante ‹271›",
+       "para": "<i>vir até</i> o falante ‹271›",
+       "por": "contração quebrada (\"a o\")"
+      },
+      {
+       "de": "símile de Israel חֶסֶד ‹510›",
+       "para": "símile da חֶסֶד de Israel ‹510›",
+       "por": "sim. of Isr.’s חֶסֶד: o símile é da חֶסֶד, não de Israel"
+      },
+      {
+       "de": "adjetivo particular)",
+       "para": "adjetivo participial)",
+       "por": "partic. adj. = participial adjective"
+      },
+      {
+       "de": "<i>vai, apascenta</i> (os), cf. ‹651›",
+       "para": "<i>ide, apascentai</i> (os), cf. ‹651›",
+       "por": "לְכוּ רְעוּ é plural"
+      },
+      {
+       "de": "que <i>ir</i> (<i>voam, disparam;</i>",
+       "para": "que <i>vão</i> (<i>voam, disparam;</i>",
+       "por": "that go: verbo finito, não infinitivo"
+      },
+      {
+       "de": "(<i>mover-se, pisar</i>) <i>entre grandes coisas</i>",
+       "para": "(<i>movo-me, piso</i>) <i>entre grandes coisas</i>",
+       "por": "glosas alternativas de \"não ando\", 1.ª pessoa"
+      },
+      {
+       "de": "c. אֶת, de Enoque",
+       "para": "com אֶת, de Enoque",
+       "por": "abreviação inglesa c. = com"
+      },
+      {
+       "de": "c. בְּ de espaço ou região através de que",
+       "para": "com בְּ de espaço ou região através de que",
+       "por": "abreviação inglesa c. = com"
+      }
+     ],
+     "refs": [
+      {
+       "n": 94,
+       "alvo": "Ecclesiastes 4:17",
+       "tipo": "versificacao",
+       "por": "Ec 5:1 das versões = 4:17 no hebraico: תֵּלֵךְ אֶל־בֵּית הָאֱלֹהִים, com o אֶל indicado"
+      },
+      {
+       "n": 228,
+       "alvo": "Joshua 2:5",
+       "tipo": "emenda",
+       "por": "אָנָה הָלְכוּ está em 2:5; 2:6 não traz o verbo"
+      },
+      {
+       "n": 310,
+       "alvo": "Judges 19:9",
+       "tipo": "emenda",
+       "por": "וְהָלַכְתָּ לְאֹהָלֶךָ, a mesma frase, está em 19:9; ausente de 19:6"
+      },
+      {
+       "n": 316,
+       "alvo": "II Samuel 14:8",
+       "tipo": "contexto",
+       "por": "לְכִי לְבֵיתֵךְ está em 2 S 14:8; 1 S 14:8 não traz verbo nem casa"
+      },
+      {
+       "n": 424,
+       "alvo": "Judges 18:6",
+       "tipo": "partida",
+       "por": "Ju 18:6 partido em dois links; לְכוּ לְשָׁלוֹם"
+      },
+      {
+       "n": 425,
+       "alvo": "Judges 18:6",
+       "tipo": "partida",
+       "por": "segunda metade de Ju 18:6"
+      },
+      {
+       "n": 516,
+       "alvo": "II Kings 20:10",
+       "tipo": "emenda",
+       "por": "נָטָה (לִנְטוֹת) da sombra está em 20:10; 20:20 é o fecho do reinado"
+      },
+      {
+       "n": 659,
+       "alvo": "I Samuel 11:14",
+       "tipo": "emenda",
+       "por": "לְכוּ וְנֵלְכָה está em 11:14; ausente de 11:4"
+      },
+      {
+       "n": 679,
+       "alvo": "Genesis 45:17",
+       "tipo": "emenda",
+       "por": "וּלְכוּ־בֹאוּ אַרְצָה está em 45:17; ausente de 47:17"
+      }
+     ],
+     "impresso": "No Qal, conferir: Is 48:11 (I.1.d.3.e, talvez só Je 48:11); Ex 3:4, 11 (I.5.f.2, talvez 5:4, 11 ou 3:10); ψ 34:5 (I.5.f.2, 34:12 ou 83:5); Dt 13:15 (II.3.a.1β, talvez 13:6); Ex 16:4, 14 (II.3.a.1δ).",
+     "fonte": [
+      "\"Is 46:2; 48:11 ה׳ בַּגּוֹלָה Je 48:11\": Is 48:11 não traz הלך nem cativeiro; número possivelmente duplicado de Je 48:11",
+      "\"Ex 3:4, 11\", \"ψ 34:5\", \"Dt 13:15\" e \"Ex 16:4, 14\": os versículos 3:4, 34:5, 13:15 e 16:14 não têm o verbo, e 3:11 não tem o imperativo",
+      "\"Ec 5:1\", \"Jos 2:6\", \"Ju 19:6\", \"14:8\", \"v 20\", \"11:4\" e \"Gn 47:17\": números errados ou de outra versificação; destinos corrigidos em refs",
+      "\"Ju 18›;‹6\": citação Ju 18:6 partida em dois links",
+      "\"2 fpl.\" e \"3 fpl.\": pessoa gramatical transformada em link",
+      "\"y 95ò2\" por ψ 95:2",
+      "\"הַגֶּשֶׁם הָלַף\" por חָלַף (Ct 2:11 no UXLC)",
+      "\"ect.\" por etc.",
+      "\"2 S 12:23\" repetido depois da glosa",
+      "parênteses não fechados em \"(טַל, ‖ עֲנַן־בֹּקֶר\", \"(as (SI\" e \"(ε †\""
+     ],
+     "fonte_sha": "f31bec6957ddc0ea",
+     "pt_antes": "35d52f1ccda98b14",
+     "pt_depois": "cb067ee8a16a4b45",
+     "links": 1062
+    }
+   ]
+  }
+ ]
+}

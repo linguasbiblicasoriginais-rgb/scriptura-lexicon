@@ -394,7 +394,7 @@ window.ScripturaBDBHpt.batch013={
       "headword": "בֹּכִים",
       "ref": "BDB, בֹּכִים",
       "preview": "בֹּכִים: topônimo; formas gregas e hipótese de ligação com o carvalho do luto.",
-      "html": "† <big><span dir=\"rtl\">בֹּכִים</span></big>  <strong>nome próprio de lugar</strong> perto de Betel, <span dir=\"rtl\">אל־הַבֹּכִים</span> <a data-ref=\"Judges 2:1\" href=\"/Judges.2.1\">Jz 2.1</a>, <span dir=\"rtl\">בֹּכִים</span> versículo <a data-ref=\"Judges 2:5\" href=\"/Judges.2.5\">Jz 2.5</a> (cf. versículo <a data-ref=\"Judges 2:4\" href=\"/Judges.2.4\">Jz 2.4</a>); 𝔊 <a data-ref=\"Judges 2:1\" href=\"/Judges.2.1\">Jz 2.1</a> τὸν Κλαυθμῶνα καὶ ἐμὶ Βαιθηλ; versículo <a data-ref=\"Judges 2:5\" href=\"/Judges.2.5\">Jz 2.5</a> Κλαυθμῶνες isto é, <span dir=\"rtl\">בְּכָיִם</span> (𝔊L Κλαυθμών);—sobre a possível ligação com <span dir=\"rtl\">אַלּוֹן בָּכוּת</span> <a data-ref=\"Genesis 35:8\" href=\"/Genesis.35.8\">Gn 35.8</a> cf. Stu e We<sup>Bleek’s Einl. ed. 4, 183, Comp. Hex. 1889, 215</sup>; mas talvez se leia <span dir=\"rtl\">ביתאל</span> em lugar de <span dir=\"rtl\">בכים</span> no versículo <a data-ref=\"Judges 2:1\" href=\"/Judges.2.1\">Jz 2.1</a>, cf. We Bu<sup>RS 20</sup>.",
+      "html": "† <big><span dir=\"rtl\">בֹּכִים</span></big>  <strong>nome próprio de lugar</strong> perto de Betel, <span dir=\"rtl\">אל־הַבֹּכִים</span> <a data-ref=\"Judges 2:1\" href=\"/Judges.2.1\">Jz 2.1</a>, <span dir=\"rtl\">בֹּכִים</span> versículo <a data-ref=\"Judges 2:5\" href=\"/Judges.2.5\">Jz 2.5</a> (cf. versículo <a data-ref=\"Judges 2:4\" href=\"/Judges.2.4\">Jz 2.4</a>); 𝔊 <a data-ref=\"Judges 2:1\" href=\"/Judges.2.1\">Jz 2.1</a> τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθηλ; versículo <a data-ref=\"Judges 2:5\" href=\"/Judges.2.5\">Jz 2.5</a> Κλαυθμῶνες isto é, <span dir=\"rtl\">בְּכָיִם</span> (𝔊L Κλαυθμών);—sobre a possível ligação com <span dir=\"rtl\">אַלּוֹן בָּכוּת</span> <a data-ref=\"Genesis 35:8\" href=\"/Genesis.35.8\">Gn 35.8</a> cf. Stu e We<sup>Bleek’s Einl. ed. 4, 183, Comp. Hex. 1889, 215</sup>; mas talvez se leia <span dir=\"rtl\">ביתאל</span> em lugar de <span dir=\"rtl\">בכים</span> no versículo <a data-ref=\"Judges 2:1\" href=\"/Judges.2.1\">Jz 2.1</a>, cf. We Bu<sup>RS 20</sup>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -403,8 +403,8 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01216-01230.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver se a citação grega de Jz 2:1 traz ἐπὶ Βαιθηλ em vez de ἐμὶ",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 114: 𝔊 2:1 τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθηλ",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1004,7 +1004,7 @@ window.ScripturaBDBHpt.batch013={
       "headword": "בֵּלְטְשַׁאצַּר",
       "ref": "BDB, בֵּלְטְשַׁאצַּר",
       "preview": "בֵּלְטְשַׁאצַּר: nome próprio masculino: Beltessazar; propostas etimológicas.",
-      "html": "† <big><span dir=\"rtl\">בֵּלְטְשַׁאצַּר</span></big>  <strong>nome próprio masculino</strong> <a data-ref=\"Daniel 1:7\" href=\"/Daniel.1.7\">Dn 1.7</a>, <span dir=\"rtl\">בֵּלְטְאשַׁצַּר֑</span> <a data-ref=\"Daniel 10:1\" href=\"/Daniel.10.1\">Dn 10.1</a> <strong>(</strong>provavelmente = babilônico <em>balâṭsu-uṣur</em>, <em>protege a vida dele!</em> COT <a data-ref=\"Daniel 1:7\" href=\"/Daniel.1.7\">Dn 1.7</a> Dl in BD <sup>Dn. p. ix</sup>; Hoffm<sup>ZA 1887, 56</sup> conjectura <span dir=\"rtl\">אצר בלט שׁ[ר]</span> <em>Balaṭ</em> (= deus Saturno?) <em>protege o rei!</em>—<a data-ref=\"Daniel 4:5\" href=\"/Daniel.4.5\">Dn 4.5</a> ligação com <em>Bel</em>, mas o nome seria então inexplicável<strong>)</strong>, nome dado a Daniel por Nabucodonosor.",
+      "html": "† <big><span dir=\"rtl\">בֵּלְטְשַׁאצַּר</span></big>  <strong>nome próprio masculino</strong> <a data-ref=\"Daniel 1:7\" href=\"/Daniel.1.7\">Dn 1.7</a>, <span dir=\"rtl\">בֵּלְטְאשַׁצַּר֑</span> <a data-ref=\"Daniel 10:1\" href=\"/Daniel.10.1\">Dn 10.1</a> <strong>(</strong>provavelmente = babilônico <em>balâṭsu-uṣur</em>, <em>protege a vida dele!</em> COT <a data-ref=\"Daniel 1:7\" href=\"/Daniel.1.7\">Dn 1.7</a> Dl in BD <sup>Dn. p. ix</sup>; Hoffm<sup>ZA 1887, 56</sup> conjectura <span dir=\"rtl\">בלט שׁ[ר] אצר</span> <em>Balaṭ</em> (= deus Saturno?) <em>protege o rei!</em>—<a data-ref=\"Daniel 4:5\" href=\"/Daniel.4.5\">Dn 4.5</a> ligação com <em>Bel</em>, mas o nome seria então inexplicável<strong>)</strong>, nome dado a Daniel por Nabucodonosor.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1013,9 +1013,9 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01261-01275.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "ordem das três palavras hebraicas na conjectura de Hoffmann (ZA 1887, 56), antes de Balaṭ",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 117: lê-se, da direita para a esquerda, בלט שׁ[ר] אצר, antes de Balaṭ",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1264,

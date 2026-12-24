@@ -644,8 +644,8 @@ window.ScripturaBDBHpt.batch016={
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01534-01553.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver as formas e as línguas nomeadas depois de NH (בְּתוּלָא, ܒܬܽܘܠܴܐ)."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 143: Está impresso 'NH בְּתוּלָא, ܒܬܽܘܠܴܐ', sem outra língua nomeada antes da forma siríaca."
     },
     {
       "ordinal": 1541,
@@ -828,7 +828,7 @@ window.ScripturaBDBHpt.batch016={
       "headword": "גָּאָה",
       "ref": "BDB, גָּאָה",
       "preview": "גָּאָה: verbo: elevar-se, crescer, ser exaltado; Qal.",
-      "html": "† <big><big><span dir=\"rtl\">גָּאָה</span></big></big>  <strong>verbo. elevar-se (</strong>aramaico Peal (𝔗 <a data-ref=\"I Samuel 2:5\" href=\"/I_Samuel.2.5\">1Sm 2.5</a>) e frequentemente Etpaal <span dir=\"rtl\">אֶתְגָּאֵי</span>, <span dir=\"rtl\">ܐܶܬܓܰܠܻܝ</span> <em>ser jactancioso, orgulhoso</em>, cf. também hebraico pós-bíblico<strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">ג׳</span> <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">Êx 15.1</a>, <a data-ref=\"Exodus 15:21\" href=\"/Exodus.15.21\">Êx 15.21</a>, <span dir=\"rtl\">גָּאוּ</span> <a data-ref=\"Ezekiel 47:5\" href=\"/Ezekiel.47.5\">Ez 47.5</a>; imperfeito <span dir=\"rtl\">יִגְאֶה</span> <a data-ref=\"Job 8:11\" href=\"/Job.8.11\">Jó 8.11</a>; <a data-ref=\"Job 10:16\" href=\"/Job.10.16\">Jó 10.16</a>, infinitivo absoluto <span dir=\"rtl\">גָּאֹה</span> <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">Êx 15.1</a>, <a data-ref=\"Exodus 15:21\" href=\"/Exodus.15.21\">Êx 15.21</a>;— <strong>1.</strong>  <em>elevar-se</em>, das águas <a data-ref=\"Ezekiel 47:5\" href=\"/Ezekiel.47.5\">Ez 47.5</a>. <strong>2.</strong>  <em>crescer</em>, de plantas <a data-ref=\"Job 8:11\" href=\"/Job.8.11\">Jó 8.11</a>. <strong>3.</strong>  <em>ser elevado, exaltado</em>, da cabeça <a data-ref=\"Job 10:16\" href=\"/Job.10.16\">Jó 10.16</a>, de <span dir=\"rtl\">י׳</span> em triunfo <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">Êx 15.1</a>, <a data-ref=\"Exodus 15:21\" href=\"/Exodus.15.21\">Êx 15.21</a>.",
+      "html": "† <big><big><span dir=\"rtl\">גָּאָה</span></big></big>  <strong>verbo. elevar-se (</strong>aramaico Peal (𝔗 <a data-ref=\"I Samuel 2:5\" href=\"/I_Samuel.2.5\">1Sm 2.5</a>) e frequentemente Etpaal <span dir=\"rtl\">אֶתְגָּאֵי</span>, <span dir=\"rtl\">ܐܶܬܓܰܐ̱ܝ</span> <em>ser jactancioso, orgulhoso</em>, cf. também hebraico pós-bíblico<strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">ג׳</span> <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">Êx 15.1</a>, <a data-ref=\"Exodus 15:21\" href=\"/Exodus.15.21\">Êx 15.21</a>, <span dir=\"rtl\">גָּאוּ</span> <a data-ref=\"Ezekiel 47:5\" href=\"/Ezekiel.47.5\">Ez 47.5</a>; imperfeito <span dir=\"rtl\">יִגְאֶה</span> <a data-ref=\"Job 8:11\" href=\"/Job.8.11\">Jó 8.11</a>; <a data-ref=\"Job 10:16\" href=\"/Job.10.16\">Jó 10.16</a>, infinitivo absoluto <span dir=\"rtl\">גָּאֹה</span> <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">Êx 15.1</a>, <a data-ref=\"Exodus 15:21\" href=\"/Exodus.15.21\">Êx 15.21</a>;— <strong>1.</strong>  <em>elevar-se</em>, das águas <a data-ref=\"Ezekiel 47:5\" href=\"/Ezekiel.47.5\">Ez 47.5</a>. <strong>2.</strong>  <em>crescer</em>, de plantas <a data-ref=\"Job 8:11\" href=\"/Job.8.11\">Jó 8.11</a>. <strong>3.</strong>  <em>ser elevado, exaltado</em>, da cabeça <a data-ref=\"Job 10:16\" href=\"/Job.10.16\">Jó 10.16</a>, de <span dir=\"rtl\">י׳</span> em triunfo <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">Êx 15.1</a>, <a data-ref=\"Exodus 15:21\" href=\"/Exodus.15.21\">Êx 15.21</a>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -837,8 +837,8 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01534-01553.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a forma siríaca dada como ܐܶܬܓܰܠܻܝ: lâmed ou álef?",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 144: A forma siríaca está impressa ܐܶܬܓܰܐ̱ܝ, com álef depois do gamal e um traço sob esse álef.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1031,9 +1031,9 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01554-01573.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver o número após Lv 25:26 em 1.c (redeeming a field): 23, 25 ou 33?",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 145: Está impresso 'redeeming a field Lv 25:26.33 (H)'.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1565,
@@ -1386,8 +1386,8 @@ window.ScripturaBDBHpt.batch016={
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01574-01600.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a abreviação antes de יִגְבְּהוּ (Ez 31:14): sf. ou pl.?"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 147: Está impresso 'sf. יִגְבְּהוּ Ez 31:14'; a abreviação é do próprio livro."
     },
     {
       "ordinal": 1587,

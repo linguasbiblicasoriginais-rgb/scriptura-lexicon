@@ -131,9 +131,9 @@ window.ScripturaBDBHpt.batch001={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-13-ordinais-00008-00010.md",
-      "review_status": "PENDENCIA_DOCUMENTADA",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "“v. also Co 38:14”: conferir se remete ao comentário de Cornill e o número."
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 2: Traz “but Co 3 ms.; v. also Co 38^{14}”, isto é, o comentário de Cornill em 38,14, igual ao texto atual."
     },
     {
       "ordinal": 9,
@@ -204,7 +204,7 @@ window.ScripturaBDBHpt.batch001={
       "headword": "אֲבַדּוֹן",
       "ref": "BDB, אֲבַדּוֹן",
       "preview": "Substantivo feminino de gênero incerto: Destruição, Ruína; Abadom, lugar de ruína no Sheol.",
-      "html": "† <big><span dir=\"rtl\">אֲבַדּוֹן</span></big>  <strong>subst. fem.</strong><sup>?</sup> <a data-ref=\"Proverbs 27:20\" href=\"/Proverbs.27.20\">Pr 27:20</a> abstrato, praticamente equivalente a <strong>nome próprio</strong> (lugar de) <strong>Destruição, Ruína</strong>, <strong>ʾAbaddôn (</strong>cf. <span dir=\"rtl\">ܐܰܒܕܳܢܳܐ</span> 𝔊 <a data-ref=\"Job 28:22\" href=\"/Job.28.22\">Jb 28:22</a> etc.<strong>)</strong>—<span dir=\"rtl\">אֲבַדּוֹן</span> <a data-ref=\"Job 26:6\" href=\"/Job.26.6\">Jb 26:6</a> (+ 4 ocorrências); abreviatura: <span dir=\"rtl\">אבדה</span> Kt <span dir=\"rtl\">אֲבַדּוֹ(ן)</span> Qr †<a data-ref=\"Proverbs 27:20\" href=\"/Proverbs.27.20\">Pr 27:20</a>.—Lugar de ruína no Sh<sup>e</sup>ʾôl, para os mortos perdidos ou arruinados, como desenvolvimento de uma distinção anterior de condição no Sh<sup>e</sup>ʾôl (ver <a data-ref=\"BDB, שְׁאוֹל\" href=\"/BDB,_שְׁאוֹל\" dir=\"rtl\">שְׁאוֹל</a>). Somente na literatura sapiencial (WisdLt); <a data-ref=\"Job 31:12\" href=\"/Job.31.12\">Jb 31:12</a>; ‖ <span dir=\"rtl\">שׁאול</span> <a data-ref=\"Job 26:6\" href=\"/Job.26.6\">Jb 26:6</a> <a data-ref=\"Proverbs 15:11\" href=\"/Proverbs.15.11\">Pr 15:11</a>; <a data-ref=\"Proverbs 27:20\" href=\"/Proverbs.27.20\">27:20</a>; ‖ <span dir=\"rtl\">מות</span> <a data-ref=\"Job 28:22\" href=\"/Job.28.22\">Jb 28:22</a>; ‖ <span dir=\"rtl\">קבר</span> <a data-ref=\"Psalms 88:12\" href=\"/Psalms.88.12\">ψ 88:12</a>.",
+      "html": "† <big><span dir=\"rtl\">אֲבַדּוֹן</span></big>  <strong>subst. fem.</strong><sup>?</sup> <a data-ref=\"Proverbs 27:20\" href=\"/Proverbs.27.20\">Pr 27:20</a> abstrato, praticamente equivalente a <strong>nome próprio</strong> (lugar de) <strong>Destruição, Ruína</strong>, <strong>ʾAbaddôn (</strong>cf. <span dir=\"rtl\">ܐܰܒܕܳܢܳܐ</span> 𝔖 <a data-ref=\"Job 28:22\" href=\"/Job.28.22\">Jb 28:22</a> etc.<strong>)</strong>—<span dir=\"rtl\">אֲבַדּוֹן</span> <a data-ref=\"Job 26:6\" href=\"/Job.26.6\">Jb 26:6</a> (+ 4 ocorrências); abreviatura: <span dir=\"rtl\">אבדה</span> Kt <span dir=\"rtl\">אֲבַדּוֹ(ן)</span> Qr †<a data-ref=\"Proverbs 27:20\" href=\"/Proverbs.27.20\">Pr 27:20</a>.—Lugar de ruína no Sh<sup>e</sup>ʾôl, para os mortos perdidos ou arruinados, como desenvolvimento de uma distinção anterior de condição no Sh<sup>e</sup>ʾôl (ver <a data-ref=\"BDB, שְׁאוֹל\" href=\"/BDB,_שְׁאוֹל\" dir=\"rtl\">שְׁאוֹל</a>). Somente na literatura sapiencial (WisdLt); <a data-ref=\"Job 31:12\" href=\"/Job.31.12\">Jb 31:12</a>; ‖ <span dir=\"rtl\">שׁאול</span> <a data-ref=\"Job 26:6\" href=\"/Job.26.6\">Jb 26:6</a> <a data-ref=\"Proverbs 15:11\" href=\"/Proverbs.15.11\">Pr 15:11</a>; <a data-ref=\"Proverbs 27:20\" href=\"/Proverbs.27.20\">27:20</a>; ‖ <span dir=\"rtl\">מות</span> <a data-ref=\"Job 28:22\" href=\"/Job.28.22\">Jb 28:22</a>; ‖ <span dir=\"rtl\">קבר</span> <a data-ref=\"Psalms 88:12\" href=\"/Psalms.88.12\">ψ 88:12</a>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -214,8 +214,8 @@ window.ScripturaBDBHpt.batch001={
       "source_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-15-ordinais-00011-00018.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Forma siríaca citada em Jó 28:22: conferir a sigla da versão, 𝔊 ou 𝔖."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 2: Traz a forma siríaca ܐܰܒܕܳܢܳܐ seguida de 𝔖 Jb 28^{22}."
     },
     {
       "ordinal": 14,
@@ -1038,7 +1038,7 @@ window.ScripturaBDBHpt.batch001={
       "headword": "אבל",
       "ref": "BDB, אבל",
       "preview": "אבל II: conjecturas etimológicas sobre verdejar, resistir e camelos, com reservas explícitas.",
-      "html": "II. <big><big><span dir=\"rtl\">אבל</span></big></big>  <strong>(</strong>talvez <span dir=\"rtl\">أَبَلَ</span> <em>verdejar</em>; cf. <span dir=\"rtl\">ܝܺܒܶܠ</span> <em>erva;</em> Lag<sup>BN 45</sup> propõe <span dir=\"rtl\">أَبَلَ</span> <em>resistir</em>; daí <span dir=\"rtl\">אָבֵל</span> como aquilo que resiste ao sol escaldante (protegido por árvores e fontes; daí também, segundo Lag, <span dir=\"rtl\">إِبِلٌ</span> <em>camelo</em>). Conjectura muito duvidosa; é improvável a relação (proposta por Lag) de <span dir=\"rtl\">أَبَلَ</span> <em>resistir</em> com <span dir=\"rtl\">أُبُلٌ</span> <em>vegetação herbácea, forragem</em> (por vezes <em>seca</em>); é obscura a relação deste último termo com <span dir=\"rtl\">إِبِلٌ</span> <em>rebanho de camelos</em>; o significado da raiz √ <em>verdejar</em> não está atestado; siríaco <span dir=\"rtl\">ܝܺܒܶܠ</span>, <span dir=\"rtl\">ܝܰܒܠܴܐ</span>, <span dir=\"rtl\">ܝܰܒܠܴܐ</span>; talmúdico <span dir=\"rtl\">יַבְלָא</span>; púnico ιεβαλ, «<em>erva</em>», aparentemente uma espécie particular de forragem, ἄγρωστις; ver Löw<sup>Nö 141</sup> (GFM, comunicação particular).<strong>)</strong>",
+      "html": "II. <big><big><span dir=\"rtl\">אבל</span></big></big>  <strong>(</strong>talvez <span dir=\"rtl\">أَبَلَ</span> <em>verdejar</em>; cf. <span dir=\"rtl\">ܝܺܒܶܠ</span> <em>erva;</em> Lag<sup>BN 45</sup> propõe <span dir=\"rtl\">أَبَلَ</span> <em>resistir</em>; daí <span dir=\"rtl\">אָבֵל</span> como aquilo que resiste ao sol escaldante (protegido por árvores e fontes; daí também, segundo Lag, <span dir=\"rtl\">إِبِلٌ</span> <em>camelo</em>). Conjectura muito duvidosa; é improvável a relação (proposta por Lag) de <span dir=\"rtl\">أَبَلَ</span> <em>resistir</em> com <span dir=\"rtl\">أُبُلٌ</span> <em>vegetação herbácea, forragem</em> (por vezes <em>seca</em>); é obscura a relação deste último termo com <span dir=\"rtl\">إِبِلٌ</span> <em>rebanho de camelos</em>; o significado da raiz √ <em>verdejar</em> não está atestado; siríaco <span dir=\"rtl\">ܝܺܒܶܠ</span>, <span dir=\"rtl\">ܝܰܒܠܴܐ</span>; talmúdico <span dir=\"rtl\">יַבְלָא</span>; púnico ιεβαλ, «<em>erva</em>», aparentemente uma espécie particular de forragem, ἄγρωστις; ver Löw<sup>No. 141</sup> (GFM, comunicação particular).<strong>)</strong>",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1048,8 +1048,8 @@ window.ScripturaBDBHpt.batch001={
       "source_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-15-ordinais-00061-00070.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Siríaco ܝܰܒܠܴܐ repetido: conferir a vocalização da segunda forma."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1119: Adendo à p. 5b: “Syr. ܝܺܒܶܠ, ܝܰܒܠܴܐ, Talm. יַבְלָא”, com uma só forma em -ܐ; e “Löw^{No. 141}”."
     },
     {
       "ordinal": 66,

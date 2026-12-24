@@ -515,9 +515,9 @@ window.ScripturaBDBHpt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "19ae5e1ae8cf4975f2d5c507bd2ce504a99293b1",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-22-ordinais-00829-00833.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "A forma hebraica após 'expl. as =', impressa aqui como מֶאֱ וֹז.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 72: a forma tem מֶאֱ, uma letra estreita e danificada, um vão e וֹז; a letra danificada não se identifica com segurança.",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 833,
@@ -1333,8 +1333,8 @@ window.ScripturaBDBHpt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "19ae5e1ae8cf4975f2d5c507bd2ce504a99293b1",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-22-ordinais-00883-00900.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Acepção 4: conferir se a série de Lv 6 termina em 6 e não em 16.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 77: o próprio livro traz Lv 6 com os versículos 2.3.5.16; o destino 6.6 da tabela continua como emenda.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1447,8 +1447,8 @@ window.ScripturaBDBHpt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "19ae5e1ae8cf4975f2d5c507bd2ce504a99293b1",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-22-ordinais-00883-00900.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir se a remissão impressa é שׁבע, e não שׁבל.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 78: a remissão impressa é שׁבע, não שׁבל; o destino atual, אַשְׁבֵּעַ², já serve, mas o rótulo visível do link vem da fonte digital.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1497,8 +1497,8 @@ window.ScripturaBDBHpt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "19ae5e1ae8cf4975f2d5c507bd2ce504a99293b1",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-22-ordinais-00883-00900.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma siríaca ܝܫܕ depois de אֲשַׁד (seria ܐܫܕ?).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 78: traz ܝܫܕ, com primeira letra em dente ligado (iode), não alafe; confirma o texto digital",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

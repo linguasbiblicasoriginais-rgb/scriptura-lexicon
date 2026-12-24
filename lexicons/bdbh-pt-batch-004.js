@@ -836,8 +836,8 @@ window.ScripturaBDBHpt.batch004={
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00352-00369.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Confirmar se a citação do Targum após אָחִיד é Am 2:15, e não 2:5."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 28: Traz “אָחִיד, e.g. 𝔗 Am 2^{5}”; o número 5 está claro. Se a passagem pretendida era outra, o engano é do próprio livro."
     },
     {
       "ordinal": 353,
@@ -876,7 +876,7 @@ window.ScripturaBDBHpt.batch004={
       "headword": "אֲחַזְיָ֫הוּ",
       "ref": "BDB, אֲחַזְיָ֫הוּ",
       "preview": "אֲחַזְיָ֫הוּ: nome próprio masculino, Acazias, reis de Israel e de Judá; uma terceira identificação sacerdotal.",
-      "html": "<big><span dir=\"rtl\">אֲחַזְיָ֫הוּ</span>, <span dir=\"rtl\">אֲחַזְיָה</span>, <span dir=\"rtl\">אַחְזַי</span></big>  <strong>nome próprio masculino (</strong><em>Yah</em>(<em>u</em>) <em> agarrou; </em> 𝔊 Ὀχοζ(ε)ιας <a data-ref=\"I Kings 22:52\" href=\"/I_Kings.22.52\">1 K 22:52</a> etc.; cf. Lag <sup>BN 53</sup><strong>) </strong><br><strong>1.</strong>  rei de Israel, filho de Acabe <a data-ref=\"I Kings 22:40\" href=\"/I_Kings.22.40\">1 K 22:40</a>, <a data-ref=\"I Kings 22:50\" href=\"/I_Kings.22.50\">50</a>, <a data-ref=\"I Kings 22:52\" href=\"/I_Kings.22.52\">52</a> <a data-ref=\"II Kings 1:18\" href=\"/II_Kings.1.18\">2 K 1:18</a> <a data-ref=\"II Chronicles 20:37\" href=\"/II_Chronicles.20.37\">2 Ch 20:37</a> <span dir=\"rtl\">(אֲחַזְיָהוּ)</span>; mais <a data-ref=\"II Kings 1:2\" href=\"/II_Kings.1.2\">2 K 1:2</a> <a data-ref=\"II Chronicles 20:35\" href=\"/II_Chronicles.20.35\">2 Ch 20:35</a> <span dir=\"rtl\">(אֲחַזְיָה)</span>.<br><strong>2.</strong>  rei de Judá, filho de Jorão <a data-ref=\"II Kings 8:24\" href=\"/II_Kings.8.24\">2 K 8:24</a>, <a data-ref=\"II Kings 8:25\" href=\"/II_Kings.8.25\">25</a>; <a data-ref=\"II Kings 9:21\" href=\"/II_Kings.9.21\">9:21</a>; <a data-ref=\"II Kings 10:13\" href=\"/II_Kings.10.13\">10:13</a>; <a data-ref=\"II Kings 11:1\" href=\"/II_Kings.11.1\">11:1</a>; <a data-ref=\"II Kings 12:19\" href=\"/II_Kings.12.19\">12:19</a>; <a data-ref=\"II Kings 13:1\" href=\"/II_Kings.13.1\">13:1</a>; <a data-ref=\"II Kings 14:13\" href=\"/II_Kings.14.13\">14:13</a> <a data-ref=\"I Chronicles 3:11\" href=\"/I_Chronicles.3.11\">1 Ch 3:11</a> <a data-ref=\"II Chronicles 22:1\" href=\"/II_Chronicles.22.1\">2 Ch 22:1</a> + <a data-ref=\"II Kings 1\" href=\"/II_Kings.1\">2 K 1</a> Cr (todas as passagens com <span dir=\"rtl\">אֲחַזְיָהוּ</span>); <a data-ref=\"II Kings 9:16\" href=\"/II_Kings.9.16\">2 K 9:16</a>, <a data-ref=\"II Kings 9:23\" href=\"/II_Kings.9.23\">23</a>, <a data-ref=\"II Kings 9:27\" href=\"/II_Kings.9.27\">27</a>, <a data-ref=\"II Kings 9:29\" href=\"/II_Kings.9.29\">29</a>; <a data-ref=\"II Kings 11:2\" href=\"/II_Kings.11.2\">11:2</a> <span dir=\"rtl\">(אֲחַזְיָה)</span>.<br><strong>3.</strong>  <span dir=\"rtl\">אַחְזַי</span> sacerdote <a data-ref=\"Nehemiah 11:13\" href=\"/Nehemiah.11.13\">Ne 11:13</a> (em lugar do qual aparece <span dir=\"rtl\">יַחְזֵרָה</span> <a data-ref=\"I Chronicles 9:12\" href=\"/I_Chronicles.9.12\">1 Ch 9:12</a>; ver Sm <sup>Listen, Tafel</sup>); cf. árabe <span dir=\"rtl\">احّ</span> na VIII forma e <span dir=\"rtl\">إِخّ</span> = <em>adotar</em>; daí talvez <span dir=\"rtl\">י׳</span> <em>tenha adotado</em>.",
+      "html": "<big><span dir=\"rtl\">אֲחַזְיָ֫הוּ</span>, <span dir=\"rtl\">אֲחַזְיָה</span>, <span dir=\"rtl\">אַחְזַי</span></big>  <strong>nome próprio masculino (</strong><em>Yah</em>(<em>u</em>) <em> agarrou; </em> 𝔊 Ὀχοζ(ε)ιας <a data-ref=\"I Kings 22:52\" href=\"/I_Kings.22.52\">1 K 22:52</a> etc.; cf. Lag <sup>BN 53</sup><strong>) </strong><br><strong>1.</strong>  rei de Israel, filho de Acabe <a data-ref=\"I Kings 22:40\" href=\"/I_Kings.22.40\">1 K 22:40</a>, <a data-ref=\"I Kings 22:50\" href=\"/I_Kings.22.50\">50</a>, <a data-ref=\"I Kings 22:52\" href=\"/I_Kings.22.52\">52</a> <a data-ref=\"II Kings 1:18\" href=\"/II_Kings.1.18\">2 K 1:18</a> <a data-ref=\"II Chronicles 20:37\" href=\"/II_Chronicles.20.37\">2 Ch 20:37</a> <span dir=\"rtl\">(אֲחַזְיָהוּ)</span>; mais <a data-ref=\"II Kings 1:2\" href=\"/II_Kings.1.2\">2 K 1:2</a> <a data-ref=\"II Chronicles 20:35\" href=\"/II_Chronicles.20.35\">2 Ch 20:35</a> <span dir=\"rtl\">(אֲחַזְיָה)</span>.<br><strong>2.</strong>  rei de Judá, filho de Jorão <a data-ref=\"II Kings 8:24\" href=\"/II_Kings.8.24\">2 K 8:24</a>, <a data-ref=\"II Kings 8:25\" href=\"/II_Kings.8.25\">25</a>; <a data-ref=\"II Kings 9:21\" href=\"/II_Kings.9.21\">9:21</a>; <a data-ref=\"II Kings 10:13\" href=\"/II_Kings.10.13\">10:13</a>; <a data-ref=\"II Kings 11:1\" href=\"/II_Kings.11.1\">11:1</a>; <a data-ref=\"II Kings 12:19\" href=\"/II_Kings.12.19\">12:19</a>; <a data-ref=\"II Kings 13:1\" href=\"/II_Kings.13.1\">13:1</a>; <a data-ref=\"II Kings 14:13\" href=\"/II_Kings.14.13\">14:13</a> <a data-ref=\"I Chronicles 3:11\" href=\"/I_Chronicles.3.11\">1 Ch 3:11</a> <a data-ref=\"II Chronicles 22:1\" href=\"/II_Chronicles.22.1\">2 Ch 22:1</a> + <a data-ref=\"II Kings 1\" href=\"/II_Kings.1\">2 K 1</a> Cr (todas as passagens com <span dir=\"rtl\">אֲחַזְיָהוּ</span>); <a data-ref=\"II Kings 9:16\" href=\"/II_Kings.9.16\">2 K 9:16</a>, <a data-ref=\"II Kings 9:23\" href=\"/II_Kings.9.23\">23</a>, <a data-ref=\"II Kings 9:27\" href=\"/II_Kings.9.27\">27</a>, <a data-ref=\"II Kings 9:29\" href=\"/II_Kings.9.29\">29</a>; <a data-ref=\"II Kings 11:2\" href=\"/II_Kings.11.2\">11:2</a> <span dir=\"rtl\">(אֲחַזְיָה)</span>.<br><strong>3.</strong>  <span dir=\"rtl\">אַחְזַי</span> sacerdote <a data-ref=\"Nehemiah 11:13\" href=\"/Nehemiah.11.13\">Ne 11:13</a> (em lugar do qual aparece <span dir=\"rtl\">יַחְזֵרָה</span> <a data-ref=\"I Chronicles 9:12\" href=\"/I_Chronicles.9.12\">1 Ch 9:12</a>; ver Sm <sup>Listen, Tafel</sup>); cf. árabe <span dir=\"rtl\">اخذ</span> na VIII forma + <span dir=\"rtl\">وَلَدًا</span> = <em>adotar</em>; daí talvez <span dir=\"rtl\">י׳</span> <em>tenha adotado</em>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -885,9 +885,9 @@ window.ScripturaBDBHpt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00352-00369.md",
-      "review_status": "PENDENCIA_DOCUMENTADA",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ler o que segue '2 Ch 22:1 +' no item 2 e as formas árabes do final do item 3."
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1120: Adendo à p. 28b: “cf. Ar. اخذ VIII, + وَلَدًا = adopt”; no item 2 (p. 28), “2 Ch 22^{1} + 2 K 1 Ch (all אֲחַזְיָהוּ)”: apenas os livros 2 Reis e 1 Crônicas, sem capítulo."
     },
     {
       "ordinal": 356,
@@ -926,7 +926,7 @@ window.ScripturaBDBHpt.batch004={
       "headword": "אחח",
       "ref": "BDB, אחח",
       "preview": "אחח I: radical associado a gritar e uivar, com hipótese onomatopaica.",
-      "html": "I. <big><big><span dir=\"rtl\">אחח</span></big></big>  <strong>(</strong><em>gritar, uivar</em>, formação onomatopaica; cf. árabe <span dir=\"rtl\">اخذ</span> <strong>)</strong>.",
+      "html": "I. <big><big><span dir=\"rtl\">אחח</span></big></big>  <strong>(</strong><em>gritar, uivar</em>, formação onomatopaica; cf. árabe <span dir=\"rtl\">احّ</span> <strong>)</strong>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -936,8 +936,8 @@ window.ScripturaBDBHpt.batch004={
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00352-00369.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o árabe اخذ, que não corresponde a “cry, howl”."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 28: Traz “cf. Ar. احّ”, com ḥa sem ponto e shadda."
     },
     {
       "ordinal": 359,
@@ -976,7 +976,7 @@ window.ScripturaBDBHpt.batch004={
       "headword": "אָח⁵",
       "ref": "BDB, אָח⁵",
       "preview": "אָח⁵: substantivo feminino, braseiro; nota etimológica e referências de Jeremias.",
-      "html": "† II. <big><span dir=\"rtl\">אָח</span></big>  <strong>subst. fem.: braseiro, recipiente para brasas (</strong>árabe <span dir=\"rtl\">وَلَدًا</span>, em Thes, é um erro; <em>braseiro</em> é empréstimo do egípcio <em>ʿḫ</em>, segundo WMM <sup>OLZ 3, 51</sup><strong>)</strong>sempre com artigo <a data-ref=\"Jeremiah 36:22\" href=\"/Jeremiah.36.22\">Je 36:22</a> <span dir=\"rtl\">הַא׳ לְפָנָיו מְבֹעָ֑רֶת</span> <em>«o braseiro que estava diante dele ardia»;</em> versículo <a data-ref=\"Jeremiah 36:23\" href=\"/Jeremiah.36.23\">23</a> <span dir=\"rtl\">הָאֵשׁ אֲשֶׁר אֶל־הָא׳</span>; versículo <a data-ref=\"Jeremiah 36:23\" href=\"/Jeremiah.36.23\">23</a> <span dir=\"rtl\">הָאֵשׁ אֲשֶׁר עַל־הָא׳</span> (quanto a I. <span dir=\"rtl\">אָח</span>, <em>irmão</em>, ver sob <a data-ref=\"BDB, אחה\" href=\"/BDB,_אחה\", dir=\"rtl\">אחה</a>; III. <a data-ref=\"BDB, אָח³\" href=\"/BDB,_אָח³\", dir=\"rtl\">אָח</a> interjeição, p. 25).",
+      "html": "† II. <big><span dir=\"rtl\">אָח</span></big>  <strong>subst. fem.: braseiro, recipiente para brasas (</strong>árabe <span dir=\"rtl\">إِخّ</span>, em Thes, é um erro; <span dir=\"rtl\">אָח</span> <em>braseiro</em> é empréstimo do egípcio <em>ʿḫ</em>, segundo WMM <sup>OLZ 3, 51</sup>; em Jr 36.22, ler <span dir=\"rtl\">וְאֵשׁ הָאָח</span><strong>)</strong> sempre com artigo <a data-ref=\"Jeremiah 36:22\" href=\"/Jeremiah.36.22\">Je 36:22</a> <span dir=\"rtl\">הַא׳ לְפָנָיו מְבֹעָ֑רֶת</span> <em>«o braseiro que estava diante dele ardia»;</em> versículo <a data-ref=\"Jeremiah 36:23\" href=\"/Jeremiah.36.23\">23</a> <span dir=\"rtl\">הָאֵשׁ אֲשֶׁר אֶל־הָא׳</span>; versículo <a data-ref=\"Jeremiah 36:23\" href=\"/Jeremiah.36.23\">23</a> <span dir=\"rtl\">הָאֵשׁ אֲשֶׁר עַל־הָא׳</span> (quanto a I. <span dir=\"rtl\">אָח</span>, <em>irmão</em>, ver sob <a data-ref=\"BDB, אחה\" href=\"/BDB,_אחה\", dir=\"rtl\">אחה</a>; III. <a data-ref=\"BDB, אָח³\" href=\"/BDB,_אָח³\", dir=\"rtl\">אָח</a> interjeição, p. 25).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -986,8 +986,8 @@ window.ScripturaBDBHpt.batch004={
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00352-00369.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o árabe وَلَدًا, que não corresponde a “fire-pot”, e o lema ausente antes de “is loan-word”."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1120: P. 28: “Ar. إِخّ, in Thes, is an error”; adendo à p. 28b: “אָח fire-pot is loan-word fr. Eg. ʿḫ acc. to WMM; Je 36^{22} rd. וְאֵשׁ הָאָח”."
     },
     {
       "ordinal": 362,
@@ -1122,7 +1122,7 @@ window.ScripturaBDBHpt.batch004={
       "headword": "אָחַר",
       "ref": "BDB, אָחַר",
       "preview": "אָחַר: verbo ficar para trás, demorar, tardar; Qal e Piel, usos intensivos e causativos e variantes ketiv/qerê.",
-      "html": "† <big><big><span dir=\"rtl\">אָחַר</span></big></big>  <strong>verbo: ficar para trás, demorar, tardar (</strong>árabe <span dir=\"rtl\">أَخَّرَ</span> <em>adiar</em>, também <em>ficar para trás;</em> aramaico Pael <span dir=\"rtl\">אְחַר</span>, Afel <span dir=\"rtl\">ܐܰܘܚܰܕ</span>, Shafel <span dir=\"rtl\">ܫܰܘܚܰܪ</span>, sabeu <span dir=\"rtl\">אחֿר</span> ; Osiander <sup>ZMG 1865, 197</sup>; <span dir=\"rtl\">אחֿחֿר</span> ; DHM <sup>Epigr. Denkm. 34</sup><strong>)</strong>.<br>†<strong>Qal</strong>  somente uma ocorrência <a data-ref=\"Genesis 32:5\" href=\"/Genesis.32.5\">Gn 32:5</a> <span dir=\"rtl\">וָאֵחַר</span> (forma contraída de <span dir=\"rtl\">וָאֶאֱחַר</span> ; cf. <span dir=\"rtl\">אֵהָ֑ב</span> <a data-ref=\"Proverbs 8:17\" href=\"/Proverbs.8.17\">Pr 8:17</a>) <em>«e demorei»</em> até agora.<br>†<strong>Piel</strong>  perfeito <span dir=\"rtl\">אֵחַר</span> <a data-ref=\"Genesis 34:19\" href=\"/Genesis.34.19\">Gn 34:19</a>; <span dir=\"rtl\">אֶחֱרוּ</span> <a data-ref=\"Judges 5:28\" href=\"/Judges.5.28\">Ju 5:28</a>; imperfeito <span dir=\"rtl\">יְאַחֵר</span>, <span dir=\"rtl\">תְּאַחֵר</span> (três ocorrências de <span dir=\"rtl\">תְּאַחַ֑ר</span>) etc. <a data-ref=\"Genesis 24:56\" href=\"/Genesis.24.56\">Gn 24:56</a> + 9 ocorrências; particípio <span dir=\"rtl\">(־רֵי) מְאַחֲרִים</span> em três ocorrências: <strong>1.</strong>  intensivo: <em>demorar, tardar</em>, uso absoluto <a data-ref=\"Judges 5:28\" href=\"/Judges.5.28\">Ju 5:28</a> (‖ <span dir=\"rtl\">בּשֵׁשׁ לָבוֹא</span>) <a data-ref=\"Isaiah 46:13\" href=\"/Isaiah.46.13\">Is 46:13</a> e minha salvação <span dir=\"rtl\">לֹא תְאַחֵר</span> <a data-ref=\"Habakkuk 2:3\" href=\"/Habakkuk.2.3\">Hb 2:3</a> <a data-ref=\"Psalms 40:18\" href=\"/Psalms.40.18\">ψ 40:18</a> = <a data-ref=\"Psalms 70:6\" href=\"/Psalms.70.6\">70:6</a> <a data-ref=\"Daniel 9:19\" href=\"/Daniel.9.19\">Dn 9:19</a>; com ל e infinitivo <a data-ref=\"Genesis 34:19\" href=\"/Genesis.34.19\">Gn 34:19</a>.—<a data-ref=\"Proverbs 23:30\" href=\"/Proverbs.23.30\">Pr 23:30</a> <span dir=\"rtl\">מְאַחֲרִים עַל־הַיָּיִ֑ן</span> <em>aqueles que se demoram</em> com o vinho, <a data-ref=\"Isaiah 5:11\" href=\"/Isaiah.5.11\">Is 5:11</a> <span dir=\"rtl\">מְאַחֲרֵי בַנֶּשֶׁף</span>, <a data-ref=\"Psalms 127:2\" href=\"/Psalms.127.2\">ψ 127:2</a> <span dir=\"rtl\">מְאַחֲרֵי שֶׁבֶת</span> (‖ <span dir=\"rtl\">מַשְׁכִּימֵי קוּם</span>). <strong>2.</strong>  causativo de Qal: <em>fazer alguém demorar, impedir</em> <a data-ref=\"Genesis 24:56\" href=\"/Genesis.24.56\">Gn 24:56</a>; <em>reter</em> (= <em>trazer tardiamente</em>) <a data-ref=\"Exodus 22:28\" href=\"/Exodus.22.28\">Ex 22:28</a>; com ל e infinitivo <em>demorar a</em> … <a data-ref=\"Deuteronomy 23:22\" href=\"/Deuteronomy.23.22\">Dt 23:22</a> ; citado em <a data-ref=\"Ecclesiastes 5:3\" href=\"/Ecclesiastes.5.3\">Ec 5:3</a>; construção elíptica <a data-ref=\"Deuteronomy 7:10\" href=\"/Deuteronomy.7.10\">Dt 7:10</a> <em>ele não demora</em> (a retribuição) para seu inimigo. — <a data-ref=\"II Samuel 20:5\" href=\"/II_Samuel.20.5\">2 S 20:5</a> qerê <span dir=\"rtl\">וַיּ֫וֹחֶר</span> é considerado por Ol <sup>§ 241 c</sup> como Qal (cf. <span dir=\"rtl\">וַתּ֫חֶז</span>, versículo <a data-ref=\"II Samuel 20:9\" href=\"/II_Samuel.20.9\">9</a>, de <span dir=\"rtl\">אָחַז</span>); por Sta <sup>§ 498 c</sup> , Kö <sup>I. 397</sup> , Ges <sup>§ 68 2 Rem</sup> como Hifil (literalmente: <em>fez aparecer, manifestou demora</em>); sobre o ketiv (? <span dir=\"rtl\">וַיֵּיחַר</span>), ver Dr <sup>Sm</sup>.",
+      "html": "† <big><big><span dir=\"rtl\">אָחַר</span></big></big>  <strong>verbo: ficar para trás, demorar, tardar (</strong>árabe <span dir=\"rtl\">أَخَّرَ</span> <em>adiar</em>, também <em>ficar para trás;</em> aramaico Pael <span dir=\"rtl\">אְחַר</span>, Afel <span dir=\"rtl\">ܐܰܘܚܰܪ</span>, Shafel <span dir=\"rtl\">ܫܰܘܚܰܪ</span>, sabeu <span dir=\"rtl\">אחֿר</span> ; Osiander <sup>ZMG 1865, 197</sup>; <span dir=\"rtl\">אחֿחֿר</span> ; DHM <sup>Epigr. Denkm. 34</sup><strong>)</strong>.<br>†<strong>Qal</strong>  somente uma ocorrência <a data-ref=\"Genesis 32:5\" href=\"/Genesis.32.5\">Gn 32:5</a> <span dir=\"rtl\">וָאֵחַר</span> (forma contraída de <span dir=\"rtl\">וָאֶאֱחַר</span> ; cf. <span dir=\"rtl\">אֵהָ֑ב</span> <a data-ref=\"Proverbs 8:17\" href=\"/Proverbs.8.17\">Pr 8:17</a>) <em>«e demorei»</em> até agora.<br>†<strong>Piel</strong>  perfeito <span dir=\"rtl\">אֵחַר</span> <a data-ref=\"Genesis 34:19\" href=\"/Genesis.34.19\">Gn 34:19</a>; <span dir=\"rtl\">אֶחֱרוּ</span> <a data-ref=\"Judges 5:28\" href=\"/Judges.5.28\">Ju 5:28</a>; imperfeito <span dir=\"rtl\">יְאַחֵר</span>, <span dir=\"rtl\">תְּאַחֵר</span> (três ocorrências de <span dir=\"rtl\">תְּאַחַ֑ר</span>) etc. <a data-ref=\"Genesis 24:56\" href=\"/Genesis.24.56\">Gn 24:56</a> + 9 ocorrências; particípio <span dir=\"rtl\">(־רֵי) מְאַחֲרִים</span> em três ocorrências: <strong>1.</strong>  intensivo: <em>demorar, tardar</em>, uso absoluto <a data-ref=\"Judges 5:28\" href=\"/Judges.5.28\">Ju 5:28</a> (‖ <span dir=\"rtl\">בּשֵׁשׁ לָבוֹא</span>) <a data-ref=\"Isaiah 46:13\" href=\"/Isaiah.46.13\">Is 46:13</a> e minha salvação <span dir=\"rtl\">לֹא תְאַחֵר</span> <a data-ref=\"Habakkuk 2:3\" href=\"/Habakkuk.2.3\">Hb 2:3</a> <a data-ref=\"Psalms 40:18\" href=\"/Psalms.40.18\">ψ 40:18</a> = <a data-ref=\"Psalms 70:6\" href=\"/Psalms.70.6\">70:6</a> <a data-ref=\"Daniel 9:19\" href=\"/Daniel.9.19\">Dn 9:19</a>; com ל e infinitivo <a data-ref=\"Genesis 34:19\" href=\"/Genesis.34.19\">Gn 34:19</a>.—<a data-ref=\"Proverbs 23:30\" href=\"/Proverbs.23.30\">Pr 23:30</a> <span dir=\"rtl\">מְאַחֲרִים עַל־הַיָּיִ֑ן</span> <em>aqueles que se demoram</em> com o vinho, <a data-ref=\"Isaiah 5:11\" href=\"/Isaiah.5.11\">Is 5:11</a> <span dir=\"rtl\">מְאַחֲרֵי בַנֶּשֶׁף</span>, <a data-ref=\"Psalms 127:2\" href=\"/Psalms.127.2\">ψ 127:2</a> <span dir=\"rtl\">מְאַחֲרֵי שֶׁבֶת</span> (‖ <span dir=\"rtl\">מַשְׁכִּימֵי קוּם</span>). <strong>2.</strong>  causativo de Qal: <em>fazer alguém demorar, impedir</em> <a data-ref=\"Genesis 24:56\" href=\"/Genesis.24.56\">Gn 24:56</a>; <em>reter</em> (= <em>trazer tardiamente</em>) <a data-ref=\"Exodus 22:28\" href=\"/Exodus.22.28\">Ex 22:28</a>; com ל e infinitivo <em>demorar a</em> … <a data-ref=\"Deuteronomy 23:22\" href=\"/Deuteronomy.23.22\">Dt 23:22</a> ; citado em <a data-ref=\"Ecclesiastes 5:3\" href=\"/Ecclesiastes.5.3\">Ec 5:3</a>; construção elíptica <a data-ref=\"Deuteronomy 7:10\" href=\"/Deuteronomy.7.10\">Dt 7:10</a> <em>ele não demora</em> (a retribuição) para seu inimigo. — <a data-ref=\"II Samuel 20:5\" href=\"/II_Samuel.20.5\">2 S 20:5</a> qerê <span dir=\"rtl\">וַיּ֫וֹחֶר</span> é considerado por Ol <sup>§ 241 c</sup> como Qal (cf. <span dir=\"rtl\">וַתּ֫חֶז</span>, versículo <a data-ref=\"II Samuel 20:9\" href=\"/II_Samuel.20.9\">9</a>, de <span dir=\"rtl\">אָחַז</span>); por Sta <sup>§ 498 c</sup> , Kö <sup>I. 397</sup> , Ges <sup>§ 68 2 Rem</sup> como Hifil (literalmente: <em>fez aparecer, manifestou demora</em>); sobre o ketiv (? <span dir=\"rtl\">וַיֵּיחַר</span>), ver Dr <sup>Sm</sup>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1132,8 +1132,8 @@ window.ScripturaBDBHpt.batch004={
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00370-00380.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o siríaco Afel ܐܰܘܚܰܕ, provável ܐܰܘܚܰܪ."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 29: Traz Aph. ܐܰܘܚܰܪ, com o ponto do rish acima da letra."
     },
     {
       "ordinal": 371,
@@ -1614,8 +1614,8 @@ window.ScripturaBDBHpt.batch004={
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00395-00400.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em BDB אֵיכָה, 3, ver o que está no lugar de «(K³ אֵיכֹה) Kt» junto a 2 Rs 6.13."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 32: Traz “only 2 K 6^{13} (K^{3} אֵיכֹה) Kt Ct 1^{7.7}”, igual ao texto atual."
     }
   ]
 };
