@@ -1,0 +1,304 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L074",
+   "quando": "2026-12-24T23:54:28+00:00",
+   "resultado": {
+    "C": 4,
+    "A": 17
+   },
+   "artigos": [
+    {
+     "o": 2981,
+     "r": "C",
+     "nota": "três destinos emendados; «c. 2 acc.» lido como duplo acusativo",
+     "edicoes": [
+      {
+       "de": "com ‹156› acusativo וְאַבְנֵֽטְךָ אֲחַזְּקֶנּוּ",
+       "para": "com ‹156› acusativos וְאַבְנֵֽטְךָ אֲחַזְּקֶנּוּ",
+       "por": "«c. 2 acc.» = com dois acusativos; faltava o plural"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Chronicles 28:7",
+       "tipo": "emenda",
+       "por": "2 Cr 28:7 não tem o verbo; 1 Cr 28:7 traz אם־יחזק, Qal imperfeito"
+      },
+      {
+       "n": 116,
+       "alvo": "Isaiah 54:2",
+       "tipo": "emenda",
+       "por": "estacas da tenda: ויתדתיך חזקי está em Is 54:2"
+      },
+      {
+       "n": 156,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "o 2 é o número de acusativos, não citação"
+      },
+      {
+       "n": 203,
+       "alvo": "Genesis 19:16",
+       "tipo": "emenda",
+       "por": "ויחזקו האנשים בידו está em Gn 19:16"
+      }
+     ],
+     "fonte": [
+      "2 Ch 28:7 por 1 Ch 28:7",
+      "Is 54:4 por 54:2",
+      "Gn 19:4 por 19:16"
+     ],
+     "fonte_sha": "c39e930ae02a0e4a",
+     "pt_antes": "365be43e7990d219",
+     "pt_depois": "e48c2d322c9c74b0",
+     "links": 313
+    },
+    {
+     "o": 2982,
+     "r": "C",
+     "nota": "destino de חֲזָקִים emendado; críticas de Co e B conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Judges 18:26",
+       "tipo": "emenda",
+       "por": "חזקים המה ממנו está em Jz 18:26; 18:25 não tem a forma"
+      }
+     ],
+     "fonte": [
+      "Ju 18:25 por 18:26 (o próprio artigo cita 18:26 em 1.a)"
+     ],
+     "fonte_sha": "129ec23b561f8792",
+     "pt_antes": "40750475d706c23c",
+     "pt_depois": "40750475d706c23c",
+     "links": 62
+    },
+    {
+     "o": 2983,
+     "r": "A",
+     "nota": "remissão ao particípio Qal de חָזַק preservada",
+     "fonte_sha": "eafe14d8820231b8",
+     "pt_antes": "335a300a085c0a5d",
+     "pt_depois": "335a300a085c0a5d",
+     "links": 1
+    },
+    {
+     "o": 2984,
+     "r": "A",
+     "nota": "2 S 22:2 legítimo: paralelo que omite חִזְקִי; 𝔊L ἰσχύς μου confere",
+     "fonte_sha": "644a8a28ccd4b35b",
+     "pt_antes": "90bdfc5264b91bfb",
+     "pt_depois": "90bdfc5264b91bfb",
+     "links": 2
+    },
+    {
+     "o": 2985,
+     "r": "A",
+     "nota": "forma infinitiva, Ges § 45 e paralelo do v. 15 conferem",
+     "fonte_sha": "97c3422578acd6ae",
+     "pt_antes": "992cf4e2f172ab9b",
+     "pt_depois": "992cf4e2f172ab9b",
+     "links": 7
+    },
+    {
+     "o": 2986,
+     "r": "A",
+     "nota": "חָזְקֵנוּ de Am 6:13 e três passagens de Êxodo 13 conferem",
+     "fonte_sha": "f3f78123f7a67f66",
+     "pt_antes": "4bdcde5d9c990af5",
+     "pt_depois": "4bdcde5d9c990af5",
+     "links": 7
+    },
+    {
+     "o": 2987,
+     "r": "A",
+     "nota": "glosas de בְּחָזְקָה e remissão do infinitivo de 2 K 12:13 conferem",
+     "fonte_sha": "624f88f0d60b5770",
+     "pt_antes": "07dd35a9ec3a0978",
+     "pt_depois": "07dd35a9ec3a0978",
+     "links": 7
+    },
+    {
+     "o": 2988,
+     "r": "A",
+     "nota": "benjamita; formas gregas Αζακ(ε)ι e Εζεκια intactas",
+     "fonte_sha": "61dc6c7ed9662094",
+     "pt_antes": "8345243116d2b5dd",
+     "pt_depois": "8345243116d2b5dd",
+     "links": 1
+    },
+    {
+     "o": 2989,
+     "r": "A",
+     "nota": "cinco homônimos, contagens e «trisavô» conferem; época do cronista = time of Chr.",
+     "fonte": [
+      "†יִחִזְקִיָּה (Ho 1:1, Mi 1:1), com hireq sob o primeiro yod, por יְחִזְקִיָּה; mantido como na fonte"
+     ],
+     "fonte_sha": "e811f9647f4330ab",
+     "pt_antes": "8fe2c75e2b3cd8a0",
+     "pt_depois": "8fe2c75e2b3cd8a0",
+     "links": 34
+    },
+    {
+     "o": 2990,
+     "r": "A",
+     "nota": "19.º e 20.º turnos e as três grafias gregas conferem",
+     "fonte_sha": "eae5d75df9caa73f",
+     "pt_antes": "f0becadf234e43c7",
+     "pt_depois": "f0becadf234e43c7",
+     "links": 3
+    },
+    {
+     "o": 2991,
+     "r": "A",
+     "nota": "remissão a חִזְקִיָּהוּ acima, duas grafias mantidas",
+     "fonte_sha": "57f881875c8e6165",
+     "pt_antes": "07d1b48bfe5543d6",
+     "pt_depois": "07d1b48bfe5543d6",
+     "links": 1
+    },
+    {
+     "o": 2992,
+     "r": "A",
+     "nota": "árabe خَزَرَ e sentido «olhos estreitos» conferem",
+     "fonte_sha": "c68ff69698e1d288",
+     "pt_antes": "b5d386d764bc9717",
+     "pt_depois": "b5d386d764bc9717",
+     "links": 0
+    },
+    {
+     "o": 2993,
+     "r": "A",
+     "nota": "cognatos nas línguas certas; porco e javali distinguidos corretamente",
+     "fonte_sha": "ef75e667fc5e3660",
+     "pt_antes": "393c05d70f09b9dc",
+     "pt_depois": "393c05d70f09b9dc",
+     "links": 8
+    },
+    {
+     "o": 2994,
+     "r": "A",
+     "nota": "filhos de Rimom e v. 14 da 𝔊 (16.º turno) são remissões legítimas",
+     "fonte_sha": "835616affbe10195",
+     "pt_antes": "d8e2c52d03611784",
+     "pt_depois": "d8e2c52d03611784",
+     "links": 7
+    },
+    {
+     "o": 2995,
+     "r": "A",
+     "nota": "remissão a p. 28 b preservada",
+     "fonte_sha": "4dbd71c534d821c2",
+     "pt_antes": "bb34721c3c7966d4",
+     "pt_depois": "bb34721c3c7966d4",
+     "links": 2
+    },
+    {
+     "o": 2996,
+     "r": "A",
+     "nota": "remissão sob חוח preservada",
+     "fonte_sha": "017795fdb1bd890b",
+     "pt_antes": "768122e687843140",
+     "pt_depois": "768122e687843140",
+     "links": 1
+    },
+    {
+     "o": 2997,
+     "r": "C",
+     "nota": "três destinos, glosa de Jó 5:24 e feminino חֹטֵאת corrigidos",
+     "edicoes": [
+      {
+       "de": "<i>nada te faltará</i>",
+       "para": "<i>não darás falta de nada</i>",
+       "por": "«thou shalt not miss anything»: o sujeito é tu, e a glosa ilustra «dar falta»"
+      },
+      {
+       "de": "com sufixo חֹטֵאת",
+       "para": "feminino singular חֹטֵאת",
+       "por": "חֹטֵאת não tem sufixo; é o particípio feminino singular (הנפש החטאת)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Ezekiel 16:51",
+       "tipo": "emenda",
+       "por": "Ez 16:15 não tem o verbo; 16:51 traz לא חטאה, dígitos invertidos"
+      },
+      {
+       "n": 74,
+       "alvo": "Hosea 8:11",
+       "tipo": "contexto",
+       "por": "v 11 retoma Os 8:11, onde לחטא ocorre duas vezes; Os 11:11 não tem o verbo"
+      },
+      {
+       "n": 116,
+       "alvo": "Numbers 32:23",
+       "tipo": "emenda",
+       "por": "חטאתם ליהוה está em Nm 32:23; 32:33 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "«sf. חֹטֵאת» por «fs. חֹטֵאת»",
+      "Ez 16:15 por 16:51",
+      "Nu 32:33 por 32:23"
+     ],
+     "fonte_sha": "7d3d909f61b6e6a2",
+     "pt_antes": "b09f034a6d29bd16",
+     "pt_depois": "a73181f6a4ecba5a",
+     "links": 308
+    },
+    {
+     "o": 2998,
+     "r": "C",
+     "nota": "destino de «cada um pelo próprio pecado» emendado em 2 Reis",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "II Kings 14:6",
+       "tipo": "emenda",
+       "por": "איש בחטאו está em 2 Rs 14:6; 14:16 narra a morte de Jeoás"
+      }
+     ],
+     "fonte": [
+      "2 K 14:16 por 14:6"
+     ],
+     "fonte_sha": "a0224e9ee7f263c8",
+     "pt_antes": "c1aa2fae2d7e9eca",
+     "pt_depois": "c1aa2fae2d7e9eca",
+     "links": 47
+    },
+    {
+     "o": 2999,
+     "r": "A",
+     "nota": "adjetivo e substantivo separados; 1 K 1:21 «considerados transgressores» confere",
+     "fonte_sha": "ab7109c07f5322dd",
+     "pt_antes": "399a6ab4af137ba5",
+     "pt_depois": "399a6ab4af137ba5",
+     "links": 24
+    },
+    {
+     "o": 3000,
+     "r": "A",
+     "nota": "duas ocorrências e sigla JE conferem",
+     "fonte_sha": "efc2ac34e8a66881",
+     "pt_antes": "83dbf5e09178a8f2",
+     "pt_depois": "83dbf5e09178a8f2",
+     "links": 2
+    },
+    {
+     "o": 3001,
+     "r": "A",
+     "nota": "sinal < de ψ 40:7 vertido no sentido certo; dúvida (?) mantida",
+     "fonte_sha": "ac6dd6cfd881e85a",
+     "pt_antes": "6876b859d0b83db5",
+     "pt_depois": "6876b859d0b83db5",
+     "links": 8
+    }
+   ]
+  }
+ ]
+}

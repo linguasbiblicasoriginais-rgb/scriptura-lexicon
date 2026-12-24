@@ -36937,18 +36937,18 @@
     }
   },
   "retrospectiva": {
-    "atualizado": "2026-12-24T19:15:23+00:00",
+    "atualizado": "2026-12-24T23:54:40+00:00",
     "denominador": 11015,
     "traduzidos": 8165,
     "traduzidos_pct": 74.13,
-    "revisao_combinada": 2781,
-    "revisao_combinada_pct_dos_traduzidos": 34.06,
-    "revisao_combinada_pct_do_total": 25.25,
-    "auditoria_independente": 538,
-    "pendencia_documentada": 11,
-    "conferir_no_impresso": 20,
+    "revisao_combinada": 3157,
+    "revisao_combinada_pct_dos_traduzidos": 38.67,
+    "revisao_combinada_pct_do_total": 28.66,
+    "auditoria_independente": 600,
+    "pendencia_documentada": 16,
+    "conferir_no_impresso": 28,
     "criterio_de_complexidade": "fonte com 1.500 caracteres ou mais, ou 40 links ou mais",
-    "proximo_ordinal": 2789,
+    "proximo_ordinal": 3165,
     "fichas": "auditoria/bdbh-pt/",
     "retomada": "node scripts/bdbh-pt/extrair.js PASTA && python3 -I scripts/bdbh-pt/rodada.py preparar PASTA 10"
   }

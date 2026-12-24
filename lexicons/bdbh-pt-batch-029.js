@@ -17,7 +17,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2802,
@@ -32,7 +33,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2803,
@@ -47,7 +49,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2804,
@@ -62,14 +65,15 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2805,
       "headword": "חֶ֫בֶר",
       "ref": "BDB, חֶ֫בֶר",
       "preview": "חֶ֫בֶר: companhia, associação, encantamento.",
-      "html": "† I. <big><span dir=\"rtl\">חֶ֫בֶר</span></big>  <strong>substantivo.</strong>[<strong>masculino.</strong>] <strong>companhia, associação, encantamento</strong>—absoluto <span dir=\"rtl\">חָ֑בֶר</span> <a data-ref=\"Deuteronomy 18:11\" href=\"/Deuteronomy.18.11\">Dt 18:11</a> + 2 vezes; construto <span dir=\"rtl\">חֶבֶר</span> <a data-ref=\"Hosea 6:9\" href=\"/Hosea.6.9\">Ho 6:9</a>; plural <span dir=\"rtl\">חֲבָרִים</span> <a data-ref=\"Psalms 58:6\" href=\"/Psalms.58.6\">ψ 58:6</a>, com sufixo <span dir=\"rtl\">חֲבָרַיִךְ</span> <a data-ref=\"Isaiah 47:9\" href=\"/Isaiah.47.9\">Is 47:9</a>, <a data-ref=\"Isaiah 47:12\" href=\"/Isaiah.47.12\">12</a>;—<br><strong>1.</strong>  <em>companhia, grupo</em> de sacerdotes (maus) <a data-ref=\"Hosea 6:9\" href=\"/Hosea.6.9\">Ho 6:9</a>.<br><strong>2.</strong>  <em>associação, sociedade</em> (abstrato), somente em <span dir=\"rtl\">בֵּית חָ֑בֶר</span> <a data-ref=\"Proverbs 21:9\" href=\"/Proverbs.21.9\">Pr 21:9</a> = <a data-ref=\"Proverbs 25:24\" href=\"/Proverbs.25.24\">25:24</a> <em>casa de associação</em>, isto é, compartilhada com mulher contenciosa (<em>casa em comum</em>, ver RV<sup>m</sup> VB).<br><strong>3.</strong>  <strong> encantamento: </strong> <strong>a.</strong>  como acusativo cognato com <span dir=\"rtl\">חָבַר</span> (ver respectivo verbete) <a data-ref=\"Deuteronomy 18:11\" href=\"/Deuteronomy.18.11\">Dt 18:11</a> <a data-ref=\"Psalms 58:6\" href=\"/Psalms.58.6\">ψ 58:6</a>. <strong>b.</strong>  só, da magia babilônica <a data-ref=\"Isaiah 47:9\" href=\"/Isaiah.47.9\">Is 47:9</a>, <a data-ref=\"Isaiah 47:12\" href=\"/Isaiah.47.12\">12</a> (ver Len<sup>Chald. Magic [1878]; Magie u. Wahrsagekunst, 1878</sup>; Scholz<sup>Götzendienst u. Zauberwesen, 1877, 80 ff.</sup> Say<sup>TBA iii. 145 ff. and Rel. Bab 396 ff., 440 ff.</sup>).",
+      "html": "† I. <big><span dir=\"rtl\">חֶ֫בֶר</span></big>  <strong>substantivo.</strong>[<strong>masculino.</strong>] <strong>companhia, associação, encantamento</strong>—absoluto <span dir=\"rtl\">חָ֑בֶר</span> <a data-ref=\"Deuteronomy 18:11\" href=\"/Deuteronomy.18.11\">Dt 18:11</a> + 2 vezes; construto <span dir=\"rtl\">חֶבֶר</span> <a data-ref=\"Hosea 6:9\" href=\"/Hosea.6.9\">Ho 6:9</a>; plural <span dir=\"rtl\">חֲבָרִים</span> <a data-ref=\"Psalms 58:6\" href=\"/Psalms.58.6\">ψ 58:6</a>, com sufixo <span dir=\"rtl\">חֲבָרַיִךְ</span> <a data-ref=\"Isaiah 47:9\" href=\"/Isaiah.47.9\">Is 47:9</a>, <a data-ref=\"Isaiah 47:12\" href=\"/Isaiah.47.12\">12</a>;—<br><strong>1.</strong>  <em>companhia, grupo</em> de sacerdotes (maus) <a data-ref=\"Hosea 6:9\" href=\"/Hosea.6.9\">Ho 6:9</a>.<br><strong>2.</strong>  <em>associação, sociedade</em> (abstrato), somente em <span dir=\"rtl\">בֵּית חָ֑בֶר</span> <a data-ref=\"Proverbs 21:9\" href=\"/Proverbs.21.9\">Pr 21:9</a> = <a data-ref=\"Proverbs 25:24\" href=\"/Proverbs.25.24\">25:24</a> <em>casa de associação</em>, isto é, compartilhada com mulher contenciosa (<em>casa em comum</em>, ver RV<sup>m</sup> VB).<br><strong>3.</strong>  <strong> encantamento: </strong> <strong>a.</strong>  como acusativo cognato com <span dir=\"rtl\">חָבַר</span> (ver respectivo verbete) <a data-ref=\"Deuteronomy 18:11\" href=\"/Deuteronomy.18.11\">Dt 18:11</a> <a data-ref=\"Psalms 58:6\" href=\"/Psalms.58.6\">ψ 58:6</a>. <strong>b.</strong>  só, da magia babilônica <a data-ref=\"Isaiah 47:9\" href=\"/Isaiah.47.9\">Is 47:9</a>, <a data-ref=\"Isaiah 47:12\" href=\"/Isaiah.47.12\">12</a> (ver Len<sup>Chald. Magic [1878]; Magie u. Wahrsagekunst, 1878</sup>; Scholz<sup>Götzendienst u. Zauberwesen, 1877, 80 ff.</sup> Say<sup>TBA iii. 145 ff. e Rel. Bab 396 ff., 440 ff.</sup>).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -77,7 +81,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2806,
@@ -92,13 +97,14 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2807,
       "headword": "חֶבְרִי",
       "ref": "BDB, חֶבְרִי",
-      "preview": "חֶבְרִי: adjetivo gentílico.",
+      "preview": "חֶבְרִי: adjetivo gentílico: heberita, da família de Héber.",
       "html": "† <big><span dir=\"rtl\">חֶבְרִי</span></big>  <strong>adjetivo gentílico.</strong> de <strong>2</strong> acima, somente com artigo = substantivo coletivo <span dir=\"rtl\">מִשְׁפַּחַת הַחֶבְרִי</span> <a data-ref=\"Numbers 26:45\" href=\"/Numbers.26.45\">Nu 26:45</a> (𝔊 Χοβερ(ε)ι).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -107,7 +113,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2808,
@@ -122,7 +129,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2809,
@@ -137,7 +145,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2810,
@@ -152,7 +161,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2811,
@@ -167,7 +177,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2812,
@@ -182,7 +193,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2813,
@@ -197,7 +209,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2814,
@@ -212,7 +225,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2815,
@@ -227,7 +241,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2816,
@@ -242,7 +257,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2817,
@@ -257,7 +273,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2818,
@@ -272,7 +289,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2819,
@@ -287,7 +305,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2820,
@@ -302,7 +321,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2821,
@@ -317,7 +337,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2822,
@@ -332,7 +353,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2823,
@@ -347,7 +369,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2824,
@@ -362,7 +385,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2825,
@@ -377,7 +401,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2826,
@@ -392,7 +417,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2827,
@@ -407,7 +433,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2828,
@@ -422,7 +449,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2829,
@@ -437,7 +465,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2830,
@@ -452,7 +481,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2831,
@@ -467,7 +497,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2832,
@@ -482,7 +513,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2833,
@@ -497,7 +529,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2834,
@@ -512,7 +545,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2835,
@@ -527,7 +561,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2836,
@@ -542,7 +577,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02801-02836.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2837,
@@ -557,7 +593,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2838,
@@ -572,7 +609,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2839,
@@ -587,7 +625,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2840,
@@ -602,7 +641,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2841,
@@ -617,7 +657,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2842,
@@ -632,14 +673,15 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2843,
       "headword": "חָגַר",
       "ref": "BDB, חָגַר",
       "preview": "חָגַר: cingir, pôr à cintura, cingir-se.",
-      "html": "† <big><big>[<span dir=\"rtl\">חָגַר</span>]</big></big>  <strong>verbo.</strong> cingir, pôr à cintura, cingir-se <strong>(</strong>hebraico pós-bíblico <em>idem.</em>, aramaico <span dir=\"rtl\">חֲגַר</span>; árabe <span dir=\"rtl\">حَجَرَ</span> <em>impedir, restringir</em>, assim siríaco <span dir=\"rtl\">ܚܓܰܪ</span>; assírio <em>agâru, cercar</em>, em derivados, Dl<sup>W 105 ff.</sup>; sabeu <span dir=\"rtl\">מחגרת</span> (cf. árabe <span dir=\"rtl\">مَحْجِرٌ</span>, <span dir=\"rtl\">مَحَاجِر</span>, <em>espaço cercado, distrito</em>, etc.), DHM em MV; também nome próprio de divindade e de lugar <span dir=\"rtl\">חגר</span>, Sab. Denkm<sup>3.81.93</sup> CIS<sup>iv. 1, No. 49</sup> etc.<strong>)</strong>—<br><strong>Qal</strong>  Perfeito 3.ª pessoa feminina singular <span dir=\"rtl\">חָֽגְרָה</span> <a data-ref=\"Proverbs 31:17\" href=\"/Proverbs.31.17\">Pr 31:17</a>; 2.ª pessoa masculina singular <span dir=\"rtl\">וְהָגַרְתָּ֫</span> <a data-ref=\"Exodus 29:9\" href=\"/Exodus.29.9\">Ex 29:9</a>; 3.ª pessoa plural <span dir=\"rtl\">חָֽגְרוּ</span> <a data-ref=\"Isaiah 15:3\" href=\"/Isaiah.15.3\">Is 15:3</a> <a data-ref=\"Lamentations 2:10\" href=\"/Lamentations.2.10\">La 2:10</a>; <span dir=\"rtl\">וְח׳</span> consecutivo <a data-ref=\"Ezekiel 7:18\" href=\"/Ezekiel.7.18\">Ez 7:18</a>; <a data-ref=\"Ezekiel 27:31\" href=\"/Ezekiel.27.31\">27:31</a>; imperfeito 3.ª pessoa masculina singular <span dir=\"rtl\">יַחְגֹּר</span> <a data-ref=\"Leviticus 16:4\" href=\"/Leviticus.16.4\">Lv 16:4</a>, <span dir=\"rtl\">וַיַּחְגֹּר</span> <a data-ref=\"Leviticus 8:7\" href=\"/Leviticus.8.7\">Lv 8:7</a><sup>(×2)</sup> + 4 vezes; com sufixo <span dir=\"rtl\">יַחְגְּרֶ֑הָ</span> <a data-ref=\"Psalms 109:19\" href=\"/Psalms.109.19\">ψ 109:19</a>; 2.ª pessoa masculina singular <span dir=\"rtl\">תַּחְגֹּר</span> <a data-ref=\"Psalms 76:11\" href=\"/Psalms.76.11\">ψ 76:11</a> (mas sobre o texto ver abaixo); 3.ª pessoa masculina plural <span dir=\"rtl\">יַחְגְּרוּ</span> <a data-ref=\"Ezekiel 44:18\" href=\"/Ezekiel.44.18\">Ez 44:18</a> <a data-ref=\"II Samuel 22:46\" href=\"/II_Samuel.22.46\">2 S 22:46</a> (mas sobre o texto de ambos ver abaixo), <span dir=\"rtl\">וַיַּחְגְּרוּ</span> <a data-ref=\"I Samuel 25:13\" href=\"/I_Samuel.25.13\">1 S 25:13</a> <a data-ref=\"I Kings 20:32\" href=\"/I_Kings.20.32\">1 K 20:32</a>; <a data-ref=\"I Kings 20:3\" href=\"/I_Kings.20.3\">3</a> feminino plural <span dir=\"rtl\">תַּחְגֹּרְנָה</span> <a data-ref=\"Psalms 65:13\" href=\"/Psalms.65.13\">ψ 65:13</a>; 2.ª pessoa masculina plural <span dir=\"rtl\">וַתַּחְגְּרוּ</span> <a data-ref=\"Deuteronomy 1:41\" href=\"/Deuteronomy.1.41\">De 1:41</a>; imperativo masculino singular <span dir=\"rtl\">חֲגֹר</span> <a data-ref=\"II Kings 4:29\" href=\"/II_Kings.4.29\">2 K 4:29</a>; <a data-ref=\"II Kings 9:1\" href=\"/II_Kings.9.1\">9:1</a>, <span dir=\"rtl\">חֲגוֹר</span> <a data-ref=\"Psalms 45:4\" href=\"/Psalms.45.4\">ψ 45:4</a>; feminino singular <span dir=\"rtl\">חִגְרִי־</span> <a data-ref=\"Jeremiah 6:26\" href=\"/Jeremiah.6.26\">Je 6:26</a>; masculino plural <span dir=\"rtl\">חִגְרוּ</span> <a data-ref=\"I Samuel 25:13\" href=\"/I_Samuel.25.13\">1 S 25:13</a> + 3 vezes; feminino plural <span dir=\"rtl\">חֲגֹרְנָה</span> <a data-ref=\"Jeremiah 49:3\" href=\"/Jeremiah.49.3\">Je 49:3</a>, cf. <span dir=\"rtl\">חֲג֖וֹרָה</span> <a data-ref=\"Isaiah 32:11\" href=\"/Isaiah.32.11\">Is 32:11</a> (ver abaixo); infinitivo construto <span dir=\"rtl\">לַחֲגֹר</span> <a data-ref=\"Isaiah 22:12\" href=\"/Isaiah.22.12\">Is 22:12</a>; particípio ativo <span dir=\"rtl\">חֹגֵר</span> <a data-ref=\"I Kings 20:11\" href=\"/I_Kings.20.11\">1 K 20:11</a> <a data-ref=\"II Kings 3:21\" href=\"/II_Kings.3.21\">2 K 3:21</a>; passivo masculino <span dir=\"rtl\">חָגוּר</span> <a data-ref=\"Judges 18:11\" href=\"/Judges.18.11\">Ju 18:11</a> + 5 vezes; feminino construto <span dir=\"rtl\">חֲגֻרַת־</span> <a data-ref=\"Joel 1:8\" href=\"/Joel.1.8\">Jo 1:8</a>; plural <span dir=\"rtl\">חֲגוּרִים</span> <a data-ref=\"Exodus 12:11\" href=\"/Exodus.12.11\">Ex 12:11</a> <a data-ref=\"Judges 18:16\" href=\"/Judges.18.16\">Ju 18:16</a>; <span dir=\"rtl\">חֲגֻרִים</span> <a data-ref=\"Daniel 10:5\" href=\"/Daniel.10.5\">Dn 10:5</a>;— <strong>1.</strong>  transitivo, <em>cingir</em> alguém com cinto; com dois acusativos <a data-ref=\"Exodus 29:9\" href=\"/Exodus.29.9\">Ex 29:9</a> <a data-ref=\"Leviticus 8:13\" href=\"/Leviticus.8.13\">Lv 8:13</a> (ambos P); passivo, <em>cingido</em> com éfode (acusativo) <a data-ref=\"I Samuel 2:18\" href=\"/I_Samuel.2.18\">1 S 2:18</a> <a data-ref=\"II Samuel 6:14\" href=\"/II_Samuel.6.14\">2 S 6:14</a>; seguido de <span dir=\"rtl\">בְּ</span> <a data-ref=\"Daniel 10:5\" href=\"/Daniel.10.5\">Dn 10:5</a>, com acusativo e <span dir=\"rtl\">בְּ</span>, figurado <a data-ref=\"Proverbs 31:17\" href=\"/Proverbs.31.17\">Pr 31:17</a>, <span dir=\"rtl\">חגרה בְּעוז מתניה</span> <a data-ref=\"Leviticus 8:7\" href=\"/Leviticus.8.7\">Lv 8:7</a><sup>(×2)</sup> (P), com acusativo <span dir=\"rtl\">מתנים</span> <em>cinge teus lombos</em>, isto é, prepara-te para partir <a data-ref=\"II Kings 4:29\" href=\"/II_Kings.4.29\">2 K 4:29</a>; <a data-ref=\"II Kings 9:1\" href=\"/II_Kings.9.1\">9:1</a>, passivo <a data-ref=\"Exodus 12:11\" href=\"/Exodus.12.11\">Ex 12:11</a> (P); cf. provavelmente também <span dir=\"rtl\">חֲג֖וֹרָה עַל־חֲלָצָ֑יִם</span> <a data-ref=\"Isaiah 32:11\" href=\"/Isaiah.32.11\">Is 32:11</a> <em>cingir sobre os lombos</em> (segundo acusativo omitido); sobre a forma verbal como imperativo feminino plural ver AE Ki Ew<sup>§ 226 a</sup> Di Du; preferível a masculino singular Ol<sup>§ 234 a</sup> Ges<sup>§ 48. 5</sup> Sta<sup>§ 591 d</sup> Kö<sup>§ 20. 12.</sup> <strong>2.</strong>  <em>cingir, atar à cintura</em> (= cingir-se de), um cinto <a data-ref=\"Psalms 109:19\" href=\"/Psalms.109.19\">ψ 109:19</a> (em símile); assim especialmente com acusativo <span dir=\"rtl\">שׂק</span>, <span dir=\"rtl\">שׂקים</span> de luto <a data-ref=\"Isaiah 15:3\" href=\"/Isaiah.15.3\">Is 15:3</a>; <a data-ref=\"Isaiah 22:12\" href=\"/Isaiah.22.12\">22:12</a> <a data-ref=\"Lamentations 2:10\" href=\"/Lamentations.2.10\">La 2:10</a> <a data-ref=\"Ezekiel 7:18\" href=\"/Ezekiel.7.18\">Ez 7:18</a>; <a data-ref=\"Ezekiel 27:31\" href=\"/Ezekiel.27.31\">27:31</a> <a data-ref=\"II Samuel 3:31\" href=\"/II_Samuel.3.31\">2 S 3:31</a> <a data-ref=\"Jeremiah 4:8\" href=\"/Jeremiah.4.8\">Je 4:8</a>; <a data-ref=\"Jeremiah 6:26\" href=\"/Jeremiah.6.26\">6:26</a>; <a data-ref=\"Jeremiah 49:3\" href=\"/Jeremiah.49.3\">49:3</a>; também <a data-ref=\"I Kings 20:32\" href=\"/I_Kings.20.32\">1 K 20:32</a> (com acusativo <span dir=\"rtl\">שׂק</span> + ב antes de <span dir=\"rtl\">מתנים</span>); passivo, seguido de <span dir=\"rtl\">על</span> antes do objeto de luto <a data-ref=\"Joel 1:8\" href=\"/Joel.1.8\">Jo 1:8</a> (símile); absoluto (<span dir=\"rtl\">שׂק</span> omitido) <a data-ref=\"Joel 1:13\" href=\"/Joel.1.13\">Jo 1:13</a> (‖ <span dir=\"rtl\">ספדו</span>); seguido de <span dir=\"rtl\">חֶרֶב</span> <a data-ref=\"I Samuel 25:13\" href=\"/I_Samuel.25.13\">1 S 25:13</a><sup>(×3)</sup> <a data-ref=\"Deuteronomy 1:41\" href=\"/Deuteronomy.1.41\">Dt 1:41</a>; <a data-ref=\"Psalms 45:4\" href=\"/Psalms.45.4\">ψ 45:4</a> <span dir=\"rtl\">ח׳ חרב על יָרֵךְ</span>, assim <a data-ref=\"Judges 3:16\" href=\"/Judges.3.16\">Ju 3:16</a>, <a data-ref=\"I Samuel 17:39\" href=\"/I_Samuel.17.39\">1 S 17:39</a> (seguido de acusativo + <span dir=\"rtl\">מֵעַל</span>); com acusativo cognato <span dir=\"rtl\">ח׳ חגורה</span> <a data-ref=\"II Kings 3:21\" href=\"/II_Kings.3.21\">2 K 3:21</a>; absoluto <a data-ref=\"I Kings 20:11\" href=\"/I_Kings.20.11\">1 K 20:11</a>; passivo <a data-ref=\"Judges 18:11\" href=\"/Judges.18.11\">Ju 18:11</a>, <a data-ref=\"Judges 18:16\" href=\"/Judges.18.16\">16</a>, <a data-ref=\"Judges 18:17\" href=\"/Judges.18.17\">17</a> <a data-ref=\"II Samuel 20:8\" href=\"/II_Samuel.20.8\">2 S 20:8</a> b (onde ler <span dir=\"rtl\">חֶרֶב</span> Klo Dr—não We), <a data-ref=\"II Samuel 21:16\" href=\"/II_Samuel.21.16\">21:16</a>; ler talvez também <span dir=\"rtl\">חָגוּר</span> por <span dir=\"rtl\">חֲגוֹר</span> <a data-ref=\"II Samuel 20:8\" href=\"/II_Samuel.20.8\">20:8</a> c, assim Klo Dr. <strong>3.</strong>  intransitivo <em>cingir-se</em>, seguido de <span dir=\"rtl\">בְּ</span> de coisa <a data-ref=\"Leviticus 16:4\" href=\"/Leviticus.16.4\">Lv 16:4</a> (P), assim <span dir=\"rtl\">לֹא יַח׳ בַיָּ֑זַע</span> <em>não se cingirão de suor</em>(?) <a data-ref=\"Ezekiel 44:18\" href=\"/Ezekiel.44.18\">Ez 44:18</a> (suprimido por 𝔖 Co Sgfr); com acusativo de coisa (figurado) <span dir=\"rtl\">גִּיל גְּבָעוֹת תַּח׳</span> <a data-ref=\"Psalms 65:13\" href=\"/Psalms.65.13\">ψ 65:13</a> <em>de júbilo se cingem os outeiros;</em> cf. <span dir=\"rtl\">שְׁאֵרִית חֵמֹת תַּחְ׳</span> <a data-ref=\"Psalms 76:11\" href=\"/Psalms.76.11\">ψ 76:11</a> <em>com um remanescente</em> (<em>resíduo</em>) <em>de iras te cinges</em>, assim Hi Hup De VB; mas muito duvidoso; 𝔊 Bö; Ew leem <span dir=\"rtl\">תְּחָגֶּ֑ךָ</span> por <span dir=\"rtl\">תַּחגר</span>; Bae Ka omitem a linha como corrompida; cf. ainda Che e nota crítica.—<span dir=\"rtl\">וְיַחְגְּרוּ</span> <a data-ref=\"II Samuel 22:46\" href=\"/II_Samuel.22.46\">2 S 22:46</a> é erro textual por <span dir=\"rtl\">וְיַחְרְגוּ</span>, cf. ‖ <a data-ref=\"Psalms 18:46\" href=\"/Psalms.18.46\">ψ 18:46</a>; assim Now Hup Kit e outros.",
+      "html": "† <big><big>[<span dir=\"rtl\">חָגַר</span>]</big></big>  <strong>verbo.</strong> cingir, pôr à cintura, cingir-se <strong>(</strong>hebraico pós-bíblico <em>idem.</em>, aramaico <span dir=\"rtl\">חֲגַר</span>; árabe <span dir=\"rtl\">حَجَرَ</span> <em>impedir, restringir</em>, assim siríaco <span dir=\"rtl\">ܚܓܰܪ</span>; assírio <em>agâru, cercar</em>, em derivados, Dl<sup>W 105 ff.</sup>; sabeu <span dir=\"rtl\">מחגרת</span> (cf. árabe <span dir=\"rtl\">مَحْجِرٌ</span>, <span dir=\"rtl\">مَحَاجِر</span>, <em>espaço cercado, distrito</em>, etc.), DHM em MV; também nome próprio de divindade e de lugar <span dir=\"rtl\">חגר</span>, Sab. Denkm<sup>3.81.93</sup> CIS<sup>iv. 1, No. 49</sup> etc.<strong>)</strong>—<br><strong>Qal</strong>  Perfeito 3.ª pessoa feminina singular <span dir=\"rtl\">חָֽגְרָה</span> <a data-ref=\"Proverbs 31:17\" href=\"/Proverbs.31.17\">Pr 31:17</a>; 2.ª pessoa masculina singular <span dir=\"rtl\">וְהָגַרְתָּ֫</span> <a data-ref=\"Exodus 29:9\" href=\"/Exodus.29.9\">Ex 29:9</a>; 3.ª pessoa plural <span dir=\"rtl\">חָֽגְרוּ</span> <a data-ref=\"Isaiah 15:3\" href=\"/Isaiah.15.3\">Is 15:3</a> <a data-ref=\"Lamentations 2:10\" href=\"/Lamentations.2.10\">La 2:10</a>; <span dir=\"rtl\">וְח׳</span> consecutivo <a data-ref=\"Ezekiel 7:18\" href=\"/Ezekiel.7.18\">Ez 7:18</a>; <a data-ref=\"Ezekiel 27:31\" href=\"/Ezekiel.27.31\">27:31</a>; imperfeito 3.ª pessoa masculina singular <span dir=\"rtl\">יַחְגֹּר</span> <a data-ref=\"Leviticus 16:4\" href=\"/Leviticus.16.4\">Lv 16:4</a>, <span dir=\"rtl\">וַיַּחְגֹּר</span> <a data-ref=\"Leviticus 8:7\" href=\"/Leviticus.8.7\">Lv 8:7</a><sup>(×2)</sup> + 4 vezes; com sufixo <span dir=\"rtl\">יַחְגְּרֶ֑הָ</span> <a data-ref=\"Psalms 109:19\" href=\"/Psalms.109.19\">ψ 109:19</a>; 2.ª pessoa masculina singular <span dir=\"rtl\">תַּחְגֹּר</span> <a data-ref=\"Psalms 76:11\" href=\"/Psalms.76.11\">ψ 76:11</a> (mas sobre o texto ver abaixo); 3.ª pessoa masculina plural <span dir=\"rtl\">יַחְגְּרוּ</span> <a data-ref=\"Ezekiel 44:18\" href=\"/Ezekiel.44.18\">Ez 44:18</a> <a data-ref=\"II Samuel 22:46\" href=\"/II_Samuel.22.46\">2 S 22:46</a> (mas sobre o texto de ambos ver abaixo), <span dir=\"rtl\">וַיַּחְגְּרוּ</span> <a data-ref=\"I Samuel 25:13\" href=\"/I_Samuel.25.13\">1 S 25:13</a> <a data-ref=\"I Kings 20:32\" href=\"/I_Kings.20.32\">1 K 20:32</a>; <a data-ref=\"I Kings 20:3\" href=\"/I_Kings.20.3\">3</a>.ª pessoa feminina plural <span dir=\"rtl\">תַּחְגֹּרְנָה</span> <a data-ref=\"Psalms 65:13\" href=\"/Psalms.65.13\">ψ 65:13</a>; 2.ª pessoa masculina plural <span dir=\"rtl\">וַתַּחְגְּרוּ</span> <a data-ref=\"Deuteronomy 1:41\" href=\"/Deuteronomy.1.41\">De 1:41</a>; imperativo masculino singular <span dir=\"rtl\">חֲגֹר</span> <a data-ref=\"II Kings 4:29\" href=\"/II_Kings.4.29\">2 K 4:29</a>; <a data-ref=\"II Kings 9:1\" href=\"/II_Kings.9.1\">9:1</a>, <span dir=\"rtl\">חֲגוֹר</span> <a data-ref=\"Psalms 45:4\" href=\"/Psalms.45.4\">ψ 45:4</a>; feminino singular <span dir=\"rtl\">חִגְרִי־</span> <a data-ref=\"Jeremiah 6:26\" href=\"/Jeremiah.6.26\">Je 6:26</a>; masculino plural <span dir=\"rtl\">חִגְרוּ</span> <a data-ref=\"I Samuel 25:13\" href=\"/I_Samuel.25.13\">1 S 25:13</a> + 3 vezes; feminino plural <span dir=\"rtl\">חֲגֹרְנָה</span> <a data-ref=\"Jeremiah 49:3\" href=\"/Jeremiah.49.3\">Je 49:3</a>, cf. <span dir=\"rtl\">חֲג֖וֹרָה</span> <a data-ref=\"Isaiah 32:11\" href=\"/Isaiah.32.11\">Is 32:11</a> (ver abaixo); infinitivo construto <span dir=\"rtl\">לַחֲגֹר</span> <a data-ref=\"Isaiah 22:12\" href=\"/Isaiah.22.12\">Is 22:12</a>; particípio ativo <span dir=\"rtl\">חֹגֵר</span> <a data-ref=\"I Kings 20:11\" href=\"/I_Kings.20.11\">1 K 20:11</a> <a data-ref=\"II Kings 3:21\" href=\"/II_Kings.3.21\">2 K 3:21</a>; passivo masculino <span dir=\"rtl\">חָגוּר</span> <a data-ref=\"Judges 18:11\" href=\"/Judges.18.11\">Ju 18:11</a> + 5 vezes; feminino construto <span dir=\"rtl\">חֲגֻרַת־</span> <a data-ref=\"Joel 1:8\" href=\"/Joel.1.8\">Jo 1:8</a>; plural <span dir=\"rtl\">חֲגוּרִים</span> <a data-ref=\"Exodus 12:11\" href=\"/Exodus.12.11\">Ex 12:11</a> <a data-ref=\"Judges 18:16\" href=\"/Judges.18.16\">Ju 18:16</a>; <span dir=\"rtl\">חֲגֻרִים</span> <a data-ref=\"Daniel 10:5\" href=\"/Daniel.10.5\">Dn 10:5</a>;— <strong>1.</strong>  transitivo, <em>cingir</em> alguém com cinto; com dois acusativos <a data-ref=\"Exodus 29:9\" href=\"/Exodus.29.9\">Ex 29:9</a> <a data-ref=\"Leviticus 8:13\" href=\"/Leviticus.8.13\">Lv 8:13</a> (ambos P); passivo, <em>cingido</em> com éfode (acusativo) <a data-ref=\"I Samuel 2:18\" href=\"/I_Samuel.2.18\">1 S 2:18</a> <a data-ref=\"II Samuel 6:14\" href=\"/II_Samuel.6.14\">2 S 6:14</a>; seguido de <span dir=\"rtl\">בְּ</span> <a data-ref=\"Daniel 10:5\" href=\"/Daniel.10.5\">Dn 10:5</a>, com acusativo e <span dir=\"rtl\">בְּ</span>, figurado <a data-ref=\"Proverbs 31:17\" href=\"/Proverbs.31.17\">Pr 31:17</a>, <span dir=\"rtl\">חגרה בְּעוז מתניה</span> <a data-ref=\"Leviticus 8:7\" href=\"/Leviticus.8.7\">Lv 8:7</a><sup>(×2)</sup> (P), com acusativo <span dir=\"rtl\">מתנים</span> <em>cinge teus lombos</em>, isto é, prepara-te para partir <a data-ref=\"II Kings 4:29\" href=\"/II_Kings.4.29\">2 K 4:29</a>; <a data-ref=\"II Kings 9:1\" href=\"/II_Kings.9.1\">9:1</a>, passivo <a data-ref=\"Exodus 12:11\" href=\"/Exodus.12.11\">Ex 12:11</a> (P); cf. provavelmente também <span dir=\"rtl\">חֲג֖וֹרָה עַל־חֲלָצָ֑יִם</span> <a data-ref=\"Isaiah 32:11\" href=\"/Isaiah.32.11\">Is 32:11</a> <em>cingi sobre os lombos</em> (segundo acusativo omitido); sobre a forma verbal como imperativo feminino plural ver AE Ki Ew<sup>§ 226 a</sup> Di Du; preferível a masculino singular Ol<sup>§ 234 a</sup> Ges<sup>§ 48. 5</sup> Sta<sup>§ 591 d</sup> Kö<sup>§ 20. 12.</sup> <strong>2.</strong>  <em>cingir, atar à cintura</em> (= cingir-se de), um cinto <a data-ref=\"Psalms 109:19\" href=\"/Psalms.109.19\">ψ 109:19</a> (em símile); assim especialmente com acusativo <span dir=\"rtl\">שׂק</span>, <span dir=\"rtl\">שׂקים</span> de luto <a data-ref=\"Isaiah 15:3\" href=\"/Isaiah.15.3\">Is 15:3</a>; <a data-ref=\"Isaiah 22:12\" href=\"/Isaiah.22.12\">22:12</a> <a data-ref=\"Lamentations 2:10\" href=\"/Lamentations.2.10\">La 2:10</a> <a data-ref=\"Ezekiel 7:18\" href=\"/Ezekiel.7.18\">Ez 7:18</a>; <a data-ref=\"Ezekiel 27:31\" href=\"/Ezekiel.27.31\">27:31</a> <a data-ref=\"II Samuel 3:31\" href=\"/II_Samuel.3.31\">2 S 3:31</a> <a data-ref=\"Jeremiah 4:8\" href=\"/Jeremiah.4.8\">Je 4:8</a>; <a data-ref=\"Jeremiah 6:26\" href=\"/Jeremiah.6.26\">6:26</a>; <a data-ref=\"Jeremiah 49:3\" href=\"/Jeremiah.49.3\">49:3</a>; também <a data-ref=\"I Kings 20:32\" href=\"/I_Kings.20.32\">1 K 20:32</a> (com acusativo <span dir=\"rtl\">שׂק</span> + ב antes de <span dir=\"rtl\">מתנים</span>); passivo, seguido de <span dir=\"rtl\">על</span> antes do objeto de luto <a data-ref=\"Joel 1:8\" href=\"/Joel.1.8\">Jo 1:8</a> (símile); absoluto (<span dir=\"rtl\">שׂק</span> omitido) <a data-ref=\"Joel 1:13\" href=\"/Joel.1.13\">Jo 1:13</a> (‖ <span dir=\"rtl\">ספדו</span>); seguido de <span dir=\"rtl\">חֶרֶב</span> <a data-ref=\"I Samuel 25:13\" href=\"/I_Samuel.25.13\">1 S 25:13</a><sup>(×3)</sup> <a data-ref=\"Deuteronomy 1:41\" href=\"/Deuteronomy.1.41\">Dt 1:41</a>; <a data-ref=\"Psalms 45:4\" href=\"/Psalms.45.4\">ψ 45:4</a> <span dir=\"rtl\">ח׳ חרב על יָרֵךְ</span>, assim <a data-ref=\"Judges 3:16\" href=\"/Judges.3.16\">Ju 3:16</a>, <a data-ref=\"I Samuel 17:39\" href=\"/I_Samuel.17.39\">1 S 17:39</a> (seguido de acusativo + <span dir=\"rtl\">מֵעַל</span>); com acusativo cognato <span dir=\"rtl\">ח׳ חגורה</span> <a data-ref=\"II Kings 3:21\" href=\"/II_Kings.3.21\">2 K 3:21</a>; absoluto <a data-ref=\"I Kings 20:11\" href=\"/I_Kings.20.11\">1 K 20:11</a>; passivo <a data-ref=\"Judges 18:11\" href=\"/Judges.18.11\">Ju 18:11</a>, <a data-ref=\"Judges 18:16\" href=\"/Judges.18.16\">16</a>, <a data-ref=\"Judges 18:17\" href=\"/Judges.18.17\">17</a> <a data-ref=\"II Samuel 20:8\" href=\"/II_Samuel.20.8\">2 S 20:8</a> b (onde ler <span dir=\"rtl\">חֶרֶב</span> Klo Dr—não We), <a data-ref=\"II Samuel 21:16\" href=\"/II_Samuel.21.16\">21:16</a>; ler talvez também <span dir=\"rtl\">חָגוּר</span> por <span dir=\"rtl\">חֲגוֹר</span> <a data-ref=\"II Samuel 20:8\" href=\"/II_Samuel.20.8\">20:8</a> c, assim Klo Dr. <strong>3.</strong>  intransitivo <em>cingir-se</em>, seguido de <span dir=\"rtl\">בְּ</span> de coisa <a data-ref=\"Leviticus 16:4\" href=\"/Leviticus.16.4\">Lv 16:4</a> (P), assim <span dir=\"rtl\">לֹא יַח׳ בַיָּ֑זַע</span> <em>não se cingirão de suor</em>(?) <a data-ref=\"Ezekiel 44:18\" href=\"/Ezekiel.44.18\">Ez 44:18</a> (suprimido por 𝔖 Co Sgfr); com acusativo de coisa (figurado) <span dir=\"rtl\">גִּיל גְּבָעוֹת תַּח׳</span> <a data-ref=\"Psalms 65:13\" href=\"/Psalms.65.13\">ψ 65:13</a> <em>de júbilo se cingem os outeiros;</em> cf. <span dir=\"rtl\">שְׁאֵרִית חֵמֹת תַּחְ׳</span> <a data-ref=\"Psalms 76:11\" href=\"/Psalms.76.11\">ψ 76:11</a> <em>com um remanescente</em> (<em>resíduo</em>) <em>de iras te cinges</em>, assim Hi Hup De VB; mas muito duvidoso; 𝔊 Bö; Ew leem <span dir=\"rtl\">תְּחָגֶּ֑ךָ</span> por <span dir=\"rtl\">תַּחגר</span>; Bae Ka omitem a linha como corrompida; cf. ainda Che e nota crítica.—<span dir=\"rtl\">וְיַחְגְּרוּ</span> <a data-ref=\"II Samuel 22:46\" href=\"/II_Samuel.22.46\">2 S 22:46</a> é erro textual por <span dir=\"rtl\">וְיַחְרְגוּ</span>, cf. ‖ <a data-ref=\"Psalms 18:46\" href=\"/Psalms.18.46\">ψ 18:46</a>; assim Now Hup Kit e outros.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -647,7 +689,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2844,
@@ -662,7 +705,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2845,
@@ -677,7 +721,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2846,
@@ -692,7 +737,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2847,
@@ -707,7 +753,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2848,
@@ -722,7 +769,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2849,
@@ -737,7 +785,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2850,
@@ -752,7 +801,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2851,
@@ -767,7 +817,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2852,
@@ -782,7 +833,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2853,
@@ -797,7 +849,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2854,
@@ -812,7 +865,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2855,
@@ -827,7 +881,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2856,
@@ -842,7 +897,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2857,
@@ -857,7 +913,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2858,
@@ -872,7 +929,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2859,
@@ -887,7 +945,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2860,
@@ -902,7 +961,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2861,
@@ -917,7 +977,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2862,
@@ -932,7 +993,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2863,
@@ -947,7 +1009,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2864,
@@ -962,7 +1025,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2865,
@@ -977,7 +1041,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2866,
@@ -992,7 +1057,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2867,
@@ -1007,7 +1073,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2868,
@@ -1022,7 +1089,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2869,
@@ -1037,7 +1105,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2870,
@@ -1052,7 +1121,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2871,
@@ -1069,7 +1139,8 @@ window.ScripturaBDBHpt.batch029={
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 294: O livro traz “Aram. ܚܰܕܶܬ and חַדֵּשׁ; Ar. حَدَثَ be new”."
+      "printed_check_note": "BDB impresso, p. 294: O livro traz “Aram. ܚܰܕܶܬ and חַדֵּשׁ; Ar. حَدَثَ be new”.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2872,
@@ -1084,14 +1155,15 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2873,
       "headword": "חֹ֫דֶשׁ",
       "ref": "BDB, חֹ֫דֶשׁ",
       "preview": "חֹ֫דֶשׁ: novidade, lua nova, mês.",
-      "html": "I. <big><span dir=\"rtl\">חֹ֫דֶשׁ</span></big><sub>282</sub>  <strong>substantivo masculino.</strong> <a data-ref=\"Genesis 7:11\" href=\"/Genesis.7.11\">Gn 7:11</a> (<strong>feminino.</strong> texto massorético <a data-ref=\"Genesis 38:24\" href=\"/Genesis.38.24\">38:24</a> mas <strong>masculino.</strong> Sam Di) (novidade), lua nova, mês <strong>(</strong>sobre a formação cf. Lg<sup>BN 144</sup>; sobre o uso, nomes, etc., Muss-Arnolt<sup>JBL 1892, 72 ff., 160 ff.</sup><strong>)</strong>—<span dir=\"rtl\">ח׳</span> absoluto <a data-ref=\"Genesis 7:11\" href=\"/Genesis.7.11\">Gn 7:11</a> +; construto (raro) <a data-ref=\"Genesis 29:14\" href=\"/Genesis.29.14\">Gn 29:14</a> +; com sufixo <span dir=\"rtl\">חָדְשׁוֹ</span> <a data-ref=\"Numbers 28:14\" href=\"/Numbers.28.14\">Nu 28:14</a> + 2 vezes; <span dir=\"rtl\">חָדְשָׁהּ</span> <a data-ref=\"Hosea 2:13\" href=\"/Hosea.2.13\">Ho 2:13</a> <a data-ref=\"Jeremiah 2:24\" href=\"/Jeremiah.2.24\">Je 2:24</a>; plural <span dir=\"rtl\">חֳדָשִׁים</span> <a data-ref=\"Genesis 38:24\" href=\"/Genesis.38.24\">Gn 38:24</a> +; construto <span dir=\"rtl\">חָדְשֵׁי</span> <a data-ref=\"Exodus 12:2\" href=\"/Exodus.12.2\">Ex 12:2</a> + 2 vezes; com sufixo <span dir=\"rtl\">חֳדָשָׁיו</span> <a data-ref=\"Job 14:5\" href=\"/Job.14.5\">Jb 14:5</a> + 2 vezes; <span dir=\"rtl\">חָדְשֵׁיכֶם</span> <a data-ref=\"Isaiah 1:14\" href=\"/Isaiah.1.14\">Is 1:14</a> <a data-ref=\"Numbers 28:11\" href=\"/Numbers.28.11\">Nu 28:11</a>; <span dir=\"rtl\">חָדְשֵׁכֶם</span> <a data-ref=\"Numbers 10:10\" href=\"/Numbers.10.10\">Nu 10:10</a>;—<br>†<strong>1.</strong>  <em>lua nova</em>=dia, tempo, da lua nova, como festividade religiosa <a data-ref=\"I Samuel 20:5\" href=\"/I_Samuel.20.5\">1 S 20:5</a>, <a data-ref=\"I Samuel 20:18\" href=\"/I_Samuel.20.18\">18</a>, <a data-ref=\"I Samuel 20:24\" href=\"/I_Samuel.20.24\">24</a>, <a data-ref=\"I Samuel 20:27\" href=\"/I_Samuel.20.27\">27</a>, <a data-ref=\"I Samuel 20:34\" href=\"/I_Samuel.20.34\">34</a> (Dr); cf. <span dir=\"rtl\">יֹאכְלֵם ח׳</span> <a data-ref=\"Hosea 5:7\" href=\"/Hosea.5.7\">Ho 5:7</a> <em>uma lua nova os devorará</em>, Hi St VB, mas sobre o texto ver We; geralmente ‖ <span dir=\"rtl\">שַׁבָּת</span> <a data-ref=\"Amos 8:5\" href=\"/Amos.8.5\">Am 8:5</a> <a data-ref=\"II Kings 4:23\" href=\"/II_Kings.4.23\">2 K 4:23</a> <a data-ref=\"Isaiah 1:13\" href=\"/Isaiah.1.13\">Is 1:13</a> (+<span dir=\"rtl\">קְרֹא מִקְרָא</span>), <span dir=\"rtl\">מִדֵּי חֹדֶשׁ בְּחָדְשׁוֹ</span> <a data-ref=\"Isaiah 66:23\" href=\"/Isaiah.66.23\">66:23</a>, <a data-ref=\"Ezekiel 46:1\" href=\"/Ezekiel.46.1\">Ez 46:1</a>, <a data-ref=\"Ezekiel 46:6\" href=\"/Ezekiel.46.6\">6</a> (ambos <span dir=\"rtl\">יוֹם הַח׳</span>), <a data-ref=\"I Chronicles 23:31\" href=\"/I_Chronicles.23.31\">1 Ch 23:31</a> <a data-ref=\"II Chronicles 2:3\" href=\"/II_Chronicles.2.3\">2 Ch 2:3</a>; <a data-ref=\"II Chronicles 8:13\" href=\"/II_Chronicles.8.13\">8:13</a>; <a data-ref=\"II Chronicles 31:3\" href=\"/II_Chronicles.31.3\">31:3</a> <a data-ref=\"Nehemiah 10:34\" href=\"/Nehemiah.10.34\">Ne 10:34</a> (todos + <span dir=\"rtl\">מוֹעֵד</span>), <a data-ref=\"Hosea 2:13\" href=\"/Hosea.2.13\">Ho 2:13</a> <a data-ref=\"Ezekiel 45:17\" href=\"/Ezekiel.45.17\">Ez 45:17</a> (ambos + <span dir=\"rtl\">חג</span>, <span dir=\"rtl\">מועד</span>); ‖ <span dir=\"rtl\">מוֹעֵד</span> só <a data-ref=\"Isaiah 1:14\" href=\"/Isaiah.1.14\">Is 1:14</a> <a data-ref=\"Ezekiel 3:5\" href=\"/Ezekiel.3.5\">Ez 3:5</a>; ‖ <span dir=\"rtl\">יוֹם חַגֵּנוּ</span> <a data-ref=\"Psalms 81:4\" href=\"/Psalms.81.4\">ψ 81:4</a>; (cf. <span dir=\"rtl\">רֹאשׁ הַח׳</span> <a data-ref=\"Numbers 10:10\" href=\"/Numbers.10.10\">Nu 10:10</a>; <a data-ref=\"Numbers 28:11\" href=\"/Numbers.28.11\">28:11</a>; sobre a observância religiosa da lua nova cf. Di Lv p. 578 e seguinte Benz<sup>Archäol</sup>. <sup>§ 69</sup>); como tempo de augúrio na Babilônia (prognósticos astrológicos) <a data-ref=\"Isaiah 47:13\" href=\"/Isaiah.47.13\">Is 47:13</a>.<br>†<strong>2.</strong>  <em>mês</em> (enquanto começa com a lua nova, mês lunar; cf. Benz<sup>Archäol</sup>. <sup>§ 30</sup>, mas então sem referência ao dia do início): †<strong>a.</strong>  como medida de tempo durante o qual <a data-ref=\"Genesis 38:24\" href=\"/Genesis.38.24\">Gn 38:24</a> (J), <a data-ref=\"Numbers 11:20\" href=\"/Numbers.11.20\">Nu 11:20</a>, <a data-ref=\"Numbers 11:21\" href=\"/Numbers.11.21\">21</a> (JE), <a data-ref=\"Numbers 9:22\" href=\"/Numbers.9.22\">9:22</a> (P), <a data-ref=\"Judges 11:37\" href=\"/Judges.11.37\">Ju 11:37</a>, <a data-ref=\"Judges 11:38\" href=\"/Judges.11.38\">38</a>, <a data-ref=\"Judges 11:39\" href=\"/Judges.11.39\">39</a>; <a data-ref=\"Judges 20:47\" href=\"/Judges.20.47\">20:47</a> <a data-ref=\"I Samuel 6:1\" href=\"/I_Samuel.6.1\">1 S 6:1</a>; <a data-ref=\"I Samuel 27:7\" href=\"/I_Samuel.27.7\">27:7</a> <a data-ref=\"II Samuel 2:11\" href=\"/II_Samuel.2.11\">2 S 2:11</a>; <a data-ref=\"II Samuel 5:5\" href=\"/II_Samuel.5.5\">5:5</a>; <a data-ref=\"II Samuel 6:11\" href=\"/II_Samuel.6.11\">6:11</a>; <a data-ref=\"II Samuel 24:8\" href=\"/II_Samuel.24.8\">24:8</a>, <a data-ref=\"II Samuel 24:13\" href=\"/II_Samuel.24.13\">13</a> = <a data-ref=\"I Chronicles 21:12\" href=\"/I_Chronicles.21.12\">1 Ch 21:12</a>, <a data-ref=\"Amos 4:7\" href=\"/Amos.4.7\">Am 4:7</a> <a data-ref=\"I Kings 4:7\" href=\"/I_Kings.4.7\">1 K 4:7</a>; <a data-ref=\"I Kings 5:7\" href=\"/I_Kings.5.7\">5:7</a>, <a data-ref=\"I Kings 5:28\" href=\"/I_Kings.5.28\">28</a><sup>(×3)</sup>; <a data-ref=\"I Kings 11:16\" href=\"/I_Kings.11.16\">11:16</a> <a data-ref=\"II Kings 15:8\" href=\"/II_Kings.15.8\">2 K 15:8</a>; <a data-ref=\"II Kings 23:31\" href=\"/II_Kings.23.31\">23:31</a>; <a data-ref=\"II Kings 24:8\" href=\"/II_Kings.24.8\">24:8</a> <a data-ref=\"Ezekiel 39:12\" href=\"/Ezekiel.39.12\">Ez 39:12</a>, <a data-ref=\"Ezekiel 39:14\" href=\"/Ezekiel.39.14\">14</a> <a data-ref=\"I Chronicles 3:4\" href=\"/I_Chronicles.3.4\">1 Ch 3:4</a>; <a data-ref=\"I Chronicles 13:14\" href=\"/I_Chronicles.13.14\">13:14</a> <a data-ref=\"II Chronicles 36:2\" href=\"/II_Chronicles.36.2\">2 Ch 36:2</a>, <a data-ref=\"II Chronicles 36:9\" href=\"/II_Chronicles.36.9\">9</a> <a data-ref=\"Esther 2:12\" href=\"/Esther.2.12\">Est 2:12</a><sup>(×3)</sup>. Em <a data-ref=\"I Samuel 10:27\" href=\"/I_Samuel.10.27\">1 S 10:27</a> b ler provavelmente <span dir=\"rtl\">כְּמֵחֹרֶשׁ</span> pelo texto massorético <span dir=\"rtl\">כמחרישׁ</span>, e unir a <a data-ref=\"I Samuel 11:1\" href=\"/I_Samuel.11.1\">11:1</a>, assim 𝔊 We Dr (cf. <a data-ref=\"Genesis 38:24\" href=\"/Genesis.38.24\">Gn 38:24</a>); em combinações, <span dir=\"rtl\">ח׳ יָמִים</span> <em>um mês</em> (de) <em>tempo</em> (cf. <a data-ref=\"BDB, ירח\" href=\"/BDB,_ירח\", dir=\"rtl\">יֶרַח ימים</a> <a data-ref=\"Deuteronomy 21:1\" href=\"/Deuteronomy.21.1\">Dt 21:1</a> <a data-ref=\"II Kings 15:23\" href=\"/II_Kings.15.23\">2 K 15:23</a>) <a data-ref=\"Genesis 29:14\" href=\"/Genesis.29.14\">Gn 29:14</a> (J), <a data-ref=\"Numbers 11:20\" href=\"/Numbers.11.20\">Nu 11:20</a>, <a data-ref=\"Numbers 11:26\" href=\"/Numbers.11.26\">26</a> (JE), <span dir=\"rtl\">ימים ארבעה ח׳</span> <a data-ref=\"Judges 19:2\" href=\"/Judges.19.2\">Ju 19:2</a>; de idade <span dir=\"rtl\">מִסְפַּר־ח׳</span> <em>número de seus meses</em>=duração de sua vida <a data-ref=\"Job 14:5\" href=\"/Job.14.5\">Jb 14:5</a>; <a data-ref=\"Job 21:21\" href=\"/Job.21.21\">21:21</a>; cf. especialmente <span dir=\"rtl\">בֶּן־ח׳</span> <a data-ref=\"Leviticus 27:6\" href=\"/Leviticus.27.6\">Lv 27:6</a> <a data-ref=\"Numbers 3:15\" href=\"/Numbers.3.15\">Nu 3:15</a>, <a data-ref=\"Numbers 3:22\" href=\"/Numbers.3.22\">22</a>, <a data-ref=\"Numbers 3:28\" href=\"/Numbers.3.28\">28</a>, <a data-ref=\"Numbers 3:34\" href=\"/Numbers.3.34\">34</a>, <a data-ref=\"Numbers 3:39\" href=\"/Numbers.3.39\">39</a>, <a data-ref=\"Numbers 3:40\" href=\"/Numbers.3.40\">40</a>, <a data-ref=\"Numbers 3:43\" href=\"/Numbers.3.43\">43</a>; <a data-ref=\"Numbers 18:16\" href=\"/Numbers.18.16\">18:16</a>; <a data-ref=\"Numbers 26:62\" href=\"/Numbers.26.62\">26:62</a> (todos P). †<strong>b.</strong>  <em>meses do calendário</em>, †(1) com nomes <span dir=\"rtl\">ח׳ הָאָבִיב</span> <a data-ref=\"Exodus 13:4\" href=\"/Exodus.13.4\">Ex 13:4</a>; <a data-ref=\"Exodus 23:15\" href=\"/Exodus.23.15\">23:15</a>; <a data-ref=\"Exodus 34:18\" href=\"/Exodus.34.18\">34:18</a><sup>(×2)</sup> (todos JE; = 1.º mês <a data-ref=\"Exodus 12:2\" href=\"/Exodus.12.2\">12:2</a> P), <a data-ref=\"Deuteronomy 16:11\" href=\"/Deuteronomy.16.11\">Dt 16:11</a>; <span dir=\"rtl\">ח׳ זִו</span> <a data-ref=\"I Kings 6:1\" href=\"/I_Kings.6.1\">1 K 6:1</a> (=2.º mês ib.;=<span dir=\"rtl\">יֶרַח זִו</span> v. <a data-ref=\"I Kings 6:37\" href=\"/I_Kings.6.37\">37</a>); cf. <a data-ref=\"I Kings 8:2\" href=\"/I_Kings.8.2\">8:2</a> (<span dir=\"rtl\">הַח׳ הַשְּׁבִיעִי</span> = <span dir=\"rtl\">יֶרַח הָאֵתָנִים</span>), <a data-ref=\"I Kings 6:38\" href=\"/I_Kings.6.38\">6:38</a> (<span dir=\"rtl\">הַח׳ הַשְּׁמִינִי</span> = <span dir=\"rtl\">יֶרַח בּוּל</span>); nos livros pós-exílicos ocorrem nomes babilônicos (ver as respectivas palavras):—<span dir=\"rtl\">ח׳ נִיסָן</span> <a data-ref=\"Nehemiah 2:1\" href=\"/Nehemiah.2.1\">Ne 2:1</a> <a data-ref=\"Esther 3:7\" href=\"/Esther.3.7\">Est 3:7</a> (= 1.º mês <a data-ref=\"Esther 3:7\" href=\"/Esther.3.7\">Est 3:7</a>); <span dir=\"rtl\">ח׳ סִיוָן</span> <a data-ref=\"Esther 8:9\" href=\"/Esther.8.9\">Est 8:9</a>=3.º mês; <span dir=\"rtl\">ח׳ כִּסְלֵו</span> <a data-ref=\"Zechariah 7:1\" href=\"/Zechariah.7.1\">Zc 7:1</a> <a data-ref=\"Nehemiah 1:1\" href=\"/Nehemiah.1.1\">Ne 1:1</a> (=9.º mês <a data-ref=\"Zechariah 7:1\" href=\"/Zechariah.7.1\">Zc 7:1</a>); <span dir=\"rtl\">ח׳ טֵבֵ֑ת</span> <a data-ref=\"Esther 2:16\" href=\"/Esther.2.16\">Est 2:16</a>=10.º mês; <span dir=\"rtl\">ח׳ שְׁבָט</span> <a data-ref=\"Zechariah 1:7\" href=\"/Zechariah.1.7\">Zc 1:7</a>=11.º mês; <span dir=\"rtl\">ח׳ אֲדָר</span> <a data-ref=\"Esther 3:7\" href=\"/Esther.3.7\">Est 3:7</a>, <a data-ref=\"Esther 3:13\" href=\"/Esther.3.13\">13</a>; <a data-ref=\"Esther 8:12\" href=\"/Esther.8.12\">8:12</a>; <a data-ref=\"Esther 9:1\" href=\"/Esther.9.1\">9:1</a> em todos=12.º mês, <a data-ref=\"Esther 9:15\" href=\"/Esther.9.15\">9:15</a>, <a data-ref=\"Esther 9:17\" href=\"/Esther.9.17\">17</a>, <a data-ref=\"Esther 9:19\" href=\"/Esther.9.19\">19</a>, <a data-ref=\"Esther 9:21\" href=\"/Esther.9.21\">21</a>; (cf. também <a data-ref=\"BDB, אֱלוּל²\" href=\"/BDB,_אֱלוּל²\", dir=\"rtl\">אֱלוּל</a> <a data-ref=\"Nehemiah 6:15\" href=\"/Nehemiah.6.15\">Ne 6:15</a>, sem <span dir=\"rtl\">ח׳</span> ou <span dir=\"rtl\">יֶרַח</span>; este era o 6.º mês; ver ainda Schr<sup>COT</sup> <a data-ref=\"Nehemiah 1:1\" href=\"/Nehemiah.1.1\">Ne 1:1</a> Benz<sup>l.c.</sup>).† (2) meramente numerados (principalmente P e textos tardios), por exemplo <span dir=\"rtl\">בַּח׳ הַשֵּׁנִי</span> <a data-ref=\"Genesis 7:11\" href=\"/Genesis.7.11\">Gn 7:11</a>, cf. <a data-ref=\"Genesis 8:4\" href=\"/Genesis.8.4\">8:4</a>, <a data-ref=\"Genesis 8:5\" href=\"/Genesis.8.5\">5</a>, <a data-ref=\"Genesis 8:14\" href=\"/Genesis.8.14\">14</a> <a data-ref=\"Leviticus 16:29\" href=\"/Leviticus.16.29\">Lv 16:29</a> <a data-ref=\"Numbers 1:1\" href=\"/Numbers.1.1\">Nu 1:1</a>, <a data-ref=\"Numbers 1:18\" href=\"/Numbers.1.18\">18</a> (todos P) + frequentemente P; <a data-ref=\"Deuteronomy 1:3\" href=\"/Deuteronomy.1.3\">Dt 1:3</a> (P), <a data-ref=\"I Kings 12:32\" href=\"/I_Kings.12.32\">1 K 12:32</a>, <a data-ref=\"I Kings 12:33\" href=\"/I_Kings.12.33\">33</a>; <a data-ref=\"II Kings 25:1\" href=\"/II_Kings.25.1\">2 K 25:1</a>, <a data-ref=\"II Kings 25:3\" href=\"/II_Kings.25.3\">3</a>, <a data-ref=\"II Kings 25:8\" href=\"/II_Kings.25.8\">8</a>, <a data-ref=\"II Kings 25:25\" href=\"/II_Kings.25.25\">25</a>, <a data-ref=\"II Kings 25:27\" href=\"/II_Kings.25.27\">27</a> <a data-ref=\"Jeremiah 1:3\" href=\"/Jeremiah.1.3\">Je 1:3</a> + 11 vezes Jr, <a data-ref=\"Ezekiel 24:1\" href=\"/Ezekiel.24.1\">Ez 24:1</a>; <a data-ref=\"Ezekiel 32:1\" href=\"/Ezekiel.32.1\">32:1</a> <a data-ref=\"Haggai 1:1\" href=\"/Haggai.1.1\">Hg 1:1</a>, <a data-ref=\"Haggai 1:15\" href=\"/Haggai.1.15\">15</a> <a data-ref=\"Zechariah 1:1\" href=\"/Zechariah.1.1\">Zc 1:1</a>; <a data-ref=\"Zechariah 7:1\" href=\"/Zechariah.7.1\">7:1</a>, <a data-ref=\"Zechariah 7:3\" href=\"/Zechariah.7.3\">3</a>; <a data-ref=\"I Chronicles 12:15\" href=\"/I_Chronicles.12.15\">1 Ch 12:15</a>, cf. lista inteira <a data-ref=\"I Chronicles 27:2-15\" href=\"/I_Chronicles.27.2-15\">27:2–15</a> <a data-ref=\"II Chronicles 3:2\" href=\"/II_Chronicles.3.2\">2 Ch 3:2</a> + 12 vezes 2Cr; <a data-ref=\"Ezra 3:1\" href=\"/Ezra.3.1\">Ezr 3:1</a> + 10 vezes Ed; <a data-ref=\"Nehemiah 7:71\" href=\"/Nehemiah.7.71\">Ne 7:72</a>; <a data-ref=\"Nehemiah 8:2\" href=\"/Nehemiah.8.2\">8:2</a>, <a data-ref=\"Nehemiah 8:14\" href=\"/Nehemiah.8.14\">14</a> <a data-ref=\"Esther 3:12\" href=\"/Esther.3.12\">Est 3:12</a>; notar especialmente <span dir=\"rtl\">הַח׳ הַזֶּה לָכֶם רֹאשׁ חָדָשִׁ֑ים רִאשׁוֹן הוּא לָכֶם</span> <a data-ref=\"Exodus 12:2\" href=\"/Exodus.12.2\">Ex 12:2</a> (P), como implicando que o 1.º mês anteriormente <em>não</em> era na primavera; observar também o uso de omitir <span dir=\"rtl\">ח׳</span>, por exemplo <span dir=\"rtl\">בָּרִאשׁוֹן</span> = <span dir=\"rtl\">בַּח׳ הָר׳</span> <a data-ref=\"Genesis 8:13\" href=\"/Genesis.8.13\">Gn 8:13</a>, cf. v. <a data-ref=\"Genesis 8:5\" href=\"/Genesis.8.5\">5</a>; assim comumente em Ezequiel:—<a data-ref=\"Ezekiel 1:1\" href=\"/Ezekiel.1.1\">Ez 1:1</a>; <a data-ref=\"Ezekiel 8:1\" href=\"/Ezekiel.8.1\">8:1</a>; <a data-ref=\"Ezekiel 20:1\" href=\"/Ezekiel.20.1\">20:1</a>; <a data-ref=\"Ezekiel 29:1\" href=\"/Ezekiel.29.1\">29:1</a>, <a data-ref=\"Ezekiel 29:17\" href=\"/Ezekiel.29.17\">17</a>; <a data-ref=\"Ezekiel 30:20\" href=\"/Ezekiel.30.20\">30:20</a>; <a data-ref=\"Ezekiel 31:1\" href=\"/Ezekiel.31.1\">31:1</a>; <a data-ref=\"Ezekiel 33:21\" href=\"/Ezekiel.33.21\">33:21</a>; <a data-ref=\"Ezekiel 45:18\" href=\"/Ezekiel.45.18\">45:18</a>, <a data-ref=\"Ezekiel 45:21\" href=\"/Ezekiel.45.21\">21</a>, <a data-ref=\"Ezekiel 45:25\" href=\"/Ezekiel.45.25\">25</a> + <a data-ref=\"Ezekiel 26:1\" href=\"/Ezekiel.26.1\">26:1</a>; <a data-ref=\"Ezekiel 32:17\" href=\"/Ezekiel.32.17\">32:17</a>; <a data-ref=\"Ezekiel 45:20\" href=\"/Ezekiel.45.20\">45:20</a> Co(<span dir=\"rtl\">ח׳</span> às vezes expresso, ver <a data-ref=\"Ezekiel 24:1\" href=\"/Ezekiel.24.1\">Ez 24:1</a>; <a data-ref=\"Ezekiel 32:1\" href=\"/Ezekiel.32.1\">32:1</a> acima; sobre uso semelhante com <span dir=\"rtl\">יום</span> ver <a data-ref=\"BDB, יועם\" href=\"/BDB,_יועם\", dir=\"rtl\">יום</a>). (3) expressões e usos especiais são:— †<span dir=\"rtl\">עֹלַת חֹדֶשׁ בְּחָדְשׁוֹ לְחָדְשֵׁי שָׁנָה</span> <a data-ref=\"Numbers 28:14\" href=\"/Numbers.28.14\">Nu 28:14</a> (P; cf. <span dir=\"rtl\">יום</span>, e <a data-ref=\"Isaiah 66:23\" href=\"/Isaiah.66.23\">Is 66:23</a> acima <strong>1</strong>); <span dir=\"rtl\">מִיּוֹם לְיוֹם וּמֵחֹדֶשׁ לְחֹדֶשׁ</span> <a data-ref=\"Esther 3:7\" href=\"/Esther.3.7\">Est 3:7</a> <em>de dia em dia e de mês em mês;</em> <span dir=\"rtl\">חָדְשָׁהּ</span> <a data-ref=\"Jeremiah 2:24\" href=\"/Jeremiah.2.24\">Je 2:24</a> do tempo de acasalamento da jumenta selvagem.†",
+      "html": "I. <big><span dir=\"rtl\">חֹ֫דֶשׁ</span></big><sub>282</sub>  <strong>substantivo masculino.</strong> <a data-ref=\"Genesis 7:11\" href=\"/Genesis.7.11\">Gn 7:11</a> (<strong>feminino.</strong> texto massorético <a data-ref=\"Genesis 38:24\" href=\"/Genesis.38.24\">38:24</a> mas <strong>masculino.</strong> Sam Di) (novidade), lua nova, mês <strong>(</strong>sobre a formação cf. Lg<sup>BN 144</sup>; sobre o uso, nomes, etc., Muss-Arnolt<sup>JBL 1892, 72 ff., 160 ff.</sup><strong>)</strong>—<span dir=\"rtl\">ח׳</span> absoluto <a data-ref=\"Genesis 7:11\" href=\"/Genesis.7.11\">Gn 7:11</a> +; construto (raro) <a data-ref=\"Genesis 29:14\" href=\"/Genesis.29.14\">Gn 29:14</a> +; com sufixo <span dir=\"rtl\">חָדְשׁוֹ</span> <a data-ref=\"Numbers 28:14\" href=\"/Numbers.28.14\">Nu 28:14</a> + 2 vezes; <span dir=\"rtl\">חָדְשָׁהּ</span> <a data-ref=\"Hosea 2:13\" href=\"/Hosea.2.13\">Ho 2:13</a> <a data-ref=\"Jeremiah 2:24\" href=\"/Jeremiah.2.24\">Je 2:24</a>; plural <span dir=\"rtl\">חֳדָשִׁים</span> <a data-ref=\"Genesis 38:24\" href=\"/Genesis.38.24\">Gn 38:24</a> +; construto <span dir=\"rtl\">חָדְשֵׁי</span> <a data-ref=\"Exodus 12:2\" href=\"/Exodus.12.2\">Ex 12:2</a> + 2 vezes; com sufixo <span dir=\"rtl\">חֳדָשָׁיו</span> <a data-ref=\"Job 14:5\" href=\"/Job.14.5\">Jb 14:5</a> + 2 vezes; <span dir=\"rtl\">חָדְשֵׁיכֶם</span> <a data-ref=\"Isaiah 1:14\" href=\"/Isaiah.1.14\">Is 1:14</a> <a data-ref=\"Numbers 28:11\" href=\"/Numbers.28.11\">Nu 28:11</a>; <span dir=\"rtl\">חָדְשֵׁכֶם</span> <a data-ref=\"Numbers 10:10\" href=\"/Numbers.10.10\">Nu 10:10</a>;—<br>†<strong>1.</strong>  <em>lua nova</em>=dia, tempo, da lua nova, como festividade religiosa <a data-ref=\"I Samuel 20:5\" href=\"/I_Samuel.20.5\">1 S 20:5</a>, <a data-ref=\"I Samuel 20:18\" href=\"/I_Samuel.20.18\">18</a>, <a data-ref=\"I Samuel 20:24\" href=\"/I_Samuel.20.24\">24</a>, <a data-ref=\"I Samuel 20:27\" href=\"/I_Samuel.20.27\">27</a>, <a data-ref=\"I Samuel 20:34\" href=\"/I_Samuel.20.34\">34</a> (Dr); cf. <span dir=\"rtl\">יֹאכְלֵם ח׳</span> <a data-ref=\"Hosea 5:7\" href=\"/Hosea.5.7\">Ho 5:7</a> <em>uma lua nova os devorará</em>, Hi St VB, mas sobre o texto ver We; geralmente ‖ <span dir=\"rtl\">שַׁבָּת</span> <a data-ref=\"Amos 8:5\" href=\"/Amos.8.5\">Am 8:5</a> <a data-ref=\"II Kings 4:23\" href=\"/II_Kings.4.23\">2 K 4:23</a> <a data-ref=\"Isaiah 1:13\" href=\"/Isaiah.1.13\">Is 1:13</a> (+<span dir=\"rtl\">קְרֹא מִקְרָא</span>), <span dir=\"rtl\">מִדֵּי חֹדֶשׁ בְּחָדְשׁוֹ</span> <a data-ref=\"Isaiah 66:23\" href=\"/Isaiah.66.23\">66:23</a>, <a data-ref=\"Ezekiel 46:1\" href=\"/Ezekiel.46.1\">Ez 46:1</a>, <a data-ref=\"Ezekiel 46:6\" href=\"/Ezekiel.46.6\">6</a> (ambos <span dir=\"rtl\">יוֹם הַח׳</span>), <a data-ref=\"I Chronicles 23:31\" href=\"/I_Chronicles.23.31\">1 Ch 23:31</a> <a data-ref=\"II Chronicles 2:3\" href=\"/II_Chronicles.2.3\">2 Ch 2:3</a>; <a data-ref=\"II Chronicles 8:13\" href=\"/II_Chronicles.8.13\">8:13</a>; <a data-ref=\"II Chronicles 31:3\" href=\"/II_Chronicles.31.3\">31:3</a> <a data-ref=\"Nehemiah 10:34\" href=\"/Nehemiah.10.34\">Ne 10:34</a> (todos + <span dir=\"rtl\">מוֹעֵד</span>), <a data-ref=\"Hosea 2:13\" href=\"/Hosea.2.13\">Ho 2:13</a> <a data-ref=\"Ezekiel 45:17\" href=\"/Ezekiel.45.17\">Ez 45:17</a> (ambos + <span dir=\"rtl\">חג</span>, <span dir=\"rtl\">מועד</span>); ‖ <span dir=\"rtl\">מוֹעֵד</span> só <a data-ref=\"Isaiah 1:14\" href=\"/Isaiah.1.14\">Is 1:14</a> <a data-ref=\"Ezekiel 3:5\" href=\"/Ezekiel.3.5\">Ez 3:5</a>; ‖ <span dir=\"rtl\">יוֹם חַגֵּנוּ</span> <a data-ref=\"Psalms 81:4\" href=\"/Psalms.81.4\">ψ 81:4</a>; (cf. <span dir=\"rtl\">רֹאשׁ הַח׳</span> <a data-ref=\"Numbers 10:10\" href=\"/Numbers.10.10\">Nu 10:10</a>; <a data-ref=\"Numbers 28:11\" href=\"/Numbers.28.11\">28:11</a>; sobre a observância religiosa da lua nova cf. Di Lv p. 578 e seguinte Benz<sup>Archäol</sup>. <sup>§ 69</sup>); como tempo de augúrio na Babilônia (prognósticos astrológicos) <a data-ref=\"Isaiah 47:13\" href=\"/Isaiah.47.13\">Is 47:13</a>.<br>†<strong>2.</strong>  <em>mês</em> (enquanto começa com a lua nova, mês lunar; cf. Benz<sup>Archäol</sup>. <sup>§ 30</sup>, mas então sem referência ao dia do início): †<strong>a.</strong>  como medida de tempo durante o qual <a data-ref=\"Genesis 38:24\" href=\"/Genesis.38.24\">Gn 38:24</a> (J), <a data-ref=\"Numbers 11:20\" href=\"/Numbers.11.20\">Nu 11:20</a>, <a data-ref=\"Numbers 11:21\" href=\"/Numbers.11.21\">21</a> (JE), <a data-ref=\"Numbers 9:22\" href=\"/Numbers.9.22\">9:22</a> (P), <a data-ref=\"Judges 11:37\" href=\"/Judges.11.37\">Ju 11:37</a>, <a data-ref=\"Judges 11:38\" href=\"/Judges.11.38\">38</a>, <a data-ref=\"Judges 11:39\" href=\"/Judges.11.39\">39</a>; <a data-ref=\"Judges 20:47\" href=\"/Judges.20.47\">20:47</a> <a data-ref=\"I Samuel 6:1\" href=\"/I_Samuel.6.1\">1 S 6:1</a>; <a data-ref=\"I Samuel 27:7\" href=\"/I_Samuel.27.7\">27:7</a> <a data-ref=\"II Samuel 2:11\" href=\"/II_Samuel.2.11\">2 S 2:11</a>; <a data-ref=\"II Samuel 5:5\" href=\"/II_Samuel.5.5\">5:5</a>; <a data-ref=\"II Samuel 6:11\" href=\"/II_Samuel.6.11\">6:11</a>; <a data-ref=\"II Samuel 24:8\" href=\"/II_Samuel.24.8\">24:8</a>, <a data-ref=\"II Samuel 24:13\" href=\"/II_Samuel.24.13\">13</a> = <a data-ref=\"I Chronicles 21:12\" href=\"/I_Chronicles.21.12\">1 Ch 21:12</a>, <a data-ref=\"Amos 4:7\" href=\"/Amos.4.7\">Am 4:7</a> <a data-ref=\"I Kings 4:7\" href=\"/I_Kings.4.7\">1 K 4:7</a>; <a data-ref=\"I Kings 5:7\" href=\"/I_Kings.5.7\">5:7</a>, <a data-ref=\"I Kings 5:28\" href=\"/I_Kings.5.28\">28</a><sup>(×3)</sup>; <a data-ref=\"I Kings 11:16\" href=\"/I_Kings.11.16\">11:16</a> <a data-ref=\"II Kings 15:8\" href=\"/II_Kings.15.8\">2 K 15:8</a>; <a data-ref=\"II Kings 23:31\" href=\"/II_Kings.23.31\">23:31</a>; <a data-ref=\"II Kings 24:8\" href=\"/II_Kings.24.8\">24:8</a> <a data-ref=\"Ezekiel 39:12\" href=\"/Ezekiel.39.12\">Ez 39:12</a>, <a data-ref=\"Ezekiel 39:14\" href=\"/Ezekiel.39.14\">14</a> <a data-ref=\"I Chronicles 3:4\" href=\"/I_Chronicles.3.4\">1 Ch 3:4</a>; <a data-ref=\"I Chronicles 13:14\" href=\"/I_Chronicles.13.14\">13:14</a> <a data-ref=\"II Chronicles 36:2\" href=\"/II_Chronicles.36.2\">2 Ch 36:2</a>, <a data-ref=\"II Chronicles 36:9\" href=\"/II_Chronicles.36.9\">9</a> <a data-ref=\"Esther 2:12\" href=\"/Esther.2.12\">Est 2:12</a><sup>(×3)</sup>. Em <a data-ref=\"I Samuel 10:27\" href=\"/I_Samuel.10.27\">1 S 10:27</a> b ler provavelmente <span dir=\"rtl\">כְּמֵחֹרֶשׁ</span> em vez do texto massorético <span dir=\"rtl\">כמחרישׁ</span>, e unir a <a data-ref=\"I Samuel 11:1\" href=\"/I_Samuel.11.1\">11:1</a>, assim 𝔊 We Dr (cf. <a data-ref=\"Genesis 38:24\" href=\"/Genesis.38.24\">Gn 38:24</a>); em combinações, <span dir=\"rtl\">ח׳ יָמִים</span> <em>um mês</em> (de) <em>tempo</em> (cf. <a data-ref=\"BDB, ירח\" href=\"/BDB,_ירח\", dir=\"rtl\">יֶרַח ימים</a> <a data-ref=\"Deuteronomy 21:1\" href=\"/Deuteronomy.21.1\">Dt 21:1</a> <a data-ref=\"II Kings 15:23\" href=\"/II_Kings.15.23\">2 K 15:23</a>) <a data-ref=\"Genesis 29:14\" href=\"/Genesis.29.14\">Gn 29:14</a> (J), <a data-ref=\"Numbers 11:20\" href=\"/Numbers.11.20\">Nu 11:20</a>, <a data-ref=\"Numbers 11:26\" href=\"/Numbers.11.26\">26</a> (JE), <span dir=\"rtl\">ימים ארבעה ח׳</span> <a data-ref=\"Judges 19:2\" href=\"/Judges.19.2\">Ju 19:2</a>; de idade <span dir=\"rtl\">מִסְפַּר־ח׳</span> <em>número de seus meses</em>=duração de sua vida <a data-ref=\"Job 14:5\" href=\"/Job.14.5\">Jb 14:5</a>; <a data-ref=\"Job 21:21\" href=\"/Job.21.21\">21:21</a>; cf. especialmente <span dir=\"rtl\">בֶּן־ח׳</span> <a data-ref=\"Leviticus 27:6\" href=\"/Leviticus.27.6\">Lv 27:6</a> <a data-ref=\"Numbers 3:15\" href=\"/Numbers.3.15\">Nu 3:15</a>, <a data-ref=\"Numbers 3:22\" href=\"/Numbers.3.22\">22</a>, <a data-ref=\"Numbers 3:28\" href=\"/Numbers.3.28\">28</a>, <a data-ref=\"Numbers 3:34\" href=\"/Numbers.3.34\">34</a>, <a data-ref=\"Numbers 3:39\" href=\"/Numbers.3.39\">39</a>, <a data-ref=\"Numbers 3:40\" href=\"/Numbers.3.40\">40</a>, <a data-ref=\"Numbers 3:43\" href=\"/Numbers.3.43\">43</a>; <a data-ref=\"Numbers 18:16\" href=\"/Numbers.18.16\">18:16</a>; <a data-ref=\"Numbers 26:62\" href=\"/Numbers.26.62\">26:62</a> (todos P). †<strong>b.</strong>  <em>meses do calendário</em>, †(1) com nomes <span dir=\"rtl\">ח׳ הָאָבִיב</span> <a data-ref=\"Exodus 13:4\" href=\"/Exodus.13.4\">Ex 13:4</a>; <a data-ref=\"Exodus 23:15\" href=\"/Exodus.23.15\">23:15</a>; <a data-ref=\"Exodus 34:18\" href=\"/Exodus.34.18\">34:18</a><sup>(×2)</sup> (todos JE; = 1.º mês <a data-ref=\"Exodus 12:2\" href=\"/Exodus.12.2\">12:2</a> P), <a data-ref=\"Deuteronomy 16:11\" href=\"/Deuteronomy.16.11\">Dt 16:11</a>; <span dir=\"rtl\">ח׳ זִו</span> <a data-ref=\"I Kings 6:1\" href=\"/I_Kings.6.1\">1 K 6:1</a> (=2.º mês ib.;=<span dir=\"rtl\">יֶרַח זִו</span> v. <a data-ref=\"I Kings 6:37\" href=\"/I_Kings.6.37\">37</a>); cf. <a data-ref=\"I Kings 8:2\" href=\"/I_Kings.8.2\">8:2</a> (<span dir=\"rtl\">הַח׳ הַשְּׁבִיעִי</span> = <span dir=\"rtl\">יֶרַח הָאֵתָנִים</span>), <a data-ref=\"I Kings 6:38\" href=\"/I_Kings.6.38\">6:38</a> (<span dir=\"rtl\">הַח׳ הַשְּׁמִינִי</span> = <span dir=\"rtl\">יֶרַח בּוּל</span>); nos livros pós-exílicos ocorrem nomes babilônicos (ver as respectivas palavras):—<span dir=\"rtl\">ח׳ נִיסָן</span> <a data-ref=\"Nehemiah 2:1\" href=\"/Nehemiah.2.1\">Ne 2:1</a> <a data-ref=\"Esther 3:7\" href=\"/Esther.3.7\">Est 3:7</a> (= 1.º mês <a data-ref=\"Esther 3:7\" href=\"/Esther.3.7\">Est 3:7</a>); <span dir=\"rtl\">ח׳ סִיוָן</span> <a data-ref=\"Esther 8:9\" href=\"/Esther.8.9\">Est 8:9</a>=3.º mês; <span dir=\"rtl\">ח׳ כִּסְלֵו</span> <a data-ref=\"Zechariah 7:1\" href=\"/Zechariah.7.1\">Zc 7:1</a> <a data-ref=\"Nehemiah 1:1\" href=\"/Nehemiah.1.1\">Ne 1:1</a> (=9.º mês <a data-ref=\"Zechariah 7:1\" href=\"/Zechariah.7.1\">Zc 7:1</a>); <span dir=\"rtl\">ח׳ טֵבֵ֑ת</span> <a data-ref=\"Esther 2:16\" href=\"/Esther.2.16\">Est 2:16</a>=10.º mês; <span dir=\"rtl\">ח׳ שְׁבָט</span> <a data-ref=\"Zechariah 1:7\" href=\"/Zechariah.1.7\">Zc 1:7</a>=11.º mês; <span dir=\"rtl\">ח׳ אֲדָר</span> <a data-ref=\"Esther 3:7\" href=\"/Esther.3.7\">Est 3:7</a>, <a data-ref=\"Esther 3:13\" href=\"/Esther.3.13\">13</a>; <a data-ref=\"Esther 8:12\" href=\"/Esther.8.12\">8:12</a>; <a data-ref=\"Esther 9:1\" href=\"/Esther.9.1\">9:1</a> em todos=12.º mês, <a data-ref=\"Esther 9:15\" href=\"/Esther.9.15\">9:15</a>, <a data-ref=\"Esther 9:17\" href=\"/Esther.9.17\">17</a>, <a data-ref=\"Esther 9:19\" href=\"/Esther.9.19\">19</a>, <a data-ref=\"Esther 9:21\" href=\"/Esther.9.21\">21</a>; (cf. também <a data-ref=\"BDB, אֱלוּל²\" href=\"/BDB,_אֱלוּל²\", dir=\"rtl\">אֱלוּל</a> <a data-ref=\"Nehemiah 6:15\" href=\"/Nehemiah.6.15\">Ne 6:15</a>, sem <span dir=\"rtl\">ח׳</span> ou <span dir=\"rtl\">יֶרַח</span>; este era o 6.º mês; ver ainda Schr<sup>COT</sup> <a data-ref=\"Nehemiah 1:1\" href=\"/Nehemiah.1.1\">Ne 1:1</a> Benz<sup>l.c.</sup>).† (2) meramente numerados (principalmente P e textos tardios), por exemplo <span dir=\"rtl\">בַּח׳ הַשֵּׁנִי</span> <a data-ref=\"Genesis 7:11\" href=\"/Genesis.7.11\">Gn 7:11</a>, cf. <a data-ref=\"Genesis 8:4\" href=\"/Genesis.8.4\">8:4</a>, <a data-ref=\"Genesis 8:5\" href=\"/Genesis.8.5\">5</a>, <a data-ref=\"Genesis 8:14\" href=\"/Genesis.8.14\">14</a> <a data-ref=\"Leviticus 16:29\" href=\"/Leviticus.16.29\">Lv 16:29</a> <a data-ref=\"Numbers 1:1\" href=\"/Numbers.1.1\">Nu 1:1</a>, <a data-ref=\"Numbers 1:18\" href=\"/Numbers.1.18\">18</a> (todos P) + frequentemente P; <a data-ref=\"Deuteronomy 1:3\" href=\"/Deuteronomy.1.3\">Dt 1:3</a> (P), <a data-ref=\"I Kings 12:32\" href=\"/I_Kings.12.32\">1 K 12:32</a>, <a data-ref=\"I Kings 12:33\" href=\"/I_Kings.12.33\">33</a>; <a data-ref=\"II Kings 25:1\" href=\"/II_Kings.25.1\">2 K 25:1</a>, <a data-ref=\"II Kings 25:3\" href=\"/II_Kings.25.3\">3</a>, <a data-ref=\"II Kings 25:8\" href=\"/II_Kings.25.8\">8</a>, <a data-ref=\"II Kings 25:25\" href=\"/II_Kings.25.25\">25</a>, <a data-ref=\"II Kings 25:27\" href=\"/II_Kings.25.27\">27</a> <a data-ref=\"Jeremiah 1:3\" href=\"/Jeremiah.1.3\">Je 1:3</a> + 11 vezes Jr, <a data-ref=\"Ezekiel 24:1\" href=\"/Ezekiel.24.1\">Ez 24:1</a>; <a data-ref=\"Ezekiel 32:1\" href=\"/Ezekiel.32.1\">32:1</a> <a data-ref=\"Haggai 1:1\" href=\"/Haggai.1.1\">Hg 1:1</a>, <a data-ref=\"Haggai 1:15\" href=\"/Haggai.1.15\">15</a> <a data-ref=\"Zechariah 1:1\" href=\"/Zechariah.1.1\">Zc 1:1</a>; <a data-ref=\"Zechariah 7:1\" href=\"/Zechariah.7.1\">7:1</a>, <a data-ref=\"Zechariah 7:3\" href=\"/Zechariah.7.3\">3</a>; <a data-ref=\"I Chronicles 12:15\" href=\"/I_Chronicles.12.15\">1 Ch 12:15</a>, cf. lista inteira <a data-ref=\"I Chronicles 27:2-15\" href=\"/I_Chronicles.27.2-15\">27:2–15</a> <a data-ref=\"II Chronicles 3:2\" href=\"/II_Chronicles.3.2\">2 Ch 3:2</a> + 12 vezes 2Cr; <a data-ref=\"Ezra 3:1\" href=\"/Ezra.3.1\">Ezr 3:1</a> + 10 vezes Ed; <a data-ref=\"Nehemiah 7:71\" href=\"/Nehemiah.7.71\">Ne 7:72</a>; <a data-ref=\"Nehemiah 8:2\" href=\"/Nehemiah.8.2\">8:2</a>, <a data-ref=\"Nehemiah 8:14\" href=\"/Nehemiah.8.14\">14</a> <a data-ref=\"Esther 3:12\" href=\"/Esther.3.12\">Est 3:12</a>; notar especialmente <span dir=\"rtl\">הַח׳ הַזֶּה לָכֶם רֹאשׁ חָדָשִׁ֑ים רִאשׁוֹן הוּא לָכֶם</span> <a data-ref=\"Exodus 12:2\" href=\"/Exodus.12.2\">Ex 12:2</a> (P), como implicando que o 1.º mês anteriormente <em>não</em> era na primavera; observar também o uso de omitir <span dir=\"rtl\">ח׳</span>, por exemplo <span dir=\"rtl\">בָּרִאשׁוֹן</span> = <span dir=\"rtl\">בַּח׳ הָר׳</span> <a data-ref=\"Genesis 8:13\" href=\"/Genesis.8.13\">Gn 8:13</a>, cf. v. <a data-ref=\"Genesis 8:5\" href=\"/Genesis.8.5\">5</a>; assim comumente em Ezequiel:—<a data-ref=\"Ezekiel 1:1\" href=\"/Ezekiel.1.1\">Ez 1:1</a>; <a data-ref=\"Ezekiel 8:1\" href=\"/Ezekiel.8.1\">8:1</a>; <a data-ref=\"Ezekiel 20:1\" href=\"/Ezekiel.20.1\">20:1</a>; <a data-ref=\"Ezekiel 29:1\" href=\"/Ezekiel.29.1\">29:1</a>, <a data-ref=\"Ezekiel 29:17\" href=\"/Ezekiel.29.17\">17</a>; <a data-ref=\"Ezekiel 30:20\" href=\"/Ezekiel.30.20\">30:20</a>; <a data-ref=\"Ezekiel 31:1\" href=\"/Ezekiel.31.1\">31:1</a>; <a data-ref=\"Ezekiel 33:21\" href=\"/Ezekiel.33.21\">33:21</a>; <a data-ref=\"Ezekiel 45:18\" href=\"/Ezekiel.45.18\">45:18</a>, <a data-ref=\"Ezekiel 45:21\" href=\"/Ezekiel.45.21\">21</a>, <a data-ref=\"Ezekiel 45:25\" href=\"/Ezekiel.45.25\">25</a> + <a data-ref=\"Ezekiel 26:1\" href=\"/Ezekiel.26.1\">26:1</a>; <a data-ref=\"Ezekiel 32:17\" href=\"/Ezekiel.32.17\">32:17</a>; <a data-ref=\"Ezekiel 45:20\" href=\"/Ezekiel.45.20\">45:20</a> Co(<span dir=\"rtl\">ח׳</span> às vezes expresso, ver <a data-ref=\"Ezekiel 24:1\" href=\"/Ezekiel.24.1\">Ez 24:1</a>; <a data-ref=\"Ezekiel 32:1\" href=\"/Ezekiel.32.1\">32:1</a> acima; sobre uso semelhante com <span dir=\"rtl\">יום</span> ver <a data-ref=\"BDB, יועם\" href=\"/BDB,_יועם\", dir=\"rtl\">יום</a>). (3) expressões e usos especiais são:— †<span dir=\"rtl\">עֹלַת חֹדֶשׁ בְּחָדְשׁוֹ לְחָדְשֵׁי שָׁנָה</span> <a data-ref=\"Numbers 28:14\" href=\"/Numbers.28.14\">Nu 28:14</a> (P; cf. <span dir=\"rtl\">יום</span>, e <a data-ref=\"Isaiah 66:23\" href=\"/Isaiah.66.23\">Is 66:23</a> acima <strong>1</strong>); <span dir=\"rtl\">מִיּוֹם לְיוֹם וּמֵחֹדֶשׁ לְחֹדֶשׁ</span> <a data-ref=\"Esther 3:7\" href=\"/Esther.3.7\">Est 3:7</a> <em>de dia em dia e de mês em mês;</em> <span dir=\"rtl\">חָדְשָׁהּ</span> <a data-ref=\"Jeremiah 2:24\" href=\"/Jeremiah.2.24\">Je 2:24</a> do tempo de acasalamento da jumenta selvagem.†",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1099,7 +1171,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2874,
@@ -1114,7 +1187,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2875,
@@ -1129,7 +1203,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2876,
@@ -1144,14 +1219,15 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2877,
       "headword": "חוּב",
       "ref": "BDB, חוּב",
       "preview": "חוּב: ser culpado; inculpar.",
-      "html": "† <big><big>[<span dir=\"rtl\">חוּב</span>]</big></big>  <strong>verbo: ser culpado (</strong>hebraico pós-bíblico <em>idem.</em>, <em>estar sob obrigação, ser culpado;</em> aramaico <span dir=\"rtl\">ܚܳܒ</span>, <span dir=\"rtl\">חוּב</span>, <em>ser derrotado, culpado;</em> árabe <span dir=\"rtl\">خَابَ</span> <em>ser decepcionado, falhar;</em>—árabe <span dir=\"rtl\">حُوبٌ</span>, <span dir=\"rtl\">حَوْبٌ</span> <em>pecado</em>, é empréstimo segundo Bev <a data-ref=\"Daniel 1:10\" href=\"/Daniel.1.10\">Dn 1:10</a><strong>)</strong>;—<br><strong>Qal</strong>  não no texto massorético; mas ler talvez <span dir=\"rtl\">חַבְתִּי</span> (por <span dir=\"rtl\">סַבֹּתִי</span>) <a data-ref=\"I Samuel 22:22\" href=\"/I_Samuel.22.22\">1 S 22:22</a> <em>sou culpado</em>, assim 𝔖 Th We Dr.<br><strong>Pi.</strong>  Perfeito <em>inculpar</em> <span dir=\"rtl\">וְחִיַּבְתֶּם את־רֹאשִׁי לַמֶּ֑לֶךְ</span> consecutivo <a data-ref=\"Daniel 1:10\" href=\"/Daniel.1.10\">Dn 1:10</a> <em>e inculpar minha cabeça perante o rei</em>.",
+      "html": "† <big><big>[<span dir=\"rtl\">חוּב</span>]</big></big>  <strong>verbo: ser culpado (</strong>hebraico pós-bíblico <em>idem.</em>, <em>estar sob obrigação, ser culpado;</em> aramaico <span dir=\"rtl\">ܚܳܒ</span>, <span dir=\"rtl\">חוּב</span>, <em>ser derrotado, culpado;</em> árabe <span dir=\"rtl\">خَابَ</span> <em>ser decepcionado, falhar;</em>—árabe <span dir=\"rtl\">حُوبٌ</span>, <span dir=\"rtl\">حَوْبٌ</span> <em>pecado</em>, é empréstimo segundo Bev <a data-ref=\"Daniel 1:10\" href=\"/Daniel.1.10\">Dn 1:10</a><strong>)</strong>;—<br><strong>Qal</strong>  não no texto massorético; mas ler talvez <span dir=\"rtl\">חַבְתִּי</span> (por <span dir=\"rtl\">סַבֹּתִי</span>) <a data-ref=\"I Samuel 22:22\" href=\"/I_Samuel.22.22\">1 S 22:22</a> <em>sou culpado</em>, assim 𝔖 Th We Dr.<br><strong>Pi.</strong>  Perfeito <em>inculpar</em> <span dir=\"rtl\">וְחִיַּבְתֶּם את־רֹאשִׁי לַמֶּ֑לֶךְ</span> consecutivo <a data-ref=\"Daniel 1:10\" href=\"/Daniel.1.10\">Dn 1:10</a> <em>e inculpareis minha cabeça perante o rei</em>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1159,7 +1235,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2878,
@@ -1174,7 +1251,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2879,
@@ -1189,7 +1267,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2880,
@@ -1204,7 +1283,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2881,
@@ -1219,7 +1299,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2882,
@@ -1234,7 +1315,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2883,
@@ -1249,7 +1331,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2884,
@@ -1264,7 +1347,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2885,
@@ -1279,7 +1363,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2886,
@@ -1294,7 +1379,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2887,
@@ -1309,7 +1395,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2888,
@@ -1324,7 +1411,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2889,
@@ -1339,7 +1427,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2890,
@@ -1354,7 +1443,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2891,
@@ -1369,7 +1459,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2892,
@@ -1384,7 +1475,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2893,
@@ -1399,7 +1491,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2894,
@@ -1414,7 +1507,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2895,
@@ -1429,7 +1523,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2896,
@@ -1444,7 +1539,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2897,
@@ -1459,7 +1555,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2898,
@@ -1474,7 +1571,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2899,
@@ -1489,7 +1587,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2900,
@@ -1504,7 +1603,8 @@ window.ScripturaBDBHpt.batch029={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]
 };

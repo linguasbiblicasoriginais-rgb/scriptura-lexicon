@@ -1,0 +1,150 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A43",
+   "quando": "2026-12-24T23:54:26+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 9
+   },
+   "artigos": [
+    {
+     "o": 2751,
+     "r": "P",
+     "nota": "glosa de 2 d corrompida ('seed as 3'); algarismos intrusos retirados",
+     "edicoes": [
+      {
+       "de": "árabe زَرْعٌ 2 etíope ዘርእ",
+       "para": "árabe زَرْعٌ; etíope ዘርእ",
+       "por": "algarismo intruso da edição digital no lugar da pontuação entre línguas"
+      },
+      {
+       "de": "(de Israel),0 cf.",
+       "para": "(de Israel), cf.",
+       "por": "algarismo 0 intruso da edição digital"
+      },
+      {
+       "de": "‹243› 2 (‖ גּוֹי־חֹטֵא",
+       "para": "‹243› (‖ גּוֹי־חֹטֵא",
+       "por": "algarismo 2 intruso; זרע ocorre uma só vez em Is 1.4"
+      }
+     ],
+     "fonte": [
+      "'seed as 3, so (although not quite clearly)': palavra ou sinal perdido em 2 d",
+      "'زَرْعٌ 2 Ethiopic', '(of Isr.),0' e 'Is 1:4 2': algarismos intrusos",
+      "וַרְעֲךָ por זַרְעֲךָ em Is 59.21",
+      "'12:17' por Gn 12.7 (já corrigido no link)"
+     ],
+     "impresso": "Acepção 2 d de זֶרַע: o que está impresso em lugar de 'seed as 3', antes de 'so (though not quite clearly) Dt 22:9'.",
+     "fonte_sha": "7ec6eac89fb7c5d4",
+     "pt_antes": "e0370de32e82805b",
+     "pt_depois": "5ed8f6a3ab89ec74",
+     "links": 246
+    },
+    {
+     "o": 2753,
+     "r": "A",
+     "nota": "gênero entre colchetes, Bev e forma plural de Dn 1.12 conferem",
+     "fonte_sha": "2efabb98f81fbb71",
+     "pt_antes": "67aef3344520899f",
+     "pt_depois": "67aef3344520899f",
+     "links": 1
+    },
+    {
+     "o": 2755,
+     "r": "A",
+     "nota": "cidades de Judá e Issacar, emenda שֹׁמְרוֹן e jogo etimológico conferem",
+     "fonte": [
+      "parêntese aberto em '(read prob חלק' não se fecha"
+     ],
+     "fonte_sha": "39ba1cad8bf69934",
+     "pt_antes": "0dab159ec4bfbf5b",
+     "pt_depois": "0dab159ec4bfbf5b",
+     "links": 45
+    },
+    {
+     "o": 2759,
+     "r": "A",
+     "nota": "formas masculinas e femininas, Is² como falso-link e Sl 89.22 conferem",
+     "fonte": [
+      "בָּאָרָם por בָּאָדָם em Je 17.5",
+      "'ז׳ לֹא עֹז Jb 26:2' repetido em 1 b",
+      "'ψ 89:2' por 89.22 (já corrigido no link)"
+     ],
+     "fonte_sha": "057fe44e9a10541d",
+     "pt_antes": "f0e9178345434f49",
+     "pt_depois": "f0e9178345434f49",
+     "links": 114
+    },
+    {
+     "o": 2760,
+     "r": "A",
+     "nota": "י׳ reposto antes da citação de Jr 32.21, sentido certo",
+     "fonte": [
+      "'of וּבְיָד ... י׳': ordem embaralhada, deveria ser 'of י׳ ...'"
+     ],
+     "fonte_sha": "210080ee25d85536",
+     "pt_antes": "022f9053ccaedeaf",
+     "pt_depois": "022f9053ccaedeaf",
+     "links": 3
+    },
+    {
+     "o": 2763,
+     "r": "A",
+     "nota": "regências de זרק, altar, sangue e emenda זָֽרְחָה em Os 7.9 conferem",
+     "fonte_sha": "77e6f86e2d65f03b",
+     "pt_antes": "e5c00ac500d43319",
+     "pt_depois": "e5c00ac500d43319",
+     "links": 44
+    },
+    {
+     "o": 2764,
+     "r": "A",
+     "nota": "'propriamente' correto; contagens das formas e quatro usos conferem",
+     "fonte": [
+      "'proposes' por 'prop.' (properly)"
+     ],
+     "fonte_sha": "e6748d64c435eb9b",
+     "pt_antes": "60428cdee18c60c8",
+     "pt_depois": "60428cdee18c60c8",
+     "links": 39
+    },
+    {
+     "o": 2765,
+     "r": "A",
+     "nota": "Targum de Jó 41.10 e ditografia em 2Rs 4.35 conferem",
+     "fonte_sha": "d6139ec38998421e",
+     "pt_antes": "d2f725c7ef7620e9",
+     "pt_depois": "d2f725c7ef7620e9",
+     "links": 3
+    },
+    {
+     "o": 2773,
+     "r": "A",
+     "nota": "troncos, pessoas e Jó 29.10 conferem; link 5 em Gn 31.27 correto",
+     "fonte": [
+      "'Gn 31:37' por 31.27 (já corrigido no link)",
+      "falta pontuação entre a forma etíope e 'Assyrian'"
+     ],
+     "fonte_sha": "f9ef8254c8f3fb05",
+     "pt_antes": "f0a1222beaf37354",
+     "pt_depois": "f0a1222beaf37354",
+     "links": 60
+    },
+    {
+     "o": 2784,
+     "r": "A",
+     "nota": "naftalita, espia; link em Nm 13.14 comprovado pelo texto",
+     "fonte": [
+      "'Nu 13:4' por 13.14 (já corrigido no link)"
+     ],
+     "fonte_sha": "f5815f80cf3f10f1",
+     "pt_antes": "3b964b69c1531e78",
+     "pt_depois": "3b964b69c1531e78",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

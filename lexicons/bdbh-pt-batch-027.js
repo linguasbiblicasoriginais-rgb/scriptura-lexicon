@@ -51,7 +51,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02601-02628.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2604,
@@ -227,7 +227,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02601-02628.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2615,
@@ -419,7 +419,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02601-02628.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2627,
@@ -579,7 +579,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02629-02645.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2637,
@@ -643,7 +643,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02629-02645.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2641,
@@ -659,7 +659,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02629-02645.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2642,
@@ -675,7 +675,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02629-02645.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2643,
@@ -691,7 +691,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02629-02645.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2644,
@@ -725,7 +725,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02629-02645.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2646,
@@ -1013,7 +1013,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02646-02676.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2664,
@@ -1045,7 +1045,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02646-02676.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2666,
@@ -1093,7 +1093,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02646-02676.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2669,
@@ -1109,7 +1109,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02646-02676.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2670,
@@ -1157,7 +1157,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02646-02676.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2673,
@@ -1173,7 +1173,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02646-02676.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2674,
@@ -1271,7 +1271,7 @@ window.ScripturaBDBHpt.batch027={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02677-02700.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Conferir o que está entre ذمر e Aramaic ܕܰܡܶܪ ('is 4' na fonte digital): sinal de igualdade ou outro texto.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2680,
@@ -1319,7 +1319,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02677-02700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2683,
@@ -1447,7 +1447,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02677-02700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2691,
@@ -1495,14 +1495,14 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02677-02700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2694,
       "headword": "זָנַח",
       "ref": "BDB, זָנַח",
       "preview": "זָנַח: verbo: rejeitar, repudiar.",
-      "html": "† I. <big><big><span dir=\"rtl\">זָנַח</span></big></big>  <strong>verbo: rejeitar, repudiar (</strong>árabe <span dir=\"rtl\">زَنَحَ</span> <em>repeliu</em>; assírio <em>zinû</em>, <em>irar-se</em>, sem relação<strong>)</strong>—<br><strong>Qal</strong>  Perfeito <span dir=\"rtl\">ז׳</span> <a data-ref=\"Hosea 8:3\" href=\"/Hosea.8.3\">Ho 8:3</a>, <a data-ref=\"Hosea 8:5\" href=\"/Hosea.8.5\">5</a> <a data-ref=\"Lamentations 2:7\" href=\"/Lamentations.2.7\">La 2:7</a>; <span dir=\"rtl\">זָנַחְתָּ</span> <a data-ref=\"Psalms 44:10\" href=\"/Psalms.44.10\">ψ 44:10</a> + 2 vezes; com sufixo <span dir=\"rtl\">זְנַחְתָּ֑נִי</span> <a data-ref=\"Psalms 43:2\" href=\"/Psalms.43.2\">ψ 43:2</a>; <span dir=\"rtl\">וְנַחְתָּנוּ</span> <a data-ref=\"Psalms 60:3\" href=\"/Psalms.60.3\">ψ 60:3</a>, <a data-ref=\"Psalms 60:12\" href=\"/Psalms.60.12\">12</a>; <a data-ref=\"Psalms 108:12\" href=\"/Psalms.108.12\">108:12</a>; <span dir=\"rtl\">זְנַחְתִּים</span> <a data-ref=\"Zechariah 10:6\" href=\"/Zechariah.10.6\">Zc 10:6</a>; imperfeito <span dir=\"rtl\">יִזְנַח</span> <a data-ref=\"Psalms 77:8\" href=\"/Psalms.77.8\">ψ 77:8</a> <a data-ref=\"Lamentations 3:31\" href=\"/Lamentations.3.31\">La 3:31</a>; <span dir=\"rtl\">תִּזְנַח</span> <a data-ref=\"Psalms 44:24\" href=\"/Psalms.44.24\">ψ 44:24</a> + 2 vezes;—<em>rejeitar</em>, Israel rejeita o bem <a data-ref=\"Hosea 8:3\" href=\"/Hosea.8.3\">Ho 8:3</a>; o bezerro de Samaria rejeita-a <a data-ref=\"Hosea 8:5\" href=\"/Hosea.8.5\">Ho 8:5</a> (outros fazem de <span dir=\"rtl\">י׳</span> o sujeito; We<sup>Kl. Proph.</sup> lê <span dir=\"rtl\">אזנח</span> <em>eu rejeito</em>), em outros lugares Deus rejeita o povo <a data-ref=\"Psalms 43:2\" href=\"/Psalms.43.2\">ψ 43:2</a>; <a data-ref=\"Psalms 60:3\" href=\"/Psalms.60.3\">60:3</a>; <a data-ref=\"Psalms 77:8\" href=\"/Psalms.77.8\">77:8</a>; <a data-ref=\"Psalms 88:15\" href=\"/Psalms.88.15\">88:15</a> <a data-ref=\"Zechariah 10:6\" href=\"/Zechariah.10.6\">Zc 10:6</a>; <span dir=\"rtl\">לָנֶצַח</span> <a data-ref=\"Psalms 44:24\" href=\"/Psalms.44.24\">ψ 44:24</a>; <a data-ref=\"Psalms 74:1\" href=\"/Psalms.74.1\">74:1</a>; <span dir=\"rtl\">לעולם</span> <a data-ref=\"Lamentations 3:31\" href=\"/Lamentations.3.31\">La 3:31</a>; <span dir=\"rtl\">ז׳ ולא תצא בצבאתינו</span> <a data-ref=\"Psalms 44:10\" href=\"/Psalms.44.10\">ψ 44:10</a>; <a data-ref=\"Psalms 60:12\" href=\"/Psalms.60.12\">60:12</a>; <a data-ref=\"Psalms 108:12\" href=\"/Psalms.108.12\">108:12</a>; <span dir=\"rtl\">נַפְשִׁי מִשָּׁלוֹם</span> <a data-ref=\"Lamentations 3:17\" href=\"/Lamentations.3.17\">La 3:17</a>; rei <a data-ref=\"Psalms 89:39\" href=\"/Psalms.89.39\">ψ 89:39</a>; altar <a data-ref=\"Lamentations 2:7\" href=\"/Lamentations.2.7\">La 2:7</a>.<br><strong>Hifil.</strong>  Perfeito <span dir=\"rtl\">הִזְנִיחַ</span> <a data-ref=\"II Chronicles 29:19\" href=\"/II_Chronicles.29.19\">2 Ch 29:19</a>; com sufixo <span dir=\"rtl\">הִזְנִיחָם</span> <a data-ref=\"II Chronicles 11:14\" href=\"/II_Chronicles.11.14\">2 Ch 11:14</a>; 3.ª pessoa plural <span dir=\"rtl\">הֶאֶזְנִיחוּ</span> <a data-ref=\"Isaiah 19:6\" href=\"/Isaiah.19.6\">Is 19:6</a>, v. <a ,=\"\" data-ref=\"BDB, זָנַח²\" dir=\"rtl\" href=\"/BDB,_זָנַח²\">II. זנח</a>; imperfeito <span dir=\"rtl\">יַזְנִיחֲךָ</span> <a data-ref=\"I Chronicles 28:9\" href=\"/I_Chronicles.28.9\">1 Ch 28:9</a>;—(tardio) <em>rejeitar</em> (= <strong>Qal</strong> anterior), Jeroboão <em>rejeita</em> os levitas <span dir=\"rtl\">מכהן לי׳</span> <a data-ref=\"II Chronicles 11:14\" href=\"/II_Chronicles.11.14\">2 Ch 11:14</a>; Acaz os vasos sagrados <a data-ref=\"II Chronicles 29:19\" href=\"/II_Chronicles.29.19\">2 Ch 29:19</a>; <span dir=\"rtl\">י׳</span> rejeita Salomão <a data-ref=\"I Chronicles 28:9\" href=\"/I_Chronicles.28.9\">1 Ch 28:9</a>.",
+      "html": "† I. <big><big><span dir=\"rtl\">זָנַח</span></big></big>  <strong>verbo: rejeitar, repudiar (</strong>árabe <span dir=\"rtl\">زَنَحَ</span> <em>repeliu</em>; assírio <em>zinû</em>, <em>irar-se</em>, sem relação<strong>)</strong>—<br><strong>Qal</strong>  Perfeito <span dir=\"rtl\">ז׳</span> <a data-ref=\"Hosea 8:3\" href=\"/Hosea.8.3\">Ho 8:3</a>, <a data-ref=\"Hosea 8:5\" href=\"/Hosea.8.5\">5</a> <a data-ref=\"Lamentations 2:7\" href=\"/Lamentations.2.7\">La 2:7</a>; <span dir=\"rtl\">זָנַחְתָּ</span> <a data-ref=\"Psalms 44:10\" href=\"/Psalms.44.10\">ψ 44:10</a> + 2 vezes; com sufixo <span dir=\"rtl\">זְנַחְתָּ֑נִי</span> <a data-ref=\"Psalms 43:2\" href=\"/Psalms.43.2\">ψ 43:2</a>; <span dir=\"rtl\">וְנַחְתָּנוּ</span> <a data-ref=\"Psalms 60:3\" href=\"/Psalms.60.3\">ψ 60:3</a>, <a data-ref=\"Psalms 60:12\" href=\"/Psalms.60.12\">12</a>; <a data-ref=\"Psalms 108:12\" href=\"/Psalms.108.12\">108:12</a>; <span dir=\"rtl\">זְנַחְתִּים</span> <a data-ref=\"Zechariah 10:6\" href=\"/Zechariah.10.6\">Zc 10:6</a>; imperfeito <span dir=\"rtl\">יִזְנַח</span> <a data-ref=\"Psalms 77:8\" href=\"/Psalms.77.8\">ψ 77:8</a> <a data-ref=\"Lamentations 3:31\" href=\"/Lamentations.3.31\">La 3:31</a>; <span dir=\"rtl\">תִּזְנַח</span> <a data-ref=\"Psalms 44:24\" href=\"/Psalms.44.24\">ψ 44:24</a> + 2 vezes;—<em>rejeitar</em>, Israel rejeita o bem <a data-ref=\"Hosea 8:3\" href=\"/Hosea.8.3\">Ho 8:3</a>; o bezerro de Samaria rejeita-a <a data-ref=\"Hosea 8:5\" href=\"/Hosea.8.5\">Ho 8:5</a> (outros fazem de <span dir=\"rtl\">י׳</span> o sujeito; We<sup>Kl. Proph.</sup> lê <span dir=\"rtl\">אזנח</span> <em>eu rejeito</em>), em outros lugares Deus rejeita o povo <a data-ref=\"Psalms 43:2\" href=\"/Psalms.43.2\">ψ 43:2</a>; <a data-ref=\"Psalms 60:3\" href=\"/Psalms.60.3\">60:3</a>; <a data-ref=\"Psalms 77:8\" href=\"/Psalms.77.8\">77:8</a>; <a data-ref=\"Psalms 88:15\" href=\"/Psalms.88.15\">88:15</a> <a data-ref=\"Zechariah 10:6\" href=\"/Zechariah.10.6\">Zc 10:6</a>; <span dir=\"rtl\">לָנֶצַח</span> <a data-ref=\"Psalms 44:24\" href=\"/Psalms.44.24\">ψ 44:24</a>; <a data-ref=\"Psalms 74:1\" href=\"/Psalms.74.1\">74:1</a>; <span dir=\"rtl\">לעולם</span> <a data-ref=\"Lamentations 3:31\" href=\"/Lamentations.3.31\">La 3:31</a>; <span dir=\"rtl\">ז׳ ולא תצא בצבאתינו</span> <a data-ref=\"Psalms 44:10\" href=\"/Psalms.44.10\">ψ 44:10</a>; <a data-ref=\"Psalms 60:12\" href=\"/Psalms.60.12\">60:12</a>; <a data-ref=\"Psalms 108:12\" href=\"/Psalms.108.12\">108:12</a>; <span dir=\"rtl\">נַפְשִׁי מִשָּׁלוֹם</span> <a data-ref=\"Lamentations 3:17\" href=\"/Lamentations.3.17\">La 3:17</a>; rei <a data-ref=\"Psalms 89:39\" href=\"/Psalms.89.39\">ψ 89:39</a>; altar <a data-ref=\"Lamentations 2:7\" href=\"/Lamentations.2.7\">La 2:7</a>.<br><strong>Hifil.</strong>  Perfeito <span dir=\"rtl\">הִזְנִיחַ</span> <a data-ref=\"II Chronicles 29:19\" href=\"/II_Chronicles.29.19\">2 Ch 29:19</a>; com sufixo <span dir=\"rtl\">הִזְנִיחָם</span> <a data-ref=\"II Chronicles 11:14\" href=\"/II_Chronicles.11.14\">2 Ch 11:14</a>; 3.ª pessoa plural <span dir=\"rtl\">הֶאֶזְנִיחוּ</span> <a data-ref=\"Isaiah 19:6\" href=\"/Isaiah.19.6\">Is 19:6</a>, ver <a ,=\"\" data-ref=\"BDB, זָנַח²\" dir=\"rtl\" href=\"/BDB,_זָנַח²\">II. זנח</a>; imperfeito <span dir=\"rtl\">יַזְנִיחֲךָ</span> <a data-ref=\"I Chronicles 28:9\" href=\"/I_Chronicles.28.9\">1 Ch 28:9</a>;—(tardio) <em>rejeitar</em> (= <strong>Qal</strong> anterior), Jeroboão <em>rejeita</em> os levitas <span dir=\"rtl\">מכהן לי׳</span> <a data-ref=\"II Chronicles 11:14\" href=\"/II_Chronicles.11.14\">2 Ch 11:14</a>; Acaz os vasos sagrados <a data-ref=\"II Chronicles 29:19\" href=\"/II_Chronicles.29.19\">2 Ch 29:19</a>; <span dir=\"rtl\">י׳</span> rejeita Salomão <a data-ref=\"I Chronicles 28:9\" href=\"/I_Chronicles.28.9\">1 Ch 28:9</a>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1511,7 +1511,7 @@ window.ScripturaBDBHpt.batch027={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02677-02700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2695,
