@@ -22,7 +22,7 @@
       })();
     });
   }
-  /* Abre a linha do verbete exato; sem ela, a lista de resultados do lema continua visível. */
+  /* Abre a linha do verbete exato e devolve true; sem ela, a lista de resultados do lema continua visível. */
   async function openExact(raw,aramaic,current){
     const id=await targetId(raw,aramaic);
     if(!id||!current())return;
@@ -33,25 +33,20 @@
       await waitFor(()=>row()||(body.querySelector(".search-row")
         &&(page===1||pages?.querySelector('[aria-current="page"]')?.dataset.page===String(page))),current);
       if(!current())return;
-      if(row()){row().click();return;}
+      if(row()){row().click();return true;}
       const next=pages?.hidden?null:pages?.querySelector('button[data-page="'+(page+1)+'"]:not([disabled])');
       if(!next)return;
       next.click();
     }
   }
-  document.addEventListener("click",function(event){
-    const target=event.target instanceof Element
-      ? event.target.closest(".bdbh-pt-section a.bdbh-pt-xref[data-bdbh-lemma]")
-      : null;
-    if(!target) return;
-    event.preventDefault();
-    const raw=target.dataset.bdbhLemma||"";
+  /* Pesquisa o lema no BDB e abre o verbete exato. Também usada pelo painel da tela dividida. */
+  async function openReference(raw,aramaic){
     const lemma=raw.replace(/[¹²³⁴⁵⁶⁷⁸⁹⁰]/gu,"").trim();
     const input=document.getElementById("search-input");
     const source=document.getElementById("source-filter");
     if(!lemma||!input||!source||!window.ScripturaRunSearch) return;
-    const dictionary=target.dataset.bdbhDictionary==="aramaico"?"aramaico":"hebraico";
-    const sourceId=dictionary==="aramaico"?"BDBA":"BDB";
+    const dictionary=aramaic?"aramaico":"hebraico";
+    const sourceId=aramaic?"BDBA":"BDB";
     if(window.ScripturaGetActiveDictionary?.()!==dictionary){
       document.querySelector('[data-dictionary-target="'+dictionary+'"]')?.click();
     }
@@ -64,7 +59,16 @@
     document.getElementById("search-table-wrapper")?.scrollIntoView({block:"start",behavior:"smooth"});
     const ticket=++request;
     const current=()=>ticket===request&&input.value===lemma;
-    openExact(raw,dictionary==="aramaico",current)
+    return openExact(raw,aramaic,current);
+  }
+  window.ScripturaOpenBdbEntry=openReference;
+  document.addEventListener("click",function(event){
+    const target=event.target instanceof Element
+      ? event.target.closest(".bdbh-pt-section a.bdbh-pt-xref[data-bdbh-lemma]")
+      : null;
+    if(!target) return;
+    event.preventDefault();
+    openReference(target.dataset.bdbhLemma||"",target.dataset.bdbhDictionary==="aramaico")
       .catch(error=>console.error("BDB-H/PT: remissão não aberta",error));
   });
 })();
