@@ -467,7 +467,9 @@ window.ScripturaBDBHpt.batch044={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04321-04340.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04321-04340.md",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Conferir a forma siríaca em “ܕ ? like as”."
     },
     {
       "ordinal": 4334,

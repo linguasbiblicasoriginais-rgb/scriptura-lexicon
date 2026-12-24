@@ -1398,7 +1398,9 @@ window.ScripturaBDBHpt.batch026={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02588-02600.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02588-02600.md",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "“Syriac” seguido de letras samaritanas: conferir a língua e a forma."
     },
     {
       "ordinal": 2594,

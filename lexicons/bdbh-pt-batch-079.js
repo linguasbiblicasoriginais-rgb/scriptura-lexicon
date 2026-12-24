@@ -1007,7 +1007,9 @@ window.ScripturaBDBHpt.batch079={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07881-07900-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07881-07900-admissao.json",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Falta uma forma em “denom., or )”."
     },
     {
       "ordinal": 7885,
