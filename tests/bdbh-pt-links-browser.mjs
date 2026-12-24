@@ -1,4 +1,5 @@
-/* Playwright: abre artigos do BDB em português e segue links bíblicos corrigidos até o versículo do UXLC. */
+/* Playwright: abre artigos do BDB em português e segue links bíblicos corrigidos até o versículo do UXLC,
+   no painel direito da tela dividida. */
 import assert from "node:assert/strict";
 import {createRequire} from "node:module";
 const {chromium}=createRequire(import.meta.url)("playwright");
@@ -31,10 +32,11 @@ try{
     }
     assert.ok(found,lemma+": link "+target+" não encontrado");
     await link.click();
-    await page.locator("#scripture-text .scripture-verse-line").first().waitFor({timeout:20000});
-    assert.equal(new URL(page.url()).hash,"#escrituras/UXLC/"+target);
+    const pane=page.frameLocator("#split-pane iframe");
+    await pane.locator("#scripture-text .scripture-verse-line").first().waitFor({timeout:20000});
+    assert.equal(await pane.locator("body").evaluate(()=>location.hash),"#escrituras/UXLC/"+target);
     const [,,verse]=target.split(".");
-    const text=await page.locator("#scripture-text .scripture-verse-line").nth(Number(verse)-1).innerText();
+    const text=await pane.locator("#scripture-text .scripture-verse-line").nth(Number(verse)-1).innerText();
     assert.ok(text.replace(/[^\u05d0-\u05ea]/g,"").includes(word),target+": "+text);
     assert.deepEqual(errors,[]);
     console.log("OK",lemma,visible,"→",target);
