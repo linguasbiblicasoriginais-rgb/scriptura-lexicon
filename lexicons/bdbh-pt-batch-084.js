@@ -803,7 +803,7 @@ window.ScripturaBDBHpt.batch084={
       "ordinal": 8370,
       "headword": "צִיחָא",
       "ref": "BDB, צִיחָא",
-      "html": "† <big><span dir=\"rtl\">צִיחָא</span></big>  <strong>n.pr.m.</strong> um supervisor dos netineus <a data-ref=\"Nehemiah 11:21\" href=\"/Nehemiah.11.21\">Ne 11:21</a>, que são chamados <span dir=\"rtl\">בְּנֵי צִיחָא</span> <a data-ref=\"Ezra 2:43\" href=\"/Ezra.2.43\">Ezr 2:43</a> = <span dir=\"rtl\">בְּנֵי צִחָא</span> <a data-ref=\"Nehemiah 7:45\" data-bdbh-verified-ref=\"Nehemiah 7:46\" href=\"/Nehemiah.7.45\">Ne 7:46</a>; Σηα, Σιααυ, Σιαλ, Σουλαι, etc.",
+      "html": "† <big><span dir=\"rtl\">צִיחָא</span></big>  <strong>n.pr.m.</strong> um supervisor dos netineus <a data-ref=\"Nehemiah 11:21\" href=\"/Nehemiah.11.21\">Ne 11:21</a>, que são chamados <span dir=\"rtl\">בְּנֵי צִיחָא</span> <a data-ref=\"Ezra 2:43\" href=\"/Ezra.2.43\">Ezr 2:43</a> = <span dir=\"rtl\">בְּנֵי צִחָא</span> <a data-ref=\"Nehemiah 7:45\" href=\"/Nehemiah.7.45\">Ne 7:46</a>; Σηα, Σιααυ, Σιαλ, Σουλαι, etc.",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1252,7 +1252,7 @@ function overlayBdbhPt084(mod,translations){
     if(sourceStart<0||sourceEnd<0||card.indexOf('<section class="entry-section" lang="en">',sourceStart+1)>=0)throw Error("BDB-H/PT: seção inglesa ambígua "+item.ordinal);
     const english=card.slice(sourceStart,sourceEnd+10);
     const status=item.collation_status==="COLACIONADO"?"COLACIONADO":"REVISAO";
-    const label=status==="COLACIONADO"?"Tradução portuguesa — colacionada (auditoria pendente)":"Tradução portuguesa — revisão editorial pendente";
+    const label=window.ScripturaBDBHptFormat.statusLabel(item);
     let portuguese=window.ScripturaBDBHptFormat.format(item.html,item);
     const section='<section class="entry-section bdbh-pt-section" lang="pt-BR" data-bdbh-ui="2026-11-15" data-bdbh-pt-state="'+status+'">'
       +'<div class="section-title">'+label+'</div><div class="entry-text">'+portuguese+'</div></section>';

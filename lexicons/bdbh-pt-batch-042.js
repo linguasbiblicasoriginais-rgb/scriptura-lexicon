@@ -954,7 +954,7 @@ window.ScripturaBDBHpt.batch042={
       "headword": "יוֹרָה²",
       "ref": "BDB, יוֹרָה²",
       "preview": "יוֹרָה²: família da restauração.",
-      "html": "† <big><span dir=\"rtl\">יוֹרָה</span></big>  <strong>nome próprio m.</strong> <span dir=\"rtl\">בְּנֵי י׳</span> uma das famílias da restauração <a data-ref=\"Ezra 2:18\" href=\"/Ezra.2.18\">Ezr 2:18</a> (𝔊 Ουρα, Ιωρα) = <span dir=\"rtl\">חָרִיף</span> <a data-ref=\"Nehemiah 7:23\" data-bdbh-verified-ref=\"Nehemiah 7:24\" href=\"/Nehemiah.7.23\">Ne 7:24</a> (𝔊 Αρειφ).",
+      "html": "† <big><span dir=\"rtl\">יוֹרָה</span></big>  <strong>nome próprio m.</strong> <span dir=\"rtl\">בְּנֵי י׳</span> uma das famílias da restauração <a data-ref=\"Ezra 2:18\" href=\"/Ezra.2.18\">Ezr 2:18</a> (𝔊 Ουρα, Ιωρα) = <span dir=\"rtl\">חָרִיף</span> <a data-ref=\"Nehemiah 7:23\" href=\"/Nehemiah.7.23\">Ne 7:24</a> (𝔊 Αρειφ).",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1446,7 +1446,7 @@ function overlayBdbhPt042(mod,translations){
     if(sourceStart<0||sourceEnd<0||card.indexOf('<section class="entry-section" lang="en">',sourceStart+1)>=0)throw Error("BDB-H/PT: seção inglesa ambígua "+item.ordinal);
     const english=card.slice(sourceStart,sourceEnd+10);
     const status=item.collation_status==="COLACIONADO"?"COLACIONADO":"REVISAO";
-    const label=status==="COLACIONADO"?"Tradução portuguesa — colacionada (auditoria pendente)":"Tradução portuguesa — revisão editorial pendente";
+    const label=window.ScripturaBDBHptFormat.statusLabel(item);
     let portuguese=window.ScripturaBDBHptFormat.format(item.html,item);
     const section='<section class="entry-section bdbh-pt-section" lang="pt-BR" data-bdbh-ui="2026-11-15" data-bdbh-pt-state="'+status+'">'
       +'<div class="section-title">'+label+'</div><div class="entry-text">'+portuguese+'</div></section>';

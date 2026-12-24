@@ -54,7 +54,7 @@ window.ScripturaBDBHpt.batch038={
       "headword": "טַלְמֹן",
       "ref": "BDB, טַלְמֹן",
       "preview": "טַלְמֹן: nome próprio masculino, nome de porteiros.",
-      "html": "† <big><span dir=\"rtl\">טַלְמֹן</span></big> uma vez <span dir=\"rtl\">טַלְמוֹן</span> <strong>nome próprio masculino</strong>, nome de porteiros.<br><strong>1.</strong> <a data-ref=\"I Chronicles 9:17\" href=\"/I_Chronicles.9.17\">1 Ch 9:17</a> <a data-ref=\"Ezra 2:42\" href=\"/Ezra.2.42\">Ezr 2:42</a> = <a data-ref=\"Nehemiah 7:44\" href=\"/Nehemiah.7.44\" data-bdbh-verified-ref=\"Nehemiah 7:45\">Ne 7:45</a>.<br><strong>2.</strong> <a data-ref=\"Nehemiah 11:19\" href=\"/Nehemiah.11.19\">Ne 11:19</a>; <a data-ref=\"Nehemiah 12:25\" href=\"/Nehemiah.12.25\">12:25</a> <span dir=\"rtl\">(טַלְמוֹן)</span>.",
+      "html": "† <big><span dir=\"rtl\">טַלְמֹן</span></big> uma vez <span dir=\"rtl\">טַלְמוֹן</span> <strong>nome próprio masculino</strong>, nome de porteiros.<br><strong>1.</strong> <a data-ref=\"I Chronicles 9:17\" href=\"/I_Chronicles.9.17\">1 Ch 9:17</a> <a data-ref=\"Ezra 2:42\" href=\"/Ezra.2.42\">Ezr 2:42</a> = <a data-ref=\"Nehemiah 7:44\" href=\"/Nehemiah.7.44\">Ne 7:45</a>.<br><strong>2.</strong> <a data-ref=\"Nehemiah 11:19\" href=\"/Nehemiah.11.19\">Ne 11:19</a>; <a data-ref=\"Nehemiah 12:25\" href=\"/Nehemiah.12.25\">12:25</a> <span dir=\"rtl\">(טַלְמוֹן)</span>.",
       "source_blob_sha": "1d45f964b01eee8cde64b55cd287219d53e53a56",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1521,7 +1521,7 @@ function overlayBdbhPt038(mod,translations){
     if(sourceStart<0||sourceEnd<0||card.indexOf('<section class="entry-section" lang="en">',sourceStart+1)>=0)throw Error("BDB-H/PT: seção inglesa ambígua "+item.ordinal);
     const english=card.slice(sourceStart,sourceEnd+10);
     const status=item.collation_status==="COLACIONADO"?"COLACIONADO":"REVISAO";
-    const label=status==="COLACIONADO"?"Tradução portuguesa — colacionada (auditoria pendente)":"Tradução portuguesa — revisão editorial pendente";
+    const label=window.ScripturaBDBHptFormat.statusLabel(item);
     let portuguese=window.ScripturaBDBHptFormat.format(item.html,item);
     const section='<section class="entry-section bdbh-pt-section" lang="pt-BR" data-bdbh-ui="2026-11-15" data-bdbh-pt-state="'+status+'">'
       +'<div class="section-title">'+label+'</div><div class="entry-text">'+portuguese+'</div></section>';

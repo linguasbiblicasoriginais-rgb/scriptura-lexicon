@@ -924,7 +924,7 @@ window.ScripturaBDBHpt.batch053={
       "headword": "מְחִידָא",
       "ref": "BDB, מְחִידָא",
       "preview": "מְחִידָא: chefe de família de exilados retornados.",
-      "html": "† <big><span dir=\"rtl\">מְחִידָא</span></big>  <strong>n.pr.m.</strong> chefe de uma família de exilados que retornaram <a data-ref=\"Ezra 2:52\" href=\"/Ezra.2.52\">Ezr 2:52</a> (𝔊 Μαουδα, 𝔊L Μεειδα) = <a data-ref=\"Nehemiah 7:53\" data-bdbh-verified-ref=\"Nehemiah 7:54\" href=\"/Nehemiah.7.53\">Ne 7:54</a> (𝔊 Μεειδα).",
+      "html": "† <big><span dir=\"rtl\">מְחִידָא</span></big>  <strong>n.pr.m.</strong> chefe de uma família de exilados que retornaram <a data-ref=\"Ezra 2:52\" href=\"/Ezra.2.52\">Ezr 2:52</a> (𝔊 Μαουδα, 𝔊L Μεειδα) = <a data-ref=\"Nehemiah 7:53\" href=\"/Nehemiah.7.53\">Ne 7:54</a> (𝔊 Μεειδα).",
       "source_blob_sha": "c878444117c892dc660aa5889dd3db9d7f926f2d",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1476,7 +1476,7 @@ function overlayBdbhPt053(mod,translations){
     if(sourceStart<0||sourceEnd<0||card.indexOf('<section class="entry-section" lang="en">',sourceStart+1)>=0)throw Error("BDB-H/PT: seção inglesa ambígua "+item.ordinal);
     const english=card.slice(sourceStart,sourceEnd+10);
     const status=item.collation_status==="COLACIONADO"?"COLACIONADO":"REVISAO";
-    const label=status==="COLACIONADO"?"Tradução portuguesa — colacionada (auditoria pendente)":"Tradução portuguesa — revisão editorial pendente";
+    const label=window.ScripturaBDBHptFormat.statusLabel(item);
     let portuguese=window.ScripturaBDBHptFormat.format(item.html,item);
     const section='<section class="entry-section bdbh-pt-section" lang="pt-BR" data-bdbh-ui="2026-11-15" data-bdbh-pt-state="'+status+'">'
       +'<div class="section-title">'+label+'</div><div class="entry-text">'+portuguese+'</div></section>';

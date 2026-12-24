@@ -1523,19 +1523,8 @@ function overlayBdbhPt003(mod,translations){
     if(sourceStart<0||sourceEnd<0||card.indexOf('<section class="entry-section" lang="en">',sourceStart+1)>=0)throw Error("BDB-H/PT: seção inglesa ambígua "+item.ordinal);
     const english=card.slice(sourceStart,sourceEnd+10);
     const status=item.collation_status==="COLACIONADO"?"COLACIONADO":"REVISAO";
-    const label=status==="COLACIONADO"?"Tradução portuguesa — colacionada (auditoria pendente)":"Tradução portuguesa — revisão editorial pendente";
+    const label=window.ScripturaBDBHptFormat.statusLabel(item);
     let portuguese=window.ScripturaBDBHptFormat.format(item.html,item);
-    if(item.ordinal===201){
-      const point=portuguese.indexOf('data-ref="Deuteronomy 5:17"');
-      const opening=portuguese.lastIndexOf("<a ",point),ending=portuguese.indexOf("</a>",point)+4;
-      if(point<0||opening<0||ending<4)throw Error("BDB-H/PT: Dt 5:18 documental ausente");
-      const old=portuguese.slice(opening,ending);
-      if(!old.includes('href="#escrituras/UXLC/DEU.5.17"'))throw Error("BDB-H/PT: Dt 5 alvo não rastreável");
-      const fixed=old.replaceAll("Dt 5.17","Dt 5.18")
-        .replace('data-tooltip-text="','data-tooltip-text="Divergência documental: a fonte mostra Dt 5:18, mas o metadado data-ref é Deuteronomy 5:17; o destino preserva o versículo 17 até colação física. ')
-        .replace('aria-label="Deuteronômio, capítulo 5, versículo 17"','aria-label="Deuteronômio, capítulo 5, versículo 18 na fonte; o endereço digital aponta para o versículo 17, pendente de colação física"');
-      portuguese=portuguese.replace(old,fixed);
-    }
     const section='<section class="entry-section bdbh-pt-section" lang="pt-BR" data-bdbh-ui="2026-11-15" data-bdbh-pt-state="'+status+'">'
       +'<div class="section-title">'+label+'</div><div class="entry-text">'+portuguese+'</div></section>';
     const clean=card.replace(english,section);

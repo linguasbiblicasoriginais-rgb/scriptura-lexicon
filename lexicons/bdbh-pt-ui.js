@@ -37,48 +37,54 @@
      .replace(/</g,"&lt;").replace(/>/g,"&gt;");
   const hebrewTip="Forma hebraica citada pelo BDB-H; examine a acepção e o contexto para determinar seu sentido.";
   const syriacTip="Forma siríaca preservada da fonte comparativa do BDB-H; consulte o contexto da discussão etimológica.";
-  function transformAnchors(html){
-    return html.replace(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi,function(original,attrs,label){
+  const destinations=window.ScripturaBDBHptDestinos;
+  if(!destinations)throw Error("BDB-H/PT: tabela de destinos (bdbh-pt-destinos.js) deve preceder o formatador");
+  const uxlcNumbering=" Numeração do BDB; no UXLC do Scriptura Lexicon o versículo é ";
+  const bibleRef=/^(.+?) (\d+)(?::(\d+))?$/;
+  const plainText=s=>String(s).replace(/<[^>]*>/g,"").trim();
+  const note=(kind,visible,text)=>'<span class="bdbh-pt-note tooltip-trigger" tabindex="0" data-bdbh-destino="'+kind+'"'
+    +' data-tooltip-type="abbr" data-tooltip-label="'+encode(visible)+'" data-tooltip-text="'+encode(text)+'">'+encode(visible)+'</span>';
+  /* Indicações "f", "ff", "s.", "ss.", "a"–"d" que acompanham o número no rótulo. */
+  function verseSuffix(label,next){
+    const m=/\d\s*(?:([a-d])|(ff|ss|e seguintes)\.?|(f|s|e seguinte)\.?)$/i.exec(label);
+    if(!m)return {text:"",spoken:""};
+    if(m[1])return {text:m[1],spoken:" (parte "+m[1]+")"};
+    const dot=next==="."?"":".";
+    return m[2]?{text:" ss"+dot,spoken:" e seguintes"}:{text:" s"+dot,spoken:" e seguinte"};
+  }
+  function lexicalLink(ref,label,originalLabel,sourceRef,sourceHref){
+    const aramaic=ref.startsWith("BDB Aramaic, "),lemma=ref.slice(aramaic?13:5);
+    const tip=aramaic
+      ?"Remissão documental ao verbete BDB-A "+lemma+". Ativar para pesquisar a entrada no dicionário aramaico."
+      :"Remissão ao verbete BDB-H "+lemma+". Ativar para pesquisar a entrada no próprio Scriptura Lexicon.";
+    return '<a class="reference-link bdbh-pt-link bdbh-pt-xref tooltip-trigger" href="#'+(aramaic?"aramaico":"hebraico")+'"'
+      +' data-ref="'+encode(sourceRef)+'" data-bdbh-lemma="'+encode(lemma)+'"'+(aramaic?' data-bdbh-dictionary="aramaico"':'')
+      +(ref===sourceRef?'':' data-bdbh-destino="lexico"')
+      +' data-bdbh-source-href="'+encode(sourceHref)+'"'
+      +' data-tooltip-type="hebrew" data-tooltip-label="'+encode(originalLabel)+'"'
+      +' data-meanings="'+encode(tip)+'" lang="'+(aramaic?"arc":"he")+'" dir="rtl">'+label+'</a>';
+  }
+  function transformAnchors(html,ordinal){
+    const table=destinations[ordinal]||[],seen=new Map();
+    return html.replace(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi,function(original,attrs,label,offset){
       const refMatch=attrs.match(/\bdata-ref="([^"]*)"/),urlMatch=attrs.match(/\bhref="([^"]*)"/);
       if(!refMatch||!urlMatch) return original;
-      const sourceRef=refMatch[1],cert=attrs.match(/\bdata-bdbh-verified-ref="([^"]+)"/);
-      const certifiedCorrections=Object.freeze({
-        "Nehemiah 7:20":"Nehemiah 7:21",
-        "Nehemiah 7:44":"Nehemiah 7:45",
-        "Job 30:19":"Job 38:19",
-        "Job 30:24":"Job 38:24",
-        "Nehemiah 7:52":"Nehemiah 7:53",
-        "Deuteronomy 5:25":"Deuteronomy 5:31",
-        "Exodus 20:22":"Exodus 20:25",
-        "Nehemiah 7:41":"Nehemiah 7:42",
-        "Nehemiah 7:34":"Nehemiah 7:35",
-        "Nehemiah 7:23":"Nehemiah 7:24",
-        "Nehemiah 7:53":"Nehemiah 7:54",
-        "Nehemiah 7:45":"Nehemiah 7:46",
-        "Deuteronomy 5:17":"Deuteronomy 5:23",
-        "Nehemiah 7:21":"Nehemiah 7:22",
-        "Nehemiah 7:61":"Nehemiah 7:62"
-      });
-      if(cert&&certifiedCorrections[sourceRef]!==cert[1])throw Error("BDB-H/PT: emenda de destino não autorizada "+sourceRef+" → "+cert[1]);
-      const ref=cert?cert[1]:sourceRef,sourceHref=urlMatch[1],originalLabel=label.replace(/<[^>]*>/g,"").trim();
-      if(ref.startsWith("BDB, ")){
-        const lemma=ref.slice(5);
-        const lexicalTip="Remissão ao verbete BDB-H "+lemma+". Ativar para pesquisar a entrada no próprio Scriptura Lexicon.";
-        return '<a class="reference-link bdbh-pt-link bdbh-pt-xref tooltip-trigger" href="#hebraico"'
-          +' data-ref="'+encode(ref)+'" data-bdbh-lemma="'+encode(lemma)+'"'
-          +' data-bdbh-source-href="'+encode(sourceHref)+'"'
-          +' data-tooltip-type="hebrew" data-tooltip-label="'+encode(originalLabel)+'"'
-          +' data-meanings="'+encode(lexicalTip)+'" lang="he" dir="rtl">'
-          +label+'</a>';
+      const sourceRef=refMatch[1],sourceHref=urlMatch[1],originalLabel=plainText(label);
+      const nth=(seen.get(sourceRef)||0)+1;seen.set(sourceRef,nth);
+      const rule=table.find(row=>row[0]===sourceRef&&row[1]===nth);
+      const kind=rule?rule[4]:"",ref=rule?rule[3]:sourceRef;
+      const cert=attrs.match(/\bdata-bdbh-verified-ref="([^"]+)"/);
+      if(cert&&cert[1]!==ref)throw Error("BDB-H/PT: emenda de destino em desacordo com a tabela, artigo "+ordinal+": "+sourceRef+" → "+cert[1]);
+      if(kind==="falso-link")return label;
+      if(ref!==null&&/^BDB(?: Aramaic)?, /.test(ref))return lexicalLink(ref,label,originalLabel,sourceRef,sourceHref);
+      const external=/^Ben Sira (\d+)(?::(\d+)(?:-(\d+))?)?$/.exec(sourceRef);
+      if(external){
+        const visible="Eclo "+external[1]+(external[2]?"."+external[2]+(external[3]?"–"+external[3]:""):"")+verseSuffix(originalLabel,html[offset+original.length]).text;
+        return note("externo",visible,"Eclesiástico (Ben Sira), citado pelo BDB segundo o texto hebraico; obra externa à Bíblia Hebraica, sem destino no UXLC.");
       }
-      if(ref==="BDB Aramaic, בַּת"){
-        const lemma=ref.slice("BDB Aramaic, ".length);
-        const lexicalTip="Remissão documental ao verbete BDB-A "+lemma+". Ativar para pesquisar a entrada no dicionário aramaico.";
-        return '<a class="reference-link bdbh-pt-link bdbh-pt-xref tooltip-trigger" href="#aramaico"'
-          +' data-ref="'+encode(ref)+'" data-bdbh-lemma="'+encode(lemma)+'" data-bdbh-dictionary="aramaico"'
-          +' data-bdbh-source-href="'+encode(sourceHref)+'"'
-          +' data-tooltip-type="hebrew" data-tooltip-label="'+encode(originalLabel)+'"'
-          +' data-meanings="'+encode(lexicalTip)+'" lang="arc" dir="rtl">'+label+'</a>';
+      if(kind==="ausente-uxlc"){
+        const m=bibleRef.exec(sourceRef),v=/(\d+)\D*$/.exec(rule[2]);
+        return note(kind,books.get(m[1]).abbr+" "+m[2]+"."+v[1],"Versículo citado pelo BDB segundo a edição de van der Hooght; não consta do texto do UXLC.");
       }
       const crossChapterVerseRange=/^(.+?) (\d+):(\d+)-(\d+):(\d+)$/.exec(ref);
       const chapterRange=/^(.+?) (\d+)-(\d+)$/.exec(ref);
@@ -93,12 +99,24 @@
         ||(verse!==null&&(!Number.isSafeInteger(verse)||verse<1))||(verseEnd!==null&&(!Number.isSafeInteger(verseEnd)||verseEnd<1||(crossChapterVerseRange?chapterEnd===chapter&&verseEnd<verse:verseEnd<verse)))){
         throw Error("BDB-H/PT: capítulo/versículo inválido: "+ref);
       }
-      const subdivision=verse===null?"":(originalLabel.match(/\d+([a-d]|ff?)$/i)?.[1]||"");
-      const readable=book.abbr+" "+chapter+(crossChapterVerseRange?"."+verse+"–"+chapterEnd+"."+verseEnd:chapterEnd!==null?"–"+chapterEnd:verse===null?"":"."+verse+subdivision+(verseEnd===null?"":"–"+verseEnd));
+      const suffix=verse===null||crossChapterVerseRange||verseEnd!==null?{text:"",spoken:""}:verseSuffix(originalLabel,html[offset+original.length]);
+      const certified=book.abbr+" "+chapter+(crossChapterVerseRange?"."+verse+"–"+chapterEnd+"."+verseEnd:chapterEnd!==null?"–"+chapterEnd:verse===null?"":"."+verse+suffix.text+(verseEnd===null?"":"–"+verseEnd));
+      let readable=certified,explanation="";
+      if(kind==="versificacao"){
+        /* Conserva o número impresso pelo BDB e declara o equivalente do UXLC. */
+        const printed=/(?:(\d+)\s*[:.]\s*)?(\d+)\D*$/.exec(rule[2]),source=bibleRef.exec(sourceRef);
+        readable=book.abbr+" "+(source[3]?(printed[1]||source[2])+"."+printed[2]+suffix.text:printed[2]);
+        if(readable!==certified)explanation=uxlcNumbering+chapter+"."+verse+".";
+      }else if(kind==="partida"){
+        const printed=/(\d+)\D*$/.exec(rule[2])[1];
+        readable=/[A-Zψ]/.test(rule[2])?book.abbr+" "+printed:printed;
+      }else if(kind==="emenda"||kind==="rotulo"||kind==="contexto"){
+        explanation=" Destino verificado pelo conteúdo; a fonte digital do BDB traz "+rule[2]+(kind==="emenda"?"":", ligado a "+sourceRef)+".";
+      }
       const full=book.full+(crossChapterVerseRange?", do capítulo "+chapter+", versículo "+verse+", ao capítulo "+chapterEnd+", versículo "+verseEnd
         :chapterEnd!==null?", capítulos "+chapter+" a "+chapterEnd
-        :", capítulo "+chapter+(verse===null?"":verseEnd!==null?", versículos "+verse+" a "+verseEnd:", versículo "+verse+(subdivision?(subdivision==="f"?" e seguinte":subdivision==="ff"?" e seguintes":" (parte "+subdivision+")"):"")));
-      const note=book.apocryphal
+        :", capítulo "+chapter+(verse===null?"":verseEnd!==null?", versículos "+verse+" a "+verseEnd:", versículo "+verse+suffix.spoken));
+      const open=book.apocryphal
         ? (book.id==="1MA"?". A passagem é aberta no leitor da Septuaginta, não na tradução de Kahana citada na fonte BDB.":". A passagem é aberta no texto grego da Septuaginta (Brenton) do Scriptura Lexicon.")
         : chapterEnd!==null
           ? ". Ativar para abrir o início do intervalo no leitor hebraico UXLC do Scriptura Lexicon."
@@ -107,12 +125,13 @@
       const target=prefix+book.id+"."+chapter+"."+(verse===null?1:verse);
       return '<a class="reference-link bdbh-pt-link bdbh-pt-bible-link tooltip-trigger"'
          +' href="'+target+'" data-ref="'+encode(sourceRef)+'"'
-         +(cert?' data-bdbh-verified-ref="'+encode(ref)+'"':'')
+         +(ref!==sourceRef?' data-bdbh-verified-ref="'+encode(ref)+'"':'')
+         +(kind?' data-bdbh-destino="'+kind+'"':'')
          +' data-bdbh-source-href="'+encode(sourceHref)+'"'
          +' data-bdbh-citation="'+encode(readable)+'"'
          +' aria-label="'+encode(full)+'"'
          +' data-tooltip-type="abbr" data-tooltip-label="'+encode(readable)+'"'
-         +' data-tooltip-text="'+encode(full+note)+'">'+encode(readable)+'</a>';
+         +' data-tooltip-text="'+encode(full+open+explanation)+'">'+encode(readable)+'</a>';
     });
   }
   function enrichScriptTokens(html){
@@ -159,9 +178,16 @@
   }
   function format(html,record){
     if(!record||record.translation_status!=="TRADUCAO_INTEGRAL")throw Error("BDB-H/PT: tradução não integral");
-    const converted=enrichScriptTokens(transformAnchors(String(html)));
+    const converted=enrichScriptTokens(transformAnchors(String(html),record.ordinal));
     if(/<a\b[^>]*\shref="\//.test(converted))throw Error("BDB-H/PT: rota importada não corrigida");
     return converted;
   }
-  window.ScripturaBDBHptFormat=Object.freeze({format,bookEntries});
+  /* Situação editorial exibida. Só auditoria feita por agente distinto do revisor é "independente". */
+  function statusLabel(record){
+    if(record.collation_status!=="COLACIONADO")return "Tradução portuguesa — revisão editorial pendente";
+    if(record.review_status==="AUDITORIA_INDEPENDENTE")return "Tradução portuguesa — revista, com auditoria independente";
+    if(record.review_status==="REVISAO_E_AUDITORIA_COMBINADAS")return "Tradução portuguesa — revisão e auditoria combinadas";
+    return "Tradução portuguesa — colacionada (auditoria pendente)";
+  }
+  window.ScripturaBDBHptFormat=Object.freeze({format,statusLabel,bookEntries});
 })();
