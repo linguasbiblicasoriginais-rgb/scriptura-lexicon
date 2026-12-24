@@ -1145,7 +1145,7 @@ window.ScripturaBDBHpt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00671-00676.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 672,
@@ -1275,7 +1275,7 @@ window.ScripturaBDBHpt.batch007={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00677-00681.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Conferir a grafia do lema na remissão final «אֲנָשִׁים v. ... (p. 35)».",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 680,
@@ -1323,7 +1323,7 @@ window.ScripturaBDBHpt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinal-00682.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 683,
@@ -1485,7 +1485,7 @@ window.ScripturaBDBHpt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00683-00692.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 693,
@@ -1533,7 +1533,7 @@ window.ScripturaBDBHpt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00693-00700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 696,
@@ -1565,7 +1565,7 @@ window.ScripturaBDBHpt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00693-00700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 698,
@@ -1581,7 +1581,7 @@ window.ScripturaBDBHpt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00693-00700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 699,
@@ -1613,7 +1613,7 @@ window.ScripturaBDBHpt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00693-00700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

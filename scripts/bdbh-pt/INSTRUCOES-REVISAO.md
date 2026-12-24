@@ -6,6 +6,7 @@ Você é o revisor filológico de um pacote de artigos do Brown–Driver–Brigg
 - `EN` é a fonte; `PT`, a tradução. `‹7 Gn 1:1›` no EN e `‹7›` no PT são o mesmo link; o site gera a citação visível ("Gn 1.1"). `¶` = quebra de linha; `<b>`, `<i>`, `^{}`, `_{}` = negrito, itálico, sobrescrito, subscrito.
 - `RESUMO`: texto curto da lista de busca.
 - `FORMAS`: palavras em escrita original que diferem entre EN e PT. Investigue cada uma.
+- `SINAL`: palavra suspeita na tradução (inglês residual, nota editorial intrusa, "acadiano" por *Assyrian*, que é "assírio"). Confira cada uma.
 - `REF n «rótulo» Livro c:v: texto`: o lema **não** foi achado mecanicamente nesse versículo (ou há correção `[tabela]`). Decida se a citação combina com o contexto. A maioria é legítima (variante, paralelo, sinônimo, contexto).
 
 ## O que conferir em cada artigo
@@ -21,6 +22,8 @@ Você é o revisor filológico de um pacote de artigos do Brown–Driver–Brigg
 Corrija **somente o que está errado**. Não troque sinônimos nem estilo de uma tradução correta: isso é proibido. Variação de abreviação ("subst. masc." / "substantivo masculino") não é erro. Defeito evidente da própria fonte inglesa (erro tipográfico, língua trocada, forma faltante) não é corrigido em silêncio: traduza o que a fonte diz e registre em `fonte`.
 
 **Abreviações mal desenvolvidas pela edição digital.** O livro impresso abrevia; a fonte digital às vezes expandiu errado. Casos conhecidos: "proposes" por *prop.* (= "propriamente", "em sentido próprio"; às vezes "proposta" ou "nome próprio"), "3 textual" por *3 t.* (= "3 vezes"), "v" (= "versículo") lido como "ver". Quando o contexto deixa o sentido certo inequívoco, a tradução deve trazer esse sentido, e o defeito vai em `fonte`. Sem certeza, registre `P`.
+
+**Casos frequentes.** "Is 2" e "Is 3" soltos costumam ser Is² e Is³ (partes de Isaías), logo falso-link. "v 12" é "versículo 12", não "veja-se". Citação partida em dois links (3:19 virou "3" e "19") aponta para o versículo completo. Em 1 Crônicas 12 e em vários salmos o UXLC tem um versículo a mais.
 
 **Resumo.** Se o `RESUMO` for genérico ("tradução integral; n remissões preservadas") ou estiver em inglês, proponha em `resumo` um texto curto (até 160 caracteres) com lema, classe e sentidos principais, tirados do próprio artigo.
 

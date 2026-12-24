@@ -1,0 +1,254 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A11",
+   "quando": "2026-12-24T15:39:54+00:00",
+   "resultado": {
+    "A": 17,
+    "C": 2,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 868,
+     "r": "A",
+     "nota": "cinco acepções, 222 links e destinos 14:15 e Dt 4:43 conferem",
+     "fonte": [
+      "1 S 14:5 por 14:15",
+      "Dt 4:33 por 4:43",
+      "Os 9 é número de inscrição, não citação"
+     ],
+     "fonte_sha": "52b8e222843b88ef",
+     "pt_antes": "31d5afb6dd22da56",
+     "pt_depois": "31d5afb6dd22da56",
+     "links": 222
+    },
+    {
+     "o": 870,
+     "r": "C",
+     "nota": "'perjurosa' não é forma portuguesa; troncos e citações conferem",
+     "edicoes": [
+      {
+       "de": "a adúltera perjurosa que as bebe",
+       "para": "a adúltera perjura que as bebe",
+       "por": "erro de português: o adjetivo é 'perjura' (perjured)"
+      }
+     ],
+     "fonte": [
+      "ישְׁבֶיהָ sem holem (Jz 5:23 יֹשְׁבֶיהָ)"
+     ],
+     "fonte_sha": "4a60922277e634d8",
+     "pt_antes": "417d78166984d8ae",
+     "pt_depois": "519324716987eb14",
+     "links": 46
+    },
+    {
+     "o": 874,
+     "r": "A",
+     "nota": "regências de ב (preço/presente) e ל (marido), Piel e Pual conferem",
+     "fonte_sha": "caa23519c09e7125",
+     "pt_antes": "0ba3a365b264d599",
+     "pt_depois": "0ba3a365b264d599",
+     "links": 15
+    },
+    {
+     "o": 883,
+     "r": "A",
+     "nota": "nota de gênero, etimologia rejeitada e leituras de Dt 33:2 conferem",
+     "fonte": [
+      "Lv 6:16 por 6:6",
+      "língua de እሳት não nomeada na fonte (etiópico)",
+      "[לַףִּ]דֹת com pe final no meio da palavra, por לַפִּ"
+     ],
+     "fonte_sha": "a3169f9fe4556cc7",
+     "pt_antes": "90a8d724d539369b",
+     "pt_depois": "90a8d724d539369b",
+     "links": 151
+    },
+    {
+     "o": 885,
+     "r": "C",
+     "nota": "sinal > da crítica a Wetzstein estava sem tradução",
+     "edicoes": [
+      {
+       "de": "<b>oferta feita pelo fogo (</b>> Wetzst em De^{Psalmen, 4.ª ed., 889} deriva da raiz II אנשׁ,",
+       "para": "<b>oferta feita pelo fogo (</b>menos provavelmente, Wetzst em De^{Psalmen, 4.ª ed., 889} deriva da raiz II אנשׁ,",
+       "por": "> crítico = menos provável; símbolo solto era ininteligível"
+      }
+     ],
+     "fonte": [
+      "אִשֶּׂה רֵיחַ com sin, por אִשֵּׁה (Lv 1:9)",
+      "n.m. 'Jos 13, 14' por Jos 13:14"
+     ],
+     "fonte_sha": "88fd96f217f4481b",
+     "pt_antes": "d143a9a952476b0d",
+     "pt_depois": "aab371f79aa8da31",
+     "links": 30
+    },
+    {
+     "o": 890,
+     "r": "A",
+     "nota": "remissão preservada; destino é o verbete do nome próprio",
+     "fonte": [
+      "remissão a שׁבל, provavelmente por שׁבע"
+     ],
+     "fonte_sha": "0e3ce3f104d2c9c4",
+     "pt_antes": "b70e93ac7d2e663a",
+     "pt_depois": "b70e93ac7d2e663a",
+     "links": 1
+    },
+    {
+     "o": 893,
+     "r": "A",
+     "nota": "glosas, crítica '>' e duas citações de Nm 21:15 conferem",
+     "fonte": [
+      "siríaco ܝܫܕ, forma duvidosa; esperava-se ܐܫܕ ao lado de אֲשַׁד"
+     ],
+     "impresso": "Conferir a forma siríaca ܝܫܕ depois de אֲשַׁד (seria ܐܫܕ?).",
+     "fonte_sha": "2a5a23834c15d58e",
+     "pt_antes": "5fe5587a5654586c",
+     "pt_depois": "5fe5587a5654586c",
+     "links": 2
+    },
+    {
+     "o": 900,
+     "r": "A",
+     "nota": "contagens de Reis, Crônicas e Jeremias e forma de Jr 27:1 conferem",
+     "fonte_sha": "c56d4d0bff6f330a",
+     "pt_antes": "ef83f59e95d696ce",
+     "pt_depois": "ef83f59e95d696ce",
+     "links": 6
+    },
+    {
+     "o": 903,
+     "r": "A",
+     "nota": "quatro acepções, glosas propostas e destino 2 Rs 19:35 conferem",
+     "fonte": [
+      "2 K 19:25 por 19:35"
+     ],
+     "fonte_sha": "70ad0448c72d4ea0",
+     "pt_antes": "0c14f39c95516332",
+     "pt_depois": "0c14f39c95516332",
+     "links": 87
+    },
+    {
+     "o": 906,
+     "r": "A",
+     "nota": "remissão a שׁחר correta",
+     "fonte_sha": "24d57d44663053e7",
+     "pt_antes": "bca2361e2146972a",
+     "pt_depois": "bca2361e2146972a",
+     "links": 1
+    },
+    {
+     "o": 907,
+     "r": "A",
+     "nota": "divindade de Hamate; citação e qualificador conferem",
+     "fonte_sha": "d80ea95f1fa75f74",
+     "pt_antes": "c0e4ddfa34dbc779",
+     "pt_depois": "c0e4ddfa34dbc779",
+     "links": 1
+    },
+    {
+     "o": 909,
+     "r": "A",
+     "nota": "etimologias, plurais e metáforas de Dt 32:32 e Ct conferem",
+     "fonte_sha": "a7921e95e7127ebc",
+     "pt_antes": "bb3f23616d6ee61c",
+     "pt_depois": "bb3f23616d6ee61c",
+     "links": 19
+    },
+    {
+     "o": 910,
+     "r": "A",
+     "nota": "amorreu, vale de Escol e ressalva de Di conferem",
+     "fonte_sha": "bd54cad0373e6560",
+     "pt_antes": "2fb863ccadb4e438",
+     "pt_depois": "2fb863ccadb4e438",
+     "links": 8
+    },
+    {
+     "o": 915,
+     "r": "A",
+     "nota": "formas do Qal, regências e conjectura נָשַׁמּוּ conferem",
+     "fonte": [
+      "Hifil הַאֲשִׁימֵם rotulado Impf.; é imperativo (Sl 5:11), como mostra a glosa",
+      "2 Ch 19:10 repetido como dois links"
+     ],
+     "fonte_sha": "1d71d2afffc7c3c6",
+     "pt_antes": "9a4ef5e9859b85b0",
+     "pt_depois": "9a4ef5e9859b85b0",
+     "links": 44
+    },
+    {
+     "o": 917,
+     "r": "A",
+     "nota": "distinção AV/RV, descrição do ritual e Is 53:10 conferem",
+     "fonte": [
+      "'tresspass-offerings', erro tipográfico"
+     ],
+     "fonte_sha": "1961ebee7734d0dc",
+     "pt_antes": "4c888d4994334a1f",
+     "pt_depois": "4c888d4994334a1f",
+     "links": 31
+    },
+    {
+     "o": 920,
+     "r": "A",
+     "nota": "remissão a שׁמן correta",
+     "fonte_sha": "3bdac3c25dd21fc5",
+     "pt_antes": "af99637e7c1e748f",
+     "pt_depois": "af99637e7c1e748f",
+     "links": 1
+    },
+    {
+     "o": 934,
+     "r": "P",
+     "nota": "tradução cobre o que há; artigo truncado após a classe gramatical",
+     "fonte": [
+      "texto interrompido em 'n.[m.'; faltam glosa, formas e citações"
+     ],
+     "impresso": "Transcrever o artigo inteiro אֶ֫שֶׁר depois de 'n.[m.]': glosa, formas e citações.",
+     "fonte_sha": "30cd826111e17fef",
+     "pt_antes": "db89158de1e456be",
+     "pt_depois": "db89158de1e456be",
+     "links": 0
+    },
+    {
+     "o": 938,
+     "r": "A",
+     "nota": "Felix, fenício, listas da tribo e cidade de Js 17:7 conferem",
+     "fonte": [
+      "1 Ch 12:36 corresponde a 12:37 no hebraico"
+     ],
+     "fonte_sha": "66ae25dabb730e06",
+     "pt_antes": "acb20cf1e3163617",
+     "pt_depois": "acb20cf1e3163617",
+     "links": 42
+    },
+    {
+     "o": 941,
+     "r": "A",
+     "nota": "identificação botânica, altura e destino Is 41:19 conferem",
+     "fonte": [
+      "Is 14:19 por 41:19"
+     ],
+     "fonte_sha": "d3b8f1cec2af004c",
+     "pt_antes": "42919adac1a5f601",
+     "pt_depois": "42919adac1a5f601",
+     "links": 4
+    },
+    {
+     "o": 942,
+     "r": "A",
+     "nota": "bibliografia, dúvida sobre a deusa e plurais em -ot/-im conferem",
+     "fonte_sha": "f59cc37909f30500",
+     "pt_antes": "cc8199f2068fd5a8",
+     "pt_depois": "cc8199f2068fd5a8",
+     "links": 45
+    }
+   ]
+  }
+ ]
+}

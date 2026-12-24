@@ -1,0 +1,80 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A12",
+   "quando": "2026-12-24T15:39:54+00:00",
+   "resultado": {
+    "C": 1,
+    "A": 4
+   },
+   "artigos": [
+    {
+     "o": 943,
+     "r": "C",
+     "nota": "«(זֶה)^{23}» é o versículo 23 de 1Sm 9; demais acepções 1–8 e notas conferem",
+     "edicoes": [
+      {
+       "de": "‹132› (זֶה)^{23} ‹133› e outros",
+       "para": "‹132› (זֶה), versículo 23; ‹133› e outros",
+       "por": "o 23 sobrescrito é número de versículo: 1Sm 9:23 traz אֲשֶׁר אָמַרְתִּי אֵלֶיךָ (UXLC)"
+      }
+     ],
+     "fonte": [
+      "«1 S 9:17 (זֶה)^{23}»: versículo 23 impresso como sobrescrito e sem link",
+      "«አሠr»: letra latina r no lugar da última letra etíope; mantido como na fonte"
+     ],
+     "impresso": "Na etimologia 1, conferir a última letra da palavra etíope após o árabe أَثَرٌ (digital: አሠr).",
+     "fonte_sha": "fdfcffdff22b7ebb",
+     "pt_antes": "08ffd1614fff2269",
+     "pt_depois": "9096cbd5890766b1",
+     "links": 339
+    },
+    {
+     "o": 944,
+     "r": "A",
+     "nota": "quatro usos a–d, siríaco ܒܕ e aramaico בְּדִיל conferem",
+     "fonte_sha": "1f216427ecf97e62",
+     "pt_antes": "a6d1e91f274c1ef8",
+     "pt_depois": "a6d1e91f274c1ef8",
+     "links": 11
+    },
+    {
+     "o": 949,
+     "r": "A",
+     "nota": "remissão a אִשָּׁה sob III. אנשׁ preservada",
+     "fonte_sha": "2f4ff4c72673fa57",
+     "pt_antes": "9bae9af3c8a7f953",
+     "pt_depois": "9bae9af3c8a7f953",
+     "links": 3
+    },
+    {
+     "o": 953,
+     "r": "A",
+     "nota": "três grafias, Semûʿ, dados de lugar e nome masculino conferem; destino Js 21:14 comprovado",
+     "fonte": [
+      "«Jos 21:4»: o versículo certo é Js 21:14 (UXLC), já corrigido na tabela"
+     ],
+     "fonte_sha": "c869e7e6f9cb4bf0",
+     "pt_antes": "981cd22b8aa8a70d",
+     "pt_depois": "981cd22b8aa8a70d",
+     "links": 9
+    },
+    {
+     "o": 954,
+     "r": "A",
+     "nota": "paradigma pronominal, usos 1a–d, 2a–c, 3αβ e críticas textuais conferem",
+     "fonte": [
+      "«3 fpl.»: o 3 é pessoa gramatical, não citação",
+      "«Nu 22:23» por 22:33 e «1 K 14:19» por 14:9, já corrigidos na tabela",
+      "«renderes» por «rendered»; «prefered» por «preferred»"
+     ],
+     "fonte_sha": "9fdf47bb9302ed29",
+     "pt_antes": "fc6961e8d9db95c5",
+     "pt_depois": "fc6961e8d9db95c5",
+     "links": 164
+    }
+   ]
+  }
+ ]
+}

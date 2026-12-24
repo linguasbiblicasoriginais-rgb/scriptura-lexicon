@@ -45,6 +45,9 @@ for o in ORD:
         t = verso(alvo)
         if d or (t and k and not tem(k, t)):
             L.append(f'REF {n} «{lab}» {alvo}{" [tabela]" if d else ""}: {re.sub(" +"," ",cons(t or "")).strip()[:230]}')
+    pt = re.sub('<[^>]*>', '', r['html'] + ' ' + r['preview'])
+    sinais = set(re.findall(r'fonte digital|remissão suspensa|destino (?:digital|não)[^.;)]*|[àa] época d\w+ \w+|acadian\w+|ocorrências? textuais?|\[sic[^\]]*\]|\b(?:the|and|with|times|knot|but)\b|propõe', pt))
+    if sinais: L.append('SINAL no PT: ' + ' | '.join(sorted(sinais)))
     out.append('\n'.join(L))
 open(saida, 'w', encoding='utf-8').write('\n\n'.join(out) + '\n')
 print(saida, len(out), 'artigos', sum(map(len, out)), 'caracteres')

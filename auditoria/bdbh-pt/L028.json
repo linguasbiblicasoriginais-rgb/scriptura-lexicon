@@ -1,0 +1,591 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L028",
+   "quando": "2026-12-24T15:39:58+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 42,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 1214,
+     "r": "C",
+     "nota": "Js 15:19 emendado para 15:10; demais acepções conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Joshua 15:10",
+       "tipo": "emenda",
+       "por": "15:19 não traz a cidade; 15:10 traz בֵּית־שֶׁמֶשׁ na fronteira de Judá, já citado no próprio artigo"
+      }
+     ],
+     "fonte": [
+      "Jos 15:19 por Jos 15:10"
+     ],
+     "fonte_sha": "f8ff127a52cb7454",
+     "pt_antes": "ba8ad264115d863b",
+     "pt_depois": "ba8ad264115d863b",
+     "links": 22
+    },
+    {
+     "o": 1215,
+     "r": "A",
+     "nota": "remissão ao sentido 1 e artigo conferem",
+     "fonte_sha": "e7714bbbae4a3ead",
+     "pt_antes": "0e8a05ab98e03a32",
+     "pt_depois": "0e8a05ab98e03a32",
+     "links": 2
+    },
+    {
+     "o": 1216,
+     "r": "A",
+     "nota": "glosa e siglas Rob, Bd, Survey conferem",
+     "fonte_sha": "643add8f235c83fd",
+     "pt_antes": "1b4c9f0f3245dacb",
+     "pt_depois": "1b4c9f0f3245dacb",
+     "links": 1
+    },
+    {
+     "o": 1217,
+     "r": "A",
+     "nota": "formas de Est, Dieulafoy e apadâna conferem",
+     "fonte_sha": "15b5e92d996c65d9",
+     "pt_antes": "76ec01bac32b07e5",
+     "pt_depois": "76ec01bac32b07e5",
+     "links": 4
+    },
+    {
+     "o": 1218,
+     "r": "A",
+     "nota": "remissão a בַּיִן sob בין confere",
+     "fonte_sha": "5628bd9a7db469b3",
+     "pt_antes": "1e6fb2cb0a1ebce7",
+     "pt_depois": "1e6fb2cb0a1ebce7",
+     "links": 2
+    },
+    {
+     "o": 1219,
+     "r": "A",
+     "nota": "árabe بكأ, siglas TA/Lane/Löw e vale dos balsameiros conferem",
+     "fonte_sha": "dc380c0b4fee0a9f",
+     "pt_antes": "4262fadf0812f642",
+     "pt_depois": "4262fadf0812f642",
+     "links": 5
+    },
+    {
+     "o": 1220,
+     "r": "C",
+     "nota": "duas citações emendadas e resíduo inglês na sigla Flood",
+     "edicoes": [
+      {
+       "de": "Flood^{1st ed. Dl}",
+       "para": "Flood^{1.ª ed. Dl}",
+       "por": "inglês não traduzido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 45:14",
+       "tipo": "emenda",
+       "por": "única ocorrência do perfeito בָּכָה em Gênesis; 43:14 não tem o verbo"
+      },
+      {
+       "n": 150,
+       "alvo": "Hosea 12:5",
+       "tipo": "emenda",
+       "por": "בָּכָה וַיִּתְחַנֶּן־לוֹ, choro com súplica; 4:5 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "Gn 43:14 por Gn 45:14",
+      "Ho 4:5 por Ho 12:5",
+      "מִפְּנִי por מִפְּנֵי (Jr 13:17)",
+      "'3 fpl.' com o 3 lido como link",
+      "'burden.annoy' por 'burden, annoy'"
+     ],
+     "fonte_sha": "ceee94a9c03068b5",
+     "pt_antes": "30edee1760387b6c",
+     "pt_depois": "c903875208df19c9",
+     "links": 155
+    },
+    {
+     "o": 1221,
+     "r": "A",
+     "nota": "citação única de Ed 10:1 confere",
+     "fonte_sha": "91ea73868c8e9b89",
+     "pt_antes": "387c518ccdd01a3d",
+     "pt_depois": "387c518ccdd01a3d",
+     "links": 1
+    },
+    {
+     "o": 1222,
+     "r": "C",
+     "nota": "Jr 9:10 segue a numeração inglesa; nome Jazer",
+     "edicoes": [
+      {
+       "de": "Yaʿzer em Moabe",
+       "para": "Jazer em Moabe",
+       "por": "forma portuguesa do nome"
+      }
+     ],
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "Jeremiah 9:9",
+       "tipo": "versificacao",
+       "por": "אֶשָּׂא בְכִי וָנֶהִי está em 9:9 no hebraico, 9:10 no inglês"
+      }
+     ],
+     "fonte_sha": "27719cf9f3ffa311",
+     "pt_antes": "519a2d10df1dc92e",
+     "pt_depois": "7dcfd3c3a2b114d3",
+     "links": 45
+    },
+    {
+     "o": 1223,
+     "r": "A",
+     "nota": "carvalho do luto e remissão a אלון conferem",
+     "fonte_sha": "88a2f6eb117c7c1c",
+     "pt_antes": "c7d9ef029f7092c4",
+     "pt_depois": "c7d9ef029f7092c4",
+     "links": 2
+    },
+    {
+     "o": 1224,
+     "r": "A",
+     "nota": "período determinado de luto por ele confere",
+     "fonte_sha": "64ad07f30c51115d",
+     "pt_antes": "44f385ac9e5e750d",
+     "pt_depois": "44f385ac9e5e750d",
+     "links": 1
+    },
+    {
+     "o": 1225,
+     "r": "C",
+     "nota": "Pethel é Betel; nota editorial retirada",
+     "edicoes": [
+      {
+       "de": "perto de Pethel [sic na fonte digital]",
+       "para": "perto de Betel",
+       "por": "texto editorial intruso; o próprio artigo traz Βαιθηλ e ביתאל"
+      }
+     ],
+     "fonte": [
+      "'near Pethel' por 'near Bethel'",
+      "grego ἐμὶ Βαιθηλ, provável erro por ἐπὶ"
+     ],
+     "impresso": "Ver se a citação grega de Jz 2:1 traz ἐπὶ Βαιθηλ em vez de ἐμὶ",
+     "fonte_sha": "9c370ca48927a7e4",
+     "pt_antes": "7414152de0e5beb0",
+     "pt_depois": "b5f40185657b530c",
+     "links": 7
+    },
+    {
+     "o": 1226,
+     "r": "A",
+     "nota": "línguas cognatas, Piel, Pual e Hifil conferem; glosa do latim mantida",
+     "fonte_sha": "364918c4120106ae",
+     "pt_antes": "d0a626129eac6772",
+     "pt_depois": "d0a626129eac6772",
+     "links": 6
+    },
+    {
+     "o": 1227,
+     "r": "C",
+     "nota": "Êx 34:2 emendado para 34:20",
+     "refs": [
+      {
+       "n": 29,
+       "alvo": "Exodus 34:20",
+       "tipo": "emenda",
+       "por": "34:20 traz כֹּל בְּכוֹר בָּנֶיךָ; 34:2 não fala de primogênito"
+      }
+     ],
+     "fonte": [
+      "Ex 34:2 por Ex 34:20"
+     ],
+     "fonte_sha": "39efe3f1beb13011",
+     "pt_antes": "e71bbd2c1280bac3",
+     "pt_depois": "e71bbd2c1280bac3",
+     "links": 60
+    },
+    {
+     "o": 1228,
+     "r": "A",
+     "nota": "filhos de Efraim e Benjamim; בֶּרֶד em 1Cr 7:20 confere",
+     "fonte_sha": "47dbe9c311015db8",
+     "pt_antes": "7cf252e61cdb5400",
+     "pt_depois": "7cf252e61cdb5400",
+     "links": 5
+    },
+    {
+     "o": 1229,
+     "r": "A",
+     "nota": "gentílico com artigo, coletivo, confere",
+     "fonte_sha": "5514d7d30dd51c5d",
+     "pt_antes": "b416265e829de78d",
+     "pt_depois": "b416265e829de78d",
+     "links": 1
+    },
+    {
+     "o": 1230,
+     "r": "A",
+     "nota": "nomes nabateus em ו e siglas conferem",
+     "fonte_sha": "ff79910eb09bf206",
+     "pt_antes": "2373569feb283d27",
+     "pt_depois": "2373569feb283d27",
+     "links": 3
+    },
+    {
+     "o": 1231,
+     "r": "A",
+     "nota": "הַבִּכְרִים contra הַבֵּרִים do massorético; grego confere",
+     "fonte_sha": "4beecacd97052506",
+     "pt_antes": "dbddf7c53640fe49",
+     "pt_depois": "dbddf7c53640fe49",
+     "links": 9
+    },
+    {
+     "o": 1232,
+     "r": "A",
+     "nota": "glosa camela jovem e construto de Is 60:6 conferem",
+     "fonte": [
+      "árabe بَكْرَهٌ com ه em lugar de ة (بَكْرَةٌ)"
+     ],
+     "fonte_sha": "e3ada17dd9a0770a",
+     "pt_antes": "26ea711f2664d058",
+     "pt_depois": "26ea711f2664d058",
+     "links": 2
+    },
+    {
+     "o": 1233,
+     "r": "A",
+     "nota": "siglas J e JE e sufixos conferem",
+     "fonte_sha": "1c2ef8e0c0ef3691",
+     "pt_antes": "5bb73836cf938d10",
+     "pt_depois": "5bb73836cf938d10",
+     "links": 10
+    },
+    {
+     "o": 1234,
+     "r": "A",
+     "nota": "glosa primogênito e benjamita conferem",
+     "fonte_sha": "22d2cf67374acf05",
+     "pt_antes": "39c0e92d8d2b2820",
+     "pt_depois": "39c0e92d8d2b2820",
+     "links": 1
+    },
+    {
+     "o": 1235,
+     "r": "A",
+     "nota": "uso restrito a mulheres e sigla JE conferem",
+     "fonte_sha": "97471d887c8e1024",
+     "pt_antes": "de28b1fef0436669",
+     "pt_depois": "de28b1fef0436669",
+     "links": 6
+    },
+    {
+     "o": 1236,
+     "r": "A",
+     "nota": "palavra distinta em Jr 24:2 e leitura de Di conferem",
+     "fonte_sha": "7276b232313685ab",
+     "pt_antes": "af1d233cb34c7b43",
+     "pt_depois": "af1d233cb34c7b43",
+     "links": 5
+    },
+    {
+     "o": 1237,
+     "r": "A",
+     "nota": "estados, siglas E/J/P e Pentecostes conferem",
+     "fonte_sha": "640d11133d38f645",
+     "pt_antes": "3bc29f53b2b122e9",
+     "pt_depois": "3bc29f53b2b122e9",
+     "links": 18
+    },
+    {
+     "o": 1238,
+     "r": "A",
+     "nota": "remissão a בלה confere",
+     "fonte_sha": "ed01f89f206449f6",
+     "pt_antes": "840b4fa90ab609b2",
+     "pt_depois": "840b4fa90ab609b2",
+     "links": 1
+    },
+    {
+     "o": 1239,
+     "r": "A",
+     "nota": "remissão a בעל p. 128 confere",
+     "fonte_sha": "b2e588aa3ae7003f",
+     "pt_antes": "28ef387b6022b618",
+     "pt_depois": "28ef387b6022b618",
+     "links": 1
+    },
+    {
+     "o": 1240,
+     "r": "A",
+     "nota": "etimologia babilônica e remissões conferem",
+     "fonte_sha": "d3b9706b9febd154",
+     "pt_antes": "a9a6760a8e8d4368",
+     "pt_depois": "a9a6760a8e8d4368",
+     "links": 5
+    },
+    {
+     "o": 1241,
+     "r": "A",
+     "nota": "וְ subordinativo e dois sentidos do Hifil conferem",
+     "fonte_sha": "edc82c433b45b5ae",
+     "pt_antes": "353750e44f9807ad",
+     "pt_depois": "353750e44f9807ad",
+     "links": 6
+    },
+    {
+     "o": 1242,
+     "r": "A",
+     "nota": "15.ª divisão e Zorobabel conferem",
+     "fonte_sha": "92b303b696ebb623",
+     "pt_antes": "030b32d4e7a890db",
+     "pt_depois": "030b32d4e7a890db",
+     "links": 3
+    },
+    {
+     "o": 1243,
+     "r": "C",
+     "nota": "texto confere; resumo trazia idem sem antecedente",
+     "resumo": "בִּלְגַּי: nome próprio masculino: alegria; sacerdote com Neemias.",
+     "fonte_sha": "40009d23118c7990",
+     "pt_antes": "37c034c18d1d2d2d",
+     "pt_depois": "37c034c18d1d2d2d",
+     "links": 1
+    },
+    {
+     "o": 1244,
+     "r": "A",
+     "nota": "fonte de alento; dúvida textual preservada",
+     "fonte_sha": "96d3ae7ef629e698",
+     "pt_antes": "3f99faeaefcafd49",
+     "pt_depois": "3f99faeaefcafd49",
+     "links": 1
+    },
+    {
+     "o": 1245,
+     "r": "A",
+     "nota": "Bir-Dadda, siglas e cinco citações conferem",
+     "fonte_sha": "34230719e53bd91d",
+     "pt_antes": "bb21c97efdd18986",
+     "pt_depois": "bb21c97efdd18986",
+     "links": 6
+    },
+    {
+     "o": 1246,
+     "r": "A",
+     "nota": "topônimo em Simeão confere",
+     "fonte_sha": "2762466d78d61f1c",
+     "pt_antes": "a1315e4eafb4c586",
+     "pt_depois": "a1315e4eafb4c586",
+     "links": 1
+    },
+    {
+     "o": 1247,
+     "r": "A",
+     "nota": "Qal, Piel, Qere יְכַלּוּ e paralelos conferem",
+     "fonte_sha": "5766e49ad233613a",
+     "pt_antes": "489bfaf67de2e131",
+     "pt_depois": "489bfaf67de2e131",
+     "links": 25
+    },
+    {
+     "o": 1248,
+     "r": "A",
+     "nota": "sacos, odres, sandálias e vestes nos links certos",
+     "fonte_sha": "dfb710680b8bc446",
+     "pt_antes": "f80928ed6d47bf73",
+     "pt_depois": "f80928ed6d47bf73",
+     "links": 6
+    },
+    {
+     "o": 1249,
+     "r": "A",
+     "nota": "siríaco e as duas formas construtas conferem",
+     "fonte_sha": "84b0c5884aed58d6",
+     "pt_antes": "71cc37ccc0f991b7",
+     "pt_depois": "71cc37ccc0f991b7",
+     "links": 2
+    },
+    {
+     "o": 1250,
+     "r": "A",
+     "nota": "sufixo e ira para a destruição deles conferem",
+     "fonte_sha": "98bbb08674214f46",
+     "pt_antes": "cd7863ba0fbfcbdc",
+     "pt_depois": "cd7863ba0fbfcbdc",
+     "links": 1
+    },
+    {
+     "o": 1251,
+     "r": "A",
+     "nota": "lista de citações, sentido 'mal' e infinitivo anômalo conferem",
+     "fonte_sha": "69f9af7bb0a3b236",
+     "pt_antes": "2ac8105842fa1e48",
+     "pt_depois": "2ac8105842fa1e48",
+     "links": 52
+    },
+    {
+     "o": 1252,
+     "r": "C",
+     "nota": "nota editorial em 'terror' retirada; Dt 28:55 e Jó 18:14 conferem",
+     "edicoes": [
+      {
+       "de": "‘terror [grafia digital: t error]",
+       "para": "‘terror",
+       "por": "texto editorial intruso"
+      }
+     ],
+     "fonte": [
+      "'t error' por 'terror'",
+      "parêntese a mais em '(though here the sense) (α) would be admissible)'"
+     ],
+     "fonte_sha": "c4e27aa8fb191d55",
+     "pt_antes": "f4248a6a3c9fcec4",
+     "pt_depois": "fd14e96594cd14b9",
+     "links": 62
+    },
+    {
+     "o": 1253,
+     "r": "A",
+     "nota": "composição de בְּלִי e מָה; Jó 26:7 confere",
+     "fonte_sha": "b2b757f256b68625",
+     "pt_antes": "308268d27a4634c9",
+     "pt_depois": "308268d27a4634c9",
+     "links": 1
+    },
+    {
+     "o": 1254,
+     "r": "A",
+     "nota": "abstrato, concreto e ruína; acréscimo de 1Sm 29:10 vem da 𝔊",
+     "fonte_sha": "634a7ae8acf96954",
+     "pt_antes": "be661a0dcc21a0c8",
+     "pt_depois": "be661a0dcc21a0c8",
+     "links": 31
+    },
+    {
+     "o": 1255,
+     "r": "A",
+     "nota": "sufixos, contagens e sentidos α/β conferem",
+     "fonte_sha": "58eda1d3e5a630b1",
+     "pt_antes": "fb2bd1257152e372",
+     "pt_depois": "fb2bd1257152e372",
+     "links": 18
+    },
+    {
+     "o": 1256,
+     "r": "C",
+     "nota": "três trechos corrigidos; Dt 17:20 e Êx 20:20 conferem",
+     "edicoes": [
+      {
+       "de": "se curvem entre os prisioneiros e caiam entre os mortos!",
+       "para": "se curvem sob os prisioneiros e caiam sob os mortos!",
+       "por": "'under' = sob, como תחת"
+      },
+      {
+       "de": "<i>além disso</i>, fará voltar sobre ele o seu opróbrio",
+       "para": "<i>além de que</i> fará voltar sobre ele o seu opróbrio",
+       "por": "'besides that' é conjunção, tradução de בִּלְתִּי"
+      },
+      {
+       "de": "<i>por causa de não</i> [na fonte digital: an account of not] …",
+       "para": "<i>por causa de não</i> …",
+       "por": "texto editorial intruso"
+      }
+     ],
+     "fonte": [
+      "'an account of not' por 'on account of not'"
+     ],
+     "fonte_sha": "b71cc2c93c2377eb",
+     "pt_antes": "f500bee7cec6b065",
+     "pt_depois": "136b416519eff4a8",
+     "links": 75
+    },
+    {
+     "o": 1257,
+     "r": "A",
+     "nota": "Kt/Qr e cognatos conferem",
+     "fonte_sha": "26b2053d21d5185a",
+     "pt_antes": "d31a0995bd1fe467",
+     "pt_depois": "d31a0995bd1fe467",
+     "links": 2
+    },
+    {
+     "o": 1258,
+     "r": "A",
+     "nota": "terrores e calamidade com citações nos sentidos certos",
+     "fonte_sha": "5ef59a6e58b1d190",
+     "pt_antes": "99b2800b3f2eb306",
+     "pt_depois": "99b2800b3f2eb306",
+     "links": 13
+    },
+    {
+     "o": 1259,
+     "r": "A",
+     "nota": "concubina de Jacó; glosa provável de Ol confere",
+     "fonte_sha": "7637a3a06addd75b",
+     "pt_antes": "88ea7a5114170350",
+     "pt_depois": "88ea7a5114170350",
+     "links": 10
+    },
+    {
+     "o": 1260,
+     "r": "A",
+     "nota": "equivalências בַּעֲלָה e בָּלָה conferem",
+     "fonte_sha": "2008ea6539f27a8f",
+     "pt_antes": "b99782e0d5f7b6a3",
+     "pt_depois": "b99782e0d5f7b6a3",
+     "links": 3
+    },
+    {
+     "o": 1261,
+     "r": "A",
+     "nota": "descendente de Esaú e benjamita conferem",
+     "fonte_sha": "430db20a8c89f2f6",
+     "pt_antes": "d6ab7851bbd221f3",
+     "pt_depois": "d6ab7851bbd221f3",
+     "links": 3
+    },
+    {
+     "o": 1262,
+     "r": "A",
+     "nota": "remissão a בלה confere",
+     "fonte_sha": "b8cf0f981415d19e",
+     "pt_antes": "c3ed09a67c20a600",
+     "pt_depois": "c3ed09a67c20a600",
+     "links": 1
+    },
+    {
+     "o": 1263,
+     "r": "P",
+     "nota": "ordem das palavras hebraicas na conjectura de Hoffmann é duvidosa",
+     "fonte": [
+      "'אצר בלט שׁ[ר]' não segue a ordem de Balaṭ + rei + proteger"
+     ],
+     "impresso": "Ver a ordem das palavras hebraicas na conjectura de Hoffm (בלט שׁ[ר] אצר?)",
+     "fonte_sha": "a08b515144fb9aec",
+     "pt_antes": "503baeb0ae09c680",
+     "pt_depois": "503baeb0ae09c680",
+     "links": 4
+    },
+    {
+     "o": 1264,
+     "r": "A",
+     "nota": "três lemas e remissão a בלה conferem",
+     "fonte_sha": "e94880d78d344852",
+     "pt_antes": "911b09a951c41ec6",
+     "pt_depois": "911b09a951c41ec6",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}
