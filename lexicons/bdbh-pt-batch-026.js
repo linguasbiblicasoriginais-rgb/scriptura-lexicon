@@ -1390,7 +1390,7 @@ window.ScripturaBDBHpt.batch026={
       "headword": "זוּן",
       "ref": "BDB, זוּן",
       "preview": "זוּן: verbo: alimentar.",
-      "html": "† <big><big>[<span dir=\"rtl\">זוּן</span>]</big></big>  <strong>verbo: alimentar (</strong>hebraico novo, aramaico bíblico <em>idem.</em>; siríaco <span dir=\"rtl\">ࠆࠄࠍ</span> <strong>)</strong>;—<br><strong>Hofal.</strong>  Particípio <span dir=\"rtl\">סוּסִים מוזנים</span> <a data-ref=\"Jeremiah 5:8\" href=\"/Jeremiah.5.8\">Je 5:8</a> (Kt; isto é, <span dir=\"rtl\">מוּזָנִים</span>; Qr <span dir=\"rtl\">מְיֻזָּנִים</span> de <span dir=\"rtl\">יזן</span> ver respectivo verbete) <em>cavalos bem alimentados</em>, figuradamente dos adúlteros; Dl<sup>Pr 73 f.</sup> compara o assírio <em>zanânu</em>, <em>estar cheio</em> (isto é, de desejo sexual).",
+      "html": "† <big><big>[<span dir=\"rtl\">זוּן</span>]</big></big>  <strong>verbo: alimentar (</strong>hebraico novo, aramaico bíblico <em>idem.</em>; siríaco <span dir=\"rtl\">ܙܳܢ</span>; samaritano <span dir=\"rtl\">ࠆࠅࠍ</span>, <span dir=\"rtl\">ࠆࠄࠍ</span> <strong>)</strong>;—<br><strong>Hofal.</strong>  Particípio <span dir=\"rtl\">סוּסִים מוזנים</span> <a data-ref=\"Jeremiah 5:8\" href=\"/Jeremiah.5.8\">Je 5:8</a> (Kt; isto é, <span dir=\"rtl\">מוּזָנִים</span>; Qr <span dir=\"rtl\">מְיֻזָּנִים</span> de <span dir=\"rtl\">יזן</span> ver respectivo verbete) <em>cavalos bem alimentados</em>, figuradamente dos adúlteros; Dl<sup>Pr 73 f.</sup> compara o assírio <em>zanânu</em>, <em>estar cheio</em> (isto é, de desejo sexual).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1399,8 +1399,8 @@ window.ScripturaBDBHpt.batch026={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02588-02600.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "“Syriac” seguido de letras samaritanas: conferir a língua e a forma."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 266: O livro traz “Syr. ܙܳܢ; Sam. ࠆࠅࠍ, ࠆࠄࠍ”."
     },
     {
       "ordinal": 2594,

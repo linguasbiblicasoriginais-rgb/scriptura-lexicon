@@ -288,7 +288,7 @@ window.ScripturaBDBHptDestinos=Object.freeze({
 2014:[["Deuteronomy 5:17",1,"5:19","Deuteronomy 5:22","versificacao"],["Genesis 24:1",1,"24:1","Deuteronomy 24:1","contexto"]],
 2046:[["BDB, שַׁד²",2,"שׁדה","BDB, שׁדה","lexico"]],
 2049:[["BDB, דּוֹדוֹ",2,"דוד","BDB, דוד","lexico"]],
-2050:[["Genesis 10:7",3,"Gn 10:7","Genesis 25:3","emenda"]],
+2050:[["Jeremiah 25:23",1,"Je 25:23","Genesis 10:7","emenda"],["Genesis 10:7",3,"Gn 10:7","Genesis 25:3","emenda"],["Genesis 25:3",1,"Gn 25:3","I Chronicles 1:32","emenda"],["I Chronicles 1:32",1,"1 Ch 1:32","Jeremiah 49:8","emenda"],["Jeremiah 49:8",1,"Je 49:8","Jeremiah 25:23","emenda"]],
 2067:[["BDB, סֻכָּה",2,"סכך","BDB, סָכַךְ","lexico"],["I Chronicles 17:26",1,"26","II Samuel 7:26","contexto"],["I Kings 22:50",1,"1 K 22:50","I Kings 22:51","versificacao"],["Psalms 60:1",1,"ψ 60:1","Psalms 60:2","versificacao"]],
 2112:[["Judges 18:30",1,"18:30","I Samuel 18:30","contexto"]],
 2124:[["I Chronicles 12:35",1,"1 Ch 12:35","I Chronicles 12:36","versificacao"]],

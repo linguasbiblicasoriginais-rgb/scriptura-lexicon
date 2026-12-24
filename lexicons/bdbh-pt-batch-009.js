@@ -1438,7 +1438,7 @@ window.ScripturaBDBHpt.batch009={
       "headword": "אַשְׁבֵּעַ",
       "ref": "BDB, אַשְׁבֵּעַ",
       "preview": "אַשְׁבֵּעַ: remissão lexical.",
-      "html": "<big><span dir=\"rtl\">אַשְׁבֵּעַ</span></big>  veja-se <a data-ref=\"BDB, שׁבל\" href=\"/BDB,_שׁבל\", dir=\"rtl\">שׁבל</a>.",
+      "html": "<big><span dir=\"rtl\">אַשְׁבֵּעַ</span></big>  veja-se <a data-ref=\"BDB, שׁבל\" href=\"/BDB,_שׁבל\", dir=\"rtl\">שׁבע</a>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",

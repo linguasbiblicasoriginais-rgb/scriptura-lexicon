@@ -1,0 +1,417 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I05",
+   "quando": "2026-12-24T19:12:30+00:00",
+   "resultado": {
+    "C": 13,
+    "A": 3
+   },
+   "artigos": [
+    {
+     "o": 1816,
+     "r": "C",
+     "nota": "numeral romano II antes do etíope ገለየ",
+     "edicoes": [
+      {
+       "de": "e 11: ገለየ",
+       "para": "e II. ገለየ",
+       "por": "o impresso traz o numeral romano II (segunda raiz)"
+      }
+     ],
+     "fonte": [
+      "“& 11: ገለየ” por “& II. ገለየ”"
+     ],
+     "escaner": {
+      "pagina": 162,
+      "leitura": "O livro traz “& II. ገለየ: in deriv. (rare) Di 1141”: numeral romano II, não 11.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5914b143a5fdf85e",
+     "pt_antes": "f378fa4508ebaca1",
+     "pt_depois": "279a646c68d1feb9",
+     "links": 206
+    },
+    {
+     "o": 1827,
+     "r": "C",
+     "nota": "Ethp. (siríaco) no lugar de etíope",
+     "edicoes": [
+      {
+       "de": "ܓܰܠ etíope, Etpalpel (veja-se PS). ܓܺܓܰܠ",
+       "para": "ܓܰܠ Ethp., Etpalpel (veja-se PS), ܓܺܓܰܠ",
+       "por": "o impresso traz a abreviação do tronco siríaco Ethp., não a língua etíope, e vírgula depois de PS"
+      }
+     ],
+     "fonte": [
+      "“Ethiopic, Ethpalp.” por “Ethp., Ethpalp.”"
+     ],
+     "escaner": {
+      "pagina": 164,
+      "leitura": "O livro traz “cf. ܓܰܠ Ethp., Ethpalp. (v. PS), ܓܺܓܰܠ rota”: é tronco siríaco, abreviado só Ethp.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3e35fbb1e3b67e06",
+     "pt_antes": "b6c68b42c75d197b",
+     "pt_depois": "bf3a30f1b981a84b",
+     "links": 33
+    },
+    {
+     "o": 1841,
+     "r": "A",
+     "nota": "siglas B, A, al. e Co em Ez 6:5 confirmadas",
+     "fonte": [
+      "“del Biblical Aramaic al Co” por “del BA al Co”"
+     ],
+     "escaner": {
+      "pagina": 165,
+      "leitura": "O livro traz “+ Ez 6:5 (del BA al Co)”, siglas B e A, como na tradução.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "49868b653da12176",
+     "pt_antes": "bfd659f02bd9d4ed",
+     "pt_depois": "bfd659f02bd9d4ed",
+     "links": 65
+    },
+    {
+     "o": 1884,
+     "r": "C",
+     "nota": "Ethp. (siríaco) no lugar de etíope",
+     "edicoes": [
+      {
+       "de": "ܓܢܰܙ etíope <i>estar escondido</i>",
+       "para": "ܓܢܰܙ Ethp. <i>estar escondido</i>",
+       "por": "o impresso traz a abreviação do tronco siríaco Ethp., não a língua etíope"
+      }
+     ],
+     "fonte": [
+      "“ܓܢܰܙ Ethiopic be hidden” por “ܓܢܰܙ Ethp. be hidden”"
+     ],
+     "escaner": {
+      "pagina": 170,
+      "leitura": "O livro traz “ܓܢܰܙ Ethp. be hidden”, abreviado só Ethp.; o etíope vem apenas com ገነዘ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "64698961940d20ff",
+     "pt_antes": "9f2370379781fd8b",
+     "pt_depois": "5de07b60d417a0e6",
+     "links": 0
+    },
+    {
+     "o": 2050,
+     "r": "C",
+     "nota": "links 10 e 12 a 14 deslocados uma posição na fonte digital",
+     "edicoes": [
+      {
+       "de": "שְׁבָא וּד׳; . tribo sul-arábica",
+       "para": "שְׁבָא וּד׳; tribo sul-arábica",
+       "por": "ponto solto, sem apoio no impresso"
+      }
+     ],
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Genesis 10:7",
+       "tipo": "emenda",
+       "por": "impresso: “cf. Di Gn 10:7”"
+      },
+      {
+       "n": 11,
+       "alvo": "Genesis 25:3",
+       "tipo": "emenda",
+       "por": "impresso: “Gn 25:3.3”"
+      },
+      {
+       "n": 12,
+       "alvo": "I Chronicles 1:32",
+       "tipo": "emenda",
+       "por": "impresso: “= 1 Ch 1:32”"
+      },
+      {
+       "n": 13,
+       "alvo": "Jeremiah 49:8",
+       "tipo": "emenda",
+       "por": "impresso: “Je 49:8 יֹשְׁבֵי ד׳”"
+      },
+      {
+       "n": 14,
+       "alvo": "Jeremiah 25:23",
+       "tipo": "emenda",
+       "por": "Addenda, p. 1122: Je 25:23 transferido para a acepção 2"
+      }
+     ],
+     "fonte": [
+      "citações da acepção 1 (última) e 2 deslocadas uma posição ao incorporar os Addenda (Je 25:23 no lugar de Gn 10:7 etc.)"
+     ],
+     "escaner": {
+      "pagina": 187,
+      "leitura": "Acepção 1: “שְׁבָא וּד׳; also Je 25:23; south-Arabian tribe … cf. Di Gn 10:7”; 2: “Gn 25:3.3 … = 1 Ch 1:32; Je 49:8 יֹשְׁבֵי ד׳”; os Addenda (p. 1122) transferem Je 25:23 para 2.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c7b06780094b42c0",
+     "pt_antes": "a8c654f9a8afba43",
+     "pt_depois": "5940dceece741677",
+     "links": 15
+    },
+    {
+     "o": 2088,
+     "r": "A",
+     "nota": "Qere com yod, dagesh e círculo confirmado",
+     "fonte": [
+      "o próprio livro diverge: שַׁדּיּ֯ן na p. 189 e שַׁדּוּן na nota da p. 192"
+     ],
+     "escaner": {
+      "pagina": 189,
+      "leitura": "O livro traz “Qr Jb 19:29 שַׁדּיּ֯ן”, com yod pontuado, sem hireq, e círculo, como no texto; na p. 192 o mesmo Qere aparece como שַׁדּוּן.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4b0d6669f7fd0a21",
+     "pt_antes": "1349f6c42a13d9ec",
+     "pt_depois": "1349f6c42a13d9ec",
+     "links": 2
+    },
+    {
+     "o": 2093,
+     "r": "C",
+     "nota": "ordem da acepção 1 e formas com resh, segundo livro e Addenda",
+     "edicoes": [
+      {
+       "de": "Du ‹1› pensa que o substantivo aqui também é כַּדּוּד (ou כִּדּוֹד) = כִּידוֹר <i>investida</i> de combatentes; Marti כְּדָוִד como 𝔊 Lo Brd e outros וְחָנִיתִי כַּדּוּר עליך ‹2› (> 𝔊 Brd כְּדָוִד).",
+       "para": "וְחָנִיתִי כַּדּוּר עליך ‹2› (> 𝔊 Brd כְּדָוִד). Du ‹1› pensa que o substantivo aqui também é כַּדּוּר (ou כִּדּוֹר) = כִּידוֹר <i>investida</i> de combatentes; Marti כְּדָוִד como 𝔊 Lo Brd e outros.",
+       "por": "ordem do corpo do livro seguida do acréscimo dos Addenda; formas impressas com resh final"
+      }
+     ],
+     "fonte": [
+      "כַּדּוּד e כִּדּוֹד por כַּדּוּר e כִּדּוֹר; acréscimo dos Addenda inserido no meio da frase"
+     ],
+     "escaner": {
+      "pagina": 189,
+      "leitura": "O livro traz “circle וְחָנִיתִי כַּדּוּר עליך Is 29:3 (> 𝔊 Brd כְּדָוִד)”; a frase de Du e Marti vem dos Addenda (p. 1122), com כַּדּוּר (ou כִּדּוֹר) = כִּידוֹר.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "384c4295db660446",
+     "pt_antes": "4881dc2cfc943f9b",
+     "pt_depois": "1234782cec8fa7b6",
+     "links": 7
+    },
+    {
+     "o": 2120,
+     "r": "C",
+     "nota": "nota de Gn 6:3 reordenada; acréscimo sobre دان vem dos Addenda",
+     "edicoes": [
+      {
+       "de": "não se justifica. יָדוֹן compare-se talvez",
+       "para": "não se justifica. Sobre יָדוֹן compare-se talvez",
+       "por": "redação dos Addenda, p. 1122"
+      }
+     ],
+     "fonte": [
+      "acréscimo dos Addenda inserido no meio da nota, com יָדוֹן solto no fim"
+     ],
+     "escaner": {
+      "pagina": 192,
+      "leitura": "O livro traz “Gn 6:3 is difficult. (1) …” e termina em “is not justified.”; os Addenda (p. 1122) acrescentam “on יָדוֹן Gn 6:3 cp. perh. دان …”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "254a010127e7c119",
+     "pt_antes": "1ed0d3418d44cd1b",
+     "pt_depois": "978b561a1e8a7b2d",
+     "links": 34
+    },
+    {
+     "o": 2128,
+     "r": "C",
+     "nota": "forma grega Μαρρων com ômega; vírgula após Madîn",
+     "edicoes": [
+      {
+       "de": "Μαρρν",
+       "para": "Μαρρων",
+       "por": "o impresso traz ômega"
+      },
+      {
+       "de": "<i>Madîn</i>. perto",
+       "para": "<i>Madîn</i>, perto",
+       "por": "o impresso traz vírgula"
+      }
+     ],
+     "fonte": [
+      "Μαρρν por Μαρρων"
+     ],
+     "escaner": {
+      "pagina": 193,
+      "leitura": "O livro traz “𝔊 Μαρρων, Μαδων, Λαμορων; = Madîn, close to Hattîn”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cd8dd7cf38bc259b",
+     "pt_antes": "5674dd677ed4fd15",
+     "pt_depois": "f6f878de9ea5f00f",
+     "links": 2
+    },
+    {
+     "o": 2199,
+     "r": "C",
+     "nota": "emenda em Sl 118:12 é בערו, com resh",
+     "edicoes": [
+      {
+       "de": "talvez בעדו com",
+       "para": "talvez בערו com",
+       "por": "o impresso traz resh"
+      }
+     ],
+     "fonte": [
+      "בעדו por בערו"
+     ],
+     "escaner": {
+      "pagina": 200,
+      "leitura": "O livro traz “but rd. perh. בערו with 𝔊 Bae & Che”, com resh.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8c7220546b825901",
+     "pt_antes": "fbcf18aef110f37b",
+     "pt_depois": "7e3a5798d0c6aff5",
+     "links": 12
+    },
+    {
+     "o": 2209,
+     "r": "C",
+     "nota": "número restituído: + 4 vezes",
+     "edicoes": [
+      {
+       "de": "‹1› + vezes;",
+       "para": "‹1› + 4 vezes;",
+       "por": "número omitido na fonte digital"
+      }
+     ],
+     "fonte": [
+      "“+ times” por “+ 4 t.”"
+     ],
+     "escaner": {
+      "pagina": 201,
+      "leitura": "O livro traz “abs. m. דּ׳ Ex 16:14 + 4 t.”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1f77096610b1fe35",
+     "pt_antes": "75f75baa5226291d",
+     "pt_depois": "460989ae79f11a0d",
+     "links": 24
+    },
+    {
+     "o": 2229,
+     "r": "C",
+     "nota": "La 1:5 confirmado; kaf em דַּרְכָּם e כְּרָמִים",
+     "edicoes": [
+      {
+       "de": "דַּרְבָּם ‹17›",
+       "para": "דַּרְכָּם ‹17›",
+       "por": "o impresso traz kaf"
+      },
+      {
+       "de": "לֹא־יִפְנֶה דֶּרֶךְ בְּרָמִים ‹241›",
+       "para": "לֹא־יִפְנֶה דֶּרֶךְ כְּרָמִים ‹241›",
+       "por": "o impresso traz kaf"
+      }
+     ],
+     "fonte": [
+      "דַּרְבָּם por דַּרְכָּם; בְּרָמִים por כְּרָמִים; La 1:5 é do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 202,
+      "leitura": "O livro traz “Je 6:25 La 1:5 Ez 21:24.25”; traz também דַּרְכָּם (1 K 2:4) e, na p. 203, דֶּרֶךְ כְּרָמִים (Jb 24:18).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9cb104ec0edb3f18",
+     "pt_antes": "04022e02af3f10b0",
+     "pt_depois": "05cba4a4ee90c034",
+     "links": 596
+    },
+    {
+     "o": 2593,
+     "r": "C",
+     "nota": "siríaco restituído e duas formas samaritanas separadas",
+     "edicoes": [
+      {
+       "de": "siríaco ࠆࠄࠍ",
+       "para": "siríaco ܙܳܢ; samaritano ࠆࠅࠍ, ࠆࠄࠍ",
+       "por": "a fonte digital omitiu a forma siríaca, a sigla Sam. e a primeira forma samaritana"
+      }
+     ],
+     "fonte": [
+      "“Syriac ࠆࠄࠍ” por “Syr. ܙܳܢ; Sam. ࠆࠅࠍ, ࠆࠄࠍ”"
+     ],
+     "escaner": {
+      "pagina": 266,
+      "leitura": "O livro traz “Syr. ܙܳܢ; Sam. ࠆࠅࠍ, ࠆࠄࠍ”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "427e812903002f3e",
+     "pt_antes": "e8842b896fadd434",
+     "pt_depois": "9720d9d7bef39205",
+     "links": 1
+    },
+    {
+     "o": 2871,
+     "r": "C",
+     "nota": "formas siríaca e árabe estavam trocadas",
+     "edicoes": [
+      {
+       "de": "aramaico حَدَثَ e חַדֵּשׁ; árabe ܚܰܕܶܬ",
+       "para": "aramaico ܚܰܕܶܬ e חַדֵּשׁ; árabe حَدَثَ",
+       "por": "formas trocadas na fonte digital"
+      }
+     ],
+     "fonte": [
+      "formas siríaca e árabe trocadas entre “Aramaic” e “Arabic”"
+     ],
+     "escaner": {
+      "pagina": 294,
+      "leitura": "O livro traz “Aram. ܚܰܕܶܬ and חַדֵּשׁ; Ar. حَدَثَ be new”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6d75381abf8aee9a",
+     "pt_antes": "e0780725045be1be",
+     "pt_depois": "c5331291a9d54573",
+     "links": 19
+    },
+    {
+     "o": 4333,
+     "r": "C",
+     "nota": "dalet siríaco sem interrogação",
+     "edicoes": [
+      {
+       "de": "ܕ ? <i>assim como;</i>",
+       "para": "ܕ <i>assim como;</i>",
+       "por": "a interrogação não está no impresso; é o próprio dalet lido duas vezes"
+      }
+     ],
+     "fonte": [
+      "“ܕ ?” por “ܕ”"
+     ],
+     "escaner": {
+      "pagina": 455,
+      "leitura": "O livro traz “usu. sq. ܕ like as”, só o dalet siríaco, sem interrogação.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "bde743142d476798",
+     "pt_antes": "f5a34187251e41c8",
+     "pt_depois": "8542e257a088a6d5",
+     "links": 56
+    },
+    {
+     "o": 7884,
+     "r": "A",
+     "nota": "nada falta: “denom., or < onomatop.”",
+     "escaner": {
+      "pagina": 810,
+      "leitura": "O livro traz “trickle, denom., or < onomatop.).”, como no texto atual.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e54792821e27880d",
+     "pt_antes": "6c6ad13af64d261d",
+     "pt_depois": "6c6ad13af64d261d",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}
