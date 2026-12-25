@@ -20,7 +20,7 @@ window.ScripturaBDBHpt.batch058={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-reinvestigacao-parcial-061.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5702,
@@ -294,7 +294,7 @@ window.ScripturaBDBHpt.batch058={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05718.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5719,

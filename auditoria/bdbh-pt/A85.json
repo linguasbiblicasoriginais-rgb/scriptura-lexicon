@@ -1,0 +1,140 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A85",
+   "quando": "2026-12-25T06:25:10+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 6
+   },
+   "artigos": [
+    {
+     "o": 4493,
+     "r": "C",
+     "nota": "TM com 'em lugar do'; Gn 24:45 e Gn 2:2 confirmados no texto",
+     "edicoes": [
+      {
+       "de": "leia-se כָּֽלְתָה, por TM כָּלָה הִיא",
+       "para": "leia-se כָּֽלְתָה, em lugar do TM כָּלָה הִיא",
+       "por": "for MT = em lugar do TM"
+      },
+      {
+       "de": "(por TM וַתְּכַל דָּוִד הַמּ׳)",
+       "para": "(em lugar do TM וַתְּכַל דָּוִד הַמּ׳)",
+       "por": "for MT = em lugar do TM"
+      },
+      {
+       "de": "(por difícil TM וּכְכַלּוֹת נַפֵּץ יַד־עַם־קֹדֶשׁ)",
+       "para": "(em lugar do difícil TM וּכְכַלּוֹת נַפֵּץ יַד־עַם־קֹדֶשׁ)",
+       "por": "for difficult MT; 'por difícil TM' não é português natural"
+      }
+     ],
+     "fonte": [
+      "'proposes come to an end' por prop. (propriamente)",
+      "'‖ אָפֵם' (Is 16:4 e 29:20) por אָפֵס",
+      "'Gn 24:25' por 24:45",
+      "'Gn 2:6' por 2:2"
+     ],
+     "fonte_sha": "06f081a65f4733cc",
+     "pt_antes": "0910c847a6317e77",
+     "pt_depois": "8c9216efa3196bd8",
+     "links": 229
+    },
+    {
+     "o": 4519,
+     "r": "A",
+     "nota": "etimologias de Dl, RS, Ges e Nö e línguas nomeadas conferem",
+     "fonte": [
+      "'as proposes closed bridal chamber' por prop. (propriamente)"
+     ],
+     "fonte_sha": "4df12331516765d1",
+     "pt_antes": "3941bd06197f6463",
+     "pt_depois": "3941bd06197f6463",
+     "links": 0
+    },
+    {
+     "o": 4542,
+     "r": "A",
+     "nota": "localização ao norte de Geba, leste de Bete-Áven; duas grafias conferem",
+     "fonte_sha": "3a531b84c6975dae",
+     "pt_antes": "f7c82cd0013f8fb1",
+     "pt_depois": "f7c82cd0013f8fb1",
+     "links": 14
+    },
+    {
+     "o": 4901,
+     "r": "C",
+     "nota": "sigla de Jeremias; regências com ב, עם, את, על, אל conferem",
+     "edicoes": [
+      {
+       "de": "especialmente D e Je: ‹104›",
+       "para": "especialmente D e Jr: ‹104›",
+       "por": "Je = Jeremias, sigla inglesa residual"
+      }
+     ],
+     "fonte": [
+      "'יִלָּהֵם' (Ex 14:14) por יִלָּחֵם",
+      "'וַוָּסֻרוּ' (1 K 22:32) por וַיָּסֻרוּ",
+      "'Ju 11:26' por 11:25",
+      "'2 K 8:2' por 8:29",
+      "'Je 34:8' por 37:8"
+     ],
+     "fonte_sha": "92b0754231c10fdb",
+     "pt_antes": "ed8c885e160d5467",
+     "pt_depois": "44e2d7fba348b455",
+     "links": 144
+    },
+    {
+     "o": 4904,
+     "r": "A",
+     "nota": "locuções verbais, acréscimos de 𝔊 e numeração de 1Cr 12 conferem",
+     "fonte": [
+      "'Pr 20:8' por 20:18",
+      "'Ez 32:37' por 32:27"
+     ],
+     "fonte_sha": "2f800a03569236db",
+     "pt_antes": "4d543df31bd7d01f",
+     "pt_depois": "4d543df31bd7d01f",
+     "links": 162
+    },
+    {
+     "o": 4921,
+     "r": "A",
+     "nota": "locuções adverbiais, oposições e sentido figurado de Is 21:11 conferem",
+     "fonte": [
+      "'ψ 119:5' por 119:55"
+     ],
+     "fonte_sha": "11a326ffe9bf3123",
+     "pt_antes": "f5ce14d992208bf6",
+     "pt_depois": "f5ce14d992208bf6",
+     "links": 146
+    },
+    {
+     "o": 4941,
+     "r": "A",
+     "nota": "regências do Piel e formas do Qal e Pual conferem",
+     "fonte": [
+      "'Dt 5:28' por 5:31"
+     ],
+     "fonte_sha": "ff1bf96fe74bad67",
+     "pt_antes": "98a825022bf46efa",
+     "pt_depois": "98a825022bf46efa",
+     "links": 107
+    },
+    {
+     "o": 4965,
+     "r": "A",
+     "nota": "comparações de Zc 12:6, Na 2:5 e Jó 41:11 conferem",
+     "fonte": [
+      "'בִּיּוֹר אֵשׁ' (Zc 12:6) por כִּיּוֹר אֵשׁ"
+     ],
+     "fonte_sha": "ffe14dc30c04d609",
+     "pt_antes": "d7154ad23e65982a",
+     "pt_depois": "d7154ad23e65982a",
+     "links": 23
+    }
+   ]
+  }
+ ]
+}

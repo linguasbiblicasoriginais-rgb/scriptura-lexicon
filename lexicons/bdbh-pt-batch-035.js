@@ -311,6 +311,26 @@ window.ScripturaBDBHpt.batch035={
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
+      "ordinal": 3420,
+      "headword": "חֶרֶא",
+      "ref": "BDB, חֶרֶא",
+      "html": "† <big>[<span dir=\"rtl\">חֶרֶא</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">חֲרִי</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "source_blob_sha": "2474c913375764373d2e245b771b94daea04da26",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "חֶרֶא ou חֲרִי: substantivo masculino; o sentido falta na fonte digital",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T001",
+      "translation_note": "fonte truncada",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "texto integral de [חֶרֶא, חֲרִי] depois da classe: sentido, formas e citações",
+      "review_status": "PENDENCIA_DOCUMENTADA"
+    },
+    {
       "ordinal": 3421,
       "headword": "מַחֲרָאָה",
       "ref": "BDB, מַחֲרָאָה",

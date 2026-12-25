@@ -1,0 +1,513 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L171",
+   "quando": "2026-12-25T06:25:17+00:00",
+   "resultado": {
+    "C": 12,
+    "A": 5,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 6267,
+     "r": "C",
+     "nota": "'staff of bread' é a figura do bastão; dois links corrigidos",
+     "edicoes": [
+      {
+       "de": "<i>sustento de pão</i>",
+       "para": "<i>bastão de pão</i>",
+       "por": "EN 'staff of bread': a figura deriva do bastão como apoio; o sentido já vem no parêntese"
+      }
+     ],
+     "refs": [
+      {
+       "n": 60,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "מ׳ abrevia o próprio lema מַטֶּה, não o verbete da letra מ"
+      },
+      {
+       "n": 83,
+       "alvo": "I Chronicles 12:32",
+       "tipo": "versificacao",
+       "por": "מַטֵּה מְנַשֶּׁה está em 12:32 no UXLC, que tem um versículo a mais"
+      }
+     ],
+     "fonte_sha": "6bb94a7cc8dd6d46",
+     "pt_antes": "989ba7dd2b152d36",
+     "pt_depois": "5bf16f643dcedf8b",
+     "links": 85
+    },
+    {
+     "o": 6268,
+     "r": "C",
+     "nota": "glosas e contagens conferem; remissão a חֶדֶר abria o verbo",
+     "refs": [
+      {
+       "n": 40,
+       "alvo": "BDB, חֶ֫דֶר",
+       "tipo": "lexico",
+       "por": "a remissão é ao substantivo חֶדֶר (חֲדַר הַמִּטּוֹת), não ao verbo חָדַר"
+      }
+     ],
+     "fonte_sha": "56a9e8c19577d97d",
+     "pt_antes": "c3cf65d6ea21146a",
+     "pt_depois": "c3cf65d6ea21146a",
+     "links": 42
+    },
+    {
+     "o": 6274,
+     "r": "C",
+     "nota": "duas citações emendadas; parêntese aberto após Jr 45 como na fonte",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "Psalms 104:16",
+       "tipo": "emenda",
+       "por": "אַרְזֵי לְבָנוֹן אֲשֶׁר נָטָע, sujeito YHWH, está em 104:16; 106:16 não traz o verbo"
+      },
+      {
+       "n": 65,
+       "alvo": "II Samuel 7:10",
+       "tipo": "emenda",
+       "por": "וּנְטַעְתִּיו está em 7:10, paralelo de 1 Ch 17:9 e já citado nas formas"
+      }
+     ],
+     "fonte": [
+      "'ψ 106:16' por 104:16",
+      "'2 S 17:10' por 7:10",
+      "'(opp. id., ψ 44:3' sem fechar o parêntese"
+     ],
+     "fonte_sha": "491ffae194380a07",
+     "pt_antes": "e0804ea203a69e85",
+     "pt_depois": "e0804ea203a69e85",
+     "links": 83
+    },
+    {
+     "o": 6283,
+     "r": "A",
+     "nota": "formas gregas Νετωφα/Νετωφατι e destino Ne 7:26 conferem",
+     "fonte_sha": "1ef10643d79ae808",
+     "pt_antes": "358239e11126ddf1",
+     "pt_depois": "358239e11126ddf1",
+     "links": 3
+    },
+    {
+     "o": 6311,
+     "r": "C",
+     "nota": "citação de Dillmann emendada; árabe e glosas latinas conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 37:25",
+       "tipo": "emenda",
+       "por": "נְכֹאת está em Gn 37:25; 27:25 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "'Di Gn 27:25' por 37:25",
+      "'astralagus' por 'astragalus', mantido"
+     ],
+     "fonte_sha": "24df1ec327c3fe13",
+     "pt_antes": "b936b406eba01c7a",
+     "pt_depois": "b936b406eba01c7a",
+     "links": 3
+    },
+    {
+     "o": 6313,
+     "r": "C",
+     "nota": "sigla inglesa Ecclus traduzida; três frases hebraicas conferem",
+     "edicoes": [
+      {
+       "de": "Ecclus 41:5",
+       "para": "Eclo 41:5",
+       "por": "sigla inglesa residual do Eclesiástico"
+      }
+     ],
+     "fonte_sha": "370372125a419679",
+     "pt_antes": "f62f9bc708c15d83",
+     "pt_depois": "ad04ec4bfeb9f413",
+     "links": 3
+    },
+    {
+     "o": 6314,
+     "r": "P",
+     "nota": "Js 8:12 e 12:12 não trazem o verbo; formas trocadas na fonte",
+     "impresso": "Hiph. 3: números de 'Jos 8:12' (8:22?) e 'Jos 12:12' (12:7?); formas בָּחֶם (2 Ch 13:17), כְּלֵּה (2 K 13:17), Hoph. וְהֻכָּת (Ex 22:1), וַיּכֻּוּ (Ex 5:14), מֻפִּים (Ex 5:16).",
+     "edicoes": [
+      {
+       "de": "(mas suprima-se 𝔊 Ew Th We Dr Bu HPS)",
+       "para": "(mas 𝔊 Ew Th We Dr Bu HPS o suprimem)",
+       "por": "'del. 𝔊 Ew…' diz que essas autoridades suprimem o texto"
+      },
+      {
+       "de": "(acc. + בִּבְכוֹרֵיהֶם)",
+       "para": "(acus. + בִּבְכוֹרֵיהֶם)",
+       "por": "abreviação não traduzida"
+      },
+      {
+       "de": "(2 acc.)",
+       "para": "(2 acus.)",
+       "por": "abreviação não traduzida"
+      },
+      {
+       "de": "(Ephr.)",
+       "para": "(Efraim)",
+       "por": "inglês residual"
+      },
+      {
+       "de": "י׳ sujeito. ‹215›",
+       "para": "sujeito: י׳ ‹215›",
+       "por": "ponto intruso; 'י׳ subj.'"
+      },
+      {
+       "de": "‹209› v Be^{ad loc.}",
+       "para": "‹209› v. Be^{ad loc.}",
+       "por": "'v' aqui é 'veja', não 'versículo'"
+      },
+      {
+       "de": "וְנִכָּה וָמֵת consecutivo. ‹1›",
+       "para": "וְנִכָּה וָמֵת consecutivo ‹1›",
+       "por": "ponto da abreviação sobrou"
+      },
+      {
+       "de": "וְהִכַּ֫נִי consecutivo. ‹5›",
+       "para": "וְהִכַּ֫נִי consecutivo ‹5›",
+       "por": "ponto da abreviação sobrou"
+      },
+      {
+       "de": "וְהֻכָּת consecutivo. ‹367›",
+       "para": "וְהֻכָּת consecutivo ‹367›",
+       "por": "ponto da abreviação sobrou"
+      }
+     ],
+     "refs": [
+      {
+       "n": 57,
+       "alvo": "Isaiah 14:29",
+       "tipo": "emenda",
+       "por": "שֵׁבֶט מַכֵּךְ está em 14:29, não em 14:26"
+      },
+      {
+       "n": 62,
+       "alvo": "Exodus 7:17",
+       "tipo": "contexto",
+       "por": "ferir o rio com a vara (E): מַכֶּה בַּמַּטֶּה … עַל־הַמַּיִם; o link herdou 1 Samuel"
+      },
+      {
+       "n": 63,
+       "alvo": "Exodus 7:20",
+       "tipo": "contexto",
+       "por": "v 20 do mesmo capítulo: וַיַּךְ אֶת־הַמַּיִם"
+      },
+      {
+       "n": 67,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "י׳ é a abreviação do nome divino, não o verbete יָם"
+      },
+      {
+       "n": 234,
+       "alvo": "I Samuel 22:19",
+       "tipo": "emenda",
+       "por": "הִכָּה לְפִי־חֶרֶב está em 22:19; 22:9 não traz o verbo"
+      },
+      {
+       "n": 275,
+       "alvo": "Joshua 10:37",
+       "tipo": "contexto",
+       "por": "וַיַּכּוּהָ לְפִי־חֶרֶב; série de Js 10, não 19"
+      },
+      {
+       "n": 276,
+       "alvo": "Joshua 10:39",
+       "tipo": "contexto",
+       "por": "וַיַּכּוּם לְפִי־חֶרֶב; série de Js 10, não 19"
+      }
+     ],
+     "fonte": [
+      "'Is 14:26' por 14:29",
+      "'1 S 22:9' por 22:19",
+      "'Jos 8:12' e 'Jos 12:12' não trazem o verbo; prováveis 8:22 e 12:7",
+      "'10:28 … 37, v 39' depois de 19:47 é Js 10",
+      "בָּחֶם por בָּהֶם",
+      "עַד־כְּלֵּה por עַד־כַּלֵּה",
+      "וְהֻכָּת por וְהֻכָּה",
+      "וַיּכֻּוּ por וַיֻּכּוּ",
+      "מֻפִּים por מֻכִּים"
+     ],
+     "fonte_sha": "250db905b51680a0",
+     "pt_antes": "4c45d3f40618b226",
+     "pt_depois": "da54f618c14bbfb4",
+     "links": 395
+    },
+    {
+     "o": 6318,
+     "r": "C",
+     "nota": "remissão de מַכֹּלֶת levada a אכל; sentidos e acusativos cognatos conferem",
+     "refs": [
+      {
+       "n": 58,
+       "alvo": "BDB, אָכַל",
+       "tipo": "lexico",
+       "por": "מַכֹּלֶת 'alimento' deriva de אכל; 'אבל' é erro da fonte"
+      }
+     ],
+     "impresso": "Remissão de מַכֹּלֶת no fim (אבל ou אכל?) e formas אֲנוּשָׁת (Je 15:18) e נַחֲלָה (= נַחְלָה, Je 10:19).",
+     "fonte": [
+      "'(v. אבל)' por אכל",
+      "'מ׳ אֲנוּשָׁת' por אֲנוּשָׁה (Je 15:18)",
+      "'נַחֲלָה' por נַחְלָה",
+      "pl. מַכּוֹת abs. repetido em 'etc. pl. מַכּוֹת abs.'"
+     ],
+     "fonte_sha": "507a515eba4fb6bb",
+     "pt_antes": "a4b6cd06e5faa246",
+     "pt_depois": "a4b6cd06e5faa246",
+     "links": 59
+    },
+    {
+     "o": 6319,
+     "r": "A",
+     "nota": "Neco II e avô homônimo assírio corretos; datas a.C. conferem",
+     "fonte": [
+      "'פַּרְעֹת נְכוֹ' (Je 46:2) por פַּרְעֹה"
+     ],
+     "fonte_sha": "feb338f4561b14fe",
+     "pt_antes": "e1dc8821560f9888",
+     "pt_depois": "e1dc8821560f9888",
+     "links": 8
+    },
+    {
+     "o": 6321,
+     "r": "A",
+     "nota": "glosas árabe e siríacas conferem; primeira forma siríaca com erro na fonte",
+     "fonte": [
+      "'ܒܰܟܻܝܚ' com bete inicial por ܢܰܟܻܝܚ (raiz נכח)"
+     ],
+     "fonte_sha": "a7deb6457da904d1",
+     "pt_antes": "a96a295c92bc08b5",
+     "pt_depois": "a96a295c92bc08b5",
+     "links": 0
+    },
+    {
+     "o": 6331,
+     "r": "P",
+     "nota": "ordem dos troncos árabes embaralhada na fonte; 'PS proposes' ambíguo",
+     "impresso": "Ordem do árabe نَكِرَ (i, ii, iv; 'ii. change, alter' aparece duas vezes, 'repudiate' solto e falta 'Arabic') e leitura de 'PS prop. ܢܘܽܟܪܳܝܳܐ'.",
+     "edicoes": [
+      {
+       "de": "(proposes <i>desconhecido</i>",
+       "para": "(propriamente <i>desconhecido</i>",
+       "por": "'prop.' = propriamente, mal expandido pela fonte"
+      }
+     ],
+     "fonte": [
+      "'(proposes unknown' por 'prop.' = propriamente",
+      "'PS proposes' talvez também 'prop.'",
+      "'repudiate.ii. change, alter a thing' repete e desloca o tronco II",
+      "falta 'Arabic' antes de نَكِرَ"
+     ],
+     "fonte_sha": "c76942cb885a87e6",
+     "pt_antes": "751735aba6305294",
+     "pt_depois": "1665bf3b8f57cb20",
+     "links": 0
+    },
+    {
+     "o": 6358,
+     "r": "C",
+     "nota": "glosa árabe 'be-pour, water' era verbo; Jr 32 emendado",
+     "impresso": "Hiph.: o que há em torno do '19' solto antes de 'Ez 20:28' (Je 44:25, 19 Ez 20:28).",
+     "edicoes": [
+      {
+       "de": "<i>ser-derramado, água</i>",
+       "para": "<i>derramar sobre, regar</i>",
+       "por": "'be-pour, water' são verbos ativos: derramar sobre, regar"
+      }
+     ],
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Jeremiah 32:29",
+       "tipo": "emenda",
+       "por": "וְהִסִּכוּ נְסָכִים está em 32:29, citado assim adiante"
+      }
+     ],
+     "fonte": [
+      "'Je 32:39' por 32:29",
+      "'2 ms. תִּסְּכוּ' é 2 m. pl.",
+      "'19' solto antes de Ez 20:28",
+      "parêntese de '(metals' não fechado"
+     ],
+     "fonte_sha": "c51c02a474b6fe48",
+     "pt_antes": "29350bb423ec61cd",
+     "pt_depois": "ef6f90d975e6bac1",
+     "links": 40
+    },
+    {
+     "o": 6359,
+     "r": "C",
+     "nota": "libação a outros deuses remete a 2Rs 16; Nm 15 emendado",
+     "refs": [
+      {
+       "n": 51,
+       "alvo": "Numbers 15:5",
+       "tipo": "emenda",
+       "por": "לַנֶּסֶךְ … עַל־הָעֹלָה אוֹ לַזָּבַח está em 15:5; 15:15 não traz נסך nem זבח"
+      },
+      {
+       "n": 59,
+       "alvo": "II Kings 16:13",
+       "tipo": "emenda",
+       "por": "וַיַּסֵּךְ אֶת־נִסְכּוֹ (altar de Acaz) está em 16:13"
+      },
+      {
+       "n": 60,
+       "alvo": "II Kings 16:15",
+       "tipo": "emenda",
+       "por": "וְנִסְכֵּיהֶם está em 16:15"
+      }
+     ],
+     "fonte": [
+      "'15:15' por 15:5",
+      "'2 K 6:13, 15' por 16:13, 15"
+     ],
+     "fonte_sha": "a5473eb88b513432",
+     "pt_antes": "7ee6b33e12e52745",
+     "pt_depois": "7ee6b33e12e52745",
+     "links": 75
+    },
+    {
+     "o": 6371,
+     "r": "C",
+     "nota": "três destinos corrigidos; troncos e siglas de fontes conferem",
+     "refs": [
+      {
+       "n": 43,
+       "alvo": "Numbers 2:9",
+       "tipo": "emenda",
+       "por": "רִאשֹׁנָה יִסָּעוּ está em 2:9, citado assim em 3; 2:8 não traz o verbo"
+      },
+      {
+       "n": 56,
+       "alvo": "Genesis 33:12",
+       "tipo": "contexto",
+       "por": "נִסְעָה וְנֵלֵכָה (J) está em Gn 33:12"
+      },
+      {
+       "n": 65,
+       "alvo": "Joshua 3:3",
+       "tipo": "contexto",
+       "por": "תִּסְעוּ … וַהֲלַכְתֶּם (D) é o v 3 de Js 3, citado antes; Nm 33:3 é P e não traz הלך"
+      }
+     ],
+     "fonte": [
+      "'2:8' por 2:9",
+      "'33:12' sem o livro (Gn)",
+      "'35:21 both J)' sem abrir o parêntese",
+      "'3 fs. תַּסִּיעִי' é 2 f. sg. (2 K 4:4)"
+     ],
+     "fonte_sha": "5129e7713e12e382",
+     "pt_antes": "e063fd4a8ae89cea",
+     "pt_depois": "e063fd4a8ae89cea",
+     "links": 128
+    },
+    {
+     "o": 6381,
+     "r": "C",
+     "nota": "sandália dos gibeonitas é Js 9:13; Dt 29:4 vinha partido",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Joshua 9:13",
+       "tipo": "emenda",
+       "por": "וּנְעָלֵינוּ está em Js 9:13; Jz 9:13 não traz a palavra"
+      },
+      {
+       "n": 20,
+       "alvo": "Deuteronomy 29:4",
+       "tipo": "partida",
+       "por": "citação 29:4 partida em dois links; וְנַעַלְךָ לֹא־בָלְתָה"
+      },
+      {
+       "n": 21,
+       "alvo": "Deuteronomy 29:4",
+       "tipo": "partida",
+       "por": "segunda metade de 29:4"
+      }
+     ],
+     "fonte": [
+      "'Ju 9:13' por Jos 9:13",
+      "'Dt 29›;‹4' partido",
+      "'favoursformer' sem espaço",
+      "parêntese fechado sem abrir depois de Burton"
+     ],
+     "fonte_sha": "3132b69ed11d2d20",
+     "pt_antes": "7c53ae766bb04258",
+     "pt_depois": "7c53ae766bb04258",
+     "links": 39
+    },
+    {
+     "o": 6386,
+     "r": "C",
+     "nota": "Eclesiástico 32:6 abria o Salmo 32",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "32:6 é do Eclesiástico (נועם תירוש), ausente do UXLC; não é Sl 32:6"
+      }
+     ],
+     "fonte_sha": "ab02c2db138810e7",
+     "pt_antes": "d1b4791f577f9dcc",
+     "pt_depois": "d1b4791f577f9dcc",
+     "links": 11
+    },
+    {
+     "o": 6398,
+     "r": "C",
+     "nota": "tradução nossa da glosa latina passa a colchetes",
+     "edicoes": [
+      {
+       "de": "<i>rugivit (rugiu)</i>",
+       "para": "<i>rugivit</i> [rugiu]",
+       "por": "tradução acrescentada vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "c847c0692bd36d6e",
+     "pt_antes": "ef183995c245c3b8",
+     "pt_depois": "11a5ec685d00c97a",
+     "links": 0
+    },
+    {
+     "o": 6409,
+     "r": "A",
+     "nota": "divisão donzela/servas confere; forma Qr corrompida mantida como na fonte",
+     "impresso": "Nota final: forma do Qr impressa como נַעֲ֯רָ (נַעֲרָה?) e fechamento do parêntese.",
+     "fonte": [
+      "'Qr נַעֲ֯רָ' incompleto, provável נַעֲרָה",
+      "parêntese da nota final não fechado"
+     ],
+     "fonte_sha": "9589392a2b765cbb",
+     "pt_antes": "9c33e15060fdb864",
+     "pt_depois": "9c33e15060fdb864",
+     "links": 69
+    },
+    {
+     "o": 6410,
+     "r": "A",
+     "nota": "frases com נעורים e as duas pessoas de Ez 23 conferem",
+     "fonte": [
+      "vocalização irregular: 'נִעֻרַי', 'נִעוּרֶיךָ', 'נִעוּרֵיהֶן' com hireq por sheva; 'נְעוּרי' sem patah"
+     ],
+     "fonte_sha": "84d392dbc0cae471",
+     "pt_antes": "2aacf5c47eb3e3c9",
+     "pt_depois": "2aacf5c47eb3e3c9",
+     "links": 56
+    }
+   ]
+  }
+ ]
+}

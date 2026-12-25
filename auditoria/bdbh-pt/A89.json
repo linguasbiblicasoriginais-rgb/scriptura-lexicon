@@ -1,0 +1,442 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A89",
+   "quando": "2026-12-25T06:25:12+00:00",
+   "resultado": {
+    "A": 32,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 8474,
+     "r": "A",
+     "nota": "Qal de Lv 16 e Is 22; formas aramaica, siríaca e cristã-palestinense conferem",
+     "fonte_sha": "f33bc7c34c48c4e0",
+     "pt_antes": "7a7c4398448d8d04",
+     "pt_depois": "7a7c4398448d8d04",
+     "links": 3
+    },
+    {
+     "o": 8478,
+     "r": "A",
+     "nota": "cognatos samaritano, etiópico, árabe e siríaco junto das glosas certas",
+     "fonte": [
+      "\"straighten\" (زَنَقَ) parece erro por \"straiten\"; o sentido \"apertar\" foi mantido"
+     ],
+     "fonte_sha": "58a564e05e4b3f4e",
+     "pt_antes": "a06cba5ae3b11310",
+     "pt_depois": "a06cba5ae3b11310",
+     "links": 0
+    },
+    {
+     "o": 8492,
+     "r": "A",
+     "nota": "sete citações e nomes egípcio e assírio de Tânis conferem",
+     "fonte": [
+      "\"Lower Egyptian\" é expansão errada de Lower Eg. (= Lower Egypt)"
+     ],
+     "fonte_sha": "3a7afbb2ab6ba49f",
+     "pt_antes": "26f54e51445cff76",
+     "pt_depois": "26f54e51445cff76",
+     "links": 7
+    },
+    {
+     "o": 8494,
+     "r": "A",
+     "nota": "glosas de duplicar/dobrar e formas siríacas conferem",
+     "fonte": [
+      "\"proposes\" é expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "5e50d8c28871a6c5",
+     "pt_antes": "e6a8d4f218e278f7",
+     "pt_depois": "e6a8d4f218e278f7",
+     "links": 0
+    },
+    {
+     "o": 8518,
+     "r": "A",
+     "nota": "quatro lugares, variantes gregas e 30 links conferem",
+     "fonte": [
+      "\"proposes\" é expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "cc1b9bbcc8b7c405",
+     "pt_antes": "dc174664424e0315",
+     "pt_depois": "dc174664424e0315",
+     "links": 30
+    },
+    {
+     "o": 8540,
+     "r": "A",
+     "nota": "aposição a נְחָשִׁים e objeção de Furrer sobre os ovos conferem",
+     "fonte": [
+      "\"Further proposes\" está por \"Furrer prop(oses)\": o autor é Furrer, citado logo antes"
+     ],
+     "fonte_sha": "4a239e64d65b57dc",
+     "pt_antes": "1501b84624fc1926",
+     "pt_depois": "1501b84624fc1926",
+     "links": 4
+    },
+    {
+     "o": 8571,
+     "r": "A",
+     "nota": "cognato assírio, árabe e Nifal de Ez 21:3 conferem",
+     "fonte_sha": "0230d0e9ffed5e53",
+     "pt_antes": "a939b6243aa0947d",
+     "pt_depois": "a939b6243aa0947d",
+     "links": 2
+    },
+    {
+     "o": 8580,
+     "r": "A",
+     "nota": "filhos, paralelos de Crônicas e 30 links em ordem",
+     "fonte_sha": "4eabc39b8b03ebe7",
+     "pt_antes": "31b20b51468412f8",
+     "pt_depois": "31b20b51468412f8",
+     "links": 30
+    },
+    {
+     "o": 8593,
+     "r": "A",
+     "nota": "distância, Tell el-Amarna e atribuição a Dã (Js 19:41) conferem",
+     "fonte": [
+      "\"assigned to Dan 19:41\": Dan é a tribo; a citação é Js 19:41"
+     ],
+     "fonte_sha": "0f78f3070b4f289c",
+     "pt_antes": "4845d894c17f5ae5",
+     "pt_depois": "4845d894c17f5ae5",
+     "links": 10
+    },
+    {
+     "o": 8596,
+     "r": "C",
+     "nota": "NH uniformizado; acepções 1–4, Nifal e Piel conferem",
+     "edicoes": [
+      {
+       "de": "hebr. novo id.",
+       "para": "hebraico pós-bíblico id.",
+       "por": "NH = \"hebraico pós-bíblico\" (uniformidade)"
+      }
+     ],
+     "fonte_sha": "54779898d17a684b",
+     "pt_antes": "0bda4e8d6274c8c6",
+     "pt_depois": "cdf4bb28259be2fc",
+     "links": 43
+    },
+    {
+     "o": 8599,
+     "r": "A",
+     "nota": "glosa e duas citações de Provérbios conferem",
+     "fonte": [
+      "\"proposes\" é expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "373fab5f7e11b756",
+     "pt_antes": "66f7a3bf5defbfd7",
+     "pt_depois": "66f7a3bf5defbfd7",
+     "links": 2
+    },
+    {
+     "o": 8600,
+     "r": "C",
+     "nota": "NH uniformizado; Qal, Pual, Hifil e 55 links conferem",
+     "edicoes": [
+      {
+       "de": "hebr. novo id.",
+       "para": "hebraico pós-bíblico id.",
+       "por": "NH = \"hebraico pós-bíblico\" (uniformidade)"
+      }
+     ],
+     "fonte_sha": "a9efae389a5225ad",
+     "pt_antes": "8a29096e59e96e7f",
+     "pt_depois": "863cd5e6fbfa71d0",
+     "links": 55
+    },
+    {
+     "o": 8601,
+     "r": "A",
+     "nota": "emendas de Is 59:19 e Jó 41:7 e siglas conferem",
+     "fonte_sha": "5d556711a5cd1dae",
+     "pt_antes": "659ef0e58182d5c8",
+     "pt_depois": "659ef0e58182d5c8",
+     "links": 10
+    },
+    {
+     "o": 8605,
+     "r": "A",
+     "nota": "Jó 14:17 com crítica > al. e remissões I. צרר, I. נקב conferem",
+     "fonte": [
+      "\"proposes\" é expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "3dd2de96af420ce9",
+     "pt_antes": "e987dc6b05951811",
+     "pt_depois": "e987dc6b05951811",
+     "links": 12
+    },
+    {
+     "o": 8608,
+     "r": "A",
+     "nota": "emendas de Is 9:10 e Ez 30:16 conferem; ψψ vertido por Salmos",
+     "fonte_sha": "b82d976c60f4daa0",
+     "pt_antes": "f88a6f298c2bae9e",
+     "pt_depois": "f88a6f298c2bae9e",
+     "links": 43
+    },
+    {
+     "o": 8625,
+     "r": "A",
+     "nota": "glosas de tenda abobadada, NH, Targum e assírio conferem",
+     "fonte_sha": "7d0874126989fcd7",
+     "pt_antes": "80f648cc2098f2bb",
+     "pt_depois": "80f648cc2098f2bb",
+     "links": 0
+    },
+    {
+     "o": 8629,
+     "r": "A",
+     "nota": "glosa latina com tradução entre colchetes; siríaco e etiópico conferem",
+     "fonte": [
+      "forma árabe قِبَّةُن com nun escrito em lugar do tanwin"
+     ],
+     "fonte_sha": "932b61e7823bd245",
+     "pt_antes": "f80bbd533c7468b6",
+     "pt_depois": "f80bbd533c7468b6",
+     "links": 0
+    },
+    {
+     "o": 8641,
+     "r": "A",
+     "nota": "plurais, ψ 88:6, ψ 49:12 emendado e 46 links conferem",
+     "fonte_sha": "4c45ca01b69681f1",
+     "pt_antes": "94c6df579643aca9",
+     "pt_depois": "94c6df579643aca9",
+     "links": 46
+    },
+    {
+     "o": 8664,
+     "r": "A",
+     "nota": "Js 13, 21, 1 Cr 6 e Dt 2; 10 milhas a ENE de Dibom",
+     "fonte": [
+      "\"c. 10 m.; ENE.\" traz ponto e vírgula intruso"
+     ],
+     "fonte_sha": "1c88bf9c9c367394",
+     "pt_antes": "b3206ed1e63b4252",
+     "pt_depois": "b3206ed1e63b4252",
+     "links": 4
+    },
+    {
+     "o": 8672,
+     "r": "C",
+     "nota": "NH e BH uniformizados; anel, hieródula e siglas conferem",
+     "edicoes": [
+      {
+       "de": "hebr. novo = hebr. bíblico",
+       "para": "hebraico pós-bíblico = hebraico bíblico",
+       "por": "NH = \"hebraico pós-bíblico\" (uniformidade) e BH = \"hebraico bíblico\""
+      }
+     ],
+     "fonte_sha": "9962bbc188bef891",
+     "pt_antes": "54e3b7446cf41398",
+     "pt_depois": "22f2293e193ca90e",
+     "links": 0
+    },
+    {
+     "o": 8684,
+     "r": "A",
+     "nota": "regências עַל, אֶל, לְ, ב e 56 links conferem",
+     "fonte_sha": "7a8c98263e94337d",
+     "pt_antes": "8ba2faaa528d87cb",
+     "pt_depois": "8ba2faaa528d87cb",
+     "links": 56
+    },
+    {
+     "o": 8705,
+     "r": "C",
+     "nota": "NH uniformizado e resumo refeito; remissão a I. קוה Piel 1 unida corretamente",
+     "edicoes": [
+      {
+       "de": "hebr. novo Hiph.",
+       "para": "hebraico pós-bíblico Hiph.",
+       "por": "NH = \"hebraico pós-bíblico\" (uniformidade)"
+      }
+     ],
+     "fonte": [
+      "quebra de linha indevida: \"v. I. קוה¶Pi. 1.\" é uma só remissão (I. קוה, Piel, acepção 1)"
+     ],
+     "resumo": "† II. [קָוָה] v. reunir. Nifal: ser reunido, de nações (Je 3:17), de águas (Gn 1:9) e provavelmente de navios (Is 60:9)",
+     "fonte_sha": "3e2ed0ac86106c50",
+     "pt_antes": "54e52b40a6841dfa",
+     "pt_depois": "30859a1c22e324de",
+     "links": 4
+    },
+    {
+     "o": 8717,
+     "r": "A",
+     "nota": "emendas de Du, Me Bu e Perles em Jó 22:20 conferem",
+     "fonte": [
+      "\"proposes\" é expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "db053c57d5084ff8",
+     "pt_antes": "6feac1f9e5d9f2a9",
+     "pt_depois": "6feac1f9e5d9f2a9",
+     "links": 1
+    },
+    {
+     "o": 8731,
+     "r": "A",
+     "nota": "identificação com Kutû e dúvida de Wkl conferem",
+     "fonte": [
+      "\"Assyrian, (\": expansão de Assyr., como nome do povo (assírios)"
+     ],
+     "fonte_sha": "1e31c3456191dcd1",
+     "pt_antes": "2a4fb258ae611ddf",
+     "pt_depois": "2a4fb258ae611ddf",
+     "links": 3
+    },
+    {
+     "o": 8742,
+     "r": "A",
+     "nota": "tronco V árabe e glosa de corda conferem",
+     "fonte_sha": "7ccfb06e77f0407d",
+     "pt_antes": "c3e469a09dccb237",
+     "pt_depois": "c3e469a09dccb237",
+     "links": 0
+    },
+    {
+     "o": 8745,
+     "r": "A",
+     "nota": "remissão abre a raiz קָרָה², sob a qual está קוֹרָה, viga",
+     "fonte_sha": "69e3c6fbf4d4964a",
+     "pt_antes": "69e3c6fbf4d4964a",
+     "pt_depois": "69e3c6fbf4d4964a",
+     "links": 1
+    },
+    {
+     "o": 8754,
+     "r": "C",
+     "nota": "NH uniformizado; Qal comparativo e Hifil de Am 8:5 conferem",
+     "edicoes": [
+      {
+       "de": "hebr. tardio Hiph.",
+       "para": "hebraico pós-bíblico Hiph.",
+       "por": "NH = \"hebraico pós-bíblico\" (uniformidade)"
+      }
+     ],
+     "fonte_sha": "d33568bd0fa52770",
+     "pt_antes": "fa98a89d4fb3a947",
+     "pt_depois": "a527c72a1a846eef",
+     "links": 4
+    },
+    {
+     "o": 8776,
+     "r": "A",
+     "nota": "id. remete ao substantivo anterior; três citações conferem",
+     "fonte_sha": "c7b78f57322b2b8c",
+     "pt_antes": "fb04308c0e4c4790",
+     "pt_depois": "fb04308c0e4c4790",
+     "links": 3
+    },
+    {
+     "o": 8782,
+     "r": "A",
+     "nota": "crítica < leia-se קוֹבָעוֹ e siglas conferem",
+     "fonte_sha": "4ab6642f1b4545a4",
+     "pt_antes": "2a8bc53271221db6",
+     "pt_depois": "2a8bc53271221db6",
+     "links": 2
+    },
+    {
+     "o": 8786,
+     "r": "A",
+     "nota": "leituras de 1 Sm 15:6 e 30:29 e grego conferem",
+     "fonte_sha": "4577da593819808b",
+     "pt_antes": "69b2c2d3fceea135",
+     "pt_depois": "69b2c2d3fceea135",
+     "links": 13
+    },
+    {
+     "o": 8850,
+     "r": "C",
+     "nota": "48 links conferem; ס׳ הק׳ isolado no versículo 5 esclarecido",
+     "edicoes": [
+      {
+       "de": "ס׳ הק׳ somente, v. ‹48›",
+       "para": "ס׳ הק׳ sozinho v ‹48›",
+       "por": "\"alone v 5\" = a expressão sozinha, no versículo 5; o PT lia-se \"somente, veja\""
+      }
+     ],
+     "fonte_sha": "14e43e500bd5da35",
+     "pt_antes": "7532a5c414f01f5e",
+     "pt_depois": "ddc6bb5b5ad39893",
+     "links": 48
+    },
+    {
+     "o": 8851,
+     "r": "A",
+     "nota": "regências do Piel, Dt 32:21a/b e Hifil conferem",
+     "fonte_sha": "ae4449879c7d897b",
+     "pt_antes": "7ea5ff5cc96a0d96",
+     "pt_depois": "7ea5ff5cc96a0d96",
+     "links": 41
+    },
+    {
+     "o": 8865,
+     "r": "A",
+     "nota": "malaio, grego de origem hebraica e três citações conferem",
+     "fonte_sha": "9efe7d69fa814e28",
+     "pt_antes": "1d4e9142af3ff047",
+     "pt_depois": "1d4e9142af3ff047",
+     "links": 3
+    },
+    {
+     "o": 8870,
+     "r": "A",
+     "nota": "Jó 18:2, versões e supressão por Du conferem",
+     "fonte_sha": "ba20c47f015b9b62",
+     "pt_antes": "3fd1dd47bca5472b",
+     "pt_depois": "3fd1dd47bca5472b",
+     "links": 1
+    },
+    {
+     "o": 8872,
+     "r": "A",
+     "nota": "troncos árabes X e IV, etiópico IV e Targum conferem",
+     "fonte_sha": "bec09498cf5ea10e",
+     "pt_antes": "21dd16725ef55e8a",
+     "pt_depois": "21dd16725ef55e8a",
+     "links": 3
+    },
+    {
+     "o": 8884,
+     "r": "A",
+     "nota": "Kt/Qr de Zc 14:6 e Hifil de Jó 10:10 conferem",
+     "fonte_sha": "47e874d9869a084e",
+     "pt_antes": "bfad7f36de4e78f5",
+     "pt_depois": "bfad7f36de4e78f5",
+     "links": 4
+    },
+    {
+     "o": 8913,
+     "r": "A",
+     "nota": "regências עַל/אֶל, Hifil, Hitpael e 42 links conferem",
+     "fonte_sha": "58051fa234ba093c",
+     "pt_antes": "eb76815fd7846da2",
+     "pt_depois": "eb76815fd7846da2",
+     "links": 42
+    },
+    {
+     "o": 8919,
+     "r": "A",
+     "nota": "56 links, 9:26a/b e remissão a קָצֶה 3 conferem",
+     "fonte": [
+      "quebra indevida separa \"v. קָצֶה\" de \"3\", que é a acepção remetida"
+     ],
+     "fonte_sha": "835fa7321abcd9db",
+     "pt_antes": "bd082655c9bf41eb",
+     "pt_depois": "bd082655c9bf41eb",
+     "links": 56
+    }
+   ]
+  }
+ ]
+}

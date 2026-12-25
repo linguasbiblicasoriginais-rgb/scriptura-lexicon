@@ -1,0 +1,320 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L173",
+   "quando": "2026-12-25T06:25:18+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 6533,
+     "r": "C",
+     "nota": "regências de ל e ב, hômer, trono em Is 6.1; seis destinos corrigidos",
+     "edicoes": [
+      {
+       "de": "<i>minha cama carregará</i> (ajudará a carregar) minha aflição",
+       "para": "<i>minha cama carregará em</i> (ajudará a carregar) minha aflição",
+       "por": "EN 'carry at': o BDB traduz literalmente o ב; faltava a preposição"
+      },
+      {
+       "de": "<i>carregar em parte</i> (participar de)",
+       "para": "<i>carregar em</i> (participar de)",
+       "por": "EN 'bear at (share in)': literal do ב, não 'em parte'"
+      },
+      {
+       "de": "1/10 de ômer",
+       "para": "1/10 de hômer",
+       "por": "EN homer = חֹמֶר (hômer); ômer é outra medida (עֹמֶר)"
+      },
+      {
+       "de": "(ambos c. לְ <i>por</i>)",
+       "para": "(ambos c. לְ <i>para</i>)",
+       "por": "לְ 'for' é beneficiário: os montes produzem para alguém"
+      },
+      {
+       "de": "(geralmente c. לְ <i>por</i>)",
+       "para": "(geralmente c. לְ <i>para</i>)",
+       "por": "tomar esposa para si ou para os filhos"
+      },
+      {
+       "de": "(de י׳ — seu trono, em visão)",
+       "para": "(do trono de י׳, em visão)",
+       "por": "EN 'of י׳’s throne': o sujeito é o trono"
+      }
+     ],
+     "refs": [
+      {
+       "n": 124,
+       "alvo": "Isaiah 3:3",
+       "tipo": "partida",
+       "por": "Is 3:3 partido em dois links; o versículo traz ונשוא פנים"
+      },
+      {
+       "n": 125,
+       "alvo": "Isaiah 3:3",
+       "tipo": "partida",
+       "por": "segunda metade de Is 3:3"
+      },
+      {
+       "n": 210,
+       "alvo": "Proverbs 19:18",
+       "tipo": "emenda",
+       "por": "Pv 19:18 traz ואל המיתו אל תשא נפשך; 10:18 não tem נשא"
+      },
+      {
+       "n": 243,
+       "alvo": "I Chronicles 12:25",
+       "tipo": "versificacao",
+       "por": "נשאי צנה ורמח está em 12:25 no UXLC"
+      },
+      {
+       "n": 360,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'Is 2' é a sigla Is² (Dêutero-Isaías), na lista de fontes que usam סלח"
+      }
+     ],
+     "fonte": [
+      "נֵם em Is 5:26 por נֵס (estandarte)",
+      "קִונָה por קִינָה em 1 b (6)",
+      "וַתָּשָּׂא em Nm 14:1 por וַתִּשָּׂא",
+      "1 b (6): 'MT וְנָשָׂא ... read rather וְנָשָׂא' repete a mesma forma; a do TM deve ser וְנָשָׁא",
+      "Pr 10:18 por 19:18",
+      "'Is 2' por Is²",
+      "Niph. 1 a: falta a citação do juízo sobre Babilônia (Jr 51:9, já dado nas formas)",
+      "Hiph. 'Pf. 3 ms. consec.' sem forma, mas וְהִשִּׂיאוּ é 3 pl."
+     ],
+     "impresso": "em 1 b (6), a forma do TM em 2 Cr 6:22 ('MT וְנָשָׂא v. Baer Ginsb'), igual à emenda proposta",
+     "fonte_sha": "a07647c9029e2fa1",
+     "pt_antes": "c67732ce2844ae27",
+     "pt_depois": "5b8f916e5b820480",
+     "links": 479
+    },
+    {
+     "o": 6536,
+     "r": "C",
+     "nota": "chefe, príncipe; Cr por Chr; primeira citação é Êx 22.27; heteus/heveu em Gn 34.2",
+     "edicoes": [
+      {
+       "de": "<b>um príncipe principal</b>",
+       "para": "<b>um chefe, príncipe</b>",
+       "por": "EN 'a chief prince' perdeu a vírgula: são dois equivalentes"
+      },
+      {
+       "de": "Alhures somente Ez P Chr",
+       "para": "Alhures somente Ez P Cr",
+       "por": "sigla de Crônicas ficou em inglês"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Exodus 22:27",
+       "tipo": "emenda",
+       "por": "Ez 22:27 traz שריה, sem נשיא; Êx 22:27 traz ונשיא בעמך, citado na acepção 1"
+      }
+     ],
+     "resumo": "I. נָשִׂיא n.m. aquele que é elevado: chefe, príncipe; governantes da congregação, chefes tribais, príncipes em Ezequiel e chefes estrangeiros",
+     "fonte": [
+      "'a chief prince' por 'a chief, prince'",
+      "Ez 22:27 por Ex 22:27",
+      "acepção 3: 'of Hittites' com Gn 34:2, onde o TM traz החוי (heveu)"
+     ],
+     "impresso": "na acepção 3, se o impresso traz 'Hittites' ou 'Hivites' e qual a citação junto dele",
+     "fonte_sha": "6e13d91428d114aa",
+     "pt_antes": "586f37de855af209",
+     "pt_depois": "6b998bcda52c216b",
+     "links": 70
+    },
+    {
+     "o": 6539,
+     "r": "C",
+     "nota": "itálico em enunciação; numeral I. em maiúscula na remissão a Massá",
+     "edicoes": [
+      {
+       "de": "de enunciação <i>profética:</i>",
+       "para": "de <i>enunciação</i> profética:",
+       "por": "o itálico do EN está em 'utterance', não em 'prophetic'"
+      },
+      {
+       "de": "‹32› v. i. ‹33›",
+       "para": "‹32› v. I. ‹33›",
+       "por": "'i.' é o numeral do homônimo I. מַשָּׂא (p. 601), não abreviação de infra"
+      }
+     ],
+     "fonte": [
+      "'v. i. מַשָּׂא' com numeral romano minúsculo por I."
+     ],
+     "fonte_sha": "53f9ed3554224821",
+     "pt_antes": "5f6e2e6e5a2f6e13",
+     "pt_depois": "0b5169b73b18fe73",
+     "links": 35
+    },
+    {
+     "o": 6546,
+     "r": "A",
+     "nota": "glosas, emendas de Is 51.11 e 1 Sm 14.26 e remissão a I. סוּג conferem",
+     "fonte": [
+      "particípio מַשִּׂין por מַשִּׂיג (1 S 14:26)"
+     ],
+     "fonte_sha": "dba11357057063cc",
+     "pt_antes": "a1b4213943054348",
+     "pt_depois": "a1b4213943054348",
+     "links": 61
+    },
+    {
+     "o": 6550,
+     "r": "A",
+     "nota": "glosas de Qal e Hifil, Kt/Qr e árabe نَسَأَ conferem",
+     "fonte": [
+      "remissão a נשׂא 'Qal 1 b (5)': 1 K 8:31 é tratado ali em 1 a e 1 b (6)"
+     ],
+     "fonte_sha": "e6cbed3bbf4d2774",
+     "pt_antes": "5a4995285236d874",
+     "pt_depois": "5a4995285236d874",
+     "links": 6
+    },
+    {
+     "o": 6563,
+     "r": "C",
+     "nota": "levita é 1 Cr 23.20; versículo de van der Hooght equivale a 12.7",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Chronicles 12:7",
+       "tipo": "versificacao",
+       "por": "v 6 de van der Hooght é o 12:7 do UXLC, que traz וישיהו"
+      },
+      {
+       "n": 4,
+       "alvo": "I Chronicles 23:20",
+       "tipo": "emenda",
+       "por": "23:20 traz וישיה השני; 23:26 não tem o nome"
+      }
+     ],
+     "fonte": [
+      "1 Ch 23:26 por 23:20",
+      "'one of those strange wives' por 'one of those with strange wives'; traduzido pelo sentido"
+     ],
+     "fonte_sha": "9fd0776f315c5f99",
+     "pt_antes": "1b1fc4a9018466ce",
+     "pt_depois": "1b1fc4a9018466ce",
+     "links": 7
+    },
+    {
+     "o": 6564,
+     "r": "C",
+     "nota": "'a' intruso retirado; 33b é Gn 32.33, não Esdras",
+     "edicoes": [
+      {
+       "de": "‹1› a <i>o tendão da veia da coxa</i>",
+       "para": "‹1› <i>o tendão da veia da coxa</i>",
+       "por": "'a' solto da fonte, sem sentido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Genesis 32:33",
+       "tipo": "contexto",
+       "por": "אשר על כף הירך é do próprio Gn 32:33; Ed 10:33 foi livro herdado errado"
+      }
+     ],
+     "fonte": [
+      "'a the sinew': artigo repetido",
+      "parêntese aberto em '(or thigh-nerve' não fecha"
+     ],
+     "fonte_sha": "3fb0e0439f06385d",
+     "pt_antes": "7c13b9ef47e7854a",
+     "pt_depois": "b56da2ae4c693af8",
+     "links": 2
+    },
+    {
+     "o": 6581,
+     "r": "C",
+     "nota": "face de águia dos querubins é Ez 10.14; cognatos conferem",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "Ezekiel 10:14",
+       "tipo": "emenda",
+       "por": "10:14 traz פני נשר; 10:4 não menciona a águia"
+      }
+     ],
+     "fonte": [
+      "Ez 10:4 por 10:14"
+     ],
+     "fonte_sha": "569677b7af327dc0",
+     "pt_antes": "907012db30e2b60a",
+     "pt_depois": "907012db30e2b60a",
+     "links": 35
+    },
+    {
+     "o": 6588,
+     "r": "C",
+     "nota": "pedaços do caldeirão: 6:6 é Ez 24.6",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Ezekiel 24:6",
+       "tipo": "emenda",
+       "por": "24:6 traz לנתחיה לנתחיה, na mesma parábola do caldeirão; 6:6 não tem נתח"
+      }
+     ],
+     "fonte": [
+      "'v 6:6' por v 6 (×2) de Ez 24"
+     ],
+     "fonte_sha": "8a4255a4cf58cad4",
+     "pt_antes": "da99446f5cb32d37",
+     "pt_depois": "da99446f5cb32d37",
+     "links": 18
+    },
+    {
+     "o": 6589,
+     "r": "C",
+     "nota": "Qal intransitivo, Jó 10.10, regência em Ez 22.21 e paralelo 2 Cr 34.17",
+     "edicoes": [
+      {
+       "de": "—<i>derramar</i>, sempre fig.",
+       "para": "—<i>jorrar</i>, sempre fig.",
+       "por": "Qal é intransitivo, como no lema e na glosa de Jó 3:24"
+      },
+      {
+       "de": "em meio a (בְּתוֹךְ) o fogo da fúria de י׳  ‹24›",
+       "para": "no meio do (בְּתוֹךְ) fogo da fúria de י׳ ‹24›",
+       "por": "regência quebrada 'em meio a o fogo'"
+      },
+      {
+       "de": "<i>para fundi-</i> lo (isto é",
+       "para": "<i>para fundi-lo</i> (isto é",
+       "por": "palavra partida"
+      },
+      {
+       "de": "<i>acaso</i>  (sentido pretérito)  <i>não me derramaste como leite?</i>",
+       "para": "<i>acaso não me derramas</i> (= derramaste) <i>como leite?</i>",
+       "por": "EN 'dost (= didst) thou not': o parêntese do BDB dá a forma pretérita"
+      }
+     ],
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "II Chronicles 34:17",
+       "tipo": "emenda",
+       "por": "o paralelo de 2 Rs 22:9 com ויתיכו את הכסף é 34:17, citado adiante; 34:12 não tem נתך"
+      }
+     ],
+     "fonte": [
+      "2 Ch 34:12 por 34:17"
+     ],
+     "fonte_sha": "f7655b232f14d464",
+     "pt_antes": "3d26938bed32e043",
+     "pt_depois": "24159ec60a0ae870",
+     "links": 33
+    }
+   ]
+  }
+ ]
+}

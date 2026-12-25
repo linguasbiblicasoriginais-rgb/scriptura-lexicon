@@ -1,0 +1,220 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L165",
+   "quando": "2026-12-25T06:25:15+00:00",
+   "resultado": {
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4760,
+     "r": "P",
+     "nota": "28 links corrigidos; restam citações e uma forma siríaca sem prova; letras das remissões internas defasadas",
+     "edicoes": [
+      {
+       "de": "פְּרִי יְשַׁוֶּה־לּוֹ produz fruto <i>abundantemente</i>",
+       "para": "פְּרִי יְשַׁוֶּה־לּוֹ produz fruto <i>livremente</i>",
+       "por": "\"freely\" exprime o dativo ético (à vontade), não quantidade"
+      },
+      {
+       "de": "o povo peca contra Javé",
+       "para": "o povo peca contra YHWH",
+       "por": "uniformidade do nome divino"
+      },
+      {
+       "de": "como versículo ‹1524›",
+       "para": "como no versículo ‹1524›",
+       "por": "regência"
+      }
+     ],
+     "refs": [
+      {
+       "n": 45,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"42 f.\" é página de Giesebrecht, não 1 Reis"
+      },
+      {
+       "n": 51,
+       "alvo": "Psalms 16:10",
+       "tipo": "emenda",
+       "por": "לא תעזב נפשי לשאול está em 16:10"
+      },
+      {
+       "n": 143,
+       "alvo": "I Chronicles 22:19",
+       "tipo": "emenda",
+       "por": "להביא… לבית הנבנה está em 22:19; 22:18 não traz movimento a lugar"
+      },
+      {
+       "n": 462,
+       "alvo": "Isaiah 63:10",
+       "tipo": "contexto",
+       "por": "ויהפך להם לאויב é Is 63:10, continuação de 63:8"
+      },
+      {
+       "n": 493,
+       "alvo": "Jeremiah 13:13",
+       "tipo": "partida",
+       "por": "הישבים לדוד על כסאו está em Je 13:13; a fonte traz \"13:(×2)\""
+      },
+      {
+       "n": 554,
+       "alvo": "Numbers 1:5",
+       "tipo": "emenda",
+       "por": "לראובן אליצור está em Nm 1:5"
+      },
+      {
+       "n": 601,
+       "alvo": "Deuteronomy 4:42",
+       "tipo": "emenda",
+       "por": "לא שנא לו, paralelo de 19:4 e 19:6, está em 4:42"
+      },
+      {
+       "n": 666,
+       "alvo": "Jeremiah 30:12",
+       "tipo": "emenda",
+       "por": "אנוש לשברך está em 30:12"
+      },
+      {
+       "n": 694,
+       "alvo": "II Chronicles 26:18",
+       "tipo": "emenda",
+       "por": "לא לך עזיהו להקטיר está em 26:18"
+      },
+      {
+       "n": 704,
+       "alvo": "Ezekiel 37:16",
+       "tipo": "emenda",
+       "por": "a vara com ליהודה está em Ez 37:16"
+      },
+      {
+       "n": 705,
+       "alvo": "Ezekiel 37:16",
+       "tipo": "emenda",
+       "por": "כתוב עליו ליוסף também está em Ez 37:16"
+      },
+      {
+       "n": 796,
+       "alvo": "BDB, מֶ֫לֶךְ",
+       "tipo": "lexico",
+       "por": "\"rei de\": substantivo, não a raiz"
+      },
+      {
+       "n": 797,
+       "alvo": "Joshua 12:18",
+       "tipo": "emenda",
+       "por": "מלך לשרון, com a construção citada e a variante de 𝔊, está em 12:18"
+      },
+      {
+       "n": 805,
+       "alvo": "BDB, בַּ֫יִת",
+       "tipo": "lexico",
+       "por": "מִבֵּית \"dentro\" está em בַּיִת \"casa\", não em בֵּית \"entre\""
+      },
+      {
+       "n": 809,
+       "alvo": "Genesis 14:19",
+       "tipo": "emenda",
+       "por": "ברוך אברם לאל עליון está em 14:19"
+      },
+      {
+       "n": 839,
+       "alvo": "Genesis 38:18",
+       "tipo": "emenda",
+       "por": "ותהר לו está em 38:18"
+      },
+      {
+       "n": 840,
+       "alvo": "Genesis 38:25",
+       "tipo": "emenda",
+       "por": "לאיש… אנכי הרה está em 38:25"
+      },
+      {
+       "n": 971,
+       "alvo": "I Chronicles 7:5",
+       "tipo": "contexto",
+       "por": "v. 5 continua 1Cr 7:1; ואחיהם לכל משפחות יששכר"
+      },
+      {
+       "n": 985,
+       "alvo": "I Chronicles 28:21",
+       "tipo": "partida",
+       "por": "28:21 partido em dois links"
+      },
+      {
+       "n": 1012,
+       "alvo": "BDB, כֵּן²",
+       "tipo": "lexico",
+       "por": "לָכֵן está em I. כֵּן, advérbio, não no adjetivo"
+      },
+      {
+       "n": 1030,
+       "alvo": "Numbers 21:33",
+       "tipo": "emenda",
+       "por": "ויצא עוג… למלחמה está em 21:33"
+      },
+      {
+       "n": 1099,
+       "alvo": "BDB, גָּעַר",
+       "tipo": "lexico",
+       "por": "a remissão é ao verbo גער, não a ל"
+      },
+      {
+       "n": 1268,
+       "alvo": "Numbers 24:2",
+       "tipo": "partida",
+       "por": "a citação completa é 24:2"
+      },
+      {
+       "n": 1274,
+       "alvo": "Judges 19:29",
+       "tipo": "emenda",
+       "por": "וינתחה לעצמיה está em 19:29"
+      },
+      {
+       "n": 1357,
+       "alvo": "Job 21:12",
+       "tipo": "emenda",
+       "por": "לקול עוגב está em 21:12"
+      },
+      {
+       "n": 1416,
+       "alvo": "BDB, עַד⁴",
+       "tipo": "lexico",
+       "por": "é a preposição III. עַד"
+      },
+      {
+       "n": 1454,
+       "alvo": "I Samuel 12:19",
+       "tipo": "emenda",
+       "por": "לשאל לנו מלך está em 1Sm 12:19; o capítulo não tem v. 29"
+      },
+      {
+       "n": 1483,
+       "alvo": "Ezekiel 36:8",
+       "tipo": "emenda",
+       "por": "קרבו לבוא está em 36:8"
+      }
+     ],
+     "fonte": [
+      "formas com erro tipográfico: לָחֿ (לָהֿ), נככף (נכסף), קִיָּה (קִוָּה), הסגור (הסגיר), הִפְתָּח (הִפְתָּה), אֵון לִי (אֵין לִי), הַגֶּה (הַזֶּה), בִּלָּה \"to finish\" (כִּלָּה), חִתֵּן (תִתֵּן)",
+      "1 S 21:6 \"cf. ܒܨܪܠ\": siríaco sem separação ou truncado, talvez ܒܨܪ ܠ",
+      "remissões internas uma letra atrás: \"5 g c\" (קנא está em 5 h c), \"5 e (b)\" (5 f b), \"h a, below\" (i a), \"g b a\" (h b a), \"5 i b\" e \"5 i\" (5 j)",
+      "parêntese não fechado: \"(usually על, Ezr 8:16\"",
+      "\"K 4:13\" sem o numeral: é 2 K 4:13, já assim na tradução",
+      "sem prova do destino: 1 S 20:25 (talvez 10:25, איש לביתו), Jb 4:5, Jb 10:9 (talvez 10:19, לקבר אובל), Jo 2:2 (הגדיל לעשות está em 2:20 e 2:21), Pr 10:1 (sem ל)",
+      "\"Ez 38:16, 17\" por 37:16; \"Gn 38:15… v 18\" por 38:18… v 25; \"1 S 12:17, v 29\" por v 19"
+     ],
+     "impresso": "Em לְ: 1 g (a), ler as citações dadas como \"1 S 20:25\", \"Jb 4:5\" e \"Jb 10:9\"; 5 h (b) γ, o siríaco após 1 S 21:6; 7 b, \"Jo 2:2\"; e as letras das subdivisões de 5 (e–k) com suas remissões.",
+     "fonte_sha": "fe5e518e61a2b7bb",
+     "pt_antes": "17084620e4e24097",
+     "pt_depois": "a1fd373d588318e1",
+     "links": 1605
+    }
+   ]
+  }
+ ]
+}

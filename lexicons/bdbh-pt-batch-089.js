@@ -682,7 +682,7 @@ window.ScripturaBDBHpt.batch089={
       "ordinal": 8850,
       "headword": "קִנְאָה",
       "ref": "BDB, קִנְאָה",
-      "html": "† <big><span dir=\"rtl\">קִנְאָה</span></big>  <strong>s. f. ardor, zelo, ciúme (</strong>da cor produzida no rosto por emoção intensa<strong>)</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Numbers 5:14\" href=\"/Numbers.5.14\">Nu 5:14</a> +; constr. <span dir=\"rtl\">קִנְאַת</span> <a data-ref=\"Isaiah 9:6\" href=\"/Isaiah.9.6\">Is 9:6</a>; suf. <span dir=\"rtl\">קִנְאָתִי</span> <a data-ref=\"Numbers 25:11\" href=\"/Numbers.25.11\">Nu 25:11</a> +, etc.; pl. <span dir=\"rtl\">קְנָאֹת</span> <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">Nu 5:15</a>, <a data-ref=\"Numbers 5:18\" href=\"/Numbers.5.18\">18</a>, <a data-ref=\"Numbers 5:25\" href=\"/Numbers.5.25\">25</a>, <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">29</a>;—<br><strong>1.</strong>  <em>ardor</em> de <em>ciúme</em> do marido <a data-ref=\"Proverbs 6:34\" href=\"/Proverbs.6.34\">Pr 6:34</a>; <a data-ref=\"Proverbs 27:4\" href=\"/Proverbs.27.4\">27:4</a>; <span dir=\"rtl\">רוּחַ ק׳</span> <em>disposição ciumenta</em> <a data-ref=\"Numbers 5:14\" href=\"/Numbers.5.14\">Nu 5:14</a><sup>(×2)</sup>, <a data-ref=\"Numbers 5:30\" href=\"/Numbers.5.30\">30</a> (P); oferta por ciúme, <span dir=\"rtl\">מנחת ק׳</span> v <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">15</a>, <a data-ref=\"Numbers 5:18\" href=\"/Numbers.5.18\">18</a>, <a data-ref=\"Numbers 5:25\" href=\"/Numbers.5.25\">25</a> (P); <span dir=\"rtl\">תּוֹרַת הק׳</span> v <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">29</a> (P); de <em>rivalidade</em> <a data-ref=\"Ecclesiastes 4:4\" href=\"/Ecclesiastes.4.4\">Ec 4:4</a>; <a data-ref=\"Ecclesiastes 9:6\" href=\"/Ecclesiastes.9.6\">9:6</a>; Efraim contra Judá <a data-ref=\"Isaiah 11:13\" href=\"/Isaiah.11.13\">Is 11:13</a>; <em>amor ardente</em>, ‖ <span dir=\"rtl\">אהבה</span> <a data-ref=\"Song of Songs 8:6\" href=\"/Song_of_Songs.8.6\">Ct 8:6</a>.<br><strong>2.</strong>  ardor de <em>zelo:</em> <strong>a.</strong>  dos homens por Deus <a data-ref=\"Numbers 25:11\" href=\"/Numbers.25.11\">Nu 25:11</a><sup>(×2)</sup> (P) <a data-ref=\"II Kings 10:16\" href=\"/II_Kings.10.16\">2 K 10:16</a>; pela casa de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 69:10\" href=\"/Psalms.69.10\">ψ 69:10</a>. <strong>b.</strong>  de Deus por seu povo, especialmente em batalha <a data-ref=\"Isaiah 42:13\" href=\"/Isaiah.42.13\">Is 42:13</a>; <a data-ref=\"Isaiah 63:15\" href=\"/Isaiah.63.15\">63:15</a> <a data-ref=\"Zechariah 1:14\" href=\"/Zechariah.1.14\">Zc 1:14</a>; <a data-ref=\"Zechariah 8:2\" href=\"/Zechariah.8.2\">8:2</a>; <span dir=\"rtl\">מְעִיל ק׳</span> <a data-ref=\"Isaiah 59:17\" href=\"/Isaiah.59.17\">Is 59:17</a>; <span dir=\"rtl\">ק׳ י׳ תעשׂה זאת</span> <a data-ref=\"Isaiah 9:6\" href=\"/Isaiah.9.6\">9:6</a>; <a data-ref=\"Isaiah 37:32\" href=\"/Isaiah.37.32\">37:32</a> = <a data-ref=\"II Kings 19:31\" href=\"/II_Kings.19.31\">2 K 19:31</a>.<br><strong>3.</strong>  ardor de <em>ira:</em> <strong>a.</strong>  dos homens contra inimigos <a data-ref=\"Ezekiel 35:11\" href=\"/Ezekiel.35.11\">Ez 35:11</a> <a data-ref=\"Psalms 119:139\" href=\"/Psalms.119.139\">ψ 119:139</a>; <a data-ref=\"Job 5:2\" href=\"/Job.5.2\">Jb 5:2</a> (‖ <span dir=\"rtl\">כעשׂ</span>), <a data-ref=\"Proverbs 14:30\" href=\"/Proverbs.14.30\">Pr 14:30</a> (oposto a <span dir=\"rtl\">לֵב מַרְפֵּא</span>). <strong>b.</strong>  de Deus contra os homens, ‖ <span dir=\"rtl\">חֵמָה</span> <a data-ref=\"Ezekiel 5:13\" href=\"/Ezekiel.5.13\">Ez 5:13</a>; <a data-ref=\"Ezekiel 16:38\" href=\"/Ezekiel.16.38\">16:38</a>, <a data-ref=\"Ezekiel 16:42\" href=\"/Ezekiel.16.42\">42</a>; <a data-ref=\"Ezekiel 23:25\" href=\"/Ezekiel.23.25\">23:25</a>; <a data-ref=\"Ezekiel 36:6\" href=\"/Ezekiel.36.6\">36:6</a>; ‖ <span dir=\"rtl\">עֶבְרָה</span> <a data-ref=\"Ezekiel 38:19\" href=\"/Ezekiel.38.19\">38:19</a>; ‖ <span dir=\"rtl\">אַף</span> <a data-ref=\"Deuteronomy 29:19\" href=\"/Deuteronomy.29.19\">Dt 29:19</a>; + <span dir=\"rtl\">אֵשׁ</span> <a data-ref=\"Isaiah 26:11\" href=\"/Isaiah.26.11\">Is 26:11</a>; <a data-ref=\"Ezekiel 36:5\" href=\"/Ezekiel.36.5\">Ez 36:5</a>; <a data-ref=\"Zephaniah 1:18\" href=\"/Zephaniah.1.18\">Zp 1:18</a>; <a data-ref=\"Zephaniah 3:8\" href=\"/Zephaniah.3.8\">3:8</a> <a data-ref=\"Psalms 79:5\" href=\"/Psalms.79.5\">ψ 79:5</a>; <span dir=\"rtl\">סֵמֶל הַק׳ הַמַּקְנֶה</span> <a data-ref=\"Ezekiel 8:3\" href=\"/Ezekiel.8.3\">Ez 8:3</a> <em>a imagem da ira que provoca à ira;</em> <span dir=\"rtl\">ס׳ הק׳</span> somente, v. <a data-ref=\"Ezekiel 8:5\" href=\"/Ezekiel.8.5\">5</a>.",
+      "html": "† <big><span dir=\"rtl\">קִנְאָה</span></big>  <strong>s. f. ardor, zelo, ciúme (</strong>da cor produzida no rosto por emoção intensa<strong>)</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Numbers 5:14\" href=\"/Numbers.5.14\">Nu 5:14</a> +; constr. <span dir=\"rtl\">קִנְאַת</span> <a data-ref=\"Isaiah 9:6\" href=\"/Isaiah.9.6\">Is 9:6</a>; suf. <span dir=\"rtl\">קִנְאָתִי</span> <a data-ref=\"Numbers 25:11\" href=\"/Numbers.25.11\">Nu 25:11</a> +, etc.; pl. <span dir=\"rtl\">קְנָאֹת</span> <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">Nu 5:15</a>, <a data-ref=\"Numbers 5:18\" href=\"/Numbers.5.18\">18</a>, <a data-ref=\"Numbers 5:25\" href=\"/Numbers.5.25\">25</a>, <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">29</a>;—<br><strong>1.</strong>  <em>ardor</em> de <em>ciúme</em> do marido <a data-ref=\"Proverbs 6:34\" href=\"/Proverbs.6.34\">Pr 6:34</a>; <a data-ref=\"Proverbs 27:4\" href=\"/Proverbs.27.4\">27:4</a>; <span dir=\"rtl\">רוּחַ ק׳</span> <em>disposição ciumenta</em> <a data-ref=\"Numbers 5:14\" href=\"/Numbers.5.14\">Nu 5:14</a><sup>(×2)</sup>, <a data-ref=\"Numbers 5:30\" href=\"/Numbers.5.30\">30</a> (P); oferta por ciúme, <span dir=\"rtl\">מנחת ק׳</span> v <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">15</a>, <a data-ref=\"Numbers 5:18\" href=\"/Numbers.5.18\">18</a>, <a data-ref=\"Numbers 5:25\" href=\"/Numbers.5.25\">25</a> (P); <span dir=\"rtl\">תּוֹרַת הק׳</span> v <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">29</a> (P); de <em>rivalidade</em> <a data-ref=\"Ecclesiastes 4:4\" href=\"/Ecclesiastes.4.4\">Ec 4:4</a>; <a data-ref=\"Ecclesiastes 9:6\" href=\"/Ecclesiastes.9.6\">9:6</a>; Efraim contra Judá <a data-ref=\"Isaiah 11:13\" href=\"/Isaiah.11.13\">Is 11:13</a>; <em>amor ardente</em>, ‖ <span dir=\"rtl\">אהבה</span> <a data-ref=\"Song of Songs 8:6\" href=\"/Song_of_Songs.8.6\">Ct 8:6</a>.<br><strong>2.</strong>  ardor de <em>zelo:</em> <strong>a.</strong>  dos homens por Deus <a data-ref=\"Numbers 25:11\" href=\"/Numbers.25.11\">Nu 25:11</a><sup>(×2)</sup> (P) <a data-ref=\"II Kings 10:16\" href=\"/II_Kings.10.16\">2 K 10:16</a>; pela casa de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 69:10\" href=\"/Psalms.69.10\">ψ 69:10</a>. <strong>b.</strong>  de Deus por seu povo, especialmente em batalha <a data-ref=\"Isaiah 42:13\" href=\"/Isaiah.42.13\">Is 42:13</a>; <a data-ref=\"Isaiah 63:15\" href=\"/Isaiah.63.15\">63:15</a> <a data-ref=\"Zechariah 1:14\" href=\"/Zechariah.1.14\">Zc 1:14</a>; <a data-ref=\"Zechariah 8:2\" href=\"/Zechariah.8.2\">8:2</a>; <span dir=\"rtl\">מְעִיל ק׳</span> <a data-ref=\"Isaiah 59:17\" href=\"/Isaiah.59.17\">Is 59:17</a>; <span dir=\"rtl\">ק׳ י׳ תעשׂה זאת</span> <a data-ref=\"Isaiah 9:6\" href=\"/Isaiah.9.6\">9:6</a>; <a data-ref=\"Isaiah 37:32\" href=\"/Isaiah.37.32\">37:32</a> = <a data-ref=\"II Kings 19:31\" href=\"/II_Kings.19.31\">2 K 19:31</a>.<br><strong>3.</strong>  ardor de <em>ira:</em> <strong>a.</strong>  dos homens contra inimigos <a data-ref=\"Ezekiel 35:11\" href=\"/Ezekiel.35.11\">Ez 35:11</a> <a data-ref=\"Psalms 119:139\" href=\"/Psalms.119.139\">ψ 119:139</a>; <a data-ref=\"Job 5:2\" href=\"/Job.5.2\">Jb 5:2</a> (‖ <span dir=\"rtl\">כעשׂ</span>), <a data-ref=\"Proverbs 14:30\" href=\"/Proverbs.14.30\">Pr 14:30</a> (oposto a <span dir=\"rtl\">לֵב מַרְפֵּא</span>). <strong>b.</strong>  de Deus contra os homens, ‖ <span dir=\"rtl\">חֵמָה</span> <a data-ref=\"Ezekiel 5:13\" href=\"/Ezekiel.5.13\">Ez 5:13</a>; <a data-ref=\"Ezekiel 16:38\" href=\"/Ezekiel.16.38\">16:38</a>, <a data-ref=\"Ezekiel 16:42\" href=\"/Ezekiel.16.42\">42</a>; <a data-ref=\"Ezekiel 23:25\" href=\"/Ezekiel.23.25\">23:25</a>; <a data-ref=\"Ezekiel 36:6\" href=\"/Ezekiel.36.6\">36:6</a>; ‖ <span dir=\"rtl\">עֶבְרָה</span> <a data-ref=\"Ezekiel 38:19\" href=\"/Ezekiel.38.19\">38:19</a>; ‖ <span dir=\"rtl\">אַף</span> <a data-ref=\"Deuteronomy 29:19\" href=\"/Deuteronomy.29.19\">Dt 29:19</a>; + <span dir=\"rtl\">אֵשׁ</span> <a data-ref=\"Isaiah 26:11\" href=\"/Isaiah.26.11\">Is 26:11</a>; <a data-ref=\"Ezekiel 36:5\" href=\"/Ezekiel.36.5\">Ez 36:5</a>; <a data-ref=\"Zephaniah 1:18\" href=\"/Zephaniah.1.18\">Zp 1:18</a>; <a data-ref=\"Zephaniah 3:8\" href=\"/Zephaniah.3.8\">3:8</a> <a data-ref=\"Psalms 79:5\" href=\"/Psalms.79.5\">ψ 79:5</a>; <span dir=\"rtl\">סֵמֶל הַק׳ הַמַּקְנֶה</span> <a data-ref=\"Ezekiel 8:3\" href=\"/Ezekiel.8.3\">Ez 8:3</a> <em>a imagem da ira que provoca à ira;</em> <span dir=\"rtl\">ס׳ הק׳</span> sozinho v <a data-ref=\"Ezekiel 8:5\" href=\"/Ezekiel.8.5\">5</a>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -692,7 +692,7 @@ window.ScripturaBDBHpt.batch089={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8851,
@@ -708,7 +708,7 @@ window.ScripturaBDBHpt.batch089={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8852,
@@ -868,7 +868,7 @@ window.ScripturaBDBHpt.batch089={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8866,
@@ -932,7 +932,7 @@ window.ScripturaBDBHpt.batch089={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8871,
@@ -964,7 +964,7 @@ window.ScripturaBDBHpt.batch089={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8875,
@@ -1076,7 +1076,7 @@ window.ScripturaBDBHpt.batch089={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8885,

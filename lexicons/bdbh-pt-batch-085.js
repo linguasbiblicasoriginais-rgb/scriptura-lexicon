@@ -514,7 +514,7 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08441-08445-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8443,
@@ -914,7 +914,7 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08469-08480-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8473,
@@ -946,7 +946,7 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08469-08480-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8475,
@@ -1012,7 +1012,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08469-08480-admissao.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Se a glosa do árabe زَنَقَ é 'straiten'.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8479,
@@ -1220,7 +1220,7 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08491-08496-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8493,
@@ -1252,7 +1252,7 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08491-08496-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8495,

@@ -1,0 +1,135 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A86",
+   "quando": "2026-12-25T06:25:11+00:00",
+   "resultado": {
+    "C": 1,
+    "A": 6
+   },
+   "artigos": [
+    {
+     "o": 4972,
+     "r": "C",
+     "nota": "falso cognato \"procurar\" em 4b; destinos de 2 Cr 16:5 e do segundo Dt 3:14",
+     "edicoes": [
+      {
+       "de": "<i>procurar, obter</i>",
+       "para": "<i>conseguir, obter</i>",
+       "por": "\"procure, get\" é adquirir, obter; \"procurar\" em português é buscar"
+      }
+     ],
+     "refs": [
+      {
+       "n": 123,
+       "alvo": "II Chronicles 16:6",
+       "tipo": "emenda",
+       "por": "16:5 não traz לקח (Baasa cessa a obra em Ramá); 16:6 traz לקח את כל יהודה"
+      },
+      {
+       "n": 219,
+       "alvo": "Deuteronomy 3:4",
+       "tipo": "emenda",
+       "por": "rubrica \"cidades\": 3:4 diz קריה אשר לא לקחנו מאתם; 3:14 (território de Argobe) já está citado na rubrica anterior"
+      }
+     ],
+     "fonte": [
+      "וַיִּקַּה (Jz 3:21) por וַיִּקַּח; יְּקָּהֶ֑ךָ (Dt 30:4) por יִקָּחֶךָ; אֶקַּה (Is 47:3) por אֶקַּח: ה lido por ח",
+      "2 Ch 16:5 por 16:6",
+      "Dt 3:14 repetido na rubrica das cidades, por 3:4",
+      "\"I will take the unto another place\": the por thee"
+     ],
+     "impresso": "Conferir em 4c se está 2 Ch 16:6 e em 8, nas cidades, se está Dt 3:4.",
+     "fonte_sha": "b16a222b3e167bf8",
+     "pt_antes": "df7b362eaca536fa",
+     "pt_depois": "3856688807e2e61d",
+     "links": 279
+    },
+    {
+     "o": 4979,
+     "r": "A",
+     "nota": "\"proposes\" vertido como propriamente; Ne 10:32 e glosa conferem",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)"
+     ],
+     "fonte_sha": "d3744347e99e967e",
+     "pt_antes": "c79811669637ad35",
+     "pt_depois": "c79811669637ad35",
+     "links": 2
+    },
+    {
+     "o": 4980,
+     "r": "A",
+     "nota": "troncos e citações conferem; forma de Êx 16:26 corrompida já na fonte",
+     "fonte": [
+      "סְחָרוּהָ em Ex 16:26: forma alheia ao verbo; o versículo traz תלקטהו"
+     ],
+     "impresso": "Ver a forma da 2 m. pl. com sufixo do Qal imperf. em Ex 16:26 (a fonte traz סְחָרוּהָ; esperado תִּלְקְטֻהוּ).",
+     "fonte_sha": "b5f22af37cb9df11",
+     "pt_antes": "0b8f836fdea7f8e3",
+     "pt_depois": "0b8f836fdea7f8e3",
+     "links": 63
+    },
+    {
+     "o": 4982,
+     "r": "A",
+     "nota": "\"suprima-se ו\" traduz del.; glosa e siglas de 1 S 17:40 conferem",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)",
+      "\"receptable\" por receptacle"
+     ],
+     "fonte_sha": "a9c5cd27f6244532",
+     "pt_antes": "6453e225536d73ee",
+     "pt_depois": "6453e225536d73ee",
+     "links": 1
+    },
+    {
+     "o": 4995,
+     "r": "A",
+     "nota": "seis acepções e 134 links conferem; חֵק e ልሳn defeituosos já na fonte",
+     "fonte": [
+      "(חֵק) para palato, por חֵךְ (cf. La 4:4 חכו)",
+      "etíope ልሳn com n latino, por ልሳን",
+      "מַרְפֵּה לָ׳ em Pr 15:4, onde o texto traz מרפא"
+     ],
+     "impresso": "Ver a palavra hebraica para palato em 1a (חֵק ou חֵךְ), a forma etíope e מַרְפֵּה em Pr 15:4.",
+     "fonte_sha": "cc8054b87232dac6",
+     "pt_antes": "b55ecf6fa9f4d3b2",
+     "pt_depois": "b55ecf6fa9f4d3b2",
+     "links": 134
+    },
+    {
+     "o": 5010,
+     "r": "A",
+     "nota": "construções numéricas 1a-d, 2 e 3 conferem; Êx 12:37 e 1 Cr 12:33 corretos",
+     "fonte": [
+      "חֲמֵשׁ מ׳ מֲתוֹנוֹת em Jb 1:3, por אֲתוֹנוֹת",
+      "𝔊𝔊 repetido em 1 S 18:27",
+      "(הַ)מּ׳ שָׂרֵי com ordem invertida, por שָׂרֵי (הַ)מּ׳",
+      "Ex 12:27 por 12:37"
+     ],
+     "impresso": "Ver as siglas de versão em 1 S 18:27 (𝔊𝔊) e a forma מֲתוֹנוֹת em Jb 1:3.",
+     "fonte_sha": "fb3fea21b25c4fd7",
+     "pt_antes": "e4ce6e59563c8376",
+     "pt_depois": "e4ce6e59563c8376",
+     "links": 124
+    },
+    {
+     "o": 5016,
+     "r": "A",
+     "nota": "etimologia assíria, eufemismos e 2 S 3:35 nas duas rubricas conferem",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)",
+      "var. מוּמָח em 2 K 5:20, provavelmente por מוּמָה"
+     ],
+     "impresso": "Ver a variante de 2 K 5:20 (מוּמָח ou מוּמָה).",
+     "fonte_sha": "64ef00fbb10dbfcc",
+     "pt_antes": "4e520656e2e477c9",
+     "pt_depois": "4e520656e2e477c9",
+     "links": 25
+    }
+   ]
+  }
+ ]
+}

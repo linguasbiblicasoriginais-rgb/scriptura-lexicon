@@ -164,7 +164,9 @@ window.ScripturaBDBHpt.batch051={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunhos-05010-05016.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver as siglas de versão em 1 S 18:27 (𝔊𝔊) e a forma מֲתוֹנוֹת em Jb 1:3."
     },
     {
       "ordinal": 5011,
@@ -215,6 +217,26 @@ window.ScripturaBDBHpt.batch051={
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
+      "ordinal": 5014,
+      "headword": "מאוּם",
+      "ref": "BDB, מאוּם",
+      "html": "† <big><span dir=\"rtl\">מאוּם</span></big>  <strong>substantivo masculino</strong> <sup><a data-ref=\"Job 31:7\" href=\"/Job.31.7\">Jb 31:7</a></sup> <strong>mácula, defeito (</strong>por <span dir=\"rtl\">מְאוּם</span>, que, embora só se encontre tardiamente, é (si vera l.) aparentemente a forma original, Kö<sup>ii. 146</sup><strong>)</strong>;—<span dir=\"rtl\">מ׳</span> absoluto:<br><strong>1.</strong>  de defeito físico <a data-ref=\"Daniel 1:4\" href=\"/Daniel.1.4\">Dn 1:4</a>.<br><strong>2.</strong>  figurado, <span dir=\"rtl\">בְּכַפַּי דָּבַק מ׳</span> <a data-ref=\"Job 31:7\" href=\"/Job.31.7\">Jb 31:7</a> de mancha moral; geralmente",
+      "source_blob_sha": "4bfb9171f55217f3e2d203bd325dc2ed64945b41",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "מאוּם: substantivo masculino; mácula, defeito físico; figurado, mancha moral",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T005",
+      "translation_note": "fonte truncada: o artigo termina em \"usually\"",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Final do artigo מאוּם, depois de 'Jb 31:7 of moral stain; usually': falta a continuação.",
+      "review_status": "PENDENCIA_DOCUMENTADA"
+    },
+    {
       "ordinal": 5015,
       "headword": "מוּם",
       "ref": "BDB, מוּם",
@@ -247,8 +269,8 @@ window.ScripturaBDBHpt.batch051={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunhos-05010-05016.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Variante citada em 2 K 5:20: מוּמָח ou מוּמָה?",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Ver a variante de 2 K 5:20 (מוּמָח ou מוּמָה).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5017,

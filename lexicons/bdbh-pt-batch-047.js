@@ -357,6 +357,23 @@ window.ScripturaBDBHpt.batch047={
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
+      "ordinal": 4623,
+      "headword": "כֶּ֫סֶף",
+      "ref": "BDB, כֶּ֫סֶף",
+      "html": "<big><span dir=\"rtl\">כֶּ֫סֶף</span></big><sub>402</sub>  <strong>substantivo masculino</strong> <a data-ref=\"Genesis 23:9\" href=\"/Genesis.23.9\">Gn 23:9</a> prata, dinheiro <strong>(</strong>hebraico pós-bíblico <em>idem;</em> fenício, Zinjirli <span dir=\"rtl\">כסף</span>; aramaico <span dir=\"rtl\">כַּסְפָּא</span>, <span dir=\"rtl\">ܟܶܣܦܳܐ</span>; palmireno <span dir=\"rtl\">כספא</span> Vog<sup>No. 23</sup>; assírio <em>kaspu;</em> provavelmente o metal <em>pálido</em> Thes e outros, cf. RS<sup>JPh. xiv, 125</sup><strong>)</strong>—<span dir=\"rtl\">כ׳</span> absoluto <a data-ref=\"Genesis 20:16\" href=\"/Genesis.20.16\">Gn 20:16</a> +, <span dir=\"rtl\">כָּ֑סֶף</span> <a data-ref=\"Exodus 21:11\" href=\"/Exodus.21.11\">Ex 21:11</a> +; construto <a data-ref=\"Genesis 43:21\" href=\"/Genesis.43.21\">43:21</a> +; com sufixo <span dir=\"rtl\">כַּסְפִּי</span> <a data-ref=\"Genesis 42:28\" href=\"/Genesis.42.28\">Gn 42:28</a> + 3 vezes, <span dir=\"rtl\">כַּסְפְּךָ</span> <a data-ref=\"I Kings 20:3\" href=\"/I_Kings.20.3\">1 K 20:3</a> + 2 vezes, <span dir=\"rtl\">כַּסְפֶּ֑ךָ</span> <a data-ref=\"Genesis 17:13\" href=\"/Genesis.17.13\">Gn 17:13</a> <a data-ref=\"Isaiah 30:22\" href=\"/Isaiah.30.22\">Is 30:22</a>, <span dir=\"rtl\">כַּסְפֵּךְ</span> <a data-ref=\"Isaiah 1:22\" href=\"/Isaiah.1.22\">Is 1:22</a>, <span dir=\"rtl\">כַּסְפֵּנוּ</span> <a data-ref=\"Genesis 31:15\" href=\"/Genesis.31.15\">Gn 31:15</a> + 2 vezes, <span dir=\"rtl\">כַּסְפָּם</span> <a data-ref=\"Hosea 8:4\" href=\"/Hosea.8.4\">Ho 8:4</a> + 6 vezes; plural com sufixo <span dir=\"rtl\">כַּסְפֵּיהֶם</span> <a data-ref=\"Genesis 42:25\" href=\"/Genesis.42.25\">Gn 42:25</a>, <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">35</a>;—<em>prata</em>,<br>†<strong>1.</strong>  = minério de prata, prata bruta (raro e na maioria tardio) <a data-ref=\"Job 28:1\" href=\"/Job.28.1\">Jb 28:1</a>, também (em linguagem figurada) <a data-ref=\"Ezekiel 22:20\" href=\"/Ezekiel.22.20\">Ez 22:20</a>, <a data-ref=\"Ezekiel 22:22\" href=\"/Ezekiel.22.22\">22</a> <a data-ref=\"Zechariah 13:9\" href=\"/Zechariah.13.9\">Zc 13:9</a> <a data-ref=\"Proverbs 2:4\" href=\"/Proverbs.2.4\">Pr 2:4</a>; <a data-ref=\"Proverbs 17:3\" href=\"/Proverbs.17.3\">17:3</a>; <a data-ref=\"Proverbs 27:21\" href=\"/Proverbs.27.21\">27:21</a> <a data-ref=\"Malachi 3:3\" href=\"/Malachi.3.3\">Mal 3:3</a><sup>(×2)</sup> <a data-ref=\"Psalms 12:7\" href=\"/Psalms.12.7\">ψ 12:7</a>; <a data-ref=\"Psalms 66:10\" href=\"/Psalms.66.10\">66:10</a> <a data-ref=\"Isaiah 48:10\" href=\"/Isaiah.48.10\">Is 48:10</a>; <span dir=\"rtl\">הָגוֹ סִיגים מִכּ׳</span> <a data-ref=\"Proverbs 25:4\" href=\"/Proverbs.25.4\">Pr 25:4</a> <em>remover as escórias da prata</em>, cf. <span dir=\"rtl\">כ׳ סִיגִים</span> <a data-ref=\"Proverbs 26:23\" href=\"/Proverbs.26.23\">26:23</a> e <span dir=\"rtl\">סִגִים כ׳</span> <a data-ref=\"Ezekiel 22:18\" href=\"/Ezekiel.22.18\">Ez 22:18</a> (TM; 𝔊 <span dir=\"rtl\">כ׳ ס׳</span>; Co suprime, em vista do v. <a data-ref=\"Ezekiel 22:20\" href=\"/Ezekiel.22.20\">20</a>); <span dir=\"rtl\">כ׳ נִמְאָס</span> <a data-ref=\"Jeremiah 6:30\" href=\"/Jeremiah.6.30\">Je 6:30</a> (cf. v. <a data-ref=\"Jeremiah 6:29\" href=\"/Jeremiah.6.29\">29</a>), <span dir=\"rtl\">כַּסְפֵּךְ הָיָה לְסִיגִים</span> <a data-ref=\"Isaiah 1:22\" href=\"/Isaiah.1.22\">Is 1:22</a>.<br>†<strong>2.</strong>  prata como brilhante, reluzente, figurado das asas da pomba <span dir=\"rtl\">כַּנְפֵי יוֹנָה נֶחְפָּה בַכֶּ֑סֶף</span> <a data-ref=\"Psalms 68:14\" href=\"/Psalms.68.14\">ψ 68:14</a>.<br><strong>3.</strong>  prata, como riqueza, <a data-ref=\"Genesis 13:2\" href=\"/Genesis.13.2\">Gn 13:2</a> (J) + frequentemente (cerca de 54 vezes ao todo; muitas vezes com ouro, etc., ver <a data-ref=\"BDB, זהב\" href=\"/BDB,_זהב\", dir=\"rtl\">זהב</a>); <span dir=\"rtl\">מְלֹא בֵיתוֹ כ׳ וזהב</span> <a data-ref=\"Numbers 22:18\" href=\"/Numbers.22.18\">Nu 22:18</a>; <a data-ref=\"Numbers 24:13\" href=\"/Numbers.24.13\">24:13</a>; figurado de um escravo como bem valioso, <span dir=\"rtl\">כַּסְפּוֹ הוּא</span> <a data-ref=\"Exodus 21:21\" href=\"/Exodus.21.21\">Ex 21:21</a> (todos JE); prata como menos valiosa que o ouro <a data-ref=\"I Kings 10:21\" href=\"/I_Kings.10.21\">1 K 10:21</a> = <a data-ref=\"II Chronicles 9:20\" href=\"/II_Chronicles.9.20\">2 Ch 9:20</a>; cf. também <a data-ref=\"I Kings 10:27\" href=\"/I_Kings.10.27\">1 K 10:27</a> = <a data-ref=\"II Chronicles 1:15\" href=\"/II_Chronicles.1.15\">2 Ch 1:15</a>; <a data-ref=\"II Chronicles 9:27\" href=\"/II_Chronicles.9.27\">9:27</a>; <span dir=\"rtl\">כ׳ נִבְחָר</span> <em>prata escolhida</em>, <a data-ref=\"Proverbs 8:19\" href=\"/Proverbs.8.19\">Pr 8:19</a>; <a data-ref=\"Proverbs 10:20\" href=\"/Proverbs.10.20\">10:20</a>.<br><strong>4.</strong>  prata como despojo de guerra (com <span dir=\"rtl\">זהב</span>, ver esse verbete) <a data-ref=\"Judges 5:19\" href=\"/Judges.5.19\">Ju 5:19</a> <a data-ref=\"II Samuel 8:11\" href=\"/II_Samuel.8.11\">2 S 8:11</a> = <a data-ref=\"I Chronicles 18:11\" href=\"/I_Chronicles.18.11\">1 Ch 18:11</a> + 11 vezes<br>†<strong>5.</strong>  prata como mercadoria <a data-ref=\"Ezekiel 27:12\" href=\"/Ezekiel.27.12\">Ez 27:12</a> <a data-ref=\"Proverbs 3:14\" href=\"/Proverbs.3.14\">Pr 3:14</a> (<span dir=\"rtl\">סְחַר־כ׳</span>), <a data-ref=\"Zephaniah 1:12\" href=\"/Zephaniah.1.12\">Zp 1:12</a>; cf. também <a data-ref=\"I Kings 10:22\" href=\"/I_Kings.10.22\">1 K 10:22</a> = <a data-ref=\"II Chronicles 9:21\" href=\"/II_Chronicles.9.21\">2 Ch 9:21</a>.<br><strong>6.</strong>  prata como presente precioso (com <span dir=\"rtl\">זהב</span>, ver esse verbete) <a data-ref=\"I Kings 15:18\" href=\"/I_Kings.15.18\">1 K 15:18</a>, <a data-ref=\"I Kings 15:19\" href=\"/I_Kings.15.19\">19</a> = <a data-ref=\"II Chronicles 16:2\" href=\"/II_Chronicles.16.2\">2 Ch 16:2</a>, <a data-ref=\"II Chronicles 16:3\" href=\"/II_Chronicles.16.3\">3</a>, <a data-ref=\"II Kings 16:8\" href=\"/II_Kings.16.8\">2 K 16:8</a>; <a data-ref=\"II Kings 18:15\" href=\"/II_Kings.18.15\">18:15</a> <a data-ref=\"II Chronicles 9:14\" href=\"/II_Chronicles.9.14\">2 Ch 9:14</a>; <a data-ref=\"II Chronicles 17:11\" href=\"/II_Chronicles.17.11\">17:11</a>; <a data-ref=\"II Chronicles 21:3\" href=\"/II_Chronicles.21.3\">21:3</a> <a data-ref=\"Isaiah 60:9\" href=\"/Isaiah.60.9\">Is 60:9</a> <a data-ref=\"Daniel 11:38\" href=\"/Daniel.11.38\">Dn 11:38</a> (outros exemplos em <strong>8</strong>).<br><strong>7.</strong>  prata como material (cerca de 117 vezes ao todo; frequentemente com <span dir=\"rtl\">זהב</span>, ver esse verbete), de taça <a data-ref=\"Genesis 44:2\" href=\"/Genesis.44.2\">Gn 44:2</a> cf. v. <a data-ref=\"Genesis 44:8\" href=\"/Genesis.44.8\">8</a> (J), trombetas <a data-ref=\"Numbers 10:2\" href=\"/Numbers.10.2\">Nu 10:2</a> (P), <span dir=\"rtl\">כְּלֵי־כ׳</span> <a data-ref=\"Genesis 24:53\" href=\"/Genesis.24.53\">Gn 24:53</a> (J) +; de ídolos <a data-ref=\"Exodus 20:20\" href=\"/Exodus.20.20\">Ex 20:23</a> <a data-ref=\"Isaiah 2:20\" href=\"/Isaiah.2.20\">Is 2:20</a> <a data-ref=\"Deuteronomy 29:16\" href=\"/Deuteronomy.29.16\">Dt 29:16</a> <a data-ref=\"Ezekiel 16:17\" href=\"/Ezekiel.16.17\">Ez 16:17</a> <a data-ref=\"Psalms 115:4\" href=\"/Psalms.115.4\">ψ 115:4</a>; <a data-ref=\"Psalms 135:15\" href=\"/Psalms.135.15\">135:15</a> + 4 vezes, cf. <a data-ref=\"Deuteronomy 7:25\" href=\"/Deuteronomy.7.25\">Dt 7:25</a> <a data-ref=\"Jeremiah 10:4\" href=\"/Jeremiah.10.4\">Je 10:4</a> <a data-ref=\"Habakkuk 2:19\" href=\"/Habakkuk.2.19\">Hb 2:19</a>; especialmente dos acessórios do tabernáculo <a data-ref=\"Exodus 26\" href=\"/Exodus.26\">Ex 26</a>, <a data-ref=\"Exodus 27\" href=\"/Exodus.27\">27</a>, <a data-ref=\"Exodus 36\" href=\"/Exodus.36\">36</a>, <a data-ref=\"Exodus 38\" href=\"/Exodus.38\">38</a> (19 vezes), e dos oferecidos pelos chefes do povo <a data-ref=\"Numbers 7\" href=\"/Numbers.7\">Nu 7</a> (28 vezes), etc.<br><strong>8.</strong>  prata como medida de peso e valor (cerca de 184 vezes):— †<strong>a.</strong>  siclos:—<span dir=\"rtl\">כ׳ שְׁלֹשִׁים שְׁקָלִים</span> <a data-ref=\"Exodus 21:32\" href=\"/Exodus.21.32\">Ex 21:32</a> (JE), cf. <a data-ref=\"II Samuel 24:24\" href=\"/II_Samuel.24.24\">2 S 24:24</a> <a data-ref=\"Leviticus 5:15\" href=\"/Leviticus.5.15\">Lv 5:15</a> <a data-ref=\"Numbers 18:16\" href=\"/Numbers.18.16\">Nu 18:16</a> (ambos P), <a data-ref=\"Nehemiah 5:15\" href=\"/Nehemiah.5.15\">Ne 5:15</a>; também (em ordem diferente) <span dir=\"rtl\">חֲמִשָּׁה שׁקלים כ׳</span> <a data-ref=\"Leviticus 27:6\" href=\"/Leviticus.27.6\">Lv 27:6</a><sup>(×2)</sup> (P), cf. <a data-ref=\"Joshua 7:21\" href=\"/Joshua.7.21\">Jos 7:21</a> (JE), <a data-ref=\"II Kings 15:20\" href=\"/II_Kings.15.20\">2 K 15:20</a>, e <span dir=\"rtl\">אַרְבַּע מֵאֹת שֶׁקֶל כ׳</span> <a data-ref=\"Genesis 23:15\" href=\"/Genesis.23.15\">Gn 23:15</a>, <a data-ref=\"Genesis 23:16\" href=\"/Genesis.23.16\">16</a>, cf. <a data-ref=\"Leviticus 27:3\" href=\"/Leviticus.27.3\">Lv 27:3</a>, <a data-ref=\"Leviticus 27:16\" href=\"/Leviticus.27.16\">16</a> (todos P), <a data-ref=\"I Samuel 9:8\" href=\"/I_Samuel.9.8\">1 S 9:8</a>; uma vez <span dir=\"rtl\">שִׁבְעָה שְׁקָלִים וַעֲשָׂרָה הַכּ׳</span> <a data-ref=\"Jeremiah 32:9\" href=\"/Jeremiah.32.9\">Je 32:9</a>. <strong>b.</strong>  mais frequentemente omitindo <span dir=\"rtl\">שׁקל</span> <a data-ref=\"Genesis 20:16\" href=\"/Genesis.20.16\">Gn 20:16</a>; <a data-ref=\"Genesis 45:22\" href=\"/Genesis.45.22\">45:22</a> (E), <a data-ref=\"Genesis 37:28\" href=\"/Genesis.37.28\">37:28</a> (J), <a data-ref=\"Hosea 3:2\" href=\"/Hosea.3.2\">Ho 3:2</a> <a data-ref=\"Song of Songs 8:11\" href=\"/Song_of_Songs.8.11\">Ct 8:11</a> + 17 vezes †<strong>c.</strong>  talentos:—<span dir=\"rtl\">כִּכַּר</span> (<span dir=\"rtl\">הַ</span>)<span dir=\"rtl\">כּ׳</span> <a data-ref=\"Exodus 38:27\" href=\"/Exodus.38.27\">Ex 38:27</a> (P), cf. <a data-ref=\"I Kings 20:39\" href=\"/I_Kings.20.39\">1 K 20:39</a> <a data-ref=\"II Kings 5:22\" href=\"/II_Kings.5.22\">2 K 5:22</a>; <a data-ref=\"II Kings 15:19\" href=\"/II_Kings.15.19\">15:19</a>; <a data-ref=\"II Kings 18:14\" href=\"/II_Kings.18.14\">18:14</a>; <a data-ref=\"II Kings 23:33\" href=\"/II_Kings.23.33\">23:33</a> = <a data-ref=\"II Chronicles 36:3\" href=\"/II_Chronicles.36.3\">2 Ch 36:3</a>, <a data-ref=\"I Chronicles 19:6\" href=\"/I_Chronicles.19.6\">1 Ch 19:6</a> <a data-ref=\"II Chronicles 25:6\" href=\"/II_Chronicles.25.6\">2 Ch 25:6</a>; <a data-ref=\"II Chronicles 27:5\" href=\"/II_Chronicles.27.5\">27:5</a> <a data-ref=\"Esther 3:9\" href=\"/Esther.3.9\">Est 3:9</a>; <span dir=\"rtl\">עֶשֶׂר כִּכְּרֵי־כ׳</span> <a data-ref=\"II Kings 5:5\" href=\"/II_Kings.5.5\">2 K 5:5</a>; <span dir=\"rtl\">כִּכְּרַיִם כ׳</span> <a data-ref=\"I Kings 16:24\" href=\"/I_Kings.16.24\">1 K 16:24</a> <a data-ref=\"II Kings 5:23\" href=\"/II_Kings.5.23\">2 K 5:23</a>; <span dir=\"rtl\">כ׳ אלף אלפים ככרים</span> <a data-ref=\"I Chronicles 22:14\" href=\"/I_Chronicles.22.14\">1 Ch 22:14</a> cf. <a data-ref=\"I Chronicles 29:7\" href=\"/I_Chronicles.29.7\">29:7</a> <a data-ref=\"Ezra 8:26\" href=\"/Ezra.8.26\">Ezr 8:26</a>. †<strong>d.</strong>  minas:—<span dir=\"rtl\">כ׳ מָנִים חֲמֵשֶׁת אֲלָפִים</span> <a data-ref=\"Ezra 2:69\" href=\"/Ezra.2.69\">Ezr 2:69</a> cf. <a data-ref=\"Nehemiah 7:69\" href=\"/Nehemiah.7.69\">Ne 7:70</a>, <a data-ref=\"Nehemiah 7:70\" href=\"/Nehemiah.7.70\">71</a>. <strong>e.</strong>  mais frequentemente = <em>dinheiro</em>, medida de valor e de troca (cerca de 112 vezes; não necessariamente <em>cunhado</em>) <a data-ref=\"Genesis 31:15\" href=\"/Genesis.31.15\">Gn 31:15</a> <a data-ref=\"Genesis 42:25\" href=\"/Genesis.42.25\">42:25</a>, <a data-ref=\"Genesis 42:27\" href=\"/Genesis.42.27\">27</a> (E), <a data-ref=\"Genesis 43:12\" href=\"/Genesis.43.12\">43:12</a><sup>(×2)</sup>, <a data-ref=\"Genesis 43:15\" href=\"/Genesis.43.15\">15</a>, <a data-ref=\"Genesis 43:18\" href=\"/Genesis.43.18\">18</a> (J), <a data-ref=\"Genesis 23:13\" href=\"/Genesis.23.13\">Gn 23:13</a> <a data-ref=\"Leviticus 27:18\" href=\"/Leviticus.27.18\">Lv 27:18</a> <a data-ref=\"Numbers 3:48\" href=\"/Numbers.3.48\">Nu 3:48</a> (P), <a data-ref=\"Judges 16:18\" href=\"/Judges.16.18\">Ju 16:18</a> <a data-ref=\"I Kings 21:2\" href=\"/I_Kings.21.2\">1 K 21:2</a> <a data-ref=\"II Kings 12:5\" href=\"/II_Kings.12.5\">2 K 12:5</a> etc.; assim <a data-ref=\"Psalms 68:31\" href=\"/Psalms.68.31\">ψ 68:31</a> Che, mas ver De Grill Bae, e Che<sup>crit. n.</sup>; <span dir=\"rtl\">מִקְנַת כ׳</span> <em>alguém comprado por dinheiro</em> <a data-ref=\"Genesis 17:12\" href=\"/Genesis.17.12\">Gn 17:12</a>, <a data-ref=\"Genesis 17:13\" href=\"/Genesis.17.13\">13</a>, <a data-ref=\"Genesis 17:23\" href=\"/Genesis.17.23\">23</a>, <a data-ref=\"Genesis 17:27\" href=\"/Genesis.17.27\">27</a> <a data-ref=\"Exodus 12:44\" href=\"/Exodus.12.44\">Ex 12:44</a> (todos P); <span dir=\"rtl\">כ׳ מִקְנָתוֹ</span> <a data-ref=\"Leviticus 25:51\" href=\"/Leviticus.25.51\">Lv 25:51</a> (H) <em>dinheiro pelo qual foi comprado;</em> <span dir=\"rtl\">כ׳ מָלֵא</span> <em>preço integral</em> <a data-ref=\"Genesis 23:9\" href=\"/Genesis.23.9\">Gn 23:9</a> (P) <a data-ref=\"I Chronicles 21:22\" href=\"/I_Chronicles.21.22\">1 Ch 21:22</a>, <a data-ref=\"I Chronicles 21:24\" href=\"/I_Chronicles.21.24\">24</a>; <span dir=\"rtl\">כַּסְפֵּנוּ בְּמִשְׁקָלוֹ</span> <a data-ref=\"Genesis 43:21\" href=\"/Genesis.43.21\">Gn 43:21</a> isto é, o nosso dinheiro por inteiro; <span dir=\"rtl\">כ׳ מִמְכָּרוֹ</span> <a data-ref=\"Leviticus 25:50\" href=\"/Leviticus.25.50\">Lv 25:50</a> <em>o preço da sua venda;</em> <span dir=\"rtl\">כ׳ אָשָׁם</span> <a data-ref=\"II Kings 12:17\" href=\"/II_Kings.12.17\">2 K 12:17</a> <em>dinheiro da culpa</em>, <span dir=\"rtl\">כ׳ חַטָּאוֹת</span> v. <a data-ref=\"II Kings 12:17\" href=\"/II_Kings.12.17\">17</a> <em>dinheiro do pecado</em>, <span dir=\"rtl\">כ׳ הַכִּפֻּרִים</span> <a data-ref=\"Exodus 30:16\" href=\"/Exodus.30.16\">Ex 30:16</a> <em>dinheiro da expiação</em>, <span dir=\"rtl\">כ׳ הַפִּדְיוֹן</span> <a data-ref=\"Numbers 3:49\" href=\"/Numbers.3.49\">Nu 3:49</a> <em>dinheiro do resgate</em> (ambos P); <span dir=\"rtl\">כ׳ עֶרְכְּךָ</span> <a data-ref=\"Leviticus 27:15\" href=\"/Leviticus.27.15\">Lv 27:15</a>, <a data-ref=\"Leviticus 27:19\" href=\"/Leviticus.27.19\">19</a> isto é, valor estimado, etc.<br><strong>9.</strong>  entre os verbos e expressões com <span dir=\"rtl\">כ׳</span> estão:—<span dir=\"rtl\">צרף</span> <em>provar, refinar</em>, <a data-ref=\"Zechariah 13:9\" href=\"/Zechariah.13.9\">Zc 13:9</a> <a data-ref=\"Isaiah 48:10\" href=\"/Isaiah.48.10\">Is 48:10</a> <a data-ref=\"Malachi 3:3\" href=\"/Malachi.3.3\">Mal 3:3a</a> <a data-ref=\"Psalms 12:7\" href=\"/Psalms.12.7\">ψ 12:7</a>; <a data-ref=\"Psalms 66:10\" href=\"/Psalms.66.10\">66:10</a>; <span dir=\"rtl\">זִקַּק</span> <a data-ref=\"Malachi 3:3\" href=\"/Malachi.3.3\">Mal 3:3b</a>, (cf. <a data-ref=\"BDB, הִתּוּךְ\" href=\"/BDB,_הִתּוּךְ\", dir=\"rtl\">הִתּוּךְ</a> <a data-ref=\"Ezekiel 22:22\" href=\"/Ezekiel.22.22\">Ez 22:22</a>, √ <span dir=\"rtl\">נתך</span>, ver v. <a data-ref=\"Ezekiel 22:20\" href=\"/Ezekiel.22.20\">20</a>, <a data-ref=\"Ezekiel 22:21\" href=\"/Ezekiel.22.21\">21</a>); <span dir=\"rtl\">יפּה</span> <em>embelezar</em> <span dir=\"rtl\">בכ׳</span> <a data-ref=\"Jeremiah 10:4\" href=\"/Jeremiah.10.4\">Je 10:4</a>; <span dir=\"rtl\">תָּפוּשׂ כ׳</span> <a data-ref=\"Habakkuk 2:19\" href=\"/Habakkuk.2.19\">Hb 2:19</a> <em>revestido de</em> ouro e <em>prata;</em> <span dir=\"rtl\">שָׁקַל את־הַכּ׳ לְ</span> <em>pesar a prata a</em> ou para uma pessoa <a data-ref=\"Jeremiah 32:9\" href=\"/Jeremiah.32.9\">Je 32:9</a> <a data-ref=\"Genesis 23:16\" href=\"/Genesis.23.16\">Gn 23:16</a> (P) <a data-ref=\"Ezra 8:25\" href=\"/Ezra.8.25\">Ezr 8:25</a>, sem <span dir=\"rtl\">לְ</span> <a data-ref=\"Jeremiah 32:10\" href=\"/Jeremiah.32.10\">Je 32:10</a>, cf. <a data-ref=\"Exodus 22:16\" href=\"/Exodus.22.16\">Ex 22:16</a> (E), <a data-ref=\"I Kings 20:39\" href=\"/I_Kings.20.39\">1 K 20:39</a>; <span dir=\"rtl\">שׁקל כ׳ ב׳</span> <a data-ref=\"Isaiah 55:2\" href=\"/Isaiah.55.2\">Is 55:2</a> = <em>gastar dinheiro com;</em> <span dir=\"rtl\">לֹא יִשָּׁקֵל כ׳ מְחִירָהּ</span> <a data-ref=\"Job 28:15\" href=\"/Job.28.15\">Jb 28:15</a>; <span dir=\"rtl\">וַיִּשְׁקְלוּ אֶת־שְׂבָרִי שׁלשׁים כ׳</span> <a data-ref=\"Zechariah 11:12\" href=\"/Zechariah.11.12\">Zc 11:12</a>; <span dir=\"rtl\">כ׳ בַּקָּנֶה ישׁקלו</span> <a data-ref=\"Isaiah 46:6\" href=\"/Isaiah.46.6\">Is 46:6</a>, de pesar material para um ídolo; <span dir=\"rtl\">מָכַר בכ׳</span> <em>vender por dinheiro</em> <a data-ref=\"Amos 2:6\" href=\"/Amos.2.6\">Am 2:6</a> <a data-ref=\"Genesis 37:28\" href=\"/Genesis.37.28\">Gn 37:28</a> (J), <a data-ref=\"Deuteronomy 21:14\" href=\"/Deuteronomy.21.14\">Dt 21:14</a>; <span dir=\"rtl\">נָתַן בכ׳</span> <a data-ref=\"Deuteronomy 2:28\" href=\"/Deuteronomy.2.28\">Dt 2:28b</a> <a data-ref=\"I Kings 21:6\" href=\"/I_Kings.21.6\">1 K 21:6</a>, <a data-ref=\"I Kings 21:15\" href=\"/I_Kings.21.15\">15</a> <a data-ref=\"Genesis 23:9\" href=\"/Genesis.23.9\">Gn 23:9</a> (P), <a data-ref=\"I Chronicles 21:22\" href=\"/I_Chronicles.21.22\">1 Ch 21:22</a>; também, de alimento, <span dir=\"rtl\">הִשְׁבִּיר ב׳</span> <a data-ref=\"Deuteronomy 2:28\" href=\"/Deuteronomy.2.28\">Dt 2:28a</a>; <span dir=\"rtl\">נתן כ׳ השׂדה</span> <a data-ref=\"Genesis 23:13\" href=\"/Genesis.23.13\">Gn 23:13</a> (P) <em>pagar o preço do campo;</em> <span dir=\"rtl\">קָנָה בְכ׳</span> <em>comprar</em> algo <em>por dinheiro</em> <a data-ref=\"Amos 8:6\" href=\"/Amos.8.6\">Am 8:6</a> <a data-ref=\"Jeremiah 32:25\" href=\"/Jeremiah.32.25\">Je 32:25</a>, <a data-ref=\"Jeremiah 32:44\" href=\"/Jeremiah.32.44\">44</a> <a data-ref=\"Isaiah 43:24\" href=\"/Isaiah.43.24\">Is 43:24</a> <a data-ref=\"I Chronicles 21:24\" href=\"/I_Chronicles.21.24\">1 Ch 21:24</a>, cf. <span dir=\"rtl\">קָנָה נֶפֶשׁ קִנְיַן כ׳</span> <a data-ref=\"Leviticus 22:11\" href=\"/Leviticus.22.11\">Lv 22:11</a> (H); <span dir=\"rtl\">שׁבר בכ׳</span> <a data-ref=\"Deuteronomy 2:6\" href=\"/Deuteronomy.2.6\">Dt 2:6a</a> <a data-ref=\"Isaiah 55:1\" href=\"/Isaiah.55.1\">Is 55:1</a>; <span dir=\"rtl\">כרה בכ׳</span> <a data-ref=\"Deuteronomy 2:6\" href=\"/Deuteronomy.2.6\">Dt 2:6b</a>; peculiar é o seu uso com <span dir=\"rtl\">פָּדָה</span>, <em>resgatar</em> (ver esse verbete), em <a data-ref=\"Numbers 18:16\" href=\"/Numbers.18.16\">Nu 18:16</a>; <span dir=\"rtl\">לקח כ׳</span> <em>receber dinheiro</em> <a data-ref=\"II Kings 5:26\" href=\"/II_Kings.5.26\">2 K 5:26</a>; <a data-ref=\"II Kings 12:8\" href=\"/II_Kings.12.8\">12:8</a>, <a data-ref=\"II Kings 12:9\" href=\"/II_Kings.12.9\">9</a>; <span dir=\"rtl\">לָוָה כ׳</span> <a data-ref=\"Nehemiah 5:4\" href=\"/Nehemiah.5.4\">Ne 5:4</a> <em>tomar dinheiro emprestado;</em> <span dir=\"rtl\">הִלְוָה</span> <a data-ref=\"Exodus 22:24\" href=\"/Exodus.22.24\">Ex 22:24</a> (JE) <em>emprestar</em> dinheiro <em>a</em> (com 2 acusativos); <span dir=\"rtl\">נתן כ׳ בְּנֶשֶׁךְ</span> <em>dar dinheiro a juros</em> <a data-ref=\"Leviticus 25:37\" href=\"/Leviticus.25.37\">Lv 25:37</a> (H), <a data-ref=\"Psalms 15:5\" href=\"/Psalms.15.5\">ψ 15:5</a>; cf. <span dir=\"rtl\">לֹא תַשִּׁיךְ לְאָחִיךָ נֶשֶׁךְ כ׳</span> <a data-ref=\"Deuteronomy 23:20\" href=\"/Deuteronomy.23.20\">Dt 23:20</a>.",
+      "source_blob_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "כֶּסֶף: substantivo masculino; prata (minério, riqueza, despojo, material); medida de peso e valor: siclos, talentos, minas; dinheiro",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T003",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
       "ordinal": 4624,
       "headword": "כָּסִפְיָא",
       "ref": "BDB, כָּסִפְיָא",
@@ -421,6 +438,23 @@ window.ScripturaBDBHpt.batch047={
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
+      "ordinal": 4628,
+      "headword": "כַּ֫עַשׂ",
+      "ref": "BDB, כַּ֫עַשׂ",
+      "html": "† <big><span dir=\"rtl\">כַּ֫עַשׂ</span></big>  <strong>substantivo masculino</strong> (variação dialetal de <span dir=\"rtl\">כַּעַס</span>, somente em Jó);—<span dir=\"rtl\">כ׳</span> <a data-ref=\"Job 17:7\" href=\"/Job.17.7\">Jb 17:7</a>, <span dir=\"rtl\">כָּ֑עָשׂ</span> <a data-ref=\"Job 5:2\" href=\"/Job.5.2\">Jb 5:2</a>; com sufixo <span dir=\"rtl\">כַּעְשִׂי</span> <a data-ref=\"Job 6:2\" href=\"/Job.6.2\">Jb 6:2</a>; <span dir=\"rtl\">כַּעַשְׂךָ</span> <a data-ref=\"Job 10:17\" href=\"/Job.10.17\">Jb 10:17</a>;—<br><strong>1.</strong>  <em>desgosto, pesar</em> de homens <a data-ref=\"Job 5:2\" href=\"/Job.5.2\">Jb 5:2</a> (cf. <a data-ref=\"Proverbs 12:16\" href=\"/Proverbs.12.16\">Pr 12:16</a>; <a data-ref=\"Proverbs 27:3\" href=\"/Proverbs.27.3\">27:3</a>), <a data-ref=\"Proverbs 6:2\" href=\"/Proverbs.6.2\">6:2</a>; <a data-ref=\"Proverbs 17:7\" href=\"/Proverbs.17.7\">17:7</a>.<br><strong>2.</strong>  <em>irritação, ira</em>, de Deus; com <span dir=\"rtl\">כַּעַשְׂךָ עִמָּדִי</span> <a data-ref=\"Job 10:17\" href=\"/Job.10.17\">Jb 10:17</a> <em>a tua ira contra mim</em>.",
+      "source_blob_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "כַּעַשׂ: substantivo masculino; variação dialetal de כַּעַס, só em Jó; desgosto, pesar; irritação, ira de Deus",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T003",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
       "ordinal": 4629,
       "headword": "כַּף",
       "ref": "BDB, כַּף",
@@ -435,6 +469,26 @@ window.ScripturaBDBHpt.batch047={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04621-04640-PARCIAL.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 4630,
+      "headword": "כֵּף",
+      "ref": "BDB, כֵּף",
+      "html": "† <big>[<span dir=\"rtl\">כֵּף</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>rocha (</strong>assírio <em>kaæpu</em> Dl<sup>HWB 346</sup>; aramaico <span dir=\"rtl\">כֵּיפָא</span>, <span dir=\"rtl\">ܟܻܐܦܳܐ</span>; talvez empréstimo do aramaico em hebraico; √ duvidosa<strong>)</strong>;—somente plural <span dir=\"rtl\">כֵּפִים</span> <a data-ref=\"Jeremiah 4:29\" href=\"/Jeremiah.4.29\">Je 4:29</a> como lugar de refúgio; <a data-ref=\"Job 30:6\" href=\"/Job.30.6\">Jb 30:6</a> como lugar de habitação.",
+      "source_blob_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "כֵּף: substantivo [masculino]; rocha, como lugar de refúgio ou de habitação; só no plural כֵּפִים",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T003",
+      "translation_note": "A forma assíria “kaæpu” parece corrompida na edição digital; mantida letra por letra.",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ler a transliteração assíria impressa no lugar de 'kaæpu', antes de Dl HWB 346.",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 4631,
@@ -563,6 +617,24 @@ window.ScripturaBDBHpt.batch047={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04621-04640-PARCIAL.md",
       "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 4639,
+      "headword": "כָּפִיס",
+      "ref": "BDB, כָּפִיס",
+      "html": "† <big><span dir=\"rtl\">כָּפִיס</span></big>  <strong>substantivo masculino</strong> aparentemente (si vera l.) termo técnico para alguma viga de uma casa, talvez <strong>caibro</strong>, ou <strong>viga mestra (</strong>hebraico pós-bíblico <em>idem</em>, Levy, Jastrow, mas, segundo Hoffm<sup>ZAW ii. 1881, 71</sup> passa de bloco oblongo de madeira (AT) a <em>pedra de construção</em>, ou <em>tijolo</em>, na Mishná<strong>)</strong>;—somente <a data-ref=\"Habakkuk 2:11\" href=\"/Habakkuk.2.11\">Hb 2:11</a> <em>pois uma pedra clama desde a parede</em>, <span dir=\"rtl\">וְכ׳ מֵעֵץ יַעֲנֶנָּה</span> <em>e um caibro lhe responde desde o madeiramento</em>.",
+      "source_blob_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "כָּפִיס: substantivo masculino; aparentemente termo técnico para viga de casa; talvez caibro ou viga mestra (Hc 2.11)",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T003",
+      "translation_note": "“O. textual” é má expansão de O.T. (Antigo Testamento); traduzido “AT”.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4640,
@@ -835,6 +907,23 @@ window.ScripturaBDBHpt.batch047={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04641-04660-PARCIAL.md",
       "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 4657,
+      "headword": "כְּפִירָה",
+      "ref": "BDB, כְּפִירָה",
+      "html": "† <big><span dir=\"rtl\">כְּפִירָה</span></big>  <strong>nome próprio de lugar</strong> cidade dos heveus, posteriormente atribuída a Benjamim, <a data-ref=\"Joshua 9:17\" href=\"/Joshua.9.17\">Jos 9:17</a>; <a data-ref=\"Joshua 18:26\" href=\"/Joshua.18.26\">18:26</a> <a data-ref=\"Ezra 2:25\" href=\"/Ezra.2.25\">Ezr 2:25</a> = <a data-ref=\"Nehemiah 7:28\" href=\"/Nehemiah.7.28\">Ne 7:29</a>; 𝔊 Κεφειρα, etc.; = moderno <em>Kefîreh</em> Rob<sup>BR iii, 146</sup> Guérin<sup>Jud. i. 283 ff.</sup> Mem.<sup>iii. 36</sup> Buhl<sup>G. § 94, p. 169.</sup>",
+      "source_blob_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "כְּפִירָה: nome próprio de lugar; Quefira, cidade dos heveus atribuída a Benjamim; moderno Kefîreh",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T003",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4658,
@@ -1122,6 +1211,23 @@ window.ScripturaBDBHpt.batch047={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04661-04680-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 4676,
+      "headword": "כְּרוּב",
+      "ref": "BDB, כְּרוּב",
+      "html": "† I. <big><span dir=\"rtl\">כְּרוּב</span></big>  <strong>nome próprio de lugar</strong> na Babilônia <a data-ref=\"Ezra 2:59\" href=\"/Ezra.2.59\">Esr 2:59</a>; <a data-ref=\"Nehemiah 7:60\" href=\"/Nehemiah.7.60\">Neh 7:61</a>.",
+      "source_blob_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "כְּרוּב: nome próprio de lugar; Querube, na Babilônia (Ed 2.59; Ne 7.61)",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T003",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

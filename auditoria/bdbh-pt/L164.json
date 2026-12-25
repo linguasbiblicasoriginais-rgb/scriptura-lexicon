@@ -1,0 +1,66 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L164",
+   "quando": "2026-12-25T06:25:14+00:00",
+   "resultado": {
+    "A": 2,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 4704,
+     "r": "A",
+     "nota": "pesos, dual, plurais e 49:11 (= 49,11 kg, falso-link) conferem",
+     "fonte": [
+      "בַּרְוֶל em 1 Ch 29:7 por בַּרְזֶל",
+      "'49:11 kg.' é o número decimal 49,11, não citação"
+     ],
+     "fonte_sha": "d962075b2e0f13ac",
+     "pt_antes": "a1d258248c4b1e3e",
+     "pt_depois": "a1d258248c4b1e3e",
+     "links": 40
+    },
+    {
+     "o": 4724,
+     "r": "A",
+     "nota": "'proposes' já lido como propriamente; 1Rs 18.28 é paralelo de sentido",
+     "fonte": [
+      "'is proposes herbs' por 'is prop. herbs' (= propriamente)"
+     ],
+     "fonte_sha": "49551ce6a6bc64ca",
+     "pt_antes": "79fad68980e2183e",
+     "pt_depois": "79fad68980e2183e",
+     "links": 1
+    },
+    {
+     "o": 4735,
+     "r": "P",
+     "nota": "'late Aramaic' ambíguo: hebraico tardio seguido de cognato aramaico, ou aramaico tardio",
+     "fonte": [
+      "'(late Aramaic; Biblical Aramaic כְּתָב': falta provável de pontuação ou de forma aramaica depois de 'late'"
+     ],
+     "impresso": "Ver no parêntese inicial se há pontuação depois de 'late' e se há forma aramaica antes de Biblical Aramaic.",
+     "fonte_sha": "35c7a4fe780c3195",
+     "pt_antes": "d02576998a1444ed",
+     "pt_depois": "d02576998a1444ed",
+     "links": 21
+    },
+    {
+     "o": 4748,
+     "r": "P",
+     "nota": "Jó 30.18: fonte diz 'any tunic', mas o hebraico diz 'minha túnica'",
+     "fonte": [
+      "'mouth of any tunic' em Jb 30:18, onde o UXLC traz כְּפִי כֻתָּנְתִּי ('minha túnica'); provável 'my'"
+     ],
+     "impresso": "Ver se a glosa de Jó 30.18 é 'mouth of my tunic' em vez de 'any tunic'.",
+     "fonte_sha": "9809f48b8c247ea8",
+     "pt_antes": "42d404ddf9d00cc5",
+     "pt_depois": "42d404ddf9d00cc5",
+     "links": 47
+    }
+   ]
+  }
+ ]
+}

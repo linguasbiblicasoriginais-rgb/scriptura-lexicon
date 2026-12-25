@@ -72,17 +72,17 @@ window.ScripturaBDBHpt.batch088={
       "ordinal": 8705,
       "headword": "קָוָה²",
       "ref": "BDB, קָוָה²",
-      "html": "† II. <big><big>[<span dir=\"rtl\">קָוָה</span>]</big></big>  <strong>v. reunir (</strong>hebr. novo Hiph. <em>reunir</em><strong>)</strong>;—<br><strong>Niph.</strong>  <em>ser reunido</em>, Perf. 3 pl. <span dir=\"rtl\">וְנִקְווּ</span> consec. <a data-ref=\"Jeremiah 3:17\" href=\"/Jeremiah.3.17\">Je 3:17</a> (de nações); Imperf. 3 m. pl. <span dir=\"rtl\">יִקָּווּ</span> <a data-ref=\"Genesis 1:9\" href=\"/Genesis.1.9\">Gn 1:9</a> (P; de águas; ambos com <span dir=\"rtl\">אֶל</span> loc.); assim provavelmente de navios (com ל de pessoa) <a data-ref=\"Isaiah 60:9\" href=\"/Isaiah.60.9\">Is 60:9</a> (em lugar do TM <span dir=\"rtl\">יְקַוּוּ</span>), v. <a ,=\"\" data-ref=\"BDB, קָוָה\" dir=\"rtl\" href=\"/BDB,_קָוָה\">I. קוה</a> <strong>Pi. 1.</strong>",
+      "html": "† II. <big><big>[<span dir=\"rtl\">קָוָה</span>]</big></big>  <strong>v. reunir (</strong>hebraico pós-bíblico Hiph. <em>reunir</em><strong>)</strong>;—<br><strong>Niph.</strong>  <em>ser reunido</em>, Perf. 3 pl. <span dir=\"rtl\">וְנִקְווּ</span> consec. <a data-ref=\"Jeremiah 3:17\" href=\"/Jeremiah.3.17\">Je 3:17</a> (de nações); Imperf. 3 m. pl. <span dir=\"rtl\">יִקָּווּ</span> <a data-ref=\"Genesis 1:9\" href=\"/Genesis.1.9\">Gn 1:9</a> (P; de águas; ambos com <span dir=\"rtl\">אֶל</span> loc.); assim provavelmente de navios (com ל de pessoa) <a data-ref=\"Isaiah 60:9\" href=\"/Isaiah.60.9\">Is 60:9</a> (em lugar do TM <span dir=\"rtl\">יְקַוּוּ</span>), v. <a ,=\"\" data-ref=\"BDB, קָוָה\" dir=\"rtl\" href=\"/BDB,_קָוָה\">I. קוה</a> <strong>Pi. 1.</strong>",
       "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† II. [ קָוָה ] v. reunir ( hebr. novo Hiph. reunir ) ;— Niph. ser reunido , Perf. 3 pl. וְנִקְווּ consec. Je 3:17 (de nações); Imperf. 3 m. pl. יִקָּווּ Gn 1:9 (P; de águas; ambos com אֶל loc.); assim provavelmente de navios (com ל de pess",
+      "preview": "† II. [קָוָה] v. reunir. Nifal: ser reunido, de nações (Je 3:17), de águas (Gn 1:9) e provavelmente de navios (Is 60:9)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08703-08711-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8706,
@@ -168,7 +168,7 @@ window.ScripturaBDBHpt.batch088={
       "ordinal": 8711,
       "headword": "קול",
       "ref": "BDB, קול",
-      "html": "<big><big><span dir=\"rtl\">קול</span></big></big>  <strong>(</strong>√ do seguinte; assírio <em>ḳâlu</em>, <em>falar, chamar, clamar</em> (TelAm. <em>lamentar</em>), <em>ḳûlu</em>, <em>fala;</em> árabe <span dir=\"rtl\">قَالَ (و)</span> <em>dizer</em>, <span dir=\"rtl\">قَوْلٌ</span> <em>palavra;</em> etiópico ቃል: <em>som, voz</em>, e igualmente aramaico <span dir=\"rtl\">קָלָא</span>, <span dir=\"rtl\">ܩܳܠܴܐ</span>; Ph. <span dir=\"rtl\">קל</span> <em>voz</em>, assim neopúnico <span dir=\"rtl\">קאל</span>, suf. <span dir=\"rtl\">קולא</span>; SI<sup>2</sup> <em>som, voz;</em> hebr. novo <span dir=\"rtl\">קוֹל</span> <em>ruído</em>, <span dir=\"rtl\">בַּת קוֹל</span> = <em>eco</em><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קול</span></big></big>  <strong>(</strong>√ do seguinte; assírio <em>ḳâlu</em>, <em>falar, chamar, clamar</em> (TelAm. <em>lamentar</em>), <em>ḳûlu</em>, <em>fala;</em> árabe <span dir=\"rtl\">قَالَ (و)</span> <em>dizer</em>, <span dir=\"rtl\">قَوْلٌ</span> <em>palavra;</em> etiópico ቃል: <em>som, voz</em>, e igualmente aramaico <span dir=\"rtl\">קָלָא</span>, <span dir=\"rtl\">ܩܳܠܴܐ</span>; Ph. <span dir=\"rtl\">קל</span> <em>voz</em>, assim neopúnico <span dir=\"rtl\">קאל</span>, suf. <span dir=\"rtl\">קולא</span>; SI<sup>2</sup> <em>som, voz;</em> hebraico pós-bíblico <span dir=\"rtl\">קוֹל</span> <em>ruído</em>, <span dir=\"rtl\">בַּת קוֹל</span> = <em>eco</em><strong>)</strong>.",
       "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -242,7 +242,7 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08715-08720-fechamento-sublote1.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8718,
@@ -434,7 +434,7 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08727-08734-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8732,
@@ -578,7 +578,7 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08741-08746-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8743,
@@ -626,7 +626,7 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08741-08746-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8746,
@@ -760,7 +760,7 @@ window.ScripturaBDBHpt.batch088={
       "ordinal": 8754,
       "headword": "קָטֹן",
       "ref": "BDB, קָטֹן",
-      "html": "† <big><big>[<span dir=\"rtl\">קָטֹן</span>, <span dir=\"rtl\"></span>Lag<sup>BN <span dir=\"rtl\"></span>26, <span dir=\"rtl\"></span>31</sup>]</big></big>  <strong>v. ser pequeno, insignificante (</strong>hebr. tardio Hiph. e derivados; aram. judaico nos derivados, siríaco <span dir=\"rtl\">ܩܛܰܢ</span>; aramaico antigo <span dir=\"rtl\">קטין</span> <em>insignificante;</em> árabe <span dir=\"rtl\">قَطِىن</span> <em>parum edens</em> [que come pouco]; etíope ቀጠነ <em>ser delgado</em>, principalmente nos derivados; provavelmente também assírio <em>kuṭṭinnu</em>, <em>pequeno, mais jovem</em>, Zehnpf<sup>BAS i. 505</sup> (de outro modo, Dl<sup>HWB 323</sup>); Meissn<sup>Suppl.</sup> <em>ḳatânu</em>, <em>ser curto</em> (de cabelo), cf. Bez<sup>ZA viii, 141 f.</sup><strong>)</strong>;—<br><strong>Qal</strong>  perf. 1 sg. <span dir=\"rtl\">קָטֹנְתִּי</span> <a data-ref=\"Genesis 32:11\" href=\"/Genesis.32.11\">Gn 32:11</a>, com <span dir=\"rtl\">מִן</span> comparativo, <em>sou insignificante demais para</em> todas as benevolências; imperf. 3 f. sg. <span dir=\"rtl\">וַתִּקְטַן זֹאת בְּעֵינֶיךָ</span> <a data-ref=\"II Samuel 7:19\" href=\"/II_Samuel.7.19\">2 S 7:19</a> = <a data-ref=\"I Chronicles 17:17\" href=\"/I_Chronicles.17.17\">1 Ch 17:17</a>.<br><strong>Hiph.</strong>  lit. inf. constr. <span dir=\"rtl\">לְהַקְטִין</span> <a data-ref=\"Amos 8:5\" href=\"/Amos.8.5\">Am 8:5</a> <em>tornar</em> o efa <em>pequeno</em>.",
+      "html": "† <big><big>[<span dir=\"rtl\">קָטֹן</span>, <span dir=\"rtl\"></span>Lag<sup>BN <span dir=\"rtl\"></span>26, <span dir=\"rtl\"></span>31</sup>]</big></big>  <strong>v. ser pequeno, insignificante (</strong>hebraico pós-bíblico Hiph. e derivados; aram. judaico nos derivados, siríaco <span dir=\"rtl\">ܩܛܰܢ</span>; aramaico antigo <span dir=\"rtl\">קטין</span> <em>insignificante;</em> árabe <span dir=\"rtl\">قَطِىن</span> <em>parum edens</em> [que come pouco]; etíope ቀጠነ <em>ser delgado</em>, principalmente nos derivados; provavelmente também assírio <em>kuṭṭinnu</em>, <em>pequeno, mais jovem</em>, Zehnpf<sup>BAS i. 505</sup> (de outro modo, Dl<sup>HWB 323</sup>); Meissn<sup>Suppl.</sup> <em>ḳatânu</em>, <em>ser curto</em> (de cabelo), cf. Bez<sup>ZA viii, 141 f.</sup><strong>)</strong>;—<br><strong>Qal</strong>  perf. 1 sg. <span dir=\"rtl\">קָטֹנְתִּי</span> <a data-ref=\"Genesis 32:11\" href=\"/Genesis.32.11\">Gn 32:11</a>, com <span dir=\"rtl\">מִן</span> comparativo, <em>sou insignificante demais para</em> todas as benevolências; imperf. 3 f. sg. <span dir=\"rtl\">וַתִּקְטַן זֹאת בְּעֵינֶיךָ</span> <a data-ref=\"II Samuel 7:19\" href=\"/II_Samuel.7.19\">2 S 7:19</a> = <a data-ref=\"I Chronicles 17:17\" href=\"/I_Chronicles.17.17\">1 Ch 17:17</a>.<br><strong>Hiph.</strong>  lit. inf. constr. <span dir=\"rtl\">לְהַקְטִין</span> <a data-ref=\"Amos 8:5\" href=\"/Amos.8.5\">Am 8:5</a> <em>tornar</em> o efa <em>pequeno</em>.",
       "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -770,7 +770,7 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08754-08756-decisoes.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8756,
@@ -1044,7 +1044,7 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08766-08777-decisoes.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8777,
@@ -1140,7 +1140,7 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08781-08787-decisoes.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8783,
@@ -1188,7 +1188,7 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08781-08787-decisoes.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8787,

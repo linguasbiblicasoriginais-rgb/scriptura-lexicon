@@ -490,6 +490,26 @@ window.ScripturaBDBHpt.batch023={
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
+      "ordinal": 2231,
+      "headword": "דַּרְכְּמוֹן",
+      "ref": "BDB, דַּרְכְּמוֹן",
+      "html": "† <big>[<span dir=\"rtl\">דַּרְכְּמוֹן</span>, <span dir=\"rtl\">אֲדַרְכּוֹן </span>(<span dir=\"rtl\">א </span>protético)]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "source_blob_sha": "08ec052a437640b6d5208bf0379b657961dc8be0",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "דַּרְכְּמוֹן, אֲדַרְכּוֹן: substantivo masculino; o sentido falta na fonte digital",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T001",
+      "translation_note": "fonte truncada; \"prosthet.\" (protético) fica no original por integrar o lema em destaque",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "texto integral de דַּרְכְּמוֹן, אֲדַרְכּוֹן depois da classe: sentido, etimologia e citações",
+      "review_status": "PENDENCIA_DOCUMENTADA"
+    },
+    {
       "ordinal": 2232,
       "headword": "דַּרְמֶשֶׂק",
       "ref": "BDB, דַּרְמֶשֶׂק",

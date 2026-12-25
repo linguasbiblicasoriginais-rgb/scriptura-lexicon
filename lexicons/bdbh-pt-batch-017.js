@@ -662,6 +662,26 @@ window.ScripturaBDBHpt.batch017={
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
+      "ordinal": 1642,
+      "headword": "גְּדוּד²",
+      "ref": "BDB, גְּדוּד²",
+      "html": "† II. <big>[<span dir=\"rtl\">גְּדוּד</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">גְּדוּדָה</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong> ou <strong>feminino</strong>",
+      "source_blob_sha": "16c33295c32e23102380801a2febeaf5f5a9123c",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "גְּדוּד² ou גְּדוּדָה: substantivo masculino ou feminino; o sentido falta na fonte digital",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T001",
+      "translation_note": "fonte truncada",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "texto integral de II. [גְּדוּד, גְּדוּדָה] depois da classe: sentido, formas e citações",
+      "review_status": "PENDENCIA_DOCUMENTADA"
+    },
+    {
       "ordinal": 1643,
       "headword": "גַּד²",
       "ref": "BDB, גַּד²",

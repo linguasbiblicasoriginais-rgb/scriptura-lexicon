@@ -20,7 +20,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Ver se a conjectura para Jó 41:7 é חוֹתַם צֹר, e não צֹד.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8604,
@@ -52,7 +52,7 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08602-08605-08613-decisoes.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8606,
@@ -84,7 +84,7 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08607-08608-fechamento-sublote1.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8610,
@@ -324,7 +324,7 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8626,
@@ -374,7 +374,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Ver a grafia e a vocalização da palavra árabe glosada 'echinus' (قِبَّةُن).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8630,
@@ -470,7 +470,7 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08641-decisao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8643,
@@ -694,7 +694,7 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8666,
@@ -716,11 +716,11 @@ window.ScripturaBDBHpt.batch087={
       "ordinal": 8667,
       "headword": "קָדַר",
       "ref": "BDB, קָדַר",
-      "html": "† <big><big><span dir=\"rtl\">קָדַר</span></big></big>  <strong>v. estar escuro (</strong><em>de cor baça</em>, cf. árabe <span dir=\"rtl\">قَذُرَ</span> / <span dir=\"rtl\">قَذِرَ</span> <em>estar sujo</em> (sobre ذ = ד v. Nö<sup>ZMG xi (1886), 729</sup>); hebr. novo Hiph. (do rosto) <em>mostrar tristeza;</em> 𝔗<sup> J</sup> <span dir=\"rtl\">קְדַר</span> <em>estar escuro</em><strong>)</strong>;—<br><strong>Qal</strong>  perf. consec. <span dir=\"rtl\">וְקָדַר</span> <a data-ref=\"Micah 3:6\" href=\"/Micah.3.6\">Mi 3:6</a>; 1 s. <span dir=\"rtl\">קָדַרְתִּי</span> <a data-ref=\"Jeremiah 8:21\" href=\"/Jeremiah.8.21\">Je 8:21</a>, etc.; part. <span dir=\"rtl\">קֹדֵר</span> <a data-ref=\"Psalms 35:14\" href=\"/Psalms.35.14\">ψ 35:14</a> +; pl. <span dir=\"rtl\">קֹדְרִים</span> <a data-ref=\"Job 5:11\" href=\"/Job.5.11\">Jb 5:11</a>; <a data-ref=\"Job 6:16\" href=\"/Job.6.16\">6:16</a>;—<em>estar escuro</em>, do céu <a data-ref=\"Jeremiah 4:28\" href=\"/Jeremiah.4.28\">Je 4:28</a> (de cor plúmbea, como quando coberto de nuvens, v. Hithp.), do sol e da lua <a data-ref=\"Joel 2:10\" href=\"/Joel.2.10\">Jo 2:10</a>; <a data-ref=\"Joel 4:15\" href=\"/Joel.4.15\">4:15</a>; fig. da falta de revelação de <span dir=\"rtl\">י׳</span>, <span dir=\"rtl\">וְק׳ עֲלֵיהֶם הַיּוֹם</span> <a data-ref=\"Micah 3:6\" href=\"/Micah.3.6\">Mi 3:6</a>; de torrente turva <a data-ref=\"Job 6:16\" href=\"/Job.6.16\">Jb 6:16</a>; fig. de luto (prov. <em>estar desasseado</em>, da pessoa e do vestuário descuidados do enlutado, cf. <a data-ref=\"II Samuel 19:25\" href=\"/II_Samuel.19.25\">2 S 19:25</a>) <a data-ref=\"Jeremiah 8:21\" href=\"/Jeremiah.8.21\">Je 8:21</a>; <a data-ref=\"Jeremiah 14:2\" href=\"/Jeremiah.14.2\">14:2</a> (<span dir=\"rtl\">לָאָרֶץ</span>, metáf. das portas); <a data-ref=\"Job 5:11\" href=\"/Job.5.11\">Jb 5:11</a>; <a data-ref=\"Job 30:28\" href=\"/Job.30.28\">30:28</a> <span dir=\"rtl\">(בְּלֹא חַמָּה)</span>, <a data-ref=\"Psalms 35:14\" href=\"/Psalms.35.14\">ψ 35:14</a>; <a data-ref=\"Psalms 38:7\" href=\"/Psalms.38.7\">38:7</a>; <a data-ref=\"Psalms 42:10\" href=\"/Psalms.42.10\">42:10</a>; <a data-ref=\"Psalms 43:2\" href=\"/Psalms.43.2\">43:2</a>.<br><strong>Hiph.</strong> <strong>1.</strong>  <em>escurecer:</em> perf. 1 s. consec. <span dir=\"rtl\">וְהִקְדַּרְתִּי</span> <a data-ref=\"Ezekiel 32:7\" href=\"/Ezekiel.32.7\">Ez 32:7</a> (obj. estrelas), cf. imperf. 1 s. suf. <span dir=\"rtl\">אַקְדִּירֵם עָלֶיךָ</span> <a data-ref=\"Ezekiel 32:8\" href=\"/Ezekiel.32.8\">32:8</a>. <strong>2.</strong>  <em>fazer prantear</em> <span dir=\"rtl\">וָאַקְדִּר עָלָיו לְבָנוֹן</span> <a data-ref=\"Ezekiel 31:15\" href=\"/Ezekiel.31.15\">31:15</a>.<br><strong>Hitph.</strong>  perf. 3 pl. <span dir=\"rtl\">וְהַשָּׁמַיִם הִתְקַדְּרוּ עָבִים</span> <a data-ref=\"I Kings 18:45\" href=\"/I_Kings.18.45\">1 K 18:45</a> <em>e os céus escureceram com nuvens</em>.",
+      "html": "† <big><big><span dir=\"rtl\">קָדַר</span></big></big>  <strong>v. estar escuro (</strong><em>de cor baça</em>, cf. árabe <span dir=\"rtl\">قَذُرَ</span> / <span dir=\"rtl\">قَذِرَ</span> <em>estar sujo</em> (sobre ذ = ד v. Nö<sup>ZMG xi (1886), 729</sup>); hebraico pós-bíblico Hiph. (do rosto) <em>mostrar tristeza;</em> 𝔗<sup> J</sup> <span dir=\"rtl\">קְדַר</span> <em>estar escuro</em><strong>)</strong>;—<br><strong>Qal</strong>  perf. consec. <span dir=\"rtl\">וְקָדַר</span> <a data-ref=\"Micah 3:6\" href=\"/Micah.3.6\">Mi 3:6</a>; 1 s. <span dir=\"rtl\">קָדַרְתִּי</span> <a data-ref=\"Jeremiah 8:21\" href=\"/Jeremiah.8.21\">Je 8:21</a>, etc.; part. <span dir=\"rtl\">קֹדֵר</span> <a data-ref=\"Psalms 35:14\" href=\"/Psalms.35.14\">ψ 35:14</a> +; pl. <span dir=\"rtl\">קֹדְרִים</span> <a data-ref=\"Job 5:11\" href=\"/Job.5.11\">Jb 5:11</a>; <a data-ref=\"Job 6:16\" href=\"/Job.6.16\">6:16</a>;—<em>estar escuro</em>, do céu <a data-ref=\"Jeremiah 4:28\" href=\"/Jeremiah.4.28\">Je 4:28</a> (de cor plúmbea, como quando coberto de nuvens, v. Hithp.), do sol e da lua <a data-ref=\"Joel 2:10\" href=\"/Joel.2.10\">Jo 2:10</a>; <a data-ref=\"Joel 4:15\" href=\"/Joel.4.15\">4:15</a>; fig. da falta de revelação de <span dir=\"rtl\">י׳</span>, <span dir=\"rtl\">וְק׳ עֲלֵיהֶם הַיּוֹם</span> <a data-ref=\"Micah 3:6\" href=\"/Micah.3.6\">Mi 3:6</a>; de torrente turva <a data-ref=\"Job 6:16\" href=\"/Job.6.16\">Jb 6:16</a>; fig. de luto (prov. <em>estar desasseado</em>, da pessoa e do vestuário descuidados do enlutado, cf. <a data-ref=\"II Samuel 19:25\" href=\"/II_Samuel.19.25\">2 S 19:25</a>) <a data-ref=\"Jeremiah 8:21\" href=\"/Jeremiah.8.21\">Je 8:21</a>; <a data-ref=\"Jeremiah 14:2\" href=\"/Jeremiah.14.2\">14:2</a> (<span dir=\"rtl\">לָאָרֶץ</span>, metáf. das portas); <a data-ref=\"Job 5:11\" href=\"/Job.5.11\">Jb 5:11</a>; <a data-ref=\"Job 30:28\" href=\"/Job.30.28\">30:28</a> <span dir=\"rtl\">(בְּלֹא חַמָּה)</span>, <a data-ref=\"Psalms 35:14\" href=\"/Psalms.35.14\">ψ 35:14</a>; <a data-ref=\"Psalms 38:7\" href=\"/Psalms.38.7\">38:7</a>; <a data-ref=\"Psalms 42:10\" href=\"/Psalms.42.10\">42:10</a>; <a data-ref=\"Psalms 43:2\" href=\"/Psalms.43.2\">43:2</a>.<br><strong>Hiph.</strong> <strong>1.</strong>  <em>escurecer:</em> perf. 1 s. consec. <span dir=\"rtl\">וְהִקְדַּרְתִּי</span> <a data-ref=\"Ezekiel 32:7\" href=\"/Ezekiel.32.7\">Ez 32:7</a> (obj. estrelas), cf. imperf. 1 s. suf. <span dir=\"rtl\">אַקְדִּירֵם עָלֶיךָ</span> <a data-ref=\"Ezekiel 32:8\" href=\"/Ezekiel.32.8\">32:8</a>. <strong>2.</strong>  <em>fazer prantear</em> <span dir=\"rtl\">וָאַקְדִּר עָלָיו לְבָנוֹן</span> <a data-ref=\"Ezekiel 31:15\" href=\"/Ezekiel.31.15\">31:15</a>.<br><strong>Hitph.</strong>  perf. 3 pl. <span dir=\"rtl\">וְהַשָּׁמַיִם הִתְקַדְּרוּ עָבִים</span> <a data-ref=\"I Kings 18:45\" href=\"/I_Kings.18.45\">1 K 18:45</a> <em>e os céus escureceram com nuvens</em>.",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† קָדַר v. estar escuro ( de cor baça , cf. árabe قَذُرَ / قَذِرَ estar sujo (sobre ذ = ד v. Nö ZMG xi (1886), 729 ); hebr. novo Hiph. (do rosto) mostrar tristeza; 𝔗 J קְדַר estar escuro ) ;— Qal perf. consec. וְקָדַר M",
+      "preview": "† קָדַר v. estar escuro ( de cor baça , cf. árabe قَذُرَ / قَذِرَ estar sujo (sobre ذ = ד v. Nö ZMG xi (1886), 729 ); hebraico pós-bíblico Hiph. (do rosto) mostrar tristeza; 𝔗 J קְדַר estar escuro ) ;— Qal perf. consec. וְקָדַר M",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
@@ -796,17 +796,17 @@ window.ScripturaBDBHpt.batch087={
       "ordinal": 8672,
       "headword": "קדשׁ",
       "ref": "BDB, קדשׁ",
-      "html": "<big><big><span dir=\"rtl\">קדשׁ</span></big></big>  <strong>(</strong>√ dos seguintes; possivelmente ideia original de <em>separação, afastamento</em> (Baud<sup>Studien, ii</sup> Nö<sup>LCB Mar. 22, 1879, 361</sup> RS<sup>Sem. i. 140; 2.ª ed. 150</sup>); hebr. novo = hebr. bíblico; fen. <span dir=\"rtl\">קדש</span> <em>santo</em>, <span dir=\"rtl\">מקדש</span> <em>santuário;</em> assírio <em>ḳadâšu</em> ii. i, <em>purificar</em> (Meissn<sup>Suppl. 84</sup>), também <em>ḳadištu</em>, <em>hieródula</em> consagrada a Ištar (cf. AJerem <sup>Izdubar 59 f.</sup>); árabe <span dir=\"rtl\">قُدْسٌ</span> n.pr. de monte (Nö<sup>l.c.</sup> RS<sup>Proph. v., N. 9</sup>); em árabe, nos demais casos, sob influência do hebraico, assim também em etiópico; cf. 𝔗 <span dir=\"rtl\">קדשׁ</span> nos troncos derivados e em derivados, siríaco <span dir=\"rtl\">ܩܰܕܶܫ</span> <em>consagrar</em>, etc.; Palm. <span dir=\"rtl\">קדש</span> id.; aramaico <span dir=\"rtl\">קְדָשָׁא</span>, <span dir=\"rtl\">ܩܕܳܫܳܐ</span> <em>anel</em> (de orelha ou de nariz) (originalmente coisa <em>santa</em>, Nö<sup>l.c.</sup>);—sobre todo o assunto v. Baud Nö RS (referências acima), também HPS<sup>Presb. Rev. 1881, 588 ff.</sup>; diferença em relação a <span dir=\"rtl\">חרם</span> v. GFM Ju. <sup>p. 36</sup><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קדשׁ</span></big></big>  <strong>(</strong>√ dos seguintes; possivelmente ideia original de <em>separação, afastamento</em> (Baud<sup>Studien, ii</sup> Nö<sup>LCB Mar. 22, 1879, 361</sup> RS<sup>Sem. i. 140; 2.ª ed. 150</sup>); hebraico pós-bíblico = hebraico bíblico; fen. <span dir=\"rtl\">קדש</span> <em>santo</em>, <span dir=\"rtl\">מקדש</span> <em>santuário;</em> assírio <em>ḳadâšu</em> ii. i, <em>purificar</em> (Meissn<sup>Suppl. 84</sup>), também <em>ḳadištu</em>, <em>hieródula</em> consagrada a Ištar (cf. AJerem <sup>Izdubar 59 f.</sup>); árabe <span dir=\"rtl\">قُدْسٌ</span> n.pr. de monte (Nö<sup>l.c.</sup> RS<sup>Proph. v., N. 9</sup>); em árabe, nos demais casos, sob influência do hebraico, assim também em etiópico; cf. 𝔗 <span dir=\"rtl\">קדשׁ</span> nos troncos derivados e em derivados, siríaco <span dir=\"rtl\">ܩܰܕܶܫ</span> <em>consagrar</em>, etc.; Palm. <span dir=\"rtl\">קדש</span> id.; aramaico <span dir=\"rtl\">קְדָשָׁא</span>, <span dir=\"rtl\">ܩܕܳܫܳܐ</span> <em>anel</em> (de orelha ou de nariz) (originalmente coisa <em>santa</em>, Nö<sup>l.c.</sup>);—sobre todo o assunto v. Baud Nö RS (referências acima), também HPS<sup>Presb. Rev. 1881, 588 ff.</sup>; diferença em relação a <span dir=\"rtl\">חרם</span> v. GFM Ju. <sup>p. 36</sup><strong>)</strong>.",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": " קדשׁ ( √ dos seguintes; possivelmente ideia original de separação, afastamento (Baud Studien, ii Nö LCB Mar. 22, 1879, 361 RS Sem. i. 140; 2.ª ed. 150 ); hebr. novo = hebr. bíblico; fen. קדש santo , מקדש santuário; assí",
+      "preview": " קדשׁ ( √ dos seguintes; possivelmente ideia original de separação, afastamento (Baud Studien, ii Nö LCB Mar. 22, 1879, 361 RS Sem. i. 140; 2.ª ed. 150 ); hebraico pós-bíblico = hebr. bíblico; fen. קדש santo , מקדש santuário; assí",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8677,
@@ -902,7 +902,7 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08684-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8685,

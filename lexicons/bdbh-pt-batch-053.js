@@ -53,7 +53,7 @@ window.ScripturaBDBHpt.batch053={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05203.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Qal 2 b, lista de מוֹת יָמוּת: consta 'Ju 13:21, 22' ou só 13:22? E em Qal 1 a, após הכה: 'Ex 21:18, 20, 22' ou '21:18, 20; 22:1'?",
+      "printed_check_note": "No Qal 2 b, sob מוֹת יָמוּת, ler a citação de Juízes entre Gn 20:7 e 2 S 12:14 (13:21, 22 ou só 13:22?).",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -603,8 +603,8 @@ window.ScripturaBDBHpt.batch053={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05237.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "O lema e a forma antes de מ׳ בְּעִתּוֹ: confirmar מַזָּרוֹת (com ר) no lugar de מַזָּלוֹת.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Ler o lema do verbete de Jb 38:32: מַזָּרוֹת (com ר) em vez de מַזָּלוֹת?",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5238,
@@ -1006,7 +1006,7 @@ window.ScripturaBDBHpt.batch053={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05262.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5263,

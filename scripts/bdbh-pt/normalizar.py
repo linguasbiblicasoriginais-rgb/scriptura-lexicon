@@ -8,7 +8,7 @@ from comum import *
 import glob, collections
 
 LINGUA = [  # fora de sobrescritos
-    (r'\b(?:hebr\. pós-bíblico|heb\. pós-bíblico|neo-hebraico|hebraico novo|NH|HN)\b', 'hebraico pós-bíblico'),
+    (r'\b(?:hebr\. pós-bíblico|heb\. pós-bíblico|neo-hebraico|hebr?\. novo|novo hebraico|hebraico novo|NH|HN)\b', 'hebraico pós-bíblico'),
     (r'\b(?:BH|HB)\b(?!\^)', 'hebraico bíblico'),
 ]
 GERAL = [(r'\b2nd ed\.', '2.ª ed.'), (r'\b3rd ed\.', '3.ª ed.')]

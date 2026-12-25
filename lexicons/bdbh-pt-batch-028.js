@@ -374,6 +374,26 @@ window.ScripturaBDBHpt.batch028={
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
+      "ordinal": 2724,
+      "headword": "זָקַק",
+      "ref": "BDB, זָקַק",
+      "html": "† I. <big><big>[<span dir=\"rtl\">זָקַק</span>]</big></big>  <strong>verbo refinar, purificar (</strong>aramaico <span dir=\"rtl\">זְקַק</span>; talvez aparentado com o assírio <em>zaḳiḳu</em>, <em>vento</em>, Asrb.<sup>Annals vi.64</sup> e aramaico <span dir=\"rtl\">ܙܺܝܩܳܐ</span>, <span dir=\"rtl\">זִיקָּא</span> <em>vento violento, chuva violenta com redemoinho</em><strong>)</strong>—<br><strong>Qal</strong>  imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">יָזֹ֫קּוּ</span> <a data-ref=\"Job 28:1\" href=\"/Job.28.1\">Jb 28:1</a> objeto <span dir=\"rtl\">זָהָב</span>, <a data-ref=\"Job 36:27\" href=\"/Job.36.27\">36:27</a> objeto <span dir=\"rtl\">מָטָר</span> (ver Di). talvez propriamente 4, do ouro <a data-ref=\"I Chronicles 28:18\" href=\"/I_Chronicles.28.18\">1 Ch 28:18</a>, da prata <a data-ref=\"I Chronicles 29:4\" href=\"/I_Chronicles.29.4\">1 Ch 29:4</a>: <a data-ref=\"Psalms 12:7\" href=\"/Psalms.12.7\">ψ 12:7</a> (<span dir=\"rtl\">מ׳ שׁבעתים</span>); de vinhos assentados <span dir=\"rtl\">שְׁמָרִים מְזֻקָּקִים</span> <a data-ref=\"Isaiah 25:6\" href=\"/Isaiah.25.6\">Is 25:6</a>.",
+      "source_blob_sha": "fea9d6c4f7616865cff3fd0d4f17d2e54246353b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "זָקַק: verbo; refinar, purificar (ouro, prata, vinhos; também da chuva)",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T001",
+      "translation_note": "\"perhaps proposes 4\" lido como \"prop.\" (propriamente); algarismo solto parece ocupar o lugar de glosa perdida na digitalização; conservado como está. A fonte parece ter perdido também os títulos dos troncos Piel e Pual",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "trecho entre \"(v. Di)\" e \"of gold 1 Ch 28:18\": Piel (Ml 3:3?) e forma do Pual particípio",
+      "review_status": "PENDENCIA_DOCUMENTADA"
+    },
+    {
       "ordinal": 2725,
       "headword": "זקק",
       "ref": "BDB, זקק",

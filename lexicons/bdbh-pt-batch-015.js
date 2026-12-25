@@ -344,6 +344,26 @@ window.ScripturaBDBHpt.batch015={
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
+      "ordinal": 1422,
+      "headword": "בְּקִיעַ",
+      "ref": "BDB, בְּקִיעַ",
+      "html": "† <big>[<span dir=\"rtl\">בְּקִיעַ</span>, <span dir=\"rtl\">בָּקִיעַ</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "בְּקִיעַ, בָּקִיעַ: substantivo masculino; o sentido falta na fonte digital",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T001",
+      "translation_note": "fonte truncada",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "texto integral do artigo depois de \"n.[m.\": sentido, formas e citações",
+      "review_status": "PENDENCIA_DOCUMENTADA"
+    },
+    {
       "ordinal": 1423,
       "headword": "בָּקַק",
       "ref": "BDB, בָּקַק",
