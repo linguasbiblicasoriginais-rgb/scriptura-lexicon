@@ -1,0 +1,494 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L223",
+   "quando": "2026-12-25T16:21:22+00:00",
+   "resultado": {
+    "C": 3,
+    "A": 38,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 9850,
+     "r": "C",
+     "nota": "duas citações corrigidas; sentidos do Qal, Nifal, Piel e Hifil conferem",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Judges 13:6",
+       "tipo": "emenda",
+       "por": "שְׁאִלְתִּיהוּ está em Jz 13.6; 13.16 não tem o verbo"
+      },
+      {
+       "n": 68,
+       "alvo": "Jeremiah 37:17",
+       "tipo": "emenda",
+       "por": "וַיִּשְׁאָלֵהוּ ... וַיֹּאמֶר está em Jr 37.17; 37.13 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "Ju 13:16 por 13:6",
+      "Je 37:13 por 37:17",
+      "וּשְׁאֶלְתֶּס־ com samekh final por וּשְׁאֶלְתֶּם־ (1 S 25:5)",
+      "Hiph.: 'proposes let one ask' por prop. (propriamente)"
+     ],
+     "fonte_sha": "e177b499d1ce095f",
+     "pt_antes": "23ba2c3433b5e73d",
+     "pt_depois": "23ba2c3433b5e73d",
+     "links": 146
+    },
+    {
+     "o": 9851,
+     "r": "A",
+     "nota": "formas gregas Σαλουια e Ασσαηλ conferem",
+     "fonte_sha": "1bc929fa4bbd88e8",
+     "pt_antes": "1ea771e9c9ebff1d",
+     "pt_depois": "1ea771e9c9ebff1d",
+     "links": 1
+    },
+    {
+     "o": 9852,
+     "r": "A",
+     "nota": "quatro portadores do nome e contagens 359 e 28 conferem",
+     "fonte_sha": "4cab2efaec307f56",
+     "pt_antes": "53c56b03e363b168",
+     "pt_depois": "53c56b03e363b168",
+     "links": 23
+    },
+    {
+     "o": 9853,
+     "r": "A",
+     "nota": "remissão ao sentido 3 e coletivo com artigo conferem",
+     "fonte_sha": "14f8d6e890bbba32",
+     "pt_antes": "74e51dbb353d964b",
+     "pt_depois": "74e51dbb353d964b",
+     "links": 1
+    },
+    {
+     "o": 9854,
+     "r": "A",
+     "nota": "remissão a שְׁאוֹל 1 abre o verbete certo",
+     "fonte_sha": "f09c0ec67381616a",
+     "pt_antes": "8286797ecb36388f",
+     "pt_depois": "8286797ecb36388f",
+     "links": 2
+    },
+    {
+     "o": 9855,
+     "r": "A",
+     "nota": "sentidos 1 e 2 conferem; remate sobre ii. שֵׁלָה confuso na fonte",
+     "fonte": [
+      "'ii. שֵׁלָה v. infr. אֶשְׁתָּאֹל n.pr.m., v. p. 84a': Estaol é lugar; 'n.pr.m.' parece deslocado de שֵׁלָה"
+     ],
+     "impresso": "Ler o remate do artigo: a que nome pertence 'n.pr.m.', a ii. שֵׁלָה ou a אֶשְׁתָּאֹל?",
+     "fonte_sha": "a96246fe5c9eae53",
+     "pt_antes": "a77ee92282eedd60",
+     "pt_depois": "a77ee92282eedd60",
+     "links": 21
+    },
+    {
+     "o": 9856,
+     "r": "A",
+     "nota": "construto plural e forma com sufixo conferem; Sl 20.6 correto",
+     "fonte_sha": "1abc15c7a2f04c1a",
+     "pt_antes": "21df0bf107c7d28e",
+     "pt_depois": "21df0bf107c7d28e",
+     "links": 2
+    },
+    {
+     "o": 9857,
+     "r": "C",
+     "nota": "links de Esdras estavam em Ezequiel; esclarecimento nosso passa a colchetes",
+     "edicoes": [
+      {
+       "de": "Joaquim (Jeconias)",
+       "para": "Joaquim [Jeconias]",
+       "por": "acréscimo da tradução; parênteses são do BDB"
+      }
+     ],
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Ezra 3:2",
+       "tipo": "emenda",
+       "por": "Zorobabel filho de Sealtiel está em Ed 3.2, não em Ezequiel"
+      },
+      {
+       "n": 8,
+       "alvo": "Ezra 3:8",
+       "tipo": "contexto",
+       "por": "livro herdado errado; Ed 3.8 tem בֶּן־שְׁאַלְתִּיאֵל"
+      }
+     ],
+     "resumo": "שְׁאַלְתִּיאֵל: n.pr.m.; Sealtiel, filho de Joaquim [Jeconias]; tio ou pai de Zorobabel",
+     "fonte": [
+      "'Ez 3:2' por Ezr 3:2"
+     ],
+     "fonte_sha": "62ddd819d9e02565",
+     "pt_antes": "d6082ce95f488529",
+     "pt_depois": "87b1e7bab5faca6f",
+     "links": 9
+    },
+    {
+     "o": 9858,
+     "r": "A",
+     "nota": "etimologias, seções 1 a 4 e remissões contextuais conferem",
+     "fonte": [
+      "אֹרַח הַיִּים por אֹרַח חַיִּים (Sl 16.11)"
+     ],
+     "fonte_sha": "8dfe95b99cacb44f",
+     "pt_antes": "88491ba835b163ad",
+     "pt_depois": "88491ba835b163ad",
+     "links": 104
+    },
+    {
+     "o": 9859,
+     "r": "A",
+     "nota": "Paʿlel restituído corretamente conforme Ges § 55d",
+     "fonte": [
+      "'vb. Paʿl.' por Paʿlel"
+     ],
+     "fonte_sha": "91c0fb9e025899d3",
+     "pt_antes": "a3159f8889336462",
+     "pt_depois": "a3159f8889336462",
+     "links": 8
+    },
+    {
+     "o": 9860,
+     "r": "A",
+     "nota": "remissão a בֵּית שְׁאָן confere",
+     "fonte_sha": "2472ad1123ebab4d",
+     "pt_antes": "3447248fd816c13b",
+     "pt_depois": "3447248fd816c13b",
+     "links": 1
+    },
+    {
+     "o": 9861,
+     "r": "A",
+     "nota": "quatro sentidos e a preferência por שְׁאוֹנְךָ conferem",
+     "fonte_sha": "3e7b404da43b30ad",
+     "pt_antes": "429550fdcc34079f",
+     "pt_depois": "429550fdcc34079f",
+     "links": 16
+    },
+    {
+     "o": 9862,
+     "r": "A",
+     "nota": "Ketiv de Jr 30.16 e as duas remissões conferem",
+     "fonte_sha": "e069e1dceb7aa82d",
+     "pt_antes": "3e646f52bc2fb85c",
+     "pt_depois": "3e646f52bc2fb85c",
+     "links": 3
+    },
+    {
+     "o": 9863,
+     "r": "A",
+     "nota": "construção pregnante de Ec 1.5 e regências conferem",
+     "fonte_sha": "4e081eef469fcafc",
+     "pt_antes": "70651341ed9980d2",
+     "pt_depois": "70651341ed9980d2",
+     "links": 15
+    },
+    {
+     "o": 9864,
+     "r": "A",
+     "nota": "crítica textual de Am 2.7 e a posição de Dr conferem",
+     "fonte_sha": "52f80109571bbc03",
+     "pt_antes": "ffec88824cf687e6",
+     "pt_depois": "ffec88824cf687e6",
+     "links": 13
+    },
+    {
+     "o": 9865,
+     "r": "A",
+     "nota": "Nifal e Hifil conferem; Dt 7.24 é remissão ao comentário de Dr",
+     "fonte": [
+      "Je 8:3: הַנּי com yod por הַנּ׳ (abreviação)"
+     ],
+     "fonte_sha": "0b8c4e106f64252b",
+     "pt_antes": "2110c2b35da80c77",
+     "pt_depois": "2110c2b35da80c77",
+     "links": 121
+    },
+    {
+     "o": 9866,
+     "r": "A",
+     "nota": "𝔊 em Sf 1.4 e emenda de Ml 2.15 conferem",
+     "fonte": [
+      "שְׁלֹמהֹ com holem deslocado"
+     ],
+     "fonte_sha": "d7359ab6982a4bf4",
+     "pt_antes": "3e29d0561260228c",
+     "pt_depois": "3e29d0561260228c",
+     "links": 29
+    },
+    {
+     "o": 9867,
+     "r": "A",
+     "nota": "tradução do nome e forma grega conferem",
+     "fonte_sha": "90de7643cc31fde6",
+     "pt_antes": "0df8fd69e25646e0",
+     "pt_depois": "0df8fd69e25646e0",
+     "links": 2
+    },
+    {
+     "o": 9868,
+     "r": "C",
+     "nota": "versículo 38 de van d. H. levado ao 12.39 do UXLC",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Chronicles 12:39",
+       "tipo": "versificacao",
+       "por": "v. 38 de van d. H. é o 12.39 do UXLC, que tem שֵׁרִית"
+      },
+      {
+       "n": 20,
+       "alvo": "I Chronicles 12:39",
+       "tipo": "versificacao",
+       "por": "v. 38 de van d. H. é o 12.39 do UXLC, que tem שֵׁרִית"
+      }
+     ],
+     "fonte_sha": "38a5868e4373ed90",
+     "pt_antes": "7aefa59bad3b71b8",
+     "pt_depois": "7aefa59bad3b71b8",
+     "links": 78
+    },
+    {
+     "o": 9869,
+     "r": "A",
+     "nota": "'proposes midriff' está bem vertido por 'propriamente'",
+     "fonte": [
+      "púnico שאד por שאר",
+      "'perhaps proposes midriff' por prop.",
+      "ZMG xi (1886): o ano corresponde ao vol. xl"
+     ],
+     "fonte_sha": "e81774c1803ebb5d",
+     "pt_antes": "81abd1265c10f6bf",
+     "pt_depois": "81abd1265c10f6bf",
+     "links": 1
+    },
+    {
+     "o": 9870,
+     "r": "A",
+     "nota": "parente de carne/sangue e emenda de Lv 18.17 conferem",
+     "fonte": [
+      "עוֹף בָּנָף por עוֹף כָּנָף (Sl 78.27)"
+     ],
+     "fonte_sha": "b29c971089ef8835",
+     "pt_antes": "4aaea38cf62840bb",
+     "pt_depois": "4aaea38cf62840bb",
+     "links": 24
+    },
+    {
+     "o": 9871,
+     "r": "A",
+     "nota": "remissão a שְׁאֵר 2 confere",
+     "fonte_sha": "66568fea2341d95b",
+     "pt_antes": "020eb551e42b00de",
+     "pt_depois": "020eb551e42b00de",
+     "links": 2
+    },
+    {
+     "o": 9872,
+     "r": "A",
+     "nota": "aspas em ‘filha’ e leituras gregas conferem",
+     "fonte_sha": "82bf68b5f2de311a",
+     "pt_antes": "875522e852dda8ba",
+     "pt_depois": "875522e852dda8ba",
+     "links": 2
+    },
+    {
+     "o": 9873,
+     "r": "A",
+     "nota": "remissão à p. 602a mantida",
+     "fonte_sha": "db59fb6c2000d861",
+     "pt_antes": "c432b466d47d09f5",
+     "pt_depois": "c432b466d47d09f5",
+     "links": 0
+    },
+    {
+     "o": 9874,
+     "r": "A",
+     "nota": "remissão à raiz שׁאה confere",
+     "fonte_sha": "4347c25a77fb2373",
+     "pt_antes": "fd8bd8d5f37ea182",
+     "pt_depois": "fd8bd8d5f37ea182",
+     "links": 1
+    },
+    {
+     "o": 9875,
+     "r": "A",
+     "nota": "genealogias de Sem, Quetura e Cuxe e siglas conferem",
+     "fonte_sha": "a63e0fb56a283994",
+     "pt_antes": "426ded409e2a4ee4",
+     "pt_depois": "426ded409e2a4ee4",
+     "links": 23
+    },
+    {
+     "o": 9876,
+     "r": "A",
+     "nota": "parêntese fechado antes de Jl 4.8, como pede o sentido",
+     "fonte": [
+      "parêntese aberto em '(Baer Ginsb שְׁבָא֯יִם' não se fecha"
+     ],
+     "fonte_sha": "29a0ff57c3f1e7c5",
+     "pt_antes": "c65ed15d5294aeac",
+     "pt_depois": "c65ed15d5294aeac",
+     "links": 2
+    },
+    {
+     "o": 9877,
+     "r": "A",
+     "nota": "Piel talhar, árabe cortar e aramaico lasca conferem",
+     "fonte_sha": "d1ae2f3d8a879853",
+     "pt_antes": "be6a482a0ad21f1e",
+     "pt_depois": "be6a482a0ad21f1e",
+     "links": 0
+    },
+    {
+     "o": 9878,
+     "r": "A",
+     "nota": "gênero entre colchetes e nota sobre as versões conferem",
+     "fonte_sha": "b51275bca8b78c83",
+     "pt_antes": "cb5d545f29241a32",
+     "pt_depois": "cb5d545f29241a32",
+     "links": 1
+    },
+    {
+     "o": 9879,
+     "r": "A",
+     "nota": "dúvida sobre ش = שׁ e remissão a Dn 3.22 conferem",
+     "fonte_sha": "0f71a36d965ed4b3",
+     "pt_antes": "f11bcae3d0d8d477",
+     "pt_depois": "f11bcae3d0d8d477",
+     "links": 1
+    },
+    {
+     "o": 9880,
+     "r": "A",
+     "nota": "construto de Jó 18.5 e Eclo 8.10; 45.19 conferem",
+     "fonte_sha": "476bde5f029a7b5e",
+     "pt_antes": "8141477d00be255a",
+     "pt_depois": "8141477d00be255a",
+     "links": 3
+    },
+    {
+     "o": 9881,
+     "r": "A",
+     "nota": "'their captives' vertido pelo sentido exigido por שֹׁבֵיהֶם, 'captores'",
+     "fonte": [
+      "Qal 1.c: 'pt. c. sf. = their captives' contraria שֹׁבֵיהֶם (1 Rs 8.46; Is 14.2), 'captores'; a tradução segue o contexto"
+     ],
+     "impresso": "Qal 1.c: conferir se se lê 'their captors' e não 'their captives'.",
+     "fonte_sha": "c2e4c5a6542b5dea",
+     "pt_antes": "ffde28762181f330",
+     "pt_depois": "ffde28762181f330",
+     "links": 47
+    },
+    {
+     "o": 9882,
+     "r": "P",
+     "nota": "'46:27;16' após אֶרֶץ שׁ׳: Jr 30.16 não tem 'terra do cativeiro'; destino sem prova",
+     "impresso": "Sentido 1, depois de אֶרֶץ שׁ׳ Je 30:10: ler a sequência '46:27; 16' e o capítulo do versículo 16.",
+     "fonte": [
+      "'Je 30:10; 46:27;16': o 16 aponta para Jr 30.16, que não traz אֶרֶץ שְׁבִי; 46:27 sem link (traz אֶרֶץ שִׁבְיָם)"
+     ],
+     "fonte_sha": "fa4887b66efc45cc",
+     "pt_antes": "6ac0cd74581f63ad",
+     "pt_depois": "6ac0cd74581f63ad",
+     "links": 59
+    },
+    {
+     "o": 9883,
+     "r": "A",
+     "nota": "conjectura de Bev e leitura de Is 52.2a conferem",
+     "fonte_sha": "67ef10fe0bdfa344",
+     "pt_antes": "c69243c1b6e2fcaf",
+     "pt_depois": "c69243c1b6e2fcaf",
+     "links": 2
+    },
+    {
+     "o": 9884,
+     "r": "A",
+     "nota": "estado e conjunto de cativos; v. 5 e 11 sem link na fonte",
+     "fonte_sha": "001c0fe104e17977",
+     "pt_antes": "99ea975336fc192f",
+     "pt_depois": "99ea975336fc192f",
+     "links": 8
+    },
+    {
+     "o": 9885,
+     "r": "A",
+     "nota": "Ketiv e Qere, emendas de Ez 16.53 e troncos conferem",
+     "fonte": [
+      "בַּשִּׁבִית por בַּשְּׁבִית (Nm 21.29)"
+     ],
+     "fonte_sha": "2a622dc0a11fe6ef",
+     "pt_antes": "12b9a17091a399b3",
+     "pt_depois": "12b9a17091a399b3",
+     "links": 59
+    },
+    {
+     "o": 9886,
+     "r": "A",
+     "nota": "assírio šubû e ágata nas versões conferem",
+     "fonte_sha": "51e6fdc975d1ddda",
+     "pt_antes": "4e15ba75474053be",
+     "pt_depois": "4e15ba75474053be",
+     "links": 2
+    },
+    {
+     "o": 9887,
+     "r": "A",
+     "nota": "príncipe amonita e leituras gregas conferem",
+     "fonte_sha": "470c6f7e7b18ac78",
+     "pt_antes": "4f92a135363c6ab9",
+     "pt_depois": "4f92a135363c6ab9",
+     "links": 1
+    },
+    {
+     "o": 9888,
+     "r": "A",
+     "nota": "Ne 7.45 já ajustado na tabela; formas gregas conferem",
+     "fonte_sha": "d353e59026362a75",
+     "pt_antes": "da95deb021ec62ac",
+     "pt_depois": "da95deb021ec62ac",
+     "links": 2
+    },
+    {
+     "o": 9889,
+     "r": "A",
+     "nota": "Hemã restitui o evidente erro 'Herman' da fonte",
+     "fonte": [
+      "'of Herman' por Heman (1 Cr 25.4)"
+     ],
+     "fonte_sha": "89fc82622532ab04",
+     "pt_antes": "32bf3a2138f775c5",
+     "pt_depois": "32bf3a2138f775c5",
+     "links": 5
+    },
+    {
+     "o": 9890,
+     "r": "A",
+     "nota": "'v. Kasteren' é nome de autor (van), bem conservado",
+     "fonte_sha": "06fc09dadad32f4b",
+     "pt_antes": "4e01a1a5d11d89ed",
+     "pt_depois": "4e01a1a5d11d89ed",
+     "links": 1
+    },
+    {
+     "o": 9891,
+     "r": "A",
+     "nota": "seis citações do gentílico de Elias conferem",
+     "fonte_sha": "cf93321966e87d9a",
+     "pt_antes": "5ede4f08923fc06c",
+     "pt_depois": "5ede4f08923fc06c",
+     "links": 6
+    }
+   ]
+  }
+ ]
+}

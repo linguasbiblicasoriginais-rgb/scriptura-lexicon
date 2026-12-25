@@ -1,0 +1,390 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L224",
+   "quando": "2026-12-25T16:21:23+00:00",
+   "resultado": {
+    "A": 18,
+    "C": 8,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 9892,
+     "r": "A",
+     "nota": "parêntese do Hifil reposto no lugar certo; Jen compara o assírio",
+     "fonte": [
+      "Hiph.: 'Pt. prob. Mass error for Pi. מְשַׁבֵּחַ)' sem o parêntese de abertura"
+     ],
+     "fonte_sha": "22b4b51174ac1380",
+     "pt_antes": "71b6e5feb15a5702",
+     "pt_depois": "71b6e5feb15a5702",
+     "links": 3
+    },
+    {
+     "o": 9893,
+     "r": "A",
+     "nota": "Piel 1 e 2 e Hitpael com בְּ conferem",
+     "fonte_sha": "8105001dd29e7579",
+     "pt_antes": "b022fe2d3ca17de0",
+     "pt_depois": "b022fe2d3ca17de0",
+     "links": 8
+    },
+    {
+     "o": 9894,
+     "r": "A",
+     "nota": "dúvida '(?; cf. Lag)' e formas gregas conferem",
+     "fonte_sha": "65997b7cf59c63a0",
+     "pt_antes": "cc4f1c6622ed6b31",
+     "pt_depois": "cc4f1c6622ed6b31",
+     "links": 1
+    },
+    {
+     "o": 9895,
+     "r": "A",
+     "nota": "cognatos assírio, sabeu e egípcio conferem",
+     "fonte_sha": "71e244029bbaea20",
+     "pt_antes": "bc170c2e27c941ce",
+     "pt_depois": "bc170c2e27c941ce",
+     "links": 0
+    },
+    {
+     "o": 9896,
+     "r": "C",
+     "nota": "Jr 51.9 corrigido para 51.19; contagens JE, D, P conferem",
+     "refs": [
+      {
+       "n": 67,
+       "alvo": "Jeremiah 51:19",
+       "tipo": "emenda",
+       "por": "paralelo de Jr 10.16 com שֵׁבֶט נַחֲלָתוֹ é 51.19; 51.9 não tem a palavra"
+      }
+     ],
+     "fonte": [
+      "Je 51:9 por 51:19",
+      "נְנָעִים por נְגָעִים (2 Sm 7.14; Sl 89.33)",
+      "שְׁלָתִים por שְׁלָחִים (2 Sm 18.14)",
+      "parêntese aberto em '(opp. חֲנִית' não se fecha"
+     ],
+     "fonte_sha": "b4e5a9f1fe0ae74c",
+     "pt_antes": "6c37e21db220ea04",
+     "pt_depois": "6c37e21db220ea04",
+     "links": 71
+    },
+    {
+     "o": 9897,
+     "r": "C",
+     "nota": "quatro links herdaram 1 Crônicas em lugar de Ester",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Esther 5:2",
+       "tipo": "contexto",
+       "por": "o artigo diz 'only Est'; o versículo de Ester tem שַׁרְבִיט"
+      },
+      {
+       "n": 2,
+       "alvo": "Esther 4:11",
+       "tipo": "contexto",
+       "por": "o artigo diz 'only Est'; o versículo de Ester tem שַׁרְבִיט"
+      },
+      {
+       "n": 3,
+       "alvo": "Esther 5:2",
+       "tipo": "contexto",
+       "por": "o artigo diz 'only Est'; o versículo de Ester tem שַׁרְבִיט"
+      },
+      {
+       "n": 4,
+       "alvo": "Esther 8:4",
+       "tipo": "contexto",
+       "por": "o artigo diz 'only Est'; o versículo de Ester tem שַׁרְבִיט"
+      }
+     ],
+     "fonte": [
+      "הַוָּהָב e הַוּ׳ com vav por הַזָּהָב e הַזּ׳"
+     ],
+     "fonte_sha": "249e38507141ae87",
+     "pt_antes": "d788016062dec6f9",
+     "pt_depois": "d788016062dec6f9",
+     "links": 4
+    },
+    {
+     "o": 9898,
+     "r": "A",
+     "nota": "mês pós-exílico; COT remete ao comentário a Ne 1",
+     "fonte_sha": "114b2a3b4814f22d",
+     "pt_antes": "e579b56a597d234b",
+     "pt_depois": "e579b56a597d234b",
+     "links": 2
+    },
+    {
+     "o": 9899,
+     "r": "C",
+     "nota": "remissão levava a שׁכה; o verbete certo é שָׁבָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שָׁבָה",
+       "tipo": "lexico",
+       "por": "שְׁבִי, שִׁבְיָה e שְׁבִית são derivados tratados sob שׁבה"
+      }
+     ],
+     "fonte": [
+      "'v. שׁכה' por שׁבה"
+     ],
+     "fonte_sha": "6315eeeea905ebd3",
+     "pt_antes": "c81eec2b0a28a5da",
+     "pt_depois": "c81eec2b0a28a5da",
+     "links": 1
+    },
+    {
+     "o": 9900,
+     "r": "A",
+     "nota": "árabe tronco IV e cognatos de 'espiga' conferem",
+     "fonte_sha": "70aee17a79fd774c",
+     "pt_antes": "d0712a12085dfb2a",
+     "pt_depois": "d0712a12085dfb2a",
+     "links": 0
+    },
+    {
+     "o": 9901,
+     "r": "A",
+     "nota": "Is 47.2, 'arranca a cauda', confere",
+     "fonte_sha": "f9c8830ce5b5bc71",
+     "pt_antes": "8db01a3525e907e5",
+     "pt_depois": "8db01a3525e907e5",
+     "links": 1
+    },
+    {
+     "o": 9902,
+     "r": "A",
+     "nota": "teste de dialeto de Jz 12.6 e construtos conferem",
+     "fonte_sha": "05ee388b2400860f",
+     "pt_antes": "e7dbc49ac010ecd7",
+     "pt_depois": "e7dbc49ac010ecd7",
+     "links": 5
+    },
+    {
+     "o": 9903,
+     "r": "A",
+     "nota": "citações de Gn 41 e sentido transferido de Zc 4.12 conferem",
+     "fonte_sha": "e1a8b9d3ae34204f",
+     "pt_antes": "107f9550351f68b7",
+     "pt_depois": "107f9550351f68b7",
+     "links": 15
+    },
+    {
+     "o": 9904,
+     "r": "P",
+     "nota": "artigo truncado na fonte depois da classe gramatical",
+     "impresso": "Copiar o artigo inteiro: só restaram o lema duplo [שְׁבוּל, שְׁבִיל] e 'n.[m.'.",
+     "fonte": [
+      "o texto termina em 'n.[m.'; faltam glosa, formas e citações"
+     ],
+     "fonte_sha": "68342ba3a3e351bb",
+     "pt_antes": "eb6e6740e8a373d6",
+     "pt_depois": "eb6e6740e8a373d6",
+     "links": 0
+    },
+    {
+     "o": 9905,
+     "r": "A",
+     "nota": "nome edomita, Calebe e Judá separados como na fonte",
+     "fonte_sha": "0bf30c5bba82e23e",
+     "pt_antes": "b351604beb05b8bb",
+     "pt_depois": "b351604beb05b8bb",
+     "links": 9
+    },
+    {
+     "o": 9906,
+     "r": "A",
+     "nota": "remissão à raiz בלל confere",
+     "fonte_sha": "52e54e85db959596",
+     "pt_antes": "e6d8f2573d763ab9",
+     "pt_depois": "e6d8f2573d763ab9",
+     "links": 1
+    },
+    {
+     "o": 9907,
+     "r": "A",
+     "nota": "raiz de significado duvidoso, como na fonte",
+     "fonte_sha": "00d4e357dd2e1efc",
+     "pt_antes": "77e64e10c36d195a",
+     "pt_depois": "77e64e10c36d195a",
+     "links": 0
+    },
+    {
+     "o": 9908,
+     "r": "A",
+     "nota": "grafias -נָא e -נָה distribuídas nas citações certas",
+     "fonte_sha": "53eb7ccb7ebbb26b",
+     "pt_antes": "d428cdedcde25d88",
+     "pt_depois": "d428cdedcde25d88",
+     "links": 9
+    },
+    {
+     "o": 9909,
+     "r": "C",
+     "nota": "'v 3' herdou Ne 10; pertence a Ne 12",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Nehemiah 12:3",
+       "tipo": "contexto",
+       "por": "שְׁכַנְיָה está em Ne 12.3; 10.3 não tem o nome"
+      }
+     ],
+     "fonte_sha": "054413e90312793b",
+     "pt_antes": "3318c0afaaac9929",
+     "pt_depois": "3318c0afaaac9929",
+     "links": 9
+    },
+    {
+     "o": 9910,
+     "r": "A",
+     "nota": "raiz com significado interrogado, como na fonte",
+     "fonte_sha": "ed622d84dc15a6c1",
+     "pt_antes": "8d28f82fe4c0c5c7",
+     "pt_depois": "8d28f82fe4c0c5c7",
+     "links": 0
+    },
+    {
+     "o": 9911,
+     "r": "A",
+     "nota": "comparação com o árabe شمس e diminutivo conferem",
+     "fonte_sha": "2f24d08e83de2ca2",
+     "pt_antes": "4bd2ec5a3b202803",
+     "pt_depois": "4bd2ec5a3b202803",
+     "links": 1
+    },
+    {
+     "o": 9912,
+     "r": "C",
+     "nota": "Ez 40.20 e Ne 7.72 corrigidos; divisões 1 a 5 conferem",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "Ezekiel 40:22",
+       "tipo": "emenda",
+       "por": "וּבְמַעֲלוֹת שֶׁבַע está em Ez 40.22; 40.20 não tem o numeral"
+      },
+      {
+       "n": 73,
+       "alvo": "Nehemiah 7:71",
+       "tipo": "versificacao",
+       "por": "'72' é a numeração alternativa do mesmo versículo; 'sessenta e sete' está no 7.71 do UXLC"
+      }
+     ],
+     "fonte": [
+      "Ez 40:20 por 40:22",
+      "רָשׁ׳ por וָשׁ׳ (1 Rs 16.10)"
+     ],
+     "fonte_sha": "a068a90f67f617ed",
+     "pt_antes": "2d914c63855d3032",
+     "pt_depois": "2d914c63855d3032",
+     "links": 99
+    },
+    {
+     "o": 9913,
+     "r": "A",
+     "nota": "nome de poço e forma grega Ὅρκος conferem",
+     "fonte_sha": "062598985c25f237",
+     "pt_antes": "53815bda20f4973c",
+     "pt_depois": "53815bda20f4973c",
+     "links": 1
+    },
+    {
+     "o": 9914,
+     "r": "C",
+     "nota": "Nm 26.32 corrigido; o '7' da soma não é citação",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Numbers 26:22",
+       "tipo": "emenda",
+       "por": "76.500 (שִׁשָּׁה וְשִׁבְעִים אֶלֶף) está em Nm 26.22; 26.32 não tem numeral"
+      },
+      {
+       "n": 37,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "7 + 70 anos + 7 × 100 anos é a soma de Gn 5.31"
+      },
+      {
+       "n": 48,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "5 + 70 é a soma de Ed 2.5 (775)"
+      }
+     ],
+     "fonte": [
+      "Nu 26:32 por 26:22",
+      "os números das somas '7 + 70' e '5 + 70' viraram links"
+     ],
+     "fonte_sha": "7b61133678143dd8",
+     "pt_antes": "df5109a259cf974b",
+     "pt_depois": "df5109a259cf974b",
+     "links": 51
+    },
+    {
+     "o": 9915,
+     "r": "C",
+     "nota": "1 Cr 12.11 ajustado à numeração do UXLC",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "I Chronicles 12:12",
+       "tipo": "versificacao",
+       "por": "אֱלִיאֵל הַשְּׁבִעִי está em 12.12 no UXLC"
+      }
+     ],
+     "fonte_sha": "5439ddaaca450ea4",
+     "pt_antes": "55cff45ba50d6fa6",
+     "pt_depois": "55cff45ba50d6fa6",
+     "links": 25
+    },
+    {
+     "o": 9916,
+     "r": "A",
+     "nota": "leitura שִׁבְעָה em Jó 42.13 confere",
+     "fonte_sha": "a56976ebcf0fe2f4",
+     "pt_antes": "03d853e1a7ee897f",
+     "pt_depois": "03d853e1a7ee897f",
+     "links": 1
+    },
+    {
+     "o": 9917,
+     "r": "C",
+     "nota": "'v. i.' remete ao verbete I. שֶׁבַע, não a 'abaixo'",
+     "edicoes": [
+      {
+       "de": "ver abaixo ‹8›",
+       "para": "ver I. ‹8›",
+       "por": "'i.' é o número do homônimo I. שֶׁבַע, que está acima"
+      }
+     ],
+     "fonte": [
+      "'v. i. שֶׁבַע' com i. minúsculo por I.",
+      "sentido 1 começa com um '2,' sem função clara"
+     ],
+     "impresso": "Sentido 1: ler o que está antes de Is 30:26, onde a fonte digital traz '2,'.",
+     "fonte_sha": "5010b53b213b6c24",
+     "pt_antes": "e55e1910af492124",
+     "pt_depois": "8345215990174010",
+     "links": 8
+    },
+    {
+     "o": 9918,
+     "r": "A",
+     "nota": "festa das semanas, Dn 9 e remissão a שָׁבַע conferem",
+     "fonte_sha": "3cb1c8495aadf80e",
+     "pt_antes": "0028be1a6fbcd194",
+     "pt_depois": "0028be1a6fbcd194",
+     "links": 31
+    }
+   ]
+  }
+ ]
+}
