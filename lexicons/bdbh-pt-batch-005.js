@@ -1584,7 +1584,7 @@ window.ScripturaBDBHpt.batch005={
       "headword": "אֱלִיעָם",
       "ref": "BDB, אֱלִיעָם",
       "preview": "אֱלִיעָם: n. próprio masc., “Deus é parente”; pai de Bate-Seba e um dos heróis de Davi.",
-      "html": "† <big><span dir=\"rtl\">אֱלִיעָם</span></big>  <strong>n.pr.m. (</strong><em>Deus é parente;</em> fenício <span dir=\"rtl\">אלעם</span><strong>) </strong><br><strong>a.</strong> pai de Bate-Seba <a data-ref=\"II Samuel 11:3\" href=\"/II_Samuel.11.3\">2 S 11:3</a>; cf. <a ,=\"\" data-ref=\"BDB, עַמִּיאֵל\" dir=\"rtl\" href=\"/BDB,_עַמִּיאֵל\">עַמִּיאֵל</a> <a data-ref=\"I Chronicles 3:5\" href=\"/I_Chronicles.3.5\">1 Ch 3:5</a>.<br><strong>b.</strong> um dos heróis de Davi <a data-ref=\"II Samuel 23:34\" href=\"/II_Samuel.23.34\">2 S 23:34</a> (segundo alguns = <strong>a</strong>). < = <em>Ēl é parente</em> (ver Gray<sup>Ency. Bib. Ammi, Names with</sup> Nö<sup>ib. Names, § 46</sup>).",
+      "html": "† <big><span dir=\"rtl\">אֱלִיעָם</span></big>  <strong>n.pr.m. (</strong><em>Deus é parente;</em> fenício <span dir=\"rtl\">אלעם</span><strong>) </strong><br><strong>a.</strong> pai de Bate-Seba <a data-ref=\"II Samuel 11:3\" href=\"/II_Samuel.11.3\">2 S 11:3</a>; cf. <a ,=\"\" data-ref=\"BDB, עַמִּיאֵל\" dir=\"rtl\" href=\"/BDB,_עַמִּיאֵל\">עַמִּיאֵל</a> <a data-ref=\"I Chronicles 3:5\" href=\"/I_Chronicles.3.5\">1 Ch 3:5</a>.<br><strong>b.</strong> um dos heróis de Davi <a data-ref=\"II Samuel 23:34\" href=\"/II_Samuel.23.34\">2 S 23:34</a> (segundo alguns = <strong>a</strong>). &lt; = <em>Ēl é parente</em> (ver Gray<sup>Ency. Bib. Ammi, Names with</sup> Nö<sup>ib. Names, § 46</sup>).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",

@@ -50,7 +50,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04401-04420-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4404,
@@ -115,7 +115,7 @@ window.ScripturaBDBHpt.batch045={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-04407-04415-revisao.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "No Hiph. 2b, a citação \"29:7\" entre Nu 23:29 e Jos 4:4 (talvez Jb 29:7); no início do Hiph., a leitura proposta para הָכִין em Jos 4:3, dada como הָכֵרו; e a forma do Niph. imperativo de Am 4:12.",
+      "printed_check_note": "Hiph. 2b: referência impressa depois de Nu 23:1, 29 (29:7?); e, no inf. abs. do Hiph., a forma que Di lê em Jos 4:3 (הָכֵרו?)",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -214,7 +214,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04401-04420-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4416,
@@ -230,7 +230,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04401-04420-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4417,
@@ -278,7 +278,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04401-04420-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4420,
@@ -317,7 +317,7 @@ window.ScripturaBDBHpt.batch045={
       "headword": "כָּר",
       "ref": "BDB, כָּר",
       "preview": "כָּר: sela-cesto de camelo; palanquim de camelo.",
-      "html": "† I. <big>[<span dir=\"rtl\">כָּר</span>]</big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>sela-cesto</strong>, <span dir=\"rtl\">בְּכַר־הַגָּמָל</span> <a data-ref=\"Genesis 31:34\" href=\"/Genesis.31.34\">Gn 31:34</a> <em>no cesto do camelo</em>, isto é, a sela-cesto do camelo, uma espécie de palanquim atado sobre a sela propriamente dita (cf. Kn em Di e refs.) por <em>sela-cesto</em> leia-se < <em>palanquim de camelo;</em> o palanquim, ou estrutura semelhante a tenda, sobre a sela (Burckh<sup>Bedouisns and Wahabys, 266</sup> Doughty<sup>Arabic Des. i. 437, ii. 304</sup> Lane<sup>Mod. Egyptians (5) ii. 158</sup> e outros), que parece ser o pretendido aqui, distingue-se do cesto ou alforje (no qual também viajavam algumas mulheres, Porter <sup>Travels ii. 232</sup>). ii. <span dir=\"rtl\">כַּר</span> v. na ordem alfabética.",
+      "html": "† I. <big>[<span dir=\"rtl\">כָּר</span>]</big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>sela-cesto</strong>, <span dir=\"rtl\">בְּכַר־הַגָּמָל</span> <a data-ref=\"Genesis 31:34\" href=\"/Genesis.31.34\">Gn 31:34</a> <em>no cesto do camelo</em>, isto é, a sela-cesto do camelo, uma espécie de palanquim atado sobre a sela propriamente dita (cf. Kn em Di e refs.) por <em>sela-cesto</em> leia-se &lt; <em>palanquim de camelo;</em> o palanquim, ou estrutura semelhante a tenda, sobre a sela (Burckh<sup>Bedouisns and Wahabys, 266</sup> Doughty<sup>Arabic Des. i. 437, ii. 304</sup> Lane<sup>Mod. Egyptians (5) ii. 158</sup> e outros), que parece ser o pretendido aqui, distingue-se do cesto ou alforje (no qual também viajavam algumas mulheres, Porter <sup>Travels ii. 232</sup>). ii. <span dir=\"rtl\">כַּר</span> v. na ordem alfabética.",
       "source_blob_sha": "e6aff6b9f0fa9093eb68774a54203244a976402e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -605,7 +605,7 @@ window.ScripturaBDBHpt.batch045={
       "headword": "כָּזָב",
       "ref": "BDB, כָּזָב",
       "preview": "כָּזָב: mentira, falsidade, coisa enganosa.",
-      "html": "† <big><span dir=\"rtl\">כָּזָב</span></big>  <strong>subst. m.</strong> <sup><a data-ref=\"Amos 2:4\" href=\"/Amos.2.4\">Am 2:4</a></sup> <strong>mentira, falsidade, coisa enganosa</strong>;—abs. <span dir=\"rtl\">כ׳</span> <a data-ref=\"Hosea 12:2\" href=\"/Hosea.12.2\">Ho 12:2</a> + 19 vezes; pl. abs. <span dir=\"rtl\">כְּזָבִים</span> <a data-ref=\"Judges 16:10\" href=\"/Judges.16.10\">Ju 16:10</a> + 9 vezes; suf. <span dir=\"rtl\">כִּזְבֵיהֶם</span> <a data-ref=\"Amos 2:4\" href=\"/Amos.2.4\">Am 2:4</a>;—<em>mentira, falsidade</em>, com <span dir=\"rtl\">דִּבֶּר</span> <a data-ref=\"Judges 16:10\" href=\"/Judges.16.10\">Ju 16:10</a>, <a data-ref=\"Judges 16:13\" href=\"/Judges.16.13\">13</a> <a data-ref=\"Hosea 7:13\" href=\"/Hosea.7.13\">Ho 7:13</a> <a data-ref=\"Zephaniah 3:13\" href=\"/Zephaniah.3.13\">Zp 3:13</a> <a data-ref=\"Daniel 11:27\" href=\"/Daniel.11.27\">Dn 11:27</a> <a data-ref=\"Psalms 5:7\" href=\"/Psalms.5.7\">ψ 5:7</a>; <a data-ref=\"Psalms 58:4\" href=\"/Psalms.58.4\">58:4</a>, assim <a data-ref=\"Ezekiel 13:8\" href=\"/Ezekiel.13.8\">Ez 13:8</a> Co (por transposição de <span dir=\"rtl\">כ׳</span> com <span dir=\"rtl\">שָׁוְא</span>, cf. v <a data-ref=\"Ezekiel 13:6\" href=\"/Ezekiel.13.6\">6</a>, <a data-ref=\"Ezekiel 13:7\" href=\"/Ezekiel.13.7\">7</a>, <a data-ref=\"Ezekiel 13:9\" href=\"/Ezekiel.13.9\">9</a>); com <span dir=\"rtl\">יָפִיחַ</span> (em Pv) <a data-ref=\"Proverbs 6:19\" href=\"/Proverbs.6.19\">Pr 6:19</a>; <a data-ref=\"Proverbs 14:5\" href=\"/Proverbs.14.5\">14:5</a>, <a data-ref=\"Proverbs 14:25\" href=\"/Proverbs.14.25\">25</a>; <a data-ref=\"Proverbs 19:5\" href=\"/Proverbs.19.5\">19:5</a>, <a data-ref=\"Proverbs 19:9\" href=\"/Proverbs.19.9\">9</a>; de falsas profecias (adivinhações) com <span dir=\"rtl\">אָמַר</span>, <span dir=\"rtl\">מִקְסַם כ׳</span> <a data-ref=\"Ezekiel 13:7\" href=\"/Ezekiel.13.7\">Ez 13:7</a>; com <span dir=\"rtl\">קָסָם</span> v <a data-ref=\"Ezekiel 13:9\" href=\"/Ezekiel.13.9\">9</a>; <a data-ref=\"Ezekiel 21:34\" href=\"/Ezekiel.21.34\">21:34</a>; <a data-ref=\"Ezekiel 22:28\" href=\"/Ezekiel.22.28\">22:28</a> + <a data-ref=\"Ezekiel 13:6\" href=\"/Ezekiel.13.6\">13:6</a> 𝔊 Co (<span dir=\"rtl\">קָסוֹם כ׳</span>, em lugar do TM <span dir=\"rtl\">קֶסֶם כ׳</span>); com <span dir=\"rtl\">שָׁמַע</span> <a data-ref=\"Ezekiel 13:19\" href=\"/Ezekiel.13.19\">13:19</a>, <span dir=\"rtl\">בִּקֵּשׁ</span> <a data-ref=\"Psalms 4:3\" href=\"/Psalms.4.3\">ψ 4:3</a>; com <span dir=\"rtl\">רָצָה</span> <em>deleitar-se em</em> <a data-ref=\"Psalms 62:5\" href=\"/Psalms.62.5\">62:5</a>; assim na expr. <span dir=\"rtl\">דְּבַר־כ׳</span> <a data-ref=\"Proverbs 30:8\" href=\"/Proverbs.30.8\">Pr 30:8</a>, <span dir=\"rtl\">אִישׁ כ׳</span> <a data-ref=\"Proverbs 19:22\" href=\"/Proverbs.19.22\">19:22</a> = <em>mentiroso</em>, <span dir=\"rtl\">עֵד כְּזָבִים</span> <a data-ref=\"Proverbs 21:28\" href=\"/Proverbs.21.28\">21:28</a> = <em>testemunha falsa;</em> de ídolos como <em>mentira</em> (<em>res ementita</em>) <a data-ref=\"Amos 2:4\" href=\"/Amos.2.4\">Am 2:4</a>, assim provavelmente <span dir=\"rtl\">שָׂטֵי כ׳</span> <em>os que se desviam para uma mentira</em> <a data-ref=\"Psalms 40:5\" href=\"/Psalms.40.5\">ψ 40:5</a> (cf. <a data-ref=\"BDB, אָ֫וֶן\" href=\"/BDB,_אָ֫וֶן\", dir=\"rtl\">אָוֶן</a>, <a data-ref=\"BDB, אֱלִיל\" href=\"/BDB,_אֱלִיל\", dir=\"rtl\">אֱלִיל</a>, <a data-ref=\"BDB, הֶ֫בֶל\" href=\"/BDB,_הֶ֫בֶל\", dir=\"rtl\">הֶבֶל</a>, <a data-ref=\"BDB, שׁקר\" href=\"/BDB,_שׁקר\", dir=\"rtl\">שֶׁקֶר</a>); depois de vãs pretensões humanas <span dir=\"rtl\">כ׳ וָשֹׁד יַרְבֶּה</span> <a data-ref=\"Hosea 12:2\" href=\"/Hosea.12.2\">Ho 12:2</a>, <a data-ref=\"Isaiah 28:15\" href=\"/Isaiah.28.15\">Is 28:15</a> (‖ <span dir=\"rtl\">שֶׁקֶר</span>), v <a data-ref=\"Isaiah 28:17\" href=\"/Isaiah.28.17\">17</a> <span dir=\"rtl\">(מַחְסֵה כ׳)</span>, <a data-ref=\"Psalms 62:10\" href=\"/Psalms.62.10\">ψ 62:10</a> (‖ <span dir=\"rtl\">הֶבֶל</span>; cf. <span dir=\"rtl\">כֹּזֵב</span> <a data-ref=\"Psalms 116:11\" href=\"/Psalms.116.11\">116:11</a>); <span dir=\"rtl\">לֶחֶם כְּזָבִים</span> <a data-ref=\"Proverbs 23:3\" href=\"/Proverbs.23.3\">Pr 23:3</a> = <em>pão enganoso</em> (decepcionante).",
+      "html": "† <big><span dir=\"rtl\">כָּזָב</span></big>  <strong>subst. m.</strong> <sup><a data-ref=\"Amos 2:4\" href=\"/Amos.2.4\">Am 2:4</a></sup> <strong>mentira, falsidade, coisa enganosa</strong>;—abs. <span dir=\"rtl\">כ׳</span> <a data-ref=\"Hosea 12:2\" href=\"/Hosea.12.2\">Ho 12:2</a> + 19 vezes; pl. abs. <span dir=\"rtl\">כְּזָבִים</span> <a data-ref=\"Judges 16:10\" href=\"/Judges.16.10\">Ju 16:10</a> + 9 vezes; suf. <span dir=\"rtl\">כִּזְבֵיהֶם</span> <a data-ref=\"Amos 2:4\" href=\"/Amos.2.4\">Am 2:4</a>;—<em>mentira, falsidade</em>, com <span dir=\"rtl\">דִּבֶּר</span> <a data-ref=\"Judges 16:10\" href=\"/Judges.16.10\">Ju 16:10</a>, <a data-ref=\"Judges 16:13\" href=\"/Judges.16.13\">13</a> <a data-ref=\"Hosea 7:13\" href=\"/Hosea.7.13\">Ho 7:13</a> <a data-ref=\"Zephaniah 3:13\" href=\"/Zephaniah.3.13\">Zp 3:13</a> <a data-ref=\"Daniel 11:27\" href=\"/Daniel.11.27\">Dn 11:27</a> <a data-ref=\"Psalms 5:7\" href=\"/Psalms.5.7\">ψ 5:7</a>; <a data-ref=\"Psalms 58:4\" href=\"/Psalms.58.4\">58:4</a>, assim <a data-ref=\"Ezekiel 13:8\" href=\"/Ezekiel.13.8\">Ez 13:8</a> Co (por transposição de <span dir=\"rtl\">כ׳</span> com <span dir=\"rtl\">שָׁוְא</span>, cf. v <a data-ref=\"Ezekiel 13:6\" href=\"/Ezekiel.13.6\">6</a>, <a data-ref=\"Ezekiel 13:7\" href=\"/Ezekiel.13.7\">7</a>, <a data-ref=\"Ezekiel 13:9\" href=\"/Ezekiel.13.9\">9</a>); com <span dir=\"rtl\">יָפִיחַ</span> (em Pv) <a data-ref=\"Proverbs 6:19\" href=\"/Proverbs.6.19\">Pr 6:19</a>; <a data-ref=\"Proverbs 14:5\" href=\"/Proverbs.14.5\">14:5</a>, <a data-ref=\"Proverbs 14:25\" href=\"/Proverbs.14.25\">25</a>; <a data-ref=\"Proverbs 19:5\" href=\"/Proverbs.19.5\">19:5</a>, <a data-ref=\"Proverbs 19:9\" href=\"/Proverbs.19.9\">9</a>; de falsas profecias (adivinhações) com <span dir=\"rtl\">אָמַר</span>, <span dir=\"rtl\">מִקְסַם כ׳</span> <a data-ref=\"Ezekiel 13:7\" href=\"/Ezekiel.13.7\">Ez 13:7</a>; com <span dir=\"rtl\">קָסָם</span> v <a data-ref=\"Ezekiel 13:9\" href=\"/Ezekiel.13.9\">9</a>; <a data-ref=\"Ezekiel 21:34\" href=\"/Ezekiel.21.34\">21:34</a>; <a data-ref=\"Ezekiel 22:28\" href=\"/Ezekiel.22.28\">22:28</a> + <a data-ref=\"Ezekiel 13:6\" href=\"/Ezekiel.13.6\">13:6</a> 𝔊 Co (<span dir=\"rtl\">קָסוֹם כ׳</span>, em lugar do TM <span dir=\"rtl\">קֶסֶם כ׳</span>); com <span dir=\"rtl\">שָׁמַע</span> <a data-ref=\"Ezekiel 13:19\" href=\"/Ezekiel.13.19\">13:19</a>, <span dir=\"rtl\">בִּקֵּשׁ</span> <a data-ref=\"Psalms 4:3\" href=\"/Psalms.4.3\">ψ 4:3</a>; com <span dir=\"rtl\">רָצָה</span> <em>deleitar-se em</em> <a data-ref=\"Psalms 62:5\" href=\"/Psalms.62.5\">62:5</a>; assim na expr. <span dir=\"rtl\">דְּבַר־כ׳</span> <a data-ref=\"Proverbs 30:8\" href=\"/Proverbs.30.8\">Pr 30:8</a>, <span dir=\"rtl\">אִישׁ כ׳</span> <a data-ref=\"Proverbs 19:22\" href=\"/Proverbs.19.22\">19:22</a> = <em>mentiroso</em>, <span dir=\"rtl\">עֵד כְּזָבִים</span> <a data-ref=\"Proverbs 21:28\" href=\"/Proverbs.21.28\">21:28</a> = <em>testemunha falsa;</em> de ídolos como <em>mentira</em> (<em>res ementita</em>) <a data-ref=\"Amos 2:4\" href=\"/Amos.2.4\">Am 2:4</a>, assim provavelmente <span dir=\"rtl\">שָׂטֵי כ׳</span> <em>os que se desviam para uma mentira</em> <a data-ref=\"Psalms 40:5\" href=\"/Psalms.40.5\">ψ 40:5</a> (cf. <a data-ref=\"BDB, אָ֫וֶן\" href=\"/BDB,_אָ֫וֶן\", dir=\"rtl\">אָוֶן</a>, <a data-ref=\"BDB, אֱלִיל\" href=\"/BDB,_אֱלִיל\", dir=\"rtl\">אֱלִיל</a>, <a data-ref=\"BDB, הֶ֫בֶל\" href=\"/BDB,_הֶ֫בֶל\", dir=\"rtl\">הֶבֶל</a>, <a data-ref=\"BDB, שׁקר\" href=\"/BDB,_שׁקר\", dir=\"rtl\">שֶׁקֶר</a>); depois, de vãs pretensões humanas <span dir=\"rtl\">כ׳ וָשֹׁד יַרְבֶּה</span> <a data-ref=\"Hosea 12:2\" href=\"/Hosea.12.2\">Ho 12:2</a>, <a data-ref=\"Isaiah 28:15\" href=\"/Isaiah.28.15\">Is 28:15</a> (‖ <span dir=\"rtl\">שֶׁקֶר</span>), v <a data-ref=\"Isaiah 28:17\" href=\"/Isaiah.28.17\">17</a> <span dir=\"rtl\">(מַחְסֵה כ׳)</span>, <a data-ref=\"Psalms 62:10\" href=\"/Psalms.62.10\">ψ 62:10</a> (‖ <span dir=\"rtl\">הֶבֶל</span>; cf. <span dir=\"rtl\">כֹּזֵב</span> <a data-ref=\"Psalms 116:11\" href=\"/Psalms.116.11\">116:11</a>); <span dir=\"rtl\">לֶחֶם כְּזָבִים</span> <a data-ref=\"Proverbs 23:3\" href=\"/Proverbs.23.3\">Pr 23:3</a> = <em>pão enganoso</em> (decepcionante).",
       "source_blob_sha": "e6aff6b9f0fa9093eb68774a54203244a976402e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -614,7 +614,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04421-04440-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4441,
@@ -694,7 +694,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04441-04460-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4446,
@@ -758,7 +758,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04441-04460-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4450,
@@ -806,7 +806,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04441-04460-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4453,
@@ -838,7 +838,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-04454-revisao.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4455,
@@ -870,7 +870,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04441-04460-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4457,
@@ -919,7 +919,7 @@ window.ScripturaBDBHpt.batch045={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-04459-traducao.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 2 b, conferir Nu 5:10 (seria 5:20?); em 3 c, os números de «ψ 44:24 (he cannot do this, v 23)».",
+      "printed_check_note": "Verbete I. כִּי, 2 b: ler a citação de Números logo após Gn 38:16 (Nu 5:10?) e, em 3 c, «ψ 44:24 (he cannot do this, v 23)».",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -936,7 +936,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04460-04480-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4461,
@@ -1368,7 +1368,7 @@ window.ScripturaBDBHpt.batch045={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04481-04500-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4488,

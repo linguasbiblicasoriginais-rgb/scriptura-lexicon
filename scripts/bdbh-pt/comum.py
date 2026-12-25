@@ -8,11 +8,11 @@ FECHA = {'strong': '</b>', 'em': '</i>', 'sup': '}', 'sub': '}'}
 def pecas(html):
     """Lista de (texto compacto, html). Links viram ‹n›; marcas sem valor editorial ficam ocultas."""
     r, n = [], 0
-    for m in re.finditer(r'<a\b[^>]*data-ref="[^"]*"[^>]*>.*?</a>|<[^>]*>|[^<]+', html, re.S):
+    for m in re.finditer(r'<a\b[^>]*data-ref="[^"]*"[^>]*>.*?</a>|</?[a-zA-Z!][^>]*>|[^<]+|<', html, re.S):
         t = m[0]
         if t.startswith('<a ') and t.endswith('</a>'):
             n += 1; r.append((f'‹{n}›', t)); continue
-        if t[0] != '<':
+        if t[0] != '<' or t == '<':
             r += [(c, c) for c in t]; continue
         g = re.match(r'<(/?)(\w+)', t)
         if not g: r.append((t, t)); continue
@@ -84,4 +84,5 @@ def carregar(n):
 
 def salvar(n, o):
     t, i, e, _ = carregar(n)
-    open(modulo(n), 'w', encoding='utf-8').write(t[:i] + json.dumps(o, ensure_ascii=False, indent=2) + t[e:])
+    novo = (t[:i] + json.dumps(o, ensure_ascii=False, indent=2) + t[e:]).encode('utf-8')  # falha antes de abrir o arquivo
+    open(modulo(n), 'wb').write(novo)

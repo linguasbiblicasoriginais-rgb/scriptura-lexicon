@@ -1593,7 +1593,7 @@ window.ScripturaBDBHpt.batch039={
       "headword": "יזן",
       "ref": "BDB, יזן",
       "preview": "יזן: verbo de significado duvidoso.",
-      "html": "<big><big>[<span dir=\"rtl\">יזן</span>]</big></big> <strong>verbo</strong> somente<br><strong>Pu.</strong> particípio pl. <span dir=\"rtl\">מְיֻזָּנִים</span> <a data-ref=\"Jeremiah 5:8\" href=\"/Jeremiah.5.8\">Je 5:8</a> Qere (< Ketiv <span dir=\"rtl\">מוּזָנִים</span> veja <a data-ref=\"BDB, זוּן\" href=\"/BDB,_זוּן\", dir=\"rtl\">זון</a>); significado duvidoso <strong>(</strong>comparado por Schu e outros com árabe <span dir=\"rtl\">وَزَنَ</span> <em>pesar</em>, donde <em>provido de pesos</em>, isto é, testículos, mas sentido remoto e muito incerto<strong>)</strong>.",
+      "html": "<big><big>[<span dir=\"rtl\">יזן</span>]</big></big> <strong>verbo</strong> somente<br><strong>Pu.</strong> particípio pl. <span dir=\"rtl\">מְיֻזָּנִים</span> <a data-ref=\"Jeremiah 5:8\" href=\"/Jeremiah.5.8\">Je 5:8</a> Qere (&lt; Ketiv <span dir=\"rtl\">מוּזָנִים</span> veja <a data-ref=\"BDB, זוּן\" href=\"/BDB,_זוּן\", dir=\"rtl\">זון</a>); significado duvidoso <strong>(</strong>comparado por Schu e outros com árabe <span dir=\"rtl\">وَزَنَ</span> <em>pesar</em>, donde <em>provido de pesos</em>, isto é, testículos, mas sentido remoto e muito incerto<strong>)</strong>.",
       "source_blob_sha": "36a075a9bfd9afb24dbcdc4afddd9e15f67614f3",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",

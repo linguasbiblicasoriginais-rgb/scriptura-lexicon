@@ -50,7 +50,9 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04501-04520-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Verbete כִּלְיָה: conferir a forma siríaca impressa (ܟܽܘܠܢܳܐ ou ܟܽܘܠܝܳܐ)."
     },
     {
       "ordinal": 4505,
@@ -210,7 +212,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04501-04520-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4516,
@@ -274,7 +276,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04501-04520-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4521,
@@ -322,7 +324,9 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04521-04540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Verbete כָּלַם, Hiph. Pf.: ler a análise antes de הֶכְלַמְנוּם (1 S 25:7), «3 mpl. sf.» ou «1 pl. sf.»."
     },
     {
       "ordinal": 4524,
@@ -498,7 +502,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04521-04540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4535,
@@ -754,7 +758,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04541-04560-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4552,
@@ -803,7 +807,7 @@ window.ScripturaBDBHpt.batch046={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-04554-traducao.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 1 a, a citação que segue Pr 6:29 (a fonte digital traz 8:13).",
+      "printed_check_note": "Acepção 1a: qual citação vem entre Pr 6:29 e 2 S 16:23, onde a fonte digital traz 8:13.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -820,7 +824,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04541-04560-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4556,
@@ -980,7 +984,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04561-04580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4566,
@@ -1062,7 +1066,7 @@ window.ScripturaBDBHpt.batch046={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04561-04580.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "A última letra da palavra etíope para \"piolho\" (ቍማl na fonte digital).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4571,
@@ -1126,7 +1130,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04561-04580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4575,
@@ -1158,7 +1162,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04561-04580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4577,
@@ -1190,7 +1194,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04561-04580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4579,
@@ -1206,7 +1210,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04561-04580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4580,
@@ -1245,7 +1249,7 @@ window.ScripturaBDBHpt.batch046={
       "headword": "כָּנָף",
       "ref": "BDB, כָּנָף",
       "preview": "כָּנָף: asa, extremidade; orla de veste.",
-      "html": "<big><span dir=\"rtl\">כָּנָף</span></big><sub>109</sub>  <strong>subst. f.</strong> <a data-ref=\"I Kings 6:27\" href=\"/I_Kings.6.27\">1 K 6:27</a> (<strong>m.</strong> <a data-ref=\"Ezekiel 7:2\" href=\"/Ezekiel.7.2\">Ez 7:2</a> Kt, mas cf. Qr e Co; também aparentemente <a data-ref=\"II Chronicles 3:11\" href=\"/II_Chronicles.3.11\">2 Ch 3:11</a>, <a data-ref=\"II Chronicles 3:13\" href=\"/II_Chronicles.3.13\">13</a>, mas v. Be), <strong>asa, extremidade (</strong>hebr. pós-bíblico <em>id.;</em> aramaico <span dir=\"rtl\">כַּנְפָֿא</span>, <span dir=\"rtl\">ܟܶܢܦܳܐ</span>; Zinj. <span dir=\"rtl\">אחז בכנף מראה</span>, fig. por <em>aderiu ao partido de seu senhor</em>, Panammu<sup>Inser. l. 11</sup>, cf. <a data-ref=\"Zechariah 8:23\" href=\"/Zechariah.8.23\">Zc 8:23</a> (<strong>2 a</strong> abaixo); DHM<sup>Sendsch. 58</sup>; árabe <span dir=\"rtl\">كَنَفٌ</span>, assírio <em>kappu</em>, etiópico ክንፍ <strong>)</strong>;—abs. <span dir=\"rtl\">כ׳</span> <a data-ref=\"Genesis 1:21\" href=\"/Genesis.1.21\">Gn 1:21</a> +; constr. <span dir=\"rtl\">כְּנַף</span> <a data-ref=\"I Kings 6:24\" href=\"/I_Kings.6.24\">1 K 6:24</a> +; suf. <span dir=\"rtl\">כְּנָפִי</span> <a data-ref=\"Ezekiel 16:8\" href=\"/Ezekiel.16.8\">Ez 16:8</a>, <span dir=\"rtl\">כְּנָפֶ֑ךָ</span> <a data-ref=\"Ruth 3:9\" href=\"/Ruth.3.9\">Ru 3:9</a>, <span dir=\"rtl\">כְּנָפוֹ</span> <a data-ref=\"Haggai 2:12\" href=\"/Haggai.2.12\">Hg 2:12</a>; dual <span dir=\"rtl\">כְּנָפַיִם</span> <a data-ref=\"I Kings 8:7\" href=\"/I_Kings.8.7\">1 K 8:7</a> + (mesmo de mais de duas, <a data-ref=\"Isaiah 6:2\" href=\"/Isaiah.6.2\">Is 6:2</a><sup>(×2)</sup> <a data-ref=\"Ezekiel 1:6\" href=\"/Ezekiel.1.6\">Ez 1:6</a>, <a data-ref=\"Ezekiel 1:21\" href=\"/Ezekiel.1.21\">21</a>); constr. <span dir=\"rtl\">כַּנְפֵי</span> <a data-ref=\"Exodus 19:4\" href=\"/Exodus.19.4\">Ex 19:4</a>; suf. <span dir=\"rtl\">כְּנָפֶיךָ</span> <a data-ref=\"Ezekiel 5:3\" href=\"/Ezekiel.5.3\">Ez 5:3</a>, <span dir=\"rtl\">כְּנָפַיִךְ</span> <a data-ref=\"Jeremiah 2:34\" href=\"/Jeremiah.2.34\">Je 2:34</a>, <span dir=\"rtl\">כְּנָפָיו</span> <a data-ref=\"Isaiah 8:8\" href=\"/Isaiah.8.8\">Is 8:8</a> +; <span dir=\"rtl\">כְּנָפֶיהָ</span> <a data-ref=\"Hosea 4:19\" href=\"/Hosea.4.19\">Ho 4:19</a> <a data-ref=\"Malachi 3:20\" href=\"/Malachi.3.20\">Mal 3:20</a>; <span dir=\"rtl\">כַּנְפֵיהֶם</span> <a data-ref=\"I Kings 6:27\" href=\"/I_Kings.6.27\">1 K 6:27</a> +; <span dir=\"rtl\">כַּנְפֵיהֶן</span> <a data-ref=\"Ezekiel 1:24\" href=\"/Ezekiel.1.24\">Ez 1:24</a>, <a data-ref=\"Ezekiel 1:25\" href=\"/Ezekiel.1.25\">25</a>; pl. constr. <span dir=\"rtl\">כַּנְפוֹת</span> <a data-ref=\"Deuteronomy 22:12\" href=\"/Deuteronomy.22.12\">Dt 22:12</a> + 4 vezes;—<br><strong>1.</strong>  <em>asa</em>, †<strong>a.</strong>  de aves <a data-ref=\"Isaiah 10:14\" href=\"/Isaiah.10.14\">Is 10:14</a> (em fig.), <a data-ref=\"Exodus 19:4\" href=\"/Exodus.19.4\">Ex 19:4</a> (E? R? fig.) <a data-ref=\"Deuteronomy 32:11\" href=\"/Deuteronomy.32.11\">Dt 32:11</a> (em comparação), <a data-ref=\"Zechariah 5:9\" href=\"/Zechariah.5.9\">Zc 5:9</a> <a data-ref=\"Leviticus 1:17\" href=\"/Leviticus.1.17\">Lv 1:17</a> (P), <a data-ref=\"Job 39:13\" href=\"/Job.39.13\">Jb 39:13</a>, <a data-ref=\"Job 39:26\" href=\"/Job.39.26\">26</a> <a data-ref=\"Psalms 68:14\" href=\"/Psalms.68.14\">ψ 68:14</a>; em fig. de rei invasor <a data-ref=\"Jeremiah 48:40\" href=\"/Jeremiah.48.40\">Je 48:40</a>; <a data-ref=\"Jeremiah 49:22\" href=\"/Jeremiah.49.22\">49:22</a> <a data-ref=\"Ezekiel 17:3\" href=\"/Ezekiel.17.3\">Ez 17:3</a>, <a data-ref=\"Ezekiel 17:7\" href=\"/Ezekiel.17.7\">7</a>; assim aparentemente <a data-ref=\"Isaiah 8:8\" href=\"/Isaiah.8.8\">Is 8:8</a> do invasor como rio transbordante (mas Du Che separam <span dir=\"rtl\">וְהָיָה מֻטּוֹת כְּנָפָיו</span> do precedente); das riquezas, como voando para longe <a data-ref=\"Proverbs 23:5\" href=\"/Proverbs.23.5\">Pr 23:5</a>; na expr. <span dir=\"rtl\">צִפּוֹר כָּנָף</span> = <em>aves aladas</em> <a data-ref=\"Deuteronomy 4:17\" href=\"/Deuteronomy.4.17\">Dt 4:17</a> <a data-ref=\"Psalms 148:10\" href=\"/Psalms.148.10\">ψ 148:10</a>, <span dir=\"rtl\">(עֵיט)צִפּוֹר כָּל־כ׳</span> <a data-ref=\"Ezekiel 39:4\" href=\"/Ezekiel.39.4\">Ez 39:4</a>, <a data-ref=\"Ezekiel 39:17\" href=\"/Ezekiel.39.17\">17</a>, <span dir=\"rtl\">כֹּל צִפּוֹר כָּל־כ׳</span> <a data-ref=\"Genesis 7:14\" href=\"/Genesis.7.14\">Gn 7:14</a> (P), <a data-ref=\"Ezekiel 17:23\" href=\"/Ezekiel.17.23\">Ez 17:23</a>, <span dir=\"rtl\">עוֹף כ׳</span> <a data-ref=\"Genesis 1:21\" href=\"/Genesis.1.21\">Gn 1:21</a> (P), <a data-ref=\"Psalms 78:27\" href=\"/Psalms.78.27\">ψ 78:27</a>; também <span dir=\"rtl\">בַּעַל כ׳</span> <a data-ref=\"Proverbs 1:17\" href=\"/Proverbs.1.17\">Pr 1:17</a> = <em>ser alado</em>, cf. <span dir=\"rtl\">בַּעַל־ה֯כְּנָפַיִם</span> <a data-ref=\"Ecclesiastes 10:20\" href=\"/Ecclesiastes.10.20\">Ec 10:20</a>. †<strong>b.</strong>  de insetos (provavelmente), <span dir=\"rtl\">אֶרֶץ צִלְצַל כְּנָפָ֑יִם</span> <a data-ref=\"Isaiah 18:1\" href=\"/Isaiah.18.1\">Is 18:1</a> <em>zumbido</em>, ou <em>rumor de asas</em>, isto é, Etiópia, assim chamada por seus enxames de moscas, com especial referência possivelmente à mosca tsé-tsé (assim Du, cf. Che; <em>id.</em>, em geral, Hi De; > Kn Di da <em>sombra tropical que cai para ambos os lados;</em> Thes<sup>1167 b</sup> do <em>ruído das asas</em> de um exército; referência a velas como asas—cf. v <a data-ref=\"Isaiah 18:2\" href=\"/Isaiah.18.2\">2</a>—seria adequada, mas <span dir=\"rtl\">צִלְצַל</span> não favorece isso). <strong>c.</strong>  de querubins <a data-ref=\"I Kings 6:24\" href=\"/I_Kings.6.24\">1 K 6:24</a><sup>(×4)</sup> + 8 vezes Rs, cf. <a data-ref=\"II Chronicles 3:11\" href=\"/II_Chronicles.3.11\">2 Ch 3:11</a><sup>(×4)</sup> + 6 vezes Cr, <a data-ref=\"Ezekiel 1:6\" href=\"/Ezekiel.1.6\">Ez 1:6</a> + 17 vezes Ez, <a data-ref=\"Exodus 25:20\" href=\"/Exodus.25.20\">Ex 25:20</a><sup>(×2)</sup> <a data-ref=\"Exodus 39:9\" href=\"/Exodus.39.9\">39:9</a><sup>(×2)</sup> (todos P). †<strong>d.</strong>  de serafins <a data-ref=\"Isaiah 6:2\" href=\"/Isaiah.6.2\">Is 6:2</a><sup>(×2)</sup> †<strong>e.</strong>  de mulheres na visão de Zc. <a data-ref=\"Zechariah 5:9\" href=\"/Zechariah.5.9\">Zc 5:9</a><sup>(×2)</sup>. †<strong>f.</strong>  fig. do vento, <a data-ref=\"Hosea 4:19\" href=\"/Hosea.4.19\">Ho 4:19</a> <a data-ref=\"Psalms 18:11\" href=\"/Psalms.18.11\">ψ 18:11</a> = <a data-ref=\"II Samuel 22:11\" href=\"/II_Samuel.22.11\">2 S 22:11</a>, <a data-ref=\"Psalms 104:3\" href=\"/Psalms.104.3\">ψ 104:3</a>. †<strong>g.</strong>  fig. da aurora (disco solar alado?) <a data-ref=\"Psalms 139:9\" href=\"/Psalms.139.9\">ψ 139:9</a>, cf. do sol da justiça <a data-ref=\"Malachi 3:20\" href=\"/Malachi.3.20\">Mal 3:20</a>. †<strong>h.</strong>  fig. de <span dir=\"rtl\">י׳</span>, como protetor de seu povo <a data-ref=\"Psalms 17:8\" href=\"/Psalms.17.8\">ψ 17:8</a>; <a data-ref=\"Psalms 36:8\" href=\"/Psalms.36.8\">36:8</a>; <a data-ref=\"Psalms 57:2\" href=\"/Psalms.57.2\">57:2</a>; <a data-ref=\"Psalms 61:5\" href=\"/Psalms.61.5\">61:5</a>; <a data-ref=\"Psalms 63:5\" href=\"/Psalms.63.5\">63:5</a>; <a data-ref=\"Psalms 91:4\" href=\"/Psalms.91.4\">91:4</a> <a data-ref=\"Ruth 2:12\" href=\"/Ruth.2.12\">Ru 2:12</a>.<br>†<strong>2.</strong>  <em>extremidade</em>.— <strong>a.</strong>  de veste, =<em>orla, canto</em>, ou ponta solta e esvoaçante, <a data-ref=\"I Samuel 15:27\" href=\"/I_Samuel.15.27\">1 S 15:27</a>; <a data-ref=\"I Samuel 24:5\" href=\"/I_Samuel.24.5\">24:5</a>, <a data-ref=\"I Samuel 24:6\" href=\"/I_Samuel.24.6\">6</a>, <a data-ref=\"I Samuel 24:12\" href=\"/I_Samuel.24.12\">12</a><sup>(×2)</sup> <a data-ref=\"Deuteronomy 22:12\" href=\"/Deuteronomy.22.12\">Dt 22:12</a>; <a data-ref=\"Deuteronomy 23:1\" href=\"/Deuteronomy.23.1\">23:1</a>; <a data-ref=\"Deuteronomy 27:20\" href=\"/Deuteronomy.27.20\">27:20</a> <a data-ref=\"Jeremiah 2:34\" href=\"/Jeremiah.2.34\">Je 2:34</a> (fig.), <a data-ref=\"Ezekiel 5:3\" href=\"/Ezekiel.5.3\">Ez 5:3</a>; <a data-ref=\"Ezekiel 16:8\" href=\"/Ezekiel.16.8\">16:8</a> (em fig.), <a data-ref=\"Haggai 2:12\" href=\"/Haggai.2.12\">Hg 2:12</a><sup>(×2)</sup> <a data-ref=\"Zechariah 8:23\" href=\"/Zechariah.8.23\">Zc 8:23</a> <a data-ref=\"Numbers 15:38\" href=\"/Numbers.15.38\">Nu 15:38</a><sup>(×2)</sup> (P; cf. RS<sup>Sem i. 416, 2nd ed. 437</sup>) <a data-ref=\"Ruth 3:9\" href=\"/Ruth.3.9\">Ru 3:9</a>. <strong>b.</strong>  da terra, <span dir=\"rtl\">מִכְּנַף הָאָרֶץ</span> <a data-ref=\"Isaiah 24:16\" href=\"/Isaiah.24.16\">Is 24:16</a> <em>da extremidade da terra;</em> alhures pl. <span dir=\"rtl\">כַּנְפוֹת הָא׳</span> <a data-ref=\"Job 37:3\" href=\"/Job.37.3\">Jb 37:3</a>; <a data-ref=\"Job 38:13\" href=\"/Job.38.13\">38:13</a>, e, definido <span dir=\"rtl\">אַרְבַּע כ׳ הא׳</span> <a data-ref=\"Isaiah 11:12\" href=\"/Isaiah.11.12\">Is 11:12</a> <em>os quatro cantos da terra;</em> assim da terra santa <a data-ref=\"Ezekiel 7:2\" href=\"/Ezekiel.7.2\">Ez 7:2</a>.—<span dir=\"rtl\">עַל־כְּנַף שִׁקּוּצִים מְשׁוֹמֵם</span> <a data-ref=\"Daniel 9:27\" href=\"/Daniel.9.27\">Dn 9:27</a> é obscuro; Meinh. lê, seguindo as versões, <span dir=\"rtl\">כָּנָף</span>, <em>no canto</em> (do altar) <em>há uma abominação devastadora;</em> < Kue<sup>Onderzoek 2, ii. 472</sup> Bev, que leem <span dir=\"rtl\">עַל־כַּנּוֹ</span> <em>em seu lugar, em vez disso</em>.",
+      "html": "<big><span dir=\"rtl\">כָּנָף</span></big><sub>109</sub>  <strong>subst. f.</strong> <a data-ref=\"I Kings 6:27\" href=\"/I_Kings.6.27\">1 K 6:27</a> (<strong>m.</strong> <a data-ref=\"Ezekiel 7:2\" href=\"/Ezekiel.7.2\">Ez 7:2</a> Kt, mas cf. Qr e Co; também aparentemente <a data-ref=\"II Chronicles 3:11\" href=\"/II_Chronicles.3.11\">2 Ch 3:11</a>, <a data-ref=\"II Chronicles 3:13\" href=\"/II_Chronicles.3.13\">13</a>, mas v. Be), <strong>asa, extremidade (</strong>hebr. pós-bíblico <em>id.;</em> aramaico <span dir=\"rtl\">כַּנְפָֿא</span>, <span dir=\"rtl\">ܟܶܢܦܳܐ</span>; Zinj. <span dir=\"rtl\">אחז בכנף מראה</span>, fig. por <em>aderiu ao partido de seu senhor</em>, Panammu<sup>Inser. l. 11</sup>, cf. <a data-ref=\"Zechariah 8:23\" href=\"/Zechariah.8.23\">Zc 8:23</a> (<strong>2 a</strong> abaixo); DHM<sup>Sendsch. 58</sup>; árabe <span dir=\"rtl\">كَنَفٌ</span>, assírio <em>kappu</em>, etiópico ክንፍ <strong>)</strong>;—abs. <span dir=\"rtl\">כ׳</span> <a data-ref=\"Genesis 1:21\" href=\"/Genesis.1.21\">Gn 1:21</a> +; constr. <span dir=\"rtl\">כְּנַף</span> <a data-ref=\"I Kings 6:24\" href=\"/I_Kings.6.24\">1 K 6:24</a> +; suf. <span dir=\"rtl\">כְּנָפִי</span> <a data-ref=\"Ezekiel 16:8\" href=\"/Ezekiel.16.8\">Ez 16:8</a>, <span dir=\"rtl\">כְּנָפֶ֑ךָ</span> <a data-ref=\"Ruth 3:9\" href=\"/Ruth.3.9\">Ru 3:9</a>, <span dir=\"rtl\">כְּנָפוֹ</span> <a data-ref=\"Haggai 2:12\" href=\"/Haggai.2.12\">Hg 2:12</a>; dual <span dir=\"rtl\">כְּנָפַיִם</span> <a data-ref=\"I Kings 8:7\" href=\"/I_Kings.8.7\">1 K 8:7</a> + (mesmo de mais de duas, <a data-ref=\"Isaiah 6:2\" href=\"/Isaiah.6.2\">Is 6:2</a><sup>(×2)</sup> <a data-ref=\"Ezekiel 1:6\" href=\"/Ezekiel.1.6\">Ez 1:6</a>, <a data-ref=\"Ezekiel 1:21\" href=\"/Ezekiel.1.21\">21</a>); constr. <span dir=\"rtl\">כַּנְפֵי</span> <a data-ref=\"Exodus 19:4\" href=\"/Exodus.19.4\">Ex 19:4</a>; suf. <span dir=\"rtl\">כְּנָפֶיךָ</span> <a data-ref=\"Ezekiel 5:3\" href=\"/Ezekiel.5.3\">Ez 5:3</a>, <span dir=\"rtl\">כְּנָפַיִךְ</span> <a data-ref=\"Jeremiah 2:34\" href=\"/Jeremiah.2.34\">Je 2:34</a>, <span dir=\"rtl\">כְּנָפָיו</span> <a data-ref=\"Isaiah 8:8\" href=\"/Isaiah.8.8\">Is 8:8</a> +; <span dir=\"rtl\">כְּנָפֶיהָ</span> <a data-ref=\"Hosea 4:19\" href=\"/Hosea.4.19\">Ho 4:19</a> <a data-ref=\"Malachi 3:20\" href=\"/Malachi.3.20\">Mal 3:20</a>; <span dir=\"rtl\">כַּנְפֵיהֶם</span> <a data-ref=\"I Kings 6:27\" href=\"/I_Kings.6.27\">1 K 6:27</a> +; <span dir=\"rtl\">כַּנְפֵיהֶן</span> <a data-ref=\"Ezekiel 1:24\" href=\"/Ezekiel.1.24\">Ez 1:24</a>, <a data-ref=\"Ezekiel 1:25\" href=\"/Ezekiel.1.25\">25</a>; pl. constr. <span dir=\"rtl\">כַּנְפוֹת</span> <a data-ref=\"Deuteronomy 22:12\" href=\"/Deuteronomy.22.12\">Dt 22:12</a> + 4 vezes;—<br><strong>1.</strong>  <em>asa</em>, †<strong>a.</strong>  de aves <a data-ref=\"Isaiah 10:14\" href=\"/Isaiah.10.14\">Is 10:14</a> (em fig.), <a data-ref=\"Exodus 19:4\" href=\"/Exodus.19.4\">Ex 19:4</a> (E? R? fig.) <a data-ref=\"Deuteronomy 32:11\" href=\"/Deuteronomy.32.11\">Dt 32:11</a> (em comparação), <a data-ref=\"Zechariah 5:9\" href=\"/Zechariah.5.9\">Zc 5:9</a> <a data-ref=\"Leviticus 1:17\" href=\"/Leviticus.1.17\">Lv 1:17</a> (P), <a data-ref=\"Job 39:13\" href=\"/Job.39.13\">Jb 39:13</a>, <a data-ref=\"Job 39:26\" href=\"/Job.39.26\">26</a> <a data-ref=\"Psalms 68:14\" href=\"/Psalms.68.14\">ψ 68:14</a>; em fig. de rei invasor <a data-ref=\"Jeremiah 48:40\" href=\"/Jeremiah.48.40\">Je 48:40</a>; <a data-ref=\"Jeremiah 49:22\" href=\"/Jeremiah.49.22\">49:22</a> <a data-ref=\"Ezekiel 17:3\" href=\"/Ezekiel.17.3\">Ez 17:3</a>, <a data-ref=\"Ezekiel 17:7\" href=\"/Ezekiel.17.7\">7</a>; assim aparentemente <a data-ref=\"Isaiah 8:8\" href=\"/Isaiah.8.8\">Is 8:8</a> do invasor como rio transbordante (mas Du Che separam <span dir=\"rtl\">וְהָיָה מֻטּוֹת כְּנָפָיו</span> do precedente); das riquezas, como voando para longe <a data-ref=\"Proverbs 23:5\" href=\"/Proverbs.23.5\">Pr 23:5</a>; na expr. <span dir=\"rtl\">צִפּוֹר כָּנָף</span> = <em>aves aladas</em> <a data-ref=\"Deuteronomy 4:17\" href=\"/Deuteronomy.4.17\">Dt 4:17</a> <a data-ref=\"Psalms 148:10\" href=\"/Psalms.148.10\">ψ 148:10</a>, <span dir=\"rtl\">(עֵיט)צִפּוֹר כָּל־כ׳</span> <a data-ref=\"Ezekiel 39:4\" href=\"/Ezekiel.39.4\">Ez 39:4</a>, <a data-ref=\"Ezekiel 39:17\" href=\"/Ezekiel.39.17\">17</a>, <span dir=\"rtl\">כֹּל צִפּוֹר כָּל־כ׳</span> <a data-ref=\"Genesis 7:14\" href=\"/Genesis.7.14\">Gn 7:14</a> (P), <a data-ref=\"Ezekiel 17:23\" href=\"/Ezekiel.17.23\">Ez 17:23</a>, <span dir=\"rtl\">עוֹף כ׳</span> <a data-ref=\"Genesis 1:21\" href=\"/Genesis.1.21\">Gn 1:21</a> (P), <a data-ref=\"Psalms 78:27\" href=\"/Psalms.78.27\">ψ 78:27</a>; também <span dir=\"rtl\">בַּעַל כ׳</span> <a data-ref=\"Proverbs 1:17\" href=\"/Proverbs.1.17\">Pr 1:17</a> = <em>ser alado</em>, cf. <span dir=\"rtl\">בַּעַל־ה֯כְּנָפַיִם</span> <a data-ref=\"Ecclesiastes 10:20\" href=\"/Ecclesiastes.10.20\">Ec 10:20</a>. †<strong>b.</strong>  de insetos (provavelmente), <span dir=\"rtl\">אֶרֶץ צִלְצַל כְּנָפָ֑יִם</span> <a data-ref=\"Isaiah 18:1\" href=\"/Isaiah.18.1\">Is 18:1</a> <em>zumbido</em>, ou <em>rumor de asas</em>, isto é, Etiópia, assim chamada por seus enxames de moscas, com especial referência possivelmente à mosca tsé-tsé (assim Du, cf. Che; <em>id.</em>, em geral, Hi De; > Kn Di da <em>sombra tropical que cai para ambos os lados;</em> Thes<sup>1167 b</sup> do <em>ruído das asas</em> de um exército; referência a velas como asas—cf. v <a data-ref=\"Isaiah 18:2\" href=\"/Isaiah.18.2\">2</a>—seria adequada, mas <span dir=\"rtl\">צִלְצַל</span> não favorece isso). <strong>c.</strong>  de querubins <a data-ref=\"I Kings 6:24\" href=\"/I_Kings.6.24\">1 K 6:24</a><sup>(×4)</sup> + 8 vezes Rs, cf. <a data-ref=\"II Chronicles 3:11\" href=\"/II_Chronicles.3.11\">2 Ch 3:11</a><sup>(×4)</sup> + 6 vezes Cr, <a data-ref=\"Ezekiel 1:6\" href=\"/Ezekiel.1.6\">Ez 1:6</a> + 17 vezes Ez, <a data-ref=\"Exodus 25:20\" href=\"/Exodus.25.20\">Ex 25:20</a><sup>(×2)</sup> <a data-ref=\"Exodus 39:9\" href=\"/Exodus.39.9\">39:9</a><sup>(×2)</sup> (todos P). †<strong>d.</strong>  de serafins <a data-ref=\"Isaiah 6:2\" href=\"/Isaiah.6.2\">Is 6:2</a><sup>(×2)</sup> †<strong>e.</strong>  de mulheres na visão de Zc. <a data-ref=\"Zechariah 5:9\" href=\"/Zechariah.5.9\">Zc 5:9</a><sup>(×2)</sup>. †<strong>f.</strong>  fig. do vento, <a data-ref=\"Hosea 4:19\" href=\"/Hosea.4.19\">Ho 4:19</a> <a data-ref=\"Psalms 18:11\" href=\"/Psalms.18.11\">ψ 18:11</a> = <a data-ref=\"II Samuel 22:11\" href=\"/II_Samuel.22.11\">2 S 22:11</a>, <a data-ref=\"Psalms 104:3\" href=\"/Psalms.104.3\">ψ 104:3</a>. †<strong>g.</strong>  fig. da aurora (disco solar alado?) <a data-ref=\"Psalms 139:9\" href=\"/Psalms.139.9\">ψ 139:9</a>, cf. do sol da justiça <a data-ref=\"Malachi 3:20\" href=\"/Malachi.3.20\">Mal 3:20</a>. †<strong>h.</strong>  fig. de <span dir=\"rtl\">י׳</span>, como protetor de seu povo <a data-ref=\"Psalms 17:8\" href=\"/Psalms.17.8\">ψ 17:8</a>; <a data-ref=\"Psalms 36:8\" href=\"/Psalms.36.8\">36:8</a>; <a data-ref=\"Psalms 57:2\" href=\"/Psalms.57.2\">57:2</a>; <a data-ref=\"Psalms 61:5\" href=\"/Psalms.61.5\">61:5</a>; <a data-ref=\"Psalms 63:5\" href=\"/Psalms.63.5\">63:5</a>; <a data-ref=\"Psalms 91:4\" href=\"/Psalms.91.4\">91:4</a> <a data-ref=\"Ruth 2:12\" href=\"/Ruth.2.12\">Ru 2:12</a>.<br>†<strong>2.</strong>  <em>extremidade</em>.— <strong>a.</strong>  de veste, =<em>orla, canto</em>, ou ponta solta e esvoaçante, <a data-ref=\"I Samuel 15:27\" href=\"/I_Samuel.15.27\">1 S 15:27</a>; <a data-ref=\"I Samuel 24:5\" href=\"/I_Samuel.24.5\">24:5</a>, <a data-ref=\"I Samuel 24:6\" href=\"/I_Samuel.24.6\">6</a>, <a data-ref=\"I Samuel 24:12\" href=\"/I_Samuel.24.12\">12</a><sup>(×2)</sup> <a data-ref=\"Deuteronomy 22:12\" href=\"/Deuteronomy.22.12\">Dt 22:12</a>; <a data-ref=\"Deuteronomy 23:1\" href=\"/Deuteronomy.23.1\">23:1</a>; <a data-ref=\"Deuteronomy 27:20\" href=\"/Deuteronomy.27.20\">27:20</a> <a data-ref=\"Jeremiah 2:34\" href=\"/Jeremiah.2.34\">Je 2:34</a> (fig.), <a data-ref=\"Ezekiel 5:3\" href=\"/Ezekiel.5.3\">Ez 5:3</a>; <a data-ref=\"Ezekiel 16:8\" href=\"/Ezekiel.16.8\">16:8</a> (em fig.), <a data-ref=\"Haggai 2:12\" href=\"/Haggai.2.12\">Hg 2:12</a><sup>(×2)</sup> <a data-ref=\"Zechariah 8:23\" href=\"/Zechariah.8.23\">Zc 8:23</a> <a data-ref=\"Numbers 15:38\" href=\"/Numbers.15.38\">Nu 15:38</a><sup>(×2)</sup> (P; cf. RS<sup>Sem i. 416, 2nd ed. 437</sup>) <a data-ref=\"Ruth 3:9\" href=\"/Ruth.3.9\">Ru 3:9</a>. <strong>b.</strong>  da terra, <span dir=\"rtl\">מִכְּנַף הָאָרֶץ</span> <a data-ref=\"Isaiah 24:16\" href=\"/Isaiah.24.16\">Is 24:16</a> <em>da extremidade da terra;</em> alhures pl. <span dir=\"rtl\">כַּנְפוֹת הָא׳</span> <a data-ref=\"Job 37:3\" href=\"/Job.37.3\">Jb 37:3</a>; <a data-ref=\"Job 38:13\" href=\"/Job.38.13\">38:13</a>, e, definido <span dir=\"rtl\">אַרְבַּע כ׳ הא׳</span> <a data-ref=\"Isaiah 11:12\" href=\"/Isaiah.11.12\">Is 11:12</a> <em>os quatro cantos da terra;</em> assim da terra santa <a data-ref=\"Ezekiel 7:2\" href=\"/Ezekiel.7.2\">Ez 7:2</a>.—<span dir=\"rtl\">עַל־כְּנַף שִׁקּוּצִים מְשׁוֹמֵם</span> <a data-ref=\"Daniel 9:27\" href=\"/Daniel.9.27\">Dn 9:27</a> é obscuro; Meinh. lê, seguindo as versões, <span dir=\"rtl\">כָּנָף</span>, <em>no canto</em> (do altar) <em>há uma abominação devastadora;</em> &lt; Kue<sup>Onderzoek 2, ii. 472</sup> Bev, que leem <span dir=\"rtl\">עַל־כַּנּוֹ</span> <em>em seu lugar, em vez disso</em>.",
       "source_blob_sha": "06881b5ae79122e2f7e097608fef2c32cf009675",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1254,7 +1258,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04581-04600-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4583,
@@ -1302,7 +1306,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04581-04600-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4586,
@@ -1384,7 +1388,7 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04581-04600-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4592,

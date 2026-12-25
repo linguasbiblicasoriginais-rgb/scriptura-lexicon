@@ -143,7 +143,7 @@ window.ScripturaBDBHpt.batch070={
       "ordinal": 6914,
       "headword": "עֶ֫בֶד מֶ֫לֶךְ",
       "ref": "BDB, עֶ֫בֶד מֶ֫לֶךְ",
-      "html": "† <big><span dir=\"rtl\">עֶ֫בֶד מֶ֫לֶךְ</span></big>  <strong>n.pr.m. (</strong>= <em>servo do rei</em>, ou < <em>de</em> (deus) <em>Melek</em>, cf. Gray<sup>Prop. N. 117. 147 ff.</sup><strong>)</strong>;—oficial etíope de Zedequias <a data-ref=\"Jeremiah 38:7\" href=\"/Jeremiah.38.7\">Je 38:7</a>, <a data-ref=\"Jeremiah 38:8\" href=\"/Jeremiah.38.8\">8</a>, <a data-ref=\"Jeremiah 38:10\" href=\"/Jeremiah.38.10\">10</a>, <a data-ref=\"Jeremiah 38:11\" href=\"/Jeremiah.38.11\">11</a>, <a data-ref=\"Jeremiah 38:12\" href=\"/Jeremiah.38.12\">12</a>; <a data-ref=\"Jeremiah 39:16\" href=\"/Jeremiah.39.16\">39:16</a>; 𝔊 Αβδεμελεχ.",
+      "html": "† <big><span dir=\"rtl\">עֶ֫בֶד מֶ֫לֶךְ</span></big>  <strong>n.pr.m. (</strong>= <em>servo do rei</em>, ou &lt; <em>de</em> (deus) <em>Melek</em>, cf. Gray<sup>Prop. N. 117. 147 ff.</sup><strong>)</strong>;—oficial etíope de Zedequias <a data-ref=\"Jeremiah 38:7\" href=\"/Jeremiah.38.7\">Je 38:7</a>, <a data-ref=\"Jeremiah 38:8\" href=\"/Jeremiah.38.8\">8</a>, <a data-ref=\"Jeremiah 38:10\" href=\"/Jeremiah.38.10\">10</a>, <a data-ref=\"Jeremiah 38:11\" href=\"/Jeremiah.38.11\">11</a>, <a data-ref=\"Jeremiah 38:12\" href=\"/Jeremiah.38.12\">12</a>; <a data-ref=\"Jeremiah 39:16\" href=\"/Jeremiah.39.16\">39:16</a>; 𝔊 Αβδεμελεχ.",
       "source_blob_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
       "preview": "† עֶ֫בֶד מֶ֫לֶךְ  n.pr.m. (= servo do rei, ou de (deus) Melek, cf. GrayProp. N. 117. 147 ff.);—oficial etíope de Zedequias Je 38:7, 8, 10, 11, 12; 39:16; 𝔊 Αβδεμελεχ.",
       "translation_status": "TRADUCAO_INTEGRAL",

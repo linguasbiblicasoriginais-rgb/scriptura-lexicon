@@ -1,0 +1,661 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L117",
+   "quando": "2026-12-25T01:21:03+00:00",
+   "resultado": {
+    "A": 41,
+    "C": 12,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4870,
+     "r": "A",
+     "nota": "𝔊 Λωτ e os três usos de בְּנֵי לוֹט (moabitas, amonitas, ambos) conferem",
+     "fonte_sha": "a50c80db34f2aec4",
+     "pt_antes": "ca759c7a1c5eff28",
+     "pt_depois": "ca759c7a1c5eff28",
+     "links": 18
+    },
+    {
+     "o": 4871,
+     "r": "A",
+     "nota": "filiação, חֹרִי e título אַלּוּף de Gn 36 conferem",
+     "fonte_sha": "15371ef99fc8e03c",
+     "pt_antes": "f9547d1ee89ecc9c",
+     "pt_depois": "f9547d1ee89ecc9c",
+     "links": 7
+    },
+    {
+     "o": 4872,
+     "r": "C",
+     "nota": "etimologias e usos tribais conferem; 1Cr 5:22 emendado",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "I Chronicles 5:27",
+       "tipo": "emenda",
+       "por": "UXLC 1Cr 5:27 traz בְּנֵי לֵוִי; 5:22 não menciona Levi"
+      }
+     ],
+     "fonte": [
+      "1 Ch 5:22 por 5:27"
+     ],
+     "fonte_sha": "371db00a869f8aab",
+     "pt_antes": "29ecf40fc114f13d",
+     "pt_depois": "29ecf40fc114f13d",
+     "links": 64
+    },
+    {
+     "o": 4874,
+     "r": "A",
+     "nota": "glosas de לוּלִים, crítica a 𝔊𝔙 e remissão a לולו conferem",
+     "fonte_sha": "28fe069b58f356f9",
+     "pt_antes": "ce1961bb2edbc35b",
+     "pt_depois": "ce1961bb2edbc35b",
+     "links": 1
+    },
+    {
+     "o": 4875,
+     "r": "A",
+     "nota": "remissão a לוּ confere",
+     "fonte_sha": "306525605e2d6400",
+     "pt_antes": "1d6fcaa8747af207",
+     "pt_depois": "1d6fcaa8747af207",
+     "links": 1
+    },
+    {
+     "o": 4876,
+     "r": "A",
+     "nota": "raiz secundária de iii. לוה confere",
+     "fonte_sha": "9d723c9c9486bd68",
+     "pt_antes": "248a234c06118c7f",
+     "pt_depois": "248a234c06118c7f",
+     "links": 0
+    },
+    {
+     "o": 4877,
+     "r": "C",
+     "nota": "glosa alemã de Zehnpfund restituída; contagens conferem",
+     "edicoes": [
+      {
+       "de": "‘<i>laçada</i>’",
+       "para": "‘<i>Schleife</i>’ [laçada]",
+       "por": "a glosa alemã citada foi omitida; tradução entre colchetes"
+      }
+     ],
+     "fonte_sha": "2ceab3a7f97bff5e",
+     "pt_antes": "c21644e016ce9d93",
+     "pt_depois": "b3f54a85add1b705",
+     "links": 11
+    },
+    {
+     "o": 4878,
+     "r": "A",
+     "nota": "dupla remissão, לוּלֵא sob לוּ, confere",
+     "fonte_sha": "d832b49f91851edd",
+     "pt_antes": "38c9f5b8eec4ced0",
+     "pt_depois": "38c9f5b8eec4ced0",
+     "links": 2
+    },
+    {
+     "o": 4879,
+     "r": "C",
+     "nota": "inglês residual e sigla de König corrigidos; acepções conferem",
+     "edicoes": [
+      {
+       "de": "< from ii. <span dir=\"rtl\">",
+       "para": "< de ii. <span dir=\"rtl\">",
+       "por": "inglês residual"
+      },
+      {
+       "de": "Köi^{. 509}",
+       "para": "Kö^{i. 509}",
+       "por": "sigla partida pela fonte digital; mesma obra citada acima como Kö^{i. 509}"
+      }
+     ],
+     "fonte": [
+      "\"Köi^{. 509}\" por Kö^{i. 509}"
+     ],
+     "fonte_sha": "7dfcf397db2d5ad2",
+     "pt_antes": "f6cf60fecead1e55",
+     "pt_depois": "5a4904948bd8f409",
+     "links": 56
+    },
+    {
+     "o": 4880,
+     "r": "C",
+     "nota": "glosa khal corrigida; emenda a Is 37:24 confere",
+     "edicoes": [
+      {
+       "de": "<i>khal</i> (?)",
+       "para": "<i>caravançarai</i> (?)",
+       "por": "\"khal\" é erro da fonte por khan, a glosa do cabeçalho"
+      }
+     ],
+     "fonte": [
+      "\"khal (?)\" por khan (?)"
+     ],
+     "fonte_sha": "278c5fa6013b9121",
+     "pt_antes": "f5d97016763266c0",
+     "pt_depois": "c78727a5c059a31a",
+     "links": 12
+    },
+    {
+     "o": 4881,
+     "r": "A",
+     "nota": "Is 1:8 e 24:20 com colchete [a terra] conferem",
+     "fonte_sha": "062a98704624e498",
+     "pt_antes": "688a116979aa2e1b",
+     "pt_depois": "688a116979aa2e1b",
+     "links": 2
+    },
+    {
+     "o": 4882,
+     "r": "C",
+     "nota": "remissão a I. לון 1 a restaurada; Kt/Qr conferem",
+     "edicoes": [
+      {
+       "de": "(v. ׃לון",
+       "para": "(v. i. לון",
+       "por": "a fonte trocou o numeral i. por sinal de pontuação; Sl 59:16 está em I. לון 1 a"
+      }
+     ],
+     "fonte": [
+      "\"v. ׃לון\" por i. לון",
+      "חֲלִינֹתֶם em Nu 14:29: o UXLC traz הֲלִינֹתֶם"
+     ],
+     "impresso": "Hifil, primeira forma (Nu 14:29): confirmar הֲלִינֹתֶם (fonte digital: חֲלִינֹתֶם).",
+     "fonte_sha": "abce6da69073723c",
+     "pt_antes": "751d6d831af81f8f",
+     "pt_depois": "07ded02a2351133b",
+     "links": 34
+    },
+    {
+     "o": 4883,
+     "r": "A",
+     "nota": "formas de תְּלֻנּוֹת e contagens +2 e +3 conferem",
+     "fonte_sha": "2fe733b50dbc0e13",
+     "pt_antes": "55ce0bbe9f1754ec",
+     "pt_depois": "55ce0bbe9f1754ec",
+     "links": 11
+    },
+    {
+     "o": 4884,
+     "r": "A",
+     "nota": "siríaco, glosa de Hi De e emenda נָעוּ de We Now conferem",
+     "fonte_sha": "93f9c8b902759951",
+     "pt_antes": "50964fd0dcbda157",
+     "pt_depois": "50964fd0dcbda157",
+     "links": 5
+    },
+    {
+     "o": 4885,
+     "r": "A",
+     "nota": "glosa externa, cognatos e Pr 23:2 conferem",
+     "fonte_sha": "70e940fdc3ff4368",
+     "pt_antes": "d77722c9e263e54e",
+     "pt_depois": "d77722c9e263e54e",
+     "links": 1
+    },
+    {
+     "o": 4886,
+     "r": "A",
+     "nota": "vocalização alternativa de לעה e derivações Bö Kö Str conferem",
+     "fonte_sha": "8bcc86f69df924f8",
+     "pt_antes": "046d9f3eeb5d92a7",
+     "pt_depois": "046d9f3eeb5d92a7",
+     "links": 2
+    },
+    {
+     "o": 4887,
+     "r": "A",
+     "nota": "remissão a ליץ confere",
+     "fonte_sha": "669ca9a43301bcea",
+     "pt_antes": "669ca9a43301bcea",
+     "pt_depois": "669ca9a43301bcea",
+     "links": 1
+    },
+    {
+     "o": 4888,
+     "r": "A",
+     "nota": "cognatos etiópicos e Qr/Kt de 2Sm 13:8 conferem",
+     "fonte_sha": "00bfcd874a6806f2",
+     "pt_antes": "9d0bde3cfb40bbe7",
+     "pt_depois": "9d0bde3cfb40bbe7",
+     "links": 10
+    },
+    {
+     "o": 4889,
+     "r": "A",
+     "nota": "Kt e remissão a לישׁ conferem",
+     "fonte_sha": "bc9803fa39daa433",
+     "pt_antes": "8c659d2839bc38ac",
+     "pt_depois": "8c659d2839bc38ac",
+     "links": 1
+    },
+    {
+     "o": 4890,
+     "r": "A",
+     "nota": "remissão a הַלָּז, p. 229, confere",
+     "fonte_sha": "e0c900d0c323e943",
+     "pt_antes": "781ba27418c7b169",
+     "pt_depois": "781ba27418c7b169",
+     "links": 1
+    },
+    {
+     "o": 4891,
+     "r": "A",
+     "nota": "remissão abre o verbo לוּז, homônimo certo",
+     "fonte_sha": "560a0c38930bba4e",
+     "pt_antes": "2847970732b634ff",
+     "pt_depois": "2847970732b634ff",
+     "links": 1
+    },
+    {
+     "o": 4892,
+     "r": "A",
+     "nota": "remissão a לחח confere",
+     "fonte_sha": "38a0dc0740497230",
+     "pt_antes": "a49448e16e85cf50",
+     "pt_depois": "a49448e16e85cf50",
+     "links": 1
+    },
+    {
+     "o": 4893,
+     "r": "A",
+     "nota": "lisura, árabe descascar e siríaco despojar conferem",
+     "fonte_sha": "7769d6923b110e35",
+     "pt_antes": "5961432a0b259dfc",
+     "pt_depois": "5961432a0b259dfc",
+     "links": 0
+    },
+    {
+     "o": 4894,
+     "r": "A",
+     "nota": "jumento, bois, crocodilo e Faraó conferem; Ez 29:3 traz o תנים",
+     "fonte": [
+      "\"(under jaw of ass)\": \"under\" não faz sentido no contexto; traduzido literalmente"
+     ],
+     "impresso": "Acepção 1, após Jz 15:15–17: ler o parêntese que a fonte digital dá como \"under jaw of ass\".",
+     "fonte_sha": "eddd926b1a27ab1e",
+     "pt_antes": "fb6eecf6caee3796",
+     "pt_depois": "fb6eecf6caee3796",
+     "links": 33
+    },
+    {
+     "o": 4895,
+     "r": "A",
+     "nota": "Leí, emenda לֶחְיָה e leituras 𝔊 conferem",
+     "fonte_sha": "6c916eae452b3194",
+     "pt_antes": "9f3c21d9cbde02ed",
+     "pt_depois": "9f3c21d9cbde02ed",
+     "links": 6
+    },
+    {
+     "o": 4896,
+     "r": "A",
+     "nota": "glosas etiópicas, Pilpel e לֵיחָה conferem",
+     "fonte_sha": "b25a3f8cca9f65cb",
+     "pt_antes": "7e390cccb4376e50",
+     "pt_depois": "7e390cccb4376e50",
+     "links": 0
+    },
+    {
+     "o": 4897,
+     "r": "A",
+     "nota": "três acepções de umidade/novo e tendões frescos conferem",
+     "fonte": [
+      "לִבְנֶה לַה em Gn 30:37: o UXLC traz לַח"
+     ],
+     "impresso": "Acepção 1: confirmar לִבְנֶה לַח (fonte digital: לַה) em Gn 30:37.",
+     "fonte_sha": "392f1178f8f90d43",
+     "pt_antes": "56e5aca26766d68e",
+     "pt_depois": "56e5aca26766d68e",
+     "links": 10
+    },
+    {
+     "o": 4898,
+     "r": "A",
+     "nota": "emendas a Jr 11:19 e remissões לֶחֶם e לְחוּם conferem",
+     "fonte_sha": "f3fef4bdb5e951d4",
+     "pt_antes": "5ed323192f8fb718",
+     "pt_depois": "5ed323192f8fb718",
+     "links": 5
+    },
+    {
+     "o": 4899,
+     "r": "A",
+     "nota": "remissão a לחה confere",
+     "fonte_sha": "4edd05dc65369795",
+     "pt_antes": "4a1bce15948f144d",
+     "pt_depois": "4a1bce15948f144d",
+     "links": 1
+    },
+    {
+     "o": 4900,
+     "r": "C",
+     "nota": "Israel consumindo a terra: destino é Nm 22:4",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Numbers 22:4",
+       "tipo": "emenda",
+       "por": "UXLC Nm 22:4 traz יְלַחֲכוּ הַקָּהָל, já citado no artigo; 22:3 não traz o verbo"
+      }
+     ],
+     "fonte": [
+      "Nu 22:3 por 22:4"
+     ],
+     "fonte_sha": "849a996a99f1f30d",
+     "pt_antes": "888a8b1785b76ce8",
+     "pt_depois": "888a8b1785b76ce8",
+     "links": 11
+    },
+    {
+     "o": 4902,
+     "r": "A",
+     "nota": "conjecturas de Bu e Lambert para Jz 5:8 conferem",
+     "fonte_sha": "746c16ae2a37cef4",
+     "pt_antes": "9e872a73c69850b4",
+     "pt_depois": "9e872a73c69850b4",
+     "links": 1
+    },
+    {
+     "o": 4903,
+     "r": "C",
+     "nota": "conjecturas para Sf 1:17 e Jó 20:23 conferem; v. 12 emendado",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Zephaniah 1:13",
+       "tipo": "emenda",
+       "por": "Gr lê חֵילָם em Sf 1:17; UXLC Sf 1:13 traz חֵילָם; nem Sf 1:12 nem Jó 20:12 o trazem"
+      }
+     ],
+     "fonte": [
+      "\"v 12\" por v. 13 (Sf 1:13, חֵילָם)"
+     ],
+     "fonte_sha": "0e58107956e30e2a",
+     "pt_antes": "21289340fcd5fb6c",
+     "pt_depois": "21289340fcd5fb6c",
+     "links": 8
+    },
+    {
+     "o": 4905,
+     "r": "C",
+     "nota": "ponto intruso retirado; acusativo cognato e Dt 32:24 conferem",
+     "edicoes": [
+      {
+       "de": "poético. ",
+       "para": "poético ",
+       "por": "ponto da abreviatura inglesa poet. mantido na palavra por extenso"
+      }
+     ],
+     "fonte_sha": "bebcee4d44609833",
+     "pt_antes": "5d290eaeb8309ea1",
+     "pt_depois": "2679bf90ac04c114",
+     "links": 12
+    },
+    {
+     "o": 4906,
+     "r": "P",
+     "nota": "Falta provar a citação de Ex 21:14, que não menciona pão; demais correções feitas",
+     "edicoes": [
+      {
+       "de": "suprima-se ל׳ 𝔊 Hi We",
+       "para": "suprimem ל׳ 𝔊 Hi We",
+       "por": "𝔊, Hi e We são os que suprimem ל׳"
+      }
+     ],
+     "refs": [
+      {
+       "n": 60,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "לֶחֶם está em 12:41 no UXLC, que tem um versículo a mais"
+      },
+      {
+       "n": 103,
+       "alvo": "Genesis 47:17",
+       "tipo": "contexto",
+       "por": "segue 47:13, 15; UXLC Gn 47:17 traz לֶחֶם duas vezes"
+      },
+      {
+       "n": 104,
+       "alvo": "Genesis 47:19",
+       "tipo": "contexto",
+       "por": "segue 47:13, 15, 17; UXLC Gn 47:19 traz בַּלָּחֶם"
+      }
+     ],
+     "fonte": [
+      "Ex 21:14 (E) não traz לחם; candidatos como Ex 2:20 e 18:12 sem prova"
+     ],
+     "impresso": "Acepção 1 a, primeira citação após Benz e Now: ler capítulo e versículo de Êxodo (fonte digital: Ex 21:14, E).",
+     "fonte_sha": "661263aeaf4af207",
+     "pt_antes": "cc48931bd565d3a0",
+     "pt_depois": "a5e99f6f6f25fc01",
+     "links": 172
+    },
+    {
+     "o": 4907,
+     "r": "A",
+     "nota": "Elanã, 1Cr 20:5 e leitura בֵּית הַלַּחְמִי conferem",
+     "fonte_sha": "b290dce106c2a6b1",
+     "pt_antes": "0b678e987b8567cf",
+     "pt_depois": "0b678e987b8567cf",
+     "links": 2
+    },
+    {
+     "o": 4908,
+     "r": "A",
+     "nota": "32 códices, Laamás e distância de Hebrom conferem",
+     "fonte_sha": "758fbd81f13c1117",
+     "pt_antes": "82c19f3130a1e5bc",
+     "pt_depois": "82c19f3130a1e5bc",
+     "links": 1
+    },
+    {
+     "o": 4909,
+     "r": "A",
+     "nota": "mandaico, neo-siríaco e regências do Qal e Nifal conferem",
+     "fonte_sha": "bd6bbf592619d99d",
+     "pt_antes": "52786e9c23964221",
+     "pt_depois": "52786e9c23964221",
+     "links": 23
+    },
+    {
+     "o": 4910,
+     "r": "C",
+     "nota": "pão de opressão e aposição conferem; Dt 26:4 emendado",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Deuteronomy 26:7",
+       "tipo": "emenda",
+       "por": "לַחֲצֵנוּ está em Dt 26:7 no UXLC; 26:4 não o traz"
+      }
+     ],
+     "fonte": [
+      "Dt 26:4 por 26:7"
+     ],
+     "fonte_sha": "c1dca95e41b64175",
+     "pt_antes": "26b88365b5ea1efb",
+     "pt_depois": "26b88365b5ea1efb",
+     "links": 14
+    },
+    {
+     "o": 4911,
+     "r": "A",
+     "nota": "encantadores de serpentes e Hitpael com עַל conferem",
+     "fonte_sha": "53858053838d60ef",
+     "pt_antes": "bb8086288bba166a",
+     "pt_depois": "bb8086288bba166a",
+     "links": 3
+    },
+    {
+     "o": 4912,
+     "r": "A",
+     "nota": "três acepções e leitura צְקוֹן com Zauberzwang conferem",
+     "fonte_sha": "150347c7bf326f02",
+     "pt_antes": "dc517ae874d52ae7",
+     "pt_depois": "dc517ae874d52ae7",
+     "links": 10
+    },
+    {
+     "o": 4913,
+     "r": "A",
+     "nota": "Haloés, com artigo, em Ne 3:12 e 10:25 confere",
+     "fonte_sha": "bb701b1dc00fcac1",
+     "pt_antes": "d9d0fdf3000cfeb3",
+     "pt_depois": "d9d0fdf3000cfeb3",
+     "links": 2
+    },
+    {
+     "o": 4914,
+     "r": "A",
+     "nota": "remissão a לוּט confere",
+     "fonte_sha": "c5bd11575bb41072",
+     "pt_antes": "5c0170e46746a81b",
+     "pt_depois": "5c0170e46746a81b",
+     "links": 1
+    },
+    {
+     "o": 4915,
+     "r": "C",
+     "nota": "inglês residual na referência a Tristram; cognatos conferem",
+     "edicoes": [
+      {
+       "de": "and especially Nat. Hist. Bib.",
+       "para": "e especialmente Nat. Hist. Bib.",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "9f7ba693efa5ea3c",
+     "pt_antes": "ff61a888a50caec1",
+     "pt_depois": "d9acdb2bd92dcd58",
+     "links": 4
+    },
+    {
+     "o": 4916,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido confere",
+     "fonte_sha": "66339420c249160e",
+     "pt_antes": "fe181d1647555a66",
+     "pt_depois": "fe181d1647555a66",
+     "links": 0
+    },
+    {
+     "o": 4917,
+     "r": "A",
+     "nota": "lista de Lv 11:30, 𝔊 e 𝔙 conferem",
+     "fonte_sha": "73b81c36f2e2cac5",
+     "pt_antes": "8f2d11e6d20f0d64",
+     "pt_depois": "8f2d11e6d20f0d64",
+     "links": 1
+    },
+    {
+     "o": 4918,
+     "r": "C",
+     "nota": "símile da língua maligna corrigido; cognatos conferem",
+     "edicoes": [
+      {
+       "de": "(em comparação com a língua maligna)",
+       "para": "(em símile da língua maligna)",
+       "por": "a navalha é símile da língua; não há comparação entre as duas como \"em comparação com\" sugere"
+      }
+     ],
+     "fonte_sha": "62944f40be6b52a5",
+     "pt_antes": "4f5ac2b3622dd1bd",
+     "pt_depois": "15c4e06c871fc126",
+     "links": 8
+    },
+    {
+     "o": 4919,
+     "r": "A",
+     "nota": "descendência de Quetura e 𝔊 conferem",
+     "fonte_sha": "4bae756f10096b06",
+     "pt_antes": "1f95b1c8f7f59787",
+     "pt_depois": "1f95b1c8f7f59787",
+     "links": 1
+    },
+    {
+     "o": 4920,
+     "r": "A",
+     "nota": "remissão a iii. לוה confere",
+     "fonte_sha": "60fbd1f55febe960",
+     "pt_antes": "ead741b054fe3898",
+     "pt_depois": "ead741b054fe3898",
+     "links": 1
+    },
+    {
+     "o": 4922,
+     "r": "A",
+     "nota": "Lilite, cognatos e etimologia popular com לילה conferem",
+     "fonte_sha": "80c2a1fe2f6810e9",
+     "pt_antes": "22c253f8b7d86af7",
+     "pt_depois": "22c253f8b7d86af7",
+     "links": 1
+    },
+    {
+     "o": 4923,
+     "r": "A",
+     "nota": "remissão a לון confere",
+     "fonte_sha": "8a9446bd770ed722",
+     "pt_antes": "8a9446bd770ed722",
+     "pt_depois": "8a9446bd770ed722",
+     "links": 1
+    },
+    {
+     "o": 4924,
+     "r": "C",
+     "nota": "pessoa de לַצְתָּ corrigida; Hifil e Poel conferem",
+     "edicoes": [
+      {
+       "de": "perf. 3 m. לַצְתָּ",
+       "para": "perf. 2 m. לַצְתָּ",
+       "por": "a desinência e a própria tradução \"se escarneceres\" são de 2ª pessoa"
+      }
+     ],
+     "fonte": [
+      "\"3 m. לַצְתָּ\" por 2 m.",
+      "\"םְ dropped\": mem final por mem inicial מְ, prefixo do particípio"
+     ],
+     "fonte_sha": "f211b693d2f8f34d",
+     "pt_antes": "ad3339629cfe150b",
+     "pt_depois": "b7395841232757c5",
+     "links": 37
+    },
+    {
+     "o": 4925,
+     "r": "A",
+     "nota": "אַנְשֵׁי לָצוֹן = לֵצִים confere",
+     "fonte_sha": "253390e4e24406fa",
+     "pt_antes": "aecd56fe64fdeb84",
+     "pt_depois": "aecd56fe64fdeb84",
+     "links": 3
+    },
+    {
+     "o": 4926,
+     "r": "A",
+     "nota": "sátira e alternativa figura/enigma conferem",
+     "fonte_sha": "9ceedfeacff6a710",
+     "pt_antes": "8d7cae48dc45db4f",
+     "pt_depois": "8d7cae48dc45db4f",
+     "links": 2
+    },
+    {
+     "o": 4927,
+     "r": "A",
+     "nota": "árabe, troncos iii. v. e denominativo de leão conferem",
+     "fonte_sha": "46acc534f8121372",
+     "pt_antes": "a742a375b39450f5",
+     "pt_depois": "a742a375b39450f5",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

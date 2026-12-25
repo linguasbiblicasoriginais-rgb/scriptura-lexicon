@@ -1,0 +1,114 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A68",
+   "quando": "2026-12-25T01:21:00+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 6
+   },
+   "artigos": [
+    {
+     "o": 4459,
+     "r": "P",
+     "nota": "538 links conferidos; «v 23» resolvido (Sl 44:22); Nu 5:10 segue sem prova do destino",
+     "refs": [
+      {
+       "n": 466,
+       "alvo": "Psalms 44:22",
+       "tipo": "emenda",
+       "por": "A citação principal (44:24) já é 44:23 no UXLC; o v anterior, 44:22, traz a pergunta a que כִּי responde (הֲלֹא אֱלֹהִים יַחֲקָר־זֹאת), único com Deus como sujeito: «he cannot do this». O v 23 remeteria a si mesmo."
+      }
+     ],
+     "fonte": [
+      "«Nu 5:10» entre os exemplos de כִּי = se: o versículo não traz כִּי; no capítulo há כִּי com imperfeito em 5:6 e 5:12, sem prova de qual seja",
+      "«ψ 44:24 … v 23»: ambos os números estão um acima do UXLC (44:23 e 44:22)",
+      "«כי החרשׁתר» (Sl 32:3): erro por החרשׁתי",
+      "«Jb 36:10, 24) זְכֹר in a command)»: parêntese de abertura trocado, por (זְכֹר",
+      "1 S 14:39 e 2 S 2:27: ordem dos segmentos hebraicos e parênteses embaralhada na fonte digital"
+     ],
+     "impresso": "Verbete I. כִּי, 2 b: ler a citação de Números logo após Gn 38:16 (Nu 5:10?) e, em 3 c, «ψ 44:24 (he cannot do this, v 23)».",
+     "fonte_sha": "f488f417f84b38eb",
+     "pt_antes": "ef17cf804fdbe5d8",
+     "pt_depois": "ef17cf804fdbe5d8",
+     "links": 538
+    },
+    {
+     "o": 4460,
+     "r": "A",
+     "nota": "118 links, juramentos e Kt/Qr conferem; emendas Dt 11:22 e Jr 37:10 comprovadas",
+     "fonte": [
+      "«כֻּי אִם־חָֽי» (1 S 2:15): erro por כִּי",
+      "«עַר אִם»: erro por עַד אִם",
+      "«כִּיּ» (remissão a 1 c): erro por כִּי",
+      "«he shall be they heir»: erro por thy"
+     ],
+     "fonte_sha": "8a94475369588306",
+     "pt_antes": "bc6d3383716e126b",
+     "pt_depois": "bc6d3383716e126b",
+     "links": 118
+    },
+    {
+     "o": 4487,
+     "r": "A",
+     "nota": "glosas, formas e 2 S 16:9 conferem; remissões a I. חרץ e קָדֵשׁ certas",
+     "fonte": [
+      "«לְשׁוֹךָ כְּלָבֶיךָ» (Sl 68:24): erro por לְשׁוֹן",
+      "«לִשֹׁנוֹ» (Êx 11:7): erro por לְשֹׁנוֹ"
+     ],
+     "fonte_sha": "a2473556af97a0c1",
+     "pt_antes": "90cd3bbd14544dc4",
+     "pt_depois": "90cd3bbd14544dc4",
+     "links": 39
+    },
+    {
+     "o": 4504,
+     "r": "A",
+     "nota": "emenda Jó 16:13 comprovada (כליותי); paralelos com לֵב e gordura dos rins conferem",
+     "fonte": [
+      "siríaco «ܟܽܘܠܢܳܐ» com nun: provável erro por ܟܽܘܠܝܳܐ (yod)"
+     ],
+     "impresso": "Verbete כִּלְיָה: conferir a forma siríaca impressa (ܟܽܘܠܢܳܐ ou ܟܽܘܠܝܳܐ).",
+     "fonte_sha": "556c5316ae68193f",
+     "pt_antes": "8a89dec2d43cc6d6",
+     "pt_depois": "8a89dec2d43cc6d6",
+     "links": 42
+    },
+    {
+     "o": 4515,
+     "r": "A",
+     "nota": "adjetivo, substantivo, acusativo adverbial e termo sacrificial conferem; 15 links no lugar",
+     "fonte_sha": "57d48614746ce084",
+     "pt_antes": "e8edcd215224bdbb",
+     "pt_depois": "e8edcd215224bdbb",
+     "links": 15
+    },
+    {
+     "o": 4520,
+     "r": "A",
+     "nota": "nora/noiva, sogro/sogra e 2 S 17:3 הַכַּלָּה por הַכֹּל conferem; Os 4:13-14 correto",
+     "fonte_sha": "bae71f13a76f9855",
+     "pt_antes": "eb7e1f2e3888d62c",
+     "pt_depois": "eb7e1f2e3888d62c",
+     "links": 42
+    },
+    {
+     "o": 4523,
+     "r": "A",
+     "nota": "troncos, pessoas e Jz 18:7 conferem; «propõe» traduz corretamente proposes de Be",
+     "fonte": [
+      "«גִכְלַמְתִּי» (Je 31:19): erro por נִכְלַמְתִּי",
+      "«חָכְלְמוּ» (Je 14:3): erro por הָכְלְמוּ",
+      "«3 mpl. sf. הֶכְלַמְנוּם» (1 S 25:7): a forma é 1 pl. com sufixo de 3 mpl."
+     ],
+     "impresso": "Verbete כָּלַם, Hiph. Pf.: ler a análise antes de הֶכְלַמְנוּם (1 S 25:7), «3 mpl. sf.» ou «1 pl. sf.».",
+     "fonte_sha": "9966ffca9275ee2a",
+     "pt_antes": "3ec261dc4b5760fd",
+     "pt_depois": "3ec261dc4b5760fd",
+     "links": 64
+    }
+   ]
+  }
+ ]
+}

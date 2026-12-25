@@ -43,7 +43,7 @@ window.ScripturaBDBHpt.batch036={
       "headword": "חָרוּץ³",
       "ref": "BDB, חָרוּץ³",
       "preview": "חָרוּץ³: vala, fosso.",
-      "html": "† III. <big><span dir=\"rtl\">חָרוּץ</span></big>  <strong>substantivo</strong>[<strong>masculino</strong>] <strong>vala, fosso (</strong>aramaico <span dir=\"rtl\">חֲרִיצָא</span>; assírio <em>ḫariṣu, ḫiriṣu</em>, <em>idem</em>, Dl<sup>HWB</sup><strong>)</strong>—somente em <span dir=\"rtl\">רְחוֹב וְח׳</span> <a data-ref=\"Daniel 9:25\" href=\"/Daniel.9.25\">Dn 9:25</a>, se a leitura for verdadeira; como acima Ges Herzf Ew Zö Meinh (ver este); Gr <span dir=\"rtl\">רְחוֹב וחיץ</span>; < 𝔊 Bev <span dir=\"rtl\">רְחוֹב וָחוּץ</span> <em>com praças públicas e ruas</em>.",
+      "html": "† III. <big><span dir=\"rtl\">חָרוּץ</span></big>  <strong>substantivo</strong>[<strong>masculino</strong>] <strong>vala, fosso (</strong>aramaico <span dir=\"rtl\">חֲרִיצָא</span>; assírio <em>ḫariṣu, ḫiriṣu</em>, <em>idem</em>, Dl<sup>HWB</sup><strong>)</strong>—somente em <span dir=\"rtl\">רְחוֹב וְח׳</span> <a data-ref=\"Daniel 9:25\" href=\"/Daniel.9.25\">Dn 9:25</a>, se a leitura for verdadeira; como acima Ges Herzf Ew Zö Meinh (ver este); Gr <span dir=\"rtl\">רְחוֹב וחיץ</span>; &lt; 𝔊 Bev <span dir=\"rtl\">רְחוֹב וָחוּץ</span> <em>com praças públicas e ruas</em>.",
       "source_blob_sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
