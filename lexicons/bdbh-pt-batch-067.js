@@ -299,7 +299,7 @@ window.ScripturaBDBHpt.batch067={
       "translator": "T008",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Transcrever o verbete inteiro de סְאוֹן: glosa, cognatos e citação de Is 9:4.",
+      "printed_check_note": "transcrever o verbete [סְאוֹן ?] inteiro: glosa, cognatos e citação depois de n.[m.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -338,7 +338,7 @@ window.ScripturaBDBHpt.batch067={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620-rascunhos-retidos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Ver onde fecha o parêntese de '(not 𝔊' e a vocalização de בסאסאה nas duas formas citadas.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6621,
@@ -438,7 +438,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06621-06640-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6627,
@@ -472,7 +472,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06621-06640-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6629,
@@ -526,7 +526,7 @@ window.ScripturaBDBHpt.batch067={
       "ordinal": 6632,
       "headword": "סָבַךְ",
       "ref": "BDB, סָבַךְ",
-      "html": "† <big><big>[<span dir=\"rtl\">סָבַךְ</span>]</big></big>  <strong>vb. entrelaçar (</strong>‖ forma paralela a <span dir=\"rtl\">שׂבך</span> v. esse verbete.<strong>)</strong>;—<br><strong>Qal</strong>  particípio passivo pl. <span dir=\"rtl\">סִירִים סְבֻבִים</span> <a data-ref=\"Nahum 1:10\" href=\"/Nahum.1.10\">Na 1:10</a> <em>espinhos entrelaçados</em> (emaranhados) (cf. Da); Gunkel<sup>ZAW xiii (1893), 235</sup> propõe (segundo 𝔊 𝔗 Vollers) <span dir=\"rtl\">כְּסוּחִים</span> isto é, <em>cortados, separados</em> (<a data-ref=\"Isaiah 33:12\" href=\"/Isaiah.33.12\">Is 33:12</a>) cf. Now; texto muito duv.<br><strong>Pu.</strong>  imperfeito 3 mpl. <span dir=\"rtl\">עַל־גַּל שָׁרָשָׁיו יְסֻבָּ֑כוּ</span> <a data-ref=\"Job 8:17\" href=\"/Job.8.17\">Jb 8:17</a> <em>estão entrelaçadas</em> (numa massa emaranhada).",
+      "html": "† <big><big>[<span dir=\"rtl\">סָבַךְ</span>]</big></big>  <strong>vb. entrelaçar (</strong>‖ forma paralela a <span dir=\"rtl\">שׂבך</span> v. esse verbete<strong>)</strong>;—<br><strong>Qal</strong>  particípio passivo pl. <span dir=\"rtl\">סִירִים סְבֻבִים</span> <a data-ref=\"Nahum 1:10\" href=\"/Nahum.1.10\">Na 1:10</a> <em>espinhos entrelaçados</em> (emaranhados) (cf. Da); Gunkel<sup>ZAW xiii (1893), 235</sup> propõe (segundo 𝔊 𝔗 Vollers) <span dir=\"rtl\">כְּסוּחִים</span> isto é, <em>cortados, separados</em> (<a data-ref=\"Isaiah 33:12\" href=\"/Isaiah.33.12\">Is 33:12</a>) cf. Now; texto muito duv.<br><strong>Pu.</strong>  imperfeito 3 mpl. <span dir=\"rtl\">עַל־גַּל שָׁרָשָׁיו יְסֻבָּ֑כוּ</span> <a data-ref=\"Job 8:17\" href=\"/Job.8.17\">Jb 8:17</a> <em>estão entrelaçadas</em> (numa massa emaranhada).",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -538,7 +538,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06621-06640-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6633,
@@ -607,8 +607,8 @@ window.ScripturaBDBHpt.batch067={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06621-06640-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Pual, ψ 144:14: quais siglas de versões vêm depois de 'Aq Symm' (a fonte repete 𝔙 𝔙)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Pual, Sl 144:14: quais siglas de versões seguem 'Aq Symm' (𝔖 𝔙 em vez de 𝔙 𝔙?)",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6637,
@@ -754,7 +754,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6646,
@@ -837,7 +837,7 @@ window.ScripturaBDBHpt.batch067={
       "translator": "T008",
       "translation_note": "Formas סָנָר֑וּ e יִסָּנֵר֑וּ da fonte são provável erro por סגרו e יסגרו (com ג); mantidas. \"usually 4 [Gk. σάγαρις]\" (Qal 2 b) parece corrompido na edição digital; traduzido literalmente. Parênteses desequilibrados na fonte (Piel; Hifil 1 e 2 b) mantidos.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Qal 2 b, ψ 35:3: o que está entre 'as weapon, usually' e σάγαρις, onde a fonte traz '4'",
+      "printed_check_note": "Qal 2 b, Sl 35:3: o que está entre 'usually' e 'of Massagetae' (o '4' e a forma grega)",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -856,7 +856,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6652,
@@ -875,7 +875,7 @@ window.ScripturaBDBHpt.batch067={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "o que está no lugar dos três '6': depois de סוּגָר, depois de 'clog of' e depois de سَاجُورٌ",
+      "printed_check_note": "o que ocupa o lugar dos três '6' e como termina a glosa siríaca 'clog of'",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -894,7 +894,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6654,
@@ -1009,7 +1009,7 @@ window.ScripturaBDBHpt.batch067={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "o que está entre 'sidirtu' e 'NH', onde a fonte traz '2'",
+      "printed_check_note": "o que está entre 'sidirtu' e 'NH' (glosa ou sinal no lugar do '2')",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1172,7 +1172,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6671,
@@ -1206,7 +1206,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6673,
@@ -1352,7 +1352,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6682,
@@ -1436,7 +1436,7 @@ window.ScripturaBDBHpt.batch067={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "a vocalização das duas formas do lema entre colchetes (a fonte traz סְרֵן, com resh)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6687,
@@ -1474,7 +1474,7 @@ window.ScripturaBDBHpt.batch067={
       "ordinal": 6689,
       "headword": "סוּס²",
       "ref": "BDB, סוּס²",
-      "html": "II. <big><span dir=\"rtl\">סוּס</span></big><sub>138</sub>  <strong>s. m.</strong> <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">Ex 15:1</a> <strong>cavalo (</strong>hebraico pós-bíblico <span dir=\"rtl\">סוּס</span>, <span dir=\"rtl\">סוּסָה</span>, aramaico <span dir=\"rtl\">סוּסְיָא</span>, <span dir=\"rtl\">ܣܽܘܣܝܳܐ</span>, mandaico <span dir=\"rtl\">סוסיא</span>, sinaítico <em>id.</em>, Lzb <sup>328</sup>; assírio <em>sisû</em> (<em>sîsû</em>?) Dl<sup>HWB 506</sup>; Tel Am. <em>su-u</em>[<em>su</em>] Wkl<sup>TA. 191, 24</sup>; prov. palavra estrangeira cf. Nö<sup>M 147</sup> Erman <sup>Ägypten 649; Eng. tr. 490</sup><strong>)</strong>;—<span dir=\"rtl\">ס׳</span> abs. <a data-ref=\"I Kings 20:20\" href=\"/I_Kings.20.20\">1 K 20:20</a> +; constr. <a data-ref=\"Exodus 15:19\" href=\"/Exodus.15.19\">Ex 15:19</a> +; pl. <span dir=\"rtl\">סוּסִים</span> <a data-ref=\"Genesis 47:17\" href=\"/Genesis.47.17\">Gn 47:17</a> +, <span dir=\"rtl\">סֻסִים</span> <a data-ref=\"II Samuel 15:1\" href=\"/II_Samuel.15.1\">2 S 15:1</a>; constr. <span dir=\"rtl\">סוּסֵי</span> <a data-ref=\"II Kings 2:11\" href=\"/II_Kings.2.11\">2 K 2:11</a>; suf. <span dir=\"rtl\">סוּסַי</span> <a data-ref=\"I Kings 22:4\" href=\"/I_Kings.22.4\">1 K 22:4</a>; <a data-ref=\"II Kings 3:7\" href=\"/II_Kings.3.7\">2 K 3:7</a>, <span dir=\"rtl\">סוּסֶיךָ</span> <a data-ref=\"Micah 5:9\" href=\"/Micah.5.9\">Mi 5:9</a> + 4 vezes, <span dir=\"rtl\">סוּסָיו</span> <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a> +, <span dir=\"rtl\">סוּסֵיכֶם</span> <a data-ref=\"Amos 4:10\" href=\"/Amos.4.10\">Am 4:10</a>, <span dir=\"rtl\">סוּסֵיהֶם</span> <a data-ref=\"Joshua 11:6\" href=\"/Joshua.11.6\">Jos 11:6</a> +;—<em>cavalo:</em><br><strong>1.</strong>  de não israelitas; <em>cavalos de carros</em> dos cananeus <a data-ref=\"Judges 5:22\" href=\"/Judges.5.22\">Ju 5:22</a> (cf. v <a data-ref=\"Judges 5:28\" href=\"/Judges.5.28\">28</a> <a data-ref=\"Judges 4:3\" href=\"/Judges.4.3\">4:3</a>, <a data-ref=\"Judges 4:13\" href=\"/Judges.4.13\">13</a>; <span dir=\"rtl\">עִקְבֵי ס׳</span>; <span dir=\"rtl\">ס׳</span> col., como frequentemente), <a data-ref=\"Joshua 11:4\" href=\"/Joshua.11.4\">Jos 11:4</a>, <a data-ref=\"Joshua 11:6\" href=\"/Joshua.11.6\">6</a>, <a data-ref=\"Joshua 11:9\" href=\"/Joshua.11.9\">9</a> (JE); <em>cavalos</em> como propriedade dos egípcios <a data-ref=\"Genesis 47:17\" href=\"/Genesis.47.17\">Gn 47:17</a>; <a data-ref=\"Exodus 9:3\" href=\"/Exodus.9.3\">Ex 9:3</a> (ambos J), cf. <a data-ref=\"Zechariah 14:15\" href=\"/Zechariah.14.15\">Zc 14:15</a>; mercadoria de Tiro <a data-ref=\"Ezekiel 27:14\" href=\"/Ezekiel.27.14\">Ez 27:14</a>; <em>cavalos de carros</em> do Egito [cf. Hom <sup>Il. ix. 384</sup>], <a data-ref=\"Exodus 14:9\" href=\"/Exodus.14.9\">Ex 14:9</a>, <a data-ref=\"Exodus 14:23\" href=\"/Exodus.14.23\">23</a> (P), <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">15:1</a>, <a data-ref=\"Exodus 15:21\" href=\"/Exodus.15.21\">21</a> (poema), v. <a data-ref=\"Exodus 15:19\" href=\"/Exodus.15.19\">19</a> (P; sobre todos v. Di), <a data-ref=\"Deuteronomy 11:4\" href=\"/Deuteronomy.11.4\">Dt 11:4</a>; <a data-ref=\"Isaiah 31:1\" href=\"/Isaiah.31.1\">Is 31:1</a>, <a data-ref=\"Isaiah 31:3\" href=\"/Isaiah.31.3\">3</a>; <a data-ref=\"Jeremiah 46:4\" href=\"/Jeremiah.46.4\">Je 46:4</a>, <a data-ref=\"Jeremiah 46:9\" href=\"/Jeremiah.46.9\">9</a>; <a data-ref=\"Ezekiel 17:15\" href=\"/Ezekiel.17.15\">Ez 17:15</a>; de Arã <a data-ref=\"I Kings 20:1\" href=\"/I_Kings.20.1\">1 K 20:1</a> + 11 vezes em K (<a data-ref=\"I Kings 20:20\" href=\"/I_Kings.20.20\">1 K 20:20</a> <em>montado</em>, para a fuga), assírios <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a> + 3 vezes, caldeus <a data-ref=\"Jeremiah 4:13\" href=\"/Jeremiah.4.13\">Je 4:13</a> + 6 vezes; outras nações <a data-ref=\"Nahum 3:2\" href=\"/Nahum.3.2\">Na 3:2</a>; <a data-ref=\"Jeremiah 50:42\" href=\"/Jeremiah.50.42\">Je 50:42</a> + 5 vezes; como montaria <a data-ref=\"I Kings 20:20\" href=\"/I_Kings.20.20\">1 K 20:20</a> (v. supra), <a data-ref=\"Jeremiah 8:23\" href=\"/Jeremiah.8.23\">Je 8:23</a>; <a data-ref=\"Ezekiel 38:4\" href=\"/Ezekiel.38.4\">Ez 38:4</a>, <a data-ref=\"Ezekiel 38:15\" href=\"/Ezekiel.38.15\">15</a> + 13 vezes (tardio).<br><strong>2.</strong>  em Israel; cavalos de carros de Absalão <a data-ref=\"II Samuel 15:1\" href=\"/II_Samuel.15.1\">2 S 15:1</a>, sobretudo de Salomão, e posteriormente, <a data-ref=\"I Kings 5:6\" href=\"/I_Kings.5.6\">1 K 5:6</a>, <a data-ref=\"I Kings 5:8\" href=\"/I_Kings.5.8\">8</a>; <a data-ref=\"I Kings 10:25\" href=\"/I_Kings.10.25\">10:25</a>, <a data-ref=\"I Kings 10:28\" href=\"/I_Kings.10.28\">28</a>, <a data-ref=\"I Kings 10:29\" href=\"/I_Kings.10.29\">29</a>, e ‖ Cr; <a data-ref=\"I Kings 18:5\" href=\"/I_Kings.18.5\">18:5</a> e (como equipamento de guerra) <a data-ref=\"I Kings 22:4\" href=\"/I_Kings.22.4\">22:4</a> <a data-ref=\"II Kings 3:7\" href=\"/II_Kings.3.7\">2 K 3:7</a>; <a data-ref=\"II Kings 9:33\" href=\"/II_Kings.9.33\">9:33</a>; <a data-ref=\"II Kings 10:2\" href=\"/II_Kings.10.2\">10:2</a> <a data-ref=\"Proverbs 21:31\" href=\"/Proverbs.21.31\">Pr 21:31</a>; <span dir=\"rtl\">סוּסֵי אֵשׁ</span> <a data-ref=\"II Kings 2:11\" href=\"/II_Kings.2.11\">2 K 2:11</a> (Elias), cf. <a data-ref=\"II Kings 6:17\" href=\"/II_Kings.6.17\">6:17</a>; consagrados ao sol <a data-ref=\"II Kings 23:11\" href=\"/II_Kings.23.11\">2 K 23:11</a> (cf. RS<sup>Sem. 275; 2.ª ed. 293</sup>); sinal de luxo e apostasia <a data-ref=\"Amos 4:10\" href=\"/Amos.4.10\">Am 4:10</a>; <a data-ref=\"Hosea 1:7\" href=\"/Hosea.1.7\">Ho 1:7</a>; <a data-ref=\"Hosea 1:4\" href=\"/Hosea.1.4\">1:4</a> <a data-ref=\"Isaiah 2:7\" href=\"/Isaiah.2.7\">Is 2:7</a> <a data-ref=\"Micah 5:9\" href=\"/Micah.5.9\">Mi 5:9</a> <a data-ref=\"Zechariah 9:10\" href=\"/Zechariah.9.10\">Zc 9:10</a>, cf. <a data-ref=\"Deuteronomy 17:6\" href=\"/Deuteronomy.17.6\">Dt 17:6</a>, <a data-ref=\"Deuteronomy 17:16\" href=\"/Deuteronomy.17.16\">16</a>, mas v. <a data-ref=\"Zechariah 14:20\" href=\"/Zechariah.14.20\">Zc 14:20</a>; em visão <a data-ref=\"Zechariah 6:2\" href=\"/Zechariah.6.2\">Zc 6:2</a><sup>(×2)</sup>, <a data-ref=\"Zechariah 6:3\" href=\"/Zechariah.6.3\">3</a><sup>(×2)</sup>, <a data-ref=\"Zechariah 6:6\" href=\"/Zechariah.6.6\">6</a>; montados <a data-ref=\"II Kings 9:18\" href=\"/II_Kings.9.18\">2 K 9:18</a>, <a data-ref=\"II Kings 9:19\" href=\"/II_Kings.9.19\">19</a>; <a data-ref=\"II Kings 18:23\" href=\"/II_Kings.18.23\">18:23</a> = <a data-ref=\"Isaiah 36:8\" href=\"/Isaiah.36.8\">Is 36:8</a>, <a data-ref=\"Amos 2:15\" href=\"/Amos.2.15\">Am 2:15</a> + 4 vezes em Is Jr; em visão <a data-ref=\"Zechariah 1:8\" href=\"/Zechariah.1.8\">Zc 1:8</a><sup>(×2)</sup>; <span dir=\"rtl\">שַׁעַר הַסּ׳</span> <a data-ref=\"Jeremiah 31:40\" href=\"/Jeremiah.31.40\">Je 31:40</a>; <a data-ref=\"Nehemiah 3:28\" href=\"/Nehemiah.3.28\">Ne 3:28</a>, cf. <a data-ref=\"II Kings 11:16\" href=\"/II_Kings.11.16\">2 K 11:16</a> = <a data-ref=\"II Chronicles 23:15\" href=\"/II_Chronicles.23.15\">2 Ch 23:15</a>; propriedade dos exilados que retornaram <a data-ref=\"Ezra 2:66\" href=\"/Ezra.2.66\">Ezr 2:66</a> = <a data-ref=\"Nehemiah 7:67\" href=\"/Nehemiah.7.67\">Ne 7:68</a> van d. H. (om. Mass. Baer Ginsb, v. esses); descrição do cavalo <a data-ref=\"Job 39:19\" href=\"/Job.39.19\">Jb 39:19</a>; em várias comparações e fig. <a data-ref=\"Amos 6:12\" href=\"/Amos.6.12\">Am 6:12</a>; <a data-ref=\"Jeremiah 5:8\" href=\"/Jeremiah.5.8\">Je 5:8</a>; <a data-ref=\"Jeremiah 8:6\" href=\"/Jeremiah.8.6\">8:6</a>; <a data-ref=\"Jeremiah 12:5\" href=\"/Jeremiah.12.5\">12:5</a>; <a data-ref=\"Ezekiel 23:20\" href=\"/Ezekiel.23.20\">Ez 23:20</a>; <a data-ref=\"Isaiah 63:13\" href=\"/Isaiah.63.13\">Is 63:13</a>; <a data-ref=\"Joel 2:4\" href=\"/Joel.2.4\">Jo 2:4</a>; <a data-ref=\"Proverbs 27:3\" href=\"/Proverbs.27.3\">Pr 27:3</a> <a data-ref=\"Psalms 32:9\" href=\"/Psalms.32.9\">ψ 32:9</a>; <a data-ref=\"Psalms 147:10\" href=\"/Psalms.147.10\">147:10</a>.<br><strong>3.</strong>  <em>cavalos de carros</em> de <span dir=\"rtl\">י׳</span> <a data-ref=\"Habakkuk 3:15\" href=\"/Habakkuk.3.15\">Hb 3:15</a> (fig. das nuvens), cf. <a data-ref=\"Zechariah 10:3\" href=\"/Zechariah.10.3\">Zc 10:3</a>.—Cf. também <a ,=\"\" data-ref=\"BDB, חֲצַר סוּסָה\" dir=\"rtl\" href=\"/BDB,_חֲצַר סוּסָה\">חֲצַר סוּסִים</a>, e <a ,=\"\" data-ref=\"BDB, פָּרָשׁ²\" dir=\"rtl\" href=\"/BDB,_פָּרָשׁ²\">פָּרָשׁ</a>, <a ,=\"\" data-ref=\"BDB, רֶ֫כֶשׁ\" dir=\"rtl\" href=\"/BDB,_רֶ֫כֶשׁ\">רֶכֶשׁ</a>.",
+      "html": "II. <big><span dir=\"rtl\">סוּס</span></big><sub>138</sub>  <strong>s. m.</strong> <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">Ex 15:1</a> <strong>cavalo (</strong>hebraico pós-bíblico <span dir=\"rtl\">סוּס</span>, <span dir=\"rtl\">סוּסָה</span>, aramaico <span dir=\"rtl\">סוּסְיָא</span>, <span dir=\"rtl\">ܣܽܘܣܝܳܐ</span>, mandaico <span dir=\"rtl\">סוסיא</span>, sinaítico <em>id.</em>, Lzb <sup>328</sup>; assírio <em>sisû</em> (<em>sîsû</em>?) Dl<sup>HWB 506</sup>; Tel Am. <em>su-u</em>[<em>su</em>] Wkl<sup>TA. 191, 24</sup>; prov. palavra estrangeira cf. Nö<sup>M 147</sup> Erman <sup>Ägypten 649; Eng. tr. 490</sup><strong>)</strong>;—<span dir=\"rtl\">ס׳</span> abs. <a data-ref=\"I Kings 20:20\" href=\"/I_Kings.20.20\">1 K 20:20</a> +; constr. <a data-ref=\"Exodus 15:19\" href=\"/Exodus.15.19\">Ex 15:19</a> +; pl. <span dir=\"rtl\">סוּסִים</span> <a data-ref=\"Genesis 47:17\" href=\"/Genesis.47.17\">Gn 47:17</a> +, <span dir=\"rtl\">סֻסִים</span> <a data-ref=\"II Samuel 15:1\" href=\"/II_Samuel.15.1\">2 S 15:1</a>; constr. <span dir=\"rtl\">סוּסֵי</span> <a data-ref=\"II Kings 2:11\" href=\"/II_Kings.2.11\">2 K 2:11</a>; suf. <span dir=\"rtl\">סוּסַי</span> <a data-ref=\"I Kings 22:4\" href=\"/I_Kings.22.4\">1 K 22:4</a>; <a data-ref=\"II Kings 3:7\" href=\"/II_Kings.3.7\">2 K 3:7</a>, <span dir=\"rtl\">סוּסֶיךָ</span> <a data-ref=\"Micah 5:9\" href=\"/Micah.5.9\">Mi 5:9</a> + 4 vezes, <span dir=\"rtl\">סוּסָיו</span> <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a> +, <span dir=\"rtl\">סוּסֵיכֶם</span> <a data-ref=\"Amos 4:10\" href=\"/Amos.4.10\">Am 4:10</a>, <span dir=\"rtl\">סוּסֵיהֶם</span> <a data-ref=\"Joshua 11:6\" href=\"/Joshua.11.6\">Jos 11:6</a> +;—<em>cavalo:</em><br><strong>1.</strong>  de não israelitas; <em>cavalos de carros</em> dos cananeus <a data-ref=\"Judges 5:22\" href=\"/Judges.5.22\">Ju 5:22</a> (cf. v <a data-ref=\"Judges 5:28\" href=\"/Judges.5.28\">28</a> <a data-ref=\"Judges 4:3\" href=\"/Judges.4.3\">4:3</a>, <a data-ref=\"Judges 4:13\" href=\"/Judges.4.13\">13</a>; <span dir=\"rtl\">עִקְבֵי ס׳</span>; <span dir=\"rtl\">ס׳</span> col., como frequentemente), <a data-ref=\"Joshua 11:4\" href=\"/Joshua.11.4\">Jos 11:4</a>, <a data-ref=\"Joshua 11:6\" href=\"/Joshua.11.6\">6</a>, <a data-ref=\"Joshua 11:9\" href=\"/Joshua.11.9\">9</a> (JE); <em>cavalos</em> como propriedade dos egípcios <a data-ref=\"Genesis 47:17\" href=\"/Genesis.47.17\">Gn 47:17</a>; <a data-ref=\"Exodus 9:3\" href=\"/Exodus.9.3\">Ex 9:3</a> (ambos J), cf. <a data-ref=\"Zechariah 14:15\" href=\"/Zechariah.14.15\">Zc 14:15</a>; mercadoria de Tiro <a data-ref=\"Ezekiel 27:14\" href=\"/Ezekiel.27.14\">Ez 27:14</a>; <em>cavalos de carros</em> do Egito [cf. Hom <sup>Il. ix. 384</sup>], <a data-ref=\"Exodus 14:9\" href=\"/Exodus.14.9\">Ex 14:9</a>, <a data-ref=\"Exodus 14:23\" href=\"/Exodus.14.23\">23</a> (P), <a data-ref=\"Exodus 15:1\" href=\"/Exodus.15.1\">15:1</a>, <a data-ref=\"Exodus 15:21\" href=\"/Exodus.15.21\">21</a> (poema), v. <a data-ref=\"Exodus 15:19\" href=\"/Exodus.15.19\">19</a> (P; sobre todos v. Di), <a data-ref=\"Deuteronomy 11:4\" href=\"/Deuteronomy.11.4\">Dt 11:4</a>; <a data-ref=\"Isaiah 31:1\" href=\"/Isaiah.31.1\">Is 31:1</a>, <a data-ref=\"Isaiah 31:3\" href=\"/Isaiah.31.3\">3</a>; <a data-ref=\"Jeremiah 46:4\" href=\"/Jeremiah.46.4\">Je 46:4</a>, <a data-ref=\"Jeremiah 46:9\" href=\"/Jeremiah.46.9\">9</a>; <a data-ref=\"Ezekiel 17:15\" href=\"/Ezekiel.17.15\">Ez 17:15</a>; de Arã <a data-ref=\"I Kings 20:1\" href=\"/I_Kings.20.1\">1 K 20:1</a> + 11 vezes em Rs (<a data-ref=\"I Kings 20:20\" href=\"/I_Kings.20.20\">1 K 20:20</a> <em>montado</em>, para a fuga), assírios <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a> + 3 vezes, caldeus <a data-ref=\"Jeremiah 4:13\" href=\"/Jeremiah.4.13\">Je 4:13</a> + 6 vezes; outras nações <a data-ref=\"Nahum 3:2\" href=\"/Nahum.3.2\">Na 3:2</a>; <a data-ref=\"Jeremiah 50:42\" href=\"/Jeremiah.50.42\">Je 50:42</a> + 5 vezes; como montaria <a data-ref=\"I Kings 20:20\" href=\"/I_Kings.20.20\">1 K 20:20</a> (v. supra), <a data-ref=\"Jeremiah 8:23\" href=\"/Jeremiah.8.23\">Je 8:23</a>; <a data-ref=\"Ezekiel 38:4\" href=\"/Ezekiel.38.4\">Ez 38:4</a>, <a data-ref=\"Ezekiel 38:15\" href=\"/Ezekiel.38.15\">15</a> + 13 vezes (tardio).<br><strong>2.</strong>  em Israel; cavalos de carros de Absalão <a data-ref=\"II Samuel 15:1\" href=\"/II_Samuel.15.1\">2 S 15:1</a>, sobretudo de Salomão, e posteriormente, <a data-ref=\"I Kings 5:6\" href=\"/I_Kings.5.6\">1 K 5:6</a>, <a data-ref=\"I Kings 5:8\" href=\"/I_Kings.5.8\">8</a>; <a data-ref=\"I Kings 10:25\" href=\"/I_Kings.10.25\">10:25</a>, <a data-ref=\"I Kings 10:28\" href=\"/I_Kings.10.28\">28</a>, <a data-ref=\"I Kings 10:29\" href=\"/I_Kings.10.29\">29</a>, e ‖ Cr; <a data-ref=\"I Kings 18:5\" href=\"/I_Kings.18.5\">18:5</a> e (como equipamento de guerra) <a data-ref=\"I Kings 22:4\" href=\"/I_Kings.22.4\">22:4</a> <a data-ref=\"II Kings 3:7\" href=\"/II_Kings.3.7\">2 K 3:7</a>; <a data-ref=\"II Kings 9:33\" href=\"/II_Kings.9.33\">9:33</a>; <a data-ref=\"II Kings 10:2\" href=\"/II_Kings.10.2\">10:2</a> <a data-ref=\"Proverbs 21:31\" href=\"/Proverbs.21.31\">Pr 21:31</a>; <span dir=\"rtl\">סוּסֵי אֵשׁ</span> <a data-ref=\"II Kings 2:11\" href=\"/II_Kings.2.11\">2 K 2:11</a> (Elias), cf. <a data-ref=\"II Kings 6:17\" href=\"/II_Kings.6.17\">6:17</a>; consagrados ao sol <a data-ref=\"II Kings 23:11\" href=\"/II_Kings.23.11\">2 K 23:11</a> (cf. RS<sup>Sem. 275; 2.ª ed. 293</sup>); sinal de luxo e apostasia <a data-ref=\"Amos 4:10\" href=\"/Amos.4.10\">Am 4:10</a>; <a data-ref=\"Hosea 1:7\" href=\"/Hosea.1.7\">Ho 1:7</a>; <a data-ref=\"Hosea 1:4\" href=\"/Hosea.1.4\">1:4</a> <a data-ref=\"Isaiah 2:7\" href=\"/Isaiah.2.7\">Is 2:7</a> <a data-ref=\"Micah 5:9\" href=\"/Micah.5.9\">Mi 5:9</a> <a data-ref=\"Zechariah 9:10\" href=\"/Zechariah.9.10\">Zc 9:10</a>, cf. <a data-ref=\"Deuteronomy 17:6\" href=\"/Deuteronomy.17.6\">Dt 17:6</a>, <a data-ref=\"Deuteronomy 17:16\" href=\"/Deuteronomy.17.16\">16</a>, mas v. <a data-ref=\"Zechariah 14:20\" href=\"/Zechariah.14.20\">Zc 14:20</a>; em visão <a data-ref=\"Zechariah 6:2\" href=\"/Zechariah.6.2\">Zc 6:2</a><sup>(×2)</sup>, <a data-ref=\"Zechariah 6:3\" href=\"/Zechariah.6.3\">3</a><sup>(×2)</sup>, <a data-ref=\"Zechariah 6:6\" href=\"/Zechariah.6.6\">6</a>; montados <a data-ref=\"II Kings 9:18\" href=\"/II_Kings.9.18\">2 K 9:18</a>, <a data-ref=\"II Kings 9:19\" href=\"/II_Kings.9.19\">19</a>; <a data-ref=\"II Kings 18:23\" href=\"/II_Kings.18.23\">18:23</a> = <a data-ref=\"Isaiah 36:8\" href=\"/Isaiah.36.8\">Is 36:8</a>, <a data-ref=\"Amos 2:15\" href=\"/Amos.2.15\">Am 2:15</a> + 4 vezes em Is Jr; em visão <a data-ref=\"Zechariah 1:8\" href=\"/Zechariah.1.8\">Zc 1:8</a><sup>(×2)</sup>; <span dir=\"rtl\">שַׁעַר הַסּ׳</span> <a data-ref=\"Jeremiah 31:40\" href=\"/Jeremiah.31.40\">Je 31:40</a>; <a data-ref=\"Nehemiah 3:28\" href=\"/Nehemiah.3.28\">Ne 3:28</a>, cf. <a data-ref=\"II Kings 11:16\" href=\"/II_Kings.11.16\">2 K 11:16</a> = <a data-ref=\"II Chronicles 23:15\" href=\"/II_Chronicles.23.15\">2 Ch 23:15</a>; propriedade dos exilados que retornaram <a data-ref=\"Ezra 2:66\" href=\"/Ezra.2.66\">Ezr 2:66</a> = <a data-ref=\"Nehemiah 7:67\" href=\"/Nehemiah.7.67\">Ne 7:68</a> van d. H. (om. Mass. Baer Ginsb, v. esses); descrição do cavalo <a data-ref=\"Job 39:19\" href=\"/Job.39.19\">Jb 39:19</a>; em várias comparações e fig. <a data-ref=\"Amos 6:12\" href=\"/Amos.6.12\">Am 6:12</a>; <a data-ref=\"Jeremiah 5:8\" href=\"/Jeremiah.5.8\">Je 5:8</a>; <a data-ref=\"Jeremiah 8:6\" href=\"/Jeremiah.8.6\">8:6</a>; <a data-ref=\"Jeremiah 12:5\" href=\"/Jeremiah.12.5\">12:5</a>; <a data-ref=\"Ezekiel 23:20\" href=\"/Ezekiel.23.20\">Ez 23:20</a>; <a data-ref=\"Isaiah 63:13\" href=\"/Isaiah.63.13\">Is 63:13</a>; <a data-ref=\"Joel 2:4\" href=\"/Joel.2.4\">Jo 2:4</a>; <a data-ref=\"Proverbs 27:3\" href=\"/Proverbs.27.3\">Pr 27:3</a> <a data-ref=\"Psalms 32:9\" href=\"/Psalms.32.9\">ψ 32:9</a>; <a data-ref=\"Psalms 147:10\" href=\"/Psalms.147.10\">147:10</a>.<br><strong>3.</strong>  <em>cavalos de carros</em> de <span dir=\"rtl\">י׳</span> <a data-ref=\"Habakkuk 3:15\" href=\"/Habakkuk.3.15\">Hb 3:15</a> (fig. das nuvens), cf. <a data-ref=\"Zechariah 10:3\" href=\"/Zechariah.10.3\">Zc 10:3</a>.—Cf. também <a ,=\"\" data-ref=\"BDB, חֲצַר סוּסָה\" dir=\"rtl\" href=\"/BDB,_חֲצַר סוּסָה\">חֲצַר סוּסִים</a>, e <a ,=\"\" data-ref=\"BDB, פָּרָשׁ²\" dir=\"rtl\" href=\"/BDB,_פָּרָשׁ²\">פָּרָשׁ</a>, <a ,=\"\" data-ref=\"BDB, רֶ֫כֶשׁ\" dir=\"rtl\" href=\"/BDB,_רֶ֫כֶשׁ\">רֶכֶשׁ</a>.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1486,7 +1486,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6690,
@@ -1552,7 +1552,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6694,
@@ -1634,7 +1634,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6699,

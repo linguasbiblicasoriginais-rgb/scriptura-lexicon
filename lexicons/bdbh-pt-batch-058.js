@@ -839,7 +839,7 @@ window.ScripturaBDBHpt.batch058={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5753,

@@ -384,7 +384,7 @@ window.ScripturaBDBHpt.batch061={
       "source_blob_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† [נָבָא] vb. denom. profetizar (nas formas mais antigas, de êxtase religioso com ou sem cântico e música; mais tarde, essencialmente instrução religiosa, com predições ocasionais);—Niph. Perf. 3 m.",
+      "preview": "[נָבָא]: verbo denominativo; Nifal e Hitpael: profetizar, em êxtase ou pela palavra de YHWH; também de falsos profetas e de profetas de Baal",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -392,7 +392,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6024,
@@ -466,7 +466,7 @@ window.ScripturaBDBHpt.batch061={
       "source_blob_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. נְבוֹ n.pr.loc. (prov. relação, pelo menos para 2, com o deus (bab.) Nebo, Nabû, cf. ii. נְבוֹ e BaeRel. 15, 89, 259; contudo não é certo, NöZMG xiii. 1888, 470 compara árabe النَبَاوَةُ a",
+      "preview": "I. נְבוֹ: nome próprio de lugar; Nebo: cidade em Moabe, cidade em Judá e monte em Moabe onde Moisés morreu",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -474,7 +474,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6029,
@@ -524,7 +524,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6032,
@@ -594,11 +594,11 @@ window.ScripturaBDBHpt.batch061={
       "ordinal": 6036,
       "headword": "נִבְחַז",
       "ref": "BDB, נִבְחַז",
-      "html": "† <big><span dir=\"rtl\">נִבְחַז</span></big>  <strong>n.pr.div.</strong> deus dos homens de Ava, <a data-ref=\"II Kings 17:31\" href=\"/II_Kings.17.31\">2 K 17:31</a>; nome de outro modo desconhecido, cf. Sch<sup>COT ad loc.</sup>; 𝔊B τὴν Ἐβλαζερ, 𝔊L Ἐβλαιεζερ, A Ἀβααζερ καὶ τὴν Ναιβας; Thes compara denom. mandeu <span dir=\"rtl\">ܢܒܰܙ</span> = <span dir=\"rtl\">נבאז</span> (Cod. Nasar. Norberg.) os códices dão a variante <span dir=\"rtl\">נבחן</span> cf. Baer<sup>ad loc.</sup> Frensdorff<sup>Mas. Magna. i. 306</sup>.",
+      "html": "† <big><span dir=\"rtl\">נִבְחַז</span></big>  <strong>n.pr.div.</strong> deus dos homens de Ava, <a data-ref=\"II Kings 17:31\" href=\"/II_Kings.17.31\">2 K 17:31</a>; nome de outro modo desconhecido, cf. Sch<sup>COT ad loc.</sup>; 𝔊B τὴν Ἐβλαζερ, 𝔊L Ἐβλαιεζερ, A Ἀβααζερ καὶ τὴν Ναιβας; Thes compara o demônio mandeu <span dir=\"rtl\">ܢܒܰܙ</span> = <span dir=\"rtl\">נבאז</span> (Cod. Nasar. Norberg.) os códices dão a variante <span dir=\"rtl\">נבחן</span> cf. Baer<sup>ad loc.</sup> Frensdorff<sup>Mas. Magna. i. 306</sup>.",
       "source_blob_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† נִבְחַז n.pr.div. deus dos homens de Ava, 2 K 17:31; nome de outro modo desconhecido, cf. SchCOT ad loc.; 𝔊B τὴν Ἐβλαζερ, 𝔊L Ἐβλαιεζερ, A Ἀβααζερ καὶ τὴν Ναιβας; Thes compara denom. mandeu ܢܒܰܙ =",
+      "preview": "† נִבְחַז n.pr.div. deus dos homens de Ava (2 K 17:31); nome de outro modo desconhecido",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -607,7 +607,7 @@ window.ScripturaBDBHpt.batch061={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver se está Mand. demon (ou dæmon) em vez de denom. antes da forma siríaca ܢܒܰܙ, e a própria forma",
+      "printed_check_note": "ver se está impresso “Mand. demon” ou “Mand. denom.” antes da forma siríaca ܢܒܰܙ",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -627,8 +627,8 @@ window.ScripturaBDBHpt.batch061={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver o que está entre 'sq. ה loc.,' e 'Gn 15:5', onde a fonte digital traz 119:6",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "acepção 1.a: ver se há “119:6” entre “ה loc.” e “Gn 15:5”, e de que livro",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6038,
@@ -646,7 +646,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6039,
@@ -730,7 +730,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6044,
@@ -748,7 +748,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6045,
@@ -766,7 +766,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6046,
@@ -850,7 +850,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6051,
@@ -900,7 +900,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6054,
@@ -1000,7 +1000,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6060,
@@ -1018,7 +1018,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunho-retencao-06060.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6061,
@@ -1100,7 +1100,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6066,
@@ -1182,7 +1182,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6071,
@@ -1216,7 +1216,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6073,
@@ -1234,7 +1234,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6074,
@@ -1286,7 +1286,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6077,
@@ -1320,7 +1320,7 @@ window.ScripturaBDBHpt.batch061={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6079,

@@ -1,0 +1,237 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A107",
+   "quando": "2026-12-25T11:20:16+00:00",
+   "resultado": {
+    "A": 16,
+    "P": 3
+   },
+   "artigos": [
+    {
+     "o": 6031,
+     "r": "A",
+     "nota": "grafias com r/n, Qr/Kt, omissões de 𝔊 e destinos Jr 39:5, 39:11 conferem",
+     "fonte_sha": "e6663900ecc7ccbc",
+     "pt_antes": "d572feeeee50edc6",
+     "pt_depois": "d572feeeee50edc6",
+     "links": 63
+    },
+    {
+     "o": 6036,
+     "r": "P",
+     "nota": "“denom.” é provável erro por “demon”: tradução ajustada; falta confirmar no impresso",
+     "fonte": [
+      "“Thes comp. Mand. denom. ܢܒܰܙ”: denominativo não cabe na comparação com nome de deus; provável “demon”"
+     ],
+     "edicoes": [
+      {
+       "de": "Thes compara denom. mandeu ܢܒܰܙ",
+       "para": "Thes compara o demônio mandeu ܢܒܰܙ",
+       "por": "“denom.” (denominativo) não faz sentido ao comparar nome divino; lê-se “demon”"
+      }
+     ],
+     "resumo": "† נִבְחַז n.pr.div. deus dos homens de Ava (2 K 17:31); nome de outro modo desconhecido",
+     "impresso": "ver se está impresso “Mand. demon” ou “Mand. denom.” antes da forma siríaca ܢܒܰܙ",
+     "fonte_sha": "5729760bae35eeab",
+     "pt_antes": "1ac3d99e35e3b1a6",
+     "pt_depois": "68f798191f577dec",
+     "links": 1
+    },
+    {
+     "o": 6037,
+     "r": "A",
+     "nota": "regências de Hiph., sujeitos e paralelos conferem; 119:6 sob ה locativo é estranho na fonte",
+     "fonte": [
+      "“sq. ה—ָloc., 119:6 Gn 15:5”: Sl 119:6 tem הַבִּיט אֶל, não ה locativo, e reaparece adiante sob אֶל־כָּל־מִצְוֹת"
+     ],
+     "impresso": "acepção 1.a: ver se há “119:6” entre “ה loc.” e “Gn 15:5”, e de que livro",
+     "fonte_sha": "a741e6416b23d1c5",
+     "pt_antes": "681333680247542e",
+     "pt_depois": "681333680247542e",
+     "links": 82
+    },
+    {
+     "o": 6038,
+     "r": "A",
+     "nota": "objeto de esperança; Cuxe/Judá e Tiro/Filístia conferem",
+     "fonte": [
+      "מַבָּטָס por מַבָּטָם (Is 20:5)"
+     ],
+     "fonte_sha": "ac0eab978c5ac2ea",
+     "pt_antes": "98bf480742216157",
+     "pt_depois": "98bf480742216157",
+     "links": 7
+    },
+    {
+     "o": 6043,
+     "r": "A",
+     "nota": "odre e jarro, símiles e figuras conferem; Baer 1 S 1:24 com destino certo",
+     "fonte_sha": "d80e0c43d0b1dfd5",
+     "pt_antes": "ccf1777e4b3f168a",
+     "pt_depois": "ccf1777e4b3f168a",
+     "links": 16
+    },
+    {
+     "o": 6044,
+     "r": "A",
+     "nota": "harpa/alaúde, “not in bad sense” e contagens conferem; parêntese aberto como na fonte",
+     "fonte_sha": "b488d5adb7cf520b",
+     "pt_antes": "95bb98b438bdc277",
+     "pt_depois": "95bb98b438bdc277",
+     "links": 35
+    },
+    {
+     "o": 6045,
+     "r": "A",
+     "nota": "Qal duvidoso, Pi. “tratar com desprezo” e sujeitos conferem",
+     "fonte": [
+      "“opp. וַמּוֹתָ” por זַמּוֹתָ (Pv 30:32)",
+      "Pt. מִנַבֵּל por מְנַבֵּל (Mq 7:6)"
+     ],
+     "fonte_sha": "d5141879b90c62da",
+     "pt_antes": "dd593d8f20a2d175",
+     "pt_depois": "dd593d8f20a2d175",
+     "links": 12
+    },
+    {
+     "o": 6050,
+     "r": "A",
+     "nota": "Jó 14:18 com variantes de Lag, Bu e Du; murchar/cair conferem",
+     "fonte": [
+      "2 ms. תִּכֹּל por תִּבֹּל (Ex 18:18)"
+     ],
+     "fonte_sha": "f062ea74533817cf",
+     "pt_antes": "ba31915b4af10105",
+     "pt_depois": "ba31915b4af10105",
+     "links": 32
+    },
+    {
+     "o": 6053,
+     "r": "A",
+     "nota": "Pv 15:28 e Sl 19:3 conferem; “3 fpl.” é pessoa verbal, não citação",
+     "fonte": [
+      "“3 fpl.” (3ª pessoa f. pl.) virou link de versículo"
+     ],
+     "fonte_sha": "29db7a9d3bc6b7b6",
+     "pt_antes": "39698c6d14f29961",
+     "pt_depois": "39698c6d14f29961",
+     "links": 20
+    },
+    {
+     "o": 6059,
+     "r": "A",
+     "nota": "adv./prep., כְּנֶגֶד, לְנֶגֶד, מִנֶּגֶד e עַד נֶגֶד conferem; נֶגְדִּי está em Sl 38:18",
+     "fonte": [
+      "נֶגְדִּי “ψ 38:11” por 38:18"
+     ],
+     "fonte_sha": "b3e4f3f7098c9483",
+     "pt_antes": "0ae34bf054f915d1",
+     "pt_depois": "0ae34bf054f915d1",
+     "links": 116
+    },
+    {
+     "o": 6060,
+     "r": "A",
+     "nota": "regências de Saul, Davi e Salomão; ofícios do templo e 1 Cr 9:20 conferem",
+     "fonte_sha": "acaa8ff6de0aa6bd",
+     "pt_antes": "6ff5836bcd399016",
+     "pt_depois": "6ff5836bcd399016",
+     "links": 49
+    },
+    {
+     "o": 6065,
+     "r": "A",
+     "nota": "Qal/Pi./Hithp. e figuras de José e do carneiro conferem",
+     "fonte": [
+      "“push or thrush at” por “thrust at”"
+     ],
+     "fonte_sha": "8a77a6b72d414858",
+     "pt_antes": "0ca611b0f31c9b52",
+     "pt_depois": "0ca611b0f31c9b52",
+     "links": 17
+    },
+    {
+     "o": 6070,
+     "r": "A",
+     "nota": "títulos de salmos, acus. cognato e cântico escarnecedor conferem; parêntese aberto como na fonte",
+     "fonte_sha": "22c222b300b44b49",
+     "pt_antes": "900395d336cc246e",
+     "pt_depois": "900395d336cc246e",
+     "links": 20
+    },
+    {
+     "o": 6072,
+     "r": "A",
+     "nota": "sete troncos, regências e Gn 32:26, 32:33 conferem; remissões נגף e נֶגַע certas",
+     "fonte_sha": "66e9720a1b0cf5b6",
+     "pt_antes": "0745944c00f6999d",
+     "pt_depois": "0745944c00f6999d",
+     "links": 141
+    },
+    {
+     "o": 6073,
+     "r": "A",
+     "nota": "golpe/praga/marca e versículos de Lv 13–14 conferem",
+     "fonte": [
+      "נָ֑נַע por נָ֑גַע (Lv 13:13)"
+     ],
+     "fonte_sha": "1f7e583b0a313c61",
+     "pt_antes": "c9f22a9297774e9c",
+     "pt_depois": "c9f22a9297774e9c",
+     "links": 62
+    },
+    {
+     "o": 6076,
+     "r": "A",
+     "nota": "três sentidos, inserção em 2 S 24:15 e Nm 25:19 conferem",
+     "fonte_sha": "7615863760623e9d",
+     "pt_antes": "b1bc11be10326301",
+     "pt_depois": "b1bc11be10326301",
+     "links": 29
+    },
+    {
+     "o": 6078,
+     "r": "A",
+     "nota": "feitor/exator/tirano, Niph. recíproco e emenda 2 Rs 23:35 conferem",
+     "fonte": [
+      "“2 K 23:25” por 23:35",
+      "תִּנְנֹּ֑שׂוּ por תִּנְגֹּשׂוּ (Is 58:3)",
+      "יִגּשֹׁ, תִּגּשֹׁ por יִגֹּשׂ, תִּגֹּשׂ (Dt 15:2, 3)"
+     ],
+     "fonte_sha": "c74a089d2f8616eb",
+     "pt_antes": "acda613543cee7cd",
+     "pt_depois": "acda613543cee7cd",
+     "links": 30
+    },
+    {
+     "o": 6101,
+     "r": "P",
+     "nota": "fonte truncada após a classe; faltam glosa, formas e citações",
+     "fonte": [
+      "artigo termina em “n.[m.”"
+     ],
+     "impresso": "copiar o artigo I. נָדָן inteiro: fecho da classe, glosa, formas e citações",
+     "fonte_sha": "4c3d5a5844a4799e",
+     "pt_antes": "e0218bc49d5ec9d8",
+     "pt_depois": "e0218bc49d5ec9d8",
+     "links": 0
+    },
+    {
+     "o": 6136,
+     "r": "P",
+     "nota": "fonte truncada após a classe; faltam glosa, forma e citação",
+     "fonte": [
+      "artigo termina em “n.[m.”"
+     ],
+     "impresso": "copiar o artigo I. נוֹד, נֹד inteiro: fecho da classe, glosa, formas e citações",
+     "fonte_sha": "f778cef3ca9628ac",
+     "pt_antes": "a498f38ec7d497d4",
+     "pt_depois": "a498f38ec7d497d4",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

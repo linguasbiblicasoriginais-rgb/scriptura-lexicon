@@ -1,0 +1,556 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L193",
+   "quando": "2026-12-25T11:20:24+00:00",
+   "resultado": {
+    "A": 19,
+    "C": 13,
+    "P": 3
+   },
+   "artigos": [
+    {
+     "o": 7746,
+     "r": "A",
+     "nota": "Atalia e os dois homens; citações curtas de 2Rs 11 e 2Cr 22–24 conferem",
+     "fonte_sha": "4282c98c0c673529",
+     "pt_antes": "3dc56340250e495a",
+     "pt_depois": "3dc56340250e495a",
+     "links": 18
+    },
+    {
+     "o": 7750,
+     "r": "C",
+     "nota": "Jó 32:16 aberto em 32:15, onde está הֶעְתִּיקוּ",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Job 32:15",
+       "tipo": "versificacao",
+       "por": "הֶעְתִּיקוּ está em 32:15 no UXLC; o próprio artigo diz \"Baer v 15\""
+      }
+     ],
+     "fonte_sha": "b0857f25b2388867",
+     "pt_antes": "5c0fd3ad3fc7da60",
+     "pt_depois": "5c0fd3ad3fc7da60",
+     "links": 19
+    },
+    {
+     "o": 7752,
+     "r": "A",
+     "nota": "\"<\" preferencial mantido; árabe عتيق e Pr 8:18 conferem",
+     "fonte_sha": "569fa1f33a6a07fd",
+     "pt_antes": "80ca0a91a6dc40f2",
+     "pt_depois": "80ca0a91a6dc40f2",
+     "links": 1
+    },
+    {
+     "o": 7755,
+     "r": "A",
+     "nota": "regências אֶל, לְ, בַּעֲדִי e versículos de Êxodo 8–10 conferem",
+     "fonte_sha": "8f3deb161cde10f7",
+     "pt_antes": "15202e5e6d4a081b",
+     "pt_depois": "15202e5e6d4a081b",
+     "links": 20
+    },
+    {
+     "o": 7765,
+     "r": "C",
+     "nota": "\"in plur.\" é \"in phr.\"; Êx 37:23 é 37:13",
+     "edicoes": [
+      {
+       "de": "no plural פְּאַת קָדִ֫ים(ה)",
+       "para": "na expressão פְּאַת קָדִ֫ים(ה)",
+       "por": "פְּאַת é singular construto; a fonte expandiu mal \"in phr.\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Exodus 37:13",
+       "tipo": "emenda",
+       "por": "הַפֵּאֹת está em 37:13, citado a seguir para o mesmo sentido; 37:23 trata das lâmpadas"
+      }
+     ],
+     "fonte": [
+      "\"in plur. פְּאַת קָדִים\": deve ser \"in phr.\"",
+      "\"וַתַּ לְקֵם\" perdeu o ח: Ne 9:22 traz וַתַּחְלְקֵם",
+      "\"Ex 37:23\" por 37:13"
+     ],
+     "impresso": "ver a forma de Ne 9:22 (וַתַּ לְקֵם, sem ח) e se consta \"in phr.\" antes de פְּאַת קָדִים",
+     "fonte_sha": "150fb8e6d2ebbdeb",
+     "pt_antes": "6e7673ed747b6560",
+     "pt_depois": "5b5e3f4e658f1913",
+     "links": 34
+    },
+    {
+     "o": 7771,
+     "r": "A",
+     "nota": "videira em Ez 17:6, cedro em Ez 31; v 6, 8, 12, 13 são de Ez 31",
+     "fonte_sha": "5ce9bc55c10c3a28",
+     "pt_antes": "3dfeb73f57f4f8cc",
+     "pt_depois": "3dfeb73f57f4f8cc",
+     "links": 6
+    },
+    {
+     "o": 7772,
+     "r": "A",
+     "nota": "Ketiv, Qerê e variante de van d. H./Baer em Is 10:33 conferem",
+     "fonte_sha": "c437f685f3ece46f",
+     "pt_antes": "d22cb78dd72d6784",
+     "pt_depois": "d22cb78dd72d6784",
+     "links": 1
+    },
+    {
+     "o": 7775,
+     "r": "C",
+     "nota": "Nm 13:2 aberto em 13:3, onde está Parã",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Numbers 13:3",
+       "tipo": "emenda",
+       "por": "מִמִּדְבַּר פָּארָן está em 13:3; 13:2 não cita Parã"
+      }
+     ],
+     "fonte": [
+      "\"13:2\" por 13:3"
+     ],
+     "fonte_sha": "56b6f5a97c69d05c",
+     "pt_antes": "c87a31aabd6d36f9",
+     "pt_depois": "c87a31aabd6d36f9",
+     "links": 12
+    },
+    {
+     "o": 7780,
+     "r": "C",
+     "nota": "\"interpose\" estava como interceder/intercessor",
+     "edicoes": [
+      {
+       "de": "mais geralmente <i>interceder</i>",
+       "para": "mais geralmente <i>interpor-se</i>",
+       "por": "\"interpose\" é mais amplo que \"make entreaty\", como o artigo ressalta"
+      },
+      {
+       "de": "‹52› <i>intercessor</i>",
+       "para": "‹52› <i>alguém que se interpõe</i>",
+       "por": "\"one interposing\""
+      }
+     ],
+     "fonte": [
+      "\"נְפְגַּע\" por נִפְגַּע (Jó 21:15)",
+      "\"לִפִגֹּעַ\" por לִפְגֹּעַ (1Sm 22:17)"
+     ],
+     "fonte_sha": "6b8eeb19d77aa7fe",
+     "pt_antes": "c574f491230dbdbd",
+     "pt_depois": "33b5f330b4c2ff63",
+     "links": 53
+    },
+    {
+     "o": 7786,
+     "r": "A",
+     "nota": "urso em Pr 17:12, YHWH em Os 13:8; Nifal recíproco confere",
+     "fonte": [
+      "\"פָּגוֹש\" sem o ponto do שׁ",
+      "\"פְּגשׁ\" sem o holem"
+     ],
+     "fonte_sha": "426158f2647643c8",
+     "pt_antes": "d13a3a68fd8afe75",
+     "pt_depois": "d13a3a68fd8afe75",
+     "links": 22
+    },
+    {
+     "o": 7787,
+     "r": "C",
+     "nota": "mineu פדית qualifica terra; 1Cr 17:2 é 17:21",
+     "edicoes": [
+      {
+       "de": "פדית <i>resgatou</i> ou <i>comprou terra</i>",
+       "para": "פדית <i>terra resgatada</i> ou <i>comprada</i>",
+       "por": "\"redeemed or purchased land\": particípios que qualificam \"land\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "I Chronicles 17:21",
+       "tipo": "emenda",
+       "por": "לִפְדּוֹת está em 17:21, paralelo de 2Sm 7:23; o artigo cita 17:21 adiante"
+      }
+     ],
+     "fonte": [
+      "\"1 Ch 17:2\" por 17:21 (algarismo perdido)",
+      "última frase \"Hiph. Inf. abs. v. Niph.\": o infinitivo tratado no Niph. é dado como Hoph."
+     ],
+     "impresso": "na última frase, ver se consta \"Hoph.\" em vez de \"Hiph. Inf. abs. v. Niph.\"",
+     "fonte_sha": "4de6caaaca3bf93d",
+     "pt_antes": "ddc954cef0272645",
+     "pt_depois": "46cbf7739cc383ba",
+     "links": 72
+    },
+    {
+     "o": 7789,
+     "r": "A",
+     "nota": "netineus, fenício פדי e Ne 7:47 com versificação já tratada",
+     "fonte_sha": "dd94fbc8ef302850",
+     "pt_antes": "2ad24b0ceea36ff0",
+     "pt_depois": "2ad24b0ceea36ff0",
+     "links": 2
+    },
+    {
+     "o": 7790,
+     "r": "A",
+     "nota": "ressalva sobre Êx 8:19 e leitura de 𝔊 𝔖 𝔙 conferem",
+     "fonte_sha": "5d014ed93e95a462",
+     "pt_antes": "54c65e18b390c7d2",
+     "pt_depois": "54c65e18b390c7d2",
+     "links": 6
+    },
+    {
+     "o": 7791,
+     "r": "A",
+     "nota": "Ketiv/Qerê de Nm 3:51 e leitura samaritana conferem",
+     "fonte_sha": "4344682a5f0b52c4",
+     "pt_antes": "649d03ba80923c46",
+     "pt_depois": "649d03ba80923c46",
+     "links": 3
+    },
+    {
+     "o": 7797,
+     "r": "C",
+     "nota": "\"Aramaic\" era Aram (Arã)",
+     "edicoes": [
+      {
+       "de": "<i>jardim, campo de</i> [<i>em</i>] aramaico; muitos",
+       "para": "<i>jardim, campo de</i> [<i>em</i>] Arã; muitos",
+       "por": "glosa de פַּדַּן־אֲרָם: \"field of [in] Aram\"; a fonte expandiu mal o nome"
+      }
+     ],
+     "fonte": [
+      "\"garden, field of [in] Aramaic conj. by many\": deve ser \"Aram; conj. by many\""
+     ],
+     "fonte_sha": "34c80d0e644b7426",
+     "pt_antes": "490ca1b615aea31f",
+     "pt_depois": "88b0d5fa576a3c0f",
+     "links": 6
+    },
+    {
+     "o": 7798,
+     "r": "A",
+     "nota": "conjecturas פְּרָעֵהוּ e פְּדֵהוּ nos autores certos",
+     "fonte_sha": "ea74629c1a6d22c5",
+     "pt_antes": "752d2ece13f731bb",
+     "pt_depois": "752d2ece13f731bb",
+     "links": 1
+    },
+    {
+     "o": 7800,
+     "r": "C",
+     "nota": "quatro citações erradas: 1Rs 8:34, Sl 136:16, 17, 1Cr 12:23",
+     "refs": [
+      {
+       "n": 123,
+       "alvo": "I Kings 8:24",
+       "tipo": "emenda",
+       "por": "וַתְּדַבֵּר בְּפִיךָ está em 8:24; 8:34 não tem פה"
+      },
+      {
+       "n": 139,
+       "alvo": "Psalms 135:16",
+       "tipo": "emenda",
+       "por": "פֶּה־לָהֶם, dos ídolos, está em 135:16, paralelo de 115:5"
+      },
+      {
+       "n": 140,
+       "alvo": "Psalms 135:17",
+       "tipo": "emenda",
+       "por": "בְּפִיהֶם, dos ídolos, está em 135:17"
+      },
+      {
+       "n": 188,
+       "alvo": "I Chronicles 12:24",
+       "tipo": "versificacao",
+       "por": "כְּפִי יְהוָה está em 12:24 no UXLC"
+      }
+     ],
+     "fonte": [
+      "\"34\" por 24 (1Rs 8)",
+      "\"ψ 136:16, 17\" por 135:16, 17",
+      "\"according to (עַל) 1 f a)\": parêntese fechado fora de lugar"
+     ],
+     "fonte_sha": "0d1fe4969eb69d4b",
+     "pt_antes": "1c3b5effe28299a3",
+     "pt_depois": "1c3b5effe28299a3",
+     "links": 247
+    },
+    {
+     "o": 7801,
+     "r": "C",
+     "nota": "\"23 out of 35 times\" é contagem, não Ez 23",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"23 out of 35 times\" é número de ocorrências"
+      }
+     ],
+     "fonte": [
+      "\"12b, b, 21\": há um \"b\" solto depois de 12b"
+     ],
+     "fonte_sha": "51f7d8482c04c86e",
+     "pt_antes": "d29bc6067d956b9a",
+     "pt_depois": "d29bc6067d956b9a",
+     "links": 25
+    },
+    {
+     "o": 7802,
+     "r": "C",
+     "nota": "Nm 26:3 é 26:23",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Numbers 26:23",
+       "tipo": "emenda",
+       "por": "לְפֻוָה, de Issacar, está em 26:23; 26:3 não cita o clã"
+      }
+     ],
+     "fonte": [
+      "\"26:3\" por 26:23"
+     ],
+     "fonte_sha": "8e8e762ca9672f36",
+     "pt_antes": "2784e6eed3325db6",
+     "pt_depois": "2784e6eed3325db6",
+     "links": 4
+    },
+    {
+     "o": 7806,
+     "r": "P",
+     "nota": "fonte acaba em vírgula; pode faltar o final do artigo",
+     "fonte": [
+      "o artigo termina em \"read prob. פֻּגוֹת),\" sem continuação"
+     ],
+     "impresso": "ver se há texto depois de \"read prob. פֻּגוֹת),\"",
+     "fonte_sha": "4e1af0d3744ff53e",
+     "pt_antes": "4886c6ebde113e32",
+     "pt_depois": "4886c6ebde113e32",
+     "links": 1
+    },
+    {
+     "o": 7820,
+     "r": "A",
+     "nota": "Qal, Nifal e Hifil; profetas, rebanho e relâmpagos nas citações certas",
+     "fonte_sha": "c47d44c5f09d71bd",
+     "pt_antes": "dc9c4b915a0e71ce",
+     "pt_depois": "dc9c4b915a0e71ce",
+     "links": 82
+    },
+    {
+     "o": 7831,
+     "r": "C",
+     "nota": "remissão פרור abria פַּרְוָר, a colunata do templo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, פָּרוּר",
+       "tipo": "lexico",
+       "por": "trata da panela פרור de Eclo 13:2; פַּרְוָר é a construção junto ao templo"
+      }
+     ],
+     "fonte": [
+      "\"earthern\" por \"earthen\""
+     ],
+     "fonte_sha": "89485c171861b062",
+     "pt_antes": "b8143a8cd680080f",
+     "pt_depois": "b8143a8cd680080f",
+     "links": 5
+    },
+    {
+     "o": 7840,
+     "r": "A",
+     "nota": "braços em Gn 49:24 e dança em 2Sm 6:16 conferem",
+     "fonte_sha": "c24b307f625851db",
+     "pt_antes": "e991aa15895e3a11",
+     "pt_depois": "e991aa15895e3a11",
+     "links": 2
+    },
+    {
+     "o": 7841,
+     "r": "A",
+     "nota": "tradução fiel; duas formas hebraicas suspeitas na fonte",
+     "fonte": [
+      "\"מְפֻוָּר\" por מְפֻזָּר (Et 3:8)",
+      "\"opp. כנם = כנשׁ\": כנם parece erro por כנס"
+     ],
+     "impresso": "ver a forma dada como oposto na abertura (כנם ou כנס, = כנשׁ)",
+     "fonte_sha": "98243f2045ce41ca",
+     "pt_antes": "0cfc4ccc3ce2e60c",
+     "pt_depois": "0cfc4ccc3ce2e60c",
+     "links": 15
+    },
+    {
+     "o": 7843,
+     "r": "A",
+     "nota": "regências מִן, מִפְּנֵי, עַל, אֶל conferem; Is 19:37 já emendado para 19:17",
+     "fonte_sha": "6281e223ed69244c",
+     "pt_antes": "1c3bef7bd47f75a6",
+     "pt_depois": "1c3bef7bd47f75a6",
+     "links": 32
+    },
+    {
+     "o": 7847,
+     "r": "P",
+     "nota": "\"Pers.\" traduzido; o final, \"cf. Biblical Aramaic\", está truncado",
+     "edicoes": [
+      {
+       "de": "Pers. <i>governador</i> de עֵבֶר הַנָּהָר",
+       "para": "<i>governador</i> persa de עֵבֶר הַנָּהָר",
+       "por": "abreviação inglesa não traduzida"
+      },
+      {
+       "de": "Pers. <i>sátrapas</i> em geral",
+       "para": "<i>sátrapas</i> persas em geral",
+       "por": "abreviação inglesa não traduzida"
+      }
+     ],
+     "fonte": [
+      "termina em \"cf. Biblical Aramaic\", sem a forma aramaica"
+     ],
+     "impresso": "ver o que segue \"cf. Biblical Aramaic\" no fim do artigo",
+     "fonte_sha": "df99574d41ada9c1",
+     "pt_antes": "84a287f26320d66a",
+     "pt_depois": "011b097b3500683a",
+     "links": 32
+    },
+    {
+     "o": 7848,
+     "r": "C",
+     "nota": "\"in der. spec.\" são os troncos derivados",
+     "edicoes": [
+      {
+       "de": "em sentido derivado especializado e em derivados",
+       "para": "nos troncos derivados e em palavras derivadas",
+       "por": "\"in der. spec. and deriv.\""
+      }
+     ],
+     "fonte": [
+      "\"וּפֹהֲזִים\" por וּפֹחֲזִים (Jz 9:4)"
+     ],
+     "fonte_sha": "907f1d15316db138",
+     "pt_antes": "63820a27e25dfdfb",
+     "pt_depois": "e0956baa409e30ae",
+     "links": 2
+    },
+    {
+     "o": 7852,
+     "r": "P",
+     "nota": "parêntese de Baldensperger truncado na fonte; o restante confere",
+     "fonte": [
+      "\"(paḥ used now\" não fecha e passa direto a \"פ׳ abs.\""
+     ],
+     "impresso": "ver a nota de Baldensperger: o que segue \"(paḥ used now\"",
+     "fonte_sha": "266a4690e885a1e7",
+     "pt_antes": "2162cfaed53d4574",
+     "pt_depois": "2162cfaed53d4574",
+     "links": 31
+    },
+    {
+     "o": 7858,
+     "r": "C",
+     "nota": "\"qu. text\" sem tradução; Jr 48:13 é 48:43",
+     "edicoes": [
+      {
+       "de": "(Gie qu. text)",
+       "para": "(Gie questiona o texto)",
+       "por": "abreviação inglesa não traduzida"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Jeremiah 48:43",
+       "tipo": "emenda",
+       "por": "פַּחַד וָפַחַת וָפָח está em 48:43, citado adiante; 48:13 não tem פחת"
+      }
+     ],
+     "fonte": [
+      "\"Je 48:13\" por 48:43"
+     ],
+     "resumo": "† פַּ֫חַת n.m. cova (2 S 17:9; 18:17; Je 48:28); fig. de calamidade, פַּחַד וָפַחַת וָפָח (Je 48:43; Is 24:17; La 3:47)",
+     "fonte_sha": "cac3492ddf0008cb",
+     "pt_antes": "070f9429258b0cb6",
+     "pt_depois": "f440e304e9965e2f",
+     "links": 13
+    },
+    {
+     "o": 7863,
+     "r": "C",
+     "nota": "\"Ph.\" não traduzido",
+     "edicoes": [
+      {
+       "de": "<i>morrer;</i> Ph. פטר CIS",
+       "para": "<i>morrer;</i> fenício פטר CIS",
+       "por": "abreviação de \"Phoenician\""
+      }
+     ],
+     "fonte_sha": "820211e66103e47f",
+     "pt_antes": "dff428cd27350b80",
+     "pt_depois": "e45af6631d7cdd60",
+     "links": 17
+    },
+    {
+     "o": 7865,
+     "r": "A",
+     "nota": "id. remete a פֶּטֶר, artigo anterior; Nm 8:16 confere",
+     "fonte": [
+      "\"רֶהֶם\" por רֶחֶם (Nm 8:16)"
+     ],
+     "fonte_sha": "4b405e553e29a538",
+     "pt_antes": "0699c2e86a37082b",
+     "pt_depois": "0699c2e86a37082b",
+     "links": 1
+    },
+    {
+     "o": 7873,
+     "r": "A",
+     "nota": "remissão já dirigida a פּוּחַ, raiz de פִּיחַ",
+     "fonte_sha": "961f2310b365bf2d",
+     "pt_antes": "1cf9e46fbcb4f23d",
+     "pt_depois": "1cf9e46fbcb4f23d",
+     "links": 1
+    },
+    {
+     "o": 7878,
+     "r": "A",
+     "nota": "neto de Arão e filho de Eli; citações de 1 Samuel conferem",
+     "fonte": [
+      "\"פִּנְחָם\" por פִּנְחָס (1Sm 1:3)"
+     ],
+     "fonte_sha": "ec2ce07ced459c4b",
+     "pt_antes": "48f7f59b5f230bd1",
+     "pt_depois": "48f7f59b5f230bd1",
+     "links": 10
+    },
+    {
+     "o": 7883,
+     "r": "A",
+     "nota": "descendente de Saul; formas gregas conferem",
+     "fonte_sha": "8fa6c1ae599c09a2",
+     "pt_antes": "965eb77198f4fbe5",
+     "pt_depois": "965eb77198f4fbe5",
+     "links": 2
+    },
+    {
+     "o": 7887,
+     "r": "A",
+     "nota": "atadora das gazelas; Ne 7:59 com versificação já tratada",
+     "fonte_sha": "4fa7162591c18534",
+     "pt_antes": "345dca8708ee6ce1",
+     "pt_depois": "345dca8708ee6ce1",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

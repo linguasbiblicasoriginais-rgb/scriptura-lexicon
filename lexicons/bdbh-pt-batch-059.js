@@ -583,7 +583,7 @@ window.ScripturaBDBHpt.batch059={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5837,
@@ -729,7 +729,7 @@ window.ScripturaBDBHpt.batch059={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
       "translation_note": "\"i s.\" da fonte = 1 s.; \"arches\" (Gn 49.23) lido \"archers\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5846,
@@ -746,7 +746,7 @@ window.ScripturaBDBHpt.batch059={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5847,
@@ -1084,7 +1084,7 @@ window.ScripturaBDBHpt.batch059={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
       "translation_note": "\"rebellian\" da fonte = \"rebellion\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5868,
@@ -1325,7 +1325,7 @@ window.ScripturaBDBHpt.batch059={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5883,
@@ -1470,7 +1470,7 @@ window.ScripturaBDBHpt.batch059={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5892,

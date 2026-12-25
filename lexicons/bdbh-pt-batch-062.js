@@ -21,7 +21,7 @@ window.ScripturaBDBHpt.batch062={
       "translator": "T007",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Transcrever o artigo inteiro I. נָדָן depois de \"n.[m.]\": glosa, formas e citações.",
+      "printed_check_note": "copiar o artigo I. נָדָן inteiro: fecho da classe, glosa, formas e citações",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -595,7 +595,7 @@ window.ScripturaBDBHpt.batch062={
       "translator": "T007",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Transcrever o artigo inteiro I. נוֹד, נֹד depois de \"n.[m.]\": glosa, formas e citações.",
+      "printed_check_note": "copiar o artigo I. נוֹד, נֹד inteiro: fecho da classe, glosa, formas e citações",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

@@ -516,7 +516,7 @@ window.ScripturaBDBHpt.batch065={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
       "translation_note": "\"proposes drop young\" lido \"prop.\" = propriamente; \"Vid.\" = ver; יַּפִּילוּ conservado como na fonte.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6432,
@@ -733,8 +733,8 @@ window.ScripturaBDBHpt.batch065={
       "translator": "T008",
       "translation_note": "Na acepção 4 a (3), a fonte traz \"he will not dwell in good circumstances\" para נפשׁו בטוב תלין; o \"not\" contradiz o hebraico (Sl 25.13) e foi traduzido como está. Em 7, \"בג׳\" é provável erro da fonte por \"בנ׳\"; mantido.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 3 b, ver se a citação de Jó é 27:8 (ou 27:2) em vez de 27:3.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_note": "em 4 a (3), se há \"not\" na glosa de Sl 25.13; em 3 b, se a citação é Jó 27.3 ou 27.8",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6445,

@@ -1,0 +1,84 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A104",
+   "quando": "2026-12-25T11:20:15+00:00",
+   "resultado": {
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4760,
+     "r": "P",
+     "nota": "sete links e uma glosa corrigidos; restam 1Sm 20.25, Pv 10.1, Gn 31.42 e o siríaco",
+     "edicoes": [
+      {
+       "de": "<i>em vista de, para:</i> (<i>a</i>) ‹1025›",
+       "para": "<i>em vista de, por, para:</i> (<i>a</i>) ‹1025›",
+       "por": "a fonte dá três glosas (in view of, for, unto); faltava uma"
+      }
+     ],
+     "refs": [
+      {
+       "n": 137,
+       "alvo": "Joel 4:5",
+       "tipo": "emenda",
+       "por": "Jb 4:5 não tem ל de lugar; Jl 4:5 הבאתם להיכליכם, tardio, com verbo de movimento (Jb por Jo)"
+      },
+      {
+       "n": 188,
+       "alvo": "Job 10:19",
+       "tipo": "emenda",
+       "por": "Jó 10:9 traz ואל עפר; só 10:19 traz verbo de movimento com ל: לקבר אובל"
+      },
+      {
+       "n": 220,
+       "alvo": "I Chronicles 12:17",
+       "tipo": "versificacao",
+       "por": "12:16 não tem pessoa como destino; 12:17 ויבאו ... למצד לדויד (12:16 na contagem inglesa)"
+      },
+      {
+       "n": 269,
+       "alvo": "I Chronicles 12:16",
+       "tipo": "versificacao",
+       "por": "12:15 não tem ponto cardeal; 12:16 למזרח ולמערב (12:15 na contagem inglesa)"
+      },
+      {
+       "n": 702,
+       "alvo": "Psalms 11:1",
+       "tipo": "emenda",
+       "por": "Sl 10 não tem título; לדוד sem מזמור aparece em 11:1, como em 14:1"
+      },
+      {
+       "n": 1134,
+       "alvo": "Exodus 32:26",
+       "tipo": "emenda",
+       "por": "a frase citada, מי ליהוה אלי, está em Êx 32:26, não em 32:33"
+      },
+      {
+       "n": 1484,
+       "alvo": "Joel 2:20",
+       "tipo": "emenda",
+       "por": "Jl 2:2 não tem הגדיל; 2:20 traz הגדיל לעשות (repetido em 2:21, donde o +)"
+      }
+     ],
+     "fonte": [
+      "1 S 20:25 citado para ל com lugar, mas o versículo não tem ל; destino sem prova",
+      "Pr 10:1 citado para 'a grief to', mas o versículo traz תוגת אמו, sem ל",
+      "Gn 31:42 citado como 'without היה', mas o versículo traz היה לי",
+      "ܒܨܪܠ em 5 h: provável perda de espaço (ܒܨܪ ܠ)",
+      "remissões internas com letra defasada: '5 g c' por 5 h c, 'h a' por i a, 'g b a' por h b a, '5 e (b)' por 5 f (b)",
+      "formas com letra trocada: הַגֶּה por הַזֶּה, לָחֶן por לָהֶן (Jb 30:24), חִתֵּן por תִּתֵּן (nota), אִישׂ por אִישׁ, בִּלָּה por כִּלָּה, נככף por נכסף",
+      "'Is 5:4 K 4:13' perdeu o 2 de 2 K 4:13; a tradução o supre"
+     ],
+     "impresso": "Em לְ, ver 1 g (1 S 20:25; Jb 4:5; 10:9), 5 a d (Pr 10:1), 5 h b γ (forma siríaca) e 5 h c (Gn 31:42; Ex 32:33).",
+     "fonte_sha": "fe5e518e61a2b7bb",
+     "pt_antes": "a1fd373d588318e1",
+     "pt_depois": "cd8709ea1d504151",
+     "links": 1605
+    }
+   ]
+  }
+ ]
+}

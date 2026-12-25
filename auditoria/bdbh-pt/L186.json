@@ -1,0 +1,152 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L186",
+   "quando": "2026-12-25T11:20:21+00:00",
+   "resultado": {
+    "C": 3,
+    "A": 1
+   },
+   "artigos": [
+    {
+     "o": 7297,
+     "r": "C",
+     "nota": "duas citações, a remissão e duas frases corrigidas; série de Nu 7 confere",
+     "edicoes": [
+      {
+       "de": "na עֹמֶר oferta",
+       "para": "na oferta do עֹמֶר",
+       "por": "ordem das palavras inglesa"
+      },
+      {
+       "de": "oferecido a outros deuses",
+       "para": "oferecidos a outros deuses",
+       "por": "concorda com 'holocaustos'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 125,
+       "alvo": "Leviticus 6:18",
+       "tipo": "emenda",
+       "por": "6:18 traz תִּשָּׁחֵט הָעֹלָה; 6:8 trata da oferta de cereal"
+      },
+      {
+       "n": 230,
+       "alvo": "I Kings 8:64",
+       "tipo": "emenda",
+       "por": "8:64 traz עָשָׂה שָׁם אֶת־הָעֹלָה; 8:61 não tem holocausto"
+      },
+      {
+       "n": 268,
+       "alvo": "BDB, עול²",
+       "tipo": "lexico",
+       "por": "עַוְלָה e a remissão I. [עוֹלָה] pertencem a III. עול 'desviar-se', não a I. עוּל 'amamentar'"
+      }
+     ],
+     "fonte": [
+      "'Lv 6:8' por 6:18",
+      "'1 K 8:61' por 8:64",
+      "'sub I. עוּל': no próprio BDB a raiz é III. עול",
+      "'cf. העלה 9': o sentido sacrificial é a acepção 8 do Hifil de עָלָה"
+     ],
+     "fonte_sha": "31654e1978ea4e84",
+     "pt_antes": "cf0c2d630c887d64",
+     "pt_depois": "34fc2fcad5eaab05",
+     "links": 268
+    },
+    {
+     "o": 7304,
+     "r": "C",
+     "nota": "versículos conferem; dois topônimos remetiam a homônimos errados",
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "BDB, גּוּר²",
+       "tipo": "lexico",
+       "por": "מַעֲלֵה־גוּר (2 K 9:27) é o n.pr.loc., não o verbo 'peregrinar'"
+      },
+      {
+       "n": 20,
+       "alvo": "BDB, צִיץ⁴",
+       "tipo": "lexico",
+       "por": "מַעֲלֵה הַצִּיץ (2 Ch 20:16) é o n.pr.loc.; o alvo atual é só remissão a צוץ"
+      }
+     ],
+     "fonte": [
+      "'ii. הֶרֶם': erro tipográfico por חֶרֶס (Ju 8:13, מַעֲלֵה הֶחָרֶס)",
+      "'מ׳ הַזֵּיתִית' em 2 S 15:30: por הַזֵּיתִים",
+      "'ii. ציץ': o topônimo é III. צִיץ no próprio BDB"
+     ],
+     "fonte_sha": "1fb559d32890833f",
+     "pt_antes": "9fb3ca63d6ff9585",
+     "pt_depois": "9fb3ca63d6ff9585",
+     "links": 25
+    },
+    {
+     "o": 7305,
+     "r": "C",
+     "nota": "três frases, Ez 37:3 e dois links corrigidos",
+     "edicoes": [
+      {
+       "de": "somente em <b>adv.</b> e <b>prep.</b> locuções",
+       "para": "somente em locuções <b>adv.</b> e <b>prep.</b>",
+       "por": "ordem das palavras inglesa"
+      },
+      {
+       "de": "(o mais usual <i>em prosa</i> sin. de",
+       "para": "(o sin. mais usual <i>em prosa</i> de",
+       "por": "ordem das palavras inglesa"
+      },
+      {
+       "de": "edificada para J.",
+       "para": "edificada para YHWH",
+       "por": "'J.' é o nome divino (1 Ch 22:5: לַיהוָה)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, מַ֫עַן²",
+       "tipo": "lexico",
+       "por": "לְמַעַן está no verbete מַעַן 'propósito'; o alvo atual é só remissão a מַעֲנֶה"
+      },
+      {
+       "n": 73,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'Aboth 2:1' é a Mishná, não Esdras 2:1"
+      },
+      {
+       "n": 108,
+       "alvo": "Ezekiel 37:8",
+       "tipo": "emenda",
+       "por": "37:8 traz עוֹר מִלְמָעְלָה; 37:3 não tem a palavra"
+      }
+     ],
+     "resumo": "II. מַ֫עַל subst. parte superior; só em locuções: מִמַּעַל acima; מַעְלָה, לְמַעְלָה para cima, extraordinariamente; מִלְמַעְלָה acima, de cima.",
+     "fonte": [
+      "'Ez 37:3' por 37:8",
+      "'זעשׂה פרי' em Is 37:31: por ועשׂה",
+      "'v. b a, ba': subdivisão corrompida"
+     ],
+     "impresso": "em 2 c, depois de 2 Ch 34:4, a remissão 'v. b a, ba' e a letra do sentido metafórico (b ou β)",
+     "fonte_sha": "4def2c73cbd6ffd2",
+     "pt_antes": "ef3973bac10299e4",
+     "pt_depois": "799f09ce1938cbf0",
+     "links": 110
+    },
+    {
+     "o": 7307,
+     "r": "A",
+     "nota": "degraus, relógio solar e Sl 120–134 conferem; Sl 84:6 é emenda de We",
+     "fonte_sha": "500a19da8dbe3370",
+     "pt_antes": "ad0a45959d387961",
+     "pt_depois": "ad0a45959d387961",
+     "links": 25
+    }
+   ]
+  }
+ ]
+}

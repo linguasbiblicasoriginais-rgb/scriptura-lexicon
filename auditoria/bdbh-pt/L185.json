@@ -1,0 +1,524 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L185",
+   "quando": "2026-12-25T11:20:20+00:00",
+   "resultado": {
+    "A": 9,
+    "C": 15
+   },
+   "artigos": [
+    {
+     "o": 7201,
+     "r": "A",
+     "nota": "conjectura אֶעֱטֹף em Jó 23:9 e paralelo בִּקַּשְׁתִּו conferem",
+     "fonte_sha": "4744b069ecdf746b",
+     "pt_antes": "39d65b24e9d16aae",
+     "pt_depois": "39d65b24e9d16aae",
+     "links": 1
+    },
+    {
+     "o": 7202,
+     "r": "A",
+     "nota": "Sl 73:6 e 65:14 conferem com as formas citadas; etiópico intacto",
+     "fonte_sha": "d86d7a99c49c2656",
+     "pt_antes": "f7f2840e830d0ff2",
+     "pt_depois": "f7f2840e830d0ff2",
+     "links": 4
+    },
+    {
+     "o": 7204,
+     "r": "C",
+     "nota": "formas e versículos conferem; remissão a עַל corrigida",
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "a acepção II 1 d está no verbete principal da preposição, não na remissão 'v. עלה'"
+      }
+     ],
+     "fonte_sha": "632e88c43d276ddf",
+     "pt_antes": "9d96c34090904ad1",
+     "pt_depois": "9d96c34090904ad1",
+     "links": 25
+    },
+    {
+     "o": 7208,
+     "r": "A",
+     "nota": "Is 23:8: 'crown-bestower' e 'crown-wearer' distinguidos; siglas conferem",
+     "fonte_sha": "5a0662d616354dc8",
+     "pt_antes": "9fc873cf014e5106",
+     "pt_depois": "9fc873cf014e5106",
+     "links": 5
+    },
+    {
+     "o": 7209,
+     "r": "A",
+     "nota": "localidades 1 a-b e 2 a-c e versículos conferem",
+     "fonte": [
+      "'(+ דִּיכוֹן, etc)' em Nu 32:3: erro tipográfico por דִּיבוֹן (UXLC: וְדִיבֹן)"
+     ],
+     "fonte_sha": "e926e3202c33e3ef",
+     "pt_antes": "f12ed8f88a8ae5c1",
+     "pt_depois": "f12ed8f88a8ae5c1",
+     "links": 9
+    },
+    {
+     "o": 7212,
+     "r": "C",
+     "nota": "q.v. ad fin. esclarecido; Js 8:12.16 e Is 10:28 conferem",
+     "edicoes": [
+      {
+       "de": "(por עַזָּה v. no fim)",
+       "para": "(em lugar de עַזָּה, v. esse verbete, no fim)",
+       "por": "'for עַזָּה q.v. ad fin.': a remissão é ao fim do verbete עַזָּה, e 'for' indica leitura substituída"
+      }
+     ],
+     "fonte_sha": "3077b80a9b162407",
+     "pt_antes": "d5590bf90381d5be",
+     "pt_depois": "6df6d1adefb6a0f4",
+     "links": 24
+    },
+    {
+     "o": 7224,
+     "r": "A",
+     "nota": "Nu 33:44-45 e 21:11 conferem; עִיֵּי הָעֲבָרִים no versículo",
+     "fonte_sha": "0e18b825a2a12079",
+     "pt_antes": "2e90555502adb61c",
+     "pt_depois": "2e90555502adb61c",
+     "links": 4
+    },
+    {
+     "o": 7226,
+     "r": "A",
+     "nota": "1 Cr 11:29 e paralelo צַלְמוֹן em 2 Sm 23:28 conferem",
+     "fonte_sha": "722e49e5fee17007",
+     "pt_antes": "f4998ea6f4297d72",
+     "pt_depois": "f4998ea6f4297d72",
+     "links": 2
+    },
+    {
+     "o": 7228,
+     "r": "A",
+     "nota": "cinco homônimos e pares Esdras/Neemias conferem; Ketiv עולם em Ed 10:2",
+     "fonte_sha": "b3f9a37f6154858b",
+     "pt_antes": "42a3405917f008c2",
+     "pt_depois": "42a3405917f008c2",
+     "links": 11
+    },
+    {
+     "o": 7230,
+     "r": "C",
+     "nota": "seis citações, dois homônimos e três trechos da tradução corrigidos",
+     "edicoes": [
+      {
+       "de": "v. ‹103› v. <b>Qal, Hifil</b>",
+       "para": "v. ‹103› verbo <b>Qal, Hifil</b>",
+       "por": "'vb.' é verbo; 'v.' repetido parecia 'ver'"
+      },
+      {
+       "de": "<i>arrancar</i> o olho",
+       "para": "<i>vazar</i> o olho",
+       "por": "'put out eye' com עִוֵּר (cegar) e נקר é vazar, não arrancar"
+      },
+      {
+       "de": "visível <i>superfície</i> da terra",
+       "para": "<i>superfície</i> visível da terra",
+       "por": "ordem natural do adjetivo em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Exodus 21:24",
+       "tipo": "emenda",
+       "por": "abs. עַיִן está em 21:24, logo antes do cstr. do v. 26; 21:4 não tem a palavra"
+      },
+      {
+       "n": 22,
+       "alvo": "Exodus 21:26",
+       "tipo": "emenda",
+       "por": "21:26 traz עין três vezes, como pede (×3); 21:6 não tem a palavra"
+      },
+      {
+       "n": 47,
+       "alvo": "II Kings 7:2",
+       "tipo": "emenda",
+       "por": "7:2 traz רֹאֶה בְּעֵינֶיךָ; 7:12 não tem 'olho' (a frase repete-se em 7:19)"
+      },
+      {
+       "n": 111,
+       "alvo": "I Samuel 16:12",
+       "tipo": "rotulo",
+       "por": "יְפֵה עֵינַיִם está em 1 Sm 16:12; Dt 16:12 não tem a expressão"
+      },
+      {
+       "n": 124,
+       "alvo": "BDB, בַּת",
+       "tipo": "lexico",
+       "por": "בַּת־עַיִן está no verbete hebraico בַּת, não no aramaico"
+      },
+      {
+       "n": 144,
+       "alvo": "BDB, רָעַע",
+       "tipo": "lexico",
+       "por": "רָעָה עַיִן בְּ é o verbo רעע (Dt 15:9), não a preposição בְּ"
+      },
+      {
+       "n": 157,
+       "alvo": "Ezekiel 20:8",
+       "tipo": "emenda",
+       "por": "שִׁקּוּצֵי עֵינֵיהֶם está em 20:8; 20:3 não tem a expressão"
+      }
+     ],
+     "fonte": [
+      "'Ex 21:4' por 21:24",
+      "'Ex 21:6' (×3) por 21:26",
+      "'2 K 7:12' por 7:2",
+      "'Dt 16:12' por 1 S 16:12",
+      "'v 3' (Ez 20) por v 8",
+      "parêntese de fechamento sobrando depois de עֲוֹנֹתָם em Ho 10:10"
+     ],
+     "fonte_sha": "5231c40a7fc74681",
+     "pt_antes": "7e2caaf9ca3a2267",
+     "pt_depois": "ab6b69aafc89bd3f",
+     "links": 261
+    },
+    {
+     "o": 7232,
+     "r": "C",
+     "nota": "fontes a-d conferem; remissão a שַׁעַר corrigida",
+     "refs": [
+      {
+       "n": 40,
+       "alvo": "BDB, שַׁ֫עַר",
+       "tipo": "lexico",
+       "por": "שַׁעַר הָעַיִן é 'porta' (I.), não 'medida' (II.)"
+      }
+     ],
+     "fonte_sha": "84c07c86cd33edc2",
+     "pt_antes": "43090b16129a9d90",
+     "pt_depois": "43090b16129a9d90",
+     "links": 40
+    },
+    {
+     "o": 7233,
+     "r": "A",
+     "nota": "Js 19:7 (contexto) e 1 Cr 6:44 com עָשָׁן conferem",
+     "fonte": [
+      "'c. 18 mils' por 'miles'"
+     ],
+     "fonte_sha": "a13f77a32bd29041",
+     "pt_antes": "d36ec64ae7bd6ace",
+     "pt_depois": "d36ec64ae7bd6ace",
+     "links": 7
+    },
+    {
+     "o": 7236,
+     "r": "C",
+     "nota": "'14' é distância em milhas, não Salmo 83:14",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'c. 14 miles': número de milhas"
+      }
+     ],
+     "fonte_sha": "c2877230dc7a2c2e",
+     "pt_antes": "3bbb2e212c9dc8a9",
+     "pt_depois": "3bbb2e212c9dc8a9",
+     "links": 4
+    },
+    {
+     "o": 7241,
+     "r": "C",
+     "nota": "'2' é a acepção de III. עַיִן; q.v. esclarecido",
+     "edicoes": [
+      {
+       "de": "‹2›<b>.</b> v. e רִמּוֹן",
+       "para": "‹2›, v. esse verbete, e רִמּוֹן",
+       "por": "'q.v. and': 'v. e' estava truncado"
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'iii. עַיִן 2.' é número de acepção, não Ne 11:2"
+      }
+     ],
+     "resumo": "עֵין רִמּוֹן n.pr.loc. En-Rimom, em Judá pós-exílico (Ne 11:29); provavelmente = III. עַיִן 2 e רִמּוֹן (Zc 14:10).",
+     "fonte": [
+      "'A (εν)Ρεμμιον)': parêntese de abertura ausente depois de Ne 11:29"
+     ],
+     "impresso": "o texto entre 'Ne 11:29' e 'A (εν)Ρεμμιον)': falta o parêntese de abertura e talvez a leitura de 𝔊",
+     "fonte_sha": "82b60feefa22a4ae",
+     "pt_antes": "2254b43d5a5eba3f",
+     "pt_depois": "bae66bdd464dd0f1",
+     "links": 3
+    },
+    {
+     "o": 7243,
+     "r": "C",
+     "nota": "remissão III. aponta para o topônimo, não para 'macieira'",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, תַּפּוּדַן",
+       "tipo": "lexico",
+       "por": "verbete III. n.pr.loc. (lema digital grafado תַּפּוּדַן por תַּפּוּחַ); o alvo atual é I. macieira"
+      }
+     ],
+     "fonte": [
+      "o verbete III. תַּפּוּחַ (n.pr.loc.) tem o lema grafado תַּפּוּדַן na fonte digital"
+     ],
+     "fonte_sha": "4f0656de0f90acf6",
+     "pt_antes": "a31c5da815793116",
+     "pt_depois": "a31c5da815793116",
+     "links": 2
+    },
+    {
+     "o": 7248,
+     "r": "C",
+     "nota": "'17' é distância em milhas, não Josué 15:17",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'c. 17 miles': número de milhas"
+      }
+     ],
+     "fonte_sha": "fdcafe4c7bae90cb",
+     "pt_antes": "1496c48139cd731f",
+     "pt_depois": "1496c48139cd731f",
+     "links": 2
+    },
+    {
+     "o": 7249,
+     "r": "C",
+     "nota": "formas e versículos conferem; remissão de חָתוּם corrigida",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "BDB, חָתַם",
+       "tipo": "lexico",
+       "por": "מַעְיָן חָתוּם (Ct 4:12) é particípio de חתם 'selar', não חִתּוּל 'atadura'"
+      }
+     ],
+     "fonte_sha": "86dd52a0b983e678",
+     "pt_antes": "6d50efbed11e938d",
+     "pt_depois": "6d50efbed11e938d",
+     "links": 38
+    },
+    {
+     "o": 7254,
+     "r": "C",
+     "nota": "duas citações erradas corrigidas; 'foll.' ajustado",
+     "edicoes": [
+      {
+       "de": "(cf. também seguinte)",
+       "para": "(cf. também o seguinte)",
+       "por": "faltava o artigo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 91,
+       "alvo": "Isaiah 64:9",
+       "tipo": "rotulo",
+       "por": "עָרֵי קָדְשְׁךָ está em Is 64:9; Je 5:17 tem עָרֵי מִבְצָרֶיךָ"
+      },
+      {
+       "n": 109,
+       "alvo": "Numbers 13:19",
+       "tipo": "emenda",
+       "por": "13:19 fala das cidades, acampamentos ou fortalezas; 13:9 é lista de nomes"
+      }
+     ],
+     "fonte": [
+      "'Je 5:17' por Is 64:9",
+      "'Nu 13:9' por 13:19",
+      "'כֹּפֶר הַפְּרָוִי' em 1 S 6:18: erro tipográfico por הַפְּרָזִי"
+     ],
+     "fonte_sha": "fac2b9d59f899ea2",
+     "pt_antes": "5b33f9e0f6b32d0d",
+     "pt_depois": "bce3802600a360bf",
+     "links": 112
+    },
+    {
+     "o": 7262,
+     "r": "C",
+     "nota": "'appos.' é aposição; ii. עִיר abre o verbete certo",
+     "edicoes": [
+      {
+       "de": "; ou ap. Kö",
+       "para": "; ou aposição, Kö",
+       "por": "'appos.' = aposição; 'ap.' lê-se 'apud'"
+      }
+     ],
+     "resumo": "עַ֫יִר s.m. asno macho, jovem e vigoroso; para montaria, transporte e lavoura; עַיִר פֶּרֶא, filhote de asno selvagem (Jb 11:12).",
+     "fonte_sha": "e353ff48d51de833",
+     "pt_antes": "ceec1e29083e3ec0",
+     "pt_depois": "b01c5a87ea832497",
+     "links": 11
+    },
+    {
+     "o": 7274,
+     "r": "C",
+     "nota": "Jz 1:31 herdara Isaías; Js 19:30 confere",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Judges 1:31",
+       "tipo": "contexto",
+       "por": "'Ju 1:31': o versículo de Juízes traz יֹשְׁבֵי עַכּוֹ"
+      }
+     ],
+     "fonte_sha": "a4b56732233eeb1b",
+     "pt_antes": "c6a872c352ccb140",
+     "pt_depois": "c6a872c352ccb140",
+     "links": 2
+    },
+    {
+     "o": 7276,
+     "r": "A",
+     "nota": "1 Cr 2:7 עָכָר e versículos de Js 7 conferem",
+     "fonte": [
+      "'from עָבוֹר' em Jos 7:26: erro tipográfico por עָכוֹר (UXLC: עֵמֶק עָכוֹר)"
+     ],
+     "fonte_sha": "50c43f1054758235",
+     "pt_antes": "4e6973e80bd3cb76",
+     "pt_depois": "4e6973e80bd3cb76",
+     "links": 9
+    },
+    {
+     "o": 7282,
+     "r": "C",
+     "nota": "inglês residual removido; Pv 11:29 e 15:27 conferem",
+     "edicoes": [
+      {
+       "de": "&lt; read",
+       "para": "&lt; leia-se",
+       "por": "inglês não traduzido"
+      },
+      {
+       "de": "subj. י׳",
+       "para": "suj. י׳",
+       "por": "abreviação inglesa"
+      }
+     ],
+     "fonte_sha": "87ad0eed970b3690",
+     "pt_antes": "2cbb3bc286df8738",
+     "pt_depois": "895c3e6c01b23ca3",
+     "links": 21
+    },
+    {
+     "o": 7293,
+     "r": "C",
+     "nota": "pessoa verbal, Hitpael e abreviações corrigidos; Ne 3:25 emendado",
+     "edicoes": [
+      {
+       "de": "e siríaco nas espécies derivadas",
+       "para": "e siríaco nos troncos derivados",
+       "por": "uniformidade: der. species"
+      },
+      {
+       "de": "<i>ascensão, escalar</i>",
+       "para": "<i>ascender, escalar</i>",
+       "por": "verbo, não substantivo; 'ascent' na fonte está por 'ascend'"
+      },
+      {
+       "de": "c. מֵעַל (v.)",
+       "para": "c. מֵעַל (v. esse verbete)",
+       "por": "q.v."
+      },
+      {
+       "de": "(P) +, subj.",
+       "para": "(P) +, suj.",
+       "por": "abreviação inglesa"
+      },
+      {
+       "de": "<i>tudo nela crescido com espinhos</i>",
+       "para": "<i>todo ele crescido de espinhos</i>",
+       "por": "כֻלּוֹ é masculino e refere-se ao campo; 'nela' não tem antecedente"
+      },
+      {
+       "de": "אֲרוּכָה (v.)",
+       "para": "אֲרוּכָה (v. esse verbete)",
+       "por": "q.v."
+      },
+      {
+       "de": "1 pl. הֶעֱלִיתִי",
+       "para": "1 sing. הֶעֱלִיתִי",
+       "por": "הֶעֱלִיתִי é primeira pessoa do singular"
+      },
+      {
+       "de": "הע׳ על מזבח 1 K ‹444›",
+       "para": "הע׳ על מזבח 1 Rs ‹444›",
+       "por": "abreviação inglesa do livro"
+      },
+      {
+       "de": "<i>ser tomado para cima</i> para dentro, <i>inserido</i>",
+       "para": "<i>ser levado para cima</i>, para dentro de, <i>inserido</i>",
+       "por": "português agramatical"
+      },
+      {
+       "de": "<i>não o deixe</i>",
+       "para": "<i>que ele não</i>",
+       "por": "'let him not' é jussivo negativo (אַל־), não 'não o deixe'"
+      },
+      {
+       "de": "leia-se אַל־",
+       "para": "leia-se ou אַל־",
+       "por": "'either read … or del.'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 154,
+       "alvo": "Nehemiah 3:35",
+       "tipo": "emenda",
+       "por": "a raposa que sobe (אִם־יַעֲלֶה שׁוּעָל) está em 3:35; 3:25 não tem o verbo"
+      }
+     ],
+     "resumo": "עָלָה v. subir, ascender, escalar; Nifal ser levado para cima, retirar-se, ser exaltado; Hifil fazer subir, trazer para cima, oferecer sacrifício.",
+     "fonte": [
+      "'Ne 3:25' (raposa) por 3:35",
+      "'ascent, climb' por 'ascend, climb'",
+      "'(הַ)שָּׁיִם' por (הַ)שָּׁמַיִם",
+      "Hiph. 1 b: 'c. כן' por 'c. מן'",
+      "'הע׳מַם' e 'למם' (1 K 5:27; 9:21) por מַס e לְמַס",
+      "'הַפַּחַת (תּוֹךְ)םִ' e 'םִ(ן הַ)בּוֹר' com ordem das letras invertida"
+     ],
+     "impresso": "Qal 1 b-c (הַפַּחַת (תּוֹךְ)םִ; (הַ)שָּׁיִם), Hiph. 1 b ('c. כן', םִ(ן הַ)בּוֹר) e Hiph. 6 (הע׳מַם; למם): formas hebraicas corrompidas",
+     "fonte_sha": "b343b9660c43e210",
+     "pt_antes": "6e5aa5855319a71d",
+     "pt_depois": "c1610424ed0e2636",
+     "links": 467
+    },
+    {
+     "o": 7296,
+     "r": "C",
+     "nota": "'1–4' são capítulos de 1 Samuel",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "I Samuel 1",
+       "tipo": "rotulo",
+       "por": "'28 times 1–4' indica os capítulos 1 a 4, não 1:1-4"
+      }
+     ],
+     "fonte_sha": "17d9741d6b09ba00",
+     "pt_antes": "24a6cd37a8c80b95",
+     "pt_depois": "24a6cd37a8c80b95",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

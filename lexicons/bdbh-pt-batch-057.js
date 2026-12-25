@@ -409,7 +409,7 @@ window.ScripturaBDBHpt.batch057={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5626,
@@ -1409,7 +1409,7 @@ window.ScripturaBDBHpt.batch057={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
       "translation_note": "\"i s.\" da fonte = 1 s.; os links ‹23› e ‹310› (rótulo \"3\") são na origem \"3 fpl.\", isto é, 3.ª pessoa feminina plural, e não citações; הֵן por חֵן e בתוב por כתוב conservados como na fonte; \"JE 6:16\" = Jr 6.16; \"discoverable to be found\" lido \"discoverable, to be found\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5688,

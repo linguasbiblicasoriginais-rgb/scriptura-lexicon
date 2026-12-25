@@ -1,0 +1,375 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L188",
+   "quando": "2026-12-25T11:20:22+00:00",
+   "resultado": {
+    "A": 7,
+    "C": 9,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 7313,
+     "r": "A",
+     "nota": "formas gregas de 𝔊, A e 𝔊L e Kt/Qr de 1 Cr 1:40 conferem",
+     "fonte_sha": "26c9bbf6b979b25b",
+     "pt_antes": "965a016be434a309",
+     "pt_depois": "965a016be434a309",
+     "links": 2
+    },
+    {
+     "o": 7319,
+     "r": "C",
+     "nota": "remissão passa ao artigo da preposição עַל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "עֲלֵי é a forma poética da preposição; o art. 7287 עַל é só remissão a עלה, e o verbete é o art. 7310"
+      }
+     ],
+     "fonte_sha": "53b497638dd0bb89",
+     "pt_antes": "6827f81dcd61da69",
+     "pt_depois": "6827f81dcd61da69",
+     "links": 1
+    },
+    {
+     "o": 7320,
+     "r": "C",
+     "nota": "עלוה aqui é o nome próprio de Edom, homônimo II",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עַלְוָה²",
+       "tipo": "lexico",
+       "por": "עַלְיָה é o Kt do nome próprio (1 Cr 1:51), tratado em II. עַלְוָה; I. עַלְוָה é a transposição de עַוְלָה em Os 10:9"
+      }
+     ],
+     "fonte_sha": "0f696f4fbb48c789",
+     "pt_antes": "a1149d0e1b6bf907",
+     "pt_depois": "a1149d0e1b6bf907",
+     "links": 2
+    },
+    {
+     "o": 7326,
+     "r": "C",
+     "nota": "texto confere; duas citações erradas na fonte: Sl 78:1 e Os 5:5",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Psalms 78:7",
+       "tipo": "emenda",
+       "por": "constr. מַעַלְלֵי אֵל está em Sl 78:7, citado de novo no sentido 2; 78:1 não traz o lema"
+      },
+      {
+       "n": 11,
+       "alvo": "Hosea 5:4",
+       "tipo": "emenda",
+       "por": "מַעַלְלֵיהֶם está em Os 5:4; 5:5 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "ψ 78:1 por 78:7",
+      "Ho 5:5 por 5:4"
+     ],
+     "fonte_sha": "16afd8bd7ac2102a",
+     "pt_antes": "6c6e81d39edbd72e",
+     "pt_depois": "6c6e81d39edbd72e",
+     "links": 32
+    },
+    {
+     "o": 7327,
+     "r": "A",
+     "nota": "Kt de Zc 1:4 e remissão ao sentido 1 do artigo anterior conferem",
+     "fonte_sha": "c8bf68e82db21d17",
+     "pt_antes": "e4c19122cd13cc5d",
+     "pt_depois": "e4c19122cd13cc5d",
+     "links": 1
+    },
+    {
+     "o": 7330,
+     "r": "C",
+     "nota": "nota editorial intrusa retirada; 2 Rs 8:2 remetido a 8:12",
+     "edicoes": [
+      {
+       "de": "por [leitura anômala: by for] ‹26›",
+       "para": "pelo inimigo ‹26›",
+       "por": "nota editorial intrusa; 'by for' é erro tipográfico de 'by foe', como mostram as passagens citadas"
+      }
+     ],
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "II Kings 8:12",
+       "tipo": "emenda",
+       "por": "עֹלְלֵיהֶם está em 2 Rs 8:12, citado de novo adiante; 8:2 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "'by for' por 'by foe'",
+      "2 K 8:2 por 8:12"
+     ],
+     "fonte_sha": "5e69fbac07f7f621",
+     "pt_antes": "8608c03f69695899",
+     "pt_depois": "d5d52d1b22f26ab0",
+     "links": 32
+    },
+    {
+     "o": 7339,
+     "r": "A",
+     "nota": "remissões a עַלְמָה e a II. עלם abrem os verbetes certos",
+     "fonte_sha": "a54232d03dddc37c",
+     "pt_antes": "0ea4d29a68c1ace7",
+     "pt_depois": "0ea4d29a68c1ace7",
+     "links": 2
+    },
+    {
+     "o": 7347,
+     "r": "C",
+     "nota": "384 citações e siglas conferidas; 'v' de versículo distinguido de 'veja'",
+     "edicoes": [
+      {
+       "de": "v. ‹63›",
+       "para": "v ‹63›",
+       "por": "'v' é versículo (Jr 20:11); 'v.' neste artigo significa 'veja'"
+      },
+      {
+       "de": "v. ‹139›",
+       "para": "v ‹139›",
+       "por": "'v' é versículo (1 Rs 2:33), não 'veja'"
+      },
+      {
+       "de": "v. ‹230›",
+       "para": "v ‹230›",
+       "por": "'v' é versículo (Sl 119:144), não 'veja'"
+      },
+      {
+       "de": "v. ‹244›",
+       "para": "v ‹244›",
+       "por": "'v' é versículo (Êx 12:14), não 'veja'"
+      },
+      {
+       "de": "v. ‹354›",
+       "para": "v ‹354›",
+       "por": "'v' é versículo (Dn 12:2), não 'veja'"
+      },
+      {
+       "de": "v. ‹355›",
+       "para": "v ‹355›",
+       "por": "'v' é versículo (Dn 12:3), não 'veja'"
+      }
+     ],
+     "fonte": [
+      "'מִן (םֵ)ע׳' com mem final, por מִן(מֵ)ע׳",
+      "Ex 29:28; 30:21 marcados (E), embora sejam textos de P"
+     ],
+     "fonte_sha": "bcae953c41b3e690",
+     "pt_antes": "fd7ba0329113e227",
+     "pt_depois": "9e4bacb92b853c07",
+     "links": 385
+    },
+    {
+     "o": 7349,
+     "r": "A",
+     "nota": "as duas remissões, עַלְמָה e II. עלם, abrem os verbetes certos",
+     "fonte_sha": "000b55c98dafdbae",
+     "pt_antes": "b504c9a6400a2c3e",
+     "pt_depois": "b504c9a6400a2c3e",
+     "links": 2
+    },
+    {
+     "o": 7350,
+     "r": "A",
+     "nota": "título repetido עַל־מוּת e לַבֵּן mantidos como na fonte; remissões certas",
+     "fonte_sha": "6f789ccb9db67ee6",
+     "pt_antes": "8bb1068d65351fa3",
+     "pt_depois": "8bb1068d65351fa3",
+     "links": 2
+    },
+    {
+     "o": 7353,
+     "r": "A",
+     "nota": "Ez 31:15 עֻלָּפָה por עֻלְפֶּה e '3 f. pl.' de Am 8:13 conferem",
+     "fonte_sha": "7e7765533d056b81",
+     "pt_antes": "a2d2718991671e1d",
+     "pt_depois": "a2d2718991671e1d",
+     "links": 7
+    },
+    {
+     "o": 7355,
+     "r": "A",
+     "nota": "formas do Qal e remissões a עָלַז e עָלַס conferem",
+     "fonte": [
+      "ψ 9:3: 'שׂמה' por שׂמח (o versículo traz אֶשְׂמְחָה)",
+      "CIS iv, No. 197, '1. 5. 7' provavelmente por 'l. 5. 7' (linhas)"
+     ],
+     "fonte_sha": "2fd7d6dba9109ab4",
+     "pt_antes": "834faa0649f4cbbd",
+     "pt_depois": "834faa0649f4cbbd",
+     "links": 10
+    },
+    {
+     "o": 7361,
+     "r": "C",
+     "nota": "295 links conferidos; duas citações do Hiphil emendadas; TM com artigo",
+     "edicoes": [
+      {
+       "de": "em vez de TM מַעֲמִיד",
+       "para": "em vez do TM מַעֲמִיד",
+       "por": "falta do artigo em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 224,
+       "alvo": "II Kings 8:11",
+       "tipo": "emenda",
+       "por": "וַיַּעֲמֵד está em 2 Rs 8:11, citado de novo no sentido 6a; 8:1 não traz o lema"
+      },
+      {
+       "n": 261,
+       "alvo": "Nehemiah 13:19",
+       "tipo": "emenda",
+       "por": "הֶעֱמַדְתִּי עַל־הַשְּׁעָרִים, 'designar sobre', está em Ne 13:19; 13:9 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "2 K 8:1 por 8:11",
+      "Ne 13:9 por 13:19",
+      "falta 'vb.' depois do lema"
+     ],
+     "fonte_sha": "d9eab6aa512c400e",
+     "pt_antes": "7e18973a14f9f7fb",
+     "pt_depois": "85effbe46c7eea92",
+     "links": 295
+    },
+    {
+     "o": 7364,
+     "r": "C",
+     "nota": "'sim.' é símile em Ct 5:15; Jó 9:5 remetido a 9:6",
+     "edicoes": [
+      {
+       "de": "(semelhantemente)",
+       "para": "(símile)",
+       "por": "sim. = simile: em Ct 5:15 as pernas são comparadas a colunas"
+      }
+     ],
+     "refs": [
+      {
+       "n": 65,
+       "alvo": "Job 9:6",
+       "tipo": "emenda",
+       "por": "as colunas da terra, עַמּוּדֶיהָ, estão em Jó 9:6; 9:5 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "Jb 9:5 por 9:6",
+      "'(P)' depois de 'pillars of cedar' (1 K 7:2) parece deslocado das citações de Êxodo"
+     ],
+     "fonte_sha": "1ca736e1c3a66a31",
+     "pt_antes": "f4197417344bc629",
+     "pt_depois": "15cbc1f134b8c65d",
+     "links": 68
+    },
+    {
+     "o": 7371,
+     "r": "C",
+     "nota": "Sab. desenvolvido; Ec 2:20 já remetido ao livro certo",
+     "edicoes": [
+      {
+       "de": "Sab. עמל",
+       "para": "sabeu עמל",
+       "por": "abreviação inglesa de Sabean, ambígua em português"
+      }
+     ],
+     "fonte_sha": "2fb56046fe275edf",
+     "pt_antes": "d54a6e4cec0d15da",
+     "pt_depois": "19c6ba2aaead7714",
+     "links": 17
+    },
+    {
+     "o": 7376,
+     "r": "P",
+     "nota": "número de ocorrências perdido antes de '1 S 14:28, 18'; citação corrompida",
+     "impresso": "Ler o trecho depois de '15:2 +': quantas vezes, em que capítulo de 1 S, e se segue 28:18.",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "I Samuel 28:18",
+       "tipo": "partida",
+       "por": "'14:28' e '18' são restos de 28:18, que traz עֲמָלֵק na derrota por Saul; 14:28 não traz o lema"
+      },
+      {
+       "n": 17,
+       "alvo": "I Samuel 28:18",
+       "tipo": "partida",
+       "por": "versículo de 28:18 separado do capítulo"
+      }
+     ],
+     "fonte": [
+      "'15:2 + times 1 S 14:28, 18': falta o número antes de 'times' e a citação está corrompida"
+     ],
+     "fonte_sha": "c0c4897da9f321cb",
+     "pt_antes": "161af0537d4eb306",
+     "pt_depois": "161af0537d4eb306",
+     "links": 28
+    },
+    {
+     "o": 7379,
+     "r": "C",
+     "nota": "ordem de 'um grupo combatente'; quatro citações emendadas",
+     "impresso": "Conferir as duas citações 'Ju 5:8' (sentidos 2b e 2d): devem ser 5:18.",
+     "edicoes": [
+      {
+       "de": "<i>um</i> (combatente) <i>grupo;</i>",
+       "para": "<i>um grupo</i> (combatente)<i>;</i>",
+       "por": "ordem inglesa das palavras, não natural em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 76,
+       "alvo": "Judges 5:18",
+       "tipo": "emenda",
+       "por": "5:8 não traz עַם; em 5:18 Zebulom é עַם חֵרֵף נַפְשׁוֹ, caso discutido como 'tribo', ao lado do v 14"
+      },
+      {
+       "n": 96,
+       "alvo": "Judges 5:18",
+       "tipo": "emenda",
+       "por": "5:8 não traz עַם; o grupo combatente é Zebulom, עַם, em 5:18"
+      },
+      {
+       "n": 159,
+       "alvo": "Psalms 22:28",
+       "tipo": "emenda",
+       "por": "כָּל־מִשְׁפְּחוֹת גּוֹיִם está em Sl 22:28; 22:23 não traz a expressão"
+      },
+      {
+       "n": 186,
+       "alvo": "Isaiah 34:5",
+       "tipo": "emenda",
+       "por": "עַם חֶרְמִי está em Is 34:5; 34:11 não traz a expressão"
+      }
+     ],
+     "fonte": [
+      "Ju 5:8 (duas vezes) por 5:18",
+      "ψ 22:23 por 22:28",
+      "Is 34:11 por 34:5",
+      "segunda forma abs. 'עַם' (Ju 9:36) por עָם",
+      "'דַבִּים' (Ez 32:3) por רַבִּים",
+      "'אֲשֵׁר' por אֲשֶׁר",
+      "'כְּנֵי עַמּוֹ' por בְּנֵי עַמּוֹ"
+     ],
+     "fonte_sha": "a5aef251e146c30f",
+     "pt_antes": "b97feaebfb2a2d25",
+     "pt_depois": "3abbaaa11c91ff8a",
+     "links": 190
+    }
+   ]
+  }
+ ]
+}

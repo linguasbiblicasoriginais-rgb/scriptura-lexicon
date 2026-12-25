@@ -1,0 +1,672 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L191",
+   "quando": "2026-12-25T11:20:23+00:00",
+   "resultado": {
+    "C": 25,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 7592,
+     "r": "C",
+     "nota": "remissão ia ao nome próprio II. עִקֵּשׁ; Pr 19:1 traz o adjetivo",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, עִקֵּשׁ",
+       "tipo": "lexico",
+       "por": "Pr 19:1 traz o adjetivo (I. עִקֵּשׁ), não o nome próprio do tecoíta"
+      }
+     ],
+     "fonte_sha": "38f4d2ea4fd733b1",
+     "pt_antes": "91515d5f2697cef3",
+     "pt_depois": "91515d5f2697cef3",
+     "links": 4
+    },
+    {
+     "o": 7598,
+     "r": "C",
+     "nota": "Ex 12:38 partida; demais versículos trazem הערב",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Exodus 12:38",
+       "tipo": "partida",
+       "por": "citação única Ex 12:38 (וְגַם־עֵרֶב רַב), prova do gênero, partida em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "Exodus 12:38",
+       "tipo": "partida",
+       "por": "citação única Ex 12:38 (וְגַם־עֵרֶב רַב), prova do gênero, partida em dois links"
+      }
+     ],
+     "fonte_sha": "c3011fd1fa4408fd",
+     "pt_antes": "542cfdb79bc52dd6",
+     "pt_depois": "542cfdb79bc52dd6",
+     "links": 11
+    },
+    {
+     "o": 7599,
+     "r": "C",
+     "nota": "«8 times 13» é o capítulo 13, não o versículo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Leviticus 13",
+       "tipo": "contexto",
+       "por": "«+ 8 times 13» = oito vezes no cap. 13 de Levítico; Lv 13:13 não traz עֵרֶב"
+      }
+     ],
+     "fonte_sha": "e06268dc452bfd03",
+     "pt_antes": "16b8d1d540fdde14",
+     "pt_depois": "16b8d1d540fdde14",
+     "links": 2
+    },
+    {
+     "o": 7600,
+     "r": "C",
+     "nota": "Ex 8:20 partida; praga e salmos conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Exodus 8:20",
+       "tipo": "partida",
+       "por": "citação única Ex 8:20 (עָרֹב כָּבֵד), prova do gênero, partida em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "Exodus 8:20",
+       "tipo": "partida",
+       "por": "citação única Ex 8:20 (עָרֹב כָּבֵד), prova do gênero, partida em dois links"
+      }
+     ],
+     "fonte_sha": "65094267dfbfee6d",
+     "pt_antes": "8b85d03ab5a2e42d",
+     "pt_depois": "8b85d03ab5a2e42d",
+     "links": 5
+    },
+    {
+     "o": 7601,
+     "r": "C",
+     "nota": "Is 38:14 partida; Hitpael e regências conferem",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "Isaiah 38:14",
+       "tipo": "partida",
+       "por": "citação única Is 38:14 (עָרְבֵנִי) partida em dois links"
+      },
+      {
+       "n": 15,
+       "alvo": "Isaiah 38:14",
+       "tipo": "partida",
+       "por": "citação única Is 38:14 (עָרְבֵנִי) partida em dois links"
+      }
+     ],
+     "fonte": [
+      "Pr 6:1: «תָּקַּע לַזָּר» por תָּקַעְתָּ לַזָּר",
+      "falta fechar o parêntese depois de תֹּקְעֵי־כָ֑ף"
+     ],
+     "fonte_sha": "b441b6435d63103b",
+     "pt_antes": "6ea1800f123aadb5",
+     "pt_depois": "6ea1800f123aadb5",
+     "links": 32
+    },
+    {
+     "o": 7604,
+     "r": "C",
+     "nota": "«V.» diante de ערב é o sinal de raiz √",
+     "edicoes": [
+      {
+       "de": "derivando de. V. ערב <i>entrar</i>, mas improvável.",
+       "para": "derivando de √ ערב <i>entrar</i>, mas improvável",
+       "por": "«from. V. ערב» = from √ ערב"
+      },
+      {
+       "de": "‹6› a.‹7›;",
+       "para": "‹6›a, ‹7›;",
+       "por": "Ez 27:27a e 34: a letra pertence ao versículo 27"
+      }
+     ],
+     "resumo": "I. [מַעֲרָב], s.m., geralmente coletivo: artigos de troca, mercadorias (só de Tiro, Ez 27)",
+     "fonte": [
+      "«deriveing from. V. ערב» por deriving from √ ערב",
+      "«27 a.34» por 27a, 34"
+     ],
+     "fonte_sha": "a96e236a74f04909",
+     "pt_antes": "82df1e02a83a13d0",
+     "pt_depois": "a5ba78fbe5103580",
+     "links": 10
+    },
+    {
+     "o": 7606,
+     "r": "C",
+     "nota": "Ml 3:4 não tem negação; demais regências conferem",
+     "impresso": "Qal, oferta em Ml 3:4: confirmar se o impresso traz «לֹא ע׳ לי׳» ou «וְע׳ לי׳» (o versículo é afirmativo).",
+     "resumo": "III. [עָרַב], vb. ser doce, agradável: do sono, da meditação, de ofertas e sacrifícios",
+     "fonte": [
+      "Ml 3:4: «לֹא ע׳ לי׳», mas o texto bíblico é וְעָרְבָה לַיהוָה, sem negação"
+     ],
+     "fonte_sha": "c77c8096dd695ca7",
+     "pt_antes": "a0379551267defb6",
+     "pt_depois": "a0379551267defb6",
+     "links": 8
+    },
+    {
+     "o": 7613,
+     "r": "C",
+     "nota": "57 links e lados do Jordão conferem; só o resumo truncado",
+     "resumo": "I. עֲרָבָה, s.f. planície desértica, estepe; em especial o vale do Jordão (Arabá) e as planícies de Moabe e de Jericó",
+     "fonte_sha": "d7f2a8797f91b4b0",
+     "pt_antes": "cd4ee086349c3bea",
+     "pt_depois": "cd4ee086349c3bea",
+     "links": 57
+    },
+    {
+     "o": 7616,
+     "r": "C",
+     "nota": "Sl 59:15, 2Rs 16:15 e remissão a בֹּקֶר corrigidos",
+     "impresso": "Início, estado absoluto: confirmar a citação «2 K 2:16» (provável 2 K 16:15).",
+     "edicoes": [
+      {
+       "de": "del. הַשְּׁלִישִׁית v. We",
+       "para": "suprimir הַשְּׁלִישִׁית, ver We",
+       "por": "del. = suprimir"
+      },
+      {
+       "de": "זְאֵבֵי ע׳ v. 1. ‹54›",
+       "para": "זְאֵבֵי ע׳ v. I. ‹54›",
+       "por": "numeral romano do homônimo I. זְאֵב"
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "II Kings 16:15",
+       "tipo": "emenda",
+       "por": "2Rs 2:16 não traz עֶרֶב; em 2 Reis a palavra só ocorre em 16:15 (מִנְחַת הָעֶרֶב)"
+      },
+      {
+       "n": 25,
+       "alvo": "Psalms 59:15",
+       "tipo": "emenda",
+       "por": "Sl 59:15 repete וְיָשׁוּבוּ לָעֶרֶב de 59:7; 59:1 é o título"
+      },
+      {
+       "n": 55,
+       "alvo": "BDB, בֹּקֶר",
+       "tipo": "lexico",
+       "por": "ב׳ abrevia בֹּקֶר, citado logo antes; o link abria a letra ב"
+      }
+     ],
+     "resumo": "עֶרֶב, s.m. pôr do sol, entardecer; «entre os dois entardeceres»; no uso poético tardio, noite",
+     "fonte": [
+      "‹2› «2 K 2:16» sem עֶרֶב; provável 16:15",
+      "‹25› «59:7, 1» por 59:7, 15",
+      "«v. 1. זְאֵב» por v. I. זְאֵב"
+     ],
+     "fonte_sha": "282446b0609dc53e",
+     "pt_antes": "5ddd6ee9269c7ae3",
+     "pt_depois": "bdf3059a8d54a48f",
+     "links": 57
+    },
+    {
+     "o": 7618,
+     "r": "C",
+     "nota": "1Cr 12 em van d. H.; mares e pontos cardeais conferem",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "I Chronicles 12:16",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght; no UXLC é o versículo 12:16 (לַמִּזְרָח וְלַמַּעֲרָב)"
+      }
+     ],
+     "resumo": "II. מַעֲרָב, s.m. oeste, lugar do pôr do sol (tardio); com ה locativo, para o oeste, a oeste de",
+     "fonte": [
+      "Dn 8:5: «מִן־הַמִּעֲרָב» por מִן־הַמַּעֲרָב"
+     ],
+     "fonte_sha": "59cbe52d29dec858",
+     "pt_antes": "bf8a9fbc83c99d0f",
+     "pt_depois": "bf8a9fbc83c99d0f",
+     "links": 17
+    },
+    {
+     "o": 7621,
+     "r": "C",
+     "nota": "Gn (4) é 4.ª edição de Delitzsch, não capítulo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "«De Gn (4), 568» = Delitzsch, Gênesis, 4.ª ed., p. 568"
+      }
+     ],
+     "resumo": "II. [עֲרָבָה], s.f. choupo (Populus euphratica); «ribeiro dos Choupos», uádi em Moabe (Is 15:7)",
+     "fonte": [
+      "«De Gn (4), 568» e «De Is (4) 44, 4»: 4 é o número da edição (De Gn⁴, De Is⁴)"
+     ],
+     "fonte_sha": "730bd4863aa63e05",
+     "pt_antes": "fd16981c97690faa",
+     "pt_depois": "fd16981c97690faa",
+     "links": 7
+    },
+    {
+     "o": 7624,
+     "r": "C",
+     "nota": "16 1/2 milhas é distância, não Js 12:16",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "«16 1/2 miles S. of Hebron» é distância, não versículo"
+      }
+     ],
+     "resumo": "I. עֲרָד, n.pr.loc., Arade, cidade cananeia no Neguebe; provavelmente Tel Arad, ao sul de Hebrom",
+     "fonte": [
+      "«16 1/2 miles» convertido em link para Js 12:16"
+     ],
+     "fonte_sha": "dc91aedf29f20315",
+     "pt_antes": "884619776e7c895e",
+     "pt_depois": "884619776e7c895e",
+     "links": 6
+    },
+    {
+     "o": 7628,
+     "r": "C",
+     "nota": "36 links e sentidos conferem; só o resumo truncado",
+     "resumo": "עֶרְוָה, s.f. nudez, partes pudendas; עֶרְוַת דָּבָר, indecência; figurado, partes indefesas de uma terra",
+     "fonte_sha": "6b502ba04bea1f63",
+     "pt_antes": "8ac73b97ef4d4681",
+     "pt_depois": "8ac73b97ef4d4681",
+     "links": 36
+    },
+    {
+     "o": 7634,
+     "r": "P",
+     "nota": "fonte acaba no Qal, sem o Hifil (cf. הֶעֱרִיךְ, 2Rs 23:35)",
+     "impresso": "Fim do artigo, depois de Jb 28:19: transcrever o parágrafo do Hiph. (הֶעֱרִיךְ, avaliar) que falta; ver também as seções de Ges em Je 50:14 («§ 481») e Jo 2:5.",
+     "edicoes": [
+      {
+       "de": "(sobre [עַל] sagrada שֻׁלְחָן;",
+       "para": "(sobre [עַל] a שֻׁלְחָן sagrada;",
+       "por": "ordem e artigo em português"
+      },
+      {
+       "de": "cf. Tophet ‹21›",
+       "para": "cf. Tofete ‹21›",
+       "por": "nome próprio na forma portuguesa"
+      },
+      {
+       "de": "(prob.; > de dispor um sacrifício)",
+       "para": "(prob.; preferível a: de dispor um sacrifício)",
+       "por": "> nas críticas = preferível a"
+      },
+      {
+       "de": "e (pass. de בְּרִית)",
+       "para": "e (pass., dito de בְּרִית)",
+       "por": "of = a respeito da aliança (עֲרוּכָה)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 44,
+       "alvo": "I Chronicles 12:37",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght; no UXLC é o versículo 12:37 (לַעֲרֹךְ מִלְחָמָה)"
+      },
+      {
+       "n": 48,
+       "alvo": "I Chronicles 12:34",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght; no UXLC é o versículo 12:34 (עֹרְכֵי מִלְחָמָה)"
+      },
+      {
+       "n": 49,
+       "alvo": "I Chronicles 12:36",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght; no UXLC é o versículo 12:36 (עֹרְכֵי מִלְחָמָה)"
+      },
+      {
+       "n": 74,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght; no UXLC é o versículo 12:9 (עֹרְכֵי צִנָּה וָרֹמַח)"
+      }
+     ],
+     "resumo": "עָרַךְ, vb. dispor ou pôr em ordem (lenha, mesa, palavras); formar em ordem de batalha; expor uma causa; comparar",
+     "fonte": [
+      "artigo truncado: falta o Hiph., atestado em 2 R 23:35 (הֶעֱרִיךְ)",
+      "«Ges § 481» provável § 48 i",
+      "«cstr. עֲרךְ» sem o ḥolem, por עֲרֹךְ",
+      "Jb 36:19: «שׁועך» sem vogais"
+     ],
+     "fonte_sha": "75d02b5290cae45e",
+     "pt_antes": "dc80b8e91493a22c",
+     "pt_depois": "7bd214533f2ff5eb",
+     "links": 89
+    },
+    {
+     "o": 7635,
+     "r": "C",
+     "nota": "Lv 27:25 partida; חִין remete a חנן; del. desenvolvido",
+     "edicoes": [
+      {
+       "de": "‹21› + 17 vezes 27 (",
+       "para": "‹21› + 17 vezes no cap. 27 (",
+       "por": "27 é o capítulo"
+      },
+      {
+       "de": "v ‹24› [del. הָ], cf. v ‹25› [del. id.]",
+       "para": "v ‹24› [suprimir הָ], cf. v ‹25› [suprimir idem]",
+       "por": "del. = suprimir"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Leviticus 27:25",
+       "tipo": "partida",
+       "por": "citação única Lv 27:25 (וְכָל־עֶרְכְּךָ יִהְיֶה), prova do gênero, partida em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "Leviticus 27:25",
+       "tipo": "partida",
+       "por": "citação única Lv 27:25 (וְכָל־עֶרְכְּךָ יִהְיֶה), prova do gênero, partida em dois links"
+      }
+     ],
+     "resumo": "עֵרֶךְ, s.m. ordem, fila (de pães), conjunto (de roupas); estimativa, avaliação, sobretudo a do sacerdote",
+     "fonte_sha": "3e5ad653196f1fde",
+     "pt_antes": "03ba91414b68bf9d",
+     "pt_depois": "f9db2cd8ae7101eb",
+     "links": 27
+    },
+    {
+     "o": 7638,
+     "r": "C",
+     "nota": "1Sm 17:28 é 17:48; final com asterisco suspeito",
+     "impresso": "Fim da acepção 2: ver o que acompanha «Ju 6:26» (o texto digital termina em citação solta e «*»).",
+     "edicoes": [
+      {
+       "de": "(v. om. B)",
+       "para": "(versículo omitido em B)",
+       "por": "v. = versículo; om. = omitido"
+      },
+      {
+       "de": "(> Kt מערות)",
+       "para": "(preferível ao Kt מערות)",
+       "por": "> nas críticas = preferível a"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "I Samuel 17:48",
+       "tipo": "emenda",
+       "por": "17:48 traz וַיָּרָץ הַמַּעֲרָכָה (corrida de Davi à linha); 17:28 não tem a palavra"
+      },
+      {
+       "n": 8,
+       "alvo": "I Chronicles 12:39",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght; no UXLC é o versículo 12:39 (עֹדְרֵי מַעֲרָכָה)"
+      }
+     ],
+     "resumo": "מַעֲרָכָה, s.f. fila, fileira, linha de batalha; plural, fileiras, exército; lâmpadas dispostas em fila (Êx 39:37)",
+     "fonte": [
+      "‹5› «v 28» por v 48",
+      "final «Ju 6:26.*» sem contexto, talvez truncado"
+     ],
+     "fonte_sha": "4fa6e55783b89331",
+     "pt_antes": "1d866d2352240753",
+     "pt_depois": "36869149778a2d83",
+     "links": 18
+    },
+    {
+     "o": 7641,
+     "r": "C",
+     "nota": "21 links e nome גִּבְעַת הָעֲרָלוֹת conferem; só o resumo truncado",
+     "resumo": "עָרְלָה, s.f. prepúcio; figurado, do fruto das árvores (Lv 19:23) e do coração (Dt 10:16; Jr 4:4)",
+     "fonte_sha": "61e299f41ce03c39",
+     "pt_antes": "6769950104959ba8",
+     "pt_depois": "6769950104959ba8",
+     "links": 21
+    },
+    {
+     "o": 7643,
+     "r": "C",
+     "nota": "«9 times 32» é o cap. 32 de Ezequiel",
+     "edicoes": [
+      {
+       "de": "(cf. [‹30›] supr.)",
+       "para": "(cf. [‹30›] acima)",
+       "por": "supr. = acima"
+      }
+     ],
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Ezekiel 32",
+       "tipo": "contexto",
+       "por": "«+ 9 times 32» = nove vezes no cap. 32 de Ezequiel, não o versículo 32"
+      }
+     ],
+     "resumo": "עָרֵל, adj. incircunciso: pessoas, filisteus e outras nações; figurado, de árvores, lábios, coração e ouvido",
+     "fonte_sha": "22620027f5a64485",
+     "pt_antes": "61f9fafc65b98569",
+     "pt_depois": "b53e97312332bdba",
+     "links": 37
+    },
+    {
+     "o": 7659,
+     "r": "C",
+     "nota": "Êx 32:8 é 32:9; expressões com הקשה conferem",
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "Exodus 32:9",
+       "tipo": "emenda",
+       "por": "32:9 traz עַם־קְשֵׁה־עֹרֶף הוּא; 32:8 não tem a palavra"
+      }
+     ],
+     "resumo": "עֹרֶף, s.m. nuca, pescoço; voltar as costas; «de cerviz dura», isto é, obstinado",
+     "fonte": [
+      "‹18› «Ex 32:8» por Ex 32:9",
+      "Is 48:4: «אָ֑תָּת» por אָתָּה"
+     ],
+     "fonte_sha": "3b5f3d3854392126",
+     "pt_antes": "e07f8016c612ab7a",
+     "pt_depois": "e07f8016c612ab7a",
+     "links": 37
+    },
+    {
+     "o": 7664,
+     "r": "C",
+     "nota": "v diante de בַּעַד é «ver»; afformativo ל corrigido",
+     "edicoes": [
+      {
+       "de": "+ ל como afixo;",
+       "para": "+ ל aformativo;",
+       "por": "afform. = aformativo"
+      },
+      {
+       "de": "‹9› v ‹10›;",
+       "para": "‹9›, ver ‹10›;",
+       "por": "remissão ao verbete בַּעַד, não versículo"
+      }
+     ],
+     "fonte_sha": "9f7a1a03bb26ce7b",
+     "pt_antes": "31005954082f952c",
+     "pt_depois": "0a2c710ca8dc5d22",
+     "links": 18
+    },
+    {
+     "o": 7666,
+     "r": "C",
+     "nota": "prop. lido como proposes; Jó 30:6 confere",
+     "edicoes": [
+      {
+       "de": "proposes Pt. pass.",
+       "para": "propriamente Pt. pass.",
+       "por": "prop. = propriamente (expansão errada da edição digital)"
+      }
+     ],
+     "resumo": "[עָרוּץ], adj. terrível (propriamente particípio passivo); Jó 30:6, na mais terrível das ravinas",
+     "fonte": [
+      "«proposes Pt. pass.» por prop. Pt. pass. (= propriamente)"
+     ],
+     "fonte_sha": "8f66fd91d92dfc68",
+     "pt_antes": "215da2fb053c9acf",
+     "pt_depois": "a9047095af95bcfb",
+     "links": 1
+    },
+    {
+     "o": 7667,
+     "r": "C",
+     "nota": "22 links e paralelos conferem; só o resumo truncado",
+     "resumo": "עָרִיץ, adj. que inspira temor, que causa terror; como subst., adversário temível, tirano, ímpio cruel",
+     "fonte": [
+      "Is 25:3: «גּוֹרִם עָרִיצִים» por גּוֹיִם עָרִיצִים"
+     ],
+     "fonte_sha": "e433970ace21806c",
+     "pt_antes": "6ce3847398001adb",
+     "pt_depois": "6ce3847398001adb",
+     "links": 22
+    },
+    {
+     "o": 7672,
+     "r": "C",
+     "nota": "1Sm 24 em Ginsburg; 1Rs 19:1 é 19:9",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Samuel 24:4",
+       "tipo": "versificacao",
+       "por": "numeração de Ginsburg; no UXLC é 24:4 (מְעָרָה duas vezes)"
+      },
+      {
+       "n": 7,
+       "alvo": "I Samuel 24:8",
+       "tipo": "versificacao",
+       "por": "numeração de Ginsburg; no UXLC é 24:8 (קָם מֵהַמְּעָרָה)"
+      },
+      {
+       "n": 8,
+       "alvo": "I Samuel 24:9",
+       "tipo": "versificacao",
+       "por": "numeração de Ginsburg; no UXLC é 24:9 (וַיֵּצֵא מֵהַמְּעָרָה)"
+      },
+      {
+       "n": 9,
+       "alvo": "I Samuel 24:11",
+       "tipo": "versificacao",
+       "por": "numeração de Ginsburg; no UXLC é 24:11 (בַּמְּעָרָה)"
+      },
+      {
+       "n": 14,
+       "alvo": "I Kings 19:9",
+       "tipo": "emenda",
+       "por": "19:9 traz וַיָּבֹא־שָׁם אֶל־הַמְּעָרָה; 19:1 não tem a palavra"
+      }
+     ],
+     "resumo": "מְעָרָה, s.f. caverna: refúgio, covil, lugar de sepultamento (Macpela); a caverna de Adulão",
+     "fonte": [
+      "‹14› «1 K 19:1» por 1 K 19:9"
+     ],
+     "fonte_sha": "d85baabf6b4cd3ed",
+     "pt_antes": "1f54951824e5e283",
+     "pt_depois": "1f54951824e5e283",
+     "links": 38
+    },
+    {
+     "o": 7677,
+     "r": "C",
+     "nota": "1Sm 30:28 partida; direção a partir de Berseba esclarecida",
+     "edicoes": [
+      {
+       "de": "עֲרוֹעֵר, , עַרְעֹר",
+       "para": "עֲרוֹעֵר, עַרְעֹר",
+       "por": "vírgula duplicada"
+      },
+      {
+       "de": "cerca de 9 milhas ao S. do E. de Berseba",
+       "para": "cerca de 9 milhas a leste, um pouco para o sul, de Berseba",
+       "por": "S. of E. = direção leste com desvio para o sul"
+      }
+     ],
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "I Samuel 30:28",
+       "tipo": "partida",
+       "por": "citação única 1 S 30:28 (בַּעֲרֹעֵר) partida em dois links"
+      },
+      {
+       "n": 18,
+       "alvo": "I Samuel 30:28",
+       "tipo": "partida",
+       "por": "citação única 1 S 30:28 (בַּעֲרֹעֵר) partida em dois links"
+      }
+     ],
+     "resumo": "II. עֲרֹעֵר, n.pr.loc., Aroer: 1. cidade à margem do Arnom; 2. perto de Rabá de Amom; 3. no sul de Judá",
+     "fonte": [
+      "vírgula duplicada no lema: «עֲרוֹעֵר, , עַרְעֹר»"
+     ],
+     "fonte_sha": "1ab7d414f89e110d",
+     "pt_antes": "a965e95b47851c3e",
+     "pt_depois": "a8597f8832140028",
+     "links": 19
+    },
+    {
+     "o": 7683,
+     "r": "C",
+     "nota": "inglês residual «is be dry» na glosa árabe",
+     "impresso": "Trecho assírio: ler o que segue «išbu, perhaps = H» e a glosa do árabe عَشِبَ («is be dry»).",
+     "edicoes": [
+      {
+       "de": "<i>is be dry</i>",
+       "para": "<i>estar seco</i>",
+       "por": "inglês não traduzido"
+      }
+     ],
+     "fonte": [
+      "«is be dry» por be dry",
+      "«perhaps = H» parece truncado"
+     ],
+     "fonte_sha": "8ce46dbcb94c2c2b",
+     "pt_antes": "f22546f35ab0b816",
+     "pt_depois": "02f7bf286f32d6e0",
+     "links": 0
+    },
+    {
+     "o": 7684,
+     "r": "C",
+     "nota": "Jr 12:14 é 12:4; relva e alimento humano conferem",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Jeremiah 12:4",
+       "tipo": "emenda",
+       "por": "12:4 traz וְעֵשֶׂב כָּל־הַשָּׂדֶה; 12:14 não tem a palavra"
+      }
+     ],
+     "resumo": "עֵשֶׂב, s.m. erva, vegetação herbácea; alimento para o gado e, à parte da relva, para o homem",
+     "fonte": [
+      "‹17› «Je 12:14» por Je 12:4"
+     ],
+     "fonte_sha": "7976df8e0b78952f",
+     "pt_antes": "b5d284dc3d63bdcd",
+     "pt_depois": "b5d284dc3d63bdcd",
+     "links": 38
+    }
+   ]
+  }
+ ]
+}

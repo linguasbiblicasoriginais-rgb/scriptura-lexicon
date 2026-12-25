@@ -1,0 +1,381 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L192",
+   "quando": "2026-12-25T11:20:24+00:00",
+   "resultado": {
+    "C": 13,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 7685,
+     "r": "C",
+     "nota": "seis links emendados; Nifal 1 c 'be done for'; citação perdida em II 3",
+     "edicoes": [
+      {
+       "de": "<i>ser feito por</i>, ל de pessoa ‹457›",
+       "para": "<i>ser feito em favor de</i>, ל de pessoa ‹457›",
+       "por": "'be done for' é beneficiário; 'por' na passiva sugere agente"
+      }
+     ],
+     "refs": [
+      {
+       "n": 40,
+       "alvo": "II Kings 14:3",
+       "tipo": "emenda",
+       "por": "14:3 traz ויעש הישר בעיני יהוה; 14:13 não tem o verbo"
+      },
+      {
+       "n": 63,
+       "alvo": "Deuteronomy 5:13",
+       "tipo": "emenda",
+       "por": "mandamento do sábado, ועשית כל מלאכתך, paralelo de Êx 20:9-10"
+      },
+      {
+       "n": 424,
+       "alvo": "Esther 5:6",
+       "tipo": "emenda",
+       "por": "Nifal ותעש está em 5:6, como em 7:2 e 9:12; 5:5 só tem Qal"
+      },
+      {
+       "n": 438,
+       "alvo": "Ecclesiastes 8:17",
+       "tipo": "contexto",
+       "por": "segue 8:9; 8:17 traz המעשה אשר נעשה"
+      },
+      {
+       "n": 439,
+       "alvo": "Ecclesiastes 8:14",
+       "tipo": "contexto",
+       "por": "8:14 traz יש הבל אשר נעשה"
+      },
+      {
+       "n": 440,
+       "alvo": "Ecclesiastes 8:16",
+       "tipo": "emenda",
+       "por": "הענין אשר נעשה está em 8:16; nem 8:15 nem 9:15 têm ענין"
+      }
+     ],
+     "fonte": [
+      "II 3: 'prepare to build (+ ל pers. and inf.)' sem citação",
+      "'בָּעֲבֹדָח' por בָּעֲבֹדָה",
+      "2 K 14:13 por 14:3; Dt 9:13 por 5:13; Est 5:5 por 5:6; Ec v 15 por v 16",
+      "'IS 44:17' por 'Is 44:17'"
+     ],
+     "impresso": "Qal II 3, fim: citação que falta depois de 'prepare to build (+ ל pers. and inf.)'",
+     "fonte_sha": "0c1861b9c4aca929",
+     "pt_antes": "2ca99db3e2a2417f",
+     "pt_depois": "26d8c8d37f118485",
+     "links": 489
+    },
+    {
+     "o": 7691,
+     "r": "C",
+     "nota": "trabalho forçado no Egito: Êx 5:4, não 5:5; demais acepções conferem",
+     "refs": [
+      {
+       "n": 51,
+       "alvo": "Exodus 5:4",
+       "tipo": "emenda",
+       "por": "ממעשיו está em 5:4, fala do rei do Egito; 5:5 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "Ex 5:5 por 5:4",
+      "'מ׳ וַיִת' por מ׳ זַיִת (Hb 3:17)"
+     ],
+     "fonte_sha": "bb5425c8089087f1",
+     "pt_antes": "05e0c14124b5de94",
+     "pt_depois": "05e0c14124b5de94",
+     "links": 165
+    },
+    {
+     "o": 7694,
+     "r": "C",
+     "nota": "Edom, casa e monte de Esaú conferem; só o resumo truncado",
+     "resumo": "עֵשָׂו: nome próprio masculino; Esaú, filho mais velho de Isaque, identificado com Edom; antepassado dos edomitas, no monte Seir",
+     "fonte_sha": "098bc21d4dc50596",
+     "pt_antes": "1a3044689ddb4e7f",
+     "pt_depois": "1a3044689ddb4e7f",
+     "links": 35
+    },
+    {
+     "o": 7698,
+     "r": "C",
+     "nota": "duas citações emendadas; 10,000 com separador brasileiro",
+     "edicoes": [
+      {
+       "de": "(incluindo ע׳ אֲלָפִים = 10,000 ‹24›",
+       "para": "(incluindo ע׳ אֲלָפִים = 10.000 ‹24›",
+       "por": "separador de milhar em português"
+      },
+      {
+       "de": "+ ע׳ אֲלָפִים = 10,000 ‹56›",
+       "para": "+ ע׳ אֲלָפִים = 10.000 ‹56›",
+       "por": "separador de milhar em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "Genesis 42:3",
+       "tipo": "emenda",
+       "por": "42:3 traz אחי יוסף עשרה, numeral depois do nome; 43:3 não tem o lema"
+      },
+      {
+       "n": 44,
+       "alvo": "Ezra 8:24",
+       "tipo": "emenda",
+       "por": "8:24 traz ועמהם מאחיהם עשרה, com 'homens' subentendido; 8:4 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "Gn 43:3 por 42:3",
+      "Ezr 8:4 por 8:24"
+     ],
+     "fonte_sha": "cd141d6b66eaca23",
+     "pt_antes": "4caf9cf8c13e6b45",
+     "pt_depois": "c826c6069cb3b74e",
+     "links": 66
+    },
+    {
+     "o": 7699,
+     "r": "C",
+     "nota": "três citações emendadas; Ne 5:14 confere apesar de 'Na' na fonte",
+     "refs": [
+      {
+       "n": 36,
+       "alvo": "Genesis 14:14",
+       "tipo": "emenda",
+       "por": "14:14 traz שמנה עשר; 14:4 só tem doze e treze"
+      },
+      {
+       "n": 48,
+       "alvo": "Numbers 29:20",
+       "tipo": "emenda",
+       "por": "29:20 traz פרים עשתי עשר, nome antes do numeral; 29:30 não tem numeral"
+      },
+      {
+       "n": 52,
+       "alvo": "Esther 8:12",
+       "tipo": "emenda",
+       "por": "8:12 repete a fórmula de 3:13, לחדש שנים עשר; é o único do capítulo"
+      }
+     ],
+     "fonte": [
+      "Gn 14:4 por 14:14 em 8 a",
+      "Nu 29:30 por 29:20",
+      "Est 8:5 por 8:12",
+      "'Na 5:14' por Ne 5:14"
+     ],
+     "resumo": "עָשָׂר, עֶשְׂרֵה: numeral; dez, somente depois das unidades, para formar os numerais de 11 a 19, cardinais e ordinais",
+     "fonte_sha": "826f8ef49e2a4c6d",
+     "pt_antes": "ef0bfbfaaa71b7cd",
+     "pt_depois": "ef0bfbfaaa71b7cd",
+     "links": 66
+    },
+    {
+     "o": 7702,
+     "r": "C",
+     "nota": "Nm 7:88 e Êx 12:18 emendados; '20 + 100' não é citação",
+     "refs": [
+      {
+       "n": 29,
+       "alvo": "Numbers 7:88",
+       "tipo": "emenda",
+       "por": "7:88 traz עשרים וארבעה פרים, 20 + unidade + plural; 7:8 não tem o lema"
+      },
+      {
+       "n": 33,
+       "alvo": "I Chronicles 12:29",
+       "tipo": "versificacao",
+       "por": "mesmo versículo na numeração de van der Hooght (28); UXLC 12:29 traz שרים עשרים ושנים"
+      },
+      {
+       "n": 40,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'20 + 100' é a ordem dos numerais (Nm 7:86, עשרים ומאה), não versículo"
+      },
+      {
+       "n": 50,
+       "alvo": "Exodus 12:18",
+       "tipo": "emenda",
+       "por": "12:18 traz יום האחד ועשרים, unidade + 20; 12:8 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "Nu 7:8 por 7:88",
+      "Ex 12:8 por 12:18"
+     ],
+     "fonte_sha": "bda66719f8001876",
+     "pt_antes": "16a33a238ddfe40c",
+     "pt_depois": "16a33a238ddfe40c",
+     "links": 52
+    },
+    {
+     "o": 7703,
+     "r": "C",
+     "nota": "1 Cr 12:13 corresponde a 12:14 no UXLC; resumo truncado refeito",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "I Chronicles 12:14",
+       "tipo": "versificacao",
+       "por": "ירמיהו העשירי está em 12:14 no UXLC"
+      }
+     ],
+     "resumo": "עֲשִׂירִי: adjetivo numeral ordinal; décimo (dia, mês, ano, geração); como substantivo, uma décima parte, o dízimo",
+     "fonte_sha": "5f3589c13448211b",
+     "pt_antes": "fec90e10ab57de09",
+     "pt_depois": "fec90e10ab57de09",
+     "links": 23
+    },
+    {
+     "o": 7712,
+     "r": "C",
+     "nota": "monte e tições conferem; v 15 é a numeração de Ginsburg; só o resumo",
+     "resumo": "עָשֵׁן: adjetivo; fumegante, dito de monte e, em figura, de tições que se extinguem",
+     "fonte_sha": "1368cd95418369e7",
+     "pt_antes": "c8bfb40d9369fbed",
+     "pt_depois": "c8bfb40d9369fbed",
+     "links": 3
+    },
+    {
+     "o": 7714,
+     "r": "A",
+     "nota": "Jó 40:23 com Du, Gunk e Bu e o Pual de Is 23:12 conferem",
+     "fonte_sha": "8e9c93f0a5e4701e",
+     "pt_antes": "2ea3a8d41aa9cff0",
+     "pt_depois": "2ea3a8d41aa9cff0",
+     "links": 48
+    },
+    {
+     "o": 7722,
+     "r": "C",
+     "nota": "gênero apoiado em 1 Sm 17:25; glosa nossa em colchetes; resumo refeito",
+     "edicoes": [
+      {
+       "de": "‘make money’ (ganhar dinheiro)",
+       "para": "‘make money’ [ganhar dinheiro]",
+       "por": "glosa acrescentada pela tradução vai entre colchetes"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Samuel 17:25",
+       "tipo": "emenda",
+       "por": "17:25 traz עשר גדול, que prova o masculino; 18:17 não tem o lema"
+      },
+      {
+       "n": 2,
+       "alvo": "I Samuel 17:25",
+       "tipo": "emenda",
+       "por": "17:25 traz עשר גדול; 18:25 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "'n.m. 18:17, 25' sem livro, provável corrupção de 1 S 17:25"
+     ],
+     "resumo": "עֹשֶׁר: substantivo masculino; riquezas, frequentemente ao lado de כָּבוֹד; com עָשָׂה, adquirir riquezas",
+     "impresso": "citação logo após 'n.m.': a fonte digital traz '18:17, 25', sem livro; provável 1 S 17:25",
+     "fonte_sha": "dbdd6d5978258a40",
+     "pt_antes": "2d9ed3f1218641e1",
+     "pt_depois": "f0772e632e8ab400",
+     "links": 10
+    },
+    {
+     "o": 7724,
+     "r": "C",
+     "nota": "etimologias de De e Jacob e os três versículos conferem; só o resumo",
+     "resumo": "עָשֵׁשׁ: verbo; Qal: definhar, consumir-se de tristeza, dito dos olhos e dos ossos",
+     "fonte_sha": "4dc2f0d0d529acf3",
+     "pt_antes": "f939878693b33827",
+     "pt_depois": "f939878693b33827",
+     "links": 4
+    },
+    {
+     "o": 7732,
+     "r": "C",
+     "nota": "Ez 40:49 emendado; 1 Cr 12:14 pela numeração do UXLC",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Ezekiel 40:49",
+       "tipo": "emenda",
+       "por": "40:49 traz עשתי עשרה אמה; 40:9 não tem o lema"
+      },
+      {
+       "n": 15,
+       "alvo": "I Chronicles 12:14",
+       "tipo": "versificacao",
+       "por": "מכבני עשתי עשר está em 12:14 no UXLC"
+      }
+     ],
+     "fonte": [
+      "Ez 40:9 por 40:49"
+     ],
+     "resumo": "עַשְׁתֵּי: numeral; um, somente com עָשָׂר ou עֶשְׂרֵה: onze, décimo primeiro",
+     "fonte_sha": "30443ffcbbcd83f2",
+     "pt_antes": "5a3e861de1d01909",
+     "pt_depois": "5a3e861de1d01909",
+     "links": 18
+    },
+    {
+     "o": 7733,
+     "r": "C",
+     "nota": "sinal < escapado, vírgula entre aramaico antigo e palmireno, resumo refeito",
+     "edicoes": [
+      {
+       "de": "&lt; <b>ʿAštart, ʿAštéreth</b>",
+       "para": "< <b>ʿAštart, ʿAštéreth</b>",
+       "por": "entidade HTML visível no lugar do sinal <"
+      },
+      {
+       "de": "aramaico antigo palmireno עתר",
+       "para": "aramaico antigo, palmireno עתר",
+       "por": "são duas indicações de língua, não uma só"
+      }
+     ],
+     "fonte": [
+      "'Phoenician diety' por deity",
+      "parêntese aberto em '(cf. Assyrian ilâni u ištarat' não fecha"
+     ],
+     "resumo": "עַשְׁתֹּרֶת: nome próprio de deusa; Astarote (Astarte), divindade fenícia; no plural, deusas locais cananeias",
+     "fonte_sha": "58e8dd25393979b7",
+     "pt_antes": "f2f0c517d9eb8034",
+     "pt_depois": "5c6c16d542398d7d",
+     "links": 15
+    },
+    {
+     "o": 7739,
+     "r": "C",
+     "nota": "'der. spec. and deriv.' estava em latim; Piel e Hitpael conferem",
+     "edicoes": [
+      {
+       "de": "𝔗 em der. spec. e derivados",
+       "para": "𝔗 nos troncos derivados e em palavras derivadas",
+       "por": "der. spec. = troncos derivados (uniformidade)"
+      }
+     ],
+     "fonte_sha": "6f9efe945c2aeb3e",
+     "pt_antes": "2ce1b0c807665d49",
+     "pt_depois": "fd5dadd772a682c4",
+     "links": 2
+    },
+    {
+     "o": 7741,
+     "r": "A",
+     "nota": "etimologias de Thes e Hom e usos figurados de príncipes conferem",
+     "fonte_sha": "1970ba7d41f9f5a0",
+     "pt_antes": "5d3dc545ea81e3cd",
+     "pt_depois": "5d3dc545ea81e3cd",
+     "links": 21
+    }
+   ]
+  }
+ ]
+}
