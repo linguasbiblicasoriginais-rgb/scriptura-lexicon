@@ -37,7 +37,7 @@ window.ScripturaBDBHpt.batch075={
       "translator": "T010",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Fim do artigo עָמֹק: tudo o que segue a 'prob. Assyrian [emêḳu' (sentido assírio, troncos, formas, acepções e citações).",
+      "printed_check_note": "Ler o verbete עָמֹק inteiro a partir de \"Assyrian [emêḳu\": falta todo o restante (Qal, Hiph. e citações).",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -56,7 +56,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07401-07420-rascunhos-PARCIAL.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7404,
@@ -362,7 +362,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7423,
@@ -414,7 +414,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7426,
@@ -432,7 +432,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7427,
@@ -467,7 +467,7 @@ window.ScripturaBDBHpt.batch075={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7428-7434.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Fim do artigo ענג, Hithp. 2: o que segue a 'all c. [שַׁדַּי' (regência, demais formas, acepções e citações).",
+      "printed_check_note": "Ler o fim do verbete עָנֹג, Hithp. 2, a partir de \"(all c.\" depois de Jó 22:26: preposição antes de [שַׁדַּי e o restante.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -568,7 +568,7 @@ window.ScripturaBDBHpt.batch075={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7428-7434.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Fim do artigo I. עָנָה, Hiph. (Ec 5:19): o que segue a 'occupies him (II. עָנָה) with the joy, etc.'.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7435,
@@ -602,7 +602,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7436-7438.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7437,
@@ -636,7 +636,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7436-7438.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7439,
@@ -654,7 +654,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7440,
@@ -688,7 +688,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL1.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7442,
@@ -726,7 +726,7 @@ window.ScripturaBDBHpt.batch075={
       "ordinal": 7444,
       "headword": "מַ֫עַן²",
       "ref": "BDB, מַ֫עַן²",
-      "html": "<big>[<span dir=\"rtl\">מַ֫עַן</span>]</big>  <strong>subst. propósito, intenção</strong>, somente com <span dir=\"rtl\">לְ</span>, em <span dir=\"rtl\">לְמַ֫עַן</span><sub>271</sub> <strong>prep.</strong> e <strong>conj. por amor de, por causa de, com a intenção</strong> ou <strong>a fim de que (</strong>abrev. de <span dir=\"rtl\">מַעֲנֶה</span>: cf. <a data-ref=\"BDB, מלך\" href=\"/BDB,_מלך\", dir=\"rtl\">מַ֫עַל</a>: Kö<sup>ii. 116</sup><strong>)</strong>;—com suf. <span dir=\"rtl\">לְמַעֲנִי</span>, <span dir=\"rtl\">לְמַעַנְךָ</span> e <span dir=\"rtl\">לְמַעַנְכֶם</span>;—<br><strong>1.</strong>  <strong> prep.</strong>:— <strong>a.</strong>  <a data-ref=\"Genesis 18:24\" href=\"/Genesis.18.24\">Gn 18:24</a> não pouparás … o lugar <span dir=\"rtl\">למען חמשׁים הצדיקים</span> <em>por amor dos</em> 50 justos? <a data-ref=\"Deuteronomy 30:6\" href=\"/Deuteronomy.30.6\">Dt 30:6</a> <span dir=\"rtl\">ל׳ חַיֶּיךָ</span> <em>por amor de tua vida</em>, <a data-ref=\"I Kings 8:41\" href=\"/I_Kings.8.41\">1 K 8:41</a> o estrangeiro que vem de longe <span dir=\"rtl\">ל׳ שְׁמֶ֑ךָ</span>, <a data-ref=\"Isaiah 43:14\" href=\"/Isaiah.43.14\">Is 43:14</a> <span dir=\"rtl\">לְמַעַנְכֶם שִׁלַּחְתִּי בָבֶ֫לָה</span>, <a data-ref=\"Isaiah 45:4\" href=\"/Isaiah.45.4\">45:4</a>; <a data-ref=\"Isaiah 62:1\" href=\"/Isaiah.62.1\">62:1</a> <span dir=\"rtl\">ל׳ ציון</span>, <a data-ref=\"Isaiah 63:17\" href=\"/Isaiah.63.17\">63:17</a> <span dir=\"rtl\">ל׳ עבדיך</span>, <a data-ref=\"Isaiah 65:8\" href=\"/Isaiah.65.8\">65:8</a>; <a data-ref=\"Ezekiel 36:22\" href=\"/Ezekiel.36.22\">Ez 36:22</a><sup>(×2)</sup> <a data-ref=\"Job 18:4\" href=\"/Job.18.4\">Jb 18:4</a> <a data-ref=\"Psalms 122:8\" href=\"/Psalms.122.8\">ψ 122:8</a>, <a data-ref=\"Psalms 122:9\" href=\"/Psalms.122.9\">9</a>; (<span dir=\"rtl\">עַבְדִּי ד׳</span>) <span dir=\"rtl\">לְמַעַן דָּוִד</span>, isto é, por amor à memória de Davi e às promessas que lhe foram feitas, †<a data-ref=\"I Kings 11:12\" href=\"/I_Kings.11.12\">1 K 11:12</a>, <a data-ref=\"I Kings 11:13\" href=\"/I_Kings.11.13\">13</a>, <a data-ref=\"I Kings 11:32\" href=\"/I_Kings.11.32\">32</a>, <a data-ref=\"I Kings 11:34\" href=\"/I_Kings.11.34\">34</a>; <a data-ref=\"I Kings 15:4\" href=\"/I_Kings.15.4\">15:4</a>; <a data-ref=\"II Kings 8:19\" href=\"/II_Kings.8.19\">2 K 8:19</a>; <a data-ref=\"II Kings 19:34\" href=\"/II_Kings.19.34\">19:34</a> (= <a data-ref=\"Isaiah 37:35\" href=\"/Isaiah.37.35\">Is 37:35</a>), <a data-ref=\"Isaiah 20:6\" href=\"/Isaiah.20.6\">20:6</a> (todos D<sup>2</sup>); <span dir=\"rtl\">לְמעֲנִי</span> (de <span dir=\"rtl\">י׳</span>) <em>por amor de mim mesmo</em>, isto é, para vindicar meu nome, †<a data-ref=\"II Kings 19:34\" href=\"/II_Kings.19.34\">2 K 19:34</a> (= <a data-ref=\"Isaiah 37:35\" href=\"/Isaiah.37.35\">Is 37:35</a>), <a data-ref=\"II Kings 20:6\" href=\"/II_Kings.20.6\">20:6</a>; <a data-ref=\"Isaiah 43:25\" href=\"/Isaiah.43.25\">Is 43:25</a>; <a data-ref=\"Isaiah 48:11\" href=\"/Isaiah.48.11\">48:11</a> <span dir=\"rtl\">לְמַעֲנִי אֶעֱשֶׂה לְמַעֲנִי</span>, assim <span dir=\"rtl\">לְמַעַנְךָ</span> <a data-ref=\"Daniel 9:19\" href=\"/Daniel.9.19\">Dn 9:19</a>, <span dir=\"rtl\">ל׳ אֲדֹנָי</span> v. <a data-ref=\"Daniel 9:17\" href=\"/Daniel.9.17\">17</a> (cf. <a data-ref=\"Isaiah 55:5\" href=\"/Isaiah.55.5\">Is 55:5</a>); diz-se que <span dir=\"rtl\">י׳</span> age (ou suplica-se que aja) (<span dir=\"rtl\">שִׁמְךָ</span>, <span dir=\"rtl\">שְׁמִי</span>) <span dir=\"rtl\">לְמַעַן שְׁמוֹ</span> isto é, para manter sua reputação ou caráter, †<a data-ref=\"Psalms 23:3\" href=\"/Psalms.23.3\">ψ 23:3</a>; <a data-ref=\"Psalms 25:11\" href=\"/Psalms.25.11\">25:11</a>; <a data-ref=\"Psalms 31:4\" href=\"/Psalms.31.4\">31:4</a>; <a data-ref=\"Psalms 79:9\" href=\"/Psalms.79.9\">79:9</a>; <a data-ref=\"Psalms 106:8\" href=\"/Psalms.106.8\">106:8</a>; <a data-ref=\"Psalms 109:21\" href=\"/Psalms.109.21\">109:21</a>; <a data-ref=\"Psalms 143:11\" href=\"/Psalms.143.11\">143:11</a>; <a data-ref=\"Jeremiah 14:7\" href=\"/Jeremiah.14.7\">Je 14:7</a>, <a data-ref=\"Jeremiah 14:21\" href=\"/Jeremiah.14.21\">21</a> <a data-ref=\"Ezekiel 20:9\" href=\"/Ezekiel.20.9\">Ez 20:9</a>, <a data-ref=\"Ezekiel 20:14\" href=\"/Ezekiel.20.14\">14</a>, <a data-ref=\"Ezekiel 20:22\" href=\"/Ezekiel.20.22\">22</a>, <a data-ref=\"Ezekiel 20:44\" href=\"/Ezekiel.20.44\">44</a>; <a data-ref=\"Isaiah 48:9\" href=\"/Isaiah.48.9\">Is 48:9</a>; semelh. <span dir=\"rtl\">ל׳ חַסְדְּךָ</span> (isto é, para mantê-la coerentemente) †<a data-ref=\"Psalms 6:5\" href=\"/Psalms.6.5\">ψ 6:5</a>; <a data-ref=\"Psalms 44:27\" href=\"/Psalms.44.27\">44:27</a>, <span dir=\"rtl\">ל׳ טוּבְךָ</span> †<a data-ref=\"Psalms 25:7\" href=\"/Psalms.25.7\">25:7</a>, <span dir=\"rtl\">ל׳ צִדְקוֹ</span> †<a data-ref=\"Isaiah 42:21\" href=\"/Isaiah.42.21\">Is 42:21</a>. <strong>b.</strong>  <em>Em vista de, por causa de</em> (mas sem expressar distintamente causalidade, como <span dir=\"rtl\">מִן</span> <strong>2 f,</strong> ou <span dir=\"rtl\">מִפְּנֵי</span>), <a data-ref=\"Deuteronomy 3:26\" href=\"/Deuteronomy.3.26\">Dt 3:26</a> <span dir=\"rtl\">ויתעבר י׳ בי לְמַעַנְכֶם</span> <em>por vossa causa</em>, <a data-ref=\"I Kings 11:39\" href=\"/I_Kings.11.39\">1 K 11:39</a> <span dir=\"rtl\">ל׳ זֹאתּ</span> <em>em vista disto</em>, <span dir=\"rtl\">ל׳ שׁוֹרֲרַי</span> <em>por causa de</em> meus inimigos vigilantes, †<a data-ref=\"Psalms 5:9\" href=\"/Psalms.5.9\">ψ 5:9</a>; <a data-ref=\"Psalms 27:11\" href=\"/Psalms.27.11\">27:11</a>, <span dir=\"rtl\">ל׳ צורריך</span> <a data-ref=\"Psalms 8:3\" href=\"/Psalms.8.3\">ψ 8:3</a>, semelh. <a data-ref=\"Psalms 69:19\" href=\"/Psalms.69.19\">69:19</a>; <a data-ref=\"Psalms 48:12\" href=\"/Psalms.48.12\">48:12</a> (<a data-ref=\"Psalms 97:8\" href=\"/Psalms.97.8\">97:8</a>) <span dir=\"rtl\">ישמח הר ציון</span> … <span dir=\"rtl\">ל׳ משׁפטיך</span> <em>em vista de</em> teus juízos. <strong>c.</strong>  Seguido de inf. <a data-ref=\"Genesis 18:19\" href=\"/Genesis.18.19\">Gn 18:19</a> <span dir=\"rtl\">לְמַעַן הָבִיא י׳</span> <em>com o propósito de</em> YHWH trazer = <em>com a intenção de que</em> YHWH <em>pudesse</em> trazer, <a data-ref=\"Genesis 37:22\" href=\"/Genesis.37.22\">37:22</a> <span dir=\"rtl\">ל׳ הַצִּיל</span> <em>a fim de</em> resgatar, <a data-ref=\"Genesis 50:20\" href=\"/Genesis.50.20\">50:20</a>; <a data-ref=\"Exodus 1:11\" href=\"/Exodus.1.11\">Ex 1:11</a>; <a data-ref=\"Exodus 9:16\" href=\"/Exodus.9.16\">9:16</a>; <a data-ref=\"Exodus 10:1\" href=\"/Exodus.10.1\">10:1</a>, etc., <a data-ref=\"Deuteronomy 2:30\" href=\"/Deuteronomy.2.30\">Dt 2:30</a>; <a data-ref=\"Deuteronomy 6:23\" href=\"/Deuteronomy.6.23\">6:23</a>, etc., <a data-ref=\"II Kings 10:19\" href=\"/II_Kings.10.19\">2 K 10:19</a>; <a data-ref=\"Jeremiah 7:10\" href=\"/Jeremiah.7.10\">Je 7:10</a>, <a data-ref=\"Jeremiah 7:18\" href=\"/Jeremiah.7.18\">18</a>; <a data-ref=\"Jeremiah 11:5\" href=\"/Jeremiah.11.5\">11:5</a>; <a data-ref=\"Jeremiah 50:34\" href=\"/Jeremiah.50.34\">50:34</a> (sobre <span dir=\"rtl\">הִרגיע</span>, v. <a data-ref=\"BDB, עַד⁴\" href=\"/BDB,_עַד⁴\", dir=\"rtl\">עַד</a> <strong>2 a</strong> <em>b</em>), <a data-ref=\"Ezekiel 14:5\" href=\"/Ezekiel.14.5\">Ez 14:5</a>; <a data-ref=\"Ezekiel 21:15\" href=\"/Ezekiel.21.15\">21:15</a>; <a data-ref=\"Ezekiel 22:6\" href=\"/Ezekiel.22.6\">22:6</a>, etc., <a data-ref=\"Ezekiel 36:5\" href=\"/Ezekiel.36.5\">36:5</a> (v. p. 176), + frequentemente (Kö<sup>iii. 595 f.</sup>). Uma vez, pleon., <span dir=\"rtl\">לְמַעַן לָמוּג לֵב</span> <a data-ref=\"Ezekiel 21:20\" href=\"/Ezekiel.21.20\">Ez 21:20</a> (cf. <a data-ref=\"BDB, לְ\" href=\"/BDB,_לְ\", dir=\"rtl\">בַּעֲבוּר לְ</a> <a data-ref=\"I Chronicles 19:3\" href=\"/I_Chronicles.19.3\">1 Ch 19:3</a>; mas leia-se prov. <span dir=\"rtl\">הִמּוֹג</span>).<br><strong>2.</strong>  <strong> Conj.</strong> (seguida de imperf.):— <strong>a.</strong>  <span dir=\"rtl\">לְמַעַן אֲשֶׁר</span> <a data-ref=\"Genesis 18:19\" href=\"/Genesis.18.19\">Gn 18:19</a> eu o conheci <span dir=\"rtl\">ל׳ אשׁר יְצַוֶּה</span> <em>a fim de que</em> ordenasse, etc., <a data-ref=\"Deuteronomy 27:3\" href=\"/Deuteronomy.27.3\">Dt 27:3</a>; <a data-ref=\"Joshua 3:4\" href=\"/Joshua.3.4\">Jos 3:4</a>; <a data-ref=\"II Samuel 13:5\" href=\"/II_Samuel.13.5\">2 S 13:5</a>; <a data-ref=\"Jeremiah 42:6\" href=\"/Jeremiah.42.6\">Je 42:6</a>; mais frequentemente <strong>b.</strong>  sem <span dir=\"rtl\">אשׁר</span>, como <a data-ref=\"Genesis 12:13\" href=\"/Genesis.12.13\">Gn 12:13</a> <span dir=\"rtl\">לְמַעַן יִיטַב לִי</span>, <a data-ref=\"Genesis 27:25\" href=\"/Genesis.27.25\">27:25</a>; <a data-ref=\"Exodus 4:5\" href=\"/Exodus.4.5\">Ex 4:5</a> <span dir=\"rtl\">ל׳ יאמינו</span>, <a data-ref=\"Exodus 8:6\" href=\"/Exodus.8.6\">8:6</a>, <a data-ref=\"Exodus 8:18\" href=\"/Exodus.8.18\">18</a>; <a data-ref=\"Exodus 9:29\" href=\"/Exodus.9.29\">9:29</a>; <a data-ref=\"Exodus 10:2\" href=\"/Exodus.10.2\">10:2</a>; <a data-ref=\"Isaiah 5:19\" href=\"/Isaiah.5.19\">Is 5:19</a>; <a data-ref=\"Isaiah 23:16\" href=\"/Isaiah.23.16\">23:16</a>; <a data-ref=\"Psalms 9:15\" href=\"/Psalms.9.15\">ψ 9:15</a>; <a data-ref=\"Psalms 30:13\" href=\"/Psalms.30.13\">30:13</a>; <a data-ref=\"Psalms 48:14\" href=\"/Psalms.48.14\">48:14</a> + frequentemente (Kö<sup>iii. 571</sup>). <strong>c.</strong>  Seguida de <span dir=\"rtl\">לֹא</span>: (<em>a</em>) <span dir=\"rtl\">ל׳ אשׁר לֹא</span> †<a data-ref=\"Numbers 17:5\" href=\"/Numbers.17.5\">Nu 17:5</a>; <a data-ref=\"Deuteronomy 20:18\" href=\"/Deuteronomy.20.18\">Dt 20:18</a>; <a data-ref=\"Ezekiel 31:14\" href=\"/Ezekiel.31.14\">Ez 31:14</a>; <a data-ref=\"Ezekiel 36:30\" href=\"/Ezekiel.36.30\">36:30</a>; <a data-ref=\"Ezekiel 46:18\" href=\"/Ezekiel.46.18\">46:18</a>; (<em>b</em>) <span dir=\"rtl\">ל׳ לֹא</span> †<a data-ref=\"Ezekiel 14:11\" href=\"/Ezekiel.14.11\">Ez 14:11</a>; <a data-ref=\"Ezekiel 19:9\" href=\"/Ezekiel.19.9\">19:9</a>; <a data-ref=\"Ezekiel 25:10\" href=\"/Ezekiel.25.10\">25:10</a>; <a data-ref=\"Ezekiel 26:20\" href=\"/Ezekiel.26.20\">26:20</a>; <a data-ref=\"Zechariah 12:7\" href=\"/Zechariah.12.7\">Zech 12:7</a> <a data-ref=\"Psalms 119:11\" href=\"/Psalms.119.11\">ψ 119:11</a>, <a data-ref=\"Psalms 119:80\" href=\"/Psalms.119.80\">80</a>; <a data-ref=\"Psalms 125:3\" href=\"/Psalms.125.3\">125:3</a> (Kö<sup>iii 574</sup>. Menos comum que <span dir=\"rtl\">לְבִלְתִּי</span> ou <span dir=\"rtl\">מִן</span> com inf., ou <span dir=\"rtl\">פֶּן־</span>).<br><em>Nota.</em><strong>1</strong> —<span dir=\"rtl\">לְמַעַן</span> significa sempre <em>a fim de que</em>, nunca meramente <em>de modo que</em> (ἐκβατικῶς); mas às vezes, em passagens retóricas, o resultado de uma linha de ação, embora realmente não intencional, é por ela representado ironicamente como se fosse intencional: <a data-ref=\"Deuteronomy 29:18\" href=\"/Deuteronomy.29.18\">Dt 29:18</a> (v. Dr) <span dir=\"rtl\">וְהִתְבָּרֵךְ בִּלְבָבוֹ</span> … <span dir=\"rtl\">ל׳ סְפוֹת וגו׳</span> e ele se felicite … <em>a fim de</em> varrer o umedecido com o seco (isto é, destruir tudo juntamente), <a data-ref=\"Isaiah 30:1\" href=\"/Isaiah.30.1\">Is 30:1</a>; <a data-ref=\"Isaiah 44:9\" href=\"/Isaiah.44.9\">44:9</a> <span dir=\"rtl\">בל יראו ובל ידעו ל׳ יֵבוֹשׁוּ</span> <em>a fim de que sejam</em> envergonhados, <a data-ref=\"Jeremiah 7:18\" href=\"/Jeremiah.7.18\">Je 7:18</a> <span dir=\"rtl\">ל׳ הַכְעִיסֵנִי</span>, v. <a data-ref=\"Jeremiah 7:19\" href=\"/Jeremiah.7.19\">19</a> <span dir=\"rtl\">ל׳ בֹּשֶׁת פְּנֵיהֶם</span>, <a data-ref=\"Jeremiah 27:10\" href=\"/Jeremiah.27.10\">27:10</a>, <a data-ref=\"Jeremiah 27:15\" href=\"/Jeremiah.27.15\">15</a>; <a data-ref=\"Jeremiah 32:19\" href=\"/Jeremiah.32.19\">32:19</a>; <a data-ref=\"Hosea 8:4\" href=\"/Hosea.8.4\">Ho 8:4</a> sua prata, etc., fizeram em ídolos <span dir=\"rtl\">ל׳ יִכָּרֵת</span> <em>a fim de que</em> seja eliminada (naturalmente, não o propósito <em>real</em> da idolatria), <a data-ref=\"Amos 2:7\" href=\"/Amos.2.7\">Am 2:7</a>; <a data-ref=\"Micah 6:16\" href=\"/Micah.6.16\">Mi 6:16</a>; cf. <a data-ref=\"Psalms 51:6\" href=\"/Psalms.51.6\">ψ 51:6</a> (v. comentários) <em>a fim de que</em> sejas justo quando julgas (<em>a saber</em>, manifestando tua justiça no julgamento de meu pecado). cf. <span dir=\"rtl\">لِ</span> Alcorão 28:7 (Fl<sup>Kl.Schr. i. 397 f.</sup>).<br><em>Nota.</em><strong>2</strong> —Em <a data-ref=\"Joshua 4:24\" href=\"/Joshua.4.24\">Jos 4:24</a> em lugar do anômalo <span dir=\"rtl\">ל׳ יְרָאתֶם</span>, leia-se inf. <span dir=\"rtl\">ל׳ יִרְאָתָם</span> <em>a fim de que eles</em> temam (Dr<sup>§ 41 Obs.</sup>): <a data-ref=\"Nehemiah 6:13\" href=\"/Nehemiah.6.13\">Neh 6:13</a> <span dir=\"rtl\">לְמַעַן שָׂכוּר הוּא לְמַעַן אִירָא</span> (se a leitura for verdadeira) o primeiro <span dir=\"rtl\">ל׳</span> aponta para o que segue, <em>com esta intenção</em> foi contratado, <em>com a intenção de que</em> eu temesse.—Sobre <a data-ref=\"Proverbs 16:4\" href=\"/Proverbs.16.4\">Pr 16:4</a>, v. <a ,=\"\" data-ref=\"BDB, מַעֲנֶה\" dir=\"rtl\" href=\"/BDB,_מַעֲנֶה\">מַעֲנֶה</a>.",
+      "html": "<big>[<span dir=\"rtl\">מַ֫עַן</span>]</big>  <strong>subst. propósito, intenção</strong>, somente com <span dir=\"rtl\">לְ</span>, em <span dir=\"rtl\">לְמַ֫עַן</span><sub>271</sub> <strong>prep.</strong> e <strong>conj. por amor de, por causa de, com a intenção</strong> ou <strong>a fim de que (</strong>abrev. de <span dir=\"rtl\">מַעֲנֶה</span>: cf. <a data-ref=\"BDB, מלך\" href=\"/BDB,_מלך\", dir=\"rtl\">מַ֫עַל</a>: Kö<sup>ii. 116</sup><strong>)</strong>;—com suf. <span dir=\"rtl\">לְמַעֲנִי</span>, <span dir=\"rtl\">לְמַעַנְךָ</span> e <span dir=\"rtl\">לְמַעַנְכֶם</span>;—<br><strong>1.</strong>  <strong> prep.</strong>:— <strong>a.</strong>  <a data-ref=\"Genesis 18:24\" href=\"/Genesis.18.24\">Gn 18:24</a> não pouparás … o lugar <span dir=\"rtl\">למען חמשׁים הצדיקים</span> <em>por amor dos</em> 50 justos? <a data-ref=\"Deuteronomy 30:6\" href=\"/Deuteronomy.30.6\">Dt 30:6</a> <span dir=\"rtl\">ל׳ חַיֶּיךָ</span> <em>por amor de tua vida</em>, <a data-ref=\"I Kings 8:41\" href=\"/I_Kings.8.41\">1 K 8:41</a> o estrangeiro que vem de longe <span dir=\"rtl\">ל׳ שְׁמֶ֑ךָ</span>, <a data-ref=\"Isaiah 43:14\" href=\"/Isaiah.43.14\">Is 43:14</a> <span dir=\"rtl\">לְמַעַנְכֶם שִׁלַּחְתִּי בָבֶ֫לָה</span>, <a data-ref=\"Isaiah 45:4\" href=\"/Isaiah.45.4\">45:4</a>; <a data-ref=\"Isaiah 62:1\" href=\"/Isaiah.62.1\">62:1</a> <span dir=\"rtl\">ל׳ ציון</span>, <a data-ref=\"Isaiah 63:17\" href=\"/Isaiah.63.17\">63:17</a> <span dir=\"rtl\">ל׳ עבדיך</span>, <a data-ref=\"Isaiah 65:8\" href=\"/Isaiah.65.8\">65:8</a>; <a data-ref=\"Ezekiel 36:22\" href=\"/Ezekiel.36.22\">Ez 36:22</a><sup>(×2)</sup> <a data-ref=\"Job 18:4\" href=\"/Job.18.4\">Jb 18:4</a> <a data-ref=\"Psalms 122:8\" href=\"/Psalms.122.8\">ψ 122:8</a>, <a data-ref=\"Psalms 122:9\" href=\"/Psalms.122.9\">9</a>; (<span dir=\"rtl\">עַבְדִּי ד׳</span>) <span dir=\"rtl\">לְמַעַן דָּוִד</span>, isto é, por amor à memória de Davi e às promessas que lhe foram feitas, †<a data-ref=\"I Kings 11:12\" href=\"/I_Kings.11.12\">1 K 11:12</a>, <a data-ref=\"I Kings 11:13\" href=\"/I_Kings.11.13\">13</a>, <a data-ref=\"I Kings 11:32\" href=\"/I_Kings.11.32\">32</a>, <a data-ref=\"I Kings 11:34\" href=\"/I_Kings.11.34\">34</a>; <a data-ref=\"I Kings 15:4\" href=\"/I_Kings.15.4\">15:4</a>; <a data-ref=\"II Kings 8:19\" href=\"/II_Kings.8.19\">2 K 8:19</a>; <a data-ref=\"II Kings 19:34\" href=\"/II_Kings.19.34\">19:34</a> (= <a data-ref=\"Isaiah 37:35\" href=\"/Isaiah.37.35\">Is 37:35</a>), <a data-ref=\"Isaiah 20:6\" href=\"/Isaiah.20.6\">20:6</a> (todos D<sup>2</sup>); <span dir=\"rtl\">לְמעֲנִי</span> (de <span dir=\"rtl\">י׳</span>) <em>por amor de mim mesmo</em>, isto é, para vindicar meu nome, †<a data-ref=\"II Kings 19:34\" href=\"/II_Kings.19.34\">2 K 19:34</a> (= <a data-ref=\"Isaiah 37:35\" href=\"/Isaiah.37.35\">Is 37:35</a>), <a data-ref=\"II Kings 20:6\" href=\"/II_Kings.20.6\">20:6</a>; <a data-ref=\"Isaiah 43:25\" href=\"/Isaiah.43.25\">Is 43:25</a>; <a data-ref=\"Isaiah 48:11\" href=\"/Isaiah.48.11\">48:11</a> <span dir=\"rtl\">לְמַעֲנִי אֶעֱשֶׂה לְמַעֲנִי</span>, assim <span dir=\"rtl\">לְמַעַנְךָ</span> <a data-ref=\"Daniel 9:19\" href=\"/Daniel.9.19\">Dn 9:19</a>, <span dir=\"rtl\">ל׳ אֲדֹנָי</span> v. <a data-ref=\"Daniel 9:17\" href=\"/Daniel.9.17\">17</a> (cf. <a data-ref=\"Isaiah 55:5\" href=\"/Isaiah.55.5\">Is 55:5</a>); diz-se que <span dir=\"rtl\">י׳</span> age (ou suplica-se que aja) (<span dir=\"rtl\">שִׁמְךָ</span>, <span dir=\"rtl\">שְׁמִי</span>) <span dir=\"rtl\">לְמַעַן שְׁמוֹ</span> isto é, para manter sua reputação ou caráter, †<a data-ref=\"Psalms 23:3\" href=\"/Psalms.23.3\">ψ 23:3</a>; <a data-ref=\"Psalms 25:11\" href=\"/Psalms.25.11\">25:11</a>; <a data-ref=\"Psalms 31:4\" href=\"/Psalms.31.4\">31:4</a>; <a data-ref=\"Psalms 79:9\" href=\"/Psalms.79.9\">79:9</a>; <a data-ref=\"Psalms 106:8\" href=\"/Psalms.106.8\">106:8</a>; <a data-ref=\"Psalms 109:21\" href=\"/Psalms.109.21\">109:21</a>; <a data-ref=\"Psalms 143:11\" href=\"/Psalms.143.11\">143:11</a>; <a data-ref=\"Jeremiah 14:7\" href=\"/Jeremiah.14.7\">Je 14:7</a>, <a data-ref=\"Jeremiah 14:21\" href=\"/Jeremiah.14.21\">21</a> <a data-ref=\"Ezekiel 20:9\" href=\"/Ezekiel.20.9\">Ez 20:9</a>, <a data-ref=\"Ezekiel 20:14\" href=\"/Ezekiel.20.14\">14</a>, <a data-ref=\"Ezekiel 20:22\" href=\"/Ezekiel.20.22\">22</a>, <a data-ref=\"Ezekiel 20:44\" href=\"/Ezekiel.20.44\">44</a>; <a data-ref=\"Isaiah 48:9\" href=\"/Isaiah.48.9\">Is 48:9</a>; semelh. <span dir=\"rtl\">ל׳ חַסְדְּךָ</span> (isto é, para mantê-la coerentemente) †<a data-ref=\"Psalms 6:5\" href=\"/Psalms.6.5\">ψ 6:5</a>; <a data-ref=\"Psalms 44:27\" href=\"/Psalms.44.27\">44:27</a>, <span dir=\"rtl\">ל׳ טוּבְךָ</span> †<a data-ref=\"Psalms 25:7\" href=\"/Psalms.25.7\">25:7</a>, <span dir=\"rtl\">ל׳ צִדְקוֹ</span> †<a data-ref=\"Isaiah 42:21\" href=\"/Isaiah.42.21\">Is 42:21</a>. <strong>b.</strong>  <em>Em vista de, por causa de</em> (mas sem expressar distintamente causalidade, como <span dir=\"rtl\">מִן</span> <strong>2 f,</strong> ou <span dir=\"rtl\">מִפְּנֵי</span>), <a data-ref=\"Deuteronomy 3:26\" href=\"/Deuteronomy.3.26\">Dt 3:26</a> <span dir=\"rtl\">ויתעבר י׳ בי לְמַעַנְכֶם</span> <em>por vossa causa</em>, <a data-ref=\"I Kings 11:39\" href=\"/I_Kings.11.39\">1 K 11:39</a> <span dir=\"rtl\">ל׳ זֹאתּ</span> <em>em vista disto</em>, <span dir=\"rtl\">ל׳ שׁוֹרֲרַי</span> <em>por causa de</em> meus inimigos vigilantes, †<a data-ref=\"Psalms 5:9\" href=\"/Psalms.5.9\">ψ 5:9</a>; <a data-ref=\"Psalms 27:11\" href=\"/Psalms.27.11\">27:11</a>, <span dir=\"rtl\">ל׳ צורריך</span> <a data-ref=\"Psalms 8:3\" href=\"/Psalms.8.3\">ψ 8:3</a>, semelh. <a data-ref=\"Psalms 69:19\" href=\"/Psalms.69.19\">69:19</a>; <a data-ref=\"Psalms 48:12\" href=\"/Psalms.48.12\">48:12</a> (<a data-ref=\"Psalms 97:8\" href=\"/Psalms.97.8\">97:8</a>) <span dir=\"rtl\">ישמח הר ציון</span> … <span dir=\"rtl\">ל׳ משׁפטיך</span> <em>em vista de</em> teus juízos. <strong>c.</strong>  Seguido de inf. <a data-ref=\"Genesis 18:19\" href=\"/Genesis.18.19\">Gn 18:19</a> <span dir=\"rtl\">לְמַעַן הָבִיא י׳</span> <em>com o propósito de</em> YHWH trazer = <em>com a intenção de que</em> YHWH <em>pudesse</em> trazer, <a data-ref=\"Genesis 37:22\" href=\"/Genesis.37.22\">37:22</a> <span dir=\"rtl\">ל׳ הַצִּיל</span> <em>a fim de</em> resgatar, <a data-ref=\"Genesis 50:20\" href=\"/Genesis.50.20\">50:20</a>; <a data-ref=\"Exodus 1:11\" href=\"/Exodus.1.11\">Ex 1:11</a>; <a data-ref=\"Exodus 9:16\" href=\"/Exodus.9.16\">9:16</a>; <a data-ref=\"Exodus 10:1\" href=\"/Exodus.10.1\">10:1</a>, etc., <a data-ref=\"Deuteronomy 2:30\" href=\"/Deuteronomy.2.30\">Dt 2:30</a>; <a data-ref=\"Deuteronomy 6:23\" href=\"/Deuteronomy.6.23\">6:23</a>, etc., <a data-ref=\"II Kings 10:19\" href=\"/II_Kings.10.19\">2 K 10:19</a>; <a data-ref=\"Jeremiah 7:10\" href=\"/Jeremiah.7.10\">Je 7:10</a>, <a data-ref=\"Jeremiah 7:18\" href=\"/Jeremiah.7.18\">18</a>; <a data-ref=\"Jeremiah 11:5\" href=\"/Jeremiah.11.5\">11:5</a>; <a data-ref=\"Jeremiah 50:34\" href=\"/Jeremiah.50.34\">50:34</a> (sobre <span dir=\"rtl\">הִרגיע</span>, v. <a data-ref=\"BDB, עַד⁴\" href=\"/BDB,_עַד⁴\", dir=\"rtl\">עַד</a> <strong>2 a</strong> <em>b</em>), <a data-ref=\"Ezekiel 14:5\" href=\"/Ezekiel.14.5\">Ez 14:5</a>; <a data-ref=\"Ezekiel 21:15\" href=\"/Ezekiel.21.15\">21:15</a>; <a data-ref=\"Ezekiel 22:6\" href=\"/Ezekiel.22.6\">22:6</a>, etc., <a data-ref=\"Ezekiel 36:5\" href=\"/Ezekiel.36.5\">36:5</a> (v. p. 176), + frequentemente (Kö<sup>iii. 595 f.</sup>). Uma vez, pleon., <span dir=\"rtl\">לְמַעַן לָמוּג לֵב</span> <a data-ref=\"Ezekiel 21:20\" href=\"/Ezekiel.21.20\">Ez 21:20</a> (cf. <a data-ref=\"BDB, לְ\" href=\"/BDB,_לְ\", dir=\"rtl\">בַּעֲבוּר לְ</a> <a data-ref=\"I Chronicles 19:3\" href=\"/I_Chronicles.19.3\">1 Ch 19:3</a>; mas leia-se prov. <span dir=\"rtl\">הִמּוֹג</span>).<br><strong>2.</strong>  <strong> Conj.</strong> (seguida de imperf.):— <strong>a.</strong>  <span dir=\"rtl\">לְמַעַן אֲשֶׁר</span> <a data-ref=\"Genesis 18:19\" href=\"/Genesis.18.19\">Gn 18:19</a> eu o conheci <span dir=\"rtl\">ל׳ אשׁר יְצַוֶּה</span> <em>a fim de que</em> ordenasse, etc., <a data-ref=\"Deuteronomy 27:3\" href=\"/Deuteronomy.27.3\">Dt 27:3</a>; <a data-ref=\"Joshua 3:4\" href=\"/Joshua.3.4\">Jos 3:4</a>; <a data-ref=\"II Samuel 13:5\" href=\"/II_Samuel.13.5\">2 S 13:5</a>; <a data-ref=\"Jeremiah 42:6\" href=\"/Jeremiah.42.6\">Je 42:6</a>; mais frequentemente <strong>b.</strong>  sem <span dir=\"rtl\">אשׁר</span>, como <a data-ref=\"Genesis 12:13\" href=\"/Genesis.12.13\">Gn 12:13</a> <span dir=\"rtl\">לְמַעַן יִיטַב לִי</span>, <a data-ref=\"Genesis 27:25\" href=\"/Genesis.27.25\">27:25</a>; <a data-ref=\"Exodus 4:5\" href=\"/Exodus.4.5\">Ex 4:5</a> <span dir=\"rtl\">ל׳ יאמינו</span>, <a data-ref=\"Exodus 8:6\" href=\"/Exodus.8.6\">8:6</a>, <a data-ref=\"Exodus 8:18\" href=\"/Exodus.8.18\">18</a>; <a data-ref=\"Exodus 9:29\" href=\"/Exodus.9.29\">9:29</a>; <a data-ref=\"Exodus 10:2\" href=\"/Exodus.10.2\">10:2</a>; <a data-ref=\"Isaiah 5:19\" href=\"/Isaiah.5.19\">Is 5:19</a>; <a data-ref=\"Isaiah 23:16\" href=\"/Isaiah.23.16\">23:16</a>; <a data-ref=\"Psalms 9:15\" href=\"/Psalms.9.15\">ψ 9:15</a>; <a data-ref=\"Psalms 30:13\" href=\"/Psalms.30.13\">30:13</a>; <a data-ref=\"Psalms 48:14\" href=\"/Psalms.48.14\">48:14</a> + frequentemente (Kö<sup>iii. 571</sup>). <strong>c.</strong>  Seguida de <span dir=\"rtl\">לֹא</span>: (<em>a</em>) <span dir=\"rtl\">ל׳ אשׁר לֹא</span> †<a data-ref=\"Numbers 17:5\" href=\"/Numbers.17.5\">Nu 17:5</a>; <a data-ref=\"Deuteronomy 20:18\" href=\"/Deuteronomy.20.18\">Dt 20:18</a>; <a data-ref=\"Ezekiel 31:14\" href=\"/Ezekiel.31.14\">Ez 31:14</a>; <a data-ref=\"Ezekiel 36:30\" href=\"/Ezekiel.36.30\">36:30</a>; <a data-ref=\"Ezekiel 46:18\" href=\"/Ezekiel.46.18\">46:18</a>; (<em>b</em>) <span dir=\"rtl\">ל׳ לֹא</span> †<a data-ref=\"Ezekiel 14:11\" href=\"/Ezekiel.14.11\">Ez 14:11</a>; <a data-ref=\"Ezekiel 19:9\" href=\"/Ezekiel.19.9\">19:9</a>; <a data-ref=\"Ezekiel 25:10\" href=\"/Ezekiel.25.10\">25:10</a>; <a data-ref=\"Ezekiel 26:20\" href=\"/Ezekiel.26.20\">26:20</a>; <a data-ref=\"Zechariah 12:7\" href=\"/Zechariah.12.7\">Zech 12:7</a> <a data-ref=\"Psalms 119:11\" href=\"/Psalms.119.11\">ψ 119:11</a>, <a data-ref=\"Psalms 119:80\" href=\"/Psalms.119.80\">80</a>; <a data-ref=\"Psalms 125:3\" href=\"/Psalms.125.3\">125:3</a> (Kö<sup>iii 574</sup>. Menos comum que <span dir=\"rtl\">לְבִלְתִּי</span> ou <span dir=\"rtl\">מִן</span> com inf., ou <span dir=\"rtl\">פֶּן־</span>).<br><em>Nota.</em><strong>1</strong> —<span dir=\"rtl\">לְמַעַן</span> significa sempre <em>a fim de que</em>, nunca meramente <em>de modo que</em> (ἐκβατικῶς); mas às vezes, em passagens retóricas, o resultado de uma linha de ação, embora realmente não intencional, é por ela representado ironicamente como se fosse intencional: <a data-ref=\"Deuteronomy 29:18\" href=\"/Deuteronomy.29.18\">Dt 29:18</a> (v. Dr) <span dir=\"rtl\">וְהִתְבָּרֵךְ בִּלְבָבוֹ</span> … <span dir=\"rtl\">ל׳ סְפוֹת וגו׳</span> e ele se felicite … <em>a fim de</em> varrer o umedecido com o seco (isto é, destruir tudo juntamente), <a data-ref=\"Isaiah 30:1\" href=\"/Isaiah.30.1\">Is 30:1</a>; <a data-ref=\"Isaiah 44:9\" href=\"/Isaiah.44.9\">44:9</a> <span dir=\"rtl\">בל יראו ובל ידעו ל׳ יֵבוֹשׁוּ</span> <em>a fim de que sejam</em> envergonhados, <a data-ref=\"Jeremiah 7:18\" href=\"/Jeremiah.7.18\">Je 7:18</a> <span dir=\"rtl\">ל׳ הַכְעִיסֵנִי</span>, v. <a data-ref=\"Jeremiah 7:19\" href=\"/Jeremiah.7.19\">19</a> <span dir=\"rtl\">ל׳ בֹּשֶׁת פְּנֵיהֶם</span>, <a data-ref=\"Jeremiah 27:10\" href=\"/Jeremiah.27.10\">27:10</a>, <a data-ref=\"Jeremiah 27:15\" href=\"/Jeremiah.27.15\">15</a>; <a data-ref=\"Jeremiah 32:19\" href=\"/Jeremiah.32.19\">32:19</a>; <a data-ref=\"Hosea 8:4\" href=\"/Hosea.8.4\">Ho 8:4</a> de sua prata, etc., fizeram ídolos <span dir=\"rtl\">ל׳ יִכָּרֵת</span> <em>a fim de que</em> seja eliminada (naturalmente, não o propósito <em>real</em> da idolatria), <a data-ref=\"Amos 2:7\" href=\"/Amos.2.7\">Am 2:7</a>; <a data-ref=\"Micah 6:16\" href=\"/Micah.6.16\">Mi 6:16</a>; cf. <a data-ref=\"Psalms 51:6\" href=\"/Psalms.51.6\">ψ 51:6</a> (v. comentários) <em>a fim de que</em> sejas justo quando julgas (<em>a saber</em>, manifestando tua justiça no julgamento de meu pecado). cf. <span dir=\"rtl\">لِ</span> Alcorão 28:7 (Fl<sup>Kl.Schr. i. 397 f.</sup>).<br><em>Nota.</em><strong>2</strong> —Em <a data-ref=\"Joshua 4:24\" href=\"/Joshua.4.24\">Jos 4:24</a> em lugar do anômalo <span dir=\"rtl\">ל׳ יְרָאתֶם</span>, leia-se inf. <span dir=\"rtl\">ל׳ יִרְאָתָם</span> <em>a fim de que eles</em> temam (Dr<sup>§ 41 Obs.</sup>): <a data-ref=\"Nehemiah 6:13\" href=\"/Nehemiah.6.13\">Neh 6:13</a> <span dir=\"rtl\">לְמַעַן שָׂכוּר הוּא לְמַעַן אִירָא</span> (se a leitura for verdadeira) o primeiro <span dir=\"rtl\">ל׳</span> aponta para o que segue, <em>com esta intenção</em> foi contratado, <em>com a intenção de que</em> eu temesse.—Sobre <a data-ref=\"Proverbs 16:4\" href=\"/Proverbs.16.4\">Pr 16:4</a>, v. <a ,=\"\" data-ref=\"BDB, מַעֲנֶה\" dir=\"rtl\" href=\"/BDB,_מַעֲנֶה\">מַעֲנֶה</a>.",
       "source_blob_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -738,7 +738,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL3.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7445,
@@ -838,7 +838,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL2.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7451,
@@ -888,7 +888,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL3.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7454,
@@ -906,7 +906,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL2.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7455,
@@ -940,7 +940,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL2.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7457,
@@ -1006,7 +1006,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL2.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7461,
@@ -1041,8 +1041,8 @@ window.ScripturaBDBHpt.batch075={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Confirmar que o lema impresso é עֲנָיָה, e não עֲכָיָה.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "confirmar que o lema impresso é עֲנָיָה, com nun, e não עֲכָיָה",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7463,
@@ -1060,7 +1060,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7464,
@@ -1174,7 +1174,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7471,
@@ -1344,7 +1344,7 @@ window.ScripturaBDBHpt.batch075={
       "source_blob_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. עֲנָק s.[m.] pescoço, somente em epít. gent. בְּנֵי הָעֲנָק de pescoço comprido (altos) homens, antigo povo de gigantes nos arredores de Hebrom e na Filístia, Ενακ, Εναχ, Jos 15:14 (JE) = Ju",
+      "preview": "I. עֲנָק s.[m.] pescoço, só em epít. gent. בְּנֵי הָעֲנָק, homens de pescoço comprido (altos), antigo povo de gigantes em Hebrom e na Filístia; anaquins",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1352,7 +1352,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7482,
@@ -1402,7 +1402,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7485,
@@ -1468,7 +1468,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7489,
@@ -1486,7 +1486,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7490,
@@ -1552,7 +1552,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7494,
@@ -1570,7 +1570,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7495,
@@ -1604,7 +1604,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7497,
@@ -1638,7 +1638,7 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7499,

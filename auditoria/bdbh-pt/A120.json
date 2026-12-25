@@ -1,0 +1,383 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A120",
+   "quando": "2026-12-25T21:17:46+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 28,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 7444,
+     "r": "C",
+     "nota": "regência de 'made into idols' corrigida; Jr 32:29 e 2 Rs 20:6 conferem",
+     "edicoes": [
+      {
+       "de": "sua prata, etc., fizeram em ídolos",
+       "para": "de sua prata, etc., fizeram ídolos",
+       "por": "'have made into idols': regência inexistente em português"
+      }
+     ],
+     "fonte": [
+      "'destory' por 'destroy'",
+      "'32:19' por Jr 32:29"
+     ],
+     "fonte_sha": "ca82bddf48f8947e",
+     "pt_antes": "f1b5957bd5bd70b6",
+     "pt_depois": "77dcfd1c7f21c141",
+     "links": 123
+    },
+    {
+     "o": 7450,
+     "r": "A",
+     "nota": "Kt/Qr de Is 32:7, Sl 9 e Am 8:4 e distinção עָנָו/עָנִי conferem",
+     "fonte_sha": "e3fe9b7758236900",
+     "pt_antes": "c411b0633ad455b0",
+     "pt_depois": "c411b0633ad455b0",
+     "links": 38
+    },
+    {
+     "o": 7453,
+     "r": "A",
+     "nota": "Sl 9:13 (Kt), 19 (Qr) bem separado; Jó 24:9 confirmado",
+     "fonte": [
+      "'ענו ואביון Jb 24:14': o contexto e o UXLC pedem עני",
+      "'Jb 24:12' por 24:9"
+     ],
+     "fonte_sha": "5388c74839c6bc4a",
+     "pt_antes": "060f60230ab48af8",
+     "pt_depois": "060f60230ab48af8",
+     "links": 93
+    },
+    {
+     "o": 7454,
+     "r": "A",
+     "nota": "crítica > Qr עֵינִי, inserção em 1 Sm 9:16b e frustração conferem",
+     "fonte": [
+      "'להם עני Dt 16:3': o texto bíblico tem לחם עני",
+      "בְּעָנִיִי: UXLC de 1 Cr 22:14 tem בְעָנְיִי"
+     ],
+     "fonte_sha": "7a9549172d3ffd28",
+     "pt_antes": "daba6b963bf69821",
+     "pt_depois": "daba6b963bf69821",
+     "links": 44
+    },
+    {
+     "o": 7456,
+     "r": "A",
+     "nota": "ל de coisa ou pessoa louvada, poço em Nm 21:17 e siríaco conferem",
+     "fonte": [
+      "'3 ms. וְעָנוּ' é forma plural (Jr 51:14)",
+      "יַעֲגוּ por יענו (1 Sm 21:12)",
+      "עֲנוֹתגְּבוּרָה sem espaço"
+     ],
+     "fonte_sha": "6aff2ebb6fe08e92",
+     "pt_antes": "89716629683194a8",
+     "pt_depois": "89716629683194a8",
+     "links": 26
+    },
+    {
+     "o": 7460,
+     "r": "A",
+     "nota": "Gn 30:32 confirmado; bode, cabrito e sacrifícios a–f completos",
+     "fonte": [
+      "'Gn 30:22' por 30:32"
+     ],
+     "fonte_sha": "02e3fd6cd5999e05",
+     "pt_antes": "29a41fb723bf5f70",
+     "pt_depois": "29a41fb723bf5f70",
+     "links": 45
+    },
+    {
+     "o": 7462,
+     "r": "A",
+     "nota": "lema da fonte com כ; Ne 8:4 e 10:23 trazem עניה",
+     "fonte": [
+      "lema עֲכָיָה por עֲנָיָה: UXLC de Ne 8:4 e 10:23 e o grego Ανανια(ς)"
+     ],
+     "impresso": "confirmar que o lema impresso é עֲנָיָה, com nun, e não עֲכָיָה",
+     "fonte_sha": "affab10e7163392c",
+     "pt_antes": "e87d550fb147a9df",
+     "pt_depois": "e87d550fb147a9df",
+     "links": 2
+    },
+    {
+     "o": 7463,
+     "r": "A",
+     "nota": "remissão a עָנָו sob III. ענה confere",
+     "fonte_sha": "4279a5579dc0fc3c",
+     "pt_antes": "8e1d32e98a9b9b51",
+     "pt_depois": "8e1d32e98a9b9b51",
+     "links": 2
+    },
+    {
+     "o": 7470,
+     "r": "A",
+     "nota": "Dt 5:22 confirmado; supressão de ע׳ em Ez 8:11 com sujeitos certos",
+     "fonte": [
+      "cstr. עֲנַזִ por עֲנַן (Os 6:4, UXLC)"
+     ],
+     "fonte_sha": "994f5f1d51993e7b",
+     "pt_antes": "27d5478d67744ad4",
+     "pt_depois": "27d5478d67744ad4",
+     "links": 59
+    },
+    {
+     "o": 7481,
+     "r": "C",
+     "nota": "resumo com ordem quebrada; links de Dt 1:28 e 9:2 conferem",
+     "resumo": "I. עֲנָק s.[m.] pescoço, só em epít. gent. בְּנֵי הָעֲנָק, homens de pescoço comprido (altos), antigo povo de gigantes em Hebrom e na Filístia; anaquins",
+     "fonte_sha": "52b2ae1015267094",
+     "pt_antes": "a934e5e91e0a31d7",
+     "pt_depois": "a934e5e91e0a31d7",
+     "links": 24
+    },
+    {
+     "o": 7484,
+     "r": "A",
+     "nota": "aliado de Abrão e lugar em Manassés; formas gregas intactas",
+     "fonte_sha": "d55d1e6328225d74",
+     "pt_antes": "4c4e9bfe76a44e73",
+     "pt_depois": "4c4e9bfe76a44e73",
+     "links": 5
+    },
+    {
+     "o": 7488,
+     "r": "A",
+     "nota": "Sangar, deusa Anatu e parênteses de Jastrow conferem",
+     "fonte_sha": "a32bdd884ae80400",
+     "pt_antes": "dc1387372a303ece",
+     "pt_depois": "dc1387372a303ece",
+     "links": 4
+    },
+    {
+     "o": 7489,
+     "r": "A",
+     "nota": "localidade, distância NNE e dois homens (1 Cr 7:8; Ne 10:20) conferem",
+     "fonte_sha": "42e2e3862420fa8e",
+     "pt_antes": "eb876b544e111a1b",
+     "pt_depois": "eb876b544e111a1b",
+     "links": 16
+    },
+    {
+     "o": 7493,
+     "r": "A",
+     "nota": "'propriamente' suco espremido; cinco citações conferem",
+     "fonte": [
+      "'proposes' por prop. (propriamente)"
+     ],
+     "fonte_sha": "e93592362d57d37d",
+     "pt_antes": "528b18797da43087",
+     "pt_depois": "528b18797da43087",
+     "links": 6
+    },
+    {
+     "o": 7494,
+     "r": "A",
+     "nota": "Kt/Qr, targúmico e siríaco conferem; Sl 104:12",
+     "fonte_sha": "077827f8edeaf273",
+     "pt_antes": "65bd1eb2c37a5824",
+     "pt_depois": "65bd1eb2c37a5824",
+     "links": 1
+    },
+    {
+     "o": 7496,
+     "r": "A",
+     "nota": "acrópole de Jerusalém e Samaria; remissão à Mesa em חוֹמָה confere",
+     "fonte_sha": "7d77ebe2be0d5a8f",
+     "pt_antes": "2854c05eedeed403",
+     "pt_depois": "2854c05eedeed403",
+     "links": 11
+    },
+    {
+     "o": 7498,
+     "r": "A",
+     "nota": "crítica > Thes e sentido duvidoso de I. עפל conferem",
+     "fonte_sha": "7348e2f745a44a01",
+     "pt_antes": "47872fa134971c0c",
+     "pt_depois": "47872fa134971c0c",
+     "links": 1
+    },
+    {
+     "o": 7502,
+     "r": "A",
+     "nota": "acepções 1a–i e 2a–e completas; 2 Rs 23:4 para cinzas confere",
+     "fonte_sha": "2000ad694861b679",
+     "pt_antes": "24ffb67f98c7829d",
+     "pt_depois": "24ffb67f98c7829d",
+     "links": 118
+    },
+    {
+     "o": 7509,
+     "r": "A",
+     "nota": "Gn 23:16 traz עֶפְרֹן defectivo; pessoa, lugar e monte conferem",
+     "fonte": [
+      "'23:6' por Gn 23:16"
+     ],
+     "fonte_sha": "c1d2e171b5af36c1",
+     "pt_antes": "f581cca66b5bb3ff",
+     "pt_depois": "f581cca66b5bb3ff",
+     "links": 13
+    },
+    {
+     "o": 7511,
+     "r": "A",
+     "nota": "pedra de chumbo em Zc 5:8, fundente e leitura de Bu conferem",
+     "fonte": [
+      "'v 5' por Zc 5:8",
+      "'Hpt 1b. 83' parece ser 'ib. 83'"
+     ],
+     "fonte_sha": "e2c63fe20ffb4b9b",
+     "pt_antes": "904fc7de89d8a603",
+     "pt_depois": "904fc7de89d8a603",
+     "links": 11
+    },
+    {
+     "o": 7512,
+     "r": "A",
+     "nota": "remissão a I. עֵיפָה, que cita עֵפָתָה de Jó 10:22, confere",
+     "fonte_sha": "720d72a5b19c2f10",
+     "pt_antes": "85f0aba973c308d3",
+     "pt_depois": "85f0aba973c308d3",
+     "links": 2
+    },
+    {
+     "o": 7517,
+     "r": "P",
+     "nota": "só há o cabeçalho; falta todo o corpo do artigo",
+     "fonte": [
+      "texto termina em '[m.', sem glosa, formas nem citações"
+     ],
+     "impresso": "transcrever o artigo inteiro [עָצֵב, עַצָּב] depois de 'n.[m.'",
+     "fonte_sha": "f9a13386ad9671da",
+     "pt_antes": "7bd9cff862539fbc",
+     "pt_depois": "7bd9cff862539fbc",
+     "links": 0
+    },
+    {
+     "o": 7529,
+     "r": "A",
+     "nota": "Jr 17:8, Gn 2:17 e 2 Cr 16:6 confirmados; acepções 2a–f completas",
+     "fonte": [
+      "leitura de Co em Ez 21:15 'כָל־עֹוֹ' parece corrompida",
+      "parêntese de Ez 24:5 não fechado",
+      "'Je 17:18' por 17:8"
+     ],
+     "impresso": "conferir a leitura atribuída a Co em Ez 21:15, no fim do artigo (מֹאֲסֵי כָל־עֹוֹ)",
+     "fonte_sha": "9b7fb560fa6b595e",
+     "pt_antes": "271d83c72ab993b6",
+     "pt_depois": "271d83c72ab993b6",
+     "links": 171
+    },
+    {
+     "o": 7539,
+     "r": "A",
+     "nota": "cognatos fenícios, árabes e etiópico conferem; Êx 1:20 confirmado",
+     "fonte": [
+      "عَظُمٌ 'bones' com vogal duvidosa (esperado عَظْمٌ)"
+     ],
+     "fonte_sha": "890fc577ef5a3ff2",
+     "pt_antes": "6e1420eef24ba665",
+     "pt_depois": "6e1420eef24ba665",
+     "links": 27
+    },
+    {
+     "o": 7542,
+     "r": "A",
+     "nota": "Js 24:32 confirmado; emendas de Ez 24, Jó 7:15 e Salmos conferem",
+     "fonte": [
+      "'Jos 24:22' por 24:32"
+     ],
+     "fonte_sha": "a0973fe26faa97ed",
+     "pt_antes": "23b3fce616090384",
+     "pt_depois": "23b3fce616090384",
+     "links": 91
+    },
+    {
+     "o": 7544,
+     "r": "A",
+     "nota": "garras do leão, שָׁפָן e 'muitos' em Is 53:12 conferem",
+     "fonte": [
+      "'31' repetido antes de adj."
+     ],
+     "fonte_sha": "60f5de587bc5e388",
+     "pt_antes": "a2602e3a2e448db7",
+     "pt_depois": "a2602e3a2e448db7",
+     "links": 29
+    },
+    {
+     "o": 7551,
+     "r": "A",
+     "nota": "remissão a I. עָדִין, que cita 2 Sm 23:8, confere",
+     "fonte": [
+      "עצנר: o artigo I. עָדִין do próprio BDB cita העצנו"
+     ],
+     "impresso": "confirmar que o lema é (ה)עצנו, com vav final, e não עצנר",
+     "fonte_sha": "ba9c6508d916e118",
+     "pt_antes": "47ed7564d26a0468",
+     "pt_depois": "47ed7564d26a0468",
+     "links": 3
+    },
+    {
+     "o": 7559,
+     "r": "A",
+     "nota": "Sl 41:10, 56:7 e emenda de Gn 49:19 conferem",
+     "fonte": [
+      "parêntese de fechamento solto após Ct 1:8",
+      "עַקִבַי com vocalização anômala"
+     ],
+     "fonte_sha": "74aca809263df84e",
+     "pt_antes": "df231f110557ef29",
+     "pt_depois": "df231f110557ef29",
+     "links": 21
+    },
+    {
+     "o": 7565,
+     "r": "A",
+     "nota": "uso adverbial, conjunção com אֲשֶׁר/כִּי e Eclo 16:3 conferem",
+     "fonte_sha": "e05b819039c39d0d",
+     "pt_antes": "481051e4dafa7b60",
+     "pt_depois": "481051e4dafa7b60",
+     "links": 17
+    },
+    {
+     "o": 7566,
+     "r": "A",
+     "nota": "Ed 2:42 = Ne 7:45 e três grupos levíticos conferem",
+     "fonte_sha": "6c83fb8f8e4bfaf3",
+     "pt_antes": "8f82cbd0521f3618",
+     "pt_depois": "8f82cbd0521f3618",
+     "links": 8
+    },
+    {
+     "o": 7567,
+     "r": "P",
+     "nota": "Os 12:13 repetido para Israel do norte; o versículo trata do patriarca",
+     "fonte": [
+      "'Ho 12:13 (+ 10:11; 12:13 prob.)': citação duplicada; Os 12:3 é o outro versículo com Jacó como povo, mas não se prova qual das duas trocar"
+     ],
+     "impresso": "no item 2, 'specif. of N. Isr.', ler os versículos de Oseias 12 antes e dentro do parêntese (+ 10:11; ... prob., v. Now)",
+     "fonte_sha": "92d9954f2076efbf",
+     "pt_antes": "e4208a8bdf886aaf",
+     "pt_depois": "e4208a8bdf886aaf",
+     "links": 43
+    },
+    {
+     "o": 7587,
+     "r": "A",
+     "nota": "Jz 1:18 confirmado; Dl propõe עַקָּרוֹן, sentido certo",
+     "fonte": [
+      "'Ju 1:8' por 1:18"
+     ],
+     "fonte_sha": "abf9028fda4c961c",
+     "pt_antes": "b952c3d52b1c4a73",
+     "pt_depois": "b952c3d52b1c4a73",
+     "links": 12
+    }
+   ]
+  }
+ ]
+}

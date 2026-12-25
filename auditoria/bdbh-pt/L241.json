@@ -1,0 +1,912 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L241",
+   "quando": "2026-12-25T21:17:56+00:00",
+   "resultado": {
+    "A": 63,
+    "C": 13,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 10845,
+     "r": "A",
+     "nota": "cognatos árabe, siríaco e aramaico antigo; tîlu assírio conferem",
+     "fonte_sha": "a8853df2b4277069",
+     "pt_antes": "21443005ff22ded3",
+     "pt_depois": "21443005ff22ded3",
+     "links": 0
+    },
+    {
+     "o": 10846,
+     "r": "A",
+     "nota": "duas acepções; [masculino] e siglas JE/D conferem",
+     "fonte_sha": "50e6c83ef5f81e5c",
+     "pt_antes": "8db744c261b0c50c",
+     "pt_depois": "8db744c261b0c50c",
+     "links": 5
+    },
+    {
+     "o": 10847,
+     "r": "A",
+     "nota": "lugar na Babilônia, rio Quebar, Ez 3:15",
+     "fonte_sha": "97e744c0ad9bd43f",
+     "pt_antes": "f8918e0cd11e09c2",
+     "pt_depois": "f8918e0cd11e09c2",
+     "links": 1
+    },
+    {
+     "o": 10848,
+     "r": "A",
+     "nota": "Ne 7:61 já resolvido na tabela; variantes gregas intactas",
+     "fonte_sha": "c7de06605efc17a8",
+     "pt_antes": "69f9f801f6fe78dc",
+     "pt_depois": "69f9f801f6fe78dc",
+     "links": 2
+    },
+    {
+     "o": 10849,
+     "r": "A",
+     "nota": "Ne 7:61 já resolvido na tabela; Θελμελεθ[χ] intacto",
+     "fonte_sha": "1942d7e94b980fe3",
+     "pt_antes": "5c352c690c8113d5",
+     "pt_depois": "5c352c690c8113d5",
+     "links": 2
+    },
+    {
+     "o": 10850,
+     "r": "A",
+     "nota": "\"proposes\" já vertido por \"propriamente\"",
+     "fonte": [
+      "«proposes Qal Pt. pass.» por prop. (= propriamente)"
+     ],
+     "fonte_sha": "35dba84ad64ccc6a",
+     "pt_antes": "b0ca06c8a05e8663",
+     "pt_depois": "b0ca06c8a05e8663",
+     "links": 1
+    },
+    {
+     "o": 10851,
+     "r": "C",
+     "nota": "gênero de \"espádice\" corrigido",
+     "edicoes": [
+      {
+       "de": "bainha da espádice da tamareira",
+       "para": "bainha do espádice da tamareira",
+       "por": "\"espádice\" é substantivo masculino"
+      }
+     ],
+     "fonte_sha": "9af0a69347f1e3e7",
+     "pt_antes": "0df17c3231a36459",
+     "pt_depois": "b6f1b69d938d6a36",
+     "links": 1
+    },
+    {
+     "o": 10852,
+     "r": "C",
+     "nota": "três citações de Jeremias 16 passam a Juízes 16",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Judges 16:10",
+       "tipo": "emenda",
+       "por": "«Je» por Ju: הֵתַלְתָּ está em Jz 16, Dalila a Sansão"
+      },
+      {
+       "n": 4,
+       "alvo": "Judges 16:13",
+       "tipo": "contexto",
+       "por": "«Je» por Ju: הֵתַלְתָּ está em Jz 16, Dalila a Sansão"
+      },
+      {
+       "n": 5,
+       "alvo": "Judges 16:15",
+       "tipo": "contexto",
+       "por": "«Je» por Ju: הֵתַלְתָּ está em Jz 16, Dalila a Sansão"
+      }
+     ],
+     "fonte": [
+      "«Je 16:10, 13, 15» por Ju 16:10, 13, 15",
+      "«a heart (which is deceived»: parêntese não fechado",
+      "«[הָחַל]» por [הָתַל], como no primeiro link do artigo"
+     ],
+     "fonte_sha": "ffa582e099d38b65",
+     "pt_antes": "97ee408f11df60fa",
+     "pt_depois": "97ee408f11df60fa",
+     "links": 11
+    },
+    {
+     "o": 10853,
+     "r": "A",
+     "nota": "ث = ت com interrogação; palestinense moderno e etíope conferem",
+     "fonte_sha": "2eec8a124d2048b9",
+     "pt_antes": "0a04bbd71a2a647b",
+     "pt_depois": "0a04bbd71a2a647b",
+     "links": 0
+    },
+    {
+     "o": 10854,
+     "r": "C",
+     "nota": "Os 10:14 emendado para 10:4",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Hosea 10:4",
+       "tipo": "emenda",
+       "por": "עַל תַּלְמֵי שָׂדָי está em Os 10:4 e 12:12; 10:14 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "«Ho 10:14» por Ho 10:4"
+     ],
+     "fonte_sha": "8ed5ff8701e7b289",
+     "pt_antes": "77e0f6ac53a36910",
+     "pt_depois": "77e0f6ac53a36910",
+     "links": 7
+    },
+    {
+     "o": 10855,
+     "r": "A",
+     "nota": "Gesur, sogro de Davi, filho de Anaque; seis citações",
+     "fonte_sha": "a75690b7493aa392",
+     "pt_antes": "b1f8c36198ef7984",
+     "pt_depois": "b1f8c36198ef7984",
+     "links": 6
+    },
+    {
+     "o": 10856,
+     "r": "A",
+     "nota": "remissão ao verbo לָמַד",
+     "fonte_sha": "19e6ed222c5d7b9b",
+     "pt_antes": "6bea4728c0a36964",
+     "pt_depois": "6bea4728c0a36964",
+     "links": 1
+    },
+    {
+     "o": 10857,
+     "r": "A",
+     "nota": "remissão a II. לון, murmurar, homônimo certo",
+     "fonte_sha": "bc2effaf1c81a2aa",
+     "pt_antes": "61c5c6d7741ec93e",
+     "pt_depois": "61c5c6d7741ec93e",
+     "links": 1
+    },
+    {
+     "o": 10858,
+     "r": "A",
+     "nota": "\"talvez roer\" e assírio tultu conferem",
+     "fonte_sha": "3cccfde3cb3264e5",
+     "pt_antes": "1cee5b85ec1eb8f7",
+     "pt_depois": "1cee5b85ec1eb8f7",
+     "links": 1
+    },
+    {
+     "o": 10859,
+     "r": "A",
+     "nota": "verme no maná; escarlate ‖ שָׁנִים, oposto a צֶמֶר",
+     "fonte_sha": "37a00c49c3cc37d9",
+     "pt_antes": "0511de72f84e0893",
+     "pt_depois": "0511de72f84e0893",
+     "links": 4
+    },
+    {
+     "o": 10860,
+     "r": "A",
+     "nota": "1Cr 7:2 (×2) e siglas P conferem",
+     "fonte_sha": "dd93f82acd3aada8",
+     "pt_antes": "f5b7ab27cde49e6a",
+     "pt_depois": "f5b7ab27cde49e6a",
+     "links": 5
+    },
+    {
+     "o": 10861,
+     "r": "A",
+     "nota": "gentílico com artigo, coletivo, Nm 26:23",
+     "fonte_sha": "b7c1ec6b028c25b9",
+     "pt_antes": "fd5af6a90f531d57",
+     "pt_depois": "fd5af6a90f531d57",
+     "links": 1
+    },
+    {
+     "o": 10862,
+     "r": "A",
+     "nota": "Lv 14 e Is 66:24; 41:14 com livro certo; + 24 vezes em Êx",
+     "fonte_sha": "b2460debbfa68c8e",
+     "pt_antes": "c17106977d7d347e",
+     "pt_depois": "c17106977d7d347e",
+     "links": 23
+    },
+    {
+     "o": 10863,
+     "r": "A",
+     "nota": "Pual denominativo; Hifil pós-bíblico \"criar vermes\"",
+     "fonte_sha": "b3468a2b540ff517",
+     "pt_antes": "563dd926e4cf5d5c",
+     "pt_depois": "563dd926e4cf5d5c",
+     "links": 2
+    },
+    {
+     "o": 10864,
+     "r": "A",
+     "nota": "Sl 58:7 é a variante מַלְתְּעוֹת, legítima",
+     "fonte_sha": "6c066f7108f879f3",
+     "pt_antes": "cb8a06801eaf7289",
+     "pt_depois": "cb8a06801eaf7289",
+     "links": 4
+    },
+    {
+     "o": 10865,
+     "r": "A",
+     "nota": "√ תלף, exitialia, conjectura de Che שְׁלָטִים conferem",
+     "fonte": [
+      "«כְּמִגְדּל» sem o patah de כְּמִגְדַּל (Ct 4:4)"
+     ],
+     "fonte_sha": "b6a66273d94d0082",
+     "pt_antes": "01523b76cb8e241e",
+     "pt_depois": "01523b76cb8e241e",
+     "links": 1
+    },
+    {
+     "o": 10866,
+     "r": "A",
+     "nota": "remissão sem link, como na fonte",
+     "fonte_sha": "67ee3f2523527a80",
+     "pt_antes": "94f41a81eed2f695",
+     "pt_depois": "94f41a81eed2f695",
+     "links": 0
+    },
+    {
+     "o": 10867,
+     "r": "A",
+     "nota": "remissão a I. תלל confere",
+     "fonte_sha": "aaa8e2007865730f",
+     "pt_antes": "374a7532955949a1",
+     "pt_depois": "374a7532955949a1",
+     "links": 1
+    },
+    {
+     "o": 10868,
+     "r": "A",
+     "nota": "três formas remetidas a תמם",
+     "fonte_sha": "07c450427e284fa2",
+     "pt_antes": "f47dc35f013ce8bf",
+     "pt_depois": "f47dc35f013ce8bf",
+     "links": 1
+    },
+    {
+     "o": 10869,
+     "r": "A",
+     "nota": "remissão a תֵּימָא confere",
+     "fonte_sha": "16a01bb2cba42c08",
+     "pt_antes": "e9310290967fd822",
+     "pt_depois": "e9310290967fd822",
+     "links": 1
+    },
+    {
+     "o": 10870,
+     "r": "A",
+     "nota": "Hitpalpel de We e infinitivo de Gr conferem",
+     "fonte": [
+      "«יִתִמְהוּ» por יִתְמְהוּ (Jó 26:11)"
+     ],
+     "fonte_sha": "9ab79824c8871fea",
+     "pt_antes": "ceaefc0c055dd585",
+     "pt_depois": "ceaefc0c055dd585",
+     "links": 14
+    },
+    {
+     "o": 10871,
+     "r": "A",
+     "nota": "\"v 28\" é Dt 28:28; cavalos em Zc 12:4",
+     "fonte_sha": "df7eb29939f9ca86",
+     "pt_antes": "d52a7de345524d1b",
+     "pt_depois": "d52a7de345524d1b",
+     "links": 4
+    },
+    {
+     "o": 10872,
+     "r": "A",
+     "nota": "Dn 11:37 é contexto legítimo de Dr; Dûzu/Dumuzi intactos",
+     "fonte_sha": "658d6980b3f7d84d",
+     "pt_antes": "d47aaf0d36861a0a",
+     "pt_depois": "d47aaf0d36861a0a",
+     "links": 2
+    },
+    {
+     "o": 10873,
+     "r": "A",
+     "nota": "remissão a מין confere",
+     "fonte_sha": "54f73abaa9e52bf4",
+     "pt_antes": "5d6726efeabc807c",
+     "pt_depois": "5d6726efeabc807c",
+     "links": 1
+    },
+    {
+     "o": 10874,
+     "r": "A",
+     "nota": "remissão a מור confere",
+     "fonte_sha": "17b6dda0ad28c018",
+     "pt_antes": "88d6c0756584f1b1",
+     "pt_depois": "88d6c0756584f1b1",
+     "links": 1
+    },
+    {
+     "o": 10875,
+     "r": "A",
+     "nota": "remissão a מות confere",
+     "fonte_sha": "50a21447b2f0985b",
+     "pt_antes": "b4157de9a89c9b5b",
+     "pt_depois": "b4157de9a89c9b5b",
+     "links": 1
+    },
+    {
+     "o": 10876,
+     "r": "A",
+     "nota": "Ne 7:55 já na tabela; Θεμα, Ημαθ, Θεμαα",
+     "fonte_sha": "2d975c52aa77e322",
+     "pt_antes": "de65b0b4609fb795",
+     "pt_depois": "de65b0b4609fb795",
+     "links": 2
+    },
+    {
+     "o": 10877,
+     "r": "A",
+     "nota": "remissão a מוד; página mantida como na fonte",
+     "fonte": [
+      "«p. 55^{6}» por p. 556"
+     ],
+     "fonte_sha": "f26dc353ddb6aec2",
+     "pt_antes": "16c9efae43d62447",
+     "pt_depois": "16c9efae43d62447",
+     "links": 1
+    },
+    {
+     "o": 10878,
+     "r": "A",
+     "nota": "Êx 26:24; 36:29, remissão ao verbo תָּאַם",
+     "fonte_sha": "c9ccb918091e7f3c",
+     "pt_antes": "121dd6a18f68323f",
+     "pt_depois": "121dd6a18f68323f",
+     "links": 3
+    },
+    {
+     "o": 10879,
+     "r": "A",
+     "nota": "\"> Ol\" preferível a; versículo obscuro; três acepções e Nifal",
+     "fonte_sha": "e2d3f8dfdec5f9ec",
+     "pt_antes": "ba617145e35a81d0",
+     "pt_depois": "ba617145e35a81d0",
+     "links": 29
+    },
+    {
+     "o": 10880,
+     "r": "A",
+     "nota": "35 links; Is 30:33, Mq 2:8 e tronco vi. árabe conferem",
+     "fonte": [
+      "«proposes long time» por prop. (= propriamente)"
+     ],
+     "fonte_sha": "cdfd02093d841042",
+     "pt_antes": "c65b719bcaa4a1e2",
+     "pt_depois": "c65b719bcaa4a1e2",
+     "links": 35
+    },
+    {
+     "o": 10881,
+     "r": "C",
+     "nota": "Sl 18:26 herdara 2 Samuel; demais 91 links conferem",
+     "refs": [
+      {
+       "n": 92,
+       "alvo": "Psalms 18:26",
+       "tipo": "contexto",
+       "por": "ψ 18:26 traz עִם גְּבַר תָּמִים תִּתַּמָּם, paralelo de 2Sm 22:26; 2Sm 18:26 não"
+      }
+     ],
+     "fonte": [
+      "«הֵחַ֫מּוּ» por הֵתַמּוּ (2Sm 20:18)",
+      "«ψ18:26» com o ψ fora do link"
+     ],
+     "fonte_sha": "2bc758ab22850378",
+     "pt_antes": "e06fb92c16e70245",
+     "pt_depois": "e06fb92c16e70245",
+     "links": 92
+    },
+    {
+     "o": 10882,
+     "r": "P",
+     "nota": "\"2\" solto depois de Is 47:9: conferir se é resto de sigla ou número",
+     "fonte": [
+      "«Is 47:9 2 בְּעֶצֶם»: algarismo sem função",
+      "«תֹּם רָישֶׁר» por תֹּם־וָיֹשֶׁר (Sl 25:21)"
+     ],
+     "impresso": "Acepção 1: o que há entre Is 47:9 e בְּעֶצֶם תֻּמּוֹ (o \"2\" solto)",
+     "fonte_sha": "9ea5f655c2995f4f",
+     "pt_antes": "c4a0306b9be732b8",
+     "pt_depois": "c4a0306b9be732b8",
+     "links": 38
+    },
+    {
+     "o": 10883,
+     "r": "C",
+     "nota": "\"v 3\" é Jó 2:3, não 31:3",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Job 2:3",
+       "tipo": "contexto",
+       "por": "segue Jó 2:9; Jó 2:3 traz מַחֲזִיק בְּתֻמָּתוֹ, e 31:3 não"
+      }
+     ],
+     "fonte_sha": "7018bce483994f46",
+     "pt_antes": "daa0e80430183599",
+     "pt_depois": "daa0e80430183599",
+     "links": 5
+    },
+    {
+     "o": 10884,
+     "r": "C",
+     "nota": "remissão final passa ao verbo [תָּאַם]",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "BDB, תָּאַם",
+       "tipo": "lexico",
+       "por": "o verbo entre colchetes trata תַּמִּים de Êx 26:24; 36:29; תאם é só a raiz"
+      }
+     ],
+     "fonte_sha": "37ff0424d7369a3f",
+     "pt_antes": "87d7ae559b4721b9",
+     "pt_depois": "87d7ae559b4721b9",
+     "links": 21
+    },
+    {
+     "o": 10885,
+     "r": "C",
+     "nota": "2Sm 22:23 emendado para 22:33",
+     "refs": [
+      {
+       "n": 31,
+       "alvo": "II Samuel 22:33",
+       "tipo": "emenda",
+       "por": "וַיַּתֵּר תָּמִים דרכו está em 2Sm 22:33, paralelo de Sl 18:33"
+      }
+     ],
+     "fonte": [
+      "«2 S 22:23» por 2 S 22:33"
+     ],
+     "fonte_sha": "6134610ff85981c7",
+     "pt_antes": "26d0ec757ff262af",
+     "pt_depois": "26d0ec757ff262af",
+     "links": 50
+    },
+    {
+     "o": 10886,
+     "r": "A",
+     "nota": "Sl 38:4, 8; Jz 20:48 com variante מְתִם",
+     "fonte_sha": "dc037329a635cda1",
+     "pt_antes": "e344710d3f53d657",
+     "pt_depois": "e344710d3f53d657",
+     "links": 8
+    },
+    {
+     "o": 10887,
+     "r": "A",
+     "nota": "remissão a תֵּימָן sob ימן",
+     "fonte_sha": "13dbeb5be5fece7d",
+     "pt_antes": "7ec0507309d09032",
+     "pt_depois": "7ec0507309d09032",
+     "links": 2
+    },
+    {
+     "o": 10888,
+     "r": "A",
+     "nota": "quatro formas remetidas a מנה",
+     "fonte_sha": "60bc4336a48477e3",
+     "pt_antes": "b258d0f6c97b9f23",
+     "pt_depois": "b258d0f6c97b9f23",
+     "links": 1
+    },
+    {
+     "o": 10889,
+     "r": "A",
+     "nota": "remissão a מָנַע confere",
+     "fonte_sha": "1fb04a3a68fa0b0d",
+     "pt_antes": "619fc622f93c6195",
+     "pt_depois": "619fc622f93c6195",
+     "links": 1
+    },
+    {
+     "o": 10890,
+     "r": "A",
+     "nota": "remissão a מסס confere",
+     "fonte_sha": "46b395601689e8f7",
+     "pt_antes": "ec21bcd961cbfa53",
+     "pt_depois": "ec21bcd961cbfa53",
+     "links": 1
+    },
+    {
+     "o": 10891,
+     "r": "P",
+     "nota": "\"5\" solto depois das formas etíope e siríaca: sentido incerto",
+     "fonte": [
+      "«ተመርት 5» e «ܬܡܰܪܬܳܐ 5»: algarismo sem função clara"
+     ],
+     "impresso": "O que segue ተመርት e ܬܡܰܪܬܳܐ, onde a fonte digital traz \"5\"",
+     "fonte_sha": "4860edd204610a50",
+     "pt_antes": "b35cabb0e1edc0dd",
+     "pt_depois": "b35cabb0e1edc0dd",
+     "links": 0
+    },
+    {
+     "o": 10892,
+     "r": "A",
+     "nota": "palmeira de Débora; espantalho, Br 6.70",
+     "fonte_sha": "e17fbe14d3d2ea1c",
+     "pt_antes": "d64d2c7323cb8ada",
+     "pt_depois": "d64d2c7323cb8ada",
+     "links": 2
+    },
+    {
+     "o": 10893,
+     "r": "A",
+     "nota": "Ct 7:9 e Jz 3:13 com livro certo",
+     "fonte_sha": "c938b5a75b8ad715",
+     "pt_antes": "fff19b0dbb576fb7",
+     "pt_depois": "fff19b0dbb576fb7",
+     "links": 12
+    },
+    {
+     "o": 10894,
+     "r": "C",
+     "nota": "2Cr 3:9 emendado para 1Cr 3:9",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "I Chronicles 3:9",
+       "tipo": "emenda",
+       "por": "וְתָמָר אֲחוֹתָם, filha de Davi, está em 1Cr 3:9; 2Cr 3:9 trata dos pregos"
+      }
+     ],
+     "fonte": [
+      "«2 Ch 3:9» por 1 Ch 3:9"
+     ],
+     "fonte_sha": "4f4f7ae88b3fd4e8",
+     "pt_antes": "586cc1365645d49e",
+     "pt_depois": "586cc1365645d49e",
+     "links": 15
+    },
+    {
+     "o": 10895,
+     "r": "C",
+     "nota": "40 e 41 são capítulos de Ezequiel, não versículos",
+     "edicoes": [
+      {
+       "de": "+ 10 vezes ‹13›, ‹14›",
+       "para": "+ 10 vezes nos caps. ‹13›, ‹14›",
+       "por": "são capítulos; sem isso a contagem fica ininteligível"
+      }
+     ],
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "Ezekiel 40",
+       "tipo": "rotulo",
+       "por": "\"+ 10 times 40, 41\" refere-se aos capítulos 40 e 41 de Ezequiel; 40:40 e 40:41 não trazem a palavra"
+      },
+      {
+       "n": 14,
+       "alvo": "Ezekiel 41",
+       "tipo": "rotulo",
+       "por": "\"+ 10 times 40, 41\" refere-se aos capítulos 40 e 41 de Ezequiel; 40:40 e 40:41 não trazem a palavra"
+      }
+     ],
+     "fonte_sha": "efdb2220cdcdc9ea",
+     "pt_antes": "6e6a0bb5c1208049",
+     "pt_depois": "353e96d706a6ffc8",
+     "links": 14
+    },
+    {
+     "o": 10896,
+     "r": "A",
+     "nota": "Jz 20:40 é o paralelo em prosa עַמּוּד עָשָׁן",
+     "fonte": [
+      "«(palm-like column (»: parêntese não fechado"
+     ],
+     "fonte_sha": "334c3f1cad578c68",
+     "pt_antes": "5598e0053715af0e",
+     "pt_depois": "5598e0053715af0e",
+     "links": 3
+    },
+    {
+     "o": 10897,
+     "r": "C",
+     "nota": "remissão de I. ת׳ passa a I. מָרַר",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, מָרַר",
+       "tipo": "lexico",
+       "por": "I. תַּמְרוּר, amargura, pertence a I. מָרַר; מרר é II, raiz de outro sentido"
+      }
+     ],
+     "fonte_sha": "f396d0957c606f4c",
+     "pt_antes": "98daf974e3f764c1",
+     "pt_depois": "98daf974e3f764c1",
+     "links": 2
+    },
+    {
+     "o": 10898,
+     "r": "C",
+     "nota": "remissão passa ao verbo I. [מָרַק], polir, purificar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מָרַק",
+       "tipo": "lexico",
+       "por": "תַּמְרוּק deriva de I. מָרַק, polir; מרק é II, raiz de \"caldo\""
+      }
+     ],
+     "fonte_sha": "6bdf4d86d8500623",
+     "pt_antes": "aed01576d3fc94bf",
+     "pt_depois": "aed01576d3fc94bf",
+     "links": 1
+    },
+    {
+     "o": 10899,
+     "r": "C",
+     "nota": "remissão passa a I. מָרַר, pedida pelo rótulo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מָרַר",
+       "tipo": "lexico",
+       "por": "I. תַּמְרוּר, amargura, pertence a I. מָרַר; מרר é II, raiz de outro sentido"
+      }
+     ],
+     "fonte_sha": "84279d35b3341da3",
+     "pt_antes": "56539f20105a66fb",
+     "pt_depois": "56539f20105a66fb",
+     "links": 1
+    },
+    {
+     "o": 10900,
+     "r": "A",
+     "nota": "remissão a I. תנן confere",
+     "fonte_sha": "e507eef602a6583a",
+     "pt_antes": "8a676f3964a41ea2",
+     "pt_depois": "8a676f3964a41ea2",
+     "links": 1
+    },
+    {
+     "o": 10901,
+     "r": "A",
+     "nota": "Os 8:9-10 com capítulo certo; יִתְּנוּ de We",
+     "fonte": [
+      "«הְּנָה» por תְּנָה (Sl 8:2)"
+     ],
+     "fonte_sha": "3f1a6330e9307c06",
+     "pt_antes": "af398e3a02441da5",
+     "pt_depois": "af398e3a02441da5",
+     "links": 6
+    },
+    {
+     "o": 10902,
+     "r": "A",
+     "nota": "remissão a II. תנן; Os 2:14 confere",
+     "fonte_sha": "749b55df30744c20",
+     "pt_antes": "318b33b41eea74bd",
+     "pt_depois": "318b33b41eea74bd",
+     "links": 2
+    },
+    {
+     "o": 10903,
+     "r": "A",
+     "nota": "levita, \"Ēl contrata\", formas gregas intactas",
+     "fonte_sha": "86ab620dd8701288",
+     "pt_antes": "834ecee2a03f800f",
+     "pt_depois": "834ecee2a03f800f",
+     "links": 1
+    },
+    {
+     "o": 10904,
+     "r": "A",
+     "nota": "Jz 5:11 e 11:40; celebrar ou prantear conferem",
+     "fonte_sha": "4ce8b0e4a78d83eb",
+     "pt_antes": "221f41decf42d14d",
+     "pt_depois": "221f41decf42d14d",
+     "links": 2
+    },
+    {
+     "o": 10905,
+     "r": "A",
+     "nota": "remissão a [נוא] confere",
+     "fonte_sha": "31d99e756b0caf1a",
+     "pt_antes": "7f894d72b702483c",
+     "pt_depois": "7f894d72b702483c",
+     "links": 1
+    },
+    {
+     "o": 10906,
+     "r": "A",
+     "nota": "remissão a [נוב] confere",
+     "fonte_sha": "1bb884b92291c3bd",
+     "pt_antes": "6a79d1a644c6aa8a",
+     "pt_depois": "6a79d1a644c6aa8a",
+     "links": 1
+    },
+    {
+     "o": 10907,
+     "r": "A",
+     "nota": "raiz de תְּנוּךְ, sem glosa na fonte",
+     "fonte_sha": "5e4f2bcad439aca7",
+     "pt_antes": "c29d136a3083a246",
+     "pt_depois": "c29d136a3083a246",
+     "links": 0
+    },
+    {
+     "o": 10908,
+     "r": "A",
+     "nota": "Lv 8 e 14 com capítulos certos; latim e grego intactos",
+     "fonte_sha": "25004f83617b0dbd",
+     "pt_antes": "d103cfab27ff1755",
+     "pt_depois": "d103cfab27ff1755",
+     "links": 7
+    },
+    {
+     "o": 10909,
+     "r": "A",
+     "nota": "remissão a נום confere",
+     "fonte_sha": "d43e486282a1ab8f",
+     "pt_antes": "2c25b43d833803d9",
+     "pt_depois": "2c25b43d833803d9",
+     "links": 1
+    },
+    {
+     "o": 10910,
+     "r": "A",
+     "nota": "remissão a I. נוף, mover, homônimo certo",
+     "fonte_sha": "c214032f06e606dc",
+     "pt_antes": "052767f256ef68cb",
+     "pt_depois": "052767f256ef68cb",
+     "links": 1
+    },
+    {
+     "o": 10911,
+     "r": "A",
+     "nota": "Os 7:6, 7 e cadeia assírio-aramaico-persa conferem",
+     "fonte": [
+      "«loan-word form Assyrian» por from"
+     ],
+     "fonte_sha": "fb275bc22b6af357",
+     "pt_antes": "4a11cc1518ca3f0d",
+     "pt_depois": "4a11cc1518ca3f0d",
+     "links": 21
+    },
+    {
+     "o": 10912,
+     "r": "A",
+     "nota": "três formas remetidas a [נחם]",
+     "fonte_sha": "f1d13d43e395b531",
+     "pt_antes": "8be3cbb44cb83c5a",
+     "pt_depois": "8be3cbb44cb83c5a",
+     "links": 1
+    },
+    {
+     "o": 10913,
+     "r": "A",
+     "nota": "interrogação sobre o parentesco com II. תנה mantida",
+     "fonte_sha": "644f9db31f5c8bbf",
+     "pt_antes": "ea63fb58f38d5e32",
+     "pt_depois": "ea63fb58f38d5e32",
+     "links": 0
+    },
+    {
+     "o": 10914,
+     "r": "A",
+     "nota": "chacal/lobo, Ml 1:3 e conjecturas de Sta Now Marti",
+     "fonte": [
+      "«conjecturre» por conjecture"
+     ],
+     "fonte_sha": "0ecd8bb7900c940a",
+     "pt_antes": "0fcc51664a39bd4a",
+     "pt_depois": "0fcc51664a39bd4a",
+     "links": 19
+    },
+    {
+     "o": 10915,
+     "r": "A",
+     "nota": "Ez 29:3; 32:2 têm a forma תנים, legítimas; três acepções",
+     "fonte_sha": "66b6ce4aac77c67b",
+     "pt_antes": "b52a2520356d5676",
+     "pt_depois": "b52a2520356d5676",
+     "links": 20
+    },
+    {
+     "o": 10916,
+     "r": "A",
+     "nota": "‖ נתן e remissão a I. תנה conferem",
+     "fonte_sha": "65828a6526a49468",
+     "pt_antes": "dbf002011220e390",
+     "pt_depois": "dbf002011220e390",
+     "links": 1
+    },
+    {
+     "o": 10917,
+     "r": "A",
+     "nota": "\"We propõe\" é o sentido real; Mq 1:7a-c conferem",
+     "fonte_sha": "bbbcf107c8686b2b",
+     "pt_antes": "29874f525bb8ae1e",
+     "pt_depois": "29874f525bb8ae1e",
+     "links": 18
+    },
+    {
+     "o": 10918,
+     "r": "A",
+     "nota": "remissão a [נשׁם] confere",
+     "fonte_sha": "20e6d07ef6486e2d",
+     "pt_antes": "3c68d59c9dd49522",
+     "pt_depois": "3c68d59c9dd49522",
+     "links": 1
+    },
+    {
+     "o": 10919,
+     "r": "A",
+     "nota": "Am 6:8 é a forma מתאב discutida; citação legítima",
+     "fonte_sha": "90b4ff5320822364",
+     "pt_antes": "14a2cee63ff252e8",
+     "pt_depois": "14a2cee63ff252e8",
+     "links": 2
+    },
+    {
+     "o": 10920,
+     "r": "A",
+     "nota": "84 links em sentido ritual e ético; livros herdados conferem",
+     "fonte_sha": "102a1a20c94f11a4",
+     "pt_antes": "44aa6a5cb7057692",
+     "pt_depois": "44aa6a5cb7057692",
+     "links": 84
+    },
+    {
+     "o": 10921,
+     "r": "C",
+     "nota": "Jó 19:19 partido em dois links foi reunido",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "Job 19:19",
+       "tipo": "partida",
+       "por": "citação partida: Jó 19:19 traz תִּעֲבוּנִי"
+      },
+      {
+       "n": 22,
+       "alvo": "Job 19:19",
+       "tipo": "partida",
+       "por": "citação partida: Jó 19:19 traz תִּעֲבוּנִי"
+      }
+     ],
+     "fonte": [
+      "«Jb 19:19» partido em dois links"
+     ],
+     "fonte_sha": "6dee4f91d4608868",
+     "pt_antes": "2b3da8042f75f20f",
+     "pt_depois": "2b3da8042f75f20f",
+     "links": 41
+    },
+    {
+     "o": 10922,
+     "r": "A",
+     "nota": "62 links; Pv 14:21 é o contexto de חוטא; três troncos",
+     "fonte": [
+      "«;c.;» e «;;c.;»: pontuação intrusa antes de c."
+     ],
+     "fonte_sha": "76ba2bf62b9f08d0",
+     "pt_antes": "613fce3e19f0c45e",
+     "pt_depois": "613fce3e19f0c45e",
+     "links": 62
+    }
+   ]
+  }
+ ]
+}

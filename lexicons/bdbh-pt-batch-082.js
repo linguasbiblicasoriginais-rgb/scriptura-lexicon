@@ -52,7 +52,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08102-08107-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8104,
@@ -134,7 +134,9 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08108-08111-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver se a sigla antes de פְּרַק 'especially redeem, rescue' é 𝔗 e não 𝔏."
     },
     {
       "ordinal": 8109,
@@ -188,7 +190,7 @@ window.ScripturaBDBHpt.batch082={
       "ordinal": 8112,
       "headword": "פָּרַר",
       "ref": "BDB, פָּרַר",
-      "html": "† I. <big><big>[<span dir=\"rtl\">פָּרַר</span>]</big></big>  <strong>vb. </strong><br><strong>Hiph.</strong>  romper, frustrar <strong>(</strong>hebraico pós-bíblico Pi. <em>esfarelar;</em> aramaico judaico <span dir=\"rtl\">פְּרַר</span>; assírio <em>parâru</em>, <em>destruir;</em> ii. <em>despedaçar;</em> Liḥy. <span dir=\"rtl\">והפרו</span> <em>destruir</em>, DHM<sup>Epigr. Denkm., No. 21, 7</sup><strong>)</strong>;—Pf. 3 ms. <span dir=\"rtl\">הֵפֵר</span> <a data-ref=\"Isaiah 33:8\" href=\"/Isaiah.33.8\">Is 33:8</a> +, <span dir=\"rtl\">הֵפַ֑ר</span> <a data-ref=\"Genesis 17:14\" href=\"/Genesis.17.14\">Gn 17:14</a> <a data-ref=\"Numbers 15:31\" href=\"/Numbers.15.31\">Nu 15:31</a>; também forma metaplástica <span dir=\"rtl\">הֵפִיר</span> <a data-ref=\"Ezekiel 17:19\" href=\"/Ezekiel.17.19\">Ez 17:19</a> <a data-ref=\"Psalms 33:10\" href=\"/Psalms.33.10\">ψ 33:10</a> (Ges<sup>§ 67 v</sup>); 2 ms. <span dir=\"rtl\">וְהֵפַרְתָּ֫ה</span> <a data-ref=\"II Samuel 15:34\" href=\"/II_Samuel.15.34\">2 S 15:34</a>, etc.; Impf. 3 ms. <span dir=\"rtl\">יָפֵר</span> <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">Nu 30:13</a> +, <span dir=\"rtl\">וַיָּ֫פֶר</span> <a data-ref=\"Nehemiah 4:9\" href=\"/Nehemiah.4.9\">Ne 4:9</a>, etc.; também 1 s. <span dir=\"rtl\">אָפִיר</span> <a data-ref=\"Psalms 89:34\" href=\"/Psalms.89.34\">ψ 89:34</a> (Ges<sup>l.c.</sup>); Imv. ms. <span dir=\"rtl\">הָפֵר</span> <a data-ref=\"II Chronicles 16:3\" href=\"/II_Chronicles.16.3\">2 Ch 16:3</a> <a data-ref=\"Psalms 85:5\" href=\"/Psalms.85.5\">ψ 85:5</a>, <span dir=\"rtl\">הָפֵ֫רָה</span> <a data-ref=\"I Kings 15:19\" href=\"/I_Kings.15.19\">1 K 15:19</a>; Inf. abs. <span dir=\"rtl\">הָפֵר</span> <a data-ref=\"Proverbs 15:22\" href=\"/Proverbs.15.22\">Pr 15:22</a> +; cstr. <span dir=\"rtl\">לְהָפֵר</span> <a data-ref=\"II Samuel 17:14\" href=\"/II_Samuel.17.14\">2 S 17:14</a> +, <span dir=\"rtl\">לְהָפֵיר</span> <a data-ref=\"Zechariah 11:10\" href=\"/Zechariah.11.10\">Zc 11:10</a>, sf. <span dir=\"rtl\">לְהַפְרְכֶם</span> <a data-ref=\"Leviticus 26:15\" href=\"/Leviticus.26.15\">Lv 26:15</a> (Ges<sup>§ 67 dd</sup>); Pt. <span dir=\"rtl\">מֵפֵר</span> <a data-ref=\"Isaiah 44:25\" href=\"/Isaiah.44.25\">Is 44:25</a> <a data-ref=\"Job 5:12\" href=\"/Job.5.12\">Jb 5:12</a>;— <strong>1.</strong>  <em>romper, violar</em>, especialmente c. acc. <span dir=\"rtl\">בְּרִית</span>: <strong>a.</strong>  de <span dir=\"rtl\">י׳</span> <a data-ref=\"Judges 2:1\" href=\"/Judges.2.1\">Ju 2:1</a> <a data-ref=\"Jeremiah 14:21\" href=\"/Jeremiah.14.21\">Je 14:21</a> <a data-ref=\"Leviticus 26:44\" href=\"/Leviticus.26.44\">Lv 26:44</a> <a data-ref=\"Zechariah 11:10\" href=\"/Zechariah.11.10\">Zc 11:10</a>. <strong>b.</strong>  de homens que violam a aliança com <span dir=\"rtl\">י׳</span> <a data-ref=\"Jeremiah 11:10\" href=\"/Jeremiah.11.10\">Je 11:10</a>; <a data-ref=\"Jeremiah 31:32\" href=\"/Jeremiah.31.32\">31:32</a> <a data-ref=\"Deuteronomy 31:16\" href=\"/Deuteronomy.31.16\">Dt 31:16</a>, <a data-ref=\"Deuteronomy 31:20\" href=\"/Deuteronomy.31.20\">20</a> <a data-ref=\"Leviticus 26:15\" href=\"/Leviticus.26.15\">Lv 26:15</a> <a data-ref=\"Ezekiel 44:7\" href=\"/Ezekiel.44.7\">Ez 44:7</a> <a data-ref=\"Genesis 17:14\" href=\"/Genesis.17.14\">Gn 17:14</a> <a data-ref=\"Isaiah 24:5\" href=\"/Isaiah.24.5\">Is 24:5</a>, <a data-ref=\"Jeremiah 33:20\" href=\"/Jeremiah.33.20\">Je 33:20</a> <a data-ref=\"Ezekiel 16:59\" href=\"/Ezekiel.16.59\">Ez 16:59</a>. <strong>c.</strong>  de homens que rompem pacto, liga (com homens), <a data-ref=\"Isaiah 33:8\" href=\"/Isaiah.33.8\">Is 33:8</a> <a data-ref=\"I Kings 15:19\" href=\"/I_Kings.15.19\">1 K 15:19</a> = <a data-ref=\"II Chronicles 16:3\" href=\"/II_Chronicles.16.3\">2 Ch 16:3</a>, <a data-ref=\"Ezekiel 17:15\" href=\"/Ezekiel.17.15\">Ez 17:15</a>, <a data-ref=\"Ezekiel 17:16\" href=\"/Ezekiel.17.16\">16</a>, <a data-ref=\"Ezekiel 17:18\" href=\"/Ezekiel.17.18\">18</a>, <a data-ref=\"Ezekiel 17:19\" href=\"/Ezekiel.17.19\">19</a>. <strong>d.</strong>  de destruir a <span dir=\"rtl\">אַחֲוָה</span> entre Judá e Israel <a data-ref=\"Zechariah 11:14\" href=\"/Zechariah.11.14\">Zc 11:14</a>. <strong>e.</strong>  de violar a <span dir=\"rtl\">מִצְוָה</span> <a data-ref=\"Numbers 15:31\" href=\"/Numbers.15.31\">Nu 15:31</a> <a data-ref=\"Ezra 9:14\" href=\"/Ezra.9.14\">Ezr 9:14</a>, a <span dir=\"rtl\">תּוֹרָה</span> <a data-ref=\"Psalms 119:126\" href=\"/Psalms.119.126\">ψ 119:126</a> de <span dir=\"rtl\">י׳</span>. <strong>2.</strong>  <em>frustrar, tornar ineficaz:</em> <strong>a.</strong>  conselho (<span dir=\"rtl\">עֵצָה</span>) <a data-ref=\"II Samuel 15:34\" href=\"/II_Samuel.15.34\">2 S 15:34</a>; <a data-ref=\"II Samuel 17:14\" href=\"/II_Samuel.17.14\">17:14</a> <a data-ref=\"Ezra 4:5\" href=\"/Ezra.4.5\">Ezr 4:5</a>; <span dir=\"rtl\">י׳</span> como sujeito <a data-ref=\"Nehemiah 4:9\" href=\"/Nehemiah.4.9\">Ne 4:9</a> <a data-ref=\"Psalms 33:10\" href=\"/Psalms.33.10\">ψ 33:10</a>; do homem que frustra o conselho de <span dir=\"rtl\">י׳</span> <a data-ref=\"Isaiah 14:27\" href=\"/Isaiah.14.27\">Is 14:27</a>, assim, c. acc. <span dir=\"rtl\">מִשְׁפָּט</span> <a data-ref=\"Job 40:8\" href=\"/Job.40.8\">Jb 40:8</a>; c. acc. <span dir=\"rtl\">מַחֲשָׁבוֹת</span> em geral, dos homens <a data-ref=\"Proverbs 15:22\" href=\"/Proverbs.15.22\">Pr 15:22</a>, <span dir=\"rtl\">י׳</span> como sujeito <a data-ref=\"Job 5:12\" href=\"/Job.5.12\">Jb 5:12</a>, assim, c. acc. <span dir=\"rtl\">אֹתוֹת</span> <a data-ref=\"Isaiah 44:25\" href=\"/Isaiah.44.25\">Is 44:25</a>. <strong>b.</strong>  <em>tornar</em> um voto (<span dir=\"rtl\">נֶדֶר</span>) <em>ineficaz, anulá-</em>lo <a data-ref=\"Numbers 30:9\" href=\"/Numbers.30.9\">Nu 30:9</a>, <a data-ref=\"Numbers 30:14\" href=\"/Numbers.30.14\">14</a> (op. <span dir=\"rtl\">הֵקִים</span>), v <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">13</a>, também (Impf. + Inf. abs.) v <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">13</a>, <a data-ref=\"Numbers 30:16\" href=\"/Numbers.30.16\">16</a>. <strong>c.</strong>  de anular o temor (de Deus) <a data-ref=\"Job 15:4\" href=\"/Job.15.4\">Jb 15:4</a>; <span dir=\"rtl\">חַסְדִּי לֹא אָפִיר מֵעִמּוֹ</span> <a data-ref=\"Psalms 89:34\" href=\"/Psalms.89.34\">ψ 89:34</a> leia-se provavelmente <span dir=\"rtl\">אָסִיר</span> Ol Che Bae al.; <span dir=\"rtl\">הָפֵר בַּעַסְךָ</span> <a data-ref=\"Psalms 85:4\" href=\"/Psalms.85.4\">85:4</a> (leia-se <span dir=\"rtl\">הָסֵר</span> 𝔊 Bi Che). <strong>d.</strong>  <span dir=\"rtl\">וְתָפֵר הָאֲבִיּוֹנָה</span> <a data-ref=\"Ecclesiastes 12:5\" href=\"/Ecclesiastes.12.5\">Ec 12:5</a> é duvidoso: De Wild et al. <em>falha</em> (em estimular [?&lt;<span dir=\"rtl\">וְתֻפַר</span> <strong>Hoph.</strong> <em>é tornado ineficaz</em>]); Ew <em>rebenta</em> (Siegf <span dir=\"rtl\">וְתֻפַר</span>); mas o fruto da alcaparreira não é deiscente (Post<sup>Flora of Syriac 106 ff.</sup> M’Lean-Dyer<sup>Ency. Bib. 696</sup>); Post<sup>Letter, July 28, 1901</sup> <em>desfaz-se</em> (por enrugamento), fig. do declínio da potência sexual; Aq de <span dir=\"rtl\">פרה</span> <em>dar fruto</em> (cf. GFM<sup>JBL x (1891), 60</sup>); Perles<sup>Anal. 30</sup> <span dir=\"rtl\">וְתִפְרַח</span>.<br><strong>Hoph.</strong>  Impf. <strong>1.</strong>  <em>ser frustrado</em>, 3 fs. <span dir=\"rtl\">וְתֻפָ֑ר</span> <a data-ref=\"Isaiah 8:10\" href=\"/Isaiah.8.10\">Is 8:10</a> (de <span dir=\"rtl\">עֵצָה</span>). <strong>2.</strong>  <em>ser rompido</em>, de aliança, 3 fs. <span dir=\"rtl\">תֻּפַר</span> <a data-ref=\"Jeremiah 33:21\" href=\"/Jeremiah.33.21\">Je 33:21</a>; <span dir=\"rtl\">וַתֻּפַר</span> <a data-ref=\"Zechariah 11:11\" href=\"/Zechariah.11.11\">Zc 11:11</a>; assim <a data-ref=\"Isaiah 28:18\" href=\"/Isaiah.28.18\">Is 28:18</a> (leia-se <span dir=\"rtl\">וְתֻפַר</span> em lugar de <span dir=\"rtl\">וְכֻפַּר</span>, v. <a data-ref=\"BDB, כָּרַר\" href=\"/BDB,_כָּרַר\", dir=\"rtl\">כ׳</a>). <strong>Phip.</strong> Impf. 3 ms. sf. <span dir=\"rtl\">וַיְפַרְפְּרֵנִי</span> <a data-ref=\"Job 16:12\" href=\"/Job.16.12\">Jb 16:12</a> <em>ele me despedaçou</em>.",
+      "html": "† I. <big><big>[<span dir=\"rtl\">פָּרַר</span>]</big></big>  <strong>vb. </strong><br><strong>Hiph.</strong>  romper, frustrar <strong>(</strong>hebraico pós-bíblico Pi. <em>esfarelar;</em> aramaico judaico <span dir=\"rtl\">פְּרַר</span>; assírio <em>parâru</em>, <em>destruir;</em> ii. <em>despedaçar;</em> Liḥy. <span dir=\"rtl\">והפרו</span> <em>destruir</em>, DHM<sup>Epigr. Denkm., No. 21, 7</sup><strong>)</strong>;—Pf. 3 ms. <span dir=\"rtl\">הֵפֵר</span> <a data-ref=\"Isaiah 33:8\" href=\"/Isaiah.33.8\">Is 33:8</a> +, <span dir=\"rtl\">הֵפַ֑ר</span> <a data-ref=\"Genesis 17:14\" href=\"/Genesis.17.14\">Gn 17:14</a> <a data-ref=\"Numbers 15:31\" href=\"/Numbers.15.31\">Nu 15:31</a>; também forma metaplástica <span dir=\"rtl\">הֵפִיר</span> <a data-ref=\"Ezekiel 17:19\" href=\"/Ezekiel.17.19\">Ez 17:19</a> <a data-ref=\"Psalms 33:10\" href=\"/Psalms.33.10\">ψ 33:10</a> (Ges<sup>§ 67 v</sup>); 2 ms. <span dir=\"rtl\">וְהֵפַרְתָּ֫ה</span> <a data-ref=\"II Samuel 15:34\" href=\"/II_Samuel.15.34\">2 S 15:34</a>, etc.; Impf. 3 ms. <span dir=\"rtl\">יָפֵר</span> <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">Nu 30:13</a> +, <span dir=\"rtl\">וַיָּ֫פֶר</span> <a data-ref=\"Nehemiah 4:9\" href=\"/Nehemiah.4.9\">Ne 4:9</a>, etc.; também 1 s. <span dir=\"rtl\">אָפִיר</span> <a data-ref=\"Psalms 89:34\" href=\"/Psalms.89.34\">ψ 89:34</a> (Ges<sup>l.c.</sup>); Imv. ms. <span dir=\"rtl\">הָפֵר</span> <a data-ref=\"II Chronicles 16:3\" href=\"/II_Chronicles.16.3\">2 Ch 16:3</a> <a data-ref=\"Psalms 85:5\" href=\"/Psalms.85.5\">ψ 85:5</a>, <span dir=\"rtl\">הָפֵ֫רָה</span> <a data-ref=\"I Kings 15:19\" href=\"/I_Kings.15.19\">1 K 15:19</a>; Inf. abs. <span dir=\"rtl\">הָפֵר</span> <a data-ref=\"Proverbs 15:22\" href=\"/Proverbs.15.22\">Pr 15:22</a> +; cstr. <span dir=\"rtl\">לְהָפֵר</span> <a data-ref=\"II Samuel 17:14\" href=\"/II_Samuel.17.14\">2 S 17:14</a> +, <span dir=\"rtl\">לְהָפֵיר</span> <a data-ref=\"Zechariah 11:10\" href=\"/Zechariah.11.10\">Zc 11:10</a>, sf. <span dir=\"rtl\">לְהַפְרְכֶם</span> <a data-ref=\"Leviticus 26:15\" href=\"/Leviticus.26.15\">Lv 26:15</a> (Ges<sup>§ 67 dd</sup>); Pt. <span dir=\"rtl\">מֵפֵר</span> <a data-ref=\"Isaiah 44:25\" href=\"/Isaiah.44.25\">Is 44:25</a> <a data-ref=\"Job 5:12\" href=\"/Job.5.12\">Jb 5:12</a>;— <strong>1.</strong>  <em>romper, violar</em>, especialmente c. acc. <span dir=\"rtl\">בְּרִית</span>: <strong>a.</strong>  de <span dir=\"rtl\">י׳</span> <a data-ref=\"Judges 2:1\" href=\"/Judges.2.1\">Ju 2:1</a> <a data-ref=\"Jeremiah 14:21\" href=\"/Jeremiah.14.21\">Je 14:21</a> <a data-ref=\"Leviticus 26:44\" href=\"/Leviticus.26.44\">Lv 26:44</a> <a data-ref=\"Zechariah 11:10\" href=\"/Zechariah.11.10\">Zc 11:10</a>. <strong>b.</strong>  de homens que violam a aliança com <span dir=\"rtl\">י׳</span> <a data-ref=\"Jeremiah 11:10\" href=\"/Jeremiah.11.10\">Je 11:10</a>; <a data-ref=\"Jeremiah 31:32\" href=\"/Jeremiah.31.32\">31:32</a> <a data-ref=\"Deuteronomy 31:16\" href=\"/Deuteronomy.31.16\">Dt 31:16</a>, <a data-ref=\"Deuteronomy 31:20\" href=\"/Deuteronomy.31.20\">20</a> <a data-ref=\"Leviticus 26:15\" href=\"/Leviticus.26.15\">Lv 26:15</a> <a data-ref=\"Ezekiel 44:7\" href=\"/Ezekiel.44.7\">Ez 44:7</a> <a data-ref=\"Genesis 17:14\" href=\"/Genesis.17.14\">Gn 17:14</a> <a data-ref=\"Isaiah 24:5\" href=\"/Isaiah.24.5\">Is 24:5</a>, <a data-ref=\"Jeremiah 33:20\" href=\"/Jeremiah.33.20\">Je 33:20</a> <a data-ref=\"Ezekiel 16:59\" href=\"/Ezekiel.16.59\">Ez 16:59</a>. <strong>c.</strong>  de homens que rompem pacto, liga (com homens), <a data-ref=\"Isaiah 33:8\" href=\"/Isaiah.33.8\">Is 33:8</a> <a data-ref=\"I Kings 15:19\" href=\"/I_Kings.15.19\">1 K 15:19</a> = <a data-ref=\"II Chronicles 16:3\" href=\"/II_Chronicles.16.3\">2 Ch 16:3</a>, <a data-ref=\"Ezekiel 17:15\" href=\"/Ezekiel.17.15\">Ez 17:15</a>, <a data-ref=\"Ezekiel 17:16\" href=\"/Ezekiel.17.16\">16</a>, <a data-ref=\"Ezekiel 17:18\" href=\"/Ezekiel.17.18\">18</a>, <a data-ref=\"Ezekiel 17:19\" href=\"/Ezekiel.17.19\">19</a>. <strong>d.</strong>  de destruir a <span dir=\"rtl\">אַחֲוָה</span> entre Judá e Israel <a data-ref=\"Zechariah 11:14\" href=\"/Zechariah.11.14\">Zc 11:14</a>. <strong>e.</strong>  de violar a <span dir=\"rtl\">מִצְוָה</span> <a data-ref=\"Numbers 15:31\" href=\"/Numbers.15.31\">Nu 15:31</a> <a data-ref=\"Ezra 9:14\" href=\"/Ezra.9.14\">Ezr 9:14</a>, a <span dir=\"rtl\">תּוֹרָה</span> <a data-ref=\"Psalms 119:126\" href=\"/Psalms.119.126\">ψ 119:126</a> de <span dir=\"rtl\">י׳</span>. <strong>2.</strong>  <em>frustrar, tornar ineficaz:</em> <strong>a.</strong>  conselho (<span dir=\"rtl\">עֵצָה</span>) <a data-ref=\"II Samuel 15:34\" href=\"/II_Samuel.15.34\">2 S 15:34</a>; <a data-ref=\"II Samuel 17:14\" href=\"/II_Samuel.17.14\">17:14</a> <a data-ref=\"Ezra 4:5\" href=\"/Ezra.4.5\">Ezr 4:5</a>; <span dir=\"rtl\">י׳</span> como sujeito <a data-ref=\"Nehemiah 4:9\" href=\"/Nehemiah.4.9\">Ne 4:9</a> <a data-ref=\"Psalms 33:10\" href=\"/Psalms.33.10\">ψ 33:10</a>; do homem que frustra o conselho de <span dir=\"rtl\">י׳</span> <a data-ref=\"Isaiah 14:27\" href=\"/Isaiah.14.27\">Is 14:27</a>, assim, c. acc. <span dir=\"rtl\">מִשְׁפָּט</span> <a data-ref=\"Job 40:8\" href=\"/Job.40.8\">Jb 40:8</a>; c. acc. <span dir=\"rtl\">מַחֲשָׁבוֹת</span> em geral, dos homens <a data-ref=\"Proverbs 15:22\" href=\"/Proverbs.15.22\">Pr 15:22</a>, <span dir=\"rtl\">י׳</span> como sujeito <a data-ref=\"Job 5:12\" href=\"/Job.5.12\">Jb 5:12</a>, assim, c. acc. <span dir=\"rtl\">אֹתוֹת</span> <a data-ref=\"Isaiah 44:25\" href=\"/Isaiah.44.25\">Is 44:25</a>. <strong>b.</strong>  <em>tornar</em> um voto (<span dir=\"rtl\">נֶדֶר</span>) <em>ineficaz, anulá-</em>lo <a data-ref=\"Numbers 30:9\" href=\"/Numbers.30.9\">Nu 30:9</a>, <a data-ref=\"Numbers 30:14\" href=\"/Numbers.30.14\">14</a> (op. <span dir=\"rtl\">הֵקִים</span>), v <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">13</a>, também (Impf. + Inf. abs.) v <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">13</a>, <a data-ref=\"Numbers 30:16\" href=\"/Numbers.30.16\">16</a>. <strong>c.</strong>  de anular o temor (de Deus) <a data-ref=\"Job 15:4\" href=\"/Job.15.4\">Jb 15:4</a>; <span dir=\"rtl\">חַסְדִּי לֹא אָפִיר מֵעִמּוֹ</span> <a data-ref=\"Psalms 89:34\" href=\"/Psalms.89.34\">ψ 89:34</a> leia-se provavelmente <span dir=\"rtl\">אָסִיר</span> Ol Che Bae al.; <span dir=\"rtl\">הָפֵר בַּעַסְךָ</span> <a data-ref=\"Psalms 85:4\" href=\"/Psalms.85.4\">85:4</a> (leia-se <span dir=\"rtl\">הָסֵר</span> 𝔊 Bi Che). <strong>d.</strong>  <span dir=\"rtl\">וְתָפֵר הָאֲבִיּוֹנָה</span> <a data-ref=\"Ecclesiastes 12:5\" href=\"/Ecclesiastes.12.5\">Ec 12:5</a> é duvidoso: De Wild et al. <em>falha</em> (em estimular [?&lt;<span dir=\"rtl\">וְתֻפַר</span> <strong>Hoph.</strong> <em>é tornado ineficaz</em>]); Ew <em>rebenta</em> (Siegf <span dir=\"rtl\">וְתֻפַר</span>); mas o fruto da alcaparreira não é deiscente (Post<sup>Flora of Syria 106 ff.</sup> M’Lean-Dyer<sup>Ency. Bib. 696</sup>); Post<sup>Letter, July 28, 1901</sup> <em>desfaz-se</em> (por enrugamento), fig. do declínio da potência sexual; Aq de <span dir=\"rtl\">פרה</span> <em>dar fruto</em> (cf. GFM<sup>JBL x (1891), 60</sup>); Perles<sup>Anal. 30</sup> <span dir=\"rtl\">וְתִפְרַח</span>.<br><strong>Hoph.</strong>  Impf. <strong>1.</strong>  <em>ser frustrado</em>, 3 fs. <span dir=\"rtl\">וְתֻפָ֑ר</span> <a data-ref=\"Isaiah 8:10\" href=\"/Isaiah.8.10\">Is 8:10</a> (de <span dir=\"rtl\">עֵצָה</span>). <strong>2.</strong>  <em>ser rompido</em>, de aliança, 3 fs. <span dir=\"rtl\">תֻּפַר</span> <a data-ref=\"Jeremiah 33:21\" href=\"/Jeremiah.33.21\">Je 33:21</a>; <span dir=\"rtl\">וַתֻּפַר</span> <a data-ref=\"Zechariah 11:11\" href=\"/Zechariah.11.11\">Zc 11:11</a>; assim <a data-ref=\"Isaiah 28:18\" href=\"/Isaiah.28.18\">Is 28:18</a> (leia-se <span dir=\"rtl\">וְתֻפַר</span> em lugar de <span dir=\"rtl\">וְכֻפַּר</span>, v. <a data-ref=\"BDB, כָּרַר\" href=\"/BDB,_כָּרַר\", dir=\"rtl\">כ׳</a>). <strong>Pilp.</strong> Impf. 3 ms. sf. <span dir=\"rtl\">וַיְפַרְפְּרֵנִי</span> <a data-ref=\"Job 16:12\" href=\"/Job.16.12\">Jb 16:12</a> <em>ele me despedaçou</em>.",
       "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -200,7 +202,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08112-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8113,
@@ -250,7 +252,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08115-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8116,
@@ -268,7 +270,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08116-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8117,
@@ -302,7 +304,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08118-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8119,
@@ -482,7 +484,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08129-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8130,
@@ -564,7 +566,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08130-08140-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8135,
@@ -581,7 +583,7 @@ window.ScripturaBDBHpt.batch082={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8136,
@@ -617,7 +619,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08130-08140-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8138,
@@ -731,7 +733,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08144-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8145,
@@ -749,7 +751,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08145-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8146,
@@ -767,7 +769,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08146-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8147,
@@ -785,7 +787,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08147-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8148,
@@ -963,7 +965,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08158-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8159,
@@ -1015,7 +1017,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08161-08162-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8162,
@@ -1033,7 +1035,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08161-08162-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8163,
@@ -1100,8 +1102,8 @@ window.ScripturaBDBHpt.batch082={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08166-rascunho.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Qal, \"window\": ver se Gn 8:6 (J) vem junto de חַלּוֹן, antes de 2 K 13:17, e não sob אֲרֻבּוֹת הַשָּׁמַיִם",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "ver se Gn 8:6 (J) está junto de חַלּוֹן (2 K 13:17) e não de אֲרֻבּוֹת הַשָּׁמַיִם, que só cabe a Mal 3:10",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8167,
@@ -1120,7 +1122,7 @@ window.ScripturaBDBHpt.batch082={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08167-rascunho.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Cabeçalho: ver a citação do gênero feminino (2 S 17:9, We אַחַד por אַחַת); e, no fim, se é Ez 40:40 em vez de 40:4",
+      "printed_check_note": "ver, no início de פֶּתַח, se o parêntese '(f. 2 S 17:9 but We reads אַחַד...)' consta e com que citação",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1203,7 +1205,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08172-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8173,
@@ -1413,7 +1415,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08185-08188-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8186,
@@ -1451,11 +1453,11 @@ window.ScripturaBDBHpt.batch082={
       "ordinal": 8188,
       "headword": "פֶּ֫תֶן",
       "ref": "BDB, פֶּ֫תֶן",
-      "html": "† <big><span dir=\"rtl\">פֶּ֫תֶן</span></big>  <strong>n.m.</strong> <a data-ref=\"Psalms 58:5\" href=\"/Psalms.58.5\">ψ 58:5</a> uma serpente venenosa, talvez <strong>cobra (</strong><span dir=\"rtl\">פתן</span> <a data-ref=\"Ben Sira 39:30\" href=\"/Ben_Sira.39.30\">Ecclus 39:30</a>; aramaico <span dir=\"rtl\">פִּתְנָא</span>, <span dir=\"rtl\">ܦܰܬܳܢܳܐ</span>, donde talvez árabe <span dir=\"rtl\">بَثَنٌ</span> <strong>)</strong>;—somente poét.: pl. <span dir=\"rtl\">רֹאשׁ פְּתָנִים</span> <a data-ref=\"Deuteronomy 32:33\" href=\"/Deuteronomy.32.33\">Dt 32:33</a> (‖ <span dir=\"rtl\">חֲמַת תַּנִּינִם</span>), <a data-ref=\"Job 20:16\" href=\"/Job.20.16\">Jb 20:16</a>, <span dir=\"rtl\">מְרוֹרַת פ׳</span> v <a data-ref=\"Job 20:14\" href=\"/Job.20.14\">14</a>; sg. <span dir=\"rtl\">פֶּ֫תֶן</span> <a data-ref=\"Psalms 91:13\" href=\"/Psalms.91.13\">ψ 91:13</a> (‖ <span dir=\"rtl\">תַּנִּין</span>), <span dir=\"rtl\">פ׳ חֵרֵשׁ</span> <a data-ref=\"Psalms 58:5\" href=\"/Psalms.58.5\">58:5</a>, <span dir=\"rtl\">חֻר פָּ֑תֶן</span> <a data-ref=\"Isaiah 11:8\" href=\"/Isaiah.11.8\">Is 11:8</a>.",
+      "html": "† <big><span dir=\"rtl\">פֶּ֫תֶן</span></big>  <strong>n.m.</strong> <a data-ref=\"Psalms 58:5\" href=\"/Psalms.58.5\">ψ 58:5</a> uma serpente venenosa, talvez <strong>naja (</strong><span dir=\"rtl\">פתן</span> <a data-ref=\"Ben Sira 39:30\" href=\"/Ben_Sira.39.30\">Ecclus 39:30</a>; aramaico <span dir=\"rtl\">פִּתְנָא</span>, <span dir=\"rtl\">ܦܰܬܳܢܳܐ</span>, donde talvez árabe <span dir=\"rtl\">بَثَنٌ</span> <strong>)</strong>;—somente poét.: pl. <span dir=\"rtl\">רֹאשׁ פְּתָנִים</span> <a data-ref=\"Deuteronomy 32:33\" href=\"/Deuteronomy.32.33\">Dt 32:33</a> (‖ <span dir=\"rtl\">חֲמַת תַּנִּינִם</span>), <a data-ref=\"Job 20:16\" href=\"/Job.20.16\">Jb 20:16</a>, <span dir=\"rtl\">מְרוֹרַת פ׳</span> v <a data-ref=\"Job 20:14\" href=\"/Job.20.14\">14</a>; sg. <span dir=\"rtl\">פֶּ֫תֶן</span> <a data-ref=\"Psalms 91:13\" href=\"/Psalms.91.13\">ψ 91:13</a> (‖ <span dir=\"rtl\">תַּנִּין</span>), <span dir=\"rtl\">פ׳ חֵרֵשׁ</span> <a data-ref=\"Psalms 58:5\" href=\"/Psalms.58.5\">58:5</a>, <span dir=\"rtl\">חֻר פָּ֑תֶן</span> <a data-ref=\"Isaiah 11:8\" href=\"/Isaiah.11.8\">Is 11:8</a>.",
       "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† פֶּ֫תֶן n.m. ψ 58:5 uma serpente venenosa, talvez cobra (פתן Ecclus 39:30; aramaico פִּתְנָא, ܦܰܬܳܢܳܐ, donde talvez árabe بَثَنٌ );—somente poét.: pl. רֹאשׁ פְּתָנִים Dt 32:33 (‖ חֲמַת תַּנִּינִם),",
+      "preview": "† פֶּ֫תֶן n.m. serpente venenosa, talvez naja; só em textos poéticos: Dt 32:33; Jb 20:14, 16; ψ 58:5; 91:13; Is 11:8",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1463,7 +1465,7 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08185-08188-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8189,
@@ -1531,7 +1533,7 @@ window.ScripturaBDBHpt.batch082={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08192-rascunho.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Fim do artigo: forma citada para Gn 41:8 (פּוֹי deve ser פּוֹ׳)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8193,

@@ -84,7 +84,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6706,
@@ -118,7 +118,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6708,
@@ -218,7 +218,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6714,
@@ -252,7 +252,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6716,
@@ -334,7 +334,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6721,
@@ -352,7 +352,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6722,
@@ -402,7 +402,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6725,
@@ -452,7 +452,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6728,
@@ -470,7 +470,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6729,
@@ -504,7 +504,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6731,
@@ -586,7 +586,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6736,
@@ -604,7 +604,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6737,
@@ -670,7 +670,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6741,
@@ -688,7 +688,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6742,
@@ -706,7 +706,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6743,
@@ -772,7 +772,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6747,
@@ -838,7 +838,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6751,
@@ -856,7 +856,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6752,
@@ -922,7 +922,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6756,
@@ -956,7 +956,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6758,
@@ -1085,7 +1085,7 @@ window.ScripturaBDBHpt.batch068={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6766,
@@ -1247,13 +1247,13 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6776,
       "headword": "סֶ֫לָה²",
       "ref": "BDB, סֶ֫לָה²",
-      "html": "† <big><span dir=\"rtl\">סֶ֫לָה</span></big>  <strong>v. elevar</strong> (vozes em <span dir=\"rtl\">ברוך לעולם</span>), ou <strong>exaltar</strong> (<span dir=\"rtl\">לעולם י׳</span>) <strong>(</strong>Imper. de <span dir=\"rtl\">סָלַל</span> (cf. <a data-ref=\"Proverbs 4:8\" href=\"/Proverbs.4.8\">Pr 4:8</a> <a data-ref=\"Psalms 68:5\" href=\"/Psalms.68.5\">ψ 68:5</a>; <span dir=\"rtl\">הִגָּיוֹן סלה</span> <a data-ref=\"Psalms 9:17\" href=\"/Psalms.9.17\">9:17</a>, v. <span dir=\"rtl\">הִגּ׳</span>), propriamente <span dir=\"rtl\">סֹ֫לָּה</span>, <span dir=\"rtl\">סֶ֫לָה</span> possivelmente Qr = <span dir=\"rtl\">נֶצַח</span>, Hexapla σελ; mas cf. <a data-ref=\"BDB, הָרָה\" href=\"/BDB,_הָרָה\", dir=\"rtl\">הֶ֫רָה</a> Ew<sup>554</sup> Kö<sup>ii 1, 539</sup>; 𝔊 Sym Theod διάψαλμα, explicação de Suidas μέλους ἐναλλαγή; Teodoreto Hipólito μέλους μεταβολή (cf. Hexapla <a data-ref=\"Habakkuk 3:3\" href=\"/Habakkuk.3.3\">Hb 3:3</a> μεταβολὴ διαψάλματος; Hexapla siríaca, Aq. <span dir=\"rtl\">עוניתא</span> em 5 salmos, Field em <a data-ref=\"Psalms 38:12\" href=\"/Psalms.38.12\">ψ 38:12</a>); 𝔊 acrescenta διάψαλμα, p. ex. <a data-ref=\"Psalms 2:2\" href=\"/Psalms.2.2\">2:2</a>; <a data-ref=\"Psalms 34:11\" href=\"/Psalms.34.11\">34:11</a>; <a data-ref=\"Psalms 94:15\" href=\"/Psalms.94.15\">94:15</a>, depois da redação final do Saltério hebraico; assim também Salmos de Salomão 17:21; 18:10, segundo os mesmos princípios que no TM; empregado, portanto, com pleno conhecimento de que indicava alguma espécie de interrupção ou mudança na execução habitual. <span dir=\"rtl\">סלה</span> é empregado em <span dir=\"rtl\">שמונה עשרה</span> depois das Bênçãos 3, 18 e depois de outras antigas orações judaicas, atestando o conhecimento dessa prática, c. 100 d.C.; Aq dá ἀεί (Teod. também <a data-ref=\"Psalms 9:17\" href=\"/Psalms.9.17\">ψ 9:17</a>); Sexta διαπαντός (exceto <a data-ref=\"Psalms 20:4\" href=\"/Psalms.20.4\">20:4</a> εἰς τέλος); Quinta εἰς τοὺς αἰῶνας; Jer. <em>semper</em>, 𝔗 geralmente <span dir=\"rtl\">לעלמא</span>, <span dir=\"rtl\">לעלמין</span>; mas <a data-ref=\"Psalms 39:6\" href=\"/Psalms.39.6\">39:6</a> <span dir=\"rtl\">לחיי עלמא</span>, <a data-ref=\"Psalms 44:9\" href=\"/Psalms.44.9\">44:9</a> <span dir=\"rtl\">לעלמי עלמין</span>, <a data-ref=\"Psalms 48:9\" href=\"/Psalms.48.9\">48:9</a> <span dir=\"rtl\">עד עלמי עלמין</span>, <a data-ref=\"Psalms 49:14\" href=\"/Psalms.49.14\">49:14</a> <span dir=\"rtl\">לעלמא דאתי</span>; a tradição uniforme é mais bem explicada pelo conteúdo final das Bênçãos, <span dir=\"rtl\">מהעולם ועד העולם</span>. Assim Jerônimo classifica <em>sela</em> juntamente com <em>amen</em> e <em>salom;</em> e Jacó de Edessa em Bar Hebr <a data-ref=\"Psalms 10:1\" href=\"/Psalms.10.1\">10:1</a> compara o <em>Amen</em> cristão do povo depois do <em>Gloria</em><strong>)</strong>;—esta interpretação concorda com o uso: 71 vezes em 39 salmos, 3 vezes <a data-ref=\"Habakkuk 3\" href=\"/Habakkuk.3\">Hb 3</a> (tomado do Saltério Menor <span dir=\"rtl\">למנצח</span>, v. <a data-ref=\"BDB, נצח\" href=\"/BDB,_נצח\", dir=\"rtl\">נצח</a>); ocorre no fim de <a data-ref=\"Psalms 3:9\" href=\"/Psalms.3.9\">3:9</a>; <a data-ref=\"Psalms 24:10\" href=\"/Psalms.24.10\">24:10</a>; <a data-ref=\"Psalms 46:12\" href=\"/Psalms.46.12\">46:12</a> (om. 𝔊), <a data-ref=\"Psalms 9:21\" href=\"/Psalms.9.21\">9:21</a> (𝔊 combina <a data-ref=\"Psalms 9:9\" href=\"/Psalms.9.9\">9</a> e <a data-ref=\"Psalms 9:10\" href=\"/Psalms.9.10\">10</a>); alhures no fim da estrofe, <a data-ref=\"Psalms 3:3\" href=\"/Psalms.3.3\">3:3</a>, <a data-ref=\"Psalms 3:5\" href=\"/Psalms.3.5\">5</a>; <a data-ref=\"Psalms 4:3\" href=\"/Psalms.4.3\">4:3</a>, <a data-ref=\"Psalms 4:5\" href=\"/Psalms.4.5\">5</a>; <a data-ref=\"Psalms 7:6\" href=\"/Psalms.7.6\">7:6</a>; <a data-ref=\"Psalms 9:17\" href=\"/Psalms.9.17\">9:17</a>; <a data-ref=\"Psalms 24:6\" href=\"/Psalms.24.6\">24:6</a>; <a data-ref=\"Psalms 32:4\" href=\"/Psalms.32.4\">32:4</a>, <a data-ref=\"Psalms 32:5\" href=\"/Psalms.32.5\">5</a>, <a data-ref=\"Psalms 32:7\" href=\"/Psalms.32.7\">7</a>; <a data-ref=\"Psalms 39:6\" href=\"/Psalms.39.6\">39:6</a>, <a data-ref=\"Psalms 39:12\" href=\"/Psalms.39.12\">12</a>; <a data-ref=\"Psalms 46:4\" href=\"/Psalms.46.4\">46:4</a>, <a data-ref=\"Psalms 46:8\" href=\"/Psalms.46.8\">8</a>; <a data-ref=\"Psalms 47:5\" href=\"/Psalms.47.5\">47:5</a>; <a data-ref=\"Psalms 48:9\" href=\"/Psalms.48.9\">48:9</a>; <a data-ref=\"Psalms 49:13\" href=\"/Psalms.49.13\">49:13</a> (assim leia-se; TM v <a data-ref=\"Psalms 49:14\" href=\"/Psalms.49.14\">14</a> por erro) v <a data-ref=\"Psalms 49:16\" href=\"/Psalms.49.16\">16</a>; <a data-ref=\"Psalms 50:6\" href=\"/Psalms.50.6\">50:6</a>; <a data-ref=\"Psalms 52:5\" href=\"/Psalms.52.5\">52:5</a>, <a data-ref=\"Psalms 52:7\" href=\"/Psalms.52.7\">7</a>; <a data-ref=\"Psalms 54:5\" href=\"/Psalms.54.5\">54:5</a>; <a data-ref=\"Psalms 59:6\" href=\"/Psalms.59.6\">59:6</a>, <a data-ref=\"Psalms 59:14\" href=\"/Psalms.59.14\">14</a>; <a data-ref=\"Psalms 61:5\" href=\"/Psalms.61.5\">61:5</a>; <a data-ref=\"Psalms 62:5\" href=\"/Psalms.62.5\">62:5</a>, <a data-ref=\"Psalms 62:9\" href=\"/Psalms.62.9\">9</a>; <a data-ref=\"Psalms 66:4\" href=\"/Psalms.66.4\">66:4</a>, <a data-ref=\"Psalms 66:7\" href=\"/Psalms.66.7\">7</a>, <a data-ref=\"Psalms 66:15\" href=\"/Psalms.66.15\">15</a>; <a data-ref=\"Psalms 67:5\" href=\"/Psalms.67.5\">67:5</a>; <a data-ref=\"Psalms 68:20\" href=\"/Psalms.68.20\">68:20</a>; <a data-ref=\"Psalms 76:4\" href=\"/Psalms.76.4\">76:4</a>, <a data-ref=\"Psalms 76:10\" href=\"/Psalms.76.10\">10</a>; <a data-ref=\"Psalms 77:4\" href=\"/Psalms.77.4\">77:4</a>, <a data-ref=\"Psalms 77:10\" href=\"/Psalms.77.10\">10</a>, <a data-ref=\"Psalms 77:16\" href=\"/Psalms.77.16\">16</a>; <a data-ref=\"Psalms 81:8\" href=\"/Psalms.81.8\">81:8</a>; <a data-ref=\"Psalms 82:2\" href=\"/Psalms.82.2\">82:2</a>; <a data-ref=\"Psalms 83:9\" href=\"/Psalms.83.9\">83:9</a>; <a data-ref=\"Psalms 84:5\" href=\"/Psalms.84.5\">84:5</a>, <a data-ref=\"Psalms 84:9\" href=\"/Psalms.84.9\">9</a>; <a data-ref=\"Psalms 88:8\" href=\"/Psalms.88.8\">88:8</a>, <a data-ref=\"Psalms 88:11\" href=\"/Psalms.88.11\">11</a>; <a data-ref=\"Psalms 89:38\" href=\"/Psalms.89.38\">89:38</a>, <a data-ref=\"Psalms 89:46\" href=\"/Psalms.89.46\">46</a>; <a data-ref=\"Psalms 140:4\" href=\"/Psalms.140.4\">140:4</a>, <a data-ref=\"Psalms 140:6\" href=\"/Psalms.140.6\">6</a>, <a data-ref=\"Psalms 140:9\" href=\"/Psalms.140.9\">9</a>; <a data-ref=\"Psalms 143:6\" href=\"/Psalms.143.6\">143:6</a>; ou onde se fizeram citações, <a data-ref=\"Psalms 44:9\" href=\"/Psalms.44.9\">44:9</a>; <a data-ref=\"Psalms 55:8\" href=\"/Psalms.55.8\">55:8</a>; <a data-ref=\"Psalms 57:7\" href=\"/Psalms.57.7\">57:7</a>; <a data-ref=\"Psalms 60:6\" href=\"/Psalms.60.6\">60:6</a>; <a data-ref=\"Psalms 67:2\" href=\"/Psalms.67.2\">67:2</a>; <a data-ref=\"Psalms 68:8\" href=\"/Psalms.68.8\">68:8</a>, <a data-ref=\"Psalms 68:33\" href=\"/Psalms.68.33\">33</a>; <a data-ref=\"Psalms 89:5\" href=\"/Psalms.89.5\">89:5</a>; <a data-ref=\"Habakkuk 3:3\" href=\"/Habakkuk.3.3\">Hb 3:3</a>, <a data-ref=\"Habakkuk 3:9\" href=\"/Habakkuk.3.9\">9</a>; ou onde se poderiam fazer extratos para fins litúrgicos, <a data-ref=\"Psalms 20:4\" href=\"/Psalms.20.4\">20:4</a>; <a data-ref=\"Psalms 21:3\" href=\"/Psalms.21.3\">21:3</a>; <a data-ref=\"Psalms 55:20\" href=\"/Psalms.55.20\">55:20</a>; <a data-ref=\"Psalms 75:4\" href=\"/Psalms.75.4\">75:4</a>; <a data-ref=\"Psalms 85:3\" href=\"/Psalms.85.3\">85:3</a>; <a data-ref=\"Psalms 87:3\" href=\"/Psalms.87.3\">87:3</a>, <a data-ref=\"Psalms 87:6\" href=\"/Psalms.87.6\">6</a>; <a data-ref=\"Psalms 89:49\" href=\"/Psalms.89.49\">89:49</a>; assim <a data-ref=\"Psalms 57:3\" href=\"/Psalms.57.3\">57:3</a> (𝔊 em lugar do TM v <a data-ref=\"Psalms 57:4\" href=\"/Psalms.57.4\">4</a>) <a data-ref=\"Habakkuk 3:13\" href=\"/Habakkuk.3.13\">Hb 3:13</a>.—Dos salmos com <span dir=\"rtl\">סֶלָה</span>, 23 empregados no Saltério Eloísta, 28 no Saltério do Regente, 39 na redação final do Saltério. Esses editores encontraram-no em saltérios anteriores. O Saltério Davídico emprega 20 deles, proporcionalmente tão poucos que não é característico desse saltério; mas o dos coraítas, 9 (de 12), e o de Asafe, 7 + 80:8 [𝔊] (prov. 8 de 12); aparentemente entrou em uso no tempo desses editores. No Saltério do Regente acrescentam-se termos musicais a 19 dos 28 que emprega (e somente a dez outros, alguns dos quais dificilmente poderiam empregar <span dir=\"rtl\">סלה</span>); salmos com <span dir=\"rtl\">סלה</span> todos (exceto 61, 81) designam a espécie de salmo no título: 3 <span dir=\"rtl\">מִכְתָּם</span>, 7 <span dir=\"rtl\">מַשְׂכִּיל</span>, 10 <span dir=\"rtl\">שִׁיר</span>, 26 (27) outros <span dir=\"rtl\">מִזְמוֹר</span>, <a data-ref=\"Habakkuk 3\" href=\"/Habakkuk.3\">Hb 3</a> <span dir=\"rtl\">תְּפִלָּה</span>; <span dir=\"rtl\">ס׳</span> é especialmente frequente com <span dir=\"rtl\">שִׁיר</span> e <span dir=\"rtl\">מַשְׂכִּיל</span>, termos associados à execução musical. Provavelmente entrou em uso no período persa tardio, em conexão com os salmos empregados com acompanhamento musical no culto público, para indicar o lugar das bênçãos. Não foi acrescentado por editores posteriores a outros salmos; mas voltou a ser usado no primeiro século a.C. e continuou em uso por algum tempo (v. Jacob<sup>ZAW xvi (1896), 129 f.</sup> Br<sup>JBL 1899</sup> EG Briggs<sup>Am. J. Sem. Lang. Oct. 1899, 1 ff.</sup>).",
+      "html": "† <big><span dir=\"rtl\">סֶ֫לָה</span></big>  <strong>v. elevar</strong> (vozes em <span dir=\"rtl\">ברוך לעולם</span>), ou <strong>exaltar</strong> (<span dir=\"rtl\">לעולם י׳</span>) <strong>(</strong>Imper. de <span dir=\"rtl\">סָלַל</span> (cf. <a data-ref=\"Proverbs 4:8\" href=\"/Proverbs.4.8\">Pr 4:8</a> <a data-ref=\"Psalms 68:5\" href=\"/Psalms.68.5\">ψ 68:5</a>; <span dir=\"rtl\">הִגָּיוֹן סלה</span> <a data-ref=\"Psalms 9:17\" href=\"/Psalms.9.17\">9:17</a>, v. <span dir=\"rtl\">הִגּ׳</span>), propriamente <span dir=\"rtl\">סֹ֫לָּה</span>, <span dir=\"rtl\">סֶ֫לָה</span> possivelmente Qr = <span dir=\"rtl\">נֶצַח</span>, Hexapla σελ; mas cf. <a data-ref=\"BDB, הָרָה\" href=\"/BDB,_הָרָה\", dir=\"rtl\">הֶ֫רָה</a> Ew<sup>554</sup> Kö<sup>ii 1, 539</sup>; 𝔊 Sym Theod διάψαλμα, explicação de Suidas μέλους ἐναλλαγή; Teodoreto Hipólito μέλους μεταβολή (cf. Hexapla <a data-ref=\"Habakkuk 3:3\" href=\"/Habakkuk.3.3\">Hb 3:3</a> μεταβολὴ διαψάλματος; Hexapla siríaca, Aq. <span dir=\"rtl\">עוניתא</span> em 5 salmos, Field em <a data-ref=\"Psalms 38:12\" href=\"/Psalms.38.12\">ψ 38:12</a>); 𝔊 acrescenta διάψαλμα, p. ex. <a data-ref=\"Psalms 2:2\" href=\"/Psalms.2.2\">2:2</a>; <a data-ref=\"Psalms 34:11\" href=\"/Psalms.34.11\">34:11</a>; <a data-ref=\"Psalms 94:15\" href=\"/Psalms.94.15\">94:15</a>, depois da redação final do Saltério hebraico; assim também Salmos de Salomão 17:21; 18:10, segundo os mesmos princípios que no TM; empregado, portanto, com pleno conhecimento de que indicava alguma espécie de interrupção ou mudança na execução habitual. <span dir=\"rtl\">סלה</span> é empregado em <span dir=\"rtl\">שמונה עשרה</span> depois das Bênçãos 3, 18 e depois de outras antigas orações judaicas, atestando o conhecimento dessa prática, c. 100 d.C.; Aq dá ἀεί (Theod. também <a data-ref=\"Psalms 9:17\" href=\"/Psalms.9.17\">ψ 9:17</a>); Sexta διαπαντός (exceto <a data-ref=\"Psalms 20:4\" href=\"/Psalms.20.4\">20:4</a> εἰς τέλος); Quinta εἰς τοὺς αἰῶνας; Jer. <em>semper</em>, 𝔗 geralmente <span dir=\"rtl\">לעלמא</span>, <span dir=\"rtl\">לעלמין</span>; mas <a data-ref=\"Psalms 39:6\" href=\"/Psalms.39.6\">39:6</a> <span dir=\"rtl\">לחיי עלמא</span>, <a data-ref=\"Psalms 44:9\" href=\"/Psalms.44.9\">44:9</a> <span dir=\"rtl\">לעלמי עלמין</span>, <a data-ref=\"Psalms 48:9\" href=\"/Psalms.48.9\">48:9</a> <span dir=\"rtl\">עד עלמי עלמין</span>, <a data-ref=\"Psalms 49:14\" href=\"/Psalms.49.14\">49:14</a> <span dir=\"rtl\">לעלמא דאתי</span>; a tradição uniforme é mais bem explicada pelo conteúdo final das Bênçãos, <span dir=\"rtl\">מהעולם ועד העולם</span>. Assim Jerônimo classifica <em>sela</em> juntamente com <em>amen</em> e <em>salom;</em> e Jacó de Edessa em Bar Hebr <a data-ref=\"Psalms 10:1\" href=\"/Psalms.10.1\">10:1</a> compara o <em>Amen</em> cristão do povo depois do <em>Gloria</em><strong>)</strong>;—esta interpretação concorda com o uso: 71 vezes em 39 salmos, 3 vezes <a data-ref=\"Habakkuk 3\" href=\"/Habakkuk.3\">Hb 3</a> (tomado do Saltério Menor <span dir=\"rtl\">למנצח</span>, v. <a data-ref=\"BDB, נצח\" href=\"/BDB,_נצח\", dir=\"rtl\">נצח</a>); ocorre no fim de <a data-ref=\"Psalms 3:9\" href=\"/Psalms.3.9\">3:9</a>; <a data-ref=\"Psalms 24:10\" href=\"/Psalms.24.10\">24:10</a>; <a data-ref=\"Psalms 46:12\" href=\"/Psalms.46.12\">46:12</a> (om. 𝔊), <a data-ref=\"Psalms 9:21\" href=\"/Psalms.9.21\">9:21</a> (𝔊 combina <a data-ref=\"Psalms 9:9\" href=\"/Psalms.9.9\">9</a> e <a data-ref=\"Psalms 9:10\" href=\"/Psalms.9.10\">10</a>); alhures no fim da estrofe, <a data-ref=\"Psalms 3:3\" href=\"/Psalms.3.3\">3:3</a>, <a data-ref=\"Psalms 3:5\" href=\"/Psalms.3.5\">5</a>; <a data-ref=\"Psalms 4:3\" href=\"/Psalms.4.3\">4:3</a>, <a data-ref=\"Psalms 4:5\" href=\"/Psalms.4.5\">5</a>; <a data-ref=\"Psalms 7:6\" href=\"/Psalms.7.6\">7:6</a>; <a data-ref=\"Psalms 9:17\" href=\"/Psalms.9.17\">9:17</a>; <a data-ref=\"Psalms 24:6\" href=\"/Psalms.24.6\">24:6</a>; <a data-ref=\"Psalms 32:4\" href=\"/Psalms.32.4\">32:4</a>, <a data-ref=\"Psalms 32:5\" href=\"/Psalms.32.5\">5</a>, <a data-ref=\"Psalms 32:7\" href=\"/Psalms.32.7\">7</a>; <a data-ref=\"Psalms 39:6\" href=\"/Psalms.39.6\">39:6</a>, <a data-ref=\"Psalms 39:12\" href=\"/Psalms.39.12\">12</a>; <a data-ref=\"Psalms 46:4\" href=\"/Psalms.46.4\">46:4</a>, <a data-ref=\"Psalms 46:8\" href=\"/Psalms.46.8\">8</a>; <a data-ref=\"Psalms 47:5\" href=\"/Psalms.47.5\">47:5</a>; <a data-ref=\"Psalms 48:9\" href=\"/Psalms.48.9\">48:9</a>; <a data-ref=\"Psalms 49:13\" href=\"/Psalms.49.13\">49:13</a> (assim leia-se; TM v <a data-ref=\"Psalms 49:14\" href=\"/Psalms.49.14\">14</a> por erro) v <a data-ref=\"Psalms 49:16\" href=\"/Psalms.49.16\">16</a>; <a data-ref=\"Psalms 50:6\" href=\"/Psalms.50.6\">50:6</a>; <a data-ref=\"Psalms 52:5\" href=\"/Psalms.52.5\">52:5</a>, <a data-ref=\"Psalms 52:7\" href=\"/Psalms.52.7\">7</a>; <a data-ref=\"Psalms 54:5\" href=\"/Psalms.54.5\">54:5</a>; <a data-ref=\"Psalms 59:6\" href=\"/Psalms.59.6\">59:6</a>, <a data-ref=\"Psalms 59:14\" href=\"/Psalms.59.14\">14</a>; <a data-ref=\"Psalms 61:5\" href=\"/Psalms.61.5\">61:5</a>; <a data-ref=\"Psalms 62:5\" href=\"/Psalms.62.5\">62:5</a>, <a data-ref=\"Psalms 62:9\" href=\"/Psalms.62.9\">9</a>; <a data-ref=\"Psalms 66:4\" href=\"/Psalms.66.4\">66:4</a>, <a data-ref=\"Psalms 66:7\" href=\"/Psalms.66.7\">7</a>, <a data-ref=\"Psalms 66:15\" href=\"/Psalms.66.15\">15</a>; <a data-ref=\"Psalms 67:5\" href=\"/Psalms.67.5\">67:5</a>; <a data-ref=\"Psalms 68:20\" href=\"/Psalms.68.20\">68:20</a>; <a data-ref=\"Psalms 76:4\" href=\"/Psalms.76.4\">76:4</a>, <a data-ref=\"Psalms 76:10\" href=\"/Psalms.76.10\">10</a>; <a data-ref=\"Psalms 77:4\" href=\"/Psalms.77.4\">77:4</a>, <a data-ref=\"Psalms 77:10\" href=\"/Psalms.77.10\">10</a>, <a data-ref=\"Psalms 77:16\" href=\"/Psalms.77.16\">16</a>; <a data-ref=\"Psalms 81:8\" href=\"/Psalms.81.8\">81:8</a>; <a data-ref=\"Psalms 82:2\" href=\"/Psalms.82.2\">82:2</a>; <a data-ref=\"Psalms 83:9\" href=\"/Psalms.83.9\">83:9</a>; <a data-ref=\"Psalms 84:5\" href=\"/Psalms.84.5\">84:5</a>, <a data-ref=\"Psalms 84:9\" href=\"/Psalms.84.9\">9</a>; <a data-ref=\"Psalms 88:8\" href=\"/Psalms.88.8\">88:8</a>, <a data-ref=\"Psalms 88:11\" href=\"/Psalms.88.11\">11</a>; <a data-ref=\"Psalms 89:38\" href=\"/Psalms.89.38\">89:38</a>, <a data-ref=\"Psalms 89:46\" href=\"/Psalms.89.46\">46</a>; <a data-ref=\"Psalms 140:4\" href=\"/Psalms.140.4\">140:4</a>, <a data-ref=\"Psalms 140:6\" href=\"/Psalms.140.6\">6</a>, <a data-ref=\"Psalms 140:9\" href=\"/Psalms.140.9\">9</a>; <a data-ref=\"Psalms 143:6\" href=\"/Psalms.143.6\">143:6</a>; ou onde se fizeram citações, <a data-ref=\"Psalms 44:9\" href=\"/Psalms.44.9\">44:9</a>; <a data-ref=\"Psalms 55:8\" href=\"/Psalms.55.8\">55:8</a>; <a data-ref=\"Psalms 57:7\" href=\"/Psalms.57.7\">57:7</a>; <a data-ref=\"Psalms 60:6\" href=\"/Psalms.60.6\">60:6</a>; <a data-ref=\"Psalms 67:2\" href=\"/Psalms.67.2\">67:2</a>; <a data-ref=\"Psalms 68:8\" href=\"/Psalms.68.8\">68:8</a>, <a data-ref=\"Psalms 68:33\" href=\"/Psalms.68.33\">33</a>; <a data-ref=\"Psalms 89:5\" href=\"/Psalms.89.5\">89:5</a>; <a data-ref=\"Habakkuk 3:3\" href=\"/Habakkuk.3.3\">Hb 3:3</a>, <a data-ref=\"Habakkuk 3:9\" href=\"/Habakkuk.3.9\">9</a>; ou onde se poderiam fazer extratos para fins litúrgicos, <a data-ref=\"Psalms 20:4\" href=\"/Psalms.20.4\">20:4</a>; <a data-ref=\"Psalms 21:3\" href=\"/Psalms.21.3\">21:3</a>; <a data-ref=\"Psalms 55:20\" href=\"/Psalms.55.20\">55:20</a>; <a data-ref=\"Psalms 75:4\" href=\"/Psalms.75.4\">75:4</a>; <a data-ref=\"Psalms 85:3\" href=\"/Psalms.85.3\">85:3</a>; <a data-ref=\"Psalms 87:3\" href=\"/Psalms.87.3\">87:3</a>, <a data-ref=\"Psalms 87:6\" href=\"/Psalms.87.6\">6</a>; <a data-ref=\"Psalms 89:49\" href=\"/Psalms.89.49\">89:49</a>; assim <a data-ref=\"Psalms 57:3\" href=\"/Psalms.57.3\">57:3</a> (𝔊 em lugar do TM v <a data-ref=\"Psalms 57:4\" href=\"/Psalms.57.4\">4</a>) <a data-ref=\"Habakkuk 3:13\" href=\"/Habakkuk.3.13\">Hb 3:13</a>.—Dos salmos com <span dir=\"rtl\">סֶלָה</span>, 23 empregados no Saltério Eloísta, 28 no Saltério do Regente, 39 na redação final do Saltério. Esses editores encontraram-no em saltérios anteriores. O Saltério Davídico emprega 20 deles, proporcionalmente tão poucos que não é característico desse saltério; mas o dos coraítas, 9 (de 12), e o de Asafe, 7 + 80:8 [𝔊] (prov. 8 de 12); aparentemente entrou em uso no tempo desses editores. No Saltério do Regente acrescentam-se termos musicais a 19 dos 28 que emprega (e somente a dez outros, alguns dos quais dificilmente poderiam empregar <span dir=\"rtl\">סלה</span>); salmos com <span dir=\"rtl\">סלה</span> todos (exceto 61, 81) designam a espécie de salmo no título: 3 <span dir=\"rtl\">מִכְתָּם</span>, 7 <span dir=\"rtl\">מַשְׂכִּיל</span>, 10 <span dir=\"rtl\">שִׁיר</span>, 26 (27) outros <span dir=\"rtl\">מִזְמוֹר</span>, <a data-ref=\"Habakkuk 3\" href=\"/Habakkuk.3\">Hb 3</a> <span dir=\"rtl\">תְּפִלָּה</span>; <span dir=\"rtl\">ס׳</span> é especialmente frequente com <span dir=\"rtl\">שִׁיר</span> e <span dir=\"rtl\">מַשְׂכִּיל</span>, termos associados à execução musical. Provavelmente entrou em uso no período persa tardio, em conexão com os salmos empregados com acompanhamento musical no culto público, para indicar o lugar das bênçãos. Não foi acrescentado por editores posteriores a outros salmos; mas voltou a ser usado no primeiro século a.C. e continuou em uso por algum tempo (v. Jacob<sup>ZAW xvi (1896), 129 f.</sup> Br<sup>JBL 1899</sup> EG Briggs<sup>Am. J. Sem. Lang. Oct. 1899, 1 ff.</sup>).",
       "source_blob_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1265,7 +1265,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6777,
@@ -1283,7 +1283,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6778,
@@ -1397,7 +1397,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6785,
@@ -1415,7 +1415,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6786,
@@ -1481,7 +1481,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6790,
@@ -1547,13 +1547,13 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6794,
       "headword": "סְמָדֵר",
       "ref": "BDB, סְמָדֵר",
-      "html": "† <big>[<span dir=\"rtl\">סְמָדֵר</span> ?]</big>  , também <span dir=\"rtl\">סְמָדַ֔ר֖</span>, <span dir=\"rtl\">סְמָדַ֑ר</span> <strong>s. m.</strong> <sup><a data-ref=\"Song of Songs 7:13\" href=\"/Song_of_Songs.7.13\">Ct 7:13</a></sup> <strong>flor</strong> da videira <strong>(</strong>precisamente na floração Duval<sup>REJ xiv (1887), 277–81</sup> hebraico pós-bíblico id.; aramaico <span dir=\"rtl\">סמדד</span>, <span dir=\"rtl\">ܣܡܳܕܪܳܐ</span>, mandaico <span dir=\"rtl\">סימאדרא</span> Nö<sup>M. 128</sup><strong>)</strong>;—sempre abs. <span dir=\"rtl\">ס׳</span>, somente Ct: <span dir=\"rtl\">הַגְּפָנִים סְמָדַר֖</span> <a data-ref=\"Song of Songs 2:13\" href=\"/Song_of_Songs.2.13\">2:13</a> <em>as videiras estão</em> (todas) <em>em flor;</em> <span dir=\"rtl\">כְּרָמִים סְמָדַ֑ר</span> v <a data-ref=\"Song of Songs 2:15\" href=\"/Song_of_Songs.2.15\">15</a> (quanto ao predicado audacioso cf. Ges<sup>§ 141 d</sup>); <span dir=\"rtl\">פִּתַּח הַסְּמָדַר</span> <a data-ref=\"Song of Songs 7:13\" href=\"/Song_of_Songs.7.13\">7:13</a> <em>a flor abriu</em> (seus botões).",
+      "html": "† <big>[<span dir=\"rtl\">סְמָדֵר</span> ?]</big>  , também <span dir=\"rtl\">סְמָדַ֔ר֖</span>, <span dir=\"rtl\">סְמָדַ֑ר</span> <strong>s. m.</strong> <sup><a data-ref=\"Song of Songs 7:13\" href=\"/Song_of_Songs.7.13\">Ct 7:13</a></sup> <strong>flor</strong> da videira <strong>(</strong>precisamente na floração Duval<sup>REJ xiv (1887), 277–81</sup> hebraico pós-bíblico id.; aramaico <span dir=\"rtl\">סמדד</span>, <span dir=\"rtl\">ܣܡܳܕܪܳܐ</span>, mandaico <span dir=\"rtl\">סימאדרא</span> Nö<sup>M. 128</sup><strong>)</strong>;—sempre abs. <span dir=\"rtl\">ס׳</span>, somente Ct: <span dir=\"rtl\">הַגְּפָנִים סְמָדַר֖</span> <a data-ref=\"Song of Songs 2:13\" href=\"/Song_of_Songs.2.13\">2:13</a> <em>as videiras são</em> (todas) <em>flor;</em> <span dir=\"rtl\">כְּרָמִים סְמָדַ֑ר</span> v <a data-ref=\"Song of Songs 2:15\" href=\"/Song_of_Songs.2.15\">15</a> (quanto ao predicado audacioso cf. Ges<sup>§ 141 d</sup>); <span dir=\"rtl\">פִּתַּח הַסְּמָדַר</span> <a data-ref=\"Song of Songs 7:13\" href=\"/Song_of_Songs.7.13\">7:13</a> <em>a flor abriu</em> (seus botões).",
       "source_blob_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1565,7 +1565,9 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "a forma aramaica depois de 'Aramaic': סמדד ou סמדר"
     },
     {
       "ordinal": 6795,
@@ -1583,7 +1585,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6796,
@@ -1633,7 +1635,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6799,
@@ -1651,7 +1653,7 @@ window.ScripturaBDBHpt.batch068={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6800,

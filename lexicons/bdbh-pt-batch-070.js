@@ -20,7 +20,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6902,
@@ -102,7 +102,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6907,
@@ -136,7 +136,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinal-06908-rascunho-revisado.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6909,
@@ -218,7 +218,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06910-06917-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6914,
@@ -332,7 +332,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06918-06920-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6921,
@@ -350,7 +350,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06921-06940-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6922,
@@ -400,7 +400,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06921-06940-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6925,
@@ -435,8 +435,8 @@ window.ScripturaBDBHpt.batch070={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06921-06940-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma árabe glosada \"dense foliage\" (fonte digital: أَغُبَى).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Vocalização da forma árabe glosada \"dense foliage\" (أَغُبَى).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6927,
@@ -470,7 +470,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06921-06940-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6929,
@@ -1524,7 +1524,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinal-06992-rascunho-integral-provisorio.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6993,
@@ -1542,7 +1542,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6994,
@@ -1580,7 +1580,7 @@ window.ScripturaBDBHpt.batch070={
       "ordinal": 6996,
       "headword": "עֲדִי",
       "ref": "BDB, עֲדִי",
-      "html": "† <big><span dir=\"rtl\">עֲדִי</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>col. adornos (</strong>com os quais alguém é <em>adornado</em><strong>)</strong>;—<span dir=\"rtl\">ע׳</span> abs. <a data-ref=\"Isaiah 49:18\" href=\"/Isaiah.49.18\">Is 49:18</a>, <span dir=\"rtl\">עֶדִ֑י</span> <a data-ref=\"Ezekiel 16:11\" href=\"/Ezekiel.16.11\">Ez 16:11</a>; <a data-ref=\"Ezekiel 23:40\" href=\"/Ezekiel.23.40\">23:40</a>; cstr. <a data-ref=\"II Samuel 1:24\" href=\"/II_Samuel.1.24\">2 S 1:24</a> +; sf. <span dir=\"rtl\">עֶדְיוֹ</span> <a data-ref=\"Exodus 33:4\" href=\"/Exodus.33.4\">Ex 33:4</a> +, <span dir=\"rtl\">עֶדְיְךָ</span> <a data-ref=\"Exodus 33:5\" href=\"/Exodus.33.5\">Ex 33:5</a>, etc.;—<em>adornos:</em><br><strong>1.</strong>  de mulheres <a data-ref=\"II Samuel 1:24\" href=\"/II_Samuel.1.24\">2 S 1:24</a> (<span dir=\"rtl\">ע׳ זָהָב</span>), <a data-ref=\"Jeremiah 2:32\" href=\"/Jeremiah.2.32\">Je 2:32</a>; de Jerusalém sob a fig. de mulher <a data-ref=\"Jeremiah 4:30\" href=\"/Jeremiah.4.30\">4:30</a> (<span dir=\"rtl\">ע׳ זָהָב</span>), <a data-ref=\"Ezekiel 16:11\" href=\"/Ezekiel.16.11\">Ez 16:11</a>; <a data-ref=\"Ezekiel 23:40\" href=\"/Ezekiel.23.40\">23:40</a> (todos acus. cognatos c. <span dir=\"rtl\">עָדָה</span>), <a data-ref=\"Isaiah 49:18\" href=\"/Isaiah.49.18\">Is 49:18</a> (sim.).—<span dir=\"rtl\">עֲדִי עֲדָיִים</span> <a data-ref=\"Ezekiel 16:7\" href=\"/Ezekiel.16.7\">Ez 16:7</a>, leia-se prov. <span dir=\"rtl\">עַד עִדִּים</span> <em>até a menstruação</em> (maturidade), JDMich Co Berthol (lendo <span dir=\"rtl\">בְּעֵת עִדּ׳</span>), Toy. <span dir=\"rtl\">עֶדְיֵךְ</span> <a data-ref=\"Psalms 103:5\" href=\"/Psalms.103.5\">ψ 103:5</a> [suf. referente a <span dir=\"rtl\">נַפְשִׁי</span>] é duvidoso, 𝔊 τ. ἐπιθυμίαν σου (lendo <span dir=\"rtl\">אַוָּתֵךְ</span>? este geralmente c. <span dir=\"rtl\">נֶפֶשׁ</span>]; <em>tua idade, vigor</em> (cf. I. <a data-ref=\"BDB, עַד\" href=\"/BDB,_עַד\", dir=\"rtl\">עַד</a>) JDMich Thes; conject. em Hup-Now Che Du.<br><strong>2.</strong>  de homens <a data-ref=\"Exodus 33:4\" href=\"/Exodus.33.4\">Ex 33:4</a>, <a data-ref=\"Exodus 33:5\" href=\"/Exodus.33.5\">5</a>, <a data-ref=\"Exodus 33:6\" href=\"/Exodus.33.6\">6</a> (JE).<br><strong>3.</strong>  em geral, enquanto alimentam o orgulho <a data-ref=\"Ezekiel 7:20\" href=\"/Ezekiel.7.20\">Ez 7:20</a> (<span dir=\"rtl\">צְבִי עֶדְיוֹ</span>, suf. referente a prata e ouro, v <a data-ref=\"Jeremiah 7:19\" href=\"/Jeremiah.7.19\">19</a>).<br><strong>4.</strong>  <em>arreios</em> de cavalo <a data-ref=\"Psalms 32:9\" href=\"/Psalms.32.9\">ψ 32:9</a> (De Hup, cf. Du), se a leitura é correta, mas prov. corrompida; Che (segundo v. Ortenb.) <span dir=\"rtl\">לִבְלֹ֑ם עַד יוּבַל אֵלֶיךָ</span> deve ser refreado <em>até que possa ser trazido</em>, etc.",
+      "html": "† <big><span dir=\"rtl\">עֲדִי</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>col. adornos (</strong>com os quais alguém é <em>adornado</em><strong>)</strong>;—<span dir=\"rtl\">ע׳</span> abs. <a data-ref=\"Isaiah 49:18\" href=\"/Isaiah.49.18\">Is 49:18</a>, <span dir=\"rtl\">עֶדִ֑י</span> <a data-ref=\"Ezekiel 16:11\" href=\"/Ezekiel.16.11\">Ez 16:11</a>; <a data-ref=\"Ezekiel 23:40\" href=\"/Ezekiel.23.40\">23:40</a>; constr. <a data-ref=\"II Samuel 1:24\" href=\"/II_Samuel.1.24\">2 S 1:24</a> +; suf. <span dir=\"rtl\">עֶדְיוֹ</span> <a data-ref=\"Exodus 33:4\" href=\"/Exodus.33.4\">Ex 33:4</a> +, <span dir=\"rtl\">עֶדְיְךָ</span> <a data-ref=\"Exodus 33:5\" href=\"/Exodus.33.5\">Ex 33:5</a>, etc.;—<em>adornos:</em><br><strong>1.</strong>  de mulheres <a data-ref=\"II Samuel 1:24\" href=\"/II_Samuel.1.24\">2 S 1:24</a> (<span dir=\"rtl\">ע׳ זָהָב</span>), <a data-ref=\"Jeremiah 2:32\" href=\"/Jeremiah.2.32\">Je 2:32</a>; de Jerusalém sob a fig. de mulher <a data-ref=\"Jeremiah 4:30\" href=\"/Jeremiah.4.30\">4:30</a> (<span dir=\"rtl\">ע׳ זָהָב</span>), <a data-ref=\"Ezekiel 16:11\" href=\"/Ezekiel.16.11\">Ez 16:11</a>; <a data-ref=\"Ezekiel 23:40\" href=\"/Ezekiel.23.40\">23:40</a> (todos acus. cognatos c. <span dir=\"rtl\">עָדָה</span>), <a data-ref=\"Isaiah 49:18\" href=\"/Isaiah.49.18\">Is 49:18</a> (sim.).—<span dir=\"rtl\">עֲדִי עֲדָיִים</span> <a data-ref=\"Ezekiel 16:7\" href=\"/Ezekiel.16.7\">Ez 16:7</a>, leia-se prov. <span dir=\"rtl\">עַד עִדִּים</span> <em>até a menstruação</em> (maturidade), JDMich Co Berthol (lendo <span dir=\"rtl\">בְּעֵת עִדּ׳</span>), Toy. <span dir=\"rtl\">עֶדְיֵךְ</span> <a data-ref=\"Psalms 103:5\" href=\"/Psalms.103.5\">ψ 103:5</a> [suf. referente a <span dir=\"rtl\">נַפְשִׁי</span>] é duvidoso, 𝔊 τ. ἐπιθυμίαν σου (lendo <span dir=\"rtl\">אַוָּתֵךְ</span>? este geralmente c. <span dir=\"rtl\">נֶפֶשׁ</span>]; <em>tua idade, vigor</em> (cf. I. <a data-ref=\"BDB, עַד\" href=\"/BDB,_עַד\", dir=\"rtl\">עַד</a>) JDMich Thes; conject. em Hup-Now Che Du.<br><strong>2.</strong>  de homens <a data-ref=\"Exodus 33:4\" href=\"/Exodus.33.4\">Ex 33:4</a>, <a data-ref=\"Exodus 33:5\" href=\"/Exodus.33.5\">5</a>, <a data-ref=\"Exodus 33:6\" href=\"/Exodus.33.6\">6</a> (JE).<br><strong>3.</strong>  em geral, enquanto alimentam o orgulho <a data-ref=\"Ezekiel 7:20\" href=\"/Ezekiel.7.20\">Ez 7:20</a> (<span dir=\"rtl\">צְבִי עֶדְיוֹ</span>, suf. referente a prata e ouro, v <a data-ref=\"Jeremiah 7:19\" href=\"/Jeremiah.7.19\">19</a>).<br><strong>4.</strong>  <em>arreios</em> de cavalo <a data-ref=\"Psalms 32:9\" href=\"/Psalms.32.9\">ψ 32:9</a> (De Hup, cf. Du), se a leitura é correta, mas prov. corrompida; Che (segundo v. Ortenb.) <span dir=\"rtl\">לִבְלֹ֑ם עַד יוּבַל אֵלֶיךָ</span> deve ser refreado <em>até que possa ser trazido</em>, etc.",
       "source_blob_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1592,7 +1592,7 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6997,

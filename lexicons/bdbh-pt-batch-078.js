@@ -24,7 +24,7 @@ window.ScripturaBDBHpt.batch078={
       "ordinal": 7702,
       "headword": "עֶשְׂרִים",
       "ref": "BDB, עֶשְׂרִים",
-      "html": "<big><span dir=\"rtl\">עֶשְׂרִים</span></big><sub>315</sub>  <strong>n.pl.indecl.</strong> (a) vinte <strong>(</strong>antigo pl. de <span dir=\"rtl\">עֶשֶׂר</span> Prä<sup> BAS i. 376</sup>; hebraico pós-bíblico = hebraico bíblico; árabe <span dir=\"rtl\">عِشْرُونَ</span>; assírio <em>ešrâ;</em> sabeu <span dir=\"rtl\">עשרי</span> Hom<sup>Chrest. 48</sup>; etiópico ዕሥራ: aramaico <span dir=\"rtl\">עשרין</span>, <span dir=\"rtl\">ܥܶܣܪܝܺܢ</span>; nabateu <span dir=\"rtl\">עשרין</span><strong>)</strong>;—<br><strong>I.</strong>  como cardinal: <strong>1.</strong>  sem outro numeral: <strong>a.</strong>  geralmente seguido de n. sing. (especialmente <span dir=\"rtl\">שָׁנָה</span>, <span dir=\"rtl\">אִישׁ</span>, <span dir=\"rtl\">אַמָּה</span>, etc.) <a data-ref=\"Genesis 31:38\" href=\"/Genesis.31.38\">Gn 31:38</a> <a data-ref=\"I Samuel 14:14\" href=\"/I_Samuel.14.14\">1 S 14:14</a> <a data-ref=\"Exodus 38:18\" href=\"/Exodus.38.18\">Ex 38:18</a> + 64 vezes, + <span dir=\"rtl\">עֶשְׂרִים אֶלֶף</span> 20.000 <a data-ref=\"I Chronicles 18:4\" href=\"/I_Chronicles.18.4\">1 Ch 18:4</a> + 7 vezes + <a data-ref=\"Ezekiel 45:1\" href=\"/Ezekiel.45.1\">Ez 45:1</a> (lendo <span dir=\"rtl\">עֶשְׂרִים אָ֑לֶף</span>, v. <span dir=\"rtl\">עֶשֶׂר</span> <strong>2 b</strong>). <strong>b.</strong>  seguido de n. pl. <a data-ref=\"II Samuel 3:20\" href=\"/II_Samuel.3.20\">2 S 3:20</a>; <a data-ref=\"Exodus 36:23\" href=\"/Exodus.36.23\">Ex 36:23</a>, <a data-ref=\"Exodus 36:24\" href=\"/Exodus.36.24\">24</a>, <a data-ref=\"Exodus 36:25\" href=\"/Exodus.36.25\">25</a> + 4 vezes. †<strong>c.</strong>  seguido de n. sing. coletivo <a data-ref=\"I Kings 5:3\" href=\"/I_Kings.5.3\">1 K 5:3</a>. <strong>d.</strong>  precedido de n. pl. <a data-ref=\"Genesis 32:15\" href=\"/Genesis.32.15\">Gn 32:15</a><sup>(×2)</sup>, <a data-ref=\"Genesis 32:16\" href=\"/Genesis.32.16\">16</a>; <a data-ref=\"II Chronicles 3:3\" href=\"/II_Chronicles.3.3\">2 Ch 3:3</a> + 6 vezes <strong>e.</strong>  n. omitido <a data-ref=\"Genesis 18:31\" href=\"/Genesis.18.31\">Gn 18:31</a><sup>(×2)</sup> (<span dir=\"rtl\">הָע׳</span>), <a data-ref=\"I Kings 6:2\" href=\"/I_Kings.6.2\">1 K 6:2</a> + 6 vezes, como predicado <a data-ref=\"Exodus 27:10\" href=\"/Exodus.27.10\">Ex 27:10</a><sup>(×2)</sup>, <a data-ref=\"Exodus 27:11\" href=\"/Exodus.27.11\">11</a><sup>(×2)</sup> + 4 vezes. †<strong>f.</strong>  + <span dir=\"rtl\">בָּאַמָּה</span> <a data-ref=\"Zechariah 5:2\" href=\"/Zechariah.5.2\">Zc 5:2</a>. <strong>2.</strong>  + outro numeral: <strong>a.</strong>  com unidades, geralmente 20 + (com <span dir=\"rtl\">וְ</span>) unidade + n. sing. <a data-ref=\"Judges 10:2\" href=\"/Judges.10.2\">Ju 10:2</a>, <a data-ref=\"Judges 10:3\" href=\"/Judges.10.3\">3</a> <a data-ref=\"I Kings 14:20\" href=\"/I_Kings.14.20\">1 K 14:20</a> + 58 vezes (incluindo 20 + 1 × 1000, etc., 27 vezes); n. omitido <a data-ref=\"Joshua 15:32\" href=\"/Joshua.15.32\">Jos 15:32</a> + 2 vezes como predicado; menos frequentemente unidade + 20 + n. sing. <a data-ref=\"Genesis 11:24\" href=\"/Genesis.11.24\">Gn 11:24</a> <a data-ref=\"Exodus 38:24\" href=\"/Exodus.38.24\">Ex 38:24</a> <a data-ref=\"Numbers 8:24\" href=\"/Numbers.8.24\">Nu 8:24</a> (todos P) + 27 vezes; unidade + 20 + <span dir=\"rtl\">בָּאַמָּה</span> <a data-ref=\"Ezekiel 40:21\" href=\"/Ezekiel.40.21\">Ez 40:21</a> <a data-ref=\"Exodus 26:2\" href=\"/Exodus.26.2\">Ex 26:2</a>; <a data-ref=\"Exodus 36:9\" href=\"/Exodus.36.9\">36:9</a> (ambos P). <strong>b.</strong>  20 + unidade + n. pl. <a data-ref=\"Numbers 7:8\" href=\"/Numbers.7.8\">Nu 7:8</a><sup>(×2)</sup> (P), <a data-ref=\"I Chronicles 2:22\" href=\"/I_Chronicles.2.22\">1 Ch 2:22</a> + 3 vezes em Cr. †<strong>c.</strong>  n. pl. + 20 + unidade <a data-ref=\"Joshua 19:30\" href=\"/Joshua.19.30\">Jos 19:30</a> <a data-ref=\"I Chronicles 12:29\" href=\"/I_Chronicles.12.29\">1 Ch 12:29</a> (van d. H. v <a data-ref=\"I Chronicles 12:28\" href=\"/I_Chronicles.12.28\">28</a>). <strong>d.</strong>  com centenas, 20 geralmente vem depois; seguido de n. sing. <a data-ref=\"I Kings 9:14\" href=\"/I_Kings.9.14\">1 K 9:14</a> <a data-ref=\"Genesis 6:3\" href=\"/Genesis.6.3\">Gn 6:3</a> <a data-ref=\"Deuteronomy 31:2\" href=\"/Deuteronomy.31.2\">Dt 31:2</a> + 7 vezes; n. omitido <a data-ref=\"II Chronicles 3:4\" href=\"/II_Chronicles.3.4\">2 Ch 3:4</a> <a data-ref=\"Ezra 2:32\" href=\"/Ezra.2.32\">Ezr 2:32</a> = <a data-ref=\"Nehemiah 7:34\" href=\"/Nehemiah.7.34\">Ne 7:35</a>; <a data-ref=\"Nehemiah 7:20\" href=\"/Nehemiah.7.20\">20</a> + 100 (n. omitido) <a data-ref=\"Numbers 7:86\" href=\"/Numbers.7.86\">Nu 7:86</a>. <strong>e.</strong>  n. pl. + 100 + 20 <a data-ref=\"I Chronicles 15:5\" href=\"/I_Chronicles.15.5\">1 Ch 15:5</a>, <a data-ref=\"I Chronicles 15:6\" href=\"/I_Chronicles.15.6\">6</a>;—cf. ainda <span dir=\"rtl\">מֵאָה</span>.<br><strong>II.</strong>  como ordinal: <strong>1.</strong>  20 isoladamente, <span dir=\"rtl\">בִּשְׁנַת ע׳</span> <em>no vigésimo ano</em> <a data-ref=\"I Kings 15:9\" href=\"/I_Kings.15.9\">1 K 15:9</a> + 4 vezes; n. omitido <a data-ref=\"Numbers 10:11\" href=\"/Numbers.10.11\">Nu 10:11</a> + 3 vezes. <strong>2.</strong> <strong>a.</strong>  20 + unidade + n. sing. <a data-ref=\"Ezekiel 29:17\" href=\"/Ezekiel.29.17\">Ez 29:17</a>; <a data-ref=\"Ezekiel 40:1\" href=\"/Ezekiel.40.1\">40:1</a>. <strong>b.</strong>  n. sing. + 20 + unidade <a data-ref=\"Haggai 1:15\" href=\"/Haggai.1.15\">Hg 1:15</a>; <a data-ref=\"II Chronicles 7:10\" href=\"/II_Chronicles.7.10\">2 Ch 7:10</a> +; n. sing. + unidade + 20 <a data-ref=\"Exodus 12:8\" href=\"/Exodus.12.8\">Ex 12:8</a>; <span dir=\"rtl\">בִּשְׁנַת</span> + 20 + unidade <a data-ref=\"I Kings 16:10\" href=\"/I_Kings.16.10\">1 K 16:10</a>, etc.—Vejam-se as referências sob <a ,=\"\" data-ref=\"BDB, עֶשֶׂר\" dir=\"rtl\" href=\"/BDB,_עֶשֶׂר\">עֶשֶׂר</a>.",
+      "html": "<big><span dir=\"rtl\">עֶשְׂרִים</span></big><sub>315</sub>  <strong>n.pl.indecl.</strong> vinte, (uma) vintena <strong>(</strong>antigo pl. de <span dir=\"rtl\">עֶשֶׂר</span> Prä<sup> BAS i. 376</sup>; hebraico pós-bíblico = hebraico bíblico; árabe <span dir=\"rtl\">عِشْرُونَ</span>; assírio <em>ešrâ;</em> sabeu <span dir=\"rtl\">עשרי</span> Hom<sup>Chrest. 48</sup>; etiópico ዕሥራ: aramaico <span dir=\"rtl\">עשרין</span>, <span dir=\"rtl\">ܥܶܣܪܝܺܢ</span>; nabateu <span dir=\"rtl\">עשרין</span><strong>)</strong>;—<br><strong>I.</strong>  como cardinal: <strong>1.</strong>  sem outro numeral: <strong>a.</strong>  geralmente seguido de n. sing. (especialmente <span dir=\"rtl\">שָׁנָה</span>, <span dir=\"rtl\">אִישׁ</span>, <span dir=\"rtl\">אַמָּה</span>, etc.) <a data-ref=\"Genesis 31:38\" href=\"/Genesis.31.38\">Gn 31:38</a> <a data-ref=\"I Samuel 14:14\" href=\"/I_Samuel.14.14\">1 S 14:14</a> <a data-ref=\"Exodus 38:18\" href=\"/Exodus.38.18\">Ex 38:18</a> + 64 vezes, + <span dir=\"rtl\">עֶשְׂרִים אֶלֶף</span> 20.000 <a data-ref=\"I Chronicles 18:4\" href=\"/I_Chronicles.18.4\">1 Ch 18:4</a> + 7 vezes + <a data-ref=\"Ezekiel 45:1\" href=\"/Ezekiel.45.1\">Ez 45:1</a> (lendo <span dir=\"rtl\">עֶשְׂרִים אָ֑לֶף</span>, v. <span dir=\"rtl\">עֶשֶׂר</span> <strong>2 b</strong>). <strong>b.</strong>  seguido de n. pl. <a data-ref=\"II Samuel 3:20\" href=\"/II_Samuel.3.20\">2 S 3:20</a>; <a data-ref=\"Exodus 36:23\" href=\"/Exodus.36.23\">Ex 36:23</a>, <a data-ref=\"Exodus 36:24\" href=\"/Exodus.36.24\">24</a>, <a data-ref=\"Exodus 36:25\" href=\"/Exodus.36.25\">25</a> + 4 vezes. †<strong>c.</strong>  seguido de n. sing. coletivo <a data-ref=\"I Kings 5:3\" href=\"/I_Kings.5.3\">1 K 5:3</a>. <strong>d.</strong>  precedido de n. pl. <a data-ref=\"Genesis 32:15\" href=\"/Genesis.32.15\">Gn 32:15</a><sup>(×2)</sup>, <a data-ref=\"Genesis 32:16\" href=\"/Genesis.32.16\">16</a>; <a data-ref=\"II Chronicles 3:3\" href=\"/II_Chronicles.3.3\">2 Ch 3:3</a> + 6 vezes <strong>e.</strong>  n. omitido <a data-ref=\"Genesis 18:31\" href=\"/Genesis.18.31\">Gn 18:31</a><sup>(×2)</sup> (<span dir=\"rtl\">הָע׳</span>), <a data-ref=\"I Kings 6:2\" href=\"/I_Kings.6.2\">1 K 6:2</a> + 6 vezes, como predicado <a data-ref=\"Exodus 27:10\" href=\"/Exodus.27.10\">Ex 27:10</a><sup>(×2)</sup>, <a data-ref=\"Exodus 27:11\" href=\"/Exodus.27.11\">11</a><sup>(×2)</sup> + 4 vezes. †<strong>f.</strong>  + <span dir=\"rtl\">בָּאַמָּה</span> <a data-ref=\"Zechariah 5:2\" href=\"/Zechariah.5.2\">Zc 5:2</a>. <strong>2.</strong>  + outro numeral: <strong>a.</strong>  com unidades, geralmente 20 + (com <span dir=\"rtl\">וְ</span>) unidade + n. sing. <a data-ref=\"Judges 10:2\" href=\"/Judges.10.2\">Ju 10:2</a>, <a data-ref=\"Judges 10:3\" href=\"/Judges.10.3\">3</a> <a data-ref=\"I Kings 14:20\" href=\"/I_Kings.14.20\">1 K 14:20</a> + 58 vezes (incluindo 20 + 1 × 1000, etc., 27 vezes); n. omitido <a data-ref=\"Joshua 15:32\" href=\"/Joshua.15.32\">Jos 15:32</a> + 2 vezes como predicado; menos frequentemente unidade + 20 + n. sing. <a data-ref=\"Genesis 11:24\" href=\"/Genesis.11.24\">Gn 11:24</a> <a data-ref=\"Exodus 38:24\" href=\"/Exodus.38.24\">Ex 38:24</a> <a data-ref=\"Numbers 8:24\" href=\"/Numbers.8.24\">Nu 8:24</a> (todos P) + 27 vezes; unidade + 20 + <span dir=\"rtl\">בָּאַמָּה</span> <a data-ref=\"Ezekiel 40:21\" href=\"/Ezekiel.40.21\">Ez 40:21</a> <a data-ref=\"Exodus 26:2\" href=\"/Exodus.26.2\">Ex 26:2</a>; <a data-ref=\"Exodus 36:9\" href=\"/Exodus.36.9\">36:9</a> (ambos P). <strong>b.</strong>  20 + unidade + n. pl. <a data-ref=\"Numbers 7:8\" href=\"/Numbers.7.8\">Nu 7:8</a><sup>(×2)</sup> (P), <a data-ref=\"I Chronicles 2:22\" href=\"/I_Chronicles.2.22\">1 Ch 2:22</a> + 3 vezes em Cr. †<strong>c.</strong>  n. pl. + 20 + unidade <a data-ref=\"Joshua 19:30\" href=\"/Joshua.19.30\">Jos 19:30</a> <a data-ref=\"I Chronicles 12:29\" href=\"/I_Chronicles.12.29\">1 Ch 12:29</a> (van d. H. v <a data-ref=\"I Chronicles 12:28\" href=\"/I_Chronicles.12.28\">28</a>). <strong>d.</strong>  com centenas, 20 geralmente vem depois; seguido de n. sing. <a data-ref=\"I Kings 9:14\" href=\"/I_Kings.9.14\">1 K 9:14</a> <a data-ref=\"Genesis 6:3\" href=\"/Genesis.6.3\">Gn 6:3</a> <a data-ref=\"Deuteronomy 31:2\" href=\"/Deuteronomy.31.2\">Dt 31:2</a> + 7 vezes; n. omitido <a data-ref=\"II Chronicles 3:4\" href=\"/II_Chronicles.3.4\">2 Ch 3:4</a> <a data-ref=\"Ezra 2:32\" href=\"/Ezra.2.32\">Ezr 2:32</a> = <a data-ref=\"Nehemiah 7:34\" href=\"/Nehemiah.7.34\">Ne 7:35</a>; <a data-ref=\"Nehemiah 7:20\" href=\"/Nehemiah.7.20\">20</a> + 100 (n. omitido) <a data-ref=\"Numbers 7:86\" href=\"/Numbers.7.86\">Nu 7:86</a>. <strong>e.</strong>  n. pl. + 100 + 20 <a data-ref=\"I Chronicles 15:5\" href=\"/I_Chronicles.15.5\">1 Ch 15:5</a>, <a data-ref=\"I Chronicles 15:6\" href=\"/I_Chronicles.15.6\">6</a>;—cf. ainda <span dir=\"rtl\">מֵאָה</span>.<br><strong>II.</strong>  como ordinal: <strong>1.</strong>  20 isoladamente, <span dir=\"rtl\">בִּשְׁנַת ע׳</span> <em>no vigésimo ano</em> <a data-ref=\"I Kings 15:9\" href=\"/I_Kings.15.9\">1 K 15:9</a> + 4 vezes; n. omitido <a data-ref=\"Numbers 10:11\" href=\"/Numbers.10.11\">Nu 10:11</a> + 3 vezes. <strong>2.</strong> <strong>a.</strong>  20 + unidade + n. sing. <a data-ref=\"Ezekiel 29:17\" href=\"/Ezekiel.29.17\">Ez 29:17</a>; <a data-ref=\"Ezekiel 40:1\" href=\"/Ezekiel.40.1\">40:1</a>. <strong>b.</strong>  n. sing. + 20 + unidade <a data-ref=\"Haggai 1:15\" href=\"/Haggai.1.15\">Hg 1:15</a>; <a data-ref=\"II Chronicles 7:10\" href=\"/II_Chronicles.7.10\">2 Ch 7:10</a> +; n. sing. + unidade + 20 <a data-ref=\"Exodus 12:8\" href=\"/Exodus.12.8\">Ex 12:8</a>; <span dir=\"rtl\">בִּשְׁנַת</span> + 20 + unidade <a data-ref=\"I Kings 16:10\" href=\"/I_Kings.16.10\">1 K 16:10</a>, etc.—Vejam-se as referências sob <a ,=\"\" data-ref=\"BDB, עֶשֶׂר\" dir=\"rtl\" href=\"/BDB,_עֶשֶׂר\">עֶשֶׂר</a>.",
       "source_blob_sha": "af7c7e1bf6b05020136e389032743416c674216a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -36,7 +36,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07701-07720-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7703,
@@ -54,7 +54,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07701-07720-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7704,
@@ -200,7 +200,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07701-07720-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7713,
@@ -234,7 +234,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07701-07720-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7715,
@@ -366,7 +366,7 @@ window.ScripturaBDBHpt.batch078={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "citação logo após 'n.m.': a fonte digital traz '18:17, 25', sem livro; provável 1 S 17:25",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7723,
@@ -388,7 +388,7 @@ window.ScripturaBDBHpt.batch078={
       "ordinal": 7724,
       "headword": "עָשֵׁשׁ",
       "ref": "BDB, עָשֵׁשׁ",
-      "html": "† <big><big>[<span dir=\"rtl\">עָשֵׁשׁ</span>]</big></big>  <strong>vb. definhar (</strong>cf. assírio <em>ašašu, traça;</em> árabe <span dir=\"rtl\">عُثٌّ</span> <em>traça</em> (larva), <span dir=\"rtl\">عَثَّ</span> <em>comer</em> (da traça; ? denominativo); segundo De <a data-ref=\"Psalms 6:8\" href=\"/Psalms.6.8\">ψ 6:8</a> al. <span dir=\"rtl\">עָשֵׁשׁ</span> é denominativo de <span dir=\"rtl\">עָשׁ</span>, propriamente <em>ser comido pela traça</em>, mas improvável.<strong>)</strong>; segundo Jacob<sup>ZMG 1901, 142; ZAW 1902, 107</sup> <em>ser escuro</em>; cf. <span dir=\"rtl\">עשׁשׁא</span> <em>escuridão</em>, no cristão-palestinense.<br><strong>Qal</strong>  Pf. 3 fs. <span dir=\"rtl\">עָֽשְׁשָׁה מִּכַּעַם עֵינִי</span> <a data-ref=\"Psalms 6:8\" href=\"/Psalms.6.8\">ψ 6:8</a> <em>meu olho definha de tristeza</em>, = <a data-ref=\"Psalms 31:10\" href=\"/Psalms.31.10\">31:10</a> (<span dir=\"rtl\">בְּכַעַם</span>; + <span dir=\"rtl\">נַפְשִׁי</span>, <span dir=\"rtl\">בִּטְנִי</span>); 3 pl. <span dir=\"rtl\">עֲצָמַי עָשֵׁ֑שׁוּ</span> v <a data-ref=\"Psalms 31:11\" href=\"/Psalms.31.11\">11</a>.",
+      "html": "† <big><big>[<span dir=\"rtl\">עָשֵׁשׁ</span>]</big></big>  <strong>vb. definhar (</strong>cf. assírio <em>ašašu, traça;</em> árabe <span dir=\"rtl\">عُثٌّ</span> <em>traça</em> (larva), <span dir=\"rtl\">عَثَّ</span> <em>comer</em> (da traça; ? denominativo); segundo De <a data-ref=\"Psalms 6:8\" href=\"/Psalms.6.8\">ψ 6:8</a> al. <span dir=\"rtl\">עָשֵׁשׁ</span> é denominativo de <span dir=\"rtl\">עָשׁ</span>, propriamente <em>ser comido pela traça</em>, mas improvável<strong>)</strong>; segundo Jacob<sup>ZMG 1901, 142; ZAW 1902, 107</sup> <em>ser escuro</em>; cf. <span dir=\"rtl\">עשׁשׁא</span> <em>escuridão</em>, no cristão-palestinense.<br><strong>Qal</strong>  Pf. 3 fs. <span dir=\"rtl\">עָֽשְׁשָׁה מִּכַּעַם עֵינִי</span> <a data-ref=\"Psalms 6:8\" href=\"/Psalms.6.8\">ψ 6:8</a> <em>meu olho definha de tristeza</em>, = <a data-ref=\"Psalms 31:10\" href=\"/Psalms.31.10\">31:10</a> (<span dir=\"rtl\">בְּכַעַם</span>; + <span dir=\"rtl\">נַפְשִׁי</span>, <span dir=\"rtl\">בִּטְנִי</span>); 3 pl. <span dir=\"rtl\">עֲצָמַי עָשֵׁ֑שׁוּ</span> v <a data-ref=\"Psalms 31:11\" href=\"/Psalms.31.11\">11</a>.",
       "source_blob_sha": "af7c7e1bf6b05020136e389032743416c674216a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -400,7 +400,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7725,
@@ -530,7 +530,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7733,
@@ -548,7 +548,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7734,
@@ -646,7 +646,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7740,
@@ -680,7 +680,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7742,
@@ -762,7 +762,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7747,
@@ -828,7 +828,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7751,
@@ -862,7 +862,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7753,
@@ -912,7 +912,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7756,
@@ -1078,7 +1078,7 @@ window.ScripturaBDBHpt.batch078={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07761-07780-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "ver a forma de Ne 9:22 (וַתַּ לְקֵם, sem ח) e se consta \"in phr.\" antes de פְּאַת קָדִים",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7766,
@@ -1176,7 +1176,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07761-07780-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7772,
@@ -1194,7 +1194,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07761-07780-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7773,
@@ -1244,7 +1244,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07761-07780-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7776,
@@ -1326,7 +1326,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07761-07780-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7781,
@@ -1424,7 +1424,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7787,
@@ -1444,7 +1444,7 @@ window.ScripturaBDBHpt.batch078={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "na última frase, ver se consta \"Hoph.\" em vez de \"Hiph. Inf. abs. v. Niph.\"",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7788,
@@ -1478,7 +1478,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7790,
@@ -1496,7 +1496,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7791,
@@ -1514,7 +1514,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7792,
@@ -1612,7 +1612,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7798,
@@ -1630,7 +1630,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7799,
@@ -1664,7 +1664,7 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

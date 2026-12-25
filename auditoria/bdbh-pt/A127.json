@@ -1,0 +1,332 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A127",
+   "quando": "2026-12-25T21:17:50+00:00",
+   "resultado": {
+    "A": 17,
+    "C": 5,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 8129,
+     "r": "A",
+     "nota": "2 S 1:6, 1 K 20:20 e grupos por povo conferem; remissão a 2 Rs 18:24 correta",
+     "fonte": [
+      "pl. 'פָּרָשָׁים' com segundo qamets por פָּרָשִׁים (Gn 50:9)",
+      "2 K 18:34 por 18:24"
+     ],
+     "fonte_sha": "0fc719f7a2124ca0",
+     "pt_antes": "2974bd19b064f01c",
+     "pt_depois": "2974bd19b064f01c",
+     "links": 56
+    },
+    {
+     "o": 8134,
+     "r": "A",
+     "nota": "debate sobre Je 13 e as duas remissões a נָהָר conferem",
+     "fonte_sha": "1ad06fc711ee8971",
+     "pt_antes": "cbe1115b6f4d60ca",
+     "pt_depois": "cbe1115b6f4d60ca",
+     "links": 22
+    },
+    {
+     "o": 8135,
+     "r": "A",
+     "nota": "remissão ao verbo פָּרָה e Gn 49:22 corretos",
+     "fonte": [
+      "Gn 49:23 por 49:22"
+     ],
+     "fonte_sha": "f4b76dd475a5759e",
+     "pt_antes": "70dbd5c705dbb02c",
+     "pt_depois": "70dbd5c705dbb02c",
+     "links": 2
+    },
+    {
+     "o": 8137,
+     "r": "A",
+     "nota": "formas do Qal e contagem '+ 7 vezes' em Lv 13–14 conferem",
+     "fonte_sha": "98d2c4f2f2946a8e",
+     "pt_antes": "695225bedffe6da8",
+     "pt_depois": "695225bedffe6da8",
+     "links": 20
+    },
+    {
+     "o": 8144,
+     "r": "A",
+     "nota": "cinco personagens e Ezr 2:38 = Ne 7:41 conferem",
+     "fonte": [
+      "Ezr 2:8 por 2:38"
+     ],
+     "fonte_sha": "999b9d77c2c9a3ce",
+     "pt_antes": "5b568e4ae8439617",
+     "pt_depois": "5b568e4ae8439617",
+     "links": 13
+    },
+    {
+     "o": 8145,
+     "r": "A",
+     "nota": "regências אֶל/עַל/בְּ, emenda אָן e acusativos do Hifil conferem",
+     "fonte": [
+      "Ez 26:1 por 26:16",
+      "parêntese aberto após Lv 6:4 não se fecha"
+     ],
+     "fonte_sha": "51676bd9608384a5",
+     "pt_antes": "3d20c4087fbf740a",
+     "pt_depois": "3d20c4087fbf740a",
+     "links": 58
+    },
+    {
+     "o": 8146,
+     "r": "A",
+     "nota": "Nifal duvidoso, siríaco e Esd 10:13 conferem",
+     "fonte": [
+      "Ez 10:13 por Ezr 10:13"
+     ],
+     "fonte_sha": "4c837d2d8f012566",
+     "pt_antes": "255e2941a523cf1c",
+     "pt_depois": "255e2941a523cf1c",
+     "links": 48
+    },
+    {
+     "o": 8147,
+     "r": "A",
+     "nota": "seis acepções, sujeitos divinos e humanos e leitura de Jó 35:15 conferem",
+     "fonte": [
+      "'by by sinner', palavra repetida"
+     ],
+     "fonte_sha": "dc9e58299b121c8e",
+     "pt_antes": "56724aeaf66d2f80",
+     "pt_depois": "56724aeaf66d2f80",
+     "links": 103
+    },
+    {
+     "o": 8158,
+     "r": "A",
+     "nota": "sentido bom e pejorativo e regências com בין e חכמה conferem",
+     "fonte": [
+      "'שׁנר פתאים' por שֹׁמֵר (ψ 116:6)"
+     ],
+     "fonte_sha": "e3c4dc854d303935",
+     "pt_antes": "f2e865b5e71cb1b5",
+     "pt_depois": "f2e865b5e71cb1b5",
+     "links": 25
+    },
+    {
+     "o": 8161,
+     "r": "A",
+     "nota": "Os 7:11, Pr 20:19 e divisão Piel/Pual conferem",
+     "fonte": [
+      "f. 'פּוֹתֶה' por פּוֹתָה (Ho 7:11)",
+      "Ho 2:15 por 2:16",
+      "falta vírgula em 'enticed deceived'"
+     ],
+     "fonte_sha": "dc13df8b28a289a9",
+     "pt_antes": "d03da59aed2f2b17",
+     "pt_depois": "d03da59aed2f2b17",
+     "links": 43
+    },
+    {
+     "o": 8162,
+     "r": "A",
+     "nota": "forma pausal em 1 Cr 1:4 e não pausal em 1:5: destinos corretos",
+     "fonte": [
+      "1 Ch 1:4 e 1:5 trocados"
+     ],
+     "fonte_sha": "91bed4f0d73aa81d",
+     "pt_antes": "6ec9f393f6029f6e",
+     "pt_depois": "6ec9f393f6029f6e",
+     "links": 11
+    },
+    {
+     "o": 8166,
+     "r": "C",
+     "nota": "objetos do Qal, Is 14:17, 45:8 e 48:9 conferem; destino de Gi corrigido",
+     "refs": [
+      {
+       "n": 82,
+       "alvo": "Job 32:20",
+       "tipo": "versificacao",
+       "por": "אֶפְתַּח שְׂפָתַי está em 32:20 no UXLC; o v 21 é a numeração de Gi e não traz פתח"
+      }
+     ],
+     "fonte": [
+      "Gn 8:6 aparece sob אֲרֻבּוֹת הַשָּׁמַיִם, mas o versículo traz חַלּוֹן הַתֵּבָה",
+      "ψ 78:33 por 78:23; Is 24:13 por 24:18",
+      "';;' após a forma etiópica"
+     ],
+     "impresso": "ver se Gn 8:6 (J) está junto de חַלּוֹן (2 K 13:17) e não de אֲרֻבּוֹת הַשָּׁמַיִם, que só cabe a Mal 3:10",
+     "fonte_sha": "f29e82237594a8db",
+     "pt_antes": "7d45f5e682efc4ce",
+     "pt_depois": "7d45f5e682efc4ce",
+     "links": 151
+    },
+    {
+     "o": 8167,
+     "r": "P",
+     "nota": "restante confere; 2 Sm 17:9 traz אַחַת הַפְּחָתִים, de פַּחַת, não פֶּתַח",
+     "fonte": [
+      "(f. 2 S 17:9 but We reads אַחַד for אַחַת): o versículo não contém פֶּתַח; o verbete פַּחַת já traz a mesma emenda",
+      "2 K 10:3 por 10:8; 1 Ch 19:6 por 19:9; Ez 40:4 por 40:40"
+     ],
+     "impresso": "ver, no início de פֶּתַח, se o parêntese '(f. 2 S 17:9 but We reads אַחַד...)' consta e com que citação",
+     "fonte_sha": "313529b1becfdfd0",
+     "pt_antes": "348f534f352ddc2c",
+     "pt_depois": "348f534f352ddc2c",
+     "links": 100
+    },
+    {
+     "o": 8172,
+     "r": "A",
+     "nota": "antropônimo e topônimo separados; Jz 11 e 12 são capítulos",
+     "fonte_sha": "45b2cfedef883b94",
+     "pt_antes": "88d608bc9e7873cc",
+     "pt_depois": "88d608bc9e7873cc",
+     "links": 5
+    },
+    {
+     "o": 8185,
+     "r": "C",
+     "nota": "tribo, território e etimologia conferem; destino de van d. H. corrigido",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "v 40 de van d. H. é o mesmo versículo de Naftali, 12:41 no UXLC; 12:40 não o menciona"
+      }
+     ],
+     "fonte_sha": "70f96f278ed82723",
+     "pt_antes": "a8101d7bfb70b6c5",
+     "pt_depois": "a8101d7bfb70b6c5",
+     "links": 33
+    },
+    {
+     "o": 8188,
+     "r": "C",
+     "nota": "glosa 'cobra' do inglês designa a naja, não serpente em geral",
+     "edicoes": [
+      {
+       "de": "<b>cobra (</b>",
+       "para": "<b>naja (</b>",
+       "por": "falso cognato: inglês 'cobra' = naja; 'serpente, talvez cobra' perde o sentido"
+      }
+     ],
+     "resumo": "† פֶּ֫תֶן n.m. serpente venenosa, talvez naja; só em textos poéticos: Dt 32:33; Jb 20:14, 16; ψ 58:5; 91:13; Is 11:8",
+     "fonte_sha": "2f4f771722fee626",
+     "pt_antes": "d7ecacb38e2a9217",
+     "pt_depois": "b8628b039fa12074",
+     "links": 8
+    },
+    {
+     "o": 8192,
+     "r": "A",
+     "nota": "usos absoluto, com ל e com acusativo de coisa conferem",
+     "fonte": [
+      "'פּוֹי' em Gn 41:8 por abreviação de פּוֹתֵר"
+     ],
+     "fonte_sha": "4fda1a2ea8c7c245",
+     "pt_antes": "f91ed71e243ec9c8",
+     "pt_depois": "f91ed71e243ec9c8",
+     "links": 12
+    },
+    {
+     "o": 8202,
+     "r": "A",
+     "nota": "distinção entre Zizyphus e Nymphaea confere; 'Job 2' é Job² de De",
+     "fonte_sha": "545d74d956ba691b",
+     "pt_antes": "7425fdc2c5e0c25e",
+     "pt_depois": "7425fdc2c5e0c25e",
+     "links": 3
+    },
+    {
+     "o": 8204,
+     "r": "P",
+     "nota": "restante confere; 1 Sm 25:5 não menciona ovelhas; 25:18 traz חָמֵשׁ צֹאן",
+     "fonte": [
+      "'1 S 25:2, 5, 18' como números de ovelhas: 25:5 não tem número de צֹאן",
+      "'צ׳ חַהֲרֵגָה' por הַהֲרֵגָה (Zc 11:4)"
+     ],
+     "impresso": "ver em 1 b a lista '1 S 25:2, 5, 18': se o 5 existe, é outro número ou pertence a 'cinco 1 S 25:18'",
+     "fonte_sha": "2df8ea59828a1372",
+     "pt_antes": "bd8f2562a3fca93c",
+     "pt_depois": "bd8f2562a3fca93c",
+     "links": 110
+    },
+    {
+     "o": 8209,
+     "r": "A",
+     "nota": "quatro acepções, fórmulas com YHWH e Is² sem link conferem",
+     "fonte": [
+      "Ju 8:9 por 8:6; Nu 20:9 por Dt 20:9",
+      "'Belhefte' por Beihefte"
+     ],
+     "fonte_sha": "ce2fbc07b3402950",
+     "pt_antes": "2b97f8d41a9e50f9",
+     "pt_depois": "2b97f8d41a9e50f9",
+     "links": 238
+    },
+    {
+     "o": 8210,
+     "r": "A",
+     "nota": "remissões a I e II צְבִי abrem os verbetes certos",
+     "fonte": [
+      "o primeiro link tem só a vírgula como rótulo"
+     ],
+     "fonte_sha": "a5082236ea1c1f09",
+     "pt_antes": "a32453f3bc71b053",
+     "pt_depois": "a32453f3bc71b053",
+     "links": 2
+    },
+    {
+     "o": 8222,
+     "r": "C",
+     "nota": "formas do plural e símiles conferem; destino de van d. H. corrigido",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "v 8 de van d. H. é o versículo de וְכִצְבָאיִם, 12:9 no UXLC; 12:8 não o traz"
+      }
+     ],
+     "fonte_sha": "ea947023a7b952bc",
+     "pt_antes": "56d12d0a232364fa",
+     "pt_depois": "56d12d0a232364fa",
+     "links": 21
+    },
+    {
+     "o": 8232,
+     "r": "A",
+     "nota": "dedo do sacerdote, de Deus e dos pés conferem; Lv 14:16 correto",
+     "fonte": [
+      "Lv 14:6 por 14:16"
+     ],
+     "fonte_sha": "91e9f8ad55010cb7",
+     "pt_antes": "723564af8d91086d",
+     "pt_depois": "723564af8d91086d",
+     "links": 28
+    },
+    {
+     "o": 8244,
+     "r": "C",
+     "nota": "aramaico e formas do Qal conferem; destino de 1 Sm 24 corrigido",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "I Samuel 24:12",
+       "tipo": "versificacao",
+       "por": "וְאַתָּה צֹדֶה אֶת־נַפְשִׁי está em 24:12 no UXLC; 24:11 é a numeração de Gi"
+      }
+     ],
+     "fonte_sha": "55fb040c9cf029cb",
+     "pt_antes": "f94b8b5aaad3e1ac",
+     "pt_depois": "f94b8b5aaad3e1ac",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

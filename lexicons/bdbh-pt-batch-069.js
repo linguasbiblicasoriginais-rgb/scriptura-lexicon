@@ -84,7 +84,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06801-06820-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6806,
@@ -197,7 +197,7 @@ window.ScripturaBDBHpt.batch069={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6813,
@@ -263,7 +263,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06801-06820-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6817,
@@ -297,7 +297,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06801-06820-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6819,
@@ -363,7 +363,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6823,
@@ -413,7 +413,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6826,
@@ -451,7 +451,7 @@ window.ScripturaBDBHpt.batch069={
       "ordinal": 6828,
       "headword": "סָעַר",
       "ref": "BDB, סָעַר",
-      "html": "† <big><big>[<span dir=\"rtl\">סָעַר</span>]</big></big>  <strong>v. desencadear tempestade, enfurecer-se (</strong>Eclesiástico <span dir=\"rtl\">סער</span> Hiph. <a data-ref=\"Ben Sira 47:17\" href=\"/Ben_Sira.47.17\">47:17</a> <em>mover-se tempestuosamente;</em> <span dir=\"rtl\">סְעָרָה</span> <em>vento de tempestade</em> <a data-ref=\"Ben Sira 43:17\" href=\"/Ben_Sira.43.17\">43:17</a>; <a data-ref=\"Ben Sira 48:9\" href=\"/Ben_Sira.48.9\">48:9</a>; hebraico pós-bíblico Pi. <em>agitar, soprar</em>, <span dir=\"rtl\">סְעָרָה</span> <em>vento de tempestade;</em> = II. <span dir=\"rtl\">שָׂעַר</span>, mas relação obscura; assírio <em>šâru</em>, <em>vento,</em> favorece a originalidade de <span dir=\"rtl\">שׂ׳</span>, mas este somente tardiamente em hebr., e para <span dir=\"rtl\">ס׳</span> Frä <sup>189</sup> compara árabe <span dir=\"rtl\">سَعَرَ</span> <em>acender fogo, excitar, inflamar, ter fome e sede veementes, estar louco, insano</em>, etc. Lane <sup>1363</sup><strong>)</strong>;—<br><strong>Qal</strong>  Imperf. 3.ª m. pl. fig., <span dir=\"rtl\">יִסְעֲרוּ</span> <a data-ref=\"Habakkuk 3:14\" href=\"/Habakkuk.3.14\">Hb 3:14</a> <em>eles</em> [meus inimigos] <em>precipitam-se como tempestade</em> para dispersar-me; Part. at. <span dir=\"rtl\">סֹעֵר</span> <a data-ref=\"Jonah 1:11\" href=\"/Jonah.1.11\">Jon 1:11</a> o mar <em>tornava-se</em> cada vez mais <em>tempestuoso</em>, assim v. <a data-ref=\"Jonah 1:13\" href=\"/Jonah.1.13\">13</a> (+ <span dir=\"rtl\">עֲלֵיהֶם</span>); f. <span dir=\"rtl\">סֹעֲרָה</span> <a data-ref=\"Isaiah 54:11\" href=\"/Isaiah.54.11\">Is 54:11</a> <em>batida pela tempestade</em> (fig. de Jerusalém).<br><strong>Niph.</strong>  Imperf. 3.ª m. sg. <span dir=\"rtl\">וַיִּסָּעֵר</span> <a data-ref=\"II Kings 6:11\" href=\"/II_Kings.6.11\">2 K 6:11</a> e o coração do rei … <em>enfureceu-se</em> por causa de (<span dir=\"rtl\">עַל־</span>) esta coisa.<br><strong>Pi.</strong>  Imperf. 1.ª sg. suf. <span dir=\"rtl\">וְאֵסָֽעֲרֵם עַל־</span> <a data-ref=\"Zechariah 7:14\" href=\"/Zechariah.7.14\">Zc 7:14</a> (quanto à forma v. Ges<sup>§§ 23 h, 52 n</sup>) <em>e os dispersarei como tempestade</em> (arremessá-los por um vento tempestuoso) <em>sobre</em> as nações.<br><strong>Po.</strong>  Imperf. 3.ª m. sg. <span dir=\"rtl\">כְּמֹץ יְסֹעֵר</span> <a data-ref=\"Hosea 13:3\" href=\"/Hosea.13.3\">Ho 13:3</a> será <em>como palha</em> (que) é arrebatada pela tempestade de uma eira.",
+      "html": "† <big><big>[<span dir=\"rtl\">סָעַר</span>]</big></big>  <strong>v. desencadear tempestade, enfurecer-se (</strong>Eclesiástico <span dir=\"rtl\">סער</span> Hiph. <a data-ref=\"Ben Sira 47:17\" href=\"/Ben_Sira.47.17\">47:17</a> <em>mover-se tempestuosamente;</em> <span dir=\"rtl\">סְעָרָה</span> <em>vento de tempestade</em> <a data-ref=\"Ben Sira 43:17\" href=\"/Ben_Sira.43.17\">43:17</a>; <a data-ref=\"Ben Sira 48:9\" href=\"/Ben_Sira.48.9\">48:9</a>; hebraico pós-bíblico Pi. <em>agitar, soprar</em>, <span dir=\"rtl\">סְעָרָה</span> <em>vento de tempestade;</em> = II. <span dir=\"rtl\">שָׂעַר</span>, mas relação obscura; assírio <em>šâru</em>, <em>vento,</em> favorece a originalidade de <span dir=\"rtl\">שׂ׳</span>, mas este somente tardiamente em hebr., e para <span dir=\"rtl\">ס׳</span> Frä <sup>189</sup> compara árabe <span dir=\"rtl\">سَعَرَ</span> <em>acender fogo, excitar, inflamar, ter fome e sede veementes, estar louco, insano</em>, etc. Lane <sup>1363</sup><strong>)</strong>;—<br><strong>Qal</strong>  Imperf. 3.ª m. pl. fig., <span dir=\"rtl\">יִסְעֲרוּ</span> <a data-ref=\"Habakkuk 3:14\" href=\"/Habakkuk.3.14\">Hb 3:14</a> <em>eles</em> [meus inimigos] <em>precipitam-se como tempestade</em> para dispersar-me; Part. at. <span dir=\"rtl\">סֹעֵר</span> <a data-ref=\"Jonah 1:11\" href=\"/Jonah.1.11\">Jon 1:11</a> o mar <em>tornava-se</em> cada vez mais <em>tempestuoso</em>, assim v. <a data-ref=\"Jonah 1:13\" href=\"/Jonah.1.13\">13</a> (+ <span dir=\"rtl\">עֲלֵיהֶם</span>); f. <span dir=\"rtl\">סֹעֲרָה</span> <a data-ref=\"Isaiah 54:11\" href=\"/Isaiah.54.11\">Is 54:11</a> <em>batida pela tempestade</em> (fig. de Jerusalém).<br><strong>Niph.</strong>  Imperf. 3.ª m. sg. <span dir=\"rtl\">וַיִּסָּעֵר</span> <a data-ref=\"II Kings 6:11\" href=\"/II_Kings.6.11\">2 K 6:11</a> e o coração do rei … <em>enfureceu-se</em> por causa de (<span dir=\"rtl\">עַל־</span>) esta coisa.<br><strong>Pi.</strong>  Imperf. 1.ª sg. suf. <span dir=\"rtl\">וְאֵסָֽעֲרֵם עַל־</span> <a data-ref=\"Zechariah 7:14\" href=\"/Zechariah.7.14\">Zc 7:14</a> (quanto à forma v. Ges<sup>§§ 23 h, 52 n</sup>) <em>e os dispersarei como tempestade</em> (eu os arremessarei por um vento tempestuoso) <em>sobre</em> as nações.<br><strong>Po.</strong>  Imperf. 3.ª m. sg. <span dir=\"rtl\">כְּמֹץ יְסֹעֵר</span> <a data-ref=\"Hosea 13:3\" href=\"/Hosea.13.3\">Ho 13:3</a> será <em>como palha</em> (que) é arrebatada de uma eira pela tempestade.",
       "source_blob_sha": "546a07bd77a8e9a6a63f0c39c239f9ae825a2561",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -463,7 +463,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6829,
@@ -481,7 +481,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6830,
@@ -500,8 +500,8 @@ window.ScripturaBDBHpt.batch069={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Que palavra ou sinal está no lugar de '4,' em '—4, as instr. of י׳’s wrath'.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "o que está no lugar do '4' solto antes de 'as instr. of י׳'s wrath'",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6831,
@@ -567,7 +567,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6835,
@@ -619,7 +619,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6838,
@@ -830,7 +830,7 @@ window.ScripturaBDBHpt.batch069={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Fim do artigo depois de 'both in sense of צָפוּן [read this?': texto que falta.",
+      "printed_check_note": "o fim do artigo depois de 'צָפוּן [read this?'",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -899,7 +899,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6855,
@@ -919,7 +919,7 @@ window.ScripturaBDBHpt.batch069={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Conferir a citação \"2 K 25:8\" (25:18?) e a vocalização de הסף nas duas formas pausais.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6856,
@@ -970,8 +970,8 @@ window.ScripturaBDBHpt.batch069={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma dada para Nu 24:10 (fonte digital: הִסְפֹּק; texto bíblico: וַיִּסְפֹּק).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Forma verbal citada para Nu 24:10 (הִסְפֹּק ou וַיִּסְפֹּק).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6859,
@@ -1005,7 +1005,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6861,
@@ -1039,7 +1039,9 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Pi.: preposição de ψ 73:15 na acepção 1 (בְּמוֹ ou כְּמוֹ) e vogal de יספר no fim, Jb 38:37."
     },
     {
       "ordinal": 6863,
@@ -1123,7 +1125,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6868,
@@ -1173,7 +1175,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6871,
@@ -1207,7 +1209,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6873,
@@ -1277,7 +1279,7 @@ window.ScripturaBDBHpt.batch069={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Conferir na etimologia a sigla antes de סְרַב (\"Pa.\"?) e o que segue NH Pi. סֵרֵב (\"= BH\"?).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6877,
@@ -1391,7 +1393,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-05-ordinais-06881-06900-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6884,
@@ -1425,7 +1427,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-05-ordinais-06881-06900-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6886,
@@ -1443,7 +1445,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-05-ordinais-06881-06900-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6887,
@@ -1621,7 +1623,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-05-ordinais-06881-06900-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6898,

@@ -20,7 +20,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7602,
@@ -58,7 +58,7 @@ window.ScripturaBDBHpt.batch077={
       "ordinal": 7604,
       "headword": "מַעֲרָב³",
       "ref": "BDB, מַעֲרָב³",
-      "html": "† I. <big>[<span dir=\"rtl\">מַעֲרָב</span>]</big>  <strong>n.m.</strong> geralmente <strong>coll. artigos de troca, mercadorias</strong> (somente de Tiro, <a data-ref=\"Ezekiel 27\" href=\"/Ezekiel.27\">Ez 27</a>);—sf. <span dir=\"rtl\">מַעֲרָבֵךְ</span> v <a data-ref=\"Ezekiel 27:13\" href=\"/Ezekiel.27.13\">13</a>, <a data-ref=\"Ezekiel 27:17\" href=\"/Ezekiel.27.17\">17</a>, <a data-ref=\"Ezekiel 27:19\" href=\"/Ezekiel.27.19\">19</a>, <a data-ref=\"Ezekiel 27:25\" href=\"/Ezekiel.27.25\">25</a>, <a data-ref=\"Ezekiel 27:27\" href=\"/Ezekiel.27.27\">27</a>a, <a data-ref=\"Ezekiel 27:34\" href=\"/Ezekiel.27.34\">34</a>; como acusativo cognato com <span dir=\"rtl\">עָרַב</span> v <a data-ref=\"Ezekiel 27:9\" href=\"/Ezekiel.27.9\">9</a>, <a data-ref=\"Ezekiel 27:27\" href=\"/Ezekiel.27.27\">27</a>; pl. sf. <span dir=\"rtl\">מַעֲרָבַיִךְ</span> v <a data-ref=\"Ezekiel 27:23\" href=\"/Ezekiel.27.23\">33</a> talvez <em>tuas</em> (diversas) <em>mercadorias</em> <strong>(</strong>DHM<sup>VOJ viii (1894), 4</sup> propõe, engenhosamente, o sentido <em>importações</em>, derivando de √ <span dir=\"rtl\">ערב</span> <em>entrar</em>, mas improvável<strong>)</strong>.",
+      "html": "† I. <big>[<span dir=\"rtl\">מַעֲרָב</span>]</big>  <strong>n.m.</strong> geralmente <strong>coll. artigos de troca, mercadorias</strong> (somente de Tiro, <a data-ref=\"Ezekiel 27\" href=\"/Ezekiel.27\">Ez 27</a>);—sf. <span dir=\"rtl\">מַעֲרָבֵךְ</span> v <a data-ref=\"Ezekiel 27:13\" href=\"/Ezekiel.27.13\">13</a>, <a data-ref=\"Ezekiel 27:17\" href=\"/Ezekiel.27.17\">17</a>, <a data-ref=\"Ezekiel 27:19\" href=\"/Ezekiel.27.19\">19</a>, <a data-ref=\"Ezekiel 27:25\" href=\"/Ezekiel.27.25\">25</a>, <a data-ref=\"Ezekiel 27:27\" href=\"/Ezekiel.27.27\">27</a>a, <a data-ref=\"Ezekiel 27:34\" href=\"/Ezekiel.27.34\">34</a>; como acusativo cognato com <span dir=\"rtl\">עָרַב</span> v <a data-ref=\"Ezekiel 27:9\" href=\"/Ezekiel.27.9\">9</a>, <a data-ref=\"Ezekiel 27:27\" href=\"/Ezekiel.27.27\">27</a>; pl. sf. <span dir=\"rtl\">מַעֲרָבַיִךְ</span> v <a data-ref=\"Ezekiel 27:23\" href=\"/Ezekiel.27.23\">33</a> talvez <em>tuas</em> (diversas) <em>mercadorias</em> <strong>(</strong>DHM<sup>VOJ viii (1894), 4</sup> propõe, engenhosamente, o sentido <em>importações</em>, derivando de V. <span dir=\"rtl\">ערב</span> <em>entrar</em>, mas improvável<strong>)</strong>.",
       "source_blob_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -70,7 +70,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7605,
@@ -106,7 +106,7 @@ window.ScripturaBDBHpt.batch077={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Qal, oferta em Ml 3:4: confirmar se o impresso traz «לֹא ע׳ לי׳» ou «וְע׳ לי׳» (o versículo é afirmativo).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7607,
@@ -220,7 +220,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7614,
@@ -272,7 +272,7 @@ window.ScripturaBDBHpt.batch077={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Início, estado absoluto: confirmar a citação «2 K 2:16» (provável 2 K 16:15).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7617,
@@ -306,7 +306,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7619,
@@ -356,7 +356,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7622,
@@ -406,7 +406,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7625,
@@ -472,7 +472,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7629,
@@ -571,8 +571,8 @@ window.ScripturaBDBHpt.batch077={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Fim do artigo, depois de Jb 28:19: transcrever o parágrafo do Hiph. (הֶעֱרִיךְ, avaliar) que falta; ver também as seções de Ges em Je 50:14 («§ 481») e Jo 2:5.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_note": "Seções de Ges em Je 50:14 («§ 481») e Jo 2:5 («§ 22.4.2»).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7635,
@@ -590,7 +590,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7636,
@@ -642,7 +642,7 @@ window.ScripturaBDBHpt.batch077={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Fim da acepção 2: ver o que acompanha «Ju 6:26» (o texto digital termina em citação solta e «*»).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7639,
@@ -692,7 +692,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07641-07660-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7642,
@@ -726,7 +726,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07641-07660-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7644,
@@ -984,7 +984,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07641-07660-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7660,
@@ -1066,7 +1066,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07661-07680-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7665,
@@ -1100,7 +1100,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07661-07680-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7667,
@@ -1118,7 +1118,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07661-07680-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7668,
@@ -1200,7 +1200,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07661-07680-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7673,
@@ -1282,7 +1282,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07661-07680-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7678,
@@ -1372,7 +1372,7 @@ window.ScripturaBDBHpt.batch077={
       "source_blob_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "עשׂב (√ dos artigos seguintes; sentido duvidoso; cf. assírio ešêbu [dar fruto], ii. i, causat. (DlPr 87), išbu, talvez = H; árabe عَشِبَ is be dry, mas عُشْبٌ vegetação fresca, suculenta; hebraico pós-bíblico = hebraico bíblico,",
+      "preview": "עשׂב: raiz dos artigos seguintes (עֵשֶׂב, erva); sentido duvidoso; cf. assírio, árabe, aramaico e siríaco",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1381,8 +1381,8 @@ window.ScripturaBDBHpt.batch077={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07681-07700-rascunhos-revisados.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Trecho assírio: ler o que segue «išbu, perhaps = H» e a glosa do árabe عَشِبَ («is be dry»).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "O que segue «išbu, perhaps = H» e a glosa do árabe عَشِبَ («is be dry»).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7684,
@@ -1400,7 +1400,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07681-07700-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7685,
@@ -1419,8 +1419,8 @@ window.ScripturaBDBHpt.batch077={
       "translator": "T010",
       "translation_note": "\"SB Berl. Akkadian\" na fonte é expansão errada de \"Ak.\" (Akademie), restituída; \"acc. as כַּאֲשֶׁר\" (I 1 a (7) e I 2) lido como \"according as\"; בָּעֲבֹדָח parece erro da fonte por בָּעֲבֹדָה, conservado; em II 3, a fonte não traz a referência depois de \"preparar-se para construir\"",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Qal II 3, fim: citação que falta depois de 'prepare to build (+ ל pers. and inf.)'",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Qal II 3, fim: ver se há citação (Js 22:26) junto de 'prepare to build'",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7686,
@@ -1518,7 +1518,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "translation_note": "מ׳ וַיִת parece erro da fonte por מ׳ זַיִת; conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7692,
@@ -1568,7 +1568,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07681-07700-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7695,
@@ -1634,7 +1634,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07681-07700-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7699,
@@ -1652,7 +1652,7 @@ window.ScripturaBDBHpt.batch077={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07681-07700-rascunhos-revisados.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7700,

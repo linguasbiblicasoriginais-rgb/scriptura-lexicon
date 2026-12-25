@@ -1,0 +1,550 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L234",
+   "quando": "2026-12-25T21:17:51+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 31,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 10358,
+     "r": "C",
+     "nota": "'v a' é a primeira metade de Sl 109.24; seis links corrigidos",
+     "edicoes": [
+      {
+       "de": "(cf. ‹15› v. a)",
+       "para": "(cf. ‹15› versículo a)",
+       "por": "'v a' = primeira parte do versículo (Sl 109.24a traz צום)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "Esther 2:12",
+       "tipo": "emenda",
+       "por": "שמן המר está em Et 2.12; 2.2 não tem a expressão"
+      },
+      {
+       "n": 35,
+       "alvo": "II Kings 4:2",
+       "tipo": "emenda",
+       "por": "o azeite da viúva está em 2Rs 4.2, não 2.4"
+      },
+      {
+       "n": 36,
+       "alvo": "II Kings 4:6",
+       "tipo": "emenda",
+       "por": "ויעמד השמן, 2Rs 4.6"
+      },
+      {
+       "n": 37,
+       "alvo": "II Kings 4:7",
+       "tipo": "emenda",
+       "por": "מכרי את השמן, 2Rs 4.7"
+      },
+      {
+       "n": 45,
+       "alvo": "BDB, כָּתִית",
+       "tipo": "lexico",
+       "por": "כ׳ abrevia כָּתִית, citado logo antes; não é a letra כ"
+      },
+      {
+       "n": 59,
+       "alvo": "Ezekiel 16:19",
+       "tipo": "emenda",
+       "por": "סלת ושמן ודבש está em Ez 16.19; 16.20 não tem שמן"
+      }
+     ],
+     "fonte": [
+      "'Est 2:2' por Est 2:12",
+      "'2 K 2:4, 6, 7' por 2 K 4:2, 6, 7",
+      "'Ez 16:20' por Ez 16:19"
+     ],
+     "fonte_sha": "5988bfaff747d6c9",
+     "pt_antes": "521a4f606302f4ea",
+     "pt_depois": "d6c30dfaee4bdeb2",
+     "links": 126
+    },
+    {
+     "o": 10359,
+     "r": "A",
+     "nota": "elativo; '>' como preferível a AV; Os 14.1 traz אָשַׁם",
+     "fonte_sha": "ee0b2a8eb18a93f0",
+     "pt_antes": "f16ca6a8796279ce",
+     "pt_depois": "f16ca6a8796279ce",
+     "links": 2
+    },
+    {
+     "o": 10360,
+     "r": "A",
+     "nota": "משמניו, משמניהם e מדינה conferem; 1Sm 15.9 é remissão a משנה",
+     "fonte_sha": "18811bc1f0bc72c7",
+     "pt_antes": "13111bf189c07f39",
+     "pt_depois": "13111bf189c07f39",
+     "links": 5
+    },
+    {
+     "o": 10361,
+     "r": "A",
+     "nota": "משמנים para comer, ממתקים para beber, Ne 8.10",
+     "fonte_sha": "93bd0d1d476d92a9",
+     "pt_antes": "2bcb8d9f71b30715",
+     "pt_depois": "2bcb8d9f71b30715",
+     "links": 1
+    },
+    {
+     "o": 10362,
+     "r": "C",
+     "nota": "numeração de van der Hooght aponta para 12.11 no UXLC",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Chronicles 12:11",
+       "tipo": "versificacao",
+       "por": "v 10 de van d. H. = 12.11 no UXLC, onde está משמנה"
+      }
+     ],
+     "fonte_sha": "793575f477db4ea0",
+     "pt_antes": "87d4a44805967e0b",
+     "pt_depois": "87d4a44805967e0b",
+     "links": 2
+    },
+    {
+     "o": 10363,
+     "r": "A",
+     "nota": "raiz II, significado desconhecido, parênteses como na fonte",
+     "fonte_sha": "1ae38e1003b8c42f",
+     "pt_antes": "03cbf3a5489d0c6f",
+     "pt_depois": "03cbf3a5489d0c6f",
+     "links": 0
+    },
+    {
+     "o": 10364,
+     "r": "C",
+     "nota": "numerais e gêneros conferem; quatro links corrigidos",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "II Kings 8:17",
+       "tipo": "emenda",
+       "por": "Jorão reinou oito anos (Kt שנה, Qr שנים): 2Rs 8.17"
+      },
+      {
+       "n": 7,
+       "alvo": "II Kings 22:1",
+       "tipo": "emenda",
+       "por": "בן שמנה שנה יאשיהו: 2Rs 22.1"
+      },
+      {
+       "n": 12,
+       "alvo": "Jeremiah 41:15",
+       "tipo": "emenda",
+       "por": "בשמנה אנשים está em Jr 41.15"
+      },
+      {
+       "n": 42,
+       "alvo": "I Chronicles 12:36",
+       "tipo": "versificacao",
+       "por": "v 35 de van d. H. = 12.36 no UXLC, עשרים ושמונה אלף"
+      }
+     ],
+     "fonte": [
+      "'1 K 8:17; 22:1' por 2 K 8:17; 22:1",
+      "'Je 14:15' por Je 41:15"
+     ],
+     "fonte_sha": "b464e06b290ecc1e",
+     "pt_antes": "f725f7dc94c73992",
+     "pt_depois": "f725f7dc94c73992",
+     "links": 49
+    },
+    {
+     "o": 10365,
+     "r": "A",
+     "nota": "oitavo; expressão musical em 1Cr 15.21 e Sl 6; 12",
+     "fonte": [
+      "lema desordenado: 'שְׁמִינִי, ית —ִ_{31}' por שְׁמִינִי, ־ִית"
+     ],
+     "fonte_sha": "b729e5bff7f06e75",
+     "pt_antes": "b6fb05dca9cdd09c",
+     "pt_depois": "b6fb05dca9cdd09c",
+     "links": 7
+    },
+    {
+     "o": 10366,
+     "r": "A",
+     "nota": "posição de 80 antes e depois das unidades e centenas confere",
+     "fonte_sha": "83784e7218ca9702",
+     "pt_antes": "257f3d4c25faf287",
+     "pt_depois": "257f3d4c25faf287",
+     "links": 14
+    },
+    {
+     "o": 10367,
+     "r": "A",
+     "nota": "remissão a שָׁמָן abre o adjetivo correto",
+     "fonte_sha": "a3bda8b0878ad318",
+     "pt_antes": "68a0474aea41222b",
+     "pt_depois": "68a0474aea41222b",
+     "links": 1
+    },
+    {
+     "o": 10368,
+     "r": "P",
+     "nota": "1Sm 14.6, dado para שמע com ב, não contém o verbo; destino sem prova",
+     "impresso": "Qal 1 a: citação de 'c. ב' antes de שׁ׳ בְּסוֹד י׳ (fonte: 1 S 14:6); e, no Hifil 1 b, se 'Gr ψ 67' é página de Grätz ou o Salmo 67",
+     "refs": [
+      {
+       "n": 146,
+       "alvo": "I Samuel 24:10",
+       "tipo": "versificacao",
+       "por": "v 9 de Ginsburg = 24.10 no UXLC, למה תשמע את דברי אדם"
+      },
+      {
+       "n": 241,
+       "alvo": "I Chronicles 16:5",
+       "tipo": "contexto",
+       "por": "במצלתים משמיע está em 1Cr 16.5; o link herdou Salmos"
+      }
+     ],
+     "fonte": [
+      "'1 S 14:6': o versículo não contém שמע",
+      "'ZMG iiv (1900)' por ZMG liv"
+     ],
+     "fonte_sha": "2adef34f7eba0d9b",
+     "pt_antes": "bad7072f2e27abb3",
+     "pt_depois": "bad7072f2e27abb3",
+     "links": 265
+    },
+    {
+     "o": 10369,
+     "r": "A",
+     "nota": "צלצלי שמע, paralelo a תרועה, Sl 150.5",
+     "fonte_sha": "292501332b151f29",
+     "pt_antes": "341a0873a0bc46d8",
+     "pt_depois": "341a0873a0bc46d8",
+     "links": 1
+    },
+    {
+     "o": 10370,
+     "r": "C",
+     "nota": "שמעי do versículo 21 é o de 1Cr 8",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "I Chronicles 8:21",
+       "tipo": "contexto",
+       "por": "1Cr 8.21 traz שמעי, de Benjamim; 2.21 trata de Hezrom"
+      }
+     ],
+     "fonte_sha": "343787c805e2fcff",
+     "pt_antes": "d04e3c935997a555",
+     "pt_depois": "d04e3c935997a555",
+     "links": 6
+    },
+    {
+     "o": 10371,
+     "r": "C",
+     "nota": "שִׁמְעָהּ é forma citada de Jó 28.22, não nome próprio",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "forma com sufixo citada de Jó 28.22; o link abria o nome próprio שִׁמְעָה"
+      }
+     ],
+     "impresso": "Os 7.12: ver se antes de לַעֲדָתָם está impresso כְּשֵׁמַע (ou כְּשׁ׳), que falta na fonte digital",
+     "fonte": [
+      "'לַעֲדָתָם Ho 7:12 according to the report…': falta כְּשֵׁמַע antes de לַעֲדָתָם"
+     ],
+     "fonte_sha": "f8a27dcbc6fafed4",
+     "pt_antes": "be397bd11251a7e7",
+     "pt_depois": "be397bd11251a7e7",
+     "links": 21
+    },
+    {
+     "o": 10372,
+     "r": "A",
+     "nota": "Js 6.27; 9.9 e Et 9.4 conferem; siglas R^D mantidas",
+     "fonte": [
+      "'׃שָׁמְעוֹ וַיְהִי שׁ׳': dois-pontos deslocados, por שָׁמְעוֹ: וַיְהִי שׁ׳"
+     ],
+     "fonte_sha": "137c283b261f61b8",
+     "pt_antes": "9a6ed4c5942107ff",
+     "pt_depois": "9a6ed4c5942107ff",
+     "links": 5
+    },
+    {
+     "o": 10373,
+     "r": "A",
+     "nota": "lugar no sul de Judá, Js 15.26; grego intacto",
+     "fonte_sha": "c0cb741513648478",
+     "pt_antes": "cf69090003ed23b0",
+     "pt_depois": "cf69090003ed23b0",
+     "links": 1
+    },
+    {
+     "o": 10374,
+     "r": "A",
+     "nota": "herói de Davi, 1Cr 11.44; escaravelho e selo de Megido",
+     "fonte_sha": "059f864f04cb1f51",
+     "pt_antes": "9038e042066fc995",
+     "pt_depois": "9038e042066fc995",
+     "links": 1
+    },
+    {
+     "o": 10375,
+     "r": "A",
+     "nota": "variantes שמעה e שמה justificam as citações de Samuel",
+     "fonte_sha": "1924cc705558fe1c",
+     "pt_antes": "104804ce08cbc88f",
+     "pt_depois": "104804ce08cbc88f",
+     "links": 10
+    },
+    {
+     "o": 10376,
+     "r": "A",
+     "nota": "remissão a שִׁמְעָא 1 conservada",
+     "fonte_sha": "5e5189ebdb9e65fd",
+     "pt_antes": "e6b7e798840aa5da",
+     "pt_depois": "e6b7e798840aa5da",
+     "links": 0
+    },
+    {
+     "o": 10377,
+     "r": "A",
+     "nota": "gibeatita, 1Cr 12.3; três formas gregas intactas",
+     "fonte_sha": "5c32cc5994ac3c4e",
+     "pt_antes": "8a854277d72367df",
+     "pt_depois": "8a854277d72367df",
+     "links": 1
+    },
+    {
+     "o": 10378,
+     "r": "A",
+     "nota": "mãe de assassino de Joás, amonita em 2Cr 24.26",
+     "fonte_sha": "5abfe1ff863467c5",
+     "pt_antes": "d7a9517dc998641c",
+     "pt_depois": "d7a9517dc998641c",
+     "links": 3
+    },
+    {
+     "o": 10379,
+     "r": "A",
+     "nota": "família de escribas, 1Cr 2.55; grego com ν entre colchetes",
+     "fonte_sha": "6cfe7c231af64eb0",
+     "pt_antes": "0734ab46070d2619",
+     "pt_depois": "0734ab46070d2619",
+     "links": 1
+    },
+    {
+     "o": 10380,
+     "r": "A",
+     "nota": "Jr 51.46 e Is 28.19 nos livros certos; nota sobre Obadias confere",
+     "fonte_sha": "f9b6425580c28f47",
+     "pt_antes": "0ab493f7c2541084",
+     "pt_depois": "0ab493f7c2541084",
+     "links": 32
+    },
+    {
+     "o": 10381,
+     "r": "A",
+     "nota": "Ne 12.18 já corrigido na tabela; três homônimos conferem",
+     "fonte_sha": "c3522abd27e91f86",
+     "pt_antes": "13ec6a068bd2790f",
+     "pt_depois": "13ec6a068bd2790f",
+     "links": 6
+    },
+    {
+     "o": 10382,
+     "r": "A",
+     "nota": "Gn 29.33 explica o nome; citações tribais nos livros certos",
+     "fonte": [
+      "'post-ex.. Jew': ponto duplicado"
+     ],
+     "fonte_sha": "b158802881617889",
+     "pt_antes": "dc2673344665844a",
+     "pt_depois": "dc2673344665844a",
+     "links": 20
+    },
+    {
+     "o": 10383,
+     "r": "A",
+     "nota": "coletivo com artigo; מטה השמעני em Js 21.4",
+     "fonte_sha": "3850f9e45c4c679c",
+     "pt_antes": "a23aefff794d3514",
+     "pt_depois": "a23aefff794d3514",
+     "links": 4
+    },
+    {
+     "o": 10384,
+     "r": "C",
+     "nota": "item 7: שמעי está em 1Cr 8.21; 8.13 traz שמע",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "I Chronicles 8:21",
+       "tipo": "emenda",
+       "por": "שמעי está em 1Cr 8.21; 8.13 traz שמע, citado em seguida como equivalente"
+      }
+     ],
+     "fonte": [
+      "'1 Ch 8:13 = (ii.) שֶׁמַע v 13': o primeiro deve ser 8:21",
+      "lema 'I. שִׁמְעִי_{43}' repetido"
+     ],
+     "fonte_sha": "ba92a2f633ffb31b",
+     "pt_antes": "960438cb8e4f096a",
+     "pt_depois": "960438cb8e4f096a",
+     "links": 35
+    },
+    {
+     "o": 10385,
+     "r": "A",
+     "nota": "gentílico de 3 a; Nm 3.21 e Zc 12.13 conferem",
+     "fonte_sha": "080baf9a5786ab07",
+     "pt_antes": "588e4cfdcc66e94c",
+     "pt_depois": "588e4cfdcc66e94c",
+     "links": 2
+    },
+    {
+     "o": 10386,
+     "r": "C",
+     "nota": "dois versículos soltos herdaram capítulo errado",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "I Chronicles 26:7",
+       "tipo": "contexto",
+       "por": "בני שמעיה, 1Cr 26.7, na sequência de 26.4, 6"
+      },
+      {
+       "n": 30,
+       "alvo": "Ezra 10:31",
+       "tipo": "contexto",
+       "por": "שמעיה está em Ed 10.31, na sequência de 10.21"
+      }
+     ],
+     "fonte_sha": "95f662bbcd58b2f4",
+     "pt_antes": "401c6f0f2bdb63ce",
+     "pt_depois": "401c6f0f2bdb63ce",
+     "links": 39
+    },
+    {
+     "o": 10387,
+     "r": "A",
+     "nota": "remissão à p. 84 conservada",
+     "fonte_sha": "959c45c97ac3f5f8",
+     "pt_antes": "895252fb24b162ee",
+     "pt_depois": "895252fb24b162ee",
+     "links": 0
+    },
+    {
+     "o": 10388,
+     "r": "A",
+     "nota": "Gn 16.15, 16 e capítulo Jr 41 conferem; 𝔊L Ισραηλ mantido",
+     "fonte_sha": "6103cd7e06b59393",
+     "pt_antes": "14a01ce70522bc41",
+     "pt_depois": "14a01ce70522bc41",
+     "links": 21
+    },
+    {
+     "o": 10389,
+     "r": "A",
+     "nota": "2Sm 17.25 tem הישראלי, que o BDB manda corrigir",
+     "fonte_sha": "15f0a64100d0c144",
+     "pt_antes": "f1cfe8f1b84e9cd9",
+     "pt_depois": "f1cfe8f1b84e9cd9",
+     "links": 9
+    },
+    {
+     "o": 10390,
+     "r": "A",
+     "nota": "gibeonita em 1Cr 12.4; Zebulom em 27.19",
+     "fonte_sha": "d34d6f5e09e2b518",
+     "pt_antes": "69e4daf4d3cdba6b",
+     "pt_depois": "69e4daf4d3cdba6b",
+     "links": 2
+    },
+    {
+     "o": 10391,
+     "r": "A",
+     "nota": "'proposes' já vertido como propriamente; Ez 24.26 confere",
+     "fonte": [
+      "'proposes Aramaizing Inf.' por prop. (= propriamente)",
+      "'Ges^{§ 531}' provável por § 53 l"
+     ],
+     "fonte_sha": "51979ec11893ca57",
+     "pt_antes": "864fadf4acad28b4",
+     "pt_depois": "864fadf4acad28b4",
+     "links": 1
+    },
+    {
+     "o": 10392,
+     "r": "A",
+     "nota": "negação e paralelo למראה עיניו, Is 11.3",
+     "fonte_sha": "adac3688c760c833",
+     "pt_antes": "599bfe550fb0dfef",
+     "pt_depois": "599bfe550fb0dfef",
+     "links": 1
+    },
+    {
+     "o": 10393,
+     "r": "A",
+     "nota": "Ismael em Gn 25.14; Simeão em 1Cr 4.25, 26",
+     "fonte_sha": "95fb35da2649f4c9",
+     "pt_antes": "a0f2c9b2dd5e6e4f",
+     "pt_depois": "a0f2c9b2dd5e6e4f",
+     "links": 4
+    },
+    {
+     "o": 10394,
+     "r": "C",
+     "nota": "-תּוֹ é desinência, não remissão à letra ת",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "-תּוֹ é a terminação de מִשְׁמַעְתּוֹ em 2Sm 23.23; o link abria a letra ת"
+      }
+     ],
+     "fonte_sha": "d9c60b51e4a52b9b",
+     "pt_antes": "d3013748462b84cb",
+     "pt_depois": "d3013748462b84cb",
+     "links": 5
+    },
+    {
+     "o": 10395,
+     "r": "A",
+     "nota": "árabe شَمِصَ e correspondência שׁ = ش intactos",
+     "fonte_sha": "c75c3f1bda0bf767",
+     "pt_antes": "e506e08bba0e6f0a",
+     "pt_depois": "e506e08bba0e6f0a",
+     "links": 1
+    },
+    {
+     "o": 10396,
+     "r": "A",
+     "nota": "Jó 4.12 e 26.14; mero sussurro de palavra",
+     "fonte_sha": "d0c3f8eafe8f65ec",
+     "pt_antes": "41039606e5ba60fa",
+     "pt_depois": "41039606e5ba60fa",
+     "links": 2
+    },
+    {
+     "o": 10397,
+     "r": "A",
+     "nota": "'de escárnio' qualifica sussurro; Êx 32.25 (J)",
+     "fonte_sha": "22af3f8b211653b8",
+     "pt_antes": "e46f8fa10f900d47",
+     "pt_depois": "e46f8fa10f900d47",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A119",
+   "quando": "2026-12-25T21:17:45+00:00",
+   "resultado": {
+    "C": 1,
+    "A": 13,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 7380,
+     "r": "C",
+     "nota": "Sl 50.19 sem עמדי, corrigido para 55.19; regência \"com ti\" corrigida",
+     "edicoes": [
+      {
+       "de": "(outros <i>em comparação com</i> ti, <b>1 f</b>)",
+       "para": "(outros <i>em comparação contigo</i>, <b>1 f</b>)",
+       "por": "\"com ti\" é erro de português; o certo é \"contigo\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Psalms 55:19",
+       "tipo": "emenda",
+       "por": "lista das ocorrências de עמדי: nos Salmos, a forma só está em 23:4, 50:11, 55:19 e 101:6; 50:19 não a traz, e 55:19 é citado no próprio artigo (1 c)"
+      }
+     ],
+     "fonte": [
+      "\"50:19\" por 55:19 na lista de עמדי",
+      "\"v 33\" por v 28 (Gn 26.28)"
+     ],
+     "fonte_sha": "a416f30b7b754c5f",
+     "pt_antes": "9a30cf42d6acf914",
+     "pt_depois": "2904228baf2986f0",
+     "links": 331
+    },
+    {
+     "o": 7381,
+     "r": "A",
+     "nota": "Et 7.7 e 1Sm 20.28 conferem; troncos, glosas e \"si vera l.\" corretos",
+     "fonte": [
+      "\"Est 7:17\" por 7:7",
+      "\"1 S 20:23\" por 20:28"
+     ],
+     "fonte_sha": "df182c759963e51f",
+     "pt_antes": "7064a393fe072855",
+     "pt_depois": "7064a393fe072855",
+     "links": 68
+    },
+    {
+     "o": 7387,
+     "r": "A",
+     "nota": "gênero e número das formas conferem; Qr/Kt em Ne 13.23 intactos",
+     "fonte_sha": "d68247e29d704412",
+     "pt_antes": "f8ac1ed61d629308",
+     "pt_depois": "f8ac1ed61d629308",
+     "links": 22
+    },
+    {
+     "o": 7389,
+     "r": "A",
+     "nota": "cinco portadores do nome e a crítica Qr > Kt conferem",
+     "fonte_sha": "68aa9e05481ee817",
+     "pt_antes": "f668dd0b0f6dbf82",
+     "pt_depois": "f668dd0b0f6dbf82",
+     "links": 10
+    },
+    {
+     "o": 7391,
+     "r": "A",
+     "nota": "Kt de 2Sm 13.37; remissão a עַמִּיהוּד correta",
+     "fonte_sha": "d0a5ab2d039587a8",
+     "pt_antes": "f0ee25b348a883be",
+     "pt_depois": "f0ee25b348a883be",
+     "links": 2
+    },
+    {
+     "o": 7402,
+     "r": "P",
+     "nota": "fonte truncada após emêḳu; o trecho existente está traduzido corretamente",
+     "impresso": "Ler o verbete עָמֹק inteiro a partir de \"Assyrian [emêḳu\": falta todo o restante (Qal, Hiph. e citações).",
+     "fonte": [
+      "artigo truncado em \"prob. Assyrian [emêḳu\""
+     ],
+     "fonte_sha": "583ea84707890799",
+     "pt_antes": "d044254b4f157544",
+     "pt_depois": "d044254b4f157544",
+     "links": 0
+    },
+    {
+     "o": 7403,
+     "r": "A",
+     "nota": "homônimos חָרוּץ II, רְפָאִים II e נַ֫חַל I conferem; Js 17.16 como na fonte",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente); sentido certo já na tradução"
+     ],
+     "fonte_sha": "aa4ac7da174da01b",
+     "pt_antes": "c82544e4956b5980",
+     "pt_depois": "c82544e4956b5980",
+     "links": 64
+    },
+    {
+     "o": 7422,
+     "r": "A",
+     "nota": "levitas a, b e sacerdote c conferem; 1Cr 12.19 na numeração do UXLC",
+     "fonte_sha": "8f3fe7632aaa8c03",
+     "pt_antes": "b0aca6409e9842a9",
+     "pt_depois": "b0aca6409e9842a9",
+     "links": 7
+    },
+    {
+     "o": 7425,
+     "r": "A",
+     "nota": "ענבי רוש está em Dt 32.32; formas e glosas conferem",
+     "fonte": [
+      "\"Dt 32:12\" por 32:32"
+     ],
+     "fonte_sha": "8b2ae62957c88f03",
+     "pt_antes": "4709ff2af11f7ffa",
+     "pt_depois": "4709ff2af11f7ffa",
+     "links": 24
+    },
+    {
+     "o": 7426,
+     "r": "A",
+     "nota": "\"18 1/2 miles\" é distância; falso-link já tratado",
+     "fonte": [
+      "18 de \"18 1/2 miles\" marcado como citação"
+     ],
+     "fonte_sha": "802820f106315f4d",
+     "pt_antes": "572be133664b1d8d",
+     "pt_depois": "572be133664b1d8d",
+     "links": 3
+    },
+    {
+     "o": 7428,
+     "r": "P",
+     "nota": "fonte truncada no Hithp. 2 após \"[שַׁדַּי\"; o trecho existente está correto",
+     "impresso": "Ler o fim do verbete עָנֹג, Hithp. 2, a partir de \"(all c.\" depois de Jó 22:26: preposição antes de [שַׁדַּי e o restante.",
+     "fonte": [
+      "artigo truncado em \"(all c. [שַׁדַּי\""
+     ],
+     "fonte_sha": "18d0f6a4ac541a99",
+     "pt_antes": "39e7b6ad5042ef69",
+     "pt_depois": "39e7b6ad5042ef69",
+     "links": 7
+    },
+    {
+     "o": 7434,
+     "r": "A",
+     "nota": "Salmos 3.5, 4.2 e 20.2 após \"ψψ\"; Ex 20.16 e Dt 5.20 conferem",
+     "fonte": [
+      "parêntese aberto e não fechado em \"(II. עָנָה with the joy, etc.\""
+     ],
+     "fonte_sha": "67eb54aa001bb3e3",
+     "pt_antes": "c044dc2395f72532",
+     "pt_depois": "c044dc2395f72532",
+     "links": 112
+    },
+    {
+     "o": 7436,
+     "r": "A",
+     "nota": "Gn 24.11, 2Sm 11.2 e Dn 8.17 conferem; remissão de כְּ abre o verbete certo",
+     "fonte": [
+      "\"cf. ב 1 a, p. 453\" por כְּ",
+      "\"Gn 24:12\" por 24:11",
+      "\"2 S 11:12\" por 11:2",
+      "\"Dn 8:7\" por 8:17"
+     ],
+     "fonte_sha": "a397bf71a23747a0",
+     "pt_antes": "038338c7a7d43a60",
+     "pt_depois": "038338c7a7d43a60",
+     "links": 141
+    },
+    {
+     "o": 7438,
+     "r": "A",
+     "nota": "Os 10.2, Jl 2.12 e Js 14.10 conferem; condicionais de כי עתה corretas",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente); sentido certo já na tradução",
+      "\"disobedinet\" por disobedient",
+      "\"Jo 14:10\" por Jos 14:10"
+     ],
+     "fonte_sha": "d5d5f0436041a469",
+     "pt_antes": "269636cf193295b7",
+     "pt_depois": "269636cf193295b7",
+     "links": 148
+    },
+    {
+     "o": 7439,
+     "r": "A",
+     "nota": "três portadores do nome; Gade em 1Cr 12.12 no UXLC",
+     "fonte_sha": "cd0b5e194449e91f",
+     "pt_antes": "fe7fdc6e0d524022",
+     "pt_depois": "fe7fdc6e0d524022",
+     "links": 4
+    },
+    {
+     "o": 7441,
+     "r": "A",
+     "nota": "contagens, troca de ordem em Ez e יען וביען conferem",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente); sentido certo já na tradução"
+     ],
+     "fonte_sha": "d5d9bbe33eeae1ce",
+     "pt_antes": "06bda8af0348365c",
+     "pt_depois": "06bda8af0348365c",
+     "links": 57
+    }
+   ]
+  }
+ ]
+}

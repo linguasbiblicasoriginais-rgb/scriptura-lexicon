@@ -1,0 +1,616 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L237",
+   "quando": "2026-12-25T21:17:54+00:00",
+   "resultado": {
+    "A": 45,
+    "C": 7,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 10518,
+     "r": "A",
+     "nota": "v 25 já aponta Js 6.25; séries de Nm, 1Cr e Zc 12 conferidas",
+     "fonte_sha": "98b6af44ecaa99a8",
+     "pt_antes": "4894f8f2e59605c6",
+     "pt_depois": "4894f8f2e59605c6",
+     "links": 117
+    },
+    {
+     "o": 10519,
+     "r": "A",
+     "nota": "remissão à raiz שׁפף sem link, como na fonte",
+     "fonte_sha": "a170059189a0a1e4",
+     "pt_antes": "4efba07d0a44562a",
+     "pt_depois": "4efba07d0a44562a",
+     "links": 0
+    },
+    {
+     "o": 10520,
+     "r": "C",
+     "nota": "dois links errados; demais 207 conferidos com o texto",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Exodus 18:13",
+       "tipo": "emenda",
+       "por": "לִשְׁפֹּט está em Êx 18.13; 8.13 trata dos piolhos"
+      },
+      {
+       "n": 56,
+       "alvo": "II Kings 15:5",
+       "tipo": "emenda",
+       "por": "Jotão julga o povo em 2Rs 15.5, paralelo de 2Cr 26.21"
+      }
+     ],
+     "fonte": [
+      "Ex 8:13 por 18:13",
+      "1 K 15:5 por 2 K 15:5",
+      "ZMG xi (1886) provavelmente por xl"
+     ],
+     "fonte_sha": "dd0f063608447a1a",
+     "pt_antes": "ed45af47b52affd0",
+     "pt_depois": "ed45af47b52affd0",
+     "links": 209
+    },
+    {
+     "o": 10521,
+     "r": "A",
+     "nota": "𝔊 שְׁבָטִים, Pr 19.29 e classe conferidos",
+     "fonte": [
+      "Ez 16:41 citado duas vezes, para Deus e para homens"
+     ],
+     "fonte_sha": "5c65eb626eea2e4c",
+     "pt_antes": "5bae45363beed546",
+     "pt_depois": "5bae45363beed546",
+     "links": 20
+    },
+    {
+     "o": 10522,
+     "r": "A",
+     "nota": "si vera l. mantido em latim; Toy e Co suprime corretos",
+     "fonte_sha": "62976b46a16db3c1",
+     "pt_antes": "06654f63cc88afd7",
+     "pt_depois": "06654f63cc88afd7",
+     "links": 2
+    },
+    {
+     "o": 10523,
+     "r": "A",
+     "nota": "cinco homônimos e formas gregas intactos",
+     "fonte_sha": "805b76043ddec320",
+     "pt_antes": "973f11331ce911c5",
+     "pt_depois": "973f11331ce911c5",
+     "links": 8
+    },
+    {
+     "o": 10524,
+     "r": "P",
+     "nota": "Dt 23.6 não traz משׁפט; dois links corrigidos; Qere truncado",
+     "impresso": "Conferir em 5 a citação \"Dt 16:19; 23:6; 24:17\"; em 4 o trecho \"in D, and subj. in combination\"; e a forma do Qere de Ez 44.24 (לְמִשְׁפָּט).",
+     "refs": [
+      {
+       "n": 125,
+       "alvo": "Psalms 105:7",
+       "tipo": "contexto",
+       "por": "sequência ψ 105:5, 7 = 1Cr 16.12, 14; Sl 105.7 traz משפטיו"
+      },
+      {
+       "n": 211,
+       "alvo": "Leviticus 26:46",
+       "tipo": "emenda",
+       "por": "החקים והמשפטים והתורת está em Lv 26.46; 26.16 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "לְ ִ֯שְׁפָּט: falta o mem do Qere לְמִשְׁפָּט",
+      "Lv 26:16 por 26:46",
+      "Dt 23:6 não contém משׁפט; talvez repetição de Ex 23:6",
+      "\"subj. in combination\" de sentido obscuro"
+     ],
+     "fonte_sha": "9c223cd396c71f12",
+     "pt_antes": "1ed06fd9148b9b75",
+     "pt_depois": "1ed06fd9148b9b75",
+     "links": 263
+    },
+    {
+     "o": 10525,
+     "r": "C",
+     "nota": "1Cr 12.5 é 12.6 no UXLC; variantes gregas conferem",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "I Chronicles 12:6",
+       "tipo": "versificacao",
+       "por": "שפטיהו החרופי está em 12.6 no UXLC"
+      }
+     ],
+     "fonte_sha": "f11631f79c7a44c8",
+     "pt_antes": "2034f3420683dcd3",
+     "pt_depois": "2034f3420683dcd3",
+     "links": 13
+    },
+    {
+     "o": 10526,
+     "r": "A",
+     "nota": "Nm 34.24 e duas formas gregas conferem",
+     "fonte_sha": "60f4d99160985ef6",
+     "pt_antes": "1becbafb8646c4b6",
+     "pt_depois": "1becbafb8646c4b6",
+     "links": 1
+    },
+    {
+     "o": 10527,
+     "r": "A",
+     "nota": "link abre I. שׁפה (varrer), homônimo certo",
+     "fonte_sha": "3b0c08c7cda7f80f",
+     "pt_antes": "04aa38ee8729d5d9",
+     "pt_depois": "04aa38ee8729d5d9",
+     "links": 1
+    },
+    {
+     "o": 10528,
+     "r": "C",
+     "nota": "I. שׁפה abria o verbete II",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, שָׁפָה",
+       "tipo": "lexico",
+       "por": "I. שׁפה é o verbo שָׁפָה; o link abria II. שׁפה"
+      }
+     ],
+     "fonte_sha": "d6b8f06ac3d26845",
+     "pt_antes": "ed03b3107441cc14",
+     "pt_depois": "ed03b3107441cc14",
+     "links": 2
+    },
+    {
+     "o": 10529,
+     "r": "A",
+     "nota": "remissão a שׁפף abre a raiz certa",
+     "fonte_sha": "3fad9abba4ad86bd",
+     "pt_antes": "4e790d243e4da06c",
+     "pt_depois": "4e790d243e4da06c",
+     "links": 1
+    },
+    {
+     "o": 10530,
+     "r": "A",
+     "nota": "Pual Kt/Qr de Sl 73.2, sufixos e cognatos conferidos",
+     "fonte": [
+      "בּוּזּ com daguesh final por בּוּז"
+     ],
+     "fonte_sha": "8deb464437408360",
+     "pt_antes": "c185ef3532d37129",
+     "pt_depois": "c185ef3532d37129",
+     "links": 100
+    },
+    {
+     "o": 10531,
+     "r": "A",
+     "nota": "construto שׁ׳ הַדֶּשֶׁן, Lv 4.12 duas vezes",
+     "fonte_sha": "8e912d2f8634dcaf",
+     "pt_antes": "8c1162eb21cbfd4a",
+     "pt_depois": "8c1162eb21cbfd4a",
+     "links": 1
+    },
+    {
+     "o": 10532,
+     "r": "A",
+     "nota": "glosa anatômica e paralelo פצוע־דכה conferem",
+     "fonte_sha": "d3bd46ecaf91bf6a",
+     "pt_antes": "91baab60e60fce87",
+     "pt_depois": "91baab60e60fce87",
+     "links": 1
+    },
+    {
+     "o": 10533,
+     "r": "C",
+     "nota": "v 11 do orgulho é Is 25.11, não 26.11",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Isaiah 25:11",
+       "tipo": "contexto",
+       "por": "והשפיל גאותו está em Is 25.11; continua 25:12"
+      }
+     ],
+     "impresso": "Conferir as formas do imperativo do Hifil citadas em Jó 40.11 e Jr 13.18 (fonte: \"(הַשְׁפִּילֵ הוּ\").",
+     "fonte": [
+      "\"(הַשְׁפִּילֵ הוּ\" corrompido, com parêntese aberto; Jó 40.11 traz הַשְׁפִּילֵהוּ e Jr 13.18 הַשְׁפִּילוּ",
+      "י׳מַשׁ׳אַף־מְרוֹמֵם sem espaços"
+     ],
+     "fonte_sha": "9c5fd9c0541eaf96",
+     "pt_antes": "ddf346307cd50f8c",
+     "pt_depois": "ddf346307cd50f8c",
+     "links": 49
+    },
+    {
+     "o": 10534,
+     "r": "A",
+     "nota": "oposto מרומים e sufixo de Sl 136.23 conferem",
+     "fonte_sha": "a466ea9a96472a3f",
+     "pt_antes": "dd3a5e0f2546ee17",
+     "pt_depois": "dd3a5e0f2546ee17",
+     "links": 2
+    },
+    {
+     "o": 10535,
+     "r": "A",
+     "nota": "Is 32.19, humilhação da cidade",
+     "fonte_sha": "4424c67c7fa77735",
+     "pt_antes": "a8909d6c58368c4c",
+     "pt_depois": "a8909d6c58368c4c",
+     "links": 1
+    },
+    {
+     "o": 10536,
+     "r": "A",
+     "nota": "rótulo ψ 29.23 é erro da fonte; link já abre Pv 29.23",
+     "fonte": [
+      "rótulo ψ 29:23 por Pr 29:23"
+     ],
+     "fonte_sha": "c365a5b5b9755c65",
+     "pt_antes": "fd561077c90882c0",
+     "pt_depois": "fd561077c90882c0",
+     "links": 23
+    },
+    {
+     "o": 10537,
+     "r": "A",
+     "nota": "distinções geográficas e siglas R^{D} conferidas",
+     "fonte_sha": "5fac4c0123bf5206",
+     "pt_antes": "ef2b889e02cd640e",
+     "pt_depois": "ef2b889e02cd640e",
+     "links": 20
+    },
+    {
+     "o": 10538,
+     "r": "A",
+     "nota": "construto com ידים e paralelo עצלתים conferem",
+     "fonte_sha": "69af9a11e0a8cf22",
+     "pt_antes": "e1d41418bb5a7c4b",
+     "pt_depois": "e1d41418bb5a7c4b",
+     "links": 1
+    },
+    {
+     "o": 10539,
+     "r": "A",
+     "nota": "três formas gregas e Gade conferem",
+     "fonte_sha": "00557cab9d6e9f52",
+     "pt_antes": "4d4e9939a26eb2c0",
+     "pt_depois": "4d4e9939a26eb2c0",
+     "links": 1
+    },
+    {
+     "o": 10540,
+     "r": "A",
+     "nota": "forma com he locativo no v 11 confere",
+     "fonte_sha": "4db733ee58ad184e",
+     "pt_antes": "e280d5b3971980ca",
+     "pt_depois": "e280d5b3971980ca",
+     "links": 2
+    },
+    {
+     "o": 10541,
+     "r": "A",
+     "nota": "links abrem שֻׁפִּים pessoa e raiz שׁפף",
+     "fonte_sha": "ee26bd581892b8c6",
+     "pt_antes": "fb42616e11a60476",
+     "pt_depois": "fb42616e11a60476",
+     "links": 2
+    },
+    {
+     "o": 10542,
+     "r": "A",
+     "nota": "variantes Baer, Thes, van d. H. e Gi conferem",
+     "fonte_sha": "df46922ab16f9a81",
+     "pt_antes": "1ea08d8c21711800",
+     "pt_depois": "1ea08d8c21711800",
+     "links": 1
+    },
+    {
+     "o": 10543,
+     "r": "A",
+     "nota": "interrogação sobre o precedente mantida",
+     "fonte_sha": "3277fdd48d7f5dc6",
+     "pt_antes": "1b171c818c524c91",
+     "pt_depois": "1b171c818c524c91",
+     "links": 1
+    },
+    {
+     "o": 10544,
+     "r": "A",
+     "nota": "links abrem שְׁפוּפָם e a raiz",
+     "fonte_sha": "fc9303cffa2d6f8a",
+     "pt_antes": "c4c86d06b2f9f598",
+     "pt_depois": "c4c86d06b2f9f598",
+     "links": 2
+    },
+    {
+     "o": 10545,
+     "r": "A",
+     "nota": "três formas árabes iguais às da fonte",
+     "fonte_sha": "78d7f8f3bb676096",
+     "pt_antes": "17761643e802a139",
+     "pt_depois": "17761643e802a139",
+     "links": 0
+    },
+    {
+     "o": 10546,
+     "r": "C",
+     "nota": "resíduo inglês \"and\" na citação de Tristram",
+     "edicoes": [
+      {
+       "de": "FFP 1, and Pl. 1",
+       "para": "FFP 1, e Pl. 1",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "b433482170112b12",
+     "pt_antes": "9ccf9eacf40f04fb",
+     "pt_depois": "6efe8df231c185bf",
+     "links": 5
+    },
+    {
+     "o": 10547,
+     "r": "C",
+     "nota": "v 11 e v 12 são de Jr 36, não 29",
+     "refs": [
+      {
+       "n": 24,
+       "alvo": "Jeremiah 36:11",
+       "tipo": "contexto",
+       "por": "גמריהו בן שפן em Jr 36.11; segue 36:10"
+      },
+      {
+       "n": 25,
+       "alvo": "Jeremiah 36:12",
+       "tipo": "contexto",
+       "por": "גמריהו בן שפן em Jr 36.12"
+      }
+     ],
+     "fonte_sha": "1eebbc39550f0f2b",
+     "pt_antes": "b07e688e02d256e9",
+     "pt_depois": "b07e688e02d256e9",
+     "links": 26
+    },
+    {
+     "o": 10548,
+     "r": "A",
+     "nota": "remissão a עטרות p. 743a confere",
+     "fonte_sha": "e85de636c0213c73",
+     "pt_antes": "e6ad67ab4b310fb2",
+     "pt_depois": "e6ad67ab4b310fb2",
+     "links": 1
+    },
+    {
+     "o": 10549,
+     "r": "A",
+     "nota": "1Cr 8.22 e três formas gregas conferem",
+     "fonte_sha": "e7894f3819f5a222",
+     "pt_antes": "346ef46bbf469e65",
+     "pt_depois": "346ef46bbf469e65",
+     "links": 1
+    },
+    {
+     "o": 10550,
+     "r": "A",
+     "nota": "hebraico pós-bíblico, targúmico e siríaco nos lugares certos",
+     "fonte_sha": "de6c12dbbfbcb01c",
+     "pt_antes": "362a51d58cd3314a",
+     "pt_depois": "362a51d58cd3314a",
+     "links": 0
+    },
+    {
+     "o": 10551,
+     "r": "A",
+     "nota": "construto em Dt 33.19 confere",
+     "fonte_sha": "4db86903b5cea5db",
+     "pt_antes": "1b521244fe0493c1",
+     "pt_depois": "1b521244fe0493c1",
+     "links": 1
+    },
+    {
+     "o": 10552,
+     "r": "A",
+     "nota": "crítica a 𝔊B Kit עָפָר no sentido certo",
+     "fonte_sha": "2686607a7e4e7e73",
+     "pt_antes": "ecfc399775252b37",
+     "pt_depois": "ecfc399775252b37",
+     "links": 6
+    },
+    {
+     "o": 10553,
+     "r": "A",
+     "nota": "Simeão, 1Cr 4.37 e gregas conferem",
+     "fonte_sha": "6c6f36b6229b2dbb",
+     "pt_antes": "8b710a49950930f0",
+     "pt_depois": "8b710a49950930f0",
+     "links": 1
+    },
+    {
+     "o": 10554,
+     "r": "A",
+     "nota": "entrada só de raiz",
+     "fonte_sha": "0c14fe5d7ff88f19",
+     "pt_antes": "9c56eed1e5d3084e",
+     "pt_depois": "9c56eed1e5d3084e",
+     "links": 0
+    },
+    {
+     "o": 10555,
+     "r": "A",
+     "nota": "nomes científicos, árabe e remissão final conferem",
+     "fonte_sha": "4747f4ba5f8d479c",
+     "pt_antes": "05ce0744c0612ff9",
+     "pt_depois": "05ce0744c0612ff9",
+     "links": 1
+    },
+    {
+     "o": 10556,
+     "r": "A",
+     "nota": "paralelos de Gn 46.21 e 1Cr 7.12 têm forma variante legítima",
+     "fonte_sha": "7726ded056d9d4e2",
+     "pt_antes": "7a0bec93b8d7897a",
+     "pt_depois": "7a0bec93b8d7897a",
+     "links": 3
+    },
+    {
+     "o": 10557,
+     "r": "A",
+     "nota": "coletivo com artigo; foregonig entendido como precedente",
+     "fonte": [
+      "\"foregonig\" por \"foregoing\""
+     ],
+     "fonte_sha": "9ca45779ce7c30a8",
+     "pt_antes": "93b7eac06e43f2c0",
+     "pt_depois": "93b7eac06e43f2c0",
+     "links": 1
+    },
+    {
+     "o": 10558,
+     "r": "A",
+     "nota": "1Cr 8.5 e três formas gregas conferem",
+     "fonte_sha": "a3b2455657dffdd2",
+     "pt_antes": "381cb48939d63dd7",
+     "pt_depois": "381cb48939d63dd7",
+     "links": 1
+    },
+    {
+     "o": 10559,
+     "r": "A",
+     "nota": "v 12 é 1Cr 7.12; porteiro em 26.16 confere",
+     "fonte_sha": "94974fdef05345e0",
+     "pt_antes": "1450341197ad633a",
+     "pt_depois": "1450341197ad633a",
+     "links": 5
+    },
+    {
+     "o": 10560,
+     "r": "A",
+     "nota": "Dn 6.2 e remissão עַל II. 8 conferem",
+     "fonte_sha": "7cca376dab4b8107",
+     "pt_antes": "0049f88dff62fdfa",
+     "pt_depois": "0049f88dff62fdfa",
+     "links": 3
+    },
+    {
+     "o": 10561,
+     "r": "A",
+     "nota": "remissões a אֹמֶר e אָמִיר abrem os verbetes certos",
+     "fonte_sha": "3e3d50649c5d19ef",
+     "pt_antes": "87858b19321e188e",
+     "pt_depois": "87858b19321e188e",
+     "links": 3
+    },
+    {
+     "o": 10562,
+     "r": "A",
+     "nota": "nome de monte, Nm 33.23-24 confere",
+     "fonte_sha": "744744ee3df7d9bf",
+     "pt_antes": "4acbc0b187643d3f",
+     "pt_depois": "4acbc0b187643d3f",
+     "links": 2
+    },
+    {
+     "o": 10563,
+     "r": "A",
+     "nota": "sentido de preferência contra Che confere; hebraico intacto",
+     "fonte_sha": "2e5d9080bbc21b6d",
+     "pt_antes": "e8c3e5f606fcebcb",
+     "pt_depois": "e8c3e5f606fcebcb",
+     "links": 1
+    },
+    {
+     "o": 10564,
+     "r": "A",
+     "nota": "parteira, Êx 1.15 (E), confere",
+     "fonte_sha": "1000e610d3fb23b5",
+     "pt_antes": "76751e78d143533c",
+     "pt_depois": "76751e78d143533c",
+     "links": 1
+    },
+    {
+     "o": 10565,
+     "r": "A",
+     "nota": "שָׁמִיר de Js 15.48 é a comparação pretendida",
+     "fonte_sha": "a4b127fa4595024c",
+     "pt_antes": "b73b821da260cff5",
+     "pt_depois": "b73b821da260cff5",
+     "links": 2
+    },
+    {
+     "o": 10566,
+     "r": "A",
+     "nota": "remissão sem link, como na fonte",
+     "fonte_sha": "62430f2a38fd91e1",
+     "pt_antes": "dbe19b179bd73848",
+     "pt_depois": "dbe19b179bd73848",
+     "links": 0
+    },
+    {
+     "o": 10567,
+     "r": "A",
+     "nota": "Êx 20.18 e v 15 (Gi) já tabelados; construções com תקע conferem",
+     "fonte_sha": "2f2da55c5ac2d366",
+     "pt_antes": "d736f99e47882241",
+     "pt_depois": "d736f99e47882241",
+     "links": 52
+    },
+    {
+     "o": 10568,
+     "r": "P",
+     "nota": "fonte truncada após a classe: faltam glosa, citação e discussão",
+     "impresso": "Transcrever o artigo inteiro: a fonte termina em \"n.[m.\" (glosa, Jr 43.10 e cognatos faltam).",
+     "fonte": [
+      "artigo truncado após \"n.[m.\""
+     ],
+     "fonte_sha": "2fe5ab3e6753b2e2",
+     "pt_antes": "08c73b48d17169bf",
+     "pt_depois": "08c73b48d17169bf",
+     "links": 0
+    },
+    {
+     "o": 10569,
+     "r": "A",
+     "nota": "II. שׁפה abre o verbete certo",
+     "fonte_sha": "2008c7c272c0b616",
+     "pt_antes": "c1c220513496b0ab",
+     "pt_depois": "c1c220513496b0ab",
+     "links": 1
+    },
+    {
+     "o": 10570,
+     "r": "A",
+     "nota": "crítica com < vertida como melhor; raiz II certa",
+     "fonte_sha": "942bd2d129b2f0b3",
+     "pt_antes": "3dadcc9202f81f70",
+     "pt_depois": "3dadcc9202f81f70",
+     "links": 2
+    },
+    {
+     "o": 10571,
+     "r": "C",
+     "nota": "שֶׁ֫טֶף abria o verbo, não o substantivo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שֶׁ֫טֶף",
+       "tipo": "lexico",
+       "por": "a remissão é ao substantivo שֶׁ֫טֶף, שֶׁ֫צֶף, não ao verbo"
+      }
+     ],
+     "fonte_sha": "2bcb75eaa64daaca",
+     "pt_antes": "7136614c9022e6c5",
+     "pt_depois": "7136614c9022e6c5",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

@@ -36,7 +36,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-08002-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8003,
@@ -120,7 +120,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-08007-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8008,
@@ -251,7 +251,7 @@ window.ScripturaBDBHpt.batch081={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-08014-08017-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Texto do Hithpoel que falta no fim do artigo (forma, citação e glosa).",
+      "printed_check_note": "Ler o que segue 'Hithpōʿ.' no fim do artigo פָּצַץ: forma, citação e glosa.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -352,7 +352,7 @@ window.ScripturaBDBHpt.batch081={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08021-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Niph. 3, Pr 19:23: a forma exata da conjetura de Toy, impressa aqui como 'שׂבֵר עָלָיו'.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8022,
@@ -578,7 +578,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08031-08040-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8036,
@@ -707,7 +707,7 @@ window.ScripturaBDBHpt.batch081={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8044,
@@ -724,7 +724,7 @@ window.ScripturaBDBHpt.batch081={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8045,
@@ -742,7 +742,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08045-08048-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8046,
@@ -776,7 +776,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08045-08048-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8048,
@@ -810,7 +810,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08049-08051-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8050,
@@ -878,7 +878,7 @@ window.ScripturaBDBHpt.batch081={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08053-08060-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Acepção 1: a citação de Ezequiel com '(but del. 𝔊 Co al.)' é 19:14, e não 17:14?",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8054,
@@ -911,7 +911,7 @@ window.ScripturaBDBHpt.batch081={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8056,
@@ -921,7 +921,7 @@ window.ScripturaBDBHpt.batch081={
       "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "פֵּרָה, פֵּרוֹת: Is 2.20; remissão a תֲפַרְפָּרָה",
+      "preview": "פֵּרָה, פֵּרוֹת: Is 2.20; remissão a חֲפַרְפָּרָה",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -929,7 +929,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "translation_note": "o rótulo תֲפַרְפָּרָה parece erro da fonte por חֲפַרְפָּרָה",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8057,
@@ -1014,7 +1014,7 @@ window.ScripturaBDBHpt.batch081={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08061-08066-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Artigo inteiro depois de 'n.[m.': glosa, forma e citação.",
+      "printed_check_note": "Ler o artigo [פֶּרֶז ou פָּרָז] inteiro a partir de 'n.[m.', provavelmente com Hc 3:14.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1049,7 +1049,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08061-08066-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8064,
@@ -1083,7 +1083,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08061-08066-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8066,
@@ -1117,7 +1117,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08067-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8068,
@@ -1135,7 +1135,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08068-08080-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8069,
@@ -1153,7 +1153,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08068-08080-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8070,
@@ -1333,7 +1333,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08068-08080-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8081,
@@ -1351,7 +1351,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08081-08085-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8082,
@@ -1401,7 +1401,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08081-08085-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8085,
@@ -1435,7 +1435,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08086-08089-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8087,
@@ -1469,7 +1469,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08086-08089-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8089,
@@ -1601,7 +1601,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08096-08100-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8097,
@@ -1619,7 +1619,7 @@ window.ScripturaBDBHpt.batch081={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08096-08100-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8098,
@@ -1638,7 +1638,7 @@ window.ScripturaBDBHpt.batch081={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08096-08100-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "As letras depois de 'on transp. of' e o que precede נַפְשִׁי em 1 S 26:20.",
+      "printed_check_note": "Ler as letras depois de 'on transp. of' e a redação junto de 1 S 26:20 נַפְשִׁי.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

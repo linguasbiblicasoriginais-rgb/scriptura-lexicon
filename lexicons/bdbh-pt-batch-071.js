@@ -115,7 +115,7 @@ window.ScripturaBDBHpt.batch071={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7008,
@@ -181,7 +181,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7012,
@@ -279,7 +279,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7018,
@@ -329,7 +329,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7021,
@@ -379,7 +379,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7024,
@@ -397,7 +397,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7025,
@@ -513,7 +513,7 @@ window.ScripturaBDBHpt.batch071={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "se a variante dos códices é לַעֲזֹר e não לַעֲוֹר",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7032,
@@ -583,7 +583,7 @@ window.ScripturaBDBHpt.batch071={
       "ordinal": 7036,
       "headword": "עֵ֫דֶר",
       "ref": "BDB, עֵ֫דֶר",
-      "html": "† I. <big><span dir=\"rtl\">עֵ֫דֶר</span></big>  <strong>s. m.</strong> <a data-ref=\"Genesis 29\" href=\"/Genesis.29\">Gn 29</a>, <a data-ref=\"Genesis 2\" href=\"/Genesis.2\">2</a> <strong>rebanho, manada (</strong>hebraico pós-bíblico id.<em>;</em> aramaico <span dir=\"rtl\">עַדְרָא</span> sobre 𝔊 Γαδερ <a data-ref=\"Genesis 35:16\" href=\"/Genesis.35.16\">Gn 35:16</a> (= ℌ v <a data-ref=\"Genesis 35:21\" href=\"/Genesis.35.21\">21</a>) v Lag<sup>BN 76 f.</sup>, que atribui <span dir=\"rtl\">ע׳</span> portanto, plausivelmente, a III. <span dir=\"rtl\">עדר</span> (<span dir=\"rtl\">غدر</span>), como <em>ficar para trás, demorar-se</em><strong>)</strong>;—<span dir=\"rtl\">ע׳</span> abs. <a data-ref=\"Genesis 32:17\" href=\"/Genesis.32.17\">Gn 32:17</a><sup>(×2)</sup> +, constr. <a data-ref=\"Song of Songs 4:1\" href=\"/Song_of_Songs.4.1\">Ct 4:1</a> +; suf. <span dir=\"rtl\">עֶדְרוֹ</span> <a data-ref=\"Isaiah 40:11\" href=\"/Isaiah.40.11\">Is 40:11</a> +; pl. <span dir=\"rtl\">עֲדָרִים</span> <a data-ref=\"Genesis 29:2\" href=\"/Genesis.29.2\">Gn 29:2</a> +, constr. <span dir=\"rtl\">עֶדְרֵי</span> <a data-ref=\"Micah 5:7\" href=\"/Micah.5.7\">Mi 5:7</a> +, etc.;—<br><strong>1.</strong>  <em>rebanho:</em> <strong>a.</strong>  de ovelhas, <span dir=\"rtl\">ע׳ צֹאן</span> <a data-ref=\"Genesis 29:2\" href=\"/Genesis.29.2\">Gn 29:2</a> (J), <a data-ref=\"Micah 5:7\" href=\"/Micah.5.7\">Mi 5:7</a>, <span dir=\"rtl\">ע׳ הַצּ׳</span> <a data-ref=\"Joel 1:18\" href=\"/Joel.1.18\">Jo 1:18</a>; cf. <a data-ref=\"Genesis 29:2\" href=\"/Genesis.29.2\">Gn 29:2</a>, <a data-ref=\"Genesis 29:3\" href=\"/Genesis.29.3\">3</a>, <a data-ref=\"Genesis 29:8\" href=\"/Genesis.29.8\">8</a>; <a data-ref=\"Genesis 30:40\" href=\"/Genesis.30.40\">30:40</a> (todos J), <a data-ref=\"I Samuel 17:34\" href=\"/I_Samuel.17.34\">1 S 17:34</a> <a data-ref=\"Jeremiah 51:23\" href=\"/Jeremiah.51.23\">Je 51:23</a> <a data-ref=\"Malachi 1:14\" href=\"/Malachi.1.14\">Mal 1:14</a>; ‖ <span dir=\"rtl\">צֹאן</span> <a data-ref=\"Ezekiel 34:12\" href=\"/Ezekiel.34.12\">Ez 34:12</a> (símile), <a data-ref=\"Proverbs 27:23\" href=\"/Proverbs.27.23\">Pr 27:23</a>; + <span dir=\"rtl\">בְּהֵמָה</span> <a data-ref=\"II Chronicles 32:28\" href=\"/II_Chronicles.32.28\">2 Ch 32:28</a>; <span dir=\"rtl\">ע׳ הָֽרְחֵלִים</span> <a data-ref=\"Song of Songs 6:6\" href=\"/Song_of_Songs.6.6\">Ct 6:6</a> = <a data-ref=\"Song of Songs 4:2\" href=\"/Song_of_Songs.4.2\">4:2</a> (ins. prob. <span dir=\"rtl\">הָֽר׳</span>); sinal de desolação <a data-ref=\"Isaiah 17:2\" href=\"/Isaiah.17.2\">Is 17:2</a>; <a data-ref=\"Isaiah 32:14\" href=\"/Isaiah.32.14\">32:14</a> (<span dir=\"rtl\">מִרְעֵה ע׳</span>), <a data-ref=\"Zephaniah 2:14\" href=\"/Zephaniah.2.14\">Zp 2:14</a> <a data-ref=\"Jeremiah 6:3\" href=\"/Jeremiah.6.3\">Je 6:3</a>, de paz <a data-ref=\"Jeremiah 31:24\" href=\"/Jeremiah.31.24\">31:24</a>; em símile também <a data-ref=\"Micah 2:12\" href=\"/Micah.2.12\">Mi 2:12</a> <a data-ref=\"Jeremiah 31:10\" href=\"/Jeremiah.31.10\">Je 31:10</a> <a data-ref=\"Psalms 78:52\" href=\"/Psalms.78.52\">ψ 78:52</a>; fig. de Israel <a data-ref=\"Isaiah 40:11\" href=\"/Isaiah.40.11\">Is 40:11</a> <a data-ref=\"Jeremiah 13:20\" href=\"/Jeremiah.13.20\">Je 13:20</a> (‖ <span dir=\"rtl\">זֹאן</span>), <span dir=\"rtl\">ע׳ יהוה</span> v <a data-ref=\"Jeremiah 13:17\" href=\"/Jeremiah.13.17\">17</a>, assim <span dir=\"rtl\">עֶדְרוֹ</span> <a data-ref=\"Zechariah 10:3\" href=\"/Zechariah.10.3\">Zc 10:3</a>. <strong>b.</strong>  de cabras, <span dir=\"rtl\">ע׳ הָעִוִּים</span> <a data-ref=\"Song of Songs 4:1\" href=\"/Song_of_Songs.4.1\">Ct 4:1</a>; <a data-ref=\"Song of Songs 6:5\" href=\"/Song_of_Songs.6.5\">6:5</a>. <strong>c.</strong>  não especificado <a data-ref=\"Judges 5:16\" href=\"/Judges.5.16\">Ju 5:16</a> <a data-ref=\"Job 24:2\" href=\"/Job.24.2\">Jb 24:2</a> <a data-ref=\"Song of Songs 1:7\" href=\"/Song_of_Songs.1.7\">Ct 1:7</a>.<br><strong>2.</strong>  <em>manadas, rebanhos e manadas:</em> <strong>a.</strong>  incluindo ovelhas, gado bovino etc., <a data-ref=\"Genesis 32:17\" href=\"/Genesis.32.17\">Gn 32:17</a><sup>(×4)</sup>, <a data-ref=\"Genesis 32:20\" href=\"/Genesis.32.20\">20</a> (cf. v <a data-ref=\"Genesis 32:14\" href=\"/Genesis.32.14\">14</a>; todos E) <strong>b.</strong>  especificamente <span dir=\"rtl\">ע׳ בָקָר</span> <a data-ref=\"Joel 1:18\" href=\"/Joel.1.18\">Jo 1:18</a>.—<span dir=\"rtl\">מִגְדַּל־עֵדֶר</span> v. p. 154 acima",
+      "html": "† I. <big><span dir=\"rtl\">עֵ֫דֶר</span></big>  <strong>s. m.</strong> <a data-ref=\"Genesis 29\" href=\"/Genesis.29\">Gn 29</a>, <a data-ref=\"Genesis 2\" href=\"/Genesis.2\">2</a> <strong>rebanho, manada (</strong>hebraico pós-bíblico id.<em>;</em> aramaico <span dir=\"rtl\">עַדְרָא</span>; sobre 𝔊 Γαδερ <a data-ref=\"Genesis 35:16\" href=\"/Genesis.35.16\">Gn 35:16</a> (= ℌ v <a data-ref=\"Genesis 35:21\" href=\"/Genesis.35.21\">21</a>), v. Lag<sup>BN 76 f.</sup>, que por isso atribui <span dir=\"rtl\">ע׳</span>, plausivelmente, a III. <span dir=\"rtl\">עדר</span> (<span dir=\"rtl\">غدر</span>), como <em>ficar para trás, demorar-se</em><strong>)</strong>;—<span dir=\"rtl\">ע׳</span> abs. <a data-ref=\"Genesis 32:17\" href=\"/Genesis.32.17\">Gn 32:17</a><sup>(×2)</sup> +, constr. <a data-ref=\"Song of Songs 4:1\" href=\"/Song_of_Songs.4.1\">Ct 4:1</a> +; suf. <span dir=\"rtl\">עֶדְרוֹ</span> <a data-ref=\"Isaiah 40:11\" href=\"/Isaiah.40.11\">Is 40:11</a> +; pl. <span dir=\"rtl\">עֲדָרִים</span> <a data-ref=\"Genesis 29:2\" href=\"/Genesis.29.2\">Gn 29:2</a> +, constr. <span dir=\"rtl\">עֶדְרֵי</span> <a data-ref=\"Micah 5:7\" href=\"/Micah.5.7\">Mi 5:7</a> +, etc.;—<br><strong>1.</strong>  <em>rebanho:</em> <strong>a.</strong>  de ovelhas, <span dir=\"rtl\">ע׳ צֹאן</span> <a data-ref=\"Genesis 29:2\" href=\"/Genesis.29.2\">Gn 29:2</a> (J), <a data-ref=\"Micah 5:7\" href=\"/Micah.5.7\">Mi 5:7</a>, <span dir=\"rtl\">ע׳ הַצּ׳</span> <a data-ref=\"Joel 1:18\" href=\"/Joel.1.18\">Jo 1:18</a>; cf. <a data-ref=\"Genesis 29:2\" href=\"/Genesis.29.2\">Gn 29:2</a>, <a data-ref=\"Genesis 29:3\" href=\"/Genesis.29.3\">3</a>, <a data-ref=\"Genesis 29:8\" href=\"/Genesis.29.8\">8</a>; <a data-ref=\"Genesis 30:40\" href=\"/Genesis.30.40\">30:40</a> (todos J), <a data-ref=\"I Samuel 17:34\" href=\"/I_Samuel.17.34\">1 S 17:34</a> <a data-ref=\"Jeremiah 51:23\" href=\"/Jeremiah.51.23\">Je 51:23</a> <a data-ref=\"Malachi 1:14\" href=\"/Malachi.1.14\">Mal 1:14</a>; ‖ <span dir=\"rtl\">צֹאן</span> <a data-ref=\"Ezekiel 34:12\" href=\"/Ezekiel.34.12\">Ez 34:12</a> (símile), <a data-ref=\"Proverbs 27:23\" href=\"/Proverbs.27.23\">Pr 27:23</a>; + <span dir=\"rtl\">בְּהֵמָה</span> <a data-ref=\"II Chronicles 32:28\" href=\"/II_Chronicles.32.28\">2 Ch 32:28</a>; <span dir=\"rtl\">ע׳ הָֽרְחֵלִים</span> <a data-ref=\"Song of Songs 6:6\" href=\"/Song_of_Songs.6.6\">Ct 6:6</a> = <a data-ref=\"Song of Songs 4:2\" href=\"/Song_of_Songs.4.2\">4:2</a> (ins. prob. <span dir=\"rtl\">הָֽר׳</span>); sinal de desolação <a data-ref=\"Isaiah 17:2\" href=\"/Isaiah.17.2\">Is 17:2</a>; <a data-ref=\"Isaiah 32:14\" href=\"/Isaiah.32.14\">32:14</a> (<span dir=\"rtl\">מִרְעֵה ע׳</span>), <a data-ref=\"Zephaniah 2:14\" href=\"/Zephaniah.2.14\">Zp 2:14</a> <a data-ref=\"Jeremiah 6:3\" href=\"/Jeremiah.6.3\">Je 6:3</a>, de paz <a data-ref=\"Jeremiah 31:24\" href=\"/Jeremiah.31.24\">31:24</a>; em símile também <a data-ref=\"Micah 2:12\" href=\"/Micah.2.12\">Mi 2:12</a> <a data-ref=\"Jeremiah 31:10\" href=\"/Jeremiah.31.10\">Je 31:10</a> <a data-ref=\"Psalms 78:52\" href=\"/Psalms.78.52\">ψ 78:52</a>; fig. de Israel <a data-ref=\"Isaiah 40:11\" href=\"/Isaiah.40.11\">Is 40:11</a> <a data-ref=\"Jeremiah 13:20\" href=\"/Jeremiah.13.20\">Je 13:20</a> (‖ <span dir=\"rtl\">זֹאן</span>), <span dir=\"rtl\">ע׳ יהוה</span> v <a data-ref=\"Jeremiah 13:17\" href=\"/Jeremiah.13.17\">17</a>, assim <span dir=\"rtl\">עֶדְרוֹ</span> <a data-ref=\"Zechariah 10:3\" href=\"/Zechariah.10.3\">Zc 10:3</a>. <strong>b.</strong>  de cabras, <span dir=\"rtl\">ע׳ הָעִוִּים</span> <a data-ref=\"Song of Songs 4:1\" href=\"/Song_of_Songs.4.1\">Ct 4:1</a>; <a data-ref=\"Song of Songs 6:5\" href=\"/Song_of_Songs.6.5\">6:5</a>. <strong>c.</strong>  não especificado <a data-ref=\"Judges 5:16\" href=\"/Judges.5.16\">Ju 5:16</a> <a data-ref=\"Job 24:2\" href=\"/Job.24.2\">Jb 24:2</a> <a data-ref=\"Song of Songs 1:7\" href=\"/Song_of_Songs.1.7\">Ct 1:7</a>.<br><strong>2.</strong>  <em>manadas, rebanhos e manadas:</em> <strong>a.</strong>  incluindo ovelhas, gado bovino etc., <a data-ref=\"Genesis 32:17\" href=\"/Genesis.32.17\">Gn 32:17</a><sup>(×4)</sup>, <a data-ref=\"Genesis 32:20\" href=\"/Genesis.32.20\">20</a> (cf. v <a data-ref=\"Genesis 32:14\" href=\"/Genesis.32.14\">14</a>; todos E) <strong>b.</strong>  especificamente <span dir=\"rtl\">ע׳ בָקָר</span> <a data-ref=\"Joel 1:18\" href=\"/Joel.1.18\">Jo 1:18</a>.—<span dir=\"rtl\">מִגְדַּל־עֵדֶר</span> v. p. 154 acima",
       "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -595,7 +595,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7037,
@@ -661,7 +661,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7041,
@@ -711,7 +711,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7044,
@@ -824,7 +824,7 @@ window.ScripturaBDBHpt.batch071={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7051,
@@ -858,7 +858,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7053,
@@ -892,7 +892,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7055,
@@ -990,7 +990,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7061,
@@ -1090,7 +1090,7 @@ window.ScripturaBDBHpt.batch071={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "letras dos subitens de 2 c (a, b, c em vez de d, e, c) e a palavra paralela em Ez 9:9 (חמם ou חמס)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7067,
@@ -1124,7 +1124,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7069,
@@ -1192,7 +1192,7 @@ window.ScripturaBDBHpt.batch071={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "se antes de מְעוֹזִי está 'read prop.' ou 'read prob.'",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7073,
@@ -1274,7 +1274,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7078,
@@ -1340,7 +1340,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7082,
@@ -1374,7 +1374,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7084,
@@ -1536,7 +1536,7 @@ window.ScripturaBDBHpt.batch071={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7094,

@@ -36,7 +36,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07501-07520-rascunhos-PARCIAL1.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7503,
@@ -150,7 +150,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07501-07520-rascunhos-PARCIAL1.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7510,
@@ -184,7 +184,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07501-07520-rascunhos-PARCIAL1.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7512,
@@ -202,7 +202,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07501-07520-rascunhos-PARCIAL1.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7513,
@@ -285,7 +285,7 @@ window.ScripturaBDBHpt.batch076={
       "translator": "T010",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ler o artigo inteiro [עָצֵב, עַצָּב]: sentido, formas e citações faltam na fonte.",
+      "printed_check_note": "transcrever o artigo inteiro [עָצֵב, עַצָּב] depois de 'n.[m.'",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -481,8 +481,8 @@ window.ScripturaBDBHpt.batch076={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07521-07540-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "No fim do artigo (Ez 21:15), ler a conjectura de Co: מֹאֲסֵי כָל־עֹוֹ parece corrompida.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "conferir a leitura atribuída a Co em Ez 21:15, no fim do artigo (מֹאֲסֵי כָל־עֹוֹ)",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7530,
@@ -644,7 +644,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07521-07540-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7540,
@@ -693,7 +693,7 @@ window.ScripturaBDBHpt.batch076={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7543,
@@ -727,7 +727,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "translation_note": "a fonte repete \"31\" (total de ocorrências) antes da classe gramatical; a repetição foi retirada",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7545,
@@ -841,8 +841,8 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Confirmar o lema: (ה)עצנו, e não (ה)עצנר.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "confirmar que o lema é (ה)עצנו, com vav final, e não עצנר",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7552,
@@ -972,7 +972,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "translation_note": "na acepção b, a fonte traz um parêntese de fechamento sem abertura depois de Ct 1.8; retirado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7560,
@@ -1071,7 +1071,7 @@ window.ScripturaBDBHpt.batch076={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7566,
@@ -1088,7 +1088,7 @@ window.ScripturaBDBHpt.batch076={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7567,
@@ -1106,8 +1106,8 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Sentido 2, Israel do norte: ler os versículos de Oseias em 'Ho 12:13 (+ 10:11; 12:13 prob., v. Now)'; um deve ser outro (12:3?).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "no item 2, 'specif. of N. Isr.', ler os versículos de Oseias 12 antes e dentro do parêntese (+ 10:11; ... prob., v. Now)",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 7568,
@@ -1430,7 +1430,7 @@ window.ScripturaBDBHpt.batch076={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7588,
@@ -1511,7 +1511,7 @@ window.ScripturaBDBHpt.batch076={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7593,
@@ -1608,7 +1608,7 @@ window.ScripturaBDBHpt.batch076={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7599,
@@ -1625,7 +1625,7 @@ window.ScripturaBDBHpt.batch076={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7600,
@@ -1642,7 +1642,7 @@ window.ScripturaBDBHpt.batch076={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

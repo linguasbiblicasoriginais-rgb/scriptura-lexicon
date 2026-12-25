@@ -100,7 +100,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07101-07120-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7107,
@@ -198,7 +198,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07101-07120-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7113,
@@ -312,7 +312,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07101-07120-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7120,
@@ -506,7 +506,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07121-07140-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7132,
@@ -540,7 +540,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07121-07140-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7134,
@@ -557,7 +557,7 @@ window.ScripturaBDBHpt.batch072={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7135,
@@ -721,7 +721,7 @@ window.ScripturaBDBHpt.batch072={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07141-07160-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Na etimologia, ver se o árabe 'be remote, absent, depart' é عَزَبَ (com zāy) em vez de عَرَبَ.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7145,
@@ -771,7 +771,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07141-07160-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7148,
@@ -853,7 +853,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07141-07160-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7153,
@@ -873,7 +873,7 @@ window.ScripturaBDBHpt.batch072={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07141-07160-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Em Nu 21:24, ver as palavras exatas entre 'was' e 'border' na tradução de יַעְזֵר.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7154,
@@ -891,7 +891,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07141-07160-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7155,
@@ -957,7 +957,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07141-07160-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7159,
@@ -995,11 +995,11 @@ window.ScripturaBDBHpt.batch072={
       "ordinal": 7161,
       "headword": "עֲזַזְיָ֫הוּ",
       "ref": "BDB, עֲזַזְיָ֫הוּ",
-      "html": "† <big><span dir=\"rtl\">עֲזַזְיָ֫הוּ</span></big>  <strong>n. pr. m. (</strong><span dir=\"rtl\">י׳</span> <em>é poderoso</em><strong>)</strong>;—Οζ(ε)ιας (= <span dir=\"rtl\">עֻזִּיָּהוּ</span>):<br><strong>1.</strong>  nomes levíticos: <strong>a.</strong>  <a data-ref=\"I Chronicles 15:21\" href=\"/I_Chronicles.15.21\">1 Ch 15:21</a> (suprimir, Kit). <strong>b.</strong>  <a data-ref=\"II Chronicles 31:13\" href=\"/II_Chronicles.31.13\">2 Ch 31:13</a> (? Kit).<br><strong>2.</strong>  um benjamita <a data-ref=\"I Chronicles 27:20\" href=\"/I_Chronicles.27.20\">1 Ch 27:20</a> (Kit <span dir=\"rtl\">עֻזִּיָּהוּ</span>; v. também Gray<sup>Prop. N. 295</sup>).",
+      "html": "† <big><span dir=\"rtl\">עֲזַזְיָ֫הוּ</span></big>  <strong>n. pr. m. (</strong><span dir=\"rtl\">י׳</span> <em>é poderoso</em><strong>)</strong>;—Οζ(ε)ιας (= <span dir=\"rtl\">עֻזִּיָּהוּ</span>):<br><strong>1.</strong>  nomes levíticos: <strong>a.</strong>  <a data-ref=\"I Chronicles 15:21\" href=\"/I_Chronicles.15.21\">1 Ch 15:21</a> (Kit suprime). <strong>b.</strong>  <a data-ref=\"II Chronicles 31:13\" href=\"/II_Chronicles.31.13\">2 Ch 31:13</a> (? Kit).<br><strong>2.</strong>  um benjamita <a data-ref=\"I Chronicles 27:20\" href=\"/I_Chronicles.27.20\">1 Ch 27:20</a> (Kit <span dir=\"rtl\">עֻזִּיָּהוּ</span>; v. também Gray<sup>Prop. N. 295</sup>).",
       "source_blob_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† עֲזַזְיָ֫הוּ n. pr. m. (י׳ é poderoso);—Οζ(ε)ιας (= עֻזִּיָּהוּ):1. nomes levíticos: a. 1 Ch 15:21 (suprimir, Kit). b. 2 Ch 31:13 (? Kit).2. um benjamita 1 Ch 27:20 (Kit עֻזִּיָּהוּ; v. também",
+      "preview": "† עֲזַזְיָ֫הוּ n. pr. m. (י׳ é poderoso): 1. nomes levíticos, 1 Ch 15:21 (Kit suprime), 2 Ch 31:13; 2. um benjamita, 1 Ch 27:20",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1007,7 +1007,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7162,
@@ -1025,7 +1025,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7163,
@@ -1219,7 +1219,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7175,
@@ -1259,7 +1259,7 @@ window.ScripturaBDBHpt.batch072={
       "ordinal": 7177,
       "headword": "עָזַר",
       "ref": "BDB, עָזַר",
-      "html": "I. <big><big>[<span dir=\"rtl\">עָזַר</span></big></big><sub>82</sub>]  <strong>v. ajudar, socorrer (</strong>hebraico pós-bíblico s. <span dir=\"rtl\">עֶזְרָה</span> <em>auxílio;</em> fenício em deriv. e compostos Lzb<sup>338 f.</sup>; árabe <span dir=\"rtl\">عَذَرَ</span> <em>desculpar, exculpar</em>, também <em>auxiliar;</em> aramaico <span dir=\"rtl\">ܥܕܰܪ</span> <em>ajudar</em>, palmireno <span dir=\"rtl\">עדר</span>, raramente <span dir=\"rtl\">עזר</span> Lzb<sup>338</sup> Cook<sup>89.90</sup><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 m. sg. suf. <span dir=\"rtl\">עֲזָרָ֑נִי</span> <a data-ref=\"Psalms 118:13\" href=\"/Psalms.118.13\">ψ 118:13</a>, <span dir=\"rtl\">עֲזָֽרְךָ</span> <a data-ref=\"I Chronicles 12:19\" href=\"/I_Chronicles.12.19\">1 Ch 12:19</a>; 3 pl. suf. <span dir=\"rtl\">עֲזָרֻם</span> <a data-ref=\"I Chronicles 12:20\" href=\"/I_Chronicles.12.20\">1 Ch 12:20</a>, etc.; imperf. 3 m. sg. <span dir=\"rtl\">יַעֲזָר־</span> <a data-ref=\"Isaiah 50:7\" href=\"/Isaiah.50.7\">Is 50:7</a>, <a data-ref=\"Isaiah 50:9\" href=\"/Isaiah.50.9\">9</a>, suf. <span dir=\"rtl\">יַעְזְרֶךָּ</span> <a data-ref=\"Isaiah 44:2\" href=\"/Isaiah.44.2\">Is 44:2</a>; 3 m. pl. <span dir=\"rtl\">יַעְזֹ֑רוּ</span> <a data-ref=\"Isaiah 30:7\" href=\"/Isaiah.30.7\">Is 30:7</a>; <a data-ref=\"Isaiah 41:6\" href=\"/Isaiah.41.6\">41:6</a>, <span dir=\"rtl\">וַיַּעְזְרוּ</span> <a data-ref=\"I Kings 1:7\" href=\"/I_Kings.1.7\">1 K 1:7</a>, suf. <span dir=\"rtl\">יַעַזְרֻנִי</span> <a data-ref=\"Psalms 119:175\" href=\"/Psalms.119.175\">ψ 119:175</a>, etc.; imper. m. sg. suf. <span dir=\"rtl\">עָזְרֵנִי</span> <a data-ref=\"Psalms 109:26\" href=\"/Psalms.109.26\">ψ 109:26</a>; <a data-ref=\"Psalms 119:86\" href=\"/Psalms.119.86\">119:86</a> + <a data-ref=\"Joshua 10:4\" href=\"/Joshua.10.4\">Jos 10:4</a> Kt, m. pl. suf. <span dir=\"rtl\">עִזְרֻנִי</span> Qr; etc.; inf. constr. <span dir=\"rtl\">לַעֲזֹר</span> <a data-ref=\"I Chronicles 22:17\" href=\"/I_Chronicles.22.17\">1 Ch 22:17</a>, <span dir=\"rtl\">לַעֲזוֹר</span> <a data-ref=\"I Chronicles 18:5\" href=\"/I_Chronicles.18.5\">18:5</a>, <span dir=\"rtl\">לַעְזֹר</span> <a data-ref=\"Joshua 10:33\" href=\"/Joshua.10.33\">Jos 10:33</a> + 5 vezes, <span dir=\"rtl\">לַעְזוֹר</span> <a data-ref=\"II Chronicles 25:8\" href=\"/II_Chronicles.25.8\">2 Ch 25:8</a> + <a data-ref=\"II Samuel 18:3\" href=\"/II_Samuel.18.3\">2 S 18:3</a> Qr (menos provável Kt <span dir=\"rtl\">לַעֲזִיר</span> <strong>Hiph.</strong>); suf. <span dir=\"rtl\">לְעָזְרֵנִי</span> <a data-ref=\"I Chronicles 12:17\" href=\"/I_Chronicles.12.17\">1 Ch 12:17</a> + 2 vezes, etc.; part. at. <span dir=\"rtl\">עֹזֵר</span> <a data-ref=\"I Kings 20:16\" href=\"/I_Kings.20.16\">1 K 20:16</a> +, etc.; pass. <span dir=\"rtl\">עָזֻר</span> <a data-ref=\"Isaiah 31:3\" href=\"/Isaiah.31.3\">Is 31:3</a>;—<em>ajudar</em>, com ac. de pessoa <a data-ref=\"I Kings 20:16\" href=\"/I_Kings.20.16\">1 K 20:16</a>; <a data-ref=\"Joshua 1:14\" href=\"/Joshua.1.14\">Jos 1:14</a> (D), <a data-ref=\"Isaiah 41:6\" href=\"/Isaiah.41.6\">Is 41:6</a> + <a data-ref=\"II Chronicles 28:23\" href=\"/II_Chronicles.28.23\">2 Ch 28:23</a> lendo <span dir=\"rtl\">עֹזְרִים</span> Ges<sup>§ 53 o</sup>, em lugar do TM <span dir=\"rtl\">מַעְזְרִים</span>, aparentemente <strong>Hiph.</strong>; sujeito: deuses falsos); com ac. de lugar (cidade) <a data-ref=\"Joshua 10:33\" href=\"/Joshua.10.33\">Jos 10:33</a> (D); especialmente com suf. de pessoa <a data-ref=\"Joshua 10:4\" href=\"/Joshua.10.4\">Jos 10:4</a>, <a data-ref=\"Joshua 10:6\" href=\"/Joshua.10.6\">6</a> (+ <span dir=\"rtl\">הוֹשִׁיעַ</span>; ambos JE), <a data-ref=\"I Chronicles 12:18\" href=\"/I_Chronicles.12.18\">1 Ch 12:18</a>, <a data-ref=\"I Chronicles 12:20\" href=\"/I_Chronicles.12.20\">20</a>, <a data-ref=\"I Chronicles 12:23\" href=\"/I_Chronicles.12.23\">23</a> (van d. H. v. <a data-ref=\"I Chronicles 12:17\" href=\"/I_Chronicles.12.17\">17</a>, <a data-ref=\"I Chronicles 12:19\" href=\"/I_Chronicles.12.19\">19</a>, <a data-ref=\"I Chronicles 12:22\" href=\"/I_Chronicles.12.22\">22</a>), <a data-ref=\"II Chronicles 32:3\" href=\"/II_Chronicles.32.3\">2 Ch 32:3</a>; <a data-ref=\"Ezra 8:22\" href=\"/Ezra.8.22\">Ezr 8:22</a> (+ <span dir=\"rtl\">מִן</span> do inimigo), <a data-ref=\"Ezra 10:15\" href=\"/Ezra.10.15\">10:15</a>; <a data-ref=\"Daniel 10:13\" href=\"/Daniel.10.13\">Dn 10:13</a> (suj. Miguel); sujeito frequentemente Deus (<span dir=\"rtl\">י׳</span>), com ac. de pessoa <a data-ref=\"Psalms 10:14\" href=\"/Psalms.10.14\">ψ 10:14</a>; <a data-ref=\"I Chronicles 15:26\" href=\"/I_Chronicles.15.26\">1 Ch 15:26</a>, geralmente suf. <a data-ref=\"Genesis 49:25\" href=\"/Genesis.49.25\">Gn 49:25</a> (poema em J), <a data-ref=\"I Samuel 7:12\" href=\"/I_Samuel.7.12\">1 S 7:12</a>; <a data-ref=\"Isaiah 41:10\" href=\"/Isaiah.41.10\">Is 41:10</a>, <a data-ref=\"Isaiah 41:13\" href=\"/Isaiah.41.13\">13</a>, <a data-ref=\"Isaiah 41:14\" href=\"/Isaiah.41.14\">14</a> + 12 vezes + <a data-ref=\"II Chronicles 26:7\" href=\"/II_Chronicles.26.7\">2 Ch 26:7</a> (com <span dir=\"rtl\">עַל</span> <em>contra</em>), <a data-ref=\"Psalms 37:40\" href=\"/Psalms.37.40\">ψ 37:40</a> (+ <span dir=\"rtl\">פִּלֵּט</span>), <a data-ref=\"Psalms 46:6\" href=\"/Psalms.46.6\">46:6</a> (suf. de cidade), <a data-ref=\"Psalms 109:26\" href=\"/Psalms.109.26\">109:26</a> (‖ <span dir=\"rtl\">הוֹשִׁיעַ</span>); sujeito: deuses falsos <a data-ref=\"Deuteronomy 32:8\" href=\"/Deuteronomy.32.8\">Dt 32:8</a>; <a data-ref=\"II Chronicles 28:23\" href=\"/II_Chronicles.28.23\">2 Ch 28:23</a>; com <span dir=\"rtl\">לְ</span> de pessoa <a data-ref=\"II Samuel 8:5\" href=\"/II_Samuel.8.5\">2 S 8:5</a> + <a data-ref=\"I Chronicles 18:5\" href=\"/I_Chronicles.18.5\">1 Ch 18:5</a> + 4 vezes + <a data-ref=\"II Samuel 18:3\" href=\"/II_Samuel.18.3\">2 S 18:3</a> (ler Qr <span dir=\"rtl\">לַעֲזוֹר</span>, ou <span dir=\"rtl\">לְעֹזֵר</span>? cf. HPS); suj. <span dir=\"rtl\">י׳</span> Is <a data-ref=\"Isaiah 50:7\" href=\"/Isaiah.50.7\">50:7</a>, <a data-ref=\"Isaiah 50:9\" href=\"/Isaiah.50.9\">9</a>; com <span dir=\"rtl\">עִם</span> de pessoa <a data-ref=\"I Chronicles 12:22\" href=\"/I_Chronicles.12.22\">1 Ch 12:22</a> (van d. H. v. <a data-ref=\"I Chronicles 12:21\" href=\"/I_Chronicles.12.21\">21</a>; + <span dir=\"rtl\">עַל</span> <em>contra</em>); com <span dir=\"rtl\">אַחֲרֵי</span> de pessoa (constr. pregnante) <a data-ref=\"I Kings 1:7\" href=\"/I_Kings.1.7\">1 K 1:7</a>; com <span dir=\"rtl\">בְּ</span> de pessoa contra quem <a data-ref=\"II Chronicles 20:23\" href=\"/II_Chronicles.20.23\">2 Ch 20:23</a> (+ inf.); com <span dir=\"rtl\">בֵּין</span> … <span dir=\"rtl\">לְ</span>, de <span dir=\"rtl\">י׳</span>, <a data-ref=\"II Chronicles 14:10\" href=\"/II_Chronicles.14.10\">2 Ch 14:10</a>; abs. <a data-ref=\"Isaiah 30:7\" href=\"/Isaiah.30.7\">Is 30:7</a>; <a data-ref=\"II Chronicles 26:13\" href=\"/II_Chronicles.26.13\">2 Ch 26:13</a> (+ <span dir=\"rtl\">עַל</span> <em>contra</em>), <a data-ref=\"II Chronicles 28:16\" href=\"/II_Chronicles.28.16\">28:16</a>; <span dir=\"rtl\">ע׳ לְרָעָה</span> <a data-ref=\"Zechariah 1:15\" href=\"/Zechariah.1.15\">Zc 1:15</a> <em>ajudaram, com mau resultado;</em> <span dir=\"rtl\">י׳</span> suj., <a data-ref=\"II Chronicles 25:8\" href=\"/II_Chronicles.25.8\">2 Ch 25:8</a> (op. a <span dir=\"rtl\">הַכְשִׁיל</span>); também part. com suf. <a data-ref=\"Ezekiel 30:8\" href=\"/Ezekiel.30.8\">Ez 30:8</a> + 3 vezes; com <span dir=\"rtl\">לְ</span> de pessoa <a data-ref=\"II Kings 14:26\" href=\"/II_Kings.14.26\">2 K 14:26</a> + 5 vezes; de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 30:11\" href=\"/Psalms.30.11\">ψ 30:11</a>; <a data-ref=\"Psalms 54:6\" href=\"/Psalms.54.6\">54:6</a>; abs. <a data-ref=\"Isaiah 31:3\" href=\"/Isaiah.31.3\">Is 31:3</a>; <a data-ref=\"Isaiah 63:5\" href=\"/Isaiah.63.5\">63:5</a> <a data-ref=\"Jeremiah 47:4\" href=\"/Jeremiah.47.4\">Je 47:4</a> <a data-ref=\"Psalms 22:12\" href=\"/Psalms.22.12\">ψ 22:12</a>; <a data-ref=\"Psalms 107:12\" href=\"/Psalms.107.12\">107:12</a>; constr. <span dir=\"rtl\">עֹזְרֵי הַמִּלְחָמָה</span> <a data-ref=\"I Chronicles 12:1\" href=\"/I_Chronicles.12.1\">1 Ch 12:1</a>, <span dir=\"rtl\">עֹזְרֵי רָ֑הַב</span> <a data-ref=\"Job 9:13\" href=\"/Job.9.13\">Jb 9:13</a> (v. <a data-ref=\"BDB, רַ֫הַב\" href=\"/BDB,_רַ֫הַב\", dir=\"rtl\">רַהַב</a>); part. pass. abs. como subst. <em>aquele que é ajudado</em> <a data-ref=\"Isaiah 31:3\" href=\"/Isaiah.31.3\">Is 31:3</a>.<br>†<strong>Niph.</strong>  perf. <span dir=\"rtl\">וְנֶעֱזָרְ֑תִּי</span> <a data-ref=\"Psalms 28:7\" href=\"/Psalms.28.7\">ψ 28:7</a> <em>sou ajudado</em> (isto é, por <span dir=\"rtl\">י׳</span>); imperf. 3 m. pl. <span dir=\"rtl\">וַיֵּעָֽזְרוּ</span> <a data-ref=\"I Chronicles 5:20\" href=\"/I_Chronicles.5.20\">1 Ch 5:20</a> (isto é, id.<em>;</em> + <span dir=\"rtl\">עַל</span> <em>contra</em>), com s. cognato <span dir=\"rtl\">יֵעָֽזְרוּ עֵזֶר מְעָט</span> <a data-ref=\"Daniel 11:34\" href=\"/Daniel.11.34\">Dn 11:34</a>; inf. constr. <span dir=\"rtl\">הִפְלִיא לְהֵעָזֵר</span> <a data-ref=\"II Chronicles 26:15\" href=\"/II_Chronicles.26.15\">2 Ch 26:15</a> <em>foi maravilhosamente ajudado</em> (lit. <em>foi feito maravilhoso para ser ajudado</em>).<br>†<strong>Hiph.</strong>  duvidoso: inf. constr. <a data-ref=\"II Samuel 18:3\" href=\"/II_Samuel.18.3\">2 S 18:3</a> Kt, part. pl. <span dir=\"rtl\">מַעְזְרִים</span> <a data-ref=\"II Chronicles 28:23\" href=\"/II_Chronicles.28.23\">2 Ch 28:23</a>, v. <strong>Qal</strong>.",
+      "html": "I. <big><big>[<span dir=\"rtl\">עָזַר</span></big></big><sub>82</sub>]  <strong>v. ajudar, socorrer (</strong>hebraico pós-bíblico s. <span dir=\"rtl\">עֶזְרָה</span> <em>auxílio;</em> fenício em deriv. e compostos Lzb<sup>338 f.</sup>; árabe <span dir=\"rtl\">عَذَرَ</span> <em>desculpar, exculpar</em>, também <em>auxiliar;</em> aramaico <span dir=\"rtl\">ܥܕܰܪ</span> <em>ajudar</em>, palmireno <span dir=\"rtl\">עדר</span>, raramente <span dir=\"rtl\">עזר</span> Lzb<sup>338</sup> Cook<sup>89.90</sup><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 m. sg. suf. <span dir=\"rtl\">עֲזָרָ֑נִי</span> <a data-ref=\"Psalms 118:13\" href=\"/Psalms.118.13\">ψ 118:13</a>, <span dir=\"rtl\">עֲזָֽרְךָ</span> <a data-ref=\"I Chronicles 12:19\" href=\"/I_Chronicles.12.19\">1 Ch 12:19</a>; 3 pl. suf. <span dir=\"rtl\">עֲזָרֻם</span> <a data-ref=\"I Chronicles 12:20\" href=\"/I_Chronicles.12.20\">1 Ch 12:20</a>, etc.; imperf. 3 m. sg. <span dir=\"rtl\">יַעֲזָר־</span> <a data-ref=\"Isaiah 50:7\" href=\"/Isaiah.50.7\">Is 50:7</a>, <a data-ref=\"Isaiah 50:9\" href=\"/Isaiah.50.9\">9</a>, suf. <span dir=\"rtl\">יַעְזְרֶךָּ</span> <a data-ref=\"Isaiah 44:2\" href=\"/Isaiah.44.2\">Is 44:2</a>; 3 m. pl. <span dir=\"rtl\">יַעְזֹ֑רוּ</span> <a data-ref=\"Isaiah 30:7\" href=\"/Isaiah.30.7\">Is 30:7</a>; <a data-ref=\"Isaiah 41:6\" href=\"/Isaiah.41.6\">41:6</a>, <span dir=\"rtl\">וַיַּעְזְרוּ</span> <a data-ref=\"I Kings 1:7\" href=\"/I_Kings.1.7\">1 K 1:7</a>, suf. <span dir=\"rtl\">יַעַזְרֻנִי</span> <a data-ref=\"Psalms 119:175\" href=\"/Psalms.119.175\">ψ 119:175</a>, etc.; imper. m. sg. suf. <span dir=\"rtl\">עָזְרֵנִי</span> <a data-ref=\"Psalms 109:26\" href=\"/Psalms.109.26\">ψ 109:26</a>; <a data-ref=\"Psalms 119:86\" href=\"/Psalms.119.86\">119:86</a> + <a data-ref=\"Joshua 10:4\" href=\"/Joshua.10.4\">Jos 10:4</a> Kt, m. pl. suf. <span dir=\"rtl\">עִזְרֻנִי</span> Qr; etc.; inf. constr. <span dir=\"rtl\">לַעֲזֹר</span> <a data-ref=\"I Chronicles 22:17\" href=\"/I_Chronicles.22.17\">1 Ch 22:17</a>, <span dir=\"rtl\">לַעֲזוֹר</span> <a data-ref=\"I Chronicles 18:5\" href=\"/I_Chronicles.18.5\">18:5</a>, <span dir=\"rtl\">לַעְזֹר</span> <a data-ref=\"Joshua 10:33\" href=\"/Joshua.10.33\">Jos 10:33</a> + 5 vezes, <span dir=\"rtl\">לַעְזוֹר</span> <a data-ref=\"II Chronicles 25:8\" href=\"/II_Chronicles.25.8\">2 Ch 25:8</a> + <a data-ref=\"II Samuel 18:3\" href=\"/II_Samuel.18.3\">2 S 18:3</a> Qr (menos provável Kt <span dir=\"rtl\">לַעֲזִיר</span> <strong>Hiph.</strong>); suf. <span dir=\"rtl\">לְעָזְרֵנִי</span> <a data-ref=\"I Chronicles 12:17\" href=\"/I_Chronicles.12.17\">1 Ch 12:17</a> + 2 vezes, etc.; part. at. <span dir=\"rtl\">עֹזֵר</span> <a data-ref=\"I Kings 20:16\" href=\"/I_Kings.20.16\">1 K 20:16</a> +, etc.; pass. <span dir=\"rtl\">עָזֻר</span> <a data-ref=\"Isaiah 31:3\" href=\"/Isaiah.31.3\">Is 31:3</a>;—<em>ajudar</em>, com ac. de pessoa <a data-ref=\"I Kings 20:16\" href=\"/I_Kings.20.16\">1 K 20:16</a>; <a data-ref=\"Joshua 1:14\" href=\"/Joshua.1.14\">Jos 1:14</a> (D), <a data-ref=\"Isaiah 41:6\" href=\"/Isaiah.41.6\">Is 41:6</a> + <a data-ref=\"II Chronicles 28:23\" href=\"/II_Chronicles.28.23\">2 Ch 28:23</a> lendo <span dir=\"rtl\">עֹזְרִים</span> Ges<sup>§ 53 o</sup>, em lugar do TM <span dir=\"rtl\">מַעְזְרִים</span>, aparentemente <strong>Hiph.</strong>; sujeito: deuses falsos); com ac. de lugar (cidade) <a data-ref=\"Joshua 10:33\" href=\"/Joshua.10.33\">Jos 10:33</a> (D); especialmente com suf. de pessoa <a data-ref=\"Joshua 10:4\" href=\"/Joshua.10.4\">Jos 10:4</a>, <a data-ref=\"Joshua 10:6\" href=\"/Joshua.10.6\">6</a> (+ <span dir=\"rtl\">הוֹשִׁיעַ</span>; ambos JE), <a data-ref=\"I Chronicles 12:18\" href=\"/I_Chronicles.12.18\">1 Ch 12:18</a>, <a data-ref=\"I Chronicles 12:20\" href=\"/I_Chronicles.12.20\">20</a>, <a data-ref=\"I Chronicles 12:23\" href=\"/I_Chronicles.12.23\">23</a> (van d. H. v. <a data-ref=\"I Chronicles 12:17\" href=\"/I_Chronicles.12.17\">17</a>, <a data-ref=\"I Chronicles 12:19\" href=\"/I_Chronicles.12.19\">19</a>, <a data-ref=\"I Chronicles 12:22\" href=\"/I_Chronicles.12.22\">22</a>), <a data-ref=\"II Chronicles 32:3\" href=\"/II_Chronicles.32.3\">2 Ch 32:3</a>; <a data-ref=\"Ezra 8:22\" href=\"/Ezra.8.22\">Ezr 8:22</a> (+ <span dir=\"rtl\">מִן</span> do inimigo), <a data-ref=\"Ezra 10:15\" href=\"/Ezra.10.15\">10:15</a>; <a data-ref=\"Daniel 10:13\" href=\"/Daniel.10.13\">Dn 10:13</a> (suj. Miguel); sujeito frequentemente Deus (<span dir=\"rtl\">י׳</span>), com ac. de pessoa <a data-ref=\"Psalms 10:14\" href=\"/Psalms.10.14\">ψ 10:14</a>; <a data-ref=\"I Chronicles 15:26\" href=\"/I_Chronicles.15.26\">1 Ch 15:26</a>, geralmente suf. <a data-ref=\"Genesis 49:25\" href=\"/Genesis.49.25\">Gn 49:25</a> (poema em J), <a data-ref=\"I Samuel 7:12\" href=\"/I_Samuel.7.12\">1 S 7:12</a>; <a data-ref=\"Isaiah 41:10\" href=\"/Isaiah.41.10\">Is 41:10</a>, <a data-ref=\"Isaiah 41:13\" href=\"/Isaiah.41.13\">13</a>, <a data-ref=\"Isaiah 41:14\" href=\"/Isaiah.41.14\">14</a> + 12 vezes + <a data-ref=\"II Chronicles 26:7\" href=\"/II_Chronicles.26.7\">2 Ch 26:7</a> (com <span dir=\"rtl\">עַל</span> <em>contra</em>), <a data-ref=\"Psalms 37:40\" href=\"/Psalms.37.40\">ψ 37:40</a> (+ <span dir=\"rtl\">פִּלֵּט</span>), <a data-ref=\"Psalms 46:6\" href=\"/Psalms.46.6\">46:6</a> (suf. de cidade), <a data-ref=\"Psalms 109:26\" href=\"/Psalms.109.26\">109:26</a> (‖ <span dir=\"rtl\">הוֹשִׁיעַ</span>); sujeito: deuses falsos <a data-ref=\"Deuteronomy 32:8\" href=\"/Deuteronomy.32.8\">Dt 32:8</a>; <a data-ref=\"II Chronicles 28:23\" href=\"/II_Chronicles.28.23\">2 Ch 28:23</a>; com <span dir=\"rtl\">לְ</span> de pessoa <a data-ref=\"II Samuel 8:5\" href=\"/II_Samuel.8.5\">2 S 8:5</a> + <a data-ref=\"I Chronicles 18:5\" href=\"/I_Chronicles.18.5\">1 Ch 18:5</a> + 4 vezes + <a data-ref=\"II Samuel 18:3\" href=\"/II_Samuel.18.3\">2 S 18:3</a> (ler Qr <span dir=\"rtl\">לַעֲזוֹר</span>, ou <span dir=\"rtl\">לְעֹזֵר</span>? cf. HPS); suj. <span dir=\"rtl\">י׳</span> Is <a data-ref=\"Isaiah 50:7\" href=\"/Isaiah.50.7\">50:7</a>, <a data-ref=\"Isaiah 50:9\" href=\"/Isaiah.50.9\">9</a>; com <span dir=\"rtl\">עִם</span> de pessoa <a data-ref=\"I Chronicles 12:22\" href=\"/I_Chronicles.12.22\">1 Ch 12:22</a> (van d. H. v. <a data-ref=\"I Chronicles 12:21\" href=\"/I_Chronicles.12.21\">21</a>; + <span dir=\"rtl\">עַל</span> <em>contra</em>); com <span dir=\"rtl\">אַחֲרֵי</span> de pessoa (constr. pregnante) <a data-ref=\"I Kings 1:7\" href=\"/I_Kings.1.7\">1 K 1:7</a>; com <span dir=\"rtl\">בְּ</span> de pessoa contra quem <a data-ref=\"II Chronicles 20:23\" href=\"/II_Chronicles.20.23\">2 Ch 20:23</a> (+ inf.); com <span dir=\"rtl\">בֵּין</span> … <span dir=\"rtl\">לְ</span>, de <span dir=\"rtl\">י׳</span>, <a data-ref=\"II Chronicles 14:10\" href=\"/II_Chronicles.14.10\">2 Ch 14:10</a>; abs. <a data-ref=\"Isaiah 30:7\" href=\"/Isaiah.30.7\">Is 30:7</a>; <a data-ref=\"II Chronicles 26:13\" href=\"/II_Chronicles.26.13\">2 Ch 26:13</a> (+ <span dir=\"rtl\">עַל</span> <em>contra</em>), <a data-ref=\"II Chronicles 28:16\" href=\"/II_Chronicles.28.16\">28:16</a>; <span dir=\"rtl\">ע׳ לְרָעָה</span> <a data-ref=\"Zechariah 1:15\" href=\"/Zechariah.1.15\">Zc 1:15</a> <em>ajudaram, com mau resultado;</em> <span dir=\"rtl\">י׳</span> suj., <a data-ref=\"II Chronicles 25:8\" href=\"/II_Chronicles.25.8\">2 Ch 25:8</a> (op. a <span dir=\"rtl\">הַכְשִׁיל</span>); também part. com suf. <a data-ref=\"Ezekiel 30:8\" href=\"/Ezekiel.30.8\">Ez 30:8</a> + 3 vezes; com <span dir=\"rtl\">לְ</span> de pessoa <a data-ref=\"II Kings 14:26\" href=\"/II_Kings.14.26\">2 K 14:26</a> + 5 vezes; de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 30:11\" href=\"/Psalms.30.11\">ψ 30:11</a>; <a data-ref=\"Psalms 54:6\" href=\"/Psalms.54.6\">54:6</a>; abs. <a data-ref=\"Isaiah 31:3\" href=\"/Isaiah.31.3\">Is 31:3</a>; <a data-ref=\"Isaiah 63:5\" href=\"/Isaiah.63.5\">63:5</a> <a data-ref=\"Jeremiah 47:4\" href=\"/Jeremiah.47.4\">Je 47:4</a> <a data-ref=\"Psalms 22:12\" href=\"/Psalms.22.12\">ψ 22:12</a>; <a data-ref=\"Psalms 107:12\" href=\"/Psalms.107.12\">107:12</a>; constr. <span dir=\"rtl\">עֹזְרֵי הַמִּלְחָמָה</span> <a data-ref=\"I Chronicles 12:1\" href=\"/I_Chronicles.12.1\">1 Ch 12:1</a>, <span dir=\"rtl\">עֹזְרֵי רָ֑הַב</span> <a data-ref=\"Job 9:13\" href=\"/Job.9.13\">Jb 9:13</a> (v. <a data-ref=\"BDB, רַ֫הַב\" href=\"/BDB,_רַ֫הַב\", dir=\"rtl\">רַהַב</a>); part. pass. abs. como subst. <em>aquele que é ajudado</em> <a data-ref=\"Isaiah 31:3\" href=\"/Isaiah.31.3\">Is 31:3</a>.<br>†<strong>Niph.</strong>  perf. <span dir=\"rtl\">וְנֶעֱזָרְ֑תִּי</span> <a data-ref=\"Psalms 28:7\" href=\"/Psalms.28.7\">ψ 28:7</a> <em>sou ajudado</em> (isto é, por <span dir=\"rtl\">י׳</span>); imperf. 3 m. pl. <span dir=\"rtl\">וַיֵּעָֽזְרוּ</span> <a data-ref=\"I Chronicles 5:20\" href=\"/I_Chronicles.5.20\">1 Ch 5:20</a> (isto é, id.<em>;</em> + <span dir=\"rtl\">עַל</span> <em>contra</em>), com s. cognato <span dir=\"rtl\">יֵעָֽזְרוּ עֵזֶר מְעָט</span> <a data-ref=\"Daniel 11:34\" href=\"/Daniel.11.34\">Dn 11:34</a>; inf. constr. <span dir=\"rtl\">הִפְלִיא לְהֵעָזֵר</span> <a data-ref=\"II Chronicles 26:15\" href=\"/II_Chronicles.26.15\">2 Ch 26:15</a> <em>foi maravilhosamente ajudado</em> (lit. <em>fez maravilhoso o ser ajudado</em>).<br>†<strong>Hiph.</strong>  duvidoso: inf. constr. <a data-ref=\"II Samuel 18:3\" href=\"/II_Samuel.18.3\">2 S 18:3</a> Kt, part. pl. <span dir=\"rtl\">מַעְזְרִים</span> <a data-ref=\"II Chronicles 28:23\" href=\"/II_Chronicles.28.23\">2 Ch 28:23</a>, v. <strong>Qal</strong>.",
       "source_blob_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1271,7 +1271,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7178,
@@ -1289,7 +1289,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7179,
@@ -1323,7 +1323,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7181,
@@ -1437,7 +1437,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7188,
@@ -1487,7 +1487,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7191,
@@ -1553,7 +1553,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7195,
@@ -1571,7 +1571,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-rascunhos-provisorios.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7196,
@@ -1605,7 +1605,7 @@ window.ScripturaBDBHpt.batch072={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T008",
       "translation_note": "\"roll the tight together\" lido como \"roll thee tight together\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7198,

@@ -1,0 +1,895 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L238",
+   "quando": "2026-12-25T21:17:54+00:00",
+   "resultado": {
+    "C": 10,
+    "A": 62,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 10572,
+     "r": "C",
+     "nota": "regência de \"junto às portas\"; Sl 102.8 já é o destino do link",
+     "edicoes": [
+      {
+       "de": "junto a (עַל) as portas da sabedoria",
+       "para": "junto às (עַל) portas da sabedoria",
+       "por": "crase e regência"
+      }
+     ],
+     "fonte": [
+      "rótulo \"ψ 102:3\" por 102:8; o link já aponta para 102:8, que traz שָׁקַדְתִּי"
+     ],
+     "fonte_sha": "0c970a0cdf7421da",
+     "pt_antes": "d23fd537f67ccad6",
+     "pt_depois": "25e7f8566f6a78d7",
+     "links": 22
+    },
+    {
+     "o": 10573,
+     "r": "A",
+     "nota": "aramaico, siríaco e etíope no lugar; noz e árvore distinguidas",
+     "fonte_sha": "b00c853e1e94de38",
+     "pt_antes": "3eab8f619487e33b",
+     "pt_depois": "3eab8f619487e33b",
+     "links": 4
+    },
+    {
+     "o": 10574,
+     "r": "C",
+     "nota": "\"(blossoms)\" regido por \"almond\"; citações de Êx 25 e 37 conferidas",
+     "edicoes": [
+      {
+       "de": "<i>cálices em forma de amêndoa</i> (flores)",
+       "para": "<i>cálices em forma de</i> (flores de) <i>amêndoa</i>",
+       "por": "\"almond (blossoms)\" = flores de amêndoa; o parêntese ficou solto"
+      }
+     ],
+     "resumo": "שָׁקַד: verbo denominativo; Pual particípio: em forma de (flores de) amêndoa",
+     "fonte_sha": "7fdfe9c893dde589",
+     "pt_antes": "946fda14ab6ce235",
+     "pt_depois": "35482004405864c5",
+     "links": 4
+    },
+    {
+     "o": 10575,
+     "r": "C",
+     "nota": "1Cr 11.17 é o paralelo de 2Sm 23.15; remissões a I e II מַשְׁקֶה",
+     "refs": [
+      {
+       "n": 57,
+       "alvo": "I Chronicles 11:17",
+       "tipo": "emenda",
+       "por": "11:17 traz מִי יַשְׁקֵנִי מַיִם, paralelo exato de 2Sm 23:15; 11:15 não tem o verbo"
+      },
+      {
+       "n": 14,
+       "alvo": "BDB, מַשְׁקֶה²",
+       "tipo": "lexico",
+       "por": "\"i.\" pede I. מַשְׁקֶה"
+      },
+      {
+       "n": 15,
+       "alvo": "BDB, מַשְׁקֶה³",
+       "tipo": "lexico",
+       "por": "\"ii.\" pede II. מַשְׁקֶה"
+      },
+      {
+       "n": 71,
+       "alvo": "BDB, מַשְׁקֶה²",
+       "tipo": "lexico",
+       "por": "\"i. מַשְׁקֶה\" pede o verbete I"
+      }
+     ],
+     "fonte": [
+      "\"1 Ch 11:15\" por 11:17"
+     ],
+     "fonte_sha": "d3845b48e82906db",
+     "pt_antes": "340ed9730e180e62",
+     "pt_depois": "340ed9730e180e62",
+     "links": 74
+    },
+    {
+     "o": 10576,
+     "r": "A",
+     "nota": "sufixos de Sl 102.10 e Os 2.7; \"v. a\" é a primeira metade do versículo",
+     "fonte_sha": "f2e88d97173de9bb",
+     "pt_antes": "502d8c6135a9994b",
+     "pt_depois": "502d8c6135a9994b",
+     "links": 3
+    },
+    {
+     "o": 10577,
+     "r": "A",
+     "nota": "duas formas árabes e suas glosas; Gn 24.20 e 30.38",
+     "fonte": [
+      "\"ZMG xii (1887)\" deve ser xli (1887)"
+     ],
+     "fonte_sha": "ce1e4a5da1fa255f",
+     "pt_antes": "8e883337138efa99",
+     "pt_depois": "8e883337138efa99",
+     "links": 2
+    },
+    {
+     "o": 10578,
+     "r": "A",
+     "nota": "\"proposes\" traduzido como \"propriamente\"; \">\" preferível a II",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)"
+     ],
+     "fonte_sha": "455c52cfdda4a608",
+     "pt_antes": "ffbbcf79361c8218",
+     "pt_depois": "ffbbcf79361c8218",
+     "links": 12
+    },
+    {
+     "o": 10579,
+     "r": "A",
+     "nota": "\"<\" antes de 𝔊 traduzido como preferível; três acepções íntegras",
+     "fonte_sha": "3a17bd6ee817ccee",
+     "pt_antes": "d64c31bc34fdd9b2",
+     "pt_depois": "d64c31bc34fdd9b2",
+     "links": 12
+    },
+    {
+     "o": 10580,
+     "r": "P",
+     "nota": "Js 14.5 não traz שׁקט nem ideia de repouso; falta prova do destino",
+     "impresso": "Em שָׁקַט Qal 1, qual versículo segue \"Jos 14:15 (D?), cf. v\" (a fonte digital traz v 5 (P)).",
+     "fonte": [
+      "\"cf. v 5 (P)\" após Jos 14:15: Js 14:5 não serve ao sentido",
+      "\"חַשְׁקֵט\" por הַשְׁקֵט",
+      "\"תְּשְׁקֹ֑טִי\" por תִּשְׁקֹטִי",
+      "\"upon its less\" por lees (borras)",
+      "\"וְשֹׁקִט\" por וְשֹׁקֵט (Je 48:11)"
+     ],
+     "fonte_sha": "89b485a3e65eb004",
+     "pt_antes": "cc7b853fb6c324cf",
+     "pt_depois": "cc7b853fb6c324cf",
+     "links": 66
+    },
+    {
+     "o": 10581,
+     "r": "A",
+     "nota": "única ocorrência, 1Cr 22.9, com שָׁלוֹם",
+     "fonte_sha": "c83326ae724daeac",
+     "pt_antes": "c840d4859de8c4ea",
+     "pt_depois": "c840d4859de8c4ea",
+     "links": 1
+    },
+    {
+     "o": 10582,
+     "r": "A",
+     "nota": "cognatos árabes, aramaicos e siríacos; pesar e pagar distinguidos",
+     "fonte_sha": "885ad521c3340dbb",
+     "pt_antes": "53045322cc0b4a7e",
+     "pt_depois": "53045322cc0b4a7e",
+     "links": 30
+    },
+    {
+     "o": 10583,
+     "r": "C",
+     "nota": "\"20 geras\" e \"50 siclos\" são quantidades, não versículos",
+     "refs": [
+      {
+       "n": 37,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"שׁ׳ = 20 גֵּרָה\": 20 é a quantidade de geras"
+      },
+      {
+       "n": 42,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"50 שׁ׳ = one maneh\": 50 é a quantidade de siclos"
+      }
+     ],
+     "fonte": [
+      "\"באבני מלבא\" por באבני מלכא",
+      "\"שׂ׳ also often om.\" por שׁ׳",
+      "números 20 e 50 convertidos em links"
+     ],
+     "fonte_sha": "812017256ab61405",
+     "pt_antes": "475928f789e3a303",
+     "pt_depois": "475928f789e3a303",
+     "links": 53
+    },
+    {
+     "o": 10584,
+     "r": "A",
+     "nota": "única ocorrência, Ez 4.10, \"por peso\"",
+     "fonte_sha": "404ab910ff0e1c6e",
+     "pt_antes": "d19e16d05a35555a",
+     "pt_depois": "d19e16d05a35555a",
+     "links": 1
+    },
+    {
+     "o": 10585,
+     "r": "C",
+     "nota": "מ׳ e מֹאזְנֵי מ׳ são citações do próprio lema, não remissões",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "מֹאזְנֵי מ׳ é a expressão de Ez 5:1, não remissão"
+      },
+      {
+       "n": 28,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "מ׳ abrevia o próprio lema em 1Cr 28:16"
+      }
+     ],
+     "fonte": [
+      "\"1 K 25:16\" por 2 K 25:16 (já corrigido na tabela)",
+      "\"מא̇זְנֵי\" por מֹאזְנֵי"
+     ],
+     "fonte_sha": "94f1d16e1acf10d4",
+     "pt_antes": "6cf70f58bed95e90",
+     "pt_depois": "6cf70f58bed95e90",
+     "links": 33
+    },
+    {
+     "o": 10586,
+     "r": "A",
+     "nota": "paralelo em Is 28.17 é קָו; sentido figurado preservado",
+     "fonte": [
+      "\"‖ קַי\" por קָו (Is 28:17)"
+     ],
+     "fonte_sha": "7e0872c17bc877f2",
+     "pt_antes": "48f123462c9ad65d",
+     "pt_depois": "48f123462c9ad65d",
+     "links": 2
+    },
+    {
+     "o": 10587,
+     "r": "C",
+     "nota": "remissão de Am 7.14 é a בָּלַס, não a בָּלַם (refrear)",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "BDB, בָּלַס",
+       "tipo": "lexico",
+       "por": "בּוֹלֵס (Am 7:14) vem de בָּלַס; בָּלַם significa refrear"
+      }
+     ],
+     "fonte": [
+      "\"v. [בָּלַם]\" por [בָּלַס]"
+     ],
+     "fonte_sha": "37421ece21ab9240",
+     "pt_antes": "94c83d31e98caf80",
+     "pt_depois": "94c83d31e98caf80",
+     "links": 10
+    },
+    {
+     "o": 10588,
+     "r": "A",
+     "nota": "Qere e Ketiv de Am 8.8; glosas partidas em itálico conferidas",
+     "fonte_sha": "3970d06f59a43145",
+     "pt_antes": "b63435ebfe0f02ee",
+     "pt_depois": "b63435ebfe0f02ee",
+     "links": 7
+    },
+    {
+     "o": 10589,
+     "r": "A",
+     "nota": "remissão a Ez 32.14, Hifil do verbo, está correta",
+     "fonte_sha": "abdee45257deee01",
+     "pt_antes": "58a06787a68fe097",
+     "pt_depois": "58a06787a68fe097",
+     "links": 2
+    },
+    {
+     "o": 10590,
+     "r": "A",
+     "nota": "remissão simples a קער",
+     "fonte_sha": "87117ee8634fc307",
+     "pt_antes": "5a20511d9d72f5bd",
+     "pt_depois": "5a20511d9d72f5bd",
+     "links": 1
+    },
+    {
+     "o": 10591,
+     "r": "A",
+     "nota": "\"janela\", \"monte\" e sujeito YHWH; 1Cr 21.21 é o paralelo com וַיַּבֵּט",
+     "fonte": [
+      "\"וְנִשְׁקָ֖פָח\" por וְנִשְׁקָפָה (Nu 21:20)"
+     ],
+     "fonte_sha": "162000497381211f",
+     "pt_antes": "52a4bf8c2e66950f",
+     "pt_depois": "52a4bf8c2e66950f",
+     "links": 35
+    },
+    {
+     "o": 10592,
+     "r": "A",
+     "nota": "\"bater\" aramaico e \"cobrir\" árabe, cada um com sua forma",
+     "fonte_sha": "ac65af13eee9dc35",
+     "pt_antes": "c064b07590ed30e7",
+     "pt_depois": "c064b07590ed30e7",
+     "links": 0
+    },
+    {
+     "o": 10593,
+     "r": "A",
+     "nota": "verga e soleira atribuídas às línguas certas",
+     "fonte_sha": "c137cc111253875a",
+     "pt_antes": "76605002ae75b7ce",
+     "pt_depois": "76605002ae75b7ce",
+     "links": 1
+    },
+    {
+     "o": 10594,
+     "r": "A",
+     "nota": "Ez 41.16: inserção de שׁ׳ e leitura concorrente de Krae Berthol",
+     "fonte_sha": "3b1dd3e9af0ef9c0",
+     "pt_antes": "bc4ca5613c203835",
+     "pt_depois": "bc4ca5613c203835",
+     "links": 4
+    },
+    {
+     "o": 10595,
+     "r": "A",
+     "nota": "\"provavelmente\" mantido; J e P conferidos",
+     "fonte_sha": "c4635cebb7292c68",
+     "pt_antes": "26c1675154897149",
+     "pt_depois": "26c1675154897149",
+     "links": 3
+    },
+    {
+     "o": 10596,
+     "r": "A",
+     "nota": "denominativos e conjectura de RS com ressalva preservada",
+     "fonte_sha": "1880f05d89521508",
+     "pt_antes": "766c881da7277a7e",
+     "pt_depois": "766c881da7277a7e",
+     "links": 0
+    },
+    {
+     "o": 10597,
+     "r": "A",
+     "nota": "versículos de Lv 11 pertencem ao capítulo certo; Ez 8.10 com שִׁקּוּצִים",
+     "fonte_sha": "3a74d4b13a626639",
+     "pt_antes": "0f6ea0a827a4596a",
+     "pt_depois": "0f6ea0a827a4596a",
+     "links": 13
+    },
+    {
+     "o": 10598,
+     "r": "A",
+     "nota": "\"tornar detestável\" com נֶפֶשׁ reflexivo; Lv 20.25 H",
+     "fonte_sha": "08073e7083264931",
+     "pt_antes": "66ee61ec81dd88b8",
+     "pt_depois": "66ee61ec81dd88b8",
+     "links": 9
+    },
+    {
+     "o": 10599,
+     "r": "A",
+     "nota": "altar pagão de Antíoco e jogo בעל/שָׁמַיִם; Dn 9.27 lido como 11.31",
+     "fonte": [
+      "parênteses embaralhados em \"(םְ)שֹׁמֵם)\", por (מְ)שֹׁמֵם"
+     ],
+     "fonte_sha": "9fee705a091ce4ed",
+     "pt_antes": "749623b6f3648ef5",
+     "pt_depois": "749623b6f3648ef5",
+     "links": 33
+    },
+    {
+     "o": 10600,
+     "r": "A",
+     "nota": "\">\" diante de Gr e \"ansiando\" da נֶפֶשׁ; Hitpalpel correto",
+     "fonte": [
+      "\"proposes\" pode ser prop. mal expandido; sentido inalterado"
+     ],
+     "fonte_sha": "e5ccc1b5e3624f62",
+     "pt_antes": "3c55f9c2379f129a",
+     "pt_depois": "3c55f9c2379f129a",
+     "links": 6
+    },
+    {
+     "o": 10601,
+     "r": "A",
+     "nota": "única ocorrência, Is 33.4, de gafanhotos",
+     "fonte_sha": "c1e9562809590d69",
+     "pt_antes": "2d01a05dc27e8e97",
+     "pt_depois": "2d01a05dc27e8e97",
+     "links": 1
+    },
+    {
+     "o": 10602,
+     "r": "A",
+     "nota": "Pael siríaco e empréstimo árabe com interrogação mantidos",
+     "fonte": [
+      "parêntese aberto e colchete fechado em \"(Dl-gir-]\""
+     ],
+     "fonte_sha": "e859c77298a3e203",
+     "pt_antes": "dfa7831e979e76cd",
+     "pt_depois": "dfa7831e979e76cd",
+     "links": 0
+    },
+    {
+     "o": 10603,
+     "r": "C",
+     "nota": "Jr 8.8 traz לַשֶּׁקֶר עָשָׂה; 8.9 não tem o lema",
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "Jeremiah 8:8",
+       "tipo": "emenda",
+       "por": "8:8 traz לַשֶּׁקֶר עָשָׂה, exatamente a construção (ל)שׁ׳ עשׂה; 8:9 não traz שׁקר"
+      }
+     ],
+     "fonte": [
+      "\"Je 8:9\" por 8:8"
+     ],
+     "fonte_sha": "7be10f7f72c26710",
+     "pt_antes": "eb816000d298bc67",
+     "pt_depois": "eb816000d298bc67",
+     "links": 87
+    },
+    {
+     "o": 10604,
+     "r": "A",
+     "nota": "ב de pessoa e ב de coisa distinguidos; Gn 21.23",
+     "fonte_sha": "dee101a167765574",
+     "pt_antes": "fd856e5fd7c15a83",
+     "pt_depois": "fd856e5fd7c15a83",
+     "links": 9
+    },
+    {
+     "o": 10605,
+     "r": "A",
+     "nota": "remissão ao verbo שָׁקָה confere",
+     "fonte_sha": "dfe2f9c200a08383",
+     "pt_antes": "c4ac324a71ce18cb",
+     "pt_depois": "c4ac324a71ce18cb",
+     "links": 1
+    },
+    {
+     "o": 10606,
+     "r": "A",
+     "nota": "remissão à raiz שׁרר confere",
+     "fonte_sha": "a95a42a736d06398",
+     "pt_antes": "4f469b50547ee044",
+     "pt_depois": "4f469b50547ee044",
+     "links": 1
+    },
+    {
+     "o": 10607,
+     "r": "A",
+     "nota": "remissão à grafia com sin confere",
+     "fonte_sha": "dc143c9d572752f8",
+     "pt_antes": "903a3cd2d1c026a9",
+     "pt_depois": "903a3cd2d1c026a9",
+     "links": 1
+    },
+    {
+     "o": 10608,
+     "r": "C",
+     "nota": "\"Is 35, 7\" é uma só citação, Is 35.7, com הַשָּׁרָב",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Isaiah 35:7",
+       "tipo": "partida",
+       "por": "Is 35:7 partido em dois links; o versículo traz הַשָּׁרָב"
+      },
+      {
+       "n": 3,
+       "alvo": "Isaiah 35:7",
+       "tipo": "partida",
+       "por": "segunda metade de Is 35:7"
+      }
+     ],
+     "fonte": [
+      "Is 35:7 partido em \"Is 35\" e \"7\"",
+      "\"(Rob…]\" com parêntese e colchete trocados"
+     ],
+     "fonte_sha": "f5b779a3320303e3",
+     "pt_antes": "9352ade4f432353e",
+     "pt_depois": "9352ade4f432353e",
+     "links": 3
+    },
+    {
+     "o": 10609,
+     "r": "A",
+     "nota": "Is 49.10 calor; Is 35.7 solo, paralelo a צִמָּאוֹן",
+     "fonte_sha": "9cc467fc08f1cd86",
+     "pt_antes": "d7ecfef89c4012f9",
+     "pt_depois": "d7ecfef89c4012f9",
+     "links": 2
+    },
+    {
+     "o": 10610,
+     "r": "A",
+     "nota": "latim propagavit mantido; oito citações de Ed e Ne",
+     "fonte_sha": "21517330d108f3cf",
+     "pt_antes": "f1f2bf08e2120e4e",
+     "pt_depois": "f1f2bf08e2120e4e",
+     "links": 8
+    },
+    {
+     "o": 10611,
+     "r": "A",
+     "nota": "remissão a שׁבט confere",
+     "fonte_sha": "b20b2c8a8fc52df1",
+     "pt_antes": "1a591f9fc0b873cc",
+     "pt_depois": "1a591f9fc0b873cc",
+     "links": 1
+    },
+    {
+     "o": 10612,
+     "r": "A",
+     "nota": "Qere e Ketiv de Jr 15.11 com as leituras de cada autor",
+     "fonte": [
+      "\"tašr̂tu\" por tašrîtu"
+     ],
+     "fonte_sha": "6702fd1fe9b96ac4",
+     "pt_antes": "7c07deff9e8366f7",
+     "pt_depois": "7c07deff9e8366f7",
+     "links": 3
+    },
+    {
+     "o": 10613,
+     "r": "A",
+     "nota": "\"proposes\" traduzido como \"propriamente\"; umidade e suco",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)"
+     ],
+     "fonte_sha": "f16562e169953d57",
+     "pt_antes": "b013ffca0f32af46",
+     "pt_depois": "b013ffca0f32af46",
+     "links": 0
+    },
+    {
+     "o": 10614,
+     "r": "A",
+     "nota": "suco de uvas, Nm 6.3, ao lado de יַיִן e שֵׁכָר",
+     "fonte_sha": "62a0c99f1871941c",
+     "pt_antes": "346f3e6ce75b49fc",
+     "pt_depois": "346f3e6ce75b49fc",
+     "links": 1
+    },
+    {
+     "o": 10615,
+     "r": "A",
+     "nota": "duas formas árabes com a glosa \"dardo curto\"",
+     "fonte_sha": "d9773c3d0ff1d8bf",
+     "pt_antes": "5f7db3ae1a9a27b8",
+     "pt_depois": "5f7db3ae1a9a27b8",
+     "links": 0
+    },
+    {
+     "o": 10616,
+     "r": "A",
+     "nota": "ressalva de 𝔊 e 𝔙 (couraça) preservada",
+     "fonte_sha": "ae7a948a5e3d5c9a",
+     "pt_antes": "72cd1ce57ecf4987",
+     "pt_depois": "72cd1ce57ecf4987",
+     "links": 1
+    },
+    {
+     "o": 10617,
+     "r": "A",
+     "nota": "Eclesiástico 43.20 e forma egípcia conservados",
+     "fonte_sha": "863947399b57d184",
+     "pt_antes": "45a46a8e926b2407",
+     "pt_depois": "45a46a8e926b2407",
+     "links": 1
+    },
+    {
+     "o": 10618,
+     "r": "A",
+     "nota": "versículos 5 e 38 são de 1Sm 17; paralelos de Reis e Crônicas",
+     "fonte_sha": "4f1159f01135af2a",
+     "pt_antes": "418284722893dab9",
+     "pt_depois": "418284722893dab9",
+     "links": 15
+    },
+    {
+     "o": 10619,
+     "r": "A",
+     "nota": "remissão à raiz שׁרר, onde está \"bracelete\"",
+     "fonte_sha": "92960e8000bae258",
+     "pt_antes": "79777dba8533e3cd",
+     "pt_depois": "79777dba8533e3cd",
+     "links": 1
+    },
+    {
+     "o": 10620,
+     "r": "A",
+     "nota": "leitura suposta da 𝔊 com interrogação; identificação egípcia",
+     "fonte_sha": "b183b408280d7515",
+     "pt_antes": "5055ceb41bcc35b7",
+     "pt_depois": "5055ceb41bcc35b7",
+     "links": 2
+    },
+    {
+     "o": 10621,
+     "r": "P",
+     "nota": "fonte truncada: só lema e classe, sem remissão nem texto",
+     "impresso": "O que segue a \"שָׁרוֹן n.pr.loc.\" (provável remissão a ישׁר, junto com שָׁרוֹנִי).",
+     "fonte": [
+      "artigo termina em \"n.pr.loc.\", sem conteúdo nem remissão"
+     ],
+     "fonte_sha": "211f94482f75a759",
+     "pt_antes": "f72a80884baaed0f",
+     "pt_depois": "f72a80884baaed0f",
+     "links": 0
+    },
+    {
+     "o": 10622,
+     "r": "A",
+     "nota": "gentílico de 1Cr 27.29 com remissão a ישׁר",
+     "fonte_sha": "a23234dfc4c5b648",
+     "pt_antes": "5e6fd1a4be063151",
+     "pt_depois": "5e6fd1a4be063151",
+     "links": 2
+    },
+    {
+     "o": 10623,
+     "r": "A",
+     "nota": "Ketiv de Jr 15.11 remete a I. שׁרה",
+     "fonte_sha": "bf7e8578ffb159cb",
+     "pt_antes": "f8ca52857c697027",
+     "pt_depois": "f8ca52857c697027",
+     "links": 2
+    },
+    {
+     "o": 10624,
+     "r": "A",
+     "nota": "Jr 5.10 remete a II. שׁוּר e שׁוּרָה, homônimos certos",
+     "fonte_sha": "1af1dcc14df863dd",
+     "pt_antes": "78207963cb9ddc6a",
+     "pt_depois": "78207963cb9ddc6a",
+     "links": 3
+    },
+    {
+     "o": 10625,
+     "r": "A",
+     "nota": "Ez 27.25 remete ao verbo I. שׁוּר",
+     "fonte_sha": "61b4074c49c13a32",
+     "pt_antes": "f8f08f8607122561",
+     "pt_depois": "f8f08f8607122561",
+     "links": 3
+    },
+    {
+     "o": 10626,
+     "r": "A",
+     "nota": "Qere de 1Cr 27.29 confere com o texto",
+     "fonte_sha": "6c14fa1c615f6f14",
+     "pt_antes": "1e276b3f6f26b980",
+     "pt_depois": "1e276b3f6f26b980",
+     "links": 2
+    },
+    {
+     "o": 10627,
+     "r": "A",
+     "nota": "três formas gregas junto dos testemunhos certos",
+     "fonte_sha": "8d6d215cd278196a",
+     "pt_antes": "42e1d30e8424c269",
+     "pt_depois": "42e1d30e8424c269",
+     "links": 1
+    },
+    {
+     "o": 10628,
+     "r": "A",
+     "nota": "remissão a III. שׁרה abre o homônimo certo",
+     "fonte_sha": "ed886389513fd5b7",
+     "pt_antes": "64da8b91f667ee28",
+     "pt_depois": "64da8b91f667ee28",
+     "links": 1
+    },
+    {
+     "o": 10629,
+     "r": "A",
+     "nota": "remissão a IV. שׁרה abre o homônimo certo",
+     "fonte_sha": "047ac829b27c32e5",
+     "pt_antes": "36d4ddc26b992f8c",
+     "pt_depois": "36d4ddc26b992f8c",
+     "links": 1
+    },
+    {
+     "o": 10630,
+     "r": "A",
+     "nota": "remissão a שְׁאֵרִית confere",
+     "fonte_sha": "43b4c8eb6b3b85af",
+     "pt_antes": "2ca282a1a79289e2",
+     "pt_depois": "2ca282a1a79289e2",
+     "links": 1
+    },
+    {
+     "o": 10631,
+     "r": "A",
+     "nota": "Qere de Jr 15.11 remete a I. שׁרה",
+     "fonte_sha": "5f0ca4445b02fff8",
+     "pt_antes": "8b63908476d4e3b8",
+     "pt_depois": "8b63908476d4e3b8",
+     "links": 2
+    },
+    {
+     "o": 10632,
+     "r": "A",
+     "nota": "remissão dupla a שְׁדֵמָה e שׁדם",
+     "fonte_sha": "19c4542259f0fe84",
+     "pt_antes": "b971b2ef64e8e55d",
+     "pt_depois": "b971b2ef64e8e55d",
+     "links": 2
+    },
+    {
+     "o": 10633,
+     "r": "A",
+     "nota": "remissão a שִׁרְיוֹן sob IV. שׁרה",
+     "fonte_sha": "3dcd9ae11e33969f",
+     "pt_antes": "50701a3149037c02",
+     "pt_depois": "50701a3149037c02",
+     "links": 2
+    },
+    {
+     "o": 10634,
+     "r": "A",
+     "nota": "sujeitos água, terra, animal e homens conferidos; sigla J suspeita em Lv 11",
+     "impresso": "Em שָׁרַץ Qal 2, a sigla e a pontuação depois de \"Lv 11:29 (P). 41, 42, 46 (J)\".",
+     "fonte": [
+      "\"(J)\" aplicado a Lv 11:41, 42, 46, capítulo de P; ponto em lugar de vírgula após \"(P)\""
+     ],
+     "fonte_sha": "aedbd2877033b249",
+     "pt_antes": "e8013ddc580d9ff4",
+     "pt_depois": "e8013ddc580d9ff4",
+     "links": 20
+    },
+    {
+     "o": 10635,
+     "r": "C",
+     "nota": "\"Gn 7, 21\" é uma só citação, Gn 7.21",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 7:21",
+       "tipo": "partida",
+       "por": "Gn 7:21 partido em dois links; o versículo traz הַשֶּׁרֶץ"
+      },
+      {
+       "n": 2,
+       "alvo": "Genesis 7:21",
+       "tipo": "partida",
+       "por": "segunda metade de Gn 7:21"
+      }
+     ],
+     "fonte": [
+      "Gn 7:21 partido em \"Gn 7\" e \"21\""
+     ],
+     "fonte_sha": "8b14e14ef486d5f6",
+     "pt_antes": "c24ff80893680518",
+     "pt_depois": "c24ff80893680518",
+     "links": 20
+    },
+    {
+     "o": 10636,
+     "r": "C",
+     "nota": "Targum citado é o de Lm 2.15-16; Zc 10.8 traz אֶשְׁרְקָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Lamentations 2:15",
+       "tipo": "emenda",
+       "por": "Lm 2:15 e 2:16 trazem שָׁרְקוּ; Lv 2:15 trata da oferta de cereais"
+      },
+      {
+       "n": 2,
+       "alvo": "Lamentations 2:16",
+       "tipo": "contexto",
+       "por": "livro herdado errado; Lm 2:16 traz שָׁרְקוּ"
+      },
+      {
+       "n": 9,
+       "alvo": "Zechariah 10:8",
+       "tipo": "emenda",
+       "por": "10:8 traz אֶשְׁרְקָה לָהֶם; 10:1 não tem o verbo"
+      }
+     ],
+     "impresso": "Se \"(+ חָרַק שֵׁן)\" acompanha La 2:16, e não 1 K 9:8, no fim do Qal.",
+     "fonte": [
+      "\"𝔗 Lv 2:15, 16\" por La 2:15, 16",
+      "\"Zc 10:1\" por 10:8",
+      "\"(+ חָרַק שֵׁן)\" após 1 K 9:8, mas a expressão está em La 2:16"
+     ],
+     "fonte_sha": "ec2994cb5a035adf",
+     "pt_antes": "3a2c50c351c91790",
+     "pt_depois": "3a2c50c351c91790",
+     "links": 18
+    },
+    {
+     "o": 10637,
+     "r": "A",
+     "nota": "parênteses de \"objeto de escárnio\" e pares com שַׁמָּה",
+     "fonte_sha": "cfaee8ffcea41b82",
+     "pt_antes": "4be00846b131e0a4",
+     "pt_depois": "4be00846b131e0a4",
+     "links": 7
+    },
+    {
+     "o": 10638,
+     "r": "A",
+     "nota": "Qere/Ketiv de Jr 18.16 e sinal aos rebanhos em Jz 5.16",
+     "fonte_sha": "bbc0ed06ea976d6d",
+     "pt_antes": "f8977f67dda03c5d",
+     "pt_depois": "f8977f67dda03c5d",
+     "links": 3
+    },
+    {
+     "o": 10639,
+     "r": "A",
+     "nota": "glosas siríacas e aramaicas, cada uma com sua forma",
+     "fonte_sha": "09cbb4f5498df0d4",
+     "pt_antes": "b5b86c944d9ffdaa",
+     "pt_depois": "b5b86c944d9ffdaa",
+     "links": 0
+    },
+    {
+     "o": 10640,
+     "r": "A",
+     "nota": "propostas para Pv 3.8 e leitura discutida de Ct 7.3",
+     "fonte": [
+      "\"vulυa\" com ípsilon grego por vulva"
+     ],
+     "fonte_sha": "2c4412683ad84987",
+     "pt_antes": "f5c30f5d96d860a1",
+     "pt_depois": "f5c30f5d96d860a1",
+     "links": 4
+    },
+    {
+     "o": 10641,
+     "r": "A",
+     "nota": "origem persa segundo Lane e condição \"se semítico\" preservadas",
+     "fonte_sha": "e7803530c0f22ffb",
+     "pt_antes": "2578872baafe6db2",
+     "pt_depois": "2578872baafe6db2",
+     "links": 2
+    },
+    {
+     "o": 10642,
+     "r": "A",
+     "nota": "identidade com II. שָׂכָר; 2Sm 23.33",
+     "fonte_sha": "ca996d7feba09d4b",
+     "pt_antes": "db0dc3f0c8e43ed3",
+     "pt_depois": "db0dc3f0c8e43ed3",
+     "links": 1
+    },
+    {
+     "o": 10643,
+     "r": "A",
+     "nota": "Jó 40.16 com paralelo כֹּחוֹ בְמָתְנָיו",
+     "fonte_sha": "bf7d81363416a45c",
+     "pt_antes": "b08cbb07e5de7f2a",
+     "pt_depois": "b08cbb07e5de7f2a",
+     "links": 1
+    },
+    {
+     "o": 10644,
+     "r": "A",
+     "nota": "\"stubborness\" = obstinação; לִבָּם e לִבּוֹ distinguidos",
+     "fonte_sha": "2ce962b21f6ca00b",
+     "pt_antes": "1f0b7445838219cd",
+     "pt_depois": "1f0b7445838219cd",
+     "links": 10
+    },
+    {
+     "o": 10645,
+     "r": "A",
+     "nota": "forma de Êx 28.22 remete ao verbete seguinte",
+     "fonte_sha": "9b3a1d31594fa510",
+     "pt_antes": "863b86f8dea34da0",
+     "pt_depois": "863b86f8dea34da0",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

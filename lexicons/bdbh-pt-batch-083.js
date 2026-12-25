@@ -36,7 +36,7 @@ window.ScripturaBDBHpt.batch083={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08202-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8203,
@@ -71,7 +71,7 @@ window.ScripturaBDBHpt.batch083={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08204-rascunho.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Sentido 1 b: citações de 1 S 25 depois de \"larger numbers v.\" (2, 5, 18?)",
+      "printed_check_note": "ver em 1 b a lista '1 S 25:2, 5, 18': se o 5 existe, é outro número ou pertence a 'cinco 1 S 25:18'",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -154,7 +154,7 @@ window.ScripturaBDBHpt.batch083={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08209-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8210,
@@ -172,7 +172,7 @@ window.ScripturaBDBHpt.batch083={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08210-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8211,
@@ -366,7 +366,7 @@ window.ScripturaBDBHpt.batch083={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08222-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8223,
@@ -528,7 +528,7 @@ window.ScripturaBDBHpt.batch083={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08232-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8233,
@@ -722,7 +722,7 @@ window.ScripturaBDBHpt.batch083={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08244-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8245,

@@ -68,7 +68,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07901-07920-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7905,
@@ -118,7 +118,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07901-07920-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7908,
@@ -152,7 +152,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07901-07920-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7910,
@@ -266,7 +266,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07901-07920-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7917,
@@ -478,7 +478,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07921-07940-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7930,
@@ -640,7 +640,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07921-07940-rascunhos-preliminares.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7940,
@@ -690,7 +690,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-12-07941-07947-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7943,
@@ -804,7 +804,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-12-07948-07953-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7950,
@@ -838,7 +838,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-12-07948-07953-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7952,
@@ -888,7 +888,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-12-07954-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7955,
@@ -923,8 +923,8 @@ window.ScripturaBDBHpt.batch080={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07956-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "No início do artigo, ver se a glosa do árabe فَنِى é \"pass away, vanish\" ou \"banish\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Glosa do árabe فَنِى (banish ou vanish) e o sinal '>' em 'c.> אל־י׳' e 'cf.> הפך'.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7957,
@@ -944,7 +944,7 @@ window.ScripturaBDBHpt.batch080={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07957-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Na lista I 7, ver os numerais de עֻמָּה (\"ii.\") e שָׁנָה (\"II.\").",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7958,
@@ -1122,7 +1122,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07968-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7969,
@@ -1172,7 +1172,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07969-07977-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7972,
@@ -1240,7 +1240,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07969-07977-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7976,
@@ -1292,7 +1292,7 @@ window.ScripturaBDBHpt.batch080={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07978-07980-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Na etimologia, confirmar \"be soothed\" depois de \"soothe, placate [deity]\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7979,
@@ -1342,7 +1342,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07981-07984-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7982,
@@ -1556,7 +1556,7 @@ window.ScripturaBDBHpt.batch080={
       "ordinal": 7995,
       "headword": "פָּעַל",
       "ref": "BDB, פָּעַל",
-      "html": "<big><big><span dir=\"rtl\">פָּעַל</span></big></big><sub>57</sub><big></big>  <strong>vb. fazer, realizar</strong> (poét. por <span dir=\"rtl\">עָשָׂה</span>) <strong>(</strong>hebraico pós-bíblico <span dir=\"rtl\">פּוֹעֵל</span> <em>trabalhador</em>, cf. J Aram.; fen. <span dir=\"rtl\">פעל</span> = hebraico bíblico (frequentemente); árabe <span dir=\"rtl\">فَعَلَ</span> id.<em>;</em> aramaico antigo <span dir=\"rtl\">פעל</span>; siríaco nos troncos derivados e em palavras derivadas<strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 ms. <a data-ref=\"Deuteronomy 32:27\" href=\"/Deuteronomy.32.27\">Dt 32:27</a> +, <span dir=\"rtl\">פָ֫עַל אֵל</span> <a data-ref=\"Numbers 23:23\" href=\"/Numbers.23.23\">Nu 23:23</a>, 2 ms. <span dir=\"rtl\">פָּעַלְתָּ</span> <a data-ref=\"Exodus 15:17\" href=\"/Exodus.15.17\">Ex 15:17</a> +, etc.; imperf. 3 ms. <span dir=\"rtl\">יִפְעַל</span> <a data-ref=\"Job 22:17\" href=\"/Job.22.17\">Jb 22:17</a> +; 2 ms. <span dir=\"rtl\">תִּפְעָל־</span> <a data-ref=\"Job 35:6\" href=\"/Job.35.6\">35:6</a>, etc.; inf. cstr. <span dir=\"rtl\">לְפָעֳלָם</span> <a data-ref=\"Job 37:12\" href=\"/Job.37.12\">Jb 37:12</a> (v. abaixo); partic. at. <span dir=\"rtl\">פֹּעֵל</span> <a data-ref=\"Psalms 15:2\" href=\"/Psalms.15.2\">ψ 15:2</a> +, pl. cstr. <span dir=\"rtl\">פֹּעֲלֵי</span> <a data-ref=\"Psalms 5:6\" href=\"/Psalms.5.6\">5:6</a> +, etc.;— <strong>1.</strong>  <em>fazer:</em> <strong>a.</strong>  de Deus, c. acus. (abstr.) <a data-ref=\"Numbers 23:23\" href=\"/Numbers.23.23\">Nu 23:23</a>; <a data-ref=\"Deuteronomy 32:27\" href=\"/Deuteronomy.32.27\">Dt 32:27</a>; <a data-ref=\"Job 33:29\" href=\"/Job.33.29\">Jb 33:29</a>, <span dir=\"rtl\">יְשׁוּעוֹת</span> <a data-ref=\"Psalms 74:12\" href=\"/Psalms.74.12\">ψ 74:12</a>; + <span dir=\"rtl\">ל</span> pers. <a data-ref=\"Psalms 31:20\" href=\"/Psalms.31.20\">ψ 31:20</a>; <a data-ref=\"Psalms 68:29\" href=\"/Psalms.68.29\">68:29</a>; <a data-ref=\"Isaiah 26:12\" href=\"/Isaiah.26.12\">Is 26:12</a> <a data-ref=\"Job 22:17\" href=\"/Job.22.17\">Jb 22:17</a>; c. acus. cognato <span dir=\"rtl\">פֹּעַלִ</span> <a data-ref=\"Psalms 44:2\" href=\"/Psalms.44.2\">ψ 44:2</a> <a data-ref=\"Habakkuk 1:5\" href=\"/Habakkuk.1.5\">Hb 1:5</a>; acus. omitido <a data-ref=\"Isaiah 43:13\" href=\"/Isaiah.43.13\">Is 43:13</a>, cf. <a data-ref=\"Isaiah 41:4\" href=\"/Isaiah.41.4\">41:4</a>. <strong>b.</strong>  de homens, c. acus. <a data-ref=\"Psalms 11:3\" href=\"/Psalms.11.3\">ψ 11:3</a> <a data-ref=\"Job 11:8\" href=\"/Job.11.8\">Jb 11:8</a>, + <span dir=\"rtl\">ל</span> pers. (Deus) <a data-ref=\"Job 7:20\" href=\"/Job.7.20\">7:20</a>, + <span dir=\"rtl\">ב</span> pers. (Deus) <a data-ref=\"Job 35:6\" href=\"/Job.35.6\">35:6</a>; especialmente de praticar o mal, <span dir=\"rtl\">שָׁ֑קֶר</span> <a data-ref=\"Hosea 7:1\" href=\"/Hosea.7.1\">Ho 7:1</a>, <span dir=\"rtl\">עָוֶל</span> <a data-ref=\"Job 34:32\" href=\"/Job.34.32\">Jb 34:32</a>, <span dir=\"rtl\">עַוְלָה</span> <a data-ref=\"Job 36:23\" href=\"/Job.36.23\">36:23</a> <a data-ref=\"Psalms 58:3\" href=\"/Psalms.58.3\">ψ 58:3</a>; <a data-ref=\"Psalms 119:3\" href=\"/Psalms.119.3\">119:3</a>, <span dir=\"rtl\">אָוֶן</span> <a data-ref=\"Proverbs 30:20\" href=\"/Proverbs.30.20\">Pr 30:20</a>, especialmente <span dir=\"rtl\">פֹּעֲלֵי אָוֶן</span> <a data-ref=\"Hosea 6:8\" href=\"/Hosea.6.8\">Ho 6:8</a>; <a data-ref=\"Isaiah 31:2\" href=\"/Isaiah.31.2\">Is 31:2</a> <a data-ref=\"Job 31:3\" href=\"/Job.31.3\">Jb 31:3</a>; <a data-ref=\"Job 34:8\" href=\"/Job.34.8\">34:8</a>, <a data-ref=\"Job 34:22\" href=\"/Job.34.22\">22</a> <a data-ref=\"Psalms 5:6\" href=\"/Psalms.5.6\">ψ 5:6</a> + 15 vezes em ψ, <a data-ref=\"Proverbs 10:29\" href=\"/Proverbs.10.29\">Pr 10:29</a>; <a data-ref=\"Proverbs 21:15\" href=\"/Proverbs.21.15\">21:15</a>, <span dir=\"rtl\">פֹּעֲלֵי רָע</span> <a data-ref=\"Micah 2:1\" href=\"/Micah.2.1\">Mi 2:1</a>; raramente de praticar o bem, c. acus. <span dir=\"rtl\">מִשְׁפָּטוֹ</span> <a data-ref=\"Zephaniah 2:3\" href=\"/Zephaniah.2.3\">Zp 2:3</a>, <span dir=\"rtl\">צֶדֶק</span> <a data-ref=\"Psalms 15:2\" href=\"/Psalms.15.2\">ψ 15:2</a>. <strong>c.</strong>  de nuvens, c. acus. <a data-ref=\"Job 37:12\" href=\"/Job.37.12\">Jb 37:12</a> (desconsiderando—<span dir=\"rtl\">֑</span>). <strong>2.</strong>  <em>fazer:</em> <strong>a.</strong>  de Deus, c. acus. de objeto concreto + <span dir=\"rtl\">ל</span> de finalidade <a data-ref=\"Proverbs 16:4\" href=\"/Proverbs.16.4\">Pr 16:4</a>, <span dir=\"rtl\">ל</span> de segundo obj. <a data-ref=\"Psalms 7:14\" href=\"/Psalms.7.14\">ψ 7:14</a>; <span dir=\"rtl\">פֹּעֲלִי</span> <a data-ref=\"Job 36:3\" href=\"/Job.36.3\">Jb 36:3</a> <em>meu Criador</em>. <strong>b.</strong>  de homem, c. acus. concr. <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">Is 44:12</a>, <a data-ref=\"Isaiah 44:15\" href=\"/Isaiah.44.15\">15</a>; acus. omitido <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">44:12</a> <a data-ref=\"Psalms 7:16\" href=\"/Psalms.7.16\">ψ 7:16</a>.—<a data-ref=\"Isaiah 1:31\" href=\"/Isaiah.1.31\">Is 1:31</a> v. <a ,=\"\" data-ref=\"BDB, פֹּ֫עַל\" dir=\"rtl\" href=\"/BDB,_פֹּ֫עַל\">פֹּעַל</a>.",
+      "html": "<big><big><span dir=\"rtl\">פָּעַל</span></big></big><sub>57</sub><big></big>  <strong>vb. fazer, realizar</strong> (poét. por <span dir=\"rtl\">עָשָׂה</span>) <strong>(</strong>hebraico pós-bíblico <span dir=\"rtl\">פּוֹעֵל</span> <em>trabalhador</em>, cf. aramaico judaico; fen. <span dir=\"rtl\">פעל</span> = hebraico bíblico (frequentemente); árabe <span dir=\"rtl\">فَعَلَ</span> id.<em>;</em> aramaico antigo <span dir=\"rtl\">פעל</span>; siríaco nos troncos derivados e em palavras derivadas<strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 ms. <a data-ref=\"Deuteronomy 32:27\" href=\"/Deuteronomy.32.27\">Dt 32:27</a> +, <span dir=\"rtl\">פָ֫עַל אֵל</span> <a data-ref=\"Numbers 23:23\" href=\"/Numbers.23.23\">Nu 23:23</a>, 2 ms. <span dir=\"rtl\">פָּעַלְתָּ</span> <a data-ref=\"Exodus 15:17\" href=\"/Exodus.15.17\">Ex 15:17</a> +, etc.; imperf. 3 ms. <span dir=\"rtl\">יִפְעַל</span> <a data-ref=\"Job 22:17\" href=\"/Job.22.17\">Jb 22:17</a> +; 2 ms. <span dir=\"rtl\">תִּפְעָל־</span> <a data-ref=\"Job 35:6\" href=\"/Job.35.6\">35:6</a>, etc.; inf. cstr. <span dir=\"rtl\">לְפָעֳלָם</span> <a data-ref=\"Job 37:12\" href=\"/Job.37.12\">Jb 37:12</a> (v. abaixo); partic. at. <span dir=\"rtl\">פֹּעֵל</span> <a data-ref=\"Psalms 15:2\" href=\"/Psalms.15.2\">ψ 15:2</a> +, pl. cstr. <span dir=\"rtl\">פֹּעֲלֵי</span> <a data-ref=\"Psalms 5:6\" href=\"/Psalms.5.6\">5:6</a> +, etc.;— <strong>1.</strong>  <em>fazer:</em> <strong>a.</strong>  de Deus, c. acus. (abstr.) <a data-ref=\"Numbers 23:23\" href=\"/Numbers.23.23\">Nu 23:23</a>; <a data-ref=\"Deuteronomy 32:27\" href=\"/Deuteronomy.32.27\">Dt 32:27</a>; <a data-ref=\"Job 33:29\" href=\"/Job.33.29\">Jb 33:29</a>, <span dir=\"rtl\">יְשׁוּעוֹת</span> <a data-ref=\"Psalms 74:12\" href=\"/Psalms.74.12\">ψ 74:12</a>; + <span dir=\"rtl\">ל</span> pers. <a data-ref=\"Psalms 31:20\" href=\"/Psalms.31.20\">ψ 31:20</a>; <a data-ref=\"Psalms 68:29\" href=\"/Psalms.68.29\">68:29</a>; <a data-ref=\"Isaiah 26:12\" href=\"/Isaiah.26.12\">Is 26:12</a> <a data-ref=\"Job 22:17\" href=\"/Job.22.17\">Jb 22:17</a>; c. acus. cognato <span dir=\"rtl\">פֹּעַלִ</span> <a data-ref=\"Psalms 44:2\" href=\"/Psalms.44.2\">ψ 44:2</a> <a data-ref=\"Habakkuk 1:5\" href=\"/Habakkuk.1.5\">Hb 1:5</a>; acus. omitido <a data-ref=\"Isaiah 43:13\" href=\"/Isaiah.43.13\">Is 43:13</a>, cf. <a data-ref=\"Isaiah 41:4\" href=\"/Isaiah.41.4\">41:4</a>. <strong>b.</strong>  de homens, c. acus. <a data-ref=\"Psalms 11:3\" href=\"/Psalms.11.3\">ψ 11:3</a> <a data-ref=\"Job 11:8\" href=\"/Job.11.8\">Jb 11:8</a>, + <span dir=\"rtl\">ל</span> pers. (Deus) <a data-ref=\"Job 7:20\" href=\"/Job.7.20\">7:20</a>, + <span dir=\"rtl\">ב</span> pers. (Deus) <a data-ref=\"Job 35:6\" href=\"/Job.35.6\">35:6</a>; especialmente de praticar o mal, <span dir=\"rtl\">שָׁ֑קֶר</span> <a data-ref=\"Hosea 7:1\" href=\"/Hosea.7.1\">Ho 7:1</a>, <span dir=\"rtl\">עָוֶל</span> <a data-ref=\"Job 34:32\" href=\"/Job.34.32\">Jb 34:32</a>, <span dir=\"rtl\">עַוְלָה</span> <a data-ref=\"Job 36:23\" href=\"/Job.36.23\">36:23</a> <a data-ref=\"Psalms 58:3\" href=\"/Psalms.58.3\">ψ 58:3</a>; <a data-ref=\"Psalms 119:3\" href=\"/Psalms.119.3\">119:3</a>, <span dir=\"rtl\">אָוֶן</span> <a data-ref=\"Proverbs 30:20\" href=\"/Proverbs.30.20\">Pr 30:20</a>, especialmente <span dir=\"rtl\">פֹּעֲלֵי אָוֶן</span> <a data-ref=\"Hosea 6:8\" href=\"/Hosea.6.8\">Ho 6:8</a>; <a data-ref=\"Isaiah 31:2\" href=\"/Isaiah.31.2\">Is 31:2</a> <a data-ref=\"Job 31:3\" href=\"/Job.31.3\">Jb 31:3</a>; <a data-ref=\"Job 34:8\" href=\"/Job.34.8\">34:8</a>, <a data-ref=\"Job 34:22\" href=\"/Job.34.22\">22</a> <a data-ref=\"Psalms 5:6\" href=\"/Psalms.5.6\">ψ 5:6</a> + 15 vezes em ψ, <a data-ref=\"Proverbs 10:29\" href=\"/Proverbs.10.29\">Pr 10:29</a>; <a data-ref=\"Proverbs 21:15\" href=\"/Proverbs.21.15\">21:15</a>, <span dir=\"rtl\">פֹּעֲלֵי רָע</span> <a data-ref=\"Micah 2:1\" href=\"/Micah.2.1\">Mi 2:1</a>; raramente de praticar o bem, c. acus. <span dir=\"rtl\">מִשְׁפָּטוֹ</span> <a data-ref=\"Zephaniah 2:3\" href=\"/Zephaniah.2.3\">Zp 2:3</a>, <span dir=\"rtl\">צֶדֶק</span> <a data-ref=\"Psalms 15:2\" href=\"/Psalms.15.2\">ψ 15:2</a>. <strong>c.</strong>  de nuvens, c. acus. <a data-ref=\"Job 37:12\" href=\"/Job.37.12\">Jb 37:12</a> (desconsiderando—<span dir=\"rtl\">֑</span>). <strong>2.</strong>  <em>fazer:</em> <strong>a.</strong>  de Deus, c. acus. de objeto concreto + <span dir=\"rtl\">ל</span> de finalidade <a data-ref=\"Proverbs 16:4\" href=\"/Proverbs.16.4\">Pr 16:4</a>, <span dir=\"rtl\">ל</span> de segundo obj. <a data-ref=\"Psalms 7:14\" href=\"/Psalms.7.14\">ψ 7:14</a>; <span dir=\"rtl\">פֹּעֲלִי</span> <a data-ref=\"Job 36:3\" href=\"/Job.36.3\">Jb 36:3</a> <em>meu Criador</em>. <strong>b.</strong>  de homem, c. acus. concr. <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">Is 44:12</a>, <a data-ref=\"Isaiah 44:15\" href=\"/Isaiah.44.15\">15</a>; acus. omitido <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">44:12</a> <a data-ref=\"Psalms 7:16\" href=\"/Psalms.7.16\">ψ 7:16</a>.—<a data-ref=\"Isaiah 1:31\" href=\"/Isaiah.1.31\">Is 1:31</a> v. <a ,=\"\" data-ref=\"BDB, פֹּ֫עַל\" dir=\"rtl\" href=\"/BDB,_פֹּ֫עַל\">פֹּעַל</a>.",
       "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1568,7 +1568,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07995-08000-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7996,
@@ -1586,7 +1586,7 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07995-08000-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7997,

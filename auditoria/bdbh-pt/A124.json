@@ -1,0 +1,178 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A124",
+   "quando": "2026-12-25T21:17:48+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 10
+   },
+   "artigos": [
+    {
+     "o": 7890,
+     "r": "C",
+     "nota": "remissão a Gesenius § 75 oo restaurada; demais glosas conferem",
+     "edicoes": [
+      {
+       "de": "Ges§ ^{7500}",
+       "para": "Ges§ ^{75 oo}",
+       "por": "§ 75 oo (verbos ל״א tratados como ל״ה) lido como 7500 pela edição digital"
+      },
+      {
+       "de": "וְהִפְלָא consec. ‹46› (Ges^{§ 7500})",
+       "para": "וְהִפְלָא consec. ‹46› (Ges^{§ 75 oo})",
+       "por": "mesma leitura digital errada"
+      }
+     ],
+     "fonte": [
+      "'Ges§ 7500' (duas vezes) por 'Ges§ 75 oo'"
+     ],
+     "fonte_sha": "e5b979b4f1639f5b",
+     "pt_antes": "a078342fd5c5e218",
+     "pt_depois": "a1105e5597a7e6b1",
+     "links": 64
+    },
+    {
+     "o": 7904,
+     "r": "A",
+     "nota": "proposes = propriamente; 1 Rs 11:3 confirmado; sinal < conservado",
+     "fonte": [
+      "'proposes' por prop.",
+      "פִּילַנְשׁוֹ por פִּילַגְשׁוֹ",
+      "1 K 11:13 por 11:3"
+     ],
+     "fonte_sha": "f95c0b26bc0d8916",
+     "pt_antes": "9ddde9ce6fc5af37",
+     "pt_depois": "9ddde9ce6fc5af37",
+     "links": 30
+    },
+    {
+     "o": 7907,
+     "r": "A",
+     "nota": "leitura חסד לי em Sl 4:4 e crítica das versões em 139:14 conferem",
+     "fonte_sha": "9788da51ba342f83",
+     "pt_antes": "6e0248fc7f8f5f82",
+     "pt_depois": "6e0248fc7f8f5f82",
+     "links": 13
+    },
+    {
+     "o": 7909,
+     "r": "A",
+     "nota": "Jó 21:10 sustenta a leitura תפלטנה; glosas aramaicas conferem",
+     "fonte": [
+      "פֹּלֵהַ por פֹּלֵחַ em ψ 141:7"
+     ],
+     "fonte_sha": "ebe88ecfb485c6df",
+     "pt_antes": "9ebacc1e7085a167",
+     "pt_depois": "9ebacc1e7085a167",
+     "links": 6
+    },
+    {
+     "o": 7916,
+     "r": "A",
+     "nota": "genitivo subjetivo e objetivo distinguidos; supressão em Jz 12:4 confere",
+     "fonte": [
+      "פְּלְיטָיו por פְּלִיטָיו em Ob 14"
+     ],
+     "fonte_sha": "cedc9e2012a2d1c9",
+     "pt_antes": "f9ff6ca0f3d38374",
+     "pt_depois": "f9ff6ca0f3d38374",
+     "links": 23
+    },
+    {
+     "o": 7929,
+     "r": "A",
+     "nota": "Ed 10:1 confirmado; Imv. bem restituído; empregos de אל e על conferem",
+     "fonte": [
+      "'ei.' por Imv. antes de Nu 21:7",
+      "Ez 10:1 por Ezr 10:1",
+      "'s' solto depois de 2 S 7:27"
+     ],
+     "fonte_sha": "34f81705ab0a5dbe",
+     "pt_antes": "861bbce0e0754add",
+     "pt_depois": "861bbce0e0754add",
+     "links": 69
+    },
+    {
+     "o": 7939,
+     "r": "A",
+     "nota": "leituras הפלטי e הגלני confirmadas em 2 Sm 23:26, 34",
+     "fonte_sha": "5d1cd0e125a6ccf5",
+     "pt_antes": "76b2ba12f80efe82",
+     "pt_depois": "76b2ba12f80efe82",
+     "links": 7
+    },
+    {
+     "o": 7942,
+     "r": "A",
+     "nota": "Pv 5:21 confirmado; leitura חמס de Sl 58:3 confere",
+     "fonte": [
+      "Pr 5:11 por 5:21"
+     ],
+     "fonte_sha": "25b5ce4bf0b7bf2f",
+     "pt_antes": "af87b5598339ff53",
+     "pt_depois": "af87b5598339ff53",
+     "links": 10
+    },
+    {
+     "o": 7949,
+     "r": "A",
+     "nota": "Kt e Qr de Mq 1:10 e sentidos assírio e siríaco conferem",
+     "fonte_sha": "328ee1c8d69b351a",
+     "pt_antes": "85f3258f6e0b6502",
+     "pt_depois": "85f3258f6e0b6502",
+     "links": 5
+    },
+    {
+     "o": 7951,
+     "r": "A",
+     "nota": "contagens, gentílico grego e remissão a II. כפתור conferem",
+     "fonte_sha": "d57d7710f122d19c",
+     "pt_antes": "7df6d4e8d37a2ccc",
+     "pt_depois": "7df6d4e8d37a2ccc",
+     "links": 32
+    },
+    {
+     "o": 7954,
+     "r": "A",
+     "nota": "exceções de maqqef, aposiopese de Gn 3:22 e Pf. de 2 Sm 20:6 conferem",
+     "fonte": [
+      "פֶּזִ־ por פֶּן־ no início de b",
+      "הִששָּׁמֶר com shin duplicado",
+      "'proposes' por prop."
+     ],
+     "fonte_sha": "3ff3ec0e5acb45eb",
+     "pt_antes": "38ecdc4a57e4e7b2",
+     "pt_depois": "38ecdc4a57e4e7b2",
+     "links": 55
+    },
+    {
+     "o": 7956,
+     "r": "C",
+     "nota": "Ez 46:2 não traz קדים; destino é 46:12",
+     "refs": [
+      {
+       "n": 87,
+       "alvo": "Ezekiel 46:12",
+       "tipo": "emenda",
+       "por": "46:12 traz השער הפנה קדים, a construção citada; 46:2 não tem פנה nem קדים"
+      }
+     ],
+     "fonte": [
+      "Ez 46:2 por 46:12",
+      "Ez 47:9 por 47:2",
+      "'except' por expect em Hg 1:9",
+      "'>' solto em 'c.> אל־י׳' e 'cf.> הפך', omitido na tradução",
+      "'banish' duvidoso na glosa árabe, possivelmente vanish"
+     ],
+     "impresso": "Glosa do árabe فَنِى (banish ou vanish) e o sinal '>' em 'c.> אל־י׳' e 'cf.> הפך'.",
+     "fonte_sha": "2c072b0e738df504",
+     "pt_antes": "95552e4258797984",
+     "pt_depois": "95552e4258797984",
+     "links": 135
+    }
+   ]
+  }
+ ]
+}
