@@ -70,8 +70,16 @@
       const refMatch=attrs.match(/\bdata-ref="([^"]*)"/),urlMatch=attrs.match(/\bhref="([^"]*)"/);
       if(!refMatch||!urlMatch) return original;
       const sourceRef=refMatch[1],sourceHref=urlMatch[1],originalLabel=plainText(label);
-      const nth=(seen.get(sourceRef)||0)+1;seen.set(sourceRef,nth);
-      const rule=table.find(row=>row[0]===sourceRef&&row[1]===nth);
+      /* Citação ausente da fonte digital e transcrita do livro impresso: fora da contagem e da tabela da fonte. */
+      const fromPrint=/\bdata-bdbh-impresso=/.test(attrs);
+      let nth=0,rule;
+      if(fromPrint){
+        const v=/^.+? \d+:(\d+)$/.exec(sourceRef),p=/(\d+)\D*$/.exec(originalLabel);
+        if(v&&p&&v[1]!==p[1])rule=[sourceRef,0,originalLabel,sourceRef,"versificacao"];
+      }else{
+        nth=(seen.get(sourceRef)||0)+1;seen.set(sourceRef,nth);
+        rule=table.find(row=>row[0]===sourceRef&&row[1]===nth);
+      }
       const kind=rule?rule[4]:"",ref=rule?rule[3]:sourceRef;
       const cert=attrs.match(/\bdata-bdbh-verified-ref="([^"]+)"/);
       if(cert&&cert[1]!==ref)throw Error("BDB-H/PT: emenda de destino em desacordo com a tabela, artigo "+ordinal+": "+sourceRef+" → "+cert[1]);

@@ -10,6 +10,8 @@ def pecas(html):
     r, n = [], 0
     for m in re.finditer(r'<a\b[^>]*data-ref="[^"]*"[^>]*>.*?</a>|</?[a-zA-Z!][^>]*>|[^<]+|<', html, re.S):
         t = m[0]
+        if t.startswith('<a data-bdbh-impresso'):
+            g = re.search(r'data-ref="([^"]*)"[^>]*>(.*?)</a>', t, re.S); r.append((f'‹+{g[1]}|{g[2]}›', t)); continue
         if t.startswith('<a ') and t.endswith('</a>'):
             n += 1; r.append((f'‹{n}›', t)); continue
         if t[0] != '<' or t == '<':
@@ -26,11 +28,20 @@ def pecas(html):
 def compacto(html):
     return ''.join(p[0] for p in pecas(html))
 
+# Citações que a fonte digital perdeu e o livro impresso traz: ‹+Job 22:26|Jb 22:26› ou ‹+BDB, אָב|אב›.
+# Ficam fora da sequência de links da fonte e da tabela de destinos.
+def ancora_impressa(ref, rotulo):
+    return f'<a data-bdbh-impresso="1" data-ref="{ref}" href="/{ref.replace(" ", "_") if ref.startswith("BDB") else ref.replace(" ", ".").replace(":", ".")}">{rotulo}</a>'
+
 def links(html):
+    html = re.sub(r'<a data-bdbh-impresso\b.*?</a>', '', html, flags=re.S)
     return [(m[1], re.sub('<[^>]*>', '', m[2]).strip()) for m in
             re.finditer(r'<a\b[^>]*data-ref="([^"]*)"[^>]*>(.*?)</a>', html, re.S)]
 
 def expandir(novo, ancoras, envolver=True):
+    extra = []
+    def guarda(m): extra.append(ancora_impressa(m[1], m[2])); return f'‹+{len(extra)}›'
+    novo = re.sub(r'‹\+([^|›]+)\|([^›]+)›', guarda, novo)
     s = re.sub('|'.join(re.escape(x) for x in ('<b>', '</b>', '<i>', '</i>')),
                lambda m: {'<b>': '<strong>', '</b>': '</strong>', '<i>': '<em>', '</i>': '</em>'}[m[0]], novo)
     s = re.sub(r'\^\{([^{}]*)\}', r'<sup>\1</sup>', s)
@@ -38,7 +49,8 @@ def expandir(novo, ancoras, envolver=True):
     if envolver:
         s = re.sub(f'[{RTL}][{RTL}\u200c-\u200f]*(?:[ ־][{RTL}][{RTL}\u200c-\u200f]*)*',
                    lambda m: '<span dir="rtl">' + m[0] + '</span>', s)
-    return re.sub(r'‹(\d+)›', lambda m: ancoras[int(m[1]) - 1], s)
+    s = re.sub(r'‹(\d+)›', lambda m: ancoras[int(m[1]) - 1], s)
+    return re.sub(r'‹\+(\d+)›', lambda m: extra[int(m[1]) - 1], s)
 
 def editar(html, velho, novo):
     """Troca um trecho único da forma compacta, conservando links e marcas; erro se ambíguo."""
@@ -71,7 +83,7 @@ def editar(html, velho, novo):
     for c, h in ps[:a]:
         if h.startswith('<span'): prof += 1
         elif h.startswith('</span'): prof -= 1
-    anc = [h for c, h in ps if h.startswith('<a ') and h.endswith('</a>')]
+    anc = [h for c, h in ps if h.startswith('<a ') and h.endswith('</a>') and not h.startswith('<a data-bdbh-impresso')]
     antes = sorted(re.findall(r'‹\d+›', velho)); depois = sorted(re.findall(r'‹\d+›', novo))
     if antes != depois: raise ValueError('links perdidos ou repetidos: ' + velho[:60])
     return ''.join(h for c, h in ps[:a]) + expandir(novo, anc, prof == 0) + ''.join(h for c, h in ps[b + 1:])

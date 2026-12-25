@@ -37,6 +37,11 @@ for x in R:
             if not e.get('por'): raise ValueError('edição sem motivo')
             html = editar(html, e['de'], e['para'])
         if [l[0] for l in links(html)] != [l[0] for l in links(F[o - 1]['html'])]: raise ValueError('sequência de links alterada')
+        for alvo in re.findall(r'<a data-bdbh-impresso="1" data-ref="([^"]*)"', html):
+            m = re.match(r'^(.+?) (\d+)(?::(\d+))?$', alvo)
+            if alvo.startswith('BDB'):
+                if alvo not in LEMAS: raise ValueError('verbete inexistente ' + alvo)
+            elif not m or m[1] not in ID or m[2] not in D['uxlc'][ID[m[1]]] or (m[3] and m[3] not in D['uxlc'][ID[m[1]]][m[2]]): raise ValueError('versículo inexistente ' + alvo)
         r['html'] = html
         if x.get('resumo'): r['preview'] = x['resumo']
         if 'escaner' in x:  # conferência única no livro impresso

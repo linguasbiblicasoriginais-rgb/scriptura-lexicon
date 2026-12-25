@@ -45,7 +45,8 @@ const verses=new Set();
 })();
 assert.ok(verses.size>23000,"corpus UXLC incompleto: "+verses.size);
 const ids=new Map(c.ScripturaBDBHptFormat.bookEntries.map(r=>[r[0],r[1]]));
-const anchors=html=>Array.from(html.matchAll(/<a\b[^>]*?\bdata-ref="([^"]*)"[^>]*>/g),m=>m[1]);
+const printed=/<a data-bdbh-impresso="1"[^>]*>/g; // citações que só o livro impresso traz
+const anchors=html=>Array.from(html.replace(printed,"").matchAll(/<a\b[^>]*?\bdata-ref="([^"]*)"[^>]*>/g),m=>m[1]);
 // 3. Tabela: cada linha corresponde a uma ocorrência da fonte e a um destino existente.
 let rows=0;
 for(const [ordinal,list] of Object.entries(destinos)){
@@ -63,7 +64,7 @@ for(const [ordinal,list] of Object.entries(destinos)){
   }
 }
 // 4. Traduções: mesmas âncoras da fonte e todo link com destino real.
-const count={articles:0,anchors:0,bible:0,lexical:0,plain:0,external:0,absent:0,apocryphal:0};
+const count={articles:0,anchors:0,bible:0,lexical:0,plain:0,external:0,absent:0,apocryphal:0,printed:0};
 for(const overlay of Object.values(c.ScripturaBDBHpt))for(const record of overlay.records){
   const where="artigo "+record.ordinal,source=[].concat(src[record.ordinal-1].text_html).join("");
   count.articles++;
@@ -86,7 +87,8 @@ for(const overlay of Object.values(c.ScripturaBDBHpt))for(const record of overla
   const external=n(/data-bdbh-destino="externo"/g),absent=n(/data-bdbh-destino="ausente-uxlc"/g),lxx=n(/href="#apocrifos\/LXX\//g);
   const plain=(destinos[record.ordinal]||[]).filter(r=>r[4]==="falso-link").length;
   count.external+=external;count.absent+=absent;count.apocryphal+=lxx;count.plain+=plain;
-  assert.equal(links+external+absent+lxx+plain,refs.length,"âncora sem classificação: "+where);
+  const added=(record.html.match(printed)||[]).length;count.printed+=added;
+  assert.equal(links+external+absent+lxx+plain,refs.length+added,"âncora sem classificação: "+where);
 }
 // 5. Casos demonstrados.
 const show=(ordinal,ref,label)=>c.ScripturaBDBHptFormat.format('<a data-ref="'+ref+'" href="/x">'+label+'</a>',{ordinal,translation_status:"TRADUCAO_INTEGRAL"});
@@ -94,6 +96,7 @@ assert.match(show(0,"Genesis 1:1","Gn 1:1 ff."),/>Gn 1\.1 ss\.<\/a>$/);
 assert.match(show(0,"Genesis 1:1","1:1a"),/GEN\.1\.1".*>Gn 1\.1a<\/a>$/);
 assert.match(show(1373,"Deuteronomy 5:20","5:25"),/DEU\.5\.23".*>Dt 5\.25<\/a>$/);
 assert.match(show(66,"I Samuel 20:18","2 S 20:18"),/2SA\.20\.18".*>2Sm 20\.18<\/a>$/);
+assert.match(c.ScripturaBDBHptFormat.format('<a data-bdbh-impresso="1" data-ref="Deuteronomy 5:23" href="/x">Dt 5:20</a>',{ordinal:0,translation_status:"TRADUCAO_INTEGRAL"}),/DEU\.5\.23".*UXLC do Scriptura Lexicon o versículo é.*>Dt 5\.20<\/a>$/);
 assert.throws(()=>show(0,"Livro Falso 1:1","1:1"));
 console.log("OK",JSON.stringify({rows,...count}));
 // 6. O formatador aceita todas as âncoras da fonte, inclusive dos artigos ainda não traduzidos.
