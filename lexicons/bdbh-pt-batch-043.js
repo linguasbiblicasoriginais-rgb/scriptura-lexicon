@@ -370,7 +370,7 @@ window.ScripturaBDBHpt.batch043={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04221-04240-PARCIAL.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4226,
@@ -932,7 +932,7 @@ window.ScripturaBDBHpt.batch043={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04241-04260.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4261,

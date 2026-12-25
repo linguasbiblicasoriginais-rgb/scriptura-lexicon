@@ -852,7 +852,7 @@ window.ScripturaBDBHpt.batch040={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03941-03960.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Qal, particípio f. com sufixo: forma hebraica que falta antes de Pr 23:25.",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3956,
@@ -884,7 +884,7 @@ window.ScripturaBDBHpt.batch040={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03941-03960.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3958,
@@ -1254,7 +1254,7 @@ window.ScripturaBDBHpt.batch040={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03961-03980.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Em 8a, o que há em lugar do \"10\" antes de שְׂפַת הַיָּם; em 9, as palavras em lugar dos dois \"3\".",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3981,

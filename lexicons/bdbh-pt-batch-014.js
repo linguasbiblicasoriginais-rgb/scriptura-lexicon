@@ -181,7 +181,7 @@ window.ScripturaBDBHpt.batch014={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01301-01315.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
       "printed_check_note": "BDB impresso, p. 123: begotten by a man ... 28:2 Lv 19:9 Dt 27:22; o erro (Lv 18:9 está na lista anterior) é do próprio livro",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1312,
@@ -261,7 +261,7 @@ window.ScripturaBDBHpt.batch014={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "34a15e997d3ef90f3444bf39c90be60c1441e1cc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01316-01330.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1317,

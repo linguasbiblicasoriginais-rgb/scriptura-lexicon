@@ -1,0 +1,565 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-S07",
+   "quando": "2026-12-25T01:26:03+00:00",
+   "resultado": {
+    "C": 31
+   },
+   "artigos": [
+    {
+     "o": 3236,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, חֵמָה²",
+       "tipo": "lexico",
+       "por": "Hb 2:15 \"furor\": substantivo pleno, não a entrada remissiva"
+      }
+     ],
+     "fonte_sha": "f159a0c746d95b7d",
+     "pt_antes": "ab286dd5d5ae5cb1",
+     "pt_depois": "ab286dd5d5ae5cb1",
+     "links": 5
+    },
+    {
+     "o": 3241,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 57,
+       "alvo": "BDB, חָלַל³",
+       "tipo": "lexico",
+       "por": "2 S 24:5 וַיָּחֵלּוּ \"começar\" é tratado em III חלל"
+      }
+     ],
+     "fonte_sha": "d611b3a784f86fbb",
+     "pt_antes": "0dae4b23a8d88a2b",
+     "pt_depois": "0dae4b23a8d88a2b",
+     "links": 108
+    },
+    {
+     "o": 3253,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חָנַן",
+       "tipo": "lexico",
+       "por": "nome derivado da raiz I חנן, não o nome próprio"
+      }
+     ],
+     "fonte_sha": "1857908d46424b9d",
+     "pt_antes": "ca4431c63520fa79",
+     "pt_depois": "ca4431c63520fa79",
+     "links": 1
+    },
+    {
+     "o": 3311,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, חַ֫יִל",
+       "tipo": "lexico",
+       "por": "substantivo \"força, riqueza\", não a entrada remissiva"
+      }
+     ],
+     "fonte_sha": "fc0a3e8488505645",
+     "pt_antes": "f2dc9ce08182d80c",
+     "pt_depois": "f2dc9ce08182d80c",
+     "links": 10
+    },
+    {
+     "o": 3316,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 42,
+       "alvo": "BDB, כָּלָה",
+       "tipo": "lexico",
+       "por": "glosa \"be consumed, exhausted\" é do verbo I כלה"
+      }
+     ],
+     "fonte_sha": "bee9b23b0837b247",
+     "pt_antes": "4d851ab4410ff089",
+     "pt_depois": "4d851ab4410ff089",
+     "links": 51
+    },
+    {
+     "o": 3322,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "BDB, חָסֵר",
+       "tipo": "lexico",
+       "por": "o texto diz \"vb.\""
+      }
+     ],
+     "fonte_sha": "c7235e46d8350cd3",
+     "pt_antes": "4cc68313969c5095",
+     "pt_depois": "4cc68313969c5095",
+     "links": 21
+    },
+    {
+     "o": 3351,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "BDB, בָּאַשׁ",
+       "tipo": "lexico",
+       "por": "Hiphil: verbo באשׁ, p. 93"
+      }
+     ],
+     "fonte_sha": "e6a2b14d31adf5cb",
+     "pt_antes": "637ac5a1f496d1ba",
+     "pt_depois": "637ac5a1f496d1ba",
+     "links": 33
+    },
+    {
+     "o": 3366,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "BDB, מָנַ֫חַת²",
+       "tipo": "lexico",
+       "por": "n.pr.loc. sob נוח, não a entrada remissiva"
+      }
+     ],
+     "fonte_sha": "e5a3087fa6427e88",
+     "pt_antes": "42baf34226f4afe3",
+     "pt_depois": "42baf34226f4afe3",
+     "links": 43
+    },
+    {
+     "o": 3367,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, מָנַ֫חַת²",
+       "tipo": "lexico",
+       "por": "n.pr.loc. sob נוח, não a entrada remissiva"
+      }
+     ],
+     "fonte_sha": "ff10a26b4fc90d1f",
+     "pt_antes": "dee836e0a4941ff9",
+     "pt_depois": "dee836e0a4941ff9",
+     "links": 4
+    },
+    {
+     "o": 3378,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חֵ֫צִי",
+       "tipo": "lexico",
+       "por": "חֵצִי \"flecha\", não חֲצִי \"metade\""
+      }
+     ],
+     "fonte_sha": "ba002c3256f687d0",
+     "pt_antes": "ef4904a500e90dbe",
+     "pt_depois": "ef4904a500e90dbe",
+     "links": 79
+    },
+    {
+     "o": 3379,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "BDB, תָּמָר²",
+       "tipo": "lexico",
+       "por": "o texto diz n.pr.loc.; II תמר 2 cita Ez 47:19"
+      }
+     ],
+     "fonte_sha": "de654ff3de82cbb3",
+     "pt_antes": "3a328b3882ca4930",
+     "pt_depois": "3a328b3882ca4930",
+     "links": 8
+    },
+    {
+     "o": 3392,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "BDB, עַ֫יִן²",
+       "tipo": "lexico",
+       "por": "En-Hazor: עין \"fonte\" em topônimo, não \"olho\""
+      }
+     ],
+     "fonte_sha": "35798bc5afc99cb5",
+     "pt_antes": "e5e5eea5746d0b1f",
+     "pt_depois": "e5e5eea5746d0b1f",
+     "links": 19
+    },
+    {
+     "o": 3418,
+     "r": "C",
+     "nota": "Remissões corrigidas para os homônimos certos",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חור",
+       "tipo": "lexico",
+       "por": "numeral ii: raiz II חור, de que deriva I חֹר"
+      },
+      {
+       "n": 2,
+       "alvo": "BDB, חרר",
+       "tipo": "lexico",
+       "por": "numeral ii: raiz II חרר"
+      },
+      {
+       "n": 3,
+       "alvo": "BDB, חרר²",
+       "tipo": "lexico",
+       "por": "numeral iii: raiz III חרר"
+      }
+     ],
+     "fonte_sha": "cdcce1ea0f687325",
+     "pt_antes": "949241d6dd371cf5",
+     "pt_depois": "949241d6dd371cf5",
+     "links": 3
+    },
+    {
+     "o": 3431,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 38,
+       "alvo": "BDB, חֶ֫רֶב",
+       "tipo": "lexico",
+       "por": "substantivo \"espada\", sob III חרב"
+      }
+     ],
+     "fonte_sha": "bd12e781f4c16a92",
+     "pt_antes": "f8ceb6e3e5adf2d1",
+     "pt_depois": "f8ceb6e3e5adf2d1",
+     "links": 59
+    },
+    {
+     "o": 3441,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עַ֫יִן²",
+       "tipo": "lexico",
+       "por": "II עין \"fonte\" lista עין חרד, Ju 7:1"
+      }
+     ],
+     "fonte_sha": "5a576636a3931d9c",
+     "pt_antes": "e5419c7e3de58b35",
+     "pt_depois": "e5419c7e3de58b35",
+     "links": 2
+    },
+    {
+     "o": 3463,
+     "r": "C",
+     "nota": "Remissões corrigidas para os homônimos certos",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חֶרֶא",
+       "tipo": "lexico",
+       "por": "a forma entre colchetes é o verbete [חֶרֶא, חֲרִי]"
+      },
+      {
+       "n": 2,
+       "alvo": "BDB, חֶרֶא",
+       "tipo": "lexico",
+       "por": "חֲרִי é variante do verbete [חֶרֶא, חֲרִי], não \"pão branco\""
+      }
+     ],
+     "fonte_sha": "84cd8b73f78cda36",
+     "pt_antes": "9d6f6f51a0a70c7e",
+     "pt_depois": "9d6f6f51a0a70c7e",
+     "links": 2
+    },
+    {
+     "o": 3501,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "BDB, חָרוּץ³",
+       "tipo": "lexico",
+       "por": "Dn 9:25 é tratado em III חרוץ \"fosso\"; numeral iv não confere"
+      }
+     ],
+     "fonte_sha": "6685c15ebfc46519",
+     "pt_antes": "d23c64520e10f3fd",
+     "pt_depois": "d23c64520e10f3fd",
+     "links": 16
+    },
+    {
+     "o": 3518,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "BDB, חור",
+       "tipo": "lexico",
+       "por": "numeral ii: raiz II חור, de que deriva I חֹר"
+      }
+     ],
+     "fonte_sha": "76b0e5a587def7c9",
+     "pt_antes": "3f0d6c66226cecd1",
+     "pt_depois": "3f0d6c66226cecd1",
+     "links": 21
+    },
+    {
+     "o": 3520,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "BDB, חור",
+       "tipo": "lexico",
+       "por": "numeral ii: raiz II חור, de que deriva I חֹר"
+      }
+     ],
+     "fonte_sha": "397814ce1e7ef894",
+     "pt_antes": "e95cdda84f8eb74e",
+     "pt_depois": "e95cdda84f8eb74e",
+     "links": 16
+    },
+    {
+     "o": 3522,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "BDB, חָוַר",
+       "tipo": "lexico",
+       "por": "\"v. sub\": raiz I חור, de que deriva I חֹרִי"
+      }
+     ],
+     "fonte_sha": "fb660508b7efc573",
+     "pt_antes": "a516d38b7856e49f",
+     "pt_depois": "a516d38b7856e49f",
+     "links": 16
+    },
+    {
+     "o": 3593,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 55,
+       "alvo": "BDB, קָדֵשׁ²",
+       "tipo": "lexico",
+       "por": "2 S 24:6 קָדֵשָׁה é tratado em II קדשׁ"
+      }
+     ],
+     "fonte_sha": "8d28fba74a93809f",
+     "pt_antes": "5ae8efc22f84abd9",
+     "pt_depois": "5ae8efc22f84abd9",
+     "links": 64
+    },
+    {
+     "o": 3624,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "BDB, חֵת",
+       "tipo": "lexico",
+       "por": "verbete pleno da p. 366, não a entrada remissiva"
+      }
+     ],
+     "fonte_sha": "fe216d1c2fc11d28",
+     "pt_antes": "8d6625898533c3cd",
+     "pt_depois": "8d6625898533c3cd",
+     "links": 22
+    },
+    {
+     "o": 3652,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 91,
+       "alvo": "BDB, מָטַר",
+       "tipo": "lexico",
+       "por": "glosa \"rained upon\": verbo מטר"
+      }
+     ],
+     "fonte_sha": "912d82aef2634c95",
+     "pt_antes": "841ea108b4246f9f",
+     "pt_depois": "841ea108b4246f9f",
+     "links": 120
+    },
+    {
+     "o": 3691,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, טוּר",
+       "tipo": "lexico",
+       "por": "\"v. sub\": raiz טור, de que deriva טירה"
+      }
+     ],
+     "fonte_sha": "115a9e4d48364c61",
+     "pt_antes": "1af7c314cf7dd476",
+     "pt_depois": "1af7c314cf7dd476",
+     "links": 1
+    },
+    {
+     "o": 3701,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, צָלַל³",
+       "tipo": "lexico",
+       "por": "III צלל cita טלל \"cobrir, sombrear\""
+      }
+     ],
+     "fonte_sha": "aa34562e37f5ef62",
+     "pt_antes": "b5749769a2c2382a",
+     "pt_depois": "b5749769a2c2382a",
+     "links": 5
+    },
+    {
+     "o": 3779,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בָּקַק²",
+       "tipo": "lexico",
+       "por": "יבק está no grupo de II בקק"
+      }
+     ],
+     "fonte_sha": "87a850c125151ba7",
+     "pt_antes": "f9c3aa0425e68cf9",
+     "pt_depois": "f9c3aa0425e68cf9",
+     "links": 1
+    },
+    {
+     "o": 3789,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, גֵּב³",
+       "tipo": "lexico",
+       "por": "II [גֵּב] \"cova\" pleno cita Je 39:10"
+      }
+     ],
+     "fonte_sha": "f32fda0849058154",
+     "pt_antes": "426a191ce472dc37",
+     "pt_depois": "426a191ce472dc37",
+     "links": 4
+    },
+    {
+     "o": 3790,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, גָּבַהּ",
+       "tipo": "lexico",
+       "por": "גבהּ com mappiq: verbo \"ser alto\""
+      }
+     ],
+     "fonte_sha": "7176cd8d0a76109b",
+     "pt_antes": "f9e18ff89f309433",
+     "pt_depois": "f9e18ff89f309433",
+     "links": 1
+    },
+    {
+     "o": 3814,
+     "r": "C",
+     "nota": "Remissões corrigidas para os homônimos certos",
+     "refs": [
+      {
+       "n": 192,
+       "alvo": "BDB, תָּקַע",
+       "tipo": "lexico",
+       "por": "\"strike his hand\": verbo תקע"
+      },
+      {
+       "n": 517,
+       "alvo": "BDB, תַּ֫חַת",
+       "tipo": "lexico",
+       "por": "מתחת יד: advérbio/preposição, não nome próprio"
+      }
+     ],
+     "fonte_sha": "a4102aeb49f35249",
+     "pt_antes": "e6943de1f8704f24",
+     "pt_depois": "e6943de1f8704f24",
+     "links": 523
+    },
+    {
+     "o": 3837,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 60,
+       "alvo": "BDB, אֵת²",
+       "tipo": "lexico",
+       "por": "numeral II: preposição \"com\""
+      }
+     ],
+     "fonte_sha": "dba671deaa485c38",
+     "pt_antes": "369736b9c060387c",
+     "pt_depois": "369736b9c060387c",
+     "links": 411
+    },
+    {
+     "o": 3845,
+     "r": "C",
+     "nota": "Remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "BDB, רָעָה²",
+       "tipo": "lexico",
+       "por": "רעואל está no grupo de II רעה"
+      }
+     ],
+     "fonte_sha": "15084c395e0bbe5d",
+     "pt_antes": "e3f20d603f2d42ce",
+     "pt_depois": "e3f20d603f2d42ce",
+     "links": 6
+    }
+   ]
+  }
+ ]
+}

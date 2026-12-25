@@ -771,7 +771,7 @@ window.ScripturaBDBHpt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00239-00260.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 249,
@@ -995,7 +995,7 @@ window.ScripturaBDBHpt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00261-00280.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 263,
@@ -1027,7 +1027,7 @@ window.ScripturaBDBHpt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00261-00280.md",
-      "review_status": "AUDITORIA_INDEPENDENTE",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
       "printed_check_note": "BDB impresso, p. 21: Traz Ar. انوار = lights & flowers, com nun e sem vogais."
     },

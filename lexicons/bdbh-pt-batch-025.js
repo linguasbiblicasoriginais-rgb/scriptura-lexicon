@@ -651,7 +651,7 @@ window.ScripturaBDBHpt.batch025={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02430-02465.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "§ 2c, emenda a Jó 6:7: ler a primeira forma proposta, antes de «(ou זָֽהֲמָה)»; a fonte digital traz וַהֲמָה",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2441,
@@ -683,7 +683,7 @@ window.ScripturaBDBHpt.batch025={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02430-02465.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2443,
@@ -925,7 +925,7 @@ window.ScripturaBDBHpt.batch025={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02430-02465.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2458,
@@ -1069,7 +1069,7 @@ window.ScripturaBDBHpt.batch025={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02466-02500.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2467,
@@ -1551,7 +1551,7 @@ window.ScripturaBDBHpt.batch025={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02466-02500.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2497,

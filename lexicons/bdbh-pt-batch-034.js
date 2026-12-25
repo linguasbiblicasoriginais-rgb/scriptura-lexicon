@@ -258,7 +258,7 @@ window.ScripturaBDBHpt.batch034={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03301-03320.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3317,
@@ -818,7 +818,7 @@ window.ScripturaBDBHpt.batch034={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03341-03360.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3352,
@@ -1058,7 +1058,7 @@ window.ScripturaBDBHpt.batch034={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03361-03380.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3367,
@@ -1250,7 +1250,7 @@ window.ScripturaBDBHpt.batch034={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03361-03380.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3379,

@@ -1,0 +1,394 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-S08",
+   "quando": "2026-12-25T01:26:04+00:00",
+   "resultado": {
+    "C": 22
+   },
+   "artigos": [
+    {
+     "o": 3858,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: יהוה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, יהוה",
+       "tipo": "lexico",
+       "por": "p. 219: o verbete do Nome; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "c4c3af36ca616e58",
+     "pt_antes": "542fd8ef914aeb1b",
+     "pt_depois": "542fd8ef914aeb1b",
+     "links": 1
+    },
+    {
+     "o": 3859,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: יהוה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, יהוה",
+       "tipo": "lexico",
+       "por": "p. 219: o verbete do Nome; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "3ac9aa1e3997b6a5",
+     "pt_antes": "44bc042ab7511c75",
+     "pt_depois": "44bc042ab7511c75",
+     "links": 1
+    },
+    {
+     "o": 3866,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: הָוָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, הָוָה",
+       "tipo": "lexico",
+       "por": "יהוה deriva da raiz verbal הוה, p. 217"
+      }
+     ],
+     "fonte_sha": "bd775ce948737c6d",
+     "pt_antes": "475cae22bca73eab",
+     "pt_depois": "475cae22bca73eab",
+     "links": 1
+    },
+    {
+     "o": 3891,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: יָעַל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, יָעַל",
+       "tipo": "lexico",
+       "por": "nome arrolado sob I. יעל, 'may he avail'"
+      }
+     ],
+     "fonte_sha": "c81293078ef2ec3b",
+     "pt_antes": "dff482f2d5c0beca",
+     "pt_depois": "dff482f2d5c0beca",
+     "links": 1
+    },
+    {
+     "o": 3908,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: זָרַע",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, זָרַע",
+       "tipo": "lexico",
+       "por": "'God soweth': I. זרע, semear"
+      }
+     ],
+     "fonte_sha": "385f01c9680df34b",
+     "pt_antes": "2331edc5b87728f7",
+     "pt_depois": "2331edc5b87728f7",
+     "links": 1
+    },
+    {
+     "o": 3917,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: חָזָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חָזָה",
+       "tipo": "lexico",
+       "por": "'Ēl sees': I. חזה, ver"
+      }
+     ],
+     "fonte_sha": "fa2e4885296e3320",
+     "pt_antes": "c25008d8ef618425",
+     "pt_depois": "c25008d8ef618425",
+     "links": 1
+    },
+    {
+     "o": 3928,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: חמר²",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חמר²",
+       "tipo": "lexico",
+       "por": "numeral IV: חמר, ser vermelho"
+      }
+     ],
+     "fonte_sha": "c85c02fa06857893",
+     "pt_antes": "12bacac1cef600a3",
+     "pt_depois": "12bacac1cef600a3",
+     "links": 1
+    },
+    {
+     "o": 3944,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: טוּר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, טוּר",
+       "tipo": "lexico",
+       "por": "v. sub raiz טור, não o substantivo 'fileira'"
+      }
+     ],
+     "fonte_sha": "6ed173f0a64b9431",
+     "pt_antes": "e058fe04a4dc3e80",
+     "pt_depois": "e058fe04a4dc3e80",
+     "links": 1
+    },
+    {
+     "o": 3955,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: חוּל",
+     "refs": [
+      {
+       "n": 53,
+       "alvo": "BDB, חוּל",
+       "tipo": "lexico",
+       "por": "trabalho de parto: I. חול, contorcer-se"
+      }
+     ],
+     "fonte_sha": "bcadda339a706a3e",
+     "pt_antes": "1ff3ca3894b701e0",
+     "pt_depois": "1ff3ca3894b701e0",
+     "links": 267
+    },
+    {
+     "o": 3957,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: בֵּן",
+     "refs": [
+      {
+       "n": 74,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "filhos de estrangeiros: substantivo 'filho', não o levita"
+      }
+     ],
+     "fonte_sha": "c5f27b3560ed61ee",
+     "pt_antes": "942caeded7430aa8",
+     "pt_depois": "942caeded7430aa8",
+     "links": 93
+    },
+    {
+     "o": 3970,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: לוּעַ²",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, לוּעַ²",
+       "tipo": "lexico",
+       "por": "numeral II; ali se trata Pr 20:25"
+      }
+     ],
+     "fonte_sha": "2bbfd0047eb5420a",
+     "pt_antes": "591ed9df3b6d82da",
+     "pt_depois": "591ed9df3b6d82da",
+     "links": 3
+    },
+    {
+     "o": 3975,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: לָקַט",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, לָקַט",
+       "tipo": "lexico",
+       "por": "derivado remete ao verbo לקט, recolher"
+      }
+     ],
+     "fonte_sha": "889b95a4f0d73f4d",
+     "pt_antes": "7ad02e3d81edc789",
+     "pt_depois": "7ad02e3d81edc789",
+     "links": 1
+    },
+    {
+     "o": 3980,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: חֶ֫בֶל; פֵּאָה",
+     "refs": [
+      {
+       "n": 115,
+       "alvo": "BDB, חֶ֫בֶל",
+       "tipo": "lexico",
+       "por": "numeral I, sentido 3: região; ali se cita Sf 2:5-6"
+      },
+      {
+       "n": 166,
+       "alvo": "BDB, פֵּאָה",
+       "tipo": "lexico",
+       "por": "פְּאַת, lado: substantivo פֵּאָה"
+      }
+     ],
+     "fonte_sha": "44554bd2e250acff",
+     "pt_antes": "f9830c5108c61d17",
+     "pt_depois": "f9830c5108c61d17",
+     "links": 166
+    },
+    {
+     "o": 3997,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: מָרָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מָרָה",
+       "tipo": "lexico",
+       "por": "nome arrolado sob o verbo מרה, ser rebelde"
+      }
+     ],
+     "fonte_sha": "ff40374671eb8d4b",
+     "pt_antes": "b58d9cd8847637e0",
+     "pt_depois": "b58d9cd8847637e0",
+     "links": 1
+    },
+    {
+     "o": 4020,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: סוּר",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, סוּר",
+       "tipo": "lexico",
+       "por": "Jr 17:13 Kt/Qr é tratado no verbo סור"
+      }
+     ],
+     "fonte_sha": "6743ad87b780f6dd",
+     "pt_antes": "f50770fb59869348",
+     "pt_depois": "f50770fb59869348",
+     "links": 69
+    },
+    {
+     "o": 4072,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: יַ֫עַר²",
+     "refs": [
+      {
+       "n": 76,
+       "alvo": "BDB, יַ֫עַר²",
+       "tipo": "lexico",
+       "por": "1 S 14:25, 26 está em II. יַעַר, favo"
+      }
+     ],
+     "fonte_sha": "4872618a04f65985",
+     "pt_antes": "72ed45ef852b9b46",
+     "pt_depois": "72ed45ef852b9b46",
+     "links": 77
+    },
+    {
+     "o": 4141,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: קִיץ",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "BDB, קִיץ",
+       "tipo": "lexico",
+       "por": "pede o Hiph.: I. קיץ, despertar"
+      }
+     ],
+     "fonte_sha": "04a6612ff4269dd0",
+     "pt_antes": "0534a8ab0169c2d7",
+     "pt_depois": "0534a8ab0169c2d7",
+     "links": 20
+    },
+    {
+     "o": 4146,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: מוֹקֵשׁ",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מוֹקֵשׁ",
+       "tipo": "lexico",
+       "por": "verbete pleno, 'isca, laço'; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "eda998e4213612a5",
+     "pt_antes": "a96be2c5fa687b3d",
+     "pt_depois": "a96be2c5fa687b3d",
+     "links": 19
+    },
+    {
+     "o": 4166,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: עֵ֫בֶר",
+     "refs": [
+      {
+       "n": 46,
+       "alvo": "BDB, עֵ֫בֶר",
+       "tipo": "lexico",
+       "por": "עֵבֶר הַיַּרְדֵּן: substantivo I. עֵבֶר"
+      }
+     ],
+     "fonte_sha": "df02bdd2ee0c677b",
+     "pt_antes": "e12cdbedae3594c1",
+     "pt_depois": "e12cdbedae3594c1",
+     "links": 71
+    },
+    {
+     "o": 4225,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: שָׁבַת",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, שָׁבַת",
+       "tipo": "lexico",
+       "por": "v. sub raiz שׁבת, cessar, que abriga II. שֶׁבֶת"
+      }
+     ],
+     "fonte_sha": "d48d654d18f87d9a",
+     "pt_antes": "e09d58056390c429",
+     "pt_depois": "e09d58056390c429",
+     "links": 7
+    },
+    {
+     "o": 4244,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: שָׁוָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שָׁוָה",
+       "tipo": "lexico",
+       "por": "numeral I, raiz verbal שׁוה, que abriga ישׁוי"
+      }
+     ],
+     "fonte_sha": "1daef6a162889513",
+     "pt_antes": "1daef6a162889513",
+     "pt_depois": "1daef6a162889513",
+     "links": 1
+    },
+    {
+     "o": 4260,
+     "r": "C",
+     "nota": "remissão a homônimo corrigida: גּוּנִי²",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, גּוּנִי²",
+       "tipo": "lexico",
+       "por": "2 S 23:32 é tratado no gentílico גּוּנִי"
+      }
+     ],
+     "fonte_sha": "988ab5b05cfef851",
+     "pt_antes": "a6837fbee0e1163a",
+     "pt_depois": "a6837fbee0e1163a",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

@@ -828,7 +828,7 @@ window.ScripturaBDBHpt.batch037={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Particípio Piel: confirmar מְטַהֵר em lugar de מְטַחֵר",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3653,

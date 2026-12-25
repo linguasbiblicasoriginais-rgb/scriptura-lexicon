@@ -1,0 +1,598 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L131",
+   "quando": "2026-12-25T01:26:10+00:00",
+   "resultado": {
+    "C": 9,
+    "A": 44
+   },
+   "artigos": [
+    {
+     "o": 6264,
+     "r": "C",
+     "nota": "'1 s.', 'after', ψψ e links 10 e 164 corrigidos",
+     "edicoes": [
+      {
+       "de": "Impf. Is אָט ‹15›",
+       "para": "Impf. 1 sg. אָט ‹15›",
+       "por": "'Is' é '1 s.' mal lido; Jó 23:11 é 1ª pessoa"
+      },
+      {
+       "de": "vezes Sl Sl Pv",
+       "para": "vezes Sl Pv",
+       "por": "ψψ é o plural de ψ, um só livro"
+      },
+      {
+       "de": "(segundo וַיִּלְפֹּת, וַיִּסָּמֵךְ;",
+       "para": "(depois de וַיִּלְפֹּת, וַיִּסָּמֵךְ;",
+       "por": "after = depois dos verbos de Jz 16:29"
+      },
+      {
+       "de": "<i>e inclinei</i>, segundo וָאֶהְיֶה)",
+       "para": "<i>e inclinei</i>, depois de וָאֶהְיֶה)",
+       "por": "after = depois do verbo anterior no versículo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Genesis 26:25",
+       "tipo": "emenda",
+       "por": "וַיֶּט־שָׁם está em Gn 26:25; 26:27 não tem o verbo"
+      },
+      {
+       "n": 164,
+       "alvo": "Isaiah 10:2",
+       "tipo": "emenda",
+       "por": "לְהַטּוֹת está em Is 10:2, citado também no Hiph. 3 g; 10:8 não o tem"
+      }
+     ],
+     "fonte": [
+      "'Impf. Is אָט' por '1 s.'",
+      "Gn 26:27 por 26:25",
+      "Is 10:8 por 10:2",
+      "'שָׁמַיִם וַיֵּרַד וַיֵּט' em ordem trocada: 2Sm 22:10 traz וַיֵּט שָׁמַיִם וַיֵּרַד"
+     ],
+     "fonte_sha": "e607431cf28ddf87",
+     "pt_antes": "f9d7e874cfe1a8ca",
+     "pt_depois": "9a25a4cfe8c109f9",
+     "links": 239
+    },
+    {
+     "o": 6265,
+     "r": "A",
+     "nota": "variantes gregas Ιταν, Τανυ e Ιεττα junto dos versículos certos",
+     "fonte_sha": "7e8b27ef699df8bf",
+     "pt_antes": "80bb312861f475f6",
+     "pt_depois": "80bb312861f475f6",
+     "links": 4
+    },
+    {
+     "o": 6266,
+     "r": "C",
+     "nota": "link de לְמַעְלָה מֵעַל abria מֵעַל (v. עַל)",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "BDB, מַ֫עַל³",
+       "tipo": "lexico",
+       "por": "לְמַעְלָה מֵעַל é locução de II. מַעַל, 'parte superior'"
+      }
+     ],
+     "fonte_sha": "5c5ac445a615fc91",
+     "pt_antes": "19d5643fceaa80ff",
+     "pt_depois": "19d5643fceaa80ff",
+     "links": 21
+    },
+    {
+     "o": 6269,
+     "r": "A",
+     "nota": "asas estendidas e figura do exército assírio conferem",
+     "fonte_sha": "9f548b34402d3ac9",
+     "pt_antes": "91b21df5c8cca98b",
+     "pt_depois": "91b21df5c8cca98b",
+     "links": 1
+    },
+    {
+     "o": 6270,
+     "r": "A",
+     "nota": "sinais > e siglas Ke Sm Da Berthol Toy mantidos",
+     "fonte_sha": "7a31d40b5b918ccd",
+     "pt_antes": "be644a6c7afe7922",
+     "pt_depois": "be644a6c7afe7922",
+     "links": 2
+    },
+    {
+     "o": 6271,
+     "r": "C",
+     "nota": "'fig. subj.' desfeito: o uso é figurado, não o sujeito",
+     "edicoes": [
+      {
+       "de": "(suj. fig. י׳)",
+       "para": "(fig., suj. י׳)",
+       "por": "figurado é o uso; י׳ é o sujeito"
+      }
+     ],
+     "fonte_sha": "1aac31dae659601e",
+     "pt_antes": "a0e1611ac752e467",
+     "pt_depois": "b9a143b9a379567d",
+     "links": 8
+    },
+    {
+     "o": 6272,
+     "r": "A",
+     "nota": "constructo, areia e paralelo כֹּבֶד conferem",
+     "fonte_sha": "518a06570a41eecb",
+     "pt_antes": "86cd95f923b52d6a",
+     "pt_depois": "86cd95f923b52d6a",
+     "links": 1
+    },
+    {
+     "o": 6273,
+     "r": "A",
+     "nota": "plural constructo e glosa de prata conferem",
+     "fonte_sha": "33a5e72a830f44c1",
+     "pt_antes": "a5786f8082eb0bcd",
+     "pt_depois": "a5786f8082eb0bcd",
+     "links": 1
+    },
+    {
+     "o": 6275,
+     "r": "A",
+     "nota": "três acepções e quatro formas conferem",
+     "fonte_sha": "5600c7fe63c14888",
+     "pt_antes": "1078656a793fb4d8",
+     "pt_depois": "1078656a793fb4d8",
+     "links": 8
+    },
+    {
+     "o": 6276,
+     "r": "A",
+     "nota": "três grafias gregas idênticas",
+     "fonte_sha": "cf5138ed295d4525",
+     "pt_antes": "6ae8fb537c11e627",
+     "pt_depois": "6ae8fb537c11e627",
+     "links": 1
+    },
+    {
+     "o": 6277,
+     "r": "A",
+     "nota": "plural defectivo e figura dos filhos conferem",
+     "fonte_sha": "5be1302a8ecefd43",
+     "pt_antes": "f68312524fe329c9",
+     "pt_depois": "f68312524fe329c9",
+     "links": 1
+    },
+    {
+     "o": 6278,
+     "r": "A",
+     "nota": "emendas מַטָּעֹה e שָׁלֹם e o sinal < conferem",
+     "fonte": [
+      "מ׳ לִשֵׁם: o texto massorético vocaliza לְשֵׁם (Ez 34:29)"
+     ],
+     "fonte_sha": "202f881cc259ee68",
+     "pt_antes": "0ca448700aca9db0",
+     "pt_depois": "0ca448700aca9db0",
+     "links": 12
+    },
+    {
+     "o": 6279,
+     "r": "A",
+     "nota": "falso-link 5 é '3 fpl.'; Mq 2:6 com falas distintas",
+     "fonte_sha": "5aa8dbad069223c5",
+     "pt_antes": "9e6fb6ea5a0b5252",
+     "pt_depois": "9e6fb6ea5a0b5252",
+     "links": 33
+    },
+    {
+     "o": 6280,
+     "r": "A",
+     "nota": "constructo plural e paralelo מָטָר conferem",
+     "fonte_sha": "72e51d7e2e9bfe25",
+     "pt_antes": "9b213937d131d7e3",
+     "pt_depois": "9b213937d131d7e3",
+     "links": 1
+    },
+    {
+     "o": 6281,
+     "r": "A",
+     "nota": "στακτή, estoraque e opobalsamum conferem",
+     "fonte_sha": "6c756130c99b6f9e",
+     "pt_antes": "4badb10a078281d1",
+     "pt_depois": "4badb10a078281d1",
+     "links": 1
+    },
+    {
+     "o": 6282,
+     "r": "A",
+     "nota": "interrogação do lema e alternativa pérola mantidas",
+     "fonte_sha": "0be5ddb08f653684",
+     "pt_antes": "8361ea77ad61d87c",
+     "pt_depois": "8361ea77ad61d87c",
+     "links": 2
+    },
+    {
+     "o": 6284,
+     "r": "A",
+     "nota": "coletivo sem artigo e contagens 5 e 4 conferem",
+     "fonte_sha": "39f760ec19bd7410",
+     "pt_antes": "bac8f4871bc78152",
+     "pt_depois": "bac8f4871bc78152",
+     "links": 10
+    },
+    {
+     "o": 6285,
+     "r": "C",
+     "nota": "v 12 é Ct 8:12, não 1:12",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Song of Songs 8:12",
+       "tipo": "contexto",
+       "por": "פִּרְיוֹ está em Ct 8:12, logo após 8:11"
+      }
+     ],
+     "fonte_sha": "9e062afdc4f9443e",
+     "pt_antes": "c6bd4a36102a4661",
+     "pt_depois": "c6bd4a36102a4661",
+     "links": 20
+    },
+    {
+     "o": 6286,
+     "r": "A",
+     "nota": "duas acepções; link abre I. חָצֵר, pátio",
+     "fonte_sha": "d9ea76d472731e8d",
+     "pt_antes": "ae7dc312ea6400c3",
+     "pt_depois": "ae7dc312ea6400c3",
+     "links": 19
+    },
+    {
+     "o": 6287,
+     "r": "C",
+     "nota": "prop. lido como 'proposes'; Löhr 'propõe' está certo",
+     "edicoes": [
+      {
+       "de": "(propõe <i>ser deixado em paz</i>",
+       "para": "(propriamente <i>ser deixado em paz</i>",
+       "por": "prop. = propriamente"
+      }
+     ],
+     "fonte": [
+      "'proposes be let alone' por 'prop.'",
+      "נָמַשְׁתָּ e נָמַשְׁתָּה por נָטַשְׁתָּ (1Sm 17:28) e נָטַשְׁתָּה (Is 2:6)"
+     ],
+     "fonte_sha": "b3255db66440052f",
+     "pt_antes": "4a9eeef8492895c7",
+     "pt_depois": "97adb04e43e92e34",
+     "links": 58
+    },
+    {
+     "o": 6288,
+     "r": "A",
+     "nota": "nettsh, Finn e figura de Moabe conferem",
+     "fonte_sha": "7c47d4d692dec312",
+     "pt_antes": "76ac77702adfcfc7",
+     "pt_depois": "76ac77702adfcfc7",
+     "links": 3
+    },
+    {
+     "o": 6289,
+     "r": "A",
+     "nota": "remissão ao verbo נהה confere",
+     "fonte_sha": "74d1bf40ff534395",
+     "pt_antes": "74d1bf40ff534395",
+     "pt_depois": "74d1bf40ff534395",
+     "links": 1
+    },
+    {
+     "o": 6290,
+     "r": "A",
+     "nota": "árabe med. י e sentido 'ser cru' conferem",
+     "fonte_sha": "d66e0448ce13e737",
+     "pt_antes": "4bf3c3d6c40c9f6b",
+     "pt_depois": "4bf3c3d6c40c9f6b",
+     "links": 0
+    },
+    {
+     "o": 6291,
+     "r": "A",
+     "nota": "oposição a בשׁל e sigla P conferem",
+     "fonte_sha": "d94c7aa041322be8",
+     "pt_antes": "30bc4240f15d49a8",
+     "pt_depois": "30bc4240f15d49a8",
+     "links": 1
+    },
+    {
+     "o": 6292,
+     "r": "A",
+     "nota": "três formas e remissão a נוב conferem",
+     "fonte_sha": "e488b637a8cf2831",
+     "pt_antes": "e488b637a8cf2831",
+     "pt_depois": "e488b637a8cf2831",
+     "links": 1
+    },
+    {
+     "o": 6293,
+     "r": "A",
+     "nota": "remissão a נוד confere",
+     "fonte_sha": "a2988cc699ad675a",
+     "pt_antes": "a2988cc699ad675a",
+     "pt_depois": "a2988cc699ad675a",
+     "links": 1
+    },
+    {
+     "o": 6294,
+     "r": "A",
+     "nota": "'v. i.' remete a I. נדד",
+     "fonte_sha": "fa10ca5820a2c8d6",
+     "pt_antes": "fa10ca5820a2c8d6",
+     "pt_depois": "fa10ca5820a2c8d6",
+     "links": 1
+    },
+    {
+     "o": 6295,
+     "r": "A",
+     "nota": "נוית abre o topônimo; נוה abre a raiz correspondente",
+     "fonte_sha": "6d3037e6aa1c54e9",
+     "pt_antes": "d50e73193fb1770a",
+     "pt_depois": "d50e73193fb1770a",
+     "links": 2
+    },
+    {
+     "o": 6296,
+     "r": "A",
+     "nota": "duas grafias e remissão a נוח conferem",
+     "fonte_sha": "9bbaa375794f43e1",
+     "pt_antes": "9bbaa375794f43e1",
+     "pt_depois": "9bbaa375794f43e1",
+     "links": 1
+    },
+    {
+     "o": 6297,
+     "r": "A",
+     "nota": "נון abre o verbo, que inclui נין",
+     "fonte_sha": "a17338780b4d29c1",
+     "pt_antes": "a17338780b4d29c1",
+     "pt_depois": "a17338780b4d29c1",
+     "links": 1
+    },
+    {
+     "o": 6298,
+     "r": "A",
+     "nota": "'and' é título inglês de Layard; 3a/3b conferem",
+     "fonte_sha": "243b7c004d6695b9",
+     "pt_antes": "c4990fb864c243c9",
+     "pt_depois": "c4990fb864c243c9",
+     "links": 17
+    },
+    {
+     "o": 6299,
+     "r": "A",
+     "nota": "colchetes da remissão a ינה mantidos",
+     "fonte_sha": "e98f1c42dbb93a34",
+     "pt_antes": "e98f1c42dbb93a34",
+     "pt_depois": "e98f1c42dbb93a34",
+     "links": 1
+    },
+    {
+     "o": 6300,
+     "r": "A",
+     "nota": "Qal 1 ad fin. confere",
+     "fonte_sha": "dfc98e41a04b8968",
+     "pt_antes": "dfc98e41a04b8968",
+     "pt_depois": "dfc98e41a04b8968",
+     "links": 1
+    },
+    {
+     "o": 6301,
+     "r": "A",
+     "nota": "Ne 1:1 é o comentário de Schrader, citação legítima",
+     "fonte_sha": "b99d17a1cdf31a55",
+     "pt_antes": "e1f88dce81e845c5",
+     "pt_depois": "e1f88dce81e845c5",
+     "links": 3
+    },
+    {
+     "o": 6302,
+     "r": "A",
+     "nota": "remissão a נצץ confere",
+     "fonte_sha": "af49ef4fc2462516",
+     "pt_antes": "af49ef4fc2462516",
+     "pt_depois": "af49ef4fc2462516",
+     "links": 1
+    },
+    {
+     "o": 6303,
+     "r": "C",
+     "nota": "link levado ao substantivo I. נֵר, que traz a forma נֵירִי",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, נֵר",
+       "tipo": "lexico",
+       "por": "o alvo atual é só outra remissão; I. נֵר 'lâmpada' traz נֵירִי"
+      }
+     ],
+     "fonte_sha": "ed56dc0369fa3cc7",
+     "pt_antes": "ed56dc0369fa3cc7",
+     "pt_depois": "ed56dc0369fa3cc7",
+     "links": 1
+    },
+    {
+     "o": 6304,
+     "r": "A",
+     "nota": "imperativo plural com acusativo cognato confere",
+     "fonte_sha": "17684744fc3356c0",
+     "pt_antes": "e9b2706c12639f7f",
+     "pt_depois": "e9b2706c12639f7f",
+     "links": 2
+    },
+    {
+     "o": 6305,
+     "r": "A",
+     "nota": "Pv 13:23 e remissão de I. ניר a נור conferem",
+     "fonte_sha": "ffe785a435f19cc1",
+     "pt_antes": "14619b432d9109bb",
+     "pt_depois": "14619b432d9109bb",
+     "links": 4
+    },
+    {
+     "o": 6306,
+     "r": "A",
+     "nota": "liços, urdidura e trama corretos; colchetes da fonte mantidos",
+     "fonte_sha": "959cdfb207d5c000",
+     "pt_antes": "1c4aa88549401c0c",
+     "pt_depois": "1c4aa88549401c0c",
+     "links": 0
+    },
+    {
+     "o": 6307,
+     "r": "A",
+     "nota": "quatro citações da haste da lança conferem",
+     "fonte_sha": "301fb5d0853c4d7d",
+     "pt_antes": "f76fa86349a923db",
+     "pt_depois": "f76fa86349a923db",
+     "links": 4
+    },
+    {
+     "o": 6308,
+     "r": "A",
+     "nota": "Nifal 3 pl. e forma aramaizante conferem",
+     "fonte_sha": "07e44f24a2d84726",
+     "pt_antes": "a8b0ea2ab01c6962",
+     "pt_depois": "a8b0ea2ab01c6962",
+     "links": 1
+    },
+    {
+     "o": 6309,
+     "r": "A",
+     "nota": "Moabe prostrado e referência de König conferem",
+     "fonte_sha": "580768b8c1a1fdaf",
+     "pt_antes": "6cb4209a936c809c",
+     "pt_depois": "6cb4209a936c809c",
+     "links": 1
+    },
+    {
+     "o": 6310,
+     "r": "A",
+     "nota": "oposição vale para as duas primeiras citações",
+     "fonte_sha": "288eba9192e4fdef",
+     "pt_antes": "3a233a42413a6385",
+     "pt_depois": "3a233a42413a6385",
+     "links": 3
+    },
+    {
+     "o": 6312,
+     "r": "A",
+     "nota": "etíope ነገד e samaritano נגד conferem",
+     "fonte_sha": "7505356dfbf0fa8d",
+     "pt_antes": "46055efbc30595a9",
+     "pt_depois": "46055efbc30595a9",
+     "links": 1
+    },
+    {
+     "o": 6315,
+     "r": "A",
+     "nota": "constructos dos pés e do espírito; link ao adjetivo נכא",
+     "fonte_sha": "8d37526357291d81",
+     "pt_antes": "834687de682d8758",
+     "pt_depois": "834687de682d8758",
+     "links": 4
+    },
+    {
+     "o": 6316,
+     "r": "A",
+     "nota": "plural נֵכִים e glosa aleijados conferem",
+     "fonte_sha": "acedf530a0f6049a",
+     "pt_antes": "e49b550cafa247fa",
+     "pt_depois": "e49b550cafa247fa",
+     "links": 1
+    },
+    {
+     "o": 6317,
+     "r": "C",
+     "nota": "texto confere; resumo mostrava a entidade &lt;",
+     "resumo": "נָכוֹן²: † I. נָכוֹן  n.[m.] = golpe Jb 12:5 segundo Schult Di Bu, mas incerto; < Niph. de כון q.v.",
+     "fonte_sha": "0694e40d3c2f03da",
+     "pt_antes": "2227cc0186626615",
+     "pt_depois": "2227cc0186626615",
+     "links": 1
+    },
+    {
+     "o": 6320,
+     "r": "C",
+     "nota": "link abria a cidade Cum em vez do verbo כון",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, כּוּן",
+       "tipo": "lexico",
+       "por": "נָכוֹן deriva do verbo I. כּוּן; II. é a cidade de Hadadezer"
+      }
+     ],
+     "fonte_sha": "9037231561d272fe",
+     "pt_antes": "11b38aa90726bd7c",
+     "pt_depois": "11b38aa90726bd7c",
+     "links": 2
+    },
+    {
+     "o": 6322,
+     "r": "C",
+     "nota": "'Syn.' residual; demais locuções conferem",
+     "edicoes": [
+      {
+       "de": "Syn. נֶגֶד, q.v.",
+       "para": "Sin. נֶגֶד, q.v.",
+       "por": "abreviação inglesa residual"
+      }
+     ],
+     "fonte": [
+      "'עַד־ני' por 'עַד־נ׳' (Jz 19:10 עַד־נֹכַח)"
+     ],
+     "fonte_sha": "2e46987d32c581a8",
+     "pt_antes": "c148d10a5d6c8686",
+     "pt_depois": "3cd1a5099f2fea8a",
+     "links": 26
+    },
+    {
+     "o": 6323,
+     "r": "A",
+     "nota": "Pv 8:8b confere; tradução do alemão entre colchetes",
+     "fonte_sha": "37dee2d7c6c56cf0",
+     "pt_antes": "1bbcc5cda833158b",
+     "pt_depois": "1bbcc5cda833158b",
+     "links": 12
+    },
+    {
+     "o": 6324,
+     "r": "A",
+     "nota": "amárico, Pa. e três troncos conferem",
+     "fonte_sha": "fd910b042b1601b0",
+     "pt_antes": "f8a3db4df8396bda",
+     "pt_depois": "f8a3db4df8396bda",
+     "links": 4
+    },
+    {
+     "o": 6325,
+     "r": "A",
+     "nota": "acusativo cognato com נִכֵּל confere",
+     "fonte_sha": "a22944630124c4c8",
+     "pt_antes": "53347a28538424ca",
+     "pt_depois": "53347a28538424ca",
+     "links": 1
+    },
+    {
+     "o": 6326,
+     "r": "A",
+     "nota": "assonância com כֵּלָיו e oposição a שׁוֹעַ conferem",
+     "fonte_sha": "d5950ca6d70c6446",
+     "pt_antes": "62a0ced5e46a3136",
+     "pt_depois": "62a0ced5e46a3136",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

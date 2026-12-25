@@ -1,0 +1,618 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L129",
+   "quando": "2026-12-25T01:26:09+00:00",
+   "resultado": {
+    "C": 3,
+    "A": 60
+   },
+   "artigos": [
+    {
+     "o": 6085,
+     "r": "C",
+     "nota": "Sl 54.7 não traz בנדבה; destino é 54.8",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Psalms 54:8",
+       "tipo": "emenda",
+       "por": "בִּנְדָבָה אֶזְבְּחָה־לָּךְ está em 54:8 no UXLC; 54:7 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "\"54:7\" por 54:8 (בנדבה)"
+     ],
+     "fonte_sha": "6c49ca1a97d34802",
+     "pt_antes": "24835aef9450f9cb",
+     "pt_depois": "24835aef9450f9cb",
+     "links": 40
+    },
+    {
+     "o": 6086,
+     "r": "A",
+     "nota": "1 Cr 28.21 já abre o livro certo; Qal remete a נָדַב",
+     "fonte_sha": "bbd3905622c99b17",
+     "pt_antes": "d52e5f5fe948a9a4",
+     "pt_depois": "d52e5f5fe948a9a4",
+     "links": 34
+    },
+    {
+     "o": 6087,
+     "r": "A",
+     "nota": "nobreza de categoria e \"coisas nobres\" de Is 32.8 conferem",
+     "fonte_sha": "73d0de95bc2215ed",
+     "pt_antes": "ecaffa41e2d8a301",
+     "pt_depois": "ecaffa41e2d8a301",
+     "links": 4
+    },
+    {
+     "o": 6088,
+     "r": "A",
+     "nota": "gentílico árabe, 𝔊 Ναδαβαιων e dúvida sobre a raiz conferem",
+     "fonte_sha": "e32470e2901541c3",
+     "pt_antes": "64a8f27c1503c634",
+     "pt_depois": "64a8f27c1503c634",
+     "links": 3
+    },
+    {
+     "o": 6089,
+     "r": "A",
+     "nota": "forma assíria, Jäger e variantes de 𝔊 conferem",
+     "fonte_sha": "f942849acc9ac58e",
+     "pt_antes": "886f9de02668907c",
+     "pt_depois": "886f9de02668907c",
+     "links": 1
+    },
+    {
+     "o": 6090,
+     "r": "A",
+     "nota": "troncos Poal, Hiph., Hoph. e Hithpo. e regências com מִן conferem",
+     "fonte_sha": "35c17ea96c32b3fd",
+     "pt_antes": "6dd37213ef0ca626",
+     "pt_depois": "6dd37213ef0ca626",
+     "links": 42
+    },
+    {
+     "o": 6091,
+     "r": "A",
+     "nota": "plural נְדֻדִים e glosa de Jó 7.4 conferem",
+     "fonte_sha": "6dbb1d6508d060a9",
+     "pt_antes": "a88386752a31c6ae",
+     "pt_depois": "a88386752a31c6ae",
+     "links": 1
+    },
+    {
+     "o": 6092,
+     "r": "A",
+     "nota": "leitura de Ez 18.6 por TM e água de impureza conferem",
+     "fonte_sha": "330e46834fda0e04",
+     "pt_antes": "aa9332c119322b25",
+     "pt_depois": "aa9332c119322b25",
+     "links": 30
+    },
+    {
+     "o": 6093,
+     "r": "A",
+     "nota": "idem, siglas Ges e Kö e paralelo Lm 1.17 conferem",
+     "fonte_sha": "ef77857c8b1a66b2",
+     "pt_antes": "15189cd02c51a4c0",
+     "pt_depois": "15189cd02c51a4c0",
+     "links": 2
+    },
+    {
+     "o": 6094,
+     "r": "A",
+     "nota": "raiz II, árabe نَدٌّ e glosas de Lane conferem",
+     "fonte_sha": "6f77415510c979a2",
+     "pt_antes": "0d0a2c7914462763",
+     "pt_depois": "0d0a2c7914462763",
+     "links": 0
+    },
+    {
+     "o": 6095,
+     "r": "A",
+     "nota": "\"propõe\" é verbo legítimo de Che; conjeturas de Is 17.11 conferem",
+     "fonte_sha": "fb6d7fbfbd0807ee",
+     "pt_antes": "8d0131585fced201",
+     "pt_depois": "8d0131585fced201",
+     "links": 7
+    },
+    {
+     "o": 6096,
+     "r": "A",
+     "nota": "assírio nadû, Am 6.3 e Is 66.5 conferem",
+     "fonte_sha": "e9d6ed313257057e",
+     "pt_antes": "531a84b583fad3a5",
+     "pt_depois": "531a84b583fad3a5",
+     "links": 2
+    },
+    {
+     "o": 6097,
+     "r": "A",
+     "nota": "dois sentidos do árabe ندى separados corretamente",
+     "fonte_sha": "d8e342ab9f0557e3",
+     "pt_antes": "fe5a40b48ee8de16",
+     "pt_depois": "fe5a40b48ee8de16",
+     "links": 0
+    },
+    {
+     "o": 6102,
+     "r": "A",
+     "nota": "empréstimo persa, Nö e aramaico נִדְנָא conferem",
+     "fonte_sha": "c0b2462d8055d8be",
+     "pt_antes": "6b0e280d8635386d",
+     "pt_depois": "6b0e280d8635386d",
+     "links": 1
+    },
+    {
+     "o": 6103,
+     "r": "C",
+     "nota": "glosa de Jó 32.13 corrompida na fonte: anguish por vanquish",
+     "edicoes": [
+      {
+       "de": "(= derrota, angústia)",
+       "para": "(= derrotar, vencer)",
+       "por": "glosa verbal de יִדְּפֶנּוּ (suj. Deus); \"anguish\" é corrupção de \"vanquish\""
+      }
+     ],
+     "fonte": [
+      "\"(= defeat, anguish)\" por \"(= defeat, vanquish)\", glosa do verbo em Jó 32:13"
+     ],
+     "fonte_sha": "bbe61dc60e56575e",
+     "pt_antes": "88ef96bdaad9bdc8",
+     "pt_depois": "1ed80544733d5f2b",
+     "links": 15
+    },
+    {
+     "o": 6104,
+     "r": "A",
+     "nota": "listas de voto, נֶדֶר omitido e regência com לְ conferem",
+     "fonte_sha": "edb7ff59fc13f6c0",
+     "pt_antes": "3c3f8e15d5199ca8",
+     "pt_depois": "3c3f8e15d5199ca8",
+     "links": 43
+    },
+    {
+     "o": 6105,
+     "r": "A",
+     "nota": "seis acepções e verbos usados com נדר conferem",
+     "fonte_sha": "26dd598796577e5e",
+     "pt_antes": "1e7c2934faad6b37",
+     "pt_depois": "1e7c2934faad6b37",
+     "links": 81
+    },
+    {
+     "o": 6106,
+     "r": "A",
+     "nota": "remissão a נוהּ abre a raiz certa",
+     "fonte_sha": "af1b0df8eaa63293",
+     "pt_antes": "af1b0df8eaa63293",
+     "pt_depois": "af1b0df8eaa63293",
+     "links": 1
+    },
+    {
+     "o": 6108,
+     "r": "A",
+     "nota": "abs. e constr. de 2 Rs 9.20 conferem",
+     "fonte_sha": "c02a4cc07d5aee64",
+     "pt_antes": "a37a4c435670ec93",
+     "pt_depois": "a37a4c435670ec93",
+     "links": 2
+    },
+    {
+     "o": 6109,
+     "r": "A",
+     "nota": "Pi. מְנַהֲגוֹת, árabe e siríaco conferem",
+     "fonte_sha": "3c4e2f88167fb491",
+     "pt_antes": "7ea41a61cc1c4de7",
+     "pt_depois": "7ea41a61cc1c4de7",
+     "links": 1
+    },
+    {
+     "o": 6110,
+     "r": "A",
+     "nota": "crítica \"< leia-se ויפנ(ה)\" e argumento de Th Dr conferem",
+     "fonte_sha": "d0887b406ba97b31",
+     "pt_antes": "5d644b72fcbf163d",
+     "pt_depois": "5d644b72fcbf163d",
+     "links": 4
+    },
+    {
+     "o": 6111,
+     "r": "A",
+     "nota": "acus. cognato, Jr 9 e remissão a הִי conferem",
+     "fonte_sha": "99dec009d968bc26",
+     "pt_antes": "28cb2635070ba9e8",
+     "pt_depois": "28cb2635070ba9e8",
+     "links": 10
+    },
+    {
+     "o": 6112,
+     "r": "A",
+     "nota": "\"del. 𝔊 Sta\" vertido como suprimido por; ditografia confere",
+     "fonte_sha": "872319831cbff14b",
+     "pt_antes": "9c0f709ba760ae27",
+     "pt_depois": "9c0f709ba760ae27",
+     "links": 1
+    },
+    {
+     "o": 6113,
+     "r": "A",
+     "nota": "leitura בְּנֵיהֶם e supressão por Co conferem",
+     "fonte_sha": "8eaa538debcb2141",
+     "pt_antes": "1eec3b6a017424dd",
+     "pt_depois": "1eec3b6a017424dd",
+     "links": 1
+    },
+    {
+     "o": 6114,
+     "r": "A",
+     "nota": "leitura וּנְהִי de Ol Co confere",
+     "fonte_sha": "1240620f6a1bd8da",
+     "pt_antes": "2e153e5c081b1093",
+     "pt_depois": "2e153e5c081b1093",
+     "links": 1
+    },
+    {
+     "o": 6116,
+     "r": "A",
+     "nota": "remissão abre נַהֲלֹל II, topônimo, como pedido",
+     "fonte_sha": "386d0de0ea6251a2",
+     "pt_antes": "386d0de0ea6251a2",
+     "pt_depois": "386d0de0ea6251a2",
+     "links": 1
+    },
+    {
+     "o": 6117,
+     "r": "A",
+     "nota": "pastagem ou bebedouro, com Enc Bi, confere",
+     "fonte_sha": "c5ce2f48dae390b3",
+     "pt_antes": "89da7a659de39f20",
+     "pt_depois": "89da7a659de39f20",
+     "links": 1
+    },
+    {
+     "o": 6118,
+     "r": "A",
+     "nota": "Zebulom e formas gregas de 𝔊, A e 𝔊L conferem",
+     "fonte_sha": "9b2370238c1a27c1",
+     "pt_antes": "5474ff1a30c102ef",
+     "pt_depois": "5474ff1a30c102ef",
+     "links": 4
+    },
+    {
+     "o": 6119,
+     "r": "A",
+     "nota": "distinção entre נהם e שׁאג segundo RS confere",
+     "fonte_sha": "0f9c4d4a8f2d7fb2",
+     "pt_antes": "04757241c84dca88",
+     "pt_depois": "04757241c84dca88",
+     "links": 10
+    },
+    {
+     "o": 6120,
+     "r": "A",
+     "nota": "rosnado do leão e ira do rei conferem",
+     "fonte_sha": "3907cd5c17f7a393",
+     "pt_antes": "685441d88bdff557",
+     "pt_depois": "685441d88bdff557",
+     "links": 2
+    },
+    {
+     "o": 6121,
+     "r": "A",
+     "nota": "mar em Is 5.30 e coração em Sl 38.9 conferem",
+     "fonte_sha": "920366bf7ddde66f",
+     "pt_antes": "6c012954d6f31c28",
+     "pt_depois": "6c012954d6f31c28",
+     "links": 2
+    },
+    {
+     "o": 6122,
+     "r": "A",
+     "nota": "árabe, aramaico e clamor dos desterrados em Jó 30.7 conferem",
+     "fonte_sha": "ea885d2d1b563473",
+     "pt_antes": "5f704f0fd545af9b",
+     "pt_depois": "5f704f0fd545af9b",
+     "links": 2
+    },
+    {
+     "o": 6123,
+     "r": "A",
+     "nota": "empréstimo نَهْرٌ, assírio nâru e preposições de Is/Mq conferem",
+     "fonte_sha": "2b4f651c4122539a",
+     "pt_antes": "f69a2b54500fd97f",
+     "pt_depois": "f69a2b54500fd97f",
+     "links": 6
+    },
+    {
+     "o": 6125,
+     "r": "A",
+     "nota": "assírio nûru, palmireno e leitura de Sl 34.6 conferem",
+     "fonte_sha": "b4e0208ade83e6f1",
+     "pt_antes": "cd472c95bf9c41c3",
+     "pt_depois": "cd472c95bf9c41c3",
+     "links": 4
+    },
+    {
+     "o": 6126,
+     "r": "A",
+     "nota": "aramaico, siríaco e oposição a חֹשֶׁךְ conferem",
+     "fonte_sha": "26367c92f7f64ac8",
+     "pt_antes": "ebe064a7c98b7711",
+     "pt_depois": "ebe064a7c98b7711",
+     "links": 1
+    },
+    {
+     "o": 6127,
+     "r": "A",
+     "nota": "colchetes do árabe, Rashi, Levi ben Gerson e GFM conferem",
+     "fonte_sha": "4ecbf5401d13e4e7",
+     "pt_antes": "3ebefff70f7e3081",
+     "pt_depois": "3ebefff70f7e3081",
+     "links": 1
+    },
+    {
+     "o": 6128,
+     "r": "A",
+     "nota": "Kt/Qr de Nm 32.7 e tronco árabe iii conferem",
+     "fonte_sha": "627cdac33cac741c",
+     "pt_antes": "b0dc5945a1484927",
+     "pt_depois": "b0dc5945a1484927",
+     "links": 12
+    },
+    {
+     "o": 6129,
+     "r": "A",
+     "nota": "Nm 14.34 e Jó 33.10 com glosas conferem",
+     "fonte_sha": "51fd1ee8e0c2b8ec",
+     "pt_antes": "25e103a7e2ce820c",
+     "pt_depois": "25e103a7e2ce820c",
+     "links": 2
+    },
+    {
+     "o": 6130,
+     "r": "A",
+     "nota": "Qal figurado e Poel de Zc 9.17 conferem",
+     "fonte_sha": "c1f754786b9a2f14",
+     "pt_antes": "49362f7504c8842a",
+     "pt_depois": "49362f7504c8842a",
+     "links": 7
+    },
+    {
+     "o": 6131,
+     "r": "A",
+     "nota": "Kt נוֹב contra Qr נִיב em Is 57.19 confere",
+     "fonte_sha": "6b1d58187b241a03",
+     "pt_antes": "456ebea4ef10f041",
+     "pt_depois": "456ebea4ef10f041",
+     "links": 1
+    },
+    {
+     "o": 6132,
+     "r": "A",
+     "nota": "Qr de Is 57.19 e נִיבוֹ de Ml 1.12 conferem",
+     "fonte_sha": "47b10369d26af698",
+     "pt_antes": "2d30ad990a1780be",
+     "pt_depois": "2d30ad990a1780be",
+     "links": 2
+    },
+    {
+     "o": 6134,
+     "r": "A",
+     "nota": "formas do plural, figueira e metáfora de Israel conferem",
+     "fonte_sha": "e7e96dfac0791013",
+     "pt_antes": "52df7490dcd408aa",
+     "pt_depois": "52df7490dcd408aa",
+     "links": 10
+    },
+    {
+     "o": 6135,
+     "r": "A",
+     "nota": "Hiph. de Sl 59.12 traduz a fonte; palavra do TM substituída é duvidosa",
+     "fonte": [
+      "\"הֲנִידֵ֑מוֹ ψ 59:12 (so read for MT הורידמו)\": pelo sentido e pela forma, a palavra substituída seria הניעמו, do mesmo versículo"
+     ],
+     "impresso": "no Hiph., ver se o TM substituído em Sl 59:12 é הניעמו ou הורידמו",
+     "fonte_sha": "d275063a3942715b",
+     "pt_antes": "71f2d3559e2baa68",
+     "pt_depois": "71f2d3559e2baa68",
+     "links": 50
+    },
+    {
+     "o": 6137,
+     "r": "A",
+     "nota": "Ναιδ, profugus e versículos 12 e 14 conferem",
+     "fonte_sha": "bfdd025e122e14eb",
+     "pt_antes": "64684be82cd4db6b",
+     "pt_depois": "64684be82cd4db6b",
+     "links": 3
+    },
+    {
+     "o": 6138,
+     "r": "A",
+     "nota": "leitura אחשׂך e remissão a חָשַׂךְ, reter, conferem",
+     "fonte_sha": "595c1572696a93d6",
+     "pt_antes": "882cc51b3e40e474",
+     "pt_depois": "882cc51b3e40e474",
+     "links": 2
+    },
+    {
+     "o": 6139,
+     "r": "A",
+     "nota": "remissão a נִדָּה sob נָדַד abre os verbetes certos",
+     "fonte_sha": "68eb4cf796fa650d",
+     "pt_antes": "03ca4de9acf4869d",
+     "pt_depois": "03ca4de9acf4869d",
+     "links": 2
+    },
+    {
+     "o": 6140,
+     "r": "A",
+     "nota": "\"objeto de meneios\" e paralelos de Sl 44.14 conferem",
+     "fonte_sha": "233e913608a9921d",
+     "pt_antes": "0afa8ea4d11d0a75",
+     "pt_depois": "0afa8ea4d11d0a75",
+     "links": 2
+    },
+    {
+     "o": 6141,
+     "r": "A",
+     "nota": "raiz provável e árabe نَاهَ conferem",
+     "fonte_sha": "7c639d96346cec22",
+     "pt_antes": "53fb26064b066cd8",
+     "pt_depois": "53fb26064b066cd8",
+     "links": 0
+    },
+    {
+     "o": 6142,
+     "r": "A",
+     "nota": "Ez 7.11 e supressão por 𝔊B Co Berthol Toy conferem",
+     "fonte_sha": "7ec9467e30e8324a",
+     "pt_antes": "0da00c43e682427d",
+     "pt_depois": "0da00c43e682427d",
+     "links": 1
+    },
+    {
+     "o": 6143,
+     "r": "A",
+     "nota": "NH Niph./Nithp., δοξάσω e remissão a נָאוֶה conferem",
+     "fonte_sha": "380a53de8286d5c1",
+     "pt_antes": "164bb0061b321e7f",
+     "pt_depois": "164bb0061b321e7f",
+     "links": 4
+    },
+    {
+     "o": 6144,
+     "r": "A",
+     "nota": "árabe viii, sabeu נוי e Dr sobre 1 Sm 19.18 conferem",
+     "fonte_sha": "221ca3b059798654",
+     "pt_antes": "e1074c5264234676",
+     "pt_depois": "e1074c5264234676",
+     "links": 1
+    },
+    {
+     "o": 6145,
+     "r": "C",
+     "nota": "1 Cr 17.17 não traz נָוֶה; paralelo de 2 Sm 7.8 é 17.7",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "I Chronicles 17:7",
+       "tipo": "emenda",
+       "por": "17:7 repete 2 Sm 7:8 (מִן־הַנָּוֶה מִן־אַחֲרֵי הַצֹּאן); 17:17 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "\"1 Ch 17:17\" por 17:7"
+     ],
+     "fonte_sha": "6afec3ec49ee886c",
+     "pt_antes": "b92a9ea49624abb6",
+     "pt_depois": "b92a9ea49624abb6",
+     "links": 41
+    },
+    {
+     "o": 6146,
+     "r": "A",
+     "nota": "\"propõe\" é verbo legítimo de We; Hc 2.5 confere",
+     "fonte_sha": "71d36a4d3fad94de",
+     "pt_antes": "6db1de88d8c7146e",
+     "pt_depois": "6db1de88d8c7146e",
+     "links": 1
+    },
+    {
+     "o": 6147,
+     "r": "A",
+     "nota": "נְוַת בַּיִת de Sl 68.13 e remissão a נָאוֶה conferem",
+     "fonte_sha": "f0cc7b64894a659c",
+     "pt_antes": "c524adfbbd897366",
+     "pt_depois": "c524adfbbd897366",
+     "links": 4
+    },
+    {
+     "o": 6149,
+     "r": "A",
+     "nota": "Kt/Qr, queda do ν após ἐν e versículos de 1 Sm 19 conferem",
+     "fonte_sha": "4be8b6ca9c71f1b2",
+     "pt_antes": "36a33bdcf27897eb",
+     "pt_depois": "36a33bdcf27897eb",
+     "links": 7
+    },
+    {
+     "o": 6151,
+     "r": "A",
+     "nota": "remissões a נוּחַ e מְנוּחָה conferem",
+     "fonte_sha": "9a866468433c5598",
+     "pt_antes": "9a866468433c5598",
+     "pt_depois": "9a866468433c5598",
+     "links": 3
+    },
+    {
+     "o": 6152,
+     "r": "A",
+     "nota": "quarto filho de Benjamim e formas gregas conferem",
+     "fonte_sha": "f31b6b4dcfd4f1ec",
+     "pt_antes": "0d9d8922e98824ed",
+     "pt_depois": "0d9d8922e98824ed",
+     "links": 1
+    },
+    {
+     "o": 6153,
+     "r": "A",
+     "nota": "crítica de De, leitura נֵחָת e natimorto conferem",
+     "fonte_sha": "5b77d1114aff7383",
+     "pt_antes": "0239ea03a57b533b",
+     "pt_depois": "0239ea03a57b533b",
+     "links": 13
+    },
+    {
+     "o": 6154,
+     "r": "A",
+     "nota": "\"Gn 5–10\" é intervalo legítimo; nabateu e siríaco conferem",
+     "fonte_sha": "0a6839dbd1f891e3",
+     "pt_antes": "1d96c26601e8a106",
+     "pt_depois": "1d96c26601e8a106",
+     "links": 6
+    },
+    {
+     "o": 6157,
+     "r": "A",
+     "nota": "direções O. e N. corretas; \"propõe\" é verbo de Guérin",
+     "fonte_sha": "e4edee0bcae15d32",
+     "pt_antes": "9f911901c8aaee18",
+     "pt_depois": "9f911901c8aaee18",
+     "links": 1
+    },
+    {
+     "o": 6158,
+     "r": "A",
+     "nota": "SE. de Siquém e formas gregas conferem",
+     "fonte_sha": "2d42be82400519a2",
+     "pt_antes": "23b5c0d66b78e1a1",
+     "pt_depois": "23b5c0d66b78e1a1",
+     "links": 2
+    },
+    {
+     "o": 6159,
+     "r": "A",
+     "nota": "três acepções, sufixo 2 f. sg. e 1 Cr 6.16 conferem",
+     "fonte_sha": "1dd3a2aa3dedf578",
+     "pt_antes": "aaf4d6a393d32ed2",
+     "pt_depois": "aaf4d6a393d32ed2",
+     "links": 12
+    },
+    {
+     "o": 6160,
+     "r": "A",
+     "nota": "pai de Sansão, capítulo Jz 13 e Μανωε conferem",
+     "fonte_sha": "69bd77fed52f39c8",
+     "pt_antes": "741bca6f35566980",
+     "pt_depois": "741bca6f35566980",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

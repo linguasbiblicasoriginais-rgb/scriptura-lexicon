@@ -228,7 +228,7 @@ window.ScripturaBDBHpt.batch039={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03801-03820.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Em 1b, o que há em lugar do \"9\" após אַצִּילוֹת יָדֶיךָ; em 1e(1), em lugar do \"11\" após 2 S 17:2.",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3815,
@@ -580,7 +580,7 @@ window.ScripturaBDBHpt.batch039={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03821-03840-PARCIAL.md",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3838,
