@@ -53,3 +53,5 @@ Corrija **somente o que está errado**. Não troque sinônimos nem estilo de uma
 O auditor não fez a tradução nem a revisão do artigo e repete a conferência inteira do zero. O pacote já traz o texto revisado, sem as notas do revisor; quando há pendência, o pedido a informa. `A` = aprovado; `C` = o auditor achou erro e o corrigiu; `P` = segue pendente. Vão para auditoria todos os artigos corrigidos ou pendentes na revisão e todos os complexos.
 
 **Critério de complexidade:** texto da fonte com 1.500 caracteres ou mais, ou 40 links ou mais.
+
+**Uniformidade.** Fora de títulos de obras: NH = "hebraico pós-bíblico"; BH = "hebraico bíblico"; "2nd ed." = "2.ª ed."; "der. spec." = "nos troncos derivados"; nome divino em tradução = YHWH. O PT já foi normalizado nesses pontos.

@@ -1540,7 +1540,7 @@ window.ScripturaBDBHpt.batch004={
       "headword": "אִטֵּר",
       "ref": "BDB, אִטֵּר",
       "preview": "אִטֵּר: adjetivo canhoto, mão direita limitada; comparação com o hebraico posterior.",
-      "html": "† <big><span dir=\"rtl\">אִטֵּר</span></big> <strong>adj.: fechado, atado, impedido</strong> (hebraico novo <span dir=\"rtl\">אִטֵּר</span>, <em>coxo</em>); <span dir=\"rtl\">אִישׁ א׳ יַד־יְמִינוֹ</span> <a data-ref=\"Judges 3:15\" href=\"/Judges.3.15\">Ju 3:15</a>; <a data-ref=\"Judges 20:16\" href=\"/Judges.20.16\">20:16</a>, «um homem impedido, limitado, quanto à sua mão direita», isto é, <em>canhoto</em>.",
+      "html": "† <big><span dir=\"rtl\">אִטֵּר</span></big> <strong>adj.: fechado, atado, impedido</strong> (hebraico pós-bíblico <span dir=\"rtl\">אִטֵּר</span>, <em>coxo</em>); <span dir=\"rtl\">אִישׁ א׳ יַד־יְמִינוֹ</span> <a data-ref=\"Judges 3:15\" href=\"/Judges.3.15\">Ju 3:15</a>; <a data-ref=\"Judges 20:16\" href=\"/Judges.20.16\">20:16</a>, «um homem impedido, limitado, quanto à sua mão direita», isto é, <em>canhoto</em>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",

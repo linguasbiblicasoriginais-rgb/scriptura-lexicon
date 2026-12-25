@@ -1455,7 +1455,7 @@ window.ScripturaBDBHpt.batch031={
       "headword": "חַלְחוּל",
       "ref": "BDB, חַלְחוּל",
       "preview": "חַלְחוּל: nome próprio de lugar; cidade em Judá.",
-      "html": "† <big><span dir=\"rtl\">חַלְחוּל</span></big>  <strong>nome próprio de lugar.</strong> Cidade em Judá, <a data-ref=\"Joshua 15:58\" href=\"/Joshua.15.58\">Jos 15:58</a> Lag<sup>Onom. 119. 7, 2nd ed. 152</sup> Elul na tribo de Judá, cf. Alula junto de Hebrom; moderno Ḥalḥûl, a 1 hora e meia (3 milhas e meia) ao norte de Hebrom, ver Di (e referências) Bla Rob<sup>BR iii. 281 f.</sup> Guérin <sup>Judée iii. 284 ff.</sup>",
+      "html": "† <big><span dir=\"rtl\">חַלְחוּל</span></big>  <strong>nome próprio de lugar.</strong> Cidade em Judá, <a data-ref=\"Joshua 15:58\" href=\"/Joshua.15.58\">Jos 15:58</a> Lag<sup>Onom. 119. 7, 2.ª ed. 152</sup> Elul na tribo de Judá, cf. Alula junto de Hebrom; moderno Ḥalḥûl, a 1 hora e meia (3 milhas e meia) ao norte de Hebrom, ver Di (e referências) Bla Rob<sup>BR iii. 281 f.</sup> Guérin <sup>Judée iii. 284 ff.</sup>",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",

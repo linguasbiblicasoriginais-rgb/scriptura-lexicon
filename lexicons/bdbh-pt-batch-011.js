@@ -122,7 +122,7 @@ window.ScripturaBDBHpt.batch011={
       "headword": "בְּאֻשִׁים",
       "ref": "BDB, בְּאֻשִׁים",
       "preview": "בְּאֻשִׁים: uvas bravas, coisas imprestáveis.",
-      "html": "† <big><span dir=\"rtl\">בְּאֻשִׁים</span></big>  <strong>substantivo [masculino] plural: coisas fétidas</strong> ou <strong>imprestáveis</strong>, <strong>uvas bravas (</strong>hebraico novo, substantivo unitário <span dir=\"rtl\">בְּאוּשָׁה</span><strong>)</strong> (talvez adjetivo com omissão de <span dir=\"rtl\">עֲנָבִים</span> cf. Di) <a data-ref=\"Isaiah 5:2\" href=\"/Isaiah.5.2\">Is 5:2</a>, <a data-ref=\"Isaiah 5:4\" href=\"/Isaiah.5.4\">4</a> a respeito da vinha de YHWH; 𝔙 <em>labruscae</em> (veja-se ainda De).",
+      "html": "† <big><span dir=\"rtl\">בְּאֻשִׁים</span></big>  <strong>substantivo [masculino] plural: coisas fétidas</strong> ou <strong>imprestáveis</strong>, <strong>uvas bravas (</strong>hebraico pós-bíblico, substantivo unitário <span dir=\"rtl\">בְּאוּשָׁה</span><strong>)</strong> (talvez adjetivo com omissão de <span dir=\"rtl\">עֲנָבִים</span> cf. Di) <a data-ref=\"Isaiah 5:2\" href=\"/Isaiah.5.2\">Is 5:2</a>, <a data-ref=\"Isaiah 5:4\" href=\"/Isaiah.5.4\">4</a> a respeito da vinha de YHWH; 𝔙 <em>labruscae</em> (veja-se ainda De).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",

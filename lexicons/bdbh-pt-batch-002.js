@@ -42,7 +42,7 @@ window.ScripturaBDBHpt.batch002={
       "headword": "אֱגוֹז",
       "ref": "BDB, אֱגוֹז",
       "preview": "Substantivo masculino coletivo: nozes; comparação semítica e possível empréstimo.",
-      "html": "† <big><span dir=\"rtl\">אֱגוֹז</span></big>  <strong>subst.</strong>[<strong>masc.</strong>] <strong>nozes</strong> (coletivo <strong>(</strong>hebraico novo <em>idem</em>, <span dir=\"rtl\">אַמְגּוֹזָא</span>, árabe <span dir=\"rtl\">جَوْزٌ</span>, etiópico ገውዝ, aramaico <span dir=\"rtl\">ܓܰܘܙ</span>, <span dir=\"rtl\">אֱגוּזָא</span>; cf. persa <span dir=\"rtl\">گوز</span>, de onde provavelmente <span dir=\"rtl\">אֱגוֹז</span> como empréstimo<strong>)</strong> <a data-ref=\"Song of Songs 6:11\" href=\"/Song_of_Songs.6.11\">Ct 6:11</a>.",
+      "html": "† <big><span dir=\"rtl\">אֱגוֹז</span></big>  <strong>subst.</strong>[<strong>masc.</strong>] <strong>nozes</strong> (coletivo <strong>(</strong>hebraico pós-bíblico <em>idem</em>, <span dir=\"rtl\">אַמְגּוֹזָא</span>, árabe <span dir=\"rtl\">جَوْزٌ</span>, etiópico ገውዝ, aramaico <span dir=\"rtl\">ܓܰܘܙ</span>, <span dir=\"rtl\">אֱגוּזָא</span>; cf. persa <span dir=\"rtl\">گوز</span>, de onde provavelmente <span dir=\"rtl\">אֱגוֹז</span> como empréstimo<strong>)</strong> <a data-ref=\"Song of Songs 6:11\" href=\"/Song_of_Songs.6.11\">Ct 6:11</a>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
