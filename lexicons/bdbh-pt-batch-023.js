@@ -506,7 +506,7 @@ window.ScripturaBDBHpt.batch023={
       "translator": "T001",
       "translation_note": "fonte truncada; \"prosthet.\" (protético) fica no original por integrar o lema em destaque",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "texto integral de דַּרְכְּמוֹן, אֲדַרְכּוֹן depois da classe: sentido, etimologia e citações",
+      "printed_check_note": "Copiar o corpo inteiro do artigo דַּרְכְּמוֹן / אֲדַרְכּוֹן: glosa, etimologia, formas e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

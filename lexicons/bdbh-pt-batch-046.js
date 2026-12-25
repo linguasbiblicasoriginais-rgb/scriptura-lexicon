@@ -36,7 +36,7 @@ window.ScripturaBDBHpt.batch046={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T002",
       "translation_note": "Fonte: \"proposes\" lido como prop. = \"propriamente\"; o sinal \">\" antes de \"vessel\" na acepção 3 é espúrio e foi retirado; parêntese solto depois de ‹131› mantido.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4503,
@@ -232,7 +232,7 @@ window.ScripturaBDBHpt.batch046={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
       "translation_note": "“is ‹289›”: “Is” do próprio livro (Is 29.11) solto antes do link; omitido por duplicado. Depois de “(m.)” em ‹257› e de “very often” faltam pontos na edição digital, supridos.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4515,
@@ -1462,7 +1462,7 @@ window.ScripturaBDBHpt.batch046={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
       "translation_note": "“Akkad. loan-word”: aqui o BDB distingue Akkad. de Assyrian (na terminologia da época, a língua hoje dita suméria); mantido “acadiano”. Falta fechar parêntese em “(c. הָיָה ‹67›”; fechado depois de הָיָה.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4591,

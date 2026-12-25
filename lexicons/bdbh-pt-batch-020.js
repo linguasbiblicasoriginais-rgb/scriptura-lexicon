@@ -1302,7 +1302,7 @@ window.ScripturaBDBHpt.batch020={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "texto integral de גַּת nome próprio: tipo de nome, identificação e citações",
+      "printed_check_note": "Copiar o corpo inteiro do artigo גַּת nome próprio: identificação, formas e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1322,7 +1322,7 @@ window.ScripturaBDBHpt.batch020={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "texto integral de גִּתִּי: formas, sentido e citações",
+      "printed_check_note": "Copiar o corpo inteiro do artigo גִּתִּי: formas, uso e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1342,7 +1342,7 @@ window.ScripturaBDBHpt.batch020={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "texto integral de גִּתַּיִם: localização, formas e citações",
+      "printed_check_note": "Copiar o corpo inteiro do artigo גִּתַּיִם: localização, formas e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

@@ -1,0 +1,81 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A93",
+   "quando": "2026-12-25T11:14:19+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 1,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4704,
+     "r": "C",
+     "nota": "acepção 2 trazia 'inteiro', ausente da fonte; pesos conferem",
+     "edicoes": [
+      {
+       "de": "<i>pão</i> inteiro, um pão (pela forma redonda)",
+       "para": "<i>um pão</i> (pela forma redonda)",
+       "por": "'loaf of bread' é um pão; 'inteiro' e a repetição não estão na fonte"
+      }
+     ],
+     "fonte": [
+      "'בַּרְוֶל' por בַּרְזֶל (1 Cr 29.7)",
+      "'49:11 kg' é o número 49,11, não citação"
+     ],
+     "fonte_sha": "d962075b2e0f13ac",
+     "pt_antes": "a1d258248c4b1e3e",
+     "pt_depois": "c2650de8899df31b",
+     "links": 40
+    },
+    {
+     "o": 4724,
+     "r": "A",
+     "nota": "árabe, siríaco e 1 Rs 18.28 conferem; 'propriamente' correto",
+     "fonte": [
+      "'is proposes herbs' por prop. (= propriamente)"
+     ],
+     "fonte_sha": "49551ce6a6bc64ca",
+     "pt_antes": "79fad68980e2183e",
+     "pt_depois": "79fad68980e2183e",
+     "links": 1
+    },
+    {
+     "o": 4735,
+     "r": "P",
+     "nota": "'late Aramaic' ambíguo: hebraico tardio + cognato aramaico, ou aramaico tardio; restante confere",
+     "impresso": "ler o parêntese após 'writing': 'late Aramaic' ou 'late; Aram.' e eventual forma aramaica",
+     "fonte": [
+      "'(late Aramaic; Biblical Aramaic כְּתָב': expansão ou pontuação duvidosa"
+     ],
+     "fonte_sha": "35c7a4fe780c3195",
+     "pt_antes": "d02576998a1444ed",
+     "pt_depois": "d02576998a1444ed",
+     "links": 21
+    },
+    {
+     "o": 4748,
+     "r": "C",
+     "nota": "Jó 30.18 tem כֻתָּנְתִּי, 'minha túnica'; o próprio artigo cita a forma",
+     "edicoes": [
+      {
+       "de": "<i>boca de qualquer túnica</i>",
+       "para": "<i>boca da minha túnica</i>",
+       "por": "'any' é erro evidente por 'my': o UXLC de Jó 30.18 traz כְּפִי כֻתָּנְתִּי, sufixo de 1.ª pessoa"
+      }
+     ],
+     "impresso": "confirmar 'mouth of my tunic' em Jó 30.18",
+     "fonte": [
+      "'mouth of any tunic' por 'mouth of my tunic' (Jó 30.18)"
+     ],
+     "fonte_sha": "9809f48b8c247ea8",
+     "pt_antes": "42d404ddf9d00cc5",
+     "pt_depois": "5e3ccc0c92a824b7",
+     "links": 47
+    }
+   ]
+  }
+ ]
+}

@@ -703,7 +703,7 @@ window.ScripturaBDBHpt.batch050={
       "translator": "T005",
       "translation_note": "fonte truncada: o artigo termina em \"n.[m.\"",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Artigo [מַלְמָד, מַלְמֵד] inteiro: a fonte para em 'n.[m.'; faltam glosa, formas e citações.",
+      "printed_check_note": "Copiar o artigo [מַלְמָד, מַלְמֵד] inteiro: glosa, formas e citações após \"n.[m.]\".",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

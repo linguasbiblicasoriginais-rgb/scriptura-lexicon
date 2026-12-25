@@ -360,7 +360,7 @@ window.ScripturaBDBHpt.batch015={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "texto integral do artigo depois de \"n.[m.\": sentido, formas e citações",
+      "printed_check_note": "Copiar o corpo inteiro do artigo בְּקִיעַ: colchete final, glosas, formas e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

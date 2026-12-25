@@ -394,7 +394,7 @@ window.ScripturaBDBHpt.batch055={
       "ordinal": 5425,
       "headword": "מֶ֫לַח",
       "ref": "BDB, מֶ֫לַח",
-      "html": "† I. <big>[<span dir=\"rtl\">מֶ֫לַח</span> or <span dir=\"rtl\">מָלָח</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "html": "† I. <big>[<span dir=\"rtl\">מֶ֫לַח</span> ou <span dir=\"rtl\">מָלָח</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
       "source_blob_sha": "64417593b33830b364bfd062c86db7bfec3799b9",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -407,7 +407,7 @@ window.ScripturaBDBHpt.batch055={
       "translator": "T005",
       "translation_note": "fonte truncada: o artigo termina em \"n.[m.\"; o \"or\" do lema fica como na fonte",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Artigo I. [מֶלַח ou מָלָח] inteiro: a fonte para em 'n.[m.'; faltam glosa, formas e citações.",
+      "printed_check_note": "Copiar o artigo I. [מֶ֫לַח ou מָלָח] inteiro: glosa, formas e citações após \"n.[m.]\".",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -619,7 +619,7 @@ window.ScripturaBDBHpt.batch055={
       "translator": "T005",
       "translation_note": "Em 5 c, \"following a very\" é expansão errada de \"following a vb.\" (após um verbo). Em 1, \"Assyrian\" na lista de países é \"Assyr.\" = Assíria.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir '2 S 13:17' (talvez 13:27, acréscimo da 𝔊), 'cf. also Ju 9:5' (talvez 9:6) e o número antes de המלכן na inscrição de Mesa (linha 4).",
+      "printed_check_note": "Conferir as citações \"2 S 13:17\" (inserção de 𝔊) e \"cf. also Ju 9:5\" (fim da lista de reis de Israel).",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

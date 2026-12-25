@@ -327,7 +327,7 @@ window.ScripturaBDBHpt.batch035={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "texto integral de [חֶרֶא, חֲרִי] depois da classe: sentido, formas e citações",
+      "printed_check_note": "Copiar o corpo inteiro do artigo חֶרֶא / חֲרִי: glosa, formas e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

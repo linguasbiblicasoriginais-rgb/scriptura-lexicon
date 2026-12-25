@@ -276,7 +276,7 @@ window.ScripturaBDBHpt.batch041={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T001",
       "translation_note": "\"per contr.\" entendido como \"per contra\" (em contraste): as formas citadas pertencem a אסף",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4018,

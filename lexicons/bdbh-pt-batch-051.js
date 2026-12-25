@@ -233,7 +233,7 @@ window.ScripturaBDBHpt.batch051={
       "translator": "T005",
       "translation_note": "fonte truncada: o artigo termina em \"usually\"",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Final do artigo מאוּם, depois de 'Jb 31:7 of moral stain; usually': falta a continuação.",
+      "printed_check_note": "Ver o fim do artigo após \"of moral stain; usually\" e a vocalização do lema e da forma após \"for\".",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

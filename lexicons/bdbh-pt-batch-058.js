@@ -825,6 +825,23 @@ window.ScripturaBDBHpt.batch058={
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
+      "ordinal": 5752,
+      "headword": "מִקְצָת",
+      "ref": "BDB, מִקְצָת",
+      "html": "<big><span dir=\"rtl\">מִקְצָת</span></big>  ver <a data-ref=\"BDB Aramaic, קְצָת²\" href=\"/BDB Aramaic,_קְצָת²\", dir=\"rtl\">קְצָת</a>.",
+      "source_blob_sha": "bd012d8dc97f0a9e114e9cba1d0b41f25e08d690",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "מִקְצָת: remissão; ver קְצָת",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "T007",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
       "ordinal": 5753,
       "headword": "מָקַק",
       "ref": "BDB, מָקַק",

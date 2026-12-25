@@ -371,7 +371,7 @@ window.ScripturaBDBHpt.batch047={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4624,
@@ -452,7 +452,7 @@ window.ScripturaBDBHpt.batch047={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4629,
@@ -487,7 +487,7 @@ window.ScripturaBDBHpt.batch047={
       "translator": "T003",
       "translation_note": "A forma assíria “kaæpu” parece corrompida na edição digital; mantida letra por letra.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ler a transliteração assíria impressa no lugar de 'kaæpu', antes de Dl HWB 346.",
+      "printed_check_note": "ler a forma assíria antes de Dl HWB 346 (provavelmente kâpu)",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -622,7 +622,7 @@ window.ScripturaBDBHpt.batch047={
       "ordinal": 4639,
       "headword": "כָּפִיס",
       "ref": "BDB, כָּפִיס",
-      "html": "† <big><span dir=\"rtl\">כָּפִיס</span></big>  <strong>substantivo masculino</strong> aparentemente (si vera l.) termo técnico para alguma viga de uma casa, talvez <strong>caibro</strong>, ou <strong>viga mestra (</strong>hebraico pós-bíblico <em>idem</em>, Levy, Jastrow, mas, segundo Hoffm<sup>ZAW ii. 1881, 71</sup> passa de bloco oblongo de madeira (AT) a <em>pedra de construção</em>, ou <em>tijolo</em>, na Mishná<strong>)</strong>;—somente <a data-ref=\"Habakkuk 2:11\" href=\"/Habakkuk.2.11\">Hb 2:11</a> <em>pois uma pedra clama desde a parede</em>, <span dir=\"rtl\">וְכ׳ מֵעֵץ יַעֲנֶנָּה</span> <em>e um caibro lhe responde desde o madeiramento</em>.",
+      "html": "† <big><span dir=\"rtl\">כָּפִיס</span></big>  <strong>substantivo masculino</strong> aparentemente (si vera l.) termo técnico para alguma viga de uma casa, talvez <strong>caibro</strong>, ou <strong>viga mestra (</strong>hebraico pós-bíblico <em>idem</em>, Levy, Jastrow, mas, segundo Hoffm<sup>ZAW ii. 1881, 71</sup>, passa de bloco oblongo de madeira (AT) a <em>pedra de construção</em>, ou <em>tijolo</em>, na Mishná<strong>)</strong>;—somente <a data-ref=\"Habakkuk 2:11\" href=\"/Habakkuk.2.11\">Hb 2:11</a> <em>pois uma pedra clama desde a parede</em>, <span dir=\"rtl\">וְכ׳ מֵעֵץ יַעֲנֶנָּה</span> <em>e um caibro lhe responde desde o madeiramento</em>.",
       "source_blob_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -634,7 +634,7 @@ window.ScripturaBDBHpt.batch047={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
       "translation_note": "“O. textual” é má expansão de O.T. (Antigo Testamento); traduzido “AT”.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4640,
@@ -923,7 +923,7 @@ window.ScripturaBDBHpt.batch047={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4658,
@@ -1228,7 +1228,7 @@ window.ScripturaBDBHpt.batch047={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4677,

@@ -678,7 +678,7 @@ window.ScripturaBDBHpt.batch017={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "texto integral de II. [גְּדוּד, גְּדוּדָה] depois da classe: sentido, formas e citações",
+      "printed_check_note": "Copiar o corpo inteiro do artigo II. גְּדוּד / גְּדוּדָה: glosas, formas e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

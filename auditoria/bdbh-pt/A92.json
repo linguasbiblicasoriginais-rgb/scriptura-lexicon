@@ -1,0 +1,144 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A92",
+   "quando": "2026-12-25T11:14:18+00:00",
+   "resultado": {
+    "A": 8,
+    "P": 1,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 4395,
+     "r": "A",
+     "nota": "formas, contagens, porção dos levitas e Ne 7.64 conferem",
+     "fonte_sha": "aff5eac8212ccafd",
+     "pt_antes": "c376ceb5223f8185",
+     "pt_depois": "c376ceb5223f8185",
+     "links": 18
+    },
+    {
+     "o": 4502,
+     "r": "A",
+     "nota": "218 links, vaso/arma/veste e notas van d. H. conferem",
+     "fonte": [
+      "'proposes therefore' por prop. (= propriamente)",
+      "sinal '>' solto antes de 'vessel, receptacle' em 3, omitido na tradução",
+      "parêntese sobrando em '(van d. H.) v 37)'",
+      "'v also (הַ)יּוֹצֵר': remissão pouco clara, talvez falte כ׳"
+     ],
+     "fonte_sha": "cf3c041abe490617",
+     "pt_antes": "54a62f5dc631c7f0",
+     "pt_depois": "54a62f5dc631c7f0",
+     "links": 218
+    },
+    {
+     "o": 4514,
+     "r": "A",
+     "nota": "341 links, sufixos, negações e idiomatismos conferem; Jz 7.16 e Js 21.45 corretos",
+     "fonte": [
+      "'Ju 11:6' por Jz 7.16",
+      "'is 29:11' por Is 29.11",
+      "'stiffiness' por stiffness",
+      "'DHM…;}. Ethiopic ኵል Assyrian': pontuação falha"
+     ],
+     "fonte_sha": "90713d8bee2654de",
+     "pt_antes": "dbe667041868f7c3",
+     "pt_depois": "dbe667041868f7c3",
+     "links": 341
+    },
+    {
+     "o": 4590,
+     "r": "A",
+     "nota": "acadiano traduz Akkad. da fonte; '>' como preferível a; Sl 45.7 confere",
+     "fonte": [
+      "'וּבָנִיתִי בִסְאֲךָ' por כִסְאֲךָ (Sl 89.5)",
+      "'חֹשִׁיב לַכּ׳' por הוֹשִׁיב",
+      "parêntese não fechado em '(c. הָיָה', fechado na tradução"
+     ],
+     "fonte_sha": "cda3042c7cd63dc2",
+     "pt_antes": "a7d51aba6b099df0",
+     "pt_depois": "a7d51aba6b099df0",
+     "links": 127
+    },
+    {
+     "o": 4623,
+     "r": "A",
+     "nota": "nove acepções, siclos/talentos/minas e Sf 1.11 conferem",
+     "fonte": [
+      "'שְׂבָרִי' por שְׂכָרִי (Zc 11.12)",
+      "'Zp 1:12' por Sf 1.11"
+     ],
+     "fonte_sha": "14f698733c314ad9",
+     "pt_antes": "00a52ff34ede1818",
+     "pt_depois": "00a52ff34ede1818",
+     "links": 200
+    },
+    {
+     "o": 4628,
+     "r": "A",
+     "nota": "Pv 12.16 e 27.3 trazem כעס, paralelo legítimo; 'com' segue a fonte",
+     "fonte_sha": "52813f13c1eef887",
+     "pt_antes": "05eafec04c10c0d0",
+     "pt_depois": "05eafec04c10c0d0",
+     "links": 10
+    },
+    {
+     "o": 4630,
+     "r": "P",
+     "nota": "forma assíria 'kaæpu' corrompida na fonte; restante confere",
+     "impresso": "ler a forma assíria antes de Dl HWB 346 (provavelmente kâpu)",
+     "fonte": [
+      "'Assyrian kaæpu': vogal longa corrompida, provável kâpu"
+     ],
+     "fonte_sha": "1a9f97b9cd861ac2",
+     "pt_antes": "e732417a3d890b79",
+     "pt_depois": "e732417a3d890b79",
+     "links": 2
+    },
+    {
+     "o": 4639,
+     "r": "C",
+     "nota": "vírgula do aposto 'segundo Hoffm'; AT por 'O. textual' correto",
+     "edicoes": [
+      {
+       "de": "segundo Hoffm^{ZAW ii. 1881, 71} passa",
+       "para": "segundo Hoffm^{ZAW ii. 1881, 71}, passa",
+       "por": "aposto aberto por vírgula e não fechado"
+      }
+     ],
+     "fonte": [
+      "'O. textual' por O.T. (= AT)"
+     ],
+     "fonte_sha": "4949a025c4da1413",
+     "pt_antes": "9061655248e1cc76",
+     "pt_depois": "85a1b454cfeac49f",
+     "links": 1
+    },
+    {
+     "o": 4657,
+     "r": "A",
+     "nota": "heveus, Benjamim, 𝔊 e siglas Rob/Guérin/Buhl conferem",
+     "fonte": [
+      "pontuação 'Benjamin.,'"
+     ],
+     "fonte_sha": "03f513ea224a0707",
+     "pt_antes": "91f5542e6b49f08d",
+     "pt_depois": "91f5542e6b49f08d",
+     "links": 4
+    },
+    {
+     "o": 4676,
+     "r": "A",
+     "nota": "lugar na Babilônia; Ed 2.59 e Ne 7.61 conferem",
+     "fonte_sha": "f25f36abecc6d080",
+     "pt_antes": "1c6713078ecc2d65",
+     "pt_depois": "1c6713078ecc2d65",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

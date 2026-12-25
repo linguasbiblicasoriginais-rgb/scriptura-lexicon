@@ -390,7 +390,7 @@ window.ScripturaBDBHpt.batch028={
       "translator": "T001",
       "translation_note": "\"perhaps proposes 4\" lido como \"prop.\" (propriamente); algarismo solto parece ocupar o lugar de glosa perdida na digitalização; conservado como está. A fonte parece ter perdido também os títulos dos troncos Piel e Pual",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "trecho entre \"(v. Di)\" e \"of gold 1 Ch 28:18\": Piel (Ml 3:3?) e forma do Pual particípio",
+      "printed_check_note": "Ler o trecho entre Jó 36:27 e 1Cr 28:18: Piel, cabeçalho e forma do Pual, e o que é «perhaps proposes 4».",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

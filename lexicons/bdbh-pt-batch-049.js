@@ -131,7 +131,7 @@ window.ScripturaBDBHpt.batch049={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4809,
@@ -420,7 +420,7 @@ window.ScripturaBDBHpt.batch049={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4827,
@@ -1046,7 +1046,7 @@ window.ScripturaBDBHpt.batch049={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T005",
       "translation_note": "Parêntese excedente em \"(לֻחוֹת), לֻחֹת)\", como na fonte.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4866,
@@ -1175,7 +1175,7 @@ window.ScripturaBDBHpt.batch049={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4874,

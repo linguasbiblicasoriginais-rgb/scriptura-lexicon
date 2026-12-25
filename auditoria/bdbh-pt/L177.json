@@ -1,0 +1,378 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L177",
+   "quando": "2026-12-25T11:14:22+00:00",
+   "resultado": {
+    "C": 9,
+    "A": 5,
+    "P": 3
+   },
+   "artigos": [
+    {
+     "o": 6626,
+     "r": "C",
+     "nota": "S = Samuel; glosa dupla de עַל; cinco destinos corrigidos; demais troncos conferem",
+     "edicoes": [
+      {
+       "de": "(onde, contudo, talvez se leia como S, assim Be Öt",
+       "para": "(onde, contudo, talvez se leia como em Sm, assim Be Öt",
+       "por": "S = Samuel, livro bíblico, não sigla de versão"
+      },
+      {
+       "de": "de roda de carro, com עַל־ <i>sobre;</i>",
+       "para": "de roda de carro, com עַל־ <i>sobre, por cima de;</i>",
+       "por": "segunda glosa omitida (upon, over)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 44,
+       "alvo": "Lamentations 4:21",
+       "tipo": "emenda",
+       "por": "4:21 traz עליך תעבר כוס, a expressão citada; 4:22 não"
+      },
+      {
+       "n": 78,
+       "alvo": "Song of Songs 3:3",
+       "tipo": "emenda",
+       "por": "3:3 traz הסבבים בעיר, paralelo de 5:7; 3:5 não tem o verbo"
+      },
+      {
+       "n": 174,
+       "alvo": "I Chronicles 12:24",
+       "tipo": "versificacao",
+       "por": "להסב está em 12:24 no UXLC; 23 é a numeração de van der Hooght"
+      },
+      {
+       "n": 192,
+       "alvo": "I Chronicles 12:24",
+       "tipo": "versificacao",
+       "por": "o artigo diz 12:24 = van d. H. v 23; o texto está em 12:24 no UXLC"
+      }
+     ],
+     "fonte": [
+      "Poʿ. 1: נָּ֑בֶר por גָּ֑בֶר (Je 31:22)",
+      "La 4:22 por 4:21",
+      "Ct 3:5 por 3:3",
+      "Niph. 2: parêntese aberto antes de לְ não se fecha"
+     ],
+     "fonte_sha": "ecdb06a2e7464ccc",
+     "pt_antes": "e927633d67741de9",
+     "pt_depois": "65be347e1ecd9e93",
+     "links": 222
+    },
+    {
+     "o": 6628,
+     "r": "C",
+     "nota": "עַד = até; distinção entre 'de' e 'por' todos os lados; ψ 44:14",
+     "edicoes": [
+      {
+       "de": "e para <i>as regiões circundantes</i>",
+       "para": "e até <i>as regiões circundantes</i>",
+       "por": "and to traduz וְעַד, 'até'"
+      },
+      {
+       "de": "<i>no circuito de</i> (= <i>ao redor</i>) da terra",
+       "para": "<i>no circuito</i> (= <i>ao redor</i>) da terra",
+       "por": "preposição duplicada"
+      },
+      {
+       "de": "(מִן <b>1 c</b>) = <i>de todos os lados</i>, ‹50›",
+       "para": "(מִן <b>1 c</b>) = <i>por todos os lados</i>, ‹50›",
+       "por": "on every side contrasta com from every side, que o PT igualava"
+      },
+      {
+       "de": "†מָגוֹר מִסָּבִיב terror <i>de todos os lados!</i>",
+       "para": "†מָגוֹר מִסָּבִיב terror <i>por todos os lados!</i>",
+       "por": "on every side"
+      },
+      {
+       "de": "especialmente nas expressões de Dt אוֹיְבִים מ׳",
+       "para": "especialmente nas expressões deuteronômicas אוֹיְבִים מ׳",
+       "por": "Deut. phrases: os exemplos incluem Jos, Jz e 1 Sm"
+      }
+     ],
+     "refs": [
+      {
+       "n": 91,
+       "alvo": "Psalms 44:14",
+       "tipo": "emenda",
+       "por": "44:14 traz לעג וקלס לסביבותינו, igual a 79:4; 44:19 não"
+      }
+     ],
+     "fonte": [
+      "ψ 44:19 por 44:14",
+      "וקלם por וקלס (ψ 79:4)",
+      "יֹבִילוּשַׁי sem espaço, por יֹבִילוּ שַׁי (ψ 76:12)"
+     ],
+     "fonte_sha": "f3a7ba424bf85298",
+     "pt_antes": "89bcebdf4c547f27",
+     "pt_depois": "2217056534641f44",
+     "links": 115
+    },
+    {
+     "o": 6632,
+     "r": "C",
+     "nota": "ordem de 'espinhos entrelaçados'; propõe é verbo real (Gunkel)",
+     "edicoes": [
+      {
+       "de": "<i>entrelaçados</i> (emaranhados) <i>espinhos</i>",
+       "para": "<i>espinhos entrelaçados</i> (emaranhados)",
+       "por": "ordem inglesa, agramatical em português"
+      }
+     ],
+     "resumo": "[סָבַךְ] vb. entrelaçar; Qal particípio passivo: espinhos entrelaçados, emaranhados (Na 1:10, texto muito duvidoso); Pual: estar entrelaçado (raízes, Jó 8:17)",
+     "fonte": [
+      "סְבֻבִים por סְבֻכִים (Na 1:10), a própria raiz do verbete"
+     ],
+     "fonte_sha": "55b045268fe6f4d4",
+     "pt_antes": "330c01c92655f203",
+     "pt_depois": "71ae93befc3959a3",
+     "links": 3
+    },
+    {
+     "o": 6636,
+     "r": "C",
+     "nota": "v 11 herdou Is 46; aramaico correto apesar de 'Ar.'",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Isaiah 53:11",
+       "tipo": "contexto",
+       "por": "culpa carregada pelo servo: ועונתם הוא יסבל em 53:11; o link herdou o capítulo 46"
+      }
+     ],
+     "fonte": [
+      "'Ar.' por Aram. diante de סְבַל, ܣܒܰܠ",
+      "𝔙 𝔙 repetido no Pual; uma das siglas deve ser outra versão"
+     ],
+     "impresso": "Pual, ψ 144:14: quais siglas de versões vêm depois de 'Aq Symm' (a fonte repete 𝔙 𝔙)",
+     "fonte_sha": "f25721f3af27476e",
+     "pt_antes": "a21fa76b9b0badf6",
+     "pt_depois": "a21fa76b9b0badf6",
+     "links": 16
+    },
+    {
+     "o": 6645,
+     "r": "A",
+     "nota": "cognatos, Kt/Qr de Is 44:17 e versículos 15 e 19 conferem",
+     "fonte": [
+      "יסְגְּדוּ sem o hireq inicial (Is 46:6)"
+     ],
+     "fonte_sha": "da6a22d0501317b0",
+     "pt_antes": "68b30fc1d8dd08c2",
+     "pt_depois": "68b30fc1d8dd08c2",
+     "links": 7
+    },
+    {
+     "o": 6650,
+     "r": "P",
+     "nota": "'geralmente 4 [σάγαρις]': algarismo intruso, provável sinal perdido; demais troncos conferem",
+     "fonte": [
+      "Qal 2 b: 'usually 4 [Gk. σάγαρις]', algarismo sem sentido",
+      "סָנָר֑וּ por סָגָר֑וּ (Gn 19:10)",
+      "יִסָּנֵר֑וּ por יִסָּגֵר֑וּ (Is 45:1)",
+      "Hiph. 1 e 2 b: parênteses abertos não se fecham"
+     ],
+     "impresso": "Qal 2 b, ψ 35:3: o que está entre 'as weapon, usually' e σάγαρις, onde a fonte traz '4'",
+     "fonte_sha": "06719c22f9e4384a",
+     "pt_antes": "5d3bb185393988d0",
+     "pt_depois": "5d3bb185393988d0",
+     "links": 136
+    },
+    {
+     "o": 6651,
+     "r": "A",
+     "nota": "pericárdio em Os 13:8 e remissões a סגר Qal conferem",
+     "fonte_sha": "19341422f4686c89",
+     "pt_antes": "d0db851ad4895981",
+     "pt_depois": "d0db851ad4895981",
+     "links": 4
+    },
+    {
+     "o": 6652,
+     "r": "P",
+     "nota": "três algarismos '6' ocupam o lugar de palavras ou sinais perdidos",
+     "fonte": [
+      "'סוּגָר 6 or chain', '(clog of) 6 whence', 'سَاجُورٌ 6': algarismos sem sentido no lugar de texto"
+     ],
+     "impresso": "o que está no lugar dos três '6': depois de סוּגָר, depois de 'clog of' e depois de سَاجُورٌ",
+     "fonte_sha": "7665d76392d7d137",
+     "pt_antes": "a94185161c60ff18",
+     "pt_depois": "a94185161c60ff18",
+     "links": 1
+    },
+    {
+     "o": 6653,
+     "r": "A",
+     "nota": "ferreiros e masmorra separados; Is 42:7 e ψ 142:8 conferem",
+     "fonte_sha": "fd7f4ac4a59efcec",
+     "pt_antes": "c4fb9a24cf82823f",
+     "pt_depois": "c4fb9a24cf82823f",
+     "links": 8
+    },
+    {
+     "o": 6660,
+     "r": "P",
+     "nota": "algarismo '2' antes de NH, provável glosa ou sinal perdido após sidirtu",
+     "fonte": [
+      "'sidru, sidirtu, 2 NH': algarismo sem sentido"
+     ],
+     "impresso": "o que está entre 'sidirtu' e 'NH', onde a fonte traz '2'",
+     "fonte_sha": "8b77c7e15e4b0b53",
+     "pt_antes": "998956ee0981bfb9",
+     "pt_depois": "998956ee0981bfb9",
+     "links": 0
+    },
+    {
+     "o": 6670,
+     "r": "C",
+     "nota": "prop. = propriamente, em 1 Rs 18:27",
+     "edicoes": [
+      {
+       "de": "(proposto a respeito de retirada temporária, distinto de דֶּרֶךְ <i>viagem</i>)",
+       "para": "(propriamente, de retirada temporária, distinto de דֶּרֶךְ <i>viagem</i>)",
+       "por": "proposes é expansão errada de prop. = properly"
+      }
+     ],
+     "fonte": [
+      "'proposes' por prop. (= properly)",
+      "סִינָ֑יִךָ por סִיגָ֑יִךְ (Is 1:25)"
+     ],
+     "fonte_sha": "b53219cdc685d0de",
+     "pt_antes": "f5ce8732552bc20d",
+     "pt_depois": "bd3980f538b680e4",
+     "links": 14
+    },
+    {
+     "o": 6672,
+     "r": "A",
+     "nota": "siríaco, grego, sabeu e árabe junto das glosas certas; Eclo 42:12",
+     "fonte_sha": "2e969956d67b797f",
+     "pt_antes": "e49b096b778080f7",
+     "pt_depois": "e49b096b778080f7",
+     "links": 2
+    },
+    {
+     "o": 6681,
+     "r": "A",
+     "nota": "Ed 2:55 = Ne 7:57 e três formas gregas conferem",
+     "fonte_sha": "d814291943ffa9a1",
+     "pt_antes": "228ad6bc96d02d85",
+     "pt_depois": "228ad6bc96d02d85",
+     "links": 2
+    },
+    {
+     "o": 6686,
+     "r": "C",
+     "nota": "sinal < desdobrado como 'melhor'; Ez 29:10, 30:6 e 30:16 conferem",
+     "edicoes": [
+      {
+       "de": "סְוֵ֫נָה ou &lt; סְוָ֫נָה",
+       "para": "סְוֵ֫נָה ou, melhor, סְוָ֫נָה",
+       "por": "no BDB 'or <' introduz a forma preferível; o sinal cru não se entende"
+      }
+     ],
+     "fonte": [
+      "lema סְרֵן por סְוֵן (resh por vav)"
+     ],
+     "impresso": "a vocalização das duas formas do lema entre colchetes (a fonte traz סְרֵן, com resh)",
+     "fonte_sha": "758c15050eb9fa00",
+     "pt_antes": "25600da7d60eb5c5",
+     "pt_depois": "303cc8522a3361d3",
+     "links": 3
+    },
+    {
+     "o": 6689,
+     "r": "C",
+     "nota": "quatro citações sem cavalo corrigidas pelo texto; Ne 7:68 falta no UXLC",
+     "refs": [
+      {
+       "n": 42,
+       "alvo": "Jeremiah 6:23",
+       "tipo": "emenda",
+       "por": "6:23 traz ועל סוסים ירכבו (montados), = 50:42; 8:23 não"
+      },
+      {
+       "n": 62,
+       "alvo": "Hosea 14:4",
+       "tipo": "emenda",
+       "por": "14:4 traz על סוס לא נרכב; 1:4 não tem cavalo"
+      },
+      {
+       "n": 66,
+       "alvo": "Deuteronomy 17:16",
+       "tipo": "emenda",
+       "por": "17:16 traz סוסים e סוס (duas vezes); 17:6 trata de testemunhas"
+      },
+      {
+       "n": 92,
+       "alvo": "Proverbs 26:3",
+       "tipo": "emenda",
+       "por": "26:3 traz שוט לסוס; 27:3 não tem cavalo"
+      }
+     ],
+     "fonte": [
+      "Je 8:23 por 6:23",
+      "Ho 1:4 por 14:4",
+      "Dt 17:6 por 17:16",
+      "Pr 27:3 por 26:3"
+     ],
+     "fonte_sha": "2e8954551afbb8b8",
+     "pt_antes": "1d3a11ac728b4157",
+     "pt_depois": "1d3a11ac728b4157",
+     "links": 99
+    },
+    {
+     "o": 6693,
+     "r": "C",
+     "nota": "סֹפוֹ está em Jl 2:20, não 2:26",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Joel 2:20",
+       "tipo": "emenda",
+       "por": "2:20 traz וספו; 2:26 não; o próprio artigo cita 2:20 adiante"
+      }
+     ],
+     "fonte": [
+      "Jo 2:26 por 2:20"
+     ],
+     "fonte_sha": "713d3dd6ecd72866",
+     "pt_antes": "968d73e8b44081cb",
+     "pt_depois": "968d73e8b44081cb",
+     "links": 9
+    },
+    {
+     "o": 6698,
+     "r": "C",
+     "nota": "1 Cr 17:13 e 2 Cr 17:6 corrigidos; siglas e regências conferem",
+     "refs": [
+      {
+       "n": 186,
+       "alvo": "I Chronicles 17:13",
+       "tipo": "emenda",
+       "por": "17:13 traz וחסדי לא אסיר, paralelo de 2 Sm 7:15; 16:13 não"
+      },
+      {
+       "n": 209,
+       "alvo": "II Chronicles 17:6",
+       "tipo": "emenda",
+       "por": "17:6 traz הסיר את הבמות ... מיהודה, com מִן; 17:5 não"
+      }
+     ],
+     "fonte": [
+      "1 Ch 16:13 por 17:13",
+      "2 Ch 17:5 por 17:6"
+     ],
+     "fonte_sha": "9e4b4cfb0cd0fbaf",
+     "pt_antes": "7cc87900455760a9",
+     "pt_depois": "7cc87900455760a9",
+     "links": 234
+    }
+   ]
+  }
+ ]
+}

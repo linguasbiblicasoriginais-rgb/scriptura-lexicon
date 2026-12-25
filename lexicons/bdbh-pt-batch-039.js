@@ -423,7 +423,7 @@ window.ScripturaBDBHpt.batch039={
       "translator": "T001",
       "translation_note": "antes de Jr 50.14 a fonte traz \"Palm. ידתא 4 (arrows)\", aparentemente em lugar de Qal imperativo com glosa perdida; traduzido como está",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "trecho entre o fim da etimologia \"pious Vog No. 29)\" e \"(arrows) at Je 50:14\": tronco, forma e glosa do Qal",
+      "printed_check_note": "Ler o fim da etimologia e o início do Qal: o que segue «Palm. ידתא 4» e a forma e glosa de Jr 50:14.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
