@@ -354,7 +354,7 @@ window.ScripturaBDBHpt.batch083={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08222-08230-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8228,
@@ -402,7 +402,7 @@ window.ScripturaBDBHpt.batch083={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08222-08230-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8231,
@@ -690,7 +690,7 @@ window.ScripturaBDBHpt.batch083={
       "integration_status": "NAO_INTEGRADO",
       "preview": "צַדִּיק 206 adj. justo, reto;—abs. צ׳ Gn 6:9 +; pl. צַדִּיקִים Ex 23:8 +, etc.;— 1. justo, reto , no governo: a. do rei davídico 2 S 23:3 ; צֶמַח Je 23:5 ; Zc 9:9 (‖ vitorioso ). b. dos juízes, Ez 23:45 ; Pr 29:2 (v. Toy; Kau questiona este sentido em todos estes casos). c. da lei, מִשְׁפָּטִים צ׳ Dt 4:8 . d. de Deus Dt 32:4 ψ 119:137 ; 129:4 ; Jb 34:17 , em oposição a Faraó Ex 9:27 (J); na distin",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08253-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8254,
@@ -722,7 +722,7 @@ window.ScripturaBDBHpt.batch083={
       "integration_status": "NAO_INTEGRADO",
       "preview": "צִדְקִיָּ֫הוּ 56 - יָּה 7 n. pr. m. ( י׳ é justiça; cf. sabeu צדקאל DHM ib., on No. 32 ) ;—Σεδεκια(ς): 1. último rei de Judá, מַתַּנְּיָה , mudado para צ׳ : - יָּ֫הוּ 2 K 24:17 , 18 , 20 ; 25:2 , 7 (×2) = 2 Ch 36:10 , 11 , 1 Ch 3:15 ; Je 1:3 ; 21:1 , 3 , 7 + 37 vezes em Jr; - יָּה † Je 27:12 ; 28:1 ; 29:3 ; 49:34 . † 2. falsos profetas: a. sob Acabe, - יָּ֫הוּ 1 K 22:24 = 2 Ch 18:10 , 23 ; - יָּה ",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08254-08260-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8257,
@@ -819,7 +819,7 @@ window.ScripturaBDBHpt.batch083={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08261-08270-admissao-parcial.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em II. צֹהַר, ler as formas árabe, assíria e de TelAm. que precedem \"back\".",
+      "printed_check_note": "Ler as formas árabe, assíria e de Tel el-Amarna que precedem \"back\" em II. צֹהַר.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1124,7 +1124,7 @@ window.ScripturaBDBHpt.batch083={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08281-08288-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8286,

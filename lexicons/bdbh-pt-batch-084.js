@@ -66,7 +66,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8305,
@@ -82,7 +82,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8306,
@@ -178,7 +178,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8312,
@@ -306,7 +306,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08323-08324-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8324,
@@ -744,7 +744,7 @@ window.ScripturaBDBHpt.batch084={
       "ordinal": 8360,
       "headword": "צִי²",
       "ref": "BDB, צִי²",
-      "html": "† II. <big>[<span dir=\"rtl\">צִי</span>]</big>  <strong>s.m.</strong> <sup><a data-ref=\"Jeremiah 50:39\" href=\"/Jeremiah.50.39\">Je 50:39</a></sup> um animal selvagem, propriamente ou <strong>habitante do deserto (</strong>denom. de <span dir=\"rtl\">צִיָּה</span>, assim a maioria<strong>)</strong>, <strong>ou animal que grita, que gane (</strong>√* <span dir=\"rtl\">צוה</span> = <span dir=\"rtl\">ضوى</span> [<em>ganir</em>, Dozy], Ba<sup>NB 188</sup>, cf. Ew<sup>§ 146 g, note</sup><strong>)</strong>;—em todo caso, um animal específico, mas não identificado com certeza; Bo<sup>Hieroz. i, lib. 3, § 14</sup>, cf. árabe <span dir=\"rtl\">ضَيْوَنٌ</span> <em>gato selvagem;</em>—pl. <span dir=\"rtl\">צִיִּים</span> <a data-ref=\"Isaiah 13:21\" href=\"/Isaiah.13.21\">Is 13:21</a> (f. <span dir=\"rtl\">אִיִּים</span> v <a data-ref=\"Isaiah 13:22\" href=\"/Isaiah.13.22\">22</a>), <a data-ref=\"Isaiah 23:13\" href=\"/Isaiah.23.13\">23:13</a>; <a data-ref=\"Isaiah 34:14\" href=\"/Isaiah.34.14\">34:14</a> (+ <span dir=\"rtl\">אִיִּים</span>), <a data-ref=\"Jeremiah 50:39\" href=\"/Jeremiah.50.39\">Je 50:39</a> (id.<em>;</em> todos indicando desolação); <span dir=\"rtl\">לְעַם לְצ׳</span> <a data-ref=\"Psalms 74:14\" href=\"/Psalms.74.14\">ψ 74:14</a> (ler <span dir=\"rtl\">לְעַם צ׳</span> Hup-Now Bae); aparentemente, de pessoas <a data-ref=\"Psalms 72:9\" href=\"/Psalms.72.9\">72:9</a>, mas prov. corrompido, Ol conj. <span dir=\"rtl\">צָרִים</span> (‖ <span dir=\"rtl\">אֹיְבָיו</span>), e assim a maioria dos modernos.",
+      "html": "† II. <big>[<span dir=\"rtl\">צִי</span>]</big>  <strong>s.m.</strong> <sup><a data-ref=\"Jeremiah 50:39\" href=\"/Jeremiah.50.39\">Je 50:39</a></sup> um animal selvagem, propriamente ou <strong>habitante do deserto (</strong>denom. de <span dir=\"rtl\">צִיָּה</span>, assim a maioria<strong>)</strong>, <strong>ou animal que grita, que gane (</strong>√* <span dir=\"rtl\">צוה</span> = <span dir=\"rtl\">ضوى</span> [<em>ganir</em>, Dozy], Ba<sup>NB 188</sup>, cf. Ew<sup>§ 146 g, note</sup><strong>)</strong>;—em todo caso, um animal específico, mas não identificado com certeza; Bo<sup>Hieroz. i, lib. 3, § 14</sup>, cf. árabe <span dir=\"rtl\">ضَيْوَنٌ</span> <em>gato selvagem;</em>—pl. <span dir=\"rtl\">צִיִּים</span> <a data-ref=\"Isaiah 13:21\" href=\"/Isaiah.13.21\">Is 13:21</a> (seguido de <span dir=\"rtl\">אִיִּים</span> v. <a data-ref=\"Isaiah 13:22\" href=\"/Isaiah.13.22\">22</a>), <a data-ref=\"Isaiah 23:13\" href=\"/Isaiah.23.13\">23:13</a>; <a data-ref=\"Isaiah 34:14\" href=\"/Isaiah.34.14\">34:14</a> (+ <span dir=\"rtl\">אִיִּים</span>), <a data-ref=\"Jeremiah 50:39\" href=\"/Jeremiah.50.39\">Je 50:39</a> (id.<em>;</em> todos indicando desolação); <span dir=\"rtl\">לְעַם לְצ׳</span> <a data-ref=\"Psalms 74:14\" href=\"/Psalms.74.14\">ψ 74:14</a> (ler <span dir=\"rtl\">לְעַם צ׳</span> Hup-Now Bae); aparentemente, de pessoas <a data-ref=\"Psalms 72:9\" href=\"/Psalms.72.9\">72:9</a>, mas prov. corrompido, Ol conj. <span dir=\"rtl\">צָרִים</span> (‖ <span dir=\"rtl\">אֹיְבָיו</span>), e assim a maioria dos modernos.",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -754,7 +754,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8363,
@@ -978,7 +978,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8378,
@@ -1090,7 +1090,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8386,
@@ -1138,7 +1138,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8389,
@@ -1154,7 +1154,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08389-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8391,
@@ -1266,7 +1266,7 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8398,

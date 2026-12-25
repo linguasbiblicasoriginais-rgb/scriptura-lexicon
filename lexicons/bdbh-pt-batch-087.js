@@ -8,7 +8,7 @@ window.ScripturaBDBHpt.batch087={
       "ordinal": 8601,
       "headword": "צַר²",
       "ref": "BDB, צַר²",
-      "html": "† I. <big><span dir=\"rtl\">צַר</span></big>  <strong>adj. estreito, apertado</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"II Kings 6:1\" href=\"/II_Kings.6.1\">2 K 6:1</a> +; <span dir=\"rtl\">צָ֑ר</span> <a data-ref=\"Numbers 22:26\" href=\"/Numbers.22.26\">Nu 22:26</a> +; f. <span dir=\"rtl\">צָרָה</span> <a data-ref=\"Proverbs 23:27\" href=\"/Proverbs.23.27\">Pr 23:27</a>;—<em>estreito</em>, <span dir=\"rtl\">מָקוֹם צָ֑ר</span> <a data-ref=\"Numbers 22:26\" href=\"/Numbers.22.26\">Nu 22:26</a>, <span dir=\"rtl\">צַר מִמֶּנּוּ</span> <a data-ref=\"II Kings 6:1\" href=\"/II_Kings.6.1\">2 K 6:1</a> <em>estreito demais para nós</em>, cf. <span dir=\"rtl\">צַר־לִי הַמָּקוֹם</span> <a data-ref=\"Isaiah 49:20\" href=\"/Isaiah.49.20\">Is 49:20</a> (da terra de Judá após o exílio); <span dir=\"rtl\">בְּאֵר צָרָה</span> <a data-ref=\"Proverbs 23:27\" href=\"/Proverbs.23.27\">Pr 23:27</a> (fig. da prostituta; isto é, difícil o resgate; ‖ <span dir=\"rtl\">שׁוּחָה עֲמֻקָּה</span>); <span dir=\"rtl\">כַּנָּהָר צָר</span> <a data-ref=\"Isaiah 59:19\" href=\"/Isaiah.59.19\">Is 59:19</a> <em>como um estreitado</em> (e, por isso, veloz, impetuoso) <em>rio</em> (símile de <span dir=\"rtl\">י׳</span>; Klo <span dir=\"rtl\">נְהַר מָצוֹר</span>, Che<sup>Hpt.</sup> <span dir=\"rtl\">נ׳ מִצֹּר</span>, ambos ‘do Egito’); <span dir=\"rtl\">סָגוּר חוֹתָם צָ֑ר</span> <a data-ref=\"Job 41:7\" href=\"/Job.41.7\">Jb 41:7</a> (do dorso escamoso do crocodilo), geralmente, estreitamente unidos (como) <em>com selo bem ajustado</em> (𝔊 Me Bi Hoffm Bu Du <span dir=\"rtl\">חוֹתַם צֹד</span> <em>com selo de sílex</em>, mas por que especificar o material?); <span dir=\"rtl\">בְּיוֹם צָרָה צַר כֹּחֶ֑כָה</span> <a data-ref=\"Proverbs 24:10\" href=\"/Proverbs.24.10\">Pr 24:10</a> <em>tua força</em> será <em>estreita</em>, limitada (se a leitura for verdadeira, cf. Toy).",
+      "html": "† I. <big><span dir=\"rtl\">צַר</span></big>  <strong>adj. estreito, apertado</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"II Kings 6:1\" href=\"/II_Kings.6.1\">2 K 6:1</a> +; <span dir=\"rtl\">צָ֑ר</span> <a data-ref=\"Numbers 22:26\" href=\"/Numbers.22.26\">Nu 22:26</a> +; f. <span dir=\"rtl\">צָרָה</span> <a data-ref=\"Proverbs 23:27\" href=\"/Proverbs.23.27\">Pr 23:27</a>;—<em>estreito</em>, <span dir=\"rtl\">מָקוֹם צָ֑ר</span> <a data-ref=\"Numbers 22:26\" href=\"/Numbers.22.26\">Nu 22:26</a>, <span dir=\"rtl\">צַר מִמֶּנּוּ</span> <a data-ref=\"II Kings 6:1\" href=\"/II_Kings.6.1\">2 K 6:1</a> <em>estreito demais para nós</em>, cf. <span dir=\"rtl\">צַר־לִי הַמָּקוֹם</span> <a data-ref=\"Isaiah 49:20\" href=\"/Isaiah.49.20\">Is 49:20</a> (da terra de Judá após o exílio); <span dir=\"rtl\">בְּאֵר צָרָה</span> <a data-ref=\"Proverbs 23:27\" href=\"/Proverbs.23.27\">Pr 23:27</a> (fig. da prostituta; isto é, difícil o resgate; ‖ <span dir=\"rtl\">שׁוּחָה עֲמֻקָּה</span>); <span dir=\"rtl\">כַּנָּהָר צָר</span> <a data-ref=\"Isaiah 59:19\" href=\"/Isaiah.59.19\">Is 59:19</a> <em>como um rio estreitado</em> (e, por isso, veloz, impetuoso) (símile de <span dir=\"rtl\">י׳</span>; Klo <span dir=\"rtl\">נְהַר מָצוֹר</span>, Che<sup>Hpt.</sup> <span dir=\"rtl\">נ׳ מִצֹּר</span>, ambos ‘do Egito’); <span dir=\"rtl\">סָגוּר חוֹתָם צָ֑ר</span> <a data-ref=\"Job 41:7\" href=\"/Job.41.7\">Jb 41:7</a> (do dorso escamoso do crocodilo), geralmente, estreitamente unidos (como) <em>com selo bem ajustado</em> (𝔊 Me Bi Hoffm Bu Du <span dir=\"rtl\">חוֹתַם צֹד</span> <em>com selo de sílex</em>, mas por que especificar o material?); <span dir=\"rtl\">בְּיוֹם צָרָה צַר כֹּחֶ֑כָה</span> <a data-ref=\"Proverbs 24:10\" href=\"/Proverbs.24.10\">Pr 24:10</a> <em>tua força</em> será <em>estreita</em>, limitada (se a leitura for verdadeira, cf. Toy).",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -17,7 +17,10 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver se a conjectura para Jó 41:7 é חוֹתַם צֹר, e não צֹד.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8604,
@@ -32,13 +35,14 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8605,
       "headword": "צְרוֹר",
       "ref": "BDB, צְרוֹר",
-      "html": "† I. <big><span dir=\"rtl\">צְרוֹר</span></big>  <strong>s.m.</strong> <sup><a data-ref=\"Haggai 1:6\" href=\"/Haggai.1.6\">Hg 1:6</a></sup> <strong>feixe, embrulho, bolsa, saco (</strong>propõe <em>uma ligação</em>, isto é, algo atado<strong>)</strong>;—<span dir=\"rtl\">צ׳</span> abs. <a data-ref=\"Amos 9:9\" href=\"/Amos.9.9\">Am 9:9</a> +, cstr. <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">Gn 42:35</a> +; pl. cstr. <span dir=\"rtl\">צְרֹרוֹת</span> v <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">35</a>;—<em>feixe</em> ou <em>bolsa</em> (porta-moedas) de dinheiro <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">42:35</a><sup>(×2)</sup> (E), <a data-ref=\"Proverbs 7:20\" href=\"/Proverbs.7.20\">Pr 7:20</a>; <span dir=\"rtl\">צ׳ הַמֹּר</span> <a data-ref=\"Song of Songs 1:13\" href=\"/Song_of_Songs.1.13\">Ct 1:13</a> (fig. do amado); <span dir=\"rtl\">צְרוּרָה בִּצ׳ הַחַיִּים</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">1 S 25:29</a> (fig.; veja <a data-ref=\"BDB, צָרַר\" href=\"/BDB,_צָרַר\", dir=\"rtl\">I. צרר</a>); <span dir=\"rtl\">חָתֻם בִּצ׳ פִּשְׁעִי</span> <a data-ref=\"Job 14:17\" href=\"/Job.14.17\">Jb 14:17</a> (isto é, oculto, esquecido Hi Bu al.; > al. <em>entesourado</em>), <span dir=\"rtl\">צ׳ נָקוּב</span> <a data-ref=\"Haggai 1:6\" href=\"/Haggai.1.6\">Hg 1:6</a> (veja <a data-ref=\"BDB, נָקַב\" href=\"/BDB,_נָקַב\", dir=\"rtl\">I. נקב</a>).",
+      "html": "† I. <big><span dir=\"rtl\">צְרוֹר</span></big>  <strong>s.m.</strong> <sup><a data-ref=\"Haggai 1:6\" href=\"/Haggai.1.6\">Hg 1:6</a></sup> <strong>feixe, embrulho, bolsa, saco (</strong>propriamente <em>uma ligação</em>, isto é, algo atado<strong>)</strong>;—<span dir=\"rtl\">צ׳</span> abs. <a data-ref=\"Amos 9:9\" href=\"/Amos.9.9\">Am 9:9</a> +, cstr. <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">Gn 42:35</a> +; pl. cstr. <span dir=\"rtl\">צְרֹרוֹת</span> v <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">35</a>;—<em>feixe</em> ou <em>bolsa</em> (porta-moedas) de dinheiro <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">42:35</a><sup>(×2)</sup> (E), <a data-ref=\"Proverbs 7:20\" href=\"/Proverbs.7.20\">Pr 7:20</a>; <span dir=\"rtl\">צ׳ הַמֹּר</span> <a data-ref=\"Song of Songs 1:13\" href=\"/Song_of_Songs.1.13\">Ct 1:13</a> (fig. do amado); <span dir=\"rtl\">צְרוּרָה בִּצ׳ הַחַיִּים</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">1 S 25:29</a> (fig.; veja <a data-ref=\"BDB, צָרַר\" href=\"/BDB,_צָרַר\", dir=\"rtl\">I. צרר</a>); <span dir=\"rtl\">חָתֻם בִּצ׳ פִּשְׁעִי</span> <a data-ref=\"Job 14:17\" href=\"/Job.14.17\">Jb 14:17</a> (isto é, oculto, esquecido Hi Bu al.; > al. <em>entesourado</em>), <span dir=\"rtl\">צ׳ נָקוּב</span> <a data-ref=\"Haggai 1:6\" href=\"/Haggai.1.6\">Hg 1:6</a> (veja <a data-ref=\"BDB, נָקַב\" href=\"/BDB,_נָקַב\", dir=\"rtl\">I. נקב</a>).",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -47,7 +51,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08602-08605-08613-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08602-08605-08613-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8606,
@@ -62,7 +67,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8608,
@@ -77,7 +83,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08607-08608-fechamento-sublote1.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08607-08608-fechamento-sublote1.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8610,
@@ -92,7 +99,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8611,
@@ -107,7 +115,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8612,
@@ -122,7 +131,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8614,
@@ -137,7 +147,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8615,
@@ -152,7 +163,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8616,
@@ -167,7 +179,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8617,
@@ -182,7 +195,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8618,
@@ -197,7 +211,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8619,
@@ -212,7 +227,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8620,
@@ -227,7 +243,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8621,
@@ -242,7 +259,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8622,
@@ -257,7 +275,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8623,
@@ -272,7 +291,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8624,
@@ -287,13 +307,14 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8625,
       "headword": "קבב",
       "ref": "BDB, קבב",
-      "html": "I. <big><big><span dir=\"rtl\">קבב</span></big></big>  <strong>(</strong>√ dos seguintes; cf. árabe <span dir=\"rtl\">قُبَّةٌ</span> <em>arco, cúpula</em> (daí ‘<em>al-cove</em>’), <em>tenda abobadada</em>, especialmente <em>tenda de honra</em> Goldziher<sup>ZMG xlvii (1893), 74 f.</sup> Jacob<sup>Beduinenleben (2) 86, 245</sup>; siríaco <span dir=\"rtl\">ܩܒܳܒܳܐ</span> <em>abóbada, cúpula</em>, <span dir=\"rtl\">ܩܽܘܒܬܳܐ</span> id., <em>tenda abobadada</em> PS<sup>3466 b</sup>; assim NH <span dir=\"rtl\">קוּבָּה</span>, especificamente <em>lupanar;</em> 𝔗 <span dir=\"rtl\">קוּבְּתָא</span> <em>abóbada</em> (especialmente céus <em>abobadados</em>); talvez também assírio <em>ḳabâbu</em>, <em>escudo</em><strong>)</strong>.",
+      "html": "I. <big><big><span dir=\"rtl\">קבב</span></big></big>  <strong>(</strong>√ dos seguintes; cf. árabe <span dir=\"rtl\">قُبَّةٌ</span> <em>arco, cúpula</em> (daí ‘<em>al-cova</em>’), <em>tenda abobadada</em>, especialmente <em>tenda de honra</em> Goldziher<sup>ZMG xlvii (1893), 74 f.</sup> Jacob<sup>Beduinenleben (2) 86, 245</sup>; siríaco <span dir=\"rtl\">ܩܒܳܒܳܐ</span> <em>abóbada, cúpula</em>, <span dir=\"rtl\">ܩܽܘܒܬܳܐ</span> id., <em>tenda abobadada</em> PS<sup>3466 b</sup>; assim NH <span dir=\"rtl\">קוּבָּה</span>, especificamente <em>lupanar;</em> 𝔗 <span dir=\"rtl\">קוּבְּתָא</span> <em>abóbada</em> (especialmente céus <em>abobadados</em>); talvez também assírio <em>ḳabâbu</em>, <em>escudo</em><strong>)</strong>.",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -302,7 +323,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8626,
@@ -317,7 +339,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8627,
@@ -332,13 +355,14 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8629,
       "headword": "קבה",
       "ref": "BDB, קבה",
-      "html": "<big><big><span dir=\"rtl\">קבה</span></big></big>  <strong>(</strong>√ dos seguintes (cf. Dl<sup>Pr 113</sup> Kö<sup>ii. 1, 185</sup>): árabe <span dir=\"rtl\">قِبَّةُن</span> <em>echinus</em>, isto é, <em>parte membranosa do estômago;</em> siríaco <span dir=\"rtl\">ܩܒܳܐ</span> é <em>recolher, conter</em> água, <span dir=\"rtl\">ܩܳܒܺܝܬܳܐ (ܩܶܒܐ)</span> <em>cisterna;</em> etíope ቀበወ: <em>sofrer de hidropisia;</em> NH <span dir=\"rtl\">קֵבָה</span> = BH<strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קבה</span></big></big>  <strong>(</strong>√ dos seguintes (cf. Dl<sup>Pr 113</sup> Kö<sup>ii. 1, 185</sup>): árabe <span dir=\"rtl\">قِبَّةُن</span> <em>echinus</em>, isto é, <em>stomachi pars pelliculata</em> [parte membranosa do estômago]; siríaco <span dir=\"rtl\">ܩܒܳܐ</span> é <em>recolher, conter</em> água, <span dir=\"rtl\">ܩܳܒܺܝܬܳܐ (ܩܶܒܐ)</span> <em>cisterna;</em> etíope ቀበወ: <em>sofrer de hidropisia;</em> NH <span dir=\"rtl\">קֵבָה</span> = BH<strong>)</strong>.",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -347,7 +371,10 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver a grafia e a vocalização da palavra árabe glosada 'echinus' (قِبَّةُن).",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8630,
@@ -362,7 +389,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8634,
@@ -377,7 +405,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8636,
@@ -392,7 +421,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8637,
@@ -407,7 +437,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8639,
@@ -422,7 +453,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8641,
@@ -437,7 +469,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08641-decisao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08641-decisao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8643,
@@ -452,7 +485,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8644,
@@ -467,7 +501,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8646,
@@ -482,7 +517,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8648,
@@ -497,7 +533,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8649,
@@ -512,7 +549,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8650,
@@ -527,7 +565,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8651,
@@ -542,7 +581,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8652,
@@ -557,7 +597,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8656,
@@ -572,7 +613,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8657,
@@ -587,7 +629,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8658,
@@ -602,7 +645,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8661,
@@ -617,7 +661,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8663,
@@ -632,13 +677,14 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8664,
       "headword": "קְדֵמֹת",
       "ref": "BDB, קְדֵמֹת",
-      "html": "† <big><span dir=\"rtl\">קְדֵמֹת</span></big>  <strong>n.pr. loc.</strong> em Rúben (Moabe) Κεδ(α)μωθ, Καδημωθ, etc.; <a data-ref=\"Joshua 13:18\" href=\"/Joshua.13.18\">Jos 13:18</a>, -<span dir=\"rtl\">מוֹת</span> <a data-ref=\"Joshua 21:37\" href=\"/Joshua.21.37\">21:37</a> <a data-ref=\"I Chronicles 6:64\" href=\"/I_Chronicles.6.64\">1 Ch 6:64</a>; daí <span dir=\"rtl\">מִדְבַּר קְדֵמוֹת</span> <a data-ref=\"Deuteronomy 2:26\" href=\"/Deuteronomy.2.26\">Dt 2:26</a> do deserto contíguo;—<span dir=\"rtl\">ק׳</span> situava-se ao norte do alto Arnom; não identificada; Buhl<sup>Geogr. 268</sup> conj. <em>Umm-er-raṣâṣ</em>, c. 10 milhas; a ENE de Dibom (cf. Tristr<sup>Moab 140 ff.</sup> Bd<sup>Pal. 3 (1898), 177</sup>).",
+      "html": "† <big><span dir=\"rtl\">קְדֵמֹת</span></big>  <strong>n.pr. loc.</strong> em Rúben (Moabe) Κεδ(α)μωθ, Καδημωθ, etc.; <a data-ref=\"Joshua 13:18\" href=\"/Joshua.13.18\">Jos 13:18</a>, -<span dir=\"rtl\">מוֹת</span> <a data-ref=\"Joshua 21:37\" href=\"/Joshua.21.37\">21:37</a> <a data-ref=\"I Chronicles 6:64\" href=\"/I_Chronicles.6.64\">1 Ch 6:64</a>; daí <span dir=\"rtl\">מִדְבַּר קְדֵמוֹת</span> <a data-ref=\"Deuteronomy 2:26\" href=\"/Deuteronomy.2.26\">Dt 2:26</a> do deserto contíguo;—<span dir=\"rtl\">ק׳</span> situava-se ao norte do alto Arnom; não identificada; Buhl<sup>Geogr. 268</sup> conj. <em>Umm-er-raṣâṣ</em>, c. 10 milhas a ENE de Dibom (cf. Tristr<sup>Moab 140 ff.</sup> Bd<sup>Pal. 3 (1898), 177</sup>).",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -647,7 +693,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8666,
@@ -662,7 +709,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8667,
@@ -677,7 +725,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8668,
@@ -692,7 +741,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8669,
@@ -707,7 +757,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8670,
@@ -722,7 +773,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8671,
@@ -737,13 +789,14 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8672,
       "headword": "קדשׁ",
       "ref": "BDB, קדשׁ",
-      "html": "<big><big><span dir=\"rtl\">קדשׁ</span></big></big>  <strong>(</strong>√ dos seguintes; possivelmente ideia original de <em>separação, afastamento</em> (Baud<sup>Studien, ii</sup> Nö<sup>LCB Mar. 22, 1879, 361</sup> RS<sup>Sem. i. 140; 2nd ed. 150</sup>); hebr. novo = hebr. bíblico; fen. <span dir=\"rtl\">קדש</span> <em>santo</em>, <span dir=\"rtl\">מקדש</span> <em>santuário;</em> assírio <em>ḳadâšu</em> ii. i, <em>purificar</em> (Meissn<sup>Suppl. 84</sup>), também <em>ḳadištu</em>, <em>hieródula</em> consagrada a Ištar (cf. AJerem <sup>Izdubar 59 f.</sup>); árabe <span dir=\"rtl\">قُدْسٌ</span> n.pr. de monte (Nö<sup>l.c.</sup> RS<sup>Proph. v., N. 9</sup>); em árabe, nos demais casos, sob influência do hebraico, assim também em etiópico; cf. 𝔗 <span dir=\"rtl\">קדשׁ</span> em sentido derivado especial e em derivados, siríaco <span dir=\"rtl\">ܩܰܕܶܫ</span> <em>consagrar</em>, etc.; Palm. <span dir=\"rtl\">קדש</span> id.; aramaico <span dir=\"rtl\">קְדָשָׁא</span>, <span dir=\"rtl\">ܩܕܳܫܳܐ</span> (de orelha ou de nariz) <em>anel</em>, (originalmente coisa <em>santa</em>, Nö<sup>l.c.</sup>);—sobre todo o assunto v. Baud Nö RS (referências acima), também HPS<sup>Presb. Rev. 1881, 588 ff.</sup>; diferença em relação a <span dir=\"rtl\">חרם</span> v. GFM Ju. <sup>p. 36</sup><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קדשׁ</span></big></big>  <strong>(</strong>√ dos seguintes; possivelmente ideia original de <em>separação, afastamento</em> (Baud<sup>Studien, ii</sup> Nö<sup>LCB Mar. 22, 1879, 361</sup> RS<sup>Sem. i. 140; 2nd ed. 150</sup>); hebr. novo = hebr. bíblico; fen. <span dir=\"rtl\">קדש</span> <em>santo</em>, <span dir=\"rtl\">מקדש</span> <em>santuário;</em> assírio <em>ḳadâšu</em> ii. i, <em>purificar</em> (Meissn<sup>Suppl. 84</sup>), também <em>ḳadištu</em>, <em>hieródula</em> consagrada a Ištar (cf. AJerem <sup>Izdubar 59 f.</sup>); árabe <span dir=\"rtl\">قُدْسٌ</span> n.pr. de monte (Nö<sup>l.c.</sup> RS<sup>Proph. v., N. 9</sup>); em árabe, nos demais casos, sob influência do hebraico, assim também em etiópico; cf. 𝔗 <span dir=\"rtl\">קדשׁ</span> nos troncos derivados e em derivados, siríaco <span dir=\"rtl\">ܩܰܕܶܫ</span> <em>consagrar</em>, etc.; Palm. <span dir=\"rtl\">קדש</span> id.; aramaico <span dir=\"rtl\">קְדָשָׁא</span>, <span dir=\"rtl\">ܩܕܳܫܳܐ</span> <em>anel</em> (de orelha ou de nariz) (originalmente coisa <em>santa</em>, Nö<sup>l.c.</sup>);—sobre todo o assunto v. Baud Nö RS (referências acima), também HPS<sup>Presb. Rev. 1881, 588 ff.</sup>; diferença em relação a <span dir=\"rtl\">חרם</span> v. GFM Ju. <sup>p. 36</sup><strong>)</strong>.",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -752,7 +805,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8677,
@@ -767,7 +821,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8678,
@@ -782,7 +837,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8680,
@@ -797,7 +853,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8681,
@@ -812,7 +869,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08681-08682-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08681-08682-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8682,
@@ -827,7 +885,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08681-08682-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08681-08682-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8684,
@@ -842,7 +901,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08684-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08684-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8685,
@@ -857,7 +917,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8687,
@@ -872,7 +933,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8688,
@@ -887,7 +949,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8689,
@@ -902,7 +965,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8690,
@@ -917,7 +981,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8691,
@@ -932,7 +997,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8692,
@@ -947,7 +1013,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8693,
@@ -962,7 +1029,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8694,
@@ -977,7 +1045,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8695,
@@ -992,7 +1061,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8696,
@@ -1007,7 +1077,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8699,
@@ -1022,7 +1093,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08697-08700-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08697-08700-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8700,
@@ -1037,7 +1109,8 @@ window.ScripturaBDBHpt.batch087={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08697-08700-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08697-08700-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]
 };

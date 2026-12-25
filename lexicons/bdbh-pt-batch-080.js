@@ -66,7 +66,7 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07904-07907-admissao-retencao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7906,
@@ -98,7 +98,7 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07908-07911-admissao-retencao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7910,
@@ -184,7 +184,7 @@ window.ScripturaBDBHpt.batch080={
       "ordinal": 7915,
       "headword": "פַּלֵט",
       "ref": "BDB, פַּלֵט",
-      "html": "† <big><span dir=\"rtl\">פַּלֵט</span></big>  <strong>n.</strong>[<strong>m.</strong>] <strong>livramento (</strong>se a leitura for correta, propriamente Inf. do precedente<strong>)</strong>;—<span dir=\"rtl\">רָנֵּי פ׳</span> <a data-ref=\"Psalms 32:7\" href=\"/Psalms.32.7\">ψ 32:7</a> <em>gritos de livramento</em> (duv., v. comentários); <span dir=\"rtl\">עַל־אָוֶן פַּלֶּט־לָ֑מוֹ</span> <a data-ref=\"Psalms 56:8\" href=\"/Psalms.56.8\">56:8</a>, ler <span dir=\"rtl\">פַּלֶּס־</span> (Ew Hup al.) <em>por</em> (sua) <em>iniquidade pesar</em> para eles (a retribuição), ou <span dir=\"rtl\">עַל־אָוֶן אֵין פַּלֶּט־</span> Bae.",
+      "html": "† <big><span dir=\"rtl\">פַּלֵט</span></big>  <strong>n.</strong>[<strong>m.</strong>] <strong>livramento (</strong>se a leitura for correta, propriamente Inf. do precedente<strong>)</strong>;—<span dir=\"rtl\">רָנֵּי פ׳</span> <a data-ref=\"Psalms 32:7\" href=\"/Psalms.32.7\">ψ 32:7</a> <em>gritos de livramento</em> (duv., v. comentários); <span dir=\"rtl\">עַל־אָוֶן פַּלֶּט־לָ֑מוֹ</span> <a data-ref=\"Psalms 56:8\" href=\"/Psalms.56.8\">56:8</a>, ler <span dir=\"rtl\">פַּלֶּס־</span> (Ew Hup al.) <em>por</em> (sua) <em>iniquidade, pesa</em>-lhes (a retribuição), ou <span dir=\"rtl\">עַל־אָוֶן אֵין פַּלֶּט־</span> Bae.",
       "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -194,7 +194,7 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07901-07920-revisao-final.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7917,
@@ -322,7 +322,7 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07921-07928-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7925,
@@ -388,7 +388,7 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07921-07928-admissao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7930,
@@ -404,7 +404,7 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07921-07940-revisao-final.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7931,
@@ -916,7 +916,7 @@ window.ScripturaBDBHpt.batch080={
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7972,
@@ -954,7 +954,7 @@ window.ScripturaBDBHpt.batch080={
       "ordinal": 7974,
       "headword": "פָּסַג",
       "ref": "BDB, פָּסַג",
-      "html": "† <big><big><span dir=\"rtl\">פָּסַג</span></big></big>  <strong>vb. </strong><br><strong>Pi.</strong>  duv.; se correto, <strong>passar entre (</strong>NH Pi. <em>fender, cortar</em>, também = BH; 𝔗 <span dir=\"rtl\">פְּסַג</span> <em>cortar em dois</em><strong>)</strong>;—imperat. masc. pl. <span dir=\"rtl\">פַּסְּגוּ</span> <a data-ref=\"Psalms 48:14\" href=\"/Psalms.48.14\">ψ 48:14</a> <em>passai entre</em> seus palácios; Gr Che <span dir=\"rtl\">פִּקְדוּ</span>; Du conjectura «possivelmente» <span dir=\"rtl\">פִּסְעוּ</span> <em>dar passos</em>, cf. [NH <span dir=\"rtl\">פָּמַסַע</span>] aramaico <span dir=\"rtl\">פְּסַע</span> <em>dar passos</em>, cf. [<a ,=\"\" data-ref=\"BDB, פָּשַׂע\" dir=\"rtl\" href=\"/BDB,_פָּשַׂע\">פָּשַׂע</a>].",
+      "html": "† <big><big><span dir=\"rtl\">פָּסַג</span></big></big>  <strong>vb. </strong><br><strong>Pi.</strong>  duv.; se correto, <strong>passar entre (</strong>NH Pi. <em>fender, cortar</em>, também = BH; 𝔗 <span dir=\"rtl\">פְּסַג</span> <em>cortar em dois</em><strong>)</strong>;—imperat. masc. pl. <span dir=\"rtl\">פַּסְּגוּ</span> <a data-ref=\"Psalms 48:14\" href=\"/Psalms.48.14\">ψ 48:14</a> <em>passai entre</em> seus palácios; Gr Che <span dir=\"rtl\">פִּקְדוּ</span>; Du conjectura «possivelmente» <span dir=\"rtl\">פִּסְעוּ</span> <em>dai passos</em>, cf. [NH <span dir=\"rtl\">פָּמַסַע</span>] aramaico <span dir=\"rtl\">פְּסַע</span> <em>dar passos</em>, cf. [<a ,=\"\" data-ref=\"BDB, פָּשַׂע\" dir=\"rtl\" href=\"/BDB,_פָּשַׂע\">פָּשַׂע</a>].",
       "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -965,8 +965,8 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "forma neo-hebraica entre colchetes antes de 'Aramaic פְּסַע step'",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Ver a forma NH entre colchetes antes de \"Aramaic פְּסַע\" (פָּסַע?).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7976,
@@ -1158,7 +1158,7 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07985-07994-admissao-parcial.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7990,

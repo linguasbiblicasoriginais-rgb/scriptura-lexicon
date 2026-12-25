@@ -1,0 +1,492 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A82",
+   "quando": "2026-12-25T06:17:56+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 38
+   },
+   "artigos": [
+    {
+     "o": 7335,
+     "r": "C",
+     "nota": "\"der. spec.\" são os troncos derivados, não vocábulos derivados",
+     "edicoes": [
+      {
+       "de": "id., especialmente os derivados<b>)</b>",
+       "para": "id., nos troncos derivados<b>)</b>",
+       "por": "der. spec. = derived species, troncos verbais derivados; não é 'especialmente'"
+      }
+     ],
+     "fonte": [
+      "\"by (ב) a bride\" 1 S 12:3: erro por \"bribe\" (suborno); a tradução traz o sentido certo"
+     ],
+     "fonte_sha": "f8a05d4fdf609e20",
+     "pt_antes": "7f4d41c20f72a495",
+     "pt_depois": "f932cc5e2c4b1700",
+     "links": 36
+    },
+    {
+     "o": 7372,
+     "r": "A",
+     "nota": "três acepções, siglas J/E e 59 links conferem; עָמֵל (שְׁהוּא) como na fonte",
+     "fonte_sha": "8853e7717b4ca8ca",
+     "pt_antes": "3e422f2e9df879b1",
+     "pt_depois": "3e422f2e9df879b1",
+     "links": 59
+    },
+    {
+     "o": 7378,
+     "r": "A",
+     "nota": "sabeu עם (a)/(b), אעממהו e siglas epigráficas conferem",
+     "fonte_sha": "8281241c6c980841",
+     "pt_antes": "5b97d66a5896cf4c",
+     "pt_depois": "5b97d66a5896cf4c",
+     "links": 0
+    },
+    {
+     "o": 7383,
+     "r": "A",
+     "nota": "leituras עַמַּי/עַמְּךָ, códigos P/PH/H e \"si vera l.\" conferem",
+     "fonte_sha": "0ef20d96eb4fde7c",
+     "pt_antes": "a493f0f332250ebf",
+     "pt_depois": "a493f0f332250ebf",
+     "links": 44
+    },
+    {
+     "o": 7384,
+     "r": "A",
+     "nota": "locuções a–e, v 13 repetido e \"v b\" de 1 Cr 24:31 conferem",
+     "fonte_sha": "5893c7c9519fdf94",
+     "pt_antes": "51660ef8e73bff49",
+     "pt_depois": "51660ef8e73bff49",
+     "links": 32
+    },
+    {
+     "o": 7410,
+     "r": "A",
+     "nota": "\"ag. him\" = em oposição a ele; Syr. Dreschtafel restituído corretamente",
+     "fonte": [
+      "\"Syriac Dreschtafel\": expansão errada de \"Syr.\" (Syrische Dreschtafel), título alemão"
+     ],
+     "fonte_sha": "44a93014e32e6c14",
+     "pt_antes": "23339f3884e4612a",
+     "pt_depois": "23339f3884e4612a",
+     "links": 9
+    },
+    {
+     "o": 7431,
+     "r": "A",
+     "nota": "crítica \">\" a We Now e plural \"casas delicadas\" conferem",
+     "fonte_sha": "7d3643d50c5756b5",
+     "pt_antes": "68093b0d1b4fda2a",
+     "pt_depois": "68093b0d1b4fda2a",
+     "links": 6
+    },
+    {
+     "o": 7432,
+     "r": "A",
+     "nota": "glosa latina com tradução em colchetes; remissão a עִמָּדִי confere",
+     "fonte_sha": "5d4b3f13be4ed6b1",
+     "pt_antes": "e3cb858fbea0265d",
+     "pt_depois": "e3cb858fbea0265d",
+     "links": 3
+    },
+    {
+     "o": 7449,
+     "r": "C",
+     "nota": "texto confere; resumo antigo trazia \"no caminho\" em lugar de \"pela guerra\"",
+     "resumo": "† III. [עָנָה] vb. estar abatido, aflito; Nif. humilhar-se, ser afligido; Piel humilhar, maltratar, afligir, violentar (mulher); Hitp. humilhar-se, jejuar",
+     "fonte": [
+      "\"a nation by way or in bondage\": erro por \"by war\"",
+      "\"Ez 8:21\" (primeira ocorrência no Hithp.): é Esdras 8:21, já na tabela",
+      "parêntese de \"(c. תַּחַת יָדֶיהָ\" não fechado"
+     ],
+     "fonte_sha": "bd8da41daaabce50",
+     "pt_antes": "02d58599f4b88cf8",
+     "pt_depois": "02d58599f4b88cf8",
+     "links": 102
+    },
+    {
+     "o": 7514,
+     "r": "A",
+     "nota": "inserção de 𝔊 em 2 S 13:21, \"del. 𝔊 HPS\" e crítica a Che conferem",
+     "fonte_sha": "e1c39e4d5f0f5dbc",
+     "pt_antes": "8772ff7cddb487c9",
+     "pt_depois": "8772ff7cddb487c9",
+     "links": 16
+    },
+    {
+     "o": 7526,
+     "r": "A",
+     "nota": "\"prob. del.\" = provavelmente a suprimir, em Is 44:12",
+     "fonte_sha": "fca64b1660d19e34",
+     "pt_antes": "0916ed7253027a2a",
+     "pt_depois": "0916ed7253027a2a",
+     "links": 2
+    },
+    {
+     "o": 7530,
+     "r": "A",
+     "nota": "leitura עֵצָהּ e remissão a I. עֵצָה sob יָעַץ conferem",
+     "fonte": [
+      "\"1. עֵצָה v. sub יעץ\": numeral deve ser \"I.\" (homônimo), como traz a tradução"
+     ],
+     "fonte_sha": "44bac8faad08d08f",
+     "pt_antes": "6148041cc233944c",
+     "pt_depois": "6148041cc233944c",
+     "links": 2
+    },
+    {
+     "o": 7552,
+     "r": "C",
+     "nota": "inglês residual em RS; acepções, כֹּחַ omitido e links conferem",
+     "edicoes": [
+      {
+       "de": "RS^{Sem i. 436 f., 2nd ed. 455 f.}",
+       "para": "RS^{Sem i. 436 f., 2.ª ed. 455 f.}",
+       "por": "inglês residual (2nd ed.)"
+      }
+     ],
+     "fonte_sha": "fe2b267da8c92bc4",
+     "pt_antes": "14077ba818b20f4c",
+     "pt_depois": "1b2b0a8c11b67baf",
+     "links": 54
+    },
+    {
+     "o": 7586,
+     "r": "A",
+     "nota": "gênero \"< [f.]\" e açoites com pontas conferem; עַקְרַבָּא sem língua na fonte",
+     "fonte": [
+      "\"Arabic عَقْرَبٌ; עַקְרַבָּא\": falta a sigla da língua (aramaico/𝔗) antes de עַקְרַבָּא"
+     ],
+     "impresso": "Ver qual sigla de língua (𝔗 ou Aramaic) antecede עַקְרַבָּא na etimologia.",
+     "fonte_sha": "966c7e3afa414d8f",
+     "pt_antes": "4efb5a25a9477722",
+     "pt_depois": "4efb5a25a9477722",
+     "links": 6
+    },
+    {
+     "o": 7594,
+     "r": "A",
+     "nota": "Ηρ/Αροηρ, cidade ou distrito ao sul do Arnom conferem",
+     "fonte": [
+      "\"עָר מוֹאָך\" Nu 21:28: erro por מוֹאָב, conforme o UXLC"
+     ],
+     "fonte_sha": "059a56dbde717777",
+     "pt_antes": "0c83db3a27bbff4b",
+     "pt_depois": "0c83db3a27bbff4b",
+     "links": 7
+    },
+    {
+     "o": 7603,
+     "r": "A",
+     "nota": "leitura עֶרְבֹנִי em Jó 17:3 e \"receber de volta\" conferem",
+     "fonte_sha": "b0bf6dc323fd4bb8",
+     "pt_antes": "5f3275cb74362034",
+     "pt_depois": "5f3275cb74362034",
+     "links": 4
+    },
+    {
+     "o": 7640,
+     "r": "A",
+     "nota": "cognatos e \"Wiener Akad.\" conferem",
+     "fonte": [
+      "\"Wiener Akkadian\": expansão errada de \"Akad.\" (Akademie)"
+     ],
+     "fonte_sha": "7ee083d012914fb3",
+     "pt_antes": "54299b2630c8dac6",
+     "pt_depois": "54299b2630c8dac6",
+     "links": 0
+    },
+    {
+     "o": 7645,
+     "r": "A",
+     "nota": "sabeu \"dique\", crítica a Wetzst e \"monte nu\" conferem",
+     "fonte": [
+      "\"Zeltschr.\" por \"Zeitschr.\"; \"Syriac Dreschtafel\" por \"Syr. Dreschtafel\""
+     ],
+     "fonte_sha": "65fb7789b828ecfc",
+     "pt_antes": "ab5efdad3c00fc7d",
+     "pt_depois": "ab5efdad3c00fc7d",
+     "links": 1
+    },
+    {
+     "o": 7650,
+     "r": "A",
+     "nota": "troncos derivados, Qal com —ִ e link a Sl 83:4 conferem",
+     "fonte_sha": "4935ebfc96fcc233",
+     "pt_antes": "da303b3addac0f3e",
+     "pt_depois": "da303b3addac0f3e",
+     "links": 5
+    },
+    {
+     "o": 7662,
+     "r": "A",
+     "nota": "fenício ערפת, Eclo 43:22 e remissão a רָעַף conferem",
+     "fonte_sha": "f7c64ac2ff1e31d2",
+     "pt_antes": "894b76c445c8b1dc",
+     "pt_depois": "894b76c445c8b1dc",
+     "links": 3
+    },
+    {
+     "o": 7669,
+     "r": "A",
+     "nota": "\"= siríaco nos léxicos\" e dores que roem conferem",
+     "fonte_sha": "cd2cecdb2cdd461b",
+     "pt_antes": "264f4486e637a773",
+     "pt_depois": "264f4486e637a773",
+     "links": 2
+    },
+    {
+     "o": 7686,
+     "r": "A",
+     "nota": "\"+ 7 times 2\" entendido como capítulo 2; três homônimos conferem",
+     "fonte": [
+      "\"+ 7 times 2\": o 2 é o capítulo (2 S 2)"
+     ],
+     "fonte_sha": "eaffc7527debad6a",
+     "pt_antes": "70f1c328b979fdec",
+     "pt_depois": "70f1c328b979fdec",
+     "links": 10
+    },
+    {
+     "o": 7721,
+     "r": "A",
+     "nota": "Hifil 1 e 2, leitura עָשָׂה em 1 Rs 22:49 conferem",
+     "fonte_sha": "9066efedcf51c159",
+     "pt_antes": "1b23a4d535dc3699",
+     "pt_depois": "1b23a4d535dc3699",
+     "links": 18
+    },
+    {
+     "o": 7726,
+     "r": "A",
+     "nota": "conjetura עָֽשְׁרוּ de Thes e Je 5:27 conferem",
+     "fonte_sha": "b9abd9b64df02249",
+     "pt_antes": "05f68afe7140b7db",
+     "pt_depois": "05f68afe7140b7db",
+     "links": 3
+    },
+    {
+     "o": 7769,
+     "r": "A",
+     "nota": "subdivisões 1–3, \"h. p.\" = sumo sacerdote e 56 links conferem",
+     "fonte_sha": "4d9b679e0b0fb050",
+     "pt_antes": "e9a614d7f72af9d3",
+     "pt_depois": "e9a614d7f72af9d3",
+     "links": 56
+    },
+    {
+     "o": 7784,
+     "r": "A",
+     "nota": "\"too faint to go\" e cognatos palmireno/mandaico conferem",
+     "fonte_sha": "e9f38871bc4aa2bf",
+     "pt_antes": "a7094477bef9f184",
+     "pt_depois": "a7094477bef9f184",
+     "links": 2
+    },
+    {
+     "o": 7844,
+     "r": "A",
+     "nota": "genitivos objetivo/subjetivo, paralelos e nome divino פ׳ יִצְחָק conferem",
+     "fonte_sha": "caeb21b0336ee8a7",
+     "pt_antes": "647cab60e9691f4d",
+     "pt_depois": "647cab60e9691f4d",
+     "links": 45
+    },
+    {
+     "o": 7855,
+     "r": "A",
+     "nota": "pêntu/pêmtu e troncos derivados conferem",
+     "fonte_sha": "fd17f70947829c9a",
+     "pt_antes": "e78e57d802842b12",
+     "pt_depois": "e78e57d802842b12",
+     "links": 0
+    },
+    {
+     "o": 7876,
+     "r": "A",
+     "nota": "troncos árabes II e IV e síncope de א conferem",
+     "fonte_sha": "6beb61e18425fdf0",
+     "pt_antes": "6b4e7d0f73450686",
+     "pt_depois": "6b4e7d0f73450686",
+     "links": 0
+    },
+    {
+     "o": 7905,
+     "r": "A",
+     "nota": "árabe vulgar, persa e leitura כָּאֵשׁ פִּלְדֹת conferem",
+     "fonte_sha": "d5bfebff3b3bd1d9",
+     "pt_antes": "84ccfa1716b19b57",
+     "pt_depois": "84ccfa1716b19b57",
+     "links": 1
+    },
+    {
+     "o": 7908,
+     "r": "A",
+     "nota": "\"proposes\" vertido \"propriamente\" nas duas ocorrências; פַּלְמֹנִי confere",
+     "fonte": [
+      "\"proposes\" (2 vezes): expansão errada de \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "bc0c55f6d3d47505",
+     "pt_antes": "d09ff3cb2a27bd97",
+     "pt_depois": "d09ff3cb2a27bd97",
+     "links": 4
+    },
+    {
+     "o": 7915,
+     "r": "C",
+     "nota": "imperativo de Sl 56:8 estava vertido como infinitivo",
+     "edicoes": [
+      {
+       "de": "<i>por</i> (sua) <i>iniquidade pesar</i> para eles (a retribuição)",
+       "para": "<i>por</i> (sua) <i>iniquidade, pesa</i>-lhes (a retribuição)",
+       "por": "פַּלֶּס é imperativo ('weigh to them'); o infinitivo deixava a frase sem sentido"
+      }
+     ],
+     "fonte": [
+      "\"proposes Inf.\": expansão errada de \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "e317bc2aeace5b56",
+     "pt_antes": "db75f5e6df1d8603",
+     "pt_depois": "58909f18e74a4557",
+     "links": 2
+    },
+    {
+     "o": 7924,
+     "r": "A",
+     "nota": "gentílico coletivo e formas gregas de 𝔊, A e 𝔊L conferem",
+     "fonte_sha": "08aba3b388806fad",
+     "pt_antes": "742f6cf413e2fb20",
+     "pt_depois": "742f6cf413e2fb20",
+     "links": 1
+    },
+    {
+     "o": 7928,
+     "r": "A",
+     "nota": "volante do fuso, distrito e v 17 duplo conferem",
+     "fonte": [
+      "\"proposes\": expansão errada de \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "99f689648bd45d43",
+     "pt_antes": "6fbd595401044122",
+     "pt_depois": "6fbd595401044122",
+     "links": 13
+    },
+    {
+     "o": 7930,
+     "r": "A",
+     "nota": "construções 1a–e, títulos de salmos e 63 links conferem",
+     "fonte_sha": "931aa119cda29f8c",
+     "pt_antes": "d7c274f149054ac8",
+     "pt_depois": "d7c274f149054ac8",
+     "links": 63
+    },
+    {
+     "o": 7970,
+     "r": "A",
+     "nota": "\"singular do precedente?\" mantém a interrogação",
+     "fonte": [
+      "\"proposes\": expansão errada de \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "ffdc1ab5765a18ff",
+     "pt_antes": "01b5b365c506e573",
+     "pt_depois": "01b5b365c506e573",
+     "links": 2
+    },
+    {
+     "o": 7974,
+     "r": "C",
+     "nota": "imperativo פִּסְעוּ vertido como infinitivo; forma NH corrompida na fonte",
+     "edicoes": [
+      {
+       "de": "«possivelmente» פִּסְעוּ <i>dar passos</i>",
+       "para": "«possivelmente» פִּסְעוּ <i>dai passos</i>",
+       "por": "conjetura para o imperativo פַּסְּגוּ, também imperativo plural"
+      }
+     ],
+     "fonte": [
+      "\"[NH פָּמַסַע]\": forma impossível; o verbete פָּשַׂע traz NH פָּסַע"
+     ],
+     "impresso": "Ver a forma NH entre colchetes antes de \"Aramaic פְּסַע\" (פָּסַע?).",
+     "fonte_sha": "3b063247c27570d8",
+     "pt_antes": "a8c182ab10fd02ed",
+     "pt_depois": "246aab182b241329",
+     "links": 2
+    },
+    {
+     "o": 7989,
+     "r": "A",
+     "nota": "\"?\" antes de \"propriamente\" e leitura שִׁפְעַת conferem",
+     "fonte": [
+      "\"proposes\": expansão errada de \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "89379e2d95a60e12",
+     "pt_antes": "97d0022bf8d942f9",
+     "pt_depois": "97d0022bf8d942f9",
+     "links": 1
+    },
+    {
+     "o": 8026,
+     "r": "A",
+     "nota": "contagens do Sl 119 e leitura do v 128 conferem",
+     "fonte": [
+      "\"proposes\": expansão errada de \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "50789d2b91b97d4b",
+     "pt_antes": "b6e4ab3504efe8f6",
+     "pt_depois": "b6e4ab3504efe8f6",
+     "links": 11
+    },
+    {
+     "o": 8032,
+     "r": "A",
+     "nota": "leitura פְּקַחְקוֹחַ e variante לְעִוְרִים conferem",
+     "fonte": [
+      "\"proposes\": expansão errada de \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "5fdd7a20803419e3",
+     "pt_antes": "1ad673bc1c0e04fd",
+     "pt_depois": "1ad673bc1c0e04fd",
+     "links": 1
+    },
+    {
+     "o": 8046,
+     "r": "A",
+     "nota": "\"o separado\", seixo/baga e Jl 1:17 conferem",
+     "fonte": [
+      "\"proposes\": expansão errada de \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "83b16e20eb8bf11e",
+     "pt_antes": "ffcb709813fa6a75",
+     "pt_depois": "ffcb709813fa6a75",
+     "links": 1
+    },
+    {
+     "o": 8048,
+     "r": "A",
+     "nota": "siríaco \"fugir\" e 𝔗 em troncos derivados conferem",
+     "fonte_sha": "0317cd9c80475f52",
+     "pt_antes": "9734b74a8a53a21c",
+     "pt_depois": "9734b74a8a53a21c",
+     "links": 0
+    },
+    {
+     "o": 8051,
+     "r": "A",
+     "nota": "cadeia zende–persa–armênio–assírio tardio e três passagens conferem",
+     "fonte": [
+      "\"Jarhb.\": erro tipográfico por \"Jahrb.\""
+     ],
+     "fonte_sha": "2b29937dedb77d9a",
+     "pt_antes": "410a30f1d5ef44cb",
+     "pt_depois": "410a30f1d5ef44cb",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

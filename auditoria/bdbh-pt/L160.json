@@ -1,0 +1,519 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L160",
+   "quando": "2026-12-25T06:18:01+00:00",
+   "resultado": {
+    "C": 15,
+    "A": 7,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 5522,
+     "r": "C",
+     "nota": "glosas de AV/RV/GFM em colchetes; versículos; link Nu 15:9",
+     "edicoes": [
+      {
+       "de": "=Ch 18:2, 6",
+       "para": "=1 Cr 18:2, 6",
+       "por": "sigla inglesa residual; paralelo de 2 S 8:2, 6"
+      },
+      {
+       "de": "(v. v. ‹53› b)",
+       "para": "(v. v ‹53› b)",
+       "por": "v = versículo"
+      },
+      {
+       "de": "(oferta de alimento)",
+       "para": "[oferta de alimento]",
+       "por": "tradução nossa vai em colchetes"
+      },
+      {
+       "de": "(oferta de farinha)",
+       "para": "[oferta de farinha]",
+       "por": "tradução nossa vai em colchetes"
+      },
+      {
+       "de": "(oblação de cereais)",
+       "para": "[oblação de cereais]",
+       "por": "tradução nossa vai em colchetes"
+      },
+      {
+       "de": "assada v. ‹66›",
+       "para": "assada v ‹66›",
+       "por": "v = versículo, não 'veja'"
+      },
+      {
+       "de": "<i>oferta contínua de cereais</i>. ‹106›",
+       "para": "<i>oferta contínua de cereais</i> ‹106›",
+       "por": "ponto era da abreviatura inglesa 'off.'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 129,
+       "alvo": "Numbers 15:9",
+       "tipo": "contexto",
+       "por": "série Nu 15:4, 6, 9; 15:9 traz מנחה סלת בלול בשמן; 7:9 não"
+      }
+     ],
+     "fonte": [
+      "'Ch 18:2, 6' sem o '1' (1 Cr)"
+     ],
+     "fonte_sha": "12c25f641acee6ff",
+     "pt_antes": "151ca45835d23dfb",
+     "pt_depois": "045758c3c29c60f4",
+     "links": 192
+    },
+    {
+     "o": 5546,
+     "r": "C",
+     "nota": "três links: Dt 3:13 com artigo e dois de 1 Cr 12",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Deuteronomy 3:13",
+       "tipo": "emenda",
+       "por": "forma com artigo המנשה está em Dt 3:13; 7:13 não traz o nome"
+      },
+      {
+       "n": 48,
+       "alvo": "I Chronicles 12:32",
+       "tipo": "versificacao",
+       "por": "v. 31 de van der Hooght = 12:32 no UXLC (מטה מנשה)"
+      },
+      {
+       "n": 77,
+       "alvo": "I Chronicles 12:38",
+       "tipo": "versificacao",
+       "por": "v. 37 de van der Hooght = 12:38 no UXLC (שבט מנשה)"
+      }
+     ],
+     "fonte": [
+      "'Dt 7:13' por Dt 3:13",
+      "הֲצִי (Jos 22:1; Nu 32:33) por חֲצִי",
+      "כְּנֵי מ׳ (Jos 13:29) por בְּנֵי",
+      "parêntese não fechado depois de יָאִיר",
+      "'2 K 20:21; 20:21 + 9 times Kings': segunda citação repetida, provavelmente 21:1"
+     ],
+     "impresso": "na acepção 2 (rei), se a segunda citação de 2 Reis é 20:21 ou 21:1",
+     "fonte_sha": "0bf39b902d19d5c6",
+     "pt_antes": "5725d7df7f14fba9",
+     "pt_depois": "5725d7df7f14fba9",
+     "links": 124
+    },
+    {
+     "o": 5607,
+     "r": "C",
+     "nota": "gentílico inglês e sigla 𝔊^{BA} mal expandida",
+     "edicoes": [
+      {
+       "de": "M^{e}ʿunites",
+       "para": "M^{e}ʿunitas",
+       "por": "gentílico em inglês"
+      },
+      {
+       "de": "𝔊^{Biblical Aramaic}",
+       "para": "𝔊^{BA}",
+       "por": "sigla dos manuscritos B e A da LXX, expandida por engano"
+      }
+     ],
+     "resumo": "† מְעוּנִים n.pr.gent. meunitas, povo ao S. (SE?) de Canaã (2 Cr 26:7; 1 Cr 4:41 Qr); בְּנֵי־מְעוּנִים entre os netineus (Ed 2:50 = Ne 7:52)",
+     "fonte": [
+      "'𝔊^{Biblical Aramaic}' por 𝔊^{BA}"
+     ],
+     "fonte_sha": "8367b30b16609ce1",
+     "pt_antes": "8f80f1c0499318b1",
+     "pt_depois": "60a9eaef602bfda0",
+     "links": 7
+    },
+    {
+     "o": 5612,
+     "r": "A",
+     "nota": "Qal, Piel e Hifil e objetos subentendidos conferem",
+     "fonte": [
+      "Inf. מְעֹם (Lv 25:16) por מְעֹט, como no próprio artigo adiante"
+     ],
+     "fonte_sha": "43f503f71881d13d",
+     "pt_antes": "f5dcac530649b1a6",
+     "pt_depois": "f5dcac530649b1a6",
+     "links": 32
+    },
+    {
+     "o": 5627,
+     "r": "A",
+     "nota": "supressão de We e leitura de Klo HPS conferem",
+     "fonte": [
+      "בֵּיח הַמּ׳ por בֵּית הַמּ׳"
+     ],
+     "fonte_sha": "2ed2ea345e067d0e",
+     "pt_antes": "77e56d0233700ce7",
+     "pt_depois": "77e56d0233700ce7",
+     "links": 8
+    },
+    {
+     "o": 5628,
+     "r": "C",
+     "nota": "glosa de Pr 16:10 e link de 2 Cr 12:2",
+     "edicoes": [
+      {
+       "de": "<i>que não</i> (do rei) <i>aja a boca traiçoeiramente contra a justiça</i>",
+       "para": "<i>que a sua boca</i> (a do rei) <i>não aja traiçoeiramente contra a justiça</i>",
+       "por": "possessivo omitido e frase desconjuntada"
+      }
+     ],
+     "refs": [
+      {
+       "n": 36,
+       "alvo": "II Chronicles 12:2",
+       "tipo": "emenda",
+       "por": "12:2 traz כי מעלו ביהוה; 12:3 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "'2 Ch 12:3' por 12:2",
+      "בַּהֵרֶם (1 Ch 2:7) por בַּחֵרֶם"
+     ],
+     "fonte_sha": "fa8095c2b7d01448",
+     "pt_antes": "7cf27aa2d02e3dff",
+     "pt_depois": "4623c2747b2c85ec",
+     "links": 47
+    },
+    {
+     "o": 5630,
+     "r": "C",
+     "nota": "link da abertura do manto: Êx 39:23",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Exodus 39:23",
+       "tipo": "emenda",
+       "por": "39:23 traz ופי המעיל; 39:28 trata de turbantes e calções"
+      }
+     ],
+     "fonte": [
+      "'39:28' por 39:23"
+     ],
+     "fonte_sha": "18677ac2b7a10f28",
+     "pt_antes": "fb369f1df53ca48e",
+     "pt_depois": "fb369f1df53ca48e",
+     "links": 38
+    },
+    {
+     "o": 5693,
+     "r": "A",
+     "nota": "glosas do Qal e do Nifal e leituras de Gr Che Buhl conferem",
+     "fonte": [
+      "'viz. בּוֹס' por כּוֹס (Sl 75:9)"
+     ],
+     "fonte_sha": "4d95ede125a4ec38",
+     "pt_antes": "d833b88c69e37f32",
+     "pt_depois": "d833b88c69e37f32",
+     "links": 12
+    },
+    {
+     "o": 5701,
+     "r": "C",
+     "nota": "resíduo de marcação no início",
+     "edicoes": [
+      {
+       "de": "rtl\">מָצוֹק",
+       "para": "מָצוֹק",
+       "por": "resíduo de HTML"
+      }
+     ],
+     "resumo": "מָצוֹק, מְצוּקָה v. I. צוק",
+     "fonte_sha": "db5a2c6da27a3f82",
+     "pt_antes": "bb74be32198df7c5",
+     "pt_depois": "0e988c91ae8f12c1",
+     "links": 1
+    },
+    {
+     "o": 5718,
+     "r": "C",
+     "nota": "link dos pães ázimos dos sacerdotes: 2 Rs 23:9",
+     "refs": [
+      {
+       "n": 55,
+       "alvo": "II Kings 23:9",
+       "tipo": "emenda",
+       "por": "23:9 traz אכלו מצות, a expressão citada; 23:6 trata da Aserá"
+      }
+     ],
+     "fonte": [
+      "'2 K 23:6' por 23:9"
+     ],
+     "fonte_sha": "78969267c921a5ce",
+     "pt_antes": "5680c41eb3da48c6",
+     "pt_depois": "5680c41eb3da48c6",
+     "links": 55
+    },
+    {
+     "o": 5802,
+     "r": "C",
+     "nota": "sinal > intruso antes do lema",
+     "edicoes": [
+      {
+       "de": ">מֵרוֹץ",
+       "para": "מֵרוֹץ",
+       "por": "resíduo de marcação ausente da fonte"
+      }
+     ],
+     "resumo": "מֵרוֹץ, I. [מְרוּצָה] v. רוץ",
+     "fonte_sha": "2f09f40d05a710cd",
+     "pt_antes": "e0965cb88e751422",
+     "pt_depois": "a7bda063a1366b4f",
+     "links": 1
+    },
+    {
+     "o": 5835,
+     "r": "C",
+     "nota": "palavra inglesa deixada na glosa de Bu",
+     "edicoes": [
+      {
+       "de": "<i>são stong [sic], eficazes</i>",
+       "para": "<i>são fortes, eficazes</i>",
+       "por": "inglês residual (stong = strong) e nota editorial intrusa"
+      }
+     ],
+     "fonte": [
+      "'are stong' por 'are strong'"
+     ],
+     "fonte_sha": "21491ca7d745985a",
+     "pt_antes": "a4d4c615802cf742",
+     "pt_depois": "da602917be1f8e45",
+     "links": 9
+    },
+    {
+     "o": 5902,
+     "r": "C",
+     "nota": "links Lv 8:21 e 2 Cr 24:9; sigla Jz",
+     "edicoes": [
+      {
+       "de": "Ju. 4 vezes",
+       "para": "Jz. 4 vezes",
+       "por": "sigla inglesa de Juízes"
+      }
+     ],
+     "refs": [
+      {
+       "n": 51,
+       "alvo": "Leviticus 8:21",
+       "tipo": "emenda",
+       "por": "8:21 termina em כאשר צוה יהוה את משה, a fórmula citada; 8:27 não"
+      },
+      {
+       "n": 72,
+       "alvo": "II Chronicles 24:9",
+       "tipo": "contexto",
+       "por": "2 Cr 24:9 traz משה עבד האלהים; 1 Cr 24:9 é lista de turnos"
+      }
+     ],
+     "fonte": [
+      "'Lv 8:27' por 8:21",
+      "'24:9' sem indicar 2 Ch",
+      "pontuação ',.' antes de 'Kings 10 times'"
+     ],
+     "fonte_sha": "b975c6e2c9cdb4cd",
+     "pt_antes": "21d141bb564742d2",
+     "pt_depois": "352530872d421447",
+     "links": 93
+    },
+    {
+     "o": 5912,
+     "r": "C",
+     "nota": "link de שׁ׳ מ׳ אֱלֹהָיו: Lv 21:12",
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "Leviticus 21:12",
+       "tipo": "emenda",
+       "por": "21:12 traz שמן משחת אלהיו; 21:21 não"
+      }
+     ],
+     "fonte": [
+      "'21:21' por 21:12"
+     ],
+     "fonte_sha": "eb4be2c49f3bdda5",
+     "pt_antes": "7fe77c9301e5abee",
+     "pt_depois": "7fe77c9301e5abee",
+     "links": 23
+    },
+    {
+     "o": 5914,
+     "r": "A",
+     "nota": "atribuições de Dn 9:25-26 a Ciro, Josué, Seleuco e Onias conferem",
+     "fonte": [
+      "מְשִׁיהֶ֑ךָ (Sl 84:10) por מְשִׁיחֶ֑ךָ"
+     ],
+     "fonte_sha": "77e6bc379cb5031a",
+     "pt_antes": "aba836c6e8899e26",
+     "pt_depois": "aba836c6e8899e26",
+     "links": 49
+    },
+    {
+     "o": 6001,
+     "r": "P",
+     "nota": "Gn 37:27 tem אל־תהי sem נא; destino certo não provado",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Genesis 13:14",
+       "tipo": "contexto",
+       "por": "segue 13:9; 13:14 traz שא נא עיניך"
+      }
+     ],
+     "fonte": [
+      "'37:27' entre exemplos de אַל־נָא na 3ª pess., mas o versículo não tem נא"
+     ],
+     "impresso": "em 3 c, a citação entre Gn 18:30 e Nu 12:12, dada como 37:27",
+     "fonte_sha": "1612ac5c538e767f",
+     "pt_antes": "9dcc692536f326ef",
+     "pt_depois": "9dcc692536f326ef",
+     "links": 98
+    },
+    {
+     "o": 6005,
+     "r": "C",
+     "nota": "link de Hup: Sl 33:1; 'v Sta' é remissão",
+     "edicoes": [
+      {
+       "de": "mas v Sta^{§ 155 b. n}",
+       "para": "mas v. Sta^{§ 155 b. n}",
+       "por": "aqui v = veja, não versículo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Psalms 33:1",
+       "tipo": "emenda",
+       "por": "33:1 traz נאוה, a forma discutida e já citada com Bae; 31:1 é só título"
+      }
+     ],
+     "fonte": [
+      "'ψ 31:1' por 33:1"
+     ],
+     "fonte_sha": "919ea9a6c8659000",
+     "pt_antes": "e0cd5717d71115fe",
+     "pt_depois": "8497406f7bf63a67",
+     "links": 10
+    },
+    {
+     "o": 6009,
+     "r": "C",
+     "nota": "Zc¹ (caps. 1–8) é divisão do livro, não citação",
+     "edicoes": [
+      {
+       "de": "Zc 1 (‹46›)",
+       "para": "Zc^{1} (‹46›)",
+       "por": "Zc¹ = Zacarias 1–8, paralelo a Is²"
+      }
+     ],
+     "refs": [
+      {
+       "n": 46,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "capítulos 1–8 que definem Zc¹"
+      },
+      {
+       "n": 63,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Zc¹, parte do livro"
+      },
+      {
+       "n": 64,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "capítulos 1–8 que definem Zc¹"
+      }
+     ],
+     "fonte": [
+      "'Zc 1 (1–8)' por Zc¹ (1–8), duas vezes",
+      "falta pontuação entre 'Ez 82 times' e 'נְאֻם begins'"
+     ],
+     "fonte_sha": "04c3d4a71324f1cd",
+     "pt_antes": "c0f73dda22af08da",
+     "pt_depois": "c5b394989535b5ad",
+     "links": 86
+    },
+    {
+     "o": 6011,
+     "r": "C",
+     "nota": "link do particípio plural: Jr 9:1",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Jeremiah 9:1",
+       "tipo": "versificacao",
+       "por": "9:1 no UXLC traz כלם מנאפים (9:2 nas versões inglesas)"
+      }
+     ],
+     "fonte_sha": "ec104a01118c5792",
+     "pt_antes": "ae77955c4a1a53ef",
+     "pt_depois": "ae77955c4a1a53ef",
+     "links": 47
+    },
+    {
+     "o": 6017,
+     "r": "A",
+     "nota": "acusativo cognato e emenda de Co conferem",
+     "fonte": [
+      "parêntese aberto em '(emend. Co' não se fecha"
+     ],
+     "fonte_sha": "34c2967ee1d52b5b",
+     "pt_antes": "aafa6ef449a54c5f",
+     "pt_depois": "aafa6ef449a54c5f",
+     "links": 3
+    },
+    {
+     "o": 6020,
+     "r": "A",
+     "nota": "distâncias, direções e leitura גֹּב conferem",
+     "fonte_sha": "4b3305f699e2c23c",
+     "pt_antes": "8bf8a739cf6a0648",
+     "pt_depois": "8bf8a739cf6a0648",
+     "links": 10
+    },
+    {
+     "o": 6021,
+     "r": "A",
+     "nota": "sentidos árabes, assírio, etíope e sabeu conferem",
+     "fonte": [
+      "colchete invertido e forma repetida em 'نَبَأَ]نَبَأَ'"
+     ],
+     "fonte_sha": "6a473ef70af0bb69",
+     "pt_antes": "05a9c42302257f46",
+     "pt_depois": "05a9c42302257f46",
+     "links": 1
+    },
+    {
+     "o": 6022,
+     "r": "C",
+     "nota": "link de Isaías profeta: Is 39:3",
+     "refs": [
+      {
+       "n": 74,
+       "alvo": "Isaiah 39:3",
+       "tipo": "emenda",
+       "por": "39:3 traz ישעיהו הנביא, paralelo de 2 Rs 20:14; 39:1 não"
+      }
+     ],
+     "fonte": [
+      "'39:1' por 39:3",
+      "הֶבֶל נביאים (1 S 10:5) por חֶבֶל",
+      "falta ponto entre '38^{(×2)}' e 'נָבִיא of genuine proph.'"
+     ],
+     "fonte_sha": "2a4293b4aa3b9583",
+     "pt_antes": "5c52b8999d85db85",
+     "pt_depois": "5c52b8999d85db85",
+     "links": 193
+    }
+   ]
+  }
+ ]
+}

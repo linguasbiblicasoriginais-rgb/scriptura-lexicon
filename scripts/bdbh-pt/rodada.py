@@ -64,7 +64,8 @@ elif cmd == 'preparar':
     for i, p in enumerate(json.load(open(os.path.join(FICHAS, 'plano-retrospectiva.json'))), 1):
         if n >= int(resto[0]): break
         if f'L{i:03d}' in nomes: continue
-        n += 1; pacote(f'L{i:03d}', str(p[0]), str(p[1]), f'--intervalo {p[0]}-{p[1]}')
+        n += 1; t = ','.join(str(o) for o in range(p[0], p[1] + 1) if str(o) in PT and PT[str(o)]['translation_status'] != 'RASCUNHO')
+        pacote(f'L{i:03d}', t, '-', '--lista ' + t)
     # Depois do plano: rascunhos (retidos e inéditos) ainda sem revisão, agrupados por tamanho.
     k = max([int(m[1:]) for m in nomes if re.fullmatch(r'L\d+', m)] + [i]); lotes, soma = [[]], 0
     for o in sorted(int(x) for x, r in PT.items() if r['translation_status'] == 'RASCUNHO' and int(x) not in rev):
