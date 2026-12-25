@@ -18,7 +18,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4002,
@@ -98,7 +98,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4007,
@@ -130,7 +130,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4009,
@@ -162,7 +162,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4011,
@@ -178,7 +178,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4012,
@@ -210,7 +210,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4014,
@@ -274,7 +274,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4019,
@@ -306,7 +306,9 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Niph., imperativo m. pl. de Sl 2:10: confirmar הִוָּסְרוּ em vez de חִיָּסְרוּ."
     },
     {
       "ordinal": 4021,
@@ -338,7 +340,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4023,
@@ -377,7 +379,7 @@ window.ScripturaBDBHpt.batch041={
       "headword": "יָעַד",
       "ref": "BDB, יָעַד",
       "preview": "יָעַד: designar; encontrar-se por ajuste.",
-      "html": "† <big><big><span dir=\"rtl\">יָעַד</span></big></big>  <strong>verbo</strong> designar <strong>(</strong>hebr. pós-bíblico <em>id.</em>, <em>designar, atribuir</em>, especialmente de adquirir ou designar como esposa; aramaico <em>id.;</em> árabe <span dir=\"rtl\">وَعَدَ</span> <em>prometer, ameaçar, predizer</em>, iii. <em>designar um tempo</em> ou <em>lugar;</em> talvez assírio <em>ādu</em>, <em>decidir</em>, M-A<sup>17</sup> Dl<sup>HWB 230</sup>; fenício nome próprio <span dir=\"rtl\">אשמניעד</span><strong>)</strong>—<br><strong>Qal</strong>  perfeito suf. <span dir=\"rtl\">יְעָדוֹ</span> <a data-ref=\"II Samuel 20:5\" href=\"/II_Samuel.20.5\">2 S 20:5</a>; <span dir=\"rtl\">יְעָרָהּ</span> <a data-ref=\"Exodus 21:8\" href=\"/Exodus.21.8\">Ex 21:8</a> + 2 vezes; imperfeito 3 m. suf. <span dir=\"rtl\">יִיעָדֶנָּה</span> <a data-ref=\"Exodus 21:9\" href=\"/Exodus.21.9\">Ex 21:9</a>;—<em>designar</em>, um tempo <a data-ref=\"II Samuel 20:5\" href=\"/II_Samuel.20.5\">2 S 20:5</a>; lugar <a data-ref=\"Jeremiah 47:7\" href=\"/Jeremiah.47.7\">Je 47:7</a>; uma vara <a data-ref=\"Micah 6:9\" href=\"/Micah.6.9\">Mi 6:9</a>; <em>atribuir</em> ou <em>designar</em> como concubina <a data-ref=\"Exodus 21:8\" href=\"/Exodus.21.8\">Ex 21:8</a>, <a data-ref=\"Exodus 21:9\" href=\"/Exodus.21.9\">9</a> (JE).<br><strong>Niph.</strong>  perfeito <span dir=\"rtl\">נוֹעַדְתִּי</span> <a data-ref=\"Exodus 25:22\" href=\"/Exodus.25.22\">Ex 25:22</a>; <span dir=\"rtl\">נֹעַדְתִּי</span> <a data-ref=\"Exodus 29:43\" href=\"/Exodus.29.43\">Ex 29:43</a>; pl. <span dir=\"rtl\">נוֹעֲדוּ</span> <a data-ref=\"Psalms 48:5\" href=\"/Psalms.48.5\">ψ 48:5</a>; <a data-ref=\"Numbers 10:3\" href=\"/Numbers.10.3\">Nu 10:3</a>, <a data-ref=\"Numbers 10:4\" href=\"/Numbers.10.4\">4</a>; <span dir=\"rtl\">נוֹעָ֑דוּ</span> <a data-ref=\"Amos 3:3\" href=\"/Amos.3.3\">Am 3:3</a>; imperfeito <span dir=\"rtl\">אִוָּעֵד</span> <a data-ref=\"Exodus 29:42\" href=\"/Exodus.29.42\">Ex 29:42</a> + 3 vezes; 3.ª pl. <span dir=\"rtl\">וַיִּוָּעֲדוּ</span> <a data-ref=\"Joshua 11:5\" href=\"/Joshua.11.5\">Jos 11:5</a>; <a data-ref=\"Job 2:11\" href=\"/Job.2.11\">Jb 2:11</a>; 1.ª pl. <span dir=\"rtl\">נִוָּעֵד</span> <a data-ref=\"Nehemiah 6:10\" href=\"/Nehemiah.6.10\">Ne 6:10</a>; <span dir=\"rtl\">וְנִוָּעֲדָה</span> v <a data-ref=\"Nehemiah 6:2\" href=\"/Nehemiah.6.2\">2</a>; particípio pl. <span dir=\"rtl\">נוֹעָדִים</span> <a data-ref=\"Numbers 14:35\" href=\"/Numbers.14.35\">Nu 14:35</a> + 3 vezes; <span dir=\"rtl\">נֹעָדִים</span> <a data-ref=\"Numbers 16:11\" href=\"/Numbers.16.11\">16:11</a>;— <strong>1.</strong>  reflexivo, <em>encontrar-se em lugar designado</em>, com <span dir=\"rtl\">לְ</span>, de Yahweh <em>encontrando</em> Moisés na Tenda do ‘Encontro’ <a data-ref=\"Exodus 29:42\" href=\"/Exodus.29.42\">Ex 29:42</a>, <a data-ref=\"Exodus 29:43\" href=\"/Exodus.29.43\">43</a>; <a data-ref=\"Exodus 30:36\" href=\"/Exodus.30.36\">30:36</a> (P); no trono do propiciatório <a data-ref=\"Exodus 25:22\" href=\"/Exodus.25.22\">25:22</a>; <a data-ref=\"Exodus 30:6\" href=\"/Exodus.30.6\">30:6</a>; <a data-ref=\"Numbers 17:19\" href=\"/Numbers.17.19\">Nu 17:19</a> (P). <strong>2.</strong>  <em>encontrar-se por ajuste</em> <a data-ref=\"Amos 3:3\" href=\"/Amos.3.3\">Am 3:3</a> <a data-ref=\"Job 2:11\" href=\"/Job.2.11\">Jb 2:11</a>; com <span dir=\"rtl\">בְּ</span> de lugar <a data-ref=\"Nehemiah 6:2\" href=\"/Nehemiah.6.2\">Ne 6:2</a>; <span dir=\"rtl\">אֶל</span> de lugar v. <a data-ref=\"Nehemiah 6:10\" href=\"/Nehemiah.6.10\">10</a>. <strong>3.</strong>  <em>reunir-se, congregar-se por ajuste</em>, reis para uma campanha (abs.) <a data-ref=\"Joshua 11:5\" href=\"/Joshua.11.5\">Jos 11:5</a> (D), <a data-ref=\"Psalms 48:5\" href=\"/Psalms.48.5\">ψ 48:5</a>; com <span dir=\"rtl\">אֶל</span>, junto a Moisés <a data-ref=\"Numbers 10:4\" href=\"/Numbers.10.4\">Nu 10:4</a> (P); à porta da tenda do encontro v. <a data-ref=\"Numbers 10:3\" href=\"/Numbers.10.3\">3</a> (P); com <span dir=\"rtl\">עַל</span>, junto a Salomão <a data-ref=\"I Kings 8:5\" href=\"/I_Kings.8.5\">1 K 8:5</a> = <a data-ref=\"II Chronicles 5:6\" href=\"/II_Chronicles.5.6\">2 Ch 5:6</a>; contra Yahweh <a data-ref=\"Numbers 14:35\" href=\"/Numbers.14.35\">Nu 14:35</a>; <a data-ref=\"Numbers 16:11\" href=\"/Numbers.16.11\">16:11</a>; <a data-ref=\"Numbers 27:3\" href=\"/Numbers.27.3\">27:3</a> (P). <strong>Poʿēl;</strong> perfeito 1.ª sing. <span dir=\"rtl\">יוֹעַדְתִּי</span> (em lugar do TM <span dir=\"rtl\">יוֹדַעְתִּי</span>) <a data-ref=\"I Samuel 21:3\" href=\"/I_Samuel.21.3\">1 S 21:3</a> seguido de acus. pessoa + <span dir=\"rtl\">אֶל</span> de lugar, segundo 𝔊 We Dr Kit Bu.<br><strong>Hiph.</strong>  imperfeito <span dir=\"rtl\">מִי יוֹעִדֶנִּי</span> <a data-ref=\"Jeremiah 50:44\" href=\"/Jeremiah.50.44\">Je 50:44</a> = <span dir=\"rtl\">מִי יֹעִידֶנִּי</span> <a data-ref=\"Jeremiah 49:19\" href=\"/Jeremiah.49.19\">49:19</a> = <span dir=\"rtl\">מִי יוֹעִידֵנִי</span> <a data-ref=\"Job 9:19\" href=\"/Job.9.19\">Jb 9:19</a> <em>quem me fará encontrá-lo no lugar designado</em> (do julgamento)? isto é, <em>quem me convocará</em> ou <em>me intimará a juízo?</em><br><strong>Hoph.</strong>  particípio <span dir=\"rtl\">מוּעָדִים לִפְנֵי</span> <a data-ref=\"Jeremiah 24:1\" href=\"/Jeremiah.24.1\">Je 24:1</a> <em>ser posto, colocado diante;</em> <span dir=\"rtl\">אָנָה פָנַיִךְ מֻעָדוֹת</span> <a data-ref=\"Ezekiel 21:21\" href=\"/Ezekiel.21.21\">Ez 21:21</a> <em>para onde está voltado teu rosto</em>.",
+      "html": "† <big><big><span dir=\"rtl\">יָעַד</span></big></big>  <strong>verbo</strong> designar <strong>(</strong>hebr. pós-bíblico <em>id.</em>, <em>designar, atribuir</em>, especialmente de adquirir ou designar como esposa; aramaico <em>id.;</em> árabe <span dir=\"rtl\">وَعَدَ</span> <em>prometer, ameaçar, predizer</em>, iii. <em>designar um tempo</em> ou <em>lugar;</em> talvez assírio <em>ādu</em>, <em>decidir</em>, M-A<sup>17</sup> Dl<sup>HWB 230</sup>; fenício nome próprio <span dir=\"rtl\">אשמניעד</span><strong>)</strong>—<br><strong>Qal</strong>  perfeito suf. <span dir=\"rtl\">יְעָדוֹ</span> <a data-ref=\"II Samuel 20:5\" href=\"/II_Samuel.20.5\">2 S 20:5</a>; <span dir=\"rtl\">יְעָרָהּ</span> <a data-ref=\"Exodus 21:8\" href=\"/Exodus.21.8\">Ex 21:8</a> + 2 vezes; imperfeito 3 m. suf. <span dir=\"rtl\">יִיעָדֶנָּה</span> <a data-ref=\"Exodus 21:9\" href=\"/Exodus.21.9\">Ex 21:9</a>;—<em>designar</em>, um tempo <a data-ref=\"II Samuel 20:5\" href=\"/II_Samuel.20.5\">2 S 20:5</a>; lugar <a data-ref=\"Jeremiah 47:7\" href=\"/Jeremiah.47.7\">Je 47:7</a>; uma vara <a data-ref=\"Micah 6:9\" href=\"/Micah.6.9\">Mi 6:9</a>; <em>atribuir</em> ou <em>designar</em> como concubina <a data-ref=\"Exodus 21:8\" href=\"/Exodus.21.8\">Ex 21:8</a>, <a data-ref=\"Exodus 21:9\" href=\"/Exodus.21.9\">9</a> (JE).<br><strong>Niph.</strong>  perfeito <span dir=\"rtl\">נוֹעַדְתִּי</span> <a data-ref=\"Exodus 25:22\" href=\"/Exodus.25.22\">Ex 25:22</a>; <span dir=\"rtl\">נֹעַדְתִּי</span> <a data-ref=\"Exodus 29:43\" href=\"/Exodus.29.43\">Ex 29:43</a>; pl. <span dir=\"rtl\">נוֹעֲדוּ</span> <a data-ref=\"Psalms 48:5\" href=\"/Psalms.48.5\">ψ 48:5</a>; <a data-ref=\"Numbers 10:3\" href=\"/Numbers.10.3\">Nu 10:3</a>, <a data-ref=\"Numbers 10:4\" href=\"/Numbers.10.4\">4</a>; <span dir=\"rtl\">נוֹעָ֑דוּ</span> <a data-ref=\"Amos 3:3\" href=\"/Amos.3.3\">Am 3:3</a>; imperfeito <span dir=\"rtl\">אִוָּעֵד</span> <a data-ref=\"Exodus 29:42\" href=\"/Exodus.29.42\">Ex 29:42</a> + 3 vezes; 3.ª pl. <span dir=\"rtl\">וַיִּוָּעֲדוּ</span> <a data-ref=\"Joshua 11:5\" href=\"/Joshua.11.5\">Jos 11:5</a>; <a data-ref=\"Job 2:11\" href=\"/Job.2.11\">Jb 2:11</a>; 1.ª pl. <span dir=\"rtl\">נִוָּעֵד</span> <a data-ref=\"Nehemiah 6:10\" href=\"/Nehemiah.6.10\">Ne 6:10</a>; <span dir=\"rtl\">וְנִוָּעֲדָה</span> v <a data-ref=\"Nehemiah 6:2\" href=\"/Nehemiah.6.2\">2</a>; particípio pl. <span dir=\"rtl\">נוֹעָדִים</span> <a data-ref=\"Numbers 14:35\" href=\"/Numbers.14.35\">Nu 14:35</a> + 3 vezes; <span dir=\"rtl\">נֹעָדִים</span> <a data-ref=\"Numbers 16:11\" href=\"/Numbers.16.11\">16:11</a>;— <strong>1.</strong>  reflexivo, <em>encontrar-se em lugar designado</em>, com <span dir=\"rtl\">לְ</span>, de Yahweh <em>encontrando</em> Moisés na Tenda do ‘Encontro’ <a data-ref=\"Exodus 29:42\" href=\"/Exodus.29.42\">Ex 29:42</a>, <a data-ref=\"Exodus 29:43\" href=\"/Exodus.29.43\">43</a>; <a data-ref=\"Exodus 30:36\" href=\"/Exodus.30.36\">30:36</a> (P); no trono do propiciatório <a data-ref=\"Exodus 25:22\" href=\"/Exodus.25.22\">25:22</a>; <a data-ref=\"Exodus 30:6\" href=\"/Exodus.30.6\">30:6</a>; <a data-ref=\"Numbers 17:19\" href=\"/Numbers.17.19\">Nu 17:19</a> (P). <strong>2.</strong>  <em>encontrar-se por ajuste</em> <a data-ref=\"Amos 3:3\" href=\"/Amos.3.3\">Am 3:3</a> <a data-ref=\"Job 2:11\" href=\"/Job.2.11\">Jb 2:11</a>; com <span dir=\"rtl\">בְּ</span> de lugar <a data-ref=\"Nehemiah 6:2\" href=\"/Nehemiah.6.2\">Ne 6:2</a>; <span dir=\"rtl\">אֶל</span> de lugar v. <a data-ref=\"Nehemiah 6:10\" href=\"/Nehemiah.6.10\">10</a>. <strong>3.</strong>  <em>reunir-se, congregar-se por ajuste</em>, reis para uma campanha (abs.) <a data-ref=\"Joshua 11:5\" href=\"/Joshua.11.5\">Jos 11:5</a> (D), <a data-ref=\"Psalms 48:5\" href=\"/Psalms.48.5\">ψ 48:5</a>; com <span dir=\"rtl\">אֶל</span>, junto a Moisés <a data-ref=\"Numbers 10:4\" href=\"/Numbers.10.4\">Nu 10:4</a> (P); à porta da tenda do encontro v. <a data-ref=\"Numbers 10:3\" href=\"/Numbers.10.3\">3</a> (P); com <span dir=\"rtl\">עַל</span>, junto a Salomão <a data-ref=\"I Kings 8:5\" href=\"/I_Kings.8.5\">1 K 8:5</a> = <a data-ref=\"II Chronicles 5:6\" href=\"/II_Chronicles.5.6\">2 Ch 5:6</a>; contra Yahweh <a data-ref=\"Numbers 14:35\" href=\"/Numbers.14.35\">Nu 14:35</a>; <a data-ref=\"Numbers 16:11\" href=\"/Numbers.16.11\">16:11</a>; <a data-ref=\"Numbers 27:3\" href=\"/Numbers.27.3\">27:3</a> (P). <strong>Poʿēl;</strong> perfeito 1.ª sing. <span dir=\"rtl\">יוֹעַדְתִּי</span> (em lugar do TM <span dir=\"rtl\">יוֹדַעְתִּי</span>) <a data-ref=\"I Samuel 21:3\" href=\"/I_Samuel.21.3\">1 S 21:3</a> seguido de acus. de pessoa + <span dir=\"rtl\">אֶל</span> de lugar, segundo 𝔊 We Dr Kit Bu.<br><strong>Hiph.</strong>  imperfeito <span dir=\"rtl\">מִי יוֹעִדֶנִּי</span> <a data-ref=\"Jeremiah 50:44\" href=\"/Jeremiah.50.44\">Je 50:44</a> = <span dir=\"rtl\">מִי יֹעִידֶנִּי</span> <a data-ref=\"Jeremiah 49:19\" href=\"/Jeremiah.49.19\">49:19</a> = <span dir=\"rtl\">מִי יוֹעִידֵנִי</span> <a data-ref=\"Job 9:19\" href=\"/Job.9.19\">Jb 9:19</a> <em>quem me fará encontrá-lo no lugar designado</em> (do julgamento)? isto é, <em>quem me convocará</em> ou <em>me intimará a juízo?</em><br><strong>Hoph.</strong>  particípio <span dir=\"rtl\">מוּעָדִים לִפְנֵי</span> <a data-ref=\"Jeremiah 24:1\" href=\"/Jeremiah.24.1\">Je 24:1</a> <em>ser posto, colocado diante de;</em> <span dir=\"rtl\">אָנָה פָנַיִךְ מֻעָדוֹת</span> <a data-ref=\"Ezekiel 21:21\" href=\"/Ezekiel.21.21\">Ez 21:21</a> <em>para onde está voltado teu rosto</em>.",
       "source_blob_sha": "618635d0de041842d1683ab0eba6bd6ca6dc980a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -386,7 +388,9 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Qal, perfeito de Êx 21:8: confirmar יְעָדָהּ (dálete) em vez de יְעָרָהּ."
     },
     {
       "ordinal": 4026,
@@ -402,7 +406,9 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Acepção 3, Sl 74:2: confirmar שׁבט נחלתך em vez de שׁכט."
     },
     {
       "ordinal": 4027,
@@ -418,7 +424,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4028,
@@ -578,7 +584,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4038,
@@ -611,7 +617,7 @@ window.ScripturaBDBHpt.batch041={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "em יעז, ver se está \"Thes prop. durus, saevus\" ou \"proposes\"",
+      "printed_check_note": "Ver se está “prop.” ou “proposes” depois de Thes, e a grafia da palavra alemã de De.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -628,7 +634,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4041,
@@ -676,7 +682,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04041-04060-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4044,
@@ -724,7 +730,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04041-04060-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4047,
@@ -740,7 +746,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04041-04060-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4048,
@@ -756,7 +762,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04041-04060-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4049,
@@ -869,7 +875,7 @@ window.ScripturaBDBHpt.batch041={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04041-04060-PARCIAL.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "em יען, conferir a citação de \"Wetzst Del Jb 31:39\"",
+      "printed_check_note": "Ver a citação de Jó que acompanha Wetzst em Del: 31:39, 30:29 ou 39:13.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1032,7 +1038,9 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04061-04080.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Niph., perfeito de Is 40:14: confirmar a vocalização de נֵוֹעַץ."
     },
     {
       "ordinal": 4067,
@@ -1048,7 +1056,9 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04061-04080.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Is 16:3: confirmar הֵבִיא ע׳ em vez de חֵבִיא ע׳."
     },
     {
       "ordinal": 4068,
@@ -1112,7 +1122,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04061-04080.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4072,
@@ -1128,7 +1138,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04061-04080.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4073,
@@ -1160,7 +1170,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04061-04080.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4075,
@@ -1208,7 +1218,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04061-04080.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4078,
@@ -1288,7 +1298,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04081-04100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4083,
@@ -1304,7 +1314,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04081-04100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4084,
@@ -1354,7 +1364,7 @@ window.ScripturaBDBHpt.batch041={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04081-04100.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "em יפי \"beauty\", ver a vocalização do lema ([יְפִי] ou יֳפִי)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4087,
@@ -1402,7 +1412,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04081-04100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4090,
@@ -1547,7 +1557,7 @@ window.ScripturaBDBHpt.batch041={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04081-04100.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Qal 1 e, ferrugem do caldeirão: ver se a citação é Ez 24:6 ou 24:12 (a fonte digital traz 24:16) e a remissão a Co que segue.",
+      "printed_check_note": "Em יָצָא Qal 1 e, \"rust from (מִן) caldron\": ler se a citação é Ez 24:6, 24:12 ou 24:16; em Hiph. 4 k, ver se está לָהּ em \"שָׂם לָתּ\".",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1580,7 +1590,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04081-04100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

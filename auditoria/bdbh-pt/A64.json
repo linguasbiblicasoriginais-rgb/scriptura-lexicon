@@ -1,0 +1,209 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A64",
+   "quando": "2026-12-25T01:17:01+00:00",
+   "resultado": {
+    "C": 4,
+    "A": 10,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4224,
+     "r": "C",
+     "nota": "398 links e troncos conferidos; duas glosas de Hiph. 4 e Hoph. corrigidas",
+     "edicoes": [
+      {
+       "de": "<i>estranhas</i> ou <i>mulheres estrangeiras</i>",
+       "para": "mulheres <i>estranhas</i> ou <i>estrangeiras</i>",
+       "por": "\"strange or foreign women\": o substantivo rege os dois adjetivos; a frase estava truncada"
+      },
+      {
+       "de": "<i>e sois feitos habitar sozinhos no meio da terra</i>",
+       "para": "<i>e sejais feitos habitar sozinhos no meio da terra</i>",
+       "por": "\"and ye be made\" é subjuntivo, não indicativo"
+      }
+     ],
+     "fonte": [
+      "Hiph. 4: \"proposes give a dwelling\" por prop. (= propriamente); a tradução já traz o sentido certo"
+     ],
+     "fonte_sha": "74fac57191df814a",
+     "pt_antes": "0a53bec889e10385",
+     "pt_depois": "fa2d7a915cb7860f",
+     "links": 398
+    },
+    {
+     "o": 4225,
+     "r": "C",
+     "nota": "nome da cidade de Nm 21:15 na forma portuguesa; demais glosas conferem",
+     "edicoes": [
+      {
+       "de": "<i>de ʿÂr;</i>",
+       "para": "<i>de Ar;</i>",
+       "por": "nome próprio bíblico na forma portuguesa usual"
+      }
+     ],
+     "fonte_sha": "d48d654d18f87d9a",
+     "pt_antes": "0823c3aa13614a1d",
+     "pt_depois": "e09d58056390c429",
+     "links": 7
+    },
+    {
+     "o": 4232,
+     "r": "A",
+     "nota": "cinco acepções, contagens e leitura מְשׁוּב׳ em Ez 37:23 conferem",
+     "fonte": [
+      "2.c: \"‖ ביה v 19\", provável erro por בית (Êx 12:19 בְּבָתֵּיכֶם)"
+     ],
+     "fonte_sha": "66f7e038798a8e7f",
+     "pt_antes": "781de78a67addd00",
+     "pt_depois": "781de78a67addd00",
+     "links": 55
+    },
+    {
+     "o": 4233,
+     "r": "P",
+     "nota": "plural \"v 6\": Lv 25:23 ou 25:45, ambos têm o plural; falta prova",
+     "fonte": [
+      "\"pl. תּוֹשָׁבִים v 6 + 2 times\": Lv 25:6 traz o singular com sufixo; o plural está em Lv 25:23, 25:45 e 1Cr 29:15"
+     ],
+     "impresso": "número do versículo após o plural תּוֹשָׁבִים, impresso como \"v 6\" na fonte digital (23 ou 45?)",
+     "fonte_sha": "4afa6325cde4c3ad",
+     "pt_antes": "db16c1bf7fb8b616",
+     "pt_depois": "db16c1bf7fb8b616",
+     "links": 21
+    },
+    {
+     "o": 4249,
+     "r": "A",
+     "nota": "etimologias de Ol e We, contagens e 1Cr 12:19 conferem",
+     "fonte_sha": "fbb075f1cc6f3da9",
+     "pt_antes": "560c76b935680538",
+     "pt_depois": "560c76b935680538",
+     "links": 32
+    },
+    {
+     "o": 4260,
+     "r": "A",
+     "nota": "supressão de בְּנֵי como ditografia e paralelo 1Cr 11:34 conferem",
+     "fonte_sha": "988ab5b05cfef851",
+     "pt_antes": "a6837fbee0e1163a",
+     "pt_depois": "a6837fbee0e1163a",
+     "links": 4
+    },
+    {
+     "o": 4264,
+     "r": "C",
+     "nota": "Hiph. 1.c: enumeração negativa sem \"nem\"; restante, inclusive etimologia, confere",
+     "edicoes": [
+      {
+       "de": "a espada não salva ‹223›, ou uma nação ‹224›, ou astrólogos ‹225›, ou Assur ‹226›, ou outros deuses ‹227›",
+       "para": "a espada não salva ‹223›, nem uma nação ‹224›, nem astrólogos ‹225›, nem Assur ‹226›, nem outros deuses ‹227›",
+       "por": "a negação abrange todos os sujeitos; com \"ou\" pareciam objetos ou afirmações"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente) em Niph. 1 e Hiph. 1; a tradução já traz o sentido certo",
+      "מֹשֹּׁפְטֵי נַפְשׁוֹ, erro por מִשֹּׁפְטֵי (Sl 109:31)"
+     ],
+     "fonte_sha": "75afab3f11baf6a6",
+     "pt_antes": "709e0f8d76b6ca2c",
+     "pt_depois": "1c6ef77fcc3d5a13",
+     "links": 245
+    },
+    {
+     "o": 4266,
+     "r": "A",
+     "nota": "quatro acepções, Qr/Kt de 2Sm 22:51 e erro פניו do TM conferem",
+     "fonte_sha": "cdd868a6c2e29850",
+     "pt_antes": "f816a4705e01fbe3",
+     "pt_depois": "f816a4705e01fbe3",
+     "links": 90
+    },
+    {
+     "o": 4272,
+     "r": "A",
+     "nota": "três personagens, formas gregas e contagens conferem",
+     "fonte_sha": "76a6ef5804d3bcf7",
+     "pt_antes": "21b3330b0da4d6fc",
+     "pt_depois": "21b3330b0da4d6fc",
+     "links": 9
+    },
+    {
+     "o": 4280,
+     "r": "A",
+     "nota": "falsa analogia com שׁוע, paralelos e Is 46:13 repetido conferem",
+     "fonte": [
+      "י׳ תְּשׁוּעְתִי, erro de vocalização por תְּשׁוּעָתִי (Sl 38:23)"
+     ],
+     "fonte_sha": "4614db25f2938808",
+     "pt_antes": "38f41d019b95ab46",
+     "pt_depois": "38f41d019b95ab46",
+     "links": 43
+    },
+    {
+     "o": 4283,
+     "r": "A",
+     "nota": "\"3 f. pl.\" com falso-link, Pv 11:5 e crítica de Jó 37:3 conferem",
+     "fonte": [
+      "Pual: זָהָד מְיָֻּר, erro por זָהָב מְיֻשָּׁר (1Rs 6:35)",
+      "\"9 3 fpl.\": o 3 da pessoa verbal virou link"
+     ],
+     "fonte_sha": "492a74d4f701a0ab",
+     "pt_antes": "97cb64beb7b42d9c",
+     "pt_depois": "97cb64beb7b42d9c",
+     "links": 46
+    },
+    {
+     "o": 4284,
+     "r": "A",
+     "nota": "acepções 1 a 4, listas de Reis e Provérbios e leitura ישֶׁר conferem",
+     "fonte": [
+      "רִשְׁרֵי־לֵב, erro por יִשְׁרֵי־לֵב (Sl 7:11)",
+      "יִשְׁרִי־דֶרֶךְ, erro por יִשְׁרֵי־דֶרֶךְ (Sl 37:14)"
+     ],
+     "fonte_sha": "3c3f515a2f9800c1",
+     "pt_antes": "fa2e46917fcfcaa9",
+     "pt_depois": "fa2e46917fcfcaa9",
+     "links": 126
+    },
+    {
+     "o": 4293,
+     "r": "A",
+     "nota": "remissão da raiz ao seguinte e duas glosas árabes conferem",
+     "fonte_sha": "990d5533e7e70c05",
+     "pt_antes": "afa2ddb2ab796728",
+     "pt_depois": "afa2ddb2ab796728",
+     "links": 0
+    },
+    {
+     "o": 4295,
+     "r": "A",
+     "nota": "uso predicativo e substantivado e opostos em Jó conferem",
+     "fonte_sha": "afccde952c273cab",
+     "pt_antes": "763b79c3e9fcf385",
+     "pt_depois": "763b79c3e9fcf385",
+     "links": 6
+    },
+    {
+     "o": 4304,
+     "r": "C",
+     "nota": "\"exposed to injury\" corrigido; paralelos com viúva e estrangeiro conferem",
+     "edicoes": [
+      {
+       "de": "exposto a ofensa",
+       "para": "exposto a danos",
+       "por": "\"injury\" é dano ou maus-tratos; \"ofensa\" sugere insulto"
+      }
+     ],
+     "fonte_sha": "655e0ae204776347",
+     "pt_antes": "3ad59592f9193cf5",
+     "pt_depois": "0709e0fe1e39f3f2",
+     "links": 46
+    }
+   ]
+  }
+ ]
+}

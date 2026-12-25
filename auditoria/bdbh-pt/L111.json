@@ -1,0 +1,544 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L111",
+   "quando": "2026-12-25T01:17:05+00:00",
+   "resultado": {
+    "A": 43,
+    "C": 7
+   },
+   "artigos": [
+    {
+     "o": 4586,
+     "r": "A",
+     "nota": "citações e manuscritos gregos conferem; formas Baer/Norzi saem idênticas",
+     "fonte": [
+      "'so Baer; … Norzi': as duas formas hebraicas aparecem idênticas, perdendo a diferença"
+     ],
+     "impresso": "vocalização exata de כנרות em Baer e em Norzi, idênticas na fonte digital",
+     "fonte_sha": "6bf60ba124af4e72",
+     "pt_antes": "6dee5b52c79889fb",
+     "pt_depois": "6dee5b52c79889fb",
+     "links": 15
+    },
+    {
+     "o": 4587,
+     "r": "A",
+     "nota": "glosa, siríaco e Ed 4:7 conferem; colchetes como na fonte",
+     "fonte_sha": "6f5435818a8f2610",
+     "pt_antes": "755304bcab8771df",
+     "pt_depois": "755304bcab8771df",
+     "links": 1
+    },
+    {
+     "o": 4588,
+     "r": "A",
+     "nota": "Êx 17:16 e remissão a כִּסֵּא (trono) corretas",
+     "fonte_sha": "6ad2f0c426661c41",
+     "pt_antes": "6ad2f0c426661c41",
+     "pt_depois": "6ad2f0c426661c41",
+     "links": 2
+    },
+    {
+     "o": 4589,
+     "r": "A",
+     "nota": "kuŝeu/agû, siríaco e as duas citações do Sl 81:4 conferem",
+     "fonte_sha": "613d9ea93dfcd632",
+     "pt_antes": "44258a62ce81519e",
+     "pt_depois": "44258a62ce81519e",
+     "links": 4
+    },
+    {
+     "o": 4591,
+     "r": "C",
+     "nota": "ambiguidade em Os 10:8; demais acepções e contagens conferem",
+     "edicoes": [
+      {
+       "de": "montes ocultam homens de Deus ‹57›",
+       "para": "montes ocultam de Deus os homens ‹57›",
+       "por": "'conceal men from God': a redação dizia 'homens de Deus'"
+      }
+     ],
+     "fonte_sha": "fe0c4658226330e3",
+     "pt_antes": "ec3f20e83b8118e7",
+     "pt_depois": "91d3e956726b03a8",
+     "links": 189
+    },
+    {
+     "o": 4592,
+     "r": "A",
+     "nota": "constr. כְּסוּי עוֹר e Nm 4:6, 14 (P) conferem",
+     "fonte_sha": "2e7d3be164b50af0",
+     "pt_antes": "184311cdf6109ee0",
+     "pt_depois": "184311cdf6109ee0",
+     "links": 2
+    },
+    {
+     "o": 4593,
+     "r": "A",
+     "nota": "contagens 3+3, Abadom e fig. de Gn 20:16 (E) conferem",
+     "fonte_sha": "16c8fc8ce4e9445a",
+     "pt_antes": "51c552235bb450b3",
+     "pt_depois": "51c552235bb450b3",
+     "links": 10
+    },
+    {
+     "o": 4594,
+     "r": "A",
+     "nota": "arca (J) e peles da tenda (P), com marcas ×2, conferem",
+     "fonte_sha": "d3c427291d5eb051",
+     "pt_antes": "52b108f73bac8ef0",
+     "pt_depois": "52b108f73bac8ef0",
+     "links": 16
+    },
+    {
+     "o": 4595,
+     "r": "A",
+     "nota": "gordura, vermes, convés e veste nos versículos certos; Kajütenwand mantido",
+     "fonte_sha": "d2364fdead3b4f60",
+     "pt_antes": "8771d7de9f477e7b",
+     "pt_depois": "8771d7de9f477e7b",
+     "links": 9
+    },
+    {
+     "o": 4596,
+     "r": "A",
+     "nota": "assírio kasû e derivados, siglas BAS e HWB conferem",
+     "fonte_sha": "cefd9a3d8174bbda",
+     "pt_antes": "b0f2b687a55ba244",
+     "pt_depois": "b0f2b687a55ba244",
+     "links": 0
+    },
+    {
+     "o": 4597,
+     "r": "A",
+     "nota": "φυλακτήρια da Hexapla, sentido pós-bíblico e Ez 13:18, 20 conferem",
+     "fonte_sha": "24949e043b781caa",
+     "pt_antes": "1c1ac49c79be92f9",
+     "pt_depois": "1c1ac49c79be92f9",
+     "links": 2
+    },
+    {
+     "o": 4598,
+     "r": "A",
+     "nota": "remissão abre כֶּ֫סֶא, lua cheia",
+     "fonte_sha": "ca53ccd4ac80c2ea",
+     "pt_antes": "ca53ccd4ac80c2ea",
+     "pt_depois": "ca53ccd4ac80c2ea",
+     "links": 1
+    },
+    {
+     "o": 4599,
+     "r": "A",
+     "nota": "remissão abre כִּסֵּא, trono",
+     "fonte_sha": "49856fb16539b065",
+     "pt_antes": "49856fb16539b065",
+     "pt_depois": "49856fb16539b065",
+     "links": 1
+    },
+    {
+     "o": 4600,
+     "r": "A",
+     "nota": "Is 5:25 traz כַּסּוּחָה; remissão a סוּחָה correta",
+     "fonte_sha": "2c8aa4843170c262",
+     "pt_antes": "2c8aa4843170c262",
+     "pt_depois": "2c8aa4843170c262",
+     "links": 2
+    },
+    {
+     "o": 4601,
+     "r": "A",
+     "nota": "remissão abre I. כסה, cobrir, homônimo certo",
+     "fonte_sha": "b559fd8d94dbff08",
+     "pt_antes": "d38876b3015eeee2",
+     "pt_depois": "d38876b3015eeee2",
+     "links": 1
+    },
+    {
+     "o": 4602,
+     "r": "A",
+     "nota": "aramaico, árabe e sabeu conferem; Sl 80:17 e Is 33:12 corretos",
+     "fonte": [
+      "כְּסוּחים sem o hireque em ḥet; UXLC Is 33:12 traz כְּסוּחִים"
+     ],
+     "fonte_sha": "319bf1ad54f7a6c7",
+     "pt_antes": "630a3bd560ab6dd3",
+     "pt_depois": "630a3bd560ab6dd3",
+     "links": 2
+    },
+    {
+     "o": 4603,
+     "r": "A",
+     "nota": "bom e mau sentido dos derivados e Jr 10:8 conferem",
+     "fonte_sha": "d4f470602161c92c",
+     "pt_antes": "0cb472408276c8ee",
+     "pt_depois": "0cb472408276c8ee",
+     "links": 1
+    },
+    {
+     "o": 4604,
+     "r": "A",
+     "nota": "três acepções com formas sufixadas e citações nos lugares certos",
+     "fonte_sha": "3522ee06bf347a5d",
+     "pt_antes": "cdec09442491be23",
+     "pt_depois": "cdec09442491be23",
+     "links": 13
+    },
+    {
+     "o": 4605,
+     "r": "A",
+     "nota": "emenda ao Sl 85:9 na direção correta: lida em lugar do TM",
+     "fonte_sha": "05195f8376842a26",
+     "pt_antes": "686d7fe175af26c2",
+     "pt_depois": "686d7fe175af26c2",
+     "links": 3
+    },
+    {
+     "o": 4606,
+     "r": "A",
+     "nota": "contagens 44 e 25 e as citações de Provérbios conferem",
+     "fonte_sha": "1a77b0869785d259",
+     "pt_antes": "808154974d359d9d",
+     "pt_depois": "808154974d359d9d",
+     "links": 11
+    },
+    {
+     "o": 4607,
+     "r": "A",
+     "nota": "mulher Estupidez em antítese com חָכְמוֹת, Pv 9:13",
+     "fonte_sha": "52086f8cd4ecb342",
+     "pt_antes": "ccfd03565de0e242",
+     "pt_depois": "ccfd03565de0e242",
+     "links": 1
+    },
+    {
+     "o": 4608,
+     "r": "A",
+     "nota": "grego de Homero, Plêiades e plural de Is 13:10 conferem",
+     "fonte": [
+      "משְׁכוֹת sem a vogal do mem (Jó 38:31: מֹשְׁכוֹת)"
+     ],
+     "fonte_sha": "af485ee89e9227c7",
+     "pt_antes": "caeb56f1f8830d54",
+     "pt_depois": "caeb56f1f8830d54",
+     "links": 4
+    },
+    {
+     "o": 4609,
+     "r": "A",
+     "nota": "בְּתוּל em Js 19:4; remissão abre II. בְּתוּאֵל, topônimo",
+     "fonte_sha": "2c75d12b5245929c",
+     "pt_antes": "95dd0f2983c40121",
+     "pt_depois": "95dd0f2983c40121",
+     "links": 3
+    },
+    {
+     "o": 4610,
+     "r": "A",
+     "nota": "Kesla, distância, direção e siglas Guérin, Mem., Buhl conferem",
+     "fonte_sha": "d839d024b8fadca8",
+     "pt_antes": "621a0da0714d8b15",
+     "pt_depois": "621a0da0714d8b15",
+     "links": 1
+    },
+    {
+     "o": 4611,
+     "r": "A",
+     "nota": "príncipe de Benjamim em Nm 34:21",
+     "fonte_sha": "4c13dc75d6574502",
+     "pt_antes": "3700101e065c49b6",
+     "pt_depois": "3700101e065c49b6",
+     "links": 1
+    },
+    {
+     "o": 4612,
+     "r": "A",
+     "nota": "תָּבוֹר confirmado em Js 19:22 e 1 Cr 6:62 do UXLC",
+     "fonte_sha": "a74fd3b6b8ee65ff",
+     "pt_antes": "b86f48cd7ad00dbd",
+     "pt_depois": "b86f48cd7ad00dbd",
+     "links": 4
+    },
+    {
+     "o": 4613,
+     "r": "A",
+     "nota": "babilônico, palmireno e grego de 1 Macabeus conferem",
+     "fonte_sha": "2398a7524b438f80",
+     "pt_antes": "ceb8a2ccf34e3045",
+     "pt_depois": "ceb8a2ccf34e3045",
+     "links": 2
+    },
+    {
+     "o": 4614,
+     "r": "A",
+     "nota": "formas gregas de Gn 10:14 e 1 Cr 1:12 com seus manuscritos",
+     "fonte_sha": "ad2bcd324f470ec9",
+     "pt_antes": "c8e41c528024a3b6",
+     "pt_depois": "c8e41c528024a3b6",
+     "links": 2
+    },
+    {
+     "o": 4615,
+     "r": "A",
+     "nota": "remissão a כְּסֻלּוֹת correta",
+     "fonte_sha": "7e62f69c243262ca",
+     "pt_antes": "8217e1de269bf3ce",
+     "pt_depois": "8217e1de269bf3ce",
+     "links": 1
+    },
+    {
+     "o": 4616,
+     "r": "A",
+     "nota": "infinitivo absoluto enfático e os dois opostos de Ez 44:20 conferem",
+     "fonte_sha": "431b45d2ecbfe0f8",
+     "pt_antes": "5ed16f8b62c2eb10",
+     "pt_depois": "5ed16f8b62c2eb10",
+     "links": 1
+    },
+    {
+     "o": 4617,
+     "r": "C",
+     "nota": "espelta está em Êx 9:32, não em 9:23",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Exodus 9:32",
+       "tipo": "emenda",
+       "por": "UXLC: Êx 9:32 traz וְהַכֻּסֶּמֶת; 9:23 fala do granizo; algarismos invertidos"
+      }
+     ],
+     "fonte": [
+      "'Di Ex 9:23' por Ex 9:32"
+     ],
+     "fonte_sha": "baffc5da5e6c26f6",
+     "pt_antes": "7adab60f72d2385a",
+     "pt_depois": "7adab60f72d2385a",
+     "links": 4
+    },
+    {
+     "o": 4618,
+     "r": "A",
+     "nota": "יחסלנו em Dt 28:38 confirma o Targum por חָסַל",
+     "fonte_sha": "d6fedce8d0fa6a11",
+     "pt_antes": "7fc373fb7d8d7f46",
+     "pt_depois": "7fc373fb7d8d7f46",
+     "links": 2
+    },
+    {
+     "o": 4619,
+     "r": "A",
+     "nota": "siríaco, árabe, assírio e תָּכֹסּוּ de Êx 12:4 conferem",
+     "fonte_sha": "01534fff65ae3d86",
+     "pt_antes": "7d96c941ac48cfe7",
+     "pt_depois": "7d96c941ac48cfe7",
+     "links": 1
+    },
+    {
+     "o": 4620,
+     "r": "C",
+     "nota": "'v' é versículo em Nm 31:37-41",
+     "edicoes": [
+      {
+       "de": "para י׳, v. ‹2›",
+       "para": "para י׳, v ‹2›",
+       "por": "'v' é versículo, não 'veja'"
+      }
+     ],
+     "fonte_sha": "b29e1395c82ba511",
+     "pt_antes": "69cdae6a5b9dd51d",
+     "pt_depois": "b64ca45f57c753e8",
+     "links": 6
+    },
+    {
+     "o": 4621,
+     "r": "A",
+     "nota": "acepções a e b com Êx 12:4 e Lv 27:23 (P) conferem",
+     "fonte_sha": "6c287ea0cc86e31d",
+     "pt_antes": "2301dc6c3ef2febd",
+     "pt_depois": "2301dc6c3ef2febd",
+     "links": 2
+    },
+    {
+     "o": 4622,
+     "r": "C",
+     "nota": "grafia de ansiaste e Sl 84:3",
+     "edicoes": [
+      {
+       "de": "<i>anciaste intensamente pela casa de teu pai;</i>",
+       "para": "<i>ansiaste intensamente pela casa de teu pai;</i>",
+       "por": "erro de ortografia"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Psalms 84:3",
+       "tipo": "emenda",
+       "por": "UXLC: נִכְסְפָה … נַפְשִׁי לְחַצְרוֹת está em 84:3"
+      }
+     ],
+     "fonte": [
+      "'ψ 84:4' por 84:3",
+      "נִכְלסָ֑ף com lamed intruso; UXLC Sf 2:1 traz נִכְסָף"
+     ],
+     "fonte_sha": "626ce9701f09dacd",
+     "pt_antes": "458926f04b8fc9be",
+     "pt_depois": "fac59a99d0619de3",
+     "links": 5
+    },
+    {
+     "o": 4624,
+     "r": "A",
+     "nota": "grego de 𝔊B, 𝔊L e Esdras mantido como na fonte",
+     "fonte_sha": "2094a573c9ce270d",
+     "pt_antes": "25ad0a7b3c8deb72",
+     "pt_depois": "25ad0a7b3c8deb72",
+     "links": 1
+    },
+    {
+     "o": 4625,
+     "r": "A",
+     "nota": "remissão abre II. כסה, atar, homônimo certo",
+     "fonte_sha": "0e58e10992e13b5e",
+     "pt_antes": "a8f8f951e2f123fa",
+     "pt_depois": "a8f8f951e2f123fa",
+     "links": 1
+    },
+    {
+     "o": 4626,
+     "r": "A",
+     "nota": "troncos, contagens e fórmulas instrumentais com בּ conferem",
+     "fonte": [
+      "תַּכְעִיסוּני sem a vogal do nun final"
+     ],
+     "fonte_sha": "1385338c55177dcf",
+     "pt_antes": "99916961a4741ddc",
+     "pt_depois": "99916961a4741ddc",
+     "links": 74
+    },
+    {
+     "o": 4627,
+     "r": "C",
+     "nota": "'v' é versículo em Dt 32:27",
+     "edicoes": [
+      {
+       "de": "כ׳ אוֹיֵב v. ‹21›",
+       "para": "כ׳ אוֹיֵב v ‹21›",
+       "por": "'v' é versículo, não 'veja'"
+      }
+     ],
+     "fonte_sha": "a5239e29843c95e2",
+     "pt_antes": "3f5f37a61e41c3e0",
+     "pt_depois": "fd014308efeadbca",
+     "links": 30
+    },
+    {
+     "o": 4629,
+     "r": "A",
+     "nota": "remissão a כפף correta",
+     "fonte_sha": "60f75a6911beffd0",
+     "pt_antes": "d9a38efa9272e4ec",
+     "pt_depois": "d9a38efa9272e4ec",
+     "links": 1
+    },
+    {
+     "o": 4631,
+     "r": "A",
+     "nota": "alemão de Ew, Fl De e grego ἀνατρέπει no lugar certo",
+     "fonte_sha": "173336253935374d",
+     "pt_antes": "c6c5257e9d0289cf",
+     "pt_depois": "c6c5257e9d0289cf",
+     "links": 1
+    },
+    {
+     "o": 4632,
+     "r": "A",
+     "nota": "remissão a כפף correta",
+     "fonte_sha": "c20d495611b5af5f",
+     "pt_antes": "c3d3b186c7dea9b4",
+     "pt_depois": "c3d3b186c7dea9b4",
+     "links": 1
+    },
+    {
+     "o": 4633,
+     "r": "A",
+     "nota": "nabateu, etiópico e conjectura תְּשַׁכֵּל de Co conferem",
+     "fonte_sha": "0a0089118e6e07d7",
+     "pt_antes": "8f5d64d8cf22da8f",
+     "pt_depois": "8f5d64d8cf22da8f",
+     "links": 4
+    },
+    {
+     "o": 4634,
+     "r": "A",
+     "nota": "Jó 41:5, dual e árabe conferem; retribuição em Is 40:2",
+     "fonte_sha": "50ba4cbe8a48894b",
+     "pt_antes": "aead3ca056afb7c7",
+     "pt_depois": "aead3ca056afb7c7",
+     "links": 3
+    },
+    {
+     "o": 4635,
+     "r": "C",
+     "nota": "'v' é versículo em Gn 23:9",
+     "edicoes": [
+      {
+       "de": "<i>a caverna de Macpela</i> v. ‹2›",
+       "para": "<i>a caverna de Macpela</i> v ‹2›",
+       "por": "'v' é versículo, não 'veja'"
+      }
+     ],
+     "fonte_sha": "cfedacf28e711695",
+     "pt_antes": "6dc5ab449c9c890f",
+     "pt_depois": "91706879aadf64e3",
+     "links": 6
+    },
+    {
+     "o": 4636,
+     "r": "A",
+     "nota": "siríaco, árabe e paralelo שִׁלְּחָה de Ez 17:7 conferem",
+     "fonte_sha": "881b55aacd338564",
+     "pt_antes": "a9ba6b3a6b0f73a1",
+     "pt_depois": "a9ba6b3a6b0f73a1",
+     "links": 1
+    },
+    {
+     "o": 4637,
+     "r": "A",
+     "nota": "aramaísmo, sigla Lag e duas citações de Jó conferem",
+     "fonte_sha": "46115cbffb162da4",
+     "pt_antes": "0617e52b16c9a9b3",
+     "pt_depois": "0617e52b16c9a9b3",
+     "links": 2
+    },
+    {
+     "o": 4638,
+     "r": "C",
+     "nota": "כְּפַס é palavra do Targum, não remissão",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "forma aramaica citada do Targum de Et 1:6; o link abria o próprio verbete"
+      }
+     ],
+     "fonte_sha": "1dd3b023ee81f6a9",
+     "pt_antes": "8f7dc233a035431a",
+     "pt_depois": "8f7dc233a035431a",
+     "links": 2
+    },
+    {
+     "o": 4640,
+     "r": "A",
+     "nota": "citações, árabe e palmireno conferem; אכף em Mq 6:6",
+     "fonte_sha": "ed6d5b5e8a9759d9",
+     "pt_antes": "af286d5ffecb7112",
+     "pt_depois": "af286d5ffecb7112",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}
