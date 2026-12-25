@@ -1386,6 +1386,8 @@ window.ScripturaBDBHptDestinos=Object.freeze({
 9127:[["Psalms 104:3",1,"3",null,"falso-link"],["Numbers 11:7",1,"11:7","Isaiah 11:7","contexto"],["Numbers 14:30",1,"14:30","Isaiah 14:30","contexto"]],
 9132:[["Genesis 24:24",1,"24","Genesis 24","contexto"],["Genesis 24:25",1,"25","Genesis 25","contexto"],["Genesis 24:26",1,"26","Genesis 26","contexto"],["Genesis 24:27",1,"27","Genesis 27","contexto"]],
 9191:[["BDB, עָרֹב",1,"רֹב","BDB, רֹב","lexico"],["BDB, עָרֹב",2,"רבב","BDB, רָבַב","lexico"]],
+9201:[["Numbers 26:16",1,"26:16","Numbers 27:16","emenda"],["I Chronicles 12:18",1,"1 Ch 12:18","I Chronicles 12:19","versificacao"]],
+9202:[["Song of Songs 2:3",1,"2:3","Song of Songs 2:13","emenda"],["Song of Songs 1:13",1,"Ct 1:13","Song of Songs 1:3","emenda"]],
 9208:[["II Kings 6:7",1,"6","II Kings 6:7","emenda"]],
 9215:[["Nehemiah 7:29",1,"Ne 7:30","Nehemiah 7:30","versificacao"]],
 9218:[["Joshua 21:36",1,"36","Joshua 21:38","versificacao"]],
