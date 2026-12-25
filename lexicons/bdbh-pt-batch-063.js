@@ -114,7 +114,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06201-06220.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6211,
@@ -578,7 +578,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06241-06260.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6251,
@@ -738,7 +738,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6262,
@@ -754,7 +754,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6263,
@@ -770,7 +770,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6264,
@@ -786,7 +786,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6265,
@@ -818,7 +818,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6269,
@@ -866,7 +866,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6272,
@@ -978,7 +978,9 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Conferir a segunda letra da forma etíope ነጥበ (ou ነጠበ)."
     },
     {
       "ordinal": 6280,
@@ -1058,7 +1060,7 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06281-06300.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6286,
@@ -1090,7 +1092,9 @@ window.ScripturaBDBHpt.batch063={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06281-06300.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Conferir se as formas de 1Sm 17.28 e Is 2.6 estão impressas com ט (נָטַשְׁתָּ, נָטַשְׁתָּה)."
     },
     {
       "ordinal": 6288,

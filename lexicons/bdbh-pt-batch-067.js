@@ -17,7 +17,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6602,
@@ -32,13 +33,14 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6603,
       "headword": "מַתַּנְיָ֫הוּ",
       "ref": "BDB, מַתַּנְיָ֫הוּ",
-      "html": "† <big><span dir=\"rtl\">מַתַּנְיָ֫הוּ</span>, <span dir=\"rtl\">מַתַּנְיָה</span></big>  <strong>nome próprio masculino (</strong>cf. Gray<sup>Prop. N. 294, No. 82</sup><strong>)</strong>;—𝔊 Μαθθας, Μανθανιας, Ματθανιας, etc.;—<br><strong>1.</strong>  <span dir=\"rtl\">מַתַּנְיָה</span>, último rei de Judá, cujo nome foi mudado para Zedequias <a data-ref=\"II Kings 24:17\" href=\"/II_Kings.24.17\">2 K 24:17</a>.<br><strong>2.</strong>  <span dir=\"rtl\">מַתַּנְיָ֫הוּ</span>, nome levítico: <strong>a.</strong>  filho de Hemã <a data-ref=\"I Chronicles 25:4\" href=\"/I_Chronicles.25.4\">1 Ch 25:4</a>. <strong>b.</strong>  asafita <a data-ref=\"I Chronicles 25:16\" href=\"/I_Chronicles.25.16\">1 Ch 25:16</a>. <strong>c.</strong>  <em>id.</em>, <a data-ref=\"II Chronicles 29:13\" href=\"/II_Chronicles.29.13\">2 Ch 29:13</a> (tempo de Ezequias).<br><strong>3.</strong>  <span dir=\"rtl\">מַתַּנְיָה</span>, nome levítico: <strong>a.</strong>  asafita <a data-ref=\"I Chronicles 9:15\" href=\"/I_Chronicles.9.15\">1 Ch 9:15</a>; <a data-ref=\"Nehemiah 11:17\" href=\"/Nehemiah.11.17\">Ne 11:17</a>, <a data-ref=\"Nehemiah 11:22\" href=\"/Nehemiah.11.22\">22</a>; <a data-ref=\"Nehemiah 12:8\" href=\"/Nehemiah.12.8\">12:8</a>, <a data-ref=\"Nehemiah 12:35\" href=\"/Nehemiah.12.35\">35</a>, talvez = <strong>2 b, c</strong> (mas muita confusão e incerteza; p. ex. <span dir=\"rtl\">מ׳</span> é do tempo de Ezequias <a data-ref=\"II Chronicles 29:13\" href=\"/II_Chronicles.29.13\">2 Ch 29:13</a>, e da quarta geração anterior a Neemias, <a data-ref=\"Nehemiah 11:22\" href=\"/Nehemiah.11.22\">Ne 11:22</a>; <a data-ref=\"Nehemiah 12:35\" href=\"/Nehemiah.12.35\">12:35</a>; ao passo que é contemporâneo de Zorobabel <a data-ref=\"Nehemiah 12:8\" href=\"/Nehemiah.12.8\">12:8</a> e de <a data-ref=\"Nehemiah 11:17\" href=\"/Nehemiah.11.17\">Neh. 11:17</a>). <strong>b.</strong>  outros levitas: (1) <a data-ref=\"II Chronicles 20:14\" href=\"/II_Chronicles.20.14\">2 Ch 20:14</a>, (2) <a data-ref=\"Nehemiah 12:25\" href=\"/Nehemiah.12.25\">Ne 12:25</a>, (3) <a data-ref=\"Nehemiah 13:13\" href=\"/Nehemiah.13.13\">13:13</a>.<br><strong>4.</strong>  <span dir=\"rtl\">מַתַּנְיָה</span>, nome de vários que tomaram mulheres estrangeiras: <strong>a.</strong>  <a data-ref=\"Ezra 10:26\" href=\"/Ezra.10.26\">Ezr 10:26</a>. <strong>b.</strong>  v <a data-ref=\"Ezra 10:27\" href=\"/Ezra.10.27\">27</a>. <strong>c.</strong>  v <a data-ref=\"Ezra 10:30\" href=\"/Ezra.10.30\">30</a>. <strong>d.</strong>  v <a data-ref=\"Ezra 10:37\" href=\"/Ezra.10.37\">37</a>.",
+      "html": "† <big><span dir=\"rtl\">מַתַּנְיָ֫הוּ</span>, <span dir=\"rtl\">מַתַּנְיָה</span></big>  <strong>nome próprio masculino (</strong>cf. Gray<sup>Prop. N. 294, No. 82</sup><strong>)</strong>;—𝔊 Μαθθας, Μανθανιας, Ματθανιας, etc.;—<br><strong>1.</strong>  <span dir=\"rtl\">מַתַּנְיָה</span>, último rei de Judá, cujo nome foi mudado para Zedequias <a data-ref=\"II Kings 24:17\" href=\"/II_Kings.24.17\">2 K 24:17</a>.<br><strong>2.</strong>  <span dir=\"rtl\">מַתַּנְיָ֫הוּ</span>, nome levítico: <strong>a.</strong>  filho de Hemã <a data-ref=\"I Chronicles 25:4\" href=\"/I_Chronicles.25.4\">1 Ch 25:4</a>. <strong>b.</strong>  asafita <a data-ref=\"I Chronicles 25:16\" href=\"/I_Chronicles.25.16\">1 Ch 25:16</a>. <strong>c.</strong>  <em>id.</em>, <a data-ref=\"II Chronicles 29:13\" href=\"/II_Chronicles.29.13\">2 Ch 29:13</a> (tempo de Ezequias).<br><strong>3.</strong>  <span dir=\"rtl\">מַתַּנְיָה</span>, nome levítico: <strong>a.</strong>  asafita <a data-ref=\"I Chronicles 9:15\" href=\"/I_Chronicles.9.15\">1 Ch 9:15</a>; <a data-ref=\"Nehemiah 11:17\" href=\"/Nehemiah.11.17\">Ne 11:17</a>, <a data-ref=\"Nehemiah 11:22\" href=\"/Nehemiah.11.22\">22</a>; <a data-ref=\"Nehemiah 12:8\" href=\"/Nehemiah.12.8\">12:8</a>, <a data-ref=\"Nehemiah 12:35\" href=\"/Nehemiah.12.35\">35</a>, talvez = <strong>2 b, c</strong> (mas muita confusão e incerteza; p. ex. <span dir=\"rtl\">מ׳</span> é do tempo de Ezequias <a data-ref=\"II Chronicles 29:13\" href=\"/II_Chronicles.29.13\">2 Ch 29:13</a>, e da quarta geração anterior a Neemias, <a data-ref=\"Nehemiah 11:22\" href=\"/Nehemiah.11.22\">Ne 11:22</a>; <a data-ref=\"Nehemiah 12:35\" href=\"/Nehemiah.12.35\">12:35</a>; ao passo que é contemporâneo de Zorobabel <a data-ref=\"Nehemiah 12:8\" href=\"/Nehemiah.12.8\">12:8</a> e de Neemias <a data-ref=\"Nehemiah 11:17\" href=\"/Nehemiah.11.17\">Neh. 11:17</a>). <strong>b.</strong>  outros levitas: (1) <a data-ref=\"II Chronicles 20:14\" href=\"/II_Chronicles.20.14\">2 Ch 20:14</a>, (2) <a data-ref=\"Nehemiah 12:25\" href=\"/Nehemiah.12.25\">Ne 12:25</a>, (3) <a data-ref=\"Nehemiah 13:13\" href=\"/Nehemiah.13.13\">13:13</a>.<br><strong>4.</strong>  <span dir=\"rtl\">מַתַּנְיָה</span>, nome de vários que tomaram mulheres estrangeiras: <strong>a.</strong>  <a data-ref=\"Ezra 10:26\" href=\"/Ezra.10.26\">Ezr 10:26</a>. <strong>b.</strong>  v <a data-ref=\"Ezra 10:27\" href=\"/Ezra.10.27\">27</a>. <strong>c.</strong>  v <a data-ref=\"Ezra 10:30\" href=\"/Ezra.10.30\">30</a>. <strong>d.</strong>  v <a data-ref=\"Ezra 10:37\" href=\"/Ezra.10.37\">37</a>.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
       "preview": "מַתַּנְיָ֫הוּ: † מַתַּנְיָ֫הוּ, מַתַּנְיָה nome próprio masculino (cf. GrayProp. N. 294, No. 82);—𝔊 Μαθθας, Μανθανιας, Ματθανιας, etc.;—1. מַתַּנְיָה, último rei de",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -47,7 +49,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6604,
@@ -62,7 +65,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6605,
@@ -77,7 +81,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6606,
@@ -92,37 +97,40 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6607,
       "headword": "נָתַס",
       "ref": "BDB, נָתַס",
-      "html": "† <big><big>[<span dir=\"rtl\">נָתַס</span>]</big></big>  <strong>vb. rasgar ou derrubar (</strong>= <span dir=\"rtl\">נָתַץ</span><strong>)</strong>;—<br><strong>Qal</strong>  perfeito 3 pl. <span dir=\"rtl\">נָֽתְסוּ נְתִיבָתִי</span> <a data-ref=\"Job 30:13\" href=\"/Job.30.13\">Jb 30:13</a> <em>romperam minha vereda</em>, tornaram-na intransitável (fig.).",
+      "html": "† <big><big>[<span dir=\"rtl\">נָתַס</span>]</big></big>  <strong>vb. demolir ou derrubar (</strong>= <span dir=\"rtl\">נָתַץ</span><strong>)</strong>;—<br><strong>Qal</strong>  perfeito 3 pl. <span dir=\"rtl\">נָֽתְסוּ נְתִיבָתִי</span> <a data-ref=\"Job 30:13\" href=\"/Job.30.13\">Jb 30:13</a> <em>romperam minha vereda</em>, tornaram-na intransitável (fig.).",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-      "preview": "נָתַס: † [נָתַס] vb. rasgar ou derrubar (= נָתַץ);—Qal perfeito 3 pl. נָֽתְסוּ נְתִיבָתִי Jb 30:13 romperam minha vereda, tornaram-na intransitável (fig.).",
+      "preview": "נָתַס: vb. demolir ou derrubar (= נָתַץ); Qal: romperam minha vereda, tornaram-na intransitável (Jb 30:13)",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6608,
       "headword": "נָתַע",
       "ref": "BDB, נָתַע",
-      "html": "† <big><big>[<span dir=\"rtl\">נָתַע</span>]</big></big>  <strong>vb. quebrar, derrubar</strong>, ou <strong>romper</strong>;—<br><strong>Niph.</strong>  perfeito 3 pl. <span dir=\"rtl\">שִׁנֵּי כְפִירִים נִתָּ֑עוּ</span> <a data-ref=\"Job 4:10\" href=\"/Job.4.10\">Jb 4:10</a>,—forma aramaica(?), ou &lt; erro textual por <span dir=\"rtl\">נִתָּ֑צוּ</span>.",
+      "html": "† <big><big>[<span dir=\"rtl\">נָתַע</span>]</big></big>  <strong>vb. quebrar, derrubar</strong>, ou <strong>arrancar</strong>;—<br><strong>Niph.</strong>  perfeito 3 pl. <span dir=\"rtl\">שִׁנֵּי כְפִירִים נִתָּ֑עוּ</span> <a data-ref=\"Job 4:10\" href=\"/Job.4.10\">Jb 4:10</a>,—forma aramaica(?), ou &lt; erro textual por <span dir=\"rtl\">נִתָּ֑צוּ</span>.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-      "preview": "נָתַע: † [נָתַע] vb. quebrar, derrubar, ou romper;—Niph. perfeito 3 pl. שִׁנֵּי כְפִירִים נִתָּ֑עוּ Jb 4:10,—forma aramaica(?), ou < erro textual por נִתָּ֑צ",
+      "preview": "נָתַע: vb. quebrar, derrubar ou arrancar; Niph. dos dentes dos leões (Jb 4:10); talvez erro textual por נִתָּ֑צוּ",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6611,
@@ -137,7 +145,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6612,
@@ -152,7 +161,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6613,
@@ -167,7 +177,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6614,
@@ -182,7 +193,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6616,
@@ -197,7 +209,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6617,
@@ -212,13 +225,14 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6621,
       "headword": "סָבָא",
       "ref": "BDB, סָבָא",
-      "html": "† <big><big>[<span dir=\"rtl\">סָבָא</span>]</big></big>  <strong>vb. beber, beber em abundância (</strong>hebr. pós-bíblico <em>id.;</em> aramaico <span dir=\"rtl\">סְבָא</span> <em>id.</em> (raro); cf. assírio <em>sabû</em>, 3 Dl<sup>HWB</sup>;—árabe <span dir=\"rtl\">سَبْأٌ</span> <em>vinho</em>, prov. empréstimo, e <span dir=\"rtl\">سَبَأَ</span> <em>importar vinho estrangeiro</em> denom., Frä <sup>157 f.</sup><strong>)</strong>;—<br><strong>Qal</strong>  imperfeito 1 pl. coortativo <span dir=\"rtl\">נִסְבְּאָה</span> <a data-ref=\"Isaiah 56:12\" href=\"/Isaiah.56.12\">Is 56:12</a>; particípio ativo <span dir=\"rtl\">סֹבְא</span> <a data-ref=\"Deuteronomy 21:20\" href=\"/Deuteronomy.21.20\">Dt 21:20</a>; <a data-ref=\"Proverbs 23:21\" href=\"/Proverbs.23.21\">Pr 23:21</a>; pl. <span dir=\"rtl\">סובאים</span> <a data-ref=\"Ezekiel 23:42\" href=\"/Ezekiel.23.42\">Ez 23:42</a> Kt (Qr <span dir=\"rtl\">סָבָאִים</span>, v. abaixo); constr. <span dir=\"rtl\">סֹבְאֵי</span> <a data-ref=\"Proverbs 23:20\" href=\"/Proverbs.23.20\">Pr 23:20</a>; pass. <span dir=\"rtl\">סְבוּאִים</span> <a data-ref=\"Nahum 1:10\" href=\"/Nahum.1.10\">Na 1:10</a>;—<em>beber</em>, com ac. <span dir=\"rtl\">שֵׁכָר</span> <a data-ref=\"Isaiah 56:12\" href=\"/Isaiah.56.12\">Is 56:12</a>; particípio ativo = subst. <em>bebedor de vinho, ébrio</em> <a data-ref=\"Deuteronomy 21:20\" href=\"/Deuteronomy.21.20\">Dt 21:20</a>; <a data-ref=\"Proverbs 23:21\" href=\"/Proverbs.23.21\">Pr 23:21</a> (ambos + <span dir=\"rtl\">זוֹלֵל</span>); por extenso, <span dir=\"rtl\">סֹבְאֵ׳ יָי֑ן</span> <a data-ref=\"Proverbs 23:20\" href=\"/Proverbs.23.20\">23:20</a> (+ <span dir=\"rtl\">זֹלֲלֵי בָשָׂר</span>); assim também <a data-ref=\"Ezekiel 23:42\" href=\"/Ezekiel.23.42\">Ez 23:42</a> Kt (Qr talvez gentílico, assim 𝔖 AV, v. abaixo), leitura adotada por Sm RV Sgfr<sup>Kau</sup> Da; Co considera ditografia de <span dir=\"rtl\">מוּבָאִים</span>, mas talvez o inverso (Toy<sup>Hpt</sup> om. <span dir=\"rtl\">מוּבָאִים</span>); > Berthol (v. ali) <span dir=\"rtl\">מִסְּבָא</span>; outras conj. v. em Sm; <span dir=\"rtl\">וּכְסָבְאָם סְבוּאִים</span> <a data-ref=\"Nahum 1:10\" href=\"/Nahum.1.10\">Na 1:10</a> é prov. corrupto, particípio passivo de pessoa duv., e sentido obscuro; eliminem-se ambos como ditografia Gunkel<sup>ZAW xiii (1893), 235</sup> Now; om. na tradução We Kau. Sobre <a data-ref=\"Hosea 4:18\" href=\"/Hosea.4.18\">Ho 4:18</a> v. <a ,=\"\" data-ref=\"BDB, סֹ֫בֶא\" dir=\"rtl\" href=\"/BDB,_סֹ֫בֶא\">סֹבֶא</a>.",
+      "html": "† <big><big>[<span dir=\"rtl\">סָבָא</span>]</big></big>  <strong>vb. beber, beber em abundância (</strong>hebr. pós-bíblico <em>id.;</em> aramaico <span dir=\"rtl\">סְבָא</span> <em>id.</em> (raro); cf. assírio <em>sabû</em>, 3 Dl<sup>HWB</sup>;—árabe <span dir=\"rtl\">سَبْأٌ</span> <em>vinho</em>, prov. empréstimo, e <span dir=\"rtl\">سَبَأَ</span> <em>importar vinho estrangeiro</em> denom., Frä <sup>157 f.</sup><strong>)</strong>;—<br><strong>Qal</strong>  imperfeito 1 pl. coortativo <span dir=\"rtl\">נִסְבְּאָה</span> <a data-ref=\"Isaiah 56:12\" href=\"/Isaiah.56.12\">Is 56:12</a>; particípio ativo <span dir=\"rtl\">סֹבְא</span> <a data-ref=\"Deuteronomy 21:20\" href=\"/Deuteronomy.21.20\">Dt 21:20</a>; <a data-ref=\"Proverbs 23:21\" href=\"/Proverbs.23.21\">Pr 23:21</a>; pl. <span dir=\"rtl\">סובאים</span> <a data-ref=\"Ezekiel 23:42\" href=\"/Ezekiel.23.42\">Ez 23:42</a> Kt (Qr <span dir=\"rtl\">סָבָאִים</span>, v. abaixo); constr. <span dir=\"rtl\">סֹבְאֵי</span> <a data-ref=\"Proverbs 23:20\" href=\"/Proverbs.23.20\">Pr 23:20</a>; pass. <span dir=\"rtl\">סְבוּאִים</span> <a data-ref=\"Nahum 1:10\" href=\"/Nahum.1.10\">Na 1:10</a>;—<em>beber</em>, com ac. <span dir=\"rtl\">שֵׁכָר</span> <a data-ref=\"Isaiah 56:12\" href=\"/Isaiah.56.12\">Is 56:12</a>; particípio ativo = subst. <em>bebedor de vinho, ébrio</em> <a data-ref=\"Deuteronomy 21:20\" href=\"/Deuteronomy.21.20\">Dt 21:20</a>; <a data-ref=\"Proverbs 23:21\" href=\"/Proverbs.23.21\">Pr 23:21</a> (ambos + <span dir=\"rtl\">זוֹלֵל</span>); por extenso, <span dir=\"rtl\">סֹבְאֵ׳ יָי֑ן</span> <a data-ref=\"Proverbs 23:20\" href=\"/Proverbs.23.20\">23:20</a> (+ <span dir=\"rtl\">זֹלֲלֵי בָשָׂר</span>); assim também <a data-ref=\"Ezekiel 23:42\" href=\"/Ezekiel.23.42\">Ez 23:42</a> Kt (Qr talvez gentílico, assim 𝔖 AV, v. abaixo), leitura adotada por Sm RV Sgfr<sup>Kau</sup> Da; Co considera ditografia de <span dir=\"rtl\">מוּבָאִים</span>, mas talvez o inverso (Toy<sup>Hpt</sup> om. <span dir=\"rtl\">מוּבָאִים</span>); > Berthol (v. ali) <span dir=\"rtl\">מִסְּבָא</span>; outras conj. v. em Sm; <span dir=\"rtl\">וּכְסָבְאָם סְבוּאִים</span> <a data-ref=\"Nahum 1:10\" href=\"/Nahum.1.10\">Na 1:10</a> é prov. corrupto, particípio passivo de pessoa duv., e sentido obscuro; suprimem ambos como ditografia Gunkel<sup>ZAW xiii (1893), 235</sup> Now; om. na tradução We Kau. Sobre <a data-ref=\"Hosea 4:18\" href=\"/Hosea.4.18\">Ho 4:18</a> v. <a ,=\"\" data-ref=\"BDB, סֹ֫בֶא\" dir=\"rtl\" href=\"/BDB,_סֹ֫בֶא\">סֹבֶא</a>.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
       "preview": "סָבָא: † [סָבָא] vb. beber, beber em abundância (hebr. pós-bíblico id.; aramaico סְבָא id. (raro); cf. assírio sabû, 3 DlHWB;—árabe سَبْأٌ vinho, prov. empré",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -227,7 +241,10 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "O que vem entre 'Assyrian sabû' e 'Dl HWB' no lugar do '3'.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6622,
@@ -242,22 +259,24 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6623,
       "headword": "סֹ֫בֶא",
       "ref": "BDB, סֹ֫בֶא",
-      "html": "† <big>[<span dir=\"rtl\">סֹ֫בֶא</span>]</big>  <strong>subst. m.</strong> <sup><a data-ref=\"Isaiah 1:22\" href=\"/Isaiah.1.22\">Is 1:22</a></sup> <strong>bebida, licor</strong>;—somente com sufixo <span dir=\"rtl\">סָבְאֵךְ</span> <a data-ref=\"Isaiah 1:22\" href=\"/Isaiah.1.22\">Is 1:22</a>; <span dir=\"rtl\">סָבְאָם</span> <a data-ref=\"Hosea 4:18\" href=\"/Hosea.4.18\">Ho 4:18</a> (mas v. abaixo), <a data-ref=\"Nahum 1:10\" href=\"/Nahum.1.10\">Na 1:10</a> (mas v. <a data-ref=\"BDB, סָבָא²\" href=\"/BDB,_סָבָא²\", dir=\"rtl\">סָבָא</a>);—<em>bebida alcoólica</em> (aparentemente forte, de boa qualidade) <a data-ref=\"Isaiah 1:22\" href=\"/Isaiah.1.22\">Is 1:22</a>; <span dir=\"rtl\">סָר ס׳</span> <a data-ref=\"Hosea 4:18\" href=\"/Hosea.4.18\">Ho 4:18</a> <em>sua bebida</em> (isto é, sua embriaguez) <em>acabou</em> Thes Hi Che RVm, mas muito duv., 𝔊 inteiramente diversa (ἡρέτισεν Χαναναίους), We Gu<sup>Kau</sup> Now om. na tradução; conjectura de Houtsma<sup>TTijdschr ix (1875), 60</sup> <span dir=\"rtl\">סֹד סֹבְאִים</span>, <em>um grupo de bebedores de vinho</em>, faz bom sentido.",
+      "html": "† <big>[<span dir=\"rtl\">סֹ֫בֶא</span>]</big>  <strong>subst. m.</strong> <sup><a data-ref=\"Isaiah 1:22\" href=\"/Isaiah.1.22\">Is 1:22</a></sup> <strong>bebida, bebida alcoólica</strong>;—somente com sufixo <span dir=\"rtl\">סָבְאֵךְ</span> <a data-ref=\"Isaiah 1:22\" href=\"/Isaiah.1.22\">Is 1:22</a>; <span dir=\"rtl\">סָבְאָם</span> <a data-ref=\"Hosea 4:18\" href=\"/Hosea.4.18\">Ho 4:18</a> (mas v. abaixo), <a data-ref=\"Nahum 1:10\" href=\"/Nahum.1.10\">Na 1:10</a> (mas v. <a data-ref=\"BDB, סָבָא²\" href=\"/BDB,_סָבָא²\", dir=\"rtl\">סָבָא</a>);—<em>bebida alcoólica</em> (aparentemente forte, de boa qualidade) <a data-ref=\"Isaiah 1:22\" href=\"/Isaiah.1.22\">Is 1:22</a>; <span dir=\"rtl\">סָר ס׳</span> <a data-ref=\"Hosea 4:18\" href=\"/Hosea.4.18\">Ho 4:18</a> <em>sua bebida</em> (isto é, sua embriaguez) <em>acabou</em> Thes Hi Che RVm, mas muito duv., 𝔊 inteiramente diversa (ἡρέτισεν Χαναναίους), We Gu<sup>Kau</sup> Now om. na tradução; conjectura de Houtsma<sup>TTijdschr ix (1875), 60</sup> <span dir=\"rtl\">סֹד סֹבְאִים</span>, <em>um grupo de bebedores de vinho</em>, faz bom sentido.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-      "preview": "סֹ֫בֶא: † [סֹ֫בֶא] subst. m. Is 1:22 bebida, licor;—somente com sufixo סָבְאֵךְ Is 1:22; סָבְאָם Ho 4:18 (mas v. abaixo), Na 1:10 (mas v. סָבָא);—bebida alcoó",
+      "preview": "סֹ֫בֶא: subst. m. bebida, bebida alcoólica (Is 1:22); Ho 4:18 e Na 1:10 duvidosos",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6624,
@@ -272,7 +291,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6625,
@@ -287,7 +307,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6627,
@@ -302,7 +323,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6629,
@@ -317,7 +339,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6630,
@@ -332,7 +355,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6631,
@@ -347,7 +371,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6633,
@@ -362,7 +387,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6634,
@@ -377,7 +403,10 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "A forma ou sinal hebraico entre 'on' e 'Kö ii. 1, 512', após 'Ges § 20 h'.",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 6635,
@@ -392,7 +421,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6637,
@@ -407,7 +437,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6638,
@@ -422,13 +453,14 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6639,
       "headword": "סַבָּל",
       "ref": "BDB, סַבָּל",
-      "html": "† <big><span dir=\"rtl\">סַבָּל</span></big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>carregador de fardos</strong>, (tardio);—somente abs. <span dir=\"rtl\">ס׳</span> coll. <a data-ref=\"Nehemiah 4:4\" href=\"/Nehemiah.4.4\">Ne 4:4</a>; <a data-ref=\"II Chronicles 2:1\" href=\"/II_Chronicles.2.1\">2 Ch 2:1</a>, <a data-ref=\"II Chronicles 2:17\" href=\"/II_Chronicles.2.17\">17</a>; mpl. abs. <span dir=\"rtl\">סַבָּלִים</span> <a data-ref=\"II Chronicles 34:13\" href=\"/II_Chronicles.34.13\">2 Ch 34:13</a>;—<span dir=\"rtl\">נֹשֵׂא סַבָּל</span> <a data-ref=\"I Kings 5:29\" href=\"/I_Kings.5.29\">1 K 5:29</a> é certamente incorreto; 𝔊 αἴροντες ἄρσιν, 𝔙 <em>qui onera portabant</em>, daí prov. <span dir=\"rtl\">נֹשֵׂא סֵ֫בֶל</span>; > <span dir=\"rtl\">אִישׁ סַבָּל</span>, como ‖ <a data-ref=\"II Chronicles 2:1\" href=\"/II_Chronicles.2.1\">2 Ch 2:1</a>.",
+      "html": "† <big><span dir=\"rtl\">סַבָּל</span></big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>carregador de fardos</strong>, (tardio);—somente abs. <span dir=\"rtl\">ס׳</span> colet. <a data-ref=\"Nehemiah 4:4\" href=\"/Nehemiah.4.4\">Ne 4:4</a>; <a data-ref=\"II Chronicles 2:1\" href=\"/II_Chronicles.2.1\">2 Ch 2:1</a>, <a data-ref=\"II Chronicles 2:17\" href=\"/II_Chronicles.2.17\">17</a>; mpl. abs. <span dir=\"rtl\">סַבָּלִים</span> <a data-ref=\"II Chronicles 34:13\" href=\"/II_Chronicles.34.13\">2 Ch 34:13</a>;—<span dir=\"rtl\">נֹשֵׂא סַבָּל</span> <a data-ref=\"I Kings 5:29\" href=\"/I_Kings.5.29\">1 K 5:29</a> é certamente incorreto; 𝔊 αἴροντες ἄρσιν, 𝔙 <em>qui onera portabant</em>, daí prov. <span dir=\"rtl\">נֹשֵׂא סֵ֫בֶל</span>; > <span dir=\"rtl\">אִישׁ סַבָּל</span>, como ‖ <a data-ref=\"II Chronicles 2:1\" href=\"/II_Chronicles.2.1\">2 Ch 2:1</a>.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
       "preview": "סַבָּל: † סַבָּל subst.[m.] carregador de fardos, (tardio);—somente abs. ס׳ coll. Ne 4:4; 2 Ch 2:1, 17; mpl. abs. סַבָּלִים 2 Ch 34:13;—נֹשֵׂא סַבָּל 1 K 5:29",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -437,7 +469,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6640,
@@ -452,7 +485,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6641,
@@ -467,7 +501,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6642,
@@ -482,7 +517,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6643,
@@ -497,7 +533,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6644,
@@ -512,7 +549,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6646,
@@ -527,7 +565,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6647,
@@ -542,7 +581,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6648,
@@ -557,7 +597,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6649,
@@ -572,7 +613,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6654,
@@ -587,7 +629,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6655,
@@ -602,7 +645,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6656,
@@ -617,7 +661,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6657,
@@ -632,7 +677,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6658,
@@ -647,7 +693,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6659,
@@ -662,7 +709,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6661,
@@ -677,7 +725,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6662,
@@ -692,7 +741,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6663,
@@ -707,7 +757,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6664,
@@ -722,7 +773,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6665,
@@ -737,7 +789,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6666,
@@ -752,7 +805,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6667,
@@ -767,7 +821,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6668,
@@ -782,7 +837,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6669,
@@ -797,7 +853,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6671,
@@ -812,7 +869,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6673,
@@ -827,7 +885,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6674,
@@ -842,7 +901,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6675,
@@ -857,7 +917,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6676,
@@ -872,7 +933,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6677,
@@ -887,7 +949,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6678,
@@ -902,7 +965,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6679,
@@ -917,7 +981,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6680,
@@ -932,7 +997,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6682,
@@ -947,7 +1013,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6683,
@@ -962,7 +1029,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6684,
@@ -977,7 +1045,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6685,
@@ -992,7 +1061,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6687,
@@ -1007,7 +1077,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6688,
@@ -1022,7 +1093,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6690,
@@ -1037,7 +1109,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6691,
@@ -1052,7 +1125,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6692,
@@ -1067,13 +1141,14 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6694,
       "headword": "סוּפָה",
       "ref": "BDB, סוּפָה",
-      "html": "† I. <big><span dir=\"rtl\">סוּפָה</span></big>  <strong>s. f. vento tempestuoso (</strong>que <em>põe fim</em>?<strong>)</strong>;—abs. <span dir=\"rtl\">ס׳</span> <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a> +; <span dir=\"rtl\">סוּפָ֫תָה</span> <a data-ref=\"Hosea 8:7\" href=\"/Hosea.8.7\">Ho 8:7</a> (Ges<sup>§ 90 f.</sup>); suf. <span dir=\"rtl\">סוּפָֽתְךָ</span> <a data-ref=\"Psalms 83:16\" href=\"/Psalms.83.16\">ψ 83:16</a>; pl. <span dir=\"rtl\">סוּפוֹת</span> <a data-ref=\"Isaiah 21:1\" href=\"/Isaiah.21.1\">Is 21:1</a>;—<em>vento tempestuoso</em>, <span dir=\"rtl\">כְּסַעַר בְּיוֹם ס׳</span> <a data-ref=\"Amos 1:14\" href=\"/Amos.1.14\">Am 1:14</a>, <a data-ref=\"Nahum 1:3\" href=\"/Nahum.1.3\">Na 1:3</a> (‖ <span dir=\"rtl\">שְׂעָרָה</span>), <a data-ref=\"Isaiah 17:13\" href=\"/Isaiah.17.13\">Is 17:13</a> (‖ <span dir=\"rtl\">רוּחַ</span>), <a data-ref=\"Job 37:9\" href=\"/Job.37.9\">Jb 37:9</a> <a data-ref=\"Isaiah 21:1\" href=\"/Isaiah.21.1\">Is 21:1</a>, ao impelir a palha <a data-ref=\"Job 21:18\" href=\"/Job.21.18\">Jb 21:18</a> (v. <span dir=\"rtl\">גָּנַב</span>; em comparação), comparação de carros impetuosos <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a>; <a data-ref=\"Isaiah 66:15\" href=\"/Isaiah.66.15\">66:15</a> <a data-ref=\"Jeremiah 4:13\" href=\"/Jeremiah.4.13\">Je 4:13</a>, da ruína <a data-ref=\"Proverbs 1:27\" href=\"/Proverbs.1.27\">Pr 1:27</a> cf. <a data-ref=\"Proverbs 10:25\" href=\"/Proverbs.10.25\">10:25</a>; símbolo dos juízos de <span dir=\"rtl\">י׳</span>, <span dir=\"rtl\">רוּחַ יִזְרָ֖עוּ וְס׳ יִקְצֹ֑רוּ</span> <a data-ref=\"Hosea 8:7\" href=\"/Hosea.8.7\">Ho 8:7</a>, <a data-ref=\"Psalms 83:16\" href=\"/Psalms.83.16\">ψ 83:16</a> (‖ <span dir=\"rtl\">סַעַר</span>), <a data-ref=\"Job 27:20\" href=\"/Job.27.20\">Jb 27:20</a> (v. <span dir=\"rtl\">גָּנַב</span>), <a data-ref=\"Isaiah 29:6\" href=\"/Isaiah.29.6\">Is 29:6</a> (+ <span dir=\"rtl\">סְעָרָה</span>).",
+      "html": "† I. <big><span dir=\"rtl\">סוּפָה</span></big>  <strong>s. f. vento tempestuoso (</strong>que <em>põe fim</em>?<strong>)</strong>;—abs. <span dir=\"rtl\">ס׳</span> <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a> +; <span dir=\"rtl\">סוּפָ֫תָה</span> <a data-ref=\"Hosea 8:7\" href=\"/Hosea.8.7\">Ho 8:7</a> (Ges<sup>§ 90 f.</sup>); suf. <span dir=\"rtl\">סוּפָֽתְךָ</span> <a data-ref=\"Psalms 83:16\" href=\"/Psalms.83.16\">ψ 83:16</a>; pl. <span dir=\"rtl\">סוּפוֹת</span> <a data-ref=\"Isaiah 21:1\" href=\"/Isaiah.21.1\">Is 21:1</a>;—<em>vento tempestuoso</em>, <span dir=\"rtl\">כְּסַעַר בְּיוֹם ס׳</span> <a data-ref=\"Amos 1:14\" href=\"/Amos.1.14\">Am 1:14</a>, <a data-ref=\"Nahum 1:3\" href=\"/Nahum.1.3\">Na 1:3</a> (‖ <span dir=\"rtl\">שְׂעָרָה</span>), <a data-ref=\"Isaiah 17:13\" href=\"/Isaiah.17.13\">Is 17:13</a> (‖ <span dir=\"rtl\">רוּחַ</span>), <a data-ref=\"Job 37:9\" href=\"/Job.37.9\">Jb 37:9</a> <a data-ref=\"Isaiah 21:1\" href=\"/Isaiah.21.1\">Is 21:1</a>, ao impelir a palha <a data-ref=\"Job 21:18\" href=\"/Job.21.18\">Jb 21:18</a> (verbo <span dir=\"rtl\">גָּנַב</span>; em comparação), comparação de carros impetuosos <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a>; <a data-ref=\"Isaiah 66:15\" href=\"/Isaiah.66.15\">66:15</a> <a data-ref=\"Jeremiah 4:13\" href=\"/Jeremiah.4.13\">Je 4:13</a>, da ruína <a data-ref=\"Proverbs 1:27\" href=\"/Proverbs.1.27\">Pr 1:27</a> cf. <a data-ref=\"Proverbs 10:25\" href=\"/Proverbs.10.25\">10:25</a>; símbolo dos juízos de <span dir=\"rtl\">י׳</span>, <span dir=\"rtl\">רוּחַ יִזְרָ֖עוּ וְס׳ יִקְצֹ֑רוּ</span> <a data-ref=\"Hosea 8:7\" href=\"/Hosea.8.7\">Ho 8:7</a>, <a data-ref=\"Psalms 83:16\" href=\"/Psalms.83.16\">ψ 83:16</a> (‖ <span dir=\"rtl\">סַעַר</span>), <a data-ref=\"Job 27:20\" href=\"/Job.27.20\">Jb 27:20</a> (verbo <span dir=\"rtl\">גָּנַב</span>), <a data-ref=\"Isaiah 29:6\" href=\"/Isaiah.29.6\">Is 29:6</a> (+ <span dir=\"rtl\">סְעָרָה</span>).",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
       "preview": "סוּפָה: † I. סוּפָה s. f. vento tempestuoso (que põe fim?);—abs. ס׳ Is 5:28 +; סוּפָ֫תָה Ho 8:7 (Ges§ 90 f.); suf. סוּפָֽתְךָ ψ 83:16; pl. סוּפוֹת Is 21:1;—vento tempestuoso, כְּסַעַר בְּי",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -1082,7 +1157,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6695,
@@ -1097,13 +1173,14 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6696,
       "headword": "סוּף³",
       "ref": "BDB, סוּף³",
-      "html": "† II. <big><span dir=\"rtl\">סוּף</span></big>  <strong>n. pr. loc.</strong> (se a leitura for correta) mencionado na determinação do lugar da promulgação da lei de Deuteronômio <a data-ref=\"Deuteronomy 1:1\" href=\"/Deuteronomy.1.1\">Dt 1:1</a> (<span dir=\"rtl\">מוֹל סוּף</span>, em que <span dir=\"rtl\">מוֹל</span> por dissimilação em lugar de <span dir=\"rtl\">מוּל</span>); mas leia-se talvez <span dir=\"rtl\">מִיַּם סוּף</span> (𝔊 πλησίον τῆς ἐρυθρᾶς, 𝔊L + θαλάσσης, 𝔙 <em>contra mare rubrum</em>), v. i. <a data-ref=\"BDB, סוּף²\" href=\"/BDB,_סוּף²\", dir=\"rtl\">סוּף</a>. v. Che<sup>EB Red Sea</sup>.",
+      "html": "† II. <big><span dir=\"rtl\">סוּף</span></big>  <strong>n. pr. loc.</strong> (se a leitura for correta) mencionado na determinação do lugar da promulgação da lei de Deuteronômio <a data-ref=\"Deuteronomy 1:1\" href=\"/Deuteronomy.1.1\">Dt 1:1</a> (<span dir=\"rtl\">מוֹל סוּף</span>, em que <span dir=\"rtl\">מוֹל</span> por dissimilação em lugar de <span dir=\"rtl\">מוּל</span>); mas leia-se talvez <span dir=\"rtl\">מִיַּם סוּף</span> (𝔊 πλησίον τῆς ἐρυθρᾶς, 𝔊L + θαλάσσης, 𝔙 <em>contra mare rubrum</em>), v. I. <a data-ref=\"BDB, סוּף²\" href=\"/BDB,_סוּף²\", dir=\"rtl\">סוּף</a>. v. Che<sup>EB Red Sea</sup>.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
       "preview": "סוּף³: † II. סוּף n. pr. loc. (se a leitura for correta) mencionado na determinação do lugar da promulgação da lei de Deuteronômio Dt 1:1 (מוֹל סוּף, em que מוֹל por dissimilação em lugar",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -1112,7 +1189,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6697,
@@ -1127,7 +1205,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6699,
@@ -1142,13 +1221,14 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6700,
       "headword": "סוּר³",
       "ref": "BDB, סוּר³",
-      "html": "† II. <big><span dir=\"rtl\">סוּר</span></big>  <strong>n. pr.</strong> de uma porta do templo;—<span dir=\"rtl\">שַׁעַר ס׳</span> <a data-ref=\"II Kings 11:6\" href=\"/II_Kings.11.6\">2 K 11:6</a> (> ‖ <a data-ref=\"II Chronicles 23:5\" href=\"/II_Chronicles.23.5\">2 Ch 23:5</a> <span dir=\"rtl\">שַׁעַר הַיְסוֹד</span>, v. <a data-ref=\"BDB, יְסוֹד\" href=\"/BDB,_יְסוֹד\", dir=\"rtl\">יְסוֹד</a>), mas suprima-se o versículo como glosa We<sup>Bleek’s Einl. 4:258</sup> Kmp<sup>Kau</sup> Benz.",
+      "html": "† II. <big><span dir=\"rtl\">סוּר</span></big>  <strong>n. pr.</strong> de uma porta do templo;—<span dir=\"rtl\">שַׁעַר ס׳</span> <a data-ref=\"II Kings 11:6\" href=\"/II_Kings.11.6\">2 K 11:6</a> (> ‖ <a data-ref=\"II Chronicles 23:5\" href=\"/II_Chronicles.23.5\">2 Ch 23:5</a> <span dir=\"rtl\">שַׁעַר הַיְסוֹד</span>, v. <a data-ref=\"BDB, יְסוֹד\" href=\"/BDB,_יְסוֹד\", dir=\"rtl\">יְסוֹד</a>), mas suprimem o versículo como glosa We<sup>Bleek’s Einl. 4:258</sup> Kmp<sup>Kau</sup> Benz.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
       "preview": "סוּר³: † II. סוּר n. pr. de uma porta do templo;—שַׁעַר ס׳ 2 K 11:6 (> ‖ 2 Ch 23:5 שַׁעַר הַיְסוֹד, v. יְסוֹד), mas suprima-se o versículo como glosa WeBleek’s Einl. 4:258 KmpKau Benz.",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -1157,7 +1237,8 @@ window.ScripturaBDBHpt.batch067={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]
 };

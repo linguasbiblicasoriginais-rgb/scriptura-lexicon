@@ -50,7 +50,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6304,
@@ -226,7 +226,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6320,
@@ -242,13 +242,13 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6322,
       "headword": "נֹ֫כַח",
       "ref": "BDB, נֹ֫כַח",
-      "html": "† <big><span dir=\"rtl\">נֹ֫כַח</span></big>  <strong>subst. frente</strong>, sempre em locuções <strong>prep.</strong> ou <strong>adv.</strong>, com suf. <span dir=\"rtl\">נִכְחוֹ</span> <a data-ref=\"Exodus 14:2\" href=\"/Exodus.14.2\">Ex 14:2</a>; <a data-ref=\"Ezekiel 46:9\" href=\"/Ezekiel.46.9\">Ez 46:9</a>:—<br><strong>1.</strong>  como acus. adv. <em>diante de, em frente a</em>, <a data-ref=\"Exodus 14:2\" href=\"/Exodus.14.2\">Ex 14:2</a> <span dir=\"rtl\">נִכְחוֹ תַּחֲנוּ</span>, <a data-ref=\"Exodus 26:35\" href=\"/Exodus.26.35\">26:35</a> o candelabro <span dir=\"rtl\">נֹכַח הַשֻּׁלְחָן</span>, <a data-ref=\"Exodus 40:24\" href=\"/Exodus.40.24\">40:24</a>, <a data-ref=\"Joshua 18:17\" href=\"/Joshua.18.17\">Jos 18:17</a> (no paralelo ‖ <a data-ref=\"Joshua 15:7\" href=\"/Joshua.15.7\">15:7</a>, <span dir=\"rtl\">נֹכַח לְ</span>: v. <span dir=\"rtl\">לְ</span> <strong>5 c</strong>), <a data-ref=\"I Kings 20:29\" href=\"/I_Kings.20.29\">1 K 20:29</a> <span dir=\"rtl\">וַיַּחֲנוּ אֵלֶּה נֹכַח אֵלֶּה</span>, <a data-ref=\"I Kings 22:35\" href=\"/I_Kings.22.35\">22:35</a> (= <a data-ref=\"II Chronicles 18:34\" href=\"/II_Chronicles.18.34\">2 Ch 18:34</a>), <a data-ref=\"Esther 5:1\" href=\"/Esther.5.1\">Est 5:1</a><sup>(×2)</sup>; <a data-ref=\"Ezekiel 46:9\" href=\"/Ezekiel.46.9\">Ez 46:9</a> Qr <span dir=\"rtl\">כִּי נִכְחוֹ יֵצֵא</span> sairá <em>em frente de si mesmo</em>, i.e., em linha reta; cf. <span dir=\"rtl\">נֶגְדּוֹ</span>, <span dir=\"rtl\">נֶגֶד</span> <strong>1 a</strong> (<em>b</em>). Fig. <a data-ref=\"Proverbs 5:21\" href=\"/Proverbs.5.21\">Pr 5:21</a> <span dir=\"rtl\">כִּי נֹכַח עֵינֵי י׳ דַּרְכֵי אִישׁ</span> <em>à vista</em> dos olhos de <span dir=\"rtl\">י׳</span> estão, etc., <a data-ref=\"Judges 18:6\" href=\"/Judges.18.6\">Ju 18:6</a> <span dir=\"rtl\">נֹכַח י׳ דַּרְכְּכֶם</span> <em>diante de</em> <span dir=\"rtl\">י׳</span> está o vosso caminho, i.e., sob os seus olhos e consideração favorável. Na expressão <span dir=\"rtl\">נֹכַח פְּנֵי</span>, <a data-ref=\"Jeremiah 17:16\" href=\"/Jeremiah.17.16\">Je 17:16</a> <span dir=\"rtl\">מוֹצָא שְׂפָתַי נֹכַח פָּנֶיךָ הָיָה</span> estava <em>diante de</em> tua face, <a data-ref=\"Lamentations 2:19\" href=\"/Lamentations.2.19\">La 2:19</a>, <a data-ref=\"Ezekiel 14:3\" href=\"/Ezekiel.14.3\">Ez 14:3</a> <span dir=\"rtl\">מִכְשׁוֹל עֲוֹנָם נָֽתְנוּ נֹכַח פְּנֵיהֶם</span> (i.e., contemplam-no com prazer), v. <a data-ref=\"Ezekiel 14:4\" href=\"/Ezekiel.14.4\">4</a>, <a data-ref=\"Ezekiel 14:7\" href=\"/Ezekiel.14.7\">7</a>.<br><strong>2.</strong>  combinado com preposições:— <strong>a.</strong>  <span dir=\"rtl\">אֶל־נֹכַח</span>, <a data-ref=\"Numbers 19:4\" href=\"/Numbers.19.4\">Nu 19:4</a> <span dir=\"rtl\">וְהִזָּה אל־נ׳ פני אהל מועד</span> e aspergi-lo-á <em>em direção à frente</em> de, etc. <strong>b.</strong>  <span dir=\"rtl\">לְנֹכַח</span>: (<em>a</em>) como <strong>adv.</strong> <a data-ref=\"Proverbs 4:25\" href=\"/Proverbs.4.25\">Pr 4:25</a> <span dir=\"rtl\">עיניך לנ׳ יביטו</span> olhem os teus olhos <em>para a frente</em> ou <em>diretamente adiante</em> (‖ <span dir=\"rtl\">ועפעפיך יַיְשִׁרוּ נֶגְדֶּ֑ךָ</span>); (<em>b</em>) como <strong>prep.</strong> <a data-ref=\"Genesis 30:38\" href=\"/Genesis.30.38\">Gn 30:38</a> <span dir=\"rtl\">לְנֹכַח הַצֹּאן</span> <em>diante dos</em> rebanhos, <a data-ref=\"Genesis 25:21\" href=\"/Genesis.25.21\">25:21</a> <span dir=\"rtl\">וַיֶּעְתַּר</span> … <span dir=\"rtl\">לְנֹכַח אִשְׁתּוֹ</span> <em>diante de</em>, i.e., <em>em favor de</em> (cf. <em>pro</em>) sua esposa; (<em>c</em>) <span dir=\"rtl\">עַד־נֹכַח</span>, <a data-ref=\"Judges 19:10\" href=\"/Judges.19.10\">Ju 19:10</a> <span dir=\"rtl\">וַיָּבֹא עַד־ני יְבוּס</span> <em>até diante de</em> Jebus, <a data-ref=\"Judges 20:43\" href=\"/Judges.20.43\">20:43</a> <a data-ref=\"Ezekiel 47:20\" href=\"/Ezekiel.47.20\">Ez 47:20</a> <span dir=\"rtl\">(עַד־נֹכַח לְ)</span>. Sin. <span dir=\"rtl\">נֶגֶד</span>, q.v.",
+      "html": "† <big><span dir=\"rtl\">נֹ֫כַח</span></big>  <strong>subst. frente</strong>, sempre em locuções <strong>prep.</strong> ou <strong>adv.</strong>, com suf. <span dir=\"rtl\">נִכְחוֹ</span> <a data-ref=\"Exodus 14:2\" href=\"/Exodus.14.2\">Ex 14:2</a>; <a data-ref=\"Ezekiel 46:9\" href=\"/Ezekiel.46.9\">Ez 46:9</a>:—<br><strong>1.</strong>  como acus. adv. <em>diante de, em frente a</em>, <a data-ref=\"Exodus 14:2\" href=\"/Exodus.14.2\">Ex 14:2</a> <span dir=\"rtl\">נִכְחוֹ תַּחֲנוּ</span>, <a data-ref=\"Exodus 26:35\" href=\"/Exodus.26.35\">26:35</a> o candelabro <span dir=\"rtl\">נֹכַח הַשֻּׁלְחָן</span>, <a data-ref=\"Exodus 40:24\" href=\"/Exodus.40.24\">40:24</a>, <a data-ref=\"Joshua 18:17\" href=\"/Joshua.18.17\">Jos 18:17</a> (no paralelo ‖ <a data-ref=\"Joshua 15:7\" href=\"/Joshua.15.7\">15:7</a>, <span dir=\"rtl\">נֹכַח לְ</span>: v. <span dir=\"rtl\">לְ</span> <strong>5 c</strong>), <a data-ref=\"I Kings 20:29\" href=\"/I_Kings.20.29\">1 K 20:29</a> <span dir=\"rtl\">וַיַּחֲנוּ אֵלֶּה נֹכַח אֵלֶּה</span>, <a data-ref=\"I Kings 22:35\" href=\"/I_Kings.22.35\">22:35</a> (= <a data-ref=\"II Chronicles 18:34\" href=\"/II_Chronicles.18.34\">2 Ch 18:34</a>), <a data-ref=\"Esther 5:1\" href=\"/Esther.5.1\">Est 5:1</a><sup>(×2)</sup>; <a data-ref=\"Ezekiel 46:9\" href=\"/Ezekiel.46.9\">Ez 46:9</a> Qr <span dir=\"rtl\">כִּי נִכְחוֹ יֵצֵא</span> sairá <em>em frente de si mesmo</em>, i.e., em linha reta; cf. <span dir=\"rtl\">נֶגְדּוֹ</span>, <span dir=\"rtl\">נֶגֶד</span> <strong>1 a</strong> (<em>b</em>). Fig. <a data-ref=\"Proverbs 5:21\" href=\"/Proverbs.5.21\">Pr 5:21</a> <span dir=\"rtl\">כִּי נֹכַח עֵינֵי י׳ דַּרְכֵי אִישׁ</span> <em>à vista</em> dos olhos de <span dir=\"rtl\">י׳</span> estão, etc., <a data-ref=\"Judges 18:6\" href=\"/Judges.18.6\">Ju 18:6</a> <span dir=\"rtl\">נֹכַח י׳ דַּרְכְּכֶם</span> <em>diante de</em> <span dir=\"rtl\">י׳</span> está o vosso caminho, i.e., sob os seus olhos e consideração favorável. Na expressão <span dir=\"rtl\">נֹכַח פְּנֵי</span>, <a data-ref=\"Jeremiah 17:16\" href=\"/Jeremiah.17.16\">Je 17:16</a> <span dir=\"rtl\">מוֹצָא שְׂפָתַי נֹכַח פָּנֶיךָ הָיָה</span> estava <em>diante de</em> tua face, <a data-ref=\"Lamentations 2:19\" href=\"/Lamentations.2.19\">La 2:19</a>, <a data-ref=\"Ezekiel 14:3\" href=\"/Ezekiel.14.3\">Ez 14:3</a> <span dir=\"rtl\">מִכְשׁוֹל עֲוֹנָם נָֽתְנוּ נֹכַח פְּנֵיהֶם</span> (i.e., contemplam-no com prazer), v <a data-ref=\"Ezekiel 14:4\" href=\"/Ezekiel.14.4\">4</a>, <a data-ref=\"Ezekiel 14:7\" href=\"/Ezekiel.14.7\">7</a>.<br><strong>2.</strong>  combinado com preposições:— <strong>a.</strong>  <span dir=\"rtl\">אֶל־נֹכַח</span>, <a data-ref=\"Numbers 19:4\" href=\"/Numbers.19.4\">Nu 19:4</a> <span dir=\"rtl\">וְהִזָּה אל־נ׳ פני אהל מועד</span> e aspergi-lo-á <em>em direção à frente</em> de, etc. <strong>b.</strong>  <span dir=\"rtl\">לְנֹכַח</span>: (<em>a</em>) como <strong>adv.</strong> <a data-ref=\"Proverbs 4:25\" href=\"/Proverbs.4.25\">Pr 4:25</a> <span dir=\"rtl\">עיניך לנ׳ יביטו</span> olhem os teus olhos <em>para a frente</em> ou <em>diretamente adiante</em> (‖ <span dir=\"rtl\">ועפעפיך יַיְשִׁרוּ נֶגְדֶּ֑ךָ</span>); (<em>b</em>) como <strong>prep.</strong> <a data-ref=\"Genesis 30:38\" href=\"/Genesis.30.38\">Gn 30:38</a> <span dir=\"rtl\">לְנֹכַח הַצֹּאן</span> <em>diante dos</em> rebanhos, <a data-ref=\"Genesis 25:21\" href=\"/Genesis.25.21\">25:21</a> <span dir=\"rtl\">וַיֶּעְתַּר</span> … <span dir=\"rtl\">לְנֹכַח אִשְׁתּוֹ</span> <em>diante de</em>, i.e., <em>em favor de</em> (cf. <em>pro</em>) sua esposa; (<em>c</em>) <span dir=\"rtl\">עַד־נֹכַח</span>, <a data-ref=\"Judges 19:10\" href=\"/Judges.19.10\">Ju 19:10</a> <span dir=\"rtl\">וַיָּבֹא עַד־ני יְבוּס</span> <em>até diante de</em> Jebus, <a data-ref=\"Judges 20:43\" href=\"/Judges.20.43\">20:43</a> <a data-ref=\"Ezekiel 47:20\" href=\"/Ezekiel.47.20\">Ez 47:20</a> <span dir=\"rtl\">(עַד־נֹכַח לְ)</span>. Sin. <span dir=\"rtl\">נֶגֶד</span>, q.v.",
       "source_blob_sha": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
       "preview": "נֹ֫כַח: † נֹ֫כַח  subst. frente, sempre em locuções prep. ou adv., com suf. נִכְחוֹ Ex 14:2; Ez 46:9:—1.  como acus. adv. diante de, em frente a, Ex 14:2 נִכְחוֹ תַּחֲנוּ, 26:35 o candelab",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -258,7 +258,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6323,
@@ -354,7 +354,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6329,
@@ -434,7 +434,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6335,
@@ -594,7 +594,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6345,
@@ -722,7 +722,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6353,
@@ -738,7 +738,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6354,
@@ -754,7 +754,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6355,
@@ -786,7 +786,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6357,
@@ -898,7 +898,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06361-06380.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6366,
@@ -946,7 +946,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06361-06380.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6369,
@@ -1218,7 +1218,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6389,
@@ -1298,7 +1298,7 @@ window.ScripturaBDBHpt.batch064={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6394,
@@ -1329,7 +1329,8 @@ window.ScripturaBDBHpt.batch064={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6396,
@@ -1344,7 +1345,8 @@ window.ScripturaBDBHpt.batch064={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6397,
@@ -1359,13 +1361,14 @@ window.ScripturaBDBHpt.batch064={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6399,
       "headword": "נָעִים²",
       "ref": "BDB, נָעִים²",
-      "html": "† II. <big><span dir=\"rtl\">נָעִים</span></big>  <strong>adj.</strong> talvez <strong>cantante, de som suave, musical</strong>;—abs. <span dir=\"rtl\">כִּנּוֹר נ׳</span> <a data-ref=\"Psalms 81:3\" href=\"/Psalms.81.3\">ψ 81:3</a> <em>lira de som suave;</em> constr., como subst., <span dir=\"rtl\">נְעִים זְמִרוֹת יִשׂ׳</span> <a data-ref=\"II Samuel 23:1\" href=\"/II_Samuel.23.1\">2 S 23:1</a> <em>o suave cantor de cânticos de Israel</em> (cf. Dr <a data-ref=\"II Samuel 8:10\" href=\"/II_Samuel.8.10\">2 S 8:10</a> Löhr; 𝔙 <em>egregius psaltes Israel</em> (eminente salmista de Israel), e assim Ges Ew et al., de I. <span dir=\"rtl\">נעם</span>; <em>deleite dos cânticos de Israel</em> HPS, cf. Klo Kit).",
+      "html": "† II. <big><span dir=\"rtl\">נָעִים</span></big>  <strong>adj.</strong> talvez <strong>cantante, de som suave, musical</strong>;—abs. <span dir=\"rtl\">כִּנּוֹר נ׳</span> <a data-ref=\"Psalms 81:3\" href=\"/Psalms.81.3\">ψ 81:3</a> <em>lira de som suave;</em> constr., como subst., <span dir=\"rtl\">נְעִים זְמִרוֹת יִשׂ׳</span> <a data-ref=\"II Samuel 23:1\" href=\"/II_Samuel.23.1\">2 S 23:1</a> <em>o suave cantor de cânticos de Israel</em> (cf. Dr <a data-ref=\"II Samuel 8:10\" href=\"/II_Samuel.8.10\">2 S 8:10</a> Löhr; 𝔙 <em>egregius psaltes Israel</em> [eminente salmista de Israel], e assim Ges Ew et al., de I. <span dir=\"rtl\">נעם</span>; <em>deleite dos cânticos de Israel</em> HPS, cf. Klo Kit).",
       "source_blob_sha": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
       "preview": "נָעִים²: † II. נָעִים  adj. talvez cantante, de som suave, musical;—abs. כִּנּוֹר נ׳ ψ 81:3 lira de som suave; constr., como subst., נְעִים זְמִרוֹת יִשׂ׳ 2 S 23:1 o suave cantor de cântico",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -1374,7 +1377,8 @@ window.ScripturaBDBHpt.batch064={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6400,
@@ -1389,7 +1393,8 @@ window.ScripturaBDBHpt.batch064={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]
 };

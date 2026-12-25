@@ -34,7 +34,7 @@ window.ScripturaBDBHpt.batch062={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06101-06120.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6104,
@@ -50,7 +50,7 @@ window.ScripturaBDBHpt.batch062={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06101-06120.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6105,
@@ -66,7 +66,7 @@ window.ScripturaBDBHpt.batch062={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06101-06120.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6106,
@@ -484,7 +484,7 @@ window.ScripturaBDBHpt.batch062={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06121-06140.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "no Hiph., ver se o TM substituído em Sl 59:12 é הניעמו ou הורידמו",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6137,
@@ -628,7 +628,7 @@ window.ScripturaBDBHpt.batch062={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6146,
@@ -820,7 +820,7 @@ window.ScripturaBDBHpt.batch062={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06161-06180.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6162,
@@ -1108,7 +1108,7 @@ window.ScripturaBDBHpt.batch062={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06181-06200.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6183,
@@ -1172,7 +1172,7 @@ window.ScripturaBDBHpt.batch062={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06181-06200.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6190,

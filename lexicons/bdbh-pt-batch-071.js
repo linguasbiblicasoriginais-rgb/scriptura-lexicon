@@ -17,7 +17,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7002,
@@ -32,7 +33,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7003,
@@ -47,7 +49,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7004,
@@ -62,7 +65,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7005,
@@ -77,7 +81,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7006,
@@ -92,7 +97,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7008,
@@ -107,7 +113,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7009,
@@ -122,7 +129,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7010,
@@ -137,7 +145,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7012,
@@ -152,22 +161,24 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7013,
       "headword": "עדן",
       "ref": "BDB, עדן",
-      "html": "I. <big><big><span dir=\"rtl\">עדן</span></big></big>  <strong>(</strong> √ do seguinte; cf. árabe <span dir=\"rtl\">غَدَنٌ</span> <em>mollities (moleza)</em>, <em>languor (languidez)</em>, etc., Frey (Kam.); Palm. <span dir=\"rtl\">עדנא</span> (boa) <em>fortuna</em> Cook<sup>89</sup>; NH <span dir=\"rtl\">עִידּוּן</span> <em>luxuosidade</em><strong>)</strong>.",
+      "html": "I. <big><big><span dir=\"rtl\">עדן</span></big></big>  <strong>(</strong> √ do seguinte; cf. árabe <span dir=\"rtl\">غَدَنٌ</span> <em>mollities</em> [moleza], <em>languor</em> [languidez], etc., Frey (Kam.); Palm. <span dir=\"rtl\">עדנא</span> (boa) <em>fortuna</em> Cook<sup>89</sup>; NH <span dir=\"rtl\">עִידּוּן</span> <em>luxuosidade</em><strong>)</strong>.",
       "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
-      "preview": "I. עדן ( √ do seguinte; cf. árabe غَدَنٌ mollities (moleza) , languor (languidez) , etc., Frey (Kam.); Palm. עדנא (boa) fortuna Cook 89 ; NH עִידּוּן luxuosidade ) .",
+      "preview": "I. עדן raiz; cf. árabe غَدَنٌ moleza, languidez; palmireno עדנא (boa) fortuna; hebraico pós-bíblico עִידּוּן luxuosidade",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7014,
@@ -182,7 +193,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7015,
@@ -197,7 +209,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7016,
@@ -212,7 +225,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7018,
@@ -227,7 +241,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7019,
@@ -242,7 +257,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7021,
@@ -257,7 +273,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7022,
@@ -272,7 +289,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7025,
@@ -287,7 +305,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7026,
@@ -302,7 +321,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7027,
@@ -317,7 +337,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7028,
@@ -332,7 +353,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7029,
@@ -347,7 +369,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7030,
@@ -362,7 +385,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7032,
@@ -377,7 +401,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7033,
@@ -392,7 +417,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7034,
@@ -407,7 +433,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7035,
@@ -422,22 +449,24 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7037,
       "headword": "עֵ֫דֶר²",
       "ref": "BDB, עֵ֫דֶר²",
-      "html": "† II. <big><span dir=\"rtl\">עֵ֫דֶר</span></big>  <strong>n.pr.m. (</strong>cf. Nab. n.pr. <span dir=\"rtl\">עדרו</span> = Arabic <span dir=\"rtl\">غُدَرُ</span> Lzb <sup>337</sup><strong>)</strong>;—um levita <a data-ref=\"I Chronicles 23:23\" href=\"/I_Chronicles.23.23\">1 Ch 23:23</a>; <a data-ref=\"I Chronicles 24:30\" href=\"/I_Chronicles.24.30\">24:30</a>, 𝔊 Αιδαθ, Ηλα, A 𝔊L Εδερ.",
+      "html": "† II. <big><span dir=\"rtl\">עֵ֫דֶר</span></big>  <strong>n.pr.m. (</strong>cf. Nab. n.pr. <span dir=\"rtl\">עדרו</span> = árabe <span dir=\"rtl\">غُدَرُ</span> Lzb <sup>337</sup><strong>)</strong>;—um levita <a data-ref=\"I Chronicles 23:23\" href=\"/I_Chronicles.23.23\">1 Ch 23:23</a>; <a data-ref=\"I Chronicles 24:30\" href=\"/I_Chronicles.24.30\">24:30</a>, 𝔊 Αιδαθ, Ηλα, A 𝔊L Εδερ.",
       "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
-      "preview": "† II. עֵ֫דֶר n.pr.m. ( cf. Nab. n.pr. עדרו = Arabic غُدَرُ Lzb 337 ) ;—um levita 1 Ch 23:23 ; 24:30 , 𝔊 Αιδαθ, Ηλα, A 𝔊L Εδερ.",
+      "preview": "† II. עֵ֫דֶר n.pr.m. (cf. Nab. n.pr. עדרו = árabe غُدَرُ); um levita, 1 Ch 23:23; 24:30",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7038,
@@ -452,7 +481,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7039,
@@ -467,7 +497,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7041,
@@ -482,7 +513,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7042,
@@ -497,7 +529,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7044,
@@ -512,7 +545,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7045,
@@ -527,7 +561,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7046,
@@ -542,7 +577,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7047,
@@ -557,7 +593,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7048,
@@ -572,7 +609,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7049,
@@ -587,7 +625,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7051,
@@ -602,7 +641,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7053,
@@ -617,7 +657,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7055,
@@ -632,7 +673,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7056,
@@ -647,7 +689,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7057,
@@ -662,7 +705,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7058,
@@ -677,22 +721,24 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7059,
       "headword": "תְּעוּדָה",
       "ref": "BDB, תְּעוּדָה",
-      "html": "† <big><span dir=\"rtl\">תְּעוּדָה</span></big>  <strong>s. f. testemunho, atestação</strong>;—<br><strong>1.</strong>  <em>testemunho</em>, no contexto profético, <em>prescrição</em>, ‖ <span dir=\"rtl\">תּוֹרָה</span> <a data-ref=\"Isaiah 8:16\" href=\"/Isaiah.8.16\">Is 8:16</a>, <a data-ref=\"Isaiah 8:20\" href=\"/Isaiah.8.20\">20</a>.<br><strong>2.</strong>  <em>atestação</em>, <a data-ref=\"Ruth 4:7\" href=\"/Ruth.4.7\">Ru 4:7</a> (> <em>costume estabelecido</em> Buhl<sup>Lex</sup>).",
+      "html": "† <big><span dir=\"rtl\">תְּעוּדָה</span></big>  <strong>s. f. testemunho, atestação</strong>;—<br><strong>1.</strong>  <em>testemunho</em>, <em>prescrição</em> profética, ‖ <span dir=\"rtl\">תּוֹרָה</span> <a data-ref=\"Isaiah 8:16\" href=\"/Isaiah.8.16\">Is 8:16</a>, <a data-ref=\"Isaiah 8:20\" href=\"/Isaiah.8.20\">20</a>.<br><strong>2.</strong>  <em>atestação</em>, <a data-ref=\"Ruth 4:7\" href=\"/Ruth.4.7\">Ru 4:7</a> (> <em>costume estabelecido</em> Buhl<sup>Lex</sup>).",
       "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
-      "preview": "† תְּעוּדָה s. f. testemunho, atestação ;— 1. testemunho , no contexto profético, prescrição , ‖ תּוֹרָה Is 8:16 , 20 . 2. atestação , Ru 4:7 (> costume estabelecido Buhl Lex ).",
+      "preview": "† תְּעוּדָה s. f. testemunho, atestação; 1. testemunho, prescrição profética (‖ תּוֹרָה); 2. atestação, Ru 4:7",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7061,
@@ -707,7 +753,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7062,
@@ -722,7 +769,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7063,
@@ -737,37 +785,40 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7064,
       "headword": "מְעִי²",
       "ref": "BDB, מְעִי²",
-      "html": "† <big><span dir=\"rtl\">מְעִי</span></big>  <strong>s.</strong> [<strong>m.</strong>] <strong>ruína</strong> (se a leitura for verdadeira);—<span dir=\"rtl\">וְהָֽיְתָה מְעִי מַפָּלָה</span> consecutivo <a data-ref=\"Isaiah 17:1\" href=\"/Isaiah.17.1\">Is 17:1</a> <em>Damasco se tornará um monte de ruínas</em> (mas suprima-se <span dir=\"rtl\">מ׳</span> 𝔊 Lag Che SS Buhl).",
+      "html": "† <big><span dir=\"rtl\">מְעִי</span></big>  <strong>s.</strong> [<strong>m.</strong>] <strong>ruína</strong> (se a leitura for verdadeira);—<span dir=\"rtl\">וְהָֽיְתָה מְעִי מַפָּלָה</span> consecutivo <a data-ref=\"Isaiah 17:1\" href=\"/Isaiah.17.1\">Is 17:1</a> <em>Damasco se tornará um monte de ruínas</em> (mas 𝔊 Lag Che SS Buhl suprimem <span dir=\"rtl\">מ׳</span>).",
       "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
-      "preview": "† מְעִי s. [ m. ] ruína (se a leitura for verdadeira);— וְהָֽיְתָה מְעִי מַפָּלָה consecutivo Is 17:1 Damasco se tornará um monte de ruínas (mas suprima-se מ׳ 𝔊 Lag Che SS Buhl).",
+      "preview": "† מְעִי s. [m.] ruína (se a leitura for verdadeira); Is 17:1 Damasco se tornará um monte de ruínas (mas 𝔊 Lag Che SS Buhl suprimem מ׳)",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7065,
       "headword": "עוה",
       "ref": "BDB, עוה",
-      "html": "II. <big><big><span dir=\"rtl\">עוה</span></big></big>  <strong>(</strong>√ do seguinte, cf. árabe <span dir=\"rtl\">غَوَى</span> <em>desviar-se do caminho</em>, etíope ዐየየ <em>errar;</em> distinto de I. <span dir=\"rtl\">עוה</span>, cf. Lag<sup>M. i. 236 f.</sup> Dr 18 20, 30 Gerber<sup>90</sup><strong>)</strong>.",
+      "html": "II. <big><big><span dir=\"rtl\">עוה</span></big></big>  <strong>(</strong>√ do seguinte, cf. árabe <span dir=\"rtl\">غَوَى</span> <em>desviar-se do caminho</em>, etíope ዐየየ <em>errar;</em> distinto de I. <span dir=\"rtl\">עוה</span>, cf. Lag<sup>M. i. 236 f.</sup> Dr 1 S 20, 30 Gerber<sup>90</sup><strong>)</strong>.",
       "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
-      "preview": "II. עוה ( √ do seguinte, cf. árabe غَوَى desviar-se do caminho , etíope ዐየየ errar; distinto de I. עוה , cf. Lag M. i. 236 f. Dr 18 20, 30 Gerber 90 ) .",
+      "preview": "II. עוה raiz; cf. árabe غَوَى desviar-se do caminho, etíope ዐየየ errar; distinto de I. עוה",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7067,
@@ -782,7 +833,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7069,
@@ -797,7 +849,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7070,
@@ -812,7 +865,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7071,
@@ -827,7 +881,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7073,
@@ -842,7 +897,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7074,
@@ -857,7 +913,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7075,
@@ -872,7 +929,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7076,
@@ -887,7 +945,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7078,
@@ -902,7 +961,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7079,
@@ -917,7 +977,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7080,
@@ -932,7 +993,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7082,
@@ -947,7 +1009,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7084,
@@ -962,7 +1025,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7085,
@@ -977,7 +1041,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7086,
@@ -992,7 +1057,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7087,
@@ -1007,7 +1073,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7088,
@@ -1022,7 +1089,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7089,
@@ -1037,7 +1105,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7090,
@@ -1052,7 +1121,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7091,
@@ -1067,7 +1137,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7092,
@@ -1082,7 +1153,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7094,
@@ -1097,7 +1169,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7095,
@@ -1112,7 +1185,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7096,
@@ -1127,7 +1201,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7097,
@@ -1142,7 +1217,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7098,
@@ -1157,7 +1233,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7099,
@@ -1172,7 +1249,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 7100,
@@ -1187,7 +1265,8 @@ window.ScripturaBDBHpt.batch071={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]
 };

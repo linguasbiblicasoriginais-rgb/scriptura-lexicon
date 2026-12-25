@@ -514,7 +514,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05521-05540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5535,
@@ -553,7 +553,7 @@ window.ScripturaBDBHpt.batch056={
       "headword": "מָנַע",
       "ref": "BDB, מָנַע",
       "preview": "מָנַע: reter, impedir.",
-      "html": "† <big><big><span dir=\"rtl\">מָנַע</span></big></big>  <strong>vb. reter, impedir (</strong>NH <em>id.;</em> Zinj. <span dir=\"rtl\">מנע</span> DHM<sup>Sendsch. 60</sup>; árabe <span dir=\"rtl\">مَنَعَ</span>; Sab. <span dir=\"rtl\">מנע</span> Levy-Os<sup>ZMG xix. 1865, 268</sup>; aramaico <span dir=\"rtl\">מְנַע</span><strong>)</strong>;—<br><strong>Qal</strong>  Pf. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Genesis 30:2\" href=\"/Genesis.30.2\">Gn 30:2</a>; sf. <span dir=\"rtl\">מְנָעַ֫נִי</span> <a data-ref=\"I Samuel 25:34\" href=\"/I_Samuel.25.34\">1 S 25:34</a>; <span dir=\"rtl\">מָנַ֫עְתָּ</span> <a data-ref=\"Psalms 21:3\" href=\"/Psalms.21.3\">ψ 21:3</a> <a data-ref=\"Nehemiah 9:20\" href=\"/Nehemiah.9.20\">Ne 9:20</a>, etc.; Impf. <span dir=\"rtl\">יִמְנַע־</span> <a data-ref=\"Psalms 84:12\" href=\"/Psalms.84.12\">ψ 84:12</a>; sf. <span dir=\"rtl\">יִמְנָעֵ֫נִי</span> <a data-ref=\"II Samuel 13:13\" href=\"/II_Samuel.13.13\">2 S 13:13</a> etc.; Imv. <span dir=\"rtl\">מְנַע</span> <a data-ref=\"Proverbs 1:15\" href=\"/Proverbs.1.15\">Pr 1:15</a>; <span dir=\"rtl\">מִנְעִי</span> <a data-ref=\"Jeremiah 2:25\" href=\"/Jeremiah.2.25\">Je 2:25</a>; <a data-ref=\"Jeremiah 31:16\" href=\"/Jeremiah.31.16\">31:16</a>; Pt. <span dir=\"rtl\">מֹנֵעַ</span> <a data-ref=\"Proverbs 11:26\" href=\"/Proverbs.11.26\">Pr 11:26</a> <a data-ref=\"Jeremiah 48:10\" href=\"/Jeremiah.48.10\">Je 48:10</a>;—<em>reter</em>, sq. <span dir=\"rtl\">מִן</span> <a data-ref=\"Genesis 30:2\" href=\"/Genesis.30.2\">Gn 30:2</a> (obj. <span dir=\"rtl\">פְּרִי־בֶטֶן</span>), <a data-ref=\"Amos 4:7\" href=\"/Amos.4.7\">Am 4:7</a> (chuva), <a data-ref=\"Nehemiah 9:20\" href=\"/Nehemiah.9.20\">Ne 9:20</a> (maná; todos com suj. <span dir=\"rtl\">י׳</span>); <a data-ref=\"Job 22:7\" href=\"/Job.22.7\">Jb 22:7</a> (pão), <a data-ref=\"I Kings 20:7\" href=\"/I_Kings.20.7\">1 K 20:7</a> (obj. omitido; ambos com suj. humano), assim <a data-ref=\"Jeremiah 48:10\" href=\"/Jeremiah.48.10\">Je 48:10</a> (espada), <a data-ref=\"Ecclesiastes 2:10\" href=\"/Ecclesiastes.2.10\">Ec 2:10</a> (coração), <a data-ref=\"Jeremiah 5:25\" href=\"/Jeremiah.5.25\">Je 5:25</a> (bem), <a data-ref=\"Proverbs 3:27\" href=\"/Proverbs.3.27\">Pr 3:27</a> (<em>id.</em>), <a data-ref=\"Proverbs 1:15\" href=\"/Proverbs.1.15\">1:15</a> (pé); <a data-ref=\"Jeremiah 2:25\" href=\"/Jeremiah.2.25\">Je 2:25</a> (<em>id.</em>) <a data-ref=\"Jeremiah 31:16\" href=\"/Jeremiah.31.16\">31:16</a> (voz); além disso, <a data-ref=\"II Samuel 13:13\" href=\"/II_Samuel.13.13\">2 S 13:13</a> (mulher), <a data-ref=\"Jeremiah 42:4\" href=\"/Jeremiah.42.4\">Je 42:4</a> <span dir=\"rtl\">(דָּבָר)</span>, <a data-ref=\"Job 31:16\" href=\"/Job.31.16\">Jb 31:16</a> (<span dir=\"rtl\">מן</span> part.), <a data-ref=\"Proverbs 23:13\" href=\"/Proverbs.23.13\">Pr 23:13</a> (correção), obj. omitido <span dir=\"rtl\">י׳</span> subj. <a data-ref=\"Proverbs 30:7\" href=\"/Proverbs.30.7\">Pr 30:7</a>; <span dir=\"rtl\">מִן</span> om. <a data-ref=\"Proverbs 11:26\" href=\"/Proverbs.11.26\">Pr 11:26</a> (obj. cereal); cf. <a data-ref=\"Psalms 21:3\" href=\"/Psalms.21.3\">ψ 21:3</a> subj. <span dir=\"rtl\">י׳</span> (obj. <span dir=\"rtl\">אֲרֶשֶׁת שְׂפָתָיו</span> ‖ <span dir=\"rtl\">נָתַן תַּאֲוַת לֵב</span>), <a data-ref=\"Job 20:13\" href=\"/Job.20.13\">Jb 20:13</a> fig. (maldade), <a data-ref=\"Ezekiel 31:15\" href=\"/Ezekiel.31.15\">Ez 31:15</a> <span dir=\"rtl\">י׳</span> suj. (obj. rios); obj. pessoal <span dir=\"rtl\">י׳</span> subj. sq. <span dir=\"rtl\">מן</span> <a data-ref=\"Numbers 24:11\" href=\"/Numbers.24.11\">Nu 24:11</a>; sq. <span dir=\"rtl\">מִן</span> + inf. <a data-ref=\"I Samuel 25:26\" href=\"/I_Samuel.25.26\">1 S 25:26</a>, <a data-ref=\"I Samuel 25:34\" href=\"/I_Samuel.25.34\">34</a>; sq. <span dir=\"rtl\">לְ</span>, subj. <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 84:12\" href=\"/Psalms.84.12\">ψ 84:12</a> (bem).<br><strong>Niph.</strong>  Pf. <span dir=\"rtl\">נִמְנַע</span> <a data-ref=\"Joel 1:13\" href=\"/Joel.1.13\">Jo 1:13</a>; Impf. <span dir=\"rtl\">יִמָּנַע</span> <a data-ref=\"Job 38:15\" href=\"/Job.38.15\">Jb 38:15</a>, etc.; <em>ser retido</em> sq. <span dir=\"rtl\">מִן</span>, subj. <span dir=\"rtl\">מִנְחָה</span> etc. <a data-ref=\"Joel 1:13\" href=\"/Joel.1.13\">Jo 1:13</a>; luz dos ímpios <a data-ref=\"Job 38:15\" href=\"/Job.38.15\">Jb 38:15</a>; <a data-ref=\"Numbers 22:16\" href=\"/Numbers.22.16\">Nu 22:16</a> (sq. <span dir=\"rtl\">מִן</span> + inf.); suj. aguaceiros <span dir=\"rtl\">(רְבִבִים)</span> <a data-ref=\"Jeremiah 3:3\" href=\"/Jeremiah.3.3\">Je 3:3</a>.",
+      "html": "† <big><big><span dir=\"rtl\">מָנַע</span></big></big>  <strong>vb. reter, impedir (</strong>NH <em>id.;</em> Zinj. <span dir=\"rtl\">מנע</span> DHM<sup>Sendsch. 60</sup>; árabe <span dir=\"rtl\">مَنَعَ</span>; Sab. <span dir=\"rtl\">מנע</span> Levy-Os<sup>ZMG xix. 1865, 268</sup>; aramaico <span dir=\"rtl\">מְנַע</span><strong>)</strong>;—<br><strong>Qal</strong>  Pf. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Genesis 30:2\" href=\"/Genesis.30.2\">Gn 30:2</a>; sf. <span dir=\"rtl\">מְנָעַ֫נִי</span> <a data-ref=\"I Samuel 25:34\" href=\"/I_Samuel.25.34\">1 S 25:34</a>; <span dir=\"rtl\">מָנַ֫עְתָּ</span> <a data-ref=\"Psalms 21:3\" href=\"/Psalms.21.3\">ψ 21:3</a> <a data-ref=\"Nehemiah 9:20\" href=\"/Nehemiah.9.20\">Ne 9:20</a>, etc.; Impf. <span dir=\"rtl\">יִמְנַע־</span> <a data-ref=\"Psalms 84:12\" href=\"/Psalms.84.12\">ψ 84:12</a>; sf. <span dir=\"rtl\">יִמְנָעֵ֫נִי</span> <a data-ref=\"II Samuel 13:13\" href=\"/II_Samuel.13.13\">2 S 13:13</a> etc.; Imv. <span dir=\"rtl\">מְנַע</span> <a data-ref=\"Proverbs 1:15\" href=\"/Proverbs.1.15\">Pr 1:15</a>; <span dir=\"rtl\">מִנְעִי</span> <a data-ref=\"Jeremiah 2:25\" href=\"/Jeremiah.2.25\">Je 2:25</a>; <a data-ref=\"Jeremiah 31:16\" href=\"/Jeremiah.31.16\">31:16</a>; Pt. <span dir=\"rtl\">מֹנֵעַ</span> <a data-ref=\"Proverbs 11:26\" href=\"/Proverbs.11.26\">Pr 11:26</a> <a data-ref=\"Jeremiah 48:10\" href=\"/Jeremiah.48.10\">Je 48:10</a>;—<em>reter</em>, sq. <span dir=\"rtl\">מִן</span> <a data-ref=\"Genesis 30:2\" href=\"/Genesis.30.2\">Gn 30:2</a> (obj. <span dir=\"rtl\">פְּרִי־בֶטֶן</span>), <a data-ref=\"Amos 4:7\" href=\"/Amos.4.7\">Am 4:7</a> (chuva), <a data-ref=\"Nehemiah 9:20\" href=\"/Nehemiah.9.20\">Ne 9:20</a> (maná; todos com suj. <span dir=\"rtl\">י׳</span>); <a data-ref=\"Job 22:7\" href=\"/Job.22.7\">Jb 22:7</a> (pão), <a data-ref=\"I Kings 20:7\" href=\"/I_Kings.20.7\">1 K 20:7</a> (obj. omitido; ambos com suj. humano), assim <a data-ref=\"Jeremiah 48:10\" href=\"/Jeremiah.48.10\">Je 48:10</a> (espada), <a data-ref=\"Ecclesiastes 2:10\" href=\"/Ecclesiastes.2.10\">Ec 2:10</a> (coração), <a data-ref=\"Jeremiah 5:25\" href=\"/Jeremiah.5.25\">Je 5:25</a> (bem), <a data-ref=\"Proverbs 3:27\" href=\"/Proverbs.3.27\">Pr 3:27</a> (<em>id.</em>), <a data-ref=\"Proverbs 1:15\" href=\"/Proverbs.1.15\">1:15</a> (pé); <a data-ref=\"Jeremiah 2:25\" href=\"/Jeremiah.2.25\">Je 2:25</a> (<em>id.</em>) <a data-ref=\"Jeremiah 31:16\" href=\"/Jeremiah.31.16\">31:16</a> (voz); além disso, <a data-ref=\"II Samuel 13:13\" href=\"/II_Samuel.13.13\">2 S 13:13</a> (mulher), <a data-ref=\"Jeremiah 42:4\" href=\"/Jeremiah.42.4\">Je 42:4</a> <span dir=\"rtl\">(דָּבָר)</span>, <a data-ref=\"Job 31:16\" href=\"/Job.31.16\">Jb 31:16</a> (<span dir=\"rtl\">מן</span> part.), <a data-ref=\"Proverbs 23:13\" href=\"/Proverbs.23.13\">Pr 23:13</a> (correção), obj. omitido <span dir=\"rtl\">י׳</span> subj. <a data-ref=\"Proverbs 30:7\" href=\"/Proverbs.30.7\">Pr 30:7</a>; <span dir=\"rtl\">מִן</span> om. <a data-ref=\"Proverbs 11:26\" href=\"/Proverbs.11.26\">Pr 11:26</a> (obj. cereal); cf. <a data-ref=\"Psalms 21:3\" href=\"/Psalms.21.3\">ψ 21:3</a> subj. <span dir=\"rtl\">י׳</span> (obj. <span dir=\"rtl\">אֲרֶשֶׁת שְׂפָתָיו</span> ‖ <span dir=\"rtl\">נָתַן תַּאֲוַת לֵב</span>), <a data-ref=\"Job 20:13\" href=\"/Job.20.13\">Jb 20:13</a> fig. (maldade), <a data-ref=\"Ezekiel 31:15\" href=\"/Ezekiel.31.15\">Ez 31:15</a> <span dir=\"rtl\">י׳</span> suj. (obj. rios); obj. pessoal <span dir=\"rtl\">י׳</span> subj. sq. <span dir=\"rtl\">מן</span> <a data-ref=\"Numbers 24:11\" href=\"/Numbers.24.11\">Nu 24:11</a>; sq. <span dir=\"rtl\">מִן</span> + inf. <a data-ref=\"I Samuel 25:26\" href=\"/I_Samuel.25.26\">1 S 25:26</a>, <a data-ref=\"I Samuel 25:34\" href=\"/I_Samuel.25.34\">34</a>; sq. <span dir=\"rtl\">לְ</span>, subj. <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 84:12\" href=\"/Psalms.84.12\">ψ 84:12</a> (bem).<br><strong>Niph.</strong>  Pf. <span dir=\"rtl\">נִמְנַע</span> <a data-ref=\"Joel 1:13\" href=\"/Joel.1.13\">Jo 1:13</a>; Impf. <span dir=\"rtl\">יִמָּנַע</span> <a data-ref=\"Job 38:15\" href=\"/Job.38.15\">Jb 38:15</a>, etc.; <em>ser retido</em> sq. <span dir=\"rtl\">מִן</span>, subj. <span dir=\"rtl\">מִנְחָה</span> etc. <a data-ref=\"Joel 1:13\" href=\"/Joel.1.13\">Jo 1:13</a>; luz negada aos ímpios <a data-ref=\"Job 38:15\" href=\"/Job.38.15\">Jb 38:15</a>; <a data-ref=\"Numbers 22:16\" href=\"/Numbers.22.16\">Nu 22:16</a> (sq. <span dir=\"rtl\">מִן</span> + inf.); suj. aguaceiros <span dir=\"rtl\">(רְבִבִים)</span> <a data-ref=\"Jeremiah 3:3\" href=\"/Jeremiah.3.3\">Je 3:3</a>.",
       "source_blob_sha": "2588ff983ca01f6cba857162ba78a72334ea1acc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -562,7 +562,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05521-05540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5538,
@@ -738,7 +738,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5550,
@@ -786,7 +786,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5553,
@@ -914,7 +914,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5561,
@@ -994,7 +994,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05561-05580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5566,
@@ -1106,7 +1106,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05561-05580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5573,
@@ -1138,7 +1138,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05561-05580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5575,
@@ -1202,7 +1202,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05561-05580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5579,
@@ -1298,7 +1298,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05581-05600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5585,
@@ -1362,7 +1362,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05581-05600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5589,
@@ -1490,7 +1490,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05581-05600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5597,
@@ -1506,7 +1506,7 @@ window.ScripturaBDBHpt.batch056={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05581-05600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 5598,
