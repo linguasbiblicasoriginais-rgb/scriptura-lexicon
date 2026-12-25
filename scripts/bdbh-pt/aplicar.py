@@ -80,6 +80,8 @@ for o, (r, x) in novos.items():
         elif r.get('review_status') == 'PENDENCIA_DOCUMENTADA': r['review_status'] = 'REVISAO_E_AUDITORIA_COMBINADAS'
     elif fase == 'revisao': r['review_status'] = 'REVISAO_E_AUDITORIA_COMBINADAS' if x['r'] != 'P' else 'PENDENCIA_DOCUMENTADA'
     else: r['review_status'] = 'AUDITORIA_INDEPENDENTE' if x['r'] != 'P' else 'PENDENCIA_DOCUMENTADA'
+for o, (r, x) in novos.items():
+    if r['translation_status'] == 'RASCUNHO': r['translation_status'] = 'TRADUCAO_INTEGRAL'  # revisto: passa ao módulo publicado
 for n, ob in mods.items(): salvar(n, ob)
 gravar_tab(cab, tab)
 p = op('--gravar'); os.makedirs(os.path.dirname(p), exist_ok=True)

@@ -39,7 +39,7 @@ elif cmd == 'preparar':
                f'Validar (na raiz do repositório): python3 -I scripts/bdbh-pt/aplicar.py {pasta} {R}/{nome}.json --validar {alcance}\n{extra}\n')
         open(arq, 'w', encoding='utf-8').write(cab + t); feitos.append((nome, len(t)))
     tam = lambda o: len(compacto(F[o - 1]['html'])) + len(compacto(PT[str(o)]['html']))
-    fila = [o for o in sorted(rev) if o not in aud and (any(r != 'A' for r in rev[o])
+    fila = [o for o in sorted(rev) if o not in aud and (any(r != 'A' for r in rev[o]) or (o <= 8920 and PT[str(o)].get('translator'))  # retidos
             or len(re.sub('<[^>]*>', '', F[o - 1]['html'])) >= 1500 or len(links(F[o - 1]['html'])) >= 40)]
     so_resumo = set()
     for nome, f in fases():
@@ -65,19 +65,28 @@ elif cmd == 'preparar':
         if n >= int(resto[0]): break
         if f'L{i:03d}' in nomes: continue
         n += 1; pacote(f'L{i:03d}', str(p[0]), str(p[1]), f'--intervalo {p[0]}-{p[1]}')
+    # Depois do plano: rascunhos (retidos e inéditos) ainda sem revisão, agrupados por tamanho.
+    k = max([int(m[1:]) for m in nomes if re.fullmatch(r'L\d+', m)] + [i]); lotes, soma = [[]], 0
+    for o in sorted(int(x) for x, r in PT.items() if r['translation_status'] == 'RASCUNHO' and int(x) not in rev):
+        if lotes[-1] and soma + tam(o) > 60000: lotes.append([]); soma = 0
+        lotes[-1].append(o); soma += tam(o)
+    for l in lotes[:int(resto[0]) - n] if lotes[0] else []:
+        k += 1; t = ','.join(map(str, l)); pacote(f'L{k:03d}', t, '-', '--lista ' + t)
     for x in feitos: print(*x)
 elif cmd == 'estado':
     rev, aud = situacao(); tot = 11015; pct = lambda n, d: round(100 * n / d, 2)
     marc = pend = trad = 0; vistos = 0
     for arq in glob.glob(os.path.join(RAIZ, 'lexicons', 'bdbh-pt-batch-*.js')):
         for r in carregar(int(arq[-6:-3]))[3]['records']:
+            if r['translation_status'] == 'RASCUNHO': continue
             trad += 1; marc += r.get('printed_check_status') == 'CONFERIR_NO_IMPRESSO'; pend += r.get('review_status') == 'PENDENCIA_DOCUMENTADA'
+    ras = sum(len(json.load(open(a, encoding='utf-8'))) for a in glob.glob(os.path.join(FICHAS, 'rascunhos', '*.json')))
     p = os.path.join(RAIZ, 'lexicons', 'bdbh-pt-progress.json'); J = json.load(open(p))
     planos = json.load(open(os.path.join(FICHAS, 'plano-retrospectiva.json'))); nomes = {n for n, _ in fases()}
     prox = next((q[0] for i, q in enumerate(planos, 1) if f'L{i:03d}' not in nomes), None)
     J['retrospectiva'] = {'atualizado': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
         'denominador': tot, 'traduzidos': trad, 'traduzidos_pct': pct(trad, tot),
-        'revisao_combinada': len(rev), 'revisao_combinada_pct_dos_traduzidos': pct(len(rev), trad), 'revisao_combinada_pct_do_total': pct(len(rev), tot),
+        'rascunhos_a_rever': ras, 'revisao_combinada': len(rev), 'revisao_combinada_pct_dos_traduzidos': pct(len(rev), trad), 'revisao_combinada_pct_do_total': pct(len(rev), tot),
         'auditoria_independente': len(aud), 'pendencia_documentada': pend, 'conferir_no_impresso': marc,
         'criterio_de_complexidade': 'fonte com 1.500 caracteres ou mais, ou 40 links ou mais',
         'proximo_ordinal': prox, 'fichas': 'auditoria/bdbh-pt/',

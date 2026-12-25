@@ -1,5 +1,5 @@
 """BDB-H/PT: utilidades comuns da revisão (forma compacta reversível dos artigos)."""
-import json, os, re, collections
+import json, os, re, collections, hashlib
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 RTL = '\u0590-\u05ff\u0600-\u06ff\u0700-\u074f\u0750-\u077f\u0800-\u083f\ufb1d-\ufdff\ufe70-\ufeff'
 ABRE = {'strong': '<b>', 'em': '<i>', 'sup': '^{', 'sub': '_{'}
@@ -78,11 +78,35 @@ def editar(html, velho, novo):
 
 def modulo(n): return os.path.join(RAIZ, 'lexicons', f'bdbh-pt-batch-{n:03d}.js')
 
+# Traduções ainda não revistas ficam fora do site, em auditoria/bdbh-pt/rascunhos/NNN.json, com translation_status RASCUNHO.
+# carregar() junta os dois conjuntos; salvar() devolve cada registro ao seu lugar e publica o que deixou de ser rascunho.
+def rascunhos(n): return os.path.join(RAIZ, 'auditoria', 'bdbh-pt', 'rascunhos', f'{n:03d}.json')
+
 def carregar(n):
-    t = open(modulo(n), encoding='utf-8').read(); k = f'window.ScripturaBDBHpt.batch{n:03d}='
-    i = t.index(k) + len(k); o, e = json.JSONDecoder().raw_decode(t, i); return t, i, e, o
+    if os.path.exists(modulo(n)):
+        t = open(modulo(n), encoding='utf-8').read()
+    else:  # módulo novo: mesmo rodapé dos anteriores
+        t = open(modulo(90), encoding='utf-8').read(); k = 'window.ScripturaBDBHpt.batch090='; i = t.index(k) + len(k)
+        o, e = json.JSONDecoder().raw_decode(t, i); fonte = open(os.path.join(RAIZ, 'lexicons', f'bdbh-batch-{n:03d}.js'), 'rb').read()
+        blob = hashlib.sha1(b'blob %d\0' % len(fonte) + fonte).hexdigest()
+        novo = {'sourceModule': f'bdbh-batch-{n:03d}', 'sourceBlobSha': blob, 'records': []}
+        t = t[:i].replace('batch090', f'batch{n:03d}') + json.dumps(novo) + re.sub(r'(batch-?|Pt)090', lambda m: f'{m[1]}{n:03d}', t[e:])
+    k = f'window.ScripturaBDBHpt.batch{n:03d}='
+    i = t.index(k) + len(k); o, e = json.JSONDecoder().raw_decode(t, i)
+    if os.path.exists(rascunhos(n)): o['records'] = sorted(o['records'] + json.load(open(rascunhos(n), encoding='utf-8')), key=lambda r: r['ordinal'])
+    return t, i, e, o
 
 def salvar(n, o):
-    t, i, e, _ = carregar(n)
-    novo = (t[:i] + json.dumps(o, ensure_ascii=False, indent=2) + t[e:]).encode('utf-8')  # falha antes de abrir o arquivo
-    open(modulo(n), 'wb').write(novo)
+    t, i, e, _ = carregar(n); ras = [r for r in o['records'] if r['translation_status'] == 'RASCUNHO']
+    pub = dict(o, records=[r for r in o['records'] if r['translation_status'] != 'RASCUNHO'])
+    novo = (t[:i] + json.dumps(pub, ensure_ascii=False, indent=2) + t[e:]).encode('utf-8')  # falha antes de abrir o arquivo
+    if pub['records']: open(modulo(n), 'wb').write(novo); listar(n)
+    p = rascunhos(n); os.makedirs(os.path.dirname(p), exist_ok=True)
+    if ras: open(p, 'wb').write(json.dumps(ras, ensure_ascii=False, indent=1).encode('utf-8'))
+    elif os.path.exists(p): os.remove(p)
+
+def listar(n):
+    """Garante o módulo no manifesto, logo depois da fonte correspondente."""
+    p = os.path.join(RAIZ, 'lexicon-modules.json'); s = open(p, encoding='utf-8').read(); nome = f'lexicons/bdbh-pt-batch-{n:03d}.js'
+    if nome in s: return
+    m = json.loads(s); m.insert(m.index(nome.replace('-pt-', '-')) + 1, nome); open(p, 'w', encoding='utf-8').write(json.dumps(m, ensure_ascii=False, indent=2) + '\n')

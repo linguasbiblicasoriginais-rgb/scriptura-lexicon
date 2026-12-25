@@ -11,6 +11,9 @@ const c=run(manifest),fonte=[],pt={};
 for(const m of Object.values(c.ScripturaLexicons))for(const r of m.sourceRecords)
   fonte.push({ref:r.source_ref,headword:r.headword,html:[].concat(r.text_html).join("")});
 for(const b of Object.values(c.ScripturaBDBHpt))for(const r of b.records)pt[r.ordinal]=r;
+// Traduções ainda não revistas (fora do site): entram no trabalho com translation_status RASCUNHO.
+const ras="auditoria/bdbh-pt/rascunhos";
+if(fs.existsSync(ras))for(const f of fs.readdirSync(ras))for(const r of JSON.parse(fs.readFileSync(path.join(ras,f),"utf8")))pt[r.ordinal]=r;
 const u=run(fs.readdirSync("scriptures/texts").filter(f=>/^uxlc-/.test(f)).map(f=>"scriptures/texts/"+f));
 fs.writeFileSync(path.join(out,"dados.json"),JSON.stringify({fonte,pt,destinos:c.ScripturaBDBHptDestinos,
   livros:c.ScripturaBDBHptFormat.bookEntries,uxlc:u.ScripturaScriptureTexts.UXLC}));
