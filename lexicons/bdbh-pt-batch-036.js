@@ -292,7 +292,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03501-03520-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3519,
@@ -324,7 +324,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03501-03520-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3521,
@@ -347,7 +347,7 @@ window.ScripturaBDBHpt.batch036={
       "headword": "חֹרִי⁴",
       "ref": "BDB, חֹרִי⁴",
       "preview": "חֹרִי⁴: horeu; gentílico e nome próprio.",
-      "html": "† II. <big><span dir=\"rtl\">חֹרִי</span>, <span dir=\"rtl\">חוֹרִי</span></big>  <strong>adjetivo</strong>, geralmente <strong>nome próprio gentílico</strong> e <strong>pessoal (</strong>provavelmente = <em>habitante de caverna</em>, assim Thes Rob-Ges. MV VB; ver também W Max Müll <sup>Asien u. Europa 136, 155, 156</sup><strong>)</strong>—<br><strong>1.</strong>  <strong>adjetivo gentílico</strong> <span dir=\"rtl\">שֵׂעִיר הַח׳</span> <a data-ref=\"Genesis 36:20\" href=\"/Genesis.36.20\">Gn 36:20</a> <em>Seir, o horeu</em> (P); ler <span dir=\"rtl\">הַח׳</span> também no v. <a data-ref=\"Genesis 36:2\" href=\"/Genesis.36.2\">2</a> em lugar do TM <span dir=\"rtl\">הַחִוִּי</span>.<br><strong>2.</strong>  <strong>nome próprio gentílico</strong> sempre com artigo; geralmente singular coletivo <span dir=\"rtl\">הַחֹרִי</span>, antigos habitantes da terra de Edom <a data-ref=\"Genesis 14:6\" href=\"/Genesis.14.6\">Gn 14:6</a> <span dir=\"rtl\">(בְּהַרֲרָם שֵׂעִיר)</span>; em P chamados <span dir=\"rtl\">בְּנֵי שֵׂעִיר בְּאֶרֶץ אֱדוֹם</span> <a data-ref=\"Genesis 36:21\" href=\"/Genesis.36.21\">36:21</a> (ver v. <a data-ref=\"Genesis 36:20\" href=\"/Genesis.36.20\">20</a>); cf. v. <a data-ref=\"Genesis 36:29\" href=\"/Genesis.36.29\">29</a>, <a data-ref=\"Genesis 36:30\" href=\"/Genesis.36.30\">30</a>; segundo <a data-ref=\"Deuteronomy 2:12\" href=\"/Deuteronomy.2.12\">Dt 2:12</a> (somente onde <span dir=\"rtl\">הַחֹרִים</span>), v. <a data-ref=\"Deuteronomy 2:22\" href=\"/Deuteronomy.2.22\">22</a> foram expulsos pelos filhos de Esaú (contudo ver <a data-ref=\"Genesis 36\" href=\"/Genesis.36\">Gn 36</a> l. c. e Di); 𝔊 ὁ Χορραιος, οἱ Χορραιοι, (<a data-ref=\"Genesis 36:29\" href=\"/Genesis.36.29\">Gn 36:29</a>, <a data-ref=\"Genesis 36:30\" href=\"/Genesis.36.30\">30</a> Χορρ(ε)ι).<br><strong>3.</strong>  <strong>nome próprio pessoal masculino</strong> <strong>a.</strong>  <span dir=\"rtl\">חֹרִי</span> um edomita <a data-ref=\"Genesis 36:22\" href=\"/Genesis.36.22\">Gn 36:22</a> = <a data-ref=\"I Chronicles 1:39\" href=\"/I_Chronicles.1.39\">1 Ch 1:39</a>; 𝔊 Χορρ(ε)ι. <strong>b.</strong>  <span dir=\"rtl\">חוֹרי</span> um simeonita <a data-ref=\"Numbers 13:5\" href=\"/Numbers.13.5\">Nu 13:5</a>, mas 𝔊 Σουρ(ε)ι, 𝔊L Σουδρι.—i. <span dir=\"rtl\">חֹרִי</span> ver sob <a ,=\"\" data-ref=\"BDB, חוּר\" dir=\"rtl\" href=\"/BDB,_חוּר\">i. חור</a>.",
+      "html": "† II. <big><span dir=\"rtl\">חֹרִי</span>, <span dir=\"rtl\">חוֹרִי</span></big>  <strong>adjetivo</strong>, geralmente <strong>nome próprio gentílico</strong> e <strong>pessoal (</strong>provavelmente = <em>habitante de caverna</em>, assim Thes Rob-Ges. MV VB; ver também W Max Müll <sup>Asien u. Europa 136, 155, 156</sup><strong>)</strong>—<br><strong>1.</strong>  <strong>adjetivo gentílico</strong> <span dir=\"rtl\">שֵׂעִיר הַח׳</span> <a data-ref=\"Genesis 36:20\" href=\"/Genesis.36.20\">Gn 36:20</a> <em>Seir, o horeu</em> (P); ler <span dir=\"rtl\">הַח׳</span> também no v. <a data-ref=\"Genesis 36:2\" href=\"/Genesis.36.2\">2</a> em lugar do TM <span dir=\"rtl\">הַחִוִּי</span>.<br><strong>2.</strong>  <strong>nome próprio gentílico</strong> sempre com artigo; geralmente singular coletivo <span dir=\"rtl\">הַחֹרִי</span>, antigos habitantes da terra de Edom <a data-ref=\"Genesis 14:6\" href=\"/Genesis.14.6\">Gn 14:6</a> <span dir=\"rtl\">(בְּהַרֲרָם שֵׂעִיר)</span>; em P chamados <span dir=\"rtl\">בְּנֵי שֵׂעִיר בְּאֶרֶץ אֱדוֹם</span> <a data-ref=\"Genesis 36:21\" href=\"/Genesis.36.21\">36:21</a> (ver v. <a data-ref=\"Genesis 36:20\" href=\"/Genesis.36.20\">20</a>); cf. v. <a data-ref=\"Genesis 36:29\" href=\"/Genesis.36.29\">29</a>, <a data-ref=\"Genesis 36:30\" href=\"/Genesis.36.30\">30</a>; segundo <a data-ref=\"Deuteronomy 2:12\" href=\"/Deuteronomy.2.12\">Dt 2:12</a> (único lugar em que ocorre <span dir=\"rtl\">הַחֹרִים</span>), v. <a data-ref=\"Deuteronomy 2:22\" href=\"/Deuteronomy.2.22\">22</a> foram expulsos pelos filhos de Esaú (contudo ver <a data-ref=\"Genesis 36\" href=\"/Genesis.36\">Gn 36</a> l. c. e Di); 𝔊 ὁ Χορραιος, οἱ Χορραιοι, (<a data-ref=\"Genesis 36:29\" href=\"/Genesis.36.29\">Gn 36:29</a>, <a data-ref=\"Genesis 36:30\" href=\"/Genesis.36.30\">30</a> Χορρ(ε)ι).<br><strong>3.</strong>  <strong>nome próprio pessoal masculino</strong> <strong>a.</strong>  <span dir=\"rtl\">חֹרִי</span> um edomita <a data-ref=\"Genesis 36:22\" href=\"/Genesis.36.22\">Gn 36:22</a> = <a data-ref=\"I Chronicles 1:39\" href=\"/I_Chronicles.1.39\">1 Ch 1:39</a>; 𝔊 Χορρ(ε)ι. <strong>b.</strong>  <span dir=\"rtl\">חוֹרי</span> um simeonita <a data-ref=\"Numbers 13:5\" href=\"/Numbers.13.5\">Nu 13:5</a>, mas 𝔊 Σουρ(ε)ι, 𝔊L Σουδρι.—i. <span dir=\"rtl\">חֹרִי</span> ver sob <a ,=\"\" data-ref=\"BDB, חוּר\" dir=\"rtl\" href=\"/BDB,_חוּר\">i. חור</a>.",
       "source_blob_sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -356,7 +356,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3523,
@@ -452,14 +452,14 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3529,
       "headword": "חָרָשׁ",
       "ref": "BDB, חָרָשׁ",
       "preview": "חָרָשׁ: gravador, artífice.",
-      "html": "† <big><span dir=\"rtl\">חָרָשׁ</span></big>  <strong>substantivo masculino</strong> <sup><a data-ref=\"Exodus 38:23\" href=\"/Exodus.38.23\">Ex 38:23</a></sup> <strong>gravador, artífice (</strong>fenício <span dir=\"rtl\">חרש</span><strong>)</strong>—absoluto <span dir=\"rtl\">ח׳</span> (= <span dir=\"rtl\">חַרָּשׁ</span>) <a data-ref=\"Exodus 35:35\" href=\"/Exodus.35.35\">Ex 35:35</a> + 14 vezes; construto <span dir=\"rtl\">חָרַשׁ</span> <a data-ref=\"Exodus 28:11\" href=\"/Exodus.28.11\">Ex 28:11</a> + 2 vezes; plural <span dir=\"rtl\">חָֽרָשִׁים</span> <a data-ref=\"Hosea 13:2\" href=\"/Hosea.13.2\">Ho 13:2</a> + 7 vezes; <span dir=\"rtl\">חֲרָשִׁים</span> <a data-ref=\"I Chronicles 4:14\" href=\"/I_Chronicles.4.14\">1 Ch 4:14</a><sup>(×2)</sup> <a data-ref=\"Nehemiah 11:35\" href=\"/Nehemiah.11.35\">Ne 11:35</a> (ver abaixo); construto <span dir=\"rtl\">חָֽרָשֵׁי</span> <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a> + 6 vezes;—<br><strong>1.</strong>  <em>gravador, artífice:</em> <strong>a.</strong>  trabalhador em metal <a data-ref=\"I Samuel 13:19\" href=\"/I_Samuel.13.19\">1 S 13:19</a> <a data-ref=\"Hosea 8:6\" href=\"/Hosea.8.6\">Ho 8:6</a>; <a data-ref=\"Hosea 13:2\" href=\"/Hosea.13.2\">13:2</a> <a data-ref=\"Deuteronomy 27:15\" href=\"/Deuteronomy.27.15\">Dt 27:15</a> <a data-ref=\"Jeremiah 10:9\" href=\"/Jeremiah.10.9\">Je 10:9</a> (‖ <span dir=\"rtl\">צֹרֵף</span>), <a data-ref=\"Isaiah 40:19\" href=\"/Isaiah.40.19\">Is 40:19</a> (‖ <em>idem</em>), <a data-ref=\"Isaiah 54:16\" href=\"/Isaiah.54.16\">54:16</a> <a data-ref=\"I Chronicles 29:5\" href=\"/I_Chronicles.29.5\">1 Ch 29:5</a>; <span dir=\"rtl\">ח׳ בַּרְזֶל</span> <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">Is 44:12</a> <a data-ref=\"II Chronicles 24:12\" href=\"/II_Chronicles.24.12\">2 Ch 24:12</a>; talvez também <a data-ref=\"Isaiah 41:7\" href=\"/Isaiah.41.7\">Is 41:7</a> (+ <span dir=\"rtl\">צֹרֵף</span>); aparentemente = artífice que trabalha com martelo <a data-ref=\"Zechariah 2:3\" href=\"/Zechariah.2.3\">Zc 2:3</a> (simbólico). <strong>b.</strong>  trabalhador em madeira <span dir=\"rtl\">ח׳ עֵץ</span> <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a> = <a data-ref=\"I Chronicles 14:1\" href=\"/I_Chronicles.14.1\">1 Ch 14:1</a> <span dir=\"rtl\">(עֵצִים)</span>, <a data-ref=\"II Kings 12:12\" href=\"/II_Kings.12.12\">2 K 12:12</a>; <a data-ref=\"II Kings 22:6\" href=\"/II_Kings.22.6\">22:6</a> = <a data-ref=\"II Chronicles 34:11\" href=\"/II_Chronicles.34.11\">2 Ch 34:11</a>, <a data-ref=\"Jeremiah 10:3\" href=\"/Jeremiah.10.3\">Je 10:3</a> <a data-ref=\"Isaiah 40:20\" href=\"/Isaiah.40.20\">Is 40:20</a>; <a data-ref=\"Isaiah 44:13\" href=\"/Isaiah.44.13\">44:13</a> (ver também <a data-ref=\"I Chronicles 22:15\" href=\"/I_Chronicles.22.15\">1 Ch 22:15</a> abaixo); talvez também <a data-ref=\"Ezra 3:7\" href=\"/Ezra.3.7\">Ezr 3:7</a> <a data-ref=\"II Chronicles 24:12\" href=\"/II_Chronicles.24.12\">2 Ch 24:12</a> (ambos ‖ <span dir=\"rtl\">חצב</span>). <strong>c.</strong>  trabalhador em pedra <span dir=\"rtl\">ח׳ אֶבֶן קִיר</span> <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a> = <a data-ref=\"I Chronicles 14:1\" href=\"/I_Chronicles.14.1\">1 Ch 14:1</a> (omite <span dir=\"rtl\">אבן</span>); também de gravação em gemas <span dir=\"rtl\">ח׳ אבן</span> <a data-ref=\"Exodus 28:11\" href=\"/Exodus.28.11\">Ex 28:11</a> (P; ‖ <span dir=\"rtl\">פִּתּוּחֵי חֹתָם</span>); ver também o seguinte. <strong>d.</strong>  em geral <span dir=\"rtl\">ח׳ אֶבֶן וָעֵץ</span> <a data-ref=\"I Chronicles 22:15\" href=\"/I_Chronicles.22.15\">1 Ch 22:15</a>; <em>fabricante de ídolos</em> <span dir=\"rtl\">ח׳ צִירִים</span> <a data-ref=\"Isaiah 45:16\" href=\"/Isaiah.45.16\">Is 45:16</a>, cf. <a data-ref=\"Isaiah 44:11\" href=\"/Isaiah.44.11\">44:11</a> (também v. <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">12</a>, <a data-ref=\"Isaiah 44:13\" href=\"/Isaiah.44.13\">13</a> acima), <a data-ref=\"II Kings 24:14\" href=\"/II_Kings.24.14\">2 K 24:14</a>, <a data-ref=\"II Kings 24:16\" href=\"/II_Kings.24.16\">16</a> <a data-ref=\"Jeremiah 24:1\" href=\"/Jeremiah.24.1\">Je 24:1</a>; <a data-ref=\"Jeremiah 29:2\" href=\"/Jeremiah.29.2\">29:2</a> (todos ‖ <span dir=\"rtl\">מַסְגֵּר</span>), <a data-ref=\"Exodus 35:35\" href=\"/Exodus.35.35\">Ex 35:35</a>; <a data-ref=\"Exodus 38:23\" href=\"/Exodus.38.23\">38:23</a> (ambos P; ambos ‖ <span dir=\"rtl\">חֹשֵׁב</span>). Em <span dir=\"rtl\">גֵּיא חֲרָשִׁים</span> <a data-ref=\"I Chronicles 4:14\" href=\"/I_Chronicles.4.14\">1 Ch 4:14</a>, <span dir=\"rtl\">גֵּי הַחֲ׳</span> <a data-ref=\"Nehemiah 11:35\" href=\"/Nehemiah.11.35\">Ne 11:35</a> <em>vale dos artífices</em>, e <span dir=\"rtl\">חֲרָשִׁים</span> <em>artífices</em> <a data-ref=\"I Chronicles 4:14\" href=\"/I_Chronicles.4.14\">1 Ch 4:14</a>, ח tem —ֲ excepcionalmente, ver Ol<sup>§ 183 a</sup> Kö<sup>ii § 60. 5</sup>; ler <span dir=\"rtl\">חָֽרָשִׁים</span>?<br><strong>2.</strong>  figuradamente <span dir=\"rtl\">ח׳ מַשְׁחִית</span> <a data-ref=\"Ezekiel 21:36\" href=\"/Ezekiel.21.36\">Ez 21:36</a> <em>homens hábeis em destruir</em>.",
+      "html": "† <big><span dir=\"rtl\">חָרָשׁ</span></big>  <strong>substantivo masculino</strong> <sup><a data-ref=\"Exodus 38:23\" href=\"/Exodus.38.23\">Ex 38:23</a></sup> <strong>gravador, artífice (</strong>fenício <span dir=\"rtl\">חרש</span><strong>)</strong>—absoluto <span dir=\"rtl\">ח׳</span> (= <span dir=\"rtl\">חַרָּשׁ</span>) <a data-ref=\"Exodus 35:35\" href=\"/Exodus.35.35\">Ex 35:35</a> + 14 vezes; construto <span dir=\"rtl\">חָרַשׁ</span> <a data-ref=\"Exodus 28:11\" href=\"/Exodus.28.11\">Ex 28:11</a> + 2 vezes; plural <span dir=\"rtl\">חָֽרָשִׁים</span> <a data-ref=\"Hosea 13:2\" href=\"/Hosea.13.2\">Ho 13:2</a> + 7 vezes; <span dir=\"rtl\">חֲרָשִׁים</span> <a data-ref=\"I Chronicles 4:14\" href=\"/I_Chronicles.4.14\">1 Ch 4:14</a><sup>(×2)</sup> <a data-ref=\"Nehemiah 11:35\" href=\"/Nehemiah.11.35\">Ne 11:35</a> (ver abaixo); construto <span dir=\"rtl\">חָֽרָשֵׁי</span> <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a> + 6 vezes;—<br><strong>1.</strong>  <em>gravador, artífice:</em> <strong>a.</strong>  trabalhador em metal <a data-ref=\"I Samuel 13:19\" href=\"/I_Samuel.13.19\">1 S 13:19</a> <a data-ref=\"Hosea 8:6\" href=\"/Hosea.8.6\">Ho 8:6</a>; <a data-ref=\"Hosea 13:2\" href=\"/Hosea.13.2\">13:2</a> <a data-ref=\"Deuteronomy 27:15\" href=\"/Deuteronomy.27.15\">Dt 27:15</a> <a data-ref=\"Jeremiah 10:9\" href=\"/Jeremiah.10.9\">Je 10:9</a> (‖ <span dir=\"rtl\">צֹרֵף</span>), <a data-ref=\"Isaiah 40:19\" href=\"/Isaiah.40.19\">Is 40:19</a> (‖ <em>idem</em>), <a data-ref=\"Isaiah 54:16\" href=\"/Isaiah.54.16\">54:16</a> <a data-ref=\"I Chronicles 29:5\" href=\"/I_Chronicles.29.5\">1 Ch 29:5</a>; <span dir=\"rtl\">ח׳ בַּרְזֶל</span> <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">Is 44:12</a> <a data-ref=\"II Chronicles 24:12\" href=\"/II_Chronicles.24.12\">2 Ch 24:12</a>; talvez também <a data-ref=\"Isaiah 41:7\" href=\"/Isaiah.41.7\">Is 41:7</a> (+ <span dir=\"rtl\">צֹרֵף</span>); aparentemente = artífice que trabalha com martelo <a data-ref=\"Zechariah 2:3\" href=\"/Zechariah.2.3\">Zc 2:3</a> (simbólico). <strong>b.</strong>  trabalhador em madeira <span dir=\"rtl\">ח׳ עֵץ</span> <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a> = <a data-ref=\"I Chronicles 14:1\" href=\"/I_Chronicles.14.1\">1 Ch 14:1</a> <span dir=\"rtl\">(עֵצִים)</span>, <a data-ref=\"II Kings 12:12\" href=\"/II_Kings.12.12\">2 K 12:12</a>; <a data-ref=\"II Kings 22:6\" href=\"/II_Kings.22.6\">22:6</a> = <a data-ref=\"II Chronicles 34:11\" href=\"/II_Chronicles.34.11\">2 Ch 34:11</a>, <a data-ref=\"Jeremiah 10:3\" href=\"/Jeremiah.10.3\">Je 10:3</a> <a data-ref=\"Isaiah 40:20\" href=\"/Isaiah.40.20\">Is 40:20</a>; <a data-ref=\"Isaiah 44:13\" href=\"/Isaiah.44.13\">44:13</a> (ver também <a data-ref=\"I Chronicles 22:15\" href=\"/I_Chronicles.22.15\">1 Ch 22:15</a> abaixo); talvez também <a data-ref=\"Ezra 3:7\" href=\"/Ezra.3.7\">Ezr 3:7</a> <a data-ref=\"II Chronicles 24:12\" href=\"/II_Chronicles.24.12\">2 Ch 24:12</a> (ambos ‖ <span dir=\"rtl\">חצב</span>). <strong>c.</strong>  trabalhador em pedra <span dir=\"rtl\">ח׳ אֶבֶן קִיר</span> <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a> = <a data-ref=\"I Chronicles 14:1\" href=\"/I_Chronicles.14.1\">1 Ch 14:1</a> (omite <span dir=\"rtl\">אבן</span>); também de gravação em gemas <span dir=\"rtl\">ח׳ אבן</span> <a data-ref=\"Exodus 28:11\" href=\"/Exodus.28.11\">Ex 28:11</a> (P; ‖ <span dir=\"rtl\">פִּתּוּחֵי חֹתָם</span>); ver também o seguinte. <strong>d.</strong>  em geral <span dir=\"rtl\">ח׳ אֶבֶן וָעֵץ</span> <a data-ref=\"I Chronicles 22:15\" href=\"/I_Chronicles.22.15\">1 Ch 22:15</a>; <em>fabricante de ídolos</em> <span dir=\"rtl\">ח׳ צִירִים</span> <a data-ref=\"Isaiah 45:16\" href=\"/Isaiah.45.16\">Is 45:16</a>, cf. <a data-ref=\"Isaiah 44:11\" href=\"/Isaiah.44.11\">44:11</a> (também v. <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">12</a>, <a data-ref=\"Isaiah 44:13\" href=\"/Isaiah.44.13\">13</a> acima), <a data-ref=\"II Kings 24:14\" href=\"/II_Kings.24.14\">2 K 24:14</a>, <a data-ref=\"II Kings 24:16\" href=\"/II_Kings.24.16\">16</a> <a data-ref=\"Jeremiah 24:1\" href=\"/Jeremiah.24.1\">Je 24:1</a>; <a data-ref=\"Jeremiah 29:2\" href=\"/Jeremiah.29.2\">29:2</a> (todos ‖ <span dir=\"rtl\">מַסְגֵּר</span>), <a data-ref=\"Exodus 35:35\" href=\"/Exodus.35.35\">Ex 35:35</a>; <a data-ref=\"Exodus 38:23\" href=\"/Exodus.38.23\">38:23</a> (ambos P; ambos ‖ <span dir=\"rtl\">חֹשֵׁב</span>). Em <span dir=\"rtl\">גֵּיא חֲרָשִׁים</span> <a data-ref=\"I Chronicles 4:14\" href=\"/I_Chronicles.4.14\">1 Ch 4:14</a>, <span dir=\"rtl\">גֵּי הַחֲ׳</span> <a data-ref=\"Nehemiah 11:35\" href=\"/Nehemiah.11.35\">Ne 11:35</a> <em>vale de</em> (<em>dos</em>) <em>artífices</em>, e <span dir=\"rtl\">חֲרָשִׁים</span> <em>artífices</em> <a data-ref=\"I Chronicles 4:14\" href=\"/I_Chronicles.4.14\">1 Ch 4:14</a>, ח tem —ֲ excepcionalmente, ver Ol<sup>§ 183 a</sup> Kö<sup>ii § 60. 5</sup>; ler <span dir=\"rtl\">חָֽרָשִׁים</span>?<br><strong>2.</strong>  figuradamente <span dir=\"rtl\">ח׳ מַשְׁחִית</span> <a data-ref=\"Ezekiel 21:36\" href=\"/Ezekiel.21.36\">Ez 21:36</a> <em>homens hábeis em destruir</em>.",
       "source_blob_sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -468,7 +468,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3530,
@@ -516,7 +516,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3533,
@@ -532,7 +532,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3534,
@@ -548,7 +548,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3535,
@@ -596,7 +596,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3538,
@@ -749,7 +749,7 @@ window.ScripturaBDBHpt.batch036={
       "headword": "חָשַׂךְ",
       "ref": "BDB, חָשַׂךְ",
       "preview": "חָשַׂךְ: reter, abster-se.",
-      "html": "† <big><big><span dir=\"rtl\">חָשַׂךְ</span></big></big>  <strong>verbo:</strong> reter, abster-se <strong>(</strong>neo-hebraico <span dir=\"rtl\">חָסַךְ</span>, aramaico <span dir=\"rtl\">חֲסַךְ</span>, <span dir=\"rtl\">ܚܣܰܟ</span> palmireno <span dir=\"rtl\">חסך</span> <em>remitir, poupar</em>, Vog<sup>Nos. 6, 15</sup>; sabeu <span dir=\"rtl\">משחכן</span> <em>desmamado</em> (criança) DHM<sup>ZMG 1875, 608</sup><strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">חָשַׂךְ</span> <a data-ref=\"Genesis 39:9\" href=\"/Genesis.39.9\">Gn 39:9</a> + 4 vezes (+ <a data-ref=\"Ezekiel 30:18\" href=\"/Ezekiel.30.18\">Ez 30:18</a> Ba; ver <a data-ref=\"BDB, חשׁן\" href=\"/BDB,_חשׁן\", dir=\"rtl\">חשׁך</a>; <a data-ref=\"Isaiah 38:17\" href=\"/Isaiah.38.17\">Is 38:17</a> ver abaixo), <span dir=\"rtl\">חָשָׂ֑ךְ</span> <a data-ref=\"Isaiah 14:6\" href=\"/Isaiah.14.6\">Is 14:6</a>, <span dir=\"rtl\">חָֽשְׂכוּ</span> <a data-ref=\"Job 30:10\" href=\"/Job.30.10\">Jb 30:10</a>, <span dir=\"rtl\">חָשָׂ֑כוּ</span> <a data-ref=\"Jeremiah 14:10\" href=\"/Jeremiah.14.10\">Je 14:10</a>, etc.; imperfeito <span dir=\"rtl\">יַחְשׂךְ</span> <a data-ref=\"Job 16:5\" href=\"/Job.16.5\">Jb 16:5</a> + 2 vezes; 2.ª masc. sing. <span dir=\"rtl\">תַּחְשׂךְ</span> <a data-ref=\"Isaiah 58:1\" href=\"/Isaiah.58.1\">Is 58:1</a>, <span dir=\"rtl\">תַּחְשׂוֹךְ</span> <a data-ref=\"Proverbs 24:11\" href=\"/Proverbs.24.11\">Pr 24:11</a>; 2.ª fem. sing. <span dir=\"rtl\">תַּחְשׂ֑כִי</span> <a data-ref=\"Isaiah 54:2\" href=\"/Isaiah.54.2\">Is 54:2</a>, etc.; imperativo <span dir=\"rtl\">חֲשׂךְ</span> <a data-ref=\"Psalms 19:14\" href=\"/Psalms.19.14\">ψ 19:14</a>; particípio <span dir=\"rtl\">חֹשֵׂךְ</span> <a data-ref=\"Proverbs 10:19\" href=\"/Proverbs.10.19\">Pr 10:19</a>; <a data-ref=\"Proverbs 11:24\" href=\"/Proverbs.11.24\">11:24</a>; <span dir=\"rtl\">חוֹשֵׂךְ</span> <a data-ref=\"Proverbs 13:24\" href=\"/Proverbs.13.24\">Pr 13:24</a>; <a data-ref=\"Proverbs 17:27\" href=\"/Proverbs.17.27\">17:27</a>; segue-se:— <strong>1.</strong> <strong>a.</strong>  <em>reter, reservar, guardar para si</em>, acusativo, <a data-ref=\"Genesis 22:12\" href=\"/Genesis.22.12\">Gn 22:12</a> (E), v. <a data-ref=\"Genesis 22:16\" href=\"/Genesis.22.16\">16</a>; <a data-ref=\"Genesis 39:9\" href=\"/Genesis.39.9\">39:9</a> (seguido de <span dir=\"rtl\">מִמֶּנִּי</span>; ambos J); absoluto <a data-ref=\"Proverbs 21:26\" href=\"/Proverbs.21.26\">Pr 21:26</a> (oposto a <span dir=\"rtl\">נָתַן</span>); <em>poupar a vara</em> <span dir=\"rtl\">(שׁבט)</span> na disciplina, <a data-ref=\"Proverbs 13:24\" href=\"/Proverbs.13.24\">Pr 13:24</a>; sem objeto expresso <a data-ref=\"Proverbs 11:24\" href=\"/Proverbs.11.24\">11:24</a>; <a data-ref=\"Proverbs 24:11\" href=\"/Proverbs.24.11\">24:11</a>. <strong>b.</strong>  <em>guardar</em> alguém do mal, da calamidade, do Sheol etc., com acusativo e <span dir=\"rtl\">מִן</span> <a data-ref=\"Genesis 20:6\" href=\"/Genesis.20.6\">Gn 20:6</a> (E), <a data-ref=\"I Samuel 25:39\" href=\"/I_Samuel.25.39\">1 S 25:39</a> <a data-ref=\"Psalms 19:14\" href=\"/Psalms.19.14\">ψ 19:14</a>; <span dir=\"rtl\">ח׳ מִמָּוֶת נַפְשָׁם</span> <a data-ref=\"Psalms 78:50\" href=\"/Psalms.78.50\">ψ 78:50</a> cf. <a data-ref=\"Job 33:18\" href=\"/Job.33.18\">Jb 33:18</a> <a data-ref=\"Isaiah 38:7\" href=\"/Isaiah.38.7\">Is 38:7</a> (ler <span dir=\"rtl\">חָשַׂכְתָּ</span> ou <span dir=\"rtl\">חֲשׂךְ</span> em lugar do TM <span dir=\"rtl\">חָשַׁקְתָּ</span>, ver <a data-ref=\"BDB, חשׁק\" href=\"/BDB,_חשׁק\", dir=\"rtl\">חשׁק</a>); absoluto <em>impedir</em> (isto é, que sobrevenham calamidades) <a data-ref=\"Isaiah 14:6\" href=\"/Isaiah.14.6\">Is 14:6</a>; <span dir=\"rtl\">ח׳ לְמַטָּה מֵעֲוֹנֵנוּ</span> <a data-ref=\"Ezra 9:13\" href=\"/Ezra.9.13\">Ezr 9:13</a> retiveste <em>para baixo</em> (= e mantiveste diminuída) <em>parte de nossa iniquidade</em>, isto é, não nos castigaste segundo todo o nosso merecimento. <strong>c.</strong>  <em>refrear</em> com acusativo <a data-ref=\"II Samuel 18:16\" href=\"/II_Samuel.18.16\">2 S 18:16</a> (ou <em>poupar</em> ver abaixo); objeto <span dir=\"rtl\">רַגְלֵיהֶם</span> <a data-ref=\"Jeremiah 14:10\" href=\"/Jeremiah.14.10\">Je 14:10</a>; especialmente de guardar silêncio, objeto <span dir=\"rtl\">פִּי</span> <a data-ref=\"Job 7:11\" href=\"/Job.7.11\">Jb 7:11</a> <em>refrear minha boca</em>, <span dir=\"rtl\">שׂפתים</span> <a data-ref=\"Proverbs 10:19\" href=\"/Proverbs.10.19\">Pr 10:19</a>, <span dir=\"rtl\">אמרים</span> <a data-ref=\"Proverbs 17:27\" href=\"/Proverbs.17.27\">17:27</a>; <span dir=\"rtl\">מִפָּנַי לֹא ח׳ רֹק</span> <a data-ref=\"Job 30:10\" href=\"/Job.30.10\">Jb 30:10</a> <em>de meu rosto não retiveram a saliva</em> (= cuspiram-me no rosto). <strong>d.</strong>  <em>abster-se</em> (de fazer o que é mencionado no contexto), absoluto <a data-ref=\"Isaiah 54:2\" href=\"/Isaiah.54.2\">Is 54:2</a>; <a data-ref=\"Isaiah 58:1\" href=\"/Isaiah.58.1\">58:1</a>. <strong>e.</strong>  <em>poupar</em>, com acusativo de pessoa <a data-ref=\"II Kings 5:20\" href=\"/II_Kings.5.20\">2 K 5:20</a> <em>poupou</em> Naamã <span dir=\"rtl\">מִקַּחַת</span> <em>de modo a não tomar</em> (= e nada tomou) de sua mão; talvez também <a data-ref=\"II Samuel 18:16\" href=\"/II_Samuel.18.16\">2 S 18:16</a> Joabe <em>poupou</em> o povo (ver acima). <strong>f.</strong>  <em>reservar</em> para, com acusativo + <span dir=\"rtl\">לְ</span> <a data-ref=\"Job 38:23\" href=\"/Job.38.23\">Jb 38:23</a>. <strong>2.</strong>  (absoluto) <em>refrear, conter</em> (a dor) isto é, <em>atenuar</em>, assim aparentemente o TM <a data-ref=\"Job 16:5\" href=\"/Job.16.5\">Jb 16:5</a> (ver Di Kau; <em>não refrearia a consolação de meus lábios</em>, 𝔊 𝔖 Me, lendo <span dir=\"rtl\">לא אחשׂך</span> por <span dir=\"rtl\">יחשׂך</span>).—<a data-ref=\"Ezekiel 30:18\" href=\"/Ezekiel.30.18\">Ez 30:18</a> ver <a ,=\"\" data-ref=\"BDB, חשׁן\" dir=\"rtl\" href=\"/BDB,_חשׁן\">חשׁך</a>.<br><strong>Niph.</strong>  imperfeito <span dir=\"rtl\">לְיוֹם אֵיד יֵחָשֶׂךְ־רָע</span> <a data-ref=\"Job 21:30\" href=\"/Job.21.30\">Jb 21:30</a> <em>no dia da calamidade o ímpio é poupado</em> (passivo de <strong>Qal 1 e</strong>); <span dir=\"rtl\">יֵחָשֵׂךְ</span> <a data-ref=\"Job 16:6\" href=\"/Job.16.6\">Jb 16:6</a> <em>ser atenuado</em>, da dor (passivo de <strong>Qal 2</strong>).",
+      "html": "† <big><big><span dir=\"rtl\">חָשַׂךְ</span></big></big>  <strong>verbo:</strong> reter, abster-se <strong>(</strong>neo-hebraico <span dir=\"rtl\">חָסַךְ</span>, aramaico <span dir=\"rtl\">חֲסַךְ</span>, <span dir=\"rtl\">ܚܣܰܟ</span> palmireno <span dir=\"rtl\">חסך</span> <em>remitir, poupar</em>, Vog<sup>Nos. 6, 15</sup>; sabeu <span dir=\"rtl\">משחכן</span> <em>desmamado</em> (criança) DHM<sup>ZMG 1875, 608</sup><strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">חָשַׂךְ</span> <a data-ref=\"Genesis 39:9\" href=\"/Genesis.39.9\">Gn 39:9</a> + 4 vezes (+ <a data-ref=\"Ezekiel 30:18\" href=\"/Ezekiel.30.18\">Ez 30:18</a> Ba; ver <a data-ref=\"BDB, חשׁן\" href=\"/BDB,_חשׁן\", dir=\"rtl\">חשׁך</a>; <a data-ref=\"Isaiah 38:17\" href=\"/Isaiah.38.17\">Is 38:17</a> ver abaixo), <span dir=\"rtl\">חָשָׂ֑ךְ</span> <a data-ref=\"Isaiah 14:6\" href=\"/Isaiah.14.6\">Is 14:6</a>, <span dir=\"rtl\">חָֽשְׂכוּ</span> <a data-ref=\"Job 30:10\" href=\"/Job.30.10\">Jb 30:10</a>, <span dir=\"rtl\">חָשָׂ֑כוּ</span> <a data-ref=\"Jeremiah 14:10\" href=\"/Jeremiah.14.10\">Je 14:10</a>, etc.; imperfeito <span dir=\"rtl\">יַחְשׂךְ</span> <a data-ref=\"Job 16:5\" href=\"/Job.16.5\">Jb 16:5</a> + 2 vezes; 2.ª masc. sing. <span dir=\"rtl\">תַּחְשׂךְ</span> <a data-ref=\"Isaiah 58:1\" href=\"/Isaiah.58.1\">Is 58:1</a>, <span dir=\"rtl\">תַּחְשׂוֹךְ</span> <a data-ref=\"Proverbs 24:11\" href=\"/Proverbs.24.11\">Pr 24:11</a>; 2.ª fem. sing. <span dir=\"rtl\">תַּחְשׂ֑כִי</span> <a data-ref=\"Isaiah 54:2\" href=\"/Isaiah.54.2\">Is 54:2</a>, etc.; imperativo <span dir=\"rtl\">חֲשׂךְ</span> <a data-ref=\"Psalms 19:14\" href=\"/Psalms.19.14\">ψ 19:14</a>; particípio <span dir=\"rtl\">חֹשֵׂךְ</span> <a data-ref=\"Proverbs 10:19\" href=\"/Proverbs.10.19\">Pr 10:19</a>; <a data-ref=\"Proverbs 11:24\" href=\"/Proverbs.11.24\">11:24</a>; <span dir=\"rtl\">חוֹשֵׂךְ</span> <a data-ref=\"Proverbs 13:24\" href=\"/Proverbs.13.24\">Pr 13:24</a>; <a data-ref=\"Proverbs 17:27\" href=\"/Proverbs.17.27\">17:27</a>; segue-se:— <strong>1.</strong> <strong>a.</strong>  <em>reter, reservar, guardar para si</em>, acusativo, <a data-ref=\"Genesis 22:12\" href=\"/Genesis.22.12\">Gn 22:12</a> (E), v. <a data-ref=\"Genesis 22:16\" href=\"/Genesis.22.16\">16</a>; <a data-ref=\"Genesis 39:9\" href=\"/Genesis.39.9\">39:9</a> (seguido de <span dir=\"rtl\">מִמֶּנִּי</span>; ambos J); absoluto <a data-ref=\"Proverbs 21:26\" href=\"/Proverbs.21.26\">Pr 21:26</a> (oposto a <span dir=\"rtl\">נָתַן</span>); <em>poupar a vara</em> <span dir=\"rtl\">(שׁבט)</span> na disciplina, <a data-ref=\"Proverbs 13:24\" href=\"/Proverbs.13.24\">Pr 13:24</a>; sem objeto expresso <a data-ref=\"Proverbs 11:24\" href=\"/Proverbs.11.24\">11:24</a>; <a data-ref=\"Proverbs 24:11\" href=\"/Proverbs.24.11\">24:11</a>. <strong>b.</strong>  <em>guardar</em> alguém do mal, da calamidade, do Sheol etc., com acusativo e <span dir=\"rtl\">מִן</span> <a data-ref=\"Genesis 20:6\" href=\"/Genesis.20.6\">Gn 20:6</a> (E), <a data-ref=\"I Samuel 25:39\" href=\"/I_Samuel.25.39\">1 S 25:39</a> <a data-ref=\"Psalms 19:14\" href=\"/Psalms.19.14\">ψ 19:14</a>; <span dir=\"rtl\">ח׳ מִמָּוֶת נַפְשָׁם</span> <a data-ref=\"Psalms 78:50\" href=\"/Psalms.78.50\">ψ 78:50</a> cf. <a data-ref=\"Job 33:18\" href=\"/Job.33.18\">Jb 33:18</a> <a data-ref=\"Isaiah 38:7\" href=\"/Isaiah.38.7\">Is 38:7</a> (ler <span dir=\"rtl\">חָשַׂכְתָּ</span> ou <span dir=\"rtl\">חֲשׂךְ</span> em lugar do TM <span dir=\"rtl\">חָשַׁקְתָּ</span>, ver <a data-ref=\"BDB, חשׁק\" href=\"/BDB,_חשׁק\", dir=\"rtl\">חשׁק</a>); absoluto <em>impedir</em> (isto é, que sobrevenham calamidades) <a data-ref=\"Isaiah 14:6\" href=\"/Isaiah.14.6\">Is 14:6</a>; <span dir=\"rtl\">ח׳ לְמַטָּה מֵעֲוֹנֵנוּ</span> <a data-ref=\"Ezra 9:13\" href=\"/Ezra.9.13\">Ezr 9:13</a> <em>retiveste, para baixo</em> (= e mantiveste diminuída), <em>parte de nossa iniquidade</em>, isto é, não nos castigaste segundo todo o nosso merecimento. <strong>c.</strong>  <em>refrear</em> com acusativo <a data-ref=\"II Samuel 18:16\" href=\"/II_Samuel.18.16\">2 S 18:16</a> (ou <em>poupar</em> ver abaixo); objeto <span dir=\"rtl\">רַגְלֵיהֶם</span> <a data-ref=\"Jeremiah 14:10\" href=\"/Jeremiah.14.10\">Je 14:10</a>; especialmente de guardar silêncio, objeto <span dir=\"rtl\">פִּי</span> <a data-ref=\"Job 7:11\" href=\"/Job.7.11\">Jb 7:11</a> <em>refrear minha boca</em>, <span dir=\"rtl\">שׂפתים</span> <a data-ref=\"Proverbs 10:19\" href=\"/Proverbs.10.19\">Pr 10:19</a>, <span dir=\"rtl\">אמרים</span> <a data-ref=\"Proverbs 17:27\" href=\"/Proverbs.17.27\">17:27</a>; <span dir=\"rtl\">מִפָּנַי לֹא ח׳ רֹק</span> <a data-ref=\"Job 30:10\" href=\"/Job.30.10\">Jb 30:10</a> <em>de meu rosto não retiveram a saliva</em> (= cuspiram-me no rosto). <strong>d.</strong>  <em>abster-se</em> (de fazer o que é mencionado no contexto), absoluto <a data-ref=\"Isaiah 54:2\" href=\"/Isaiah.54.2\">Is 54:2</a>; <a data-ref=\"Isaiah 58:1\" href=\"/Isaiah.58.1\">58:1</a>. <strong>e.</strong>  <em>poupar</em>, com acusativo de pessoa <a data-ref=\"II Kings 5:20\" href=\"/II_Kings.5.20\">2 K 5:20</a> <em>poupou</em> Naamã <span dir=\"rtl\">מִקַּחַת</span> <em>de modo a não tomar</em> (= e nada tomou) de sua mão; talvez também <a data-ref=\"II Samuel 18:16\" href=\"/II_Samuel.18.16\">2 S 18:16</a> Joabe <em>poupou</em> o povo (ver acima). <strong>f.</strong>  <em>reservar</em> para, com acusativo + <span dir=\"rtl\">לְ</span> <a data-ref=\"Job 38:23\" href=\"/Job.38.23\">Jb 38:23</a>. <strong>2.</strong>  (absoluto) <em>refrear, conter</em> (a dor) isto é, <em>atenuar</em>, assim aparentemente o TM <a data-ref=\"Job 16:5\" href=\"/Job.16.5\">Jb 16:5</a> (ver Di Kau; <em>não refrearia a consolação de meus lábios</em>, 𝔊 𝔖 Me, lendo <span dir=\"rtl\">לא אחשׂך</span> por <span dir=\"rtl\">יחשׂך</span>).—<a data-ref=\"Ezekiel 30:18\" href=\"/Ezekiel.30.18\">Ez 30:18</a> ver <a ,=\"\" data-ref=\"BDB, חשׁן\" dir=\"rtl\" href=\"/BDB,_חשׁן\">חשׁך</a>.<br><strong>Niph.</strong>  imperfeito <span dir=\"rtl\">לְיוֹם אֵיד יֵחָשֶׂךְ־רָע</span> <a data-ref=\"Job 21:30\" href=\"/Job.21.30\">Jb 21:30</a> <em>no dia da calamidade o ímpio é poupado</em> (passivo de <strong>Qal 1 e</strong>); <span dir=\"rtl\">יֵחָשֵׂךְ</span> <a data-ref=\"Job 16:6\" href=\"/Job.16.6\">Jb 16:6</a> <em>ser atenuado</em>, da dor (passivo de <strong>Qal 2</strong>).",
       "source_blob_sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -759,8 +759,8 @@ window.ScripturaBDBHpt.batch036={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03541-03560.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma sabeia משחכן ('weaned'), que não mostra a raiz חסך.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Na etimologia, ver se a forma sabeia é משחכן ou מחשכן.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3548,
@@ -792,7 +792,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03541-03560.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3550,
@@ -856,7 +856,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03541-03560.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3554,
@@ -1016,7 +1016,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03561-03580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3564,
@@ -1039,7 +1039,7 @@ window.ScripturaBDBHpt.batch036={
       "headword": "חָשָׁה",
       "ref": "BDB, חָשָׁה",
       "preview": "חָשָׁה: calar-se, permanecer inativo, aquietar-se.",
-      "html": "† <big><big>[<span dir=\"rtl\">חָשָׁה</span>]</big></big>  <strong>verbo: calar-se, permanecer inativo, aquietar-se</strong> (principalmente poético e tardio) <strong>(</strong>neo-hebraico <em>idem</em>, aramaico em derivados.<strong>)</strong>—<br><strong>Qal</strong>  imperfeito 2.ª masc. sing. <span dir=\"rtl\">תֶּחֱשֶׁה</span> <a data-ref=\"Psalms 28:1\" href=\"/Psalms.28.1\">ψ 28:1</a> <a data-ref=\"Isaiah 64:11\" href=\"/Isaiah.64.11\">Is 64:11</a>; <span dir=\"rtl\">אֶחֱשֶׁה</span> <a data-ref=\"Isaiah 62:1\" href=\"/Isaiah.62.1\">Is 62:1</a>; <a data-ref=\"Isaiah 65:6\" href=\"/Isaiah.65.6\">65:6</a>; <span dir=\"rtl\">יֶחֱשׁוּ</span> <a data-ref=\"Isaiah 62:6\" href=\"/Isaiah.62.6\">Is 62:6</a>; <span dir=\"rtl\">וַיֶּחֱשׁוּ</span> <a data-ref=\"Psalms 107:29\" href=\"/Psalms.107.29\">ψ 107:29</a>;—<em>calar-se</em> <a data-ref=\"Ecclesiastes 3:7\" href=\"/Ecclesiastes.3.7\">Ec 3:7</a> (oposto a <span dir=\"rtl\">לְדַבֵּר</span>); <a data-ref=\"Isaiah 62:1\" href=\"/Isaiah.62.1\">Is 62:1</a>, <a data-ref=\"Isaiah 62:6\" href=\"/Isaiah.62.6\">6</a> (= deixar de falar); de <span dir=\"rtl\">י׳</span> isto é, não responder <a data-ref=\"Psalms 28:1\" href=\"/Psalms.28.1\">ψ 28:1</a> (‖ <span dir=\"rtl\">חרשׁ</span>); <a data-ref=\"Isaiah 64:11\" href=\"/Isaiah.64.11\">Is 64:11</a> (‖ <span dir=\"rtl\">הִתְאַפַּק</span>); mas <a data-ref=\"Isaiah 65:6\" href=\"/Isaiah.65.6\">65:6</a> de <span dir=\"rtl\">י׳</span> guardar silêncio diante da iniquidade, isto é, relevá-la (cf. <a data-ref=\"Isaiah 57:11\" href=\"/Isaiah.57.11\">57:11</a> Hiph.); das ondas, <em>aquietar-se</em> <a data-ref=\"Psalms 107:29\" href=\"/Psalms.107.29\">ψ 107:29</a> (sujeito <span dir=\"rtl\">גַּלֵּיהֶם</span>).<br><strong>Hiph.</strong>  perfeito <span dir=\"rtl\">הֶחֱשֵׁיתִי</span> <a data-ref=\"Psalms 39:3\" href=\"/Psalms.39.3\">ψ 39:3</a> <a data-ref=\"Isaiah 42:14\" href=\"/Isaiah.42.14\">Is 42:14</a>; imperativo <span dir=\"rtl\">הֶחֱשׁוּ</span> <a data-ref=\"II Kings 2:3\" href=\"/II_Kings.2.3\">2 K 2:3</a>, <a data-ref=\"II Kings 2:5\" href=\"/II_Kings.2.5\">5</a>; particípio <span dir=\"rtl\">מַחְשֶׁה</span> <a data-ref=\"Isaiah 57:11\" href=\"/Isaiah.57.11\">Is 57:11</a>; plural <span dir=\"rtl\">מַחְשִׁים</span> <a data-ref=\"Judges 18:9\" href=\"/Judges.18.9\">Ju 18:9</a> + 3 vezes;— <strong>1.</strong>  <em>manifestar silêncio, calar-se</em> <a data-ref=\"II Kings 2:3\" href=\"/II_Kings.2.3\">2 K 2:3</a>, <a data-ref=\"II Kings 2:5\" href=\"/II_Kings.2.5\">5</a>; <a data-ref=\"II Kings 7:9\" href=\"/II_Kings.7.9\">7:9</a> <a data-ref=\"Psalms 39:3\" href=\"/Psalms.39.3\">ψ 39:3</a> (seguido de <span dir=\"rtl\">מִטּוֹב</span>, ‖ <span dir=\"rtl\">נֶאֱלַמְתִּי</span>), figuradamente <a data-ref=\"Isaiah 42:14\" href=\"/Isaiah.42.14\">Is 42:14</a> (‖ <span dir=\"rtl\">אחרישׁ</span>); de <span dir=\"rtl\">י׳</span> <em>calar-se</em> diante da iniquidade <a data-ref=\"Isaiah 57:11\" href=\"/Isaiah.57.11\">Is 57:11</a> (isto é, relevá-la, cf. Qal <a data-ref=\"Isaiah 65:5\" href=\"/Isaiah.65.5\">65:5</a>), possivelmente também significa <em>calar-se</em>, oposto a <em>resgatar</em>, Ges Che Di Du. <strong>2.</strong>  <em>manifestar inatividade</em> <a data-ref=\"Judges 18:9\" href=\"/Judges.18.9\">Ju 18:9</a>, <span dir=\"rtl\">הח׳ מִקַּחַת</span> <a data-ref=\"I Kings 22:3\" href=\"/I_Kings.22.3\">1 K 22:3</a> Gileade é nosso, e nós <em>permanecemos inativos, de modo a não tomá-lo</em>. <strong>3.</strong>  causativo <em>aquietar, apaziguar</em>. seguido de <span dir=\"rtl\">לְ</span>, de objeto direto <a data-ref=\"Nehemiah 8:11\" href=\"/Nehemiah.8.11\">Ne 8:11</a> (v. b <span dir=\"rtl\">הַסּוּ</span> ver este)",
+      "html": "† <big><big>[<span dir=\"rtl\">חָשָׁה</span>]</big></big>  <strong>verbo: calar-se, permanecer inativo, aquietar-se</strong> (principalmente poético e tardio) <strong>(</strong>neo-hebraico <em>idem</em>, aramaico em derivados<strong>)</strong>—<br><strong>Qal</strong>  imperfeito 2.ª masc. sing. <span dir=\"rtl\">תֶּחֱשֶׁה</span> <a data-ref=\"Psalms 28:1\" href=\"/Psalms.28.1\">ψ 28:1</a> <a data-ref=\"Isaiah 64:11\" href=\"/Isaiah.64.11\">Is 64:11</a>; <span dir=\"rtl\">אֶחֱשֶׁה</span> <a data-ref=\"Isaiah 62:1\" href=\"/Isaiah.62.1\">Is 62:1</a>; <a data-ref=\"Isaiah 65:6\" href=\"/Isaiah.65.6\">65:6</a>; <span dir=\"rtl\">יֶחֱשׁוּ</span> <a data-ref=\"Isaiah 62:6\" href=\"/Isaiah.62.6\">Is 62:6</a>; <span dir=\"rtl\">וַיֶּחֱשׁוּ</span> <a data-ref=\"Psalms 107:29\" href=\"/Psalms.107.29\">ψ 107:29</a>;—<em>calar-se</em> <a data-ref=\"Ecclesiastes 3:7\" href=\"/Ecclesiastes.3.7\">Ec 3:7</a> (oposto a <span dir=\"rtl\">לְדַבֵּר</span>); <a data-ref=\"Isaiah 62:1\" href=\"/Isaiah.62.1\">Is 62:1</a>, <a data-ref=\"Isaiah 62:6\" href=\"/Isaiah.62.6\">6</a> (= deixar de falar); de <span dir=\"rtl\">י׳</span> isto é, não responder <a data-ref=\"Psalms 28:1\" href=\"/Psalms.28.1\">ψ 28:1</a> (‖ <span dir=\"rtl\">חרשׁ</span>); <a data-ref=\"Isaiah 64:11\" href=\"/Isaiah.64.11\">Is 64:11</a> (‖ <span dir=\"rtl\">הִתְאַפַּק</span>); mas <a data-ref=\"Isaiah 65:6\" href=\"/Isaiah.65.6\">65:6</a> de <span dir=\"rtl\">י׳</span> guardar silêncio diante da iniquidade, isto é, relevá-la (cf. <a data-ref=\"Isaiah 57:11\" href=\"/Isaiah.57.11\">57:11</a> Hiph.); das ondas, <em>aquietar-se</em> <a data-ref=\"Psalms 107:29\" href=\"/Psalms.107.29\">ψ 107:29</a> (sujeito <span dir=\"rtl\">גַּלֵּיהֶם</span>).<br><strong>Hiph.</strong>  perfeito <span dir=\"rtl\">הֶחֱשֵׁיתִי</span> <a data-ref=\"Psalms 39:3\" href=\"/Psalms.39.3\">ψ 39:3</a> <a data-ref=\"Isaiah 42:14\" href=\"/Isaiah.42.14\">Is 42:14</a>; imperativo <span dir=\"rtl\">הֶחֱשׁוּ</span> <a data-ref=\"II Kings 2:3\" href=\"/II_Kings.2.3\">2 K 2:3</a>, <a data-ref=\"II Kings 2:5\" href=\"/II_Kings.2.5\">5</a>; particípio <span dir=\"rtl\">מַחְשֶׁה</span> <a data-ref=\"Isaiah 57:11\" href=\"/Isaiah.57.11\">Is 57:11</a>; plural <span dir=\"rtl\">מַחְשִׁים</span> <a data-ref=\"Judges 18:9\" href=\"/Judges.18.9\">Ju 18:9</a> + 3 vezes;— <strong>1.</strong>  <em>manifestar silêncio, calar-se</em> <a data-ref=\"II Kings 2:3\" href=\"/II_Kings.2.3\">2 K 2:3</a>, <a data-ref=\"II Kings 2:5\" href=\"/II_Kings.2.5\">5</a>; <a data-ref=\"II Kings 7:9\" href=\"/II_Kings.7.9\">7:9</a> <a data-ref=\"Psalms 39:3\" href=\"/Psalms.39.3\">ψ 39:3</a> (seguido de <span dir=\"rtl\">מִטּוֹב</span>, ‖ <span dir=\"rtl\">נֶאֱלַמְתִּי</span>), figuradamente <a data-ref=\"Isaiah 42:14\" href=\"/Isaiah.42.14\">Is 42:14</a> (‖ <span dir=\"rtl\">אחרישׁ</span>); de <span dir=\"rtl\">י׳</span> <em>calar-se</em> diante da iniquidade <a data-ref=\"Isaiah 57:11\" href=\"/Isaiah.57.11\">Is 57:11</a> (isto é, relevá-la, cf. Qal <a data-ref=\"Isaiah 65:5\" href=\"/Isaiah.65.5\">65:5</a>), possivelmente também significa <em>calar-se</em>, oposto a <em>resgatar</em>, Ges Che Di Du. <strong>2.</strong>  <em>manifestar inatividade</em> <a data-ref=\"Judges 18:9\" href=\"/Judges.18.9\">Ju 18:9</a>, <span dir=\"rtl\">הח׳ מִקַּחַת</span> <a data-ref=\"I Kings 22:3\" href=\"/I_Kings.22.3\">1 K 22:3</a> Gileade é nosso, e nós <em>permanecemos inativos, de modo a não tomá-lo</em>. <strong>3.</strong>  causativo <em>aquietar, apaziguar</em>. seguido de <span dir=\"rtl\">לְ</span>, de objeto direto <a data-ref=\"Nehemiah 8:11\" href=\"/Nehemiah.8.11\">Ne 8:11</a> (v. b <span dir=\"rtl\">הַסּוּ</span> ver este)",
       "source_blob_sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1048,7 +1048,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03561-03580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3566,
@@ -1080,7 +1080,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03561-03580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3568,
@@ -1096,7 +1096,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3569,
@@ -1130,7 +1130,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03561-03580.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3571,
@@ -1434,7 +1434,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03581-03600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3590,
@@ -1499,8 +1499,8 @@ window.ScripturaBDBHpt.batch036={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03581-03600.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Se a remissão a COT é sobre Gn 10:19 ou Gn 10:15.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "ver se \"COT on Gn\" traz 10:15 em vez de 10:19",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3594,
@@ -1516,7 +1516,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03581-03600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3595,
@@ -1612,7 +1612,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03581-03600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

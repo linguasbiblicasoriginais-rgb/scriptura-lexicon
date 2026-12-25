@@ -50,7 +50,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3404,
@@ -146,7 +146,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3410,
@@ -162,7 +162,9 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "PENDENCIA_DOCUMENTADA",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Acepção 5 (limite prescrito, do mar): qual citação vem depois de Pr 8:29, onde o digital traz 30:8 (Jb 38:10?)."
     },
     {
       "ordinal": 3411,
@@ -178,7 +180,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3412,
@@ -242,7 +244,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3416,
@@ -338,7 +340,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3423,
@@ -370,7 +372,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3425,
@@ -418,7 +420,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3428,
@@ -482,7 +484,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3432,
@@ -498,7 +500,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3433,
@@ -514,7 +516,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3434,
@@ -562,7 +564,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3437,
@@ -601,7 +603,7 @@ window.ScripturaBDBHpt.batch035={
       "headword": "חָרַד",
       "ref": "BDB, חָרַד",
       "preview": "חָרַד: tremer, estar aterrorizado.",
-      "html": "† <big><big><span dir=\"rtl\">חָרַד</span></big></big>  <strong>verbo: tremer, estar aterrorizado (</strong>assírio <em>ḫarâdu</em>, <em>idem</em>, segundo Dl<sup>HA 20, Pr 46</sup>; árabe <span dir=\"rtl\">خَرِدَ</span> <em>ser tímido, envergonhado;</em> neo-hebraico <span dir=\"rtl\">חֲרָדָה</span> <em>um tremor</em><strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">וְחָרַד</span> consecutivo <a data-ref=\"Isaiah 19:16\" href=\"/Isaiah.19.16\">Is 19:16</a>, <span dir=\"rtl\">חָֽרְדָה</span> <a data-ref=\"Isaiah 10:29\" href=\"/Isaiah.10.29\">Is 10:29</a>, <span dir=\"rtl\">חָרַדְתְּ</span> <a data-ref=\"II Kings 4:13\" href=\"/II_Kings.4.13\">2 K 4:13</a>, <span dir=\"rtl\">חָרְדוּ</span> <a data-ref=\"I Samuel 13:7\" href=\"/I_Samuel.13.7\">1 S 13:7</a>; <a data-ref=\"I Samuel 14:15\" href=\"/I_Samuel.14.15\">14:15</a>, <span dir=\"rtl\">וְחָֽרְדוּ</span> consecutivo <a data-ref=\"Ezekiel 26:16\" href=\"/Ezekiel.26.16\">Ez 26:16</a>; <a data-ref=\"Ezekiel 32:10\" href=\"/Ezekiel.32.10\">32:10</a>; imperfeito <span dir=\"rtl\">יֶחֱרַד</span> <a data-ref=\"Job 37:1\" href=\"/Job.37.1\">Jb 37:1</a>, <span dir=\"rtl\">וַיֶּחֱרַד</span> <a data-ref=\"Genesis 27:33\" href=\"/Genesis.27.33\">Gn 27:33</a> + 5 vezes; <span dir=\"rtl\">יֶחְרְדוּ</span> <a data-ref=\"Hosea 11:10\" href=\"/Hosea.11.10\">Ho 11:10</a> <a data-ref=\"Ezekiel 26:18\" href=\"/Ezekiel.26.18\">Ez 26:18</a>, <span dir=\"rtl\">יֶֽחֶרְדוּ</span> <a data-ref=\"Hosea 11:11\" href=\"/Hosea.11.11\">Ho 11:11</a>, <span dir=\"rtl\">יֶחֱרָ֑דוּ</span> <a data-ref=\"Amos 3:6\" href=\"/Amos.3.6\">Am 3:6</a> <a data-ref=\"Isaiah 41:6\" href=\"/Isaiah.41.6\">Is 41:6</a>, <span dir=\"rtl\">וַיֶּֽחֶרְדוּ</span> <a data-ref=\"Genesis 42:28\" href=\"/Genesis.42.28\">Gn 42:28</a> + 2 vezes; imperativo <span dir=\"rtl\">חִרְדוּ</span> <a data-ref=\"Isaiah 32:11\" href=\"/Isaiah.32.11\">Is 32:11</a>;— <strong>1.</strong>  <em>tremer, estremecer</em>, de um monte <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">Ex 19:18</a>—assim ℌ, mas ler <span dir=\"rtl\">הָעָם</span>, 𝔊 ver Di (E); das ilhas <a data-ref=\"Ezekiel 26:18\" href=\"/Ezekiel.26.18\">Ez 26:18</a> (metáfora, de medo); assim <a data-ref=\"Isaiah 41:5\" href=\"/Isaiah.41.5\">Is 41:5</a> (<span dir=\"rtl\">קְצוֹת הארץ</span>, ‖ <span dir=\"rtl\">אִיִּים יראו</span>). <strong>2.</strong>  <em>tremer</em>, de pessoas sob influência sobrenatural <a data-ref=\"I Samuel 14:15\" href=\"/I_Samuel.14.15\">1 S 14:15</a> (‖ <span dir=\"rtl\">חֲרָדָה</span>, <span dir=\"rtl\">וַתִּרְגַּז הָאָרָץ</span>); <em>sobressaltar-se, despertar sobressaltado</em> (do sono) <a data-ref=\"Ruth 3:8\" href=\"/Ruth.3.8\">Ru 3:8</a>; em perturbação mental <a data-ref=\"Genesis 27:33\" href=\"/Genesis.27.33\">Gn 27:33</a> (J; com acusativo cognato) <em>tremer</em>, de terror <a data-ref=\"Exodus 19:16\" href=\"/Exodus.19.16\">Ex 19:16</a> (E), <a data-ref=\"Isaiah 32:11\" href=\"/Isaiah.32.11\">Is 32:11</a> (‖ <span dir=\"rtl\">רגז</span>), <em>sobressaltar-se</em> (ao som da trombeta) <a data-ref=\"Amos 3:6\" href=\"/Amos.3.6\">Am 3:6</a> cf. <a data-ref=\"I Kings 1:49\" href=\"/I_Kings.1.49\">1 K 1:49</a> (+ <span dir=\"rtl\">קום</span>, <span dir=\"rtl\">הלך</span>, <span dir=\"rtl\">ירא</span>); <em>tremer</em> <a data-ref=\"Ezekiel 26:16\" href=\"/Ezekiel.26.16\">Ez 26:16</a>; <a data-ref=\"Ezekiel 32:10\" href=\"/Ezekiel.32.10\">32:10</a> seguido de <span dir=\"rtl\">לְ</span> = <em>ante</em>, <a data-ref=\"Job 37:1\" href=\"/Job.37.1\">Jb 37:1</a> <span dir=\"rtl\">(לִבִּי)</span>, <em>estar aterrorizado</em>, do Egito (personificado) <a data-ref=\"Isaiah 19:16\" href=\"/Isaiah.19.16\">Is 19:16</a> (‖ <span dir=\"rtl\">פָּחַד</span>), Ramá <a data-ref=\"Isaiah 10:29\" href=\"/Isaiah.10.29\">10:29</a>, de Saul <a data-ref=\"I Samuel 28:5\" href=\"/I_Samuel.28.5\">1 S 28:5</a> sujeito <span dir=\"rtl\">לִבּוֹ</span>, ‖ <span dir=\"rtl\">ירא</span>). <strong>3.</strong>  <em>estar ansiosamente solícito</em> <span dir=\"rtl\">חָרַדְתְּ אֵלֵנוּ את־כל הַחֲרָדָה הַזּאֹת</span> <a data-ref=\"II Kings 4:13\" href=\"/II_Kings.4.13\">2 K 4:13</a>. <strong>4.</strong>  com preposições, em sentido pregnante = <em>ir</em> ou <em>vir tremendo</em> <a data-ref=\"I Samuel 13:7\" href=\"/I_Samuel.13.7\">1 S 13:7</a> (seguido de <span dir=\"rtl\">מֵאחריו</span> 𝔊L We Dr) <a data-ref=\"Genesis 42:28\" href=\"/Genesis.42.28\">Gn 42:28</a> (E; seguido de <span dir=\"rtl\">אֶל־</span>) <a data-ref=\"I Samuel 16:4\" href=\"/I_Samuel.16.4\">1 S 16:4</a> (seguido de <span dir=\"rtl\">לִקְרָאתוֹ</span>) assim <a data-ref=\"I Samuel 21:2\" href=\"/I_Samuel.21.2\">21:2</a>, <a data-ref=\"Hosea 11:10\" href=\"/Hosea.11.10\">Ho 11:10</a> <span dir=\"rtl\">(מִיָּם)</span> v. <a data-ref=\"Hosea 11:11\" href=\"/Hosea.11.11\">11</a> <span dir=\"rtl\">(מִמִּצְרַיִם)</span>.<br><strong>Hiph.</strong>  perfeito <span dir=\"rtl\">הֶחֱרִיד</span> <a data-ref=\"Judges 8:12\" href=\"/Judges.8.12\">Ju 8:12</a>, <span dir=\"rtl\">וְהַחֲרַדְתִּ֫י</span> <a data-ref=\"II Samuel 17:2\" href=\"/II_Samuel.17.2\">2 S 17:2</a>; particípio <span dir=\"rtl\">מַחֲרִיד</span> <a data-ref=\"Leviticus 26:6\" href=\"/Leviticus.26.6\">Lv 26:6</a> + 11 vezes; infinitivo construto <span dir=\"rtl\">הַחֲרִיד</span> <a data-ref=\"Ezekiel 30:9\" href=\"/Ezekiel.30.9\">Ez 30:9</a> <a data-ref=\"Zechariah 2:4\" href=\"/Zechariah.2.4\">Zc 2:4</a>;—<em>afugentar pelo terror, pôr em fuga</em> um exército, seguido de acusativo <a data-ref=\"Judges 8:12\" href=\"/Judges.8.12\">Ju 8:12</a> <a data-ref=\"Ezekiel 30:9\" href=\"/Ezekiel.30.9\">Ez 30:9</a> <a data-ref=\"Zechariah 2:4\" href=\"/Zechariah.2.4\">Zc 2:4</a> cf. <a data-ref=\"II Samuel 17:2\" href=\"/II_Samuel.17.2\">2 S 17:2</a>; (We propõe <span dir=\"rtl\">החרידו</span> <a data-ref=\"Hosea 5:8\" href=\"/Hosea.5.8\">Ho 5:8</a> ‘<em>setzt Benj. in Schrecken</em> [aterra Benjamim]’, em lugar do TM <span dir=\"rtl\">אַחֲרֶיךָ</span>); no particípio absoluto, somente em <span dir=\"rtl\">וְאֵין מ׳</span>; <em>e ninguém aterrorizará</em>, isto é, perturbará a paz dos que repousam—<span dir=\"rtl\">שׁכב</span>, <span dir=\"rtl\">שׁקט</span>, <span dir=\"rtl\">רבץ</span>, <span dir=\"rtl\">ישׁב</span>, <span dir=\"rtl\">ישׁב לָבֶטַח</span>—na terra prometida <a data-ref=\"Leviticus 26:6\" href=\"/Leviticus.26.6\">Lv 26:6</a>, assim depois do cativeiro <a data-ref=\"Jeremiah 30:10\" href=\"/Jeremiah.30.10\">Je 30:10</a> = <a data-ref=\"Jeremiah 46:27\" href=\"/Jeremiah.46.27\">46:27</a>, também <a data-ref=\"Ezekiel 34:28\" href=\"/Ezekiel.34.28\">Ez 34:28</a>; <a data-ref=\"Ezekiel 39:26\" href=\"/Ezekiel.39.26\">39:26</a> <a data-ref=\"Micah 4:4\" href=\"/Micah.4.4\">Mi 4:4</a> <a data-ref=\"Zephaniah 3:13\" href=\"/Zephaniah.3.13\">Zp 3:13</a>; da paz imperturbada dos justos <a data-ref=\"Job 11:19\" href=\"/Job.11.19\">Jb 11:19</a>; paz dos rebanhos em cidades abandonadas <a data-ref=\"Isaiah 17:2\" href=\"/Isaiah.17.2\">Is 17:2</a>; aves e feras alimentando-se imperturbadas de carniça <a data-ref=\"Deuteronomy 28:26\" href=\"/Deuteronomy.28.26\">Dt 28:26</a> <a data-ref=\"Jeremiah 7:33\" href=\"/Jeremiah.7.33\">Je 7:33</a>, vaguear imperturbado de leões <a data-ref=\"Nahum 2:12\" href=\"/Nahum.2.12\">Na 2:12</a> metáfora dos assírios).",
+      "html": "† <big><big><span dir=\"rtl\">חָרַד</span></big></big>  <strong>verbo: tremer, estar aterrorizado (</strong>assírio <em>ḫarâdu</em>, <em>idem</em>, segundo Dl<sup>HA 20, Pr 46</sup>; árabe <span dir=\"rtl\">خَرِدَ</span> <em>ser tímido, envergonhado;</em> neo-hebraico <span dir=\"rtl\">חֲרָדָה</span> <em>um tremor</em><strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">וְחָרַד</span> consecutivo <a data-ref=\"Isaiah 19:16\" href=\"/Isaiah.19.16\">Is 19:16</a>, <span dir=\"rtl\">חָֽרְדָה</span> <a data-ref=\"Isaiah 10:29\" href=\"/Isaiah.10.29\">Is 10:29</a>, <span dir=\"rtl\">חָרַדְתְּ</span> <a data-ref=\"II Kings 4:13\" href=\"/II_Kings.4.13\">2 K 4:13</a>, <span dir=\"rtl\">חָרְדוּ</span> <a data-ref=\"I Samuel 13:7\" href=\"/I_Samuel.13.7\">1 S 13:7</a>; <a data-ref=\"I Samuel 14:15\" href=\"/I_Samuel.14.15\">14:15</a>, <span dir=\"rtl\">וְחָֽרְדוּ</span> consecutivo <a data-ref=\"Ezekiel 26:16\" href=\"/Ezekiel.26.16\">Ez 26:16</a>; <a data-ref=\"Ezekiel 32:10\" href=\"/Ezekiel.32.10\">32:10</a>; imperfeito <span dir=\"rtl\">יֶחֱרַד</span> <a data-ref=\"Job 37:1\" href=\"/Job.37.1\">Jb 37:1</a>, <span dir=\"rtl\">וַיֶּחֱרַד</span> <a data-ref=\"Genesis 27:33\" href=\"/Genesis.27.33\">Gn 27:33</a> + 5 vezes; <span dir=\"rtl\">יֶחְרְדוּ</span> <a data-ref=\"Hosea 11:10\" href=\"/Hosea.11.10\">Ho 11:10</a> <a data-ref=\"Ezekiel 26:18\" href=\"/Ezekiel.26.18\">Ez 26:18</a>, <span dir=\"rtl\">יֶֽחֶרְדוּ</span> <a data-ref=\"Hosea 11:11\" href=\"/Hosea.11.11\">Ho 11:11</a>, <span dir=\"rtl\">יֶחֱרָ֑דוּ</span> <a data-ref=\"Amos 3:6\" href=\"/Amos.3.6\">Am 3:6</a> <a data-ref=\"Isaiah 41:6\" href=\"/Isaiah.41.6\">Is 41:6</a>, <span dir=\"rtl\">וַיֶּֽחֶרְדוּ</span> <a data-ref=\"Genesis 42:28\" href=\"/Genesis.42.28\">Gn 42:28</a> + 2 vezes; imperativo <span dir=\"rtl\">חִרְדוּ</span> <a data-ref=\"Isaiah 32:11\" href=\"/Isaiah.32.11\">Is 32:11</a>;— <strong>1.</strong>  <em>tremer, estremecer</em>, de um monte <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">Ex 19:18</a>—assim ℌ, mas ler <span dir=\"rtl\">הָעָם</span>, 𝔊 ver Di (E); das ilhas <a data-ref=\"Ezekiel 26:18\" href=\"/Ezekiel.26.18\">Ez 26:18</a> (metáfora, de medo); assim <a data-ref=\"Isaiah 41:5\" href=\"/Isaiah.41.5\">Is 41:5</a> (<span dir=\"rtl\">קְצוֹת הארץ</span>, ‖ <span dir=\"rtl\">אִיִּים יראו</span>). <strong>2.</strong>  <em>tremer</em>, de pessoas sob influência sobrenatural <a data-ref=\"I Samuel 14:15\" href=\"/I_Samuel.14.15\">1 S 14:15</a> (‖ <span dir=\"rtl\">חֲרָדָה</span>, <span dir=\"rtl\">וַתִּרְגַּז הָאָרָץ</span>); <em>sobressaltar-se, despertar sobressaltado</em> (do sono) <a data-ref=\"Ruth 3:8\" href=\"/Ruth.3.8\">Ru 3:8</a>; em perturbação mental <a data-ref=\"Genesis 27:33\" href=\"/Genesis.27.33\">Gn 27:33</a> (J; com acusativo cognato) <em>tremer</em>, de terror <a data-ref=\"Exodus 19:16\" href=\"/Exodus.19.16\">Ex 19:16</a> (E), <a data-ref=\"Isaiah 32:11\" href=\"/Isaiah.32.11\">Is 32:11</a> (‖ <span dir=\"rtl\">רגז</span>), <em>sobressaltar-se</em> (ao som da trombeta) <a data-ref=\"Amos 3:6\" href=\"/Amos.3.6\">Am 3:6</a> cf. <a data-ref=\"I Kings 1:49\" href=\"/I_Kings.1.49\">1 K 1:49</a> (+ <span dir=\"rtl\">קום</span>, <span dir=\"rtl\">הלך</span>, <span dir=\"rtl\">ירא</span>); <em>tremer</em> <a data-ref=\"Ezekiel 26:16\" href=\"/Ezekiel.26.16\">Ez 26:16</a>; <a data-ref=\"Ezekiel 32:10\" href=\"/Ezekiel.32.10\">32:10</a> seguido de <span dir=\"rtl\">לְ</span> = <em>ante</em>, <a data-ref=\"Job 37:1\" href=\"/Job.37.1\">Jb 37:1</a> <span dir=\"rtl\">(לִבִּי)</span>, <em>estar aterrorizado</em>, do Egito (personificado) <a data-ref=\"Isaiah 19:16\" href=\"/Isaiah.19.16\">Is 19:16</a> (‖ <span dir=\"rtl\">פָּחַד</span>), Ramá <a data-ref=\"Isaiah 10:29\" href=\"/Isaiah.10.29\">10:29</a>, de Saul <a data-ref=\"I Samuel 28:5\" href=\"/I_Samuel.28.5\">1 S 28:5</a> sujeito <span dir=\"rtl\">לִבּוֹ</span>, ‖ <span dir=\"rtl\">ירא</span>). <strong>3.</strong>  <em>estar ansiosamente solícito</em> <span dir=\"rtl\">חָרַדְתְּ אֵלֵנוּ את־כל הַחֲרָדָה הַזּאֹת</span> <a data-ref=\"II Kings 4:13\" href=\"/II_Kings.4.13\">2 K 4:13</a>. <strong>4.</strong>  com preposições, em sentido pregnante = <em>ir</em> ou <em>vir tremendo</em> <a data-ref=\"I Samuel 13:7\" href=\"/I_Samuel.13.7\">1 S 13:7</a> (seguido de <span dir=\"rtl\">מֵאחריו</span> 𝔊L We Dr) <a data-ref=\"Genesis 42:28\" href=\"/Genesis.42.28\">Gn 42:28</a> (E; seguido de <span dir=\"rtl\">אֶל־</span>) <a data-ref=\"I Samuel 16:4\" href=\"/I_Samuel.16.4\">1 S 16:4</a> (seguido de <span dir=\"rtl\">לִקְרָאתוֹ</span>) assim <a data-ref=\"I Samuel 21:2\" href=\"/I_Samuel.21.2\">21:2</a>, <a data-ref=\"Hosea 11:10\" href=\"/Hosea.11.10\">Ho 11:10</a> <span dir=\"rtl\">(מִיָּם)</span> v. <a data-ref=\"Hosea 11:11\" href=\"/Hosea.11.11\">11</a> <span dir=\"rtl\">(מִמִּצְרַיִם)</span>.<br><strong>Hiph.</strong>  perfeito <span dir=\"rtl\">הֶחֱרִיד</span> <a data-ref=\"Judges 8:12\" href=\"/Judges.8.12\">Ju 8:12</a>, <span dir=\"rtl\">וְהַחֲרַדְתִּ֫י</span> <a data-ref=\"II Samuel 17:2\" href=\"/II_Samuel.17.2\">2 S 17:2</a>; particípio <span dir=\"rtl\">מַחֲרִיד</span> <a data-ref=\"Leviticus 26:6\" href=\"/Leviticus.26.6\">Lv 26:6</a> + 11 vezes; infinitivo construto <span dir=\"rtl\">הַחֲרִיד</span> <a data-ref=\"Ezekiel 30:9\" href=\"/Ezekiel.30.9\">Ez 30:9</a> <a data-ref=\"Zechariah 2:4\" href=\"/Zechariah.2.4\">Zc 2:4</a>;—<em>afugentar pelo terror, pôr em fuga</em> um exército, seguido de acusativo <a data-ref=\"Judges 8:12\" href=\"/Judges.8.12\">Ju 8:12</a> <a data-ref=\"Ezekiel 30:9\" href=\"/Ezekiel.30.9\">Ez 30:9</a> <a data-ref=\"Zechariah 2:4\" href=\"/Zechariah.2.4\">Zc 2:4</a> cf. <a data-ref=\"II Samuel 17:2\" href=\"/II_Samuel.17.2\">2 S 17:2</a>; (We propõe <span dir=\"rtl\">החרידו</span> <a data-ref=\"Hosea 5:8\" href=\"/Hosea.5.8\">Ho 5:8</a> ‘<em>setzt Benj. in Schrecken</em> [aterrorizai Benjamim]’, em lugar do TM <span dir=\"rtl\">אַחֲרֶיךָ</span>); no particípio absoluto, somente em <span dir=\"rtl\">וְאֵין מ׳</span>; <em>e ninguém aterrorizará</em>, isto é, perturbará a paz dos que repousam—<span dir=\"rtl\">שׁכב</span>, <span dir=\"rtl\">שׁקט</span>, <span dir=\"rtl\">רבץ</span>, <span dir=\"rtl\">ישׁב</span>, <span dir=\"rtl\">ישׁב לָבֶטַח</span>—na terra prometida <a data-ref=\"Leviticus 26:6\" href=\"/Leviticus.26.6\">Lv 26:6</a>, assim depois do cativeiro <a data-ref=\"Jeremiah 30:10\" href=\"/Jeremiah.30.10\">Je 30:10</a> = <a data-ref=\"Jeremiah 46:27\" href=\"/Jeremiah.46.27\">46:27</a>, também <a data-ref=\"Ezekiel 34:28\" href=\"/Ezekiel.34.28\">Ez 34:28</a>; <a data-ref=\"Ezekiel 39:26\" href=\"/Ezekiel.39.26\">39:26</a> <a data-ref=\"Micah 4:4\" href=\"/Micah.4.4\">Mi 4:4</a> <a data-ref=\"Zephaniah 3:13\" href=\"/Zephaniah.3.13\">Zp 3:13</a>; da paz imperturbada dos justos <a data-ref=\"Job 11:19\" href=\"/Job.11.19\">Jb 11:19</a>; paz dos rebanhos em cidades abandonadas <a data-ref=\"Isaiah 17:2\" href=\"/Isaiah.17.2\">Is 17:2</a>; aves e feras alimentando-se imperturbadas de carniça <a data-ref=\"Deuteronomy 28:26\" href=\"/Deuteronomy.28.26\">Dt 28:26</a> <a data-ref=\"Jeremiah 7:33\" href=\"/Jeremiah.7.33\">Je 7:33</a>, vaguear imperturbado de leões <a data-ref=\"Nahum 2:12\" href=\"/Nahum.2.12\">Na 2:12</a> metáfora dos assírios).",
       "source_blob_sha": "2474c913375764373d2e245b771b94daea04da26",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -610,7 +612,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3440,
@@ -658,7 +660,9 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03460.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Forma hebraica depois de 'read' em 1 Ch 11:27: הַהֲרוֹדִי ou הַחֲרוֹדִי?"
     },
     {
       "ordinal": 3443,
@@ -706,7 +710,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03460.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3446,
@@ -722,7 +726,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03460.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3447,
@@ -1092,7 +1096,7 @@ window.ScripturaBDBHpt.batch035={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03461-03480.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "forma do perfeito Hiph. citada em Js 8.26: הֶחֱרִים em vez de הֶהֱרִים",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3470,
@@ -1108,7 +1112,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03461-03480.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3471,
@@ -1156,7 +1160,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03461-03480.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3474,
@@ -1318,7 +1322,7 @@ window.ScripturaBDBHpt.batch035={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03481-03500.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "forma vocalizada após 'i.e. prob.' (חוֹרֹנֵן ou הוֹרֹנֵן) e capítulo de Josué (10 ou 13)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3484,
@@ -1373,7 +1377,7 @@ window.ScripturaBDBHpt.batch035={
       "headword": "חֶ֫רֶס²",
       "ref": "BDB, חֶ֫רֶס²",
       "preview": "חֶ֫רֶס²: nome próprio de lugar.",
-      "html": "† II. <big>[<span dir=\"rtl\">חֶ֫רֶס</span>]</big>  <strong>nome próprio de lugar</strong><br><strong>1.</strong>  morada dos amorreus, <span dir=\"rtl\">בְּהַר־חֶרֶס בְּאַיָּלוֹן וּבְשַׁעַלְבִֿים</span> <a data-ref=\"Judges 1:35\" href=\"/Judges.1.35\">Ju 1:35</a>, visto que <span dir=\"rtl\">חֶרֶס</span> <em>sol</em> = <span dir=\"rtl\">שֶׁמֶשׁ</span>, talvez = <span dir=\"rtl\">בֵּית שֶׁמֶשׁ</span> <strong>1.</strong> (ver esse verbete), assim Stu (que propõe <span dir=\"rtl\">עִיר חֶרֶס</span> = <span dir=\"rtl\">עָר</span>), Ke Be Bu<sup>RS17</sup> Öt Bla 𝔊 ἐν τῷ [ὄρει τοῦ] Μυρσινῶνι(-ος) = <span dir=\"rtl\">הַר הֲדַס</span>.<br><strong>2.</strong>  lugar a leste do Jordão <span dir=\"rtl\">מִלְמַעֲלֵה הֶחָ֑רֶס</span> <a data-ref=\"Judges 8:13\" href=\"/Judges.8.13\">Ju 8:13</a> <em>da subida de Heres</em>, 𝔊 Αρες; o ponto de onde Gideão voltou da perseguição a Midiã; Aq Symm leem <span dir=\"rtl\">הֶהָרִים</span> (ver Lag<sup>Onom. 96, 2nd ed. 131</sup>) assim SS.—<span dir=\"rtl\">תִּמְנַת־חֶרֶס</span> <a data-ref=\"Judges 2:9\" href=\"/Judges.2.9\">Ju 2:9</a> ver sob <a ,=\"\" data-ref=\"BDB, תִּמְנַת הֶ֫רֶס\" dir=\"rtl\" href=\"/BDB,_תִּמְנַת הֶ֫רֶס\">תִּמְנַת</a>, √ <span dir=\"rtl\">מנה</span>.",
+      "html": "† II. <big>[<span dir=\"rtl\">חֶ֫רֶס</span>]</big>  <strong>nome próprio de lugar</strong><br><strong>1.</strong>  morada dos amorreus, <span dir=\"rtl\">בְּהַר־חֶרֶס בְּאַיָּלוֹן וּבְשַׁעַלְבִֿים</span> <a data-ref=\"Judges 1:35\" href=\"/Judges.1.35\">Ju 1:35</a>, visto que <span dir=\"rtl\">חֶרֶס</span> <em>sol</em> = <span dir=\"rtl\">שֶׁמֶשׁ</span>, talvez = <span dir=\"rtl\">בֵּית שֶׁמֶשׁ</span> <strong>1.</strong> (ver esse verbete), assim Stu (que propõe <span dir=\"rtl\">עִיר חֶרֶס</span> = <span dir=\"rtl\">עָר</span>), Ke Be Bu<sup>RS17</sup> Öt Bla 𝔊 ἐν τῷ [ὄρει τοῦ] Μυρσινῶνι(-ος) = <span dir=\"rtl\">הַר הֲדַס</span>.<br><strong>2.</strong>  lugar a leste do Jordão <span dir=\"rtl\">מִלְמַעֲלֵה הֶחָ֑רֶס</span> <a data-ref=\"Judges 8:13\" href=\"/Judges.8.13\">Ju 8:13</a> <em>da subida de Heres</em>, 𝔊 Αρες; o ponto de onde Gideão voltou da perseguição a Midiã; Aq Symm leem <span dir=\"rtl\">הֶהָרִים</span> (ver Lag<sup>Onom. 96, 2.ª ed. 131</sup>) assim SS.—<span dir=\"rtl\">תִּמְנַת־חֶרֶס</span> <a data-ref=\"Judges 2:9\" href=\"/Judges.2.9\">Ju 2:9</a> ver sob <a ,=\"\" data-ref=\"BDB, תִּמְנַת הֶ֫רֶס\" dir=\"rtl\" href=\"/BDB,_תִּמְנַת הֶ֫רֶס\">תִּמְנַת</a>, √ <span dir=\"rtl\">מנה</span>.",
       "source_blob_sha": "2474c913375764373d2e245b771b94daea04da26",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1382,7 +1386,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03481-03500.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3488,
@@ -1448,7 +1452,7 @@ window.ScripturaBDBHpt.batch035={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03481-03500.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "forma do imperfeito Piel citada em Sl 74.10: יְחָרֶף em vez de וחרף",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3492,
@@ -1464,7 +1468,7 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03481-03500.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3493,
@@ -1562,7 +1566,7 @@ window.ScripturaBDBHpt.batch035={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "lema e ketiv: חֲרִיפִי e חרופי, em vez de הֲרִיפִי e הרופי",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3499,

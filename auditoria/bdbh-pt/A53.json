@@ -1,0 +1,180 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A53",
+   "quando": "2026-12-25T00:01:21+00:00",
+   "resultado": {
+    "A": 13,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 3553,
+     "r": "A",
+     "nota": "Qal I–II, Niph., Pi., Hithp. e 158 links conferidos; interpolação de Is 2:22 correta",
+     "fonte_sha": "6b1070982856465f",
+     "pt_antes": "915ef7f686688cfb",
+     "pt_depois": "915ef7f686688cfb",
+     "links": 158
+    },
+    {
+     "o": 3563,
+     "r": "A",
+     "nota": "três acepções e estados conferidos; מ׳ שָׁלוֹם em Jr 29:11 confirmado",
+     "fonte": [
+      "Je 21:11 por Je 29:11 em מ׳ שָׁלוֹם"
+     ],
+     "fonte_sha": "d4baff82e52e1f05",
+     "pt_antes": "55e30716be1871d4",
+     "pt_depois": "55e30716be1871d4",
+     "links": 69
+    },
+    {
+     "o": 3565,
+     "r": "C",
+     "nota": "ponto intruso depois de \"derivados\"; Qal, Hiph. e Is 65:6 conferidos",
+     "edicoes": [
+      {
+       "de": "aramaico em derivados.<b>)</b>",
+       "para": "aramaico em derivados<b>)</b>",
+       "por": "ponto da abreviação \"deriv.\" conservado indevidamente antes do parêntese"
+      }
+     ],
+     "fonte": [
+      "cf. Qal 65:5 por 65:6 (לא אחשה)"
+     ],
+     "fonte_sha": "7bdd7a248fd9afd8",
+     "pt_antes": "c5a9a632c6ee1a2e",
+     "pt_depois": "ff3bf74acb4e8275",
+     "links": 30
+    },
+    {
+     "o": 3567,
+     "r": "A",
+     "nota": "\"3 fpl.\" é pessoa gramatical; Is 13:10 e emenda de Mq 3:6 conferidos",
+     "fonte": [
+      "Is 13:16 por Is 13:10 (חשך השמש)",
+      "\"3\" de \"3 fpl.\" marcado como citação"
+     ],
+     "fonte_sha": "4d4ad6e046cc2ba0",
+     "pt_antes": "19cb06364bd69170",
+     "pt_depois": "19cb06364bd69170",
+     "links": 33
+    },
+    {
+     "o": 3568,
+     "r": "A",
+     "nota": "acepções 1–3g conferidas; Ez 8:12, Dt 5:23 e Jl 2:2 confirmados",
+     "fonte": [
+      "Ex 8:12 por Ez 8:12",
+      "Jo 2:4 por Joel 2:2",
+      "\"Id 45:3\" por Is 45:3",
+      "parêntese aberto em \"(ח׳ וצלמות = לילה\" sem fechamento"
+     ],
+     "fonte_sha": "d9bd6f48bfc4d293",
+     "pt_antes": "b29f86b815399991",
+     "pt_depois": "b29f86b815399991",
+     "links": 83
+    },
+    {
+     "o": 3570,
+     "r": "A",
+     "nota": "emenda de Mq 3:6 e paralelo חַשְׁרַת־מים de 2 Sm 22:12 conferidos",
+     "fonte_sha": "350f3bfbfddcf139",
+     "pt_antes": "9f8b2e03a92e710b",
+     "pt_depois": "9f8b2e03a92e710b",
+     "links": 12
+    },
+    {
+     "o": 3589,
+     "r": "A",
+     "nota": "glosas de Is 33:11 e 5:24, figura e símile conferidas",
+     "fonte_sha": "588f218814e37be0",
+     "pt_antes": "4c97a84764b08838",
+     "pt_depois": "4c97a84764b08838",
+     "links": 3
+    },
+    {
+     "o": 3593,
+     "r": "A",
+     "nota": "emendas de Jz 3:3, Js 11:3, 2 Sm 24:6 e conclusão histórica conferidas",
+     "fonte": [
+      "1 S 2:6 por 1 S 26:6",
+      "COT on Gn 10:19: o versículo não menciona חֵת, que está em Gn 10:15",
+      "forma final הַחתִּי sem hireq no ח"
+     ],
+     "impresso": "ver se \"COT on Gn\" traz 10:15 em vez de 10:19",
+     "fonte_sha": "8d28fba74a93809f",
+     "pt_antes": "5ae8efc22f84abd9",
+     "pt_depois": "5ae8efc22f84abd9",
+     "links": 64
+    },
+    {
+     "o": 3594,
+     "r": "A",
+     "nota": "assírio ḫatû, sentido pregnante de Pv 25:22 e Sl 52:7 conferidos",
+     "fonte_sha": "fdf8f6167c83e79f",
+     "pt_antes": "11c047af5bf152bc",
+     "pt_depois": "11c047af5bf152bc",
+     "links": 8
+    },
+    {
+     "o": 3600,
+     "r": "A",
+     "nota": "Pu. e Hoph. de Ez 16:4 e possível denominativo conferidos",
+     "fonte_sha": "db0af3e2bd97d7fe",
+     "pt_antes": "51555bf314b1f5bb",
+     "pt_depois": "51555bf314b1f5bb",
+     "links": 1
+    },
+    {
+     "o": 3604,
+     "r": "A",
+     "nota": "leituras de Ez 28:12, Jó 24:16 e Jó 33:16 conferidas",
+     "fonte": [
+      "Pi. הִתְּמוּ־לָמוֹ por חִתְּמוּ־לָמוֹ (Jó 24:16, UXLC)",
+      "Jb 33:6 por 33:16",
+      "grego ἐαυτοῖς e ἑαυτους com espírito ou acento defeituoso"
+     ],
+     "impresso": "forma do Piel em Jó 24:16: חִתְּמוּ ou הִתְּמוּ",
+     "fonte_sha": "3a31ceb515752cb8",
+     "pt_antes": "167308905f896fb1",
+     "pt_depois": "167308905f896fb1",
+     "links": 41
+    },
+    {
+     "o": 3605,
+     "r": "A",
+     "nota": "uso ao pescoço ou na mão, Jó 41:7 e Êx 28:36 conferidos",
+     "fonte": [
+      "Ex 28:26 por 28:36 (פתוחי חתם)",
+      "\"customsappar.\" sem espaço"
+     ],
+     "fonte_sha": "9d34a19deb8fd683",
+     "pt_antes": "8c739d8d6a4c2d41",
+     "pt_depois": "8c739d8d6a4c2d41",
+     "links": 19
+    },
+    {
+     "o": 3607,
+     "r": "A",
+     "nota": "remissão a I. חֹתָם em Gn 38:18 e coletivo de Bö conferidos",
+     "fonte_sha": "d160786f0e78df85",
+     "pt_antes": "fe9e62e48e23b75c",
+     "pt_depois": "fe9e62e48e23b75c",
+     "links": 2
+    },
+    {
+     "o": 3610,
+     "r": "A",
+     "nota": "cognatos, emenda de Gn 19:12 e genro de Acabe (2 Rs 8:27) conferidos",
+     "fonte_sha": "9d64a17280db8d2b",
+     "pt_antes": "43fccb050d773b63",
+     "pt_depois": "43fccb050d773b63",
+     "links": 25
+    }
+   ]
+  }
+ ]
+}
