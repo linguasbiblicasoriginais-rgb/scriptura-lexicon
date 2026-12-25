@@ -1,0 +1,644 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L100",
+   "quando": "2026-12-25T00:05:15+00:00",
+   "resultado": {
+    "A": 43,
+    "C": 10,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4112,
+     "r": "A",
+     "nota": "Qal/Hiph./Hoph., 88 links, 'infundida nele' e emenda ויציגו conferem",
+     "fonte_sha": "cf0269c85b6de912",
+     "pt_antes": "222c233370ff7e53",
+     "pt_depois": "222c233370ff7e53",
+     "links": 88
+    },
+    {
+     "o": 4113,
+     "r": "A",
+     "nota": "paralelo 2 Cr 4.3 com מצקתו e colchetes do lema conferem",
+     "fonte_sha": "3d99a5ddbf53a1e1",
+     "pt_antes": "1b594a209616890a",
+     "pt_depois": "1b594a209616890a",
+     "links": 2
+    },
+    {
+     "o": 4114,
+     "r": "A",
+     "nota": "torrão de pó em Jó 38.38 e remissão a צוק conferem",
+     "fonte_sha": "ca903dc7254eb2b1",
+     "pt_antes": "81341aca2c06c442",
+     "pt_depois": "81341aca2c06c442",
+     "links": 3
+    },
+    {
+     "o": 4115,
+     "r": "A",
+     "nota": "acepções tubo e fundição conferem, cada uma com sua citação",
+     "fonte_sha": "7075f94c8defe946",
+     "pt_antes": "c76a01341b06082e",
+     "pt_depois": "c76a01341b06082e",
+     "links": 3
+    },
+    {
+     "o": 4116,
+     "r": "C",
+     "nota": "glosa árabe era de substantivos, não de verbos",
+     "edicoes": [
+      {
+       "de": "<i>pactuar, contratar;</i>",
+       "para": "<i>pacto, contrato;</i>",
+       "por": "covenant, contract glosam o substantivo وِصْرٌ"
+      }
+     ],
+     "fonte_sha": "4c6444fbaa087134",
+     "pt_antes": "7df7abfbc1aada5d",
+     "pt_depois": "9aa069b1e662d62a",
+     "links": 70
+    },
+    {
+     "o": 4117,
+     "r": "A",
+     "nota": "quatro acepções e nota sobre יצר הטוב/הרע conferem",
+     "fonte_sha": "04be0a8e2ad41e5c",
+     "pt_antes": "4d70480784f5ecfc",
+     "pt_depois": "4d70480784f5ecfc",
+     "links": 15
+    },
+    {
+     "o": 4118,
+     "r": "A",
+     "nota": "filho de Naftali, três citações na mesma ordem",
+     "fonte_sha": "1f61fcaa52886745",
+     "pt_antes": "f2a42e354f67793a",
+     "pt_depois": "f2a42e354f67793a",
+     "links": 3
+    },
+    {
+     "o": 4119,
+     "r": "A",
+     "nota": "coro levítico e gentílico com artigo conferem",
+     "fonte_sha": "1210f8cb731a0780",
+     "pt_antes": "e1d858367e72c1ac",
+     "pt_depois": "e1d858367e72c1ac",
+     "links": 2
+    },
+    {
+     "o": 4120,
+     "r": "A",
+     "nota": "Jó 17.7 traz ויצרי; citação legítima",
+     "fonte_sha": "8a26bcda092b70ac",
+     "pt_antes": "737466863416d4f5",
+     "pt_depois": "737466863416d4f5",
+     "links": 1
+    },
+    {
+     "o": 4121,
+     "r": "A",
+     "nota": "Ketiv/Qerê de 2 Sm 14.30 e Jr 2.15 conferem; span é artefato do pacote",
+     "fonte": [
+      "וִיַּצֶּת־ em Lm 4.11, por וַיַּצֶּת־"
+     ],
+     "fonte_sha": "078bb41e9a84999b",
+     "pt_antes": "9ab47aad062fa9e8",
+     "pt_depois": "9ab47aad062fa9e8",
+     "links": 51
+    },
+    {
+     "o": 4122,
+     "r": "A",
+     "nota": "glosas árabes وقب verbal e nominal junto dos termos certos",
+     "fonte_sha": "fdd4cd1bebef941a",
+     "pt_antes": "e5e6a9d2daea6553",
+     "pt_depois": "e5e6a9d2daea6553",
+     "links": 0
+    },
+    {
+     "o": 4123,
+     "r": "A",
+     "nota": "cuba e lagar distinguidos; topônimos de Jz 7.25 e Zc 14.10",
+     "fonte_sha": "86fc4e494a69cfe0",
+     "pt_antes": "36871fc0dc62ea1e",
+     "pt_depois": "36871fc0dc62ea1e",
+     "links": 26
+    },
+    {
+     "o": 4124,
+     "r": "A",
+     "nota": "remissão a קבץ",
+     "fonte_sha": "8e6d19b6f562c31d",
+     "pt_antes": "b3d6e46b08a6a435",
+     "pt_depois": "b3d6e46b08a6a435",
+     "links": 1
+    },
+    {
+     "o": 4125,
+     "r": "A",
+     "nota": "Dt 32.22 e Is 30.14 conferem; Hoph. do fogo do altar",
+     "fonte_sha": "22b7526decc5cba2",
+     "pt_antes": "7b027cb937e957a7",
+     "pt_depois": "7b027cb937e957a7",
+     "links": 19
+    },
+    {
+     "o": 4126,
+     "r": "A",
+     "nota": "infinitivo construto e juízo divino em Is 10.16",
+     "fonte_sha": "2376c4e13ea4f0e7",
+     "pt_antes": "7743fa17525db2bb",
+     "pt_depois": "7743fa17525db2bb",
+     "links": 2
+    },
+    {
+     "o": 4127,
+     "r": "A",
+     "nota": "Sl 102.4 legítimo: UXLC separa כמו קד",
+     "fonte_sha": "4da29009bfa2283f",
+     "pt_antes": "87d2b81b523068c2",
+     "pt_depois": "87d2b81b523068c2",
+     "links": 2
+    },
+    {
+     "o": 4128,
+     "r": "P",
+     "nota": "'only of 3' na fonte é ininteligível; provável palavra perdida ou trocada",
+     "fonte": [
+      "'only of 3, the plate or top of altar': '3' corrompido"
+     ],
+     "impresso": "Ver o que está impresso após 'only of', onde o digital traz '3'",
+     "fonte_sha": "1cd492d2111a9e91",
+     "pt_antes": "1b908e10192e7b09",
+     "pt_depois": "1b908e10192e7b09",
+     "links": 1
+    },
+    {
+     "o": 4129,
+     "r": "A",
+     "nota": "três formas gregas de Jocdeão intactas",
+     "fonte_sha": "607fcc4a795ba8af",
+     "pt_antes": "8ef94893a0789a8e",
+     "pt_depois": "8ef94893a0789a8e",
+     "links": 1
+    },
+    {
+     "o": 4130,
+     "r": "A",
+     "nota": "glosa árabe da oitava forma confere",
+     "fonte_sha": "f832e4538de28589",
+     "pt_antes": "292bb9087d116aeb",
+     "pt_depois": "292bb9087d116aeb",
+     "links": 0
+    },
+    {
+     "o": 4131,
+     "r": "A",
+     "nota": "leituras המשאי e ממשא mantidas com 'provavelmente'",
+     "fonte_sha": "1f12deb66e686d71",
+     "pt_antes": "6aeb7502b8354cf3",
+     "pt_depois": "6aeb7502b8354cf3",
+     "links": 1
+    },
+    {
+     "o": 4132,
+     "r": "A",
+     "nota": "hipótese de יקות abstrato e formas gregas conferem",
+     "fonte_sha": "5b3fe939884c8837",
+     "pt_antes": "f8dca5c9894d2981",
+     "pt_depois": "f8dca5c9894d2981",
+     "links": 2
+    },
+    {
+     "o": 4133,
+     "r": "A",
+     "nota": "árabe, assírio e sabeu junto das formas certas",
+     "fonte_sha": "f660589256ade6f3",
+     "pt_antes": "4e5bd7dde785d251",
+     "pt_depois": "4e5bd7dde785d251",
+     "links": 0
+    },
+    {
+     "o": 4134,
+     "r": "A",
+     "nota": "genitivo subjetivo e objetivo não invertidos; dagesh dirimente",
+     "fonte_sha": "31777ab4a49c083a",
+     "pt_antes": "66d756717b3a5969",
+     "pt_depois": "66d756717b3a5969",
+     "links": 2
+    },
+    {
+     "o": 4135,
+     "r": "A",
+     "nota": "Jó 8.14 e remissão a קוט",
+     "fonte_sha": "03d1aa94bf5f02e5",
+     "pt_antes": "ca40040cd9414a33",
+     "pt_depois": "ca40040cd9414a33",
+     "links": 2
+    },
+    {
+     "o": 4136,
+     "r": "A",
+     "nota": "cinco formas remetidas a קום",
+     "fonte_sha": "24d2b445d2a42971",
+     "pt_antes": "4e281795995e6593",
+     "pt_depois": "4e281795995e6593",
+     "links": 1
+    },
+    {
+     "o": 4137,
+     "r": "A",
+     "nota": "remissão a יקה",
+     "fonte_sha": "ec1af136f313d63c",
+     "pt_antes": "7ca607178184598c",
+     "pt_depois": "7ca607178184598c",
+     "links": 1
+    },
+    {
+     "o": 4138,
+     "r": "A",
+     "nota": "raízes قحط e وقط e explicação do Muhit conferem",
+     "fonte": [
+      "lema יָקִטָן, por יָקְטָן"
+     ],
+     "fonte_sha": "9880417725cdbf6a",
+     "pt_antes": "85d5af9917b88cc9",
+     "pt_depois": "85d5af9917b88cc9",
+     "links": 6
+    },
+    {
+     "o": 4139,
+     "r": "A",
+     "nota": "três citações: Carmelo, Zebulom e cidade levítica",
+     "fonte_sha": "33419a07ceea3b94",
+     "pt_antes": "b68cf140693a1a6c",
+     "pt_depois": "b68cf140693a1a6c",
+     "links": 3
+    },
+    {
+     "o": 4140,
+     "r": "A",
+     "nota": "empalar/expor/crucificar atribuídos às versões certas; 'precipitar de' confere",
+     "fonte": [
+      "'throw down (أوقع) a rock': falta a preposição (de uma rocha abaixo)"
+     ],
+     "fonte_sha": "654a0c79fd2feafa",
+     "pt_antes": "0af28aff1d166145",
+     "pt_depois": "0af28aff1d166145",
+     "links": 14
+    },
+    {
+     "o": 4141,
+     "r": "A",
+     "nota": "sono da embriaguez de Noé e uso figurado conferem",
+     "fonte_sha": "04a6612ff4269dd0",
+     "pt_antes": "0534a8ab0169c2d7",
+     "pt_depois": "0534a8ab0169c2d7",
+     "links": 20
+    },
+    {
+     "o": 4142,
+     "r": "C",
+     "nota": "Zc 11.13: 'from them' não é agente",
+     "edicoes": [
+      {
+       "de": "<i>por eles!</i>",
+       "para": "<i>de junto deles!</i>",
+       "por": "from them (מֵעֲלֵיהֶם) indica afastamento, não agente"
+      }
+     ],
+     "fonte_sha": "5da85a57d6f8a32e",
+     "pt_antes": "036a5ec97fb6af16",
+     "pt_depois": "209035b629c8ac46",
+     "links": 21
+    },
+    {
+     "o": 4143,
+     "r": "C",
+     "nota": "acepção 'custoso' distinta de 'precioso'; citação de 1 Cr 29 corrigida",
+     "edicoes": [
+      {
+       "de": "<i>uma esquina preciosa</i>",
+       "para": "<i>uma esquina custosa</i>",
+       "por": "costly; a acepção a distingue-se de b, precious"
+      },
+      {
+       "de": "<i>riqueza preciosa</i>",
+       "para": "<i>riqueza custosa</i>",
+       "por": "costly wealth, na acepção a"
+      }
+     ],
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "I Chronicles 29:2",
+       "tipo": "emenda",
+       "por": "אבן יקרה está no v. 2; o v. 3 só traz ouro e prata"
+      }
+     ],
+     "fonte": [
+      "1 Ch 29:3, por 29:2",
+      "parêntese aberto antes de Zc 14:6 não se fecha"
+     ],
+     "fonte_sha": "050754f84f87563a",
+     "pt_antes": "65e895190b648e0d",
+     "pt_depois": "2bd652b92aafb400",
+     "links": 49
+    },
+    {
+     "o": 4144,
+     "r": "C",
+     "nota": "ordem das palavras e versículo de Ester 6",
+     "edicoes": [
+      {
+       "de": "= <i>preciosas</i> (<i>custosas</i>) <i>coisas</i>",
+       "para": "= <i>coisas preciosas</i> (<i>custosas</i>)",
+       "por": "ordem inglesa, não natural em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Esther 6:6",
+       "tipo": "contexto",
+       "por": "segue Et 6.3; 6.6 traz לעשות יקר; 1.6 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "וְשָׂשׂן em Et 8.16, por וְשָׂשֹׂן"
+     ],
+     "fonte_sha": "f0434d0f393edcc5",
+     "pt_antes": "bd225cc2d095abe6",
+     "pt_depois": "5eacbdbc0e125aea",
+     "links": 22
+    },
+    {
+     "o": 4145,
+     "r": "C",
+     "nota": "'intrans.' é má expansão de intens.",
+     "edicoes": [
+      {
+       "de": "<b>adj.</b> intrans.",
+       "para": "<b>adj.</b> intens.",
+       "por": "adjetivo de forma intensiva: 'muito precioso'"
+      }
+     ],
+     "fonte": [
+      "'adj. intrans.', por 'adj. intens.'"
+     ],
+     "impresso": "Ver se a abreviação após adj. é 'intens.'",
+     "fonte_sha": "a72d4ce77b588304",
+     "pt_antes": "548d92d0f1cce080",
+     "pt_depois": "b862c8657f356b70",
+     "links": 1
+    },
+    {
+     "o": 4146,
+     "r": "C",
+     "nota": "'then gen.' indica generalização do sentido",
+     "edicoes": [
+      {
+       "de": "depois geralmente <b>armar laços (</b>",
+       "para": "depois, em sentido geral, <b>armar laços (</b>",
+       "por": "gen. = em sentido geral, não 'habitualmente'"
+      }
+     ],
+     "fonte_sha": "eda998e4213612a5",
+     "pt_antes": "fe8794499baf42da",
+     "pt_depois": "a96be2c5fa687b3d",
+     "links": 19
+    },
+    {
+     "o": 4147,
+     "r": "A",
+     "nota": "Os 9.8, armadilha do passarinheiro",
+     "fonte_sha": "8a83fafe1f90f950",
+     "pt_antes": "fde2ee0c501e1074",
+     "pt_depois": "fde2ee0c501e1074",
+     "links": 1
+    },
+    {
+     "o": 4148,
+     "r": "A",
+     "nota": "três citações e 'em comparação' conferem",
+     "fonte_sha": "d6a9c7bb7c94b178",
+     "pt_antes": "0373bcd1ac1907c7",
+     "pt_depois": "0373bcd1ac1907c7",
+     "links": 3
+    },
+    {
+     "o": 4149,
+     "r": "C",
+     "nota": "'proposes' é má expansão de prop.",
+     "edicoes": [
+      {
+       "de": "propõe <b>uma isca</b>",
+       "para": "propriamente <b>uma isca</b>",
+       "por": "prop. = propriamente"
+      }
+     ],
+     "fonte": [
+      "'proposes', por prop. (properly)",
+      "מוֹקְשֵי sem o ponto do shin"
+     ],
+     "fonte_sha": "7909602997119dac",
+     "pt_antes": "60f66e181272d8d5",
+     "pt_depois": "1d22cb01713048bf",
+     "links": 37
+    },
+    {
+     "o": 4150,
+     "r": "A",
+     "nota": "variante luciânica Ιεκταν com seus dois links",
+     "fonte_sha": "7c1f277eadae731a",
+     "pt_antes": "31fb6c0f578627a4",
+     "pt_depois": "31fb6c0f578627a4",
+     "links": 5
+    },
+    {
+     "o": 4151,
+     "r": "A",
+     "nota": "duas localidades, com grego distinto em cada uma",
+     "fonte_sha": "b929f5cb4695767b",
+     "pt_antes": "21551f537a1201c2",
+     "pt_depois": "21551f537a1201c2",
+     "links": 2
+    },
+    {
+     "o": 4153,
+     "r": "A",
+     "nota": "remissão ao particípio acima",
+     "fonte_sha": "b5678ddc0454c236",
+     "pt_antes": "70bd9a5c53787990",
+     "pt_depois": "70bd9a5c53787990",
+     "links": 0
+    },
+    {
+     "o": 4155,
+     "r": "A",
+     "nota": "identificação com Jarûn mantém 'provavelmente'",
+     "fonte_sha": "5d29cd4dd892899f",
+     "pt_antes": "500313bc9888f3b7",
+     "pt_depois": "500313bc9888f3b7",
+     "links": 1
+    },
+    {
+     "o": 4156,
+     "r": "C",
+     "nota": "'que inspira temor' deve reger espetáculo e feito",
+     "edicoes": [
+      {
+       "de": "<i>espetáculo que inspira temor</i> ou <i>feito</i>",
+       "para": "<i>espetáculo</i> ou <i>feito que inspira temor</i>",
+       "por": "awe-inspiring qualifica os dois; a ordem anterior truncava o sentido"
+      }
+     ],
+     "fonte_sha": "214eac67b1462d7d",
+     "pt_antes": "c041b9100660b1f5",
+     "pt_depois": "ce5ee8ba67baec3f",
+     "links": 18
+    },
+    {
+     "o": 4157,
+     "r": "A",
+     "nota": "Os 6.11 legítimo: traz שת, paralelo de שיתה",
+     "fonte_sha": "0fcbb4d4c250527c",
+     "pt_antes": "1462095c64e6747e",
+     "pt_depois": "1462095c64e6747e",
+     "links": 2
+    },
+    {
+     "o": 4158,
+     "r": "A",
+     "nota": "leitura de Baer e omissão de 𝔊B conferem",
+     "fonte_sha": "c1df2c11a0e3cac4",
+     "pt_antes": "ed3dda6a5783b9c6",
+     "pt_depois": "ed3dda6a5783b9c6",
+     "links": 1
+    },
+    {
+     "o": 4159,
+     "r": "A",
+     "nota": "2 Sm 11.24 legítimo: UXLC traz as formas sem א",
+     "fonte_sha": "835defaad2a63c20",
+     "pt_antes": "b7a5d5d2e78d4690",
+     "pt_depois": "b7a5d5d2e78d4690",
+     "links": 4
+    },
+    {
+     "o": 4160,
+     "r": "A",
+     "nota": "remissão à p. 909",
+     "fonte_sha": "7ca90fdf1f6b3f0b",
+     "pt_antes": "ea4fc6d365aa8854",
+     "pt_depois": "ea4fc6d365aa8854",
+     "links": 0
+    },
+    {
+     "o": 4161,
+     "r": "A",
+     "nota": "remissão à p. 914",
+     "fonte_sha": "4fe18a1224b62d83",
+     "pt_antes": "21fe57e96602f841",
+     "pt_depois": "21fe57e96602f841",
+     "links": 0
+    },
+    {
+     "o": 4162,
+     "r": "A",
+     "nota": "quatro formas remetidas a ריב",
+     "fonte_sha": "71f19af035bfdc02",
+     "pt_antes": "85331fc7dacfd994",
+     "pt_depois": "85331fc7dacfd994",
+     "links": 1
+    },
+    {
+     "o": 4164,
+     "r": "A",
+     "nota": "quarta geração desde Sete; homem de Judá em 1 Cr 4.18",
+     "fonte_sha": "39762ca06e054b51",
+     "pt_antes": "92a31593eae8f01d",
+     "pt_depois": "92a31593eae8f01d",
+     "links": 7
+    },
+    {
+     "o": 4165,
+     "r": "C",
+     "nota": "'ins.' descreve a inserção de 𝔊 We Dr",
+     "edicoes": [
+      {
+       "de": "חֹרֹנַיִם בַּמּוֹרָד insira em ‹7›",
+       "para": "חֹרֹנַיִם בַּמּוֹרָד inserido em ‹7›",
+       "por": "ins. relata a inserção feita por 𝔊 We Dr, não é ordem"
+      }
+     ],
+     "fonte_sha": "bb7f6386e6c7202a",
+     "pt_antes": "a37e721b3b45d926",
+     "pt_depois": "5b781d12e347db98",
+     "links": 9
+    },
+    {
+     "o": 4166,
+     "r": "C",
+     "nota": "siglas inglesas de livros e versificação de 1 Cr 12",
+     "edicoes": [
+      {
+       "de": "+ 11 vezes Nu Jos +",
+       "para": "+ 11 vezes Nm Js +",
+       "por": "siglas inglesas"
+      },
+      {
+       "de": "Nu 20 vezes P, 1 vez JE; Dt 26 vezes; Jos 24 vezes JE, 20 vezes D, 16 vezes P), Ju (12 vezes), e S (18 vezes); em K 13 vezes; Ch 7 vezes;",
+       "para": "Nm 20 vezes P, 1 vez JE; Dt 26 vezes; Js 24 vezes JE, 20 vezes D, 16 vezes P), Jz (12 vezes), e Sm (18 vezes); em Rs 13 vezes; Cr 7 vezes;",
+       "por": "siglas inglesas de livros"
+      },
+      {
+       "de": "alhures em Nu, P",
+       "para": "alhures em Nm, P",
+       "por": "sigla inglesa"
+      },
+      {
+       "de": "(v. ‹57› p. 145 a, acima)",
+       "para": "(veja ‹57› p. 145 a, acima)",
+       "por": "v. aqui é 'veja', não 'versículo'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 28,
+       "alvo": "I Chronicles 12:38",
+       "tipo": "versificacao",
+       "por": "ומעבר לירדן está em 12:38 no UXLC, que tem um versículo a mais"
+      }
+     ],
+     "fonte_sha": "df02bdd2ee0c677b",
+     "pt_antes": "9887504417d335e9",
+     "pt_depois": "e12cdbedae3594c1",
+     "links": 71
+    },
+    {
+     "o": 4168,
+     "r": "A",
+     "nota": "Esdras 2.18 e Neemias 7.24 conferem com o texto",
+     "fonte_sha": "90f9973394f7605e",
+     "pt_antes": "1479e888021e78af",
+     "pt_depois": "1479e888021e78af",
+     "links": 2
+    },
+    {
+     "o": 4169,
+     "r": "A",
+     "nota": "Os 6.3 legítimo: traz יורה; ressalva de We mantida",
+     "fonte_sha": "718e8f7c8e3775db",
+     "pt_antes": "882acd9839aeec2c",
+     "pt_depois": "882acd9839aeec2c",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

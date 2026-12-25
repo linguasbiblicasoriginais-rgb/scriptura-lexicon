@@ -1,0 +1,196 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A54",
+   "quando": "2026-12-25T00:05:11+00:00",
+   "resultado": {
+    "A": 14,
+    "C": 1,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 3614,
+     "r": "A",
+     "nota": "Pr 23:28, glosa mista em itálico/redondo e gênero entre colchetes conferem",
+     "fonte_sha": "6640987cf323656c",
+     "pt_antes": "bda7617b3cd5d8e1",
+     "pt_depois": "bda7617b3cd5d8e1",
+     "links": 1
+    },
+    {
+     "o": 3617,
+     "r": "A",
+     "nota": "troncos, siglas, paralelos ‖ e 73 links conferem; Je 14:4 emendado com Du, Co, Dr",
+     "fonte": [
+      "‘וּמִפְּנֵי שְׁמִי נִחַח’ em Ml 2:5: o UXLC traz נִחַת (erro tipográfico)",
+      "‘abs.: | יָרֵא’: barra simples por ‖"
+     ],
+     "fonte_sha": "8c478fe8c590a070",
+     "pt_antes": "e2f621be0c463e30",
+     "pt_depois": "e2f621be0c463e30",
+     "links": 73
+    },
+    {
+     "o": 3636,
+     "r": "C",
+     "nota": "resíduo inglês na citação de RS; títulos שר/רב e 18 links conferem",
+     "edicoes": [
+      {
+       "de": "Sem i. 1st ed., 396",
+       "para": "Sem i. 1.ª ed., 396",
+       "por": "inglês residual (1st ed.)"
+      }
+     ],
+     "fonte_sha": "195aed26c274f8f6",
+     "pt_antes": "4405bb01a7da0903",
+     "pt_depois": "9d7cc93304498924",
+     "links": 18
+    },
+    {
+     "o": 3642,
+     "r": "A",
+     "nota": "glosas etíope e assíria (ṭublu, turbante) e ressalva da raiz hipotética conferem",
+     "fonte_sha": "a1ba505b966cb7c5",
+     "pt_antes": "fc6a94472fa9b2fa",
+     "pt_depois": "fc6a94472fa9b2fa",
+     "links": 0
+    },
+    {
+     "o": 3645,
+     "r": "A",
+     "nota": "formas, contagens, três acepções e Et 8:8, 8:10 conferem",
+     "fonte_sha": "a2b9ebf76c5d08de",
+     "pt_antes": "7168a33ddcfdf482",
+     "pt_depois": "7168a33ddcfdf482",
+     "links": 22
+    },
+    {
+     "o": 3652,
+     "r": "A",
+     "nota": "Lv 17:15 e 13:13 confirmados; três acepções do Piel e do Hitpael conferem",
+     "fonte": [
+      "Piel, particípio ‘מְטַחֵר’: por מְטַהֵר",
+      "‘Lv 17:5’: por 17:15",
+      "‘Lv 13:3’: por 13:13",
+      "‘purificaion’: por purification"
+     ],
+     "fonte_sha": "912d82aef2634c95",
+     "pt_antes": "841ea108b4246f9f",
+     "pt_depois": "841ea108b4246f9f",
+     "links": 120
+    },
+    {
+     "o": 3654,
+     "r": "A",
+     "nota": "Sl 89:45, leituras rivais, D. f. = dagesh forte e Gr ‘propõe’ (verbo legítimo) conferem",
+     "fonte_sha": "db07c80644d2c3d1",
+     "pt_antes": "bb47bbd3b116f3a3",
+     "pt_depois": "bb47bbd3b116f3a3",
+     "links": 1
+    },
+    {
+     "o": 3656,
+     "r": "A",
+     "nota": "1 S 20:26b com leitura Pual, objetos de ouro e três acepções conferem",
+     "fonte_sha": "035e5b9a224975a5",
+     "pt_antes": "2c0ba0c4f1266b58",
+     "pt_depois": "2c0ba0c4f1266b58",
+     "links": 103
+    },
+    {
+     "o": 3657,
+     "r": "A",
+     "nota": "Dt 5:33 confirmado; Qere/Ketiv de Jz 16:25 e cinco acepções conferem",
+     "fonte": [
+      "‘Dt 5:30’: por 5:33",
+      "‘v. טוּב 2 c’: טוב לב está em טוּב 3 b"
+     ],
+     "fonte_sha": "b8714287d1abc2e5",
+     "pt_antes": "a9a65038935ab834",
+     "pt_depois": "a9a65038935ab834",
+     "links": 56
+    },
+    {
+     "o": 3658,
+     "r": "A",
+     "nota": "dez acepções e 395 links alinhados; Js 21:45 e Sl 25:8 confirmados",
+     "fonte": [
+      "‘Jos 21:43’: por 21:45",
+      "2 e, ‘cf. vb. 3’: טוב ל é a acepção 4 do verbo"
+     ],
+     "fonte_sha": "a2f2e294511f864a",
+     "pt_antes": "325a3d85debc7604",
+     "pt_depois": "325a3d85debc7604",
+     "links": 395
+    },
+    {
+     "o": 3659,
+     "r": "A",
+     "nota": "quatro acepções, לרע ל de Je 7:6 e 25:7 e emenda de Ec 3:12 conferem",
+     "fonte_sha": "f6cd5b50e3e091a4",
+     "pt_antes": "5676762ea1c2b299",
+     "pt_depois": "5676762ea1c2b299",
+     "links": 98
+    },
+    {
+     "o": 3661,
+     "r": "A",
+     "nota": "distribuição (não em H P Cr Ez), subdivisões 3 a-d e 4 a-c conferem",
+     "fonte_sha": "9e35ad3d4af55144",
+     "pt_antes": "fe25ce297003bf40",
+     "pt_depois": "fe25ce297003bf40",
+     "links": 41
+    },
+    {
+     "o": 3662,
+     "r": "A",
+     "nota": "Sl 16:2 interrogativo, objetos verbais e benefícios de Tobias conferem",
+     "fonte": [
+      "‘שְׁנַת טוֹבָחֶ֑ךָ’ em Sl 65:12: por טוֹבָתֶךָ"
+     ],
+     "fonte_sha": "f0d06656b3393444",
+     "pt_antes": "0dcc5f6c6def66f8",
+     "pt_depois": "0dcc5f6c6def66f8",
+     "links": 72
+    },
+    {
+     "o": 3673,
+     "r": "A",
+     "nota": "Je 16:13 confirmado; emenda וַיִּטֹּל de נטל e Hofal conferem",
+     "fonte": [
+      "‘Je 16:3’: por 16:13"
+     ],
+     "fonte_sha": "388a043c210ed302",
+     "pt_antes": "a62520480fe8b7ef",
+     "pt_depois": "a62520480fe8b7ef",
+     "links": 26
+    },
+    {
+     "o": 3698,
+     "r": "A",
+     "nota": "remissão a טוּל confere",
+     "fonte_sha": "c417d1c2e5294351",
+     "pt_antes": "e98438c94fb90ce5",
+     "pt_depois": "e98438c94fb90ce5",
+     "links": 1
+    },
+    {
+     "o": 3700,
+     "r": "P",
+     "nota": "Pausal טָ֑ל: Jz 6:13 não serve; candidatos Dt 33:13, Jz 6:39 e 6:40",
+     "fonte": [
+      "‘טָ֑ל Ju 6:13’: o versículo não contém טל; טל pausal ocorre em Dt 33:13, Jz 6:39 e 6:40",
+      "‘1 S 1:21’: por 2 S 1:21"
+     ],
+     "impresso": "Conferir a citação que segue a forma pausal טָ֑ל (+ 9 times), aqui ‘Ju 6:13’.",
+     "fonte_sha": "ab6be8f123723b05",
+     "pt_antes": "c96899c8483590d7",
+     "pt_depois": "c96899c8483590d7",
+     "links": 40
+    }
+   ]
+  }
+ ]
+}

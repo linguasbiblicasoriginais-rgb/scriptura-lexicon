@@ -228,7 +228,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03601-03620.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3615,
@@ -280,7 +280,7 @@ window.ScripturaBDBHpt.batch037={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03601-03620.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Nifal, Ml 2.5: confirmar נִחַת em lugar de נִחַח",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3618,
@@ -577,7 +577,7 @@ window.ScripturaBDBHpt.batch037={
       "headword": "טַבָּח",
       "ref": "BDB, טַבָּח",
       "preview": "טַבָּח: cozinheiro, guarda.",
-      "html": "<big><span dir=\"rtl\">טַבָּח</span></big>  <strong>substantivo masculino.</strong> <a data-ref=\"I Samuel 9:23\" href=\"/I_Samuel.9.23\">1 S 9:23</a> <strong>1. cozinheiro</strong>, <strong>2. guarda</strong>;—<br>†<strong>1.</strong>  <em>cozinheiro</em> (que também abatia o animal para alimento e o servia) <span dir=\"rtl\">טַבָּח</span> absoluto <a data-ref=\"I Samuel 9:23\" href=\"/I_Samuel.9.23\">1 S 9:23</a>, <a data-ref=\"I Samuel 9:24\" href=\"/I_Samuel.9.24\">24</a>†.<br><strong>2.</strong>  alhures somente plural <span dir=\"rtl\">טַבָּחִים</span> <em>guardas, guarda pessoal</em> (originalmente <em>abatedores</em> reais; ver RS<sup>OTJC 426 (262); Sem i. 1st ed., 396</sup>); sempre nas seguintes combinações: <span dir=\"rtl\">שַׂר הַטּ׳</span> <em>capitão da guarda pessoal</em> de Faraó <a data-ref=\"Genesis 37:36\" href=\"/Genesis.37.36\">Gn 37:36</a>; <a data-ref=\"Genesis 39:1\" href=\"/Genesis.39.1\">39:1</a> (ambos J), <a data-ref=\"Genesis 40:3\" href=\"/Genesis.40.3\">40:3</a>, <a data-ref=\"Genesis 40:4\" href=\"/Genesis.40.4\">4</a>; <a data-ref=\"Genesis 41:10\" href=\"/Genesis.41.10\">41:10</a>, <a data-ref=\"Genesis 41:12\" href=\"/Genesis.41.12\">12</a> (todos E); <span dir=\"rtl\">רַב־ט׳</span> <em>chefe da guarda pessoal</em> de Nabucodonosor <a data-ref=\"II Kings 25:8\" href=\"/II_Kings.25.8\">2 K 25:8</a>, <a data-ref=\"II Kings 25:10\" href=\"/II_Kings.25.10\">10</a>, <a data-ref=\"II Kings 25:11\" href=\"/II_Kings.25.11\">11</a>, <a data-ref=\"II Kings 25:12\" href=\"/II_Kings.25.12\">12</a>, <a data-ref=\"II Kings 25:15\" href=\"/II_Kings.25.15\">15</a>, <a data-ref=\"II Kings 25:18\" href=\"/II_Kings.25.18\">18</a>, <a data-ref=\"II Kings 25:20\" href=\"/II_Kings.25.20\">20</a> <a data-ref=\"Jeremiah 39:9\" href=\"/Jeremiah.39.9\">Je 39:9</a> + 16 vezes em Jeremias (daí aramaico <span dir=\"rtl\">רַב טַבָּחַיָּא</span> <a data-ref=\"Daniel 2:14\" href=\"/Daniel.2.14\">Dn 2:14</a>).",
+      "html": "<big><span dir=\"rtl\">טַבָּח</span></big>  <strong>substantivo masculino.</strong> <a data-ref=\"I Samuel 9:23\" href=\"/I_Samuel.9.23\">1 S 9:23</a> <strong>1. cozinheiro</strong>, <strong>2. guarda</strong>;—<br>†<strong>1.</strong>  <em>cozinheiro</em> (que também abatia o animal para alimento e o servia) <span dir=\"rtl\">טַבָּח</span> absoluto <a data-ref=\"I Samuel 9:23\" href=\"/I_Samuel.9.23\">1 S 9:23</a>, <a data-ref=\"I Samuel 9:24\" href=\"/I_Samuel.9.24\">24</a>†.<br><strong>2.</strong>  alhures somente plural <span dir=\"rtl\">טַבָּחִים</span> <em>guardas, guarda pessoal</em> (originalmente <em>abatedores</em> reais; ver RS<sup>OTJC 426 (262); Sem i. 1.ª ed., 396</sup>); sempre nas seguintes combinações: <span dir=\"rtl\">שַׂר הַטּ׳</span> <em>capitão da guarda pessoal</em> de Faraó <a data-ref=\"Genesis 37:36\" href=\"/Genesis.37.36\">Gn 37:36</a>; <a data-ref=\"Genesis 39:1\" href=\"/Genesis.39.1\">39:1</a> (ambos J), <a data-ref=\"Genesis 40:3\" href=\"/Genesis.40.3\">40:3</a>, <a data-ref=\"Genesis 40:4\" href=\"/Genesis.40.4\">4</a>; <a data-ref=\"Genesis 41:10\" href=\"/Genesis.41.10\">41:10</a>, <a data-ref=\"Genesis 41:12\" href=\"/Genesis.41.12\">12</a> (todos E); <span dir=\"rtl\">רַב־ט׳</span> <em>chefe da guarda pessoal</em> de Nabucodonosor <a data-ref=\"II Kings 25:8\" href=\"/II_Kings.25.8\">2 K 25:8</a>, <a data-ref=\"II Kings 25:10\" href=\"/II_Kings.25.10\">10</a>, <a data-ref=\"II Kings 25:11\" href=\"/II_Kings.25.11\">11</a>, <a data-ref=\"II Kings 25:12\" href=\"/II_Kings.25.12\">12</a>, <a data-ref=\"II Kings 25:15\" href=\"/II_Kings.25.15\">15</a>, <a data-ref=\"II Kings 25:18\" href=\"/II_Kings.25.18\">18</a>, <a data-ref=\"II Kings 25:20\" href=\"/II_Kings.25.20\">20</a> <a data-ref=\"Jeremiah 39:9\" href=\"/Jeremiah.39.9\">Je 39:9</a> + 16 vezes em Jeremias (daí aramaico <span dir=\"rtl\">רַב טַבָּחַיָּא</span> <a data-ref=\"Daniel 2:14\" href=\"/Daniel.2.14\">Dn 2:14</a>).",
       "source_blob_sha": "0c025059768d01718a0412555f46d4053d011942",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -586,7 +586,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03621-03640-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3637,
@@ -666,7 +666,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3643,
@@ -714,7 +714,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3646,
@@ -828,7 +828,7 @@ window.ScripturaBDBHpt.batch037={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Particípio Piel: confirmar מְטַהֵר em lugar de מְטַחֵר",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3653,
@@ -860,7 +860,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3655,
@@ -892,7 +892,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3657,
@@ -908,7 +908,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3658,
@@ -924,7 +924,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3659,
@@ -940,7 +940,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03641-03660.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3660,
@@ -972,7 +972,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3662,
@@ -988,7 +988,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3663,
@@ -1164,7 +1164,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3674,
@@ -1566,7 +1566,7 @@ window.ScripturaBDBHpt.batch037={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03681-03700.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3699,
@@ -1599,7 +1599,7 @@ window.ScripturaBDBHpt.batch037={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03681-03700.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "o versículo de Juízes citado para a forma pausal טָ֑ל (+ 9 vezes): 6:39 ou 6:40?",
+      "printed_check_note": "Conferir a citação que segue a forma pausal טָ֑ל (+ 9 times), aqui ‘Ju 6:13’.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     }
   ]

@@ -1,0 +1,250 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L099",
+   "quando": "2026-12-25T00:05:15+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 10,
+    "C": 3
+   },
+   "artigos": [
+    {
+     "o": 4098,
+     "r": "P",
+     "nota": "tradução corrigida; falta o versículo da ferrugem do caldeirão (Ez 24:16)",
+     "edicoes": [
+      {
+       "de": "+; so וַיֵּצֵא הַפַּרְשְׁדֹ֫נָה ‹304›",
+       "para": "+; assim וַיֵּצֵא הַפַּרְשְׁדֹ֫נָה ‹304›",
+       "por": "inglês residual \"so\""
+      },
+      {
+       "de": "das י׳ palavras de sua boca, ou dele, saindo ‹225›",
+       "para": "das palavras de י׳ saindo de sua boca, ou dele ‹225›",
+       "por": "frase agramatical; EN: of י׳’s words going forth from his mouth, or from him"
+      },
+      {
+       "de": "das י׳ palavras, instrução, mandamento, etc., saindo ‹230›",
+       "para": "das palavras de י׳, instrução, mandamento, etc., saindo ‹230›",
+       "por": "frase agramatical; genitivo de י׳"
+      },
+      {
+       "de": "si vera l. (se a leitura for verdadeira)",
+       "para": "si vera l. [se a leitura for verdadeira]",
+       "por": "glosa nossa vai entre colchetes"
+      },
+      {
+       "de": "para יֵצֵא … אִתְּכֶם ‹337›",
+       "para": "em lugar de יֵצֵא … אִתְּכֶם ‹337›",
+       "por": "\"for X read Y\" é substituição textual"
+      },
+      {
+       "de": "‹494› (suprima-se segundo Co)",
+       "para": "‹494› (Co suprime)",
+       "por": "del. Co = Co suprime"
+      },
+      {
+       "de": "‹688› (suprima-se segundo Co)",
+       "para": "‹688› (Co suprime)",
+       "por": "del. Co = Co suprime"
+      },
+      {
+       "de": "‹696› (omitido 𝔖 Co)",
+       "para": "‹696› (𝔖 Co omitem)",
+       "por": "om. 𝔖 Co = 𝔖 e Co omitem; regência"
+      }
+     ],
+     "refs": [
+      {
+       "n": 59,
+       "alvo": "Genesis 8:19",
+       "tipo": "contexto",
+       "por": "saída da arca (P): יצאו מן־התבה; 9:19 não traz o verbo nem a arca"
+      },
+      {
+       "n": 106,
+       "alvo": "Exodus 9:33",
+       "tipo": "emenda",
+       "por": "9:33 traz ויצא משה מעם פרעה, a construção citada; 9:23 não"
+      },
+      {
+       "n": 346,
+       "alvo": "Judges 5:4",
+       "tipo": "emenda",
+       "por": "5:4 traz יהוה בצאתך משעיר; 5:14 não"
+      },
+      {
+       "n": 523,
+       "alvo": "Exodus 32:12",
+       "tipo": "emenda",
+       "por": "32:12 traz ברעה הוציאם להרג אתם; 32:16 trata das tábuas"
+      }
+     ],
+     "fonte": [
+      "Gn 9:18, 8:16, 19: o 19 pertence ao capítulo 8",
+      "Ex 9:23 por 9:33",
+      "Ez 24:16 (ferrugem do caldeirão): o versículo não serve; 24:6 e 24:12 servem ambos",
+      "Ju 5:14 por 5:4",
+      "Ex 32:16 por 32:12",
+      "\"blesssed\" por blessed",
+      "\"read i s.\" por 1 s. (1.ª pessoa do singular)",
+      "שָׂם לָתּ em Dt 22:14, onde o texto bíblico traz לָהּ",
+      "<span dir=\"rtl\"> aberto antes de בְּכֹל אֲשֶׁר יָצְֽאוּ e não fechado"
+     ],
+     "impresso": "Qal 1 e, ferrugem do caldeirão: ver se a citação é Ez 24:6 ou 24:12 (a fonte digital traz 24:16) e a remissão a Co que segue.",
+     "fonte_sha": "0782a964c42e827a",
+     "pt_antes": "68d9b92870c4a7ca",
+     "pt_depois": "e767ec42828a84a9",
+     "links": 697
+    },
+    {
+     "o": 4099,
+     "r": "A",
+     "nota": "Ketiv/Qere de 2 Cr 32:21 e paralelo בניו em Is 37:38 conferem",
+     "fonte_sha": "7232b144694b6785",
+     "pt_antes": "7000799d789c1a4a",
+     "pt_depois": "7000799d789c1a4a",
+     "links": 2
+    },
+    {
+     "o": 4100,
+     "r": "C",
+     "nota": "Is 2 e Is 3 são Is² e Is³, partes de Isaías",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² (Dêutero-Isaías), não capítulo 2; as citações seguintes são Is 44, 48, 42"
+      },
+      {
+       "n": 4,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is³ (Trito-Isaías), não capítulo 3; as citações seguintes são Is 61 e 65"
+      }
+     ],
+     "fonte": [
+      "\"Is 2, 3\" por Is² e Is³ (sobrescritos perdidos)"
+     ],
+     "fonte_sha": "e16b7f7960fcaba5",
+     "pt_antes": "3bf1027364ebe18e",
+     "pt_depois": "3bf1027364ebe18e",
+     "links": 14
+    },
+    {
+     "o": 4101,
+     "r": "C",
+     "nota": "glosa literal de מוֹצָאֵי גּוֹלָה corrigida; demais acepções conferem",
+     "edicoes": [
+      {
+       "de": "<i>saídas para o</i> exílio",
+       "para": "<i>saídas de</i> exílio",
+       "por": "EN: goings forth of exile; o sentido \"para o\" só vem na explicação seguinte"
+      }
+     ],
+     "fonte_sha": "07d953347275c037",
+     "pt_antes": "5b7fd997814c218a",
+     "pt_depois": "af0ad552957daf56",
+     "links": 40
+    },
+    {
+     "o": 4102,
+     "r": "A",
+     "nota": "filho de Calebe e descendente de Saul; formas gregas intactas",
+     "fonte_sha": "91ce1e17051fe291",
+     "pt_antes": "c76caa287b8e5612",
+     "pt_depois": "c76caa287b8e5612",
+     "links": 5
+    },
+    {
+     "o": 4103,
+     "r": "A",
+     "nota": "origem em Mq 5:1 e eufemismo do Qere em 2 Rs 10:27 conferem",
+     "fonte_sha": "901936eb7107b74f",
+     "pt_antes": "6fab20c5f0c9f113",
+     "pt_depois": "6fab20c5f0c9f113",
+     "links": 2
+    },
+    {
+     "o": 4104,
+     "r": "A",
+     "nota": "Qere/Ketiv de Josué, contagens e glosa de Sl 68:21 conferem",
+     "fonte": [
+      "ת׳ הַיִּים em Pr 4:23, por חַיִּים"
+     ],
+     "fonte_sha": "ec4e25480ede7670",
+     "pt_antes": "e568b551bbeebcb8",
+     "pt_depois": "e568b551bbeebcb8",
+     "links": 33
+    },
+    {
+     "o": 4105,
+     "r": "A",
+     "nota": "regências com ב, על, לפני e ל e contagens das formas conferem",
+     "fonte_sha": "6dcf31a9537f6b71",
+     "pt_antes": "c43dde7724e203c7",
+     "pt_depois": "c43dde7724e203c7",
+     "links": 59
+    },
+    {
+     "o": 4106,
+     "r": "A",
+     "nota": "Hiphil e Hophal, duplo acusativo e oposição com Am 5:7 conferem",
+     "fonte_sha": "5afd26642d7d5b82",
+     "pt_antes": "38b2787c533f6fbe",
+     "pt_depois": "38b2787c533f6fbe",
+     "links": 27
+    },
+    {
+     "o": 4107,
+     "r": "C",
+     "nota": "três remissões na ordem certa; resumo genérico substituído",
+     "resumo": "יִצְהָר, יִצְחָק, יִצְחָר: veja צהר, צחק, צחר.",
+     "fonte_sha": "3ff98658dd0a9fc2",
+     "pt_antes": "5fe8dbcc5a610d90",
+     "pt_depois": "5fe8dbcc5a610d90",
+     "links": 3
+    },
+    {
+     "o": 4108,
+     "r": "A",
+     "nota": "correspondência ض = ע, glosa alemã e Pual alternativo conferem",
+     "fonte_sha": "dc1e40fd72705bab",
+     "pt_antes": "38578309c149ab37",
+     "pt_depois": "38578309c149ab37",
+     "links": 6
+    },
+    {
+     "o": 4109,
+     "r": "A",
+     "nota": "Ketiv de 1 Rs 6 remetido a יָצִיעַ e paralelos de Jó conferem",
+     "fonte_sha": "95634b79296e8dd3",
+     "pt_antes": "3eddecc336c37aab",
+     "pt_depois": "3eddecc336c37aab",
+     "links": 13
+    },
+    {
+     "o": 4110,
+     "r": "A",
+     "nota": "leitura הַצֵּלָע em 1 Rs 6:6 e paralelos de Ez 41 conferem",
+     "fonte_sha": "bde1f3379aaed36e",
+     "pt_antes": "4dce35f69277ecf2",
+     "pt_depois": "4dce35f69277ecf2",
+     "links": 8
+    },
+    {
+     "o": 4111,
+     "r": "A",
+     "nota": "Is 28:20 e paralelo מַסֵּכָה conferem",
+     "fonte_sha": "c50caa762a6ce613",
+     "pt_antes": "479ed16a788611f3",
+     "pt_depois": "479ed16a788611f3",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

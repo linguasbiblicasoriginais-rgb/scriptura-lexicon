@@ -1,0 +1,76 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A60",
+   "quando": "2026-12-25T00:05:14+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 3980,
+     "r": "C",
+     "nota": "acepção 9 (oeste) e destinos da tabela conferem; símile de Faraó corrigido",
+     "edicoes": [
+      {
+       "de": "(comparação de Faraó)",
+       "para": "(em comparação referente a Faraó)",
+       "por": "\"sim. of Pharaoh\": Faraó é o comparado, não o autor da comparação"
+      }
+     ],
+     "fonte": [
+      "\"= 3 (orig. 3, ...)\" por \"west\" na acepção 9",
+      "\"10\" solto antes de שְׂפַת הַיָּם em 8a",
+      "parêntese aberto e não fechado em \"(v. סוּף\"",
+      "Gn 6:11, Ex 20:5, Dt 5:3 por Gn 7:11, Ex 20:4, Dt 5:8"
+     ],
+     "impresso": "Em 8a, o que há em lugar do \"10\" antes de שְׂפַת הַיָּם; em 9, as palavras em lugar dos dois \"3\".",
+     "fonte_sha": "44554bd2e250acff",
+     "pt_antes": "7184e219fa9c8888",
+     "pt_depois": "f9830c5108c61d17",
+     "links": 166
+    },
+    {
+     "o": 3981,
+     "r": "A",
+     "nota": "Gn 36.24, glosa da Vulgata e raiz desconhecida conferem",
+     "fonte_sha": "c20f9d408409d727",
+     "pt_antes": "55d95fe79514304c",
+     "pt_depois": "55d95fe79514304c",
+     "links": 1
+    },
+    {
+     "o": 3987,
+     "r": "C",
+     "nota": "glosa adjetiva corrigida; formas e Qere/Ketiv conferem",
+     "edicoes": [
+      {
+       "de": "<b>adj. mão direita, direito</b>",
+       "para": "<b>adj. do lado direito, direito</b>",
+       "por": "\"right hand\" é aqui adjetivo (right-hand: coluna, lado da casa), não o substantivo \"mão direita\""
+      }
+     ],
+     "resumo": "יְמָנִי: adjetivo: do lado direito, direito (coluna, lado do templo, partes do corpo).",
+     "fonte": [
+      "\"right hand\" sem hífen, em função adjetiva"
+     ],
+     "fonte_sha": "c0925bfb9c829fa6",
+     "pt_antes": "e7b2bfdd7cb3bc29",
+     "pt_depois": "01846eab2e90b39f",
+     "links": 19
+    },
+    {
+     "o": 3988,
+     "r": "A",
+     "nota": "três homônimos e interrogação sobre o levita de Ne 8.7 conferem",
+     "fonte_sha": "f479e449fcf7b121",
+     "pt_antes": "90c9f80c060a6131",
+     "pt_depois": "90c9f80c060a6131",
+     "links": 6
+    }
+   ]
+  }
+ ]
+}

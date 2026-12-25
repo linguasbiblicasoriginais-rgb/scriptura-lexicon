@@ -21,7 +21,12 @@ def verso(ref):
     m = re.match(r'^(.+?) (\d+):(\d+)', ref)
     if not m or m[1] not in ID: return None
     return U.get(ID[m[1]], {}).get(m[2], {}).get(m[3])
-def tem(k, t): return any(k in w or k in re.sub('[וי]', '', w) for w in cons(t).translate(FIN).split())
+def tem(k, t):
+    ps = cons(t).translate(FIN).split()
+    if len(k) > 2: return any(k in w or k in re.sub('[וי]', '', w) for w in ps)
+    # raiz curta: só vale a palavra inteira, com prefixos e sufixos, para não casar pedaço de outra
+    molde = re.compile('[ובכלמשהיתאנ]{0,3}' + '[וי]?'.join(k) + '[הויכנמת]{0,4}$')
+    return any(molde.match(w) for w in ps)
 def formas(h):
     t = re.sub('<[^>]*>', '', re.sub(r'<a\b.*?</a>', ' ', h, flags=re.S))
     return collections.Counter(re.findall(f'[{RTL}\u1200-\u139f]+|[\u0370-\u03ff\u1f00-\u1fff]{{2,}}', t))

@@ -1,0 +1,658 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L105",
+   "quando": "2026-12-25T00:05:17+00:00",
+   "resultado": {
+    "C": 11,
+    "A": 42
+   },
+   "artigos": [
+    {
+     "o": 4334,
+     "r": "C",
+     "nota": "Jb 14:22 partido em dois links; Ez 13:22 e formas do Hifil conferem",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Job 14:22",
+       "tipo": "partida",
+       "por": "'Jb 14:22' partido em dois links; o versículo traz בשרו עליו יכאב"
+      },
+      {
+       "n": 7,
+       "alvo": "Job 14:22",
+       "tipo": "partida",
+       "por": "'Jb 14:22' partido em dois links"
+      }
+     ],
+     "fonte_sha": "b520ba998e23ca8a",
+     "pt_antes": "5398d4d6b09e1f9a",
+     "pt_depois": "5398d4d6b09e1f9a",
+     "links": 21
+    },
+    {
+     "o": 4335,
+     "r": "A",
+     "nota": "כְּאֵב: parêntese não fechado após נַחֲלָה de חָלָה, como na fonte",
+     "fonte": [
+      "parêntese aberto em '(‖ נַחֲלָה from חָלָה; mental' não fecha na fonte"
+     ],
+     "fonte_sha": "af2229f394e44e87",
+     "pt_antes": "5339c4979328030e",
+     "pt_depois": "5339c4979328030e",
+     "links": 11
+    },
+    {
+     "o": 4336,
+     "r": "A",
+     "nota": "dor física e mental; servo sofredor de Is 53 confere",
+     "fonte": [
+      "'כַּעַם עִנְיָנוֹ' é erro por כַּעַס: Ec 2:23 traz וָכַעַס עִנְיָנוֹ"
+     ],
+     "fonte_sha": "f19559906ee8c760",
+     "pt_antes": "bccfbb69ea612102",
+     "pt_depois": "bccfbb69ea612102",
+     "links": 24
+    },
+    {
+     "o": 4337,
+     "r": "A",
+     "nota": "Nifal e Hifil, formas árabes e emenda הכאבתן conferem",
+     "fonte_sha": "6d46fcb5c84fd031",
+     "pt_antes": "58fe154da3f110e1",
+     "pt_depois": "58fe154da3f110e1",
+     "links": 4
+    },
+    {
+     "o": 4338,
+     "r": "A",
+     "nota": "Qr/Kt de Sl 10:10 e remissão à p. 319 conferem",
+     "fonte": [
+      "'חֵל בָּאִים' é erro por כָּאִים: o Qerê de Sl 10:10 é חֵיל כָּאִים, e o lema é כָּאֶה"
+     ],
+     "fonte_sha": "0b5457453c6f5ea3",
+     "pt_antes": "d719675bfd791ce5",
+     "pt_depois": "d719675bfd791ce5",
+     "links": 1
+    },
+    {
+     "o": 4339,
+     "r": "A",
+     "nota": "remissão a II. כור confere",
+     "fonte_sha": "b925c7c11c7936b4",
+     "pt_antes": "b925c7c11c7936b4",
+     "pt_depois": "b925c7c11c7936b4",
+     "links": 1
+    },
+    {
+     "o": 4340,
+     "r": "A",
+     "nota": "Am 8:8 e remissão a יְאֹר conferem",
+     "fonte_sha": "ede3f605a8d95130",
+     "pt_antes": "ede3f605a8d95130",
+     "pt_depois": "ede3f605a8d95130",
+     "links": 2
+    },
+    {
+     "o": 4341,
+     "r": "C",
+     "nota": "glosas latinas traduzidas passam a colchetes",
+     "edicoes": [
+      {
+       "de": "<i>in orbem circumsistere (dispor-se em círculo)</i>",
+       "para": "<i>in orbem circumsistere [dispor-se em círculo]</i>",
+       "por": "tradução acrescentada vai entre colchetes"
+      },
+      {
+       "de": "<i>orbis, circulus (círculo, circuito)</i>",
+       "para": "<i>orbis, circulus [círculo, circuito]</i>",
+       "por": "tradução acrescentada vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "0ca1406eeeb6267e",
+     "pt_antes": "c07c4fda6593ac88",
+     "pt_depois": "5513bcd2c8f6dae4",
+     "links": 0
+    },
+    {
+     "o": 4343,
+     "r": "C",
+     "nota": "Is 6:13 emendado para 60:13; '2 f.' não é citação",
+     "refs": [
+      {
+       "n": 111,
+       "alvo": "Isaiah 60:13",
+       "tipo": "emenda",
+       "por": "lugar sagrado com Deus por sujeito: ומקום רגלי אכבד está em Is 60:13; 6:13 não traz כבד"
+      },
+      {
+       "n": 133,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'2 f.' é a 2.ª pessoa feminina de הִכְבַּדְתְּ (Is 47:6), não versículo"
+      }
+     ],
+     "fonte": [
+      "'נִכְבָּ֔ר' é erro por נִכְבָּ֔ד (2 S 23:19)",
+      "'Is 6:13' é erro por Is 60:13",
+      "'מֵהוֶֹנ֑ךָ' tem as vogais deslocadas; Pv 3:9 traz מֵהוֹנֶ֑ךָ"
+     ],
+     "fonte_sha": "a8aa4cbdac544488",
+     "pt_antes": "ea0f7e5d80b7a0ed",
+     "pt_depois": "ea0f7e5d80b7a0ed",
+     "links": 164
+    },
+    {
+     "o": 4345,
+     "r": "C",
+     "nota": "Gn 49:6 partido em dois links; cognatos e passagens de P conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 49:6",
+       "tipo": "partida",
+       "por": "'Gn 49:6' partido em dois links; o versículo traz כבדי com verbo feminino"
+      },
+      {
+       "n": 2,
+       "alvo": "Genesis 49:6",
+       "tipo": "partida",
+       "por": "'Gn 49:6' partido em dois links"
+      }
+     ],
+     "fonte_sha": "a41cded4fe6f74e6",
+     "pt_antes": "8bed6f9df5a03e91",
+     "pt_depois": "8bed6f9df5a03e91",
+     "links": 19
+    },
+    {
+     "o": 4346,
+     "r": "A",
+     "nota": "três acepções: peso, massa, veemência; citações conferem",
+     "fonte_sha": "869051e3881efca3",
+     "pt_antes": "eddcf534adf2ccee",
+     "pt_depois": "eddcf534adf2ccee",
+     "links": 4
+    },
+    {
+     "o": 4347,
+     "r": "A",
+     "nota": "f. sing. כְּבוּדָּה em Ez 23:41 e Sl 45:14; remissões conferem",
+     "fonte_sha": "d3f9f8ef32e5dc25",
+     "pt_antes": "0fe75c474359892a",
+     "pt_depois": "0fe75c474359892a",
+     "links": 4
+    },
+    {
+     "o": 4349,
+     "r": "A",
+     "nota": "Jz 18:21 e remissão a I. כָּבוֹד conferem",
+     "fonte_sha": "b08ad24c7bc07eeb",
+     "pt_antes": "6691d60ceb6998e4",
+     "pt_depois": "6691d60ceb6998e4",
+     "links": 2
+    },
+    {
+     "o": 4350,
+     "r": "A",
+     "nota": "Êx 14:25, glosa 'dificuldade' confere",
+     "fonte_sha": "01a43dac47337f39",
+     "pt_antes": "c5cbb1b1ef8ba3a4",
+     "pt_depois": "c5cbb1b1ef8ba3a4",
+     "links": 1
+    },
+    {
+     "o": 4351,
+     "r": "C",
+     "nota": "Pr 21:18 emendado para 31:18; ordem da glosa do pavio",
+     "edicoes": [
+      {
+       "de": "‹34› <i>que arde fracamente</i> pavio",
+       "para": "‹34› pavio <i>que arde fracamente</i>",
+       "por": "ordem das palavras inglesa mantida, agramatical em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Proverbs 31:18",
+       "tipo": "emenda",
+       "por": "יכבה com נרה está em Pv 31:18 (לא יכבה בלילה נרה), citado adiante; 21:18 não traz o verbo"
+      }
+     ],
+     "fonte": [
+      "'Pr 21:18' é erro por Pr 31:18"
+     ],
+     "fonte_sha": "0610ba73d1757449",
+     "pt_antes": "eae59f1ceca9e473",
+     "pt_depois": "647a87abd0808278",
+     "links": 40
+    },
+    {
+     "o": 4352,
+     "r": "A",
+     "nota": "cidade de Aser e distrito galileu; 1 Rs 9:12 cabe ao contexto",
+     "fonte_sha": "c570ff3218c75976",
+     "pt_antes": "a6778ef280ce642f",
+     "pt_depois": "a6778ef280ce642f",
+     "links": 3
+    },
+    {
+     "o": 4353,
+     "r": "A",
+     "nota": "cognatos aramaicos, siríacos e árabes de 'atar' conferem",
+     "fonte_sha": "7125981d95166694",
+     "pt_antes": "73099df082a8d576",
+     "pt_depois": "73099df082a8d576",
+     "links": 0
+    },
+    {
+     "o": 4354,
+     "r": "A",
+     "nota": "singular coletivo de Sl 105:18 e plural de 149:8 conferem",
+     "fonte_sha": "34e0b5c371658858",
+     "pt_antes": "beb846a6ba06ec2d",
+     "pt_depois": "beb846a6ba06ec2d",
+     "links": 2
+    },
+    {
+     "o": 4355,
+     "r": "A",
+     "nota": "raiz duvidosa; 'envolver, embrulhar' confere",
+     "fonte_sha": "443ebdedad07ed40",
+     "pt_antes": "c0503c1d5afbcd70",
+     "pt_depois": "c0503c1d5afbcd70",
+     "links": 0
+    },
+    {
+     "o": 4356,
+     "r": "A",
+     "nota": "Js 15:40 e formas gregas de 𝔊 e 𝔊L conferem",
+     "fonte_sha": "a7f231065b117e6b",
+     "pt_antes": "d7c446c170a3777d",
+     "pt_depois": "d7c446c170a3777d",
+     "links": 1
+    },
+    {
+     "o": 4357,
+     "r": "A",
+     "nota": "variante de van d. H. e pai שְׁוָא conferem",
+     "fonte_sha": "db1a4a4e1f177629",
+     "pt_antes": "2a62a90e88353c60",
+     "pt_depois": "2a62a90e88353c60",
+     "links": 1
+    },
+    {
+     "o": 4358,
+     "r": "A",
+     "nota": "herói de Davi; 1 Cr 12:14 confere na numeração hebraica",
+     "fonte_sha": "a4dfb231e2a14e83",
+     "pt_antes": "0acf9713e598e36d",
+     "pt_depois": "0acf9713e598e36d",
+     "links": 1
+    },
+    {
+     "o": 4359,
+     "r": "C",
+     "nota": "Nu 8:9 emendado para 8:7; 'tread (down)' e itálico vazio",
+     "edicoes": [
+      {
+       "de": "(<i>para baixo</i>)",
+       "para": "(<i>calcar</i>)",
+       "por": "'tread (down)' = calcar; 'para baixo' é decalque sem sentido"
+      },
+      {
+       "de": "<i>daquele que pisa, do lavandeiro</i>) <i></i> ‹1›",
+       "para": "<i>daquele que pisa, do lavandeiro</i>) ‹1›",
+       "por": "marca de itálico vazia"
+      }
+     ],
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "Numbers 8:7",
+       "tipo": "emenda",
+       "por": "primeira das 8 ocorrências de כבס em Números é 8:7 (וכבסו בגדיהם); 8:9 não traz o verbo"
+      }
+     ],
+     "fonte": [
+      "'Nu 8:9' é erro por Nu 8:7",
+      "assírio 'kilšu' (passo, caminho) é suspeito: de kabâsu espera-se kibsu"
+     ],
+     "impresso": "ler a forma assíria glosada 'step, path' (kilšu ou kibsu?)",
+     "fonte_sha": "872c986c910e7209",
+     "pt_antes": "9ac8c8d2a9714d58",
+     "pt_depois": "a092a10ee3bc22a0",
+     "links": 39
+    },
+    {
+     "o": 4360,
+     "r": "A",
+     "nota": "Hifil só em Eliú; '>' de Bu e cognatos conferem",
+     "fonte_sha": "1a320a44931a42b5",
+     "pt_antes": "1fb6240d13939986",
+     "pt_depois": "1fb6240d13939986",
+     "links": 5
+    },
+    {
+     "o": 4362,
+     "r": "C",
+     "nota": "Gn 35:16 partido em dois links; vírgula em aposto",
+     "edicoes": [
+      {
+       "de": "mas, por ‹4› parece",
+       "para": "mas, por ‹4›, parece",
+       "por": "falta a vírgula que fecha a intercalação"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Genesis 35:16",
+       "tipo": "partida",
+       "por": "'Di Gn 35:16' partido em dois links; o versículo traz כברת הארץ"
+      },
+      {
+       "n": 6,
+       "alvo": "Genesis 35:16",
+       "tipo": "partida",
+       "por": "'Di Gn 35:16' partido em dois links"
+      }
+     ],
+     "fonte_sha": "38d55d6e19b710c2",
+     "pt_antes": "01ac429629da45fc",
+     "pt_depois": "a983028b69df13f1",
+     "links": 6
+    },
+    {
+     "o": 4363,
+     "r": "A",
+     "nota": "advérbio 'já'; siríaco 'talvez' e nove citações conferem",
+     "fonte_sha": "4d83ded11ed0e706",
+     "pt_antes": "4f8101bc4bc6d646",
+     "pt_depois": "4f8101bc4bc6d646",
+     "links": 8
+    },
+    {
+     "o": 4364,
+     "r": "A",
+     "nota": "rio da Babilônia; citações de Ezequiel e Sm conferem",
+     "fonte_sha": "c7b087c3d1c8dac7",
+     "pt_antes": "e38aac5d5897440c",
+     "pt_depois": "e38aac5d5897440c",
+     "links": 9
+    },
+    {
+     "o": 4365,
+     "r": "A",
+     "nota": "raiz conjectural e denominativo de כְּבָרָה conferem",
+     "fonte_sha": "232c782006077e72",
+     "pt_antes": "de0b257620cfd802",
+     "pt_depois": "de0b257620cfd802",
+     "links": 0
+    },
+    {
+     "o": 4366,
+     "r": "A",
+     "nota": "colcha ou rede contra moscas; 1 Sm 19:13, 16 conferem",
+     "fonte_sha": "4fe8287491ab72e9",
+     "pt_antes": "c278061ba8ad7a77",
+     "pt_depois": "c278061ba8ad7a77",
+     "links": 2
+    },
+    {
+     "o": 4367,
+     "r": "A",
+     "nota": "Am 9:9 e definição de peneira conferem",
+     "fonte_sha": "61765b3511c3a816",
+     "pt_antes": "305ad8520c0deadc",
+     "pt_depois": "305ad8520c0deadc",
+     "links": 1
+    },
+    {
+     "o": 4368,
+     "r": "A",
+     "nota": "Hazael e Ben-Hadade em 2 Rs 8:15 conferem",
+     "fonte_sha": "76f5ae5f9a6bf582",
+     "pt_antes": "057c3d3305071123",
+     "pt_depois": "057c3d3305071123",
+     "links": 1
+    },
+    {
+     "o": 4369,
+     "r": "A",
+     "nota": "grade do altar; Êx 27:5b cabe ao contexto",
+     "fonte": [
+      "'alter' é erro tipográfico por 'altar'"
+     ],
+     "fonte_sha": "4bc7cee469074bbc",
+     "pt_antes": "4b78afa47ff990aa",
+     "pt_depois": "4b78afa47ff990aa",
+     "links": 7
+    },
+    {
+     "o": 4370,
+     "r": "C",
+     "nota": "símile de Jr 11:19 mal abreviado; contagens conferem",
+     "edicoes": [
+      {
+       "de": "cf. sim. ‹29›",
+       "para": "cf. a comparação em ‹29›",
+       "por": "sim. = símile, comparação; 'sim.' em português lê-se 'similar'"
+      }
+     ],
+     "fonte_sha": "eb4894e6de708c0f",
+     "pt_antes": "d98cbdfab80f3748",
+     "pt_depois": "90f019e1065cb3fc",
+     "links": 34
+    },
+    {
+     "o": 4371,
+     "r": "A",
+     "nota": "cordeira; sete de Gn 21 e parábola de Natã conferem",
+     "fonte_sha": "e8ed249fd2506c7b",
+     "pt_antes": "fcb3063faca8bf9b",
+     "pt_depois": "fcb3063faca8bf9b",
+     "links": 16
+    },
+    {
+     "o": 4372,
+     "r": "A",
+     "nota": "transposição de כֶּבֶשׂ; propriedade, sacrifício e alimento conferem",
+     "fonte_sha": "6994a6a18ab1922e",
+     "pt_antes": "de6944d40fbd9161",
+     "pt_depois": "de6944d40fbd9161",
+     "links": 15
+    },
+    {
+     "o": 4373,
+     "r": "A",
+     "nota": "Lv 5:6 (P) confere",
+     "fonte_sha": "9e2e577cc287bcb8",
+     "pt_antes": "672e094953e6616a",
+     "pt_depois": "672e094953e6616a",
+     "links": 1
+    },
+    {
+     "o": 4374,
+     "r": "A",
+     "nota": "Qal, Nifal, Piel e Hifil Kt/Qr de Jr 34:11 conferem",
+     "fonte_sha": "49b58cfff73ac3fc",
+     "pt_antes": "1d37c341be6c5189",
+     "pt_depois": "1d37c341be6c5189",
+     "links": 24
+    },
+    {
+     "o": 4375,
+     "r": "A",
+     "nota": "escabelo do trono de Salomão, 2 Cr 9:18, confere",
+     "fonte_sha": "42943841cc0f3538",
+     "pt_antes": "8279e399f37e97f2",
+     "pt_depois": "8279e399f37e97f2",
+     "links": 1
+    },
+    {
+     "o": 4376,
+     "r": "C",
+     "nota": "tradução da glosa latina de Plínio passa a colchetes",
+     "edicoes": [
+      {
+       "de": "<i>igne ferrum domatur (o ferro é domado pelo fogo)</i>",
+       "para": "<i>igne ferrum domatur [o ferro é domado pelo fogo]</i>",
+       "por": "tradução acrescentada vai entre colchetes"
+      }
+     ],
+     "fonte": [
+      "'smoke fo Sinai' é erro tipográfico por 'of'"
+     ],
+     "fonte_sha": "c7209f83ba87d837",
+     "pt_antes": "1b7e1ac85d8d24da",
+     "pt_depois": "f437104ac9935346",
+     "links": 4
+    },
+    {
+     "o": 4377,
+     "r": "A",
+     "nota": "quatro formas árabes e suas glosas conferem",
+     "fonte_sha": "2f35906a80c47511",
+     "pt_antes": "2065879e524df187",
+     "pt_depois": "2065879e524df187",
+     "links": 0
+    },
+    {
+     "o": 4378,
+     "r": "A",
+     "nota": "jarro de água, com lâmpadas e com farinha; citações conferem",
+     "fonte_sha": "3a3786cb349f4293",
+     "pt_antes": "30ebe02c0f366c9d",
+     "pt_depois": "30ebe02c0f366c9d",
+     "links": 25
+    },
+    {
+     "o": 4379,
+     "r": "A",
+     "nota": "derivações de Thes e de Ba; Jó 41:11 conferem",
+     "fonte_sha": "20f22088046a065c",
+     "pt_antes": "d5e5dd19d273e1d6",
+     "pt_depois": "d5e5dd19d273e1d6",
+     "links": 1
+    },
+    {
+     "o": 4380,
+     "r": "A",
+     "nota": "Ez 27:16 e Is 54:12; interrogação após 'cintilar' mantida",
+     "fonte_sha": "e906ce9fb914aeb3",
+     "pt_antes": "42ff0adfec119e78",
+     "pt_depois": "42ff0adfec119e78",
+     "links": 2
+    },
+    {
+     "o": 4381,
+     "r": "A",
+     "nota": "remissão a דַּי confere",
+     "fonte_sha": "4b7a712d82c0b441",
+     "pt_antes": "4b7a712d82c0b441",
+     "pt_depois": "4b7a712d82c0b441",
+     "links": 1
+    },
+    {
+     "o": 4383,
+     "r": "A",
+     "nota": "Jó 15:24 e glosa 'investida' conferem",
+     "fonte_sha": "6188033bda402bab",
+     "pt_antes": "7f703368920913bc",
+     "pt_depois": "7f703368920913bc",
+     "links": 1
+    },
+    {
+     "o": 4384,
+     "r": "A",
+     "nota": "bola segundo Bö; círculo segundo Jastr; remissão a דּוּר",
+     "fonte_sha": "fc23f6fc838fd343",
+     "pt_antes": "8a37ef8d471a5a81",
+     "pt_depois": "8a37ef8d471a5a81",
+     "links": 2
+    },
+    {
+     "o": 4385,
+     "r": "A",
+     "nota": "rei de Elão; Gn 14:17 traz o nome em duas palavras",
+     "fonte_sha": "633a5678830368f3",
+     "pt_antes": "f6ff3e976f173d4e",
+     "pt_depois": "f6ff3e976f173d4e",
+     "links": 5
+    },
+    {
+     "o": 4387,
+     "r": "A",
+     "nota": "Kö, Ol e citações hebraicas conferem; 1 Rs 22:20 é paralelo",
+     "fonte_sha": "5f7e609643ec7e5e",
+     "pt_antes": "3d6fb08deb7e501b",
+     "pt_depois": "3d6fb08deb7e501b",
+     "links": 25
+    },
+    {
+     "o": 4388,
+     "r": "C",
+     "nota": "Is 42:4: 'grow dim' não é 'apagar-se'",
+     "edicoes": [
+      {
+       "de": "<i>não se apagará</i>",
+       "para": "<i>não se tornará turvo</i>",
+       "por": "'grow dim' é perder o brilho, sentido do lema; 'apagar-se' é outro verbo (כבה)"
+      }
+     ],
+     "fonte_sha": "830e925e601e23ef",
+     "pt_antes": "00ee11b5040ac779",
+     "pt_depois": "4f4fdafa3a574c3c",
+     "links": 12
+    },
+    {
+     "o": 4389,
+     "r": "A",
+     "nota": "olhos, pavio, manchas e espírito desfalecido conferem",
+     "fonte_sha": "70a6231d7af5fb45",
+     "pt_antes": "7216dc74385ae67e",
+     "pt_depois": "7216dc74385ae67e",
+     "links": 12
+    },
+    {
+     "o": 4390,
+     "r": "A",
+     "nota": "Na 3:19 e leitura גֵּהָה com interrogação conferem",
+     "fonte_sha": "335fdae6f98acea4",
+     "pt_antes": "a0ee9e3d7a7c27fb",
+     "pt_depois": "a0ee9e3d7a7c27fb",
+     "links": 1
+    },
+    {
+     "o": 4391,
+     "r": "A",
+     "nota": "Piel em 1 Sm 3:13, siríaco e mandaico conferem",
+     "fonte_sha": "3f0d059864100172",
+     "pt_antes": "f4411251b0255289",
+     "pt_depois": "f4411251b0255289",
+     "links": 1
+    },
+    {
+     "o": 4392,
+     "r": "C",
+     "nota": "'Arabic vb.' lido como remissão",
+     "edicoes": [
+      {
+       "de": "‹1›; v. árabe كَهَنَ",
+       "para": "‹1›; o verbo árabe كَهَنَ",
+       "por": "'v.' aqui é 'verbo', mas lê-se como 'veja-se' após 'v. Dr'"
+      }
+     ],
+     "fonte_sha": "fd8b90c6ff62ff2f",
+     "pt_antes": "e381677488230705",
+     "pt_depois": "93a3d5fc43d9201a",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

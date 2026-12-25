@@ -9,7 +9,7 @@ window.ScripturaBDBHpt.batch042={
       "headword": "מוֹצָא",
       "ref": "BDB, מוֹצָא",
       "preview": "מוֹצָא: lugar ou ato de sair; saída, exportação, fonte, nascente.",
-      "html": "† I. <big><span dir=\"rtl\">מוֹצָא</span></big>  <strong>subst. m.</strong> <sup><a data-ref=\"Hosea 6:3\" href=\"/Hosea.6.3\">Ho 6:3</a></sup> <strong>lugar</strong> ou <strong>ato de sair, saída, exportação, fonte, nascente</strong>;—abs. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Job 28:1\" href=\"/Job.28.1\">Jb 28:1</a> <a data-ref=\"Psalms 75:7\" href=\"/Psalms.75.7\">ψ 75:7</a>; constr. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">Nu 30:13</a> + 9 vezes; <span dir=\"rtl\">מֹצָא</span> <a data-ref=\"Job 38:27\" href=\"/Job.38.27\">Jb 38:27</a>; <a data-ref=\"Daniel 9:25\" href=\"/Daniel.9.25\">Dn 9:25</a>; suf. <span dir=\"rtl\">מוֹצָאֲךָ</span> <a data-ref=\"II Samuel 3:25\" href=\"/II_Samuel.3.25\">2 S 3:25</a>; <span dir=\"rtl\">מֹצָאוֹ</span> <a data-ref=\"Hosea 6:3\" href=\"/Hosea.6.3\">Ho 6:3</a>; <span dir=\"rtl\">מוֹצָאוֹ</span> <a data-ref=\"Psalms 19:7\" href=\"/Psalms.19.7\">ψ 19:7</a>; pl. constr. <span dir=\"rtl\">מוֹצָאֵי</span> <a data-ref=\"Isaiah 41:18\" href=\"/Isaiah.41.18\">Is 41:18</a> + 5 vezes; suf. <span dir=\"rtl\">מוֹצָאָיו</span> <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">Ez 43:11</a>; <span dir=\"rtl\">מוֹצָאֵיהֶם</span> <a data-ref=\"Numbers 33:2\" href=\"/Numbers.33.2\">Nu 33:2</a><sup>(×2)</sup>; <span dir=\"rtl\">מוֹצָאֵיהֶן</span> <a data-ref=\"Ezekiel 42:11\" href=\"/Ezekiel.42.11\">Ez 42:11</a>;—<br><strong>1.</strong>  <em>uma saída:</em> <strong>a.</strong>  o ato, de <span dir=\"rtl\">י׳</span> <a data-ref=\"Hosea 6:3\" href=\"/Hosea.6.3\">Ho 6:3</a>; do sol = <em>nascimento</em> <a data-ref=\"Psalms 19:7\" href=\"/Psalms.19.7\">ψ 19:7</a> (veja <a data-ref=\"BDB, יָצָא\" href=\"/BDB,_יָצָא\", dir=\"rtl\">יצא</a> <strong>1 f</strong>); de um homem <a data-ref=\"II Samuel 3:25\" href=\"/II_Samuel.3.25\">2 S 3:25</a> (oposto a <span dir=\"rtl\">מָבוֹא</span> Kt); <span dir=\"rtl\">מ׳ דָּבָר</span> <a data-ref=\"Daniel 9:25\" href=\"/Daniel.9.25\">Dn 9:25</a> <em>expedição de uma ordem</em>. <strong>b.</strong>  concretamente, <span dir=\"rtl\">מוֹצָאֵי גּוֹלָה</span> <a data-ref=\"Ezekiel 12:4\" href=\"/Ezekiel.12.4\">Ez 12:4</a> <em>saídas para o</em> exílio, isto é, <em>os que saem para o</em> exílio (em comparação). <strong>c.</strong>  <em>via de saída, saída:</em> concretamente, de câmaras no templo <a data-ref=\"Ezekiel 42:11\" href=\"/Ezekiel.42.11\">Ez 42:11</a>; <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">43:11</a> (oposto a <span dir=\"rtl\">מוֹבָאָיו</span>); <span dir=\"rtl\">מוֹצָאֵי הַמִּקְדָּשׁ</span> <a data-ref=\"Ezekiel 44:5\" href=\"/Ezekiel.44.5\">Ez 44:5</a> (oposto a <span dir=\"rtl\">מְבוֹא הַבַּיִת</span>).<br><strong>2.</strong>  <em>aquilo que sai:</em> <strong>a.</strong>  <em>enunciação</em> da boca ou dos lábios (especialmente de discurso solene ou formal), <span dir=\"rtl\">מוֹצָא פִי־י׳</span> <a data-ref=\"Deuteronomy 8:3\" href=\"/Deuteronomy.8.3\">Dt 8:3</a>; <span dir=\"rtl\">מ׳ שְׂפָתַי</span> <a data-ref=\"Jeremiah 17:16\" href=\"/Jeremiah.17.16\">Je 17:16</a> <a data-ref=\"Psalms 89:35\" href=\"/Psalms.89.35\">ψ 89:35</a>; assim <a data-ref=\"Deuteronomy 23:24\" href=\"/Deuteronomy.23.24\">Dt 23:24</a> <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">Nu 30:13</a> (P). <strong>b.</strong>  <em>exportação</em> de cavalos <a data-ref=\"I Kings 10:28\" href=\"/I_Kings.10.28\">1 K 10:28</a> = <a data-ref=\"II Chronicles 1:16\" href=\"/II_Chronicles.1.16\">2 Ch 1:16</a>.<br><strong>3.</strong>  <em>lugar de saída:</em> <strong>a.</strong>  <em>fonte</em> ou <em>nascente</em> de água <a data-ref=\"II Kings 2:21\" href=\"/II_Kings.2.21\">2 K 2:21</a> <a data-ref=\"Isaiah 58:11\" href=\"/Isaiah.58.11\">Is 58:11</a> (em comparação), <a data-ref=\"Psalms 107:33\" href=\"/Psalms.107.33\">ψ 107:33</a> (‖ <span dir=\"rtl\">נְהָרוֹת</span>) v. <a data-ref=\"Psalms 107:35\" href=\"/Psalms.107.35\">35</a> (‖ <span dir=\"rtl\">אֲגַם־מים</span>) = <a data-ref=\"Isaiah 41:18\" href=\"/Isaiah.41.18\">Is 41:18</a> (‖ <em>id.</em>); <span dir=\"rtl\">מוֹצָא מֵימֵי גִיחוֹן הָעֶלְיוֹן</span> <a data-ref=\"II Chronicles 32:30\" href=\"/II_Chronicles.32.30\">2 Ch 32:30</a>. <strong>b.</strong>  <em>lugar de partida</em> de Israel em marcha <a data-ref=\"Numbers 33:2\" href=\"/Numbers.33.2\">Nu 33:2</a><sup>(×2)</sup> (P). <strong>c.</strong>  <span dir=\"rtl\">מוֹצָא</span> = <em>oriente</em> (lugar do nascimento do sol) <a data-ref=\"Psalms 75:7\" href=\"/Psalms.75.7\">ψ 75:7</a> (oposto a <span dir=\"rtl\">מַעֲרָב</span>); por zeugma, <a data-ref=\"Psalms 65:9\" href=\"/Psalms.65.9\">65:9</a> <span dir=\"rtl\">מוֹצָאֵי בֹּקֶר וָעֶרֶב</span> isto é, <em>o oriente e o ocidente</em> (cf. <em>os dois Orientes</em>, Qor 43:37). <strong>d.</strong>  lugar de onde vem a prata = <em>mina</em> <a data-ref=\"Job 28:1\" href=\"/Job.28.1\">Jb 28:1</a>; <span dir=\"rtl\">וּלְהַצְמִיחַ מֹצָא דֶשֶׁא</span> <a data-ref=\"Job 38:27\" href=\"/Job.38.27\">38:27</a> e fazer brotar o <em>lugar de crescimento</em> (outros, <em>o crescimento</em>) da erva nova.",
+      "html": "† I. <big><span dir=\"rtl\">מוֹצָא</span></big>  <strong>subst. m.</strong> <sup><a data-ref=\"Hosea 6:3\" href=\"/Hosea.6.3\">Ho 6:3</a></sup> <strong>lugar</strong> ou <strong>ato de sair, saída, exportação, fonte, nascente</strong>;—abs. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Job 28:1\" href=\"/Job.28.1\">Jb 28:1</a> <a data-ref=\"Psalms 75:7\" href=\"/Psalms.75.7\">ψ 75:7</a>; constr. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">Nu 30:13</a> + 9 vezes; <span dir=\"rtl\">מֹצָא</span> <a data-ref=\"Job 38:27\" href=\"/Job.38.27\">Jb 38:27</a>; <a data-ref=\"Daniel 9:25\" href=\"/Daniel.9.25\">Dn 9:25</a>; suf. <span dir=\"rtl\">מוֹצָאֲךָ</span> <a data-ref=\"II Samuel 3:25\" href=\"/II_Samuel.3.25\">2 S 3:25</a>; <span dir=\"rtl\">מֹצָאוֹ</span> <a data-ref=\"Hosea 6:3\" href=\"/Hosea.6.3\">Ho 6:3</a>; <span dir=\"rtl\">מוֹצָאוֹ</span> <a data-ref=\"Psalms 19:7\" href=\"/Psalms.19.7\">ψ 19:7</a>; pl. constr. <span dir=\"rtl\">מוֹצָאֵי</span> <a data-ref=\"Isaiah 41:18\" href=\"/Isaiah.41.18\">Is 41:18</a> + 5 vezes; suf. <span dir=\"rtl\">מוֹצָאָיו</span> <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">Ez 43:11</a>; <span dir=\"rtl\">מוֹצָאֵיהֶם</span> <a data-ref=\"Numbers 33:2\" href=\"/Numbers.33.2\">Nu 33:2</a><sup>(×2)</sup>; <span dir=\"rtl\">מוֹצָאֵיהֶן</span> <a data-ref=\"Ezekiel 42:11\" href=\"/Ezekiel.42.11\">Ez 42:11</a>;—<br><strong>1.</strong>  <em>uma saída:</em> <strong>a.</strong>  o ato, de <span dir=\"rtl\">י׳</span> <a data-ref=\"Hosea 6:3\" href=\"/Hosea.6.3\">Ho 6:3</a>; do sol = <em>nascimento</em> <a data-ref=\"Psalms 19:7\" href=\"/Psalms.19.7\">ψ 19:7</a> (veja <a data-ref=\"BDB, יָצָא\" href=\"/BDB,_יָצָא\", dir=\"rtl\">יצא</a> <strong>1 f</strong>); de um homem <a data-ref=\"II Samuel 3:25\" href=\"/II_Samuel.3.25\">2 S 3:25</a> (oposto a <span dir=\"rtl\">מָבוֹא</span> Kt); <span dir=\"rtl\">מ׳ דָּבָר</span> <a data-ref=\"Daniel 9:25\" href=\"/Daniel.9.25\">Dn 9:25</a> <em>expedição de uma ordem</em>. <strong>b.</strong>  concretamente, <span dir=\"rtl\">מוֹצָאֵי גּוֹלָה</span> <a data-ref=\"Ezekiel 12:4\" href=\"/Ezekiel.12.4\">Ez 12:4</a> <em>saídas de</em> exílio, isto é, <em>os que saem para o</em> exílio (em comparação). <strong>c.</strong>  <em>via de saída, saída:</em> concretamente, de câmaras no templo <a data-ref=\"Ezekiel 42:11\" href=\"/Ezekiel.42.11\">Ez 42:11</a>; <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">43:11</a> (oposto a <span dir=\"rtl\">מוֹבָאָיו</span>); <span dir=\"rtl\">מוֹצָאֵי הַמִּקְדָּשׁ</span> <a data-ref=\"Ezekiel 44:5\" href=\"/Ezekiel.44.5\">Ez 44:5</a> (oposto a <span dir=\"rtl\">מְבוֹא הַבַּיִת</span>).<br><strong>2.</strong>  <em>aquilo que sai:</em> <strong>a.</strong>  <em>enunciação</em> da boca ou dos lábios (especialmente de discurso solene ou formal), <span dir=\"rtl\">מוֹצָא פִי־י׳</span> <a data-ref=\"Deuteronomy 8:3\" href=\"/Deuteronomy.8.3\">Dt 8:3</a>; <span dir=\"rtl\">מ׳ שְׂפָתַי</span> <a data-ref=\"Jeremiah 17:16\" href=\"/Jeremiah.17.16\">Je 17:16</a> <a data-ref=\"Psalms 89:35\" href=\"/Psalms.89.35\">ψ 89:35</a>; assim <a data-ref=\"Deuteronomy 23:24\" href=\"/Deuteronomy.23.24\">Dt 23:24</a> <a data-ref=\"Numbers 30:13\" href=\"/Numbers.30.13\">Nu 30:13</a> (P). <strong>b.</strong>  <em>exportação</em> de cavalos <a data-ref=\"I Kings 10:28\" href=\"/I_Kings.10.28\">1 K 10:28</a> = <a data-ref=\"II Chronicles 1:16\" href=\"/II_Chronicles.1.16\">2 Ch 1:16</a>.<br><strong>3.</strong>  <em>lugar de saída:</em> <strong>a.</strong>  <em>fonte</em> ou <em>nascente</em> de água <a data-ref=\"II Kings 2:21\" href=\"/II_Kings.2.21\">2 K 2:21</a> <a data-ref=\"Isaiah 58:11\" href=\"/Isaiah.58.11\">Is 58:11</a> (em comparação), <a data-ref=\"Psalms 107:33\" href=\"/Psalms.107.33\">ψ 107:33</a> (‖ <span dir=\"rtl\">נְהָרוֹת</span>) v. <a data-ref=\"Psalms 107:35\" href=\"/Psalms.107.35\">35</a> (‖ <span dir=\"rtl\">אֲגַם־מים</span>) = <a data-ref=\"Isaiah 41:18\" href=\"/Isaiah.41.18\">Is 41:18</a> (‖ <em>id.</em>); <span dir=\"rtl\">מוֹצָא מֵימֵי גִיחוֹן הָעֶלְיוֹן</span> <a data-ref=\"II Chronicles 32:30\" href=\"/II_Chronicles.32.30\">2 Ch 32:30</a>. <strong>b.</strong>  <em>lugar de partida</em> de Israel em marcha <a data-ref=\"Numbers 33:2\" href=\"/Numbers.33.2\">Nu 33:2</a><sup>(×2)</sup> (P). <strong>c.</strong>  <span dir=\"rtl\">מוֹצָא</span> = <em>oriente</em> (lugar do nascimento do sol) <a data-ref=\"Psalms 75:7\" href=\"/Psalms.75.7\">ψ 75:7</a> (oposto a <span dir=\"rtl\">מַעֲרָב</span>); por zeugma, <a data-ref=\"Psalms 65:9\" href=\"/Psalms.65.9\">65:9</a> <span dir=\"rtl\">מוֹצָאֵי בֹּקֶר וָעֶרֶב</span> isto é, <em>o oriente e o ocidente</em> (cf. <em>os dois Orientes</em>, Qor 43:37). <strong>d.</strong>  lugar de onde vem a prata = <em>mina</em> <a data-ref=\"Job 28:1\" href=\"/Job.28.1\">Jb 28:1</a>; <span dir=\"rtl\">וּלְהַצְמִיחַ מֹצָא דֶשֶׁא</span> <a data-ref=\"Job 38:27\" href=\"/Job.38.27\">38:27</a> e fazer brotar o <em>lugar de crescimento</em> (outros, <em>o crescimento</em>) da erva nova.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -17,7 +17,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4102,
@@ -32,7 +33,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4103,
@@ -47,7 +49,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4104,
@@ -62,7 +65,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4105,
@@ -77,7 +81,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4106,
@@ -92,13 +97,14 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4107,
       "headword": "יִצְהָר",
       "ref": "BDB, יִצְהָר",
-      "preview": "יִצְהָר: remissões.",
+      "preview": "יִצְהָר, יִצְחָק, יִצְחָר: veja צהר, צחק, צחר.",
       "html": "<big><span dir=\"rtl\">יִצְהָר</span>, <span dir=\"rtl\">יִצְחָק</span>, <span dir=\"rtl\">יִצְחָר</span></big>  veja sob <a data-ref=\"BDB, צהר\" href=\"/BDB,_צהר\", dir=\"rtl\">צהר</a>, <a data-ref=\"BDB, צָחַק\" href=\"/BDB,_צָחַק\", dir=\"rtl\">צחק</a>, <a data-ref=\"BDB, צחר\" href=\"/BDB,_צחר\", dir=\"rtl\">צחר</a>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -107,7 +113,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4108,
@@ -122,7 +129,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4109,
@@ -137,7 +145,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4110,
@@ -152,7 +161,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4111,
@@ -167,7 +177,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4112,
@@ -182,7 +193,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4113,
@@ -197,7 +209,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4114,
@@ -212,7 +225,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4115,
@@ -227,14 +241,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4116,
       "headword": "יָצַר",
       "ref": "BDB, יָצַר",
       "preview": "יָצַר: formar, modelar.",
-      "html": "† <big><big><span dir=\"rtl\">יָצַר</span></big></big>  <strong>verbo formar, modelar (</strong>hebr. pós-bíblico no particípio <span dir=\"rtl\">יוֹצֵר</span> <em>oleiro, criador</em>, e derivados; fenício <span dir=\"rtl\">יצר</span> <em>oleiro;</em> 𝔗 <span dir=\"rtl\">יצר</span>; siríaco <span dir=\"rtl\">ܝܰܨܪܳܐ</span> = <span dir=\"rtl\">יֵצֶר</span>, etc.; árabe <span dir=\"rtl\">وِصْرٌ</span> <em>pactuar, contratar;</em> assírio <em>êṣêru</em>, como o hebraico, Dl<sup>HWB 309</sup><strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">י׳</span> <a data-ref=\"Isaiah 44:10\" href=\"/Isaiah.44.10\">Is 44:10</a>; <span dir=\"rtl\">יָצָ֑ר</span> <a data-ref=\"Genesis 2:8\" href=\"/Genesis.2.8\">Gn 2:8</a>; suf. <span dir=\"rtl\">יְצָרָהּ</span> <a data-ref=\"Isaiah 45:18\" href=\"/Isaiah.45.18\">Is 45:18</a>; 2.ª m. <span dir=\"rtl\">יָצַרְתָּ</span> <a data-ref=\"Psalms 104:26\" href=\"/Psalms.104.26\">ψ 104:26</a> + 8 vezes no perfeito; imperfeito 3.ª m. <span dir=\"rtl\">וַיִּ֫יצֶר</span> <a data-ref=\"Genesis 2:7\" href=\"/Genesis.2.7\">Gn 2:7</a>; <span dir=\"rtl\">וַיִּצֶ֫ר</span> v. <a data-ref=\"Genesis 2:19\" href=\"/Genesis.2.19\">19</a>; suf. <span dir=\"rtl\">יִצְּרֵהוּ</span> <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">Is 44:12</a>; 1.ª sing. suf. <span dir=\"rtl\">אֶצָּו֯רְךָ</span> <a data-ref=\"Jeremiah 1:5\" href=\"/Jeremiah.1.5\">Je 1:5</a>; particípio <span dir=\"rtl\">יוֹצֵר</span> <a data-ref=\"Isaiah 41:25\" href=\"/Isaiah.41.25\">Is 41:25</a> + 20 vezes; <span dir=\"rtl\">יֹצֵר</span> <a data-ref=\"Isaiah 45:18\" href=\"/Isaiah.45.18\">45:18</a> + 6 vezes; suf. <span dir=\"rtl\">יֹצְרִי</span> <a data-ref=\"Isaiah 49:5\" href=\"/Isaiah.49.5\">49:5</a> + 11 vezes com suf.; pl. <span dir=\"rtl\">יוֹצְרִים</span> <a data-ref=\"Isaiah 30:14\" href=\"/Isaiah.30.14\">30:14</a> <a data-ref=\"I Chronicles 4:23\" href=\"/I_Chronicles.4.23\">1 Ch 4:23</a>; constr. <span dir=\"rtl\">יֹצְרֵי</span> <a data-ref=\"Isaiah 44:9\" href=\"/Isaiah.44.9\">Is 44:9</a>;— <strong>1.</strong>  da <em>atividade humana:</em> <strong>a.</strong>  de um oleiro que forma do barro um vaso <a data-ref=\"Isaiah 29:16\" href=\"/Isaiah.29.16\">Is 29:16</a>; <a data-ref=\"Isaiah 41:25\" href=\"/Isaiah.41.25\">41:25</a> <a data-ref=\"Jeremiah 18:4\" href=\"/Jeremiah.18.4\">Je 18:4</a><sup>(×2)</sup>, <a data-ref=\"Jeremiah 18:6\" href=\"/Jeremiah.18.6\">6</a><sup>(×2)</sup> <a data-ref=\"I Chronicles 4:23\" href=\"/I_Chronicles.4.23\">1 Ch 4:23</a> <a data-ref=\"Lamentations 4:2\" href=\"/Lamentations.4.2\">La 4:2</a> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a><sup>(×2)</sup> (estes dois últimos, segundo Thes SS e outros, erro por <span dir=\"rtl\">אוֹצָר</span>); <span dir=\"rtl\">כְּלִי (ה)י׳</span> <em>vaso de oleiro</em> <a data-ref=\"II Samuel 17:28\" href=\"/II_Samuel.17.28\">2 S 17:28</a> <a data-ref=\"Psalms 2:9\" href=\"/Psalms.2.9\">ψ 2:9</a> <a data-ref=\"Jeremiah 19:11\" href=\"/Jeremiah.19.11\">Je 19:11</a>; <span dir=\"rtl\">חֹמֶר הי׳</span> <em>barro de oleiro</em> <a data-ref=\"Isaiah 29:16\" href=\"/Isaiah.29.16\">Is 29:16</a>; <span dir=\"rtl\">נֵבֶל י׳</span> <a data-ref=\"Isaiah 30:14\" href=\"/Isaiah.30.14\">30:14</a>; <span dir=\"rtl\">בַּקְבֻּק י׳</span> <a data-ref=\"Jeremiah 19:1\" href=\"/Jeremiah.19.1\">Je 19:1</a>; <span dir=\"rtl\">בית הי׳</span> <a data-ref=\"Jeremiah 18:2\" href=\"/Jeremiah.18.2\">18:2</a>, <a data-ref=\"Jeremiah 18:3\" href=\"/Jeremiah.18.3\">3</a>. <strong>b.</strong>  de um entalhador de madeira, imagens esculpidas <a data-ref=\"Isaiah 44:9\" href=\"/Isaiah.44.9\">Is 44:9</a>, <a data-ref=\"Isaiah 44:10\" href=\"/Isaiah.44.10\">10</a>, <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">12</a> <a data-ref=\"Habakkuk 2:18\" href=\"/Habakkuk.2.18\">Hb 2:18</a><sup>(×2)</sup>. <strong>c.</strong>  <em>conceber, elaborar</em> na mente <span dir=\"rtl\">י׳ עָמָל</span> <a data-ref=\"Psalms 94:20\" href=\"/Psalms.94.20\">ψ 94:20</a>. <strong>2.</strong>  da <em>atividade divina:</em> <strong>a.</strong>  (como um oleiro) formando Adão de <span dir=\"rtl\">עפר</span> proveniente de <span dir=\"rtl\">אדמה</span> <a data-ref=\"Genesis 2:7\" href=\"/Genesis.2.7\">Gn 2:7</a>, <a data-ref=\"Genesis 2:8\" href=\"/Genesis.2.8\">8</a> (J), animais e aves, também de <span dir=\"rtl\">אדמה</span> v. <a data-ref=\"Genesis 2:19\" href=\"/Genesis.2.19\">19</a> (J); Israel como povo <a data-ref=\"Isaiah 27:11\" href=\"/Isaiah.27.11\">Is 27:11</a>; <a data-ref=\"Isaiah 43:1\" href=\"/Isaiah.43.1\">43:1</a>, <a data-ref=\"Isaiah 43:21\" href=\"/Isaiah.43.21\">21</a>; <a data-ref=\"Isaiah 44:21\" href=\"/Isaiah.44.21\">44:21</a>; <a data-ref=\"Isaiah 45:9\" href=\"/Isaiah.45.9\">45:9</a><sup>(×2)</sup>, <a data-ref=\"Isaiah 45:11\" href=\"/Isaiah.45.11\">11</a>; <a data-ref=\"Isaiah 64:7\" href=\"/Isaiah.64.7\">64:7</a>, desde o ventre mesmo <a data-ref=\"Isaiah 44:2\" href=\"/Isaiah.44.2\">44:2</a>, <a data-ref=\"Isaiah 44:24\" href=\"/Isaiah.44.24\">24</a>; o servo de Yahweh desde o ventre <a data-ref=\"Isaiah 49:5\" href=\"/Isaiah.49.5\">49:5</a>; da formação do homem individual <a data-ref=\"Isaiah 43:7\" href=\"/Isaiah.43.7\">43:7</a>; Jeremias no ventre <a data-ref=\"Jeremiah 1:5\" href=\"/Jeremiah.1.5\">Je 1:5</a>; o olho do homem <a data-ref=\"Psalms 94:9\" href=\"/Psalms.94.9\">ψ 94:9</a>; o gafanhoto <a data-ref=\"Amos 7:1\" href=\"/Amos.7.1\">Am 7:1</a>; o Leviatã <a data-ref=\"Psalms 104:26\" href=\"/Psalms.104.26\">ψ 104:26</a>; a terra seca <a data-ref=\"Psalms 95:5\" href=\"/Psalms.95.5\">95:5</a>; a terra <a data-ref=\"Isaiah 45:18\" href=\"/Isaiah.45.18\">Is 45:18</a><sup>(×2)</sup>; os montes <a data-ref=\"Amos 4:13\" href=\"/Amos.4.13\">Am 4:13</a>; <span dir=\"rtl\">הַכֹּל</span> <a data-ref=\"Jeremiah 10:16\" href=\"/Jeremiah.10.16\">Je 10:16</a> = <a data-ref=\"Jeremiah 51:19\" href=\"/Jeremiah.51.19\">51:19</a>. A figura talvez se perca de vista em alguns dos casos acima, e certamente na formação da luz <a data-ref=\"Isaiah 45:7\" href=\"/Isaiah.45.7\">Is 45:7</a>, do verão e do inverno <a data-ref=\"Psalms 74:17\" href=\"/Psalms.74.17\">ψ 74:17</a>, do <span dir=\"rtl\">רוּחַ</span> do homem <a data-ref=\"Zechariah 12:1\" href=\"/Zechariah.12.1\">Zc 12:1</a>, e do <span dir=\"rtl\">לב</span> dos homens <a data-ref=\"Psalms 33:15\" href=\"/Psalms.33.15\">ψ 33:15</a>. <strong>b.</strong>  fig. por <em>conceber</em>, <em>preordenar</em>, <em>planejar</em> (no propósito divino), de uma situação <span dir=\"rtl\">מֵרָחוֹק</span> <a data-ref=\"Isaiah 22:11\" href=\"/Isaiah.22.11\">Is 22:11</a>; de um acontecimento <span dir=\"rtl\">מִימֵי קֶדֶם</span> <a data-ref=\"Isaiah 37:26\" href=\"/Isaiah.37.26\">37:26</a> = <a data-ref=\"II Kings 19:25\" href=\"/II_Kings.19.25\">2 K 19:25</a>; <span dir=\"rtl\">יָצַרְתִּי אַף אֶעֱשֶׂנָּה</span> <em>eu planejei, também o farei</em> <a data-ref=\"Isaiah 46:11\" href=\"/Isaiah.46.11\">46:11</a>; <span dir=\"rtl\">י׳ רעה על</span> <a data-ref=\"Jeremiah 18:11\" href=\"/Jeremiah.18.11\">Je 18:11</a>; <span dir=\"rtl\">י׳ לַהֲכִינָהּ</span> <em>concebeu-o para estabelecê-lo</em> <a data-ref=\"Jeremiah 33:2\" href=\"/Jeremiah.33.2\">33:2</a>.<br><strong>Niph.</strong>  perfeito <span dir=\"rtl\">לְפָנַי לֹא־נוֹצַר אֵל</span> <a data-ref=\"Isaiah 43:10\" href=\"/Isaiah.43.10\">Is 43:10</a> <em>antes de mim não foi formado um deus</em> (criado).<br><strong>Pu.</strong>  perfeito <span dir=\"rtl\">יָמִים יֻצָּ֑רוּ</span> <em>dias</em> (que) <em>foram preordenados</em> (no propósito divino) <a data-ref=\"Psalms 139:16\" href=\"/Psalms.139.16\">ψ 139:16</a> (cf. <strong>Qal, 2 b</strong>).<br><strong>Hoph.</strong>  imperfeito <span dir=\"rtl\">כָּל־כְּלִי יוּצַר עָלַיִךְ לֹא יִצְלָ֑ח</span> <a data-ref=\"Isaiah 54:17\" href=\"/Isaiah.54.17\">Is 54:17</a> <em>nenhuma arma que for formada contra ti prosperará</em>.",
+      "html": "† <big><big><span dir=\"rtl\">יָצַר</span></big></big>  <strong>verbo formar, modelar (</strong>hebr. pós-bíblico no particípio <span dir=\"rtl\">יוֹצֵר</span> <em>oleiro, criador</em>, e derivados; fenício <span dir=\"rtl\">יצר</span> <em>oleiro;</em> 𝔗 <span dir=\"rtl\">יצר</span>; siríaco <span dir=\"rtl\">ܝܰܨܪܳܐ</span> = <span dir=\"rtl\">יֵצֶר</span>, etc.; árabe <span dir=\"rtl\">وِصْرٌ</span> <em>pacto, contrato;</em> assírio <em>êṣêru</em>, como o hebraico, Dl<sup>HWB 309</sup><strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">י׳</span> <a data-ref=\"Isaiah 44:10\" href=\"/Isaiah.44.10\">Is 44:10</a>; <span dir=\"rtl\">יָצָ֑ר</span> <a data-ref=\"Genesis 2:8\" href=\"/Genesis.2.8\">Gn 2:8</a>; suf. <span dir=\"rtl\">יְצָרָהּ</span> <a data-ref=\"Isaiah 45:18\" href=\"/Isaiah.45.18\">Is 45:18</a>; 2.ª m. <span dir=\"rtl\">יָצַרְתָּ</span> <a data-ref=\"Psalms 104:26\" href=\"/Psalms.104.26\">ψ 104:26</a> + 8 vezes no perfeito; imperfeito 3.ª m. <span dir=\"rtl\">וַיִּ֫יצֶר</span> <a data-ref=\"Genesis 2:7\" href=\"/Genesis.2.7\">Gn 2:7</a>; <span dir=\"rtl\">וַיִּצֶ֫ר</span> v. <a data-ref=\"Genesis 2:19\" href=\"/Genesis.2.19\">19</a>; suf. <span dir=\"rtl\">יִצְּרֵהוּ</span> <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">Is 44:12</a>; 1.ª sing. suf. <span dir=\"rtl\">אֶצָּו֯רְךָ</span> <a data-ref=\"Jeremiah 1:5\" href=\"/Jeremiah.1.5\">Je 1:5</a>; particípio <span dir=\"rtl\">יוֹצֵר</span> <a data-ref=\"Isaiah 41:25\" href=\"/Isaiah.41.25\">Is 41:25</a> + 20 vezes; <span dir=\"rtl\">יֹצֵר</span> <a data-ref=\"Isaiah 45:18\" href=\"/Isaiah.45.18\">45:18</a> + 6 vezes; suf. <span dir=\"rtl\">יֹצְרִי</span> <a data-ref=\"Isaiah 49:5\" href=\"/Isaiah.49.5\">49:5</a> + 11 vezes com suf.; pl. <span dir=\"rtl\">יוֹצְרִים</span> <a data-ref=\"Isaiah 30:14\" href=\"/Isaiah.30.14\">30:14</a> <a data-ref=\"I Chronicles 4:23\" href=\"/I_Chronicles.4.23\">1 Ch 4:23</a>; constr. <span dir=\"rtl\">יֹצְרֵי</span> <a data-ref=\"Isaiah 44:9\" href=\"/Isaiah.44.9\">Is 44:9</a>;— <strong>1.</strong>  da <em>atividade humana:</em> <strong>a.</strong>  de um oleiro que forma do barro um vaso <a data-ref=\"Isaiah 29:16\" href=\"/Isaiah.29.16\">Is 29:16</a>; <a data-ref=\"Isaiah 41:25\" href=\"/Isaiah.41.25\">41:25</a> <a data-ref=\"Jeremiah 18:4\" href=\"/Jeremiah.18.4\">Je 18:4</a><sup>(×2)</sup>, <a data-ref=\"Jeremiah 18:6\" href=\"/Jeremiah.18.6\">6</a><sup>(×2)</sup> <a data-ref=\"I Chronicles 4:23\" href=\"/I_Chronicles.4.23\">1 Ch 4:23</a> <a data-ref=\"Lamentations 4:2\" href=\"/Lamentations.4.2\">La 4:2</a> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a><sup>(×2)</sup> (estes dois últimos, segundo Thes SS e outros, erro por <span dir=\"rtl\">אוֹצָר</span>); <span dir=\"rtl\">כְּלִי (ה)י׳</span> <em>vaso de oleiro</em> <a data-ref=\"II Samuel 17:28\" href=\"/II_Samuel.17.28\">2 S 17:28</a> <a data-ref=\"Psalms 2:9\" href=\"/Psalms.2.9\">ψ 2:9</a> <a data-ref=\"Jeremiah 19:11\" href=\"/Jeremiah.19.11\">Je 19:11</a>; <span dir=\"rtl\">חֹמֶר הי׳</span> <em>barro de oleiro</em> <a data-ref=\"Isaiah 29:16\" href=\"/Isaiah.29.16\">Is 29:16</a>; <span dir=\"rtl\">נֵבֶל י׳</span> <a data-ref=\"Isaiah 30:14\" href=\"/Isaiah.30.14\">30:14</a>; <span dir=\"rtl\">בַּקְבֻּק י׳</span> <a data-ref=\"Jeremiah 19:1\" href=\"/Jeremiah.19.1\">Je 19:1</a>; <span dir=\"rtl\">בית הי׳</span> <a data-ref=\"Jeremiah 18:2\" href=\"/Jeremiah.18.2\">18:2</a>, <a data-ref=\"Jeremiah 18:3\" href=\"/Jeremiah.18.3\">3</a>. <strong>b.</strong>  de um entalhador de madeira, imagens esculpidas <a data-ref=\"Isaiah 44:9\" href=\"/Isaiah.44.9\">Is 44:9</a>, <a data-ref=\"Isaiah 44:10\" href=\"/Isaiah.44.10\">10</a>, <a data-ref=\"Isaiah 44:12\" href=\"/Isaiah.44.12\">12</a> <a data-ref=\"Habakkuk 2:18\" href=\"/Habakkuk.2.18\">Hb 2:18</a><sup>(×2)</sup>. <strong>c.</strong>  <em>conceber, elaborar</em> na mente <span dir=\"rtl\">י׳ עָמָל</span> <a data-ref=\"Psalms 94:20\" href=\"/Psalms.94.20\">ψ 94:20</a>. <strong>2.</strong>  da <em>atividade divina:</em> <strong>a.</strong>  (como um oleiro) formando Adão de <span dir=\"rtl\">עפר</span> proveniente de <span dir=\"rtl\">אדמה</span> <a data-ref=\"Genesis 2:7\" href=\"/Genesis.2.7\">Gn 2:7</a>, <a data-ref=\"Genesis 2:8\" href=\"/Genesis.2.8\">8</a> (J), animais e aves, também de <span dir=\"rtl\">אדמה</span> v. <a data-ref=\"Genesis 2:19\" href=\"/Genesis.2.19\">19</a> (J); Israel como povo <a data-ref=\"Isaiah 27:11\" href=\"/Isaiah.27.11\">Is 27:11</a>; <a data-ref=\"Isaiah 43:1\" href=\"/Isaiah.43.1\">43:1</a>, <a data-ref=\"Isaiah 43:21\" href=\"/Isaiah.43.21\">21</a>; <a data-ref=\"Isaiah 44:21\" href=\"/Isaiah.44.21\">44:21</a>; <a data-ref=\"Isaiah 45:9\" href=\"/Isaiah.45.9\">45:9</a><sup>(×2)</sup>, <a data-ref=\"Isaiah 45:11\" href=\"/Isaiah.45.11\">11</a>; <a data-ref=\"Isaiah 64:7\" href=\"/Isaiah.64.7\">64:7</a>, desde o ventre mesmo <a data-ref=\"Isaiah 44:2\" href=\"/Isaiah.44.2\">44:2</a>, <a data-ref=\"Isaiah 44:24\" href=\"/Isaiah.44.24\">24</a>; o servo de Yahweh desde o ventre <a data-ref=\"Isaiah 49:5\" href=\"/Isaiah.49.5\">49:5</a>; da formação do homem individual <a data-ref=\"Isaiah 43:7\" href=\"/Isaiah.43.7\">43:7</a>; Jeremias no ventre <a data-ref=\"Jeremiah 1:5\" href=\"/Jeremiah.1.5\">Je 1:5</a>; o olho do homem <a data-ref=\"Psalms 94:9\" href=\"/Psalms.94.9\">ψ 94:9</a>; o gafanhoto <a data-ref=\"Amos 7:1\" href=\"/Amos.7.1\">Am 7:1</a>; o Leviatã <a data-ref=\"Psalms 104:26\" href=\"/Psalms.104.26\">ψ 104:26</a>; a terra seca <a data-ref=\"Psalms 95:5\" href=\"/Psalms.95.5\">95:5</a>; a terra <a data-ref=\"Isaiah 45:18\" href=\"/Isaiah.45.18\">Is 45:18</a><sup>(×2)</sup>; os montes <a data-ref=\"Amos 4:13\" href=\"/Amos.4.13\">Am 4:13</a>; <span dir=\"rtl\">הַכֹּל</span> <a data-ref=\"Jeremiah 10:16\" href=\"/Jeremiah.10.16\">Je 10:16</a> = <a data-ref=\"Jeremiah 51:19\" href=\"/Jeremiah.51.19\">51:19</a>. A figura talvez se perca de vista em alguns dos casos acima, e certamente na formação da luz <a data-ref=\"Isaiah 45:7\" href=\"/Isaiah.45.7\">Is 45:7</a>, do verão e do inverno <a data-ref=\"Psalms 74:17\" href=\"/Psalms.74.17\">ψ 74:17</a>, do <span dir=\"rtl\">רוּחַ</span> do homem <a data-ref=\"Zechariah 12:1\" href=\"/Zechariah.12.1\">Zc 12:1</a>, e do <span dir=\"rtl\">לב</span> dos homens <a data-ref=\"Psalms 33:15\" href=\"/Psalms.33.15\">ψ 33:15</a>. <strong>b.</strong>  fig. por <em>conceber</em>, <em>preordenar</em>, <em>planejar</em> (no propósito divino), de uma situação <span dir=\"rtl\">מֵרָחוֹק</span> <a data-ref=\"Isaiah 22:11\" href=\"/Isaiah.22.11\">Is 22:11</a>; de um acontecimento <span dir=\"rtl\">מִימֵי קֶדֶם</span> <a data-ref=\"Isaiah 37:26\" href=\"/Isaiah.37.26\">37:26</a> = <a data-ref=\"II Kings 19:25\" href=\"/II_Kings.19.25\">2 K 19:25</a>; <span dir=\"rtl\">יָצַרְתִּי אַף אֶעֱשֶׂנָּה</span> <em>eu planejei, também o farei</em> <a data-ref=\"Isaiah 46:11\" href=\"/Isaiah.46.11\">46:11</a>; <span dir=\"rtl\">י׳ רעה על</span> <a data-ref=\"Jeremiah 18:11\" href=\"/Jeremiah.18.11\">Je 18:11</a>; <span dir=\"rtl\">י׳ לַהֲכִינָהּ</span> <em>concebeu-o para estabelecê-lo</em> <a data-ref=\"Jeremiah 33:2\" href=\"/Jeremiah.33.2\">33:2</a>.<br><strong>Niph.</strong>  perfeito <span dir=\"rtl\">לְפָנַי לֹא־נוֹצַר אֵל</span> <a data-ref=\"Isaiah 43:10\" href=\"/Isaiah.43.10\">Is 43:10</a> <em>antes de mim não foi formado um deus</em> (criado).<br><strong>Pu.</strong>  perfeito <span dir=\"rtl\">יָמִים יֻצָּ֑רוּ</span> <em>dias</em> (que) <em>foram preordenados</em> (no propósito divino) <a data-ref=\"Psalms 139:16\" href=\"/Psalms.139.16\">ψ 139:16</a> (cf. <strong>Qal, 2 b</strong>).<br><strong>Hoph.</strong>  imperfeito <span dir=\"rtl\">כָּל־כְּלִי יוּצַר עָלַיִךְ לֹא יִצְלָ֑ח</span> <a data-ref=\"Isaiah 54:17\" href=\"/Isaiah.54.17\">Is 54:17</a> <em>nenhuma arma que for formada contra ti prosperará</em>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -242,7 +257,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4117,
@@ -257,7 +273,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4118,
@@ -272,7 +289,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4119,
@@ -287,7 +305,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4120,
@@ -302,7 +321,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04101-04120.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4121,
@@ -317,7 +337,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4122,
@@ -332,7 +353,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4123,
@@ -347,7 +369,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4124,
@@ -362,7 +385,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4125,
@@ -377,7 +401,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4126,
@@ -392,7 +417,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4127,
@@ -407,7 +433,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4128,
@@ -422,7 +449,10 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver o que está impresso após 'only of', onde o digital traz '3'",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 4129,
@@ -437,7 +467,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4130,
@@ -452,7 +483,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4131,
@@ -467,7 +499,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4132,
@@ -482,7 +515,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4133,
@@ -497,7 +531,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4134,
@@ -512,7 +547,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4135,
@@ -527,7 +563,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4136,
@@ -542,7 +579,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4137,
@@ -557,7 +595,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4138,
@@ -572,7 +611,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4139,
@@ -587,7 +627,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4140,
@@ -602,7 +643,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4141,
@@ -617,14 +659,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4142,
       "headword": "יָקַר",
       "ref": "BDB, יָקַר",
       "preview": "יָקַר: ser precioso, estimado, avaliado.",
-      "html": "† <big><big>[<span dir=\"rtl\">יָקַר</span>]</big></big>  <strong>verbo ser precioso, estimado, avaliado (</strong>hebr. pós-bíblico <em>id.</em>, Pi., Hiph.; aramaico <span dir=\"rtl\">יְקַר</span>, <span dir=\"rtl\">ܝܺܩܰܪ</span>, <em>ser pesado, precioso;</em> Pa. <em>honrar;</em> <span dir=\"rtl\">יַקִּיר</span>, <span dir=\"rtl\">ܝܰܩܺܝܪ</span> <em>ponderoso, precioso, honrado;</em> cf. assírio <em>aḳâru</em>, <em>ser precioso, custoso</em>, e derivados, Dl<sup>HWB240</sup>; árabe <span dir=\"rtl\">وَقَرَ</span> <em>ser pesado</em>, ii. <em>honrar;</em> <span dir=\"rtl\">وَقَارٌ</span> <em>dignidade;</em> sabeu subst. <span dir=\"rtl\">וקר</span> <em>honra</em> DHM<sup>ZMG 1883, 402</sup><strong>)</strong>—<br><strong>Qal</strong>  perfeito 3.ª f. sing. <span dir=\"rtl\">יָקְֽרָה</span> <a data-ref=\"I Samuel 26:21\" href=\"/I_Samuel.26.21\">1 S 26:21</a>; 2.ª m. sing. <span dir=\"rtl\">יָקַרְתָּ</span> <a data-ref=\"Isaiah 43:4\" href=\"/Isaiah.43.4\">Is 43:4</a>; 1.ª sing. <span dir=\"rtl\">יָקַרְתִּי</span> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a>; 3.ª pl. <span dir=\"rtl\">יָקְֽרוּ</span> <a data-ref=\"Psalms 139:17\" href=\"/Psalms.139.17\">ψ 139:17</a>; imperfeito <span dir=\"rtl\">וַיִּיקַר</span> <a data-ref=\"I Samuel 18:30\" href=\"/I_Samuel.18.30\">1 S 18:30</a>; <span dir=\"rtl\">וְיֵקַר</span> <a data-ref=\"Psalms 49:9\" href=\"/Psalms.49.9\">ψ 49:9</a>; <span dir=\"rtl\">וְיֵיקַר</span> <a data-ref=\"Psalms 72:14\" href=\"/Psalms.72.14\">72:14</a>; jussivo <span dir=\"rtl\">תִּיקַר(־נָא)</span> <a data-ref=\"II Kings 1:13\" href=\"/II_Kings.1.13\">2 K 1:13</a>, <a data-ref=\"II Kings 1:14\" href=\"/II_Kings.1.14\">14</a>;— <strong>1.</strong>  <em>ser precioso:</em> <strong>a.</strong>  = <em>muito valorizado, estimado</em>, o nome de Davi, <span dir=\"rtl\">וַיִּיקַר שְׁמוֹ מְאֹד</span> <a data-ref=\"I Samuel 18:30\" href=\"/I_Samuel.18.30\">1 S 18:30</a>; de Israel, <span dir=\"rtl\">יָקַרְתָּ בְעֵינַי</span> <a data-ref=\"Isaiah 43:4\" href=\"/Isaiah.43.4\">Is 43:4</a> (+ <span dir=\"rtl\">נִכְבַּדְתָּ</span>, <span dir=\"rtl\">אֲהַבְתִּיךָ</span>); dos pensamentos de Deus <span dir=\"rtl\">וְלִי מַה־יָּֽקִרוּ רֵעֶיךָ</span> <a data-ref=\"Psalms 139:17\" href=\"/Psalms.139.17\">ψ 139:17</a> (Ew Hi Hup traduzem <em>árduo, difícil:</em> cf. <span dir=\"rtl\">יַקִּירָה</span> <a data-ref=\"Daniel 2:11\" href=\"/Daniel.2.11\">Dn 2:11</a>). <strong>b.</strong>  especialmente da vida <span dir=\"rtl\">(נֶפֶשׁ)</span>, na expressão <span dir=\"rtl\">יָֽקִרָה נַפְשִׁי בְּעֵינֶיךָ</span> <a data-ref=\"I Samuel 26:21\" href=\"/I_Samuel.26.21\">1 S 26:21</a>, isto é, tu a poupaste; assim (jussivo) <a data-ref=\"II Kings 1:13\" href=\"/II_Kings.1.13\">2 K 1:13</a>, <a data-ref=\"II Kings 1:14\" href=\"/II_Kings.1.14\">14</a>; semelhantemente <span dir=\"rtl\">יֵיקַר דָּמָם בְּעֵינָיו</span> <a data-ref=\"Psalms 72:14\" href=\"/Psalms.72.14\">ψ 72:14</a> (‖ <span dir=\"rtl\">מִתּוֹךְ וּמֵחָמָס יִגְאַל נַפְשָׁם</span>). <strong>c.</strong>  <em>ser custoso</em>, <span dir=\"rtl\">וְיֵקַר פִּדְיוֹן נַפְשָׁם</span> <a data-ref=\"Psalms 49:9\" href=\"/Psalms.49.9\">ψ 49:9</a>. <strong>2.</strong>  <em>ser avaliado, estimado</em>, <span dir=\"rtl\">אֶדֶר הַיְקָר אֲשֶׁר יָקַרְתִּי מֵעֲלֵיהֶם</span> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a> <em>a magnificência do preço pelo qual fui avaliado</em> (e dispensado) <em>por eles!</em><br><strong>Hiph.</strong>  imperfeito 1.ª sing. <span dir=\"rtl\">אוֹקִיר אֱנוֹשׁ מִפָּ֑ז</span> <a data-ref=\"Isaiah 13:12\" href=\"/Isaiah.13.12\">Is 13:12</a> <em>tornarei os homens mais raros</em> (lit. <em>preciosos</em>) <em>do que ouro fino</em>. Imperativo <span dir=\"rtl\">הֹקַר</span> <a data-ref=\"Proverbs 25:17\" href=\"/Proverbs.25.17\">Pr 25:17</a> <em>torna raro</em> (isto é, <em>retém</em>) teu pé da casa de teu amigo.",
+      "html": "† <big><big>[<span dir=\"rtl\">יָקַר</span>]</big></big>  <strong>verbo ser precioso, estimado, avaliado (</strong>hebr. pós-bíblico <em>id.</em>, Pi., Hiph.; aramaico <span dir=\"rtl\">יְקַר</span>, <span dir=\"rtl\">ܝܺܩܰܪ</span>, <em>ser pesado, precioso;</em> Pa. <em>honrar;</em> <span dir=\"rtl\">יַקִּיר</span>, <span dir=\"rtl\">ܝܰܩܺܝܪ</span> <em>ponderoso, precioso, honrado;</em> cf. assírio <em>aḳâru</em>, <em>ser precioso, custoso</em>, e derivados, Dl<sup>HWB240</sup>; árabe <span dir=\"rtl\">وَقَرَ</span> <em>ser pesado</em>, ii. <em>honrar;</em> <span dir=\"rtl\">وَقَارٌ</span> <em>dignidade;</em> sabeu subst. <span dir=\"rtl\">וקר</span> <em>honra</em> DHM<sup>ZMG 1883, 402</sup><strong>)</strong>—<br><strong>Qal</strong>  perfeito 3.ª f. sing. <span dir=\"rtl\">יָקְֽרָה</span> <a data-ref=\"I Samuel 26:21\" href=\"/I_Samuel.26.21\">1 S 26:21</a>; 2.ª m. sing. <span dir=\"rtl\">יָקַרְתָּ</span> <a data-ref=\"Isaiah 43:4\" href=\"/Isaiah.43.4\">Is 43:4</a>; 1.ª sing. <span dir=\"rtl\">יָקַרְתִּי</span> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a>; 3.ª pl. <span dir=\"rtl\">יָקְֽרוּ</span> <a data-ref=\"Psalms 139:17\" href=\"/Psalms.139.17\">ψ 139:17</a>; imperfeito <span dir=\"rtl\">וַיִּיקַר</span> <a data-ref=\"I Samuel 18:30\" href=\"/I_Samuel.18.30\">1 S 18:30</a>; <span dir=\"rtl\">וְיֵקַר</span> <a data-ref=\"Psalms 49:9\" href=\"/Psalms.49.9\">ψ 49:9</a>; <span dir=\"rtl\">וְיֵיקַר</span> <a data-ref=\"Psalms 72:14\" href=\"/Psalms.72.14\">72:14</a>; jussivo <span dir=\"rtl\">תִּיקַר(־נָא)</span> <a data-ref=\"II Kings 1:13\" href=\"/II_Kings.1.13\">2 K 1:13</a>, <a data-ref=\"II Kings 1:14\" href=\"/II_Kings.1.14\">14</a>;— <strong>1.</strong>  <em>ser precioso:</em> <strong>a.</strong>  = <em>muito valorizado, estimado</em>, o nome de Davi, <span dir=\"rtl\">וַיִּיקַר שְׁמוֹ מְאֹד</span> <a data-ref=\"I Samuel 18:30\" href=\"/I_Samuel.18.30\">1 S 18:30</a>; de Israel, <span dir=\"rtl\">יָקַרְתָּ בְעֵינַי</span> <a data-ref=\"Isaiah 43:4\" href=\"/Isaiah.43.4\">Is 43:4</a> (+ <span dir=\"rtl\">נִכְבַּדְתָּ</span>, <span dir=\"rtl\">אֲהַבְתִּיךָ</span>); dos pensamentos de Deus <span dir=\"rtl\">וְלִי מַה־יָּֽקִרוּ רֵעֶיךָ</span> <a data-ref=\"Psalms 139:17\" href=\"/Psalms.139.17\">ψ 139:17</a> (Ew Hi Hup traduzem <em>árduo, difícil:</em> cf. <span dir=\"rtl\">יַקִּירָה</span> <a data-ref=\"Daniel 2:11\" href=\"/Daniel.2.11\">Dn 2:11</a>). <strong>b.</strong>  especialmente da vida <span dir=\"rtl\">(נֶפֶשׁ)</span>, na expressão <span dir=\"rtl\">יָֽקִרָה נַפְשִׁי בְּעֵינֶיךָ</span> <a data-ref=\"I Samuel 26:21\" href=\"/I_Samuel.26.21\">1 S 26:21</a>, isto é, tu a poupaste; assim (jussivo) <a data-ref=\"II Kings 1:13\" href=\"/II_Kings.1.13\">2 K 1:13</a>, <a data-ref=\"II Kings 1:14\" href=\"/II_Kings.1.14\">14</a>; semelhantemente <span dir=\"rtl\">יֵיקַר דָּמָם בְּעֵינָיו</span> <a data-ref=\"Psalms 72:14\" href=\"/Psalms.72.14\">ψ 72:14</a> (‖ <span dir=\"rtl\">מִתּוֹךְ וּמֵחָמָס יִגְאַל נַפְשָׁם</span>). <strong>c.</strong>  <em>ser custoso</em>, <span dir=\"rtl\">וְיֵקַר פִּדְיוֹן נַפְשָׁם</span> <a data-ref=\"Psalms 49:9\" href=\"/Psalms.49.9\">ψ 49:9</a>. <strong>2.</strong>  <em>ser avaliado, estimado</em>, <span dir=\"rtl\">אֶדֶר הַיְקָר אֲשֶׁר יָקַרְתִּי מֵעֲלֵיהֶם</span> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a> <em>a magnificência do preço pelo qual fui avaliado</em> (e dispensado) <em>de junto deles!</em><br><strong>Hiph.</strong>  imperfeito 1.ª sing. <span dir=\"rtl\">אוֹקִיר אֱנוֹשׁ מִפָּ֑ז</span> <a data-ref=\"Isaiah 13:12\" href=\"/Isaiah.13.12\">Is 13:12</a> <em>tornarei os homens mais raros</em> (lit. <em>preciosos</em>) <em>do que ouro fino</em>. Imperativo <span dir=\"rtl\">הֹקַר</span> <a data-ref=\"Proverbs 25:17\" href=\"/Proverbs.25.17\">Pr 25:17</a> <em>torna raro</em> (isto é, <em>retém</em>) teu pé da casa de teu amigo.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -632,14 +675,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4143,
       "headword": "יָקָר",
       "ref": "BDB, יָקָר",
       "preview": "יָקָר: precioso, raro, esplêndido, ponderoso.",
-      "html": "† <big><span dir=\"rtl\">יָקָר</span></big>  <strong>adj.</strong> precioso, raro, esplêndido, ponderoso;—abs. <span dir=\"rtl\">יָקָר</span> <a data-ref=\"I Samuel 3:1\" href=\"/I_Samuel.3.1\">1 S 3:1</a> + 9 vezes; constr. <span dir=\"rtl\">יְקַר־</span> <a data-ref=\"Proverbs 17:27\" href=\"/Proverbs.17.27\">Pr 17:27</a> Qr (Kt <span dir=\"rtl\">וקר</span>; veja abaixo); <span dir=\"rtl\">כִּיקַר</span> <a data-ref=\"Psalms 37:20\" href=\"/Psalms.37.20\">ψ 37:20</a>; f. <span dir=\"rtl\">יְקָרָה</span> <a data-ref=\"II Samuel 12:30\" href=\"/II_Samuel.12.30\">2 S 12:30</a> + 14 vezes; constr. <span dir=\"rtl\">יִקְרַת</span> <a data-ref=\"Isaiah 28:16\" href=\"/Isaiah.28.16\">Is 28:16</a>; m. pl. <span dir=\"rtl\">יְקָרִים</span> <a data-ref=\"Lamentations 4:2\" href=\"/Lamentations.4.2\">La 4:2</a>; f. pl. <span dir=\"rtl\">יְקָרוֹת</span> <a data-ref=\"I Kings 5:31\" href=\"/I_Kings.5.31\">1 K 5:31</a> + 2 vezes + <a data-ref=\"Zechariah 14:6\" href=\"/Zechariah.14.6\">Zc 14:6</a> (veja abaixo); <span dir=\"rtl\">יְקָרֹת</span> <a data-ref=\"I Kings 7:9\" href=\"/I_Kings.7.9\">1 K 7:9</a>; suf. <span dir=\"rtl\">בְּיִקְּרוֹתֶ֑יךָ</span> <a data-ref=\"Psalms 45:10\" href=\"/Psalms.45.10\">ψ 45:10</a> (assim Baer; van d. H. <span dir=\"rtl\">בִּיקְּ׳</span>);—<br><strong>1.</strong>  <em>precioso:</em> <strong>a.</strong>  <em>custoso</em>, <span dir=\"rtl\">אֲבָנִים יְקָרוֹת</span> de pedras de construção custosas <a data-ref=\"I Kings 5:31\" href=\"/I_Kings.5.31\">1 K 5:31</a>; <a data-ref=\"I Kings 7:9\" href=\"/I_Kings.7.9\">7:9</a>, <a data-ref=\"I Kings 7:10\" href=\"/I_Kings.7.10\">10</a>, <a data-ref=\"I Kings 7:11\" href=\"/I_Kings.7.11\">11</a> cf. <span dir=\"rtl\">פִּנַּת יִקְרַת מוּסָד מוּסָּד</span> <a data-ref=\"Isaiah 28:16\" href=\"/Isaiah.28.16\">Is 28:16</a> <em>uma esquina preciosa</em> (pedra angular) de um fundamento,—sobre o constr. veja Da<sup>Synt. § 28, R. 3, 6</sup>; <span dir=\"rtl\">הוֹן יָקָר</span> <em>riqueza preciosa</em> <a data-ref=\"Proverbs 1:13\" href=\"/Proverbs.1.13\">Pr 1:13</a>; <a data-ref=\"Proverbs 12:27\" href=\"/Proverbs.12.27\">12:27</a>; <span dir=\"rtl\">הוֹן יָקָר וְנָעִים</span> <a data-ref=\"Proverbs 24:4\" href=\"/Proverbs.24.4\">24:4</a>. <strong>b.</strong>  <em>precioso, muito estimado:</em> <span dir=\"rtl\">נֶפֶשׁ יְקָרָה</span> <a data-ref=\"Proverbs 6:26\" href=\"/Proverbs.6.26\">Pr 6:26</a> <em>vida preciosa;</em> oposto a <span dir=\"rtl\">זוֹלֵל</span> <a data-ref=\"Jeremiah 15:19\" href=\"/Jeremiah.15.19\">Je 15:19</a> (de elementos seletos do caráter); <span dir=\"rtl\">יָקָר בְּעֵינֵי י׳ הַמָּֽוְתָה לַחֲסִידָיו</span> <a data-ref=\"Psalms 116:15\" href=\"/Psalms.116.15\">ψ 116:15</a>; <span dir=\"rtl\">יְקָרָה הִיא מפניים</span> <a data-ref=\"Proverbs 3:15\" href=\"/Proverbs.3.15\">Pr 3:15</a> <em>ela</em> (sabedoria) <em>é mais preciosa do que rubis</em> (veja também <strong>c</strong>); <em>estimado</em>, de <span dir=\"rtl\">חסד י׳</span> <a data-ref=\"Psalms 36:8\" href=\"/Psalms.36.8\">ψ 36:8</a>; = subst. <span dir=\"rtl\">בְּנוֹת מְלָכִים בְּיִקְּרוֹתֶ֑יךָ</span> <a data-ref=\"Psalms 45:10\" href=\"/Psalms.45.10\">ψ 45:10</a> <em>filhas de reis estão entre tuas preciosas</em> (= <em>queridas</em>) <em>pessoas</em>. <strong>c.</strong>  <span dir=\"rtl\">אֶבֶן יְקָרָה</span> coletivo <em>pedras preciosas, joias</em> <a data-ref=\"II Samuel 12:30\" href=\"/II_Samuel.12.30\">2 S 12:30</a> = <a data-ref=\"I Chronicles 20:2\" href=\"/I_Chronicles.20.2\">1 Ch 20:2</a>, <a data-ref=\"I Kings 10:2\" href=\"/I_Kings.10.2\">1 K 10:2</a>, <a data-ref=\"I Kings 10:10\" href=\"/I_Kings.10.10\">10</a>, <a data-ref=\"I Kings 10:11\" href=\"/I_Kings.10.11\">11</a> = <a data-ref=\"II Chronicles 9:1\" href=\"/II_Chronicles.9.1\">2 Ch 9:1</a>, <a data-ref=\"II Chronicles 9:9\" href=\"/II_Chronicles.9.9\">9</a>, <a data-ref=\"II Chronicles 9:10\" href=\"/II_Chronicles.9.10\">10</a>, <a data-ref=\"I Chronicles 29:3\" href=\"/I_Chronicles.29.3\">1 Ch 29:3</a> <a data-ref=\"II Chronicles 3:6\" href=\"/II_Chronicles.3.6\">2 Ch 3:6</a>; <a data-ref=\"II Chronicles 32:27\" href=\"/II_Chronicles.32.27\">32:27</a> <a data-ref=\"Ezekiel 27:22\" href=\"/Ezekiel.27.22\">Ez 27:22</a>; <a data-ref=\"Ezekiel 28:13\" href=\"/Ezekiel.28.13\">28:13</a> (segue lista de pedras preciosas), <a data-ref=\"Daniel 11:38\" href=\"/Daniel.11.38\">Dn 11:38</a>; assim também <a data-ref=\"Lamentations 4:2\" href=\"/Lamentations.4.2\">La 4:2</a>, leia <span dir=\"rtl\">אַבְנֵי צִיּוֹן הַיְקָרִים</span> (em lugar do TM <span dir=\"rtl\">בְּנֵי וגו׳</span>), veja VB; <span dir=\"rtl\">שֹׁהַם יָקָר</span> <a data-ref=\"Job 28:16\" href=\"/Job.28.16\">Jb 28:16</a> (veja também <a data-ref=\"Proverbs 3:15\" href=\"/Proverbs.3.15\">Pr 3:15</a> sob <strong>b</strong>).<br><strong>2.</strong>  <em>raro</em>, <a data-ref=\"I Samuel 3:1\" href=\"/I_Samuel.3.1\">1 S 3:1</a> (cf. √ Hiph. <a data-ref=\"Isaiah 13:12\" href=\"/Isaiah.13.12\">Is 13:12</a>).<br><strong>3.</strong>  <em>glorioso, esplêndido</em> (cf. aramaico), da lua <a data-ref=\"Job 31:26\" href=\"/Job.31.26\">Jb 31:26</a>; como subst. = <em>glória</em>, os ímpios perecem, <span dir=\"rtl\">כִּיקַר כָּרִים</span> <a data-ref=\"Psalms 37:20\" href=\"/Psalms.37.20\">ψ 37:20</a> <em>como a glória das pastagens</em> (isto é, como flores vistosas, mas efêmeras).<br><strong>4.</strong>  (tardio e aramaico) <em>ponderoso, influente</em>, <span dir=\"rtl\">יָקָר מֵחָכְמָה</span> <a data-ref=\"Ecclesiastes 10:1\" href=\"/Ecclesiastes.10.1\">Ec 10:1</a> <em>mais ponderosa que a sabedoria</em> e a honra é uma pequena insensatez.—Em <a data-ref=\"Proverbs 17:27\" href=\"/Proverbs.17.27\">Pr 17:27</a> leia Kt <span dir=\"rtl\">וְקַר־רוּחַ</span> <em>e um de espírito sereno</em> (veja VB); em <a data-ref=\"Zechariah 14:6\" href=\"/Zechariah.14.6\">Zc 14:6</a> leia <span dir=\"rtl\">לֹא יִהְיֶה אוֹר וְקָרוֹת וְקִפָּאוֹן</span> <em>não haverá luz, mas frio e congelamento</em> com 𝔊 Symm 𝔖 (<a data-ref=\"Zechariah 14:6\" href=\"/Zechariah.14.6\">Zc 14:6</a> ‘<em>mas</em>’ é muito duvidoso; leia provavelmente <span dir=\"rtl\">חוֹם וְקָרוֹת</span> <em>não haverá nem calor nem frio</em>, etc. (We e outros).",
+      "html": "† <big><span dir=\"rtl\">יָקָר</span></big>  <strong>adj.</strong> precioso, raro, esplêndido, ponderoso;—abs. <span dir=\"rtl\">יָקָר</span> <a data-ref=\"I Samuel 3:1\" href=\"/I_Samuel.3.1\">1 S 3:1</a> + 9 vezes; constr. <span dir=\"rtl\">יְקַר־</span> <a data-ref=\"Proverbs 17:27\" href=\"/Proverbs.17.27\">Pr 17:27</a> Qr (Kt <span dir=\"rtl\">וקר</span>; veja abaixo); <span dir=\"rtl\">כִּיקַר</span> <a data-ref=\"Psalms 37:20\" href=\"/Psalms.37.20\">ψ 37:20</a>; f. <span dir=\"rtl\">יְקָרָה</span> <a data-ref=\"II Samuel 12:30\" href=\"/II_Samuel.12.30\">2 S 12:30</a> + 14 vezes; constr. <span dir=\"rtl\">יִקְרַת</span> <a data-ref=\"Isaiah 28:16\" href=\"/Isaiah.28.16\">Is 28:16</a>; m. pl. <span dir=\"rtl\">יְקָרִים</span> <a data-ref=\"Lamentations 4:2\" href=\"/Lamentations.4.2\">La 4:2</a>; f. pl. <span dir=\"rtl\">יְקָרוֹת</span> <a data-ref=\"I Kings 5:31\" href=\"/I_Kings.5.31\">1 K 5:31</a> + 2 vezes + <a data-ref=\"Zechariah 14:6\" href=\"/Zechariah.14.6\">Zc 14:6</a> (veja abaixo); <span dir=\"rtl\">יְקָרֹת</span> <a data-ref=\"I Kings 7:9\" href=\"/I_Kings.7.9\">1 K 7:9</a>; suf. <span dir=\"rtl\">בְּיִקְּרוֹתֶ֑יךָ</span> <a data-ref=\"Psalms 45:10\" href=\"/Psalms.45.10\">ψ 45:10</a> (assim Baer; van d. H. <span dir=\"rtl\">בִּיקְּ׳</span>);—<br><strong>1.</strong>  <em>precioso:</em> <strong>a.</strong>  <em>custoso</em>, <span dir=\"rtl\">אֲבָנִים יְקָרוֹת</span> de pedras de construção custosas <a data-ref=\"I Kings 5:31\" href=\"/I_Kings.5.31\">1 K 5:31</a>; <a data-ref=\"I Kings 7:9\" href=\"/I_Kings.7.9\">7:9</a>, <a data-ref=\"I Kings 7:10\" href=\"/I_Kings.7.10\">10</a>, <a data-ref=\"I Kings 7:11\" href=\"/I_Kings.7.11\">11</a> cf. <span dir=\"rtl\">פִּנַּת יִקְרַת מוּסָד מוּסָּד</span> <a data-ref=\"Isaiah 28:16\" href=\"/Isaiah.28.16\">Is 28:16</a> <em>uma esquina custosa</em> (pedra angular) de um fundamento,—sobre o constr. veja Da<sup>Synt. § 28, R. 3, 6</sup>; <span dir=\"rtl\">הוֹן יָקָר</span> <em>riqueza custosa</em> <a data-ref=\"Proverbs 1:13\" href=\"/Proverbs.1.13\">Pr 1:13</a>; <a data-ref=\"Proverbs 12:27\" href=\"/Proverbs.12.27\">12:27</a>; <span dir=\"rtl\">הוֹן יָקָר וְנָעִים</span> <a data-ref=\"Proverbs 24:4\" href=\"/Proverbs.24.4\">24:4</a>. <strong>b.</strong>  <em>precioso, muito estimado:</em> <span dir=\"rtl\">נֶפֶשׁ יְקָרָה</span> <a data-ref=\"Proverbs 6:26\" href=\"/Proverbs.6.26\">Pr 6:26</a> <em>vida preciosa;</em> oposto a <span dir=\"rtl\">זוֹלֵל</span> <a data-ref=\"Jeremiah 15:19\" href=\"/Jeremiah.15.19\">Je 15:19</a> (de elementos seletos do caráter); <span dir=\"rtl\">יָקָר בְּעֵינֵי י׳ הַמָּֽוְתָה לַחֲסִידָיו</span> <a data-ref=\"Psalms 116:15\" href=\"/Psalms.116.15\">ψ 116:15</a>; <span dir=\"rtl\">יְקָרָה הִיא מפניים</span> <a data-ref=\"Proverbs 3:15\" href=\"/Proverbs.3.15\">Pr 3:15</a> <em>ela</em> (sabedoria) <em>é mais preciosa do que rubis</em> (veja também <strong>c</strong>); <em>estimado</em>, de <span dir=\"rtl\">חסד י׳</span> <a data-ref=\"Psalms 36:8\" href=\"/Psalms.36.8\">ψ 36:8</a>; = subst. <span dir=\"rtl\">בְּנוֹת מְלָכִים בְּיִקְּרוֹתֶ֑יךָ</span> <a data-ref=\"Psalms 45:10\" href=\"/Psalms.45.10\">ψ 45:10</a> <em>filhas de reis estão entre tuas preciosas</em> (= <em>queridas</em>) <em>pessoas</em>. <strong>c.</strong>  <span dir=\"rtl\">אֶבֶן יְקָרָה</span> coletivo <em>pedras preciosas, joias</em> <a data-ref=\"II Samuel 12:30\" href=\"/II_Samuel.12.30\">2 S 12:30</a> = <a data-ref=\"I Chronicles 20:2\" href=\"/I_Chronicles.20.2\">1 Ch 20:2</a>, <a data-ref=\"I Kings 10:2\" href=\"/I_Kings.10.2\">1 K 10:2</a>, <a data-ref=\"I Kings 10:10\" href=\"/I_Kings.10.10\">10</a>, <a data-ref=\"I Kings 10:11\" href=\"/I_Kings.10.11\">11</a> = <a data-ref=\"II Chronicles 9:1\" href=\"/II_Chronicles.9.1\">2 Ch 9:1</a>, <a data-ref=\"II Chronicles 9:9\" href=\"/II_Chronicles.9.9\">9</a>, <a data-ref=\"II Chronicles 9:10\" href=\"/II_Chronicles.9.10\">10</a>, <a data-ref=\"I Chronicles 29:3\" href=\"/I_Chronicles.29.3\">1 Ch 29:3</a> <a data-ref=\"II Chronicles 3:6\" href=\"/II_Chronicles.3.6\">2 Ch 3:6</a>; <a data-ref=\"II Chronicles 32:27\" href=\"/II_Chronicles.32.27\">32:27</a> <a data-ref=\"Ezekiel 27:22\" href=\"/Ezekiel.27.22\">Ez 27:22</a>; <a data-ref=\"Ezekiel 28:13\" href=\"/Ezekiel.28.13\">28:13</a> (segue lista de pedras preciosas), <a data-ref=\"Daniel 11:38\" href=\"/Daniel.11.38\">Dn 11:38</a>; assim também <a data-ref=\"Lamentations 4:2\" href=\"/Lamentations.4.2\">La 4:2</a>, leia <span dir=\"rtl\">אַבְנֵי צִיּוֹן הַיְקָרִים</span> (em lugar do TM <span dir=\"rtl\">בְּנֵי וגו׳</span>), veja VB; <span dir=\"rtl\">שֹׁהַם יָקָר</span> <a data-ref=\"Job 28:16\" href=\"/Job.28.16\">Jb 28:16</a> (veja também <a data-ref=\"Proverbs 3:15\" href=\"/Proverbs.3.15\">Pr 3:15</a> sob <strong>b</strong>).<br><strong>2.</strong>  <em>raro</em>, <a data-ref=\"I Samuel 3:1\" href=\"/I_Samuel.3.1\">1 S 3:1</a> (cf. √ Hiph. <a data-ref=\"Isaiah 13:12\" href=\"/Isaiah.13.12\">Is 13:12</a>).<br><strong>3.</strong>  <em>glorioso, esplêndido</em> (cf. aramaico), da lua <a data-ref=\"Job 31:26\" href=\"/Job.31.26\">Jb 31:26</a>; como subst. = <em>glória</em>, os ímpios perecem, <span dir=\"rtl\">כִּיקַר כָּרִים</span> <a data-ref=\"Psalms 37:20\" href=\"/Psalms.37.20\">ψ 37:20</a> <em>como a glória das pastagens</em> (isto é, como flores vistosas, mas efêmeras).<br><strong>4.</strong>  (tardio e aramaico) <em>ponderoso, influente</em>, <span dir=\"rtl\">יָקָר מֵחָכְמָה</span> <a data-ref=\"Ecclesiastes 10:1\" href=\"/Ecclesiastes.10.1\">Ec 10:1</a> <em>mais ponderosa que a sabedoria</em> e a honra é uma pequena insensatez.—Em <a data-ref=\"Proverbs 17:27\" href=\"/Proverbs.17.27\">Pr 17:27</a> leia Kt <span dir=\"rtl\">וְקַר־רוּחַ</span> <em>e um de espírito sereno</em> (veja VB); em <a data-ref=\"Zechariah 14:6\" href=\"/Zechariah.14.6\">Zc 14:6</a> leia <span dir=\"rtl\">לֹא יִהְיֶה אוֹר וְקָרוֹת וְקִפָּאוֹן</span> <em>não haverá luz, mas frio e congelamento</em> com 𝔊 Symm 𝔖 (<a data-ref=\"Zechariah 14:6\" href=\"/Zechariah.14.6\">Zc 14:6</a> ‘<em>mas</em>’ é muito duvidoso; leia provavelmente <span dir=\"rtl\">חוֹם וְקָרוֹת</span> <em>não haverá nem calor nem frio</em>, etc. (We e outros).",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -647,14 +691,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4144,
       "headword": "יְקָר",
       "ref": "BDB, יְקָר",
       "preview": "יְקָר: preciosidade, preço, honra.",
-      "html": "† <big><span dir=\"rtl\">יְקָר</span></big>  <strong>subst. m. preciosidade, preço, honra</strong> (tardio: cf. BA 𝔗 <span dir=\"rtl\">יְקָר</span>, <span dir=\"rtl\">ܐܻܝܩܳܪ</span> <em>glória</em>);—abs. <span dir=\"rtl\">יְקָר</span> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a> + 5 vezes; <span dir=\"rtl\">בִּיקָר</span> etc. <a data-ref=\"Psalms 49:13\" href=\"/Psalms.49.13\">ψ 49:13</a> + 3 vezes; constr. <span dir=\"rtl\">יְקָר</span> <a data-ref=\"Esther 1:4\" href=\"/Esther.1.4\">Est 1:4</a>; suf. <span dir=\"rtl\">בִּיקָרוֹ</span> <a data-ref=\"Esther 6:6\" href=\"/Esther.6.6\">6:6</a> + 4 vezes; <span dir=\"rtl\">יְקָרָהּ</span> <a data-ref=\"Jeremiah 20:5\" href=\"/Jeremiah.20.5\">Je 20:5</a>;—<br><strong>1.</strong>  <em>preciosidade:</em> <strong>a.</strong>  = <em>preciosas</em> (<em>custosas</em>) <em>coisas</em> (coletivo) <a data-ref=\"Jeremiah 20:5\" href=\"/Jeremiah.20.5\">Je 20:5</a> (om. 𝔊), <span dir=\"rtl\">חֹסֶן וִיקָר</span> <a data-ref=\"Ezekiel 22:25\" href=\"/Ezekiel.22.25\">Ez 22:25</a>; <span dir=\"rtl\">כָּל־יְקָר</span> <a data-ref=\"Job 28:10\" href=\"/Job.28.10\">Jb 28:10</a>. <strong>b.</strong>  <span dir=\"rtl\">כְּלִי יְקָר</span> <a data-ref=\"Proverbs 20:15\" href=\"/Proverbs.20.15\">Pr 20:15</a> <em>uma joia de preciosidade</em> = <em>joia preciosa</em> (‖ <span dir=\"rtl\">זָהָב</span>, <span dir=\"rtl\">פְּנִינִים</span>).<br><strong>2.</strong>  <em>preço</em> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a>, veja <a ,=\"\" data-ref=\"BDB, יָקַר\" dir=\"rtl\" href=\"/BDB,_יָקַר\">יָקַר</a> <strong>2.</strong><br><strong>3.</strong>  <em>honra</em>, <a data-ref=\"Psalms 49:13\" href=\"/Psalms.49.13\">ψ 49:13</a>, <a data-ref=\"Psalms 49:21\" href=\"/Psalms.49.21\">21</a>; alhures somente Et.: <span dir=\"rtl\">יְקָר תִּפְאֶרֶת גְּדוּלָּתוֹ</span> <a data-ref=\"Esther 1:4\" href=\"/Esther.1.4\">Est 1:4</a> (‖ <span dir=\"rtl\">כְּבוֹד מַלְכוּתוֹ</span>); <span dir=\"rtl\">יִתְּנוּ יְקָר לְ</span> v. <a data-ref=\"Esther 1:20\" href=\"/Esther.1.20\">20</a> todas as esposas <em>dão honra a</em> seus senhores; <span dir=\"rtl\">מַה־נַּעֲשָׂה יְקָר וּגְדוּלָּה לְמָרְדְּכַי</span> <a data-ref=\"Esther 6:3\" href=\"/Esther.6.3\">6:3</a>, com <span dir=\"rtl\">עשׂה לְ</span> também v. <a data-ref=\"Esther 1:6\" href=\"/Esther.1.6\">6</a>; <span dir=\"rtl\">לַיְּהוּדִים הָֽיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשׂן וִיקָר</span> <a data-ref=\"Esther 8:16\" href=\"/Esther.8.16\">8:16</a>; <span dir=\"rtl\">(הָ)אִישׁ אֲשֶׁר הַמֶּלֶךְ חָפֵץ בִּיקָרוֹ</span> <em>o homem em cuja honra o rei se compraz</em> <a data-ref=\"Esther 6:6\" href=\"/Esther.6.6\">6:6</a>, <a data-ref=\"Esther 6:7\" href=\"/Esther.6.7\">7</a>, <a data-ref=\"Esther 6:9\" href=\"/Esther.6.9\">9</a><sup>(×2)</sup>, <a data-ref=\"Esther 6:11\" href=\"/Esther.6.11\">11</a>.",
+      "html": "† <big><span dir=\"rtl\">יְקָר</span></big>  <strong>subst. m. preciosidade, preço, honra</strong> (tardio: cf. BA 𝔗 <span dir=\"rtl\">יְקָר</span>, <span dir=\"rtl\">ܐܻܝܩܳܪ</span> <em>glória</em>);—abs. <span dir=\"rtl\">יְקָר</span> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a> + 5 vezes; <span dir=\"rtl\">בִּיקָר</span> etc. <a data-ref=\"Psalms 49:13\" href=\"/Psalms.49.13\">ψ 49:13</a> + 3 vezes; constr. <span dir=\"rtl\">יְקָר</span> <a data-ref=\"Esther 1:4\" href=\"/Esther.1.4\">Est 1:4</a>; suf. <span dir=\"rtl\">בִּיקָרוֹ</span> <a data-ref=\"Esther 6:6\" href=\"/Esther.6.6\">6:6</a> + 4 vezes; <span dir=\"rtl\">יְקָרָהּ</span> <a data-ref=\"Jeremiah 20:5\" href=\"/Jeremiah.20.5\">Je 20:5</a>;—<br><strong>1.</strong>  <em>preciosidade:</em> <strong>a.</strong>  = <em>coisas preciosas</em> (<em>custosas</em>) (coletivo) <a data-ref=\"Jeremiah 20:5\" href=\"/Jeremiah.20.5\">Je 20:5</a> (om. 𝔊), <span dir=\"rtl\">חֹסֶן וִיקָר</span> <a data-ref=\"Ezekiel 22:25\" href=\"/Ezekiel.22.25\">Ez 22:25</a>; <span dir=\"rtl\">כָּל־יְקָר</span> <a data-ref=\"Job 28:10\" href=\"/Job.28.10\">Jb 28:10</a>. <strong>b.</strong>  <span dir=\"rtl\">כְּלִי יְקָר</span> <a data-ref=\"Proverbs 20:15\" href=\"/Proverbs.20.15\">Pr 20:15</a> <em>uma joia de preciosidade</em> = <em>joia preciosa</em> (‖ <span dir=\"rtl\">זָהָב</span>, <span dir=\"rtl\">פְּנִינִים</span>).<br><strong>2.</strong>  <em>preço</em> <a data-ref=\"Zechariah 11:13\" href=\"/Zechariah.11.13\">Zc 11:13</a>, veja <a ,=\"\" data-ref=\"BDB, יָקַר\" dir=\"rtl\" href=\"/BDB,_יָקַר\">יָקַר</a> <strong>2.</strong><br><strong>3.</strong>  <em>honra</em>, <a data-ref=\"Psalms 49:13\" href=\"/Psalms.49.13\">ψ 49:13</a>, <a data-ref=\"Psalms 49:21\" href=\"/Psalms.49.21\">21</a>; alhures somente Et.: <span dir=\"rtl\">יְקָר תִּפְאֶרֶת גְּדוּלָּתוֹ</span> <a data-ref=\"Esther 1:4\" href=\"/Esther.1.4\">Est 1:4</a> (‖ <span dir=\"rtl\">כְּבוֹד מַלְכוּתוֹ</span>); <span dir=\"rtl\">יִתְּנוּ יְקָר לְ</span> v. <a data-ref=\"Esther 1:20\" href=\"/Esther.1.20\">20</a> todas as esposas <em>dão honra a</em> seus senhores; <span dir=\"rtl\">מַה־נַּעֲשָׂה יְקָר וּגְדוּלָּה לְמָרְדְּכַי</span> <a data-ref=\"Esther 6:3\" href=\"/Esther.6.3\">6:3</a>, com <span dir=\"rtl\">עשׂה לְ</span> também v. <a data-ref=\"Esther 1:6\" href=\"/Esther.1.6\">6</a>; <span dir=\"rtl\">לַיְּהוּדִים הָֽיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשׂן וִיקָר</span> <a data-ref=\"Esther 8:16\" href=\"/Esther.8.16\">8:16</a>; <span dir=\"rtl\">(הָ)אִישׁ אֲשֶׁר הַמֶּלֶךְ חָפֵץ בִּיקָרוֹ</span> <em>o homem em cuja honra o rei se compraz</em> <a data-ref=\"Esther 6:6\" href=\"/Esther.6.6\">6:6</a>, <a data-ref=\"Esther 6:7\" href=\"/Esther.6.7\">7</a>, <a data-ref=\"Esther 6:9\" href=\"/Esther.6.9\">9</a><sup>(×2)</sup>, <a data-ref=\"Esther 6:11\" href=\"/Esther.6.11\">11</a>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -662,14 +707,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4145,
       "headword": "יַקִּיר",
       "ref": "BDB, יַקִּיר",
       "preview": "יַקִּיר: muito precioso, querido.",
-      "html": "† <big><span dir=\"rtl\">יַקִּיר</span></big>  <strong>adj.</strong> intrans. <strong>muito precioso, querido</strong>; somente <span dir=\"rtl\">הֲבֵן יַקִּיר לִי אֶפְרַיִם</span> <a data-ref=\"Jeremiah 31:20\" href=\"/Jeremiah.31.20\">Je 31:20</a> <em>é Efraim para mim um filho muito precioso?</em> (‖ <span dir=\"rtl\">יֶלֶד שַׁעֲשׁוּעִים</span>).",
+      "html": "† <big><span dir=\"rtl\">יַקִּיר</span></big>  <strong>adj.</strong> intens. <strong>muito precioso, querido</strong>; somente <span dir=\"rtl\">הֲבֵן יַקִּיר לִי אֶפְרַיִם</span> <a data-ref=\"Jeremiah 31:20\" href=\"/Jeremiah.31.20\">Je 31:20</a> <em>é Efraim para mim um filho muito precioso?</em> (‖ <span dir=\"rtl\">יֶלֶד שַׁעֲשׁוּעִים</span>).",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -677,14 +723,17 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver se a abreviação após adj. é 'intens.'",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4146,
       "headword": "יָקֹשׁ",
       "ref": "BDB, יָקֹשׁ",
       "preview": "יָקֹשׁ: armar laços, pôr isca.",
-      "html": "† <big><big>[<span dir=\"rtl\">יָקֹשׁ</span>]</big></big>  <strong>verbo colocar uma isca</strong> ou <strong>engodo</strong> (veja <a data-ref=\"BDB, מוֹקֵשׁ²\" href=\"/BDB,_מוֹקֵשׁ²\", dir=\"rtl\">מוֹקֵשׁ</a>), depois geralmente <strong>armar laços (</strong>veja também <a data-ref=\"BDB, נָקַשׁ\" href=\"/BDB,_נָקַשׁ\", dir=\"rtl\">נקשׁ</a>, <a data-ref=\"BDB, קוּשׁ\" href=\"/BDB,_קוּשׁ\", dir=\"rtl\">קוֹשׁ</a><strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">יָקֹ֫שְׁתִּי</span> <a data-ref=\"Jeremiah 50:24\" href=\"/Jeremiah.50.24\">Je 50:24</a>; <span dir=\"rtl\">יָֽקְשׁוּ</span> <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">ψ 141:9</a>; particípio pl. <span dir=\"rtl\">יוֹקְשִׁים</span> <a data-ref=\"Psalms 124:7\" href=\"/Psalms.124.7\">124:7</a>;—<em>armar laços</em>, fig. dos ardis dos ímpios <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">141:9</a> (com acus. cognato); do plano de <span dir=\"rtl\">י׳</span> para destruir Babilônia <a data-ref=\"Jeremiah 50:24\" href=\"/Jeremiah.50.24\">Je 50:24</a> <span dir=\"rtl\">יקשׁתי לך וגם נלכדת</span>; particípio como subst. <em>os que colocam iscas</em>, <em>passarinheiros</em> <a data-ref=\"Psalms 124:7\" href=\"/Psalms.124.7\">ψ 124:7</a> (cf. <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">141:9</a>) em comparação.<br><strong>Niph.</strong>  perfeito <span dir=\"rtl\">נוֹקַ֫שְׁתָּ</span> <a data-ref=\"Proverbs 6:2\" href=\"/Proverbs.6.2\">Pr 6:2</a>; <span dir=\"rtl\">וְנוֹקְשׁוּ</span> consecutivo <a data-ref=\"Isaiah 8:15\" href=\"/Isaiah.8.15\">Is 8:15</a>; <a data-ref=\"Isaiah 28:13\" href=\"/Isaiah.28.13\">28:13</a>; imperfeito 2.ª m. sing. <span dir=\"rtl\">תִּוָּקֵשׁ</span> <a data-ref=\"Deuteronomy 7:25\" href=\"/Deuteronomy.7.25\">Dt 7:25</a>; <em>ser apanhado por uma isca, enlaçado</em>, em complicações de negócios <a data-ref=\"Proverbs 6:2\" href=\"/Proverbs.6.2\">Pr 6:2</a>; nas consequências desastrosas da idolatria <a data-ref=\"Deuteronomy 7:25\" href=\"/Deuteronomy.7.25\">Dt 7:25</a> (‖ <span dir=\"rtl\">נלכד</span>); dos enlaçados pelos planos de <span dir=\"rtl\">י׳</span> (seguido de <span dir=\"rtl\">ונלכדו</span>) <a data-ref=\"Isaiah 8:15\" href=\"/Isaiah.8.15\">Is 8:15</a>; <a data-ref=\"Isaiah 28:13\" href=\"/Isaiah.28.13\">28:13</a>.<br><strong>Pu.</strong>  particípio <span dir=\"rtl\">יוּקָשִׁים</span> (em lugar de <span dir=\"rtl\">מְיוּקָשִׁים</span>, a menos que se deva ler este: Ges<sup>§ 52. R. 6</sup>; Sta<sup>§ 220</sup>): <em>apanhado em armadilha</em>, nas circunstâncias da vida <a data-ref=\"Ecclesiastes 9:12\" href=\"/Ecclesiastes.9.12\">Ec 9:12</a>.",
+      "html": "† <big><big>[<span dir=\"rtl\">יָקֹשׁ</span>]</big></big>  <strong>verbo colocar uma isca</strong> ou <strong>engodo</strong> (veja <a data-ref=\"BDB, מוֹקֵשׁ²\" href=\"/BDB,_מוֹקֵשׁ²\", dir=\"rtl\">מוֹקֵשׁ</a>), depois, em sentido geral, <strong>armar laços (</strong>veja também <a data-ref=\"BDB, נָקַשׁ\" href=\"/BDB,_נָקַשׁ\", dir=\"rtl\">נקשׁ</a>, <a data-ref=\"BDB, קוּשׁ\" href=\"/BDB,_קוּשׁ\", dir=\"rtl\">קוֹשׁ</a><strong>)</strong>—<br><strong>Qal</strong>  perfeito <span dir=\"rtl\">יָקֹ֫שְׁתִּי</span> <a data-ref=\"Jeremiah 50:24\" href=\"/Jeremiah.50.24\">Je 50:24</a>; <span dir=\"rtl\">יָֽקְשׁוּ</span> <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">ψ 141:9</a>; particípio pl. <span dir=\"rtl\">יוֹקְשִׁים</span> <a data-ref=\"Psalms 124:7\" href=\"/Psalms.124.7\">124:7</a>;—<em>armar laços</em>, fig. dos ardis dos ímpios <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">141:9</a> (com acus. cognato); do plano de <span dir=\"rtl\">י׳</span> para destruir Babilônia <a data-ref=\"Jeremiah 50:24\" href=\"/Jeremiah.50.24\">Je 50:24</a> <span dir=\"rtl\">יקשׁתי לך וגם נלכדת</span>; particípio como subst. <em>os que colocam iscas</em>, <em>passarinheiros</em> <a data-ref=\"Psalms 124:7\" href=\"/Psalms.124.7\">ψ 124:7</a> (cf. <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">141:9</a>) em comparação.<br><strong>Niph.</strong>  perfeito <span dir=\"rtl\">נוֹקַ֫שְׁתָּ</span> <a data-ref=\"Proverbs 6:2\" href=\"/Proverbs.6.2\">Pr 6:2</a>; <span dir=\"rtl\">וְנוֹקְשׁוּ</span> consecutivo <a data-ref=\"Isaiah 8:15\" href=\"/Isaiah.8.15\">Is 8:15</a>; <a data-ref=\"Isaiah 28:13\" href=\"/Isaiah.28.13\">28:13</a>; imperfeito 2.ª m. sing. <span dir=\"rtl\">תִּוָּקֵשׁ</span> <a data-ref=\"Deuteronomy 7:25\" href=\"/Deuteronomy.7.25\">Dt 7:25</a>; <em>ser apanhado por uma isca, enlaçado</em>, em complicações de negócios <a data-ref=\"Proverbs 6:2\" href=\"/Proverbs.6.2\">Pr 6:2</a>; nas consequências desastrosas da idolatria <a data-ref=\"Deuteronomy 7:25\" href=\"/Deuteronomy.7.25\">Dt 7:25</a> (‖ <span dir=\"rtl\">נלכד</span>); dos enlaçados pelos planos de <span dir=\"rtl\">י׳</span> (seguido de <span dir=\"rtl\">ונלכדו</span>) <a data-ref=\"Isaiah 8:15\" href=\"/Isaiah.8.15\">Is 8:15</a>; <a data-ref=\"Isaiah 28:13\" href=\"/Isaiah.28.13\">28:13</a>.<br><strong>Pu.</strong>  particípio <span dir=\"rtl\">יוּקָשִׁים</span> (em lugar de <span dir=\"rtl\">מְיוּקָשִׁים</span>, a menos que se deva ler este: Ges<sup>§ 52. R. 6</sup>; Sta<sup>§ 220</sup>): <em>apanhado em armadilha</em>, nas circunstâncias da vida <a data-ref=\"Ecclesiastes 9:12\" href=\"/Ecclesiastes.9.12\">Ec 9:12</a>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -692,7 +741,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4147,
@@ -707,7 +757,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4148,
@@ -722,14 +773,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4149,
       "headword": "מוֹקֵשׁ",
       "ref": "BDB, מוֹקֵשׁ",
       "preview": "מוֹקֵשׁ: isca, engodo, laço.",
-      "html": "† <big><span dir=\"rtl\">מוֹקֵשׁ</span></big>  <strong>subst. m.</strong> <sup><a data-ref=\"Proverbs 12:13\" href=\"/Proverbs.12.13\">Pr 12:13</a></sup> propõe <strong>uma isca</strong> ou <strong>engodo</strong> na rede de um passarinheiro; depois fig. <strong>laço</strong>—abs. <span dir=\"rtl\">מוֹקֵשׁ</span> <a data-ref=\"Exodus 10:7\" href=\"/Exodus.10.7\">Ex 10:7</a> + 15 vezes; constr. <a data-ref=\"Proverbs 18:7\" href=\"/Proverbs.18.7\">Pr 18:7</a>; <a data-ref=\"Proverbs 20:25\" href=\"/Proverbs.20.25\">20:25</a>; pl. <span dir=\"rtl\">מוֹקְשִׁים</span> <a data-ref=\"Psalms 64:6\" href=\"/Psalms.64.6\">ψ 64:6</a> <a data-ref=\"Job 40:24\" href=\"/Job.40.24\">Jb 40:24</a>; <span dir=\"rtl\">מֹקְשִׁים</span> <a data-ref=\"Psalms 140:6\" href=\"/Psalms.140.6\">ψ 140:6</a>; constr. <span dir=\"rtl\">מוֹקְשֵי</span> <a data-ref=\"Psalms 18:6\" href=\"/Psalms.18.6\">18:6</a> + 3 vezes; <span dir=\"rtl\">מֹקְשֵׁי</span> <a data-ref=\"II Samuel 22:6\" href=\"/II_Samuel.22.6\">2 S 22:6</a>; f. <span dir=\"rtl\">מֹקְשׁוֹת</span> <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">ψ 141:9</a>; <em>isca</em> ou <em>engodo</em>, numa rede para aves <a data-ref=\"Amos 3:5\" href=\"/Amos.3.5\">Am 3:5</a>; não perfurará a narina do hipopótamo <a data-ref=\"Job 40:24\" href=\"/Job.40.24\">Jb 40:24</a>; alhures fig. daquilo que atrai e enreda alguém para desastre ou ruína; Moisés um <em>laço</em> para os egípcios <a data-ref=\"Exodus 10:7\" href=\"/Exodus.10.7\">Ex 10:7</a> (J); <span dir=\"rtl\">מוֹקְשֵׁי עָם</span> <a data-ref=\"Job 34:30\" href=\"/Job.34.30\">Jb 34:30</a>, de homens que são a ruína de seu povo; ídolos e culto de ídolos um <em>engodo</em> pernicioso para Israel <a data-ref=\"Exodus 23:33\" href=\"/Exodus.23.33\">Ex 23:33</a> (JE), <a data-ref=\"Deuteronomy 7:16\" href=\"/Deuteronomy.7.16\">Dt 7:16</a> <a data-ref=\"Judges 2:3\" href=\"/Judges.2.3\">Ju 2:3</a>; <a data-ref=\"Judges 8:27\" href=\"/Judges.8.27\">8:27</a> <a data-ref=\"Psalms 106:36\" href=\"/Psalms.106.36\">ψ 106:36</a>; assim as alianças com os cananeus <a data-ref=\"Exodus 34:12\" href=\"/Exodus.34.12\">Ex 34:12</a> (JE), <a data-ref=\"Joshua 23:13\" href=\"/Joshua.23.13\">Jos 23:13</a> (D); Mical, para Davi <a data-ref=\"I Samuel 18:21\" href=\"/I_Samuel.18.21\">1 S 18:21</a>; de <span dir=\"rtl\">י׳</span> como causa de ruína para os malfeitores <a data-ref=\"Isaiah 8:14\" href=\"/Isaiah.8.14\">Is 8:14</a>; das tramas dos ímpios <a data-ref=\"Psalms 64:6\" href=\"/Psalms.64.6\">ψ 64:6</a>; <a data-ref=\"Psalms 140:6\" href=\"/Psalms.140.6\">140:6</a> (verbo <span dir=\"rtl\">שִׁית</span>; ‖ <span dir=\"rtl\">פַּח</span>, <span dir=\"rtl\">חֲבָלִים</span>, <span dir=\"rtl\">רֶשֶׁת</span>), <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">141:9</a> (‖ <span dir=\"rtl\">פַּח</span>); um <em>engodo</em> ou <em>laço</em> para os ímpios em suas transgressões <a data-ref=\"Proverbs 29:6\" href=\"/Proverbs.29.6\">Pr 29:6</a> <a data-ref=\"Psalms 69:23\" href=\"/Psalms.69.23\">ψ 69:23</a> (‖ <span dir=\"rtl\">פַּח</span>); consistindo em transgressões dos lábios <a data-ref=\"Proverbs 12:13\" href=\"/Proverbs.12.13\">Pr 12:13</a>, cf. <a data-ref=\"Proverbs 18:7\" href=\"/Proverbs.18.7\">18:7</a>; <a data-ref=\"Proverbs 20:25\" href=\"/Proverbs.20.25\">20:25</a>; na irascibilidade <a data-ref=\"Proverbs 22:25\" href=\"/Proverbs.22.25\">22:25</a>; no temor do homem <a data-ref=\"Proverbs 29:25\" href=\"/Proverbs.29.25\">29:25</a>; <span dir=\"rtl\">מ׳ מָוֶת</span> <a data-ref=\"Psalms 18:6\" href=\"/Psalms.18.6\">ψ 18:6</a> = <a data-ref=\"II Samuel 22:6\" href=\"/II_Samuel.22.6\">2 S 22:6</a> (‖ <span dir=\"rtl\">חֶבְלֵי שְׁאוֹל</span>), <a data-ref=\"Proverbs 13:14\" href=\"/Proverbs.13.14\">Pr 13:14</a>; <a data-ref=\"Proverbs 14:27\" href=\"/Proverbs.14.27\">14:27</a>.",
+      "html": "† <big><span dir=\"rtl\">מוֹקֵשׁ</span></big>  <strong>subst. m.</strong> <sup><a data-ref=\"Proverbs 12:13\" href=\"/Proverbs.12.13\">Pr 12:13</a></sup> propriamente <strong>uma isca</strong> ou <strong>engodo</strong> na rede de um passarinheiro; depois fig. <strong>laço</strong>—abs. <span dir=\"rtl\">מוֹקֵשׁ</span> <a data-ref=\"Exodus 10:7\" href=\"/Exodus.10.7\">Ex 10:7</a> + 15 vezes; constr. <a data-ref=\"Proverbs 18:7\" href=\"/Proverbs.18.7\">Pr 18:7</a>; <a data-ref=\"Proverbs 20:25\" href=\"/Proverbs.20.25\">20:25</a>; pl. <span dir=\"rtl\">מוֹקְשִׁים</span> <a data-ref=\"Psalms 64:6\" href=\"/Psalms.64.6\">ψ 64:6</a> <a data-ref=\"Job 40:24\" href=\"/Job.40.24\">Jb 40:24</a>; <span dir=\"rtl\">מֹקְשִׁים</span> <a data-ref=\"Psalms 140:6\" href=\"/Psalms.140.6\">ψ 140:6</a>; constr. <span dir=\"rtl\">מוֹקְשֵי</span> <a data-ref=\"Psalms 18:6\" href=\"/Psalms.18.6\">18:6</a> + 3 vezes; <span dir=\"rtl\">מֹקְשֵׁי</span> <a data-ref=\"II Samuel 22:6\" href=\"/II_Samuel.22.6\">2 S 22:6</a>; f. <span dir=\"rtl\">מֹקְשׁוֹת</span> <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">ψ 141:9</a>; <em>isca</em> ou <em>engodo</em>, numa rede para aves <a data-ref=\"Amos 3:5\" href=\"/Amos.3.5\">Am 3:5</a>; não perfurará a narina do hipopótamo <a data-ref=\"Job 40:24\" href=\"/Job.40.24\">Jb 40:24</a>; alhures fig. daquilo que atrai e enreda alguém para desastre ou ruína; Moisés um <em>laço</em> para os egípcios <a data-ref=\"Exodus 10:7\" href=\"/Exodus.10.7\">Ex 10:7</a> (J); <span dir=\"rtl\">מוֹקְשֵׁי עָם</span> <a data-ref=\"Job 34:30\" href=\"/Job.34.30\">Jb 34:30</a>, de homens que são a ruína de seu povo; ídolos e culto de ídolos um <em>engodo</em> pernicioso para Israel <a data-ref=\"Exodus 23:33\" href=\"/Exodus.23.33\">Ex 23:33</a> (JE), <a data-ref=\"Deuteronomy 7:16\" href=\"/Deuteronomy.7.16\">Dt 7:16</a> <a data-ref=\"Judges 2:3\" href=\"/Judges.2.3\">Ju 2:3</a>; <a data-ref=\"Judges 8:27\" href=\"/Judges.8.27\">8:27</a> <a data-ref=\"Psalms 106:36\" href=\"/Psalms.106.36\">ψ 106:36</a>; assim as alianças com os cananeus <a data-ref=\"Exodus 34:12\" href=\"/Exodus.34.12\">Ex 34:12</a> (JE), <a data-ref=\"Joshua 23:13\" href=\"/Joshua.23.13\">Jos 23:13</a> (D); Mical, para Davi <a data-ref=\"I Samuel 18:21\" href=\"/I_Samuel.18.21\">1 S 18:21</a>; de <span dir=\"rtl\">י׳</span> como causa de ruína para os malfeitores <a data-ref=\"Isaiah 8:14\" href=\"/Isaiah.8.14\">Is 8:14</a>; das tramas dos ímpios <a data-ref=\"Psalms 64:6\" href=\"/Psalms.64.6\">ψ 64:6</a>; <a data-ref=\"Psalms 140:6\" href=\"/Psalms.140.6\">140:6</a> (verbo <span dir=\"rtl\">שִׁית</span>; ‖ <span dir=\"rtl\">פַּח</span>, <span dir=\"rtl\">חֲבָלִים</span>, <span dir=\"rtl\">רֶשֶׁת</span>), <a data-ref=\"Psalms 141:9\" href=\"/Psalms.141.9\">141:9</a> (‖ <span dir=\"rtl\">פַּח</span>); um <em>engodo</em> ou <em>laço</em> para os ímpios em suas transgressões <a data-ref=\"Proverbs 29:6\" href=\"/Proverbs.29.6\">Pr 29:6</a> <a data-ref=\"Psalms 69:23\" href=\"/Psalms.69.23\">ψ 69:23</a> (‖ <span dir=\"rtl\">פַּח</span>); consistindo em transgressões dos lábios <a data-ref=\"Proverbs 12:13\" href=\"/Proverbs.12.13\">Pr 12:13</a>, cf. <a data-ref=\"Proverbs 18:7\" href=\"/Proverbs.18.7\">18:7</a>; <a data-ref=\"Proverbs 20:25\" href=\"/Proverbs.20.25\">20:25</a>; na irascibilidade <a data-ref=\"Proverbs 22:25\" href=\"/Proverbs.22.25\">22:25</a>; no temor do homem <a data-ref=\"Proverbs 29:25\" href=\"/Proverbs.29.25\">29:25</a>; <span dir=\"rtl\">מ׳ מָוֶת</span> <a data-ref=\"Psalms 18:6\" href=\"/Psalms.18.6\">ψ 18:6</a> = <a data-ref=\"II Samuel 22:6\" href=\"/II_Samuel.22.6\">2 S 22:6</a> (‖ <span dir=\"rtl\">חֶבְלֵי שְׁאוֹל</span>), <a data-ref=\"Proverbs 13:14\" href=\"/Proverbs.13.14\">Pr 13:14</a>; <a data-ref=\"Proverbs 14:27\" href=\"/Proverbs.14.27\">14:27</a>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -737,7 +789,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4150,
@@ -752,7 +805,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4151,
@@ -767,7 +821,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4153,
@@ -782,7 +837,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4155,
@@ -797,14 +853,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4156,
       "headword": "מוֹרָא",
       "ref": "BDB, מוֹרָא",
       "preview": "מוֹרָא: temor, reverência.",
-      "html": "† <big><span dir=\"rtl\">מוֹרָא</span></big>  <strong>subst. m.</strong> <sup><a data-ref=\"Deuteronomy 4:34\" href=\"/Deuteronomy.4.34\">Dt 4:34</a></sup> <strong>temor</strong>, <span dir=\"rtl\">מ׳</span> <a data-ref=\"Malachi 2:5\" href=\"/Malachi.2.5\">Mal 2:5</a> + 3 vezes; <span dir=\"rtl\">מֹרָא</span> <a data-ref=\"Deuteronomy 26:8\" href=\"/Deuteronomy.26.8\">Dt 26:8</a>; sufs. <span dir=\"rtl\">מוֹרָאִי</span> <a data-ref=\"Malachi 1:6\" href=\"/Malachi.1.6\">Mal 1:6</a>; <span dir=\"rtl\">מוֹרָאוֹ</span> <a data-ref=\"Isaiah 8:12\" href=\"/Isaiah.8.12\">Is 8:12</a>; <span dir=\"rtl\">מוֹרַאֲכֶם</span> v. <a data-ref=\"Isaiah 8:13\" href=\"/Isaiah.8.13\">13</a> + 2 vezes; pl. <span dir=\"rtl\">מוֹרָאִים</span> <a data-ref=\"Deuteronomy 4:34\" href=\"/Deuteronomy.4.34\">Dt 4:34</a>;—<br><strong>1.</strong>  <em>temor, terror</em>, ‖ <span dir=\"rtl\">חַת</span> <a data-ref=\"Genesis 9:2\" href=\"/Genesis.9.2\">Gn 9:2</a> (P); ‖ <span dir=\"rtl\">פַּחַד</span> <a data-ref=\"Deuteronomy 11:25\" href=\"/Deuteronomy.11.25\">Dt 11:25</a>.<br><strong>2.</strong>  <em>reverência:</em> <span dir=\"rtl\">אַיֵּה מוֹרָאִי</span> <em>onde está a reverência que me é devida</em> <a data-ref=\"Malachi 1:6\" href=\"/Malachi.1.6\">Mal 1:6</a>.<br><strong>3.</strong>  <em>objeto de reverência</em>, especialmente Deus <a data-ref=\"Isaiah 8:12\" href=\"/Isaiah.8.12\">Is 8:12</a>, <a data-ref=\"Isaiah 8:13\" href=\"/Isaiah.8.13\">13</a> <a data-ref=\"Psalms 76:12\" href=\"/Psalms.76.12\">ψ 76:12</a>; ‖ <span dir=\"rtl\">בְּרִית</span> <a data-ref=\"Malachi 2:5\" href=\"/Malachi.2.5\">Mal 2:5</a>.<br><strong>4.</strong>  <em>espetáculo que inspira temor</em> ou <em>feito</em> <span dir=\"rtl\">(ה)מ׳ (ה)גּדול(ים)</span> <a data-ref=\"Deuteronomy 4:34\" href=\"/Deuteronomy.4.34\">Dt 4:34</a>; <a data-ref=\"Deuteronomy 26:8\" href=\"/Deuteronomy.26.8\">26:8</a>; <a data-ref=\"Deuteronomy 34:12\" href=\"/Deuteronomy.34.12\">34:12</a> <a data-ref=\"Jeremiah 32:21\" href=\"/Jeremiah.32.21\">Je 32:21</a>.",
+      "html": "† <big><span dir=\"rtl\">מוֹרָא</span></big>  <strong>subst. m.</strong> <sup><a data-ref=\"Deuteronomy 4:34\" href=\"/Deuteronomy.4.34\">Dt 4:34</a></sup> <strong>temor</strong>, <span dir=\"rtl\">מ׳</span> <a data-ref=\"Malachi 2:5\" href=\"/Malachi.2.5\">Mal 2:5</a> + 3 vezes; <span dir=\"rtl\">מֹרָא</span> <a data-ref=\"Deuteronomy 26:8\" href=\"/Deuteronomy.26.8\">Dt 26:8</a>; sufs. <span dir=\"rtl\">מוֹרָאִי</span> <a data-ref=\"Malachi 1:6\" href=\"/Malachi.1.6\">Mal 1:6</a>; <span dir=\"rtl\">מוֹרָאוֹ</span> <a data-ref=\"Isaiah 8:12\" href=\"/Isaiah.8.12\">Is 8:12</a>; <span dir=\"rtl\">מוֹרַאֲכֶם</span> v. <a data-ref=\"Isaiah 8:13\" href=\"/Isaiah.8.13\">13</a> + 2 vezes; pl. <span dir=\"rtl\">מוֹרָאִים</span> <a data-ref=\"Deuteronomy 4:34\" href=\"/Deuteronomy.4.34\">Dt 4:34</a>;—<br><strong>1.</strong>  <em>temor, terror</em>, ‖ <span dir=\"rtl\">חַת</span> <a data-ref=\"Genesis 9:2\" href=\"/Genesis.9.2\">Gn 9:2</a> (P); ‖ <span dir=\"rtl\">פַּחַד</span> <a data-ref=\"Deuteronomy 11:25\" href=\"/Deuteronomy.11.25\">Dt 11:25</a>.<br><strong>2.</strong>  <em>reverência:</em> <span dir=\"rtl\">אַיֵּה מוֹרָאִי</span> <em>onde está a reverência que me é devida</em> <a data-ref=\"Malachi 1:6\" href=\"/Malachi.1.6\">Mal 1:6</a>.<br><strong>3.</strong>  <em>objeto de reverência</em>, especialmente Deus <a data-ref=\"Isaiah 8:12\" href=\"/Isaiah.8.12\">Is 8:12</a>, <a data-ref=\"Isaiah 8:13\" href=\"/Isaiah.8.13\">13</a> <a data-ref=\"Psalms 76:12\" href=\"/Psalms.76.12\">ψ 76:12</a>; ‖ <span dir=\"rtl\">בְּרִית</span> <a data-ref=\"Malachi 2:5\" href=\"/Malachi.2.5\">Mal 2:5</a>.<br><strong>4.</strong>  <em>espetáculo</em> ou <em>feito que inspira temor</em> <span dir=\"rtl\">(ה)מ׳ (ה)גּדול(ים)</span> <a data-ref=\"Deuteronomy 4:34\" href=\"/Deuteronomy.4.34\">Dt 4:34</a>; <a data-ref=\"Deuteronomy 26:8\" href=\"/Deuteronomy.26.8\">26:8</a>; <a data-ref=\"Deuteronomy 34:12\" href=\"/Deuteronomy.34.12\">34:12</a> <a data-ref=\"Jeremiah 32:21\" href=\"/Jeremiah.32.21\">Je 32:21</a>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -812,7 +869,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4157,
@@ -827,7 +885,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4158,
@@ -842,7 +901,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4159,
@@ -857,7 +917,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4160,
@@ -872,7 +933,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4161,
@@ -887,7 +949,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4162,
@@ -902,7 +965,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4164,
@@ -917,14 +981,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4165,
       "headword": "מוֹרָד",
       "ref": "BDB, מוֹרָד",
       "preview": "מוֹרָד: descida, declive.",
-      "html": "† <big><span dir=\"rtl\">מוֹרָד</span></big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>descida, declive</strong>; abs. <span dir=\"rtl\">מו׳</span> <a data-ref=\"Micah 1:4\" href=\"/Micah.1.4\">Mi 1:4</a> + 2 vezes; constr. <span dir=\"rtl\">מוֹרַד</span> <a data-ref=\"Joshua 10:11\" href=\"/Joshua.10.11\">Jos 10:11</a> <a data-ref=\"Jeremiah 48:5\" href=\"/Jeremiah.48.5\">Je 48:5</a>;—<br><strong>1.</strong>  <em>descida, declive</em>, como designação de localidade <a data-ref=\"Joshua 7:5\" href=\"/Joshua.7.5\">Jos 7:5</a>; <a data-ref=\"Joshua 10:11\" href=\"/Joshua.10.11\">10:11</a> (<span dir=\"rtl\">בְּמ׳ בֵּית־חוֹרֹן</span>; ambos JE); <span dir=\"rtl\">בְּמ׳ חֹרוֹנַיִם</span> <a data-ref=\"Jeremiah 48:5\" href=\"/Jeremiah.48.5\">Je 48:5</a>; + <span dir=\"rtl\">חֹרֹנַיִם בַּמּוֹרָד</span> insira em <a data-ref=\"II Samuel 13:34\" href=\"/II_Samuel.13.34\">2 S 13:34</a> 𝔊 We Dr; em geral <span dir=\"rtl\">כְּמַיִם מֻגָּרִים בְּמוֹרָד</span> <a data-ref=\"Micah 1:4\" href=\"/Micah.1.4\">Mi 1:4</a>.<br><strong>2.</strong>  <span dir=\"rtl\">מַעֲשֵׂה מוֹרָ֑ד</span> <a data-ref=\"I Kings 7:29\" href=\"/I_Kings.7.29\">1 K 7:29</a> <em>obra de descida</em>, isto é, <em>obra pendente</em> (VB).",
+      "html": "† <big><span dir=\"rtl\">מוֹרָד</span></big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>descida, declive</strong>; abs. <span dir=\"rtl\">מו׳</span> <a data-ref=\"Micah 1:4\" href=\"/Micah.1.4\">Mi 1:4</a> + 2 vezes; constr. <span dir=\"rtl\">מוֹרַד</span> <a data-ref=\"Joshua 10:11\" href=\"/Joshua.10.11\">Jos 10:11</a> <a data-ref=\"Jeremiah 48:5\" href=\"/Jeremiah.48.5\">Je 48:5</a>;—<br><strong>1.</strong>  <em>descida, declive</em>, como designação de localidade <a data-ref=\"Joshua 7:5\" href=\"/Joshua.7.5\">Jos 7:5</a>; <a data-ref=\"Joshua 10:11\" href=\"/Joshua.10.11\">10:11</a> (<span dir=\"rtl\">בְּמ׳ בֵּית־חוֹרֹן</span>; ambos JE); <span dir=\"rtl\">בְּמ׳ חֹרוֹנַיִם</span> <a data-ref=\"Jeremiah 48:5\" href=\"/Jeremiah.48.5\">Je 48:5</a>; + <span dir=\"rtl\">חֹרֹנַיִם בַּמּוֹרָד</span> inserido em <a data-ref=\"II Samuel 13:34\" href=\"/II_Samuel.13.34\">2 S 13:34</a> 𝔊 We Dr; em geral <span dir=\"rtl\">כְּמַיִם מֻגָּרִים בְּמוֹרָד</span> <a data-ref=\"Micah 1:4\" href=\"/Micah.1.4\">Mi 1:4</a>.<br><strong>2.</strong>  <span dir=\"rtl\">מַעֲשֵׂה מוֹרָ֑ד</span> <a data-ref=\"I Kings 7:29\" href=\"/I_Kings.7.29\">1 K 7:29</a> <em>obra de descida</em>, isto é, <em>obra pendente</em> (VB).",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -932,14 +997,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4166,
       "headword": "יַרְדֵּן",
       "ref": "BDB, יַרְדֵּן",
       "preview": "יַרְדֵּן: Jordão.",
-      "html": "<big><span dir=\"rtl\">יַרְדֵּן</span></big><sub>182</sub>  <strong>nome próprio de rio</strong> Jordão <strong>(</strong>segundo Rel Ol<sup>§ 215 c</sup>, de <span dir=\"rtl\">ירד</span> com <span dir=\"rtl\">ֵן</span> por original <span dir=\"rtl\">ַן</span>, cf. 𝔊 ὁ Ιορδανης; = rio enquanto flui <em>para baixo, descendente</em>, depois de determinado curso de água como rio κατʼ ἐξοχήν. Veja também Sta<sup>§ 294e</sup> (<span dir=\"rtl\">ֵן</span> por <span dir=\"rtl\">ֶן</span>, mas o nome segundo Sta não é hebraico)<strong>)</strong>—abs. sempre <span dir=\"rtl\">הַיַּר׳</span> em prosa <a data-ref=\"Genesis 13:10\" href=\"/Genesis.13.10\">Gn 13:10</a> + 162 vezes; com ה loc. <span dir=\"rtl\">הַיַּרְדֵּ֫נָה</span> <a data-ref=\"Judges 8:4\" href=\"/Judges.8.4\">Ju 8:4</a> + 3 vezes; <span dir=\"rtl\">יַרְדֵּן</span> somente <a data-ref=\"Psalms 42:7\" href=\"/Psalms.42.7\">ψ 42:7</a> <a data-ref=\"Job 40:23\" href=\"/Job.40.23\">Jb 40:23</a>; constr. <span dir=\"rtl\">יַרְדֵּן</span> <a data-ref=\"Numbers 26:3\" href=\"/Numbers.26.3\">Nu 26:3</a> + 11 vezes Nu Jos + <a data-ref=\"I Chronicles 6:63\" href=\"/I_Chronicles.6.63\">1 Ch 6:63</a>;—o rio da Palestina: em todos os períodos, principalmente Hex (122 vezes: Gn 5 vezes J; Nu 20 vezes P, 1 vez JE; Dt 26 vezes; Jos 24 vezes JE, 20 vezes D, 16 vezes P), Ju (12 vezes), e S (18 vezes); em K 13 vezes; Ch 7 vezes; alhures 10 vezes;—<span dir=\"rtl\">הַיַּרְדֵּן הַזֶּה</span> <a data-ref=\"Genesis 32:11\" href=\"/Genesis.32.11\">Gn 32:11</a> (J), <a data-ref=\"Deuteronomy 3:27\" href=\"/Deuteronomy.3.27\">Dt 3:27</a>; <a data-ref=\"Deuteronomy 31:2\" href=\"/Deuteronomy.31.2\">31:2</a> <a data-ref=\"Joshua 1:2\" href=\"/Joshua.1.2\">Jos 1:2</a>, <a data-ref=\"Joshua 1:11\" href=\"/Joshua.1.11\">11</a>; <a data-ref=\"Joshua 4:22\" href=\"/Joshua.4.22\">4:22</a> (todos D); <span dir=\"rtl\">בְּעֵבֶר הַיַּרְדֵּן</span> <a data-ref=\"Genesis 50:10\" href=\"/Genesis.50.10\">Gn 50:10</a>, <a data-ref=\"Genesis 50:11\" href=\"/Genesis.50.11\">11</a> (J), <a data-ref=\"Joshua 7:7\" href=\"/Joshua.7.7\">Jos 7:7</a>; <a data-ref=\"Joshua 24:8\" href=\"/Joshua.24.8\">24:8</a> (ambos JE), + 20 vezes D + <a data-ref=\"Judges 5:17\" href=\"/Judges.5.17\">Ju 5:17</a>; <a data-ref=\"Judges 10:8\" href=\"/Judges.10.8\">10:8</a> <a data-ref=\"I Samuel 31:7\" href=\"/I_Samuel.31.7\">1 S 31:7</a>; P tem também <span dir=\"rtl\">מֵעֵבֶר הַיַּרְדֵּן</span> <a data-ref=\"Numbers 32:19\" href=\"/Numbers.32.19\">Nu 32:19</a>, e <span dir=\"rtl\">מֵע׳ לַיַּרְדֵּן</span> v <a data-ref=\"Numbers 32:19\" href=\"/Numbers.32.19\">19</a>, <a data-ref=\"Numbers 32:32\" href=\"/Numbers.32.32\">32</a>; <a data-ref=\"Numbers 35:14\" href=\"/Numbers.35.14\">35:14</a> <a data-ref=\"Joshua 14:3\" href=\"/Joshua.14.3\">Jos 14:3</a>, também <a data-ref=\"Joshua 17:5\" href=\"/Joshua.17.5\">Jos 17:5</a> (JE), <a data-ref=\"Joshua 18:7\" href=\"/Joshua.18.7\">18:7</a> (D), <a data-ref=\"Judges 7:25\" href=\"/Judges.7.25\">Ju 7:25</a> <a data-ref=\"I Chronicles 12:37\" href=\"/I_Chronicles.12.37\">1 Ch 12:37</a>; <a data-ref=\"I Chronicles 26:30\" href=\"/I_Chronicles.26.30\">26:30</a>; em P peculiarmente <span dir=\"rtl\">יַרְדֵּן יְרֵחוֹ</span> <em>o Jordão de</em> (em) <em>Jericó</em>, com <span dir=\"rtl\">עַל</span> <a data-ref=\"Numbers 26:3\" href=\"/Numbers.26.3\">Nu 26:3</a>, <a data-ref=\"Numbers 26:63\" href=\"/Numbers.26.63\">63</a>; <a data-ref=\"Numbers 31:12\" href=\"/Numbers.31.12\">31:12</a>; <a data-ref=\"Numbers 33:48\" href=\"/Numbers.33.48\">33:48</a>, <a data-ref=\"Numbers 33:50\" href=\"/Numbers.33.50\">50</a>; <a data-ref=\"Numbers 35:1\" href=\"/Numbers.35.1\">35:1</a>; <a data-ref=\"Numbers 36:13\" href=\"/Numbers.36.13\">36:13</a>, com <span dir=\"rtl\">מֵעֵבֶר לְ</span> <a data-ref=\"Numbers 22:1\" href=\"/Numbers.22.1\">Nu 22:1</a>; <a data-ref=\"Numbers 34:15\" href=\"/Numbers.34.15\">34:15</a> <a data-ref=\"Joshua 13:32\" href=\"/Joshua.13.32\">Jos 13:32</a>; <a data-ref=\"Joshua 20:8\" href=\"/Joshua.20.8\">20:8</a> (= <a data-ref=\"I Chronicles 6:63\" href=\"/I_Chronicles.6.63\">1 Ch 6:63</a>), com <span dir=\"rtl\">מִן</span> <a data-ref=\"Joshua 16:1\" href=\"/Joshua.16.1\">Jos 16:1</a> (E?); <span dir=\"rtl\">עֵבֶר הַיַּרְדֵּן</span> <a data-ref=\"Isaiah 8:23\" href=\"/Isaiah.8.23\">Is 8:23</a> <a data-ref=\"Deuteronomy 4:49\" href=\"/Deuteronomy.4.49\">Dt 4:49</a> <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a> (P); veja sob <a data-ref=\"BDB, עָבַר\" href=\"/BDB,_עָבַר\", dir=\"rtl\">עבר</a>; <span dir=\"rtl\">מֵי הַיַּרְדֵּן</span> <a data-ref=\"Joshua 3:13\" href=\"/Joshua.3.13\">Jos 3:13</a><sup>(×2)</sup>; <a data-ref=\"Joshua 4:18\" href=\"/Joshua.4.18\">4:18</a>, <a data-ref=\"Joshua 4:23\" href=\"/Joshua.4.23\">23</a> (todos JE), <a data-ref=\"Joshua 3:8\" href=\"/Joshua.3.8\">3:8</a>; <a data-ref=\"Joshua 5:1\" href=\"/Joshua.5.1\">5:1</a> (ambos D); <span dir=\"rtl\">מֵימֵי הַיַּרְדֵּן</span> <a data-ref=\"Joshua 4:7\" href=\"/Joshua.4.7\">4:7</a> (JE); <span dir=\"rtl\">גְּאוֹן הַיַּר׳</span> <a data-ref=\"Jeremiah 12:5\" href=\"/Jeremiah.12.5\">Je 12:5</a>; <a data-ref=\"Jeremiah 49:19\" href=\"/Jeremiah.49.19\">49:19</a>; <a data-ref=\"Jeremiah 50:44\" href=\"/Jeremiah.50.44\">50:44</a> <a data-ref=\"Zechariah 11:3\" href=\"/Zechariah.11.3\">Zc 11:3</a> (v. <a data-ref=\"BDB, גָּאוֹן\" href=\"/BDB,_גָּאוֹן\", dir=\"rtl\">גאון</a> p. 145 a, acima); <span dir=\"rtl\">שְׂפַת הַיּר׳</span> <a data-ref=\"II Kings 2:13\" href=\"/II_Kings.2.13\">2 K 2:13</a>; <span dir=\"rtl\">יוֹשֵׁב עַל־הַיָּם וְעַל יַד הַיַּרְדֵּן</span> <a data-ref=\"Numbers 13:29\" href=\"/Numbers.13.29\">Nu 13:29</a> (JE; alhures em Nu, P); <span dir=\"rtl\">כִּכַּר הַיַּרְדֵּן</span> <em>o círculo do Jordão</em>, isto é, a planície em torno de Jericó <a data-ref=\"Genesis 13:10\" href=\"/Genesis.13.10\">Gn 13:10</a>, <a data-ref=\"Genesis 13:11\" href=\"/Genesis.13.11\">11</a> (J), <a data-ref=\"I Kings 7:46\" href=\"/I_Kings.7.46\">1 K 7:46</a> <a data-ref=\"II Chronicles 4:17\" href=\"/II_Chronicles.4.17\">2 Ch 4:17</a>; <span dir=\"rtl\">מַעְבְּרוֹת הַיַּר׳</span> <a data-ref=\"Judges 3:28\" href=\"/Judges.3.28\">Ju 3:28</a>; <a data-ref=\"Judges 12:5\" href=\"/Judges.12.5\">12:5</a>, <a data-ref=\"Judges 12:6\" href=\"/Judges.12.6\">6</a> <em>vaus do Jordão;</em> <span dir=\"rtl\">אֶל־גְּלִילוֹת הַיַּרְדֵּן אֶל־עֵבֶר בְּנֵי יִשְׂרָאֵל</span> <a data-ref=\"Joshua 22:11\" href=\"/Joshua.22.11\">Jos 22:11</a>, cf. v. <a data-ref=\"Joshua 22:10\" href=\"/Joshua.22.10\">10</a> (ambos P; veja <a data-ref=\"BDB, גְּלִילוֹת\" href=\"/BDB,_גְּלִילוֹת\", dir=\"rtl\">גלילות</a> acima, p. 165); <span dir=\"rtl\">אֶרֶץ יַרְדֵּן</span> <a data-ref=\"Psalms 42:7\" href=\"/Psalms.42.7\">ψ 42:7</a> (sem art. somente aqui e no seguinte); <span dir=\"rtl\">יָגִיחַ יַרְדֵּן אֶל־פִּיהוּ</span> <a data-ref=\"Job 40:23\" href=\"/Job.40.23\">Jb 40:23</a> <em>um Jordão irrompe em sua boca</em>.",
+      "html": "<big><span dir=\"rtl\">יַרְדֵּן</span></big><sub>182</sub>  <strong>nome próprio de rio</strong> Jordão <strong>(</strong>segundo Rel Ol<sup>§ 215 c</sup>, de <span dir=\"rtl\">ירד</span> com <span dir=\"rtl\">ֵן</span> por original <span dir=\"rtl\">ַן</span>, cf. 𝔊 ὁ Ιορδανης; = rio enquanto flui <em>para baixo, descendente</em>, depois de determinado curso de água como rio κατʼ ἐξοχήν. Veja também Sta<sup>§ 294e</sup> (<span dir=\"rtl\">ֵן</span> por <span dir=\"rtl\">ֶן</span>, mas o nome segundo Sta não é hebraico)<strong>)</strong>—abs. sempre <span dir=\"rtl\">הַיַּר׳</span> em prosa <a data-ref=\"Genesis 13:10\" href=\"/Genesis.13.10\">Gn 13:10</a> + 162 vezes; com ה loc. <span dir=\"rtl\">הַיַּרְדֵּ֫נָה</span> <a data-ref=\"Judges 8:4\" href=\"/Judges.8.4\">Ju 8:4</a> + 3 vezes; <span dir=\"rtl\">יַרְדֵּן</span> somente <a data-ref=\"Psalms 42:7\" href=\"/Psalms.42.7\">ψ 42:7</a> <a data-ref=\"Job 40:23\" href=\"/Job.40.23\">Jb 40:23</a>; constr. <span dir=\"rtl\">יַרְדֵּן</span> <a data-ref=\"Numbers 26:3\" href=\"/Numbers.26.3\">Nu 26:3</a> + 11 vezes Nm Js + <a data-ref=\"I Chronicles 6:63\" href=\"/I_Chronicles.6.63\">1 Ch 6:63</a>;—o rio da Palestina: em todos os períodos, principalmente Hex (122 vezes: Gn 5 vezes J; Nm 20 vezes P, 1 vez JE; Dt 26 vezes; Js 24 vezes JE, 20 vezes D, 16 vezes P), Jz (12 vezes), e Sm (18 vezes); em Rs 13 vezes; Cr 7 vezes; alhures 10 vezes;—<span dir=\"rtl\">הַיַּרְדֵּן הַזֶּה</span> <a data-ref=\"Genesis 32:11\" href=\"/Genesis.32.11\">Gn 32:11</a> (J), <a data-ref=\"Deuteronomy 3:27\" href=\"/Deuteronomy.3.27\">Dt 3:27</a>; <a data-ref=\"Deuteronomy 31:2\" href=\"/Deuteronomy.31.2\">31:2</a> <a data-ref=\"Joshua 1:2\" href=\"/Joshua.1.2\">Jos 1:2</a>, <a data-ref=\"Joshua 1:11\" href=\"/Joshua.1.11\">11</a>; <a data-ref=\"Joshua 4:22\" href=\"/Joshua.4.22\">4:22</a> (todos D); <span dir=\"rtl\">בְּעֵבֶר הַיַּרְדֵּן</span> <a data-ref=\"Genesis 50:10\" href=\"/Genesis.50.10\">Gn 50:10</a>, <a data-ref=\"Genesis 50:11\" href=\"/Genesis.50.11\">11</a> (J), <a data-ref=\"Joshua 7:7\" href=\"/Joshua.7.7\">Jos 7:7</a>; <a data-ref=\"Joshua 24:8\" href=\"/Joshua.24.8\">24:8</a> (ambos JE), + 20 vezes D + <a data-ref=\"Judges 5:17\" href=\"/Judges.5.17\">Ju 5:17</a>; <a data-ref=\"Judges 10:8\" href=\"/Judges.10.8\">10:8</a> <a data-ref=\"I Samuel 31:7\" href=\"/I_Samuel.31.7\">1 S 31:7</a>; P tem também <span dir=\"rtl\">מֵעֵבֶר הַיַּרְדֵּן</span> <a data-ref=\"Numbers 32:19\" href=\"/Numbers.32.19\">Nu 32:19</a>, e <span dir=\"rtl\">מֵע׳ לַיַּרְדֵּן</span> v <a data-ref=\"Numbers 32:19\" href=\"/Numbers.32.19\">19</a>, <a data-ref=\"Numbers 32:32\" href=\"/Numbers.32.32\">32</a>; <a data-ref=\"Numbers 35:14\" href=\"/Numbers.35.14\">35:14</a> <a data-ref=\"Joshua 14:3\" href=\"/Joshua.14.3\">Jos 14:3</a>, também <a data-ref=\"Joshua 17:5\" href=\"/Joshua.17.5\">Jos 17:5</a> (JE), <a data-ref=\"Joshua 18:7\" href=\"/Joshua.18.7\">18:7</a> (D), <a data-ref=\"Judges 7:25\" href=\"/Judges.7.25\">Ju 7:25</a> <a data-ref=\"I Chronicles 12:37\" href=\"/I_Chronicles.12.37\">1 Ch 12:37</a>; <a data-ref=\"I Chronicles 26:30\" href=\"/I_Chronicles.26.30\">26:30</a>; em P peculiarmente <span dir=\"rtl\">יַרְדֵּן יְרֵחוֹ</span> <em>o Jordão de</em> (em) <em>Jericó</em>, com <span dir=\"rtl\">עַל</span> <a data-ref=\"Numbers 26:3\" href=\"/Numbers.26.3\">Nu 26:3</a>, <a data-ref=\"Numbers 26:63\" href=\"/Numbers.26.63\">63</a>; <a data-ref=\"Numbers 31:12\" href=\"/Numbers.31.12\">31:12</a>; <a data-ref=\"Numbers 33:48\" href=\"/Numbers.33.48\">33:48</a>, <a data-ref=\"Numbers 33:50\" href=\"/Numbers.33.50\">50</a>; <a data-ref=\"Numbers 35:1\" href=\"/Numbers.35.1\">35:1</a>; <a data-ref=\"Numbers 36:13\" href=\"/Numbers.36.13\">36:13</a>, com <span dir=\"rtl\">מֵעֵבֶר לְ</span> <a data-ref=\"Numbers 22:1\" href=\"/Numbers.22.1\">Nu 22:1</a>; <a data-ref=\"Numbers 34:15\" href=\"/Numbers.34.15\">34:15</a> <a data-ref=\"Joshua 13:32\" href=\"/Joshua.13.32\">Jos 13:32</a>; <a data-ref=\"Joshua 20:8\" href=\"/Joshua.20.8\">20:8</a> (= <a data-ref=\"I Chronicles 6:63\" href=\"/I_Chronicles.6.63\">1 Ch 6:63</a>), com <span dir=\"rtl\">מִן</span> <a data-ref=\"Joshua 16:1\" href=\"/Joshua.16.1\">Jos 16:1</a> (E?); <span dir=\"rtl\">עֵבֶר הַיַּרְדֵּן</span> <a data-ref=\"Isaiah 8:23\" href=\"/Isaiah.8.23\">Is 8:23</a> <a data-ref=\"Deuteronomy 4:49\" href=\"/Deuteronomy.4.49\">Dt 4:49</a> <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a> (P); veja sob <a data-ref=\"BDB, עָבַר\" href=\"/BDB,_עָבַר\", dir=\"rtl\">עבר</a>; <span dir=\"rtl\">מֵי הַיַּרְדֵּן</span> <a data-ref=\"Joshua 3:13\" href=\"/Joshua.3.13\">Jos 3:13</a><sup>(×2)</sup>; <a data-ref=\"Joshua 4:18\" href=\"/Joshua.4.18\">4:18</a>, <a data-ref=\"Joshua 4:23\" href=\"/Joshua.4.23\">23</a> (todos JE), <a data-ref=\"Joshua 3:8\" href=\"/Joshua.3.8\">3:8</a>; <a data-ref=\"Joshua 5:1\" href=\"/Joshua.5.1\">5:1</a> (ambos D); <span dir=\"rtl\">מֵימֵי הַיַּרְדֵּן</span> <a data-ref=\"Joshua 4:7\" href=\"/Joshua.4.7\">4:7</a> (JE); <span dir=\"rtl\">גְּאוֹן הַיַּר׳</span> <a data-ref=\"Jeremiah 12:5\" href=\"/Jeremiah.12.5\">Je 12:5</a>; <a data-ref=\"Jeremiah 49:19\" href=\"/Jeremiah.49.19\">49:19</a>; <a data-ref=\"Jeremiah 50:44\" href=\"/Jeremiah.50.44\">50:44</a> <a data-ref=\"Zechariah 11:3\" href=\"/Zechariah.11.3\">Zc 11:3</a> (veja <a data-ref=\"BDB, גָּאוֹן\" href=\"/BDB,_גָּאוֹן\", dir=\"rtl\">גאון</a> p. 145 a, acima); <span dir=\"rtl\">שְׂפַת הַיּר׳</span> <a data-ref=\"II Kings 2:13\" href=\"/II_Kings.2.13\">2 K 2:13</a>; <span dir=\"rtl\">יוֹשֵׁב עַל־הַיָּם וְעַל יַד הַיַּרְדֵּן</span> <a data-ref=\"Numbers 13:29\" href=\"/Numbers.13.29\">Nu 13:29</a> (JE; alhures em Nm, P); <span dir=\"rtl\">כִּכַּר הַיַּרְדֵּן</span> <em>o círculo do Jordão</em>, isto é, a planície em torno de Jericó <a data-ref=\"Genesis 13:10\" href=\"/Genesis.13.10\">Gn 13:10</a>, <a data-ref=\"Genesis 13:11\" href=\"/Genesis.13.11\">11</a> (J), <a data-ref=\"I Kings 7:46\" href=\"/I_Kings.7.46\">1 K 7:46</a> <a data-ref=\"II Chronicles 4:17\" href=\"/II_Chronicles.4.17\">2 Ch 4:17</a>; <span dir=\"rtl\">מַעְבְּרוֹת הַיַּר׳</span> <a data-ref=\"Judges 3:28\" href=\"/Judges.3.28\">Ju 3:28</a>; <a data-ref=\"Judges 12:5\" href=\"/Judges.12.5\">12:5</a>, <a data-ref=\"Judges 12:6\" href=\"/Judges.12.6\">6</a> <em>vaus do Jordão;</em> <span dir=\"rtl\">אֶל־גְּלִילוֹת הַיַּרְדֵּן אֶל־עֵבֶר בְּנֵי יִשְׂרָאֵל</span> <a data-ref=\"Joshua 22:11\" href=\"/Joshua.22.11\">Jos 22:11</a>, cf. v. <a data-ref=\"Joshua 22:10\" href=\"/Joshua.22.10\">10</a> (ambos P; veja <a data-ref=\"BDB, גְּלִילוֹת\" href=\"/BDB,_גְּלִילוֹת\", dir=\"rtl\">גלילות</a> acima, p. 165); <span dir=\"rtl\">אֶרֶץ יַרְדֵּן</span> <a data-ref=\"Psalms 42:7\" href=\"/Psalms.42.7\">ψ 42:7</a> (sem art. somente aqui e no seguinte); <span dir=\"rtl\">יָגִיחַ יַרְדֵּן אֶל־פִּיהוּ</span> <a data-ref=\"Job 40:23\" href=\"/Job.40.23\">Jb 40:23</a> <em>um Jordão irrompe em sua boca</em>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -947,7 +1013,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4168,
@@ -962,7 +1029,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4169,
@@ -977,14 +1045,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4170,
       "headword": "מוֹרֶה",
       "ref": "BDB, מוֹרֶה",
       "preview": "מוֹרֶה: chuva temporã.",
-      "html": "† I. <big><span dir=\"rtl\">מוֹרֶה</span></big>  <strong>subst. m.</strong> <a data-ref=\"Psalms 84:7\" href=\"/Psalms.84.7\">ψ 84:7</a> <strong>chuva (temporã) (</strong>cf. <a data-ref=\"BDB, יוֹרֶה\" href=\"/BDB,_יוֹרֶה\", dir=\"rtl\">יוֹרֶה</a><strong>)</strong>;—<a data-ref=\"Joel 2:23\" href=\"/Joel.2.23\">Jo 2:23</a> (‖ <span dir=\"rtl\">גֶּשֶׁם</span>, <span dir=\"rtl\">מַלְקוֹשׁ</span>) v. <a data-ref=\"Joel 2:23\" href=\"/Joel.2.23\">23</a> (suprima We), <a data-ref=\"Psalms 84:7\" href=\"/Psalms.84.7\">ψ 84:7</a>.",
+      "html": "† I. <big><span dir=\"rtl\">מוֹרֶה</span></big>  <strong>subst. m.</strong> <a data-ref=\"Psalms 84:7\" href=\"/Psalms.84.7\">ψ 84:7</a> <strong>chuva (temporã) (</strong>cf. <a data-ref=\"BDB, יוֹרֶה\" href=\"/BDB,_יוֹרֶה\", dir=\"rtl\">יוֹרֶה</a><strong>)</strong>;—<a data-ref=\"Joel 2:23\" href=\"/Joel.2.23\">Jo 2:23</a> (‖ <span dir=\"rtl\">גֶּשֶׁם</span>, <span dir=\"rtl\">מַלְקוֹשׁ</span>) v. <a data-ref=\"Joel 2:23\" href=\"/Joel.2.23\">23</a> (We suprime), <a data-ref=\"Psalms 84:7\" href=\"/Psalms.84.7\">ψ 84:7</a>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -992,7 +1061,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4171,
@@ -1007,14 +1077,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4172,
       "headword": "תּוֹרָה",
       "ref": "BDB, תּוֹרָה",
       "preview": "תּוֹרָה: orientação, instrução, lei.",
-      "html": "† <big><span dir=\"rtl\">תּוֹרָה</span></big>  <strong>subst. f.</strong> <sup><a data-ref=\"Deuteronomy 1:5\" href=\"/Deuteronomy.1.5\">Dt 1:5</a></sup> <strong>orientação, instrução, lei (</strong>possivelmente em primeira instância de <em>lançar</em> sortes, We<sup>G i, 410; H 394</sup> (menos confiantemente We<sup>Skizzen iii, 167</sup>), SS Sm<sup>AT Rel. Gesch. 36</sup> Benz<sup>Arch. 408</sup> Now<sup>Arch. ii, 97</sup>, contestado por Kö<sup>Offenb. ii, 347</sup> Baud<sup>Priest. 207</sup><strong>)</strong>;—<span dir=\"rtl\">ת׳</span>, <a data-ref=\"Exodus 12:49\" href=\"/Exodus.12.49\">Ex 12:49</a> + 88 vezes; constr. <span dir=\"rtl\">תּוֹרַת</span> <a data-ref=\"Exodus 13:9\" href=\"/Exodus.13.9\">Ex 13:9</a> + 65 vezes; sufs. <span dir=\"rtl\">תּוֹרָתִי</span> <a data-ref=\"Psalms 78:1\" href=\"/Psalms.78.1\">ψ 78:1</a> + 16 vezes; <span dir=\"rtl\">תֹּרָו֯תְךָ</span> <a data-ref=\"Jeremiah 32:23\" href=\"/Jeremiah.32.23\">Je 32:23</a>; <span dir=\"rtl\">תֹּרָתוֹ</span> <a data-ref=\"Jeremiah 44:23\" href=\"/Jeremiah.44.23\">44:23</a> + 34 vezes com sufs.; pl. <span dir=\"rtl\">תּוֹרוֹת</span> <a data-ref=\"Nehemiah 9:13\" href=\"/Nehemiah.9.13\">Ne 9:13</a>; <span dir=\"rtl\">תּוֹרֹת</span> <a data-ref=\"Isaiah 24:5\" href=\"/Isaiah.24.5\">Is 24:5</a> + 2 vezes; suf. <span dir=\"rtl\">תּוֹרֹתַי</span> <a data-ref=\"Ezekiel 44:24\" href=\"/Ezekiel.44.24\">Ez 44:24</a>; <span dir=\"rtl\">תּוֹרֹתָ֯ו</span> <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">43:11</a>; <a data-ref=\"Ezekiel 44:5\" href=\"/Ezekiel.44.5\">44:5</a> + 5 vezes com sufs.;—<br><strong>1.</strong>  <em>instrução:</em> <strong>a.</strong>  humana: de uma mãe <a data-ref=\"Proverbs 1:8\" href=\"/Proverbs.1.8\">Pr 1:8</a>; <a data-ref=\"Proverbs 6:20\" href=\"/Proverbs.6.20\">6:20</a>, <a data-ref=\"Proverbs 6:23\" href=\"/Proverbs.6.23\">23</a>; de um pai <a data-ref=\"Proverbs 3:1\" href=\"/Proverbs.3.1\">3:1</a>; <a data-ref=\"Proverbs 4:2\" href=\"/Proverbs.4.2\">4:2</a>; <a data-ref=\"Proverbs 7:2\" href=\"/Proverbs.7.2\">7:2</a>; de sábios <a data-ref=\"Proverbs 13:14\" href=\"/Proverbs.13.14\">13:14</a>; <a data-ref=\"Proverbs 28:4\" href=\"/Proverbs.28.4\">28:4</a><sup>(×2)</sup>, <a data-ref=\"Proverbs 28:7\" href=\"/Proverbs.28.7\">7</a>, <a data-ref=\"Proverbs 28:9\" href=\"/Proverbs.28.9\">9</a>; <a data-ref=\"Proverbs 29:18\" href=\"/Proverbs.29.18\">29:18</a>; de um poeta <a data-ref=\"Psalms 78:1\" href=\"/Psalms.78.1\">ψ 78:1</a>; <span dir=\"rtl\">תּוֹרַת חֶסֶד</span> <em>instrução bondosa</em> (de uma esposa sábia) <a data-ref=\"Proverbs 31:26\" href=\"/Proverbs.31.26\">Pr 31:26</a>. <strong>b.</strong>  divina ‖ <span dir=\"rtl\">אֲמָרִים</span> <a data-ref=\"Job 22:22\" href=\"/Job.22.22\">Jb 22:22</a>; por meio de seus servos <a data-ref=\"Isaiah 30:9\" href=\"/Isaiah.30.9\">Is 30:9</a> <a data-ref=\"Jeremiah 8:8\" href=\"/Jeremiah.8.8\">Je 8:8</a>; ‖ <span dir=\"rtl\">אִמְרָה</span> <a data-ref=\"Isaiah 5:24\" href=\"/Isaiah.5.24\">Is 5:24</a>; ‖ <span dir=\"rtl\">דָּבָר</span> <a data-ref=\"Isaiah 1:10\" href=\"/Isaiah.1.10\">Is 1:10</a>; ‖ <span dir=\"rtl\">תְּעוּדָה</span> <a data-ref=\"Isaiah 8:16\" href=\"/Isaiah.8.16\">8:16</a>, <a data-ref=\"Isaiah 8:20\" href=\"/Isaiah.8.20\">20</a>; ‖ <span dir=\"rtl\">חָזוֹן</span> <a data-ref=\"Lamentations 2:9\" href=\"/Lamentations.2.9\">La 2:9</a>; pl. <span dir=\"rtl\">תורות</span> <a data-ref=\"Daniel 9:10\" href=\"/Daniel.9.10\">Dn 9:10</a>. <strong>c.</strong>  <em>um corpo de profético</em> (ou às vezes talvez sacerdotal) <em>ensinamento</em> <a data-ref=\"Isaiah 42:21\" href=\"/Isaiah.42.21\">Is 42:21</a>, <a data-ref=\"Isaiah 42:24\" href=\"/Isaiah.42.24\">24</a> <a data-ref=\"Jeremiah 9:12\" href=\"/Jeremiah.9.12\">Je 9:12</a>; <a data-ref=\"Jeremiah 16:11\" href=\"/Jeremiah.16.11\">16:11</a>; no coração <a data-ref=\"Isaiah 51:7\" href=\"/Isaiah.51.7\">Is 51:7</a> <a data-ref=\"Psalms 37:31\" href=\"/Psalms.37.31\">ψ 37:31</a>; <a data-ref=\"Psalms 40:9\" href=\"/Psalms.40.9\">40:9</a>; ‖ <span dir=\"rtl\">משׁפט</span> <a data-ref=\"Habakkuk 1:4\" href=\"/Habakkuk.1.4\">Hb 1:4</a>; ‖ <span dir=\"rtl\">משׁפטים</span> <a data-ref=\"Psalms 89:31\" href=\"/Psalms.89.31\">ψ 89:31</a>; ‖ <span dir=\"rtl\">דְּבָרִים</span> <a data-ref=\"Jeremiah 6:19\" href=\"/Jeremiah.6.19\">Je 6:19</a>; <a data-ref=\"Jeremiah 26:4\" href=\"/Jeremiah.26.4\">26:4</a> <a data-ref=\"Zechariah 7:12\" href=\"/Zechariah.7.12\">Zc 7:12</a>; ‖ <span dir=\"rtl\">חקים</span> <a data-ref=\"Amos 2:4\" href=\"/Amos.2.4\">Am 2:4</a>; ‖ <span dir=\"rtl\">חקות</span> <a data-ref=\"Jeremiah 44:10\" href=\"/Jeremiah.44.10\">Je 44:10</a>, <a data-ref=\"Jeremiah 44:23\" href=\"/Jeremiah.44.23\">23</a>; miríades de preceitos <a data-ref=\"Hosea 8:12\" href=\"/Hosea.8.12\">Ho 8:12</a>. <strong>d.</strong>  <em>instrução na era messiânica</em> <a data-ref=\"Isaiah 2:3\" href=\"/Isaiah.2.3\">Is 2:3</a> = <a data-ref=\"Micah 4:4\" href=\"/Micah.4.4\">Mi 4:4</a>, <a data-ref=\"Isaiah 42:4\" href=\"/Isaiah.42.4\">Is 42:4</a>; <a data-ref=\"Isaiah 51:4\" href=\"/Isaiah.51.4\">51:4</a> <a data-ref=\"Jeremiah 31:33\" href=\"/Jeremiah.31.33\">Je 31:33</a>. <strong>e.</strong>  <em>um corpo de orientação sacerdotal</em> ou <em>instrução</em> relativa a coisas sagradas <a data-ref=\"Hosea 4:6\" href=\"/Hosea.4.6\">Ho 4:6</a> <a data-ref=\"Jeremiah 2:8\" href=\"/Jeremiah.2.8\">Je 2:8</a>; <a data-ref=\"Jeremiah 18:18\" href=\"/Jeremiah.18.18\">18:18</a> <a data-ref=\"Ezekiel 7:26\" href=\"/Ezekiel.7.26\">Ez 7:26</a> <a data-ref=\"Haggai 2:11\" href=\"/Haggai.2.11\">Hag 2:11</a> <a data-ref=\"Malachi 2:6\" href=\"/Malachi.2.6\">Mal 2:6</a>, <a data-ref=\"Malachi 2:7\" href=\"/Malachi.2.7\">7</a>, <a data-ref=\"Malachi 2:8\" href=\"/Malachi.2.8\">8</a>, <a data-ref=\"Malachi 2:9\" href=\"/Malachi.2.9\">9</a> <a data-ref=\"Zephaniah 3:4\" href=\"/Zephaniah.3.4\">Zp 3:4</a> <a data-ref=\"Ezekiel 22:26\" href=\"/Ezekiel.22.26\">Ez 22:26</a>; ‖ <span dir=\"rtl\">לֹא תוֹרָה לֹא כֹּהֵן מוֹרֶה</span> <a data-ref=\"II Chronicles 15:3\" href=\"/II_Chronicles.15.3\">2 Ch 15:3</a>.<br><strong>2.</strong>  <em>lei</em> (propõe <em>orientação</em>): a saber, <strong>a.</strong>  de <em>leis especiais</em>, sing. da Festa dos Ázimos <a data-ref=\"Exodus 13:9\" href=\"/Exodus.13.9\">Ex 13:9</a> (J), sábado <a data-ref=\"Exodus 16:4\" href=\"/Exodus.16.4\">16:4</a> (J); de orientação dada por sacerdotes em caso particular <a data-ref=\"Deuteronomy 17:11\" href=\"/Deuteronomy.17.11\">Dt 17:11</a>; de estatutos do código sacerdotal <a data-ref=\"Exodus 12:49\" href=\"/Exodus.12.49\">Ex 12:49</a> (P), <a data-ref=\"Leviticus 6:2\" href=\"/Leviticus.6.2\">Lv 6:2</a>, <a data-ref=\"Leviticus 6:7\" href=\"/Leviticus.6.7\">7</a>, <a data-ref=\"Leviticus 6:18\" href=\"/Leviticus.6.18\">18</a>; <a data-ref=\"Leviticus 7:1\" href=\"/Leviticus.7.1\">7:1</a>, <a data-ref=\"Leviticus 7:7\" href=\"/Leviticus.7.7\">7</a>, <a data-ref=\"Leviticus 7:11\" href=\"/Leviticus.7.11\">11</a>, <a data-ref=\"Leviticus 7:37\" href=\"/Leviticus.7.37\">37</a>; <a data-ref=\"Leviticus 11:46\" href=\"/Leviticus.11.46\">11:46</a>; <a data-ref=\"Leviticus 12:7\" href=\"/Leviticus.12.7\">12:7</a>; <a data-ref=\"Leviticus 13:59\" href=\"/Leviticus.13.59\">13:59</a>; <a data-ref=\"Leviticus 14:2\" href=\"/Leviticus.14.2\">14:2</a>, <a data-ref=\"Leviticus 14:32\" href=\"/Leviticus.14.32\">32</a>, <a data-ref=\"Leviticus 14:54\" href=\"/Leviticus.14.54\">54</a>, <a data-ref=\"Leviticus 14:57\" href=\"/Leviticus.14.57\">57</a>; <a data-ref=\"Leviticus 15:32\" href=\"/Leviticus.15.32\">15:32</a> <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">Nu 5:29</a>, <a data-ref=\"Numbers 5:30\" href=\"/Numbers.5.30\">30</a>; <a data-ref=\"Numbers 6:13\" href=\"/Numbers.6.13\">6:13</a>, <a data-ref=\"Numbers 6:21\" href=\"/Numbers.6.21\">21</a><sup>(×2)</sup>; <a data-ref=\"Numbers 15:16\" href=\"/Numbers.15.16\">15:16</a>, <a data-ref=\"Numbers 15:29\" href=\"/Numbers.15.29\">29</a>; <a data-ref=\"Numbers 19:2\" href=\"/Numbers.19.2\">19:2</a>, <a data-ref=\"Numbers 19:14\" href=\"/Numbers.19.14\">14</a>; <a data-ref=\"Numbers 31:21\" href=\"/Numbers.31.21\">31:21</a> (P); <span dir=\"rtl\">תּוֹרַת הַבָּיִת</span> <a data-ref=\"Ezekiel 43:12\" href=\"/Ezekiel.43.12\">Ez 43:12</a><sup>(×2)</sup>; <span dir=\"rtl\">בֵּין ת׳ לְמִצְוָה</span> <a data-ref=\"II Chronicles 19:10\" href=\"/II_Chronicles.19.10\">2 Ch 19:10</a>; pl. <span dir=\"rtl\">תּוֹרוֹת</span> <em>leis</em>, ‖ <span dir=\"rtl\">חקים</span> <a data-ref=\"Exodus 18:16\" href=\"/Exodus.18.16\">Ex 18:16</a>, <a data-ref=\"Exodus 18:20\" href=\"/Exodus.18.20\">20</a> (E; de decisões em casos civis dadas por Moisés), <a data-ref=\"Psalms 105:45\" href=\"/Psalms.105.45\">ψ 105:45</a>; ‖ <span dir=\"rtl\">מצות</span> <a data-ref=\"Exodus 16:28\" href=\"/Exodus.16.28\">Ex 16:28</a> (J); ‖ <span dir=\"rtl\">מצות</span>, <span dir=\"rtl\">חקות</span> <a data-ref=\"Genesis 26:5\" href=\"/Genesis.26.5\">Gn 26:5</a> (J); ‖ <span dir=\"rtl\">חקים משׁפטים</span> <a data-ref=\"Leviticus 26:46\" href=\"/Leviticus.26.46\">Lv 26:46</a> (H); ‖ <span dir=\"rtl\">ברית</span>, <span dir=\"rtl\">חק</span> <a data-ref=\"Isaiah 24:5\" href=\"/Isaiah.24.5\">Is 24:5</a>; ‖ <span dir=\"rtl\">משׁפטים חקים</span>, <span dir=\"rtl\">מצות</span> <a data-ref=\"Nehemiah 9:13\" href=\"/Nehemiah.9.13\">Ne 9:13</a>; as leis do novo templo <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">Ez 43:11</a>; <a data-ref=\"Ezekiel 44:5\" href=\"/Ezekiel.44.5\">44:5</a>, <a data-ref=\"Ezekiel 44:24\" href=\"/Ezekiel.44.24\">24</a>; aquelas leis em que os homens deveriam andar <a data-ref=\"Jeremiah 32:23\" href=\"/Jeremiah.32.23\">Je 32:23</a> (Kt). <strong>b.</strong>  de <em>códigos de lei</em>, (1) <span dir=\"rtl\">הַתּוֹרָה</span> como <em>escrita no código da aliança</em>, ‖ <span dir=\"rtl\">הַמִּצְוָה</span> <a data-ref=\"Exodus 24:12\" href=\"/Exodus.24.12\">Ex 24:12</a> (E); <span dir=\"rtl\">ספר תּוֹרַת אלהים</span> <a data-ref=\"Joshua 24:26\" href=\"/Joshua.24.26\">Jos 24:26</a> (E); provavelmente também <a data-ref=\"Deuteronomy 33:4\" href=\"/Deuteronomy.33.4\">Dt 33:4</a>; ‖ <span dir=\"rtl\">משׁפטים</span> v <a data-ref=\"Deuteronomy 33:10\" href=\"/Deuteronomy.33.10\">10</a>, ‖ <span dir=\"rtl\">בְּרִית</span> <a data-ref=\"Hosea 8:1\" href=\"/Hosea.8.1\">Ho 8:1</a> <a data-ref=\"Psalms 78:10\" href=\"/Psalms.78.10\">ψ 78:10</a>, ‖ <span dir=\"rtl\">עֵדוּת</span> v <a data-ref=\"Psalms 78:5\" href=\"/Psalms.78.5\">5</a>; (2) <em>a lei do código deuteronômico</em>, em D e seções deuteronômicas de Reis e fontes de Crônicas, <span dir=\"rtl\">הַתּוֹרָה הַזֹּאת</span> <a data-ref=\"Deuteronomy 1:5\" href=\"/Deuteronomy.1.5\">Dt 1:5</a>; <a data-ref=\"Deuteronomy 4:8\" href=\"/Deuteronomy.4.8\">4:8</a>, <a data-ref=\"Deuteronomy 4:44\" href=\"/Deuteronomy.4.44\">44</a>; <a data-ref=\"Deuteronomy 17:18\" href=\"/Deuteronomy.17.18\">17:18</a>; <a data-ref=\"Deuteronomy 31:9\" href=\"/Deuteronomy.31.9\">31:9</a>, <a data-ref=\"Deuteronomy 31:11\" href=\"/Deuteronomy.31.11\">11</a>; <span dir=\"rtl\">דִּבְרֵי הַתּ׳ הזאת</span> <a data-ref=\"Deuteronomy 27:26\" href=\"/Deuteronomy.27.26\">27:26</a>; <a data-ref=\"Deuteronomy 31:24\" href=\"/Deuteronomy.31.24\">31:24</a>, + <span dir=\"rtl\">כל</span> <a data-ref=\"Deuteronomy 17:19\" href=\"/Deuteronomy.17.19\">17:19</a>; <a data-ref=\"Deuteronomy 27:3\" href=\"/Deuteronomy.27.3\">27:3</a>, <a data-ref=\"Deuteronomy 27:8\" href=\"/Deuteronomy.27.8\">8</a>; <a data-ref=\"Deuteronomy 28:58\" href=\"/Deuteronomy.28.58\">28:58</a>; <a data-ref=\"Deuteronomy 29:28\" href=\"/Deuteronomy.29.28\">29:28</a>; <a data-ref=\"Deuteronomy 31:12\" href=\"/Deuteronomy.31.12\">31:12</a>; <a data-ref=\"Deuteronomy 32:46\" href=\"/Deuteronomy.32.46\">32:46</a>; <span dir=\"rtl\">סֵפֶר הַתּ׳ הזאת</span> <a data-ref=\"Deuteronomy 28:61\" href=\"/Deuteronomy.28.61\">28:61</a>; <span dir=\"rtl\">ספר התורה הזה</span> <a data-ref=\"Deuteronomy 29:20\" href=\"/Deuteronomy.29.20\">29:20</a>; <a data-ref=\"Deuteronomy 30:10\" href=\"/Deuteronomy.30.10\">30:10</a>; <a data-ref=\"Deuteronomy 31:26\" href=\"/Deuteronomy.31.26\">31:26</a> <a data-ref=\"Joshua 1:8\" href=\"/Joshua.1.8\">Jos 1:8</a>; <span dir=\"rtl\">ספר התורה</span> <a data-ref=\"Joshua 8:34\" href=\"/Joshua.8.34\">8:34</a> <a data-ref=\"II Kings 22:8\" href=\"/II_Kings.22.8\">2 K 22:8</a> = <a data-ref=\"II Chronicles 34:15\" href=\"/II_Chronicles.34.15\">2 Ch 34:15</a>; <span dir=\"rtl\">דברי התורה</span> <a data-ref=\"Joshua 8:34\" href=\"/Joshua.8.34\">Jos 8:34</a> <a data-ref=\"II Kings 23:24\" href=\"/II_Kings.23.24\">2 K 23:24</a>; assim <span dir=\"rtl\">התורה אשׁר צוך משׁה</span> <a data-ref=\"Joshua 1:7\" href=\"/Joshua.1.7\">Jos 1:7</a>, semelhantemente <a data-ref=\"Joshua 22:5\" href=\"/Joshua.22.5\">22:5</a> <a data-ref=\"II Kings 17:13\" href=\"/II_Kings.17.13\">2 K 17:13</a>, <a data-ref=\"II Kings 17:34\" href=\"/II_Kings.17.34\">34</a>, <a data-ref=\"II Kings 17:37\" href=\"/II_Kings.17.37\">37</a>; <a data-ref=\"II Kings 21:8\" href=\"/II_Kings.21.8\">21:8</a>; <span dir=\"rtl\">תּוֹרַת משׁה (ספר)</span> <a data-ref=\"Joshua 8:31\" href=\"/Joshua.8.31\">Jos 8:31</a>, <a data-ref=\"Joshua 8:32\" href=\"/Joshua.8.32\">32</a>; <a data-ref=\"Joshua 23:6\" href=\"/Joshua.23.6\">23:6</a> <a data-ref=\"I Kings 2:3\" href=\"/I_Kings.2.3\">1 K 2:3</a> <a data-ref=\"II Kings 14:6\" href=\"/II_Kings.14.6\">2 K 14:6</a> = <span dir=\"rtl\">הַתּ׳ בספר מ׳</span> <a data-ref=\"II Chronicles 25:4\" href=\"/II_Chronicles.25.4\">2 Ch 25:4</a>, <a data-ref=\"II Kings 23:25\" href=\"/II_Kings.23.25\">2 K 23:25</a>; <span dir=\"rtl\">דִּבְרֵי סֵפֶר הַתּ׳</span> <a data-ref=\"II Kings 22:11\" href=\"/II_Kings.22.11\">2 K 22:11</a> = <span dir=\"rtl\">דברי הַתּ׳</span> <a data-ref=\"II Chronicles 34:19\" href=\"/II_Chronicles.34.19\">2 Ch 34:19</a>; <span dir=\"rtl\">תּוֹרַת יהוה</span> <a data-ref=\"II Kings 10:31\" href=\"/II_Kings.10.31\">2 K 10:31</a>. É provável que <span dir=\"rtl\">ת׳</span> em <a data-ref=\"Psalms 1:2\" href=\"/Psalms.1.2\">ψ 1:2</a><sup>(×2)</sup>; <a data-ref=\"Psalms 94:12\" href=\"/Psalms.94.12\">94:12</a> e algumas outras partes de Crônicas, p. ex. <a data-ref=\"I Chronicles 22:12\" href=\"/I_Chronicles.22.12\">1 Ch 22:12</a> <a data-ref=\"II Chronicles 6:16\" href=\"/II_Chronicles.6.16\">2 Ch 6:16</a> (= <a data-ref=\"I Kings 8:25\" href=\"/I_Kings.8.25\">1 K 8:25</a> sem <span dir=\"rtl\">ת׳</span>), se refira ao código deuteronômico. (3) outras passagens de Crônicas podem referir-se ao código de D, mas a maioria delas certamente se refere à <em>lei do código sacerdotal</em>. O mesmo se dá com Ml, Dn e Salmos tardios. As expressões são: <span dir=\"rtl\">(ספר) תורת משׁה</span> <a data-ref=\"II Chronicles 23:18\" href=\"/II_Chronicles.23.18\">2 Ch 23:18</a>; <a data-ref=\"II Chronicles 30:16\" href=\"/II_Chronicles.30.16\">30:16</a> <a data-ref=\"Ezra 3:2\" href=\"/Ezra.3.2\">Ezr 3:2</a>; <a data-ref=\"Ezra 7:6\" href=\"/Ezra.7.6\">7:6</a> <a data-ref=\"Nehemiah 8:1\" href=\"/Nehemiah.8.1\">Ne 8:1</a> <a data-ref=\"Malachi 3:22\" href=\"/Malachi.3.22\">Mal 3:22</a> <a data-ref=\"Daniel 9:11\" href=\"/Daniel.9.11\">Dn 9:11</a>, <a data-ref=\"Daniel 9:13\" href=\"/Daniel.9.13\">13</a>; <span dir=\"rtl\">תורת יהוה (ספר)</span> <a data-ref=\"Ezra 7:10\" href=\"/Ezra.7.10\">Ezr 7:10</a> <a data-ref=\"Nehemiah 9:3\" href=\"/Nehemiah.9.3\">Ne 9:3</a> <a data-ref=\"I Chronicles 16:40\" href=\"/I_Chronicles.16.40\">1 Ch 16:40</a> <a data-ref=\"II Chronicles 12:1\" href=\"/II_Chronicles.12.1\">2 Ch 12:1</a>; <a data-ref=\"II Chronicles 17:9\" href=\"/II_Chronicles.17.9\">17:9</a>; <a data-ref=\"II Chronicles 31:3\" href=\"/II_Chronicles.31.3\">31:3</a>, <a data-ref=\"II Chronicles 31:4\" href=\"/II_Chronicles.31.4\">4</a>; <a data-ref=\"II Chronicles 34:14\" href=\"/II_Chronicles.34.14\">34:14</a>; <a data-ref=\"II Chronicles 35:26\" href=\"/II_Chronicles.35.26\">35:26</a> <a data-ref=\"Psalms 19:8\" href=\"/Psalms.19.8\">ψ 19:8</a>; <a data-ref=\"Psalms 119:1\" href=\"/Psalms.119.1\">119:1</a>; <span dir=\"rtl\">(ספר) תורת האלהים</span> <a data-ref=\"Nehemiah 8:18\" href=\"/Nehemiah.8.18\">Ne 8:18</a>; <a data-ref=\"Nehemiah 10:29\" href=\"/Nehemiah.10.29\">10:29</a>, <a data-ref=\"Nehemiah 10:30\" href=\"/Nehemiah.10.30\">30</a>; <span dir=\"rtl\">ספר הַתּ׳</span> <a data-ref=\"Nehemiah 8:3\" href=\"/Nehemiah.8.3\">8:3</a>; <span dir=\"rtl\">דִּבְרֵי הַתּ׳</span> v <a data-ref=\"Nehemiah 8:9\" href=\"/Nehemiah.8.9\">9</a>, <a data-ref=\"Nehemiah 8:13\" href=\"/Nehemiah.8.13\">13</a>; <span dir=\"rtl\">הַתּוֹרָה</span> <a data-ref=\"II Chronicles 14:3\" href=\"/II_Chronicles.14.3\">2 Ch 14:3</a>; <a data-ref=\"II Chronicles 31:21\" href=\"/II_Chronicles.31.21\">31:21</a>; <a data-ref=\"II Chronicles 33:8\" href=\"/II_Chronicles.33.8\">33:8</a> <a data-ref=\"Ezra 10:3\" href=\"/Ezra.10.3\">Ezr 10:3</a> <a data-ref=\"Nehemiah 8:2\" href=\"/Nehemiah.8.2\">Ne 8:2</a>, <a data-ref=\"Nehemiah 8:7\" href=\"/Nehemiah.8.7\">7</a>, <a data-ref=\"Nehemiah 8:14\" href=\"/Nehemiah.8.14\">14</a>; <a data-ref=\"Nehemiah 10:35\" href=\"/Nehemiah.10.35\">10:35</a>, <a data-ref=\"Nehemiah 10:37\" href=\"/Nehemiah.10.37\">37</a>; <a data-ref=\"Nehemiah 12:44\" href=\"/Nehemiah.12.44\">12:44</a>; <a data-ref=\"Nehemiah 13:3\" href=\"/Nehemiah.13.3\">13:3</a>; <span dir=\"rtl\">תּ׳ פִּיךָ</span> <a data-ref=\"Psalms 119:72\" href=\"/Psalms.119.72\">ψ 119:72</a>; <span dir=\"rtl\">תורתך</span> <a data-ref=\"Nehemiah 9:26\" href=\"/Nehemiah.9.26\">Ne 9:26</a>, <a data-ref=\"Nehemiah 9:29\" href=\"/Nehemiah.9.29\">29</a>, <a data-ref=\"Nehemiah 9:34\" href=\"/Nehemiah.9.34\">34</a> <a data-ref=\"Daniel 9:11\" href=\"/Daniel.9.11\">Dn 9:11</a> <a data-ref=\"Psalms 119:18\" href=\"/Psalms.119.18\">ψ 119:18</a>, <a data-ref=\"Psalms 119:29\" href=\"/Psalms.119.29\">29</a>, <a data-ref=\"Psalms 119:34\" href=\"/Psalms.119.34\">34</a>, <a data-ref=\"Psalms 119:44\" href=\"/Psalms.119.44\">44</a>, <a data-ref=\"Psalms 119:51\" href=\"/Psalms.119.51\">51</a>, <a data-ref=\"Psalms 119:53\" href=\"/Psalms.119.53\">53</a>, <a data-ref=\"Psalms 119:55\" href=\"/Psalms.119.55\">55</a>, <a data-ref=\"Psalms 119:61\" href=\"/Psalms.119.61\">61</a>, <a data-ref=\"Psalms 119:70\" href=\"/Psalms.119.70\">70</a>, <a data-ref=\"Psalms 119:77\" href=\"/Psalms.119.77\">77</a>, <a data-ref=\"Psalms 119:85\" href=\"/Psalms.119.85\">85</a>, <a data-ref=\"Psalms 119:92\" href=\"/Psalms.119.92\">92</a>, <a data-ref=\"Psalms 119:97\" href=\"/Psalms.119.97\">97</a>, <a data-ref=\"Psalms 119:109\" href=\"/Psalms.119.109\">109</a>, <a data-ref=\"Psalms 119:113\" href=\"/Psalms.119.113\">113</a>, <a data-ref=\"Psalms 119:126\" href=\"/Psalms.119.126\">126</a>, <a data-ref=\"Psalms 119:136\" href=\"/Psalms.119.136\">136</a>, <a data-ref=\"Psalms 119:142\" href=\"/Psalms.119.142\">142</a>, <a data-ref=\"Psalms 119:150\" href=\"/Psalms.119.150\">150</a>, <a data-ref=\"Psalms 119:153\" href=\"/Psalms.119.153\">153</a>, <a data-ref=\"Psalms 119:163\" href=\"/Psalms.119.163\">163</a>, <a data-ref=\"Psalms 119:165\" href=\"/Psalms.119.165\">165</a>, <a data-ref=\"Psalms 119:174\" href=\"/Psalms.119.174\">174</a>; <span dir=\"rtl\">תּוֹרָה</span> (indef.) ‖ <span dir=\"rtl\">חקים</span>, <span dir=\"rtl\">מצוות</span> <a data-ref=\"Nehemiah 9:14\" href=\"/Nehemiah.9.14\">Ne 9:14</a>.<br><strong>3.</strong>  <em>costume, maneira:</em> <span dir=\"rtl\">תּוֹרַת הָאָדָם</span> <a data-ref=\"II Samuel 7:19\" href=\"/II_Samuel.7.19\">2 S 7:19</a> <em>a maneira do homem</em>, não de Deus, isto é, trata comigo como homem com homem, Thes, <em>lei para o homem</em> RV, but Ew<sup>Gesch. iii, 180</sup> lê <span dir=\"rtl\">דּוֹרֹת (וַתַּרְאֵנִי)</span> mostraste-me <em>gerações de homens;</em> assim We Dr.—Sobre <span dir=\"rtl\">ת׳</span> veja ainda Dr sobre <a data-ref=\"Deuteronomy 1:10\" href=\"/Deuteronomy.1.10\">Dt 1:10</a>; <a data-ref=\"Deuteronomy 24:8\" href=\"/Deuteronomy.24.8\">24:8</a>; <a data-ref=\"Deuteronomy 33:10\" href=\"/Deuteronomy.33.10\">33:10</a> e referências.",
+      "html": "† <big><span dir=\"rtl\">תּוֹרָה</span></big>  <strong>subst. f.</strong> <sup><a data-ref=\"Deuteronomy 1:5\" href=\"/Deuteronomy.1.5\">Dt 1:5</a></sup> <strong>orientação, instrução, lei (</strong>possivelmente em primeira instância de <em>lançar</em> sortes, We<sup>G i, 410; H 394</sup> (menos confiantemente We<sup>Skizzen iii, 167</sup>), SS Sm<sup>AT Rel. Gesch. 36</sup> Benz<sup>Arch. 408</sup> Now<sup>Arch. ii, 97</sup>, contestado por Kö<sup>Offenb. ii, 347</sup> Baud<sup>Priest. 207</sup><strong>)</strong>;—<span dir=\"rtl\">ת׳</span>, <a data-ref=\"Exodus 12:49\" href=\"/Exodus.12.49\">Ex 12:49</a> + 88 vezes; constr. <span dir=\"rtl\">תּוֹרַת</span> <a data-ref=\"Exodus 13:9\" href=\"/Exodus.13.9\">Ex 13:9</a> + 65 vezes; sufs. <span dir=\"rtl\">תּוֹרָתִי</span> <a data-ref=\"Psalms 78:1\" href=\"/Psalms.78.1\">ψ 78:1</a> + 16 vezes; <span dir=\"rtl\">תֹּרָו֯תְךָ</span> <a data-ref=\"Jeremiah 32:23\" href=\"/Jeremiah.32.23\">Je 32:23</a>; <span dir=\"rtl\">תֹּרָתוֹ</span> <a data-ref=\"Jeremiah 44:23\" href=\"/Jeremiah.44.23\">44:23</a> + 34 vezes com sufs.; pl. <span dir=\"rtl\">תּוֹרוֹת</span> <a data-ref=\"Nehemiah 9:13\" href=\"/Nehemiah.9.13\">Ne 9:13</a>; <span dir=\"rtl\">תּוֹרֹת</span> <a data-ref=\"Isaiah 24:5\" href=\"/Isaiah.24.5\">Is 24:5</a> + 2 vezes; suf. <span dir=\"rtl\">תּוֹרֹתַי</span> <a data-ref=\"Ezekiel 44:24\" href=\"/Ezekiel.44.24\">Ez 44:24</a>; <span dir=\"rtl\">תּוֹרֹתָ֯ו</span> <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">43:11</a>; <a data-ref=\"Ezekiel 44:5\" href=\"/Ezekiel.44.5\">44:5</a> + 5 vezes com sufs.;—<br><strong>1.</strong>  <em>instrução:</em> <strong>a.</strong>  humana: de uma mãe <a data-ref=\"Proverbs 1:8\" href=\"/Proverbs.1.8\">Pr 1:8</a>; <a data-ref=\"Proverbs 6:20\" href=\"/Proverbs.6.20\">6:20</a>, <a data-ref=\"Proverbs 6:23\" href=\"/Proverbs.6.23\">23</a>; de um pai <a data-ref=\"Proverbs 3:1\" href=\"/Proverbs.3.1\">3:1</a>; <a data-ref=\"Proverbs 4:2\" href=\"/Proverbs.4.2\">4:2</a>; <a data-ref=\"Proverbs 7:2\" href=\"/Proverbs.7.2\">7:2</a>; de sábios <a data-ref=\"Proverbs 13:14\" href=\"/Proverbs.13.14\">13:14</a>; <a data-ref=\"Proverbs 28:4\" href=\"/Proverbs.28.4\">28:4</a><sup>(×2)</sup>, <a data-ref=\"Proverbs 28:7\" href=\"/Proverbs.28.7\">7</a>, <a data-ref=\"Proverbs 28:9\" href=\"/Proverbs.28.9\">9</a>; <a data-ref=\"Proverbs 29:18\" href=\"/Proverbs.29.18\">29:18</a>; de um poeta <a data-ref=\"Psalms 78:1\" href=\"/Psalms.78.1\">ψ 78:1</a>; <span dir=\"rtl\">תּוֹרַת חֶסֶד</span> <em>instrução bondosa</em> (de uma esposa sábia) <a data-ref=\"Proverbs 31:26\" href=\"/Proverbs.31.26\">Pr 31:26</a>. <strong>b.</strong>  divina ‖ <span dir=\"rtl\">אֲמָרִים</span> <a data-ref=\"Job 22:22\" href=\"/Job.22.22\">Jb 22:22</a>; por meio de seus servos <a data-ref=\"Isaiah 30:9\" href=\"/Isaiah.30.9\">Is 30:9</a> <a data-ref=\"Jeremiah 8:8\" href=\"/Jeremiah.8.8\">Je 8:8</a>; ‖ <span dir=\"rtl\">אִמְרָה</span> <a data-ref=\"Isaiah 5:24\" href=\"/Isaiah.5.24\">Is 5:24</a>; ‖ <span dir=\"rtl\">דָּבָר</span> <a data-ref=\"Isaiah 1:10\" href=\"/Isaiah.1.10\">Is 1:10</a>; ‖ <span dir=\"rtl\">תְּעוּדָה</span> <a data-ref=\"Isaiah 8:16\" href=\"/Isaiah.8.16\">8:16</a>, <a data-ref=\"Isaiah 8:20\" href=\"/Isaiah.8.20\">20</a>; ‖ <span dir=\"rtl\">חָזוֹן</span> <a data-ref=\"Lamentations 2:9\" href=\"/Lamentations.2.9\">La 2:9</a>; pl. <span dir=\"rtl\">תורות</span> <a data-ref=\"Daniel 9:10\" href=\"/Daniel.9.10\">Dn 9:10</a>. <strong>c.</strong>  <em>um corpo de ensinamento profético</em> (ou às vezes talvez sacerdotal) <a data-ref=\"Isaiah 42:21\" href=\"/Isaiah.42.21\">Is 42:21</a>, <a data-ref=\"Isaiah 42:24\" href=\"/Isaiah.42.24\">24</a> <a data-ref=\"Jeremiah 9:12\" href=\"/Jeremiah.9.12\">Je 9:12</a>; <a data-ref=\"Jeremiah 16:11\" href=\"/Jeremiah.16.11\">16:11</a>; no coração <a data-ref=\"Isaiah 51:7\" href=\"/Isaiah.51.7\">Is 51:7</a> <a data-ref=\"Psalms 37:31\" href=\"/Psalms.37.31\">ψ 37:31</a>; <a data-ref=\"Psalms 40:9\" href=\"/Psalms.40.9\">40:9</a>; ‖ <span dir=\"rtl\">משׁפט</span> <a data-ref=\"Habakkuk 1:4\" href=\"/Habakkuk.1.4\">Hb 1:4</a>; ‖ <span dir=\"rtl\">משׁפטים</span> <a data-ref=\"Psalms 89:31\" href=\"/Psalms.89.31\">ψ 89:31</a>; ‖ <span dir=\"rtl\">דְּבָרִים</span> <a data-ref=\"Jeremiah 6:19\" href=\"/Jeremiah.6.19\">Je 6:19</a>; <a data-ref=\"Jeremiah 26:4\" href=\"/Jeremiah.26.4\">26:4</a> <a data-ref=\"Zechariah 7:12\" href=\"/Zechariah.7.12\">Zc 7:12</a>; ‖ <span dir=\"rtl\">חקים</span> <a data-ref=\"Amos 2:4\" href=\"/Amos.2.4\">Am 2:4</a>; ‖ <span dir=\"rtl\">חקות</span> <a data-ref=\"Jeremiah 44:10\" href=\"/Jeremiah.44.10\">Je 44:10</a>, <a data-ref=\"Jeremiah 44:23\" href=\"/Jeremiah.44.23\">23</a>; miríades de preceitos <a data-ref=\"Hosea 8:12\" href=\"/Hosea.8.12\">Ho 8:12</a>. <strong>d.</strong>  <em>instrução na era messiânica</em> <a data-ref=\"Isaiah 2:3\" href=\"/Isaiah.2.3\">Is 2:3</a> = <a data-ref=\"Micah 4:4\" href=\"/Micah.4.4\">Mi 4:4</a>, <a data-ref=\"Isaiah 42:4\" href=\"/Isaiah.42.4\">Is 42:4</a>; <a data-ref=\"Isaiah 51:4\" href=\"/Isaiah.51.4\">51:4</a> <a data-ref=\"Jeremiah 31:33\" href=\"/Jeremiah.31.33\">Je 31:33</a>. <strong>e.</strong>  <em>um corpo de orientação sacerdotal</em> ou <em>instrução</em> relativa a coisas sagradas <a data-ref=\"Hosea 4:6\" href=\"/Hosea.4.6\">Ho 4:6</a> <a data-ref=\"Jeremiah 2:8\" href=\"/Jeremiah.2.8\">Je 2:8</a>; <a data-ref=\"Jeremiah 18:18\" href=\"/Jeremiah.18.18\">18:18</a> <a data-ref=\"Ezekiel 7:26\" href=\"/Ezekiel.7.26\">Ez 7:26</a> <a data-ref=\"Haggai 2:11\" href=\"/Haggai.2.11\">Hag 2:11</a> <a data-ref=\"Malachi 2:6\" href=\"/Malachi.2.6\">Mal 2:6</a>, <a data-ref=\"Malachi 2:7\" href=\"/Malachi.2.7\">7</a>, <a data-ref=\"Malachi 2:8\" href=\"/Malachi.2.8\">8</a>, <a data-ref=\"Malachi 2:9\" href=\"/Malachi.2.9\">9</a> <a data-ref=\"Zephaniah 3:4\" href=\"/Zephaniah.3.4\">Zp 3:4</a> <a data-ref=\"Ezekiel 22:26\" href=\"/Ezekiel.22.26\">Ez 22:26</a>; ‖ <span dir=\"rtl\">לֹא תוֹרָה לֹא כֹּהֵן מוֹרֶה</span> <a data-ref=\"II Chronicles 15:3\" href=\"/II_Chronicles.15.3\">2 Ch 15:3</a>.<br><strong>2.</strong>  <em>lei</em> (propriamente <em>orientação</em>): a saber, <strong>a.</strong>  de <em>leis especiais</em>, sing. da Festa dos Ázimos <a data-ref=\"Exodus 13:9\" href=\"/Exodus.13.9\">Ex 13:9</a> (J), sábado <a data-ref=\"Exodus 16:4\" href=\"/Exodus.16.4\">16:4</a> (J); de orientação dada por sacerdotes em caso particular <a data-ref=\"Deuteronomy 17:11\" href=\"/Deuteronomy.17.11\">Dt 17:11</a>; de estatutos do código sacerdotal <a data-ref=\"Exodus 12:49\" href=\"/Exodus.12.49\">Ex 12:49</a> (P), <a data-ref=\"Leviticus 6:2\" href=\"/Leviticus.6.2\">Lv 6:2</a>, <a data-ref=\"Leviticus 6:7\" href=\"/Leviticus.6.7\">7</a>, <a data-ref=\"Leviticus 6:18\" href=\"/Leviticus.6.18\">18</a>; <a data-ref=\"Leviticus 7:1\" href=\"/Leviticus.7.1\">7:1</a>, <a data-ref=\"Leviticus 7:7\" href=\"/Leviticus.7.7\">7</a>, <a data-ref=\"Leviticus 7:11\" href=\"/Leviticus.7.11\">11</a>, <a data-ref=\"Leviticus 7:37\" href=\"/Leviticus.7.37\">37</a>; <a data-ref=\"Leviticus 11:46\" href=\"/Leviticus.11.46\">11:46</a>; <a data-ref=\"Leviticus 12:7\" href=\"/Leviticus.12.7\">12:7</a>; <a data-ref=\"Leviticus 13:59\" href=\"/Leviticus.13.59\">13:59</a>; <a data-ref=\"Leviticus 14:2\" href=\"/Leviticus.14.2\">14:2</a>, <a data-ref=\"Leviticus 14:32\" href=\"/Leviticus.14.32\">32</a>, <a data-ref=\"Leviticus 14:54\" href=\"/Leviticus.14.54\">54</a>, <a data-ref=\"Leviticus 14:57\" href=\"/Leviticus.14.57\">57</a>; <a data-ref=\"Leviticus 15:32\" href=\"/Leviticus.15.32\">15:32</a> <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">Nu 5:29</a>, <a data-ref=\"Numbers 5:30\" href=\"/Numbers.5.30\">30</a>; <a data-ref=\"Numbers 6:13\" href=\"/Numbers.6.13\">6:13</a>, <a data-ref=\"Numbers 6:21\" href=\"/Numbers.6.21\">21</a><sup>(×2)</sup>; <a data-ref=\"Numbers 15:16\" href=\"/Numbers.15.16\">15:16</a>, <a data-ref=\"Numbers 15:29\" href=\"/Numbers.15.29\">29</a>; <a data-ref=\"Numbers 19:2\" href=\"/Numbers.19.2\">19:2</a>, <a data-ref=\"Numbers 19:14\" href=\"/Numbers.19.14\">14</a>; <a data-ref=\"Numbers 31:21\" href=\"/Numbers.31.21\">31:21</a> (P); <span dir=\"rtl\">תּוֹרַת הַבָּיִת</span> <a data-ref=\"Ezekiel 43:12\" href=\"/Ezekiel.43.12\">Ez 43:12</a><sup>(×2)</sup>; <span dir=\"rtl\">בֵּין ת׳ לְמִצְוָה</span> <a data-ref=\"II Chronicles 19:10\" href=\"/II_Chronicles.19.10\">2 Ch 19:10</a>; pl. <span dir=\"rtl\">תּוֹרוֹת</span> <em>leis</em>, ‖ <span dir=\"rtl\">חקים</span> <a data-ref=\"Exodus 18:16\" href=\"/Exodus.18.16\">Ex 18:16</a>, <a data-ref=\"Exodus 18:20\" href=\"/Exodus.18.20\">20</a> (E; de decisões em casos civis dadas por Moisés), <a data-ref=\"Psalms 105:45\" href=\"/Psalms.105.45\">ψ 105:45</a>; ‖ <span dir=\"rtl\">מצות</span> <a data-ref=\"Exodus 16:28\" href=\"/Exodus.16.28\">Ex 16:28</a> (J); ‖ <span dir=\"rtl\">מצות</span>, <span dir=\"rtl\">חקות</span> <a data-ref=\"Genesis 26:5\" href=\"/Genesis.26.5\">Gn 26:5</a> (J); ‖ <span dir=\"rtl\">חקים משׁפטים</span> <a data-ref=\"Leviticus 26:46\" href=\"/Leviticus.26.46\">Lv 26:46</a> (H); ‖ <span dir=\"rtl\">ברית</span>, <span dir=\"rtl\">חק</span> <a data-ref=\"Isaiah 24:5\" href=\"/Isaiah.24.5\">Is 24:5</a>; ‖ <span dir=\"rtl\">משׁפטים חקים</span>, <span dir=\"rtl\">מצות</span> <a data-ref=\"Nehemiah 9:13\" href=\"/Nehemiah.9.13\">Ne 9:13</a>; as leis do novo templo <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">Ez 43:11</a>; <a data-ref=\"Ezekiel 44:5\" href=\"/Ezekiel.44.5\">44:5</a>, <a data-ref=\"Ezekiel 44:24\" href=\"/Ezekiel.44.24\">24</a>; aquelas leis em que os homens deveriam andar <a data-ref=\"Jeremiah 32:23\" href=\"/Jeremiah.32.23\">Je 32:23</a> (Kt). <strong>b.</strong>  de <em>códigos de lei</em>, (1) <span dir=\"rtl\">הַתּוֹרָה</span> como <em>escrita no código da aliança</em>, ‖ <span dir=\"rtl\">הַמִּצְוָה</span> <a data-ref=\"Exodus 24:12\" href=\"/Exodus.24.12\">Ex 24:12</a> (E); <span dir=\"rtl\">ספר תּוֹרַת אלהים</span> <a data-ref=\"Joshua 24:26\" href=\"/Joshua.24.26\">Jos 24:26</a> (E); provavelmente também <a data-ref=\"Deuteronomy 33:4\" href=\"/Deuteronomy.33.4\">Dt 33:4</a>; ‖ <span dir=\"rtl\">משׁפטים</span> v <a data-ref=\"Deuteronomy 33:10\" href=\"/Deuteronomy.33.10\">10</a>, ‖ <span dir=\"rtl\">בְּרִית</span> <a data-ref=\"Hosea 8:1\" href=\"/Hosea.8.1\">Ho 8:1</a> <a data-ref=\"Psalms 78:10\" href=\"/Psalms.78.10\">ψ 78:10</a>, ‖ <span dir=\"rtl\">עֵדוּת</span> v <a data-ref=\"Psalms 78:5\" href=\"/Psalms.78.5\">5</a>; (2) <em>a lei do código deuteronômico</em>, em D e seções deuteronômicas de Reis e fontes de Crônicas, <span dir=\"rtl\">הַתּוֹרָה הַזֹּאת</span> <a data-ref=\"Deuteronomy 1:5\" href=\"/Deuteronomy.1.5\">Dt 1:5</a>; <a data-ref=\"Deuteronomy 4:8\" href=\"/Deuteronomy.4.8\">4:8</a>, <a data-ref=\"Deuteronomy 4:44\" href=\"/Deuteronomy.4.44\">44</a>; <a data-ref=\"Deuteronomy 17:18\" href=\"/Deuteronomy.17.18\">17:18</a>; <a data-ref=\"Deuteronomy 31:9\" href=\"/Deuteronomy.31.9\">31:9</a>, <a data-ref=\"Deuteronomy 31:11\" href=\"/Deuteronomy.31.11\">11</a>; <span dir=\"rtl\">דִּבְרֵי הַתּ׳ הזאת</span> <a data-ref=\"Deuteronomy 27:26\" href=\"/Deuteronomy.27.26\">27:26</a>; <a data-ref=\"Deuteronomy 31:24\" href=\"/Deuteronomy.31.24\">31:24</a>, + <span dir=\"rtl\">כל</span> <a data-ref=\"Deuteronomy 17:19\" href=\"/Deuteronomy.17.19\">17:19</a>; <a data-ref=\"Deuteronomy 27:3\" href=\"/Deuteronomy.27.3\">27:3</a>, <a data-ref=\"Deuteronomy 27:8\" href=\"/Deuteronomy.27.8\">8</a>; <a data-ref=\"Deuteronomy 28:58\" href=\"/Deuteronomy.28.58\">28:58</a>; <a data-ref=\"Deuteronomy 29:28\" href=\"/Deuteronomy.29.28\">29:28</a>; <a data-ref=\"Deuteronomy 31:12\" href=\"/Deuteronomy.31.12\">31:12</a>; <a data-ref=\"Deuteronomy 32:46\" href=\"/Deuteronomy.32.46\">32:46</a>; <span dir=\"rtl\">סֵפֶר הַתּ׳ הזאת</span> <a data-ref=\"Deuteronomy 28:61\" href=\"/Deuteronomy.28.61\">28:61</a>; <span dir=\"rtl\">ספר התורה הזה</span> <a data-ref=\"Deuteronomy 29:20\" href=\"/Deuteronomy.29.20\">29:20</a>; <a data-ref=\"Deuteronomy 30:10\" href=\"/Deuteronomy.30.10\">30:10</a>; <a data-ref=\"Deuteronomy 31:26\" href=\"/Deuteronomy.31.26\">31:26</a> <a data-ref=\"Joshua 1:8\" href=\"/Joshua.1.8\">Jos 1:8</a>; <span dir=\"rtl\">ספר התורה</span> <a data-ref=\"Joshua 8:34\" href=\"/Joshua.8.34\">8:34</a> <a data-ref=\"II Kings 22:8\" href=\"/II_Kings.22.8\">2 K 22:8</a> = <a data-ref=\"II Chronicles 34:15\" href=\"/II_Chronicles.34.15\">2 Ch 34:15</a>; <span dir=\"rtl\">דברי התורה</span> <a data-ref=\"Joshua 8:34\" href=\"/Joshua.8.34\">Jos 8:34</a> <a data-ref=\"II Kings 23:24\" href=\"/II_Kings.23.24\">2 K 23:24</a>; assim <span dir=\"rtl\">התורה אשׁר צוך משׁה</span> <a data-ref=\"Joshua 1:7\" href=\"/Joshua.1.7\">Jos 1:7</a>, semelhantemente <a data-ref=\"Joshua 22:5\" href=\"/Joshua.22.5\">22:5</a> <a data-ref=\"II Kings 17:13\" href=\"/II_Kings.17.13\">2 K 17:13</a>, <a data-ref=\"II Kings 17:34\" href=\"/II_Kings.17.34\">34</a>, <a data-ref=\"II Kings 17:37\" href=\"/II_Kings.17.37\">37</a>; <a data-ref=\"II Kings 21:8\" href=\"/II_Kings.21.8\">21:8</a>; <span dir=\"rtl\">תּוֹרַת משׁה (ספר)</span> <a data-ref=\"Joshua 8:31\" href=\"/Joshua.8.31\">Jos 8:31</a>, <a data-ref=\"Joshua 8:32\" href=\"/Joshua.8.32\">32</a>; <a data-ref=\"Joshua 23:6\" href=\"/Joshua.23.6\">23:6</a> <a data-ref=\"I Kings 2:3\" href=\"/I_Kings.2.3\">1 K 2:3</a> <a data-ref=\"II Kings 14:6\" href=\"/II_Kings.14.6\">2 K 14:6</a> = <span dir=\"rtl\">הַתּ׳ בספר מ׳</span> <a data-ref=\"II Chronicles 25:4\" href=\"/II_Chronicles.25.4\">2 Ch 25:4</a>, <a data-ref=\"II Kings 23:25\" href=\"/II_Kings.23.25\">2 K 23:25</a>; <span dir=\"rtl\">דִּבְרֵי סֵפֶר הַתּ׳</span> <a data-ref=\"II Kings 22:11\" href=\"/II_Kings.22.11\">2 K 22:11</a> = <span dir=\"rtl\">דברי הַתּ׳</span> <a data-ref=\"II Chronicles 34:19\" href=\"/II_Chronicles.34.19\">2 Ch 34:19</a>; <span dir=\"rtl\">תּוֹרַת יהוה</span> <a data-ref=\"II Kings 10:31\" href=\"/II_Kings.10.31\">2 K 10:31</a>. É provável que <span dir=\"rtl\">ת׳</span> em <a data-ref=\"Psalms 1:2\" href=\"/Psalms.1.2\">ψ 1:2</a><sup>(×2)</sup>; <a data-ref=\"Psalms 94:12\" href=\"/Psalms.94.12\">94:12</a> e algumas outras partes de Crônicas, p. ex. <a data-ref=\"I Chronicles 22:12\" href=\"/I_Chronicles.22.12\">1 Ch 22:12</a> <a data-ref=\"II Chronicles 6:16\" href=\"/II_Chronicles.6.16\">2 Ch 6:16</a> (= <a data-ref=\"I Kings 8:25\" href=\"/I_Kings.8.25\">1 K 8:25</a> sem <span dir=\"rtl\">ת׳</span>), se refira ao código deuteronômico. (3) outras passagens de Crônicas podem referir-se ao código de D, mas a maioria delas certamente se refere à <em>lei do código sacerdotal</em>. O mesmo se dá com Ml, Dn e Salmos tardios. As expressões são: <span dir=\"rtl\">(ספר) תורת משׁה</span> <a data-ref=\"II Chronicles 23:18\" href=\"/II_Chronicles.23.18\">2 Ch 23:18</a>; <a data-ref=\"II Chronicles 30:16\" href=\"/II_Chronicles.30.16\">30:16</a> <a data-ref=\"Ezra 3:2\" href=\"/Ezra.3.2\">Ezr 3:2</a>; <a data-ref=\"Ezra 7:6\" href=\"/Ezra.7.6\">7:6</a> <a data-ref=\"Nehemiah 8:1\" href=\"/Nehemiah.8.1\">Ne 8:1</a> <a data-ref=\"Malachi 3:22\" href=\"/Malachi.3.22\">Mal 3:22</a> <a data-ref=\"Daniel 9:11\" href=\"/Daniel.9.11\">Dn 9:11</a>, <a data-ref=\"Daniel 9:13\" href=\"/Daniel.9.13\">13</a>; <span dir=\"rtl\">תורת יהוה (ספר)</span> <a data-ref=\"Ezra 7:10\" href=\"/Ezra.7.10\">Ezr 7:10</a> <a data-ref=\"Nehemiah 9:3\" href=\"/Nehemiah.9.3\">Ne 9:3</a> <a data-ref=\"I Chronicles 16:40\" href=\"/I_Chronicles.16.40\">1 Ch 16:40</a> <a data-ref=\"II Chronicles 12:1\" href=\"/II_Chronicles.12.1\">2 Ch 12:1</a>; <a data-ref=\"II Chronicles 17:9\" href=\"/II_Chronicles.17.9\">17:9</a>; <a data-ref=\"II Chronicles 31:3\" href=\"/II_Chronicles.31.3\">31:3</a>, <a data-ref=\"II Chronicles 31:4\" href=\"/II_Chronicles.31.4\">4</a>; <a data-ref=\"II Chronicles 34:14\" href=\"/II_Chronicles.34.14\">34:14</a>; <a data-ref=\"II Chronicles 35:26\" href=\"/II_Chronicles.35.26\">35:26</a> <a data-ref=\"Psalms 19:8\" href=\"/Psalms.19.8\">ψ 19:8</a>; <a data-ref=\"Psalms 119:1\" href=\"/Psalms.119.1\">119:1</a>; <span dir=\"rtl\">(ספר) תורת האלהים</span> <a data-ref=\"Nehemiah 8:18\" href=\"/Nehemiah.8.18\">Ne 8:18</a>; <a data-ref=\"Nehemiah 10:29\" href=\"/Nehemiah.10.29\">10:29</a>, <a data-ref=\"Nehemiah 10:30\" href=\"/Nehemiah.10.30\">30</a>; <span dir=\"rtl\">ספר הַתּ׳</span> <a data-ref=\"Nehemiah 8:3\" href=\"/Nehemiah.8.3\">8:3</a>; <span dir=\"rtl\">דִּבְרֵי הַתּ׳</span> v <a data-ref=\"Nehemiah 8:9\" href=\"/Nehemiah.8.9\">9</a>, <a data-ref=\"Nehemiah 8:13\" href=\"/Nehemiah.8.13\">13</a>; <span dir=\"rtl\">הַתּוֹרָה</span> <a data-ref=\"II Chronicles 14:3\" href=\"/II_Chronicles.14.3\">2 Ch 14:3</a>; <a data-ref=\"II Chronicles 31:21\" href=\"/II_Chronicles.31.21\">31:21</a>; <a data-ref=\"II Chronicles 33:8\" href=\"/II_Chronicles.33.8\">33:8</a> <a data-ref=\"Ezra 10:3\" href=\"/Ezra.10.3\">Ezr 10:3</a> <a data-ref=\"Nehemiah 8:2\" href=\"/Nehemiah.8.2\">Ne 8:2</a>, <a data-ref=\"Nehemiah 8:7\" href=\"/Nehemiah.8.7\">7</a>, <a data-ref=\"Nehemiah 8:14\" href=\"/Nehemiah.8.14\">14</a>; <a data-ref=\"Nehemiah 10:35\" href=\"/Nehemiah.10.35\">10:35</a>, <a data-ref=\"Nehemiah 10:37\" href=\"/Nehemiah.10.37\">37</a>; <a data-ref=\"Nehemiah 12:44\" href=\"/Nehemiah.12.44\">12:44</a>; <a data-ref=\"Nehemiah 13:3\" href=\"/Nehemiah.13.3\">13:3</a>; <span dir=\"rtl\">תּ׳ פִּיךָ</span> <a data-ref=\"Psalms 119:72\" href=\"/Psalms.119.72\">ψ 119:72</a>; <span dir=\"rtl\">תורתך</span> <a data-ref=\"Nehemiah 9:26\" href=\"/Nehemiah.9.26\">Ne 9:26</a>, <a data-ref=\"Nehemiah 9:29\" href=\"/Nehemiah.9.29\">29</a>, <a data-ref=\"Nehemiah 9:34\" href=\"/Nehemiah.9.34\">34</a> <a data-ref=\"Daniel 9:11\" href=\"/Daniel.9.11\">Dn 9:11</a> <a data-ref=\"Psalms 119:18\" href=\"/Psalms.119.18\">ψ 119:18</a>, <a data-ref=\"Psalms 119:29\" href=\"/Psalms.119.29\">29</a>, <a data-ref=\"Psalms 119:34\" href=\"/Psalms.119.34\">34</a>, <a data-ref=\"Psalms 119:44\" href=\"/Psalms.119.44\">44</a>, <a data-ref=\"Psalms 119:51\" href=\"/Psalms.119.51\">51</a>, <a data-ref=\"Psalms 119:53\" href=\"/Psalms.119.53\">53</a>, <a data-ref=\"Psalms 119:55\" href=\"/Psalms.119.55\">55</a>, <a data-ref=\"Psalms 119:61\" href=\"/Psalms.119.61\">61</a>, <a data-ref=\"Psalms 119:70\" href=\"/Psalms.119.70\">70</a>, <a data-ref=\"Psalms 119:77\" href=\"/Psalms.119.77\">77</a>, <a data-ref=\"Psalms 119:85\" href=\"/Psalms.119.85\">85</a>, <a data-ref=\"Psalms 119:92\" href=\"/Psalms.119.92\">92</a>, <a data-ref=\"Psalms 119:97\" href=\"/Psalms.119.97\">97</a>, <a data-ref=\"Psalms 119:109\" href=\"/Psalms.119.109\">109</a>, <a data-ref=\"Psalms 119:113\" href=\"/Psalms.119.113\">113</a>, <a data-ref=\"Psalms 119:126\" href=\"/Psalms.119.126\">126</a>, <a data-ref=\"Psalms 119:136\" href=\"/Psalms.119.136\">136</a>, <a data-ref=\"Psalms 119:142\" href=\"/Psalms.119.142\">142</a>, <a data-ref=\"Psalms 119:150\" href=\"/Psalms.119.150\">150</a>, <a data-ref=\"Psalms 119:153\" href=\"/Psalms.119.153\">153</a>, <a data-ref=\"Psalms 119:163\" href=\"/Psalms.119.163\">163</a>, <a data-ref=\"Psalms 119:165\" href=\"/Psalms.119.165\">165</a>, <a data-ref=\"Psalms 119:174\" href=\"/Psalms.119.174\">174</a>; <span dir=\"rtl\">תּוֹרָה</span> (indef.) ‖ <span dir=\"rtl\">חקים</span>, <span dir=\"rtl\">מצוות</span> <a data-ref=\"Nehemiah 9:14\" href=\"/Nehemiah.9.14\">Ne 9:14</a>.<br><strong>3.</strong>  <em>costume, maneira:</em> <span dir=\"rtl\">תּוֹרַת הָאָדָם</span> <a data-ref=\"II Samuel 7:19\" href=\"/II_Samuel.7.19\">2 S 7:19</a> <em>a maneira do homem</em>, não de Deus, isto é, trata comigo como homem com homem, Thes, <em>lei para o homem</em> RV, mas Ew<sup>Gesch. iii, 180</sup> lê <span dir=\"rtl\">דּוֹרֹת (וַתַּרְאֵנִי)</span> mostraste-me <em>gerações de homens;</em> assim We Dr.—Sobre <span dir=\"rtl\">ת׳</span> veja ainda Dr sobre <a data-ref=\"Deuteronomy 1:10\" href=\"/Deuteronomy.1.10\">Dt 1:10</a>; <a data-ref=\"Deuteronomy 24:8\" href=\"/Deuteronomy.24.8\">24:8</a>; <a data-ref=\"Deuteronomy 33:10\" href=\"/Deuteronomy.33.10\">33:10</a> e referências.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1022,7 +1093,10 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Em 3, no fim, ver se Dr remete a Dt 1:5 ou 1:10; em 1d, se está Mi 4:2.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4173,
@@ -1037,7 +1111,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4174,
@@ -1052,7 +1127,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4175,
@@ -1067,7 +1143,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4176,
@@ -1082,14 +1159,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4177,
       "headword": "יָרַהּ",
       "ref": "BDB, יָרַהּ",
       "preview": "יָרַהּ: ficar estupefato (?).",
-      "html": "† <big><big>[<span dir=\"rtl\">יָרַהּ</span>]</big></big>  <strong>verbo</strong> somente<br><strong>Qal</strong>  imperfeito 3.ª m. pl. <span dir=\"rtl\">תִּרְהוּ</span> <a data-ref=\"Isaiah 44:8\" href=\"/Isaiah.44.8\">Is 44:8</a> (van d. H. Baer, mas provavelmente <span dir=\"rtl\">תִּֽרְהוּ</span> si vera l., assim Thes);? <em>ficar estupefato</em> (cf. Arabic <span dir=\"rtl\">وَرِهَ</span>, Thes e outros), mas Frey <em>fatuus et stolidus fuit;</em> < Ew e outros, que leem <span dir=\"rtl\">תִּֽרְאוּ</span> de <span dir=\"rtl\">ירא</span> (‖ <span dir=\"rtl\">פחד</span>).",
+      "html": "† <big><big>[<span dir=\"rtl\">יָרַהּ</span>]</big></big>  <strong>verbo</strong> somente<br><strong>Qal</strong>  imperfeito 3.ª m. pl. <span dir=\"rtl\">תִּרְהוּ</span> <a data-ref=\"Isaiah 44:8\" href=\"/Isaiah.44.8\">Is 44:8</a> (van d. H. Baer, mas provavelmente <span dir=\"rtl\">תִּֽרְהוּ</span> si vera l., assim Thes);? <em>ficar estupefato</em> (cf. árabe <span dir=\"rtl\">وَرِهَ</span>, Thes e outros), mas Frey <em>fatuus et stolidus fuit;</em> < Ew e outros, que leem <span dir=\"rtl\">תִּֽרְאוּ</span> de <span dir=\"rtl\">ירא</span> (‖ <span dir=\"rtl\">פחד</span>).",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1097,14 +1175,15 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4178,
       "headword": "יְרוּשָׁלַ֫םִ",
       "ref": "BDB, יְרוּשָׁלַ֫םִ",
       "preview": "יְרוּשָׁלַ֫םִ: Jerusalém.",
-      "html": "<big><span dir=\"rtl\">יְרוּשָׁלַ֫םִ</span>, <span dir=\"rtl\">יְרוּשָׁלַ֫יִם</span>, <span dir=\"rtl\"></span></big>  <strong>nome próprio de lugar. Jerusalém (</strong>em assírio <em>Urusalim</em>, Tel Amarna, Zim<sup>ZA, 1891, 252, 254</sup>; <em>Ursalimmu</em>, COT<sup>Gloss.</sup>; 𝔊 Ιερουσαλημ; √ e sentido duvidosos; Rel Ew e outros derivam de <span dir=\"rtl\">יְרוּשׁ שׁלם</span> <em>possessão de paz</em> (ou <em>possessão de Salém</em>); Thes e outros de <span dir=\"rtl\">יָרָה</span>, isto é, <span dir=\"rtl\">יְרוּ</span> + <span dir=\"rtl\">שָׁלֵם</span> <em>um fundamento de paz;</em> Grill<sup>ZAW, 1884, 134 ff.</sup> <em>fundação de Shalem</em> (Sh. = Deus da paz, = <span dir=\"rtl\">י׳</span>); mas nome não certamente hebraico; segundo Sayce<sup>Acad. Feb. 7, 1891, 138; Higher Crit. 176</sup> (contestado por Zim<sup>ZA</sup>, <sup>1891, 263</sup>), Jastr<sup>JBL xi, 1892, 105</sup> = <em>Uru</em> (<em>cidade</em>) + <em>Salim</em>, nome próprio divino<strong>)</strong>;—geralmente <span dir=\"rtl\">יְרוּשָׁלַ֫םִ</span> (Qr <em>perpetuum</em>), <a data-ref=\"Joshua 10:1\" href=\"/Joshua.10.1\">Jos 10:1</a> +; <span dir=\"rtl\">יְרוּשָׁלָ֑םִ</span> <a data-ref=\"I Samuel 17:54\" href=\"/I_Samuel.17.54\">1 S 17:54</a> +; -<span dir=\"rtl\">לַ֫יִם</span> 5 vezes segundo Mas. (veja Frensdorff<sup>Mass Magna, 293</sup>), a saber, <a data-ref=\"Jeremiah 26:18\" href=\"/Jeremiah.26.18\">Je 26:18</a> <a data-ref=\"I Chronicles 3:5\" href=\"/I_Chronicles.3.5\">1 Ch 3:5</a> <a data-ref=\"II Chronicles 25:1\" href=\"/II_Chronicles.25.1\">2 Ch 25:1</a>; <a data-ref=\"II Chronicles 32:9\" href=\"/II_Chronicles.32.9\">32:9</a> (com ה loc.), <a data-ref=\"Esther 2:6\" href=\"/Esther.2.6\">Est 2:6</a>, (mas -<span dir=\"rtl\">לָ֑֫םִ</span> <a data-ref=\"I Chronicles 3:5\" href=\"/I_Chronicles.3.5\">1 Ch 3:5</a> van d. H Baer), assim moedas macabaicas, Levy<sup>Gesch. d. jüd. Münz. 42f.</sup>; com ה loc. <span dir=\"rtl\">יְרוּשָׁלַ֫מֳה</span> <a data-ref=\"I Kings 10:2\" href=\"/I_Kings.10.2\">1 K 10:2</a> <a data-ref=\"Isaiah 36:2\" href=\"/Isaiah.36.2\">Is 36:2</a> <a data-ref=\"Ezekiel 8:3\" href=\"/Ezekiel.8.3\">Ez 8:3</a>; (<span dir=\"rtl\">-לַ֫יְמָה</span> <a data-ref=\"II Chronicles 32:9\" href=\"/II_Chronicles.32.9\">2 Ch 32:9</a> acima); -<span dir=\"rtl\">לָ֑מֳה</span> <a data-ref=\"II Kings 9:28\" href=\"/II_Kings.9.28\">2 K 9:28</a>; com prefixos: <span dir=\"rtl\">בִּירו׳</span> <a data-ref=\"II Samuel 9:13\" href=\"/II_Samuel.9.13\">2 S 9:13</a> +; <span dir=\"rtl\">לִירו׳</span> <a data-ref=\"II Kings 18:22\" href=\"/II_Kings.18.22\">2 K 18:22</a> +; <span dir=\"rtl\">מִירו׳</span> <a data-ref=\"II Samuel 15:11\" href=\"/II_Samuel.15.11\">2 S 15:11</a> +; <span dir=\"rtl\">וִירו׳</span> <a data-ref=\"II Kings 23:1\" href=\"/II_Kings.23.1\">1 K 23:1</a> +; —<em>Jerusalém</em>, renomada como capital de todo Israel, posteriormente do reino meridional, sede do culto central no templo, primeiramente nomeada como cidade do cananeu Adoni-Zedeque †<a data-ref=\"Joshua 10:1\" href=\"/Joshua.10.1\">Jos 10:1</a>, <a data-ref=\"Joshua 10:3\" href=\"/Joshua.10.3\">3</a>, <a data-ref=\"Joshua 10:5\" href=\"/Joshua.10.5\">5</a>, <a data-ref=\"Joshua 10:23\" href=\"/Joshua.10.23\">23</a> (todos JE), cf. <a data-ref=\"Joshua 12:10\" href=\"/Joshua.12.10\">12:10</a> (D); habitada por jebuseus <a data-ref=\"Joshua 15:63\" href=\"/Joshua.15.63\">Jos 15:63</a><sup>(×2)</sup> (P), <a data-ref=\"Judges 1:21\" href=\"/Judges.1.21\">Ju 1:21</a><sup>(×2)</sup>, cf. v. <a data-ref=\"Judges 1:7\" href=\"/Judges.1.7\">7</a> (Adoni-Bezeque); identificada com <span dir=\"rtl\">יְבוּס</span> <a data-ref=\"Judges 19:10\" href=\"/Judges.19.10\">Ju 19:10</a>, e <span dir=\"rtl\">הַיְבוּסִי</span> (veja este) <a data-ref=\"Joshua 15:8\" href=\"/Joshua.15.8\">Jos 15:8</a>; <a data-ref=\"Joshua 8:28\" href=\"/Joshua.8.28\">8:28</a> (ambos P); conquistada por Judá <a data-ref=\"Judges 1:8\" href=\"/Judges.1.8\">Ju 1:8</a>; primeiramente nomeada em conexão com Davi <a data-ref=\"I Samuel 17:54\" href=\"/I_Samuel.17.54\">1 S 17:54</a>†; tomada por Davi como rei <a data-ref=\"II Samuel 5:6\" href=\"/II_Samuel.5.6\">2 S 5:6</a>; sede real de Davi v. <a data-ref=\"II Samuel 5:5\" href=\"/II_Samuel.5.5\">5</a>, <a data-ref=\"II Samuel 5:13\" href=\"/II_Samuel.5.13\">13</a>, <a data-ref=\"II Samuel 5:14\" href=\"/II_Samuel.5.14\">14</a>; <a data-ref=\"II Samuel 8:7\" href=\"/II_Samuel.8.7\">8:7</a>; <a data-ref=\"II Samuel 11:1\" href=\"/II_Samuel.11.1\">11:1</a> +; permaneceu capital até ser tomada por Nabucodonosor, 588 a.C., <a data-ref=\"II Kings 25:1\" href=\"/II_Kings.25.1\">2 K 25:1</a> +; tornou-se a principal morada dos exilados que regressaram <a data-ref=\"Ezra 1:11\" href=\"/Ezra.1.11\">Ezr 1:11</a>; <a data-ref=\"Ezra 2:11\" href=\"/Ezra.2.11\">2:11</a> <a data-ref=\"Nehemiah 2:11\" href=\"/Nehemiah.2.11\">Ne 2:11</a>, <a data-ref=\"Nehemiah 2:17\" href=\"/Nehemiah.2.17\">17</a> +; mencionada S 31 vezes, K 92 vezes, Ch 151 vezes, Ezr 25 vezes, Ne 38 vezes, Is<sup>1</sup> 27 vezes, Is<sup>2, 3</sup> 22 vezes, Je 107 vezes, Ez 26 vezes, Zc 41 vezes, etc.—Veja também nome próprio de lugar <span dir=\"rtl\">יְבוּס</span>, <span dir=\"rtl\">שָׁלֵם</span>.",
+      "html": "<big><span dir=\"rtl\">יְרוּשָׁלַ֫םִ</span>, <span dir=\"rtl\">יְרוּשָׁלַ֫יִם</span>, <span dir=\"rtl\"></span></big>  <strong>nome próprio de lugar. Jerusalém (</strong>em assírio <em>Urusalim</em>, Tel Amarna, Zim<sup>ZA, 1891, 252, 254</sup>; <em>Ursalimmu</em>, COT<sup>Gloss.</sup>; 𝔊 Ιερουσαλημ; √ e sentido duvidosos; Rel Ew e outros derivam de <span dir=\"rtl\">יְרוּשׁ שׁלם</span> <em>possessão de paz</em> (ou <em>possessão de Salém</em>); Thes e outros de <span dir=\"rtl\">יָרָה</span>, isto é, <span dir=\"rtl\">יְרוּ</span> + <span dir=\"rtl\">שָׁלֵם</span> <em>um fundamento de paz;</em> Grill<sup>ZAW, 1884, 134 ff.</sup> <em>fundação de Shalem</em> (Sh. = Deus da paz, = <span dir=\"rtl\">י׳</span>); mas nome não certamente hebraico; segundo Sayce<sup>Acad. Feb. 7, 1891, 138; Higher Crit. 176</sup> (contestado por Zim<sup>ZA</sup>, <sup>1891, 263</sup>), Jastr<sup>JBL xi, 1892, 105</sup> = <em>Uru</em> (<em>cidade</em>) + <em>Salim</em>, nome próprio divino<strong>)</strong>;—geralmente <span dir=\"rtl\">יְרוּשָׁלַ֫םִ</span> (Qr <em>perpetuum</em>), <a data-ref=\"Joshua 10:1\" href=\"/Joshua.10.1\">Jos 10:1</a> +; <span dir=\"rtl\">יְרוּשָׁלָ֑םִ</span> <a data-ref=\"I Samuel 17:54\" href=\"/I_Samuel.17.54\">1 S 17:54</a> +; -<span dir=\"rtl\">לַ֫יִם</span> 5 vezes segundo Mas. (veja Frensdorff<sup>Mass Magna, 293</sup>), a saber, <a data-ref=\"Jeremiah 26:18\" href=\"/Jeremiah.26.18\">Je 26:18</a> <a data-ref=\"I Chronicles 3:5\" href=\"/I_Chronicles.3.5\">1 Ch 3:5</a> <a data-ref=\"II Chronicles 25:1\" href=\"/II_Chronicles.25.1\">2 Ch 25:1</a>; <a data-ref=\"II Chronicles 32:9\" href=\"/II_Chronicles.32.9\">32:9</a> (com ה loc.), <a data-ref=\"Esther 2:6\" href=\"/Esther.2.6\">Est 2:6</a>, (mas -<span dir=\"rtl\">לָ֑֫םִ</span> <a data-ref=\"I Chronicles 3:5\" href=\"/I_Chronicles.3.5\">1 Ch 3:5</a> van d. H Baer), assim moedas macabaicas, Levy<sup>Gesch. d. jüd. Münz. 42f.</sup>; com ה loc. <span dir=\"rtl\">יְרוּשָׁלַ֫מֳה</span> <a data-ref=\"I Kings 10:2\" href=\"/I_Kings.10.2\">1 K 10:2</a> <a data-ref=\"Isaiah 36:2\" href=\"/Isaiah.36.2\">Is 36:2</a> <a data-ref=\"Ezekiel 8:3\" href=\"/Ezekiel.8.3\">Ez 8:3</a>; (<span dir=\"rtl\">-לַ֫יְמָה</span> <a data-ref=\"II Chronicles 32:9\" href=\"/II_Chronicles.32.9\">2 Ch 32:9</a> acima); -<span dir=\"rtl\">לָ֑מֳה</span> <a data-ref=\"II Kings 9:28\" href=\"/II_Kings.9.28\">2 K 9:28</a>; com prefixos: <span dir=\"rtl\">בִּירו׳</span> <a data-ref=\"II Samuel 9:13\" href=\"/II_Samuel.9.13\">2 S 9:13</a> +; <span dir=\"rtl\">לִירו׳</span> <a data-ref=\"II Kings 18:22\" href=\"/II_Kings.18.22\">2 K 18:22</a> +; <span dir=\"rtl\">מִירו׳</span> <a data-ref=\"II Samuel 15:11\" href=\"/II_Samuel.15.11\">2 S 15:11</a> +; <span dir=\"rtl\">וִירו׳</span> <a data-ref=\"II Kings 23:1\" href=\"/II_Kings.23.1\">1 K 23:1</a> +; —<em>Jerusalém</em>, renomada como capital de todo Israel, posteriormente do reino meridional, sede do culto central no templo, primeiramente nomeada como cidade do cananeu Adoni-Zedeque †<a data-ref=\"Joshua 10:1\" href=\"/Joshua.10.1\">Jos 10:1</a>, <a data-ref=\"Joshua 10:3\" href=\"/Joshua.10.3\">3</a>, <a data-ref=\"Joshua 10:5\" href=\"/Joshua.10.5\">5</a>, <a data-ref=\"Joshua 10:23\" href=\"/Joshua.10.23\">23</a> (todos JE), cf. <a data-ref=\"Joshua 12:10\" href=\"/Joshua.12.10\">12:10</a> (D); habitada por jebuseus <a data-ref=\"Joshua 15:63\" href=\"/Joshua.15.63\">Jos 15:63</a><sup>(×2)</sup> (P), <a data-ref=\"Judges 1:21\" href=\"/Judges.1.21\">Ju 1:21</a><sup>(×2)</sup>, cf. v. <a data-ref=\"Judges 1:7\" href=\"/Judges.1.7\">7</a> (Adoni-Bezeque); identificada com <span dir=\"rtl\">יְבוּס</span> <a data-ref=\"Judges 19:10\" href=\"/Judges.19.10\">Ju 19:10</a>, e <span dir=\"rtl\">הַיְבוּסִי</span> (veja este) <a data-ref=\"Joshua 15:8\" href=\"/Joshua.15.8\">Jos 15:8</a>; <a data-ref=\"Joshua 8:28\" href=\"/Joshua.8.28\">8:28</a> (ambos P); conquistada por Judá <a data-ref=\"Judges 1:8\" href=\"/Judges.1.8\">Ju 1:8</a>; primeiramente nomeada em conexão com Davi <a data-ref=\"I Samuel 17:54\" href=\"/I_Samuel.17.54\">1 S 17:54</a>†; tomada por Davi como rei <a data-ref=\"II Samuel 5:6\" href=\"/II_Samuel.5.6\">2 S 5:6</a>; sede real de Davi v. <a data-ref=\"II Samuel 5:5\" href=\"/II_Samuel.5.5\">5</a>, <a data-ref=\"II Samuel 5:13\" href=\"/II_Samuel.5.13\">13</a>, <a data-ref=\"II Samuel 5:14\" href=\"/II_Samuel.5.14\">14</a>; <a data-ref=\"II Samuel 8:7\" href=\"/II_Samuel.8.7\">8:7</a>; <a data-ref=\"II Samuel 11:1\" href=\"/II_Samuel.11.1\">11:1</a> +; permaneceu capital até ser tomada por Nabucodonosor, 588 a.C., <a data-ref=\"II Kings 25:1\" href=\"/II_Kings.25.1\">2 K 25:1</a> +; tornou-se a principal morada dos exilados que regressaram <a data-ref=\"Ezra 1:11\" href=\"/Ezra.1.11\">Ezr 1:11</a>; <a data-ref=\"Ezra 2:11\" href=\"/Ezra.2.11\">2:11</a> <a data-ref=\"Nehemiah 2:11\" href=\"/Nehemiah.2.11\">Ne 2:11</a>, <a data-ref=\"Nehemiah 2:17\" href=\"/Nehemiah.2.17\">17</a> +; mencionada Sm 31 vezes, Rs 92 vezes, Cr 151 vezes, Ed 25 vezes, Ne 38 vezes, Is<sup>1</sup> 27 vezes, Is<sup>2, 3</sup> 22 vezes, Jr 107 vezes, Ez 26 vezes, Zc 41 vezes, etc.—Veja também nome próprio de lugar <span dir=\"rtl\">יְבוּס</span>, <span dir=\"rtl\">שָׁלֵם</span>.",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1112,7 +1191,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4179,
@@ -1127,7 +1207,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4180,
@@ -1142,7 +1223,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4181,
@@ -1157,7 +1239,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4182,
@@ -1172,7 +1255,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4183,
@@ -1187,7 +1271,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4184,
@@ -1202,7 +1287,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4185,
@@ -1217,7 +1303,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4186,
@@ -1232,7 +1319,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4187,
@@ -1247,7 +1335,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4189,
@@ -1262,7 +1351,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4190,
@@ -1277,7 +1367,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4191,
@@ -1292,7 +1383,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4192,
@@ -1307,7 +1399,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4193,
@@ -1322,7 +1415,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4194,
@@ -1337,7 +1431,10 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Em 2, ver a quais citações se ligam os sinais = entre 1 Cr 23:23, 25:22, 24:30 e 25:4.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4195,
@@ -1352,7 +1449,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4196,
@@ -1367,7 +1465,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4197,
@@ -1382,7 +1481,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4198,
@@ -1397,7 +1497,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4199,
@@ -1412,7 +1513,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4200,
@@ -1427,7 +1529,8 @@ window.ScripturaBDBHpt.batch042={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]
 };
