@@ -354,7 +354,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07221-07240-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7235,
@@ -410,7 +410,7 @@ window.ScripturaBDBHpt.batch073={
       "ref": "BDB, עֵין מִשְׁפָּט",
       "html": "† <big><span dir=\"rtl\">עֵין מִשְׁפָּט</span></big>  <strong>n.pr.loc.</strong> <a data-ref=\"Genesis 14:7\" href=\"/Genesis.14.7\">Gn 14:7</a> = (<span dir=\"rtl\">בַּרְנֵעַ</span>) <span dir=\"rtl\">קָדֵשׁ</span> q.v. (𝔊 τὴν πηγὴν τὴν κρίσεως; sobre o significado do nome cf. RS<sup>Sem i. 165, 2.ª ed. 181</sup>).",
       "source_blob_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
-      "preview": "† עֵין מִשְׁפָּט n.pr.loc. Gn 14:7 = (בַּרְנֵעַ) קָדֵשׁ v. (𝔊 τὴν πηγὴν τὴν κρίσεως; sobre o significado do nome cf. RS Sem i. 165, 2nd ed.",
+      "preview": "עֵין מִשְׁפָּט n.pr.loc., Gn 14:7; o mesmo que קָדֵשׁ (בַּרְנֵעַ), Cades(-Barneia).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -420,7 +420,7 @@ window.ScripturaBDBHpt.batch073={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07221-07240-colacao.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Conferir o artigo grego antes de κρίσεως (τὴν ou τῆς).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7240,
@@ -428,7 +428,7 @@ window.ScripturaBDBHpt.batch073={
       "ref": "BDB, עֵין עֶגְלַ֫יִם",
       "html": "† <big><span dir=\"rtl\">עֵין עֶגְלַ֫יִם</span></big>  <strong>n.pr.loc.</strong> junto ao mar Morto <a data-ref=\"Ezekiel 47:10\" href=\"/Ezekiel.47.10\">Ez 47:10</a>, Εναγαλειμ.",
       "source_blob_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
-      "preview": "† עֵין עֶגְלַ֫יִם n.pr.loc. no mar Morto Ez 47:10 , Εναγαλειμ.",
+      "preview": "עֵין עֶגְלַ֫יִם n.pr.loc., lugar junto ao mar Morto, Ez 47:10.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -436,7 +436,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07221-07240-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7242,
@@ -532,7 +532,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07241-07260-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7251,
@@ -548,7 +548,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07241-07260-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7252,
@@ -644,7 +644,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07241-07260-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7259,
@@ -660,7 +660,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07241-07260-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7260,
@@ -852,7 +852,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07261-07280-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7273,
@@ -924,7 +924,7 @@ window.ScripturaBDBHpt.batch073={
       "ref": "BDB, עֶ֫כֶס",
       "html": "† <big>[<span dir=\"rtl\">עֶ֫כֶס</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>tornozeleira, argola</strong>;—pl. abs. <span dir=\"rtl\">הָעֲכָסִים</span> <a data-ref=\"Isaiah 3:18\" href=\"/Isaiah.3.18\">Is 3:18</a> <em>argolas, tornozeleiras</em> (como ornamentos); para sg. abs. <span dir=\"rtl\">ע׳</span> <a data-ref=\"Proverbs 7:22\" href=\"/Proverbs.7.22\">Pr 7:22</a> leia-se <span dir=\"rtl\">עֵגֶל</span> Toy.",
       "source_blob_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
-      "preview": "† [ עֶ֫כֶס ] s. [ m. ] tornozeleira, bracelete ;—pl. abs. הָעֲכָסִים Is 3:18 braceletes, tornozeleiras (como ornamentos); para sg. abs. ע׳ P",
+      "preview": "[עֶ֫כֶס] s.[m.] tornozeleira, argola; pl. הָעֲכָסִים, Is 3:18 (como ornamentos); em Pv 7:22 leia-se עֵגֶל (Toy).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -932,7 +932,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07261-07280-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7280,
@@ -940,7 +940,7 @@ window.ScripturaBDBHpt.batch073={
       "ref": "BDB, עָכַס",
       "html": "† <big>[<span dir=\"rtl\">עָכַס</span>]</big>  <strong>v. denom. </strong><br><strong>Pi.</strong>  <strong> agitar argolas, chocalhar, tilintar</strong>;—imperf. 3 f.pl. <span dir=\"rtl\">וּבְרַגְלֵיהֶם תְּעַכַּסְנָה</span> <a data-ref=\"Isaiah 3:16\" href=\"/Isaiah.3.16\">Is 3:16</a> <em>e com seus pés fazem tilintar suas argolas</em>.",
       "source_blob_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
-      "preview": "† [ עָכַס ] v. denom. Pi. agitar braceletes, chocalhar, tilintar ;—imperf. 3 f.pl. וּבְרַגְלֵיהֶם תְּעַכַּסְנָה Is 3:16 e com seus pés fazem",
+      "preview": "[עָכַס] v. denom.; Pi. agitar argolas, chocalhar, tilintar, Is 3:16: com os pés fazem tilintar suas argolas.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -948,7 +948,7 @@ window.ScripturaBDBHpt.batch073={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07261-07280-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7281,

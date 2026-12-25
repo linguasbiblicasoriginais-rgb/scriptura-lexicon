@@ -50,7 +50,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6604,
@@ -114,7 +114,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6608,
@@ -130,7 +130,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6611,
@@ -244,7 +244,7 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "O que vem entre 'Assyrian sabû' e 'Dl HWB' no lugar do '3'.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6622,
@@ -276,7 +276,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6624,
@@ -405,7 +405,7 @@ window.ScripturaBDBHpt.batch067={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "A forma ou sinal hebraico entre 'on' e 'Kö ii. 1, 512', após 'Ges § 20 h'.",
+      "printed_check_note": "Ver a forma ou o sinal entre 'on' e 'Kö ii. 1, 512', no fim do artigo.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -470,7 +470,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6640,
@@ -838,7 +838,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6669,
@@ -1158,7 +1158,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6695,
@@ -1190,7 +1190,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6697,
@@ -1230,7 +1230,7 @@ window.ScripturaBDBHpt.batch067={
       "ref": "BDB, סוּר³",
       "html": "† II. <big><span dir=\"rtl\">סוּר</span></big>  <strong>n. pr.</strong> de uma porta do templo;—<span dir=\"rtl\">שַׁעַר ס׳</span> <a data-ref=\"II Kings 11:6\" href=\"/II_Kings.11.6\">2 K 11:6</a> (> ‖ <a data-ref=\"II Chronicles 23:5\" href=\"/II_Chronicles.23.5\">2 Ch 23:5</a> <span dir=\"rtl\">שַׁעַר הַיְסוֹד</span>, v. <a data-ref=\"BDB, יְסוֹד\" href=\"/BDB,_יְסוֹד\", dir=\"rtl\">יְסוֹד</a>), mas suprimem o versículo como glosa We<sup>Bleek’s Einl. 4:258</sup> Kmp<sup>Kau</sup> Benz.",
       "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-      "preview": "סוּר³: † II. סוּר n. pr. de uma porta do templo;—שַׁעַר ס׳ 2 K 11:6 (> ‖ 2 Ch 23:5 שַׁעַר הַיְסוֹד, v. יְסוֹד), mas suprima-se o versículo como glosa WeBleek’s Einl. 4:258 KmpKau Benz.",
+      "preview": "סוּר³: II. סוּר n. pr. de uma porta do templo, שַׁעַר ס׳ (2 K 11:6); We, Kmp e Benz suprimem o versículo como glosa",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1238,7 +1238,7 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

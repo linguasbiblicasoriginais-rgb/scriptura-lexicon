@@ -136,7 +136,7 @@ window.ScripturaBDBHpt.batch072={
       "ordinal": 7110,
       "headword": "עוּץ²",
       "ref": "BDB, עוּץ²",
-      "html": "† <big><span dir=\"rtl\">עוּץ</span></big>  <strong>n.pr. </strong><br><strong>1.</strong>  <strong> m. </strong> <strong>a.</strong>  ‘filho’ (primogênito) de Arã <a data-ref=\"Genesis 10:23\" href=\"/Genesis.10.23\">Gn 10:23</a> (P), = ‘filho’ de Sem <a data-ref=\"I Chronicles 1:17\" href=\"/I_Chronicles.1.17\">1 Ch 1:17</a>, 𝔊 Ως, 𝔊L Ch Ουζ. <strong>b.</strong>  ‘filho’ primogênito de Naor <a data-ref=\"Genesis 22:21\" href=\"/Genesis.22.21\">Gn 22:21</a> (J), A Ωξ, 𝔊L Ωζ. <strong>c.</strong>  nome edomita <a data-ref=\"Genesis 36:28\" href=\"/Genesis.36.28\">Gn 36:28</a> = <a data-ref=\"I Chronicles 1:42\" href=\"/I_Chronicles.1.42\">1 Ch 1:42</a>, 𝔊 Ως, 𝔊L Ους.<br><strong>2.</strong>  <strong> loc.</strong> (= <strong>1. a, b,</strong> possivelmente também <strong>c</strong>), <span dir=\"rtl\">מַלְכֵי אֶרֶץ הָעוּץ</span> <a data-ref=\"Jeremiah 25:20\" href=\"/Jeremiah.25.20\">Je 25:20</a> (𝔊 om.); <span dir=\"rtl\">בְּאֶרֶץ־עוּץ</span> <a data-ref=\"Job 1:1\" href=\"/Job.1.1\">Jb 1:1</a> (terra natal de Jó), 𝔊 Αυσιτις; <a data-ref=\"Lamentations 4:21\" href=\"/Lamentations.4.21\">La 4:21</a> (𝔊 suprime <span dir=\"rtl\">עוּץ</span>, cf. Bu e refs.); sobre Uz como nome vago para região oriental, v. especialmente Bu <sup>ix. f.</sup>; Dl<sup>Pa259, ZKF ii. 87 ff.</sup> situa-a em Haurã, ou ao N. (NE.) dali, = assírio <em>Uṣṣu</em>, mas duvidoso. Com o nome <span dir=\"rtl\">עוּץ</span> RS<sup>K 261</sup> compara o n.pr. divino árabe <span dir=\"rtl\">عَوْض</span>,, assim We<sup>Heid. 2, 146</sup>; contra isso Nö<sup>ZMG xl (1886), 183 f.</sup>, mas v. resposta RS<sup>Sem i. 43</sup>.",
+      "html": "† <big><span dir=\"rtl\">עוּץ</span></big>  <strong>n.pr. </strong><br><strong>1.</strong>  <strong> m. </strong> <strong>a.</strong>  ‘filho’ (primogênito) de Arã <a data-ref=\"Genesis 10:23\" href=\"/Genesis.10.23\">Gn 10:23</a> (P), = ‘filho’ de Sem <a data-ref=\"I Chronicles 1:17\" href=\"/I_Chronicles.1.17\">1 Ch 1:17</a>, 𝔊 Ως, 𝔊L Cr Ουζ. <strong>b.</strong>  ‘filho’ primogênito de Naor <a data-ref=\"Genesis 22:21\" href=\"/Genesis.22.21\">Gn 22:21</a> (J), A Ωξ, 𝔊L Ωζ. <strong>c.</strong>  nome edomita <a data-ref=\"Genesis 36:28\" href=\"/Genesis.36.28\">Gn 36:28</a> = <a data-ref=\"I Chronicles 1:42\" href=\"/I_Chronicles.1.42\">1 Ch 1:42</a>, 𝔊 Ως, 𝔊L Ους.<br><strong>2.</strong>  <strong> loc.</strong> (= <strong>1. a, b,</strong> possivelmente também <strong>c</strong>), <span dir=\"rtl\">מַלְכֵי אֶרֶץ הָעוּץ</span> <a data-ref=\"Jeremiah 25:20\" href=\"/Jeremiah.25.20\">Je 25:20</a> (𝔊 om.); <span dir=\"rtl\">בְּאֶרֶץ־עוּץ</span> <a data-ref=\"Job 1:1\" href=\"/Job.1.1\">Jb 1:1</a> (terra natal de Jó), 𝔊 Αυσιτις; <a data-ref=\"Lamentations 4:21\" href=\"/Lamentations.4.21\">La 4:21</a> (𝔊 suprime <span dir=\"rtl\">עוּץ</span>, cf. Bu e refs.); sobre Uz como nome vago para região oriental, v. especialmente Bu <sup>ix. f.</sup>; Dl<sup>Pa259, ZKF ii. 87 ff.</sup> situa-a em Haurã, ou ao N. (NE.) dali, = assírio <em>Uṣṣu</em>, mas duvidoso. Com o nome <span dir=\"rtl\">עוּץ</span> RS<sup>K 261</sup> compara o n.pr. divino árabe <span dir=\"rtl\">عَوْض</span>,, assim We<sup>Heid. 2, 146</sup>; contra isso Nö<sup>ZMG xl (1886), 183 f.</sup>, mas v. resposta RS<sup>Sem i. 43</sup>.",
       "source_blob_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
       "preview": "† עוּץ n.pr. 1. m. a. ‘filho’ (primogênito) de Arã Gn 10:23 (P), = ‘filho’ de Sem 1 Ch 1:17 , 𝔊 Ως, 𝔊L Ch Ουζ. b. ‘filho’ primogênito de N",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -146,7 +146,7 @@ window.ScripturaBDBHpt.batch072={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07101-07120-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7111,
@@ -530,7 +530,7 @@ window.ScripturaBDBHpt.batch072={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07121-07140-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7140,
@@ -963,7 +963,7 @@ window.ScripturaBDBHpt.batch072={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-colacao.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "As duas formas siríacas de 'ring': têm qof (ܩ) ou waw (ܘ)?",
+      "printed_check_note": "As duas formas siríacas de \"anel\": se trazem ܩ (ܥܶܙܩܬܳܐ, ܥܶܙܰܩܬܳܐ) em vez de ܘ.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -996,7 +996,7 @@ window.ScripturaBDBHpt.batch072={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7181,
@@ -1028,7 +1028,7 @@ window.ScripturaBDBHpt.batch072={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7183,
@@ -1076,7 +1076,7 @@ window.ScripturaBDBHpt.batch072={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-colacao.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 7186,

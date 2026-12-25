@@ -1054,6 +1054,7 @@ window.ScripturaBDBHptDestinos=Object.freeze({
 8055:[["BDB, פֶּרֶה",1,"פֶּרֶא","BDB, פֶּ֫רֶא","lexico"]],
 8103:[["BDB, פֶּ֫רֶץ",1,"רִמֹּן פָּ֑רֶץ","BDB, רִמֹּן פָּ֑רֶץ","lexico"]],
 8144:[["Nehemiah 7:40",1,"Ne 7:41","Nehemiah 7:41","versificacao"]],
+8153:[["BDB, פֶּ֫תִי²",1,"פֶּ֫תִי","BDB, פֶּ֫תִי","lexico"]],
 8204:[["Exodus 36:38",1,"Ez 36:38a","Ezekiel 36:38","rotulo"],["Psalms 44:7",1,"7","Zechariah 11:7","contexto"],["Psalms 44:11",1,"11","Zechariah 11:11","contexto"]],
 8252:[["Job 11:3",1,"3",null,"falso-link"]],
 8278:[["I Samuel 23:19",1,"29","I Samuel 24:1","emenda"],["I Samuel 23:19",3,"19","I Samuel 24:1","emenda"]],

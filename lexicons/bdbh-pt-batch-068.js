@@ -18,7 +18,7 @@ window.ScripturaBDBHpt.batch068={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6702,
@@ -114,7 +114,7 @@ window.ScripturaBDBHpt.batch068={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6710,
@@ -122,7 +122,7 @@ window.ScripturaBDBHpt.batch068={
       "ref": "BDB, סָחַף",
       "html": "† <big><big>[<span dir=\"rtl\">סָחַף</span>]</big></big>  <strong>v. prostrar (</strong>hebr. pós-bíblico <span dir=\"rtl\">סחף</span>, aramaico <span dir=\"rtl\">סְחַף</span>, <span dir=\"rtl\">ܣܚܰܦ</span> (por ἐδαφίζω, Lc 19:44); assírio <em>saḫâpu</em>, <em>derrubar, subjugar</em><strong>)</strong>;—<br><strong>Qal</strong>  Part. <span dir=\"rtl\">מָטָר סֹחֵף</span> <a data-ref=\"Proverbs 28:3\" href=\"/Proverbs.28.3\">Pr 28:3</a> <em>uma chuva que derruba</em> (abatendo o cereal), <span dir=\"rtl\">וְאֵין לָ֑חֶם</span> <em>e</em> (assim) <em>não há pão</em>.<br><strong>Niph.</strong>  Perf. 3.ª m. sg. <span dir=\"rtl\">נִסְחַף אַבִּירֶיךָ</span> <a data-ref=\"Jeremiah 46:15\" href=\"/Jeremiah.46.15\">Je 46:15</a> <em>por que teus valentes estão</em> (ou, <em>por que teu touro está</em>, isto é, Ápis, Hi Ew Gf) <em>por terra?</em> mas leia-se talvez <span dir=\"rtl\">נָס חָף אַבִּירְךָ לֹא עָמַד</span> (𝔊 Mich Gie Co) <em>por que fugiu Ápis, teu touro não permanece de pé?</em>",
       "source_blob_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
-      "preview": "סָחַף: † [סָחַף] v. prostrar (hebr. pós-bíblico סחף, aramaico סְחַף, ܣܚܰܦ (por ἐδαφίζω, Lc 19:44); assírio saḫâpu, derrubar, subjugar);—Qal Perf. מָטָר סֹחֵף Pr 28:3 uma chuva que derruba",
+      "preview": "סָחַף: [סָחַף] v. prostrar, derrubar; Qal part., chuva que derruba o cereal (Pr 28:3); Niph., ser prostrado (Je 46:15, texto duvidoso)",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -130,7 +130,7 @@ window.ScripturaBDBHpt.batch068={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6711,
@@ -147,7 +147,7 @@ window.ScripturaBDBHpt.batch068={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Na etimologia de סָחַר, ver o que está entre אַסְחַר e PS 2593 (o '4'; talvez forma siríaca).",
+      "printed_check_note": "Ver o que está entre אַסְחַר e 'PS 2593' na etimologia, onde a fonte traz '4'.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -266,7 +266,7 @@ window.ScripturaBDBHpt.batch068={
       "ordinal": 6723,
       "headword": "סִינַי",
       "ref": "BDB, סִינַי",
-      "html": "† <big><span dir=\"rtl\">סִינַי</span></big>  <strong>n. pr. mont. Sinai</strong>;—nome do monte da promulgação da lei em J e especialmente P (<span dir=\"rtl\">חֹרֵב</span> em E e especialmente D): <a data-ref=\"Judges 5:5\" href=\"/Judges.5.5\">Ju 5:5</a> ψ <a data-ref=\"Psalms 68:9\" href=\"/Psalms.68.9\">68:9</a> <a data-ref=\"Deuteronomy 33:2\" href=\"/Deuteronomy.33.2\">Dt 33:2</a> (poema), também <a data-ref=\"Exodus 16:1\" href=\"/Exodus.16.1\">Ex 16:1</a> (P) geralmente <span dir=\"rtl\">הַר־סִינַי</span> (<span dir=\"rtl\">־סִינָ֑י</span> <a data-ref=\"Leviticus 7:38\" href=\"/Leviticus.7.38\">Lv 7:38</a> +), raramente J, <a data-ref=\"Exodus 19:20\" href=\"/Exodus.19.20\">Ex 19:20</a>, <a data-ref=\"Exodus 19:23\" href=\"/Exodus.19.23\">23</a> e talvez <a data-ref=\"Exodus 34:2\" href=\"/Exodus.34.2\">34:2</a>, <a data-ref=\"Exodus 34:4\" href=\"/Exodus.34.4\">4</a>, alhures sobretudo P, <a data-ref=\"Exodus 24:16\" href=\"/Exodus.24.16\">24:16</a>; <a data-ref=\"Exodus 31:18\" href=\"/Exodus.31.18\">31:18</a>; <a data-ref=\"Exodus 34:29\" href=\"/Exodus.34.29\">34:29</a>, <a data-ref=\"Exodus 34:32\" href=\"/Exodus.34.32\">32</a> <a data-ref=\"Leviticus 7:38\" href=\"/Leviticus.7.38\">Lv 7:38</a>; <a data-ref=\"Leviticus 25:1\" href=\"/Leviticus.25.1\">25:1</a>; <a data-ref=\"Leviticus 27:34\" href=\"/Leviticus.27.34\">27:34</a> e <a data-ref=\"Leviticus 26:46\" href=\"/Leviticus.26.46\">26:46</a> (H), <a data-ref=\"Numbers 3:1\" href=\"/Numbers.3.1\">Nu 3:1</a>; <a data-ref=\"Numbers 28:6\" href=\"/Numbers.28.6\">28:6</a>, também <a data-ref=\"Nehemiah 9:13\" href=\"/Nehemiah.9.13\">Ne 9:13</a>; <span dir=\"rtl\">מִדְבַּר סִינַי</span> (<span dir=\"rtl\">סִינָ֑י</span> <a data-ref=\"Numbers 1:19\" href=\"/Numbers.1.19\">Nu 1:19</a> +), <a data-ref=\"Exodus 19:1\" href=\"/Exodus.19.1\">Ex 19:1</a>, <a data-ref=\"Exodus 19:2\" href=\"/Exodus.19.2\">2</a> <a data-ref=\"Leviticus 7:38\" href=\"/Leviticus.7.38\">Lv 7:38</a> <a data-ref=\"Numbers 1:1\" href=\"/Numbers.1.1\">Nu 1:1</a>, <a data-ref=\"Numbers 1:19\" href=\"/Numbers.1.19\">19</a>; <a data-ref=\"Numbers 3:4\" href=\"/Numbers.3.4\">3:4</a>, <a data-ref=\"Numbers 3:14\" href=\"/Numbers.3.14\">14</a>; <a data-ref=\"Numbers 9:1\" href=\"/Numbers.9.1\">9:1</a>, <a data-ref=\"Numbers 9:5\" href=\"/Numbers.9.5\">5</a>; <a data-ref=\"Numbers 10:12\" href=\"/Numbers.10.12\">10:12</a>; <a data-ref=\"Numbers 26:64\" href=\"/Numbers.26.64\">26:64</a>; <a data-ref=\"Numbers 33:15\" href=\"/Numbers.33.15\">33:15</a>, <a data-ref=\"Numbers 33:16\" href=\"/Numbers.33.16\">16</a> (todos P);—em vista desses fatos e do emprego, por E, de <span dir=\"rtl\">חֹרֵב</span> (v. esse verbete), é prov. que <a data-ref=\"Exodus 19:11\" href=\"/Exodus.19.11\">Ex 19:11</a>, <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">18</a> (em passagens de E) provenham de R.—𝔊 Σ(ε)ινα. Identificação duvidosa; a tradição local aponta <em>Jebel Musa</em>, monte na extremidade meridional da península entre os dois braços do mar Vermelho, assim Rob<sup>BR i, 90 ff., especialmente 119–122</sup> cf. Stanley<sup>Sinai and Pal. 42 f.</sup> al., especificamente seu cume setentrional, <em>Ras Ṣafṣâfeh;</em> mas Lepsius<sup>Briefe 345 ff., 416 ff.</sup> Eb<sup>GS especialmente 392 ff.</sup> al. defendem <em>Serbal</em>, a noroeste de <em>Jebel Musa</em> (sobre a tradição, cf. Eb<sup>ib. 413 ff.</sup>); v. discussão de Di <a data-ref=\"Exodus 19:1\" href=\"/Exodus.19.1\">Ex 19:1</a>. Contra ambas as identificações está a exploração de minas egípcias na península até a 19.ª dinastia (v. Eb<sup>GS 135, 148 ff., 159, etc.</sup>), implicando a presença de soldados ali. Isso e a ligação com Midiã (cf. também <a data-ref=\"Judges 5:5\" href=\"/Judges.5.5\">Ju 5:5</a>), levaram à procura do Sinai mais a nordeste, perto do extremo do golfo de <em>Aḳaba</em>, ou mesmo em Seir, assim Say<sup>Monuments 263 ff.</sup>, cf. GFM <a data-ref=\"Judges 5:5\" href=\"/Judges.5.5\">Ju 5:5</a>; <a data-ref=\"Judges 6:1\" href=\"/Judges.6.1\">6:1</a> e <em>Yakut</em>, citado por <em>Id.</em><sup>179 n. §</sup>, também v. Gall<sup>Altisr. Kultst. 12</sup>; sobre a sacralidade do monte v. ainda RS<sup>Sem i. 110f., 2nd ed. 117 f.</sup> Sm<sup>Rel.Gesch. 30</sup>.",
+      "html": "† <big><span dir=\"rtl\">סִינַי</span></big>  <strong>n. pr. mont. Sinai</strong>;—nome do monte da promulgação da lei em J e especialmente P (<span dir=\"rtl\">חֹרֵב</span> em E e especialmente D): <a data-ref=\"Judges 5:5\" href=\"/Judges.5.5\">Ju 5:5</a> ψ <a data-ref=\"Psalms 68:9\" href=\"/Psalms.68.9\">68:9</a> <a data-ref=\"Deuteronomy 33:2\" href=\"/Deuteronomy.33.2\">Dt 33:2</a> (poema), também <a data-ref=\"Exodus 16:1\" href=\"/Exodus.16.1\">Ex 16:1</a> (P) geralmente <span dir=\"rtl\">הַר־סִינַי</span> (<span dir=\"rtl\">־סִינָ֑י</span> <a data-ref=\"Leviticus 7:38\" href=\"/Leviticus.7.38\">Lv 7:38</a> +), raramente J, <a data-ref=\"Exodus 19:20\" href=\"/Exodus.19.20\">Ex 19:20</a>, <a data-ref=\"Exodus 19:23\" href=\"/Exodus.19.23\">23</a> e talvez <a data-ref=\"Exodus 34:2\" href=\"/Exodus.34.2\">34:2</a>, <a data-ref=\"Exodus 34:4\" href=\"/Exodus.34.4\">4</a>, alhures sobretudo P, <a data-ref=\"Exodus 24:16\" href=\"/Exodus.24.16\">24:16</a>; <a data-ref=\"Exodus 31:18\" href=\"/Exodus.31.18\">31:18</a>; <a data-ref=\"Exodus 34:29\" href=\"/Exodus.34.29\">34:29</a>, <a data-ref=\"Exodus 34:32\" href=\"/Exodus.34.32\">32</a> <a data-ref=\"Leviticus 7:38\" href=\"/Leviticus.7.38\">Lv 7:38</a>; <a data-ref=\"Leviticus 25:1\" href=\"/Leviticus.25.1\">25:1</a>; <a data-ref=\"Leviticus 27:34\" href=\"/Leviticus.27.34\">27:34</a> e <a data-ref=\"Leviticus 26:46\" href=\"/Leviticus.26.46\">26:46</a> (H), <a data-ref=\"Numbers 3:1\" href=\"/Numbers.3.1\">Nu 3:1</a>; <a data-ref=\"Numbers 28:6\" href=\"/Numbers.28.6\">28:6</a>, também <a data-ref=\"Nehemiah 9:13\" href=\"/Nehemiah.9.13\">Ne 9:13</a>; <span dir=\"rtl\">מִדְבַּר סִינַי</span> (<span dir=\"rtl\">סִינָ֑י</span> <a data-ref=\"Numbers 1:19\" href=\"/Numbers.1.19\">Nu 1:19</a> +), <a data-ref=\"Exodus 19:1\" href=\"/Exodus.19.1\">Ex 19:1</a>, <a data-ref=\"Exodus 19:2\" href=\"/Exodus.19.2\">2</a> <a data-ref=\"Leviticus 7:38\" href=\"/Leviticus.7.38\">Lv 7:38</a> <a data-ref=\"Numbers 1:1\" href=\"/Numbers.1.1\">Nu 1:1</a>, <a data-ref=\"Numbers 1:19\" href=\"/Numbers.1.19\">19</a>; <a data-ref=\"Numbers 3:4\" href=\"/Numbers.3.4\">3:4</a>, <a data-ref=\"Numbers 3:14\" href=\"/Numbers.3.14\">14</a>; <a data-ref=\"Numbers 9:1\" href=\"/Numbers.9.1\">9:1</a>, <a data-ref=\"Numbers 9:5\" href=\"/Numbers.9.5\">5</a>; <a data-ref=\"Numbers 10:12\" href=\"/Numbers.10.12\">10:12</a>; <a data-ref=\"Numbers 26:64\" href=\"/Numbers.26.64\">26:64</a>; <a data-ref=\"Numbers 33:15\" href=\"/Numbers.33.15\">33:15</a>, <a data-ref=\"Numbers 33:16\" href=\"/Numbers.33.16\">16</a> (todos P);—em vista desses fatos e do emprego, por E, de <span dir=\"rtl\">חֹרֵב</span> (v. esse verbete), é prov. que <a data-ref=\"Exodus 19:11\" href=\"/Exodus.19.11\">Ex 19:11</a>, <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">18</a> (em passagens de E) provenham de R.—𝔊 Σ(ε)ινα. Identificação duvidosa; a tradição local aponta <em>Jebel Musa</em>, monte na extremidade meridional da península entre os dois braços do mar Vermelho, assim Rob<sup>BR i, 90 ff., especialmente 119–122</sup> cf. Stanley<sup>Sinai and Pal. 42 f.</sup> al., especificamente seu cume setentrional, <em>Ras Ṣafṣâfeh;</em> mas Lepsius<sup>Briefe 345 ff., 416 ff.</sup> Eb<sup>GS especialmente 392 ff.</sup> al. defendem <em>Serbal</em>, a noroeste de <em>Jebel Musa</em> (sobre a tradição, cf. Eb<sup>ib. 413 ff.</sup>); v. discussão de Di <a data-ref=\"Exodus 19:1\" href=\"/Exodus.19.1\">Ex 19:1</a>. Contra ambas as identificações está a exploração de minas egípcias na península até a 19.ª dinastia (v. Eb<sup>GS 135, 148 ff., 159, etc.</sup>), implicando a presença de soldados ali. Isso e a ligação com Midiã (cf. também <a data-ref=\"Judges 5:5\" href=\"/Judges.5.5\">Ju 5:5</a>) levaram à procura do Sinai mais a nordeste, perto do extremo do golfo de <em>Aḳaba</em>, ou mesmo em Seir, assim Say<sup>Monuments 263 ff.</sup>, cf. GFM <a data-ref=\"Judges 5:5\" href=\"/Judges.5.5\">Ju 5:5</a>; <a data-ref=\"Judges 6:1\" href=\"/Judges.6.1\">6:1</a> e <em>Yakut</em>, citado por <em>Id.</em><sup>179 n. §</sup>, também v. Gall<sup>Altisr. Kultst. 12</sup>; sobre a sacralidade do monte v. ainda RS<sup>Sem i. 110f., 2nd ed. 117 f.</sup> Sm<sup>Rel.Gesch. 30</sup>.",
       "source_blob_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
       "preview": "סִינַי: † סִינַי n. pr. mont. Sinai;—nome do monte da promulgação da lei em J e especialmente P (חֹרֵב em E e especialmente D): Ju 5:5 ψ 68:9 Dt 33:2 (poema), também Ex 16:1 (P) geralmente",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -276,7 +276,7 @@ window.ScripturaBDBHpt.batch068={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6725,
@@ -292,7 +292,7 @@ window.ScripturaBDBHpt.batch068={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6726,
@@ -452,7 +452,7 @@ window.ScripturaBDBHpt.batch068={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6744,
@@ -804,7 +804,7 @@ window.ScripturaBDBHpt.batch068={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6772,
@@ -948,7 +948,7 @@ window.ScripturaBDBHpt.batch068={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6786,

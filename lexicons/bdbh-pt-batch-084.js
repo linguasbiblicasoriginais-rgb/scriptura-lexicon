@@ -17,7 +17,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8302,
@@ -32,7 +33,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8303,
@@ -47,37 +49,40 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8304,
       "headword": "צוּף²",
       "ref": "BDB, צוּף²",
-      "html": "† I. <big><span dir=\"rtl\">צוּף</span></big>  <strong>s. m.</strong> (de mel)<strong> favo (</strong>enquanto <em>exsuda</em> mel<strong>)</strong>;—somente fig.: constr. <span dir=\"rtl\">צוּף־דְּבַשׁ</span> <a data-ref=\"Proverbs 16:24\" href=\"/Proverbs.16.24\">Pr 16:24</a>; pl. <span dir=\"rtl\">נֹפֶת צוּפִים</span> <a data-ref=\"Psalms 19:11\" href=\"/Psalms.19.11\">ψ 19:11</a> (+ <span dir=\"rtl\">דְּבַשׁ</span>), 𝔊 κηρίον, κηρία, 𝔙 <em>favus</em>.",
+      "html": "† I. <big><span dir=\"rtl\">צוּף</span></big>  <strong>s. m.</strong> <strong>favo</strong> (de mel) <strong>(</strong>enquanto <em>exsuda</em> mel<strong>)</strong>;—somente fig.: constr. <span dir=\"rtl\">צוּף־דְּבַשׁ</span> <a data-ref=\"Proverbs 16:24\" href=\"/Proverbs.16.24\">Pr 16:24</a>; pl. <span dir=\"rtl\">נֹפֶת צוּפִים</span> <a data-ref=\"Psalms 19:11\" href=\"/Psalms.19.11\">ψ 19:11</a> (+ <span dir=\"rtl\">דְּבַשׁ</span>), 𝔊 κηρίον, κηρία, 𝔙 <em>favus</em>.",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. צוּף s. m. (de mel) favo ( enquanto exsuda mel ) ;—somente fig.: constr. צוּף־דְּבַשׁ Pr 16:24 ; pl. נֹפֶת צוּפִים ψ 19:11 (+ דְּבַשׁ ), 𝔊 κηρίον, κηρία, 𝔙 favus .",
+      "preview": "† I. צוּף s. m. favo (de mel) (enquanto exsuda mel);—somente fig.: constr. צוּף־דְּבַשׁ Pr 16:24; pl. נֹפֶת צוּפִים ψ 19:11.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8305,
       "headword": "צוּף³",
       "ref": "BDB, צוּף³",
-      "html": "† II. <big><span dir=\"rtl\">צוּף</span></big>  <strong>n. pr. m.</strong> efrateu, <strong>antepassado de Elcana</strong> e Samuel, <span dir=\"rtl\">בֶּן־צ׳</span> <a data-ref=\"I Samuel 1:1\" href=\"/I_Samuel.1.1\">1 S 1:1</a> (ἐν Νασειβ, 𝔊L υἱοῦ Σωφ), <a data-ref=\"I Chronicles 6:20\" href=\"/I_Chronicles.6.20\">1 Ch 6:20</a> Qr 𝔊 𝔙 (Kt <span dir=\"rtl\">ציף</span>); apar. = <span dir=\"rtl\">צוֹפַי</span> v. <a data-ref=\"I Chronicles 6:11\" href=\"/I_Chronicles.6.11\">11</a> (levita), Σουφ(ει): daí prov. <span dir=\"rtl\">אֶרֶץ צוּף</span> <a data-ref=\"I Samuel 9:5\" href=\"/I_Samuel.9.5\">1 S 9:5</a> (em Benjamim, τὴν (γὴν) Σ(ε)ιφ(α)).",
+      "html": "† II. <big><span dir=\"rtl\">צוּף</span></big>  <strong>n. pr. m.</strong> efraimita, <strong>antepassado de Elcana</strong> e Samuel, <span dir=\"rtl\">בֶּן־צ׳</span> <a data-ref=\"I Samuel 1:1\" href=\"/I_Samuel.1.1\">1 S 1:1</a> (ἐν Νασειβ, 𝔊L υἱοῦ Σωφ), <a data-ref=\"I Chronicles 6:20\" href=\"/I_Chronicles.6.20\">1 Ch 6:20</a> Qr 𝔊 𝔙 (Kt <span dir=\"rtl\">ציף</span>); apar. = <span dir=\"rtl\">צוֹפַי</span> v. <a data-ref=\"I Chronicles 6:11\" href=\"/I_Chronicles.6.11\">11</a> (levita), Σουφ(ει): daí prov. <span dir=\"rtl\">אֶרֶץ צוּף</span> <a data-ref=\"I Samuel 9:5\" href=\"/I_Samuel.9.5\">1 S 9:5</a> (em Benjamim, τὴν (γὴν) Σ(ε)ιφ(α)).",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† II. צוּף n. pr. m. efrateu, antepassado de Elcana e Samuel, בֶּן־צ׳ 1 S 1:1 (ἐν Νασειβ, 𝔊L υἱοῦ Σωφ), 1 Ch 6:20 Qr 𝔊 𝔙 (Kt ציף ); apar. = צוֹפַי v. 11 (levita), Σουφ(ει): daí prov. אֶרֶץ צוּף 1 S 9:5 (em Benjamim, τὴν (γὴν) Σ(ε)ιφ(α)).",
+      "preview": "† II. צוּף n. pr. m. efraimita, antepassado de Elcana e Samuel, 1 S 1:1; 1 Ch 6:20 Qr; apar. = צוֹפַי v. 11; daí prov. אֶרֶץ צוּף 1 S 9:5.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8306,
@@ -92,7 +97,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8307,
@@ -107,7 +113,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8308,
@@ -122,7 +129,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8309,
@@ -137,7 +145,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8310,
@@ -152,13 +161,14 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08301-08310-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8311,
       "headword": "צִיץ",
       "ref": "BDB, צִיץ",
-      "html": "† I. <big><span dir=\"rtl\">צִיץ</span></big>  <strong>s. m.</strong> <sup><a data-ref=\"Isaiah 28:1\" href=\"/Isaiah.28.1\">Is 28:1</a></sup> <strong>1. flor, botão floral</strong>. <strong>2. coisa brilhante</strong>;—<span dir=\"rtl\">צ׳</span> abs. <a data-ref=\"Isaiah 40:7\" href=\"/Isaiah.40.7\">Is 40:7</a> +, constr. v. <a data-ref=\"Isaiah 40:6\" href=\"/Isaiah.40.6\">6</a> +; pl. <span dir=\"rtl\">צִצִּים</span> <a data-ref=\"I Kings 6:18\" href=\"/I_Kings.6.18\">1 K 6:18</a> + 3 vezes em 6 (sobre a forma v. Kö<sup>ii. 1, 60</sup>);—<br><strong>1.</strong>  <em>flor, botão floral</em>, <a data-ref=\"Numbers 17:23\" href=\"/Numbers.17.23\">Nu 17:23</a> (P; da vara de Arão); (fig. do homem <a data-ref=\"Isaiah 40:7\" href=\"/Isaiah.40.7\">Is 40:7</a>, <a data-ref=\"Isaiah 40:8\" href=\"/Isaiah.40.8\">8</a> (ambos <span dir=\"rtl\">נָבֵל צ׳</span>; ‖ <span dir=\"rtl\">חָצִיר</span>), cf. semelhantemente <span dir=\"rtl\">צִיץ הַשָּׂדֶה</span> v. <a data-ref=\"Isaiah 40:6\" href=\"/Isaiah.40.6\">6</a> (‖ id.), <a data-ref=\"Psalms 103:15\" href=\"/Psalms.103.15\">ψ 103:15</a>, e <span dir=\"rtl\">צ׳</span> só <a data-ref=\"Job 14:2\" href=\"/Job.14.2\">Jb 14:2</a>; <span dir=\"rtl\">צ׳ נֹבֵל</span> <a data-ref=\"Isaiah 28:1\" href=\"/Isaiah.28.1\">Is 28:1</a> (fig. de Samaria), assim prov. também v. <a data-ref=\"Isaiah 28:4\" href=\"/Isaiah.28.4\">4</a> (em lugar do TM <span dir=\"rtl\">צִיצַת נ׳</span>; assim Marti); <span dir=\"rtl\">פְּטוּרֵי צִצִּים</span>, como ornamentos do templo <a data-ref=\"I Kings 6:18\" href=\"/I_Kings.6.18\">1 K 6:18</a>, <a data-ref=\"I Kings 6:29\" href=\"/I_Kings.6.29\">29</a>, <a data-ref=\"I Kings 6:32\" href=\"/I_Kings.6.32\">32</a>, <a data-ref=\"I Kings 6:35\" href=\"/I_Kings.6.35\">35</a>.<br><strong>2.</strong>  <em>coisa brilhante</em>, lâmina de ouro, constituindo o diadema na parte frontal da mitra do sumo sacerdote, <a data-ref=\"Leviticus 8:9\" href=\"/Leviticus.8.9\">Lv 8:9</a>; <a data-ref=\"Exodus 28:36\" href=\"/Exodus.28.36\">Ex 28:36</a>; <a data-ref=\"Exodus 39:30\" href=\"/Exodus.39.30\">39:30</a> (todos P).—ii, iii. <span dir=\"rtl\">צִיץ</span>, v. p. 851 abaixo.",
+      "html": "† I. <big><span dir=\"rtl\">צִיץ</span></big>  <strong>s. m.</strong> <sup><a data-ref=\"Isaiah 28:1\" href=\"/Isaiah.28.1\">Is 28:1</a></sup> <strong>1. flor, botão floral</strong>. <strong>2. coisa brilhante</strong>;—<span dir=\"rtl\">צ׳</span> abs. <a data-ref=\"Isaiah 40:7\" href=\"/Isaiah.40.7\">Is 40:7</a> +, constr. v. <a data-ref=\"Isaiah 40:6\" href=\"/Isaiah.40.6\">6</a> +; pl. <span dir=\"rtl\">צִצִּים</span> <a data-ref=\"I Kings 6:18\" href=\"/I_Kings.6.18\">1 K 6:18</a> + 3 vezes em 6 (sobre a forma v. Kö<sup>ii. 1, 60</sup>);—<br><strong>1.</strong>  <em>flor, botão floral</em>, <a data-ref=\"Numbers 17:23\" href=\"/Numbers.17.23\">Nu 17:23</a> (P; da vara de Arão); (fig. do homem <a data-ref=\"Isaiah 40:7\" href=\"/Isaiah.40.7\">Is 40:7</a>, <a data-ref=\"Isaiah 40:8\" href=\"/Isaiah.40.8\">8</a> (ambos <span dir=\"rtl\">נָבֵל צ׳</span>; ‖ <span dir=\"rtl\">חָצִיר</span>), cf. símile <span dir=\"rtl\">צִיץ הַשָּׂדֶה</span> v. <a data-ref=\"Isaiah 40:6\" href=\"/Isaiah.40.6\">6</a> (‖ id.), <a data-ref=\"Psalms 103:15\" href=\"/Psalms.103.15\">ψ 103:15</a>, e <span dir=\"rtl\">צ׳</span> só <a data-ref=\"Job 14:2\" href=\"/Job.14.2\">Jb 14:2</a>; <span dir=\"rtl\">צ׳ נֹבֵל</span> <a data-ref=\"Isaiah 28:1\" href=\"/Isaiah.28.1\">Is 28:1</a> (fig. de Samaria), assim prov. também v. <a data-ref=\"Isaiah 28:4\" href=\"/Isaiah.28.4\">4</a> (em lugar do TM <span dir=\"rtl\">צִיצַת נ׳</span>; assim Marti); <span dir=\"rtl\">פְּטוּרֵי צִצִּים</span>, como ornamentos do templo <a data-ref=\"I Kings 6:18\" href=\"/I_Kings.6.18\">1 K 6:18</a>, <a data-ref=\"I Kings 6:29\" href=\"/I_Kings.6.29\">29</a>, <a data-ref=\"I Kings 6:32\" href=\"/I_Kings.6.32\">32</a>, <a data-ref=\"I Kings 6:35\" href=\"/I_Kings.6.35\">35</a>.<br><strong>2.</strong>  <em>coisa brilhante</em>, lâmina de ouro, constituindo o diadema na parte frontal da mitra do sumo sacerdote, <a data-ref=\"Leviticus 8:9\" href=\"/Leviticus.8.9\">Lv 8:9</a>; <a data-ref=\"Exodus 28:36\" href=\"/Exodus.28.36\">Ex 28:36</a>; <a data-ref=\"Exodus 39:30\" href=\"/Exodus.39.30\">39:30</a> (todos P).—ii, iii. <span dir=\"rtl\">צִיץ</span>, v. p. 851 abaixo.",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -167,7 +177,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8312,
@@ -182,7 +193,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8316,
@@ -197,7 +209,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8318,
@@ -212,7 +225,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8319,
@@ -227,7 +241,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8320,
@@ -242,7 +257,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8321,
@@ -257,7 +273,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08321-08322-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08321-08322-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8322,
@@ -272,7 +289,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08321-08322-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08321-08322-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8323,
@@ -287,7 +305,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08323-08324-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08323-08324-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8324,
@@ -302,7 +321,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08323-08324-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08323-08324-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8326,
@@ -317,7 +337,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08325-08328-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08325-08328-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8328,
@@ -332,7 +353,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08325-08328-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08325-08328-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8329,
@@ -347,7 +369,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8330,
@@ -362,7 +385,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8331,
@@ -377,7 +401,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8332,
@@ -392,7 +417,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8334,
@@ -407,7 +433,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8335,
@@ -422,7 +449,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8336,
@@ -437,7 +465,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8338,
@@ -452,7 +481,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8339,
@@ -467,7 +497,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8340,
@@ -482,7 +513,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08334-08340-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8342,
@@ -497,7 +529,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8343,
@@ -512,7 +545,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8344,
@@ -527,7 +561,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8346,
@@ -542,7 +577,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8347,
@@ -557,7 +593,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8348,
@@ -572,7 +609,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8349,
@@ -587,7 +625,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08341-08349-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8352,
@@ -602,7 +641,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8354,
@@ -617,7 +657,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8355,
@@ -632,7 +673,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8356,
@@ -647,7 +689,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8357,
@@ -662,7 +705,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8358,
@@ -677,7 +721,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8359,
@@ -692,22 +737,24 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8360,
       "headword": "צִי²",
       "ref": "BDB, צִי²",
-      "html": "† II. <big>[<span dir=\"rtl\">צִי</span>]</big>  <strong>s.m.</strong> <sup><a data-ref=\"Jeremiah 50:39\" href=\"/Jeremiah.50.39\">Je 50:39</a></sup> um animal selvagem, propõe-se ou <strong>habitante do deserto (</strong>denom. de <span dir=\"rtl\">צִיָּה</span>, assim a maioria<strong>)</strong>, <strong>ou animal que grita, que gane (</strong>√* <span dir=\"rtl\">צוה</span> = <span dir=\"rtl\">ضوى</span> [<em>ganir</em>, Dozy], Ba<sup>NB 188</sup>, cf. Ew<sup>§ 146 g, note</sup><strong>)</strong>;—em todo caso, um animal específico, mas não identificado com certeza; Bo<sup>Hieroz. i, lib. 3, § 14</sup>, cf. árabe <span dir=\"rtl\">ضَيْوَنٌ</span> <em>gato selvagem;</em>—pl. <span dir=\"rtl\">צִיִּים</span> <a data-ref=\"Isaiah 13:21\" href=\"/Isaiah.13.21\">Is 13:21</a> (f. <span dir=\"rtl\">אִיִּים</span> v <a data-ref=\"Isaiah 13:22\" href=\"/Isaiah.13.22\">22</a>), <a data-ref=\"Isaiah 23:13\" href=\"/Isaiah.23.13\">23:13</a>; <a data-ref=\"Isaiah 34:14\" href=\"/Isaiah.34.14\">34:14</a> (+ <span dir=\"rtl\">אִיִּים</span>), <a data-ref=\"Jeremiah 50:39\" href=\"/Jeremiah.50.39\">Je 50:39</a> (id.<em>;</em> todos indicando desolação); <span dir=\"rtl\">לְעַם לְצ׳</span> <a data-ref=\"Psalms 74:14\" href=\"/Psalms.74.14\">ψ 74:14</a> (ler <span dir=\"rtl\">לְעַם צ׳</span> Hup-Now Bae); aparentemente, de pessoas <a data-ref=\"Psalms 72:9\" href=\"/Psalms.72.9\">72:9</a>, mas prov. corrompido, Ol conj. <span dir=\"rtl\">צָרִים</span> (‖ <span dir=\"rtl\">אֹיְבָיו</span>), e assim a maioria dos modernos.",
+      "html": "† II. <big>[<span dir=\"rtl\">צִי</span>]</big>  <strong>s.m.</strong> <sup><a data-ref=\"Jeremiah 50:39\" href=\"/Jeremiah.50.39\">Je 50:39</a></sup> um animal selvagem, propriamente ou <strong>habitante do deserto (</strong>denom. de <span dir=\"rtl\">צִיָּה</span>, assim a maioria<strong>)</strong>, <strong>ou animal que grita, que gane (</strong>√* <span dir=\"rtl\">צוה</span> = <span dir=\"rtl\">ضوى</span> [<em>ganir</em>, Dozy], Ba<sup>NB 188</sup>, cf. Ew<sup>§ 146 g, note</sup><strong>)</strong>;—em todo caso, um animal específico, mas não identificado com certeza; Bo<sup>Hieroz. i, lib. 3, § 14</sup>, cf. árabe <span dir=\"rtl\">ضَيْوَنٌ</span> <em>gato selvagem;</em>—pl. <span dir=\"rtl\">צִיִּים</span> <a data-ref=\"Isaiah 13:21\" href=\"/Isaiah.13.21\">Is 13:21</a> (f. <span dir=\"rtl\">אִיִּים</span> v <a data-ref=\"Isaiah 13:22\" href=\"/Isaiah.13.22\">22</a>), <a data-ref=\"Isaiah 23:13\" href=\"/Isaiah.23.13\">23:13</a>; <a data-ref=\"Isaiah 34:14\" href=\"/Isaiah.34.14\">34:14</a> (+ <span dir=\"rtl\">אִיִּים</span>), <a data-ref=\"Jeremiah 50:39\" href=\"/Jeremiah.50.39\">Je 50:39</a> (id.<em>;</em> todos indicando desolação); <span dir=\"rtl\">לְעַם לְצ׳</span> <a data-ref=\"Psalms 74:14\" href=\"/Psalms.74.14\">ψ 74:14</a> (ler <span dir=\"rtl\">לְעַם צ׳</span> Hup-Now Bae); aparentemente, de pessoas <a data-ref=\"Psalms 72:9\" href=\"/Psalms.72.9\">72:9</a>, mas prov. corrompido, Ol conj. <span dir=\"rtl\">צָרִים</span> (‖ <span dir=\"rtl\">אֹיְבָיו</span>), e assim a maioria dos modernos.",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† II. [ צִי ] s.m. Je 50:39 um animal selvagem, propõe-se ou habitante do deserto ( denom. de צִיָּה , assim a maioria ) , ou animal que grita, que gane ( √* צוה = ضوى [ ganir , Dozy], Ba NB 188 , cf. Ew § 146 g, note ) ;—em todo caso, um animal específico, mas não identificado com certeza; Bo Hieroz. i, lib. 3, § 14 , cf. árabe ضَيْوَنٌ gato selvagem; —pl. צִיִּים Is 13:21 (f. אִיִּים v 22 ), 23:13 ; 34:14 (+ אִיִּים ), Je 50:39 (id. ; todos ind",
+      "preview": "II. [צִי] s. m. animal selvagem, propriamente habitante do deserto ou animal que grita; espécie não identificada",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8363,
@@ -722,7 +769,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8364,
@@ -737,7 +785,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8365,
@@ -752,7 +801,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08365-08366-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08365-08366-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8366,
@@ -767,7 +817,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08365-08366-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08365-08366-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8368,
@@ -782,7 +833,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8369,
@@ -797,7 +849,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8370,
@@ -812,7 +865,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8371,
@@ -827,7 +881,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8372,
@@ -842,7 +897,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8373,
@@ -857,7 +913,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8374,
@@ -872,7 +929,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8375,
@@ -887,7 +945,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8376,
@@ -902,22 +961,24 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8377,
       "headword": "צִיץ³",
       "ref": "BDB, צִיץ³",
-      "html": "† II. <big><span dir=\"rtl\">צִיץ</span></big>  <strong>s.</strong>[<strong>m.</strong>] sentido duvidoso; somente em <span dir=\"rtl\">תְּנוּ־צִיץ לְמוֹאָב</span> <a data-ref=\"Jeremiah 48:9\" href=\"/Jeremiah.48.9\">Je 48:9</a> geralmente (segundo AW Ra Ki al.) <em>asas</em> (coll.) <strong>(</strong>cf. aramaico <span dir=\"rtl\">צִיץ</span> <em>asa, barbatana</em>, Thes Gf al.<strong>)</strong>;* cf. Perles<sup>Anal. 46</sup>, que lê <span dir=\"rtl\">נוֹצִיץ</span> (de asa) <em>penas</em> (como em aramaico); 𝔊 σημεια, daí Gie <em>poste indicador</em>, lendo <span dir=\"rtl\">צִיּוּן</span>,—ou <span dir=\"rtl\">נֵס</span>,—(indicando fuga).",
+      "html": "† II. <big><span dir=\"rtl\">צִיץ</span></big>  <strong>s.</strong>[<strong>m.</strong>] sentido duvidoso; somente em <span dir=\"rtl\">תְּנוּ־צִיץ לְמוֹאָב</span> <a data-ref=\"Jeremiah 48:9\" href=\"/Jeremiah.48.9\">Je 48:9</a> geralmente (segundo AW Ra Ki al.) <em>asas</em> (coletivo) <strong>(</strong>cf. aramaico <span dir=\"rtl\">צִיץ</span> <em>asa, barbatana</em>, Thes Gf al.<strong>)</strong>;* cf. Perles<sup>Anal. 46</sup>, que lê <span dir=\"rtl\">נוֹצִיץ</span> <em>penas</em> (de asa) (como em aramaico); 𝔊 σημεια, daí Gie <em>poste indicador</em>, lendo <span dir=\"rtl\">צִיּוּן</span>,—ou <span dir=\"rtl\">נֵס</span>,—(indicando fuga).",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† II. צִיץ s. [ m. ] sentido duvidoso; somente em תְּנוּ־צִיץ לְמוֹאָב Je 48:9 geralmente (segundo AW Ra Ki al.) asas (coll.) ( cf. aramaico צִיץ asa, barbatana , Thes Gf al. ) ;* cf. Perles Anal. 46 , que lê נוֹצִיץ (de asa) penas (como em aramaico); 𝔊 σημεια, daí Gie poste indicador , lendo צִיּוּן ,—ou נֵס ,—(indicando fuga).",
+      "preview": "II. צִיץ s. [m.] sentido duvidoso, só em Jr 48:9: geralmente asas (coletivo); outros leem penas ou poste indicador",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8378,
@@ -932,7 +993,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8379,
@@ -947,7 +1009,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8381,
@@ -962,7 +1025,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8382,
@@ -977,7 +1041,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8383,
@@ -992,7 +1057,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8384,
@@ -1007,22 +1073,24 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8385,
       "headword": "צִיר⁴",
       "ref": "BDB, צִיר⁴",
-      "html": "† IV. <big>[<span dir=\"rtl\">צִיר</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>dor aguda (</strong>propõe-se <em>contorção</em><strong>)</strong>;—pl. <span dir=\"rtl\">צִירִים</span> <a data-ref=\"Isaiah 13:8\" href=\"/Isaiah.13.8\">Is 13:8</a>; <a data-ref=\"Isaiah 21:3\" href=\"/Isaiah.21.3\">21:3</a>; cstr. <span dir=\"rtl\">צִירֵי</span> <a data-ref=\"Isaiah 21:3\" href=\"/Isaiah.21.3\">21:3</a>; sf. <span dir=\"rtl\">צִירַי</span> <a data-ref=\"Daniel 10:16\" href=\"/Daniel.10.16\">Dn 10:16</a>, <span dir=\"rtl\">צִרֶיהָ</span> <a data-ref=\"I Samuel 4:19\" href=\"/I_Samuel.4.19\">1 S 4:19</a>;—<em>dores</em> do parto <a data-ref=\"I Samuel 4:19\" href=\"/I_Samuel.4.19\">1 S 4:19</a>, assim (símile) <a data-ref=\"Isaiah 21:3\" href=\"/Isaiah.21.3\">Is 21:3</a>; e, de terror, <a data-ref=\"Isaiah 13:8\" href=\"/Isaiah.13.8\">13:8</a> (+ <span dir=\"rtl\">חֲבָלִים</span>), <a data-ref=\"Isaiah 21:3\" href=\"/Isaiah.21.3\">21:3</a>; em geral, dos efeitos físicos da angústia mental <a data-ref=\"Daniel 10:16\" href=\"/Daniel.10.16\">Dn 10:16</a>.",
+      "html": "† IV. <big>[<span dir=\"rtl\">צִיר</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>dor aguda (</strong>propriamente <em>contorção</em><strong>)</strong>;—pl. <span dir=\"rtl\">צִירִים</span> <a data-ref=\"Isaiah 13:8\" href=\"/Isaiah.13.8\">Is 13:8</a>; <a data-ref=\"Isaiah 21:3\" href=\"/Isaiah.21.3\">21:3</a>; cstr. <span dir=\"rtl\">צִירֵי</span> <a data-ref=\"Isaiah 21:3\" href=\"/Isaiah.21.3\">21:3</a>; sf. <span dir=\"rtl\">צִירַי</span> <a data-ref=\"Daniel 10:16\" href=\"/Daniel.10.16\">Dn 10:16</a>, <span dir=\"rtl\">צִרֶיהָ</span> <a data-ref=\"I Samuel 4:19\" href=\"/I_Samuel.4.19\">1 S 4:19</a>;—<em>dores</em> do parto <a data-ref=\"I Samuel 4:19\" href=\"/I_Samuel.4.19\">1 S 4:19</a>, assim (símile) <a data-ref=\"Isaiah 21:3\" href=\"/Isaiah.21.3\">Is 21:3</a>; e, de terror, <a data-ref=\"Isaiah 13:8\" href=\"/Isaiah.13.8\">13:8</a> (+ <span dir=\"rtl\">חֲבָלִים</span>), <a data-ref=\"Isaiah 21:3\" href=\"/Isaiah.21.3\">21:3</a>; em geral, dos efeitos físicos da angústia mental <a data-ref=\"Daniel 10:16\" href=\"/Daniel.10.16\">Dn 10:16</a>.",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† IV. [ צִיר ] s. [ m. ] dor aguda ( propõe-se contorção ) ;—pl. צִירִים Is 13:8 ; 21:3 ; cstr. צִירֵי 21:3 ; sf. צִירַי Dn 10:16 , צִרֶיהָ 1 S 4:19 ;— dores do parto 1 S 4:19 , assim (símile) Is 21:3 ; e, de terror, 13:8 (+ חֲבָלִים ), 21:3 ; em geral, dos efeitos físicos da angústia mental Dn 10:16 .",
+      "preview": "IV. [צִיר] s. [m.] dor aguda (propriamente contorção): dores do parto, de terror, efeitos físicos da angústia",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8386,
@@ -1037,7 +1105,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8387,
@@ -1052,28 +1121,30 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8388,
       "headword": "צָלִי",
       "ref": "BDB, צָלִי",
-      "html": "† <big><span dir=\"rtl\">צָלִי</span></big>  <strong>adj.</strong> e <strong>s.m. assado, assado (substantivo)</strong>;—cstr. (como adj.) <span dir=\"rtl\">צְלִי־אֵשׁ</span> (P) de carne <span dir=\"rtl\">(בָּשָׂר)</span> <a data-ref=\"Exodus 12:8\" href=\"/Exodus.12.8\">Ex 12:8</a>, <a data-ref=\"Exodus 12:9\" href=\"/Exodus.12.9\">9</a> (oposto a <span dir=\"rtl\">מְבֻשָּׁל בַּמָּ֑יִם</span>); abs. como subst. cognato <a data-ref=\"Isaiah 44:16\" href=\"/Isaiah.44.16\">Is 44:16</a> v. [<a data-ref=\"BDB, צָלָה\" href=\"/BDB,_צָלָה\", dir=\"rtl\">צָלָה</a>].",
+      "html": "† <big><span dir=\"rtl\">צָלִי</span></big>  <strong>adj.</strong> e <strong>s.m. assado, assado [substantivo]</strong>;—cstr. (como adj.) <span dir=\"rtl\">צְלִי־אֵשׁ</span> (P) de carne <span dir=\"rtl\">(בָּשָׂר)</span> <a data-ref=\"Exodus 12:8\" href=\"/Exodus.12.8\">Ex 12:8</a>, <a data-ref=\"Exodus 12:9\" href=\"/Exodus.12.9\">9</a> (oposto a <span dir=\"rtl\">מְבֻשָּׁל בַּמָּ֑יִם</span>); abs. como subst. cognato <a data-ref=\"Isaiah 44:16\" href=\"/Isaiah.44.16\">Is 44:16</a> v. [<a data-ref=\"BDB, צָלָה\" href=\"/BDB,_צָלָה\", dir=\"rtl\">צָלָה</a>].",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† צָלִי adj. e s.m. assado, assado (substantivo) ;—cstr. (como adj.) צְלִי־אֵשׁ (P) de carne (בָּשָׂר) Ex 12:8 , 9 (oposto a מְבֻשָּׁל בַּמָּ֑יִם ); abs. como subst. cognato Is 44:16 v. [ צָלָה ].",
+      "preview": "צָלִי adj. e s. m. assado; carne assada ao fogo (Êx 12:8, 9); como substantivo, Is 44:16",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8389,
       "headword": "צָלַח",
       "ref": "BDB, צָלַח",
-      "html": "† I. <big><big>[<span dir=\"rtl\">צָלַח</span>]</big></big>  <strong>v. precipitar-se</strong>;—<strong>(</strong>Thes al. comparam 𝔗 <span dir=\"rtl\">צְלַח</span>, siríaco <span dir=\"rtl\">ܨܠܰܚ</span>, <em>fender, penetrar</em>, depois <em>avançar</em>, v. seguinte<strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 fs. <span dir=\"rtl\">וְצָֽלְחָה</span> consec. <a data-ref=\"I Samuel 10:6\" href=\"/I_Samuel.10.6\">1 S 10:6</a>; 3 pl. <span dir=\"rtl\">וְצָֽלְחוּ</span> <a data-ref=\"II Samuel 19:18\" href=\"/II_Samuel.19.18\">2 S 19:18</a>; Impf. 3 ms. <span dir=\"rtl\">יִצְלַח</span> <a data-ref=\"Amos 5:6\" href=\"/Amos.5.6\">Am 5:6</a> (v. infr.), 3 fs. <span dir=\"rtl\">וַתִּצְלַח</span> <a data-ref=\"Judges 14:6\" href=\"/Judges.14.6\">Ju 14:6</a> +;—<em>precipitar-se</em>, <span dir=\"rtl\">וְצ׳ הַיַּרְדֵּן</span> <a data-ref=\"II Samuel 19:18\" href=\"/II_Samuel.19.18\">2 S 19:18</a> <em>precipitaram-se no Jordão</em> (duvidoso, v. Dr HPS), <span dir=\"rtl\">יִצ׳ כָּאֵשׁ בֵּית יוֹסֵף</span> <a data-ref=\"Amos 5:6\" href=\"/Amos.5.6\">Am 5:6</a> para que <em>ele não se precipite como fogo sobre a casa de José</em> (ou <em>ó casa</em>, etc. GASm; Now conj. <span dir=\"rtl\">יַצִּית בָּאֵשׁ</span>); especialmente de possessão súbita por <span dir=\"rtl\">(אֱלֹהִים) רוּחַ י׳</span>, c. <span dir=\"rtl\">עַל</span> pers. <a data-ref=\"Judges 14:6\" href=\"/Judges.14.6\">Ju 14:6</a> o Espírito … <em>precipitou-se sobre</em> ele, assim v <a data-ref=\"Judges 14:19\" href=\"/Judges.14.19\">19</a>; <a data-ref=\"Judges 15:14\" href=\"/Judges.15.14\">15:14</a> <a data-ref=\"I Samuel 10:6\" href=\"/I_Samuel.10.6\">1 S 10:6</a>, <a data-ref=\"I Samuel 10:10\" href=\"/I_Samuel.10.10\">10</a>; <a data-ref=\"I Samuel 11:6\" href=\"/I_Samuel.11.6\">11:6</a>; c. <span dir=\"rtl\">אֶל</span> pers. <a data-ref=\"I Samuel 16:13\" href=\"/I_Samuel.16.13\">16:13</a> e (de <span dir=\"rtl\">רוּחַ א׳ רָעָה</span>) <a data-ref=\"I Samuel 18:10\" href=\"/I_Samuel.18.10\">18:10</a>.",
+      "html": "† I. <big><big>[<span dir=\"rtl\">צָלַח</span>]</big></big>  <strong>v. precipitar-se</strong>;—<strong>(</strong>Thes al. comparam 𝔗 <span dir=\"rtl\">צְלַח</span>, siríaco <span dir=\"rtl\">ܨܠܰܚ</span>, <em>fender, penetrar</em>, depois <em>avançar</em>, v. seguinte<strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 fs. <span dir=\"rtl\">וְצָֽלְחָה</span> consec. <a data-ref=\"I Samuel 10:6\" href=\"/I_Samuel.10.6\">1 S 10:6</a>; 3 pl. <span dir=\"rtl\">וְצָֽלְחוּ</span> <a data-ref=\"II Samuel 19:18\" href=\"/II_Samuel.19.18\">2 S 19:18</a>; Impf. 3 ms. <span dir=\"rtl\">יִצְלַח</span> <a data-ref=\"Amos 5:6\" href=\"/Amos.5.6\">Am 5:6</a> (v. abaixo), 3 fs. <span dir=\"rtl\">וַתִּצְלַח</span> <a data-ref=\"Judges 14:6\" href=\"/Judges.14.6\">Ju 14:6</a> +;—<em>precipitar-se</em>, <span dir=\"rtl\">וְצ׳ הַיַּרְדֵּן</span> <a data-ref=\"II Samuel 19:18\" href=\"/II_Samuel.19.18\">2 S 19:18</a> <em>precipitaram-se no Jordão</em> (duvidoso, v. Dr HPS), <span dir=\"rtl\">יִצ׳ כָּאֵשׁ בֵּית יוֹסֵף</span> <a data-ref=\"Amos 5:6\" href=\"/Amos.5.6\">Am 5:6</a> para que <em>ele não se precipite como fogo sobre a casa de José</em> (ou <em>ó casa</em>, etc. GASm; Now conj. <span dir=\"rtl\">יַצִּית בָּאֵשׁ</span>); especialmente de possessão súbita por <span dir=\"rtl\">(אֱלֹהִים) רוּחַ י׳</span>, c. <span dir=\"rtl\">עַל</span> pers. <a data-ref=\"Judges 14:6\" href=\"/Judges.14.6\">Ju 14:6</a> o Espírito … <em>precipitou-se sobre</em> ele, assim v <a data-ref=\"Judges 14:19\" href=\"/Judges.14.19\">19</a>; <a data-ref=\"Judges 15:14\" href=\"/Judges.15.14\">15:14</a> <a data-ref=\"I Samuel 10:6\" href=\"/I_Samuel.10.6\">1 S 10:6</a>, <a data-ref=\"I Samuel 10:10\" href=\"/I_Samuel.10.10\">10</a>; <a data-ref=\"I Samuel 11:6\" href=\"/I_Samuel.11.6\">11:6</a>; c. <span dir=\"rtl\">אֶל</span> pers. <a data-ref=\"I Samuel 16:13\" href=\"/I_Samuel.16.13\">16:13</a> e (de <span dir=\"rtl\">רוּחַ א׳ רָעָה</span>) <a data-ref=\"I Samuel 18:10\" href=\"/I_Samuel.18.10\">18:10</a>.",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1082,7 +1153,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08389-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08389-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8391,
@@ -1097,7 +1169,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8392,
@@ -1112,7 +1185,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8393,
@@ -1127,7 +1201,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8394,
@@ -1142,7 +1217,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8395,
@@ -1157,7 +1233,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8396,
@@ -1172,22 +1249,24 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8397,
       "headword": "צִלְצָל",
       "ref": "BDB, צִלְצָל",
-      "html": "I. <big>[<span dir=\"rtl\">צִלְצָל</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>zumbido, zoada</strong>;—cstr. <span dir=\"rtl\">אֶרֶץ צִלְצַל כְּנָפָ֑יִם</span> <a data-ref=\"Isaiah 18:1\" href=\"/Isaiah.18.1\">Is 18:1</a> <em>terra do zumbido de</em> (de insetos) <em>asas</em> (assim provavelmente; outras interpretações v. em Di).",
+      "html": "I. <big>[<span dir=\"rtl\">צִלְצָל</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>zumbido, zoada</strong>;—cstr. <span dir=\"rtl\">אֶרֶץ צִלְצַל כְּנָפָ֑יִם</span> <a data-ref=\"Isaiah 18:1\" href=\"/Isaiah.18.1\">Is 18:1</a> <em>terra do zumbido de asas</em> (de insetos) (assim provavelmente; outras interpretações v. em Di).",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "I. [ צִלְצָל ] s. [ m. ] zumbido, zoada ;—cstr. אֶרֶץ צִלְצַל כְּנָפָ֑יִם Is 18:1 terra do zumbido de (de insetos) asas (assim provavelmente; outras interpretações v. em Di).",
+      "preview": "I. [צִלְצָל] s. [m.] zumbido, zoada; Is 18:1, terra do zumbido de asas (de insetos)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8398,
@@ -1202,7 +1281,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8399,
@@ -1217,7 +1297,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8400,
@@ -1232,7 +1313,8 @@ window.ScripturaBDBHpt.batch084={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08391-08400-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]
 };

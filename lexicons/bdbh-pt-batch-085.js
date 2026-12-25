@@ -17,7 +17,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08401-08402-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08401-08402-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8402,
@@ -32,7 +33,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08401-08402-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08401-08402-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8403,
@@ -47,7 +49,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8405,
@@ -62,7 +65,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8406,
@@ -77,7 +81,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8409,
@@ -92,7 +97,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8410,
@@ -107,7 +113,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8411,
@@ -122,7 +129,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8412,
@@ -137,7 +145,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8413,
@@ -152,7 +161,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08403-08413-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8416,
@@ -167,7 +177,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8417,
@@ -182,7 +193,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8418,
@@ -197,7 +209,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8419,
@@ -212,7 +225,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8420,
@@ -227,7 +241,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08414-08420-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8422,
@@ -242,7 +257,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8423,
@@ -257,7 +273,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8425,
@@ -272,7 +289,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8426,
@@ -287,7 +305,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8427,
@@ -302,7 +321,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8428,
@@ -317,7 +337,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8429,
@@ -332,7 +353,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8430,
@@ -347,7 +369,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8432,
@@ -362,7 +385,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8433,
@@ -377,7 +401,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8434,
@@ -392,7 +417,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8435,
@@ -407,7 +433,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8437,
@@ -422,7 +449,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8438,
@@ -437,7 +465,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8439,
@@ -452,7 +481,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8440,
@@ -467,7 +497,8 @@ window.ScripturaBDBHpt.batch085={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8442,

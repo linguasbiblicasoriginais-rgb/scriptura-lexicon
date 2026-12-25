@@ -18,7 +18,7 @@ window.ScripturaBDBHpt.batch069={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06801-06820.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6802,
@@ -564,7 +564,7 @@ window.ScripturaBDBHpt.batch069={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6847,
@@ -596,7 +596,7 @@ window.ScripturaBDBHpt.batch069={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6849,
@@ -726,7 +726,7 @@ window.ScripturaBDBHpt.batch069={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6863,
@@ -744,7 +744,7 @@ window.ScripturaBDBHpt.batch069={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Ver se a citação de Jz 5.14 traz מֹשְׁכִים e não משְׁבִים",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6864,
@@ -873,8 +873,8 @@ window.ScripturaBDBHpt.batch069={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver se o particípio Qal em 2Sm 4.6 é סֹקְלָה e não סֹלְקָה",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "No Piel 2, se a leitura da maioria em 2 S 4:6 é סֹקְלָה (Qal Pt.) e não סֹלְקָה.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6875,
@@ -1018,7 +1018,7 @@ window.ScripturaBDBHpt.batch069={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-05-ordinais-06881-06900.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6888,
@@ -1162,7 +1162,7 @@ window.ScripturaBDBHpt.batch069={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-05-ordinais-06881-06900.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6898,

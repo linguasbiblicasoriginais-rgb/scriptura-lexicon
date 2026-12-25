@@ -114,7 +114,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6510,
@@ -260,7 +260,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6521,
@@ -485,8 +485,8 @@ window.ScripturaBDBHpt.batch066={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Sentido 1, Ho 8:10: ler se a emenda é מְשֹׁהַ ou מְשֹׁחַ",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Em Ho 8:10 (acepção 1, fim), ver se a forma após 'read' é מְשֹׁחַ e não מְשֹׁהַ.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6540,
@@ -792,7 +792,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6561,
@@ -808,7 +808,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6562,
@@ -920,7 +920,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6571,
@@ -936,7 +936,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6572,
@@ -1000,7 +1000,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6576,
@@ -1022,7 +1022,7 @@ window.ScripturaBDBHpt.batch066={
       "ordinal": 6577,
       "headword": "נָשַׁק",
       "ref": "BDB, נָשַׁק",
-      "html": "† I. <big><big><span dir=\"rtl\">נָשַׁק</span></big></big>  <strong>vb. beijar (</strong>heb. pós-bíblico <em>id.</em>, assírio <em>našâku</em>, 𝔗 <span dir=\"rtl\">נְשֵׁיק</span>, <span dir=\"rtl\">נְשַׁק</span>, siríaco <span dir=\"rtl\">ܢܫܰܩ</span>, <em>beijar</em> (orig. <em>cheirar</em> <span dir=\"rtl\">[نَشِقَ]</span> segundo Lag<sup>Nov. Psalt. Spec. 24 f.</sup>): árabe <span dir=\"rtl\">نَسَقَ</span> é <em>atar, dispor em ordem</em>, etíope ንሱቅ part. <em>ordine dispositus, apte sertus</em> [disposto em ordem, bem entrelaçado] Di <sup>641</sup>, poss. afim de II. <span dir=\"rtl\">נשׁק</span><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 ms. <span dir=\"rtl\">נ׳</span> <a data-ref=\"I Kings 19:18\" href=\"/I_Kings.19.18\">1 K 19:18</a> <a data-ref=\"II Samuel 15:5\" href=\"/II_Samuel.15.5\">2 S 15:5</a>; 3 fs. <span dir=\"rtl\">נָֽשְׁקָה</span> <a data-ref=\"Proverbs 7:13\" href=\"/Proverbs.7.13\">Pr 7:13</a>; 3 pl. <span dir=\"rtl\">נָשָׁ֑קוּ</span> <a data-ref=\"Psalms 85:11\" href=\"/Psalms.85.11\">ψ 85:11</a>; imperf. <span dir=\"rtl\">יִשַּׁק</span> <a data-ref=\"Genesis 41:40\" href=\"/Genesis.41.40\">Gn 41:40</a>, <span dir=\"rtl\">וַיִּשַּׁק</span> <a data-ref=\"Genesis 27:27\" href=\"/Genesis.27.27\">27:27</a> +; suf. <span dir=\"rtl\">יִשָּׁקֵ֫נִי</span> <a data-ref=\"Song of Songs 1:2\" href=\"/Song_of_Songs.1.2\">Ct 1:2</a>; 1 s. coort. <span dir=\"rtl\">אֶשֳּׁקָה־</span> <a data-ref=\"I Kings 19:20\" href=\"/I_Kings.19.20\">1 K 19:20</a>; 3 mpl. <span dir=\"rtl\">יִשָּׁק֑וּן</span> <a data-ref=\"Hosea 13:2\" href=\"/Hosea.13.2\">Ho 13:2</a>, etc.; imper. <span dir=\"rtl\">וּשֲׁקָה</span> <a data-ref=\"Genesis 27:26\" href=\"/Genesis.27.26\">Gn 27:26</a>; inf. constr. <span dir=\"rtl\">נְשָׁק־</span> <a data-ref=\"II Samuel 20:9\" href=\"/II_Samuel.20.9\">2 S 20:9</a>;—<em>beijar</em>, geralmente c. <span dir=\"rtl\">לְ</span> pessoa: <a data-ref=\"Genesis 27:26\" href=\"/Genesis.27.26\">Gn 27:26</a>, <a data-ref=\"Genesis 27:27\" href=\"/Genesis.27.27\">27</a>; <a data-ref=\"Genesis 29:11\" href=\"/Genesis.29.11\">29:11</a>; <a data-ref=\"Genesis 50:1\" href=\"/Genesis.50.1\">50:1</a> <a data-ref=\"Exodus 4:27\" href=\"/Exodus.4.27\">Ex 4:27</a> (todos J), <a data-ref=\"Genesis 48:10\" href=\"/Genesis.48.10\">Gn 48:10</a> <a data-ref=\"Exodus 18:7\" href=\"/Exodus.18.7\">Ex 18:7</a> (ambos E), <a data-ref=\"II Samuel 15:5\" href=\"/II_Samuel.15.5\">2 S 15:5</a>; <a data-ref=\"II Samuel 14:33\" href=\"/II_Samuel.14.33\">14:33</a>; <a data-ref=\"II Samuel 19:40\" href=\"/II_Samuel.19.40\">19:40</a>; <a data-ref=\"II Samuel 20:9\" href=\"/II_Samuel.20.9\">20:9</a> <a data-ref=\"I Kings 19:20\" href=\"/I_Kings.19.20\">1 K 19:20</a> <a data-ref=\"Proverbs 7:13\" href=\"/Proverbs.7.13\">Pr 7:13</a> <a data-ref=\"Ruth 1:9\" href=\"/Ruth.1.9\">Ru 1:9</a>, <a data-ref=\"Ruth 1:14\" href=\"/Ruth.1.14\">14</a>; assim do culto a ídolos <a data-ref=\"I Kings 19:18\" href=\"/I_Kings.19.18\">1 K 19:18</a> (cf. We<sup>Skizzen iii. 105; Heid. 109</sup>), cf. <span dir=\"rtl\">וַתִּשַּׁק יָדִי לְפִי</span> <a data-ref=\"Job 31:27\" href=\"/Job.31.27\">Jb 31:27</a> <em>e minha mão beijou minha boca;</em> raramente c. ac. de pessoa <a data-ref=\"I Samuel 20:41\" href=\"/I_Samuel.20.41\">1 S 20:41</a> <span dir=\"rtl\">(אִישׁ אֶת־רֵעֵהוּ)</span>, suf. de pessoa <a data-ref=\"I Samuel 10:1\" href=\"/I_Samuel.10.1\">1 S 10:1</a> <a data-ref=\"Song of Songs 1:2\" href=\"/Song_of_Songs.1.2\">Ct 1:2</a> (+ <span dir=\"rtl\">מִנְּשִׁיקוֹת</span>), <a data-ref=\"Song of Songs 8:1\" href=\"/Song_of_Songs.8.1\">8:1</a>, também <a data-ref=\"Genesis 33:4\" href=\"/Genesis.33.4\">Gn 33:4</a> <span dir=\"rtl\">וַיִּשָּׁקֵהוּ</span> (J; Holz E; palavra suspeita, Di rejeita); <span dir=\"rtl\">עֲגָלִים יִשּׁ׳</span> <a data-ref=\"Hosea 13:2\" href=\"/Hosea.13.2\">Ho 13:2</a> <em>beijam bezerros;</em> <span dir=\"rtl\">שְׂפָתַיִם יִשָּׁ֑ק</span> <a data-ref=\"Proverbs 24:26\" href=\"/Proverbs.24.26\">Pr 24:26</a> <em>beija os lábios;</em> abs. <a data-ref=\"Psalms 85:11\" href=\"/Psalms.85.11\">ψ 85:11</a> (fig., recípr.).—<span dir=\"rtl\">עַל־פִּיךָ יִשַּׁק</span> <a data-ref=\"Genesis 41:40\" href=\"/Genesis.41.40\">Gn 41:40</a> é duv., Di ‘à tua boca todo o meu povo se submeterá’ (ajustar-se, adaptar-se, cf. √ árabe), assim Kau Buhl<sup>Lex</sup>, mas este sentido é incerto, e o texto talvez esteja corrompido, v. Di Holz).<br><strong>Pi.</strong>  imperf. 3 ms. <span dir=\"rtl\">וַיְנַשֵּׁק</span> <a data-ref=\"Genesis 32:1\" href=\"/Genesis.32.1\">Gn 32:1</a>; <a data-ref=\"Genesis 45:15\" href=\"/Genesis.45.15\">45:15</a>, <span dir=\"rtl\">וַיְנַשֶּׁק־</span> <a data-ref=\"Genesis 29:13\" href=\"/Genesis.29.13\">29:13</a>; imper. mpl. <span dir=\"rtl\">נַשְּׁקוּ־</span> <a data-ref=\"Psalms 2:12\" href=\"/Psalms.2.12\">ψ 2:12</a>; inf. constr. <span dir=\"rtl\">נַשֵּׁק</span> <a data-ref=\"Genesis 31:28\" href=\"/Genesis.31.28\">Gn 31:28</a>;—<em>beijar</em> = <strong>Qal</strong>: c. <span dir=\"rtl\">לְ</span> pessoa. <a data-ref=\"Genesis 29:13\" href=\"/Genesis.29.13\">Gn 29:13</a> (J), <a data-ref=\"Genesis 31:28\" href=\"/Genesis.31.28\">31:28</a>; <a data-ref=\"Genesis 32:1\" href=\"/Genesis.32.1\">32:1</a>; <a data-ref=\"Genesis 45:15\" href=\"/Genesis.45.15\">45:15</a> (todos E); <span dir=\"rtl\">נַשְּׁקוּ־בַר</span> <a data-ref=\"Psalms 2:12\" href=\"/Psalms.2.12\">ψ 2:12</a> é duv., cf. i. <a ,=\"\" data-ref=\"BDB, בַּר\" dir=\"rtl\" href=\"/BDB,_בַּר\">בַּר</a> p. 135 a supra.<br><strong>Hiph.</strong>  part. <span dir=\"rtl\">מַשִּׁיקוֹת</span> <a data-ref=\"Ezekiel 3:13\" href=\"/Ezekiel.3.13\">Ez 3:13</a> das asas dos querubins, <em>tocando suavemente</em> umas nas outras (c. <span dir=\"rtl\">אֶל־</span>).",
+      "html": "† I. <big><big><span dir=\"rtl\">נָשַׁק</span></big></big>  <strong>vb. beijar (</strong>heb. pós-bíblico <em>id.</em>, assírio <em>našâku</em>, 𝔗 <span dir=\"rtl\">נְשֵׁיק</span>, <span dir=\"rtl\">נְשַׁק</span>, siríaco <span dir=\"rtl\">ܢܫܰܩ</span>, <em>beijar</em> (orig. <em>cheirar</em> <span dir=\"rtl\">[نَشِقَ]</span> segundo Lag<sup>Nov. Psalt. Spec. 24 f.</sup>): árabe <span dir=\"rtl\">نَسَقَ</span> é <em>atar, dispor em ordem</em>, etíope ንሱቅ part. <em>ordine dispositus, apte sertus</em> [disposto em ordem, bem entrelaçado] Di <sup>641</sup>, poss. afim de II. <span dir=\"rtl\">נשׁק</span><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 ms. <span dir=\"rtl\">נ׳</span> <a data-ref=\"I Kings 19:18\" href=\"/I_Kings.19.18\">1 K 19:18</a> <a data-ref=\"II Samuel 15:5\" href=\"/II_Samuel.15.5\">2 S 15:5</a>; 3 fs. <span dir=\"rtl\">נָֽשְׁקָה</span> <a data-ref=\"Proverbs 7:13\" href=\"/Proverbs.7.13\">Pr 7:13</a>; 3 pl. <span dir=\"rtl\">נָשָׁ֑קוּ</span> <a data-ref=\"Psalms 85:11\" href=\"/Psalms.85.11\">ψ 85:11</a>; imperf. <span dir=\"rtl\">יִשַּׁק</span> <a data-ref=\"Genesis 41:40\" href=\"/Genesis.41.40\">Gn 41:40</a>, <span dir=\"rtl\">וַיִּשַּׁק</span> <a data-ref=\"Genesis 27:27\" href=\"/Genesis.27.27\">27:27</a> +; suf. <span dir=\"rtl\">יִשָּׁקֵ֫נִי</span> <a data-ref=\"Song of Songs 1:2\" href=\"/Song_of_Songs.1.2\">Ct 1:2</a>; 1 s. coort. <span dir=\"rtl\">אֶשֳּׁקָה־</span> <a data-ref=\"I Kings 19:20\" href=\"/I_Kings.19.20\">1 K 19:20</a>; 3 mpl. <span dir=\"rtl\">יִשָּׁק֑וּן</span> <a data-ref=\"Hosea 13:2\" href=\"/Hosea.13.2\">Ho 13:2</a>, etc.; imper. <span dir=\"rtl\">וּשֲׁקָה</span> <a data-ref=\"Genesis 27:26\" href=\"/Genesis.27.26\">Gn 27:26</a>; inf. constr. <span dir=\"rtl\">נְשָׁק־</span> <a data-ref=\"II Samuel 20:9\" href=\"/II_Samuel.20.9\">2 S 20:9</a>;—<em>beijar</em>, geralmente c. <span dir=\"rtl\">לְ</span> pessoa: <a data-ref=\"Genesis 27:26\" href=\"/Genesis.27.26\">Gn 27:26</a>, <a data-ref=\"Genesis 27:27\" href=\"/Genesis.27.27\">27</a>; <a data-ref=\"Genesis 29:11\" href=\"/Genesis.29.11\">29:11</a>; <a data-ref=\"Genesis 50:1\" href=\"/Genesis.50.1\">50:1</a> <a data-ref=\"Exodus 4:27\" href=\"/Exodus.4.27\">Ex 4:27</a> (todos J), <a data-ref=\"Genesis 48:10\" href=\"/Genesis.48.10\">Gn 48:10</a> <a data-ref=\"Exodus 18:7\" href=\"/Exodus.18.7\">Ex 18:7</a> (ambos E), <a data-ref=\"II Samuel 15:5\" href=\"/II_Samuel.15.5\">2 S 15:5</a>; <a data-ref=\"II Samuel 14:33\" href=\"/II_Samuel.14.33\">14:33</a>; <a data-ref=\"II Samuel 19:40\" href=\"/II_Samuel.19.40\">19:40</a>; <a data-ref=\"II Samuel 20:9\" href=\"/II_Samuel.20.9\">20:9</a> <a data-ref=\"I Kings 19:20\" href=\"/I_Kings.19.20\">1 K 19:20</a> <a data-ref=\"Proverbs 7:13\" href=\"/Proverbs.7.13\">Pr 7:13</a> <a data-ref=\"Ruth 1:9\" href=\"/Ruth.1.9\">Ru 1:9</a>, <a data-ref=\"Ruth 1:14\" href=\"/Ruth.1.14\">14</a>; assim do culto a ídolos <a data-ref=\"I Kings 19:18\" href=\"/I_Kings.19.18\">1 K 19:18</a> (cf. We<sup>Skizzen iii. 105; Heid. 109</sup>), cf. <span dir=\"rtl\">וַתִּשַּׁק יָדִי לְפִי</span> <a data-ref=\"Job 31:27\" href=\"/Job.31.27\">Jb 31:27</a> <em>e minha mão beijou minha boca;</em> raramente c. ac. de pessoa <a data-ref=\"I Samuel 20:41\" href=\"/I_Samuel.20.41\">1 S 20:41</a> <span dir=\"rtl\">(אִישׁ אֶת־רֵעֵהוּ)</span>, suf. de pessoa <a data-ref=\"I Samuel 10:1\" href=\"/I_Samuel.10.1\">1 S 10:1</a> <a data-ref=\"Song of Songs 1:2\" href=\"/Song_of_Songs.1.2\">Ct 1:2</a> (+ <span dir=\"rtl\">מִנְּשִׁיקוֹת</span>), <a data-ref=\"Song of Songs 8:1\" href=\"/Song_of_Songs.8.1\">8:1</a>, também <a data-ref=\"Genesis 33:4\" href=\"/Genesis.33.4\">Gn 33:4</a> <span dir=\"rtl\">וַיִּשָּׁקֵהוּ</span> (J; Holz E; palavra suspeita, Di rejeita); <span dir=\"rtl\">עֲגָלִים יִשּׁ׳</span> <a data-ref=\"Hosea 13:2\" href=\"/Hosea.13.2\">Ho 13:2</a> <em>beijam bezerros;</em> <span dir=\"rtl\">שְׂפָתַיִם יִשָּׁ֑ק</span> <a data-ref=\"Proverbs 24:26\" href=\"/Proverbs.24.26\">Pr 24:26</a> <em>beija os lábios;</em> abs. <a data-ref=\"Psalms 85:11\" href=\"/Psalms.85.11\">ψ 85:11</a> (fig., recípr.).—<span dir=\"rtl\">עַל־פִּיךָ יִשַּׁק</span> <a data-ref=\"Genesis 41:40\" href=\"/Genesis.41.40\">Gn 41:40</a> é duv., Di ‘à tua boca todo o meu povo se submeterá’ (ajustar-se, adaptar-se, cf. √ árabe), assim Kau Buhl<sup>Lex</sup>, mas este sentido é incerto, e o texto talvez esteja corrompido, v. Di Holz).<br><strong>Pi.</strong>  imperf. 3 ms. <span dir=\"rtl\">וַיְנַשֵּׁק</span> <a data-ref=\"Genesis 32:1\" href=\"/Genesis.32.1\">Gn 32:1</a>; <a data-ref=\"Genesis 45:15\" href=\"/Genesis.45.15\">45:15</a>, <span dir=\"rtl\">וַיְנַשֶּׁק־</span> <a data-ref=\"Genesis 29:13\" href=\"/Genesis.29.13\">29:13</a>; imper. mpl. <span dir=\"rtl\">נַשְּׁקוּ־</span> <a data-ref=\"Psalms 2:12\" href=\"/Psalms.2.12\">ψ 2:12</a>; inf. constr. <span dir=\"rtl\">נַשֵּׁק</span> <a data-ref=\"Genesis 31:28\" href=\"/Genesis.31.28\">Gn 31:28</a>;—<em>beijar</em> = <strong>Qal</strong>: c. <span dir=\"rtl\">לְ</span> pessoa <a data-ref=\"Genesis 29:13\" href=\"/Genesis.29.13\">Gn 29:13</a> (J), <a data-ref=\"Genesis 31:28\" href=\"/Genesis.31.28\">31:28</a>; <a data-ref=\"Genesis 32:1\" href=\"/Genesis.32.1\">32:1</a>; <a data-ref=\"Genesis 45:15\" href=\"/Genesis.45.15\">45:15</a> (todos E); <span dir=\"rtl\">נַשְּׁקוּ־בַר</span> <a data-ref=\"Psalms 2:12\" href=\"/Psalms.2.12\">ψ 2:12</a> é duv., cf. i. <a ,=\"\" data-ref=\"BDB, בַּר\" dir=\"rtl\" href=\"/BDB,_בַּר\">בַּר</a> p. 135 a supra.<br><strong>Hiph.</strong>  part. <span dir=\"rtl\">מַשִּׁיקוֹת</span> <a data-ref=\"Ezekiel 3:13\" href=\"/Ezekiel.3.13\">Ez 3:13</a> das asas dos querubins, <em>tocando suavemente</em> umas nas outras (c. <span dir=\"rtl\">אֶל־</span>).",
       "source_blob_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
       "preview": "נָשַׁק: vb. beijar (Qal, Piel); Hiphil: tocar suavemente (asas dos querubins, Ez 3:13)",
       "translation_status": "TRADUCAO_INTEGRAL",
@@ -1032,7 +1032,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6578,
@@ -1064,7 +1064,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6580,
@@ -1256,7 +1256,7 @@ window.ScripturaBDBHpt.batch066={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6598,
