@@ -1,0 +1,591 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L197",
+   "quando": "2026-12-25T11:26:28+00:00",
+   "resultado": {
+    "C": 16,
+    "A": 6,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 8129,
+     "r": "C",
+     "nota": "\"del.\" é ação dos críticos; 2 Rs 18:24, não 18:34",
+     "edicoes": [
+      {
+       "de": "(suprima-se בַּעֲלֵי 𝔊 We Dr Bu HPS)",
+       "para": "(בַּעֲלֵי suprimido por 𝔊 We Dr Bu HPS)",
+       "por": "del. + siglas: são eles que suprimem"
+      }
+     ],
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "II Kings 18:24",
+       "tipo": "emenda",
+       "por": "18:24 traz לרכב ולפרשים e é o paralelo de Is 36:9; 18:34 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "\"2 K 18:34\" por 18:24"
+     ],
+     "fonte_sha": "0fc719f7a2124ca0",
+     "pt_antes": "cf4c571a582061e1",
+     "pt_depois": "2974bd19b064f01c",
+     "links": 56
+    },
+    {
+     "o": 8134,
+     "r": "C",
+     "nota": "remissão final נ׳ abria o verbete da letra; é נָהָר",
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "BDB, נָהָר",
+       "tipo": "lexico",
+       "por": "נ׳ abrevia נָהָר, já citado acima; o link abria a letra נ"
+      }
+     ],
+     "fonte_sha": "1ad06fc711ee8971",
+     "pt_antes": "cbe1115b6f4d60ca",
+     "pt_depois": "cbe1115b6f4d60ca",
+     "links": 22
+    },
+    {
+     "o": 8135,
+     "r": "C",
+     "nota": "a forma está em Gn 49:22, não 49:23",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 49:22",
+       "tipo": "emenda",
+       "por": "49:22 בן פרת יוסף; 49:23 não tem a forma"
+      }
+     ],
+     "resumo": "פֹּרָת: Gn 49.22; remissão a פָּרָה",
+     "fonte": [
+      "\"Gn 49:23\" por 49:22"
+     ],
+     "fonte_sha": "f4b76dd475a5759e",
+     "pt_antes": "70dbd5c705dbb02c",
+     "pt_depois": "70dbd5c705dbb02c",
+     "links": 2
+    },
+    {
+     "o": 8137,
+     "r": "C",
+     "nota": "\"7 times 13\" é o capítulo; \"48\" pertence a Lv 14",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Leviticus 13",
+       "tipo": "contexto",
+       "por": "\"+ 7 times 13\": sete vezes no capítulo 13, não o versículo 13"
+      },
+      {
+       "n": 13,
+       "alvo": "Leviticus 14:48",
+       "tipo": "contexto",
+       "por": "segue 14:39, 44; 14:48 traz לא פשה הנגע; 13:48 não tem o verbo"
+      }
+     ],
+     "fonte_sha": "98d2c4f2f2946a8e",
+     "pt_antes": "695225bedffe6da8",
+     "pt_depois": "695225bedffe6da8",
+     "links": 20
+    },
+    {
+     "o": 8144,
+     "r": "C",
+     "nota": "família pós-exílica: Ed 2:38 = Ne 7:41",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "Ezra 2:38",
+       "tipo": "emenda",
+       "por": "2:38 בני פשחור, mesmo número de Ne 7:41; 2:8 trata de Zatu"
+      }
+     ],
+     "resumo": "† פַּשְׁחוּר n.pr.m. Pasur: 1. Je 20:1; 2. Je 21:1; 38:1; 3. Ne 10:4; 4. pai de Gedalias, Je 38:1; 5. chefe de família pós-exílica, Ezr 2:38",
+     "fonte": [
+      "\"Ezr 2:8\" por 2:38"
+     ],
+     "fonte_sha": "999b9d77c2c9a3ce",
+     "pt_antes": "5b568e4ae8439617",
+     "pt_depois": "5b568e4ae8439617",
+     "links": 13
+    },
+    {
+     "o": 8145,
+     "r": "C",
+     "nota": "יפשטו com vogal pausal está em Ez 26:16",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Ezekiel 26:16",
+       "tipo": "emenda",
+       "por": "26:16 traz exatamente יִפְשֹׁ֑טוּ, e é citado adiante no artigo"
+      }
+     ],
+     "fonte": [
+      "\"Ez 26:1\" por 26:16",
+      "parêntese aberto e não fechado em \"(opp. לָבַשׁ\""
+     ],
+     "fonte_sha": "51676bd9608384a5",
+     "pt_antes": "3d20c4087fbf740a",
+     "pt_depois": "3d20c4087fbf740a",
+     "links": 58
+    },
+    {
+     "o": 8146,
+     "r": "C",
+     "nota": "infinitivo לפשע é de Esdras, não de Ezequiel",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Ezra 10:13",
+       "tipo": "emenda",
+       "por": "Ed 10:13 הרבינו לפשע בדבר הזה, citado no sentido 2; Ez 10:13 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"Ez 10:13\" por Ezr 10:13"
+     ],
+     "fonte_sha": "4c837d2d8f012566",
+     "pt_antes": "255e2941a523cf1c",
+     "pt_depois": "255e2941a523cf1c",
+     "links": 48
+    },
+    {
+     "o": 8147,
+     "r": "C",
+     "nota": "as duas remissões a עון pedem \"iniquidade\", não o verbo \"habitar\"",
+     "refs": [
+      {
+       "n": 87,
+       "alvo": "BDB, עָוֹן",
+       "tipo": "lexico",
+       "por": "culpa da transgressão: עָוֹן, não עוּן (habitar)"
+      },
+      {
+       "n": 101,
+       "alvo": "BDB, עָוֹן",
+       "tipo": "lexico",
+       "por": "castigo: עָוֹן sentido 3, não עוּן (habitar)"
+      }
+     ],
+     "fonte": [
+      "\"by by sinner\": palavra repetida"
+     ],
+     "fonte_sha": "dc9e58299b121c8e",
+     "pt_antes": "56724aeaf66d2f80",
+     "pt_depois": "56724aeaf66d2f80",
+     "links": 103
+    },
+    {
+     "o": 8158,
+     "r": "A",
+     "nota": "ψ 116:6 em bom sentido; שׁנר mantido como na fonte",
+     "fonte": [
+      "שׁנר por שֹׁמֵר (ψ 116:6)"
+     ],
+     "fonte_sha": "e3c4dc854d303935",
+     "pt_antes": "f2e865b5e71cb1b5",
+     "pt_depois": "f2e865b5e71cb1b5",
+     "links": 25
+    },
+    {
+     "o": 8161,
+     "r": "C",
+     "nota": "מְפַתֶּיהָ está em Os 2:16; Pual 20:7, 10 é de Jeremias",
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "Hosea 2:16",
+       "tipo": "emenda",
+       "por": "2:16 הנה אנכי מפתיה; 2:15 não tem a forma"
+      }
+     ],
+     "fonte": [
+      "\"Ho 2:15\" por 2:16",
+      "f. פּוֹתֶה por פּוֹתָה (Os 7:11, certo logo abaixo)",
+      "Pual: \"20:7, 10\" sem o livro (Je), depois de Pr 25:15"
+     ],
+     "fonte_sha": "dc13df8b28a289a9",
+     "pt_antes": "d03da59aed2f2b17",
+     "pt_depois": "d03da59aed2f2b17",
+     "links": 43
+    },
+    {
+     "o": 8162,
+     "r": "C",
+     "nota": "1 Cr 1:4 e 1:5 trocados entre si na fonte",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Chronicles 1:5",
+       "tipo": "emenda",
+       "por": "paralelo literal de Gn 10:2 (בני יפת גמר)"
+      },
+      {
+       "n": 11,
+       "alvo": "I Chronicles 1:4",
+       "tipo": "emenda",
+       "por": "forma pausal וָיָֽפֶת está em 1:4; 1:5 traz יֶ֫פֶת"
+      }
+     ],
+     "fonte": [
+      "1 Ch 1:4 e 1:5 trocados",
+      "\"׃יֶפֶת\" solto depois da citação de Gn 9:27"
+     ],
+     "fonte_sha": "91bed4f0d73aa81d",
+     "pt_antes": "6ec9f393f6029f6e",
+     "pt_depois": "6ec9f393f6029f6e",
+     "links": 11
+    },
+    {
+     "o": 8166,
+     "r": "C",
+     "nota": "portas do céu ψ 78:23; comportas Is 24:18; Gn 8:6 deslocado",
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "Psalms 78:23",
+       "tipo": "emenda",
+       "por": "78:23 ודלתי שמים פתח; 78:33 não tem o verbo"
+      },
+      {
+       "n": 118,
+       "alvo": "Isaiah 24:18",
+       "tipo": "emenda",
+       "por": "24:18 ארבות ממרום נפתחו; 24:13 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"ψ 78:33\" por 78:23; \"Is 24:13\" por 24:18",
+      "Gn 8:6 (Noé abre חַלּוֹן) aparece sob אֲרֻבּוֹת הַשָּׁמַיִם",
+      "parênteses sem par em Pi. 2 e 3"
+     ],
+     "impresso": "Qal, \"window\": ver se Gn 8:6 (J) vem junto de חַלּוֹן, antes de 2 K 13:17, e não sob אֲרֻבּוֹת הַשָּׁמַיִם",
+     "fonte_sha": "f29e82237594a8db",
+     "pt_antes": "7d45f5e682efc4ce",
+     "pt_depois": "7d45f5e682efc4ce",
+     "links": 151
+    },
+    {
+     "o": 8167,
+     "r": "P",
+     "nota": "2 S 17:9 traz הַפְּחָתִים (פַּחַת), não פֶּתַח: conferir o parêntese do gênero",
+     "refs": [
+      {
+       "n": 59,
+       "alvo": "Ezekiel 40",
+       "tipo": "contexto",
+       "por": "\"40–42\" são capítulos; o link abria 40:40-42"
+      },
+      {
+       "n": 79,
+       "alvo": "II Kings 10:8",
+       "tipo": "emenda",
+       "por": "10:8 פתח השער; 10:3 não tem o lema"
+      },
+      {
+       "n": 83,
+       "alvo": "I Chronicles 19:9",
+       "tipo": "emenda",
+       "por": "19:9 פתח העיר, paralelo de 2 S 10:8"
+      },
+      {
+       "n": 96,
+       "alvo": "Ezekiel 40:40",
+       "tipo": "emenda",
+       "por": "único 40:4x com פתח השער; 40:4 não tem o lema"
+      },
+      {
+       "n": 99,
+       "alvo": "Micah 5:5",
+       "tipo": "versificacao",
+       "por": "בפתחיה está em 5:5 no UXLC"
+      }
+     ],
+     "fonte": [
+      "\"2 K 10:3\" por 10:8; \"1 Ch 19:6\" por 19:9; \"Ez 40:4\" por 40:40",
+      "2 S 17:9 com אַחַד/אַחַת diz respeito a פַּחַת"
+     ],
+     "impresso": "Cabeçalho: ver a citação do gênero feminino (2 S 17:9, We אַחַד por אַחַת); e, no fim, se é Ez 40:40 em vez de 40:4",
+     "fonte_sha": "313529b1becfdfd0",
+     "pt_antes": "348f534f352ddc2c",
+     "pt_depois": "348f534f352ddc2c",
+     "links": 100
+    },
+    {
+     "o": 8172,
+     "r": "C",
+     "nota": "\"11, 12\" são capítulos de Juízes",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Judges 11",
+       "tipo": "contexto",
+       "por": "\"+ 26 times 11, 12\": capítulo 11"
+      },
+      {
+       "n": 3,
+       "alvo": "Judges 12",
+       "tipo": "contexto",
+       "por": "capítulo 12 de Juízes, não 11:12"
+      }
+     ],
+     "fonte_sha": "45b2cfedef883b94",
+     "pt_antes": "88d608bc9e7873cc",
+     "pt_depois": "88d608bc9e7873cc",
+     "links": 5
+    },
+    {
+     "o": 8185,
+     "r": "A",
+     "nota": "tribo e território separados; 1 Cr 12:41 com v 40 de van d. H. confere",
+     "fonte_sha": "70f96f278ed82723",
+     "pt_antes": "a8101d7bfb70b6c5",
+     "pt_depois": "a8101d7bfb70b6c5",
+     "links": 33
+    },
+    {
+     "o": 8188,
+     "r": "A",
+     "nota": "peçonha, surdez e toca da serpente conferem com Dt, Sl e Is",
+     "fonte_sha": "2f4f771722fee626",
+     "pt_antes": "d7ecacb38e2a9217",
+     "pt_depois": "d7ecacb38e2a9217",
+     "links": 8
+    },
+    {
+     "o": 8192,
+     "r": "C",
+     "nota": "\"J.Aram.\" traduzido; פּוֹי é abreviação corrompida",
+     "edicoes": [
+      {
+       "de": "hebraico pós-bíblico id., J.Aram. פְּתַר",
+       "para": "hebraico pós-bíblico id., aramaico judaico פְּתַר",
+       "por": "abreviação inglesa não traduzida"
+      }
+     ],
+     "fonte": [
+      "פּוֹי em Gn 41:8 por פּוֹ׳ (= פּוֹתֵר)"
+     ],
+     "impresso": "Fim do artigo: forma citada para Gn 41:8 (פּוֹי deve ser פּוֹ׳)",
+     "fonte_sha": "4fda1a2ea8c7c245",
+     "pt_antes": "ef6849c5e36f1ee7",
+     "pt_depois": "f91ed71e243ec9c8",
+     "links": 12
+    },
+    {
+     "o": 8202,
+     "r": "C",
+     "nota": "\"De Job 2\" é a 2.ª edição do comentário de Delitzsch",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "De Job²: comentário de Delitzsch a Jó, 2.ª ed.; Jó 2 não fala de lótus"
+      }
+     ],
+     "fonte": [
+      "\"Job 2\" por Job² (edição)"
+     ],
+     "fonte_sha": "545d74d956ba691b",
+     "pt_antes": "7425fdc2c5e0c25e",
+     "pt_depois": "7425fdc2c5e0c25e",
+     "links": 3
+    },
+    {
+     "o": 8204,
+     "r": "P",
+     "nota": "1 S 25:5 não dá número de ovelhas; destino sem prova",
+     "edicoes": [
+      {
+       "de": "(possivelmente <b>m.</b> v. ‹2›",
+       "para": "(possivelmente <b>m.</b> v ‹2›",
+       "por": "v = versículo 39a, não \"veja\""
+      },
+      {
+       "de": "mas duvidoso, v. ‹3›",
+       "para": "mas duvidoso, v ‹3›",
+       "por": "v = versículo 39b, não \"veja\""
+      },
+      {
+       "de": "עֲנִיֵּי הַצּ׳ v. ‹107›",
+       "para": "עֲנִיֵּי הַצּ׳ v ‹107›",
+       "por": "v = versículo 7"
+      }
+     ],
+     "fonte": [
+      "\"1 S 25:2, 5, 18\": o v. 5 fala de dez moços",
+      "צ׳ חַהֲרֵגָה por הַהֲרֵגָה (Zc 11:4)",
+      "כִּבְשׂת sem vogal na segunda sílaba"
+     ],
+     "impresso": "Sentido 1 b: citações de 1 S 25 depois de \"larger numbers v.\" (2, 5, 18?)",
+     "fonte_sha": "2df8ea59828a1372",
+     "pt_antes": "3c272e0de7f2b1f5",
+     "pt_depois": "bd8f2562a3fca93c",
+     "links": 110
+    },
+    {
+     "o": 8209,
+     "r": "C",
+     "nota": "Is², \"1st\", \"1 b\" e \"v. I.\" mal lidos; vários destinos errados",
+     "edicoes": [
+      {
+       "de": "(outras interpretações, v.^{b} fig. de Israel)",
+       "para": "(outras interpretações, v^{b} fig. de Israel)",
+       "por": "v^b = segunda metade do versículo, não \"veja\""
+      },
+      {
+       "de": "v. adiante, ‹104›",
+       "para": "v. I. ‹104›",
+       "por": "\"i.\" é o numeral do homônimo I. צְבִי, não infra"
+      },
+      {
+       "de": "‹172›º אֱלֹהֵי omitido. ‹173›",
+       "para": "‹172›º אֱלֹהֵי omitido ‹173›",
+       "por": "a omissão do primeiro אלהי refere-se a Je 7:3, 21; o ponto separava as citações"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Judges 8:6",
+       "tipo": "emenda",
+       "por": "8:6 traz לִֽצְבָאֲךָ֖; 8:9 não tem o lema"
+      },
+      {
+       "n": 12,
+       "alvo": "Deuteronomy 20:9",
+       "tipo": "emenda",
+       "por": "20:9 שרי צבאות; Nu 20:9 não tem o lema"
+      },
+      {
+       "n": 51,
+       "alvo": "I Chronicles 12:15",
+       "tipo": "versificacao",
+       "por": "ראשי הצבא; numeração do UXLC em 1 Cr 12 tem um versículo a mais"
+      },
+      {
+       "n": 112,
+       "alvo": "I Chronicles 12:34",
+       "tipo": "versificacao",
+       "por": "Zebulom, יוצאי צבא; numeração do UXLC em 1 Cr 12 tem um versículo a mais"
+      },
+      {
+       "n": 113,
+       "alvo": "I Chronicles 12:37",
+       "tipo": "versificacao",
+       "por": "Aser, יוצאי צבא; numeração do UXLC em 1 Cr 12 tem um versículo a mais"
+      },
+      {
+       "n": 134,
+       "alvo": "I Chronicles 12:26",
+       "tipo": "versificacao",
+       "por": "Simeão, גבורי חיל לצבא; numeração do UXLC em 1 Cr 12 tem um versículo a mais"
+      },
+      {
+       "n": 135,
+       "alvo": "I Chronicles 12:38",
+       "tipo": "versificacao",
+       "por": "transjordanianos, כלי צבא; numeração do UXLC em 1 Cr 12 tem um versículo a mais"
+      },
+      {
+       "n": 145,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"as v 11, 1 b\" remete ao sentido 1 b deste artigo"
+      },
+      {
+       "n": 172,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"1st\" = primeiro אלהי omitido, não Is 37:1"
+      },
+      {
+       "n": 212,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = segunda parte de Isaías (44:6; 45:13)"
+      },
+      {
+       "n": 226,
+       "alvo": "Zechariah 10",
+       "tipo": "contexto",
+       "por": "\"10–14\" são capítulos de Zacarias, não 9:10-14"
+      }
+     ],
+     "fonte": [
+      "\"Ju 8:9\" por 8:6; \"Nu 20:9\" por Dt 20:9",
+      "\"Is 2\" por Is²; \"1›st\" lido como citação",
+      "\"Belhefte\" por Beihefte"
+     ],
+     "fonte_sha": "ce2fbc07b3402950",
+     "pt_antes": "e04ff15230851113",
+     "pt_depois": "2b97f8d41a9e50f9",
+     "links": 238
+    },
+    {
+     "o": 8210,
+     "r": "A",
+     "nota": "remissão dupla a I e II צְבִי abre os dois homônimos",
+     "fonte": [
+      "o primeiro link recai sobre a vírgula depois de \"i\""
+     ],
+     "fonte_sha": "a5082236ea1c1f09",
+     "pt_antes": "a32453f3bc71b053",
+     "pt_depois": "a32453f3bc71b053",
+     "links": 2
+    },
+    {
+     "o": 8222,
+     "r": "A",
+     "nota": "plurais e adjuração de Ct 2:7; 3:5; v 8 é numeração de van d. H.",
+     "fonte_sha": "ea947023a7b952bc",
+     "pt_antes": "56d12d0a232364fa",
+     "pt_depois": "56d12d0a232364fa",
+     "links": 21
+    },
+    {
+     "o": 8232,
+     "r": "C",
+     "nota": "feminino provado por Lv 14:16, não 14:6",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Leviticus 14:16",
+       "tipo": "emenda",
+       "por": "14:16 אצבעו הימנית prova o feminino; 14:6 não tem o lema"
+      }
+     ],
+     "resumo": "אֶצְבַּע n.f. Lv 14:16 dedo: 1. dedo, esp. indicador do sacerdote; dedo de Deus; medida de espessura; 2. dedos dos pés 2 S 21:20",
+     "fonte": [
+      "\"Lv 14:6\" por 14:16"
+     ],
+     "fonte_sha": "91e9f8ad55010cb7",
+     "pt_antes": "723564af8d91086d",
+     "pt_depois": "723564af8d91086d",
+     "links": 28
+    },
+    {
+     "o": 8244,
+     "r": "A",
+     "nota": "1 S 24:11 (Gi) e v 12 (van d. H. Baer): contraste de edições mantido",
+     "fonte_sha": "55fb040c9cf029cb",
+     "pt_antes": "f94b8b5aaad3e1ac",
+     "pt_depois": "f94b8b5aaad3e1ac",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

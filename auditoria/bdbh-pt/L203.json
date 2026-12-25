@@ -1,0 +1,829 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L203",
+   "quando": "2026-12-25T11:26:31+00:00",
+   "resultado": {
+    "C": 9,
+    "A": 65,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 8926,
+     "r": "C",
+     "nota": "três acepções; 17:11 e 18:5 de Isaías já corretos pela tabela",
+     "refs": [
+      {
+       "n": 58,
+       "alvo": "BDB, קָצַר",
+       "tipo": "lexico",
+       "por": "Is 17:5 קֹצֵר, ceifeiro, é de II. קָצַר ceifar; o link abre I. קָצֵר, ser curto"
+      }
+     ],
+     "fonte_sha": "00f03dd4ebfd2077",
+     "pt_antes": "a7985198903ec8f9",
+     "pt_depois": "a7985198903ec8f9",
+     "links": 58
+    },
+    {
+     "o": 8927,
+     "r": "A",
+     "nota": "galhos, ramos; sufixos e paralelo שֹׁרֶשׁ conferem",
+     "fonte_sha": "ad51938304e9cb24",
+     "pt_antes": "ffb070c32dfa0e78",
+     "pt_depois": "ffb070c32dfa0e78",
+     "links": 6
+    },
+    {
+     "o": 8928,
+     "r": "A",
+     "nota": "remissão a I. קצה abre o verbo certo",
+     "fonte_sha": "abaf86ef4c70f940",
+     "pt_antes": "75ef9dc102756c8c",
+     "pt_depois": "75ef9dc102756c8c",
+     "links": 1
+    },
+    {
+     "o": 8929,
+     "r": "A",
+     "nota": "remissão a I. קרר abre o verbo certo",
+     "fonte_sha": "88eed4f964dfe09d",
+     "pt_antes": "94f99777c7a20dc8",
+     "pt_depois": "94f99777c7a20dc8",
+     "links": 1
+    },
+    {
+     "o": 8930,
+     "r": "A",
+     "nota": "remissão a I. קִיר, muro, confere",
+     "fonte_sha": "db9e3b1f1fc7bbc9",
+     "pt_antes": "999cf794df9957b9",
+     "pt_depois": "999cf794df9957b9",
+     "links": 1
+    },
+    {
+     "o": 8971,
+     "r": "C",
+     "nota": "Nifal de Jr 16:6 ajustado; línguas cognatas e MI conferem",
+     "edicoes": [
+      {
+       "de": "<i>não se fará</i> calva <i>por eles</i>",
+       "para": "ninguém <i>se fará calvo por eles</i>",
+       "por": "men shall not make themselves bald: sujeito indeterminado e sentido reflexivo"
+      }
+     ],
+     "fonte_sha": "a3237b398781dc44",
+     "pt_antes": "7203b4e29578f319",
+     "pt_depois": "211471b198e49b53",
+     "links": 6
+    },
+    {
+     "o": 8972,
+     "r": "A",
+     "nota": "Lv 13:41 traz גִּבֵּחַ; fonte grafa גִּכֵּחַ",
+     "fonte": [
+      "גִּכֵּחַ por גִּבֵּחַ (Lv 13:41 no UXLC)"
+     ],
+     "impresso": "Ver se o impresso traz גִּבֵּחַ (com bet) em lugar de גִּכֵּחַ.",
+     "fonte_sha": "45f3c0e584035cd5",
+     "pt_antes": "af46a18ce75d6458",
+     "pt_depois": "af46a18ce75d6458",
+     "links": 3
+    },
+    {
+     "o": 8973,
+     "r": "A",
+     "nota": "doze citações e acusativos cognatos conferem",
+     "fonte_sha": "9a460e5b0ca49b73",
+     "pt_antes": "80c14934a7dfa2d2",
+     "pt_depois": "80c14934a7dfa2d2",
+     "links": 12
+    },
+    {
+     "o": 8974,
+     "r": "A",
+     "nota": "oposição a גַּבַּחַת e versículos 42, 43, 55 conferem",
+     "fonte_sha": "a041fe2b91cb736a",
+     "pt_antes": "60853232cd29830d",
+     "pt_depois": "60853232cd29830d",
+     "links": 5
+    },
+    {
+     "o": 8975,
+     "r": "A",
+     "nota": "formas gregas Καρηθ, Καρηε e 12 vezes conferem",
+     "fonte_sha": "6687ef724f57f190",
+     "pt_antes": "8a4366e4c6d43ae5",
+     "pt_depois": "8a4366e4c6d43ae5",
+     "links": 2
+    },
+    {
+     "o": 8976,
+     "r": "C",
+     "nota": "16 e 17 são capítulos de Números, não versículos",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Numbers 16",
+       "tipo": "contexto",
+       "por": "+ 10 vezes nos capítulos 16 e 17: oito em Nm 16 além do v. 1"
+      },
+      {
+       "n": 9,
+       "alvo": "Numbers 17",
+       "tipo": "contexto",
+       "por": "capítulo 17: קרח em Nm 17:5 e 17:14, completando as 10 vezes"
+      }
+     ],
+     "fonte_sha": "5b2fa5ad8fd4b87b",
+     "pt_antes": "b094ccb49ad1e56d",
+     "pt_depois": "b094ccb49ad1e56d",
+     "links": 29
+    },
+    {
+     "o": 8977,
+     "r": "C",
+     "nota": "versículo 6 de van der Hooght equivale a 12:7",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Chronicles 12:7",
+       "tipo": "versificacao",
+       "por": "v. 6 em van d. H. é o mesmo versículo 12:7 do UXLC (הַקָּרְחִים)"
+      }
+     ],
+     "fonte_sha": "b4b7803591e1751a",
+     "pt_antes": "500bc6dbe3d3d9d9",
+     "pt_depois": "500bc6dbe3d3d9d9",
+     "links": 9
+    },
+    {
+     "o": 8978,
+     "r": "A",
+     "nota": "raiz de significado desconhecido; confere",
+     "fonte_sha": "fe3e33d003f72613",
+     "pt_antes": "dd47d7b26481d4e3",
+     "pt_depois": "dd47d7b26481d4e3",
+     "links": 0
+    },
+    {
+     "o": 8979,
+     "r": "A",
+     "nota": "geada e gelo; crítica de Hup e Krae confere",
+     "fonte_sha": "cc21611d98267b5d",
+     "pt_antes": "78e5c001bff99fd4",
+     "pt_depois": "78e5c001bff99fd4",
+     "links": 12
+    },
+    {
+     "o": 8980,
+     "r": "A",
+     "nota": "remissão a קרה confere",
+     "fonte_sha": "7f1ac065e7de28f5",
+     "pt_antes": "a41d59ab7ce79fd5",
+     "pt_depois": "a41d59ab7ce79fd5",
+     "links": 1
+    },
+    {
+     "o": 8981,
+     "r": "C",
+     "nota": "43:20 é de Eclesiástico, não de Ezequiel",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "ausente-uxlc",
+       "por": "citação de Eclesiástico (Ecclus 43:20), não de Ezequiel"
+      }
+     ],
+     "fonte_sha": "e4f897b956ecd70e",
+     "pt_antes": "a691a6e7c87c292a",
+     "pt_depois": "a691a6e7c87c292a",
+     "links": 3
+    },
+    {
+     "o": 8982,
+     "r": "A",
+     "nota": "árabe قَرْنٌ, قُرْنَةٌ e sabeu junto dos termos certos",
+     "fonte_sha": "44561b04e15aaa7b",
+     "pt_antes": "d7cc0b1652bded3d",
+     "pt_depois": "d7cc0b1652bded3d",
+     "links": 0
+    },
+    {
+     "o": 8983,
+     "r": "A",
+     "nota": "cinco acepções conferem; ×3 em Zc 2:2 não bate",
+     "fonte": [
+      "Zc 2:2 com (×3): קרנות ocorre uma vez em 2:2 e três em 2:4"
+     ],
+     "impresso": "Acepção 1 a: ver se o impresso traz Zc 2:2, 4 (×3) ou só Zc 2:4 (×3).",
+     "fonte_sha": "22743663c3746bdf",
+     "pt_antes": "771de7a84a91cfd3",
+     "pt_depois": "771de7a84a91cfd3",
+     "links": 80
+    },
+    {
+     "o": 8984,
+     "r": "A",
+     "nota": "denominativos de 5 e de 1 a conferem",
+     "fonte_sha": "798f5cafed883785",
+     "pt_antes": "d353b17d08f82543",
+     "pt_depois": "d353b17d08f82543",
+     "links": 4
+    },
+    {
+     "o": 8985,
+     "r": "A",
+     "nota": "remissão a פּוּךְ já corrigida pela tabela",
+     "fonte_sha": "281c9089124ded40",
+     "pt_antes": "85186eeb881a9b8b",
+     "pt_depois": "85186eeb881a9b8b",
+     "links": 2
+    },
+    {
+     "o": 8986,
+     "r": "A",
+     "nota": "citações de Macabeus e III. עַשְׁתָּרוֹת conferem",
+     "fonte_sha": "f2de4c32dccdeeea",
+     "pt_antes": "43e836dcb305b2f0",
+     "pt_depois": "43e836dcb305b2f0",
+     "links": 7
+    },
+    {
+     "o": 8987,
+     "r": "A",
+     "nota": "ordem Is 46:2, 46:1 e cognatos de tornozelo conferem",
+     "fonte_sha": "c66f06869bc246f2",
+     "pt_antes": "bbd0daec31769a6f",
+     "pt_depois": "bbd0daec31769a6f",
+     "links": 2
+    },
+    {
+     "o": 8988,
+     "r": "A",
+     "nota": "pares Ex 26 = Ex 36 e laçadas conferem",
+     "fonte_sha": "bd6374d9aeab1ff4",
+     "pt_antes": "ff6bf0435c4169a3",
+     "pt_depois": "ff6bf0435c4169a3",
+     "links": 12
+    },
+    {
+     "o": 8989,
+     "r": "A",
+     "nota": "etimologia ל + קֶרֶס e paralelo do salmo conferem",
+     "fonte_sha": "0fd6fc85965e851e",
+     "pt_antes": "a0d40cda48b8984c",
+     "pt_depois": "a0d40cda48b8984c",
+     "links": 3
+    },
+    {
+     "o": 8990,
+     "r": "A",
+     "nota": "formas gregas e Ne 7:47 pela tabela conferem",
+     "fonte_sha": "a5eefba76174d7d8",
+     "pt_antes": "c24b3a65e9955ab5",
+     "pt_depois": "c24b3a65e9955ab5",
+     "links": 2
+    },
+    {
+     "o": 8991,
+     "r": "A",
+     "nota": "(1)-(3), Qal 1-4 e Nifal conferem; Gr preterido",
+     "fonte_sha": "83cf132ee6d469c0",
+     "pt_antes": "7638e53daa2fd03b",
+     "pt_depois": "7638e53daa2fd03b",
+     "links": 54
+    },
+    {
+     "o": 8992,
+     "r": "A",
+     "nota": "doze pedaços e trapos de Pv 23:21 conferem",
+     "fonte_sha": "4be5748ff3330104",
+     "pt_antes": "a76397a863a6c885",
+     "pt_depois": "a76397a863a6c885",
+     "links": 5
+    },
+    {
+     "o": 8993,
+     "r": "A",
+     "nota": "negação do Sl 35:19 e assírio ṭîṭa iḳtariṣ conferem",
+     "fonte_sha": "b88d3538dfd9ad7d",
+     "pt_antes": "5eb2eb0ed5f1f2c2",
+     "pt_depois": "5eb2eb0ed5f1f2c2",
+     "links": 5
+    },
+    {
+     "o": 8994,
+     "r": "A",
+     "nota": "stimulator e excidium mantidos em latim; confere",
+     "fonte_sha": "93220b3085685555",
+     "pt_antes": "4bafe06d6cd85b2d",
+     "pt_depois": "4bafe06d6cd85b2d",
+     "links": 1
+    },
+    {
+     "o": 8995,
+     "r": "A",
+     "nota": "7:7 a/b e leitura הַקּוֹרוֹת conferem",
+     "fonte_sha": "7589c1acfe245b88",
+     "pt_antes": "ec2a150e252760e5",
+     "pt_depois": "ec2a150e252760e5",
+     "links": 13
+    },
+    {
+     "o": 8996,
+     "r": "C",
+     "nota": "הַקַּרְקָעָה está em Js 15:3, não 15:13",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Joshua 15:3",
+       "tipo": "emenda",
+       "por": "הַקַּרְקָעָה está em Js 15:3, fronteira sul de Judá; 15:13 trata de Calebe"
+      }
+     ],
+     "fonte": [
+      "Jos 15:13 por 15:3"
+     ],
+     "fonte_sha": "f865a8c66f58d529",
+     "pt_antes": "5f0dd199579e56e0",
+     "pt_depois": "5f0dd199579e56e0",
+     "links": 1
+    },
+    {
+     "o": 8997,
+     "r": "A",
+     "nota": "Jz 8:10 e forma grega conferem",
+     "fonte_sha": "e4bc7a4547ccef4d",
+     "pt_antes": "c9ef2f64acbed6c0",
+     "pt_depois": "c9ef2f64acbed6c0",
+     "links": 1
+    },
+    {
+     "o": 8998,
+     "r": "A",
+     "nota": "leitura קָדְקֹד em Nm 24:17 confere",
+     "fonte_sha": "1072ec1848bcdf98",
+     "pt_antes": "0b09b554e75bf041",
+     "pt_depois": "0b09b554e75bf041",
+     "links": 1
+    },
+    {
+     "o": 8999,
+     "r": "A",
+     "nota": "Jr 6:7 a/b e Nitpael נִתְקָרֵר conferem",
+     "fonte_sha": "99b7682a0385f62f",
+     "pt_antes": "2f25f62a0f494a95",
+     "pt_depois": "2f25f62a0f494a95",
+     "links": 2
+    },
+    {
+     "o": 9000,
+     "r": "A",
+     "nota": "Kt/Qr de Pv 17:27 conferem",
+     "fonte_sha": "bd1b3e54f3ba0363",
+     "pt_antes": "bb841f1149c7e1b0",
+     "pt_depois": "bb841f1149c7e1b0",
+     "links": 3
+    },
+    {
+     "o": 9001,
+     "r": "A",
+     "nota": "Gn 8:22, par com חֹם, confere",
+     "fonte_sha": "a5e9bf6348273c93",
+     "pt_antes": "e4df313001dc113b",
+     "pt_depois": "e4df313001dc113b",
+     "links": 1
+    },
+    {
+     "o": 9002,
+     "r": "A",
+     "nota": "conjectura מִמְּזָוִים e Sl 144:13 conferem",
+     "fonte_sha": "d277546f427a22eb",
+     "pt_antes": "59be178e72a4b6dd",
+     "pt_depois": "59be178e72a4b6dd",
+     "links": 9
+    },
+    {
+     "o": 9003,
+     "r": "A",
+     "nota": "Jz 3:20 e 3:24 conferem",
+     "fonte_sha": "31abb80d14e57600",
+     "pt_antes": "fd748fbd8f9a768f",
+     "pt_depois": "fd748fbd8f9a768f",
+     "links": 2
+    },
+    {
+     "o": 9004,
+     "r": "A",
+     "nota": "Pilpel duvidoso e remissão a I. קִיר 3 conferem",
+     "fonte_sha": "053944feee7a6a14",
+     "pt_antes": "0871576ab8a84aed",
+     "pt_depois": "0871576ab8a84aed",
+     "links": 1
+    },
+    {
+     "o": 9005,
+     "r": "A",
+     "nota": "cognato pós-bíblico קָרַשׁ confere",
+     "fonte_sha": "673526ebebe2d794",
+     "pt_antes": "87606fcdd4498f8d",
+     "pt_depois": "87606fcdd4498f8d",
+     "links": 0
+    },
+    {
+     "o": 9006,
+     "r": "C",
+     "nota": "15, 26 e 35:11 são de Êxodo, não Ezequiel",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Exodus 26:15",
+       "tipo": "contexto",
+       "por": "הַקְּרָשִׁים do tabernáculo em Ex 26:15"
+      },
+      {
+       "n": 6,
+       "alvo": "Exodus 26:26",
+       "tipo": "contexto",
+       "por": "לְקַרְשֵׁי em Ex 26:26"
+      },
+      {
+       "n": 7,
+       "alvo": "Exodus 35:11",
+       "tipo": "contexto",
+       "por": "קְרָשָׁיו em Ex 35:11"
+      }
+     ],
+     "fonte_sha": "ab74bfde88b5578e",
+     "pt_antes": "3602c12fa1c715d0",
+     "pt_depois": "3602c12fa1c715d0",
+     "links": 13
+    },
+    {
+     "o": 9007,
+     "r": "A",
+     "nota": "remissão a קרה confere",
+     "fonte_sha": "4cdba7373bc32ff3",
+     "pt_antes": "e86dc80fc0b999c3",
+     "pt_depois": "e86dc80fc0b999c3",
+     "links": 1
+    },
+    {
+     "o": 9008,
+     "r": "P",
+     "nota": "falta algo entre o árabe e o etíope na fonte",
+     "fonte": [
+      "قَشْوَةٌ: 2 Ethiopic: algarismo solto e glosa árabe possivelmente perdida"
+     ],
+     "impresso": "Ver o que está entre قَشْوَةٌ e o etíope ቀሡት (glosa árabe, algarismo 2) e a forma talmúdica קִסְטְ.",
+     "fonte_sha": "d58cec2b8499d719",
+     "pt_antes": "5a54bc0794714b1c",
+     "pt_depois": "5a54bc0794714b1c",
+     "links": 0
+    },
+    {
+     "o": 9009,
+     "r": "P",
+     "nota": "forma com sufixo de Ex 25:29 ausente na fonte",
+     "fonte": [
+      "2 sf. (of table) Ex 25:29: algarismo solto e forma hebraica ausente (no texto, קְשׂוֹתָיו)",
+      "glosa jars of the drink-offering presa ao link de Nu 4:7"
+     ],
+     "impresso": "Ver a forma com sufixo antes de (of table) Ex 25:29 e o algarismo 2 solto.",
+     "fonte_sha": "7d1fec1501c37a36",
+     "pt_antes": "35b6fe3959b3f56f",
+     "pt_depois": "35b6fe3959b3f56f",
+     "links": 4
+    },
+    {
+     "o": 9010,
+     "r": "A",
+     "nota": "tinteiro; Ez 9:2, 3, 11 conferem",
+     "fonte_sha": "1df09c82b8d75362",
+     "pt_antes": "109b4d0dad165727",
+     "pt_depois": "109b4d0dad165727",
+     "links": 3
+    },
+    {
+     "o": 9011,
+     "r": "A",
+     "nota": "raiz de significado duvidoso; confere",
+     "fonte_sha": "f064a1ef6a2b1e0d",
+     "pt_antes": "e6e6d9df3a6164b9",
+     "pt_depois": "e6e6d9df3a6164b9",
+     "links": 0
+    },
+    {
+     "o": 9012,
+     "r": "A",
+     "nota": "valor desconhecido, três citações conferem",
+     "fonte_sha": "4a62d8573ed096b4",
+     "pt_antes": "e88db28aa30bf7da",
+     "pt_depois": "e88db28aa30bf7da",
+     "links": 3
+    },
+    {
+     "o": 9013,
+     "r": "A",
+     "nota": "tronco IV e fontes Berggren, Muḥiṭ, Dozy conferem",
+     "fonte_sha": "077d86fc733798b1",
+     "pt_antes": "3c110f61b04f4dfd",
+     "pt_depois": "3c110f61b04f4dfd",
+     "links": 0
+    },
+    {
+     "o": 9014,
+     "r": "A",
+     "nota": "escamas de peixe, couraça e crocodilo conferem",
+     "fonte_sha": "2d1769cd5381f205",
+     "pt_antes": "1598d184609a496f",
+     "pt_depois": "1598d184609a496f",
+     "links": 7
+    },
+    {
+     "o": 9015,
+     "r": "A",
+     "nota": "remissão a קשׁשׁ confere",
+     "fonte_sha": "d05c75f32bbf3c41",
+     "pt_antes": "e7a9f125d942f6db",
+     "pt_depois": "e7a9f125d942f6db",
+     "links": 1
+    },
+    {
+     "o": 9016,
+     "r": "A",
+     "nota": "púnico κισσον, siríaco e grego junto dos termos certos",
+     "fonte_sha": "a2a470a5e4311ef8",
+     "pt_antes": "54eb96173f3ef000",
+     "pt_depois": "54eb96173f3ef000",
+     "links": 1
+    },
+    {
+     "o": 9017,
+     "r": "A",
+     "nota": "plural קִשֻּׁאִים em Nm 11:5 confere",
+     "fonte_sha": "1810ed79a60ead1a",
+     "pt_antes": "57c647bbe8511094",
+     "pt_depois": "57c647bbe8511094",
+     "links": 1
+    },
+    {
+     "o": 9018,
+     "r": "A",
+     "nota": "campo de pepinos; Jr 10:5 e Baruc 6:70 conferem",
+     "fonte_sha": "ea12d4e40a1591df",
+     "pt_antes": "0363518edeb8f94f",
+     "pt_depois": "0363518edeb8f94f",
+     "links": 2
+    },
+    {
+     "o": 9019,
+     "r": "A",
+     "nota": "regências אֶל, עַל, ל, ב e Jó 33:31 conferem",
+     "fonte_sha": "2d7c742adf7a49fc",
+     "pt_antes": "6bfa00ad50624953",
+     "pt_depois": "6bfa00ad50624953",
+     "links": 42
+    },
+    {
+     "o": 9020,
+     "r": "A",
+     "nota": "asterisco solto da fonte omitido; Is 21:7 confere",
+     "fonte": [
+      "asterisco solto depois de 2 K 4:31"
+     ],
+     "fonte_sha": "3c314080aa8dada5",
+     "pt_antes": "3ef5624e3afe5332",
+     "pt_depois": "3ef5624e3afe5332",
+     "links": 5
+    },
+    {
+     "o": 9021,
+     "r": "A",
+     "nota": "Ne 1:6 e 1:11 conferem",
+     "fonte_sha": "9c7b28d69f88b5e3",
+     "pt_antes": "15c7ce8abcacaecf",
+     "pt_depois": "15c7ce8abcacaecf",
+     "links": 2
+    },
+    {
+     "o": 9022,
+     "r": "A",
+     "nota": "plural feminino com ל de coisa confere",
+     "fonte_sha": "6909a43751e3a918",
+     "pt_antes": "68fed57017f827ff",
+     "pt_depois": "68fed57017f827ff",
+     "links": 3
+    },
+    {
+     "o": 9023,
+     "r": "C",
+     "nota": "2Rs 2:10 corrigido; demais troncos conferem",
+     "edicoes": [
+      {
+       "de": "<i>foste duro no pedir</i>",
+       "para": "<i>tornaste difícil o pedir</i>",
+       "por": "thou hast made hard to ask: Hifil causativo; a dureza é do pedido, não de Eliseu"
+      }
+     ],
+     "fonte": [
+      "Pharach por Pharaoh"
+     ],
+     "fonte_sha": "59b7ef7d661fe5e5",
+     "pt_antes": "27cd9ae82f9cdb30",
+     "pt_depois": "4e93ee7295232499",
+     "links": 39
+    },
+    {
+     "o": 9024,
+     "r": "C",
+     "nota": "comparativo é 2Sm 3:39; cf. de Ct 8:6 é Gn 49:7",
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "II Samuel 3:39",
+       "tipo": "emenda",
+       "por": "קָשִׁים מִמֶּנִּי, com מִן comparativo, está em 2Sm 3:39; 3:29 não tem o adjetivo"
+      },
+      {
+       "n": 35,
+       "alvo": "Genesis 49:7",
+       "tipo": "emenda",
+       "por": "49:7 reúne עָז e קָשָׁתָה, o paralelo de Ct 8:6; 49:9 é o leão de Judá"
+      }
+     ],
+     "fonte": [
+      "2 S 3:29 por 3:39",
+      "Gn 49:9 por 49:7",
+      "‖ עַוָּה: Ct 8:6 traz עַזָּה"
+     ],
+     "impresso": "Acepção 2 b: ver se o paralelo de Ct 8:6 é עַזָּה, e não עַוָּה.",
+     "fonte_sha": "ed96d64d4ecfd5e8",
+     "pt_antes": "2ba05942bb976e70",
+     "pt_depois": "2ba05942bb976e70",
+     "links": 46
+    },
+    {
+     "o": 9025,
+     "r": "A",
+     "nota": "construto de Dt 9:27 confere",
+     "fonte_sha": "41b2f23e110836e8",
+     "pt_antes": "5a8424298f703837",
+     "pt_depois": "5a8424298f703837",
+     "links": 1
+    },
+    {
+     "o": 9026,
+     "r": "A",
+     "nota": "paralelo קֶדֶשׁ em 1Cr 6:57 confere",
+     "fonte_sha": "1658412858a8c499",
+     "pt_antes": "1697d078bebd11f0",
+     "pt_depois": "1697d078bebd11f0",
+     "links": 3
+    },
+    {
+     "o": 9027,
+     "r": "A",
+     "nota": "latim decorticavit, tornavit mantido; confere",
+     "fonte_sha": "78154c689b6dee75",
+     "pt_antes": "43c396c985a95057",
+     "pt_depois": "43c396c985a95057",
+     "links": 0
+    },
+    {
+     "o": 9028,
+     "r": "A",
+     "nota": "obra de torneiro com interrogação confere",
+     "fonte_sha": "b376c47984937aeb",
+     "pt_antes": "ba07017188133c62",
+     "pt_depois": "ba07017188133c62",
+     "links": 1
+    },
+    {
+     "o": 9029,
+     "r": "A",
+     "nota": "querubins, candelabro, clarins conferem",
+     "fonte_sha": "94c62bcafb2f754b",
+     "pt_antes": "1e04e9e269777952",
+     "pt_depois": "1e04e9e269777952",
+     "links": 9
+    },
+    {
+     "o": 9030,
+     "r": "A",
+     "nota": "conjecturas para Jó 39:16 e sinal < conferem",
+     "fonte_sha": "524b59bf7cdf1b94",
+     "pt_antes": "6073f5345b0af0a3",
+     "pt_depois": "6073f5345b0af0a3",
+     "links": 2
+    },
+    {
+     "o": 9031,
+     "r": "A",
+     "nota": "forma aramaica de קֶשֶׁת confere",
+     "fonte_sha": "0631ac7385aa8c9b",
+     "pt_antes": "8114444b5cbd459f",
+     "pt_depois": "8114444b5cbd459f",
+     "links": 1
+    },
+    {
+     "o": 9032,
+     "r": "A",
+     "nota": "palmireno, mandeu e empréstimo árabe conferem",
+     "fonte_sha": "cfe3ea5971f379a1",
+     "pt_antes": "ffe911f213021aa8",
+     "pt_depois": "ffe911f213021aa8",
+     "links": 0
+    },
+    {
+     "o": 9033,
+     "r": "A",
+     "nota": "glosa aramaica segundo Toy confere",
+     "fonte_sha": "ad8c10448e13b02f",
+     "pt_antes": "5d624abbdcd96b14",
+     "pt_depois": "5d624abbdcd96b14",
+     "links": 1
+    },
+    {
+     "o": 9034,
+     "r": "A",
+     "nota": "remissão a I. קשׁה confere",
+     "fonte_sha": "a2f8ca9dc8fe999c",
+     "pt_antes": "7a27b5bf552b2743",
+     "pt_depois": "7a27b5bf552b2743",
+     "links": 1
+    },
+    {
+     "o": 9035,
+     "r": "A",
+     "nota": "conspirações de Reis/Crônicas conferem; prop. já bem vertido",
+     "fonte": [
+      "proposes well-knit por prop. (= propriamente)"
+     ],
+     "fonte_sha": "f4564282dabb0399",
+     "pt_antes": "ddd6ffba1e13d6fa",
+     "pt_depois": "ddd6ffba1e13d6fa",
+     "links": 55
+    },
+    {
+     "o": 9036,
+     "r": "A",
+     "nota": "Ez 22:25 e leitura אֲשֶׁר נְשִׂיאֶיהָ conferem",
+     "fonte_sha": "6510da2b147c6c12",
+     "pt_antes": "ac2c75d4e157c0f7",
+     "pt_depois": "ac2c75d4e157c0f7",
+     "links": 19
+    },
+    {
+     "o": 9037,
+     "r": "A",
+     "nota": "remissão ao Piel de Is 49:18 confere",
+     "fonte_sha": "54321ff3fc179e8c",
+     "pt_antes": "b70b77431d104614",
+     "pt_depois": "b70b77431d104614",
+     "links": 3
+    },
+    {
+     "o": 9038,
+     "r": "A",
+     "nota": "Targum de Ex 15:7 e Is 40:24 confere",
+     "fonte_sha": "9da60a333aa224aa",
+     "pt_antes": "d520106f811638d3",
+     "pt_depois": "d520106f811638d3",
+     "links": 2
+    },
+    {
+     "o": 9039,
+     "r": "A",
+     "nota": "símiles do fogo e do vento conferem",
+     "fonte_sha": "1fda6016bbc59676",
+     "pt_antes": "511b68c365b21591",
+     "pt_depois": "511b68c365b21591",
+     "links": 19
+    },
+    {
+     "o": 9040,
+     "r": "A",
+     "nota": "Poel; objetos קַשׁ, תֶּבֶן e עֵצִים conferem",
+     "fonte_sha": "2de4a599c1a404fb",
+     "pt_antes": "340c8a44f46293e0",
+     "pt_depois": "340c8a44f46293e0",
+     "links": 12
+    },
+    {
+     "o": 9041,
+     "r": "A",
+     "nota": "AV RV e conjectura הִתְבּוֹשְׁשׁוּ conferem",
+     "fonte_sha": "93eaaf52d4f0aec3",
+     "pt_antes": "7d355a308a527299",
+     "pt_depois": "7d355a308a527299",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}
