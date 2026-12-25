@@ -55,7 +55,7 @@ window.ScripturaBDBHpt.batch096={
       "translator": "T021",
       "translation_note": "\"slay, refuse\" como sentido do siríaco é suspeito (talvez \"clay, refuse\", barro, refugo); traduzido conforme a fonte.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "glosa inglesa do siríaco ܪܶܦܬܶܐ: 'slay' ou 'slag, refuse', e a grafia siríaca",
+      "printed_check_note": "ver a glosa inglesa da palavra siríaca ܪܶܦܬܶܐ: 'slay' ou 'slag', e a própria forma siríaca",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -176,13 +176,13 @@ window.ScripturaBDBHpt.batch096={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "\"1 s.\" e \"3 fpl.\" perderam o algarismo da pessoa, que a fonte absorveu nos links ‹4› e ‹9›; pessoa restituída.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9511,
       "headword": "רָצוֹן",
       "ref": "BDB, רָצוֹן",
-      "html": "† <big><span dir=\"rtl\">רָצוֹן</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>boa vontade, favor, aceitação, vontade</strong>;—absoluto <span dir=\"rtl\">ר׳</span> <a data-ref=\"Deuteronomy 33:23\" href=\"/Deuteronomy.33.23\">Dt 33:23</a> +; construto <span dir=\"rtl\">רְצוֹן</span> <a data-ref=\"Psalms 145:19\" href=\"/Psalms.145.19\">ψ 145:19</a> +; com sufixo <span dir=\"rtl\">רְצוֹנִי</span> <a data-ref=\"Isaiah 60:10\" href=\"/Isaiah.60.10\">Is 60:10</a>, <span dir=\"rtl\">רְצֹנוֹ</span> <a data-ref=\"Daniel 8:4\" href=\"/Daniel.8.4\">Dn 8:4</a> +, etc.;—<br><strong>1.</strong>  <em>boa vontade, favor:</em> <strong>a.</strong>  de Deus, <a data-ref=\"Deuteronomy 33:16\" href=\"/Deuteronomy.33.16\">Dt 33:16</a>; <a data-ref=\"Isaiah 60:10\" href=\"/Isaiah.60.10\">Is 60:10</a> <a data-ref=\"Psalms 5:13\" href=\"/Psalms.5.13\">ψ 5:13</a>; <a data-ref=\"Psalms 30:6\" href=\"/Psalms.30.6\">30:6</a>, <a data-ref=\"Psalms 30:8\" href=\"/Psalms.30.8\">8</a>; <a data-ref=\"Psalms 51:20\" href=\"/Psalms.51.20\">51:20</a>; <a data-ref=\"Psalms 89:18\" href=\"/Psalms.89.18\">89:18</a>; <a data-ref=\"Psalms 106:4\" href=\"/Psalms.106.4\">106:4</a>; <a data-ref=\"Proverbs 8:35\" href=\"/Proverbs.8.35\">Pr 8:35</a>; <a data-ref=\"Proverbs 12:2\" href=\"/Proverbs.12.2\">12:2</a>; <a data-ref=\"Proverbs 18:22\" href=\"/Proverbs.18.22\">18:22</a>; <span dir=\"rtl\">עֵת ר׳</span> <a data-ref=\"Isaiah 49:8\" href=\"/Isaiah.49.8\">Is 49:8</a> <a data-ref=\"Psalms 69:14\" href=\"/Psalms.69.14\">ψ 69:14</a>; <span dir=\"rtl\">יוֹם ר׳</span> <a data-ref=\"Isaiah 58:5\" href=\"/Isaiah.58.5\">Is 58:5</a>; <span dir=\"rtl\">שְׁנַת־ר׳</span> <a data-ref=\"Isaiah 61:2\" href=\"/Isaiah.61.2\">Is 61:2</a>; ‖ <span dir=\"rtl\">בְּרָכָה</span> <a data-ref=\"Deuteronomy 33:23\" href=\"/Deuteronomy.33.23\">Dt 33:23</a>; em oposição a <span dir=\"rtl\">תּוֹעֵכָה</span> <a data-ref=\"Proverbs 11:1\" href=\"/Proverbs.11.1\">Pr 11:1</a>, <a data-ref=\"Proverbs 11:20\" href=\"/Proverbs.11.20\">20</a>; <a data-ref=\"Proverbs 12:22\" href=\"/Proverbs.12.22\">12:22</a>; <a data-ref=\"Proverbs 15:8\" href=\"/Proverbs.15.8\">15:8</a>. <strong>b.</strong>  de homens: em geral <a data-ref=\"Proverbs 10:32\" href=\"/Proverbs.10.32\">Pr 10:32</a>; <a data-ref=\"Proverbs 11:27\" href=\"/Proverbs.11.27\">11:27</a>; <a data-ref=\"Proverbs 14:9\" href=\"/Proverbs.14.9\">14:9</a>; de reis v. <a data-ref=\"Proverbs 14:35\" href=\"/Proverbs.14.35\">35</a> <a data-ref=\"Proverbs 16:13\" href=\"/Proverbs.16.13\">16:13</a>, <a data-ref=\"Proverbs 16:15\" href=\"/Proverbs.16.15\">15</a>; <a data-ref=\"Proverbs 19:12\" href=\"/Proverbs.19.12\">19:12</a>.<br><strong>2.</strong>  <em>aceitação</em>, de pessoas que oferecem sacrifício, <span dir=\"rtl\">לרצון לפני יהוה</span> <a data-ref=\"Exodus 28:38\" href=\"/Exodus.28.38\">Ex 28:38</a> (P); com <span dir=\"rtl\">ל</span> de pessoa <em>para aceitação em favor dele perante</em> <span dir=\"rtl\">י׳</span>; com sufixo de pessoa <span dir=\"rtl\">לרצנוֹ</span> <a data-ref=\"Leviticus 1:3\" href=\"/Leviticus.1.3\">Lv 1:3</a>; abreviado <span dir=\"rtl\">לְרָצוֹן לָכֶם</span> <a data-ref=\"Leviticus 22:20\" href=\"/Leviticus.22.20\">22:20</a>, <span dir=\"rtl\">לרצנכם</span> <a data-ref=\"Leviticus 19:5\" href=\"/Leviticus.19.5\">19:5</a>; <a data-ref=\"Leviticus 22:19\" href=\"/Leviticus.22.19\">22:19</a>, <a data-ref=\"Leviticus 22:29\" href=\"/Leviticus.22.29\">29</a>; <a data-ref=\"Leviticus 23:11\" href=\"/Leviticus.23.11\">23:11</a>, <span dir=\"rtl\">לרצון</span> <a data-ref=\"Leviticus 22:21\" href=\"/Leviticus.22.21\">22:21</a> <a data-ref=\"Isaiah 56:7\" href=\"/Isaiah.56.7\">Is 56:7</a>; <a data-ref=\"Jeremiah 6:20\" href=\"/Jeremiah.6.20\">Je 6:20</a> <a data-ref=\"Psalms 19:15\" href=\"/Psalms.19.15\">ψ 19:15</a> (de palavras; cf. <a data-ref=\"Hosea 14:3\" href=\"/Hosea.14.3\">Ho 14:3</a>); <span dir=\"rtl\">על רצון</span> <a data-ref=\"Isaiah 60:7\" href=\"/Isaiah.60.7\">Is 60:7</a> (leia-se <span dir=\"rtl\">לְ</span>, assim manuscritos, ver Gi, também Du), <span dir=\"rtl\">רצון</span> <a data-ref=\"Malachi 2:13\" href=\"/Malachi.2.13\">Mal 2:13</a>.<br><strong>3.</strong>  <em>vontade, desejo, prazer:</em> <strong>a.</strong>  de Deus, <span dir=\"rtl\">עשׂה ר׳</span> <em>fazer</em> a sua <em>vontade</em> <a data-ref=\"Ezra 10:11\" href=\"/Ezra.10.11\">Ezr 10:11</a> <a data-ref=\"Psalms 40:9\" href=\"/Psalms.40.9\">ψ 40:9</a>; <a data-ref=\"Psalms 103:21\" href=\"/Psalms.103.21\">103:21</a>; <a data-ref=\"Psalms 143:10\" href=\"/Psalms.143.10\">143:10</a>. <strong>b.</strong>  do homem, <span dir=\"rtl\">עשׂה כרצונוֹ</span> <em>fazer segundo a sua vontade</em>, exatamente como lhe aprazia, <a data-ref=\"Daniel 8:4\" href=\"/Daniel.8.4\">Dn 8:4</a>; <a data-ref=\"Daniel 11:3\" href=\"/Daniel.11.3\">11:3</a>, <a data-ref=\"Daniel 11:16\" href=\"/Daniel.11.16\">16</a>, <a data-ref=\"Daniel 11:36\" href=\"/Daniel.11.36\">36</a>; <a data-ref=\"Nehemiah 9:24\" href=\"/Nehemiah.9.24\">Ne 9:24</a>; <a data-ref=\"Esther 1:8\" href=\"/Esther.1.8\">Est 1:8</a>; <a data-ref=\"Esther 9:5\" href=\"/Esther.9.5\">9:5</a>, cf. <a data-ref=\"Nehemiah 9:37\" href=\"/Nehemiah.9.37\">Ne 9:37</a>; <em>desejo</em> <a data-ref=\"Psalms 145:16\" href=\"/Psalms.145.16\">ψ 145:16</a>, <a data-ref=\"Psalms 145:19\" href=\"/Psalms.145.19\">19</a> <a data-ref=\"II Chronicles 15:15\" href=\"/II_Chronicles.15.15\">2 Ch 15:15</a>; = vontade própria, obstinação <a data-ref=\"Genesis 49:6\" href=\"/Genesis.49.6\">Gn 49:6</a> (poema).",
+      "html": "† <big><span dir=\"rtl\">רָצוֹן</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>boa vontade, favor, aceitação, vontade</strong>;—absoluto <span dir=\"rtl\">ר׳</span> <a data-ref=\"Deuteronomy 33:23\" href=\"/Deuteronomy.33.23\">Dt 33:23</a> +; construto <span dir=\"rtl\">רְצוֹן</span> <a data-ref=\"Psalms 145:19\" href=\"/Psalms.145.19\">ψ 145:19</a> +; com sufixo <span dir=\"rtl\">רְצוֹנִי</span> <a data-ref=\"Isaiah 60:10\" href=\"/Isaiah.60.10\">Is 60:10</a>, <span dir=\"rtl\">רְצֹנוֹ</span> <a data-ref=\"Daniel 8:4\" href=\"/Daniel.8.4\">Dn 8:4</a> +, etc.;—<br><strong>1.</strong>  <em>boa vontade, favor:</em> <strong>a.</strong>  de Deus, <a data-ref=\"Deuteronomy 33:16\" href=\"/Deuteronomy.33.16\">Dt 33:16</a>; <a data-ref=\"Isaiah 60:10\" href=\"/Isaiah.60.10\">Is 60:10</a> <a data-ref=\"Psalms 5:13\" href=\"/Psalms.5.13\">ψ 5:13</a>; <a data-ref=\"Psalms 30:6\" href=\"/Psalms.30.6\">30:6</a>, <a data-ref=\"Psalms 30:8\" href=\"/Psalms.30.8\">8</a>; <a data-ref=\"Psalms 51:20\" href=\"/Psalms.51.20\">51:20</a>; <a data-ref=\"Psalms 89:18\" href=\"/Psalms.89.18\">89:18</a>; <a data-ref=\"Psalms 106:4\" href=\"/Psalms.106.4\">106:4</a>; <a data-ref=\"Proverbs 8:35\" href=\"/Proverbs.8.35\">Pr 8:35</a>; <a data-ref=\"Proverbs 12:2\" href=\"/Proverbs.12.2\">12:2</a>; <a data-ref=\"Proverbs 18:22\" href=\"/Proverbs.18.22\">18:22</a>; <span dir=\"rtl\">עֵת ר׳</span> <a data-ref=\"Isaiah 49:8\" href=\"/Isaiah.49.8\">Is 49:8</a> <a data-ref=\"Psalms 69:14\" href=\"/Psalms.69.14\">ψ 69:14</a>; <span dir=\"rtl\">יוֹם ר׳</span> <a data-ref=\"Isaiah 58:5\" href=\"/Isaiah.58.5\">Is 58:5</a>; <span dir=\"rtl\">שְׁנַת־ר׳</span> <a data-ref=\"Isaiah 61:2\" href=\"/Isaiah.61.2\">Is 61:2</a>; ‖ <span dir=\"rtl\">בְּרָכָה</span> <a data-ref=\"Deuteronomy 33:23\" href=\"/Deuteronomy.33.23\">Dt 33:23</a>; em oposição a <span dir=\"rtl\">תּוֹעֵכָה</span> <a data-ref=\"Proverbs 11:1\" href=\"/Proverbs.11.1\">Pr 11:1</a>, <a data-ref=\"Proverbs 11:20\" href=\"/Proverbs.11.20\">20</a>; <a data-ref=\"Proverbs 12:22\" href=\"/Proverbs.12.22\">12:22</a>; <a data-ref=\"Proverbs 15:8\" href=\"/Proverbs.15.8\">15:8</a>. <strong>b.</strong>  de homens: em geral <a data-ref=\"Proverbs 10:32\" href=\"/Proverbs.10.32\">Pr 10:32</a>; <a data-ref=\"Proverbs 11:27\" href=\"/Proverbs.11.27\">11:27</a>; <a data-ref=\"Proverbs 14:9\" href=\"/Proverbs.14.9\">14:9</a>; de reis v. <a data-ref=\"Proverbs 14:35\" href=\"/Proverbs.14.35\">35</a> <a data-ref=\"Proverbs 16:13\" href=\"/Proverbs.16.13\">16:13</a>, <a data-ref=\"Proverbs 16:15\" href=\"/Proverbs.16.15\">15</a>; <a data-ref=\"Proverbs 19:12\" href=\"/Proverbs.19.12\">19:12</a>.<br><strong>2.</strong>  <em>aceitação</em>, de pessoas que oferecem sacrifício, <span dir=\"rtl\">לרצון לפני יהוה</span> <a data-ref=\"Exodus 28:38\" href=\"/Exodus.28.38\">Ex 28:38</a> (P); com <span dir=\"rtl\">ל</span> de pessoa <em>para aceitação em favor dele perante</em> <span dir=\"rtl\">י׳</span>; com sufixo de pessoa <span dir=\"rtl\">לרצנוֹ</span> <a data-ref=\"Leviticus 1:3\" href=\"/Leviticus.1.3\">Lv 1:3</a>; abreviado <span dir=\"rtl\">לְרָצוֹן לָכֶם</span> <a data-ref=\"Leviticus 22:20\" href=\"/Leviticus.22.20\">22:20</a>, <span dir=\"rtl\">לרצנכם</span> <a data-ref=\"Leviticus 19:5\" href=\"/Leviticus.19.5\">19:5</a>; <a data-ref=\"Leviticus 22:19\" href=\"/Leviticus.22.19\">22:19</a>, <a data-ref=\"Leviticus 22:29\" href=\"/Leviticus.22.29\">29</a>; <a data-ref=\"Leviticus 23:11\" href=\"/Leviticus.23.11\">23:11</a>, <span dir=\"rtl\">לרצון</span> <a data-ref=\"Leviticus 22:21\" href=\"/Leviticus.22.21\">22:21</a> <a data-ref=\"Isaiah 56:7\" href=\"/Isaiah.56.7\">Is 56:7</a>; <a data-ref=\"Jeremiah 6:20\" href=\"/Jeremiah.6.20\">Je 6:20</a> <a data-ref=\"Psalms 19:15\" href=\"/Psalms.19.15\">ψ 19:15</a> (de palavras; cf. <a data-ref=\"Hosea 14:3\" href=\"/Hosea.14.3\">Ho 14:3</a>); <span dir=\"rtl\">על רצון</span> <a data-ref=\"Isaiah 60:7\" href=\"/Isaiah.60.7\">Is 60:7</a> (leia-se <span dir=\"rtl\">לְ</span>, assim manuscritos, ver Gi, também Du), <span dir=\"rtl\">רצון</span> <a data-ref=\"Malachi 2:13\" href=\"/Malachi.2.13\">Mal 2:13</a>.<br><strong>3.</strong>  <em>vontade, desejo, prazer:</em> <strong>a.</strong>  de Deus, <span dir=\"rtl\">עשׂה ר׳</span> <em>fazer</em> a sua <em>vontade</em> <a data-ref=\"Ezra 10:11\" href=\"/Ezra.10.11\">Ezr 10:11</a> <a data-ref=\"Psalms 40:9\" href=\"/Psalms.40.9\">ψ 40:9</a>; <a data-ref=\"Psalms 103:21\" href=\"/Psalms.103.21\">103:21</a>; <a data-ref=\"Psalms 143:10\" href=\"/Psalms.143.10\">143:10</a>. <strong>b.</strong>  do homem, <span dir=\"rtl\">עשׂה כרצונוֹ</span> <em>fazer segundo a sua vontade</em>, exatamente como lhe aprazia, <a data-ref=\"Daniel 8:4\" href=\"/Daniel.8.4\">Dn 8:4</a>; <a data-ref=\"Daniel 11:3\" href=\"/Daniel.11.3\">11:3</a>, <a data-ref=\"Daniel 11:16\" href=\"/Daniel.11.16\">16</a>, <a data-ref=\"Daniel 11:36\" href=\"/Daniel.11.36\">36</a>; <a data-ref=\"Nehemiah 9:24\" href=\"/Nehemiah.9.24\">Ne 9:24</a>; <a data-ref=\"Esther 1:8\" href=\"/Esther.1.8\">Est 1:8</a>; <a data-ref=\"Esther 9:5\" href=\"/Esther.9.5\">9:5</a>, cf. <a data-ref=\"Nehemiah 9:37\" href=\"/Nehemiah.9.37\">Ne 9:37</a>; <em>desejo</em> <a data-ref=\"Psalms 145:16\" href=\"/Psalms.145.16\">ψ 145:16</a>, <a data-ref=\"Psalms 145:19\" href=\"/Psalms.145.19\">19</a> <a data-ref=\"II Chronicles 15:15\" href=\"/II_Chronicles.15.15\">2 Ch 15:15</a>; = vontade própria <a data-ref=\"Genesis 49:6\" href=\"/Genesis.49.6\">Gn 49:6</a> (poema).",
       "source_blob_sha": "27dca47c16e26f6d4316b9901407ebc12c3da157",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -194,24 +194,24 @@ window.ScripturaBDBHpt.batch096={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "A fonte traz תּוֹעֵכָה, erro por תּוֹעֵבָה; letras mantidas.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9512,
       "headword": "תִּרְצָה",
       "ref": "BDB, תִּרְצָה",
-      "html": "† <big><span dir=\"rtl\">תִּרְצָה</span></big>  <strong>nome próprio feminino</strong> e <strong>de lugar (</strong><em>prazer, beleza</em><strong>)</strong>;—<br><strong>1.</strong>  <strong> feminino</strong> filha de Zelofeade, de Gileade <a data-ref=\"Numbers 26:33\" href=\"/Numbers.26.33\">Nu 26:33</a>; <a data-ref=\"Numbers 27:1\" href=\"/Numbers.27.1\">27:1</a>; <a data-ref=\"Numbers 36:11\" href=\"/Numbers.36.11\">36:11</a>; <a data-ref=\"Joshua 17:3\" href=\"/Joshua.17.3\">Jos 17:3</a>; Θερσα.<br><strong>2.</strong>  <strong> de lugar</strong> antiga cidade cananeia <a data-ref=\"Joshua 12:24\" href=\"/Joshua.12.24\">Jos 12:24</a>, primeira capital do norte de Israel (até Onri) <a data-ref=\"I Kings 14:17\" href=\"/I_Kings.14.17\">1 K 14:17</a> (<span dir=\"rtl\">תִּרְצָ֫תָה</span>), <a data-ref=\"I Kings 15:21\" href=\"/I_Kings.15.21\">15:21</a>, <a data-ref=\"I Kings 15:23\" href=\"/I_Kings.15.23\">23</a>; <a data-ref=\"I Kings 16:6\" href=\"/I_Kings.16.6\">16:6</a>, <a data-ref=\"I Kings 16:8\" href=\"/I_Kings.16.8\">8</a>, <a data-ref=\"I Kings 16:9\" href=\"/I_Kings.16.9\">9</a><sup>(×2)</sup>, <a data-ref=\"I Kings 16:15\" href=\"/I_Kings.16.15\">15</a>, <a data-ref=\"I Kings 16:17\" href=\"/I_Kings.16.17\">17</a>, <a data-ref=\"I Kings 16:23\" href=\"/I_Kings.16.23\">23</a>, Θαρσα, usualmente Θερσα; base de operações de Menaém <a data-ref=\"II Kings 15:14\" href=\"/II_Kings.15.14\">2 K 15:14</a>, <a data-ref=\"II Kings 15:16\" href=\"/II_Kings.15.16\">16</a> (Θαρσ(ε)ιλα) v. <a data-ref=\"II Kings 15:14\" href=\"/II_Kings.15.14\">14</a>, Euseb<sup>Onom. 263, 62, ed. Lag</sup> compara Θαραιλα, aldeia de samaritanos na Bataneia, e Buhl<sup>Geogr. 247</sup> conjectura <em>Tesîl</em>, 20 milhas a leste do lago de Genesaré, mas este fica longe demais); em símile de beleza (𝔊 omite) <a data-ref=\"Song of Songs 6:4\" href=\"/Song_of_Songs.6.4\">Ct 6:4</a> (‖ <span dir=\"rtl\">יְרוּשָׁלַם</span>);—localização incerta; as conjecturas são: <em>Tallûza</em>, logo ao norte do monte Ebal (Rob<sup>BR iii. 302 f.</sup>), <em>Tayaṣir</em>, cerca de 10 milhas mais a nordeste, preferível a <em>eṭ-Ṭîre</em>, ao sul do Gerizim (ver, sobre estes, GASm<sup>Geogr. 355</sup> Buhl<sup>Geogr. 203</sup> Aglen<sup> Hast. DB s. v.</sup>).",
+      "html": "† <big><span dir=\"rtl\">תִּרְצָה</span></big>  <strong>nome próprio feminino</strong> e <strong>de lugar (</strong><em>prazer, beleza</em><strong>)</strong>;—<br><strong>1.</strong>  <strong> feminino</strong> filha de Zelofeade, de Gileade <a data-ref=\"Numbers 26:33\" href=\"/Numbers.26.33\">Nu 26:33</a>; <a data-ref=\"Numbers 27:1\" href=\"/Numbers.27.1\">27:1</a>; <a data-ref=\"Numbers 36:11\" href=\"/Numbers.36.11\">36:11</a>; <a data-ref=\"Joshua 17:3\" href=\"/Joshua.17.3\">Jos 17:3</a>; Θερσα.<br><strong>2.</strong>  <strong> de lugar</strong> antiga cidade cananeia <a data-ref=\"Joshua 12:24\" href=\"/Joshua.12.24\">Jos 12:24</a>, antiga capital do norte de Israel (até Onri) <a data-ref=\"I Kings 14:17\" href=\"/I_Kings.14.17\">1 K 14:17</a> (<span dir=\"rtl\">תִּרְצָ֫תָה</span>), <a data-ref=\"I Kings 15:21\" href=\"/I_Kings.15.21\">15:21</a>, <a data-ref=\"I Kings 15:23\" href=\"/I_Kings.15.23\">23</a>; <a data-ref=\"I Kings 16:6\" href=\"/I_Kings.16.6\">16:6</a>, <a data-ref=\"I Kings 16:8\" href=\"/I_Kings.16.8\">8</a>, <a data-ref=\"I Kings 16:9\" href=\"/I_Kings.16.9\">9</a><sup>(×2)</sup>, <a data-ref=\"I Kings 16:15\" href=\"/I_Kings.16.15\">15</a>, <a data-ref=\"I Kings 16:17\" href=\"/I_Kings.16.17\">17</a>, <a data-ref=\"I Kings 16:23\" href=\"/I_Kings.16.23\">23</a>, Θαρσα, usualmente Θερσα; base de operações de Menaém <a data-ref=\"II Kings 15:14\" href=\"/II_Kings.15.14\">2 K 15:14</a>, <a data-ref=\"II Kings 15:16\" href=\"/II_Kings.15.16\">16</a> (Θαρσ(ε)ιλα) v. <a data-ref=\"II Kings 15:14\" href=\"/II_Kings.15.14\">14</a>, Euseb<sup>Onom. 263, 62, ed. Lag</sup> compara Θαραιλα, aldeia de samaritanos na Bataneia, e Buhl<sup>Geogr. 247</sup> conjectura <em>Tesîl</em>, 20 milhas a leste do lago de Genesaré, mas este fica longe demais); em símile de beleza (𝔊 omite) <a data-ref=\"Song of Songs 6:4\" href=\"/Song_of_Songs.6.4\">Ct 6:4</a> (‖ <span dir=\"rtl\">יְרוּשָׁלַם</span>);—localização incerta; as conjecturas são: <em>Tallûza</em>, logo ao norte do monte Ebal (Rob<sup>BR iii. 302 f.</sup>), <em>Tayaṣir</em>, cerca de 10 milhas mais a nordeste, preferível a <em>eṭ-Ṭîre</em>, ao sul do Gerizim (ver, sobre estes, GASm<sup>Geogr. 355</sup> Buhl<sup>Geogr. 203</sup> Aglen<sup> Hast. DB s. v.</sup>).",
       "source_blob_sha": "27dca47c16e26f6d4316b9901407ebc12c3da157",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "תִּרְצָה: nome próprio; 1. filha de Zelofeade; 2. Tirza, antiga cidade cananeia, primeira capital do reino do norte",
+      "preview": "תִּרְצָה: nome próprio; 1. filha de Zelofeade; 2. Tirza, antiga cidade cananeia, capital do reino do norte até Onri",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9513,
@@ -231,7 +231,7 @@ window.ScripturaBDBHpt.batch096={
       "translation_note": "A fonte traz זְר׳ (provável erro por וְר׳) e, no Pual, תְּרָצְהוּ (provável erro por תְּרָצְחוּ); letras mantidas.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "números de Js 21 após 13, 21, 27, 32: '36 (van d. H., Baer, v 38 Gi)'?",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9514,
@@ -470,7 +470,7 @@ window.ScripturaBDBHpt.batch096={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "\"1 s.\" perdeu o algarismo da pessoa, absorvido no link ‹2›; pessoa restituída.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9528,
@@ -950,7 +950,7 @@ window.ScripturaBDBHpt.batch096={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
       "translation_note": "תִּשָּׁאַרְנָח na fonte (esperado תִּשָּׁאַרְנָה); conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9556,
@@ -1069,7 +1069,7 @@ window.ScripturaBDBHpt.batch096={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9563,
@@ -1086,7 +1086,7 @@ window.ScripturaBDBHpt.batch096={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9564,
@@ -1120,7 +1120,7 @@ window.ScripturaBDBHpt.batch096={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9566,
@@ -1172,7 +1172,7 @@ window.ScripturaBDBHpt.batch096={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
       "translation_note": "a fonte marca חסידים (1Sm 2.9) com ‖ (paralelo), embora ali seja contraste; conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9569,
@@ -1206,7 +1206,7 @@ window.ScripturaBDBHpt.batch096={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9571,
@@ -1717,7 +1717,7 @@ window.ScripturaBDBHpt.batch096={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

@@ -1172,7 +1172,7 @@ window.ScripturaBDBHpt.batch029={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "em 1 S 10:27, ver se a emenda é כמחדש (dálete) e não כמחרש"
     },

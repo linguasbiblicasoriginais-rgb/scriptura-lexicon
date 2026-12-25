@@ -1,0 +1,246 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A155",
+   "quando": "2026-12-25T21:26:47+00:00",
+   "resultado": {
+    "A": 18,
+    "P": 2,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 10884,
+     "r": "A",
+     "nota": "três acepções, leitura do Sl 73.4 e remissão a תָּאם conferem",
+     "fonte_sha": "37ff0424d7369a3f",
+     "pt_antes": "87d7ae559b4721b9",
+     "pt_depois": "87d7ae559b4721b9",
+     "links": 21
+    },
+    {
+     "o": 10885,
+     "r": "A",
+     "nota": "cinco acepções e paralelos Sl 18/2 Sm 22 conferem; 2 Sm 22.33 correto",
+     "fonte": [
+      "\"2 S 22:23\" por 2 S 22:33 (ויתר תמים דרכי)"
+     ],
+     "fonte_sha": "6134610ff85981c7",
+     "pt_antes": "26d0ec757ff262af",
+     "pt_depois": "26d0ec757ff262af",
+     "links": 50
+    },
+    {
+     "o": 10891,
+     "r": "P",
+     "nota": "\"5\" solto após ተመርት e ܬܡܰܪܬܳܐ: provável sinal corrompido; o restante confere",
+     "fonte": [
+      "\"ተመርት 5\" e \"ܬܡܰܪܬܳܐ 5\": algarismo sem sentido no contexto"
+     ],
+     "impresso": "O que está impresso no lugar do \"5\" depois das formas etíope ተመርት e siríaca ܬܡܰܪܬܳܐ.",
+     "fonte_sha": "4860edd204610a50",
+     "pt_antes": "b35cabb0e1edc0dd",
+     "pt_depois": "b35cabb0e1edc0dd",
+     "links": 0
+    },
+    {
+     "o": 10894,
+     "r": "A",
+     "nota": "três mulheres, lugar, Ketiv preferível ao Qere; 1 Cr 3.9 correto",
+     "fonte": [
+      "\"2 Ch 3:9\" por 1 Ch 3:9",
+      "\"בַּעַל תָּמָר v. בַּעַל (s. p. 346)\": página não parece ser a de בַּעַל; talvez falte remissão a חַצְצֹן תָּמָר"
+     ],
+     "impresso": "No fim do verbete, o que antecede \"p. 346\" e se falta remissão a חצצון תמר.",
+     "fonte_sha": "4f4f7ae88b3fd4e8",
+     "pt_antes": "586cc1365645d49e",
+     "pt_depois": "586cc1365645d49e",
+     "links": 15
+    },
+    {
+     "o": 10895,
+     "r": "A",
+     "nota": "variantes van d. H./Gi, Qere e Ketiv de Ez 40.22, dois templos conferem",
+     "fonte_sha": "efdb2220cdcdc9ea",
+     "pt_antes": "353e96d706a6ffc8",
+     "pt_depois": "353e96d706a6ffc8",
+     "links": 14
+    },
+    {
+     "o": 10897,
+     "r": "A",
+     "nota": "postes de sinalização, cognatos árabes e etíope, leitura de Gie conferem",
+     "fonte_sha": "f396d0957c606f4c",
+     "pt_antes": "98daf974e3f764c1",
+     "pt_depois": "98daf974e3f764c1",
+     "links": 2
+    },
+    {
+     "o": 10898,
+     "r": "A",
+     "nota": "remissão a מרק abre o verbo מָרַק; variante -רִיק mantida",
+     "fonte_sha": "6bdf4d86d8500623",
+     "pt_antes": "aed01576d3fc94bf",
+     "pt_depois": "aed01576d3fc94bf",
+     "links": 1
+    },
+    {
+     "o": 10899,
+     "r": "A",
+     "nota": "remissão a I. מרר abre מָרַר, numeral I preservado",
+     "fonte_sha": "84279d35b3341da3",
+     "pt_antes": "56539f20105a66fb",
+     "pt_depois": "56539f20105a66fb",
+     "links": 1
+    },
+    {
+     "o": 10920,
+     "r": "A",
+     "nota": "84 links, sentidos ritual e ético, contagens de Ez e Pv conferem",
+     "fonte_sha": "102a1a20c94f11a4",
+     "pt_antes": "44aa6a5cb7057692",
+     "pt_depois": "44aa6a5cb7057692",
+     "links": 84
+    },
+    {
+     "o": 10921,
+     "r": "A",
+     "nota": "sinal < antes de נֵץ, Pual em Is 49.7 e Jó 19.19 conferem",
+     "fonte_sha": "6dee4f91d4608868",
+     "pt_antes": "2b3da8042f75f20f",
+     "pt_depois": "2b3da8042f75f20f",
+     "links": 41
+    },
+    {
+     "o": 10922,
+     "r": "A",
+     "nota": "62 links; Qal, Nifal, Hifil e nota de Jr 42.20 conferem",
+     "fonte_sha": "76ba2bf62b9f08d0",
+     "pt_antes": "613fce3e19f0c45e",
+     "pt_depois": "613fce3e19f0c45e",
+     "links": 62
+    },
+    {
+     "o": 10929,
+     "r": "A",
+     "nota": "remissão a I. עלם confere, colchetes mantidos",
+     "fonte_sha": "05f6879129424073",
+     "pt_antes": "dacf59172fd96677",
+     "pt_depois": "dacf59172fd96677",
+     "links": 2
+    },
+    {
+     "o": 10955,
+     "r": "A",
+     "nota": "usos do tamborim conferem; תפיך está em Ez 28.13",
+     "fonte": [
+      "\"Ez 28:19\" por Ez 28:13"
+     ],
+     "fonte_sha": "877977778018a35c",
+     "pt_antes": "28c4948e529f9788",
+     "pt_depois": "28c4948e529f9788",
+     "links": 20
+    },
+    {
+     "o": 10958,
+     "r": "A",
+     "nota": "80 links; supressão em Jr 46.9b e leitura Nifal de Pv 30.28 conferem",
+     "fonte_sha": "4d3a9914a6825282",
+     "pt_antes": "677cb5266c229529",
+     "pt_depois": "677cb5266c229529",
+     "links": 80
+    },
+    {
+     "o": 10960,
+     "r": "P",
+     "nota": "\"aramaico, = 9\" não tem sentido: glosa perdida na fonte; o restante confere",
+     "fonte": [
+      "\"think Aramaic, = 9, cf. שׁפת\": algarismo no lugar de uma palavra ou glosa"
+     ],
+     "impresso": "O que está impresso depois de \"think Aramaic, =\" e antes de \"cf. שׁפת\".",
+     "fonte_sha": "5cc5c4dfabdb0a91",
+     "pt_antes": "39f12d743b61cc32",
+     "pt_depois": "39f12d743b61cc32",
+     "links": 16
+    },
+    {
+     "o": 10968,
+     "r": "C",
+     "nota": "parênteses acrescentados na glosa inicial; 66 links e troncos conferem",
+     "edicoes": [
+      {
+       "de": "cravar, bater (palmas), golpear, tocar (trombeta) <b>(</b>",
+       "para": "cravar, bater palmas, golpear, tocar [trombeta] <b>(</b>",
+       "por": "os parênteses não são do BDB; complemento nosso vai entre colchetes"
+      }
+     ],
+     "fonte": [
+      "\"opp. חֵרִיעַ\" por הֵרִיעַ",
+      "\"Pr 17:13\" por Pr 17:18"
+     ],
+     "fonte_sha": "c4943298158a6663",
+     "pt_antes": "302d6948c9aad473",
+     "pt_depois": "bd5174e9134a6e97",
+     "links": 66
+    },
+    {
+     "o": 10980,
+     "r": "A",
+     "nota": "cognatos assírio, árabe, siríaco e particípio de Ed 4.7 conferem",
+     "fonte_sha": "17a99d89f852af64",
+     "pt_antes": "b30974aa99219388",
+     "pt_depois": "b30974aa99219388",
+     "links": 1
+    },
+    {
+     "o": 10987,
+     "r": "A",
+     "nota": "\"espécie de íbex\" correto; retratação de RS e formas gregas conferem",
+     "fonte": [
+      "\"a king of ibex\" por \"a kind of ibex\""
+     ],
+     "fonte_sha": "3a10460ac7e7451f",
+     "pt_antes": "f9528450e012a25d",
+     "pt_depois": "f9528450e012a25d",
+     "links": 11
+    },
+    {
+     "o": 10998,
+     "r": "A",
+     "nota": "etimologias de Mey, Lag, Scheft e versificação de Ne 7 e 10 conferem",
+     "fonte_sha": "84622bc034075d46",
+     "pt_antes": "cc5b959da6c4b0ca",
+     "pt_depois": "cc5b959da6c4b0ca",
+     "links": 6
+    },
+    {
+     "o": 11013,
+     "r": "A",
+     "nota": "gênero cruzado, 19, 900 e dezenas conferem; Js 15.54 e 2 Sm 24.8 corretos",
+     "fonte": [
+      "\"שְׁנַת תְּשַׁע־עֶשְׂרִים שָׁנָה\" por עֶשְׂרֵה (2 Rs 25.8)",
+      "\"2 S 14:8\" por 2 S 24:8",
+      "\"Jos 15:51\" por 15:54"
+     ],
+     "fonte_sha": "68b8d2d0e562788b",
+     "pt_antes": "748d178761828b84",
+     "pt_depois": "748d178761828b84",
+     "links": 29
+    },
+    {
+     "o": 11014,
+     "r": "A",
+     "nota": "séries de homens, sorte, mês e ano conferem; Jr 36.22 correto",
+     "fonte": [
+      "\"Je 36:32\" por Je 36:22"
+     ],
+     "fonte_sha": "a8bf12e774d8e9bb",
+     "pt_antes": "f5dd02a9c52a960b",
+     "pt_depois": "f5dd02a9c52a960b",
+     "links": 15
+    }
+   ]
+  }
+ ]
+}

@@ -901,7 +901,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01246-01260.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1257,
@@ -1479,7 +1479,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01291-01300.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1293,

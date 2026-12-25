@@ -54,7 +54,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10604,
@@ -140,7 +140,7 @@ window.ScripturaBDBHpt.batch107={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
       "translation_note": "Colchetes desequilibrados na fonte em \"(Rob ... ]\"; regularizados como [Rob ...].",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10609,
@@ -364,7 +364,7 @@ window.ScripturaBDBHpt.batch107={
       "translator": "T038",
       "translation_note": "Fonte truncada: só há o lema e a classe.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "O que segue a \"שָׁרוֹן n.pr.loc.\" (provável remissão a ישׁר, junto com שָׁרוֹנִי).",
+      "printed_check_note": "Ler o que segue 'שָׁרוֹן n.pr.loc.': texto ou remissão a ישׁר",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -605,7 +605,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10636,
@@ -624,7 +624,7 @@ window.ScripturaBDBHpt.batch107={
       "translator": "T038",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Se \"(+ חָרַק שֵׁן)\" acompanha La 2:16, e não 1 K 9:8, no fim do Qal.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10637,
@@ -812,7 +812,7 @@ window.ScripturaBDBHpt.batch107={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
       "translation_note": "A forma etiópica está corrompida na fonte (letra latina \"r\" dentro da palavra: ሥrው) e foi conservada.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10648,
@@ -829,7 +829,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10649,
@@ -846,7 +846,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10650,
@@ -897,7 +897,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10653,
@@ -983,7 +983,7 @@ window.ScripturaBDBHpt.batch107={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
       "translation_note": "\"Reinischap. DHM\" lido como \"Reinisch ap. DHM\" (Reinisch citado em DHM).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10658,
@@ -1017,7 +1017,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10660,
@@ -1034,7 +1034,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10661,
@@ -1068,7 +1068,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10663,
@@ -1085,7 +1085,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10664,
@@ -1222,7 +1222,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10672,
@@ -1273,7 +1273,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10675,
@@ -1308,8 +1308,8 @@ window.ScripturaBDBHpt.batch107={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma hebraica pós-bíblica dada como שִׁיה (talvez שִׁית) no começo do verbete III. שֵׁת.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Conferir a forma do hebraico pós-bíblico impressa como שִׁיה após 'cf. NH'",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10677,
@@ -1360,7 +1360,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10680,
@@ -1377,7 +1377,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10681,
@@ -1530,7 +1530,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10690,
@@ -1649,7 +1649,7 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10697,

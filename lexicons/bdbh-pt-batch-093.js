@@ -20,7 +20,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T017",
       "translation_note": "Prováveis erros da fonte digital mantidos: חַוִּים por חַיִּים (1 e), ן(וֹ)תֵן por נ(וֹ)תֵן (3 g), רוחֵ e רוּחִו (8), רוה por רוח no título de Br. \"thence\" (2 a) traduzido \"daí\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9202,
@@ -38,7 +38,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T017",
       "translation_note": "\"proposes\" da fonte lido como prop. = \"propriamente\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9203,
@@ -143,7 +143,7 @@ window.ScripturaBDBHpt.batch093={
       "translation_note": "Colchete aberto antes de \"Bae conj. כֶּרֶם\" não se fecha na fonte; mantido. \"2 K 6:6^{7}\" (Hifil 1 c) mantido como na fonte.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Pōʿlēl 2 c: forma hebraica proposta para Jó 17.4 (a fonte traz תְּרִמֵם); Hifil 1 f: a que citação pertence (לַמָּרוֹם).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9209,
@@ -267,7 +267,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T017",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9216,
@@ -404,7 +404,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T017",
       "translation_note": "\"v ‹3›\" traz o rótulo 3 na fonte, mas a forma ocorre em 1Cr 25.31; link mantido.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9224,
@@ -441,8 +441,8 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T017",
       "translation_note": "מיכִּרַ (Ec 10.6) é provável corrupção digital de הַסֶּכֶל; mantido.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Sentido 1: palavra antes de בַּמְּרוֹמִים (Ec 10.6), na fonte מיכִּרַ; sentido 3: leitura de Du, na fonte מַריוֹם.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Ler a palavra hebraica antes de בַּמְּרוֹמִים, junto de Ec 10:6, na acepção 1.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9226,
@@ -461,8 +461,8 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T017",
       "translation_note": "Em \"לָקַח + times\" falta o número na fonte. Prováveis erros da fonte mantidos: הַקֹּדֶשׂ, הָאָרְץ, חִקְרִיב (por הִקְרִיב), תְּרוּמַת יֶדְכֶם. \"proposes\" inicial = \"propriamente\"; no caso de JPPet, \"propõe\".",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Fim do artigo: número perdido em \"לָקַח Ex 25:2 (×2) + ... times\"; terminações abreviadas no início (מַתְכֶם-, מָתָם-, מֹת-).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Ler o número de vezes depois de \"לָקַח Ex 25:2 (×2) +\", no fim da acepção 7.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9227,
@@ -513,7 +513,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T017",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9230,
@@ -531,7 +531,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T017",
       "translation_note": "\"butv.\" = \"but v.\"; \"< רַעְמוֹ\" indica que a leitura do TM é inferior a רַעְמוֹ. O rótulo דעע é provável erro da fonte por רעע.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9231,
@@ -601,8 +601,8 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T018",
       "translation_note": "\"proposes 3, as royal escort\" lido como prop. = propriamente; o \"3\" (como o \"2\" depois de \"both of royal escort\") parece resíduo de digitalização, e só o \"3\" foi retirado; \"cf.> Hiph.\" lido como \"cf. Hiph.\".",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Qal 2 a: o que está entre \"prop.\" e \"as royal escort\" (na fonte, \"3,\"); Qal 1, em 2 Rs 23.12: se há \">\" antes de \"Hiph. infr.\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Na acepção 2a, ler o que segue \"prop.\" antes de \"as royal escort\"; na acepção 1, o \"2\" após \"royal escort\".",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9235,
@@ -672,7 +672,7 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T018",
       "translation_note": "fonte truncada: o artigo termina no meio do parêntese etimológico.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "O artigo inteiro רוּשׁ/רִישׁ: a fonte digital só traz o cabeçalho e o começo da etimologia.",
+      "printed_check_note": "Ler o verbete [רוּשׁ ou רִישׁ] inteiro: etimologia, formas, sentidos e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -707,7 +707,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9241,
@@ -914,7 +914,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9253,
@@ -948,7 +948,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9255,
@@ -983,7 +983,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
       "translation_note": "\"Heb 3:11\" da fonte parece erro por Hb 11.31 (Hebreus); número conservado. \"Hb\" aqui é Hebreus.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9257,
@@ -1000,7 +1000,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9258,
@@ -1121,7 +1121,7 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T018",
       "translation_note": "\"(prob. = 8)\" da fonte é ininteligível, provável corrupção digital; conservado.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver o que segue \"prob. =\" depois de \"(hand-)mill\", onde a fonte digital traz \"8\".",
+      "printed_check_note": "Ler o que está entre parênteses depois de \"(hand-)mill\", onde a fonte digital traz \"prob. = 8\".",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1241,7 +1241,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9272,
@@ -1259,7 +1259,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
       "translation_note": "\"abs.pl.intens.\" entendido como plural abstrato intensivo (não \"absoluto\").",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9273,
@@ -1277,7 +1277,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
       "translation_note": "\"v. not in ‖\" entendido como \"versículo ausente do paralelo\" (Sl 18.2 / 2Sm 22.2).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9274,
@@ -1499,7 +1499,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9287,
@@ -1550,7 +1550,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9290,
@@ -1601,7 +1601,7 @@ window.ScripturaBDBHpt.batch093={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9293,
@@ -1636,7 +1636,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
       "translation_note": "\"tress\" da fonte lido como \"trees\" (árvores, título de Sl 56).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9295,
@@ -1713,7 +1713,7 @@ window.ScripturaBDBHpt.batch093={
       "ordinal": 9299,
       "headword": "רָטֵב",
       "ref": "BDB, רָטֵב",
-      "html": "† <big><big>[<span dir=\"rtl\">רָטֵב</span>, <span dir=\"rtl\">רָטֹב </span>Lag<sup>BN <span dir=\"rtl\"></span>31</sup>]</big></big>  <strong>verbo estar úmido (</strong>hebraico pós-bíblico idem; assírio <em>raṭâbu</em>, II. <em>umedecer;</em> árabe <span dir=\"rtl\">رَطُبَ</span> / <span dir=\"rtl\">رَطِبَ</span>, etíope ረጥበ, aramaico <span dir=\"rtl\">רְטַב</span>, <span dir=\"rtl\">ܪܛܶܒ</span>, <em>todos estar úmido</em><strong>)</strong>;—<br><strong>Qal</strong>  Imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">מִזֶּרֶם הָרִים יִרְטָ֑בוּ</span> <a data-ref=\"Job 24:8\" href=\"/Job.24.8\">Jb 24:8</a>.",
+      "html": "† <big><big>[<span dir=\"rtl\">רָטֵב</span>, <span dir=\"rtl\">רָטֹב </span>Lag<sup>BN <span dir=\"rtl\"></span>31</sup>]</big></big>  <strong>verbo estar úmido (</strong>hebraico pós-bíblico idem; assírio <em>raṭâbu</em>, II. <em>umedecer;</em> árabe <span dir=\"rtl\">رَطُبَ</span> / <span dir=\"rtl\">رَطِبَ</span>, etíope ረጥበ, aramaico <span dir=\"rtl\">רְטַב</span>, <span dir=\"rtl\">ܪܛܶܒ</span>, <em>todos: estar úmido</em><strong>)</strong>;—<br><strong>Qal</strong>  Imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">מִזֶּרֶם הָרִים יִרְטָ֑בוּ</span> <a data-ref=\"Job 24:8\" href=\"/Job.24.8\">Jb 24:8</a>.",
       "source_blob_sha": "4c46293cc9c1cf718655f7a4bdecb95769858e5e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1725,7 +1725,7 @@ window.ScripturaBDBHpt.batch093={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T018",
       "translation_note": "a fonte classifica יִרְטָבוּ (plural) como \"3 ms.\"; conservado.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9300,

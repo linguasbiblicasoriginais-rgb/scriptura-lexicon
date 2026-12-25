@@ -67,7 +67,7 @@ window.ScripturaBDBHpt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00401-00429.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 405,
@@ -483,7 +483,7 @@ window.ScripturaBDBHpt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00430-00434.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
       "printed_check_note": "BDB impresso, p. 34: Traz “As. iânu”."
     },
@@ -565,7 +565,7 @@ window.ScripturaBDBHpt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00435-00443.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 436,
@@ -581,7 +581,7 @@ window.ScripturaBDBHpt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00435-00443.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 437,
@@ -709,7 +709,7 @@ window.ScripturaBDBHpt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00444-00448.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 445,
@@ -1161,7 +1161,7 @@ window.ScripturaBDBHpt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00472-00479.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 473,
@@ -1465,7 +1465,7 @@ window.ScripturaBDBHpt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00482-00500.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 492,

@@ -19,7 +19,7 @@ window.ScripturaBDBHpt.batch102={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10102,
@@ -310,7 +310,7 @@ window.ScripturaBDBHpt.batch102={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10119,
@@ -499,7 +499,7 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
       "translation_note": "a fonte traz תְּשַׁהֵר em Jó 8.5, provável erro por תְּשַׁחֵר; mantido como está",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10130,
@@ -585,7 +585,7 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
       "translation_note": "A fonte digital traz grafias defeituosas conservadas: מְהַשְּׁבִים (por מְחַשְּׁבִים) e הַשְׁהֵת (por הַשְׁחֵת).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10135,
@@ -790,7 +790,7 @@ window.ScripturaBDBHpt.batch102={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10147,
@@ -1169,7 +1169,7 @@ window.ScripturaBDBHpt.batch102={
       "translator": "T031",
       "translation_note": "Fonte truncada: o artigo termina na classe gramatical, sem glosa nem referências.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Copiar o artigo inteiro de שַׁיִן/שֵׁין: glosa, formas e citações depois de \"n.m.\".",
+      "printed_check_note": "ver o artigo [שַׁיִן, שֵׁין] inteiro: glosa, formas e citações depois de n.m.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1221,7 +1221,7 @@ window.ScripturaBDBHpt.batch102={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10172,
@@ -1255,7 +1255,7 @@ window.ScripturaBDBHpt.batch102={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10174,
@@ -1341,7 +1341,9 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
       "translation_note": "A grafia הֹק na citação de Jó 14.13 é erro da fonte digital por חֹק; conservada.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "na acepção 3, ver se a preposição de \"acc. + ב comp.\" é כ"
     },
     {
       "ordinal": 10179,
@@ -1359,7 +1361,7 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
       "translation_note": "O sobrescrito \"Beitrlige\" é erro de digitalização por Beiträge; corrigido.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10180,
@@ -1376,7 +1378,7 @@ window.ScripturaBDBHpt.batch102={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10181,
@@ -1410,7 +1412,7 @@ window.ScripturaBDBHpt.batch102={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10183,
@@ -1428,7 +1430,9 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
       "translation_note": "Grafia defeituosa אִשָּׁח (por אִשָּׁה) conservada; parêntese sem abertura depois de וַיִּשְׁכַּב regularizado.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "na acepção 3, ver se Dt 28:30 traz Qr em vez de Kt"
     },
     {
       "ordinal": 10184,
@@ -1445,7 +1449,7 @@ window.ScripturaBDBHpt.batch102={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10185,
@@ -1481,7 +1485,7 @@ window.ScripturaBDBHpt.batch102={
       "translator": "T031",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Ordem das palavras hebraicas na acepção 2b, em Jz 21:11 (יֹדַעַת ... מִשְׁכַּב זָכָר).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10187,
@@ -1516,7 +1520,7 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
       "translation_note": "Grafias defeituosas da fonte digital conservadas: שָׁכֹהַ (por שָׁכֹחַ) e נִשְׁכַּה (por נִשְׁכַּח).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10189,

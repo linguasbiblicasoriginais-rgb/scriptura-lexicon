@@ -19,7 +19,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10702,
@@ -87,7 +87,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10706,
@@ -141,7 +141,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10709,
@@ -550,7 +550,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10733,
@@ -601,7 +601,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10736,
@@ -686,7 +686,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10741,
@@ -976,7 +976,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10758,
@@ -993,13 +993,13 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10759,
       "headword": "תִּיכוֹן",
       "ref": "BDB, תִּיכוֹן",
-      "html": "† <big><span dir=\"rtl\">תִּיכוֹן</span>, <span dir=\"rtl\">תִּיכֹן</span></big>  <strong>adjetivo do meio</strong>;—absoluto <span dir=\"rtl\">תּ׳</span> <a data-ref=\"Exodus 26:28\" href=\"/Exodus.26.28\">Ex 26:28</a> +, feminino singular <span dir=\"rtl\">תִּ</span>(<span dir=\"rtl\">י</span>)<span dir=\"rtl\">כוֹנָה</span> <a data-ref=\"Judges 7:19\" href=\"/Judges.7.19\">Ju 7:19</a> +, feminino plural -<span dir=\"rtl\">נוֹת</span> <a data-ref=\"Ezekiel 42:5\" href=\"/Ezekiel.42.5\">Ez 42:5</a>, <a data-ref=\"Ezekiel 42:6\" href=\"/Ezekiel.42.6\">6</a> <strong>(</strong>sobre a forma, ver <a data-ref=\"BDB, חִיצוֹן\" href=\"/BDB,_חִיצוֹן\", dir=\"rtl\">הִיצוֹן</a> p. 300, Ges<sup>§ 27 x</sup><strong>)</strong>;—<a data-ref=\"Exodus 26:28\" href=\"/Exodus.26.28\">Ex 26:28</a> = <a data-ref=\"Exodus 36:33\" href=\"/Exodus.36.33\">36:33</a> (P) <span dir=\"rtl\">הַבְּרִיחַ הַתִּיכוֹן בְּתוֹךְ הַקְּרָשִׁים</span> a travessa <em>do meio</em> (que mantinha as ‘tábuas’ em seu lugar); <a data-ref=\"Judges 7:19\" href=\"/Judges.7.19\">Ju 7:19</a> <span dir=\"rtl\">הָאַשְׁמוּרָה הַתּ׳</span> a vigília <em>do meio</em> (da noite); do andar <em>do meio</em> das câmaras laterais do templo <a data-ref=\"I Kings 6:6\" href=\"/I_Kings.6.6\">1 K 6:6</a>, <a data-ref=\"I Kings 6:8\" href=\"/I_Kings.6.8\">8b</a>, b (versículo <a data-ref=\"I Kings 6:8\" href=\"/I_Kings.6.8\">8</a> a leia-se com 𝔊 𝔗 <span dir=\"rtl\">הַתַּחְתֹּנָה</span> em lugar de <span dir=\"rtl\">הַתִּי׳</span>), <a data-ref=\"Ezekiel 41:7\" href=\"/Ezekiel.41.7\">Ez 41:7b</a> (leia-se com 𝔊 𝔖 <span dir=\"rtl\">וּמִן־התחתונה יַעֲלוּ לַתִּיכוֹנָה וּמִן־ הַתִּיכוֹנָה על־העליונה</span>), <a data-ref=\"Ezekiel 42:5\" href=\"/Ezekiel.42.5\">42:5</a>, <a data-ref=\"Ezekiel 42:6\" href=\"/Ezekiel.42.6\">6</a>; <a data-ref=\"II Kings 20:4\" href=\"/II_Kings.20.4\">2 K 20:4</a> <span dir=\"rtl\">הָעִיר הַתִּיכֹנָה</span> (mas leia-se com Qr e as versões <span dir=\"rtl\">חָצֵר הַתּ׳</span>, isto é, o <span dir=\"rtl\">חָצֵר הָאַחֶרֶת</span>, ver <a data-ref=\"BDB, חָצֵר\" href=\"/BDB,_חָצֵר\", dir=\"rtl\">I.</a> <a data-ref=\"BDB, חָצֵר²\" href=\"/BDB,_חָצֵר²\", dir=\"rtl\">חָצֵר</a> <strong>2</strong>).—<span dir=\"rtl\">חָצֵר הַתִּיכוֹן</span> <a data-ref=\"Ezekiel 47:16\" href=\"/Ezekiel.47.16\">Ez 47:16</a>, ver p. 347 b.",
+      "html": "† <big><span dir=\"rtl\">תִּיכוֹן</span>, <span dir=\"rtl\">תִּיכֹן</span></big>  <strong>adjetivo do meio</strong>;—absoluto <span dir=\"rtl\">תּ׳</span> <a data-ref=\"Exodus 26:28\" href=\"/Exodus.26.28\">Ex 26:28</a> +, feminino singular <span dir=\"rtl\">תִּ</span>(<span dir=\"rtl\">י</span>)<span dir=\"rtl\">כוֹנָה</span> <a data-ref=\"Judges 7:19\" href=\"/Judges.7.19\">Ju 7:19</a> +, feminino plural -<span dir=\"rtl\">נוֹת</span> <a data-ref=\"Ezekiel 42:5\" href=\"/Ezekiel.42.5\">Ez 42:5</a>, <a data-ref=\"Ezekiel 42:6\" href=\"/Ezekiel.42.6\">6</a> <strong>(</strong>sobre a forma, ver <a data-ref=\"BDB, חִיצוֹן\" href=\"/BDB,_חִיצוֹן\", dir=\"rtl\">הִיצוֹן</a> p. 300, Ges<sup>§ 27 x</sup><strong>)</strong>;—<a data-ref=\"Exodus 26:28\" href=\"/Exodus.26.28\">Ex 26:28</a> = <a data-ref=\"Exodus 36:33\" href=\"/Exodus.36.33\">36:33</a> (P) <span dir=\"rtl\">הַבְּרִיחַ הַתִּיכוֹן בְּתוֹךְ הַקְּרָשִׁים</span> a travessa <em>do meio</em> (que mantinha as ‘tábuas’ em seu lugar); <a data-ref=\"Judges 7:19\" href=\"/Judges.7.19\">Ju 7:19</a> <span dir=\"rtl\">הָאַשְׁמוּרָה הַתּ׳</span> a vigília <em>do meio</em> (da noite); do andar <em>do meio</em> das câmaras laterais do templo <a data-ref=\"I Kings 6:6\" href=\"/I_Kings.6.6\">1 K 6:6</a>, <a data-ref=\"I Kings 6:8\" href=\"/I_Kings.6.8\">8b</a>, b (versículo <a data-ref=\"I Kings 6:8\" href=\"/I_Kings.6.8\">8</a>a: leia-se com 𝔊 𝔗 <span dir=\"rtl\">הַתַּחְתֹּנָה</span> em lugar de <span dir=\"rtl\">הַתִּי׳</span>), <a data-ref=\"Ezekiel 41:7\" href=\"/Ezekiel.41.7\">Ez 41:7b</a> (leia-se com 𝔊 𝔖 <span dir=\"rtl\">וּמִן־התחתונה יַעֲלוּ לַתִּיכוֹנָה וּמִן־ הַתִּיכוֹנָה על־העליונה</span>), <a data-ref=\"Ezekiel 42:5\" href=\"/Ezekiel.42.5\">42:5</a>, <a data-ref=\"Ezekiel 42:6\" href=\"/Ezekiel.42.6\">6</a>; <a data-ref=\"II Kings 20:4\" href=\"/II_Kings.20.4\">2 K 20:4</a> <span dir=\"rtl\">הָעִיר הַתִּיכֹנָה</span> (mas leia-se com Qr e as versões <span dir=\"rtl\">חָצֵר הַתּ׳</span>, isto é, o <span dir=\"rtl\">חָצֵר הָאַחֶרֶת</span>, ver <a data-ref=\"BDB, חָצֵר\" href=\"/BDB,_חָצֵר\", dir=\"rtl\">I.</a> <a data-ref=\"BDB, חָצֵר²\" href=\"/BDB,_חָצֵר²\", dir=\"rtl\">חָצֵר</a> <strong>2</strong>).—<span dir=\"rtl\">חָצֵר הַתִּיכוֹן</span> <a data-ref=\"Ezekiel 47:16\" href=\"/Ezekiel.47.16\">Ez 47:16</a>, ver p. 347 b.",
       "source_blob_sha": "6758cb57a9eee0a2fbe95111d2e418375a3f1d1e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1010,7 +1010,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10760,
@@ -1265,13 +1265,13 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10775,
       "headword": "תּוּר",
       "ref": "BDB, תּוּר",
-      "html": "† <big><big><span dir=\"rtl\">תּוּר</span></big></big>  <strong>verbo</strong> procurar, espiar, explorar <strong>(</strong>hebraico pós-bíblico idem (raro); talvez originalmente <em>virar</em> (-se para ou em volta), assírio <em>târu</em>, <em>virar-se, voltar</em>, <em>taiâru</em> adjetivo <em>que volta</em>, também <em>misericordioso</em>, e substantivo <em>misericórdia;</em> árabe <span dir=\"rtl\">تَارَ</span> (<span dir=\"rtl\">و</span>) IV <em>andar em volta</em> (raro), <span dir=\"rtl\">تَوْرٌ</span> um intermediário<strong>)</strong>;—<br><strong>Qal</strong>  perfeito 1.ª pessoa singular <span dir=\"rtl\">תַּרְתִּי</span> <a data-ref=\"Ezekiel 20:6\" href=\"/Ezekiel.20.6\">Ez 20:6</a>; <a data-ref=\"Ecclesiastes 2:3\" href=\"/Ecclesiastes.2.3\">Ec 2:3</a>; 3.ª pessoa plural <span dir=\"rtl\">תָּרוּ</span> <a data-ref=\"Numbers 13:32\" href=\"/Numbers.13.32\">Nu 13:32</a>; 2.ª pessoa masculina plural <span dir=\"rtl\">תַּרְתֶּם</span> <a data-ref=\"Numbers 14:24\" href=\"/Numbers.14.24\">14:24</a>; imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">יָתֻ֫רוּ</span> <a data-ref=\"Numbers 13:2\" href=\"/Numbers.13.2\">13:2</a>, <span dir=\"rtl\">וַיָּתֻ֫רוּ</span> versículo <a data-ref=\"Numbers 13:21\" href=\"/Numbers.13.21\">21</a>; leia-se também 3.ª pessoa masculina singular <span dir=\"rtl\">יָתוּר</span> <a data-ref=\"Job 39:8\" href=\"/Job.39.8\">Jb 39:8</a> 𝔙 𝔗 Ew Di Bu Du e a maioria (em lugar de <span dir=\"rtl\">יְתוּר</span>); 2.ª pessoa masculina plural <span dir=\"rtl\">תָּתוּ֫רוּ</span> <a data-ref=\"Numbers 15:39\" href=\"/Numbers.15.39\">Nu 15:39</a>; infinitivo construto <span dir=\"rtl\">תּוּר</span> <a data-ref=\"Numbers 10:33\" href=\"/Numbers.10.33\">10:33</a> +; particípio plural <span dir=\"rtl\">תָּרִים</span> <a data-ref=\"Numbers 14:6\" href=\"/Numbers.14.6\">14:6</a>, sobre <a data-ref=\"I Kings 10:15\" href=\"/I_Kings.10.15\">1 K 10:15</a>; <a data-ref=\"II Chronicles 9:14\" href=\"/II_Chronicles.9.14\">2 Ch 9:14</a> ver abaixo;— <strong>1.</strong>  <em>procurar, escolher:</em> <span dir=\"rtl\">לָתוּר לָהֶם מְנוּחָה</span> <a data-ref=\"Numbers 10:33\" href=\"/Numbers.10.33\">Nu 10:33</a> (J, sujeito: a arca de <span dir=\"rtl\">י׳</span>), cf. <a data-ref=\"Deuteronomy 1:33\" href=\"/Deuteronomy.1.33\">Dt 1:33</a> (sujeito: <span dir=\"rtl\">י׳</span>), <a data-ref=\"Ezekiel 20:6\" href=\"/Ezekiel.20.6\">Ez 20:6</a> (idem, acusativo: terra); seguido de infinitivo = <em>descobrir como</em> fazer algo, <span dir=\"rtl\">ת׳ בְּלִבִּי לְ</span> <a data-ref=\"Ecclesiastes 2:3\" href=\"/Ecclesiastes.2.3\">Ec 2:3</a>. <strong>2.</strong>  <em>espiar, explorar</em>, acusativo de terra <a data-ref=\"Numbers 13:2\" href=\"/Numbers.13.2\">Nu 13:2</a>, <a data-ref=\"Numbers 13:16\" href=\"/Numbers.13.16\">16</a>, <a data-ref=\"Numbers 13:17\" href=\"/Numbers.13.17\">17</a>, <a data-ref=\"Numbers 13:21\" href=\"/Numbers.13.21\">21</a>, <a data-ref=\"Numbers 13:25\" href=\"/Numbers.13.25\">25</a>, <a data-ref=\"Numbers 13:32\" href=\"/Numbers.13.32\">32</a><sup>(×2)</sup>; <a data-ref=\"Numbers 14:7\" href=\"/Numbers.14.7\">14:7</a>, <a data-ref=\"Numbers 14:34\" href=\"/Numbers.14.34\">34</a>, <a data-ref=\"Numbers 14:36\" href=\"/Numbers.14.36\">36</a>, <a data-ref=\"Numbers 14:38\" href=\"/Numbers.14.38\">38</a>, acusativo de montes <a data-ref=\"Job 39:8\" href=\"/Job.39.8\">Jb 39:8</a> (ver acima), cf. particípio como sujeito <em>exploradores, espias</em> <a data-ref=\"Numbers 14:6\" href=\"/Numbers.14.6\">Nu 14:6</a> (todos P); <em>explorar</em> mentalmente, <span dir=\"rtl\">לָדַעַת וְלָת׳ וּבַקֵּשׁ חָכְמָה</span> <a data-ref=\"Ecclesiastes 7:25\" href=\"/Ecclesiastes.7.25\">Ec 7:25</a>, cf. <a data-ref=\"Ecclesiastes 9:1\" href=\"/Ecclesiastes.9.1\">9:1</a> Gr (<span dir=\"rtl\">ת׳</span> em lugar de <span dir=\"rtl\">בוּר</span>, ver esse verbete), <span dir=\"rtl\">לָת׳ בְּחָכְמָה עָל־</span> <a data-ref=\"Ecclesiastes 1:13\" href=\"/Ecclesiastes.1.13\">1:13</a> (Kue<sup>Ond. 2, iii. 196</sup>). <strong>3.</strong>  <em>andar em volta</em>, figurado <span dir=\"rtl\">אַחֲרֵי לְבַבְכֶם</span> <a data-ref=\"Numbers 15:39\" href=\"/Numbers.15.39\">Nu 15:39</a> (P); particípio <span dir=\"rtl\">אַנְשֵׁי הַתָּרִים</span> <a data-ref=\"I Kings 10:15\" href=\"/I_Kings.10.15\">1 K 10:15</a>; <a data-ref=\"II Chronicles 9:14\" href=\"/II_Chronicles.9.14\">2 Ch 9:14</a>, geralmente <em>mercadores</em> (‖ <span dir=\"rtl\">סֹחֲרִים רֹכְלִים</span>); Kit, segundo 𝔖 2Cr, propõe <span dir=\"rtl\">הֶעָרִים</span> em lugar de <span dir=\"rtl\">הַתָּרִים</span>.<br><strong>Hifil</strong>  imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">וַיָּתִּ֫ירוּ בְּבֵית־אֵל</span> <a data-ref=\"Judges 1:23\" href=\"/Judges.1.23\">Ju 1:23</a> <em>fizeram um reconhecimento em Betel</em> (as versões divergem, Gie <span dir=\"rtl\">וַיַּחֲנוּ</span>, cf. GFM); 3.ª pessoa masculina singular <span dir=\"rtl\">יָתֵר מֵרֵעֵהוּ צַדִּיק</span> <a data-ref=\"Proverbs 12:26\" href=\"/Proverbs.12.26\">Pr 12:26</a> <em>o justo procura</em> (RV <em>é guia para</em>) <em>o seu amigo</em>, 𝔗 AV <em>é mais excelente do que</em> (lendo <span dir=\"rtl\">יָתָר</span>), Hi Ew De e outros <em>espia a sua pastagem</em> (<span dir=\"rtl\">מִרְעֵהוּ</span>, em sentido espiritual), tudo duvidoso; Toy conjectura <span dir=\"rtl\">יָסֻר מֵרָעָה</span>.",
+      "html": "† <big><big><span dir=\"rtl\">תּוּר</span></big></big>  <strong>verbo</strong> procurar, espiar, explorar <strong>(</strong>hebraico pós-bíblico idem (raro); talvez originalmente <em>virar</em> (-se para ou em volta), assírio <em>târu</em>, <em>virar-se, voltar</em>, <em>taiâru</em> adjetivo <em>que volta</em>, também <em>misericordioso</em>, e substantivo <em>misericórdia;</em> árabe <span dir=\"rtl\">تَارَ</span> (<span dir=\"rtl\">و</span>) IV <em>andar em volta</em> (raro), <span dir=\"rtl\">تَوْرٌ</span> um intermediário<strong>)</strong>;—<br><strong>Qal</strong>  perfeito 1.ª pessoa singular <span dir=\"rtl\">תַּרְתִּי</span> <a data-ref=\"Ezekiel 20:6\" href=\"/Ezekiel.20.6\">Ez 20:6</a>; <a data-ref=\"Ecclesiastes 2:3\" href=\"/Ecclesiastes.2.3\">Ec 2:3</a>; 3.ª pessoa plural <span dir=\"rtl\">תָּרוּ</span> <a data-ref=\"Numbers 13:32\" href=\"/Numbers.13.32\">Nu 13:32</a>; 2.ª pessoa masculina plural <span dir=\"rtl\">תַּרְתֶּם</span> <a data-ref=\"Numbers 14:24\" href=\"/Numbers.14.24\">14:24</a>; imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">יָתֻ֫רוּ</span> <a data-ref=\"Numbers 13:2\" href=\"/Numbers.13.2\">13:2</a>, <span dir=\"rtl\">וַיָּתֻ֫רוּ</span> versículo <a data-ref=\"Numbers 13:21\" href=\"/Numbers.13.21\">21</a>; leia-se também 3.ª pessoa masculina singular <span dir=\"rtl\">יָתוּר</span> <a data-ref=\"Job 39:8\" href=\"/Job.39.8\">Jb 39:8</a> 𝔙 𝔗 Ew Di Bu Du e a maioria (em lugar de <span dir=\"rtl\">יְתוּר</span>); 2.ª pessoa masculina plural <span dir=\"rtl\">תָּתוּ֫רוּ</span> <a data-ref=\"Numbers 15:39\" href=\"/Numbers.15.39\">Nu 15:39</a>; infinitivo construto <span dir=\"rtl\">תּוּר</span> <a data-ref=\"Numbers 10:33\" href=\"/Numbers.10.33\">10:33</a> +; particípio plural <span dir=\"rtl\">תָּרִים</span> <a data-ref=\"Numbers 14:6\" href=\"/Numbers.14.6\">14:6</a>, sobre <a data-ref=\"I Kings 10:15\" href=\"/I_Kings.10.15\">1 K 10:15</a>; <a data-ref=\"II Chronicles 9:14\" href=\"/II_Chronicles.9.14\">2 Ch 9:14</a> ver abaixo;— <strong>1.</strong>  <em>procurar, escolher:</em> <span dir=\"rtl\">לָתוּר לָהֶם מְנוּחָה</span> <a data-ref=\"Numbers 10:33\" href=\"/Numbers.10.33\">Nu 10:33</a> (J, sujeito: a arca de <span dir=\"rtl\">י׳</span>), cf. <a data-ref=\"Deuteronomy 1:33\" href=\"/Deuteronomy.1.33\">Dt 1:33</a> (sujeito: <span dir=\"rtl\">י׳</span>), <a data-ref=\"Ezekiel 20:6\" href=\"/Ezekiel.20.6\">Ez 20:6</a> (idem, acusativo: terra); seguido de infinitivo = <em>descobrir como</em> fazer algo, <span dir=\"rtl\">ת׳ בְּלִבִּי לְ</span> <a data-ref=\"Ecclesiastes 2:3\" href=\"/Ecclesiastes.2.3\">Ec 2:3</a>. <strong>2.</strong>  <em>espiar, explorar</em>, acusativo de terra <a data-ref=\"Numbers 13:2\" href=\"/Numbers.13.2\">Nu 13:2</a>, <a data-ref=\"Numbers 13:16\" href=\"/Numbers.13.16\">16</a>, <a data-ref=\"Numbers 13:17\" href=\"/Numbers.13.17\">17</a>, <a data-ref=\"Numbers 13:21\" href=\"/Numbers.13.21\">21</a>, <a data-ref=\"Numbers 13:25\" href=\"/Numbers.13.25\">25</a>, <a data-ref=\"Numbers 13:32\" href=\"/Numbers.13.32\">32</a><sup>(×2)</sup>; <a data-ref=\"Numbers 14:7\" href=\"/Numbers.14.7\">14:7</a>, <a data-ref=\"Numbers 14:34\" href=\"/Numbers.14.34\">34</a>, <a data-ref=\"Numbers 14:36\" href=\"/Numbers.14.36\">36</a>, <a data-ref=\"Numbers 14:38\" href=\"/Numbers.14.38\">38</a>, acusativo de montes <a data-ref=\"Job 39:8\" href=\"/Job.39.8\">Jb 39:8</a> (ver acima), cf. particípio como substantivo <em>exploradores, espias</em> <a data-ref=\"Numbers 14:6\" href=\"/Numbers.14.6\">Nu 14:6</a> (todos P); <em>explorar</em> mentalmente, <span dir=\"rtl\">לָדַעַת וְלָת׳ וּבַקֵּשׁ חָכְמָה</span> <a data-ref=\"Ecclesiastes 7:25\" href=\"/Ecclesiastes.7.25\">Ec 7:25</a>, cf. <a data-ref=\"Ecclesiastes 9:1\" href=\"/Ecclesiastes.9.1\">9:1</a> Gr (<span dir=\"rtl\">ת׳</span> em lugar de <span dir=\"rtl\">בוּר</span>, ver esse verbete), <span dir=\"rtl\">לָת׳ בְּחָכְמָה עָל־</span> <a data-ref=\"Ecclesiastes 1:13\" href=\"/Ecclesiastes.1.13\">1:13</a> (Kue<sup>Ond. 2, iii. 196</sup>). <strong>3.</strong>  <em>andar em volta</em>, figurado <span dir=\"rtl\">אַחֲרֵי לְבַבְכֶם</span> <a data-ref=\"Numbers 15:39\" href=\"/Numbers.15.39\">Nu 15:39</a> (P); particípio <span dir=\"rtl\">אַנְשֵׁי הַתָּרִים</span> <a data-ref=\"I Kings 10:15\" href=\"/I_Kings.10.15\">1 K 10:15</a>; <a data-ref=\"II Chronicles 9:14\" href=\"/II_Chronicles.9.14\">2 Ch 9:14</a>, geralmente <em>mercadores</em> (‖ <span dir=\"rtl\">סֹחֲרִים רֹכְלִים</span>); Kit, segundo 𝔖 2Cr, propõe <span dir=\"rtl\">הֶעָרִים</span> em lugar de <span dir=\"rtl\">הַתָּרִים</span>.<br><strong>Hifil</strong>  imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">וַיָּתִּ֫ירוּ בְּבֵית־אֵל</span> <a data-ref=\"Judges 1:23\" href=\"/Judges.1.23\">Ju 1:23</a> <em>fizeram um reconhecimento em Betel</em> (as versões divergem, Gie <span dir=\"rtl\">וַיַּחֲנוּ</span>, cf. GFM); 3.ª pessoa masculina singular <span dir=\"rtl\">יָתֵר מֵרֵעֵהוּ צַדִּיק</span> <a data-ref=\"Proverbs 12:26\" href=\"/Proverbs.12.26\">Pr 12:26</a> <em>o justo procura</em> (RV <em>é guia para</em>) <em>o seu amigo</em>, 𝔗 AV <em>é mais excelente do que</em> (lendo <span dir=\"rtl\">יָתָר</span>), Hi Ew De e outros <em>espia a sua pastagem</em> (<span dir=\"rtl\">מִרְעֵהוּ</span>, em sentido espiritual), tudo duvidoso; Toy conjectura <span dir=\"rtl\">יָסֻר מֵרָעָה</span>.",
       "source_blob_sha": "6758cb57a9eee0a2fbe95111d2e418375a3f1d1e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1282,7 +1282,9 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Em תּוּר Qal 2, ver se está «Pt. as subst.» ou «as subj.» antes de «explorers, spies»."
     },
     {
       "ordinal": 10776,
@@ -1299,7 +1301,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10777,
@@ -1520,7 +1522,7 @@ window.ScripturaBDBHpt.batch108={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10790,

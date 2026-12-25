@@ -359,7 +359,7 @@ window.ScripturaBDBHpt.batch101={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T029",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10022,
@@ -393,7 +393,7 @@ window.ScripturaBDBHpt.batch101={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T029",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10024,
@@ -481,8 +481,8 @@ window.ScripturaBDBHpt.batch101={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T029",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "forma árabe de «sink down» no início: وَاخَ ou سَاخَ",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "A primeira letra da forma árabe glosada 'sink down' (وَاخَ ou سَاخَ).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10029,
@@ -567,7 +567,7 @@ window.ScripturaBDBHpt.batch101={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10034,
@@ -670,7 +670,7 @@ window.ScripturaBDBHpt.batch101={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10040,
@@ -1044,7 +1044,7 @@ window.ScripturaBDBHpt.batch101={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10062,
@@ -1129,7 +1129,7 @@ window.ScripturaBDBHpt.batch101={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10067,
@@ -1318,7 +1318,7 @@ window.ScripturaBDBHpt.batch101={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10078,
@@ -1591,7 +1591,7 @@ window.ScripturaBDBHpt.batch101={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10094,

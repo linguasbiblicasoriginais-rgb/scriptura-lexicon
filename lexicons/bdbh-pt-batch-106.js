@@ -240,7 +240,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10515,
@@ -291,7 +291,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10518,
@@ -309,7 +309,7 @@ window.ScripturaBDBHpt.batch106={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
       "translation_note": "Em 1 d, \"c.\" depois de ‹83› (Zc 12.12b) parece ser a parte c do versículo, não \"com\"; mantido. Idem o \"c\" depois de ‹31›.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10519,
@@ -343,7 +343,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10521,
@@ -413,7 +413,7 @@ window.ScripturaBDBHpt.batch106={
       "translator": "T037",
       "translation_note": "Na acepção 4, \"and subj. in combination\" é obscuro na fonte; traduzido literalmente.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir em 5 a citação \"Dt 16:19; 23:6; 24:17\"; em 4 o trecho \"in D, and subj. in combination\"; e a forma do Qere de Ez 44.24 (לְמִשְׁפָּט).",
+      "printed_check_note": "Em 5, a lista de Dt após 'wrest right' (há 23:6 entre 16:19 e 24:17?); no início, a forma Qr de Ez 44:24.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -431,7 +431,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10526,
@@ -482,7 +482,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10529,
@@ -516,7 +516,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10531,
@@ -570,7 +570,7 @@ window.ScripturaBDBHpt.batch106={
       "translation_note": "Parêntese sem fecho na fonte antes de הַשְׁפִּילֵ הוּ (Hifil, imperativo); mantido.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Conferir as formas do imperativo do Hifil citadas em Jó 40.11 e Jr 13.18 (fonte: \"(הַשְׁפִּילֵ הוּ\").",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10534,
@@ -793,7 +793,7 @@ window.ScripturaBDBHpt.batch106={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
       "translation_note": "\"coney\" é a tradução inglesa de AV/RV; mantida no original.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10547,
@@ -810,7 +810,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10548,
@@ -1151,7 +1151,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10568,
@@ -1170,7 +1170,7 @@ window.ScripturaBDBHpt.batch106={
       "translator": "T037",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Transcrever o artigo inteiro: a fonte termina em \"n.[m.\" (glosa, Jr 43.10 e cognatos faltam).",
+      "printed_check_note": "Ler o artigo שׁפרור inteiro: glosa, citação e discussão após 'n.[m.'",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1222,7 +1222,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10572,
@@ -1239,7 +1239,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10573,
@@ -1273,7 +1273,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T037",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10575,
@@ -1290,7 +1290,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10576,
@@ -1378,7 +1378,7 @@ window.ScripturaBDBHpt.batch106={
       "translator": "T038",
       "translation_note": "\"upon its less\" é erro digital de \"lees\" (borras); חַשְׁקֵט, conservado, parece erro por הַשְׁקֵט.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em שָׁקַט Qal 1, qual versículo segue \"Jos 14:15 (D?), cf. v\" (a fonte digital traz v 5 (P)).",
+      "printed_check_note": "Ler o versículo citado depois de 'Jos 14:15 (D?), cf. v' com a sigla (P)",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1413,7 +1413,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10583,
@@ -1431,7 +1431,7 @@ window.ScripturaBDBHpt.batch106={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
       "translation_note": "Os links ‹37› e ‹42› parecem ser os números 20 e 50 (\"20 geras\", \"50 siclos\") convertidos indevidamente em citação na edição digital.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10584,
@@ -1465,7 +1465,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10586,
@@ -1500,7 +1500,7 @@ window.ScripturaBDBHpt.batch106={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10588,

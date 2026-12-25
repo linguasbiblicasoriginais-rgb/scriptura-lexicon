@@ -907,7 +907,7 @@ window.ScripturaBDBHpt.batch023={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "08ec052a437640b6d5208bf0379b657961dc8be0",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02255-02266.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "No cabeçalho de הֲ interrogativo, ver se uma das duas formas הַ repetidas tem outro sinal (dagesh ou vogal)."
     },

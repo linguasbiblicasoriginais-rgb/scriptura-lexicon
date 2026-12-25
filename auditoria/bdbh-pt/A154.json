@@ -1,0 +1,330 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A154",
+   "quando": "2026-12-25T21:26:46+00:00",
+   "resultado": {
+    "A": 19,
+    "C": 4,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 10735,
+     "r": "A",
+     "nota": "1 S 12:21 partida em dois links; glosas latinas, 𝔊 em Is 29:13 e formas conferem",
+     "fonte": [
+      "«בָּטוֹהַ» por בָּטוֹחַ (Is 59:4)",
+      "«וַתֹּהִי» por וַתְּהִי (Is 29:13)"
+     ],
+     "fonte_sha": "bc57c8adcfe6ade1",
+     "pt_antes": "03fba5964bd89046",
+     "pt_depois": "03fba5964bd89046",
+     "links": 24
+    },
+    {
+     "o": 10740,
+     "r": "A",
+     "nota": "divisão 1–5, gêneros e ψ 42:8 remetido ao sentido 2 conferem",
+     "fonte": [
+      "parêntese aberto em ψ 107:26 sem fechamento"
+     ],
+     "fonte_sha": "bcfebdf510444044",
+     "pt_antes": "53b93b7c497509d1",
+     "pt_depois": "53b93b7c497509d1",
+     "links": 44
+    },
+    {
+     "o": 10757,
+     "r": "A",
+     "nota": "remissão abre תֹּךְ², injury, sob תכך",
+     "fonte_sha": "5e08ff6b639edfe1",
+     "pt_antes": "f3f221a309171dfb",
+     "pt_depois": "f3f221a309171dfb",
+     "links": 2
+    },
+    {
+     "o": 10758,
+     "r": "A",
+     "nota": "89 links em ordem; Ez 48:21 (בתוכו) serve a «2f»",
+     "fonte": [
+      "«Ez 48:15, 2f» por «48:15, 21»"
+     ],
+     "fonte_sha": "7fd857e37b8bb347",
+     "pt_antes": "503a47e6ff45a555",
+     "pt_depois": "503a47e6ff45a555",
+     "links": 89
+    },
+    {
+     "o": 10759,
+     "r": "C",
+     "nota": "letra «a» do versículo 8a lida como preposição; demais emendas conferem",
+     "edicoes": [
+      {
+       "de": "versículo ‹11› a leia-se com",
+       "para": "versículo ‹11›a: leia-se com",
+       "por": "«a» é a metade do versículo (8a), não preposição"
+      }
+     ],
+     "fonte": [
+      "«8b, b (v 8 a read…»: segundo «b» repetido ou solto"
+     ],
+     "fonte_sha": "71c78fa72acade79",
+     "pt_antes": "562387b5c26b9341",
+     "pt_depois": "7e14c3684efb9aed",
+     "links": 18
+    },
+    {
+     "o": 10774,
+     "r": "A",
+     "nota": "remissão abre תֹּ֫פֶת³, nome de lugar, homônimo II",
+     "fonte_sha": "e47e2ba841e74a75",
+     "pt_antes": "43baaa2109cbc9ad",
+     "pt_depois": "43baaa2109cbc9ad",
+     "links": 1
+    },
+    {
+     "o": 10775,
+     "r": "C",
+     "nota": "particípio substantivado em Nm 14:6; Nm 14:34 e Kit «propõe» conferem",
+     "edicoes": [
+      {
+       "de": "cf. particípio como sujeito <i>exploradores, espias</i>",
+       "para": "cf. particípio como substantivo <i>exploradores, espias</i>",
+       "por": "em Nm 14:6 מִן־הַתָּרִים não é sujeito; as glosas são nominais: subst., não subj."
+      }
+     ],
+     "fonte": [
+      "«Pt. as subj. explorers, spies» por «as subst.»",
+      "«Nu 14:24» por 14:34"
+     ],
+     "impresso": "Em תּוּר Qal 2, ver se está «Pt. as subst.» ou «as subj.» antes de «explorers, spies».",
+     "fonte_sha": "99b89577239ee0ad",
+     "pt_antes": "970d7f198c257857",
+     "pt_depois": "bf51679c59b32346",
+     "links": 36
+    },
+    {
+     "o": 10776,
+     "r": "A",
+     "nota": "trança/vez, 1 Cr 17:17 corrompido e remissão a תּוֹרָה 3 conferem",
+     "fonte_sha": "0c5234b8597989cd",
+     "pt_antes": "33fbbeb84327efe4",
+     "pt_depois": "33fbbeb84327efe4",
+     "links": 7
+    },
+    {
+     "o": 10789,
+     "r": "A",
+     "nota": "destino חָלַל³ traz Hifil «begin»; é o homônimo certo",
+     "fonte": [
+      "«II. חלל» p. 321: o verbo «begin» é III. [חָלַל] no próprio BDB"
+     ],
+     "fonte_sha": "2a2473da65e84795",
+     "pt_antes": "22e486eb36968753",
+     "pt_depois": "22e486eb36968753",
+     "links": 1
+    },
+    {
+     "o": 10803,
+     "r": "C",
+     "nota": "letras de meio versículo em Sl 38:21 separadas; 235 links e tabela conferem",
+     "edicoes": [
+      {
+       "de": "‹162› a ‹163›",
+       "para": "‹162›a, ‹163›",
+       "por": "«a» é a metade do versículo (38:21a); lia-se «38.21 a 109.4»"
+      },
+      {
+       "de": "infinitivo ‹170› b.",
+       "para": "infinitivo ‹170›b.",
+       "por": "«b» é a metade do versículo (38:21b)"
+      }
+     ],
+     "fonte": [
+      "«גֶפְשׁ» por נֶפֶשׁ (Êx 21:23)",
+      "«because that 𝔊 ἀνθʼ ὧν often)»: falta abrir o parêntese",
+      "«Pr 30:12» por 30:21; «Gn 1:7» por 1:9; «Gn 1:17» por 1:7"
+     ],
+     "fonte_sha": "33cbf5bb4ccbb56a",
+     "pt_antes": "ec30e8b6e5c3ec8b",
+     "pt_depois": "99ba5c8f5174fc5b",
+     "links": 235
+    },
+    {
+     "o": 10804,
+     "r": "A",
+     "nota": "Ez 40:19 l. = leia-se; Bete-Horom de Baixo e 1 Rs 6:8a conferem",
+     "fonte_sha": "4bdcf417d51799db",
+     "pt_antes": "7423208f2d1728fb",
+     "pt_depois": "7423208f2d1728fb",
+     "links": 20
+    },
+    {
+     "o": 10805,
+     "r": "A",
+     "nota": "Ez 32:18, Ne 4:7 e glosa de Js 15:19 conferem",
+     "fonte": [
+      "«בְּתַתְתִּית» por בְּתַחְתִּית (Êx 19:17)",
+      "«תַּהְתִּית» por תַּחְתִּית (Jó 41:16)",
+      "«Ez 32:15» por 32:18"
+     ],
+     "fonte_sha": "7b3993f6a7527449",
+     "pt_antes": "685650fbd1fd0dc2",
+     "pt_depois": "685650fbd1fd0dc2",
+     "links": 24
+    },
+    {
+     "o": 10825,
+     "r": "A",
+     "nota": "remissão abre I. כָּלָה, verbo que rege os derivados",
+     "fonte_sha": "a5fcd73b8f220f97",
+     "pt_antes": "f4965b12bbf901cf",
+     "pt_depois": "f4965b12bbf901cf",
+     "links": 1
+    },
+    {
+     "o": 10826,
+     "r": "A",
+     "nota": "fio e tecido separados; «14» é 2 Cr 3:14",
+     "fonte": [
+      "«14» depois de 2 Ch 2:13 sem o capítulo 3"
+     ],
+     "fonte_sha": "a8b99594204e3e6c",
+     "pt_antes": "e89ec43c87f60a05",
+     "pt_depois": "e89ec43c87f60a05",
+     "links": 30
+    },
+    {
+     "o": 10827,
+     "r": "A",
+     "nota": "troncos Qal a Pual e Ez 18:25 com יתכנו conferem",
+     "fonte": [
+      "ordem invertida em «נִתְכְּנוּ עֲלִלוֹת [לוֹ] וְלֹא» (1 S 2:3)"
+     ],
+     "fonte_sha": "2911ce3d7c9655bb",
+     "pt_antes": "5c73ec2c775a0691",
+     "pt_depois": "5c73ec2c775a0691",
+     "links": 15
+    },
+    {
+     "o": 10830,
+     "r": "A",
+     "nota": "«<» vertido por preferível; as duas leituras de Ez 28:12 conferem",
+     "fonte": [
+      "«חוֹחַם» por חוֹתַם"
+     ],
+     "fonte_sha": "6ea902cf25514902",
+     "pt_antes": "bcc30dc833276c05",
+     "pt_depois": "bcc30dc833276c05",
+     "links": 2
+    },
+    {
+     "o": 10840,
+     "r": "A",
+     "nota": "Dt 21:23 emendado; Ketiv/Qere de 2 S 21:12 e Hofal de נתן conferem",
+     "fonte": [
+      "«Dt 31:23» por 21:23",
+      "árabe «تَّلَ» por تَلَّ"
+     ],
+     "fonte_sha": "56e8a9bae916b534",
+     "pt_antes": "f7deff8d5c4a6ce7",
+     "pt_depois": "f7deff8d5c4a6ce7",
+     "links": 41
+    },
+    {
+     "o": 10851,
+     "r": "A",
+     "nota": "𝔊 ἐλάται, Levy, Jastrow, Magnus e Jacob com glosas no lugar",
+     "fonte_sha": "9af0a69347f1e3e7",
+     "pt_antes": "b6f1b69d938d6a36",
+     "pt_depois": "b6f1b69d938d6a36",
+     "links": 1
+    },
+    {
+     "o": 10852,
+     "r": "A",
+     "nota": "Jz 16:10, 13, 15 certos; parêntese de Is 44:20 restaurado sem perda",
+     "fonte": [
+      "«Je 16:10, 13, 15» por Ju",
+      "«(which is deceived.»: parêntese sem fechamento",
+      "«[הָחַל]» por [הָתַל]"
+     ],
+     "fonte_sha": "ffa582e099d38b65",
+     "pt_antes": "97ee408f11df60fa",
+     "pt_depois": "97ee408f11df60fa",
+     "links": 11
+    },
+    {
+     "o": 10854,
+     "r": "A",
+     "nota": "Os 10:4 tem תלמי שדי; תִּלָּם remete a תֵּל",
+     "fonte": [
+      "«Ho 10:14» por 10:4"
+     ],
+     "fonte_sha": "8ed5ff8701e7b289",
+     "pt_antes": "77e0f6ac53a36910",
+     "pt_depois": "77e0f6ac53a36910",
+     "links": 7
+    },
+    {
+     "o": 10880,
+     "r": "A",
+     "nota": "«propriamente» correto; שַׂלְמָה² é a veste de Mq 2:8",
+     "fonte": [
+      "«hence proposes long time» por «prop.»",
+      "falta pontuação entre a forma etíope e «Assyrian»"
+     ],
+     "fonte_sha": "cdfd02093d841042",
+     "pt_antes": "c65b719bcaa4a1e2",
+     "pt_depois": "c65b719bcaa4a1e2",
+     "links": 35
+    },
+    {
+     "o": 10881,
+     "r": "C",
+     "nota": "concordância de «cumprida»; sete sentidos do Qal e cinco do Hifil conferem",
+     "edicoes": [
+      {
+       "de": "<i>cumprido</i>, a ordem de",
+       "para": "<i>cumprida</i>, a ordem de",
+       "por": "concordância com «a ordem»"
+      }
+     ],
+     "fonte": [
+      "«נִבְרָ֑תוּ» por נִכְרָתוּ (Js 3:16)",
+      "«הֵחַ֫מּוּ» por הֵתַמּוּ (2 S 20:18)"
+     ],
+     "fonte_sha": "2bc758ab22850378",
+     "pt_antes": "e06fb92c16e70245",
+     "pt_depois": "31db389bdd5e9863",
+     "links": 92
+    },
+    {
+     "o": 10882,
+     "r": "P",
+     "nota": "«2» solto após Is 47:9: provável Is², sem prova no texto digital",
+     "fonte": [
+      "«Is 47:9 2 בְּעֶצֶם»: «2» sem função; provável resto da sigla Is²",
+      "«רָישֶׁר» por וָיֹשֶׁר (Sl 25:21)"
+     ],
+     "impresso": "Em תֹּם 1, ver o que segue Is 47:9: sigla Is², ponto e vírgula ou número.",
+     "fonte_sha": "9ea5f655c2995f4f",
+     "pt_antes": "c4a0306b9be732b8",
+     "pt_depois": "c4a0306b9be732b8",
+     "links": 38
+    },
+    {
+     "o": 10883,
+     "r": "A",
+     "nota": "Jó 2:3 tem בתמתו; sufixos e «tardio» conferem",
+     "fonte_sha": "7018bce483994f46",
+     "pt_antes": "daa0e80430183599",
+     "pt_depois": "daa0e80430183599",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}

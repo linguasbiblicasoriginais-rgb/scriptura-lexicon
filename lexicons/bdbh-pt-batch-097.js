@@ -105,7 +105,7 @@ window.ScripturaBDBHpt.batch097={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
       "translation_note": "\"Ps 104:27; 2 fpl. Rt 1:13\" parece ter virado link ‹6› (\"2\") na fonte digital: o \"2\" é a pessoa gramatical (2.ª pessoa feminina plural), não versículo; link conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9607,
@@ -361,7 +361,7 @@ window.ScripturaBDBHpt.batch097={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
       "translation_note": "\"sample phr.\" lido como \"same phr.\" (a mesma expressão, עַל־פְּנֵי הַשּׂ׳); עֵץ חַשּׂ׳ (esperado הַשּׂ׳) e o parêntese sem abertura depois de Êx 16.14 conservados como na fonte",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9622,
@@ -412,7 +412,7 @@ window.ScripturaBDBHpt.batch097={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T023",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9625,
@@ -516,7 +516,7 @@ window.ScripturaBDBHpt.batch097={
       "translator": "T023",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Se a remissão traz I. שׁוּט (com shin) e não שׂוּט.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9631,
@@ -552,7 +552,7 @@ window.ScripturaBDBHpt.batch097={
       "translator": "T023",
       "translation_note": "fonte truncada logo após \"n.[m.\"",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Artigo [שֵׂט, סֵט] inteiro: a fonte digital para em \"n.[m.\".",
+      "printed_check_note": "Transcrever o artigo [שֵׂט, סֵט] inteiro após \"n.[m.]\": glosa, formas e citações (cf. Os 5.2; Sl 101.3).",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -607,7 +607,7 @@ window.ScripturaBDBHpt.batch097={
       "translation_note": "\"(ms.)\" depois da forma siríaca lido como manuscrito(s); poderia ser \"masculino singular\"",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "O que está entre parênteses depois de ܣܰܘܟܳܐ: \"(ms.)\", \"(m.)\" ou outra sigla.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9636,
@@ -694,7 +694,7 @@ window.ScripturaBDBHpt.batch097={
       "translator": "T023",
       "translation_note": "\"Akkadian\" em \"SB Wiener Akkadian 1894\" é má expansão de \"Ak.\" (Akademie); restituído \"Ak.\"; o último parêntese (Hofal) não fecha na fonte; \"<\" vertido por \"preferível\"; o link 326 (Gn 18:18) deve ser Gn 28:18",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "§1b: o segundo \"40\" depois de לְמוֹ Jb 40:4; §1d: o versículo dado como Jb 14:15 depois de 1 K 18:23, 25; §4c: הֵקִים ou הֵרִים junto de Gn 31:45.",
+      "printed_check_note": "Em 1.d (\"without modifier\"), a citação de Jó entre 1 K 18:25 e Ez 30:21; em 1.b, o que segue \"לְמוֹ 40:4\".",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -817,7 +817,7 @@ window.ScripturaBDBHpt.batch097={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T023",
       "translation_note": "defeitos da fonte mantidos: שָׂמַת (deve ser שָׂמַח) e אֱלֵ י־גִיל (com espaço indevido)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9648,
@@ -954,7 +954,7 @@ window.ScripturaBDBHpt.batch097={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T023",
       "translation_note": "צהק mantido como na fonte (deve ser צחק)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9656,

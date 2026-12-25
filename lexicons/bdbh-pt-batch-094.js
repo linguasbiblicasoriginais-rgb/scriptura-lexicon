@@ -124,7 +124,7 @@ window.ScripturaBDBHpt.batch094={
       "translation_note": "\"י׳ sub.\" na acepção 3 lido como \"subj.\" (sujeito); na acepção 4, a fonte traz \"מְּרִיבָיו\" e \"עמרִיבִי\" assim, conservados",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Hif., Os 4:4: conferir a conjectura de Hermann (SK 1879, 516), impressa na fonte digital como וְעִמְּךָ עמרִיבִי הַכּ׳.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9308,
@@ -142,7 +142,7 @@ window.ScripturaBDBHpt.batch094={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
       "translation_note": "a fonte traz \"זִבְהֵי\" e \"חָמָם\" (por זִבְחֵי e חָמָס), conservados",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9309,
@@ -211,7 +211,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9313,
@@ -282,7 +282,7 @@ window.ScripturaBDBHpt.batch094={
       "translation_note": "\"+ 8 times 9\" na fonte = 8 vezes em Jz 9 (sigla do livro perdida)",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Parêntese inicial: conferir \"Dr 2 S 4 (×2)\" (provável 2 S 4:4) e o versículo do Kt רוב (Jz 21:22 ou 21:23).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9317,
@@ -318,7 +318,7 @@ window.ScripturaBDBHpt.batch094={
       "translator": "T019",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Etimologia: conferir \"Dr 2 S 4 (×2)\", provavelmente 2 S 4:4.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9319,
@@ -369,7 +369,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9322,
@@ -505,7 +505,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9330,
@@ -556,7 +556,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9333,
@@ -608,7 +608,7 @@ window.ScripturaBDBHpt.batch094={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
       "translation_note": "a fonte traz \"סוּם\" por סוּס (\"cavalo\") em todo o artigo, conservado; vírgula dupla depois da forma árabe reduzida a uma",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9336,
@@ -626,7 +626,7 @@ window.ScripturaBDBHpt.batch094={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
       "translation_note": "\"Aramaic\" na lista de povos (2Sm 8.4) = arameus",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9337,
@@ -733,7 +733,7 @@ window.ScripturaBDBHpt.batch094={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
       "translation_note": "\"proposes\" = prop. (propriamente)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9343,
@@ -751,7 +751,7 @@ window.ScripturaBDBHpt.batch094={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
       "translation_note": "\"N. Syriac\" na fonte = norte da Síria",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9344,
@@ -819,7 +819,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9348,
@@ -855,8 +855,8 @@ window.ScripturaBDBHpt.batch094={
       "translator": "T019",
       "translation_note": "na fonte, as formas árabes مَشَى e مَاشٍ parecem trocadas em relação às glosas (caluniador / andar); ordem conservada. \"proposes\" = prop. (propriamente)",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Etimologia: conferir as formas árabes dadas para \"calumniator\" e \"go about\" (Qor 2:19).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Na nota etimológica, qual forma árabe tem a glosa \"calumniator\" e qual \"go about\" (مَشَى / مَاشٍ).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9350,
@@ -890,7 +890,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9352,
@@ -1011,7 +1011,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9359,
@@ -1029,7 +1029,7 @@ window.ScripturaBDBHpt.batch094={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
       "translation_note": "\"PRChr\" na fonte = P, R, Crônicas",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9360,
@@ -1097,7 +1097,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9364,
@@ -1132,7 +1132,7 @@ window.ScripturaBDBHpt.batch094={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
       "translation_note": "a fonte traz \"חָמָם\" por חָמָס, conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9366,
@@ -1218,7 +1218,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9371,
@@ -1235,7 +1235,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9372,
@@ -1321,7 +1321,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9377,
@@ -1355,7 +1355,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9379,
@@ -1389,7 +1389,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9381,
@@ -1440,7 +1440,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9384,
@@ -1610,7 +1610,7 @@ window.ScripturaBDBHpt.batch094={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9394,

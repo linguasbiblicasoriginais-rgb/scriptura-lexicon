@@ -292,7 +292,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03501-03520-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3519,
@@ -324,7 +324,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03501-03520-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3521,
@@ -356,7 +356,7 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3523,
@@ -1500,7 +1500,7 @@ window.ScripturaBDBHpt.batch036={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03581-03600.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "ver se \"COT on Gn\" traz 10:15 em vez de 10:19",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 3594,

@@ -20,7 +20,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "translation_note": "a fonte traz תָּדֹ֫נָּה em ‹6›, provável erro de digitalização por תָּרֹ֫נָּה; conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9402,
@@ -55,7 +55,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "translation_note": "a fonte traz רִמְנַת em ‹4›, provável erro de digitalização por רִנְנַת; conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9404,
@@ -317,7 +317,7 @@ window.ScripturaBDBHpt.batch095={
       "translation_note": "erros de digitalização da fonte conservados: זַעלעֲפוֹת (por זַלְעֲפוֹת), דֶּבֶ (por דֶּבֶר), צָסָא (por צָמָא)",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Em רָעָב 1, ver como se pontua \"2 S 24:13 = 2 K 4:38\" (os textos não são paralelos) e confirmar La 4:9 e Ez 5:12.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9419,
@@ -422,7 +422,9 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "translation_note": "\"poss. ‹141›\" lido como \"possivelmente\"; o sinal \"<\" antes de \"president\" indica preferência pelo que segue. Erros de digitalização da fonte conservados, entre eles رَدَى (por رَعَى), יִעֶנָּה (por יִרְעֶנָּה), צפּאן (por צֹאן), חִרְבִּיץ (por הִרְבִּיץ), בְּשִׁבְטֶ֑ן (por בְּשִׁבְטֶ֑ךָ), רֹעֶח (por רֹעֶה), דֹעִי (por רֹעִי)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Forma árabe cognata no início do artigo: رَعَى em vez de رَدَى."
     },
     {
       "ordinal": 9425,
@@ -525,7 +527,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver, em II. רָעָה, se \"Bed.\" traz رَاعِى, راعيها (senhor, dono) e \"Arabic\" traz أُرْعُوَّةٌ (jugo), ao contrário da edição digital.",
+      "printed_check_note": "Que formas acompanham \"Bed. ... master, owner\" e \"Arabic ... yoke\": أُرْعُوَّةٌ ou رَاعِى, راعيها.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -544,7 +546,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "translation_note": "o link ‹126› \"John 1:7\" deve ser Jonas 1.7; \"אָת לְתַנִּים\" e רֵעֵחוּ parecem erros de digitalização por אָח e רֵעֵהוּ; conservados",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9432,
@@ -629,7 +631,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9437,
@@ -1009,7 +1011,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "translation_note": "o sinal \"<\" antes de \"Sab.\" indica preferência pelo que segue",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9459,
@@ -1130,7 +1132,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "translation_note": "a fonte repete o lema com \"226\"; conservado. Erros de digitalização conservados: טטוב (por מטוב), לְפָנָין (por לְפָנָיו), הָשַׁב (por חָשַׁב), כְּעֵינֵי (por בְּעֵינֵי). A remissão a רֹעַ 4 parece visar רֹעַ 3",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9466,
@@ -1148,13 +1150,13 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "translation_note": "a fonte traz יִתְנַכֵּא, provável erro de digitalização por יִתְנַבֵּא; conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9467,
       "headword": "רָעָה⁴",
       "ref": "BDB, רָעָה⁴",
-      "html": "<big><span dir=\"rtl\">רָעָה</span></big><sub>310</sub>  <strong>substantivo feminino mal, miséria, aflição, dano</strong>;—absoluto <span dir=\"rtl\">ר׳</span> <a data-ref=\"Genesis 26:29\" href=\"/Genesis.26.29\">Gn 26:29</a> +; construto <span dir=\"rtl\">רָעַת</span> <a data-ref=\"Genesis 6:5\" href=\"/Genesis.6.5\">6:5</a> +; com sufixo <span dir=\"rtl\">רָֽעָתִי</span> <a data-ref=\"Psalms 35:4\" href=\"/Psalms.35.4\">ψ 35:4</a> +; <span dir=\"rtl\">רָעָֽתְךָ</span> <a data-ref=\"I Kings 2:44\" href=\"/I_Kings.2.44\">1 K 2:44</a> +; <span dir=\"rtl\">רָֽעָתֵכִי</span> <a data-ref=\"Jeremiah 11:15\" href=\"/Jeremiah.11.15\">Je 11:15</a> (texto duvidoso); <span dir=\"rtl\">רָֽעַתְכֶם</span> <a data-ref=\"I Samuel 12:17\" href=\"/I_Samuel.12.17\">1 S 12:17</a>, etc.; plural <span dir=\"rtl\">רָעוֹת</span> <a data-ref=\"Deuteronomy 31:17\" href=\"/Deuteronomy.31.17\">Dt 31:17</a> +; <span dir=\"rtl\">רָעֹת</span> <a data-ref=\"Jeremiah 44:9\" href=\"/Jeremiah.44.9\">Je 44:9</a> <a data-ref=\"Exodus 23:2\" href=\"/Exodus.23.2\">Ex 23:2</a>; com sufixo <span dir=\"rtl\">רָעוֹתֵיכֶם</span> <a data-ref=\"I Samuel 10:19\" href=\"/I_Samuel.10.19\">1 S 10:19</a> +, etc.;—<br><strong>1.</strong>  <em>mal, miséria, aflição:</em> <span dir=\"rtl\">פַּחַד רָעָה</span> <a data-ref=\"Proverbs 1:33\" href=\"/Proverbs.1.33\">Pr 1:33</a>, <span dir=\"rtl\">באה</span> (<span dir=\"rtl\">ה</span>)<span dir=\"rtl\">רעה</span> <a data-ref=\"Ezekiel 7:5\" href=\"/Ezekiel.7.5\">Ez 7:5</a><sup>(×2)</sup>; com <span dir=\"rtl\">עַל</span> <a data-ref=\"Isaiah 47:11\" href=\"/Isaiah.47.11\">Is 47:11</a> (leia-se <span dir=\"rtl\">באה</span> em lugar de <span dir=\"rtl\">בא</span>), <a data-ref=\"Jeremiah 5:12\" href=\"/Jeremiah.5.12\">Je 5:12</a> + 5 vezes; com <span dir=\"rtl\">אֶל</span> <a data-ref=\"Jeremiah 2:3\" href=\"/Jeremiah.2.3\">Je 2:3</a>; <a data-ref=\"Jeremiah 51:60\" href=\"/Jeremiah.51.60\">51:60</a>; †<span dir=\"rtl\">הביא רעה</span> <a data-ref=\"Jeremiah 4:6\" href=\"/Jeremiah.4.6\">Je 4:6</a> <a data-ref=\"I Kings 21:29\" href=\"/I_Kings.21.29\">1 K 21:29</a>; + <span dir=\"rtl\">אֶל</span> <a data-ref=\"II Samuel 17:14\" href=\"/II_Samuel.17.14\">2 S 17:14</a> + 8 vezes em Rs e Jr; + <span dir=\"rtl\">עַל</span> <a data-ref=\"I Kings 9:9\" href=\"/I_Kings.9.9\">1 K 9:9</a> = <a data-ref=\"II Chronicles 7:22\" href=\"/II_Chronicles.7.22\">2 Ch 7:22</a>, <a data-ref=\"Jeremiah 19:3\" href=\"/Jeremiah.19.3\">Je 19:3</a> + 6 vezes em Jr + 8 vezes; + <span dir=\"rtl\">אֶל</span> et <span dir=\"rtl\">על</span> <a data-ref=\"Jeremiah 19:15\" href=\"/Jeremiah.19.15\">Je 19:15</a>; <a data-ref=\"Jeremiah 36:31\" href=\"/Jeremiah.36.31\">36:31</a>; <span dir=\"rtl\">יוֹם רעה</span> <a data-ref=\"Jeremiah 17:17\" href=\"/Jeremiah.17.17\">17:17</a>, <a data-ref=\"Jeremiah 36:18\" href=\"/Jeremiah.36.18\">18</a> + 5 vezes; <span dir=\"rtl\">יְמֵי הרעה</span> †<a data-ref=\"Ecclesiastes 12:1\" href=\"/Ecclesiastes.12.1\">Ec 12:1</a> (isto é, dias de primavera, fatais para os idosos, Wetzst em De <sup>Koh. 447</sup>); <span dir=\"rtl\">רָעוֹת</span> <em>males</em> <a data-ref=\"Deuteronomy 31:17\" href=\"/Deuteronomy.31.17\">Dt 31:17</a><sup>(×2)</sup>, <a data-ref=\"Deuteronomy 31:21\" href=\"/Deuteronomy.31.21\">21</a> (JE), <a data-ref=\"Deuteronomy 32:23\" href=\"/Deuteronomy.32.23\">32:23</a> (poema), <a data-ref=\"Psalms 34:20\" href=\"/Psalms.34.20\">ψ 34:20</a>; <a data-ref=\"Psalms 40:13\" href=\"/Psalms.40.13\">40:13</a>; <a data-ref=\"Psalms 88:4\" href=\"/Psalms.88.4\">88:4</a>; <span dir=\"rtl\">עֵת רָעָה</span> <a data-ref=\"Amos 5:13\" href=\"/Amos.5.13\">Am 5:13</a>; <a data-ref=\"Jeremiah 2:27\" href=\"/Jeremiah.2.27\">Je 2:27</a>, <a data-ref=\"Jeremiah 2:28\" href=\"/Jeremiah.2.28\">28</a> + 5 vezes; †<span dir=\"rtl\">ראה ברעה</span> <a data-ref=\"Numbers 11:15\" href=\"/Numbers.11.15\">Nu 11:15</a> (JE) <a data-ref=\"Obadiah 1:13\" href=\"/Obadiah.1.13\">Ob 13</a>; <a data-ref=\"Esther 8:6\" href=\"/Esther.8.6\">Est 8:6</a>; †<span dir=\"rtl\">ראה רעה</span> <a data-ref=\"Jeremiah 44:17\" href=\"/Jeremiah.44.17\">Je 44:17</a> <a data-ref=\"Psalms 90:15\" href=\"/Psalms.90.15\">ψ 90:15</a>; <a data-ref=\"Proverbs 22:3\" href=\"/Proverbs.22.3\">Pr 22:3</a> = <a data-ref=\"Proverbs 27:12\" href=\"/Proverbs.27.12\">27:12</a>; †<span dir=\"rtl\">יפול ברעה</span> <a data-ref=\"Proverbs 17:20\" href=\"/Proverbs.17.20\">17:20</a>; <a data-ref=\"Proverbs 28:14\" href=\"/Proverbs.28.14\">28:14</a>; †<span dir=\"rtl\">בְּרָעָה</span> <a data-ref=\"Jeremiah 44:29\" href=\"/Jeremiah.44.29\">Je 44:29</a> (J) <a data-ref=\"Proverbs 14:32\" href=\"/Proverbs.14.32\">Pr 14:32</a>; <a data-ref=\"Proverbs 24:16\" href=\"/Proverbs.24.16\">24:16</a>; <a data-ref=\"Nehemiah 1:3\" href=\"/Nehemiah.1.3\">Ne 1:3</a>; <a data-ref=\"I Chronicles 7:23\" href=\"/I_Chronicles.7.23\">1 Ch 7:23</a> <a data-ref=\"Psalms 107:26\" href=\"/Psalms.107.26\">ψ 107:26</a>; <span dir=\"rtl\">ברעותיכם</span> <a data-ref=\"Psalms 141:5\" href=\"/Psalms.141.5\">141:5</a>; <span dir=\"rtl\">נִחַם עַל רָעָה</span> <a data-ref=\"Exodus 32:12\" href=\"/Exodus.32.12\">Ex 32:12</a>, <a data-ref=\"Exodus 32:14\" href=\"/Exodus.32.14\">14</a> (J) <a data-ref=\"Jeremiah 8:6\" href=\"/Jeremiah.8.6\">Je 8:6</a> + 6 vezes; com <span dir=\"rtl\">אֶל</span> <a data-ref=\"II Samuel 24:16\" href=\"/II_Samuel.24.16\">2 S 24:16</a>; <a data-ref=\"Jeremiah 26:3\" href=\"/Jeremiah.26.3\">Je 26:3</a>, <a data-ref=\"Jeremiah 26:13\" href=\"/Jeremiah.26.13\">13</a>, <a data-ref=\"Jeremiah 26:19\" href=\"/Jeremiah.26.19\">19</a>; <a data-ref=\"Jeremiah 42:10\" href=\"/Jeremiah.42.10\">42:10</a>.<br><strong>2.</strong>  <em>mal, dano, injustiça:</em> †<span dir=\"rtl\">עשׂה רעה</span> <a data-ref=\"II Samuel 12:18\" href=\"/II_Samuel.12.18\">2 S 12:18</a>; <a data-ref=\"Jeremiah 26:19\" href=\"/Jeremiah.26.19\">Je 26:19</a>; <a data-ref=\"Jeremiah 41:11\" href=\"/Jeremiah.41.11\">41:11</a>; com <span dir=\"rtl\">עִם</span> <a data-ref=\"Genesis 26:29\" href=\"/Genesis.26.29\">Gn 26:29</a> (J) <a data-ref=\"Judges 15:3\" href=\"/Judges.15.3\">Ju 15:3</a>; <a data-ref=\"II Samuel 13:16\" href=\"/II_Samuel.13.16\">2 S 13:16</a>; com <span dir=\"rtl\">את</span> <a data-ref=\"Judges 11:27\" href=\"/Judges.11.27\">Ju 11:27</a>; com <span dir=\"rtl\">ל</span> <a data-ref=\"I Samuel 6:9\" href=\"/I_Samuel.6.9\">1 S 6:9</a>; <a data-ref=\"I Kings 2:44\" href=\"/I_Kings.2.44\">1 K 2:44</a> + 4 vezes; com <span dir=\"rtl\">אֶל</span> <a data-ref=\"Jeremiah 44:7\" href=\"/Jeremiah.44.7\">Je 44:7</a>; objeto dos verbos <span dir=\"rtl\">חשׁב</span> <a data-ref=\"Genesis 50:20\" href=\"/Genesis.50.20\">Gn 50:20</a> (E) <a data-ref=\"Jeremiah 36:3\" href=\"/Jeremiah.36.3\">Je 36:3</a>; <a data-ref=\"Jeremiah 48:2\" href=\"/Jeremiah.48.2\">48:2</a> + 7 vezes; †<span dir=\"rtl\">חרשׁ</span> <a data-ref=\"I Samuel 23:9\" href=\"/I_Samuel.23.9\">1 S 23:9</a>; <a data-ref=\"Proverbs 3:29\" href=\"/Proverbs.3.29\">Pr 3:29</a>; <span dir=\"rtl\">הֵשִׁיב</span> <a data-ref=\"Genesis 50:15\" href=\"/Genesis.50.15\">Gn 50:15</a> (E) <a data-ref=\"Judges 9:56\" href=\"/Judges.9.56\">Ju 9:56</a>, <a data-ref=\"Judges 9:57\" href=\"/Judges.9.57\">57</a> + 4 vezes; †<span dir=\"rtl\">גמל</span> <a data-ref=\"Genesis 50:17\" href=\"/Genesis.50.17\">Gn 50:17</a> (E) <a data-ref=\"I Samuel 24:18\" href=\"/I_Samuel.24.18\">1 S 24:18</a> (<a data-ref=\"I Samuel 24:17\" href=\"/I_Samuel.24.17\">17</a>); <a data-ref=\"Isaiah 3:9\" href=\"/Isaiah.3.9\">Is 3:9</a>; <a data-ref=\"Proverbs 3:30\" href=\"/Proverbs.3.30\">Pr 3:30</a>; <span dir=\"rtl\">בקשׁ</span> <a data-ref=\"Numbers 35:23\" href=\"/Numbers.35.23\">Nu 35:23</a> (P); <a data-ref=\"I Samuel 24:10\" href=\"/I_Samuel.24.10\">1 S 24:10</a> (<a data-ref=\"I Samuel 24:9\" href=\"/I_Samuel.24.9\">9</a>); <a data-ref=\"I Samuel 25:26\" href=\"/I_Samuel.25.26\">25:26</a> + 4 vezes; †<span dir=\"rtl\">שׁלּם</span> <a data-ref=\"Genesis 44:4\" href=\"/Genesis.44.4\">Gn 44:4</a> (J); <a data-ref=\"Jeremiah 18:20\" href=\"/Jeremiah.18.20\">Je 18:20</a>; <a data-ref=\"Jeremiah 51:24\" href=\"/Jeremiah.51.24\">51:24</a> <a data-ref=\"Psalms 35:12\" href=\"/Psalms.35.12\">ψ 35:12</a>; <a data-ref=\"Psalms 38:21\" href=\"/Psalms.38.21\">38:21</a>; <span dir=\"rtl\">לְרָעָה</span> <em>para dano</em> <a data-ref=\"Genesis 31:52\" href=\"/Genesis.31.52\">Gn 31:52</a>; <a data-ref=\"Exodus 23:2\" href=\"/Exodus.23.2\">Ex 23:2</a> (E); <a data-ref=\"Deuteronomy 29:20\" href=\"/Deuteronomy.29.20\">Dt 29:20</a>; <a data-ref=\"Judges 2:15\" href=\"/Judges.2.15\">Ju 2:15</a>; <a data-ref=\"II Samuel 18:32\" href=\"/II_Samuel.18.32\">2 S 18:32</a>; <a data-ref=\"Jeremiah 21:10\" href=\"/Jeremiah.21.10\">Je 21:10</a> + 8 vezes em Jr, <a data-ref=\"Amos 9:4\" href=\"/Amos.9.4\">Am 9:4</a>; <a data-ref=\"Zechariah 1:15\" href=\"/Zechariah.1.15\">Zc 1:15</a>; <a data-ref=\"Proverbs 6:18\" href=\"/Proverbs.6.18\">Pr 6:18</a>; <a data-ref=\"Ecclesiastes 5:12\" href=\"/Ecclesiastes.5.12\">Ec 5:12</a>; <span dir=\"rtl\">בְּרָעָתֶ֑ךָ</span> <a data-ref=\"II Samuel 16:8\" href=\"/II_Samuel.16.8\">2 S 16:8</a> <em>na tua desgraça;</em> <span dir=\"rtl\">בְּרָעָה</span> <a data-ref=\"Exodus 32:12\" href=\"/Exodus.32.12\">Ex 32:12</a> (J) <em>para desgraça;</em> <span dir=\"rtl\">רָעָה רַבָּה</span> <a data-ref=\"Ecclesiastes 2:21\" href=\"/Ecclesiastes.2.21\">Ec 2:21</a>; <span dir=\"rtl\">רָעָה חוֹלָה</span> <a data-ref=\"Ecclesiastes 5:12\" href=\"/Ecclesiastes.5.12\">Ec 5:12</a>, <a data-ref=\"Ecclesiastes 5:15\" href=\"/Ecclesiastes.5.15\">15</a>.<br><strong>3.</strong>  <em>mal</em> em sentido ético, <a data-ref=\"I Samuel 12:17\" href=\"/I_Samuel.12.17\">1 S 12:17</a>, <a data-ref=\"I Samuel 12:19\" href=\"/I_Samuel.12.19\">19</a>; <a data-ref=\"I Samuel 24:12\" href=\"/I_Samuel.24.12\">24:12</a>; <a data-ref=\"I Samuel 26:18\" href=\"/I_Samuel.26.18\">26:18</a>; <a data-ref=\"Isaiah 47:10\" href=\"/Isaiah.47.10\">Is 47:10</a>; <a data-ref=\"Jeremiah 2:19\" href=\"/Jeremiah.2.19\">Je 2:19</a> + 13 vezes em Jr, + 18 vezes, + os seguintes: <span dir=\"rtl\">עָשָׂה</span> (<span dir=\"rtl\">הָ</span>)<span dir=\"rtl\">רָעָה</span> <a data-ref=\"Genesis 39:9\" href=\"/Genesis.39.9\">Gn 39:9</a>; <a data-ref=\"Deuteronomy 31:18\" href=\"/Deuteronomy.31.18\">Dt 31:18</a> (J) + 5 vezes + <a data-ref=\"Jeremiah 18:10\" href=\"/Jeremiah.18.10\">Je 18:10</a> (Kt, mas Qr <span dir=\"rtl\">רע</span>); <span dir=\"rtl\">מַעֲשֵׂה רעה</span> <a data-ref=\"Ecclesiastes 8:11\" href=\"/Ecclesiastes.8.11\">Ec 8:11</a>; <span dir=\"rtl\">אהב רעה</span> <a data-ref=\"Micah 3:2\" href=\"/Micah.3.2\">Mi 3:2</a> (Kt); <span dir=\"rtl\">שׁוּב מרעה</span> <a data-ref=\"Jeremiah 18:8\" href=\"/Jeremiah.18.8\">Je 18:8</a>; <a data-ref=\"Jeremiah 23:14\" href=\"/Jeremiah.23.14\">23:14</a>; <a data-ref=\"Jeremiah 44:5\" href=\"/Jeremiah.44.5\">44:5</a>; <span dir=\"rtl\">בִּעֵר רעה מ׳</span> <a data-ref=\"Judges 20:13\" href=\"/Judges.20.13\">Ju 20:13</a> (ver II. <span dir=\"rtl\">רַע</span> <strong>3</strong>); <span dir=\"rtl\">מִפְּנֵי רָעָה</span> <a data-ref=\"Jeremiah 7:12\" href=\"/Jeremiah.7.12\">Je 7:12</a>; <a data-ref=\"Jeremiah 44:3\" href=\"/Jeremiah.44.3\">44:3</a>; <span dir=\"rtl\">מפני רָעַת רעתכם</span> <a data-ref=\"Hosea 10:15\" href=\"/Hosea.10.15\">Ho 10:15</a>; <span dir=\"rtl\">בגלל ר׳</span> <a data-ref=\"Jeremiah 11:17\" href=\"/Jeremiah.11.17\">Je 11:17</a>; <span dir=\"rtl\">על כל ר׳</span> <a data-ref=\"Jeremiah 1:16\" href=\"/Jeremiah.1.16\">1:16</a>; <a data-ref=\"Jeremiah 32:32\" href=\"/Jeremiah.32.32\">32:32</a>; <a data-ref=\"Jeremiah 33:5\" href=\"/Jeremiah.33.5\">33:5</a>; <span dir=\"rtl\">מֵר׳</span> <a data-ref=\"Psalms 107:34\" href=\"/Psalms.107.34\">ψ 107:34</a> <a data-ref=\"Jeremiah 12:4\" href=\"/Jeremiah.12.4\">Je 12:4</a>; <span dir=\"rtl\">אַנְשֵׁי רָעָה</span> <a data-ref=\"Proverbs 24:1\" href=\"/Proverbs.24.1\">Pr 24:1</a>.",
+      "html": "<big><span dir=\"rtl\">רָעָה</span></big><sub>310</sub>  <strong>substantivo feminino mal, miséria, aflição, dano</strong>;—absoluto <span dir=\"rtl\">ר׳</span> <a data-ref=\"Genesis 26:29\" href=\"/Genesis.26.29\">Gn 26:29</a> +; construto <span dir=\"rtl\">רָעַת</span> <a data-ref=\"Genesis 6:5\" href=\"/Genesis.6.5\">6:5</a> +; com sufixo <span dir=\"rtl\">רָֽעָתִי</span> <a data-ref=\"Psalms 35:4\" href=\"/Psalms.35.4\">ψ 35:4</a> +; <span dir=\"rtl\">רָעָֽתְךָ</span> <a data-ref=\"I Kings 2:44\" href=\"/I_Kings.2.44\">1 K 2:44</a> +; <span dir=\"rtl\">רָֽעָתֵכִי</span> <a data-ref=\"Jeremiah 11:15\" href=\"/Jeremiah.11.15\">Je 11:15</a> (texto duvidoso); <span dir=\"rtl\">רָֽעַתְכֶם</span> <a data-ref=\"I Samuel 12:17\" href=\"/I_Samuel.12.17\">1 S 12:17</a>, etc.; plural <span dir=\"rtl\">רָעוֹת</span> <a data-ref=\"Deuteronomy 31:17\" href=\"/Deuteronomy.31.17\">Dt 31:17</a> +; <span dir=\"rtl\">רָעֹת</span> <a data-ref=\"Jeremiah 44:9\" href=\"/Jeremiah.44.9\">Je 44:9</a> <a data-ref=\"Exodus 23:2\" href=\"/Exodus.23.2\">Ex 23:2</a>; com sufixo <span dir=\"rtl\">רָעוֹתֵיכֶם</span> <a data-ref=\"I Samuel 10:19\" href=\"/I_Samuel.10.19\">1 S 10:19</a> +, etc.;—<br><strong>1.</strong>  <em>mal, miséria, aflição:</em> <span dir=\"rtl\">פַּחַד רָעָה</span> <a data-ref=\"Proverbs 1:33\" href=\"/Proverbs.1.33\">Pr 1:33</a>, <span dir=\"rtl\">באה</span> (<span dir=\"rtl\">ה</span>)<span dir=\"rtl\">רעה</span> <a data-ref=\"Ezekiel 7:5\" href=\"/Ezekiel.7.5\">Ez 7:5</a><sup>(×2)</sup>; com <span dir=\"rtl\">עַל</span> <a data-ref=\"Isaiah 47:11\" href=\"/Isaiah.47.11\">Is 47:11</a> (leia-se <span dir=\"rtl\">באה</span> em lugar de <span dir=\"rtl\">בא</span>), <a data-ref=\"Jeremiah 5:12\" href=\"/Jeremiah.5.12\">Je 5:12</a> + 5 vezes; com <span dir=\"rtl\">אֶל</span> <a data-ref=\"Jeremiah 2:3\" href=\"/Jeremiah.2.3\">Je 2:3</a>; <a data-ref=\"Jeremiah 51:60\" href=\"/Jeremiah.51.60\">51:60</a>; †<span dir=\"rtl\">הביא רעה</span> <a data-ref=\"Jeremiah 4:6\" href=\"/Jeremiah.4.6\">Je 4:6</a> <a data-ref=\"I Kings 21:29\" href=\"/I_Kings.21.29\">1 K 21:29</a>; + <span dir=\"rtl\">אֶל</span> <a data-ref=\"II Samuel 17:14\" href=\"/II_Samuel.17.14\">2 S 17:14</a> + 8 vezes em Rs e Jr; + <span dir=\"rtl\">עַל</span> <a data-ref=\"I Kings 9:9\" href=\"/I_Kings.9.9\">1 K 9:9</a> = <a data-ref=\"II Chronicles 7:22\" href=\"/II_Chronicles.7.22\">2 Ch 7:22</a>, <a data-ref=\"Jeremiah 19:3\" href=\"/Jeremiah.19.3\">Je 19:3</a> + 6 vezes em Jr + 8 vezes; + <span dir=\"rtl\">אֶל</span> e <span dir=\"rtl\">על</span> <a data-ref=\"Jeremiah 19:15\" href=\"/Jeremiah.19.15\">Je 19:15</a>; <a data-ref=\"Jeremiah 36:31\" href=\"/Jeremiah.36.31\">36:31</a>; <span dir=\"rtl\">יוֹם רעה</span> <a data-ref=\"Jeremiah 17:17\" href=\"/Jeremiah.17.17\">17:17</a>, <a data-ref=\"Jeremiah 36:18\" href=\"/Jeremiah.36.18\">18</a> + 5 vezes; <span dir=\"rtl\">יְמֵי הרעה</span> †<a data-ref=\"Ecclesiastes 12:1\" href=\"/Ecclesiastes.12.1\">Ec 12:1</a> (isto é, dias de primavera, fatais para os idosos, Wetzst em De <sup>Koh. 447</sup>); <span dir=\"rtl\">רָעוֹת</span> <em>males</em> <a data-ref=\"Deuteronomy 31:17\" href=\"/Deuteronomy.31.17\">Dt 31:17</a><sup>(×2)</sup>, <a data-ref=\"Deuteronomy 31:21\" href=\"/Deuteronomy.31.21\">21</a> (JE), <a data-ref=\"Deuteronomy 32:23\" href=\"/Deuteronomy.32.23\">32:23</a> (poema), <a data-ref=\"Psalms 34:20\" href=\"/Psalms.34.20\">ψ 34:20</a>; <a data-ref=\"Psalms 40:13\" href=\"/Psalms.40.13\">40:13</a>; <a data-ref=\"Psalms 88:4\" href=\"/Psalms.88.4\">88:4</a>; <span dir=\"rtl\">עֵת רָעָה</span> <a data-ref=\"Amos 5:13\" href=\"/Amos.5.13\">Am 5:13</a>; <a data-ref=\"Jeremiah 2:27\" href=\"/Jeremiah.2.27\">Je 2:27</a>, <a data-ref=\"Jeremiah 2:28\" href=\"/Jeremiah.2.28\">28</a> + 5 vezes; †<span dir=\"rtl\">ראה ברעה</span> <a data-ref=\"Numbers 11:15\" href=\"/Numbers.11.15\">Nu 11:15</a> (JE) <a data-ref=\"Obadiah 1:13\" href=\"/Obadiah.1.13\">Ob 13</a>; <a data-ref=\"Esther 8:6\" href=\"/Esther.8.6\">Est 8:6</a>; †<span dir=\"rtl\">ראה רעה</span> <a data-ref=\"Jeremiah 44:17\" href=\"/Jeremiah.44.17\">Je 44:17</a> <a data-ref=\"Psalms 90:15\" href=\"/Psalms.90.15\">ψ 90:15</a>; <a data-ref=\"Proverbs 22:3\" href=\"/Proverbs.22.3\">Pr 22:3</a> = <a data-ref=\"Proverbs 27:12\" href=\"/Proverbs.27.12\">27:12</a>; †<span dir=\"rtl\">יפול ברעה</span> <a data-ref=\"Proverbs 17:20\" href=\"/Proverbs.17.20\">17:20</a>; <a data-ref=\"Proverbs 28:14\" href=\"/Proverbs.28.14\">28:14</a>; †<span dir=\"rtl\">בְּרָעָה</span> <a data-ref=\"Jeremiah 44:29\" href=\"/Jeremiah.44.29\">Je 44:29</a> (J) <a data-ref=\"Proverbs 14:32\" href=\"/Proverbs.14.32\">Pr 14:32</a>; <a data-ref=\"Proverbs 24:16\" href=\"/Proverbs.24.16\">24:16</a>; <a data-ref=\"Nehemiah 1:3\" href=\"/Nehemiah.1.3\">Ne 1:3</a>; <a data-ref=\"I Chronicles 7:23\" href=\"/I_Chronicles.7.23\">1 Ch 7:23</a> <a data-ref=\"Psalms 107:26\" href=\"/Psalms.107.26\">ψ 107:26</a>; <span dir=\"rtl\">ברעותיכם</span> <a data-ref=\"Psalms 141:5\" href=\"/Psalms.141.5\">141:5</a>; <span dir=\"rtl\">נִחַם עַל רָעָה</span> <a data-ref=\"Exodus 32:12\" href=\"/Exodus.32.12\">Ex 32:12</a>, <a data-ref=\"Exodus 32:14\" href=\"/Exodus.32.14\">14</a> (J) <a data-ref=\"Jeremiah 8:6\" href=\"/Jeremiah.8.6\">Je 8:6</a> + 6 vezes; com <span dir=\"rtl\">אֶל</span> <a data-ref=\"II Samuel 24:16\" href=\"/II_Samuel.24.16\">2 S 24:16</a>; <a data-ref=\"Jeremiah 26:3\" href=\"/Jeremiah.26.3\">Je 26:3</a>, <a data-ref=\"Jeremiah 26:13\" href=\"/Jeremiah.26.13\">13</a>, <a data-ref=\"Jeremiah 26:19\" href=\"/Jeremiah.26.19\">19</a>; <a data-ref=\"Jeremiah 42:10\" href=\"/Jeremiah.42.10\">42:10</a>.<br><strong>2.</strong>  <em>mal, dano, injustiça:</em> †<span dir=\"rtl\">עשׂה רעה</span> <a data-ref=\"II Samuel 12:18\" href=\"/II_Samuel.12.18\">2 S 12:18</a>; <a data-ref=\"Jeremiah 26:19\" href=\"/Jeremiah.26.19\">Je 26:19</a>; <a data-ref=\"Jeremiah 41:11\" href=\"/Jeremiah.41.11\">41:11</a>; com <span dir=\"rtl\">עִם</span> <a data-ref=\"Genesis 26:29\" href=\"/Genesis.26.29\">Gn 26:29</a> (J) <a data-ref=\"Judges 15:3\" href=\"/Judges.15.3\">Ju 15:3</a>; <a data-ref=\"II Samuel 13:16\" href=\"/II_Samuel.13.16\">2 S 13:16</a>; com <span dir=\"rtl\">את</span> <a data-ref=\"Judges 11:27\" href=\"/Judges.11.27\">Ju 11:27</a>; com <span dir=\"rtl\">ל</span> <a data-ref=\"I Samuel 6:9\" href=\"/I_Samuel.6.9\">1 S 6:9</a>; <a data-ref=\"I Kings 2:44\" href=\"/I_Kings.2.44\">1 K 2:44</a> + 4 vezes; com <span dir=\"rtl\">אֶל</span> <a data-ref=\"Jeremiah 44:7\" href=\"/Jeremiah.44.7\">Je 44:7</a>; objeto dos verbos <span dir=\"rtl\">חשׁב</span> <a data-ref=\"Genesis 50:20\" href=\"/Genesis.50.20\">Gn 50:20</a> (E) <a data-ref=\"Jeremiah 36:3\" href=\"/Jeremiah.36.3\">Je 36:3</a>; <a data-ref=\"Jeremiah 48:2\" href=\"/Jeremiah.48.2\">48:2</a> + 7 vezes; †<span dir=\"rtl\">חרשׁ</span> <a data-ref=\"I Samuel 23:9\" href=\"/I_Samuel.23.9\">1 S 23:9</a>; <a data-ref=\"Proverbs 3:29\" href=\"/Proverbs.3.29\">Pr 3:29</a>; <span dir=\"rtl\">הֵשִׁיב</span> <a data-ref=\"Genesis 50:15\" href=\"/Genesis.50.15\">Gn 50:15</a> (E) <a data-ref=\"Judges 9:56\" href=\"/Judges.9.56\">Ju 9:56</a>, <a data-ref=\"Judges 9:57\" href=\"/Judges.9.57\">57</a> + 4 vezes; †<span dir=\"rtl\">גמל</span> <a data-ref=\"Genesis 50:17\" href=\"/Genesis.50.17\">Gn 50:17</a> (E) <a data-ref=\"I Samuel 24:18\" href=\"/I_Samuel.24.18\">1 S 24:18</a> (<a data-ref=\"I Samuel 24:17\" href=\"/I_Samuel.24.17\">17</a>); <a data-ref=\"Isaiah 3:9\" href=\"/Isaiah.3.9\">Is 3:9</a>; <a data-ref=\"Proverbs 3:30\" href=\"/Proverbs.3.30\">Pr 3:30</a>; <span dir=\"rtl\">בקשׁ</span> <a data-ref=\"Numbers 35:23\" href=\"/Numbers.35.23\">Nu 35:23</a> (P); <a data-ref=\"I Samuel 24:10\" href=\"/I_Samuel.24.10\">1 S 24:10</a> (<a data-ref=\"I Samuel 24:9\" href=\"/I_Samuel.24.9\">9</a>); <a data-ref=\"I Samuel 25:26\" href=\"/I_Samuel.25.26\">25:26</a> + 4 vezes; †<span dir=\"rtl\">שׁלּם</span> <a data-ref=\"Genesis 44:4\" href=\"/Genesis.44.4\">Gn 44:4</a> (J); <a data-ref=\"Jeremiah 18:20\" href=\"/Jeremiah.18.20\">Je 18:20</a>; <a data-ref=\"Jeremiah 51:24\" href=\"/Jeremiah.51.24\">51:24</a> <a data-ref=\"Psalms 35:12\" href=\"/Psalms.35.12\">ψ 35:12</a>; <a data-ref=\"Psalms 38:21\" href=\"/Psalms.38.21\">38:21</a>; <span dir=\"rtl\">לְרָעָה</span> <em>para dano</em> <a data-ref=\"Genesis 31:52\" href=\"/Genesis.31.52\">Gn 31:52</a>; <a data-ref=\"Exodus 23:2\" href=\"/Exodus.23.2\">Ex 23:2</a> (E); <a data-ref=\"Deuteronomy 29:20\" href=\"/Deuteronomy.29.20\">Dt 29:20</a>; <a data-ref=\"Judges 2:15\" href=\"/Judges.2.15\">Ju 2:15</a>; <a data-ref=\"II Samuel 18:32\" href=\"/II_Samuel.18.32\">2 S 18:32</a>; <a data-ref=\"Jeremiah 21:10\" href=\"/Jeremiah.21.10\">Je 21:10</a> + 8 vezes em Jr, <a data-ref=\"Amos 9:4\" href=\"/Amos.9.4\">Am 9:4</a>; <a data-ref=\"Zechariah 1:15\" href=\"/Zechariah.1.15\">Zc 1:15</a>; <a data-ref=\"Proverbs 6:18\" href=\"/Proverbs.6.18\">Pr 6:18</a>; <a data-ref=\"Ecclesiastes 5:12\" href=\"/Ecclesiastes.5.12\">Ec 5:12</a>; <span dir=\"rtl\">בְּרָעָתֶ֑ךָ</span> <a data-ref=\"II Samuel 16:8\" href=\"/II_Samuel.16.8\">2 S 16:8</a> <em>na tua desgraça;</em> <span dir=\"rtl\">בְּרָעָה</span> <a data-ref=\"Exodus 32:12\" href=\"/Exodus.32.12\">Ex 32:12</a> (J) <em>para desgraça;</em> <span dir=\"rtl\">רָעָה רַבָּה</span> <a data-ref=\"Ecclesiastes 2:21\" href=\"/Ecclesiastes.2.21\">Ec 2:21</a>; <span dir=\"rtl\">רָעָה חוֹלָה</span> <a data-ref=\"Ecclesiastes 5:12\" href=\"/Ecclesiastes.5.12\">Ec 5:12</a>, <a data-ref=\"Ecclesiastes 5:15\" href=\"/Ecclesiastes.5.15\">15</a>.<br><strong>3.</strong>  <em>mal</em> em sentido ético, <a data-ref=\"I Samuel 12:17\" href=\"/I_Samuel.12.17\">1 S 12:17</a>, <a data-ref=\"I Samuel 12:19\" href=\"/I_Samuel.12.19\">19</a>; <a data-ref=\"I Samuel 24:12\" href=\"/I_Samuel.24.12\">24:12</a>; <a data-ref=\"I Samuel 26:18\" href=\"/I_Samuel.26.18\">26:18</a>; <a data-ref=\"Isaiah 47:10\" href=\"/Isaiah.47.10\">Is 47:10</a>; <a data-ref=\"Jeremiah 2:19\" href=\"/Jeremiah.2.19\">Je 2:19</a> + 13 vezes em Jr, + 18 vezes, + os seguintes: <span dir=\"rtl\">עָשָׂה</span> (<span dir=\"rtl\">הָ</span>)<span dir=\"rtl\">רָעָה</span> <a data-ref=\"Genesis 39:9\" href=\"/Genesis.39.9\">Gn 39:9</a>; <a data-ref=\"Deuteronomy 31:18\" href=\"/Deuteronomy.31.18\">Dt 31:18</a> (J) + 5 vezes + <a data-ref=\"Jeremiah 18:10\" href=\"/Jeremiah.18.10\">Je 18:10</a> (Kt, mas Qr <span dir=\"rtl\">רע</span>); <span dir=\"rtl\">מַעֲשֵׂה רעה</span> <a data-ref=\"Ecclesiastes 8:11\" href=\"/Ecclesiastes.8.11\">Ec 8:11</a>; <span dir=\"rtl\">אהב רעה</span> <a data-ref=\"Micah 3:2\" href=\"/Micah.3.2\">Mi 3:2</a> (Kt); <span dir=\"rtl\">שׁוּב מרעה</span> <a data-ref=\"Jeremiah 18:8\" href=\"/Jeremiah.18.8\">Je 18:8</a>; <a data-ref=\"Jeremiah 23:14\" href=\"/Jeremiah.23.14\">23:14</a>; <a data-ref=\"Jeremiah 44:5\" href=\"/Jeremiah.44.5\">44:5</a>; <span dir=\"rtl\">בִּעֵר רעה מ׳</span> <a data-ref=\"Judges 20:13\" href=\"/Judges.20.13\">Ju 20:13</a> (ver II. <span dir=\"rtl\">רַע</span> <strong>3</strong>); <span dir=\"rtl\">מִפְּנֵי רָעָה</span> <a data-ref=\"Jeremiah 7:12\" href=\"/Jeremiah.7.12\">Je 7:12</a>; <a data-ref=\"Jeremiah 44:3\" href=\"/Jeremiah.44.3\">44:3</a>; <span dir=\"rtl\">מפני רָעַת רעתכם</span> <a data-ref=\"Hosea 10:15\" href=\"/Hosea.10.15\">Ho 10:15</a>; <span dir=\"rtl\">בגלל ר׳</span> <a data-ref=\"Jeremiah 11:17\" href=\"/Jeremiah.11.17\">Je 11:17</a>; <span dir=\"rtl\">על כל ר׳</span> <a data-ref=\"Jeremiah 1:16\" href=\"/Jeremiah.1.16\">1:16</a>; <a data-ref=\"Jeremiah 32:32\" href=\"/Jeremiah.32.32\">32:32</a>; <a data-ref=\"Jeremiah 33:5\" href=\"/Jeremiah.33.5\">33:5</a>; <span dir=\"rtl\">מֵר׳</span> <a data-ref=\"Psalms 107:34\" href=\"/Psalms.107.34\">ψ 107:34</a> <a data-ref=\"Jeremiah 12:4\" href=\"/Jeremiah.12.4\">Je 12:4</a>; <span dir=\"rtl\">אַנְשֵׁי רָעָה</span> <a data-ref=\"Proverbs 24:1\" href=\"/Proverbs.24.1\">Pr 24:1</a>.",
       "source_blob_sha": "6091e8e3794681c68d21bb7d9d2c05c9b6bf0c80",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1165,7 +1167,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9468,
@@ -1182,7 +1184,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9469,
@@ -1251,7 +1253,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "\"1 s.\" e \"3 fpl.\" perderam o algarismo da pessoa, que a fonte absorveu nos links ‹34› e ‹7›; pessoa restituída.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9473,
@@ -1287,7 +1289,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "Último tronco: a fonte diz \"Hiph.\", mas a forma לְהִתְרַפֵּא é inequivocamente Hitpael. \"1 s.\" perdeu o algarismo, absorvido no link ‹6›; idem \"3 fpl.\" em ‹9›. \"(פֶ K ^{3})\" após רֹפֵא: sigla obscura, reproduzida.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9475,
@@ -1304,7 +1306,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9476,
@@ -1321,7 +1323,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9477,
@@ -1338,7 +1340,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9478,
@@ -1457,7 +1459,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9485,
@@ -1474,7 +1476,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9486,
@@ -1526,7 +1528,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "\"Dr 18 15, 16\" é leitura defeituosa de \"Dr 1 S 15,16\" (comentário de Driver a 1Sm 15.16); traduzido nesse sentido.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9489,
@@ -1579,7 +1581,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "\"1. רָפָה\" no fim está por \"I. רָפָה\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9492,
@@ -1701,7 +1703,7 @@ window.ScripturaBDBHpt.batch095={
       "translator": "T021",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "texto completo do artigo [מַרְפֵּשׂ ?] depois de 'n.[m.': glosa, forma e citação",
+      "printed_check_note": "ler o verbete [מַרְפֵּשׂ ?] inteiro: vocalização do lema, sentido, citação e remissão",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1719,7 +1721,7 @@ window.ScripturaBDBHpt.batch095={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9500,

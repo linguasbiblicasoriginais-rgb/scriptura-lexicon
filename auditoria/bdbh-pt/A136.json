@@ -1,0 +1,212 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A136",
+   "quando": "2026-12-25T21:26:34+00:00",
+   "resultado": {
+    "A": 16,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 9078,
+     "r": "A",
+     "nota": "Gn 1:1 'preferível ao absoluto', siglas J/E/JE/P e formas רֵאשִׁית conferem",
+     "fonte_sha": "72e2cf98e743af38",
+     "pt_antes": "8a2570275769a989",
+     "pt_depois": "8a2570275769a989",
+     "links": 56
+    },
+    {
+     "o": 9082,
+     "r": "A",
+     "nota": "nome próprio, filho de Benjamim, grego Ρως conferem",
+     "fonte": [
+      "'n.m.' por 'n.pr.m.'; o contexto é nome próprio"
+     ],
+     "fonte_sha": "44b3f3826f77926f",
+     "pt_antes": "5438afcbd3ed94ef",
+     "pt_depois": "5438afcbd3ed94ef",
+     "links": 1
+    },
+    {
+     "o": 9088,
+     "r": "A",
+     "nota": "Gn 37:34, II. רַב, I. חֶסֶד e crítica de ψ 18:15 conferem",
+     "fonte": [
+      "'רֵבִּים' em 1 c por רַבִּים",
+      "'Gn 37:24' por 37:34",
+      "'Ges § 90 1' por § 90 l"
+     ],
+     "fonte_sha": "114d971312e4729d",
+     "pt_antes": "10ddba8870a3a9bd",
+     "pt_depois": "10ddba8870a3a9bd",
+     "links": 151
+    },
+    {
+     "o": 9091,
+     "r": "C",
+     "nota": "Lv 25:16 é o único versículo de Levítico com רֹב; restante confere",
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "Leviticus 25:16",
+       "tipo": "emenda",
+       "por": "Lv 27:16 não traz רֹב; no UXLC a palavra só ocorre em Levítico em 25:16 (רֹב הַשָּׁנִים), mesmo livro e versículo, e o BDB cita Lv 25:16 no fim do artigo"
+      }
+     ],
+     "fonte": [
+      "'Lv 27:16' em 1, sem רֹב; por Lv 25:16"
+     ],
+     "impresso": "confirmar se em רֹב 1, 'of things', depois de Ez 27:18, está impresso Lv 25:16",
+     "fonte_sha": "df89dfa8e347eecb",
+     "pt_antes": "14a068296463a3c7",
+     "pt_depois": "14a068296463a3c7",
+     "links": 78
+    },
+    {
+     "o": 9093,
+     "r": "A",
+     "nota": "numerais, dual, Ne 7:70/71 e falso-link 12 × 10.000 conferem",
+     "fonte_sha": "c3fec4fb1d2b3148",
+     "pt_antes": "1d0215f956d7875c",
+     "pt_depois": "1d0215f956d7875c",
+     "links": 27
+    },
+    {
+     "o": 9098,
+     "r": "A",
+     "nota": "uso absoluto, samaritano, 𝔊 e remissão a I. רַב 1 g conferem",
+     "fonte_sha": "bf96a956fbfc37f5",
+     "pt_antes": "5731163a9fd35e4a",
+     "pt_depois": "5731163a9fd35e4a",
+     "links": 2
+    },
+    {
+     "o": 9104,
+     "r": "A",
+     "nota": "Dt 11:21, Lv 25:16, Ec 12:12, II. רבה e troncos conferem",
+     "fonte": [
+      "'Dt 11:31' por 11:21; 'Lv 26:16' por 25:16",
+      "'וְדַרְבֵּה' e 'דַרְבֵּה' em 1 e por וְהַרְבֵּה e הַרְבֵּה",
+      "'הַרְ בֵּה' com espaço intruso"
+     ],
+     "fonte_sha": "dc5db258be2d433f",
+     "pt_antes": "e2ec205aa6122752",
+     "pt_depois": "e2ec205aa6122752",
+     "links": 213
+    },
+    {
+     "o": 9108,
+     "r": "A",
+     "nota": "juros de víveres, aramaico egípcio e 1 Cr 12:30/29 conferem",
+     "fonte_sha": "a634893ed711d44c",
+     "pt_antes": "4c9d7b0c9c0f5ca0",
+     "pt_depois": "4c9d7b0c9c0f5ca0",
+     "links": 9
+    },
+    {
+     "o": 9115,
+     "r": "A",
+     "nota": "remissão abre II. רַב, chefe",
+     "fonte_sha": "308a345ffbe7e0ac",
+     "pt_antes": "e62449b7f752b5f1",
+     "pt_depois": "e62449b7f752b5f1",
+     "links": 1
+    },
+    {
+     "o": 9117,
+     "r": "A",
+     "nota": "gênero do numeral e do substantivo, Lv 23:5 e falso-link 4 + 20 conferem",
+     "fonte": [
+      "'רַנְלָ֑יִם' por רַגְלָ֑יִם",
+      "'Lv 23:15' por 23:5"
+     ],
+     "fonte_sha": "a973461a38998fa3",
+     "pt_antes": "ecd68e2e86d7ed0c",
+     "pt_depois": "ecd68e2e86d7ed0c",
+     "links": 114
+    },
+    {
+     "o": 9119,
+     "r": "A",
+     "nota": "somas de Esdras/Neemias, II. אַמָּה (côvado) e 1 Cr 12:37 conferem",
+     "fonte_sha": "42fb0347871ca833",
+     "pt_antes": "d00368f6f336ca17",
+     "pt_depois": "d00368f6f336ca17",
+     "links": 81
+    },
+    {
+     "o": 9120,
+     "r": "A",
+     "nota": "peitoral em Êx 28:16, leituras de Co Toy Krae e Pual conferem",
+     "fonte": [
+      "'30:2' para o peitoral por Êx 28:16"
+     ],
+     "fonte_sha": "b53b244aebdf5d22",
+     "pt_antes": "9c707ebc94f72d2b",
+     "pt_depois": "9c707ebc94f72d2b",
+     "links": 14
+    },
+    {
+     "o": 9122,
+     "r": "A",
+     "nota": "quarta parte de Israel e do cabo conferem",
+     "fonte_sha": "dd14ac76bb88b91e",
+     "pt_antes": "0334e0cbd9cab32b",
+     "pt_depois": "0334e0cbd9cab32b",
+     "links": 2
+    },
+    {
+     "o": 9123,
+     "r": "A",
+     "nota": "Lv 19:24, Ez 10:14, 1 Cr 12:11 e leitura de 1 Rs 6:33 conferem",
+     "fonte": [
+      "'Lv 19:29' por 19:24; 'Ezr 10:14' por Ez 10:14",
+      "'מְזֻוֹת' em 2, grafia defeituosa de 'ombreiras'"
+     ],
+     "fonte_sha": "5e25e8e04b5b636a",
+     "pt_antes": "3d83cdb367cf8f20",
+     "pt_depois": "3d83cdb367cf8f20",
+     "links": 69
+    },
+    {
+     "o": 9127,
+     "r": "A",
+     "nota": "Is 11:7 e 14:30, 'chocar' e 3.ª pessoa em falso-link conferem",
+     "fonte": [
+      "'(Je; in obstructed path)' em Nm 22:27 por JE",
+      "'3 fpl.' lido como citação"
+     ],
+     "fonte_sha": "6ef0bc8d89288986",
+     "pt_antes": "e6768c3152d37fa7",
+     "pt_depois": "e6768c3152d37fa7",
+     "links": 51
+    },
+    {
+     "o": 9132,
+     "r": "A",
+     "nota": "filiação, capítulos 24–27 de Gênesis e Ρεβεκκα conferem",
+     "fonte_sha": "daa9f9832128fde5",
+     "pt_antes": "c8d52db1937c8500",
+     "pt_depois": "c8d52db1937c8500",
+     "links": 10
+    },
+    {
+     "o": 9138,
+     "r": "A",
+     "nota": "troncos árabes V e VIII, Ifil fenício e Hifil em Ez 16:43 conferem",
+     "fonte": [
+      "'הִרְגִּיו', 'הִרְגַּוְתַּנִי', 'אַרְגִּיו' por הִרְגִּיז, הִרְגַּזְתַּנִי, אַרְגִּיז",
+      "falta o nome da língua (árabe) antes de رجز"
+     ],
+     "fonte_sha": "01ffc2c244d6367a",
+     "pt_antes": "65b5d16099c15d4c",
+     "pt_depois": "65b5d16099c15d4c",
+     "links": 59
+    }
+   ]
+  }
+ ]
+}

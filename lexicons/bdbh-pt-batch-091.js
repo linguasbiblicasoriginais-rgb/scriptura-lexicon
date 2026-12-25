@@ -799,7 +799,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
       "translation_note": "Fonte: \"v. 1.\" antes de רֹאֶה lido como \"v. I.\"; \"(Mass.) sq. אֶת־פְּנֵי)\" com parêntese a mais, pontuação restituída; \"MI4)\" no Hifil 2 b é MI com sobrescrito 4 (no Qal 8 a (6), MI7); \"‹503›; 1 b\" parece Dt 34.1b; grafias רְלֹא, יַדַע, חִגָּלוֹת conservadas",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9047,
@@ -1005,7 +1005,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
       "translation_note": "Grafias da fonte conservadas (מַרֶאֵה, טֹבַת); \"v. i.\" antes de מַרְאָה lido como \"v. I.\"",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9059,
@@ -1057,7 +1057,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
       "translation_note": "\"+ 11 times 22\" lido como 11 vezes em Js 22",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9062,
@@ -1075,7 +1075,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
       "translation_note": "Parêntese final sem abertura na fonte, retirado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9063,
@@ -1161,7 +1161,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
       "translation_note": "Grafias da fonte conservadas: כְּתוֹעֲפוֹה, רַתָּרֶם, קֵּרְנֵי (erros evidentes por כְּתוֹעֲפוֹת, וַתָּרֶם, קַרְנֵי)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9068,
@@ -1178,7 +1178,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9069,
@@ -1214,7 +1214,7 @@ window.ScripturaBDBHpt.batch091={
       "translator": "T013",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "conferir a ordem da linha e se \"II. רמה\" vem com vogais (רָמָה, nome de lugar)",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9071,
@@ -1231,7 +1231,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9072,
@@ -1248,7 +1248,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9073,
@@ -1301,7 +1301,7 @@ window.ScripturaBDBHpt.batch091={
       "translator": "T013",
       "translation_note": "O link ‹34› (Ec 17:10) parece erro da fonte por Ec 7:10",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Na abertura, citação do feminino רִאשֹׁנָה: Ju 20:37, 20:32 ou 20:39?",
+      "printed_check_note": "número do versículo de Juízes 20 logo após \"f. רִאשֹׁנָה\", na lista de formas de רִאשׁוֹן",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1336,7 +1336,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9078,
@@ -1354,7 +1354,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
       "translation_note": "תְּבוּאָחֶ֑ךָ e תְּבוּאָתֹה conservados; o primeiro parece erro da fonte por תְּבוּאָתֶ֑ךָ",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9079,
@@ -1424,7 +1424,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9083,
@@ -1526,7 +1526,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9089,
@@ -1579,8 +1579,8 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 1, multidão de coisas, após Ez 27:18: a citação é Lv 27:16, Lv 25:16 ou v 16 (Ez 27:16)?",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_note": "confirmar se em רֹב 1, 'of things', depois de Ez 27:18, está impresso Lv 25:16",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9092,
@@ -1615,7 +1615,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
       "translation_note": "o link ‹16› (\"12\") é, na verdade, o multiplicador \"12 × 10.000\" de Jn 4.11, ligado por engano na fonte",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9094,
@@ -1700,7 +1700,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9099,

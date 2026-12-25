@@ -1077,7 +1077,7 @@ window.ScripturaBDBHpt.batch021={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02066-02100.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2068,

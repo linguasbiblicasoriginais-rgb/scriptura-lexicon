@@ -226,7 +226,7 @@ window.ScripturaBDBHpt.batch111={
       "translation_note": "\"תְּשַׁע־עֶשְׂרִים\" (2Rs 25.8, onde se espera עֶשְׂרֵה) e \"אִישׂ\" conservados como estão na fonte.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Sentido 2, antes de 2 K 25:8: ver se o hebraico é תְּשַׁע־עֶשְׂרֵה שָׁנָה e não תְּשַׁע־עֶשְׂרִים.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 11014,
@@ -243,7 +243,7 @@ window.ScripturaBDBHpt.batch111={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 11015,

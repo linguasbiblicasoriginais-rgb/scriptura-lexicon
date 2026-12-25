@@ -19,7 +19,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10402,
@@ -53,7 +53,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10404,
@@ -70,7 +70,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10405,
@@ -122,7 +122,7 @@ window.ScripturaBDBHpt.batch105={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
       "translation_note": "\"Ear\" da fonte é erro por \"Ezr\" (Ed 10.32); o rótulo do link ‹4› traz só 10:32, conferir o destino.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10408,
@@ -139,7 +139,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10409,
@@ -258,7 +258,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10416,
@@ -275,7 +275,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10417,
@@ -292,7 +292,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10418,
@@ -343,7 +343,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10421,
@@ -430,7 +430,7 @@ window.ScripturaBDBHpt.batch105={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
       "translation_note": "O link ‹70› da fonte traz Ex 6:5; pelo contexto (seguem 7:11, 11:7, 12:2) deve ser Ec 6:5. \"v\" antes de ‹16› lido como \"ver\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10426,
@@ -532,7 +532,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T035",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10432,
@@ -669,7 +669,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10440,
@@ -686,7 +686,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10441,
@@ -722,7 +722,7 @@ window.ScripturaBDBHpt.batch105={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
       "translation_note": "\"proposes\" = prop. (\"propriamente\").",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10443,
@@ -739,7 +739,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10444,
@@ -757,7 +757,9 @@ window.ScripturaBDBHpt.batch105={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
       "translation_note": "Links falsos na fonte: ‹42› é o número de subdivisão \"(2)\", e ‹73› é o numeral 12 (\"12 anos\"), não versículos.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Seção 3: qual é a citação de Crônicas depois de Nu 1:35 (2 Ch 22:2?)"
     },
     {
       "ordinal": 10445,
@@ -791,7 +793,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10447,
@@ -842,7 +844,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10450,
@@ -878,8 +880,8 @@ window.ScripturaBDBHpt.batch105={
       "translator": "T036",
       "translation_note": "Fonte truncada em 1 b: falta a referência depois de \"of Isr. shattered by י׳\".",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Fim de 1 b: qual citação segue 'of Isr. shattered by י׳' (talvez Lm 3:16)?",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Fim de 1 b: citação após «of Isr. shattered by י׳» (La 3:16?)",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10452,
@@ -1053,7 +1055,7 @@ window.ScripturaBDBHpt.batch105={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
       "translation_note": "O link ‹7› aponta para Jó 2.7; o contexto pede Hc 2.7 (citado antes).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10462,
@@ -1275,7 +1277,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10475,
@@ -1412,7 +1414,7 @@ window.ScripturaBDBHpt.batch105={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
       "translation_note": "A fonte traz לנְּבוּל, erro evidente por לִגְבוּל. Mantido como na fonte.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10483,
@@ -1514,7 +1516,7 @@ window.ScripturaBDBHpt.batch105={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10489,
@@ -1602,7 +1604,7 @@ window.ScripturaBDBHpt.batch105={
       "translator": "T036",
       "translation_note": "Hebraico com erros da fonte, mantidos: הנַּיִא (por הַגַּיְא), הַיְשָׁנָח (por הַיְשָׁנָה), הַמִּזְרָה (por הַמִּזְרָח), שַׁעֲרִי (por שַׁעֲרֵי), הָפִּנִּים (por הַפִּנִּים).",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Seção 2 a, depois de Ne 8:16 (רְחוֹב שׁ׳): a citação é 1 Ch 9:16 ou 2 Ch 32:6?",
+      "printed_check_note": "Em 2 a, a citação que segue Ne 8:16 após 'appar. = רְחוֹב שׁ׳' (digital: 1 Ch 9:16; talvez 2 Ch 32:6).",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

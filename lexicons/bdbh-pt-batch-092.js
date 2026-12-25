@@ -74,7 +74,7 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
       "translation_note": "וְדַרְבֵּה e דַרְבֵּה parecem erro digital por וְהַרְבֵּה e הַרְבֵּה; לִפִשֹׁעַ por לִפְשֹׁעַ; conservados como na fonte",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9105,
@@ -144,7 +144,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9109,
@@ -264,7 +264,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9116,
@@ -299,7 +299,7 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
       "translation_note": "\"(I)\" em 2 a lido como \"(1)\", par de \"(2)\"; \"‹93›; ‹94› + 20\" parece ser \"‹93›; 4 + 20\" com o algarismo 4 ligado por engano; רַנְלָ֑יִם e אַרְבַּעַה conservados como na fonte",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9118,
@@ -333,7 +333,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9120,
@@ -350,7 +350,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9121,
@@ -384,7 +384,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9123,
@@ -401,7 +401,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9124,
@@ -471,7 +471,7 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
       "translation_note": "\"Je\" junto de Nm 22.27 lido como a sigla de fonte JE; לַפֶּתַה e מַרְבֹּצֹים conservados como na fonte",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9128,
@@ -556,7 +556,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9133,
@@ -659,7 +659,7 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
       "translation_note": "no Hifil a fonte digital traz ו por ז em הִרְגִּיו, הִרְגַּוְתַּנִי, אַרְגִּיו; mantido",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9139,
@@ -745,7 +745,7 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
       "translation_note": "a fonte traz רהץ por רחץ e הַיּוֹצֵת por הַיּוֹצֵאת, mantidos; no sentido 2 falta na fonte o parêntese de fechamento depois de \"cf. פַּעַם\"",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9144,
@@ -849,7 +849,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9150,
@@ -1182,7 +1182,7 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
       "translation_note": "a fonte traz הָרֹרִים por הָרֹדִים e vocaliza de dois modos o particípio de Sl 68.28 (רִדֵם / רֹדֵם); mantidos",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9169,
@@ -1251,7 +1251,7 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9173,
@@ -1320,7 +1320,7 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
       "translation_note": "a fonte traz vários erros de letra, mantidos: ה por ח (אַהֲרֵי, אַהַר, בַּהֶרֶב, וָהָ֑סֶד, הֹשֶׁךְ), רֹדְכָּם por רֹדְפָם, תְּדַדֵּף por תְּרַדֵּף, רֶהְדֹּף por יֶהְדֹּף; o Hifil de Jz 20.43, plural, é dado como \"3 ms.\"; \"v a\" em Ez 35.6 = primeira parte do versículo",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9177,
@@ -1339,7 +1339,7 @@ window.ScripturaBDBHpt.batch092={
       "translator": "T016",
       "translation_note": "a fonte repete a sigla 𝔙; a primeira é provavelmente outra versão; mantido",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver quais siglas de versões precedem מְרַדֵּף (Dat.), pois a fonte repete 𝔙.",
+      "printed_check_note": "Quais siglas de versões vêm antes de מְרַדֵּף e se segue mesmo '(Dat.)'.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1634,7 +1634,7 @@ window.ScripturaBDBHpt.batch092={
       "translator": "T016",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Copiar o artigo inteiro depois de \"n.[m.]\": sentido, formas e citações, ausentes na fonte.",
+      "printed_check_note": "Texto completo do verbete [מָרוּד] depois de 'n.[m.', sob a raiz רוד.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

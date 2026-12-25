@@ -54,7 +54,7 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
       "translation_note": "\"proposes\" entendido como prop. (\"propriamente\").",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10204,
@@ -72,7 +72,7 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
       "translation_note": "Na fonte, \"‹7› fpl.\" é \"3 fpl.\" (3.ª pessoa feminina plural): o algarismo 3 foi convertido por engano em link.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10205,
@@ -106,7 +106,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10207,
@@ -123,7 +123,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10208,
@@ -141,8 +141,8 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Forma após o cabeçalho (שְׁבַנְיָה ou שְׁכַנְיָה) e forma na remissão de 5a a Ne 10:5.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Conferir as formas hebraicas no início das formas (שְׁבַנְיָה ou שְׁכַנְיָה) e na remissão '3' antes de Ne 10:5.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10209,
@@ -159,7 +159,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10210,
@@ -422,7 +422,7 @@ window.ScripturaBDBHpt.batch103={
       "translator": "T032",
       "translation_note": "Fonte truncada: o artigo termina dentro do parêntese etimológico. \"41:lc\" lido como 41.1c.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Completar o artigo I. שָׁלָה, שָׁלֵו depois de 'for Heb. שָׁגָה, שָׁגַג'.",
+      "printed_check_note": "Copiar o artigo inteiro depois de שָׁגַג: fim da etimologia, formas, acepções e citações.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -442,7 +442,7 @@ window.ScripturaBDBHpt.batch103={
       "translator": "T032",
       "translation_note": "Fonte truncada logo depois da classe gramatical.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Completar o artigo שָׁלוּ depois de 'n.[m.]': definição e citações.",
+      "printed_check_note": "Copiar o artigo inteiro depois de 'n.[m.': definição, forma com sufixo e citação.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -651,7 +651,7 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
       "translation_note": "\"subj. angle\" lido como \"angel\" (anjo), conforme Jz 6.21.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10238,
@@ -668,7 +668,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10239,
@@ -857,7 +857,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10250,
@@ -875,7 +875,7 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
       "translation_note": "Na fonte, \"of wisdom (fig.)\" vem repetido por erro digital; traduzido uma só vez. Em \"‹49› in no.\" o algarismo 8 (oito mesas) foi convertido por engano em link.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10251,
@@ -995,7 +995,9 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
       "translation_note": "O ‹3› (rótulo \"2\") é, na origem, o \"2\" de \"2 fpl.\" (2.ª pessoa feminina plural), tomado por link na edição digital. \"ψ\" solto antes da acepção 1 b (talvez † no impresso) mantido. אַהֲרֵי por אַחֲרֵי: corrupção da fonte, mantida. \"blossom (like flower)\" (Jó 15.33): provável omissão do sujeito (oliveira), mantido.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver o sinal entre 'Is 2:20, etc.' e a subdivisão 1 b: † ou ψ com citação perdida."
     },
     {
       "ordinal": 10258,
@@ -1116,7 +1118,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10265,
@@ -1134,7 +1136,7 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
       "translation_note": "\"proposes submission\" = prop. (propriamente).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10266,
@@ -1151,7 +1153,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10267,
@@ -1169,7 +1171,7 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
       "translation_note": "זבהים por זבחים: corrupção da fonte, mantida.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10268,
@@ -1203,7 +1205,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10270,
@@ -1374,7 +1376,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10280,
@@ -1408,7 +1410,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10282,
@@ -1442,7 +1444,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10284,
@@ -1459,7 +1461,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10285,
@@ -1476,7 +1478,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10286,
@@ -1613,7 +1615,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10294,
@@ -1647,7 +1649,7 @@ window.ScripturaBDBHpt.batch103={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10296,
@@ -1699,7 +1701,7 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T033",
       "translation_note": "\"Ges^{se}⃜jct; ^{134 o}\" está corrompido na fonte (provavelmente Ges^{§ 134 o}); mantido. נוֹרָל por גּוֹרָל: corrupção mantida. O ‹58› (rótulo \"3\") é, na origem, o \"3\" de \"3 (and) 4\", tomado por link na edição digital.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10299,

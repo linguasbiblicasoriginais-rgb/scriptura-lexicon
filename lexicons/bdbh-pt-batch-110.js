@@ -344,7 +344,7 @@ window.ScripturaBDBHpt.batch110={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10921,
@@ -362,7 +362,7 @@ window.ScripturaBDBHpt.batch110={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
       "translation_note": "\"<\" (o que segue é preferível ao que precede) traduzido por \"preferível\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10922,
@@ -379,7 +379,7 @@ window.ScripturaBDBHpt.batch110={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10923,
@@ -498,7 +498,7 @@ window.ScripturaBDBHpt.batch110={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10930,
@@ -943,7 +943,7 @@ window.ScripturaBDBHpt.batch110={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10956,
@@ -995,7 +995,7 @@ window.ScripturaBDBHpt.batch110={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
       "translation_note": "A forma תֹּפְשִׂי e as grafias com שֹׁ reproduzem a fonte.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10959,
@@ -1031,8 +1031,8 @@ window.ScripturaBDBHpt.batch110={
       "translator": "T041",
       "translation_note": "\"= 9\" é defeito da fonte: perdeu-se a palavra aramaica ou sua glosa; mantido literalmente.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Após \"RS ... al. think Aramaic, =\", ver o que está no lugar de \"9\" antes de \"cf. שׁפת\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "O que está impresso depois de \"think Aramaic, =\" e antes de \"cf. שׁפת\".",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 10961,
@@ -1157,7 +1157,7 @@ window.ScripturaBDBHpt.batch110={
       "ordinal": 10968,
       "headword": "תָּקַע",
       "ref": "BDB, תָּקַע",
-      "html": "<big><big><span dir=\"rtl\">תָּקַע</span></big></big><sub>67</sub><big></big>  <strong>verbo</strong> cravar, bater (palmas), golpear, tocar (trombeta) <strong>(</strong>hebraico pós-bíblico idem<em>;</em> aramaico judaico <span dir=\"rtl\">תְּקַע</span> <em>golpear, tocar chifre;</em> etíope ጠቅዐ <em>tocar</em> trombeta<strong>)</strong>;—<br><strong>Qal</strong>  Perfeito 3.ª pessoa masculina singular <span dir=\"rtl\">ת׳</span> <a data-ref=\"Genesis 31:25\" href=\"/Genesis.31.25\">Gn 31:25</a> +, 1.ª pessoa singular <span dir=\"rtl\">וְתָקַעְתִּ֫י</span> <a data-ref=\"Judges 7:18\" href=\"/Judges.7.18\">Ju 7:18</a>, etc.; Imperfeito 3.ª pessoa masculina singular <span dir=\"rtl\">וַיִּתְקַע</span> <a data-ref=\"Judges 3:27\" href=\"/Judges.3.27\">3:27</a> +, com sufixo <span dir=\"rtl\">וַיִּתְקָעֵהוּ</span> <a data-ref=\"Exodus 10:19\" href=\"/Exodus.10.19\">Ex 10:19</a>, etc.; Imperativo masculino plural <span dir=\"rtl\">תִּקְעוּ</span> <a data-ref=\"Hosea 5:8\" href=\"/Hosea.5.8\">Ho 5:8</a> +; Infinitivo absoluto <span dir=\"rtl\">תָּקוֹעַ</span> <a data-ref=\"Joshua 6:9\" href=\"/Joshua.6.9\">Jos 6:9</a>, <a data-ref=\"Joshua 6:13\" href=\"/Joshua.6.13\">13</a>; construto <span dir=\"rtl\">לִתְקוֹעַ</span> <a data-ref=\"Judges 7:20\" href=\"/Judges.7.20\">Ju 7:20</a>, <span dir=\"rtl\">כִּת׳</span> <a data-ref=\"Isaiah 18:3\" href=\"/Isaiah.18.3\">Is 18:3</a>; Particípio ativo <span dir=\"rtl\">תֹּקֵעַ</span> <a data-ref=\"Proverbs 17:13\" href=\"/Proverbs.17.13\">Pr 17:13</a> +, etc.; passivo feminino <span dir=\"rtl\">תְּקוּעָה</span> <a data-ref=\"Isaiah 22:25\" href=\"/Isaiah.22.25\">Is 22:25</a>;— <strong>1.</strong>  <em>cravar, enfiar</em> arma (acusativo) em (<span dir=\"rtl\">ב</span>) uma pessoa <a data-ref=\"Judges 3:21\" href=\"/Judges.3.21\">Ju 3:21</a>; <a data-ref=\"Judges 4:21\" href=\"/Judges.4.21\">4:21</a>; <a data-ref=\"II Samuel 18:14\" href=\"/II_Samuel.18.14\">2 S 18:14</a>, estaca em (<span dir=\"rtl\">ב</span>) alguma coisa <a data-ref=\"Isaiah 22:23\" href=\"/Isaiah.22.23\">Is 22:23</a>, <a data-ref=\"Isaiah 22:25\" href=\"/Isaiah.22.25\">25</a> (cf. <a data-ref=\"Judges 4:21\" href=\"/Judges.4.21\">Ju 4:21</a>); daí <em>armar</em> uma tenda (acusativo), i.e. cravar suas estacas: <a data-ref=\"Genesis 31:25\" href=\"/Genesis.31.25\">Gn 31:25a</a>; <a data-ref=\"Jeremiah 6:3\" href=\"/Jeremiah.6.3\">Je 6:3</a> (+ <span dir=\"rtl\">עַל</span> contra, em figura), acusativo omitido <a data-ref=\"Genesis 31:25\" href=\"/Genesis.31.25\">Gn 31:25b</a>; <em>enfiar, impelir, bater</em> (mechas de cabelo, juntando-as) <span dir=\"rtl\">בַּיָּתֵד</span> <a data-ref=\"Judges 16:14\" href=\"/Judges.16.14\">Ju 16:14</a>, inserir também no versículo <a data-ref=\"Judges 16:13\" href=\"/Judges.16.13\">13</a> (assim 𝔊; cf. GFM<sup>Comm. e PAOS out. 1889, 176 ff.</sup>); <em>lançar, impelir</em> gafanhotos para o mar (<span dir=\"rtl\">ה</span> de direção), <a data-ref=\"Exodus 10:19\" href=\"/Exodus.10.19\">Ex 10:19</a> (J); cf. <span dir=\"rtl\">ת׳ בְּ</span> <a data-ref=\"I Samuel 31:10\" href=\"/I_Samuel.31.10\">1 S 31:10</a> de fixar corpos ao muro, e de modo semelhante <a data-ref=\"I Chronicles 10:10\" href=\"/I_Chronicles.10.10\">1 Ch 10:10</a> (mas leia-se em ambos <span dir=\"rtl\">הוֹקִיעוּ</span>, raiz <span dir=\"rtl\">יקע</span> Lag We Dr e modernos). <strong>2.</strong>  <em>dar um toque, tocar</em> (alemão ‘stossen’), com <span dir=\"rtl\">ב</span> de instrumento (geralmente chifre ou clarim) <a data-ref=\"Joshua 6:4\" href=\"/Joshua.6.4\">Jos 6:4</a>, <a data-ref=\"Joshua 6:8\" href=\"/Joshua.6.8\">8</a>, <a data-ref=\"Joshua 6:9\" href=\"/Joshua.6.9\">9</a>, <a data-ref=\"Joshua 6:13\" href=\"/Joshua.6.13\">13</a><sup>(×2)</sup>, <a data-ref=\"Joshua 6:16\" href=\"/Joshua.6.16\">16</a>, <a data-ref=\"Joshua 6:20\" href=\"/Joshua.6.20\">20</a> (JE), <a data-ref=\"Judges 3:27\" href=\"/Judges.3.27\">Ju 3:27</a>; <a data-ref=\"Judges 6:34\" href=\"/Judges.6.34\">6:34</a>; <a data-ref=\"Judges 7:18\" href=\"/Judges.7.18\">7:18</a><sup>(×2)</sup>, <a data-ref=\"Judges 7:19\" href=\"/Judges.7.19\">19</a>, <a data-ref=\"Judges 7:20\" href=\"/Judges.7.20\">20</a> + 14 vezes, + <a data-ref=\"Numbers 10:3\" href=\"/Numbers.10.3\">Nu 10:3</a>, <a data-ref=\"Numbers 10:4\" href=\"/Numbers.10.4\">4</a>, <a data-ref=\"Numbers 10:8\" href=\"/Numbers.10.8\">8</a>, <a data-ref=\"Numbers 10:10\" href=\"/Numbers.10.10\">10</a> (P; ver <a data-ref=\"BDB, חֲצֹצְרָה\" href=\"/BDB,_חֲצֹצְרָה\", dir=\"rtl\">חֲצֹצְרָה</a>), também <a data-ref=\"Ezekiel 7:14\" href=\"/Ezekiel.7.14\">Ez 7:14</a> (ver <a data-ref=\"BDB, תָּקוֹעַ\" href=\"/BDB,_תָּקוֹעַ\", dir=\"rtl\">תָּקוֹעַ</a> abaixo); <span dir=\"rtl\">ת׳</span> sozinho <a data-ref=\"Judges 7:20\" href=\"/Judges.7.20\">Ju 7:20</a> <a data-ref=\"Numbers 10:7\" href=\"/Numbers.10.7\">Nu 10:7</a> (P; oposto a <span dir=\"rtl\">חֵרִיעַ</span> <em>tocar alarme</em>), com acusativo <span dir=\"rtl\">תְּרוּעָה</span> versículo <a data-ref=\"Numbers 10:5\" href=\"/Numbers.10.5\">5</a>, <a data-ref=\"Numbers 10:6\" href=\"/Numbers.10.6\">6</a><sup>(×2)</sup> (P; ver <a data-ref=\"BDB, חֲצֹצְרָה\" href=\"/BDB,_חֲצֹצְרָה\", dir=\"rtl\">חֲצֹצְרָה</a>); com acusativo de instrumento <a data-ref=\"Judges 7:22\" href=\"/Judges.7.22\">Ju 7:22</a>; <a data-ref=\"Hosea 5:8\" href=\"/Hosea.5.8\">Ho 5:8</a>; <a data-ref=\"Isaiah 18:3\" href=\"/Isaiah.18.3\">Is 18:3</a>; <a data-ref=\"Jeremiah 4:5\" href=\"/Jeremiah.4.5\">Je 4:5</a>; <a data-ref=\"Jeremiah 6:1\" href=\"/Jeremiah.6.1\">6:1</a>; <a data-ref=\"Jeremiah 51:27\" href=\"/Jeremiah.51.27\">51:27</a>; <a data-ref=\"Joel 2:1\" href=\"/Joel.2.1\">Jo 2:1</a>, <a data-ref=\"Joel 2:15\" href=\"/Joel.2.15\">15</a> <a data-ref=\"Psalms 81:4\" href=\"/Psalms.81.4\">ψ 81:4</a>, + <span dir=\"rtl\">תקעו</span> <a data-ref=\"Joshua 6:9\" href=\"/Joshua.6.9\">Jos 6:9</a> (Kt; Qr <span dir=\"rtl\">תֹּקְעֵי</span>). <strong>3.</strong>  <em>bater</em> palmas; em triunfo, <span dir=\"rtl\">ת׳ כַּף עָלֶיךָ</span> <a data-ref=\"Nahum 3:19\" href=\"/Nahum.3.19\">Na 3:19</a>, <span dir=\"rtl\">ת׳ כָ֑ף</span> <a data-ref=\"Psalms 47:2\" href=\"/Psalms.47.2\">ψ 47:2</a>; também (tardio) do gesto que ratifica um acordo, especificamente comprometer-se como fiador, só em Pv (todos ‖ <span dir=\"rtl\">עָרַב</span>): <span dir=\"rtl\">ת׳ לַזָּר כַּפֶּיךָ</span>, <span dir=\"rtl\">ת׳ כַּף</span> <a data-ref=\"Proverbs 17:18\" href=\"/Proverbs.17.18\">17:18</a>; <a data-ref=\"Proverbs 22:26\" href=\"/Proverbs.22.26\">22:26</a>; em uso absoluto <a data-ref=\"Proverbs 11:15\" href=\"/Proverbs.11.15\">11:15</a>.<br>†<strong>Nifal</strong>  Imperfeito 3.ª pessoa masculina singular <strong>1.</strong>  <span dir=\"rtl\">יִתָּקַע שׁוֹפָר</span> <a data-ref=\"Amos 3:6\" href=\"/Amos.3.6\">Am 3:6</a> se <em>um chifre for tocado</em>, cf. <span dir=\"rtl\">יִתּ׳ בְּשׁ׳</span> <a data-ref=\"Isaiah 27:13\" href=\"/Isaiah.27.13\">Is 27:13</a> <em>tocar-se-á</em> (será dado um toque) num chifre. <strong>2.</strong>  <span dir=\"rtl\">מִי־הוּא לְיָדִי יִתָּקֵֽעַ׃</span> <a data-ref=\"Job 17:3\" href=\"/Job.17.3\">Jb 17:3</a> <em>quem há que se bata</em> (i.e. se comprometa) <em>na minha mão?</em>",
+      "html": "<big><big><span dir=\"rtl\">תָּקַע</span></big></big><sub>67</sub><big></big>  <strong>verbo</strong> cravar, bater palmas, golpear, tocar [trombeta] <strong>(</strong>hebraico pós-bíblico idem<em>;</em> aramaico judaico <span dir=\"rtl\">תְּקַע</span> <em>golpear, tocar chifre;</em> etíope ጠቅዐ <em>tocar</em> trombeta<strong>)</strong>;—<br><strong>Qal</strong>  Perfeito 3.ª pessoa masculina singular <span dir=\"rtl\">ת׳</span> <a data-ref=\"Genesis 31:25\" href=\"/Genesis.31.25\">Gn 31:25</a> +, 1.ª pessoa singular <span dir=\"rtl\">וְתָקַעְתִּ֫י</span> <a data-ref=\"Judges 7:18\" href=\"/Judges.7.18\">Ju 7:18</a>, etc.; Imperfeito 3.ª pessoa masculina singular <span dir=\"rtl\">וַיִּתְקַע</span> <a data-ref=\"Judges 3:27\" href=\"/Judges.3.27\">3:27</a> +, com sufixo <span dir=\"rtl\">וַיִּתְקָעֵהוּ</span> <a data-ref=\"Exodus 10:19\" href=\"/Exodus.10.19\">Ex 10:19</a>, etc.; Imperativo masculino plural <span dir=\"rtl\">תִּקְעוּ</span> <a data-ref=\"Hosea 5:8\" href=\"/Hosea.5.8\">Ho 5:8</a> +; Infinitivo absoluto <span dir=\"rtl\">תָּקוֹעַ</span> <a data-ref=\"Joshua 6:9\" href=\"/Joshua.6.9\">Jos 6:9</a>, <a data-ref=\"Joshua 6:13\" href=\"/Joshua.6.13\">13</a>; construto <span dir=\"rtl\">לִתְקוֹעַ</span> <a data-ref=\"Judges 7:20\" href=\"/Judges.7.20\">Ju 7:20</a>, <span dir=\"rtl\">כִּת׳</span> <a data-ref=\"Isaiah 18:3\" href=\"/Isaiah.18.3\">Is 18:3</a>; Particípio ativo <span dir=\"rtl\">תֹּקֵעַ</span> <a data-ref=\"Proverbs 17:13\" href=\"/Proverbs.17.13\">Pr 17:13</a> +, etc.; passivo feminino <span dir=\"rtl\">תְּקוּעָה</span> <a data-ref=\"Isaiah 22:25\" href=\"/Isaiah.22.25\">Is 22:25</a>;— <strong>1.</strong>  <em>cravar, enfiar</em> arma (acusativo) em (<span dir=\"rtl\">ב</span>) uma pessoa <a data-ref=\"Judges 3:21\" href=\"/Judges.3.21\">Ju 3:21</a>; <a data-ref=\"Judges 4:21\" href=\"/Judges.4.21\">4:21</a>; <a data-ref=\"II Samuel 18:14\" href=\"/II_Samuel.18.14\">2 S 18:14</a>, estaca em (<span dir=\"rtl\">ב</span>) alguma coisa <a data-ref=\"Isaiah 22:23\" href=\"/Isaiah.22.23\">Is 22:23</a>, <a data-ref=\"Isaiah 22:25\" href=\"/Isaiah.22.25\">25</a> (cf. <a data-ref=\"Judges 4:21\" href=\"/Judges.4.21\">Ju 4:21</a>); daí <em>armar</em> uma tenda (acusativo), i.e. cravar suas estacas: <a data-ref=\"Genesis 31:25\" href=\"/Genesis.31.25\">Gn 31:25a</a>; <a data-ref=\"Jeremiah 6:3\" href=\"/Jeremiah.6.3\">Je 6:3</a> (+ <span dir=\"rtl\">עַל</span> contra, em figura), acusativo omitido <a data-ref=\"Genesis 31:25\" href=\"/Genesis.31.25\">Gn 31:25b</a>; <em>enfiar, impelir, bater</em> (mechas de cabelo, juntando-as) <span dir=\"rtl\">בַּיָּתֵד</span> <a data-ref=\"Judges 16:14\" href=\"/Judges.16.14\">Ju 16:14</a>, inserir também no versículo <a data-ref=\"Judges 16:13\" href=\"/Judges.16.13\">13</a> (assim 𝔊; cf. GFM<sup>Comm. e PAOS out. 1889, 176 ff.</sup>); <em>lançar, impelir</em> gafanhotos para o mar (<span dir=\"rtl\">ה</span> de direção), <a data-ref=\"Exodus 10:19\" href=\"/Exodus.10.19\">Ex 10:19</a> (J); cf. <span dir=\"rtl\">ת׳ בְּ</span> <a data-ref=\"I Samuel 31:10\" href=\"/I_Samuel.31.10\">1 S 31:10</a> de fixar corpos ao muro, e de modo semelhante <a data-ref=\"I Chronicles 10:10\" href=\"/I_Chronicles.10.10\">1 Ch 10:10</a> (mas leia-se em ambos <span dir=\"rtl\">הוֹקִיעוּ</span>, raiz <span dir=\"rtl\">יקע</span> Lag We Dr e modernos). <strong>2.</strong>  <em>dar um toque, tocar</em> (alemão ‘stossen’), com <span dir=\"rtl\">ב</span> de instrumento (geralmente chifre ou clarim) <a data-ref=\"Joshua 6:4\" href=\"/Joshua.6.4\">Jos 6:4</a>, <a data-ref=\"Joshua 6:8\" href=\"/Joshua.6.8\">8</a>, <a data-ref=\"Joshua 6:9\" href=\"/Joshua.6.9\">9</a>, <a data-ref=\"Joshua 6:13\" href=\"/Joshua.6.13\">13</a><sup>(×2)</sup>, <a data-ref=\"Joshua 6:16\" href=\"/Joshua.6.16\">16</a>, <a data-ref=\"Joshua 6:20\" href=\"/Joshua.6.20\">20</a> (JE), <a data-ref=\"Judges 3:27\" href=\"/Judges.3.27\">Ju 3:27</a>; <a data-ref=\"Judges 6:34\" href=\"/Judges.6.34\">6:34</a>; <a data-ref=\"Judges 7:18\" href=\"/Judges.7.18\">7:18</a><sup>(×2)</sup>, <a data-ref=\"Judges 7:19\" href=\"/Judges.7.19\">19</a>, <a data-ref=\"Judges 7:20\" href=\"/Judges.7.20\">20</a> + 14 vezes, + <a data-ref=\"Numbers 10:3\" href=\"/Numbers.10.3\">Nu 10:3</a>, <a data-ref=\"Numbers 10:4\" href=\"/Numbers.10.4\">4</a>, <a data-ref=\"Numbers 10:8\" href=\"/Numbers.10.8\">8</a>, <a data-ref=\"Numbers 10:10\" href=\"/Numbers.10.10\">10</a> (P; ver <a data-ref=\"BDB, חֲצֹצְרָה\" href=\"/BDB,_חֲצֹצְרָה\", dir=\"rtl\">חֲצֹצְרָה</a>), também <a data-ref=\"Ezekiel 7:14\" href=\"/Ezekiel.7.14\">Ez 7:14</a> (ver <a data-ref=\"BDB, תָּקוֹעַ\" href=\"/BDB,_תָּקוֹעַ\", dir=\"rtl\">תָּקוֹעַ</a> abaixo); <span dir=\"rtl\">ת׳</span> sozinho <a data-ref=\"Judges 7:20\" href=\"/Judges.7.20\">Ju 7:20</a> <a data-ref=\"Numbers 10:7\" href=\"/Numbers.10.7\">Nu 10:7</a> (P; oposto a <span dir=\"rtl\">חֵרִיעַ</span> <em>tocar alarme</em>), com acusativo <span dir=\"rtl\">תְּרוּעָה</span> versículo <a data-ref=\"Numbers 10:5\" href=\"/Numbers.10.5\">5</a>, <a data-ref=\"Numbers 10:6\" href=\"/Numbers.10.6\">6</a><sup>(×2)</sup> (P; ver <a data-ref=\"BDB, חֲצֹצְרָה\" href=\"/BDB,_חֲצֹצְרָה\", dir=\"rtl\">חֲצֹצְרָה</a>); com acusativo de instrumento <a data-ref=\"Judges 7:22\" href=\"/Judges.7.22\">Ju 7:22</a>; <a data-ref=\"Hosea 5:8\" href=\"/Hosea.5.8\">Ho 5:8</a>; <a data-ref=\"Isaiah 18:3\" href=\"/Isaiah.18.3\">Is 18:3</a>; <a data-ref=\"Jeremiah 4:5\" href=\"/Jeremiah.4.5\">Je 4:5</a>; <a data-ref=\"Jeremiah 6:1\" href=\"/Jeremiah.6.1\">6:1</a>; <a data-ref=\"Jeremiah 51:27\" href=\"/Jeremiah.51.27\">51:27</a>; <a data-ref=\"Joel 2:1\" href=\"/Joel.2.1\">Jo 2:1</a>, <a data-ref=\"Joel 2:15\" href=\"/Joel.2.15\">15</a> <a data-ref=\"Psalms 81:4\" href=\"/Psalms.81.4\">ψ 81:4</a>, + <span dir=\"rtl\">תקעו</span> <a data-ref=\"Joshua 6:9\" href=\"/Joshua.6.9\">Jos 6:9</a> (Kt; Qr <span dir=\"rtl\">תֹּקְעֵי</span>). <strong>3.</strong>  <em>bater</em> palmas; em triunfo, <span dir=\"rtl\">ת׳ כַּף עָלֶיךָ</span> <a data-ref=\"Nahum 3:19\" href=\"/Nahum.3.19\">Na 3:19</a>, <span dir=\"rtl\">ת׳ כָ֑ף</span> <a data-ref=\"Psalms 47:2\" href=\"/Psalms.47.2\">ψ 47:2</a>; também (tardio) do gesto que ratifica um acordo, especificamente comprometer-se como fiador, só em Pv (todos ‖ <span dir=\"rtl\">עָרַב</span>): <span dir=\"rtl\">ת׳ לַזָּר כַּפֶּיךָ</span>, <span dir=\"rtl\">ת׳ כַּף</span> <a data-ref=\"Proverbs 17:18\" href=\"/Proverbs.17.18\">17:18</a>; <a data-ref=\"Proverbs 22:26\" href=\"/Proverbs.22.26\">22:26</a>; em uso absoluto <a data-ref=\"Proverbs 11:15\" href=\"/Proverbs.11.15\">11:15</a>.<br>†<strong>Nifal</strong>  Imperfeito 3.ª pessoa masculina singular <strong>1.</strong>  <span dir=\"rtl\">יִתָּקַע שׁוֹפָר</span> <a data-ref=\"Amos 3:6\" href=\"/Amos.3.6\">Am 3:6</a> se <em>um chifre for tocado</em>, cf. <span dir=\"rtl\">יִתּ׳ בְּשׁ׳</span> <a data-ref=\"Isaiah 27:13\" href=\"/Isaiah.27.13\">Is 27:13</a> <em>tocar-se-á</em> (será dado um toque) num chifre. <strong>2.</strong>  <span dir=\"rtl\">מִי־הוּא לְיָדִי יִתָּקֵֽעַ׃</span> <a data-ref=\"Job 17:3\" href=\"/Job.17.3\">Jb 17:3</a> <em>quem há que se bata</em> (i.e. se comprometa) <em>na minha mão?</em>",
       "source_blob_sha": "49e6ec3642730cd1dbd556cc2260b3fd2a4ccbe6",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1171,7 +1171,7 @@ window.ScripturaBDBHpt.batch110={
       "translation_note": "\"חֵרִיעַ\" na fonte, provavelmente erro por הֵרִיעַ; conservado.",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Sentido 2: ver se está הֵרִיעַ (e não חֵרִיעַ); sentido 3: ver se falta \"6:1\" depois de ת׳ לַזָּר כַּפֶּיךָ.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10969,
@@ -1375,7 +1375,7 @@ window.ScripturaBDBHpt.batch110={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10981,
@@ -1495,7 +1495,7 @@ window.ScripturaBDBHpt.batch110={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
       "translation_note": "\"a king of ibex\" é provavelmente \"a kind of ibex\" (uma espécie de íbex); traduzido como está na fonte.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10988,
@@ -1683,7 +1683,7 @@ window.ScripturaBDBHpt.batch110={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 10999,

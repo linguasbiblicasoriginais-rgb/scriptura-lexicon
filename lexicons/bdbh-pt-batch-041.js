@@ -324,7 +324,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Niph., imperativo m. pl. de Sl 2:10: confirmar הִוָּסְרוּ em vez de חִיָּסְרוּ."
     },
@@ -1174,7 +1174,7 @@ window.ScripturaBDBHpt.batch041={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04061-04080.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 4073,
