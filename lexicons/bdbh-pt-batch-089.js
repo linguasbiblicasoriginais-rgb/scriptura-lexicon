@@ -196,7 +196,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08812-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8813,
@@ -294,7 +294,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08818-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8819,
@@ -344,7 +344,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08821-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8822,
@@ -426,7 +426,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08826-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8827,
@@ -464,11 +464,11 @@ window.ScripturaBDBHpt.batch089={
       "ordinal": 8829,
       "headword": "קָלַע",
       "ref": "BDB, קָלַע",
-      "html": "† I. <big><big>[<span dir=\"rtl\">קָלַע</span>]</big></big>  <strong>v. lançar com funda, arremessar (</strong>Thes compara o árabe <span dir=\"rtl\">قَلِعَ</span> <em>estar sentado de modo instável</em> (veja-se também Frä <sup>224</sup>, Socin em Buhl<sup>Lex 13</sup>), <em>vacilar</em>, de onde <span dir=\"rtl\">قِلْعٌ</span> <em>vela (de embarcação)</em> (empréstimo Frä<sup>l.c.</sup>), aram. judaico <span dir=\"rtl\">קַלְעָא</span> id., hebraico bíblico e hebraico pós-bíblico <span dir=\"rtl\">קֶלַע</span> <em>cortina;</em> daí <em>arremessar, lançar com funda;</em> mas este talvez denom. (Socin<sup>l.c.</sup>) de <span dir=\"rtl\">قُلَّاعَةٌ</span> <em>torrão desprendido</em>, cf. siríaco <span dir=\"rtl\">ܩܽܘܠܳܥܳܐ</span> id. (Nö em Frä<sup>l.c.</sup>); árabe <span dir=\"rtl\">مِقْلَعٌ</span> <em>funda</em>, etíope መቅልዕ: id.<em>;</em> 𝔗 <span dir=\"rtl\">קְלַע</span> v. <em>lançar com funda</em>, siríaco s. <span dir=\"rtl\">ܩܶܠܥܳܐ</span> <em>funda</em><strong>)</strong>;—<br><strong>Qal</strong>  Pt. <span dir=\"rtl\">קֹלֵעַ בָּאֶבֶן אֶל־</span> <a data-ref=\"Judges 20:16\" href=\"/Judges.20.16\">Ju 20:16</a> <em>aquele que lança com funda</em> (<em>com</em>) <em>uma pedra contra</em> um cabelo; <span dir=\"rtl\">קוֹ׳</span> com ac. de pessoa <a data-ref=\"Jeremiah 10:18\" href=\"/Jeremiah.10.18\">Je 10:18</a> <em>lançarei fora com funda</em> os habitantes.<br><strong>Pi.</strong>  imperf. 3 ms. <span dir=\"rtl\">וַיִקַלַּע</span> <a data-ref=\"I Samuel 17:49\" href=\"/I_Samuel.17.49\">1 S 17:49</a> <em>e ele arremessou com a funda</em> (subentende-se a pedra); suf. <span dir=\"rtl\">יְקַלְּעֶנָּה</span> <em>ele lançará longe com funda</em> (vida do inimigo).",
+      "html": "† I. <big><big>[<span dir=\"rtl\">קָלַע</span>]</big></big>  <strong>v. lançar com funda, arremessar (</strong>Thes compara o árabe <span dir=\"rtl\">قَلِعَ</span> <em>estar sentado de modo instável</em> (veja-se também Frä <sup>224</sup>, Socin em Buhl<sup>Lex 13</sup>), <em>vacilar</em>, de onde <span dir=\"rtl\">قِلْعٌ</span> <em>vela</em> [de embarcação] (empréstimo Frä<sup>l.c.</sup>), aram. judaico <span dir=\"rtl\">קַלְעָא</span> id., hebraico bíblico e hebraico pós-bíblico <span dir=\"rtl\">קֶלַע</span> <em>cortina;</em> daí <em>arremessar, lançar com funda;</em> mas este talvez denom. (Socin<sup>l.c.</sup>) de <span dir=\"rtl\">قُلَّاعَةٌ</span> <em>torrão desprendido</em>, cf. siríaco <span dir=\"rtl\">ܩܽܘܠܳܥܳܐ</span> id. (Nö em Frä<sup>l.c.</sup>); árabe <span dir=\"rtl\">مِقْلَعٌ</span> <em>funda</em>, etíope መቅልዕ: id.<em>;</em> 𝔗 <span dir=\"rtl\">קְלַע</span> v. <em>lançar com funda</em>, siríaco s. <span dir=\"rtl\">ܩܶܠܥܳܐ</span> <em>funda</em><strong>)</strong>;—<br><strong>Qal</strong>  Pt. <span dir=\"rtl\">קֹלֵעַ בָּאֶבֶן אֶל־</span> <a data-ref=\"Judges 20:16\" href=\"/Judges.20.16\">Ju 20:16</a> <em>aquele que lança com funda</em> (<em>com</em>) <em>uma pedra contra</em> um cabelo; <span dir=\"rtl\">קוֹ׳</span> com ac. de pessoa <a data-ref=\"Jeremiah 10:18\" href=\"/Jeremiah.10.18\">Je 10:18</a> <em>lançarei fora com funda</em> os habitantes.<br><strong>Pi.</strong>  imperf. 3 ms. <span dir=\"rtl\">וַיִקַלַּע</span> <a data-ref=\"I Samuel 17:49\" href=\"/I_Samuel.17.49\">1 S 17:49</a> <em>e ele arremessou com a funda</em> (subentende-se a pedra); suf. <span dir=\"rtl\">יְקַלְּעֶנָּה</span> <em>ele lançará longe com funda</em> (vida do inimigo).",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. [קָלַע] v. lançar com funda, arremessar (Thes compara o árabe قَلِعَ estar sentado de modo instável (veja-se também Frä 224, Socin em BuhlLex 13), vacilar, de onde قِلْعٌ vela (de embarcação)",
+      "preview": "קָלַע I: verbo; Qal: lançar com funda, arremessar; Piel: arremessar com a funda, lançar longe",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -478,7 +478,7 @@ window.ScripturaBDBHpt.batch089={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08829-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Citação omitida depois de יְקַלְּעֶנָּה \"he shall sling away\" (esperado 1 S 25:29).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8830,
@@ -674,7 +674,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08841-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8842,
@@ -772,7 +772,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08847-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8848,
@@ -886,7 +886,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08854-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8855,
@@ -921,7 +921,7 @@ window.ScripturaBDBHpt.batch089={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08856-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Citação de 1 Crônicas 5 na acepção 1 (5:9 ou 5:21 em vez de 5:12).",
+      "printed_check_note": "Na acepção 1, ler o versículo de 1 Cr 5 citado depois de Jr 9:9.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -941,7 +941,7 @@ window.ScripturaBDBHpt.batch089={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08857-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Glosa da acepção 2 de מִקְנָה, antes de Lv 25:16.",
+      "printed_check_note": "Ler a glosa inglesa da acepção 2, antes de Lv 25:16.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -992,7 +992,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08860-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8861,
@@ -1108,7 +1108,7 @@ window.ScripturaBDBHpt.batch089={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08867-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Jó 29:18: forma עִם־קִנִּי e vocalização da conjetura de Che (בִּזִקֻנַי).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8868,
@@ -1206,7 +1206,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08873-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8874,
@@ -1224,7 +1224,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08874-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8875,
@@ -1290,7 +1290,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08878-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8879,
@@ -1308,7 +1308,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08879-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8880,
@@ -1358,7 +1358,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08882-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8883,
@@ -1456,7 +1456,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08888-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8889,
@@ -1554,7 +1554,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08894-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8895,
@@ -1588,7 +1588,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08896-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8897,
@@ -1606,7 +1606,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08897-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8898,
@@ -1656,7 +1656,7 @@ window.ScripturaBDBHpt.batch089={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08900-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };

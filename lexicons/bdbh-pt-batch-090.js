@@ -36,7 +36,7 @@ window.ScripturaBDBHpt.batch090={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-18-090-08902-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8903,
@@ -411,7 +411,7 @@ window.ScripturaBDBHpt.batch090={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "translation_note": "\"(< Qr\" na fonte indica que o Qr é a leitura preferível",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8926,
@@ -428,7 +428,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8927,
@@ -514,7 +514,7 @@ window.ScripturaBDBHpt.batch090={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T015",
       "translation_note": "Links defeituosos na fonte: ‹11› (\"2\") é o número da pessoa verbal (2.ª feminina plural), não versículo; ‹410› (\"Is 2\") é Is², o Segundo Isaías. Falta na fonte a pontuação após \"+ 21 times\" em Qal 6 a.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8932,
@@ -617,7 +617,7 @@ window.ScripturaBDBHpt.batch090={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T015",
       "translation_note": "Link defeituoso na fonte: ‹7› (\"3\") é o número da pessoa verbal (3.ª feminina plural), não versículo.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8938,
@@ -652,7 +652,9 @@ window.ScripturaBDBHpt.batch090={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T015",
       "translation_note": "Fonte: \"for selection by let\" é erro por \"by lot\" (Js 7; 1Sm 10), traduzido \"por sorte\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Hifil 2a(1): ver se a citação entre Ex 40:14 e Lv 7:35 é Nu 3:6, e não Lv 3:6."
     },
     {
       "ordinal": 8940,
@@ -720,7 +722,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T015",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8944,
@@ -789,7 +791,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T015",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8948,
@@ -840,7 +842,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T015",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8951,
@@ -1200,7 +1202,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8972,
@@ -1288,7 +1290,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8977,
@@ -1305,7 +1307,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8978,
@@ -1373,7 +1375,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8982,
@@ -1408,8 +1410,8 @@ window.ScripturaBDBHpt.batch090={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Acepção 1 a: ver se o impresso traz Zc 2:2, 4 (×3) ou só Zc 2:4 (×3).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Sentido 1a, chifres das nações: ver se a citação com (×3) é Zc 2:4, e não 2:2.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8984,
@@ -1545,7 +1547,7 @@ window.ScripturaBDBHpt.batch090={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8992,
@@ -1619,7 +1621,7 @@ window.ScripturaBDBHpt.batch090={
       "ordinal": 8996,
       "headword": "קַרְקַע²",
       "ref": "BDB, קַרְקַע²",
-      "html": "† II. <big><span dir=\"rtl\">קַרְקַע</span></big>  <strong>nome próprio de lugar (</strong><em>piso</em><strong>)</strong>;—com artigo + <span dir=\"rtl\">ה</span> locativo, <span dir=\"rtl\">הַקַּרְקָ֑עָה</span> <a data-ref=\"Joshua 15:13\" href=\"/Joshua.15.13\">Jos 15:13</a>, no extremo da fronteira sul de Judá; τὴν κατὰ δυσμὰς Καδης.",
+      "html": "† II. <big><span dir=\"rtl\">קַרְקַע</span></big>  <strong>nome próprio de lugar (</strong><em>piso</em><strong>)</strong>;—com artigo + <span dir=\"rtl\">ה</span> locativo, <span dir=\"rtl\">הַקַּרְקָ֑עָה</span> <a data-ref=\"Joshua 15:13\" href=\"/Joshua.15.13\">Jos 15:13</a>, na fronteira do extremo sul de Judá; τὴν κατὰ δυσμὰς Καδης.",
       "source_blob_sha": "8a4b4c0f23fa24dbdec0606902811cfcf67a23da",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1631,7 +1633,7 @@ window.ScripturaBDBHpt.batch090={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "translation_note": "o link traz Js 15.13; o nome ocorre em Js 15.3",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8997,

@@ -1,0 +1,128 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S17",
+   "quando": "2026-12-25T21:22:23+00:00",
+   "resultado": {
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 8805,
+     "r": "C",
+     "nota": "remissão a קהל aponta ao verbo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, קָהַל",
+       "tipo": "lexico",
+       "por": "Kt/Qr de 2 S 20:14 é forma do verbo, que cita o passo"
+      }
+     ],
+     "fonte_sha": "2ad02edcfeec3126",
+     "pt_antes": "5bbca044eab97adc",
+     "pt_depois": "5bbca044eab97adc",
+     "links": 2
+    },
+    {
+     "o": 8860,
+     "r": "C",
+     "nota": "אַמָּה aponta a II. (côvado)",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "BDB, אַמָּה³",
+       "tipo": "lexico",
+       "por": "côvado: II. אַמָּה, cubit"
+      }
+     ],
+     "fonte_sha": "f2dc60c86d4420c8",
+     "pt_antes": "dcc9a9d8472264d3",
+     "pt_depois": "dcc9a9d8472264d3",
+     "links": 46
+    },
+    {
+     "o": 8959,
+     "r": "C",
+     "nota": "שָׁוֵה aponta a I. (planície, Gn 14:5)",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, שָׁוֵה",
+       "tipo": "lexico",
+       "por": "Gn 14:5, planície: I. שָׁוֵה cita o passo"
+      }
+     ],
+     "fonte_sha": "d1d67234a3ecfda7",
+     "pt_antes": "3ae8cd726b4a803e",
+     "pt_depois": "3ae8cd726b4a803e",
+     "links": 9
+    },
+    {
+     "o": 9201,
+     "r": "C",
+     "nota": "דִּין e נבא apontam aos verbos; לֵב ao verbete pleno",
+     "refs": [
+      {
+       "n": 198,
+       "alvo": "BDB, דִּין",
+       "tipo": "lexico",
+       "por": "nota final do verbo discute Gn 6:3"
+      },
+      {
+       "n": 246,
+       "alvo": "BDB, לֵב²",
+       "tipo": "lexico",
+       "por": "coração: verbete pleno, cita Is 57:15; o atual é só remissão"
+      },
+      {
+       "n": 264,
+       "alvo": "BDB, נָבָא",
+       "tipo": "lexico",
+       "por": "profetizar, êxtase inspirado: verbo, não a raiz"
+      }
+     ],
+     "fonte_sha": "dd151cf328eaff4c",
+     "pt_antes": "2177547248a8540d",
+     "pt_depois": "2177547248a8540d",
+     "links": 355
+    },
+    {
+     "o": 9208,
+     "r": "C",
+     "nota": "רמם aponta ao verbo de Ex 16:20",
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "BDB, רָמַם",
+       "tipo": "lexico",
+       "por": "Ex 16:20, criar vermes: verbo denominativo cita o passo"
+      }
+     ],
+     "fonte_sha": "08ab915d3c730e4f",
+     "pt_antes": "4de37e2cf70c979c",
+     "pt_depois": "4de37e2cf70c979c",
+     "links": 250
+    },
+    {
+     "o": 9264,
+     "r": "C",
+     "nota": "רכב aponta ao substantivo (mó superior)",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, רֶ֫כֶב",
+       "tipo": "lexico",
+       "por": "Dt 24:6, mó superior: substantivo, sentido 3"
+      }
+     ],
+     "fonte_sha": "01e40c2749560178",
+     "pt_antes": "772a72a7bde78315",
+     "pt_depois": "772a72a7bde78315",
+     "links": 6
+    }
+   ]
+  }
+ ]
+}

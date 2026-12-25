@@ -1,6 +1,6 @@
 """BDB-H/PT: valida e aplica resultados de revisão.
 Uso: python3 -I scripts/bdbh-pt/aplicar.py <pasta> <resultado.json> --validar [--intervalo a-b | --lista a,b,c]
-     python3 -I scripts/bdbh-pt/aplicar.py <pasta> <resultado.json> --gravar <ficha.json> --fase revisao|auditoria|impresso --agente <nome>"""
+     python3 -I scripts/bdbh-pt/aplicar.py <pasta> <resultado.json> --gravar <ficha.json> --fase revisao|auditoria|impresso|remissao --agente <nome>"""
 import sys, os, hashlib, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import *
@@ -75,6 +75,7 @@ if erros: print('INVALIDO'); print('\n'.join(erros)); sys.exit(1)
 if '--gravar' not in a: print('VALIDO', dict(c)); sys.exit()
 fase, ag = op('--fase'), op('--agente')
 for o, (r, x) in novos.items():
+    if fase == 'remissao': continue  # troca de destino não muda o estado editorial
     if fase == 'impresso':
         if x['r'] == 'P': r['review_status'] = 'PENDENCIA_DOCUMENTADA'
         elif r.get('review_status') == 'PENDENCIA_DOCUMENTADA': r['review_status'] = 'REVISAO_E_AUDITORIA_COMBINADAS'

@@ -105,7 +105,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9007,
@@ -141,7 +141,7 @@ window.ScripturaBDBHpt.batch091={
       "translator": "T012",
       "translation_note": "a fonte traz um \"2\" solto antes de \"Ethiopic\", sem sentido no contexto; retirado",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver o que está entre قَشْوَةٌ e o etíope ቀሡት (glosa árabe, algarismo 2) e a forma talmúdica קִסְטְ.",
+      "printed_check_note": "Ver o que há entre o árabe قَشْوَةٌ e o etíope ቀሡት: glosa perdida e o algarismo 2.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -161,7 +161,7 @@ window.ScripturaBDBHpt.batch091={
       "translator": "T012",
       "translation_note": "a glosa \"jars of the drink-offering;\" está dentro do rótulo do link 3 na fonte e foi posta no texto; o \"2\" solto antes de \"sf.\" foi retirado (forma com sufixo ausente na fonte)",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a forma com sufixo antes de (of table) Ex 25:29 e o algarismo 2 solto.",
+      "printed_check_note": "Ver a forma com sufixo antes de \"(of table) Ex 25:29\" e o algarismo 2 solto.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -332,7 +332,7 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9020,
@@ -402,7 +402,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "translation_note": "\"severity\" (glosa do árabe) e \"Pharach\" (por \"Pharaoh\") são da edição digital",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9024,
@@ -421,8 +421,8 @@ window.ScripturaBDBHpt.batch091={
       "translator": "T012",
       "translation_note": "a fonte traz ‖ עַוָּה em Ct 8.6, provável erro por עַזָּה; conservado",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Acepção 2 b: ver se o paralelo de Ct 8:6 é עַזָּה, e não עַוָּה.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Sentido 2b, Ct 8:6: ver se o paralelo impresso é עַזָּה, e não עַוָּה.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9025,
@@ -610,7 +610,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "translation_note": "\"proposes well-knit\" entendido como prop. = \"propriamente\"",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9036,
@@ -730,7 +730,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "translation_note": "a fonte traz רָמְחֵיחֶם, חִזִּים e וַיֹּאמֶד, prováveis erros por רָמְחֵיהֶם, חִצִּים e וַיֹּאמֶר; conservados",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 9043,

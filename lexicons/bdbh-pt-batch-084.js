@@ -212,7 +212,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08313-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8314,
@@ -230,7 +230,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08314-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8315,
@@ -248,7 +248,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08315-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8316,
@@ -282,7 +282,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08317-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8318,
@@ -400,7 +400,7 @@ window.ScripturaBDBHpt.batch084={
       "ordinal": 8325,
       "headword": "צוּר",
       "ref": "BDB, צוּר",
-      "html": "II. <big><big><span dir=\"rtl\">צוּר</span></big></big>  <strong>v. confinar, atar, sitiar (</strong>hebraico pós-bíblico id., <em>envolver</em> (raro); aramaico <span dir=\"rtl\">צוּר</span> <em>sitiar, cercar</em><strong>)</strong>;—<br><strong>Qal</strong>  Perf. 2 m. sing. <span dir=\"rtl\">וְצַרְתָּ֫</span> <a data-ref=\"Deuteronomy 14:25\" href=\"/Deuteronomy.14.25\">Dt 14:25</a>, etc.; Imperf. 3 m. sing. <span dir=\"rtl\">וַיָּ֫צַר</span> <a data-ref=\"I Kings 20:1\" href=\"/I_Kings.20.1\">1 K 20:1</a> +, 2 m. sing. <span dir=\"rtl\">תָּצוּר</span> <a data-ref=\"Deuteronomy 20:19\" href=\"/Deuteronomy.20.19\">Dt 20:19</a>, etc.; Imper. f. sing. <span dir=\"rtl\">צוּרִ֫י</span> <a data-ref=\"Isaiah 21:2\" href=\"/Isaiah.21.2\">Is 21:2</a> (segundo <span dir=\"rtl\">עֲלִי</span> Kö<sup>i. 444</sup>, cf. Ges<sup>§ 72 s</sup>); Inf. constr. <span dir=\"rtl\">לָצוּר</span> <a data-ref=\"I Samuel 23:8\" href=\"/I_Samuel.23.8\">1 S 23:8</a>; Part. pl. <span dir=\"rtl\">צָרִים</span> <a data-ref=\"I Kings 15:27\" href=\"/I_Kings.15.27\">1 K 15:27</a> +;— <strong>1.</strong>  <em>confinar, prender</em> (‖ I. <span dir=\"rtl\">צרר</span>), acus. da coisa + <span dir=\"rtl\">ב</span> do recipiente <a data-ref=\"Deuteronomy 14:25\" href=\"/Deuteronomy.14.25\">Dt 14:25</a>; <a data-ref=\"II Kings 5:23\" href=\"/II_Kings.5.23\">2 K 5:23</a>; <a data-ref=\"Ezekiel 5:3\" href=\"/Ezekiel.5.3\">Ez 5:3</a>; compl. omitido <a data-ref=\"II Kings 12:11\" href=\"/II_Kings.12.11\">2 K 12:11</a>. <strong>2.</strong>  <em>encerrar, sitiar</em>, c. <span dir=\"rtl\">עַל</span> de cidade <a data-ref=\"II Samuel 11:1\" href=\"/II_Samuel.11.1\">2 S 11:1</a>; <a data-ref=\"I Kings 15:27\" href=\"/I_Kings.15.27\">1 K 15:27</a>; <a data-ref=\"I Kings 16:17\" href=\"/I_Kings.16.17\">16:17</a>; <a data-ref=\"I Kings 20:1\" href=\"/I_Kings.20.1\">20:1</a>; <a data-ref=\"II Kings 6:24\" href=\"/II_Kings.6.24\">2 K 6:24</a>, <a data-ref=\"II Kings 6:25\" href=\"/II_Kings.6.25\">25</a>; <a data-ref=\"II Kings 17:5\" href=\"/II_Kings.17.5\">17:5</a>; <a data-ref=\"II Kings 18:9\" href=\"/II_Kings.18.9\">18:9</a>; <a data-ref=\"II Kings 24:11\" href=\"/II_Kings.24.11\">24:11</a>; <a data-ref=\"Isaiah 29:3\" href=\"/Isaiah.29.3\">Is 29:3</a> (+ acus. das obras de cerco), <a data-ref=\"Jeremiah 32:2\" href=\"/Jeremiah.32.2\">Je 32:2</a>; <a data-ref=\"Jeremiah 37:5\" href=\"/Jeremiah.37.5\">37:5</a>; <a data-ref=\"Jeremiah 39:9\" href=\"/Jeremiah.39.9\">39:9</a>; <a data-ref=\"Deuteronomy 20:12\" href=\"/Deuteronomy.20.12\">Dt 20:12</a>; <a data-ref=\"Ezekiel 4:3\" href=\"/Ezekiel.4.3\">Ez 4:3</a>; <a data-ref=\"Daniel 1:1\" href=\"/Daniel.1.1\">Dn 1:1</a>; c. <span dir=\"rtl\">עַל</span> de pessoa (dentro da cidade) <a data-ref=\"II Samuel 20:15\" href=\"/II_Samuel.20.15\">2 S 20:15</a>; <a data-ref=\"II Kings 16:5\" href=\"/II_Kings.16.5\">2 K 16:5</a>; <a data-ref=\"Jeremiah 21:4\" href=\"/Jeremiah.21.4\">Je 21:4</a>, <a data-ref=\"Jeremiah 21:9\" href=\"/Jeremiah.21.9\">9</a>; c. <span dir=\"rtl\">אֶל</span> de cidade (em lugar de <span dir=\"rtl\">עַל</span>) <a data-ref=\"Deuteronomy 20:19\" href=\"/Deuteronomy.20.19\">Dt 20:19</a>; c. <span dir=\"rtl\">אֶל</span> de pessoa <a data-ref=\"I Samuel 23:8\" href=\"/I_Samuel.23.8\">1 S 23:8</a>; c. <span dir=\"rtl\">אֵת</span> somente de cidade <a data-ref=\"I Chronicles 20:1\" href=\"/I_Chronicles.20.1\">1 Ch 20:1</a> (‖ <a data-ref=\"II Samuel 11:1\" href=\"/II_Samuel.11.1\">2 S 11:1</a> acima); abs. <a data-ref=\"Isaiah 21:2\" href=\"/Isaiah.21.2\">Is 21:2</a>.—<span dir=\"rtl\">הִנָּם צָרִים אֶת־הָעִיר עָלֶיךָ</span> <a data-ref=\"Judges 9:31\" href=\"/Judges.9.31\">Ju 9:31</a> está corrompido; Frankenb<sup>Richterbuch 28</sup> Bu GFM<sup>Hpt</sup> Now <span dir=\"rtl\">מְעִרִים</span> <em>incitando</em> contra. <strong>3.</strong>  <em>encerrar, fechar:</em> <span dir=\"rtl\">נָצוּר עָלֶיהָ לוּחַ אָ֑רֶז</span> <a data-ref=\"Song of Songs 8:9\" href=\"/Song_of_Songs.8.9\">Ct 8:9</a> (<span dir=\"rtl\">על</span> da donzela [sob a figura de porta] + acus. da matéria, cf. <a data-ref=\"Isaiah 29:3\" href=\"/Isaiah.29.3\">Is 29:3</a> acima); com suf. de pessoa <a data-ref=\"Psalms 139:5\" href=\"/Psalms.139.5\">ψ 139:5</a> (fig., <span dir=\"rtl\">י׳</span> sujeito).",
+      "html": "II. <big><big><span dir=\"rtl\">צוּר</span></big></big>  <strong>v. confinar, atar, sitiar (</strong>hebraico pós-bíblico id., <em>envolver</em> (raro); aramaico <span dir=\"rtl\">צוּר</span> <em>sitiar, cercar</em><strong>)</strong>;—<br><strong>Qal</strong>  Perf. 2 m. sing. <span dir=\"rtl\">וְצַרְתָּ֫</span> <a data-ref=\"Deuteronomy 14:25\" href=\"/Deuteronomy.14.25\">Dt 14:25</a>, etc.; Imperf. 3 m. sing. <span dir=\"rtl\">וַיָּ֫צַר</span> <a data-ref=\"I Kings 20:1\" href=\"/I_Kings.20.1\">1 K 20:1</a> +, 2 m. sing. <span dir=\"rtl\">תָּצוּר</span> <a data-ref=\"Deuteronomy 20:19\" href=\"/Deuteronomy.20.19\">Dt 20:19</a>, etc.; Imper. f. sing. <span dir=\"rtl\">צוּרִ֫י</span> <a data-ref=\"Isaiah 21:2\" href=\"/Isaiah.21.2\">Is 21:2</a> (depois de <span dir=\"rtl\">עֲלִי</span> Kö<sup>i. 444</sup>, cf. Ges<sup>§ 72 s</sup>); Inf. constr. <span dir=\"rtl\">לָצוּר</span> <a data-ref=\"I Samuel 23:8\" href=\"/I_Samuel.23.8\">1 S 23:8</a>; Part. pl. <span dir=\"rtl\">צָרִים</span> <a data-ref=\"I Kings 15:27\" href=\"/I_Kings.15.27\">1 K 15:27</a> +;— <strong>1.</strong>  <em>confinar, prender</em> (‖ I. <span dir=\"rtl\">צרר</span>), acus. da coisa + <span dir=\"rtl\">ב</span> do recipiente <a data-ref=\"Deuteronomy 14:25\" href=\"/Deuteronomy.14.25\">Dt 14:25</a>; <a data-ref=\"II Kings 5:23\" href=\"/II_Kings.5.23\">2 K 5:23</a>; <a data-ref=\"Ezekiel 5:3\" href=\"/Ezekiel.5.3\">Ez 5:3</a>; compl. omitido <a data-ref=\"II Kings 12:11\" href=\"/II_Kings.12.11\">2 K 12:11</a>. <strong>2.</strong>  <em>encerrar, sitiar</em>, c. <span dir=\"rtl\">עַל</span> de cidade <a data-ref=\"II Samuel 11:1\" href=\"/II_Samuel.11.1\">2 S 11:1</a>; <a data-ref=\"I Kings 15:27\" href=\"/I_Kings.15.27\">1 K 15:27</a>; <a data-ref=\"I Kings 16:17\" href=\"/I_Kings.16.17\">16:17</a>; <a data-ref=\"I Kings 20:1\" href=\"/I_Kings.20.1\">20:1</a>; <a data-ref=\"II Kings 6:24\" href=\"/II_Kings.6.24\">2 K 6:24</a>, <a data-ref=\"II Kings 6:25\" href=\"/II_Kings.6.25\">25</a>; <a data-ref=\"II Kings 17:5\" href=\"/II_Kings.17.5\">17:5</a>; <a data-ref=\"II Kings 18:9\" href=\"/II_Kings.18.9\">18:9</a>; <a data-ref=\"II Kings 24:11\" href=\"/II_Kings.24.11\">24:11</a>; <a data-ref=\"Isaiah 29:3\" href=\"/Isaiah.29.3\">Is 29:3</a> (+ acus. das obras de cerco), <a data-ref=\"Jeremiah 32:2\" href=\"/Jeremiah.32.2\">Je 32:2</a>; <a data-ref=\"Jeremiah 37:5\" href=\"/Jeremiah.37.5\">37:5</a>; <a data-ref=\"Jeremiah 39:9\" href=\"/Jeremiah.39.9\">39:9</a>; <a data-ref=\"Deuteronomy 20:12\" href=\"/Deuteronomy.20.12\">Dt 20:12</a>; <a data-ref=\"Ezekiel 4:3\" href=\"/Ezekiel.4.3\">Ez 4:3</a>; <a data-ref=\"Daniel 1:1\" href=\"/Daniel.1.1\">Dn 1:1</a>; c. <span dir=\"rtl\">עַל</span> de pessoa (dentro da cidade) <a data-ref=\"II Samuel 20:15\" href=\"/II_Samuel.20.15\">2 S 20:15</a>; <a data-ref=\"II Kings 16:5\" href=\"/II_Kings.16.5\">2 K 16:5</a>; <a data-ref=\"Jeremiah 21:4\" href=\"/Jeremiah.21.4\">Je 21:4</a>, <a data-ref=\"Jeremiah 21:9\" href=\"/Jeremiah.21.9\">9</a>; c. <span dir=\"rtl\">אֶל</span> de cidade (em lugar de <span dir=\"rtl\">עַל</span>) <a data-ref=\"Deuteronomy 20:19\" href=\"/Deuteronomy.20.19\">Dt 20:19</a>; c. <span dir=\"rtl\">אֶל</span> de pessoa <a data-ref=\"I Samuel 23:8\" href=\"/I_Samuel.23.8\">1 S 23:8</a>; c. <span dir=\"rtl\">אֵת</span> somente de cidade <a data-ref=\"I Chronicles 20:1\" href=\"/I_Chronicles.20.1\">1 Ch 20:1</a> (‖ <a data-ref=\"II Samuel 11:1\" href=\"/II_Samuel.11.1\">2 S 11:1</a> acima); abs. <a data-ref=\"Isaiah 21:2\" href=\"/Isaiah.21.2\">Is 21:2</a>.—<span dir=\"rtl\">הִנָּם צָרִים אֶת־הָעִיר עָלֶיךָ</span> <a data-ref=\"Judges 9:31\" href=\"/Judges.9.31\">Ju 9:31</a> está corrompido; Frankenb<sup>Richterbuch 28</sup> Bu GFM<sup>Hpt</sup> Now <span dir=\"rtl\">מְעִרִים</span> <em>incitando</em> contra. <strong>3.</strong>  <em>encerrar, fechar:</em> <span dir=\"rtl\">נָצוּר עָלֶיהָ לוּחַ אָ֑רֶז</span> <a data-ref=\"Song of Songs 8:9\" href=\"/Song_of_Songs.8.9\">Ct 8:9</a> (<span dir=\"rtl\">על</span> da donzela [sob a figura de porta] + acus. da matéria, cf. <a data-ref=\"Isaiah 29:3\" href=\"/Isaiah.29.3\">Is 29:3</a> acima); com suf. de pessoa <a data-ref=\"Psalms 139:5\" href=\"/Psalms.139.5\">ψ 139:5</a> (fig., <span dir=\"rtl\">י׳</span> sujeito).",
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -412,7 +412,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08325-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8326,
@@ -446,7 +446,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08327-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8328,
@@ -544,7 +544,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08333-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8334,
@@ -610,7 +610,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08337-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8338,
@@ -675,7 +675,7 @@ window.ScripturaBDBHpt.batch084={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8342,
@@ -741,7 +741,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08345-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8346,
@@ -823,7 +823,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08350-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8351,
@@ -841,7 +841,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08351-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8352,
@@ -875,7 +875,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08353-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8354,
@@ -1005,7 +1005,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08361-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8362,
@@ -1015,7 +1015,7 @@ window.ScripturaBDBHpt.batch084={
       "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† צִידוֹן e (Gn 10:15, 19; 49:3) צִידֹן n. pr. loc. Sîdôn, Σιδων, antiga cidade fenícia, na costa ao N. de Tiro (em assírio Ṣidun(n)u, COTGloss; TelAm. Ṣiduna, Ph. צדן, aramaico antigo צידן; em",
+      "preview": "† צִידוֹן, צִידֹן n. pr. loc. Sidom, antiga cidade fenícia, na costa ao N. de Tiro; «primogênito» de Canaã; limite setentrional dos cananeus",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1023,7 +1023,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08362-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8363,
@@ -1105,7 +1105,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08367-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8368,
@@ -1314,7 +1314,7 @@ window.ScripturaBDBHpt.batch084={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8381,
@@ -1476,7 +1476,7 @@ window.ScripturaBDBHpt.batch084={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-08390-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8391,

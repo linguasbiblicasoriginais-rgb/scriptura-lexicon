@@ -18,14 +18,14 @@ def fases():
 def situacao():
     rev, aud = {}, {}
     for nome, f in fases():
-        if f['fase'] == 'impresso': continue
+        if f['fase'] == 'impresso' or nome[0] == 'S': continue  # S: só remissões a homônimos
         for x in f['artigos']: (aud if f['fase'] == 'auditoria' else rev).setdefault(x['o'], []).append(x['r'])
     return rev, aud
 if cmd == 'gravar':
     for nome in resto:
         p = os.path.join(FICHAS, nome + '.json')
         if os.path.exists(p): print(nome, 'já gravado'); continue
-        fase, papel = {'A': ('auditoria', 'auditor-'), 'I': ('impresso', 'conferente-')}.get(nome[0], ('revisao', 'revisor-'))
+        fase, papel = {'A': ('auditoria', 'auditor-'), 'I': ('impresso', 'conferente-'), 'S': ('remissao', 'revisor-')}.get(nome[0], ('revisao', 'revisor-'))
         s = rodar('aplicar.py', pasta, os.path.join(R, nome + '.json'), '--gravar', p, '--fase', fase, '--agente', papel + nome)
         print(nome, (s.stdout + s.stderr).strip()[-300:])
 elif cmd == 'preparar':
@@ -41,10 +41,6 @@ elif cmd == 'preparar':
     tam = lambda o: len(compacto(F[o - 1]['html'])) + len(compacto(PT[str(o)]['html']))
     fila = [o for o in sorted(rev) if o not in aud and (any(r != 'A' for r in rev[o]) or (o <= 8920 and PT[str(o)].get('translator'))  # retidos
             or len(re.sub('<[^>]*>', '', F[o - 1]['html'])) >= 1500 or len(links(F[o - 1]['html'])) >= 40)]
-    so_resumo = set()
-    for nome, f in fases():
-        if nome[0] == 'S': so_resumo |= {x['o'] for x in f['artigos'] if not x.get('edicoes')}
-    fila = [o for o in fila if o not in so_resumo]
     pend = {}
     for nome, f in fases():
         for x in f['artigos']:

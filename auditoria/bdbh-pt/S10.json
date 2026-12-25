@@ -1,0 +1,184 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S10",
+   "quando": "2026-12-25T21:22:18+00:00",
+   "resultado": {
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 5087,
+     "r": "C",
+     "nota": "מַדְוֶה sub מדה é a veste, não a doença",
+     "refs": [
+      {
+       "n": 25,
+       "alvo": "BDB, מָ֫דוּ",
+       "tipo": "lexico",
+       "por": "II. מַדְוֶה \"garment\", sub מדה, está neste artigo; o atual remete a דוה (doença)"
+      }
+     ],
+     "fonte_sha": "d6f0d2312575a43d",
+     "pt_antes": "b422776b13fecc6d",
+     "pt_depois": "b422776b13fecc6d",
+     "links": 26
+    },
+    {
+     "o": 5141,
+     "r": "C",
+     "nota": "raiz passa a II. תלל, zombar, enganar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, תָּלַל",
+       "tipo": "lexico",
+       "por": "\"enganos\" deriva de II. תלל (mock, deceive), não de I. (montão)"
+      }
+     ],
+     "fonte_sha": "880ee87443ed084b",
+     "pt_antes": "880ee87443ed084b",
+     "pt_depois": "880ee87443ed084b",
+     "links": 1
+    },
+    {
+     "o": 5227,
+     "r": "C",
+     "nota": "remissão passa ao verbo זָמַם",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, זָמַם",
+       "tipo": "lexico",
+       "por": "derivado remete à raiz verbal (purpose, devise), não ao substantivo זָמָם"
+      }
+     ],
+     "fonte_sha": "806069edef6b6567",
+     "pt_antes": "806069edef6b6567",
+     "pt_depois": "806069edef6b6567",
+     "links": 1
+    },
+    {
+     "o": 5362,
+     "r": "C",
+     "nota": "remissão passa ao pronome מִי",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מִי",
+       "tipo": "lexico",
+       "por": "nome \"Who is what God is?\" vem de מִי, não de \"águas\""
+      }
+     ],
+     "fonte_sha": "ef6e207b49f16ba3",
+     "pt_antes": "ef6e207b49f16ba3",
+     "pt_depois": "ef6e207b49f16ba3",
+     "links": 1
+    },
+    {
+     "o": 5364,
+     "r": "C",
+     "nota": "link passa ao artigo pleno de מִישָׁאֵל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מִישָׁאֵל",
+       "tipo": "lexico",
+       "por": "p. 567 e forma assíria: artigo do nome, não a mera remissão"
+      }
+     ],
+     "fonte_sha": "004cd0fbe0b0a67c",
+     "pt_antes": "726dd452369b49ff",
+     "pt_depois": "726dd452369b49ff",
+     "links": 3
+    },
+    {
+     "o": 5378,
+     "r": "C",
+     "nota": "raiz passa a I. כלה, completar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, כָּלָה",
+       "tipo": "lexico",
+       "por": "II. מִכְלָה \"perfeição\" deriva de I. כלה (be complete)"
+      }
+     ],
+     "fonte_sha": "81786d23ff208c82",
+     "pt_antes": "81786d23ff208c82",
+     "pt_depois": "81786d23ff208c82",
+     "links": 1
+    },
+    {
+     "o": 5379,
+     "r": "C",
+     "nota": "raiz passa a I. כלל, completar, aperfeiçoar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, כָּלַל",
+       "tipo": "lexico",
+       "por": "מִכְלוֹל e מִכְלָל (perfeição) derivam de I. כלל, não da raiz de \"noiva\""
+      }
+     ],
+     "fonte_sha": "f1d67fc78b4b0403",
+     "pt_antes": "f1d67fc78b4b0403",
+     "pt_depois": "f1d67fc78b4b0403",
+     "links": 1
+    },
+    {
+     "o": 5386,
+     "r": "C",
+     "nota": "raiz passa ao verbo I. כון",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, כּוּן",
+       "tipo": "lexico",
+       "por": "מְכוֹנָה deriva do verbo I. כון, não da cidade Cun"
+      }
+     ],
+     "fonte_sha": "fe751e00d83c1416",
+     "pt_antes": "db4136763bb7efa8",
+     "pt_depois": "db4136763bb7efa8",
+     "links": 2
+    },
+    {
+     "o": 5398,
+     "r": "C",
+     "nota": "raiz passa a I. נכר, reconhecer",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, נָכַר",
+       "tipo": "lexico",
+       "por": "מַכָּר \"conhecido\" deriva de I. נכר (recognize), não do denominativo \"estranho\""
+      }
+     ],
+     "fonte_sha": "12c0decddea31607",
+     "pt_antes": "12c0decddea31607",
+     "pt_depois": "12c0decddea31607",
+     "links": 1
+    },
+    {
+     "o": 5463,
+     "r": "C",
+     "nota": "מַלְבֵּן sub לבן passa ao artigo pleno",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מַלְבֵּן",
+       "tipo": "lexico",
+       "por": "\"sub לבן\" indica o artigo pleno sob a raiz, não a remissão"
+      }
+     ],
+     "fonte_sha": "235264e6146add1b",
+     "pt_antes": "45ee30bcf90ab97f",
+     "pt_depois": "45ee30bcf90ab97f",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

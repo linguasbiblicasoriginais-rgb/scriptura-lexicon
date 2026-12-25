@@ -68,7 +68,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08404-08407-08408-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8405,
@@ -118,7 +118,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08404-08407-08408-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8408,
@@ -137,8 +137,8 @@ window.ScripturaBDBHpt.batch085={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08404-08407-08408-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver o que segue ظُلْمَةٌ no parêntese inicial: a fonte traz só \"6\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Conferir o que segue ظُلْمَةٌ na glosa 'death-shadow' (o '6' solto).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8409,
@@ -236,7 +236,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08414-08415-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8415,
@@ -254,7 +254,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08414-08415-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8416,
@@ -340,7 +340,7 @@ window.ScripturaBDBHpt.batch085={
       "ordinal": 8421,
       "headword": "צֵלָע",
       "ref": "BDB, צֵלָע",
-      "html": "<big><span dir=\"rtl\">צֵלָע</span></big><sub>41</sub>  <strong>s.f.</strong>(<strong>m.</strong> <a data-ref=\"I Kings 6:34\" href=\"/I_Kings.6.34\">1 K 6:34</a>, e aparentemente <a data-ref=\"Exodus 26:26\" href=\"/Exodus.26.26\">Ex 26:26</a>) <strong>costela, lado</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Genesis 2:22\" href=\"/Genesis.2.22\">Gn 2:22</a> +, cstr. <span dir=\"rtl\">צֶ֫לַע</span> <a data-ref=\"Exodus 26:26\" href=\"/Exodus.26.26\">Ex 26:26</a> +, também <span dir=\"rtl\">צֵ֫לַע</span> <a data-ref=\"II Samuel 16:13\" href=\"/II_Samuel.16.13\">2 S 16:13</a>; suf. <span dir=\"rtl\">צַלְעוֹ</span> <a data-ref=\"Exodus 25:12\" href=\"/Exodus.25.12\">Ex 25:12</a> +; pl. <span dir=\"rtl\">צְלָעִים</span> <a data-ref=\"I Kings 6:34\" href=\"/I_Kings.6.34\">1 K 6:34</a>, <span dir=\"rtl\">צְלָעוֹת</span> v <a data-ref=\"I Kings 6:3\" href=\"/I_Kings.6.3\">3</a> +; cstr. <span dir=\"rtl\">צַלְעֹת</span> <a data-ref=\"Ezekiel 41:26\" href=\"/Ezekiel.41.26\">Ez 41:26</a> +; suf. <span dir=\"rtl\">צַלְעֹתָיו</span> <a data-ref=\"Genesis 2:21\" href=\"/Genesis.2.21\">Gn 2:21</a> +;—<br><strong>1.</strong>  <em>costela</em> do homem <a data-ref=\"Genesis 2:21\" href=\"/Genesis.2.21\">Gn 2:21</a>, <a data-ref=\"Genesis 2:22\" href=\"/Genesis.2.22\">22</a> (J).<br><strong>2.</strong>  <em>costela</em> de monte, isto é, crista ou terraço <a data-ref=\"II Samuel 16:13\" href=\"/II_Samuel.16.13\">2 S 16:13</a>.<br><strong>3.</strong>  <em>câmaras laterais</em> ou <em>celas</em> (circundando o templo como costelas) <a data-ref=\"I Kings 6:5\" href=\"/I_Kings.6.5\">1 K 6:5</a>, <a data-ref=\"I Kings 6:6\" href=\"/I_Kings.6.6\">6</a> (leia-se <span dir=\"rtl\">הַצּ׳</span> em lugar de <span dir=\"rtl\">היצוע</span>, v. [<a data-ref=\"BDB, יָצִיעַ\" href=\"/BDB,_יָצִיעַ\", dir=\"rtl\">יָצִיעַ</a>]), <a data-ref=\"I Kings 7:3\" href=\"/I_Kings.7.3\">7:3</a>, assim do templo de Ezequiel <a data-ref=\"Ezekiel 41:5\" href=\"/Ezekiel.41.5\">Ez 41:5</a> + 10 vezes em 41 (sobre o texto veja Co Toy Krae).<br><strong>4.</strong>  <em>costelas</em> de cedro e cipreste, isto é, <em>pranchas, tábuas</em> (pl.), da parede do templo <a data-ref=\"I Kings 6:15\" href=\"/I_Kings.6.15\">1 K 6:15</a>, <a data-ref=\"I Kings 6:16\" href=\"/I_Kings.6.16\">16</a>, do piso v. <a data-ref=\"I Kings 6:15\" href=\"/I_Kings.6.15\">15</a>.<br><strong>5.</strong>  <em>folhas</em> de porta v <a data-ref=\"I Kings 6:34\" href=\"/I_Kings.6.34\">34</a>.<br><strong>6.</strong>  (em P) <em>lado</em>, da arca (<span dir=\"rtl\">אֲרוֹן</span>) <a data-ref=\"Exodus 25:12\" href=\"/Exodus.25.12\">Ex 25:12</a><sup>(×2)</sup>, <a data-ref=\"Exodus 25:14\" href=\"/Exodus.25.14\">14</a> = <a data-ref=\"Exodus 37:3\" href=\"/Exodus.37.3\">37:3</a><sup>(×2)</sup>, <a data-ref=\"Exodus 37:5\" href=\"/Exodus.37.5\">5</a>; do tabernáculo (<span dir=\"rtl\">מִשְׁכָּן</span>) <a data-ref=\"Exodus 26:20\" href=\"/Exodus.26.20\">26:20</a> (‖ <span dir=\"rtl\">פֵּאָה</span> v <a data-ref=\"Exodus 26:18\" href=\"/Exodus.26.18\">18</a>), v <a data-ref=\"Exodus 26:26\" href=\"/Exodus.26.26\">26</a>, <a data-ref=\"Exodus 26:27\" href=\"/Exodus.26.27\">27</a><sup>(×2)</sup> = <a data-ref=\"Exodus 36:25\" href=\"/Exodus.36.25\">36:25</a> (‖ <span dir=\"rtl\">פ׳</span> v <a data-ref=\"Exodus 36:23\" href=\"/Exodus.36.23\">23</a>), v <a data-ref=\"Exodus 36:31\" href=\"/Exodus.36.31\">31</a>, <a data-ref=\"Exodus 36:32\" href=\"/Exodus.36.32\">32</a>, <a data-ref=\"Exodus 26:35\" href=\"/Exodus.26.35\">26:35</a><sup>(×2)</sup>; do altar <a data-ref=\"Exodus 27:7\" href=\"/Exodus.27.7\">27:7</a> = <a data-ref=\"Exodus 38:7\" href=\"/Exodus.38.7\">38:7</a>, <a data-ref=\"Exodus 30:4\" href=\"/Exodus.30.4\">30:4</a> = <a data-ref=\"Exodus 37:27\" href=\"/Exodus.37.27\">37:27</a>.—<a data-ref=\"Jeremiah 20:10\" href=\"/Jeremiah.20.10\">Je 20:10</a>; <a data-ref=\"Job 18:12\" href=\"/Job.18.12\">Jb 18:12</a> veja <a ,=\"\" data-ref=\"BDB, צֶ֫לַע\" dir=\"rtl\" href=\"/BDB,_צֶ֫לַע\">צֶלַע</a> sob <a ,=\"\" data-ref=\"BDB, צָלַע\" dir=\"rtl\" href=\"/BDB,_צָלַע\">II. צלע</a>.",
+      "html": "<big><span dir=\"rtl\">צֵלָע</span></big><sub>41</sub>  <strong>s.f.</strong>(<strong>m.</strong> <a data-ref=\"I Kings 6:34\" href=\"/I_Kings.6.34\">1 K 6:34</a>, e aparentemente <a data-ref=\"Exodus 26:26\" href=\"/Exodus.26.26\">Ex 26:26</a>) <strong>costela, lado</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Genesis 2:22\" href=\"/Genesis.2.22\">Gn 2:22</a> +, cstr. <span dir=\"rtl\">צֶ֫לַע</span> <a data-ref=\"Exodus 26:26\" href=\"/Exodus.26.26\">Ex 26:26</a> +, também <span dir=\"rtl\">צֵ֫לַע</span> <a data-ref=\"II Samuel 16:13\" href=\"/II_Samuel.16.13\">2 S 16:13</a>; suf. <span dir=\"rtl\">צַלְעוֹ</span> <a data-ref=\"Exodus 25:12\" href=\"/Exodus.25.12\">Ex 25:12</a> +; pl. <span dir=\"rtl\">צְלָעִים</span> <a data-ref=\"I Kings 6:34\" href=\"/I_Kings.6.34\">1 K 6:34</a>, <span dir=\"rtl\">צְלָעוֹת</span> v <a data-ref=\"I Kings 6:3\" href=\"/I_Kings.6.3\">3</a> +; cstr. <span dir=\"rtl\">צַלְעֹת</span> <a data-ref=\"Ezekiel 41:26\" href=\"/Ezekiel.41.26\">Ez 41:26</a> +; suf. <span dir=\"rtl\">צַלְעֹתָיו</span> <a data-ref=\"Genesis 2:21\" href=\"/Genesis.2.21\">Gn 2:21</a> +;—<br><strong>1.</strong>  <em>costela</em> do homem <a data-ref=\"Genesis 2:21\" href=\"/Genesis.2.21\">Gn 2:21</a>, <a data-ref=\"Genesis 2:22\" href=\"/Genesis.2.22\">22</a> (J).<br><strong>2.</strong>  <em>costela</em> de monte, isto é, crista ou terraço <a data-ref=\"II Samuel 16:13\" href=\"/II_Samuel.16.13\">2 S 16:13</a>.<br><strong>3.</strong>  <em>câmaras laterais</em> ou <em>celas</em> (circundando o templo como costelas) <a data-ref=\"I Kings 6:5\" href=\"/I_Kings.6.5\">1 K 6:5</a>, <a data-ref=\"I Kings 6:6\" href=\"/I_Kings.6.6\">6</a> (leia-se <span dir=\"rtl\">הַצּ׳</span> em lugar de <span dir=\"rtl\">היצוע</span>, v. [<a data-ref=\"BDB, יָצִיעַ\" href=\"/BDB,_יָצִיעַ\", dir=\"rtl\">יָצִיעַ</a>]), <a data-ref=\"I Kings 7:3\" href=\"/I_Kings.7.3\">7:3</a>, assim do templo de Ezequiel <a data-ref=\"Ezekiel 41:5\" href=\"/Ezekiel.41.5\">Ez 41:5</a> + 10 vezes em 41 (sobre o texto veja Co Toy Krae).<br><strong>4.</strong>  <em>costelas</em> de cedro e abeto, isto é, <em>pranchas, tábuas</em> (pl.), da parede do templo <a data-ref=\"I Kings 6:15\" href=\"/I_Kings.6.15\">1 K 6:15</a>, <a data-ref=\"I Kings 6:16\" href=\"/I_Kings.6.16\">16</a>, do piso v. <a data-ref=\"I Kings 6:15\" href=\"/I_Kings.6.15\">15</a>.<br><strong>5.</strong>  <em>folhas</em> de porta v <a data-ref=\"I Kings 6:34\" href=\"/I_Kings.6.34\">34</a>.<br><strong>6.</strong>  (em P) <em>lado</em>, da arca (<span dir=\"rtl\">אֲרוֹן</span>) <a data-ref=\"Exodus 25:12\" href=\"/Exodus.25.12\">Ex 25:12</a><sup>(×2)</sup>, <a data-ref=\"Exodus 25:14\" href=\"/Exodus.25.14\">14</a> = <a data-ref=\"Exodus 37:3\" href=\"/Exodus.37.3\">37:3</a><sup>(×2)</sup>, <a data-ref=\"Exodus 37:5\" href=\"/Exodus.37.5\">5</a>; do tabernáculo (<span dir=\"rtl\">מִשְׁכָּן</span>) <a data-ref=\"Exodus 26:20\" href=\"/Exodus.26.20\">26:20</a> (‖ <span dir=\"rtl\">פֵּאָה</span> v <a data-ref=\"Exodus 26:18\" href=\"/Exodus.26.18\">18</a>), v <a data-ref=\"Exodus 26:26\" href=\"/Exodus.26.26\">26</a>, <a data-ref=\"Exodus 26:27\" href=\"/Exodus.26.27\">27</a><sup>(×2)</sup> = <a data-ref=\"Exodus 36:25\" href=\"/Exodus.36.25\">36:25</a> (‖ <span dir=\"rtl\">פ׳</span> v <a data-ref=\"Exodus 36:23\" href=\"/Exodus.36.23\">23</a>), v <a data-ref=\"Exodus 36:31\" href=\"/Exodus.36.31\">31</a>, <a data-ref=\"Exodus 36:32\" href=\"/Exodus.36.32\">32</a>, <a data-ref=\"Exodus 26:35\" href=\"/Exodus.26.35\">26:35</a><sup>(×2)</sup>; do altar <a data-ref=\"Exodus 27:7\" href=\"/Exodus.27.7\">27:7</a> = <a data-ref=\"Exodus 38:7\" href=\"/Exodus.38.7\">38:7</a>, <a data-ref=\"Exodus 30:4\" href=\"/Exodus.30.4\">30:4</a> = <a data-ref=\"Exodus 37:27\" href=\"/Exodus.37.27\">37:27</a>.—<a data-ref=\"Jeremiah 20:10\" href=\"/Jeremiah.20.10\">Je 20:10</a>; <a data-ref=\"Job 18:12\" href=\"/Job.18.12\">Jb 18:12</a> veja <a ,=\"\" data-ref=\"BDB, צֶ֫לַע\" dir=\"rtl\" href=\"/BDB,_צֶ֫לַע\">צֶלַע</a> sob <a ,=\"\" data-ref=\"BDB, צָלַע\" dir=\"rtl\" href=\"/BDB,_צָלַע\">II. צלע</a>.",
       "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -352,7 +352,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08421-08424-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8422,
@@ -402,7 +402,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08421-08424-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8425,
@@ -516,7 +516,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08431-08436-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8432,
@@ -598,7 +598,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08431-08436-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8437,
@@ -680,7 +680,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08441-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8442,
@@ -810,7 +810,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08449-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8450,
@@ -909,8 +909,8 @@ window.ScripturaBDBHpt.batch085={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08455-08458-rascunhos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma do Piel em ψ 119:139: a fonte traz צִמְּחַתְנִי, com ח em lugar de ת.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Conferir a forma do Piel em ψ 119:139 (צמחתני ou צמתתני).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8456,
@@ -959,7 +959,7 @@ window.ScripturaBDBHpt.batch085={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8459,
@@ -1105,7 +1105,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08467-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8468,
@@ -1138,7 +1138,7 @@ window.ScripturaBDBHpt.batch085={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8470,
@@ -1382,7 +1382,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08484-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8485,
@@ -1592,7 +1592,7 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08497-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8498,

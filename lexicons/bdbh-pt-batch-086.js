@@ -20,7 +20,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08501-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8502,
@@ -166,7 +166,9 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08510-08519-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Conferir se em Ct 7:5 está 'town' ou 'tower'."
     },
     {
       "ordinal": 8511,
@@ -312,7 +314,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08510-08519-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8520,
@@ -346,7 +348,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08521-08524-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8522,
@@ -396,7 +398,9 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08521-08524-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Conferir a vocalização da forma absoluta de 1 K 17:12."
     },
     {
       "ordinal": 8525,
@@ -479,8 +483,8 @@ window.ScripturaBDBHpt.batch086={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08529-rascunho.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir em Pt. pass. se ψ 17:14 traz Kt ou Qr depois de צָפוּן.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Conferir a forma hebraica citada em Jb 24:1 (מִשַּׁי ou מִשַּׁדַּי).",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8530,
@@ -514,7 +518,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08531-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8532,
@@ -580,7 +584,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8536,
@@ -598,7 +602,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8537,
@@ -728,7 +732,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08544-08545-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8545,
@@ -746,7 +750,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08544-08545-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8546,
@@ -812,7 +816,9 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08549-08553-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Conferir o que vem entre '+ 10 t.' e ψ 84:4 na acepção 1."
     },
     {
       "ordinal": 8550,
@@ -878,7 +884,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08549-08553-rascunhos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8554,
@@ -1074,7 +1080,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08565-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8566,
@@ -1128,11 +1134,11 @@ window.ScripturaBDBHpt.batch086={
       "ordinal": 8569,
       "headword": "צֹר",
       "ref": "BDB, צֹר",
-      "html": "† I. <big><span dir=\"rtl\">צֹר</span>, <span dir=\"rtl\">צוֹר</span></big>  <strong>n.pr.loc.</strong> Τυρος: <strong>Tiro</strong>, célebre cidade fenícia <strong>(</strong>Ph. <span dir=\"rtl\">צר</span>; assírio <em>Ṣurru</em>, assim TelAm; egípcio <em>Ḏa-(ï̥)rạ, Ḏa-ru̥</em> WMM<sup>As. u. Eur. 185</sup><strong>)</strong>;—<span dir=\"rtl\">צֹר</span> <a data-ref=\"II Samuel 24:7\" href=\"/II_Samuel.24.7\">2 S 24:7</a> + 32 vezes, <span dir=\"rtl\">צוֹר</span> <a data-ref=\"I Kings 5:15\" href=\"/I_Kings.5.15\">1 K 5:15</a> + 8 vezes (Gi);—cidade de Hirão, amigo de Davi e Salomão <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a>; <a data-ref=\"I Kings 5:15\" href=\"/I_Kings.5.15\">1 K 5:15</a>; <a data-ref=\"I Kings 9:11\" href=\"/I_Kings.9.11\">9:11</a>, <a data-ref=\"I Kings 9:12\" href=\"/I_Kings.9.12\">12</a>; <a data-ref=\"I Chronicles 14:1\" href=\"/I_Chronicles.14.1\">1 Ch 14:1</a>; <a data-ref=\"II Chronicles 2:2\" href=\"/II_Chronicles.2.2\">2 Ch 2:2</a>, <a data-ref=\"II Chronicles 2:10\" href=\"/II_Chronicles.2.10\">10</a>; do artífice Hirão <a data-ref=\"I Kings 7:13\" href=\"/I_Kings.7.13\">1 K 7:13</a>; <span dir=\"rtl\">בַּת־צֹר</span> <a data-ref=\"Psalms 45:13\" href=\"/Psalms.45.13\">ψ 45:13</a> da cidade personificada (outra interpretação em Che); <span dir=\"rtl\">צ׳</span> também no nome da fortaleza fenícia, <span dir=\"rtl\">מִבְצַר־צ׳</span> <a data-ref=\"II Samuel 24:7\" href=\"/II_Samuel.24.7\">2 S 24:7</a>, <span dir=\"rtl\">עִיר מ׳ צ׳</span> <a data-ref=\"Joshua 19:29\" href=\"/Joshua.19.29\">Jos 19:29</a> (P); ameaçada pelos profetas <a data-ref=\"Amos 1:9\" href=\"/Amos.1.9\">Am 1:9</a>, <a data-ref=\"Amos 1:10\" href=\"/Amos.1.10\">10</a> e (com referência especial à grandeza comercial) <a data-ref=\"Isaiah 23:1\" href=\"/Isaiah.23.1\">Is 23:1</a> (<span dir=\"rtl\">מַשָּׂא צֹר</span>), v <a data-ref=\"Isaiah 23:5\" href=\"/Isaiah.23.5\">5</a>, <a data-ref=\"Isaiah 23:8\" href=\"/Isaiah.23.8\">8</a>, <a data-ref=\"Isaiah 23:15\" href=\"/Isaiah.23.15\">15</a><sup>(×2)</sup>, <a data-ref=\"Isaiah 23:17\" href=\"/Isaiah.23.17\">17</a> <a data-ref=\"Jeremiah 25:22\" href=\"/Jeremiah.25.22\">Je 25:22</a> (<span dir=\"rtl\">מַלְכֵי־צֹר</span>), <a data-ref=\"Jeremiah 27:3\" href=\"/Jeremiah.27.3\">27:3</a> (<span dir=\"rtl\">מֶלֶךְ צֹר</span>), <a data-ref=\"Jeremiah 47:4\" href=\"/Jeremiah.47.4\">47:4</a> <a data-ref=\"Ezekiel 26:2\" href=\"/Ezekiel.26.2\">Ez 26:2</a>, <a data-ref=\"Ezekiel 26:3\" href=\"/Ezekiel.26.3\">3</a>, <a data-ref=\"Ezekiel 26:4\" href=\"/Ezekiel.26.4\">4</a>, <a data-ref=\"Ezekiel 26:7\" href=\"/Ezekiel.26.7\">7</a>, <a data-ref=\"Ezekiel 26:15\" href=\"/Ezekiel.26.15\">15</a>; <a data-ref=\"Ezekiel 27:2\" href=\"/Ezekiel.27.2\">27:2</a>, <a data-ref=\"Ezekiel 27:3\" href=\"/Ezekiel.27.3\">3</a><sup>(×2)</sup>, <a data-ref=\"Ezekiel 27:8\" href=\"/Ezekiel.27.8\">8</a>, <a data-ref=\"Ezekiel 27:32\" href=\"/Ezekiel.27.32\">32</a>; <a data-ref=\"Ezekiel 28:2\" href=\"/Ezekiel.28.2\">28:2</a> (<span dir=\"rtl\">נְגִיד צֹר</span>), v <a data-ref=\"Ezekiel 28:12\" href=\"/Ezekiel.28.12\">12</a> (<span dir=\"rtl\">מֶלֶךְ צוֹר</span>); sitiada por Nabucodonosor <a data-ref=\"Ezekiel 29:18\" href=\"/Ezekiel.29.18\">29:18</a>, <a data-ref=\"Ezekiel 29:18\" href=\"/Ezekiel.29.18\">18</a>; cf. <a data-ref=\"Zechariah 9:2\" href=\"/Zechariah.9.2\">Zc 9:2</a>, <a data-ref=\"Zechariah 9:3\" href=\"/Zechariah.9.3\">3</a>; <a data-ref=\"Joshua 4:4\" href=\"/Joshua.4.4\">Jo 4:4</a> <a data-ref=\"Psalms 83:8\" href=\"/Psalms.83.8\">ψ 83:8</a> (<span dir=\"rtl\">ישְׁבֵי צ׳</span>); dos tírios como prosélitos <a data-ref=\"Psalms 87:4\" href=\"/Psalms.87.4\">ψ 87:4</a> (predição);—<span dir=\"rtl\">לְצוֹר</span> <a data-ref=\"Hosea 9:13\" href=\"/Hosea.9.13\">Ho 9:13</a> está provavelmente corrompido, leia-se <span dir=\"rtl\">לָצוּד</span> ou <span dir=\"rtl\">לָצַיִד</span> 𝔊 We GASm, cf. Now.—<span dir=\"rtl\">צ׳</span> frequentemente + <span dir=\"rtl\">צִידוֹן</span> veja esse verbete;—sobre Tiro, veja Pietschm<sup>Phön. 60 ff.</sup> Rob<sup>BR ii. 461 ff.</sup> de Luynes<sup>Voyage à la Mer Morte (1874) i. 28 ff., e Pl. xiii–xviii</sup> Bd<sup>Pal. 3 (1898), 307 ff.</sup>—ii. <span dir=\"rtl\">צֹר</span> (<em>sílex, faca</em>) veja <a data-ref=\"BDB, צָרַר³\" href=\"/BDB,_צָרַר³\", dir=\"rtl\">III. צרר</a>.",
+      "html": "† I. <big><span dir=\"rtl\">צֹר</span>, <span dir=\"rtl\">צוֹר</span></big>  <strong>n.pr.loc.</strong> Τυρος: <strong>Tiro</strong>, célebre cidade fenícia <strong>(</strong>fenício <span dir=\"rtl\">צר</span>; assírio <em>Ṣurru</em>, assim TelAm; egípcio <em>Ḏa-(ï̥)rạ, Ḏa-ru̥</em> WMM<sup>As. u. Eur. 185</sup><strong>)</strong>;—<span dir=\"rtl\">צֹר</span> <a data-ref=\"II Samuel 24:7\" href=\"/II_Samuel.24.7\">2 S 24:7</a> + 32 vezes, <span dir=\"rtl\">צוֹר</span> <a data-ref=\"I Kings 5:15\" href=\"/I_Kings.5.15\">1 K 5:15</a> + 8 vezes (Gi);—cidade de Hirão, amigo de Davi e Salomão <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a>; <a data-ref=\"I Kings 5:15\" href=\"/I_Kings.5.15\">1 K 5:15</a>; <a data-ref=\"I Kings 9:11\" href=\"/I_Kings.9.11\">9:11</a>, <a data-ref=\"I Kings 9:12\" href=\"/I_Kings.9.12\">12</a>; <a data-ref=\"I Chronicles 14:1\" href=\"/I_Chronicles.14.1\">1 Ch 14:1</a>; <a data-ref=\"II Chronicles 2:2\" href=\"/II_Chronicles.2.2\">2 Ch 2:2</a>, <a data-ref=\"II Chronicles 2:10\" href=\"/II_Chronicles.2.10\">10</a>; do artífice Hirão <a data-ref=\"I Kings 7:13\" href=\"/I_Kings.7.13\">1 K 7:13</a>; <span dir=\"rtl\">בַּת־צֹר</span> <a data-ref=\"Psalms 45:13\" href=\"/Psalms.45.13\">ψ 45:13</a> da cidade personificada (outra interpretação em Che); <span dir=\"rtl\">צ׳</span> também no nome da fortaleza fenícia, <span dir=\"rtl\">מִבְצַר־צ׳</span> <a data-ref=\"II Samuel 24:7\" href=\"/II_Samuel.24.7\">2 S 24:7</a>, <span dir=\"rtl\">עִיר מ׳ צ׳</span> <a data-ref=\"Joshua 19:29\" href=\"/Joshua.19.29\">Jos 19:29</a> (P); ameaçada pelos profetas <a data-ref=\"Amos 1:9\" href=\"/Amos.1.9\">Am 1:9</a>, <a data-ref=\"Amos 1:10\" href=\"/Amos.1.10\">10</a> e (com referência especial à grandeza comercial) <a data-ref=\"Isaiah 23:1\" href=\"/Isaiah.23.1\">Is 23:1</a> (<span dir=\"rtl\">מַשָּׂא צֹר</span>), v <a data-ref=\"Isaiah 23:5\" href=\"/Isaiah.23.5\">5</a>, <a data-ref=\"Isaiah 23:8\" href=\"/Isaiah.23.8\">8</a>, <a data-ref=\"Isaiah 23:15\" href=\"/Isaiah.23.15\">15</a><sup>(×2)</sup>, <a data-ref=\"Isaiah 23:17\" href=\"/Isaiah.23.17\">17</a> <a data-ref=\"Jeremiah 25:22\" href=\"/Jeremiah.25.22\">Je 25:22</a> (<span dir=\"rtl\">מַלְכֵי־צֹר</span>), <a data-ref=\"Jeremiah 27:3\" href=\"/Jeremiah.27.3\">27:3</a> (<span dir=\"rtl\">מֶלֶךְ צֹר</span>), <a data-ref=\"Jeremiah 47:4\" href=\"/Jeremiah.47.4\">47:4</a> <a data-ref=\"Ezekiel 26:2\" href=\"/Ezekiel.26.2\">Ez 26:2</a>, <a data-ref=\"Ezekiel 26:3\" href=\"/Ezekiel.26.3\">3</a>, <a data-ref=\"Ezekiel 26:4\" href=\"/Ezekiel.26.4\">4</a>, <a data-ref=\"Ezekiel 26:7\" href=\"/Ezekiel.26.7\">7</a>, <a data-ref=\"Ezekiel 26:15\" href=\"/Ezekiel.26.15\">15</a>; <a data-ref=\"Ezekiel 27:2\" href=\"/Ezekiel.27.2\">27:2</a>, <a data-ref=\"Ezekiel 27:3\" href=\"/Ezekiel.27.3\">3</a><sup>(×2)</sup>, <a data-ref=\"Ezekiel 27:8\" href=\"/Ezekiel.27.8\">8</a>, <a data-ref=\"Ezekiel 27:32\" href=\"/Ezekiel.27.32\">32</a>; <a data-ref=\"Ezekiel 28:2\" href=\"/Ezekiel.28.2\">28:2</a> (<span dir=\"rtl\">נְגִיד צֹר</span>), v <a data-ref=\"Ezekiel 28:12\" href=\"/Ezekiel.28.12\">12</a> (<span dir=\"rtl\">מֶלֶךְ צוֹר</span>); sitiada por Nabucodonosor <a data-ref=\"Ezekiel 29:18\" href=\"/Ezekiel.29.18\">29:18</a>, <a data-ref=\"Ezekiel 29:18\" href=\"/Ezekiel.29.18\">18</a>; cf. <a data-ref=\"Zechariah 9:2\" href=\"/Zechariah.9.2\">Zc 9:2</a>, <a data-ref=\"Zechariah 9:3\" href=\"/Zechariah.9.3\">3</a>; <a data-ref=\"Joshua 4:4\" href=\"/Joshua.4.4\">Jo 4:4</a> <a data-ref=\"Psalms 83:8\" href=\"/Psalms.83.8\">ψ 83:8</a> (<span dir=\"rtl\">ישְׁבֵי צ׳</span>); dos tírios como prosélitos <a data-ref=\"Psalms 87:4\" href=\"/Psalms.87.4\">ψ 87:4</a> (predição);—<span dir=\"rtl\">לְצוֹר</span> <a data-ref=\"Hosea 9:13\" href=\"/Hosea.9.13\">Ho 9:13</a> está provavelmente corrompido, leia-se <span dir=\"rtl\">לָצוּד</span> ou <span dir=\"rtl\">לָצַיִד</span> 𝔊 We GASm, cf. Now.—<span dir=\"rtl\">צ׳</span> frequentemente + <span dir=\"rtl\">צִידוֹן</span> veja esse verbete;—sobre Tiro, veja Pietschm<sup>Phön. 60 ff.</sup> Rob<sup>BR ii. 461 ff.</sup> de Luynes<sup>Voyage à la Mer Morte (1874) i. 28 ff., e Pl. xiii–xviii</sup> Bd<sup>Pal. 3 (1898), 307 ff.</sup>—ii. <span dir=\"rtl\">צֹר</span> (<em>sílex, faca</em>) veja <a data-ref=\"BDB, צָרַר³\" href=\"/BDB,_צָרַר³\", dir=\"rtl\">III. צרר</a>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. צֹר, צוֹר n.pr.loc. Τυρος: Tiro, célebre cidade fenícia (Ph. צר; assírio Ṣurru, assim TelAm; egípcio Ḏa-(ï̥)rạ, Ḏa-ru̥ WMMAs. u. Eur. 185);—צֹר 2 S 24:7 + 32 vezes, צוֹר 1 K 5:15 + 8 vezes",
+      "preview": "† I. צֹר, צוֹר n.pr.loc. Τυρος: Tiro, célebre cidade fenícia (fenício צר; assírio Ṣurru, assim TelAm; egípcio Ḏa-(ï̥)rạ, Ḏa-ru̥ WMMAs. u. Eur. 185);—צֹר 2 S 24:7 + 32 vezes, צוֹר 1 K 5:15 + 8 vezes",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1142,7 +1148,7 @@ window.ScripturaBDBHpt.batch086={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08569-rascunho.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Conferir o numeral de צרר na remissão final de ii. צֹר (III ou V).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8570,
@@ -1424,11 +1430,11 @@ window.ScripturaBDBHpt.batch086={
       "ordinal": 8587,
       "headword": "צֹ֫רֶךְ",
       "ref": "BDB, צֹ֫רֶךְ",
-      "html": "† <big>[<span dir=\"rtl\">צֹ֫רֶךְ</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>necessidade</strong> (aramaico);—sf. <span dir=\"rtl\">כְּכָל־צָרְכֶּ֑ךָ</span> <a data-ref=\"II Chronicles 2:15\" href=\"/II_Chronicles.2.15\">2 Ch 2:15</a> <em>conforme toda a tua necessidade</em>, cf. Ecclus <a data-ref=\"Ben Sira 8:9\" href=\"/Ben_Sira.8.9\">8:9</a> + frequentemente.",
+      "html": "† <big>[<span dir=\"rtl\">צֹ֫רֶךְ</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>necessidade</strong> (aramaico);—sf. <span dir=\"rtl\">כְּכָל־צָרְכֶּ֑ךָ</span> <a data-ref=\"II Chronicles 2:15\" href=\"/II_Chronicles.2.15\">2 Ch 2:15</a> <em>conforme toda a tua necessidade</em>, cf. Eclo <a data-ref=\"Ben Sira 8:9\" href=\"/Ben_Sira.8.9\">8:9</a> + frequentemente.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† [צֹ֫רֶךְ] n.[m.] necessidade (aramaico);—sf. כְּכָל־צָרְכֶּ֑ךָ 2 Ch 2:15 conforme toda a tua necessidade, cf. Ecclus 8:9 + frequentemente.",
+      "preview": "† [צֹ֫רֶךְ] n.[m.] necessidade (aramaico);—sf. כְּכָל־צָרְכֶּ֑ךָ 2 Ch 2:15 conforme toda a tua necessidade, cf. Eclo 8:9 + frequentemente.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1436,7 +1442,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08587-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8588,
@@ -1614,7 +1620,7 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08598-rascunho.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8599,

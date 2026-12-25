@@ -39,8 +39,8 @@ window.ScripturaBDBHpt.batch087={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08602-08613-rascunhos-retidos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o numeral de צרר na remissão final de III. צַר (II ou III).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Conferir רוחי em Jb 7:11 e o número da raiz na remissão final de III. צַר.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8603,
@@ -58,7 +58,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08603-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8604,
@@ -124,7 +124,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08607-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8608,
@@ -146,11 +146,11 @@ window.ScripturaBDBHpt.batch087={
       "ordinal": 8609,
       "headword": "צָרָה³",
       "ref": "BDB, צָרָה³",
-      "html": "† II. <big>[<span dir=\"rtl\">צָרָה</span>]</big>  <strong>s.f. atormentadora, esposa rival (</strong>veja as referências sob a √; também Ecclus <a data-ref=\"Ezekiel 37:11\" href=\"/Ezekiel.37.11\">37:11</a><strong>)</strong>;—sf. <span dir=\"rtl\">צָרָתָהּ</span> <a data-ref=\"I Samuel 1:6\" href=\"/I_Samuel.1.6\">1 S 1:6</a>.",
+      "html": "† II. <big>[<span dir=\"rtl\">צָרָה</span>]</big>  <strong>s.f. atormentadora, esposa rival (</strong>veja as referências sob a √; também Eclo <a data-ref=\"Ezekiel 37:11\" href=\"/Ezekiel.37.11\">37:11</a><strong>)</strong>;—sf. <span dir=\"rtl\">צָרָתָהּ</span> <a data-ref=\"I Samuel 1:6\" href=\"/I_Samuel.1.6\">1 S 1:6</a>.",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† II. [צָרָה] s.f. atormentadora, esposa rival (veja as referências sob a √; também Ecclus 37:11);—sf. צָרָתָהּ 1 S 1:6.",
+      "preview": "† II. [צָרָה] s.f. atormentadora, esposa rival (veja as referências sob a √; também Eclo 37:11);—sf. צָרָתָהּ 1 S 1:6.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -158,7 +158,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08609-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8610,
@@ -224,7 +224,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08602-08613-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8614,
@@ -466,7 +466,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08628-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8629,
@@ -518,7 +518,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08631-08632-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8632,
@@ -536,7 +536,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08631-08632-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8633,
@@ -554,7 +554,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08633-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8634,
@@ -590,7 +590,7 @@ window.ScripturaBDBHpt.batch087={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08635-08640-rascunhos-retidos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Niph. 2, Ez 29:5: confirmar a forma תִּקָּבֵר onde a fonte traz תִּקָּכֵר",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8636,
@@ -640,7 +640,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08638-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8639,
@@ -674,7 +674,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08635-08640-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8641,
@@ -708,7 +708,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08642-08660-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8643,
@@ -758,7 +758,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08643-08649-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8646,
@@ -792,7 +792,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08643-08649-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8648,
@@ -890,7 +890,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08653-08659-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8654,
@@ -908,13 +908,13 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08654-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8655,
       "headword": "קֵ֫דֶם",
       "ref": "BDB, קֵ֫דֶם",
-      "html": "† <big>[<span dir=\"rtl\">קֵ֫דֶם</span>]</big>  com <span dir=\"rtl\">ה</span> loc. i. <span dir=\"rtl\">קִ֫דְמָה</span> <strong>adv. para leste, em direção ao oriente</strong>;—<a data-ref=\"Genesis 25:6\" href=\"/Genesis.25.6\">Gn 25:6</a> (J), <a data-ref=\"Leviticus 1:16\" href=\"/Leviticus.1.16\">Lv 1:16</a>; <a data-ref=\"Leviticus 16:14\" href=\"/Leviticus.16.14\">16:14</a>; <a data-ref=\"Numbers 34:3\" href=\"/Numbers.34.3\">Nu 34:3</a>, <a data-ref=\"Numbers 34:11\" href=\"/Numbers.34.11\">11</a>, <a data-ref=\"Numbers 34:15\" href=\"/Numbers.34.15\">15</a>; <a data-ref=\"Joshua 19:12\" href=\"/Joshua.19.12\">Jos 19:12</a>, <a data-ref=\"Joshua 19:13\" href=\"/Joshua.19.13\">13</a> (todos P), <a data-ref=\"I Kings 7:39\" href=\"/I_Kings.7.39\">1 K 7:39</a> = <a data-ref=\"II Chronicles 4:10\" href=\"/II_Chronicles.4.10\">2 Ch 4:10</a>; <a data-ref=\"I Kings 17:3\" href=\"/I_Kings.17.3\">1 K 17:3</a>; <a data-ref=\"II Kings 13:17\" href=\"/II_Kings.13.17\">2 K 13:17</a>; <a data-ref=\"Ezekiel 8:16\" href=\"/Ezekiel.8.16\">Ez 8:16</a><sup>(×2)</sup>; + N, S, O, <a data-ref=\"Genesis 13:14\" href=\"/Genesis.13.14\">Gn 13:14</a>; <a data-ref=\"Genesis 28:14\" href=\"/Genesis.28.14\">28:14</a> (ambos J), <a data-ref=\"Numbers 2:3\" href=\"/Numbers.2.3\">Nu 2:3</a>; <a data-ref=\"Numbers 3:28\" href=\"/Numbers.3.28\">3:28</a>; <a data-ref=\"Numbers 10:5\" href=\"/Numbers.10.5\">10:5</a> (N, O, em 𝔊), <a data-ref=\"Numbers 34:10\" href=\"/Numbers.34.10\">34:10</a> (todos P); também como <strong>s.</strong> após <span dir=\"rtl\">פְּאַח</span> = <em>lado oriental</em>, <a data-ref=\"Exodus 27:13\" href=\"/Exodus.27.13\">Ex 27:13</a>; <a data-ref=\"Exodus 38:13\" href=\"/Exodus.38.13\">38:13</a> (ambos P), + O <a data-ref=\"Ezekiel 45:7\" href=\"/Ezekiel.45.7\">Ez 45:7</a> (Co suprime; leia-se <span dir=\"rtl\">קֶדֶם</span> Berthol Toy Krae), + N, S, O, <a data-ref=\"Numbers 35:5\" href=\"/Numbers.35.5\">Nu 35:5</a> <a data-ref=\"Joshua 18:20\" href=\"/Joshua.18.20\">Jos 18:20</a> assim <span dir=\"rtl\">גְּבוּל ק׳</span> <a data-ref=\"Joshua 15:5\" href=\"/Joshua.15.5\">15:5</a> (todos P).",
+      "html": "† <big>[<span dir=\"rtl\">קֵ֫דֶם</span>]</big>  com <span dir=\"rtl\">ה</span> loc., isto é, <span dir=\"rtl\">קִ֫דְמָה</span> <strong>adv. para leste, em direção ao oriente</strong>;—<a data-ref=\"Genesis 25:6\" href=\"/Genesis.25.6\">Gn 25:6</a> (J), <a data-ref=\"Leviticus 1:16\" href=\"/Leviticus.1.16\">Lv 1:16</a>; <a data-ref=\"Leviticus 16:14\" href=\"/Leviticus.16.14\">16:14</a>; <a data-ref=\"Numbers 34:3\" href=\"/Numbers.34.3\">Nu 34:3</a>, <a data-ref=\"Numbers 34:11\" href=\"/Numbers.34.11\">11</a>, <a data-ref=\"Numbers 34:15\" href=\"/Numbers.34.15\">15</a>; <a data-ref=\"Joshua 19:12\" href=\"/Joshua.19.12\">Jos 19:12</a>, <a data-ref=\"Joshua 19:13\" href=\"/Joshua.19.13\">13</a> (todos P), <a data-ref=\"I Kings 7:39\" href=\"/I_Kings.7.39\">1 K 7:39</a> = <a data-ref=\"II Chronicles 4:10\" href=\"/II_Chronicles.4.10\">2 Ch 4:10</a>; <a data-ref=\"I Kings 17:3\" href=\"/I_Kings.17.3\">1 K 17:3</a>; <a data-ref=\"II Kings 13:17\" href=\"/II_Kings.13.17\">2 K 13:17</a>; <a data-ref=\"Ezekiel 8:16\" href=\"/Ezekiel.8.16\">Ez 8:16</a><sup>(×2)</sup>; + N, S, O, <a data-ref=\"Genesis 13:14\" href=\"/Genesis.13.14\">Gn 13:14</a>; <a data-ref=\"Genesis 28:14\" href=\"/Genesis.28.14\">28:14</a> (ambos J), <a data-ref=\"Numbers 2:3\" href=\"/Numbers.2.3\">Nu 2:3</a>; <a data-ref=\"Numbers 3:28\" href=\"/Numbers.3.28\">3:28</a>; <a data-ref=\"Numbers 10:5\" href=\"/Numbers.10.5\">10:5</a> (N, O, em 𝔊), <a data-ref=\"Numbers 34:10\" href=\"/Numbers.34.10\">34:10</a> (todos P); também como <strong>s.</strong> após <span dir=\"rtl\">פְּאַח</span> = <em>lado oriental</em>, <a data-ref=\"Exodus 27:13\" href=\"/Exodus.27.13\">Ex 27:13</a>; <a data-ref=\"Exodus 38:13\" href=\"/Exodus.38.13\">38:13</a> (ambos P), + O <a data-ref=\"Ezekiel 45:7\" href=\"/Ezekiel.45.7\">Ez 45:7</a> (Co suprime; leia-se <span dir=\"rtl\">קֶדֶם</span> Berthol Toy Krae), + N, S, O, <a data-ref=\"Numbers 35:5\" href=\"/Numbers.35.5\">Nu 35:5</a> <a data-ref=\"Joshua 18:20\" href=\"/Joshua.18.20\">Jos 18:20</a> assim <span dir=\"rtl\">גְּבוּל ק׳</span> <a data-ref=\"Joshua 15:5\" href=\"/Joshua.15.5\">15:5</a> (todos P).",
       "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -928,7 +928,7 @@ window.ScripturaBDBHpt.batch087={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08655-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Cabeçalho: o que está em 'c. ה loc. i. קִ֫דְמָה' (vocalização e o 'i.')",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8656,
@@ -994,7 +994,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08653-08659-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8660,
@@ -1013,8 +1013,8 @@ window.ScripturaBDBHpt.batch087={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08642-08660-rascunhos-retidos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Lema: confirmar קְדוּמִים onde a fonte digital traz קְרוּמִים",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "confirmar o lema קְדוּמִים (ד, não ר)",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8661,
@@ -1048,7 +1048,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08661-08672-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8663,
@@ -1098,7 +1098,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08661-08672-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8666,
@@ -1230,7 +1230,7 @@ window.ScripturaBDBHpt.batch087={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08673-rascunho-retido.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "2 b, Ez 28:14: confirmar הַר ק׳ אלהים; 2 e: confirmar '+ 6 t. Is².³'",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8674,
@@ -1248,7 +1248,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08674-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8675,
@@ -1266,7 +1266,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-087-08675-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8676,
@@ -1284,7 +1284,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08676-08680-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8677,
@@ -1336,7 +1336,7 @@ window.ScripturaBDBHpt.batch087={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-087-08676-08680-rascunhos-retidos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Cabeçalho: número do parágrafo de Gesenius lido como '§ 9300 Anm.' (93 oo?)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8680,
@@ -1402,7 +1402,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-087-08683-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8684,
@@ -1452,7 +1452,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-087-08686-rascunho-retido.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8687,
@@ -1632,7 +1632,7 @@ window.ScripturaBDBHpt.batch087={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-087-08697-08698-rascunhos-retidos.json",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Forma do Piel Pf. 3 pl. citada para Sl 56:7: קִוּוּ ou קִיּוּ?",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8698,
@@ -1650,7 +1650,7 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-087-08697-08698-rascunhos-retidos.json",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8699,
