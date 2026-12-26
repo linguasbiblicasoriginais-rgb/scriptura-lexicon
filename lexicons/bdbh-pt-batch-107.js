@@ -351,11 +351,11 @@ window.ScripturaBDBHpt.batch107={
       "ordinal": 10621,
       "headword": "שָׁרוֹן²",
       "ref": "BDB, שָׁרוֹן²",
-      "html": "<big><span dir=\"rtl\">שָׁרוֹן</span></big>  <strong>nome próprio de lugar</strong>",
+      "html": "<big><span dir=\"rtl\">שָׁרוֹן</span></big>  <strong>nome próprio de lugar</strong> ver <a data-bdbh-impresso=\"1\" data-ref=\"BDB, יָשַׁר\" href=\"/BDB,_יָשַׁר\">ישׁר</a>.",
       "source_blob_sha": "cec593a1c8c594e0534a0b46bc02091d50789424",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "שָׁרוֹן: nome próprio de lugar; Sarom",
+      "preview": "שָׁרוֹן: nome próprio de lugar; Sarom; remissão a ישׁר",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -363,9 +363,9 @@ window.ScripturaBDBHpt.batch107={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
       "translation_note": "Fonte truncada: só há o lema e a classe.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ler o que segue 'שָׁרוֹן n.pr.loc.': texto ou remissão a ישׁר",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1056: שָׁרוֹן n.pr.loc. שָׁרוֹנִי adj.gent. († 1 Ch 27:29) v. ישׁר",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 10622,
@@ -586,8 +586,8 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em שָׁרַץ Qal 2, a sigla e a pontuação depois de \"Lv 11:29 (P). 41, 42, 46 (J)\".",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1056: Gn 7:21 Lv 11:29 (P). 41.42.46 (J) (all עַל־הָאָרֶץ), v 43",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -622,8 +622,8 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T038",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Se \"(+ חָרַק שֵׁן)\" acompanha La 2:16, e não 1 K 9:8, no fim do Qal.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1056: abs. Zp 2:15 La 2:16 1 K 9:8 (+ חָרַק שֵׁן)",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1296,7 +1296,7 @@ window.ScripturaBDBHpt.batch107={
       "ordinal": 10676,
       "headword": "שֵׁת⁴",
       "ref": "BDB, שֵׁת⁴",
-      "html": "† III. <big><span dir=\"rtl\">שֵׁת</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>assento</strong> (do corpo), <strong>nádegas (</strong>cf. hebraico pós-bíblico <span dir=\"rtl\">שִׁיה</span>, aramaico <span dir=\"rtl\">ܫܰܬ</span> <em>fundamento;</em> cf. [<a data-ref=\"BDB, שָׁת²\" href=\"/BDB,_שָׁת²\", dir=\"rtl\">שָׁת</a>] p. 1011; Nö<sup>M 98</sup><strong>)</strong>;—absoluto <span dir=\"rtl\">שׁ׳</span> <a data-ref=\"Isaiah 20:4\" href=\"/Isaiah.20.4\">Is 20:4</a>; plural com sufixo <span dir=\"rtl\">שְׁתוֹתֵיהֶם</span> <a data-ref=\"II Samuel 10:4\" href=\"/II_Samuel.10.4\">2 S 10:4</a>.",
+      "html": "† III. <big><span dir=\"rtl\">שֵׁת</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>assento</strong> (do corpo), <strong>nádegas (</strong>cf. hebraico pós-bíblico <span dir=\"rtl\">שִׁית</span>, aramaico <span dir=\"rtl\">ܫܰܬ</span> <em>fundamento;</em> cf. [<a data-ref=\"BDB, שָׁת²\" href=\"/BDB,_שָׁת²\", dir=\"rtl\">שָׁת</a>] p. 1011; Nö<sup>M 98</sup><strong>)</strong>;—absoluto <span dir=\"rtl\">שׁ׳</span> <a data-ref=\"Isaiah 20:4\" href=\"/Isaiah.20.4\">Is 20:4</a>; plural com sufixo <span dir=\"rtl\">שְׁתוֹתֵיהֶם</span> <a data-ref=\"II Samuel 10:4\" href=\"/II_Samuel.10.4\">2 S 10:4</a>.",
       "source_blob_sha": "cec593a1c8c594e0534a0b46bc02091d50789424",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1307,8 +1307,8 @@ window.ScripturaBDBHpt.batch107={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T039",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma do hebraico pós-bíblico impressa como שִׁיה após 'cf. NH'",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1059: cf. NH שִׁית, Aram. ܫܰܬ foundation",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

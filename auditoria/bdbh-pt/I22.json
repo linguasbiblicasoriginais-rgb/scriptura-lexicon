@@ -1,0 +1,339 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I22",
+   "quando": "2026-12-26T02:29:37+00:00",
+   "resultado": {
+    "A": 7,
+    "C": 8,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 8167,
+     "r": "A",
+     "nota": "parêntese sobre o feminino consta no livro com 2 S 17:9",
+     "escaner": {
+      "pagina": 835,
+      "leitura": "traz (f. 2 S 17:9 but We reads אַחַד for אַחַת, and so Albr ZAW xvi (1896), 86), como a fonte digital.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "313529b1becfdfd0",
+     "pt_antes": "348f534f352ddc2c",
+     "pt_depois": "348f534f352ddc2c",
+     "links": 100
+    },
+    {
+     "o": 8192,
+     "r": "C",
+     "nota": "particípio abreviado de Gn 41:8",
+     "edicoes": [
+      {
+       "de": "פּוֹי ‹12›",
+       "para": "פּוֹ׳ ‹12›",
+       "por": "o impresso traz a abreviação פּוֹ׳, não yod"
+      }
+     ],
+     "fonte": [
+      "\"פּוֹי\" por פּוֹ׳ (Gn 41:8)"
+     ],
+     "escaner": {
+      "pagina": 837,
+      "leitura": "a última forma é פּוֹ׳ (abreviada, com sinal de abreviação) 41:8.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4fda1a2ea8c7c245",
+     "pt_antes": "f91ed71e243ec9c8",
+     "pt_depois": "1694a3cc3a3325ba",
+     "links": 12
+    },
+    {
+     "o": 8204,
+     "r": "A",
+     "nota": "lista de números maiores em 1 b confirmada",
+     "fonte": [
+      "o próprio livro cita 1 S 25:5, versículo que não traz número de ovelhas"
+     ],
+     "escaner": {
+      "pagina": 838,
+      "leitura": "traz 1 S 25:2.5.18 em sobrescrito; o 5 é versículo citado pelo próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2df8ea59828a1372",
+     "pt_antes": "bd8f2562a3fca93c",
+     "pt_depois": "bd8f2562a3fca93c",
+     "links": 110
+    },
+    {
+     "o": 8263,
+     "r": "A",
+     "nota": "não há formas originais antes de \"back\"",
+     "escaner": {
+      "pagina": 844,
+      "leitura": "traz só as siglas \"cf. Ar. As. TelAm. back\", sem formas; estas estão na raiz צהר, p. 843.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2a9e6282d67b4f06",
+     "pt_antes": "ed68458521f29ffe",
+     "pt_depois": "ed68458521f29ffe",
+     "links": 1
+    },
+    {
+     "o": 8408,
+     "r": "C",
+     "nota": "adendo da p. 1126 restaurado no lugar do \"6\" solto",
+     "edicoes": [
+      {
+       "de": "cf. ظُلْمَةٌ 6, frequentemente ‖",
+       "para": "cf. ظُلْمَةٌ <i>escuridão</i>; We^{Kl. Proph. 3.ª ed., 81} leria o f. pl. צְלָמוֹת, como ظُلُمَاتٌ Qor 2^{16.18}, e com frequência; frequentemente ‖",
+       "por": "adendo do impresso (p. 1126) truncado na fonte digital"
+      }
+     ],
+     "resumo": "† צַלְמָ֫וֶת s.[m.] sombra da morte, sombra profunda, escuridão; fig. de angústia, de perigo extremo e do mundo dos mortos",
+     "fonte": [
+      "fonte digital truncada: \"cf. ظُلْمَةٌ 6\" em lugar do adendo inteiro de 853b"
+     ],
+     "escaner": {
+      "pagina": 853,
+      "leitura": "o artigo da p. 853 não tem o trecho; ele vem dos Addenda, p. 1126 (853b): cf. ظُلْمَةٌ darkness; We Kl.Proph. ed. 3, 81 would read fpl. צְלָמוֹת, like ظُلُمَاتٌ Qor 2:16.18, and frequently.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4ac739a032e55969",
+     "pt_antes": "33f6dfbdade81b0e",
+     "pt_depois": "4ae4d25d5928cff5",
+     "links": 18
+    },
+    {
+     "o": 8455,
+     "r": "P",
+     "nota": "terceira letra do Piel, ח ou ת, não se distingue na digitalização",
+     "fonte": [
+      "\"צִמְּחַתְנִי\" em ψ 119:139; o UXLC traz צִמְּתַתְנִי"
+     ],
+     "escaner": {
+      "pagina": 856,
+      "leitura": "lê-se צִמְּ?ַתְנִי; a terceira letra, de resolução baixa, tanto pode ser ח quanto ת. Forma atual mantida.",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "06ba520681b69e1f",
+     "pt_antes": "7a32595822d7d3a1",
+     "pt_depois": "7a32595822d7d3a1",
+     "links": 19
+    },
+    {
+     "o": 8478,
+     "r": "C",
+     "nota": "glosa \"apertar\" mantida; resumo alinhado ao artigo",
+     "resumo": "צנק (√ do que segue; cf. samaritano encerrar ou confinar; talvez etiópico cercar com sebe; árabe زَنَقَ atar, restringir, apertar)",
+     "fonte": [
+      "o próprio livro traz \"straighten\" por straiten (apertar)"
+     ],
+     "escaner": {
+      "pagina": 857,
+      "leitura": "traz \"bind, restrain, straighten\", com gh; o erro (por straiten) é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "58a564e05e4b3f4e",
+     "pt_antes": "a06cba5ae3b11310",
+     "pt_depois": "a06cba5ae3b11310",
+     "links": 0
+    },
+    {
+     "o": 8510,
+     "r": "A",
+     "nota": "\"cidade\" em Ct 7:5 corresponde ao livro",
+     "fonte": [
+      "o próprio livro traz \"town\"; o UXLC tem מִגְדַּל, torre, em Ct 7:5"
+     ],
+     "escaner": {
+      "pagina": 859,
+      "leitura": "traz \"Ct 7:5 the town which looketh toward (פְּנֵי) Damascus\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b4adfdfc6801fbc9",
+     "pt_antes": "dbb2dbb60e7fe24d",
+     "pt_depois": "dbb2dbb60e7fe24d",
+     "links": 41
+    },
+    {
+     "o": 8524,
+     "r": "A",
+     "nota": "forma pausal de 1 K 17:12 igual à do livro",
+     "fonte": [
+      "o próprio livro omite o qamets; o UXLC traz בַּצַּפָּ֑חַת"
+     ],
+     "escaner": {
+      "pagina": 860,
+      "leitura": "traz צַפּ֑חַתּ, com atnah sob o פ, sem qamets visível, e ponto no ת final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "976c19609ad3da29",
+     "pt_antes": "35ea9ba01d66c5d1",
+     "pt_depois": "35ea9ba01d66c5d1",
+     "links": 10
+    },
+    {
+     "o": 8529,
+     "r": "C",
+     "nota": "Shadday em Jó 24:1 e yod sem daguesh em ψ 27:5",
+     "edicoes": [
+      {
+       "de": "מִשַּׁי",
+       "para": "מִשַּׁדַּי",
+       "por": "o impresso traz מִשַּׁדַּי"
+      },
+      {
+       "de": "יִּצְפְּנֵנִי",
+       "para": "יִצְפְּנֵנִי",
+       "por": "o impresso não tem daguesh no yod"
+      }
+     ],
+     "fonte": [
+      "\"מִשַּׁי\" por מִשַּׁדַּי (Jb 24:1)",
+      "\"יִּצְפְּנֵנִי\" por יִצְפְּנֵנִי (ψ 27:5)"
+     ],
+     "escaner": {
+      "pagina": 860,
+      "leitura": "traz נִצְפְּנוּ Jb 24:1 + מִשַּׁדַּי; e, em ψ 27:5, יִצְפְּנֵנִי, sem daguesh no yod.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "899bdffd9a10d90c",
+     "pt_antes": "ceaf32a5e1cfd1ab",
+     "pt_depois": "ec7dfbd2fbd02e88",
+     "links": 43
+    },
+    {
+     "o": 8549,
+     "r": "A",
+     "nota": "nada falta entre \"+ 10 t.\" e ψ 84:4",
+     "escaner": {
+      "pagina": 862,
+      "leitura": "traz \"Lv 14:5 + 10 t. Ps. 84:4;\", sem pontuação nem texto intermediário.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "795cac1907d7f80b",
+     "pt_antes": "bb6348594687dca5",
+     "pt_depois": "bb6348594687dca5",
+     "links": 38
+    },
+    {
+     "o": 8554,
+     "r": "C",
+     "nota": "segunda forma aramaica começa com ט",
+     "edicoes": [
+      {
+       "de": "מוּפְרָא",
+       "para": "טוּפְרָא",
+       "por": "o impresso traz טוּפְרָא"
+      }
+     ],
+     "resumo": "IV. צפר (√ do seguinte; sentido duvidoso; árabe ظُفُرٌ, etiópico ጽፍር:, assírio ṣupru, aramaico טְפַר, טוּפְרָא, todos unha)",
+     "fonte": [
+      "\"מוּפְרָא\" por טוּפְרָא"
+     ],
+     "escaner": {
+      "pagina": 862,
+      "leitura": "traz Aram. טְפַר, טוּפְרָא, seguidas da forma siríaca.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0de49ec9a364d656",
+     "pt_antes": "5f84debb09177c22",
+     "pt_depois": "c944037e98ce6495",
+     "links": 0
+    },
+    {
+     "o": 8569,
+     "r": "A",
+     "nota": "numeral III é do livro; link já abre V. צרר",
+     "fonte": [
+      "o próprio livro remete a III. צרר, mas צֹר \"sílex\" está sob V. צרר"
+     ],
+     "escaner": {
+      "pagina": 863,
+      "leitura": "traz \"II. צֹר (flint, knife) v. III. צרר\"; o numeral é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "943638574e48b4e9",
+     "pt_antes": "c4786b4a20319d24",
+     "pt_depois": "c4786b4a20319d24",
+     "links": 43
+    },
+    {
+     "o": 8572,
+     "r": "C",
+     "nota": "forma hipotética com resh e daguesh",
+     "edicoes": [
+      {
+       "de": "*צַדָּב",
+       "para": "*צַרָּב",
+       "por": "o impresso traz resh, não dalet"
+      }
+     ],
+     "resumo": "† [צָרָב] adj. ardente, abrasador (= *צַרָּב Thes al.);—כְּאֵשׁ צָרָ֑בֶת Pr 16:27 (símile de palavras).",
+     "fonte": [
+      "\"צַדָּב\" por צַרָּב"
+     ],
+     "escaner": {
+      "pagina": 863,
+      "leitura": "traz (= *צַרָּב Thes al.), com resh pontuado.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8d384206b7464f89",
+     "pt_antes": "c5a573200b5c9603",
+     "pt_depois": "8ed46af50643b7ee",
+     "links": 1
+    },
+    {
+     "o": 8582,
+     "r": "C",
+     "nota": "verbo \"dig\" recuperado",
+     "edicoes": [
+      {
+       "de": "ضَرَحَ um ضَرِيح",
+       "para": "ضَرَحَ <i>cavar</i> um ضَرِيح",
+       "por": "a fonte digital perdeu o verbo \"dig\""
+      }
+     ],
+     "resumo": "II. צרח (√ do seguinte; cf. árabe ضَرَحَ cavar um ضَرِيح, também fender o solo, rasgar, abrir; ضَرِيحٌ câmara sepulcral)",
+     "fonte": [
+      "falta \"dig\" depois de ضَرَحَ"
+     ],
+     "escaner": {
+      "pagina": 863,
+      "leitura": "traz \"cf. Ar. ضَرَحَ dig a ضَرِيح, also cleave the ground\", com dig em itálico.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "483b6fd29a592af5",
+     "pt_antes": "3c38b1c23546bb77",
+     "pt_depois": "b7c66b1bbc5e1833",
+     "links": 0
+    },
+    {
+     "o": 8601,
+     "r": "C",
+     "nota": "conjectura para Jó 41:7 com resh",
+     "edicoes": [
+      {
+       "de": "חוֹתַם צֹד",
+       "para": "חוֹתַם צֹר",
+       "por": "o impresso traz צֹר, sílex"
+      }
+     ],
+     "fonte": [
+      "\"צֹד\" por צֹר (Jb 41:7)"
+     ],
+     "escaner": {
+      "pagina": 865,
+      "leitura": "traz חוֹתַם צֹר with seal of flint.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5d556711a5cd1dae",
+     "pt_antes": "659ef0e58182d5c8",
+     "pt_depois": "2a0060cfacdc0349",
+     "links": 10
+    }
+   ]
+  }
+ ]
+}

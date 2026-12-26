@@ -1,0 +1,503 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I25",
+   "quando": "2026-12-26T02:29:39+00:00",
+   "resultado": {
+    "A": 3,
+    "C": 13
+   },
+   "artigos": [
+    {
+     "o": 9208,
+     "r": "A",
+     "nota": "תְּרִמֵם e (לַמָּרוֹם) confirmados no livro",
+     "fonte": [
+      "(לַמָּרוֹם) junto de La 2:17, embora a palavra esteja em ψ 75:6: erro do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 927,
+      "leitura": "Pōʿlēl 2 c: “read perh. תְּרִמֵם, so Bu, cf. Di”, com hireq sob o resh; Hifil 1 f: “La 2:17 (לַמָּרוֹם), ψ 89:18”. A palavra está em ψ 75:6, não em La 2:17: o deslocamento é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "08ab915d3c730e4f",
+     "pt_antes": "4de37e2cf70c979c",
+     "pt_depois": "4de37e2cf70c979c",
+     "links": 250
+    },
+    {
+     "o": 9211,
+     "r": "A",
+     "nota": "sigla “q. l.” confirmada",
+     "escaner": {
+      "pagina": 928,
+      "leitura": "O livro traz “(q. l. perh. also v 31, see GFM)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c33479b978686681",
+     "pt_antes": "99f80dbb8f8e4ceb",
+     "pt_depois": "99f80dbb8f8e4ceb",
+     "links": 3
+    },
+    {
+     "o": 9225,
+     "r": "C",
+     "nota": "Ec 10:6 com רַבִּים; מְצָדוֹת e לַמּ׳ corrigidos",
+     "edicoes": [
+      {
+       "de": "מיכִּרַ בַּמְּרוֹמִים",
+       "para": "בַּמְּרוֹמִים רַבִּים",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "מְצָרוֹת סְלָעִים",
+       "para": "מְצָדוֹת סְלָעִים",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "לַּמּ׳",
+       "para": "לַמּ׳",
+       "por": "forma do livro impresso"
+      }
+     ],
+     "fonte": [
+      "“מיכִּרַ בַּמְּרוֹמִים” por בַּמְּרוֹמִים רַבִּים",
+      "מְצָרוֹת por מְצָדוֹת",
+      "לַּמּ׳ por לַמּ׳"
+     ],
+     "escaner": {
+      "pagina": 928,
+      "leitura": "O livro traz בַּמְּרוֹמִים רַבִּים Ec 10:6; no paralelo de Is 33:16, מְצָדוֹת סְלָעִים; na p. 929, לַמּ׳ towards heaven.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c87962a3d8e78095",
+     "pt_antes": "da11e4c2609bc53f",
+     "pt_depois": "2a0e87501e76ceeb",
+     "links": 63
+    },
+    {
+     "o": 9226,
+     "r": "C",
+     "nota": "“+ 4 vezes” com לָקַח; quatro formas hebraicas corrigidas",
+     "edicoes": [
+      {
+       "de": "^{(×2)} + vezes, חִקְרִיב",
+       "para": "^{(×2)} + 4 vezes, הִקְרִיב",
+       "por": "número perdido e forma do livro impresso"
+      },
+      {
+       "de": "ת׳ הַקֹּדֶשׂ",
+       "para": "ת׳ הַקֹּדֶשׁ",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "ת׳ הָאָרְץ",
+       "para": "ת׳ הָאָרֶץ",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "מָוֶת (הָרֵי) שׂ׳",
+       "para": "שׂ׳ (הָרֵי) מָוֶת",
+       "por": "ordem das palavras, invertida na fonte digital"
+      }
+     ],
+     "fonte": [
+      "“+ times”, sem o número 4",
+      "חִקְרִיב, הַקֹּדֶשׂ e הָאָרְץ por הִקְרִיב, הַקֹּדֶשׁ e הָאָרֶץ",
+      "ordem invertida em “מָוֶת (הָרֵי) שׂ׳”"
+     ],
+     "escaner": {
+      "pagina": 929,
+      "leitura": "O livro traz “לָקַח Ex 25:2.2 + 4 t., הִקְרִיב Lv 7:14 Nu 5:9”; na acepção 3, ת׳ הַקֹּדֶשׁ e ת׳ הָאָרֶץ; em 4 a, שׂ׳ (הָרֵי) מָוֶת, ה׳ as gloss.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4fb93ac12be57735",
+     "pt_antes": "c29024b694a2c812",
+     "pt_depois": "03b9bacaebb39710",
+     "links": 83
+    },
+    {
+     "o": 9234,
+     "r": "C",
+     "nota": "“out-runners” restituído nas acepções 1 e 2a",
+     "edicoes": [
+      {
+       "de": "(ambos de escolta real, 2)",
+       "para": "(ambos de escolta real, <i>batedores que correm à frente</i>)",
+       "por": "“out-runners” no livro; a fonte digital traz “2”"
+      },
+      {
+       "de": "(propriamente como escolta real",
+       "para": "(propriamente <i>batedores que correm à frente</i>, como escolta real",
+       "por": "“out-runners” no livro"
+      },
+      {
+       "de": "עַלִ de pessoa",
+       "para": "עַל de pessoa",
+       "por": "forma do livro impresso"
+      }
+     ],
+     "fonte": [
+      "“royal escort, 2” por “royal escort, out-runners”",
+      "“proposes 3, as royal escort” por “prop. out-runners, as royal escort”",
+      "עַלִ por עַל"
+     ],
+     "escaner": {
+      "pagina": 930,
+      "leitura": "Acepção 1: “(both of royal escort, out-runners)”; acepção 2 a: “the runners (prop. out-runners, as royal escort, cf. vb.”; עַל pers. sem hireq.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0b3776de457c63a8",
+     "pt_antes": "563fb17b1c52d015",
+     "pt_depois": "7ca9fa2f362e02a8",
+     "links": 117
+    },
+    {
+     "o": 9238,
+     "r": "C",
+     "nota": "artigo truncado, completado do impresso",
+     "edicoes": [
+      {
+       "de": "[cf.¶<b>Qal</b>  <b> 3, </b>¶<b>Nifal Hifil</b>  <b> 3</b>",
+       "para": "[cf. <b>Qal 3, Nifal Hifil 3</b>]? assim Thes<b>)</b>;—¶<b>Qal</b> perfeito 3.ª pessoa plural כְּפִירִים רָשׁוּ וְרָעֵ֑בוּ ‹+Psalms 34:11|ψ 34:11› <i>os leões novos passam necessidade e fome;</i> nos demais lugares, particípio רָשׁ ‹+I Samuel 18:23|1 S 18:23› + 16 vezes, רָאשׁ ‹+II Samuel 12:1|2 S 12:1› + 2 vezes; plural רָשִׁים ‹+Proverbs 22:7|Pr 22:7›, רָאשִׁים ‹+Proverbs 13:23|13:23›;—(frequentemente oposto a עָשִׁיר): como adjetivo ‹+I Samuel 18:23|1 S 18:23› ‹+II Samuel 12:1|2 S 12:1›, ‹+II Samuel 12:4|4› ‹+Proverbs 28:3|Pr 28:3› ‹+Ecclesiastes 4:14|Ec 4:14›; como substantivo = <i>homem pobre</i> (<i>homens pobres</i>), ‹+II Samuel 12:3|2 S 12:3› ‹+Psalms 82:3|ψ 82:3› ‹+Ecclesiastes 5:7|Ec 5:7›, especialmente ‹+Proverbs 10:4|Pr 10:4›; ‹+Proverbs 13:8|13:8›, ‹+Proverbs 13:23|23› + 12 vezes Pr.¶<b>Hitpōʿlēl</b> particípio מִתְרוֹשֵׁשׁ ‹+Proverbs 13:7|Pr 13:7› <i>quem se empobrece a si mesmo</i> (oposto a מִתְעַשֵּׁר; cf. Pōʿlēl רושש Eclo 11:12; 13:5).—‹+Jeremiah 5:17|Je 5:17› ‹+Malachi 1:4|Mal 1:4› ver ‹+BDB, רָשַׁשׁ|רשׁשׁ›.",
+       "por": "trecho perdido na fonte digital, traduzido do livro impresso"
+      }
+     ],
+     "resumo": "[רוּשׁ ou רִישׁ]: verbo; estar em necessidade, ser pobre; particípio רָשׁ, pobre; Hitpōʿlēl empobrecer-se",
+     "fonte": [
+      "fonte digital truncada depois de “[cf. Qal 3, Niph. Hiph. 3”"
+     ],
+     "escaner": {
+      "pagina": 930,
+      "leitura": "Artigo completo na p. 930, col. direita: etimologia (Thes), Qal perfeito e particípio, Hithpōʿlēl e remissão a רשׁשׁ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ef33d7a6908c60e2",
+     "pt_antes": "2a6fb127c85b5bef",
+     "pt_depois": "7642009df9d97eea",
+     "links": 0
+    },
+    {
+     "o": 9264,
+     "r": "C",
+     "nota": "“two mill-stones” em lugar do “8” da fonte",
+     "edicoes": [
+      {
+       "de": "provavelmente = 8",
+       "para": "provavelmente = <i>duas mós</i>",
+       "por": "glosa do livro impresso"
+      }
+     ],
+     "fonte": [
+      "“prob. = 8” por “prob. = two mill-stones”"
+     ],
+     "escaner": {
+      "pagina": 932,
+      "leitura": "O livro traz “(hand-)mill (prob. = two mill-stones)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "01e40c2749560178",
+     "pt_antes": "772a72a7bde78315",
+     "pt_depois": "72be44b9d6d13a75",
+     "links": 6
+    },
+    {
+     "o": 9307,
+     "r": "C",
+     "nota": "conjectura de Hermann: מְרִיבִי; sigla SK recomposta",
+     "edicoes": [
+      {
+       "de": "HermannSK^{, 1879, 516} וְעִמְּךָ עמרִיבִי הַכּ׳",
+       "para": "Hermann^{SK, 1879, 516} וְעִמְּךָ מְרִיבִי הַכּ׳",
+       "por": "forma e sigla do livro impresso"
+      },
+      {
+       "de": "(Qr מְּרִיבָיו)",
+       "para": "(Qr מְרִיבָיו)",
+       "por": "forma do livro impresso"
+      }
+     ],
+     "fonte": [
+      "עמרִיבִי por מְרִיבִי; “HermannSK” por “Hermann” com SK sobrescrito",
+      "מְּרִיבָיו por מְרִיבָיו"
+     ],
+     "escaner": {
+      "pagina": 936,
+      "leitura": "O livro traz Hermann^{SK, 1879, 516} וְעִמְּךָ מְרִיבִי הַכּ׳, com hireq sob o ayin; o Qr de 1 S 2:10 é מְרִיבָיו, sem dagesh no mem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8836ba978d2e3894",
+     "pt_antes": "d60185e1516fae4e",
+     "pt_depois": "6f8411cab8cc59c9",
+     "links": 93
+    },
+    {
+     "o": 9316,
+     "r": "C",
+     "nota": "Dr sobre 2 S 4:4; (×2) retirado; Jz 21:23 é do livro",
+     "edicoes": [
+      {
+       "de": "Dr ‹2›^{(×2)} Kö",
+       "para": "Dr ‹2› Kö",
+       "por": "o livro traz só “2 S 4, 4”; “(×2)” é erro da fonte digital"
+      }
+     ],
+     "fonte": [
+      "“2 S 4 (×2)” por “2 S 4, 4”",
+      "Ju 21:23 por 21:22, erro do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 937,
+      "leitura": "O livro traz Dr^{2 S 4, 4}, uma só citação, e “Inf. cstr. רוב Ju 21:23 Kt”. O Kt está em 21:22, como o próprio livro diz na p. 936; o link já abre 21:22.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1ac5fef8743cb8d2",
+     "pt_antes": "4a534d31548efab2",
+     "pt_depois": "1b66f68acf91e655",
+     "links": 19
+    },
+    {
+     "o": 9318,
+     "r": "C",
+     "nota": "Dr sobre 2 S 4:4; (×2) retirado",
+     "edicoes": [
+      {
+       "de": "Dr ‹1›^{(×2)};",
+       "para": "Dr ‹1›;",
+       "por": "o livro traz só “2 S 4, 4”; “(×2)” é erro da fonte digital"
+      }
+     ],
+     "fonte": [
+      "“2 S 4 (×2)” por “2 S 4, 4”"
+     ],
+     "escaner": {
+      "pagina": 937,
+      "leitura": "O livro traz Dr^{2 S 4, 4}, uma só citação.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "75bb8c83a59e1eca",
+     "pt_antes": "db4d71ca6c637271",
+     "pt_depois": "8317ae5e9fed61ef",
+     "links": 22
+    },
+    {
+     "o": 9340,
+     "r": "A",
+     "nota": "glosa “band of riders” confirma “grupo de cavaleiros”",
+     "fonte": [
+      "“bond of riders” por “band of riders”"
+     ],
+     "escaner": {
+      "pagina": 939,
+      "leitura": "O livro traz “band of riders? cf. Ar. رِكَابٌ”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "21340cd0e415b2aa",
+     "pt_antes": "751af616f4132eca",
+     "pt_depois": "751af616f4132eca",
+     "links": 14
+    },
+    {
+     "o": 9349,
+     "r": "C",
+     "nota": "formas árabes trocadas de lugar",
+     "edicoes": [
+      {
+       "de": "مَشَى <i>caluniador</i>, de مَاشٍ <i>andar de um lado para outro</i>, Qor",
+       "para": "مَاشٍ <i>caluniador</i>, de مَشَى <i>andar de um lado para outro</i>, Qor",
+       "por": "ordem das formas árabes no livro impresso"
+      }
+     ],
+     "fonte": [
+      "مَشَى e مَاشٍ trocados entre si"
+     ],
+     "escaner": {
+      "pagina": 940,
+      "leitura": "O livro traz “[cf. مَاشٍ calumniator, fr. مَشَى go about, Qor 2:19 al.]”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4e35e32feec5cd2a",
+     "pt_antes": "6e0d184939331bbe",
+     "pt_depois": "734c67351ff9ec6a",
+     "links": 22
+    },
+    {
+     "o": 9418,
+     "r": "C",
+     "nota": "sinal “=” e citações são do livro; formas hebraicas corrigidas",
+     "edicoes": [
+      {
+       "de": "שָׁנִים ר׳ [שָׁלוֹשׁ] שֶׁבַע",
+       "para": "שֶׁבַע [שָׁלוֹשׁ] שָׁנִים ר׳",
+       "por": "ordem das palavras, invertida na fonte digital"
+      },
+      {
+       "de": "com כָבֵד",
+       "para": "com כָּבֵד",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "זַעלעֲפוֹת",
+       "para": "זַלְעֲפוֹת",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "חֶרֶב, דֶּבֶ,",
+       "para": "חֶרֶב, דֶּבֶר,",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "צָסָא",
+       "para": "צָמָא",
+       "por": "forma do livro impresso"
+      }
+     ],
+     "fonte": [
+      "זַעלעֲפוֹת, דֶּבֶ e צָסָא por זַלְעֲפוֹת, דֶּבֶר e צָמָא",
+      "ordem invertida em “שָׁנִים ר׳ [שָׁלוֹשׁ] שֶׁבַע”",
+      "“2 S 24:13 = 2 K 4:38”, La 5:9 por 4:9 e Ez 5:2 por 5:12: erros do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 944,
+      "leitura": "O livro traz “2 S 21:1 24:13 = 2 K 4:38 6:25”, La 5:9 e Ez 5:2 (os links já abrem La 4:9 e Ez 5:12); traz também שֶׁבַע [שָׁלוֹשׁ] שָׁנִים ר׳, כָּבֵד, זַלְעֲפוֹת, דֶּבֶר e צָמָא.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9427b90e9e596006",
+     "pt_antes": "c5c3f89741c88e1a",
+     "pt_depois": "18f54a11a1438682",
+     "links": 48
+    },
+    {
+     "o": 9424,
+     "r": "C",
+     "nota": "árabe رَعَى; dez formas hebraicas corrigidas pelo livro",
+     "edicoes": [
+      {
+       "de": "árabe رَدَى",
+       "para": "árabe رَعَى",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "יִעֶנָּה",
+       "para": "יִרְעֶנָּה",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "(צפּאן)",
+       "para": "(צֹאן)",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "חִרְבִּיץ",
+       "para": "הִרְבִּיץ",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "בְּשִׁבְטֶ֑ן",
+       "para": "בְּשִׁבְטֶ֑ךָ",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "particípio רֹעֶח",
+       "para": "particípio רֹעֶה",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "רֹעֶח בַּצּ׳",
+       "para": "רֹעֶה בַּצּ׳",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "כִּלִי רֹעֶה",
+       "para": "כְּלִי רֹעֶה",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "אֹבִּיל",
+       "para": "אֹבִיל",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "דֹעִי",
+       "para": "רֹעִי",
+       "por": "forma do livro impresso"
+      },
+      {
+       "de": "(י—ַ)בְּכָרִי",
+       "para": "בְּכָרִי(—ַי)",
+       "por": "forma do livro impresso"
+      }
+     ],
+     "fonte": [
+      "رَدَى por رَعَى",
+      "formas hebraicas mal lidas: יִעֶנָּה, (צפּאן), חִרְבִּיץ, בְּשִׁבְטֶ֑ן, particípio רֹעֶח, רֹעֶח בַּצּ׳, כִּלִי רֹעֶה, אֹבִּיל, דֹעִי, (י—ַ)בְּכָרִי"
+     ],
+     "escaner": {
+      "pagina": 944,
+      "leitura": "O livro traz “Ar. رَعَى” e as formas יִרְעֶנָּה, צֹאן, הִרְבִּיץ, בְּשִׁבְטֶ֑ךָ; na p. 945, רֹעֶה, כְּלִי, אֹבִיל, רֹעִי e בְּכָרִי(—ַי).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8a7873c849930f0f",
+     "pt_antes": "638cc9b816090097",
+     "pt_depois": "957193d7fe430807",
+     "links": 142
+    },
+    {
+     "o": 9430,
+     "r": "C",
+     "nota": "formas árabes devolvidas às glosas certas",
+     "edicoes": [
+      {
+       "de": "beduíno أُرْعُوَّةٌ <i>senhor, dono</i>",
+       "para": "beduíno رَاعِى, راعيها <i>senhor, dono</i>",
+       "por": "troca de lugar na fonte digital"
+      },
+      {
+       "de": "árabe رَاعِى, راعيها, etíope",
+       "para": "árabe أُرْعُوَّةٌ, etíope",
+       "por": "troca de lugar na fonte digital"
+      }
+     ],
+     "fonte": [
+      "أُرْعُوَّةٌ e “رَاعِى, راعيها” trocados entre si"
+     ],
+     "escaner": {
+      "pagina": 945,
+      "leitura": "O livro traz “so Bed. رَاعِى, راعيها master, owner” e “Ar. أُرْعُوَّةٌ, Eth. አርዑት: yoke”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ce77ca7c9cb71d2a",
+     "pt_antes": "70ea648006ca468b",
+     "pt_depois": "4497d4c894fbf8b6",
+     "links": 8
+    },
+    {
+     "o": 9498,
+     "r": "C",
+     "nota": "artigo truncado, completado do impresso",
+     "edicoes": [
+      {
+       "de": "[<b>masculino</b>",
+       "para": "[<b>masculino</b>] (água) <b>turvada</b> (por pisoteio);—construto מִרְפַּשׂ רַגְלֵיכֶם ‹+Ezekiel 34:19|Ez 34:19›.",
+       "por": "trecho perdido na fonte digital, traduzido do livro impresso"
+      }
+     ],
+     "resumo": "מַרְפֵּשׂ (?): substantivo masculino; água turvada por pisoteio; só em Ez 34.19",
+     "fonte": [
+      "fonte digital truncada depois de “n.[m.”"
+     ],
+     "escaner": {
+      "pagina": 952,
+      "leitura": "Artigo completo na p. 952, col. direita: “[?מַרְפֵּשׂ] n.[m.] (water) befouled (by trampling);—cstr. מִרְפַּשׂ רַגְלֵיכֶם Ez 34:19”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eaf8d26183cea6b0",
+     "pt_antes": "4945a59126db24d2",
+     "pt_depois": "65d08388da905f09",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

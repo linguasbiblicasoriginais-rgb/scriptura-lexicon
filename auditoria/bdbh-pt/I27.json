@@ -1,0 +1,403 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I27",
+   "quando": "2026-12-26T02:29:40+00:00",
+   "resultado": {
+    "C": 14,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 9802,
+     "r": "C",
+     "nota": "variante de van d. H. é com shin",
+     "edicoes": [
+      {
+       "de": "van d. H. e outros שׂ׳",
+       "para": "van d. H. e outros שׁ׳",
+       "por": "o livro traz shin, não sin"
+      }
+     ],
+     "fonte": [
+      "“van d. H. al. שׂ׳”: a fonte digital troca o shin do livro por sin"
+     ],
+     "escaner": {
+      "pagina": 976,
+      "leitura": "“van d. H. al. שׁ׳”, com o ponto à direita (shin)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "30939619b397567f",
+     "pt_antes": "abdcaeed8578f7e7",
+     "pt_depois": "a12bc802936fbc14",
+     "links": 4
+    },
+    {
+     "o": 9813,
+     "r": "C",
+     "nota": "artigo completado pelo livro: glosa, formas, Jr 34.5 e Is 33.12",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> [<b>feminino</b>",
+       "para": "<b>substantivo</b> [<b>feminino</b>] <b>queima</b>;—somente plural construto מִשְׂרְפוֹת: בְּמ׳ אֲבוֹתֶיךָ ‹+Jeremiah 34:5|Je 34:5› (leia-se כְּמ׳ 𝔊 𝔖 𝔙 Gie Du e outros), <i>como as queimas</i> (de especiarias; cf. raiz <b>2 a</b>) <i>em honra de teus pais</i>; מ׳ שִׂיד ‹+Isaiah 33:12|Is 33:12› (figurado, de destruição ignominiosa, cf. ‹+Amos 2:1|Am 2:1›).",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "[מַשְׂרֵפָה, מִשְׂרָפָה?]: substantivo feminino; queima (de especiarias em funerais; de cal, figurado de destruição)",
+     "fonte": [
+      "artigo truncado na fonte digital depois de “n.[f.”"
+     ],
+     "escaner": {
+      "pagina": 977,
+      "leitura": "artigo completo: glosa “a burning”, plural construto מִשְׂרְפוֹת, Jr 34:5 e Is 33:12, cf. Am 2:1",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a368d726f21c2fe9",
+     "pt_antes": "7d0e41c03dcae69c",
+     "pt_depois": "71a5dd53ce98f580",
+     "links": 0
+    },
+    {
+     "o": 9835,
+     "r": "C",
+     "nota": "Ec 12.3 traz שֶׁ·; Lc 6.42 é do próprio livro",
+     "edicoes": [
+      {
+       "de": "בַּיּוֹם שֶׁם",
+       "para": "בַּיּוֹם שֶׁ·",
+       "por": "o livro traz a partícula שֶׁ·, sem mem"
+      },
+      {
+       "de": "הֲרֵי מתפלל",
+       "para": "הֲוֵי מתפלל",
+       "por": "o livro traz הֲוֵי, com vav"
+      }
+     ],
+     "fonte": [
+      "“בַּיּוֹם שֶׁם” por “בַּיּוֹם שֶׁ·”",
+      "“הֲרֵי מתפלל” por “הֲוֵי מתפלל”",
+      "“Lk 6:42” está assim no próprio livro; as palavras citadas parecem ser de Lc 6:47"
+     ],
+     "escaner": {
+      "pagina": 979,
+      "leitura": "seção 2: “Ec 12:3 בַּיּוֹם שֶׁ·”; p. 980, 4 d: “הֲוֵי מתפלל” e “Lk 6:42”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "57270bdeaa5abcca",
+     "pt_antes": "caabbd6bbf2ace4f",
+     "pt_depois": "df38697741146b7c",
+     "links": 147
+    },
+    {
+     "o": 9846,
+     "r": "A",
+     "nota": "forma hipotética שֶׁאֶת confirmada, dois segois",
+     "escaner": {
+      "pagina": 981,
+      "leitura": "“perh. (for *שֶׁאֶת)”, com dois segois, como na tradução",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b52b5c0b24d746f4",
+     "pt_antes": "1b28e3f969069efd",
+     "pt_depois": "1b28e3f969069efd",
+     "links": 4
+    },
+    {
+     "o": 9855,
+     "r": "A",
+     "nota": "n.pr.m. acompanha אֶשְׁתָּאֹל, remissão distinta de שֵׁלָה; texto confere",
+     "escaner": {
+      "pagina": 982,
+      "leitura": "“II. שֵׁלָה v. infr.”, espaço, e nova remissão “אֶשְׁתָּאֹל n.pr.m., v. p. 84a”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a96246fe5c9eae53",
+     "pt_antes": "a77ee92282eedd60",
+     "pt_depois": "a77ee92282eedd60",
+     "links": 21
+    },
+    {
+     "o": 9881,
+     "r": "C",
+     "nota": "Qal 1.c: glosa segue o livro, “their captives”",
+     "edicoes": [
+      {
+       "de": "<i>os que os levam cativos</i>",
+       "para": "<i>seus cativos</i>",
+       "por": "o livro traz “their captives”; a tradução havia corrigido em silêncio"
+      }
+     ],
+     "fonte": [
+      "“their captives” está assim no próprio livro; o particípio ativo com sufixo pede “their captors” (seus captores)"
+     ],
+     "escaner": {
+      "pagina": 985,
+      "leitura": "“pt. c. sf. = their captives, etc.”: o próprio livro traz captives",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c2e4c5a6542b5dea",
+     "pt_antes": "ffde28762181f330",
+     "pt_depois": "54fb94c615808b9e",
+     "links": 47
+    },
+    {
+     "o": 9882,
+     "r": "C",
+     "nota": "não há 16 no livro; o link passa a Jr 46.27",
+     "edicoes": [
+      {
+       "de": "‹28›; 46.27; ‹29› ‹30›",
+       "para": "‹28›; ‹29›; ‹30›",
+       "por": "o “16” não existe no livro; o link 29 assume a citação 46:27"
+      }
+     ],
+     "refs": [
+      {
+       "n": 29,
+       "alvo": "Jeremiah 46:27",
+       "tipo": "emenda",
+       "por": "o livro traz Je 46:27 neste lugar; o versículo contém מֵאֶרֶץ שִׁבְיָם"
+      }
+     ],
+     "fonte": [
+      "“46:27;16”: o “16” (ligado a Jr 30:16) é acréscimo da fonte digital"
+     ],
+     "escaner": {
+      "pagina": 985,
+      "leitura": "“אֶרֶץ שׁ׳ Je 30:10 46:27 2 Ch 6:37.38”; não há “16”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fa4887b66efc45cc",
+     "pt_antes": "6ac0cd74581f63ad",
+     "pt_depois": "0e2676abfddf479b",
+     "links": 59
+    },
+    {
+     "o": 9904,
+     "r": "C",
+     "nota": "artigo completado pelo livro: glosa, cognatos, Sl 77.20 e Jr 18.15",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> [<b>masculino</b>]",
+       "para": "<b>substantivo</b> [<b>masculino</b>] <b>caminho, vereda (</b>propriamente, como o que <i>flui, se estende</i>? cf. hebraico pós-bíblico שְׁבִיל, árabe سَبِيلٌ, aramaico שְׁבִילָא<b>)</b>;—plural com sufixo וּשְׁבִילְיךָ֯ בְּמַיִם רַבִּים [Kt שְׁבִילֶיךָ, Qr שְׁבִילְךָ] ‹+Psalms 77:20|ψ 77:20› (de י׳; ‖ דַּרְכֶּ֑ךָ); construto (figurado, do curso da vida) שְׁבוּלֵי עוֹלָם ‹+Jeremiah 18:15|Je 18:15› (Kt; Qr שְׁבִילֵי; ‖ דְּרָכִים).",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "[שְׁבוּל, שְׁבִיל]: substantivo masculino; caminho, vereda (de YHWH; figurado, do curso da vida)",
+     "fonte": [
+      "artigo truncado na fonte digital depois de “n.[m.”"
+     ],
+     "escaner": {
+      "pagina": 987,
+      "leitura": "artigo completo: “way, path”, etimologia, Sl 77:20 e Jr 18:15 com Kt e Qr",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "68342ba3a3e351bb",
+     "pt_antes": "eb6e6740e8a373d6",
+     "pt_depois": "7d05653c718c5ab5",
+     "links": 0
+    },
+    {
+     "o": 9917,
+     "r": "C",
+     "nota": "acepção 1: glosa recuperada no lugar de “2,”",
+     "edicoes": [
+      {
+       "de": "<b>1.</b>  2, ‹1›",
+       "para": "<b>1.</b>  <i>sétuplo, sete vezes tanto</i>, ‹1›",
+       "por": "o livro traz a glosa; o “2,” é corrupção digital"
+      }
+     ],
+     "fonte": [
+      "“1. 2, Is 30:26”: a fonte digital perdeu “seven-fold, seven times as much”"
+     ],
+     "escaner": {
+      "pagina": 988,
+      "leitura": "“1. seven-fold, seven times as much, Is 30:26”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5010b53b213b6c24",
+     "pt_antes": "8345215990174010",
+     "pt_depois": "83fdb2c1ab2dc267",
+     "links": 8
+    },
+    {
+     "o": 9923,
+     "r": "C",
+     "nota": "leitura de Albrecht em Js 2.17 é a forma feminina הַזֹּה",
+     "edicoes": [
+      {
+       "de": "leia-se הַזּה",
+       "para": "leia-se הַזֹּה",
+       "por": "o livro traz holem sobre o zayin"
+      }
+     ],
+     "fonte": [
+      "“read הַזּה”: a fonte digital perdeu o holem de הַזֹּה"
+     ],
+     "escaner": {
+      "pagina": 989,
+      "leitura": "“Jos 2:17 read הַזֹּה”: patah no he, dagesh e holem no zayin",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5b67cf7b0ed61035",
+     "pt_antes": "94381c3413c07023",
+     "pt_depois": "090f7324667547c9",
+     "links": 41
+    },
+    {
+     "o": 9980,
+     "r": "C",
+     "nota": "emenda de We traz וּשְׁדֵפָֽה, com pe",
+     "edicoes": [
+      {
+       "de": "וּשְׁדֵכָּֽה",
+       "para": "וּשְׁדֵפָֽה",
+       "por": "o livro traz pe, não kaf"
+      }
+     ],
+     "fonte": [
+      "“וּשְׁדֵכָּֽה”: a fonte digital troca o pe do livro por kaf"
+     ],
+     "escaner": {
+      "pagina": 995,
+      "leitura": "“We (and most since) וּשְׁדֵפָֽה׃ לְפָנַי קֻמְךָ וגו׳”, com pe",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "be4cb16bf42114e8",
+     "pt_antes": "df1d68309f3180fc",
+     "pt_depois": "2470ad2a0fb538f3",
+     "links": 2
+    },
+    {
+     "o": 9984,
+     "r": "C",
+     "nota": "Ex 28.2 é erro do livro; nada falta depois de Nm 31.40 +",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Exodus 28:10",
+       "tipo": "emenda",
+       "por": "Ex 28:2 não tem numeral; Ex 28:10 traz שְׁמוֹת הַשִּׁשָּׁה, o numeral depois do substantivo, como pede a alínea"
+      }
+     ],
+     "fonte": [
+      "“Ex 28:2” está assim no próprio livro, por Ex 28:10"
+     ],
+     "escaner": {
+      "pagina": 995,
+      "leitura": "“after n. (late) †Ex 28:2”, assim no livro; “Nu 31:40 + (P)”, sem número depois do +",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e57714cfac70cc21",
+     "pt_antes": "8280dcb51b310470",
+     "pt_depois": "8280dcb51b310470",
+     "links": 38
+    },
+    {
+     "o": 9999,
+     "r": "C",
+     "nota": "livro também não dá forma antes de Gn 41.13; remissão de Jr 50.6 corrigida",
+     "edicoes": [
+      {
+       "de": "‹439› ver <b>Qal</b>",
+       "para": "‹439› ver I. ‹+BDB, שׁוֹבָב|שׁוֹבָב›",
+       "por": "o livro remete a I. שׁוֹבָב, verbete que trata de Jr 50:6"
+      }
+     ],
+     "fonte": [
+      "“Je 50:6 v. Qal”: o livro traz “v. I. שׁוֹבָב”"
+     ],
+     "escaner": {
+      "pagina": 998,
+      "leitura": "“Hiph. Pf. 3 ms. Gn 41:13 +”, sem forma hebraica; no Pōʿl. 3, “Je 50:6 v. I. שׁוֹבָב”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "81220984d3afb3c1",
+     "pt_antes": "56da1b7ede604a73",
+     "pt_depois": "dc5585bec6d7f3d1",
+     "links": 768
+    },
+    {
+     "o": 10027,
+     "r": "C",
+     "nota": "forma do Targum é שַׁוִּי, com vav",
+     "edicoes": [
+      {
+       "de": "שַׁזִּי",
+       "para": "שַׁוִּי",
+       "por": "o livro traz vav, não zayin"
+      }
+     ],
+     "fonte": [
+      "“שַׁזִּי”: a fonte digital troca o vav do livro por zayin"
+     ],
+     "escaner": {
+      "pagina": 1001,
+      "leitura": "“cf. 𝔗 שַׁוִּי כְּ Gn 48:20 Je 29:22”, com vav",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b673373bc04f86a3",
+     "pt_antes": "daa1a4a9db38ee59",
+     "pt_depois": "bf204f455b5c4ae9",
+     "links": 12
+    },
+    {
+     "o": 10028,
+     "r": "C",
+     "nota": "árabe é سَاخَ; Imperfeito do Qal é Lm 3.20",
+     "edicoes": [
+      {
+       "de": "وَاخَ",
+       "para": "سَاخَ",
+       "por": "o livro traz sin inicial"
+      }
+     ],
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Lamentations 3:20",
+       "tipo": "emenda",
+       "por": "o livro traz La 3:20; o versículo contém ותשוח עלי נפשי"
+      }
+     ],
+     "fonte": [
+      "“وَاخَ”: a fonte digital troca o sin do livro por waw",
+      "“La 3:26”: o livro traz La 3:20"
+     ],
+     "escaner": {
+      "pagina": 1001,
+      "leitura": "“Ar. سَاخَ (و) sink down”, com sin; Qal Impf.: “La 3:20 Qr”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "87c3e3da9dbe5d00",
+     "pt_antes": "13bf2e0a10544249",
+     "pt_depois": "84436816cc714e6e",
+     "links": 12
+    },
+    {
+     "o": 10108,
+     "r": "C",
+     "nota": "nada falta depois de Pr 26.13; só o ponto final",
+     "edicoes": [
+      {
+       "de": "literal ‹8›; ‹9›",
+       "para": "literal ‹8›; ‹9›.",
+       "por": "ponto final do livro"
+      }
+     ],
+     "escaner": {
+      "pagina": 1006,
+      "leitura": "“lit. 28:8 Pr 26:13.”: o artigo termina aí, com ponto final",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c8f26a2dd0c50ad0",
+     "pt_antes": "04633c07ae4919f9",
+     "pt_depois": "57a3ceecdd4b673e",
+     "links": 9
+    }
+   ]
+  }
+ ]
+}

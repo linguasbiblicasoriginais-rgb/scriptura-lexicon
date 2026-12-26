@@ -122,11 +122,11 @@ window.ScripturaBDBHpt.batch082={
       "ordinal": 8108,
       "headword": "פָּרַק",
       "ref": "BDB, פָּרַק",
-      "html": "† <big><big>[<span dir=\"rtl\">פָּרַק</span>]</big></big>  <strong>vb. despedaçar, arrancar (</strong>hebraico pós-bíblico <em>retirar</em> (carga, etc.), Pi. <em>separar, despedaçar;</em> árabe <span dir=\"rtl\">فَرَقَ</span> <em>fender, dividir;</em> 𝔏 <span dir=\"rtl\">פְּרַק</span> especialmente <em>resgatar, livrar;</em> siríaco <span dir=\"rtl\">ܦܪܰܩ</span> <em>retirar-se</em> (intrans.), também <em>retirar, livrar;</em> etíope ፈረቀ <em>libertar</em><strong>)</strong>;—<br><strong>Qal</strong>  Pf. 2 ms. <span dir=\"rtl\">וּפָרַקְּתָּ֫</span> <a data-ref=\"Genesis 27:40\" href=\"/Genesis.27.40\">Gn 27:40</a>; Impf. 3 ms. sf. <span dir=\"rtl\">וַיִּפְרְקֵנוּ</span> <a data-ref=\"Psalms 136:24\" href=\"/Psalms.136.24\">ψ 136:24</a>; Pt. act. <span dir=\"rtl\">פֹּרֵק</span> <a data-ref=\"Lamentations 5:8\" href=\"/Lamentations.5.8\">La 5:8</a> <a data-ref=\"Psalms 7:3\" href=\"/Psalms.7.3\">ψ 7:3</a> <em>arrancar</em> o jugo de sobre (<span dir=\"rtl\">מֵעַל</span>) o pescoço <a data-ref=\"Genesis 27:10\" href=\"/Genesis.27.10\">Gn 27:10</a> (J); <em>arrancar</em> de (<span dir=\"rtl\">מִן</span>) inimigos, = <em>livrar</em> (aramaico) <a data-ref=\"Lamentations 5:8\" href=\"/Lamentations.5.8\">La 5:8</a> <a data-ref=\"Psalms 136:24\" href=\"/Psalms.136.24\">ψ 136:24</a>; assim abs. <a data-ref=\"Psalms 7:3\" href=\"/Psalms.7.3\">ψ 7:3</a> (antepondo (<span dir=\"rtl\">וְ</span>)<span dir=\"rtl\">אֵין</span>, 𝔊 𝔖 Che Du We), > Hup Bae al. <em>arrebatar</em> como presa.<br><strong>Pi.</strong>  Impf. 3 ms. <span dir=\"rtl\">יְפָרֵק</span> <a data-ref=\"Zechariah 11:16\" href=\"/Zechariah.11.16\">Zc 11:16</a> <em>arrancará</em> seus cascos; Imv. mpl. <span dir=\"rtl\">פָּֽרְקוּ</span> <a data-ref=\"Exodus 32:2\" href=\"/Exodus.32.2\">Ex 32:2</a> (E) <em>arrancar</em> os brincos de ouro; Pt. <span dir=\"rtl\">מְפָרֵק</span> <a data-ref=\"I Kings 19:11\" href=\"/I_Kings.19.11\">1 K 19:11</a> um vento forte <em>despedaçando</em> montanhas (‖ <span dir=\"rtl\">מְשַׁבֵּר</span>).<br><strong>Hithp.</strong>  <em>arrancar</em> (para si, isto é, de si mesmo Ges<sup>§ 54 f</sup>); Impf. 3 mpl. <span dir=\"rtl\">וַיִּתְפָּֽרְקוּ</span> <a data-ref=\"Exodus 32:3\" href=\"/Exodus.32.3\">Ex 32:3</a> (E), c. acc. <span dir=\"rtl\">אֶת־נִזְמֵי הַוָּהָב</span>; Imv. mpl. <span dir=\"rtl\">הִתְפָּרָ֑קוּ</span> v <a data-ref=\"Exodus 32:24\" href=\"/Exodus.32.24\">24</a> (E; obj. om.); pass. <em>ser arrancado,</em> Pf. 3 pl. <span dir=\"rtl\">הִתְפָּֽרְקוּ</span> <a data-ref=\"Ezekiel 19:12\" href=\"/Ezekiel.19.12\">Ez 19:12</a> (ramos).",
+      "html": "† <big><big>[<span dir=\"rtl\">פָּרַק</span>]</big></big>  <strong>vb. despedaçar, arrancar (</strong>hebraico pós-bíblico <em>retirar</em> (carga, etc.), Pi. <em>separar, despedaçar;</em> árabe <span dir=\"rtl\">فَرَقَ</span> <em>fender, dividir;</em> 𝔗 <span dir=\"rtl\">פְּרַק</span> especialmente <em>resgatar, livrar;</em> siríaco <span dir=\"rtl\">ܦܪܰܩ</span> <em>retirar-se</em> (intrans.), também <em>retirar, livrar;</em> etíope ፈረቀ <em>libertar</em><strong>)</strong>;—<br><strong>Qal</strong>  Pf. 2 ms. <span dir=\"rtl\">וּפָרַקְּתָּ֫</span> <a data-ref=\"Genesis 27:40\" href=\"/Genesis.27.40\">Gn 27:40</a>; Impf. 3 ms. sf. <span dir=\"rtl\">וַיִּפְרְקֵנוּ</span> <a data-ref=\"Psalms 136:24\" href=\"/Psalms.136.24\">ψ 136:24</a>; Pt. act. <span dir=\"rtl\">פֹּרֵק</span> <a data-ref=\"Lamentations 5:8\" href=\"/Lamentations.5.8\">La 5:8</a> <a data-ref=\"Psalms 7:3\" href=\"/Psalms.7.3\">ψ 7:3</a> <em>arrancar</em> o jugo de sobre (<span dir=\"rtl\">מֵעַל</span>) o pescoço <a data-ref=\"Genesis 27:10\" href=\"/Genesis.27.10\">Gn 27:10</a> (J); <em>arrancar</em> de (<span dir=\"rtl\">מִן</span>) inimigos, = <em>livrar</em> (aramaico) <a data-ref=\"Lamentations 5:8\" href=\"/Lamentations.5.8\">La 5:8</a> <a data-ref=\"Psalms 136:24\" href=\"/Psalms.136.24\">ψ 136:24</a>; assim abs. <a data-ref=\"Psalms 7:3\" href=\"/Psalms.7.3\">ψ 7:3</a> (antepondo (<span dir=\"rtl\">וְ</span>)<span dir=\"rtl\">אֵין</span>, 𝔊 𝔖 Che Du We), > Hup Bae al. <em>arrebatar</em> como presa.<br><strong>Pi.</strong>  Impf. 3 ms. <span dir=\"rtl\">יְפָרֵק</span> <a data-ref=\"Zechariah 11:16\" href=\"/Zechariah.11.16\">Zc 11:16</a> <em>arrancará</em> seus cascos; Imv. mpl. <span dir=\"rtl\">פָּֽרְקוּ</span> <a data-ref=\"Exodus 32:2\" href=\"/Exodus.32.2\">Ex 32:2</a> (E) <em>arrancar</em> os brincos de ouro; Pt. <span dir=\"rtl\">מְפָרֵק</span> <a data-ref=\"I Kings 19:11\" href=\"/I_Kings.19.11\">1 K 19:11</a> um vento forte <em>despedaçando</em> montanhas (‖ <span dir=\"rtl\">מְשַׁבֵּר</span>).<br><strong>Hithp.</strong>  <em>arrancar</em> (para si, isto é, de si mesmo Ges<sup>§ 54 f</sup>); Impf. 3 mpl. <span dir=\"rtl\">וַיִּתְפָּֽרְקוּ</span> <a data-ref=\"Exodus 32:3\" href=\"/Exodus.32.3\">Ex 32:3</a> (E), c. acc. <span dir=\"rtl\">אֶת־נִזְמֵי הַזָּהָב</span>; Imv. mpl. <span dir=\"rtl\">הִתְפָּרָ֑קוּ</span> v <a data-ref=\"Exodus 32:24\" href=\"/Exodus.32.24\">24</a> (E; obj. om.); pass. <em>ser arrancado,</em> Pf. 3 pl. <span dir=\"rtl\">הִתְפָּֽרְקוּ</span> <a data-ref=\"Ezekiel 19:12\" href=\"/Ezekiel.19.12\">Ez 19:12</a> (ramos).",
       "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† [פָּרַק] vb. despedaçar, arrancar (hebraico pós-bíblico retirar (carga, etc.), Pi. separar, despedaçar; árabe فَرَقَ fender, dividir; 𝔏 פְּרַק especialmente resgatar, livrar; siríaco ܦܪܰܩ retirar-se (intrans.),",
+      "preview": "[פָּרַק] vb. despedaçar, arrancar: Qal arrancar (o jugo), livrar; Pi. arrancar, despedaçar; Hitp. arrancar de si, ser arrancado.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -135,8 +135,8 @@ window.ScripturaBDBHpt.batch082={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08108-08111-rascunhos.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver se a sigla antes de פְּרַק 'especially redeem, rescue' é 𝔗 e não 𝔏."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 830: 𝔗 פְּרַק esp. redeem, rescue; tear away yoke from off neck Gn 27:40 (J)"
     },
     {
       "ordinal": 8109,
@@ -326,18 +326,18 @@ window.ScripturaBDBHpt.batch082={
       "ordinal": 8120,
       "headword": "פַּרְשֵׂז",
       "ref": "BDB, פַּרְשֵׂז",
-      "html": "† <big><span dir=\"rtl\">פַּרְשֵׂז</span></big>  (Baer, -<span dir=\"rtl\">שֵׁז</span> van d. H. Gi), Inf. abs. <strong>Piʿlēl</strong> (Ges<sup>§ 56</sup>) de <span dir=\"rtl\">פָּרַשׂ</span> (se a leitura for correta), <span dir=\"rtl\">פ׳ עָלָיו עֲנָנוֹ</span> <a data-ref=\"Job 26:9\" href=\"/Job.26.9\">Jb 26:9</a> <em>o estender de sua nuvem sobre ele</em> (mas Bu Du e outros leem <span dir=\"rtl\">פֹּרֵשׂ</span>, <span dir=\"rtl\">פָּרַשׂ</span>, ou <span dir=\"rtl\">פָרשֹׁ</span>).",
+      "html": "† <big><span dir=\"rtl\">פַּרְשֵׂז</span></big>  (Baer, -<span dir=\"rtl\">שֵׁז</span> van d. H. Gi), Inf. abs. <strong>Piʿlēl</strong> (Ges<sup>§ 56</sup>) de <span dir=\"rtl\">פָּרַשׂ</span> (se a leitura for correta), <span dir=\"rtl\">פ׳ עָלָיו עֲנָנוֹ</span> <a data-ref=\"Job 26:9\" href=\"/Job.26.9\">Jb 26:9</a> <em>o estender de sua nuvem sobre ele</em> (mas Bu Du e outros leem <span dir=\"rtl\">פֹּרֵשׂ</span>, <span dir=\"rtl\">פָּרַשׂ</span>, ou <span dir=\"rtl\">פָרֹשׂ</span>).",
       "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† פַּרְשֵׂז (Baer, - שֵׁז van d. H. Gi), Inf. abs. Piʿlēl (Ges § 56 ) de פָּרַשׂ (se a leitura for correta), פ׳ עָלָיו עֲנָנוֹ Jb 26:9 o estender de sua nuvem sobre ele (mas B",
+      "preview": "פַּרְשֵׂז inf. abs. Piʿlēl de פָּרַשׂ (se a leitura for correta): estender (a nuvem), Jó 26.9.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08118-08120-admissao-sublote-01.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a terceira emenda de Bu Du em Jó 26:9: פָרשֹׁ ou פָּרֹשׂ.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 831: read פֹּרֵשׂ, פָּרַשׂ, or פָרֹשׂ (pontos de holem e de sin sobre a última letra)",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -589,18 +589,18 @@ window.ScripturaBDBHpt.batch082={
       "ordinal": 8136,
       "headword": "פַּרְתְּמִים",
       "ref": "BDB, פַּרְתְּמִים",
-      "html": "† <big><span dir=\"rtl\">פַּרְתְּמִים</span></big>  <strong>n.pr.pl. nobres (</strong>empréstimo do persa antigo <em>fratama</em>, <em>primeiro</em>, Spieg<sup>APK 232</sup>, cf. sânscrito <em>prathama;</em> Lag<sup>Arm. Stud. § 2289</sup><strong>)</strong>;—<span dir=\"rtl\">הַפּ׳</span> <a data-ref=\"Esther 1:3\" href=\"/Esther.1.3\">Est 1:3</a>; <a data-ref=\"Esther 6:9\" href=\"/Esther.6.9\">6:9</a> <a data-ref=\"Daniel 1:3\" href=\"/Daniel.1.3\">Dn 1:3</a>.",
+      "html": "† <big><span dir=\"rtl\">פַּרְתְּמִים</span></big>  <strong>n.m.pl. nobres (</strong>empréstimo do persa antigo <em>fratama</em>, <em>primeiro</em>, Spieg<sup>APK 232</sup>, cf. sânscrito <em>prathama;</em> Lag<sup>Arm. Stud. § 2289</sup><strong>)</strong>;—<span dir=\"rtl\">הַפּ׳</span> <a data-ref=\"Esther 1:3\" href=\"/Esther.1.3\">Est 1:3</a>; <a data-ref=\"Esther 6:9\" href=\"/Esther.6.9\">6:9</a> <a data-ref=\"Daniel 1:3\" href=\"/Daniel.1.3\">Dn 1:3</a>.",
       "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† פַּרְתְּמִים n.pr.pl. nobres ( empréstimo do persa antigo fratama , primeiro , Spieg APK 232 , cf. sânscrito prathama; Lag Arm. Stud. § 2289 ) ;— הַפּ׳ Est 1:3 ; 6:9 Dn 1:3 ",
+      "preview": "פַּרְתְּמִים n.m.pl. nobres (empréstimo do persa antigo fratama, primeiro); Et 1.3; 6.9; Dn 1.3.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08130-08140-admissao-sublote-02.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a classe gramatical do lema: n.pr.pl. ou n.[m.]pl.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 832: פַּרְתְּמִים n.m.pl. nobles",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -981,8 +981,8 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08157-08160-admissao-sublote-03.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a vocalização e a numeração do lema: [פְּתִי] ou II. פֶּתִי.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 834: † [פְּתִי] n.f. simplicity, sem numeral",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1101,8 +1101,8 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08166-rascunho.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "ver se Gn 8:6 (J) está junto de חַלּוֹן (2 K 13:17) e não de אֲרֻבּוֹת הַשָּׁמַיִם, que só cabe a Mal 3:10",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 835: window, חַלּוֹן, 2 K 13:17.17, אֲרֻבּוֹת הַשָּׁמַיִם (by י׳ sending rain) Gn 8:6 (J), Mal 3:10; e דַּלְתֵי שָׁמַיִם ψ 78:23",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1121,9 +1121,9 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08167-rascunho.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "ver, no início de פֶּתַח, se o parêntese '(f. 2 S 17:9 but We reads אַחַד...)' consta e com que citação",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 835: traz (f. 2 S 17:9 but We reads אַחַד for אַחַת, and so Albr ZAW xvi (1896), 86), como a fonte digital.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8168,
@@ -1519,7 +1519,7 @@ window.ScripturaBDBHpt.batch082={
       "ordinal": 8192,
       "headword": "פָּתַר",
       "ref": "BDB, פָּתַר",
-      "html": "† <big><big><span dir=\"rtl\">פָּתַר</span></big></big>  <strong>vb. interpretar</strong> (sonho), somente <a data-ref=\"Genesis 40\" href=\"/Genesis.40\">Gn 40</a>, <a data-ref=\"Genesis 41\" href=\"/Genesis.41\">41</a> <strong>(</strong>hebraico pós-bíblico id., aramaico judaico <span dir=\"rtl\">פְּתַר</span>; aparentemente = aramaico <span dir=\"rtl\">פְּשַׁר</span>, <span dir=\"rtl\">ܦܫܰܪ</span>, <em>dissolver</em>, fig. <em>resolver, interpretar</em>, cf. <a data-ref=\"BDB, פֵּ֫שֶׁר\" href=\"/BDB,_פֵּ֫שֶׁר\", dir=\"rtl\">פֵּשֶׁר</a><strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 ms. <span dir=\"rtl\">פָּתַר</span>, c. <span dir=\"rtl\">ל</span> pers. <a data-ref=\"Genesis 40:22\" href=\"/Genesis.40.22\">Gn 40:22</a>; <a data-ref=\"Genesis 41:13\" href=\"/Genesis.41.13\">41:13</a>; abs. <span dir=\"rtl\">פָּתָ֑ר</span> <a data-ref=\"Genesis 40:16\" href=\"/Genesis.40.16\">40:16</a>; <a data-ref=\"Genesis 41:12\" href=\"/Genesis.41.12\">41:12</a>; c. acc. rei: Impf. 3 ms. <span dir=\"rtl\">וַיִּפְתָּר־לָנוּ</span> <a data-ref=\"Genesis 41:12\" href=\"/Genesis.41.12\">41:12</a>; Inf. cstr. <span dir=\"rtl\">לִפְתֹּר</span> <a data-ref=\"Genesis 41:15\" href=\"/Genesis.41.15\">41:15</a>; Pt. act. <span dir=\"rtl\">פֹּתֵר</span> <a data-ref=\"Genesis 40:8\" href=\"/Genesis.40.8\">40:8</a>; <a data-ref=\"Genesis 41:15\" href=\"/Genesis.41.15\">41:15</a>, <span dir=\"rtl\">פּוֹי</span> <a data-ref=\"Genesis 41:8\" href=\"/Genesis.41.8\">41:8</a>.",
+      "html": "† <big><big><span dir=\"rtl\">פָּתַר</span></big></big>  <strong>vb. interpretar</strong> (sonho), somente <a data-ref=\"Genesis 40\" href=\"/Genesis.40\">Gn 40</a>, <a data-ref=\"Genesis 41\" href=\"/Genesis.41\">41</a> <strong>(</strong>hebraico pós-bíblico id., aramaico judaico <span dir=\"rtl\">פְּתַר</span>; aparentemente = aramaico <span dir=\"rtl\">פְּשַׁר</span>, <span dir=\"rtl\">ܦܫܰܪ</span>, <em>dissolver</em>, fig. <em>resolver, interpretar</em>, cf. <a data-ref=\"BDB, פֵּ֫שֶׁר\" href=\"/BDB,_פֵּ֫שֶׁר\", dir=\"rtl\">פֵּשֶׁר</a><strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 ms. <span dir=\"rtl\">פָּתַר</span>, c. <span dir=\"rtl\">ל</span> pers. <a data-ref=\"Genesis 40:22\" href=\"/Genesis.40.22\">Gn 40:22</a>; <a data-ref=\"Genesis 41:13\" href=\"/Genesis.41.13\">41:13</a>; abs. <span dir=\"rtl\">פָּתָ֑ר</span> <a data-ref=\"Genesis 40:16\" href=\"/Genesis.40.16\">40:16</a>; <a data-ref=\"Genesis 41:12\" href=\"/Genesis.41.12\">41:12</a>; c. acc. rei: Impf. 3 ms. <span dir=\"rtl\">וַיִּפְתָּר־לָנוּ</span> <a data-ref=\"Genesis 41:12\" href=\"/Genesis.41.12\">41:12</a>; Inf. cstr. <span dir=\"rtl\">לִפְתֹּר</span> <a data-ref=\"Genesis 41:15\" href=\"/Genesis.41.15\">41:15</a>; Pt. act. <span dir=\"rtl\">פֹּתֵר</span> <a data-ref=\"Genesis 40:8\" href=\"/Genesis.40.8\">40:8</a>; <a data-ref=\"Genesis 41:15\" href=\"/Genesis.41.15\">41:15</a>, <span dir=\"rtl\">פּוֹ׳</span> <a data-ref=\"Genesis 41:8\" href=\"/Genesis.41.8\">41:8</a>.",
       "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1531,8 +1531,8 @@ window.ScripturaBDBHpt.batch082={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08192-rascunho.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Fim do artigo: forma citada para Gn 41:8 (פּוֹי deve ser פּוֹ׳)",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 837: a última forma é פּוֹ׳ (abreviada, com sinal de abreviação) 41:8.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

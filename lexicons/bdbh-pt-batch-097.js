@@ -514,8 +514,8 @@ window.ScripturaBDBHpt.batch097={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T023",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Se a remissão traz I. שׁוּט (com shin) e não שׂוּט.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 962: o livro traz v. I. שׁוּט, com ponto de shin",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -539,11 +539,11 @@ window.ScripturaBDBHpt.batch097={
       "ordinal": 9632,
       "headword": "שֵׂט",
       "ref": "BDB, שֵׂט",
-      "html": "† <big>[<span dir=\"rtl\">שֵׂט</span>, <span dir=\"rtl\">סֵט</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "html": "† <big>[<span dir=\"rtl\">שֵׂט</span>, <span dir=\"rtl\">סֵט</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>aquele que se desvia, rebelde</strong> (?), <strong>atos que se desviam</strong> (do que é reto?);—plural <span dir=\"rtl\">וְשַׁחֲטָה שֵׂטִים הֶעֱמִיקוּ</span> <a data-bdbh-impresso=\"1\" data-ref=\"Hosea 5:2\" href=\"/Hosea.5.2\">Ho 5:2</a> <em>e rebeldes se aprofundaram na matança</em> (ou <span dir=\"rtl\">שַׁחֲתָה</span> <em>na corrupção</em>), mas duvidoso; We Bae Now GASm, cf. Gu<sup>Kau</sup>, <span dir=\"rtl\">וְשַׁחַת הַשִּׁטִּים הֶע׳</span> <em>e a cova de Sitim aprofundaram;</em> <span dir=\"rtl\">עֲשֹׂה סֵטִים</span> <a data-bdbh-impresso=\"1\" data-ref=\"Psalms 101:3\" href=\"/Psalms.101.3\">ψ 101:3</a> <em>praticar atos que se desviam</em> odeio.",
       "source_blob_sha": "bb60f03b8777f3d8bd1b5053a4be4b58cba1dc13",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "שֵׂט, סֵט: substantivo masculino (artigo truncado na fonte)",
+      "preview": "שֵׂט, סֵט: substantivo masculino; aquele que se desvia, rebelde (?); atos que se desviam (do que é reto?)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -551,9 +551,9 @@ window.ScripturaBDBHpt.batch097={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T023",
       "translation_note": "fonte truncada logo após \"n.[m.\"",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Transcrever o artigo [שֵׂט, סֵט] inteiro após \"n.[m.]\": glosa, formas e citações (cf. Os 5.2; Sl 101.3).",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 962: o livro traz o artigo inteiro: swerver, revolter (?), deeds that swerve, com Ho 5:2 e ψ 101:3",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 9633,
@@ -605,8 +605,8 @@ window.ScripturaBDBHpt.batch097={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T023",
       "translation_note": "\"(ms.)\" depois da forma siríaca lido como manuscrito(s); poderia ser \"masculino singular\"",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "O que está entre parênteses depois de ܣܰܘܟܳܐ: \"(ms.)\", \"(m.)\" ou outra sigla.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 962: o livro traz ܣܰܘܟܳܐ (ms.)",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -693,9 +693,9 @@ window.ScripturaBDBHpt.batch097={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T023",
       "translation_note": "\"Akkadian\" em \"SB Wiener Akkadian 1894\" é má expansão de \"Ak.\" (Akademie); restituído \"Ak.\"; o último parêntese (Hofal) não fecha na fonte; \"<\" vertido por \"preferível\"; o link 326 (Gn 18:18) deve ser Gn 28:18",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 1.d (\"without modifier\"), a citação de Jó entre 1 K 18:25 e Ez 30:21; em 1.b, o que segue \"לְמוֹ 40:4\".",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 963: o livro traz 'without modifier 1 K 18:23.25 Jb 14:15; Ez 30:21' e 'לְמוֹ 40:4.40'",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 9641,
@@ -1540,7 +1540,7 @@ window.ScripturaBDBHpt.batch097={
       "ordinal": 9690,
       "headword": "מַשְׂכִּית²",
       "ref": "BDB, מַשְׂכִּית²",
-      "html": "† <big><span dir=\"rtl\">מַשְׂכִּית</span></big>  <strong>substantivo feminino peça vistosa, figura, imaginação</strong>;—absoluto <span dir=\"rtl\">מ׳</span> <a data-ref=\"Leviticus 26:1\" href=\"/Leviticus.26.1\">Lv 26:1</a>, com sufixo <span dir=\"rtl\">מַשְׂכִּיּתוֹ</span> <a data-ref=\"Ezekiel 8:12\" href=\"/Ezekiel.8.12\">Ez 8:12</a>, <span dir=\"rtl\">מַשְׂכִּתוֹ</span> <a data-ref=\"Proverbs 18:11\" href=\"/Proverbs.18.11\">Pr 18:11</a>; plural construto <span dir=\"rtl\">מַשְׂכִּיּוֹת</span> <a data-ref=\"Proverbs 25:11\" href=\"/Proverbs.25.11\">Pr 25:11</a> <a data-ref=\"Psalms 73:7\" href=\"/Psalms.73.7\">ψ 73:7</a>, com sufixo <span dir=\"rtl\">מַשְׂכִּיֹּתָם</span> <a data-ref=\"Numbers 33:52\" href=\"/Numbers.33.52\">Nu 33:52</a>;—<br><strong>1.</strong>  <em>peça vistosa</em>, especificamente <em>figura esculpida</em>, de símbolos idolátricos, <a data-ref=\"Numbers 33:52\" href=\"/Numbers.33.52\">Nu 33:52</a> (P; ‖ <span dir=\"rtl\">צַלְמֵי מַסֵּכֹתָם</span>), <span dir=\"rtl\">אֶכֶן מ׳</span> <a data-ref=\"Leviticus 26:1\" href=\"/Leviticus.26.1\">Lv 26:1</a> (‖ <span dir=\"rtl\">מַצֵּבָה</span> etc.), <span dir=\"rtl\">חַדְרֵי מ׳</span> <a data-ref=\"Ezekiel 8:12\" href=\"/Ezekiel.8.12\">Ez 8:12</a> (preferível a suprimir, Co); nos demais lugares <span dir=\"rtl\">מ׳ כֶּסֶף</span> <a data-ref=\"Proverbs 25:11\" href=\"/Proverbs.25.11\">Pr 25:11</a> <em>entalhes de prata</em>.<br><strong>2.</strong>  <em>imaginação, presunção</em>, <a data-ref=\"Proverbs 18:11\" href=\"/Proverbs.18.11\">Pr 18:11</a>, <span dir=\"rtl\">מ׳ לֵבָב</span> <a data-ref=\"Psalms 73:7\" href=\"/Psalms.73.7\">ψ 73:7</a>.",
+      "html": "† <big><span dir=\"rtl\">מַשְׂכִּית</span></big>  <strong>substantivo feminino peça vistosa, figura, imaginação</strong>;—absoluto <span dir=\"rtl\">מ׳</span> <a data-ref=\"Leviticus 26:1\" href=\"/Leviticus.26.1\">Lv 26:1</a>, com sufixo <span dir=\"rtl\">מַשְׂכִּיּתוֹ</span> <a data-ref=\"Ezekiel 8:12\" href=\"/Ezekiel.8.12\">Ez 8:12</a>, <span dir=\"rtl\">מַשְׂכִּתוֹ</span> <a data-ref=\"Proverbs 18:11\" href=\"/Proverbs.18.11\">Pr 18:11</a>; plural construto <span dir=\"rtl\">מַשְׂכִּיּוֹת</span> <a data-ref=\"Proverbs 25:11\" href=\"/Proverbs.25.11\">Pr 25:11</a> <a data-ref=\"Psalms 73:7\" href=\"/Psalms.73.7\">ψ 73:7</a>, com sufixo <span dir=\"rtl\">מַשְׂכִּיֹּתָם</span> <a data-ref=\"Numbers 33:52\" href=\"/Numbers.33.52\">Nu 33:52</a>;—<br><strong>1.</strong>  <em>peça vistosa</em>, especificamente <em>figura esculpida</em>, de símbolos idolátricos, <a data-ref=\"Numbers 33:52\" href=\"/Numbers.33.52\">Nu 33:52</a> (P; ‖ <span dir=\"rtl\">צַלְמֵי מַסֵּכֹתָם</span>), <span dir=\"rtl\">אֶבֶן מ׳</span> <a data-ref=\"Leviticus 26:1\" href=\"/Leviticus.26.1\">Lv 26:1</a> (‖ <span dir=\"rtl\">מַצֵּבָה</span> etc.), <span dir=\"rtl\">חַדְרֵי מ׳</span> <a data-ref=\"Ezekiel 8:12\" href=\"/Ezekiel.8.12\">Ez 8:12</a> (preferível a suprimir, Co); nos demais lugares <span dir=\"rtl\">מ׳ כֶּסֶף</span> <a data-ref=\"Proverbs 25:11\" href=\"/Proverbs.25.11\">Pr 25:11</a> <em>entalhes de prata</em>.<br><strong>2.</strong>  <em>imaginação, presunção</em>, <a data-ref=\"Proverbs 18:11\" href=\"/Proverbs.18.11\">Pr 18:11</a>, <span dir=\"rtl\">מ׳ לֵבָב</span> <a data-ref=\"Psalms 73:7\" href=\"/Psalms.73.7\">ψ 73:7</a>.",
       "source_blob_sha": "bb60f03b8777f3d8bd1b5053a4be4b58cba1dc13",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1552,8 +1552,8 @@ window.ScripturaBDBHpt.batch097={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T023",
       "translation_note": "אֶכֶן mantido como na fonte (deve ser אֶבֶן, Lv 26:1)",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "confirmar אֶבֶן em 'אֶכֶן מ׳ Lv 26:1'",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 967: o livro traz אֶבֶן מ׳ Lv 26:1",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

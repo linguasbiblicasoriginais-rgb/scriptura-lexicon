@@ -400,18 +400,18 @@ window.ScripturaBDBHpt.batch080={
       "ordinal": 7925,
       "headword": "מִפְלָט²",
       "ref": "BDB, מִפְלָט²",
-      "html": "† <big><span dir=\"rtl\">מִפְלָט</span></big>  <strong>n.</strong>[<strong>m.</strong>] <strong>fuga</strong> (Hup Bae) ou <strong>lugar de fuga</strong> (We Du);—<a data-ref=\"Psalms 55:9\" href=\"/Psalms.55.9\">ψ 55:9</a> se a leitura for correta; 𝔅 Che <span dir=\"rtl\">מְפַלֵּט</span> <em>libertador</em>.",
+      "html": "† <big><span dir=\"rtl\">מִפְלָט</span></big>  <strong>n.</strong>[<strong>m.</strong>] <strong>fuga</strong> (Hup Bae) ou <strong>lugar de fuga</strong> (We Du);—<a data-ref=\"Psalms 55:9\" href=\"/Psalms.55.9\">ψ 55:9</a> se a leitura for correta; 𝔊 Che <span dir=\"rtl\">מְפַלֵּט</span> <em>libertador</em>.",
       "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† מִפְלָט n. [ m. ] fuga (Hup Bae) ou lugar de fuga (We Du);— ψ 55:9 se a leitura for correta; 𝔅 Che מְפַלֵּט libertador .",
+      "preview": "† מִפְלָט n.[m.] fuga (Hup Bae) ou lugar de fuga (We Du); ψ 55:9, se a leitura for correta; 𝔊 Che מְפַלֵּט libertador",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07921-07928-admissao.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver qual sigla precede \"Che\" antes de מְפַלֵּט (a fonte digital traz 𝔅).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 812: «si vera l.; 𝔊 Che מְפַלֵּט deliverer»",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -922,8 +922,8 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07956-rascunho-retido.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Glosa do árabe فَنِى (banish ou vanish) e o sinal '>' em 'c.> אל־י׳' e 'cf.> הפך'.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 815: «Ar. فَنِى pass away, banish»; «fig. c. אֶל־י׳» e «cf. הפך Jos 7:8», sem sinal >; a tradução já está assim",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -942,8 +942,8 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07957-rascunho-retido.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Na lista I 7, ver os numerais de עֻמָּה (\"ii.\") e שָׁנָה (\"II.\").",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 816: «II. עֻמָּה» com numeral em versalete (= ii.) e «II. שָׁנָה Pi.», como no texto atual",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1210,18 +1210,18 @@ window.ScripturaBDBHpt.batch080={
       "ordinal": 7974,
       "headword": "פָּסַג",
       "ref": "BDB, פָּסַג",
-      "html": "† <big><big><span dir=\"rtl\">פָּסַג</span></big></big>  <strong>vb. </strong><br><strong>Pi.</strong>  duv.; se correto, <strong>passar entre (</strong>hebraico pós-bíblico Pi. <em>fender, cortar</em>, também = hebraico bíblico; 𝔗 <span dir=\"rtl\">פְּסַג</span> <em>cortar em dois</em><strong>)</strong>;—imperat. masc. pl. <span dir=\"rtl\">פַּסְּגוּ</span> <a data-ref=\"Psalms 48:14\" href=\"/Psalms.48.14\">ψ 48:14</a> <em>passai entre</em> seus palácios; Gr Che <span dir=\"rtl\">פִּקְדוּ</span>; Du conjectura «possivelmente» <span dir=\"rtl\">פִּסְעוּ</span> <em>dai passos</em>, cf. [hebraico pós-bíblico <span dir=\"rtl\">פָּמַסַע</span>] aramaico <span dir=\"rtl\">פְּסַע</span> <em>dar passos</em>, cf. [<a ,=\"\" data-ref=\"BDB, פָּשַׂע\" dir=\"rtl\" href=\"/BDB,_פָּשַׂע\">פָּשַׂע</a>].",
+      "html": "† <big><big><span dir=\"rtl\">פָּסַג</span></big></big>  <strong>vb. </strong><br><strong>Pi.</strong>  duv.; se correto, <strong>passar entre (</strong>hebraico pós-bíblico Pi. <em>fender, cortar</em>, também = hebraico bíblico; 𝔗 <span dir=\"rtl\">פְּסַג</span> <em>cortar em dois</em><strong>)</strong>;—imperat. masc. pl. <span dir=\"rtl\">פַּסְּגוּ</span> <a data-ref=\"Psalms 48:14\" href=\"/Psalms.48.14\">ψ 48:14</a> <em>passai entre</em> seus palácios; Gr Che <span dir=\"rtl\">פִּקְדוּ</span>; Du conjectura «possivelmente» <span dir=\"rtl\">פִּסְעוּ</span> <em>dai passos</em>, cf. [hebraico pós-bíblico <span dir=\"rtl\">פָּסַע</span>] aramaico <span dir=\"rtl\">פְּסַע</span> <em>dar passos</em>, cf. [<a ,=\"\" data-ref=\"BDB, פָּשַׂע\" dir=\"rtl\" href=\"/BDB,_פָּשַׂע\">פָּשַׂע</a>].",
       "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† פָּסַג vb. Pi. duv.; se correto, passar entre ( hebraico pós-bíblico Pi. fender, cortar , também = hebraico bíblico; 𝔗 פְּסַג cortar em dois ) ;—imperat. masc. pl. פַּסְּגוּ ψ 48:14 passar entre seus palácios; Gr Che פִּקְדוּ ; Du conjectura «possivelmente» פִּסְעוּ dar passos , cf. [hebraico pós-bíblico פָּמַסַע ] aramaico פְּסַע dar passos , cf. [ פָּשַׂע ].",
+      "preview": "פָּסַג vb. Pi. (duvidoso): se correto, passar entre; só em Sl 48.14, «passai entre» seus palácios.",
       "audit_status": "BLOQUEADA",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07969-07977-admissao-parcial.json",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a forma NH entre colchetes antes de \"Aramaic פְּסַע\" (פָּסַע?).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 819: o livro traz [NH פָּסַע] Aram. פְּסַע step",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1290,8 +1290,8 @@ window.ScripturaBDBHpt.batch080={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-13-07978-07980-rascunhos.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Na etimologia, confirmar \"be soothed\" depois de \"soothe, placate [deity]\".",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 820: soothe, placate [deity], < be soothed, Pi. trans.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

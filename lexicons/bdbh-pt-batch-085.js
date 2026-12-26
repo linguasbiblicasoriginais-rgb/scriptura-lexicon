@@ -124,11 +124,11 @@ window.ScripturaBDBHpt.batch085={
       "ordinal": 8408,
       "headword": "צַלְמָ֫וֶת",
       "ref": "BDB, צַלְמָ֫וֶת",
-      "html": "† <big><span dir=\"rtl\">צַלְמָ֫וֶת</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>sombra da morte, sombra profunda</strong>, poét. <strong>(</strong>provavelmente = <span dir=\"rtl\">צֵל</span> + <span dir=\"rtl\">מָוֶת</span>, 𝔊 (geralmente) σκιὰ θανάτου, cf. 𝔖 𝔙, assim Thes Schwally<sup>Leben n. d. Tode, 194</sup>, veja especialmente Nö<sup>ZAW xvii (1897), 183 ff.</sup>; Ew Br e a maioria dos modernos (seguindo comentaristas antigos) leem <span dir=\"rtl\">צַלְמוּת</span> <em>escuridão, escuridão profunda</em>, compare árabe <span dir=\"rtl\">ظَلَمَ</span> iv, assírio [<em>ṣalâmu</em>], etiópico ጸልመ <em>ser negro, escuro</em><strong>)</strong>;—<em>sombra da morte</em>, cf. <span dir=\"rtl\">ظُلْمَةٌ</span> 6, frequentemente ‖ <span dir=\"rtl\">חֹשֶׁךְ</span>, <span dir=\"rtl\">לַיְלָה</span>, etc., e oposto a <span dir=\"rtl\">בֹּקֶר</span>, <span dir=\"rtl\">אוֹר</span>.<br><strong>1.</strong>  = <em>sombra profunda, escuridão</em> (cf. <span dir=\"rtl\">הַרְרֵי אֵל</span>, <span dir=\"rtl\">אַרְזֵי אֵל</span>): <a data-ref=\"Amos 5:8\" href=\"/Amos.5.8\">Am 5:8</a>; <a data-ref=\"Job 3:5\" href=\"/Job.3.5\">Jb 3:5</a>; <a data-ref=\"Job 12:22\" href=\"/Job.12.22\">12:22</a>; <a data-ref=\"Job 24:17\" href=\"/Job.24.17\">24:17a</a>; <a data-ref=\"Job 28:3\" href=\"/Job.28.3\">28:3</a>; <a data-ref=\"Job 34:22\" href=\"/Job.34.22\">34:22</a>; de olhos pesados de tanto chorar <a data-ref=\"Job 16:16\" href=\"/Job.16.16\">16:16</a>; <span dir=\"rtl\">בַּלְהוֹת צ׳</span> <a data-ref=\"Job 24:17\" href=\"/Job.24.17\">24:17b</a> <em>terrores da escuridão</em>.<br><strong>2.</strong>  fig. <strong>a.</strong>  de angústia <a data-ref=\"Jeremiah 13:16\" href=\"/Jeremiah.13.16\">Je 13:16</a> <a data-ref=\"Psalms 107:10\" href=\"/Psalms.107.10\">ψ 107:10</a>, <a data-ref=\"Psalms 107:14\" href=\"/Psalms.107.14\">14</a>; <span dir=\"rtl\">אֶרֶץ צ׳</span> <a data-ref=\"Isaiah 9:1\" href=\"/Isaiah.9.1\">Is 9:1</a>. <strong>b.</strong>  de perigo extremo <a data-ref=\"Jeremiah 2:6\" href=\"/Jeremiah.2.6\">Je 2:6</a> <a data-ref=\"Psalms 23:4\" href=\"/Psalms.23.4\">ψ 23:4</a>; <a data-ref=\"Psalms 44:20\" href=\"/Psalms.44.20\">44:20</a>.<br><strong>3.</strong>  caracterizando o mundo dos mortos, <span dir=\"rtl\">אֶרֶץ חֹשֶׁךְ וצ׳</span> <a data-ref=\"Job 10:21\" href=\"/Job.10.21\">Jb 10:21</a>, <span dir=\"rtl\">כְּמוֹ אֹפֶל צ׳</span> v <a data-ref=\"Job 10:22\" href=\"/Job.10.22\">22</a> (texto duvidoso, veja Bu Du); <span dir=\"rtl\">וְשַׁעֲרֵי צ׳</span> <a data-ref=\"Job 38:17\" href=\"/Job.38.17\">38:17</a> (𝔊 πυλωροὶ δὲ ᾅδου; ‖ <span dir=\"rtl\">שַׁעֲרֵי־מָ֑וֶת</span>).",
+      "html": "† <big><span dir=\"rtl\">צַלְמָ֫וֶת</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>sombra da morte, sombra profunda</strong>, poét. <strong>(</strong>provavelmente = <span dir=\"rtl\">צֵל</span> + <span dir=\"rtl\">מָוֶת</span>, 𝔊 (geralmente) σκιὰ θανάτου, cf. 𝔖 𝔙, assim Thes Schwally<sup>Leben n. d. Tode, 194</sup>, veja especialmente Nö<sup>ZAW xvii (1897), 183 ff.</sup>; Ew Br e a maioria dos modernos (seguindo comentaristas antigos) leem <span dir=\"rtl\">צַלְמוּת</span> <em>escuridão, escuridão profunda</em>, compare árabe <span dir=\"rtl\">ظَلَمَ</span> iv, assírio [<em>ṣalâmu</em>], etiópico ጸልመ <em>ser negro, escuro</em><strong>)</strong>;—<em>sombra da morte</em>, cf. <span dir=\"rtl\">ظُلْمَةٌ</span> <em>escuridão</em>; We<sup>Kl. Proph. 3.ª ed., 81</sup> leria o f. pl. <span dir=\"rtl\">צְלָמוֹת</span>, como <span dir=\"rtl\">ظُلُمَاتٌ</span> Qor 2<sup>16.18</sup>, e com frequência; frequentemente ‖ <span dir=\"rtl\">חֹשֶׁךְ</span>, <span dir=\"rtl\">לַיְלָה</span>, etc., e oposto a <span dir=\"rtl\">בֹּקֶר</span>, <span dir=\"rtl\">אוֹר</span>.<br><strong>1.</strong>  = <em>sombra profunda, escuridão</em> (cf. <span dir=\"rtl\">הַרְרֵי אֵל</span>, <span dir=\"rtl\">אַרְזֵי אֵל</span>): <a data-ref=\"Amos 5:8\" href=\"/Amos.5.8\">Am 5:8</a>; <a data-ref=\"Job 3:5\" href=\"/Job.3.5\">Jb 3:5</a>; <a data-ref=\"Job 12:22\" href=\"/Job.12.22\">12:22</a>; <a data-ref=\"Job 24:17\" href=\"/Job.24.17\">24:17a</a>; <a data-ref=\"Job 28:3\" href=\"/Job.28.3\">28:3</a>; <a data-ref=\"Job 34:22\" href=\"/Job.34.22\">34:22</a>; de olhos pesados de tanto chorar <a data-ref=\"Job 16:16\" href=\"/Job.16.16\">16:16</a>; <span dir=\"rtl\">בַּלְהוֹת צ׳</span> <a data-ref=\"Job 24:17\" href=\"/Job.24.17\">24:17b</a> <em>terrores da escuridão</em>.<br><strong>2.</strong>  fig. <strong>a.</strong>  de angústia <a data-ref=\"Jeremiah 13:16\" href=\"/Jeremiah.13.16\">Je 13:16</a> <a data-ref=\"Psalms 107:10\" href=\"/Psalms.107.10\">ψ 107:10</a>, <a data-ref=\"Psalms 107:14\" href=\"/Psalms.107.14\">14</a>; <span dir=\"rtl\">אֶרֶץ צ׳</span> <a data-ref=\"Isaiah 9:1\" href=\"/Isaiah.9.1\">Is 9:1</a>. <strong>b.</strong>  de perigo extremo <a data-ref=\"Jeremiah 2:6\" href=\"/Jeremiah.2.6\">Je 2:6</a> <a data-ref=\"Psalms 23:4\" href=\"/Psalms.23.4\">ψ 23:4</a>; <a data-ref=\"Psalms 44:20\" href=\"/Psalms.44.20\">44:20</a>.<br><strong>3.</strong>  caracterizando o mundo dos mortos, <span dir=\"rtl\">אֶרֶץ חֹשֶׁךְ וצ׳</span> <a data-ref=\"Job 10:21\" href=\"/Job.10.21\">Jb 10:21</a>, <span dir=\"rtl\">כְּמוֹ אֹפֶל צ׳</span> v <a data-ref=\"Job 10:22\" href=\"/Job.10.22\">22</a> (texto duvidoso, veja Bu Du); <span dir=\"rtl\">וְשַׁעֲרֵי צ׳</span> <a data-ref=\"Job 38:17\" href=\"/Job.38.17\">38:17</a> (𝔊 πυλωροὶ δὲ ᾅδου; ‖ <span dir=\"rtl\">שַׁעֲרֵי־מָ֑וֶת</span>).",
       "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† צַלְמָ֫וֶת s.[m.] sombra da morte, sombra profunda, poét. (provavelmente = צֵל + מָוֶת, 𝔊 (geralmente) σκιὰ θανάτου, cf. 𝔖 𝔙, assim Thes SchwallyLeben n. d. Tode, 194, veja especialmente NöZAW xvii",
+      "preview": "† צַלְמָ֫וֶת s.[m.] sombra da morte, sombra profunda, escuridão; fig. de angústia, de perigo extremo e do mundo dos mortos",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -136,8 +136,8 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08404-08407-08408-rascunhos.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o que segue ظُلْمَةٌ na glosa 'death-shadow' (o '6' solto).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 853: o artigo da p. 853 não tem o trecho; ele vem dos Addenda, p. 1126 (853b): cf. ظُلْمَةٌ darkness; We Kl.Proph. ed. 3, 81 would read fpl. צְלָמוֹת, like ظُلُمَاتٌ Qor 2:16.18, and frequently.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -908,9 +908,9 @@ window.ScripturaBDBHpt.batch085={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-085-08455-08458-rascunhos.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma do Piel em ψ 119:139 (צמחתני ou צמתתני).",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 856: lê-se צִמְּ?ַתְנִי; a terceira letra, de resolução baixa, tanto pode ser ח quanto ת. Forma atual mantida.",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 8456,
@@ -1276,14 +1276,14 @@ window.ScripturaBDBHpt.batch085={
       "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "צנק ( √ do que segue; cf. samaritano ࠑࠍࠒ encerrar ou confinar , e talvez etiópico ጸቈነ: cercar com sebe , Prä BAS i. 374 ; cf. também árabe زَنَقَ atar, restringir, endireitar , siríaco ܙܢܰܩ (nos léxicos; geralmente lançar ) ) .",
+      "preview": "צנק (√ do que segue; cf. samaritano encerrar ou confinar; talvez etiópico cercar com sebe; árabe زَنَقَ atar, restringir, apertar)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08469-08480-admissao.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Se a glosa do árabe زَنَقَ é 'straiten'.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 857: traz \"bind, restrain, straighten\", com gh; o erro (por straiten) é do próprio livro.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

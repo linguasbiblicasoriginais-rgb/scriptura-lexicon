@@ -758,8 +758,8 @@ window.ScripturaBDBHpt.batch105={
       "translator": "T036",
       "translation_note": "Links falsos na fonte: ‹42› é o número de subdivisão \"(2)\", e ‹73› é o numeral 12 (\"12 anos\"), não versículos.",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Seção 3: qual é a citação de Crônicas depois de Nu 1:35 (2 Ch 22:2?)"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1041: 2 + 10 (etc.) Nu 1:35 (P), 2 Ch 22:2 + 18 t."
     },
     {
       "ordinal": 10445,
@@ -879,8 +879,8 @@ window.ScripturaBDBHpt.batch105={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
       "translation_note": "Fonte truncada em 1 b: falta a referência depois de \"of Isr. shattered by י׳\".",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Fim de 1 b: citação após «of Isr. shattered by י׳» (La 3:16?)",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1042: of Isr. shattered by י׳. c. tooth of a fork, sem citação",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1603,9 +1603,9 @@ window.ScripturaBDBHpt.batch105={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T036",
       "translation_note": "Hebraico com erros da fonte, mantidos: הנַּיִא (por הַגַּיְא), הַיְשָׁנָח (por הַיְשָׁנָה), הַמִּזְרָה (por הַמִּזְרָח), שַׁעֲרִי (por שַׁעֲרֵי), הָפִּנִּים (por הַפִּנִּים).",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 2 a, a citação que segue Ne 8:16 após 'appar. = רְחוֹב שׁ׳' (digital: 1 Ch 9:16; talvez 2 Ch 32:6).",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1045: appar. = רְחוֹב שׁ׳ Gn 19:2 (J) Ne 8:16 1 Ch 9:16 + (v. I. ר׳)",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 10494,

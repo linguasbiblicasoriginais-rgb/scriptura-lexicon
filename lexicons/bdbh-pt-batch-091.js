@@ -128,7 +128,7 @@ window.ScripturaBDBHpt.batch091={
       "ordinal": 9008,
       "headword": "קשׂה",
       "ref": "BDB, קשׂה",
-      "html": "<big><big><span dir=\"rtl\">קשׂה</span></big></big>  <strong>(</strong>raiz do seguinte, significado duvidoso; cf. árabe <span dir=\"rtl\">قَشْوَةٌ</span>: etíope ቀሡት <em>urna, jarro;</em> hebraico pós-bíblico <span dir=\"rtl\">קַסְוָה</span> = hebraico bíblico <span dir=\"rtl\">קשׂוה</span>, cf. 𝔗 <span dir=\"rtl\">קַסְוָותָא</span>, ou <span dir=\"rtl\">קסתות</span>; Talmude <span dir=\"rtl\">קִסְטְ</span>, <span dir=\"rtl\">קִיסְטָא</span> uma medida, siríaco <span dir=\"rtl\">ܩܶܣܛܳܐ</span> <em>jarro</em>, (<span dir=\"rtl\">ט</span> depois de <span dir=\"rtl\">ק</span>), Nö<sup>SBAk 1882, 1179</sup> Frä <sup>63, 205</sup> Brock <sup>s.v.</sup><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קשׂה</span></big></big>  <strong>(</strong>raiz do seguinte, significado duvidoso; cf. árabe <span dir=\"rtl\">قَشْوَةٌ</span> <em>cesto de folhas de palmeira;</em> etíope ቀሡት <em>urna, jarro;</em> hebraico pós-bíblico <span dir=\"rtl\">קַסְוָה</span> = hebraico bíblico <span dir=\"rtl\">קשׂוה</span>, cf. 𝔗 <span dir=\"rtl\">קַסְוָותָא</span>, ou <span dir=\"rtl\">קסתות</span>; Talmude <span dir=\"rtl\">קִסְטְ</span>, <span dir=\"rtl\">קִיסְטָא</span> uma medida, siríaco <span dir=\"rtl\">ܩܶܣܛܳܐ</span> <em>jarro</em>, (<span dir=\"rtl\">ט</span> depois de <span dir=\"rtl\">ק</span>), Nö<sup>SBAk 1882, 1179</sup> Frä <sup>63, 205</sup> Brock <sup>s.v.</sup><strong>)</strong>.",
       "source_blob_sha": "37306f5c465ea10703a87407431d68ad1a98b362",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -140,9 +140,9 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "translation_note": "a fonte traz um \"2\" solto antes de \"Ethiopic\", sem sentido no contexto; retirado",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver o que há entre o árabe قَشْوَةٌ e o etíope ቀሡት: glosa perdida e o algarismo 2.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 903: O livro traz \"cf. Ar. قَشْوَةٌ basket of palm-leaves; Eth. ቀሡት urn, jar\", sem algarismo 2.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 9009,
@@ -160,9 +160,9 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "translation_note": "a glosa \"jars of the drink-offering;\" está dentro do rótulo do link 3 na fonte e foi posta no texto; o \"2\" solto antes de \"sf.\" foi retirado (forma com sufixo ausente na fonte)",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a forma com sufixo antes de \"(of table) Ex 25:29\" e o algarismo 2 solto.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 903: O livro traz \"sf. (of table) Ex 25:29\", sem forma hebraica e sem algarismo 2.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 9010,
@@ -408,7 +408,7 @@ window.ScripturaBDBHpt.batch091={
       "ordinal": 9024,
       "headword": "קָשֶׁה",
       "ref": "BDB, קָשֶׁה",
-      "html": "† <big><span dir=\"rtl\">קָשֶׁה</span></big>  <strong>adjetivo duro, severo</strong>;—absoluto <span dir=\"rtl\">ק׳</span> <a data-ref=\"Exodus 18:26\" href=\"/Exodus.18.26\">Ex 18:26</a> +; construto <a data-ref=\"Exodus 32:9\" href=\"/Exodus.32.9\">32:9</a> +; feminino singular <span dir=\"rtl\">קָשָׁה</span> <a data-ref=\"Deuteronomy 26:6\" href=\"/Deuteronomy.26.6\">Dt 26:6</a> +; construto <span dir=\"rtl\">קְשַׁת</span> <a data-ref=\"I Samuel 1:15\" href=\"/I_Samuel.1.15\">1 S 1:15</a>; masculino plural <span dir=\"rtl\">קָשִׁים</span> <a data-ref=\"II Samuel 3:39\" href=\"/II_Samuel.3.39\">2 S 3:39</a>; construto <span dir=\"rtl\">קְשֵׁי</span> <a data-ref=\"Ezekiel 2:4\" href=\"/Ezekiel.2.4\">Ez 2:4</a>; <a data-ref=\"Ezekiel 3:7\" href=\"/Ezekiel.3.7\">3:7</a>; feminino plural <span dir=\"rtl\">קָשׁוֹת</span> <a data-ref=\"Genesis 42:7\" href=\"/Genesis.42.7\">Gn 42:7</a>, <a data-ref=\"Genesis 42:30\" href=\"/Genesis.42.30\">30</a>;—<br><strong>1.</strong>  <em>duro, difícil</em>, de uma questão judicial (<span dir=\"rtl\">דָּבָר</span>) <a data-ref=\"Exodus 18:26\" href=\"/Exodus.18.26\">Ex 18:26</a> (E).<br><strong>2.</strong> <strong>a.</strong>  <em>severo</em>, de batalha <a data-ref=\"II Samuel 2:17\" href=\"/II_Samuel.2.17\">2 S 2:17</a>, vento <a data-ref=\"Isaiah 27:8\" href=\"/Isaiah.27.8\">Is 27:8</a>, servidão (<span dir=\"rtl\">עֲבֹדָה</span>) <a data-ref=\"I Kings 12:4\" href=\"/I_Kings.12.4\">1 K 12:4</a> = <a data-ref=\"II Chronicles 10:4\" href=\"/II_Chronicles.10.4\">2 Ch 10:4</a>; <a data-ref=\"Deuteronomy 26:6\" href=\"/Deuteronomy.26.6\">Dt 26:6</a>; <a data-ref=\"Isaiah 14:3\" href=\"/Isaiah.14.3\">Is 14:3</a>; <a data-ref=\"Exodus 1:14\" href=\"/Exodus.1.14\">Ex 1:14</a>; <a data-ref=\"Exodus 6:9\" href=\"/Exodus.6.9\">6:9</a> (ambos P); como substantivo coletivo <span dir=\"rtl\">הִרְאִיתָ עַמְּךָ קָשָׁה</span> <a data-ref=\"Psalms 60:5\" href=\"/Psalms.60.5\">ψ 60:5</a> <em>fizeste o teu povo ver coisas severas;</em> <span dir=\"rtl\">קְשֵׁה יוֹם</span> <a data-ref=\"Job 30:25\" href=\"/Job.30.25\">Jb 30:25</a> isto é, alguém cujo tempo (vida) é duro, assim <a data-ref=\"I Samuel 1:15\" href=\"/I_Samuel.1.15\">1 S 1:15</a> (lendo <span dir=\"rtl\">קְשַׁת יוֹם</span> em lugar de <span dir=\"rtl\">ק׳ רוּחַ</span>, 𝔊 Th We Dr e outros); <em>severo, áspero</em>, de senhor (<span dir=\"rtl\">אֲדֹנִים</span>) <a data-ref=\"Isaiah 19:4\" href=\"/Isaiah.19.4\">Is 19:4</a>, cf. <a data-ref=\"II Samuel 3:29\" href=\"/II_Samuel.3.29\">2 S 3:29</a> (com <span dir=\"rtl\">מִן</span> comparativo [<span dir=\"rtl\">מִמֶּנּוּ</span>? ver HPS]); <span dir=\"rtl\">הָלוֹךְ וְקָשָׁה עַל־</span> <a data-ref=\"Judges 4:24\" href=\"/Judges.4.24\">Ju 4:24</a> a mão dos filhos de Israel foi <em>ficando cada vez mais severa</em> sobre Jabim; <em>feroz, implacável</em>, da espada de <span dir=\"rtl\">י׳</span> <a data-ref=\"Isaiah 27:1\" href=\"/Isaiah.27.1\">Is 27:1</a> (em figura); <em>áspero, rude</em> <a data-ref=\"I Samuel 25:3\" href=\"/I_Samuel.25.3\">1 S 25:3</a>; <em>coisas severas</em>, de linguagem <a data-ref=\"Genesis 42:7\" href=\"/Genesis.42.7\">Gn 42:7</a>, <a data-ref=\"Genesis 42:30\" href=\"/Genesis.42.30\">30</a> (E; com <span dir=\"rtl\">דִּבֶּר</span>), <a data-ref=\"I Samuel 20:10\" href=\"/I_Samuel.20.10\">1 S 20:10</a> <a data-ref=\"I Kings 12:13\" href=\"/I_Kings.12.13\">1 K 12:13</a> = <a data-ref=\"II Chronicles 10:13\" href=\"/II_Chronicles.10.13\">2 Ch 10:13</a> (todos com <span dir=\"rtl\">עָנָה</span>); <span dir=\"rtl\">וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה</span> <a data-ref=\"I Kings 14:6\" href=\"/I_Kings.14.6\">1 K 14:6</a> <em>sou enviado com uma</em> (<em>mensagem</em>) <em>severa a ti</em> (Ges<sup>§ 121 d. N. 1</sup> Da<sup>Synt. §§ 75 (d), 80</sup>); <span dir=\"rtl\">חָזוּת קָשָׁה</span> <a data-ref=\"Isaiah 21:2\" href=\"/Isaiah.21.2\">Is 21:2</a>. <strong>b.</strong>  <em>feroz, intenso, veemente</em>, de <span dir=\"rtl\">קִנְאָה</span> <a data-ref=\"Song of Songs 8:6\" href=\"/Song_of_Songs.8.6\">Ct 8:6</a> (‖ <span dir=\"rtl\">עַוָּה</span>; cf. <a data-ref=\"Genesis 49:9\" href=\"/Genesis.49.9\">Gn 49:9</a>).<br><strong>3.</strong>  <span dir=\"rtl\">עַם־קְשֵׁה־עֹרֶף</span> <em>um povo de dura cerviz, obstinado</em>, <a data-ref=\"Exodus 32:9\" href=\"/Exodus.32.9\">Ex 32:9</a>; <a data-ref=\"Exodus 33:3\" href=\"/Exodus.33.3\">33:3</a>, <a data-ref=\"Exodus 33:5\" href=\"/Exodus.33.5\">5</a>; <a data-ref=\"Exodus 34:9\" href=\"/Exodus.34.9\">34:9</a> (todos JE), <a data-ref=\"Deuteronomy 9:6\" href=\"/Deuteronomy.9.6\">Dt 9:6</a>, <a data-ref=\"Deuteronomy 9:13\" href=\"/Deuteronomy.9.13\">13</a>; <span dir=\"rtl\">עָרְפְּךָ הַקָּשֶׁה</span>, <a data-ref=\"Deuteronomy 31:27\" href=\"/Deuteronomy.31.27\">31:27</a>; cf. <span dir=\"rtl\">דַּרְכָּם הַקָּשָׁה</span> <a data-ref=\"Judges 2:19\" href=\"/Judges.2.19\">Ju 2:19</a>; <span dir=\"rtl\">קְשֵׁי פָנִים</span> <a data-ref=\"Ezekiel 2:4\" href=\"/Ezekiel.2.4\">Ez 2:4</a> (+ <span dir=\"rtl\">חִזְקֵי־לֵב</span>), <span dir=\"rtl\">קְשֵׁי־לֵב</span> <a data-ref=\"Ezekiel 3:7\" href=\"/Ezekiel.3.7\">3:7</a> (+ <span dir=\"rtl\">חִזְקֵי־מֵצַח</span>); <span dir=\"rtl\">ק׳</span> sozinho = <em>obstinado</em> <a data-ref=\"Isaiah 48:4\" href=\"/Isaiah.48.4\">Is 48:4</a>.",
+      "html": "† <big><span dir=\"rtl\">קָשֶׁה</span></big>  <strong>adjetivo duro, severo</strong>;—absoluto <span dir=\"rtl\">ק׳</span> <a data-ref=\"Exodus 18:26\" href=\"/Exodus.18.26\">Ex 18:26</a> +; construto <a data-ref=\"Exodus 32:9\" href=\"/Exodus.32.9\">32:9</a> +; feminino singular <span dir=\"rtl\">קָשָׁה</span> <a data-ref=\"Deuteronomy 26:6\" href=\"/Deuteronomy.26.6\">Dt 26:6</a> +; construto <span dir=\"rtl\">קְשַׁת</span> <a data-ref=\"I Samuel 1:15\" href=\"/I_Samuel.1.15\">1 S 1:15</a>; masculino plural <span dir=\"rtl\">קָשִׁים</span> <a data-ref=\"II Samuel 3:39\" href=\"/II_Samuel.3.39\">2 S 3:39</a>; construto <span dir=\"rtl\">קְשֵׁי</span> <a data-ref=\"Ezekiel 2:4\" href=\"/Ezekiel.2.4\">Ez 2:4</a>; <a data-ref=\"Ezekiel 3:7\" href=\"/Ezekiel.3.7\">3:7</a>; feminino plural <span dir=\"rtl\">קָשׁוֹת</span> <a data-ref=\"Genesis 42:7\" href=\"/Genesis.42.7\">Gn 42:7</a>, <a data-ref=\"Genesis 42:30\" href=\"/Genesis.42.30\">30</a>;—<br><strong>1.</strong>  <em>duro, difícil</em>, de uma questão judicial (<span dir=\"rtl\">דָּבָר</span>) <a data-ref=\"Exodus 18:26\" href=\"/Exodus.18.26\">Ex 18:26</a> (E).<br><strong>2.</strong> <strong>a.</strong>  <em>severo</em>, de batalha <a data-ref=\"II Samuel 2:17\" href=\"/II_Samuel.2.17\">2 S 2:17</a>, vento <a data-ref=\"Isaiah 27:8\" href=\"/Isaiah.27.8\">Is 27:8</a>, servidão (<span dir=\"rtl\">עֲבֹדָה</span>) <a data-ref=\"I Kings 12:4\" href=\"/I_Kings.12.4\">1 K 12:4</a> = <a data-ref=\"II Chronicles 10:4\" href=\"/II_Chronicles.10.4\">2 Ch 10:4</a>; <a data-ref=\"Deuteronomy 26:6\" href=\"/Deuteronomy.26.6\">Dt 26:6</a>; <a data-ref=\"Isaiah 14:3\" href=\"/Isaiah.14.3\">Is 14:3</a>; <a data-ref=\"Exodus 1:14\" href=\"/Exodus.1.14\">Ex 1:14</a>; <a data-ref=\"Exodus 6:9\" href=\"/Exodus.6.9\">6:9</a> (ambos P); como substantivo coletivo <span dir=\"rtl\">הִרְאִיתָ עַמְּךָ קָשָׁה</span> <a data-ref=\"Psalms 60:5\" href=\"/Psalms.60.5\">ψ 60:5</a> <em>fizeste o teu povo ver coisas severas;</em> <span dir=\"rtl\">קְשֵׁה יוֹם</span> <a data-ref=\"Job 30:25\" href=\"/Job.30.25\">Jb 30:25</a> isto é, alguém cujo tempo (vida) é duro, assim <a data-ref=\"I Samuel 1:15\" href=\"/I_Samuel.1.15\">1 S 1:15</a> (lendo <span dir=\"rtl\">קְשַׁת יוֹם</span> em lugar de <span dir=\"rtl\">ק׳ רוּחַ</span>, 𝔊 Th We Dr e outros); <em>severo, áspero</em>, de senhor (<span dir=\"rtl\">אֲדֹנִים</span>) <a data-ref=\"Isaiah 19:4\" href=\"/Isaiah.19.4\">Is 19:4</a>, cf. <a data-ref=\"II Samuel 3:29\" href=\"/II_Samuel.3.29\">2 S 3:29</a> (com <span dir=\"rtl\">מִן</span> comparativo [<span dir=\"rtl\">מִמֶּנּוּ</span>? ver HPS]); <span dir=\"rtl\">הָלוֹךְ וְקָשָׁה עַל־</span> <a data-ref=\"Judges 4:24\" href=\"/Judges.4.24\">Ju 4:24</a> a mão dos filhos de Israel foi <em>ficando cada vez mais severa</em> sobre Jabim; <em>feroz, implacável</em>, da espada de <span dir=\"rtl\">י׳</span> <a data-ref=\"Isaiah 27:1\" href=\"/Isaiah.27.1\">Is 27:1</a> (em figura); <em>áspero, rude</em> <a data-ref=\"I Samuel 25:3\" href=\"/I_Samuel.25.3\">1 S 25:3</a>; <em>coisas severas</em>, de linguagem <a data-ref=\"Genesis 42:7\" href=\"/Genesis.42.7\">Gn 42:7</a>, <a data-ref=\"Genesis 42:30\" href=\"/Genesis.42.30\">30</a> (E; com <span dir=\"rtl\">דִּבֶּר</span>), <a data-ref=\"I Samuel 20:10\" href=\"/I_Samuel.20.10\">1 S 20:10</a> <a data-ref=\"I Kings 12:13\" href=\"/I_Kings.12.13\">1 K 12:13</a> = <a data-ref=\"II Chronicles 10:13\" href=\"/II_Chronicles.10.13\">2 Ch 10:13</a> (todos com <span dir=\"rtl\">עָנָה</span>); <span dir=\"rtl\">וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה</span> <a data-ref=\"I Kings 14:6\" href=\"/I_Kings.14.6\">1 K 14:6</a> <em>sou enviado com uma</em> (<em>mensagem</em>) <em>severa a ti</em> (Ges<sup>§ 121 d. N. 1</sup> Da<sup>Synt. §§ 75 (d), 80</sup>); <span dir=\"rtl\">חָזוּת קָשָׁה</span> <a data-ref=\"Isaiah 21:2\" href=\"/Isaiah.21.2\">Is 21:2</a>. <strong>b.</strong>  <em>feroz, intenso, veemente</em>, de <span dir=\"rtl\">קִנְאָה</span> <a data-ref=\"Song of Songs 8:6\" href=\"/Song_of_Songs.8.6\">Ct 8:6</a> (‖ <span dir=\"rtl\">עַזָּה</span>; cf. <a data-ref=\"Genesis 49:9\" href=\"/Genesis.49.9\">Gn 49:9</a>).<br><strong>3.</strong>  <span dir=\"rtl\">עַם־קְשֵׁה־עֹרֶף</span> <em>um povo de dura cerviz, obstinado</em>, <a data-ref=\"Exodus 32:9\" href=\"/Exodus.32.9\">Ex 32:9</a>; <a data-ref=\"Exodus 33:3\" href=\"/Exodus.33.3\">33:3</a>, <a data-ref=\"Exodus 33:5\" href=\"/Exodus.33.5\">5</a>; <a data-ref=\"Exodus 34:9\" href=\"/Exodus.34.9\">34:9</a> (todos JE), <a data-ref=\"Deuteronomy 9:6\" href=\"/Deuteronomy.9.6\">Dt 9:6</a>, <a data-ref=\"Deuteronomy 9:13\" href=\"/Deuteronomy.9.13\">13</a>; <span dir=\"rtl\">עָרְפְּךָ הַקָּשֶׁה</span>, <a data-ref=\"Deuteronomy 31:27\" href=\"/Deuteronomy.31.27\">31:27</a>; cf. <span dir=\"rtl\">דַּרְכָּם הַקָּשָׁה</span> <a data-ref=\"Judges 2:19\" href=\"/Judges.2.19\">Ju 2:19</a>; <span dir=\"rtl\">קְשֵׁי פָנִים</span> <a data-ref=\"Ezekiel 2:4\" href=\"/Ezekiel.2.4\">Ez 2:4</a> (+ <span dir=\"rtl\">חִזְקֵי־לֵב</span>), <span dir=\"rtl\">קְשֵׁי־לֵב</span> <a data-ref=\"Ezekiel 3:7\" href=\"/Ezekiel.3.7\">3:7</a> (+ <span dir=\"rtl\">חִזְקֵי־מֵצַח</span>); <span dir=\"rtl\">ק׳</span> sozinho = <em>obstinado</em> <a data-ref=\"Isaiah 48:4\" href=\"/Isaiah.48.4\">Is 48:4</a>.",
       "source_blob_sha": "37306f5c465ea10703a87407431d68ad1a98b362",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -420,8 +420,8 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "translation_note": "a fonte traz ‖ עַוָּה em Ct 8.6, provável erro por עַזָּה; conservado",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Sentido 2b, Ct 8:6: ver se o paralelo impresso é עַזָּה, e não עַוָּה.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 904: O livro traz \"Ct 8:6 (|| עַזָּה; cf. Gn 49:9)\" e, em 2a, \"cf. 2 S 3:39\".",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1212,8 +1212,8 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "conferir a ordem da linha e se \"II. רמה\" vem com vogais (רָמָה, nome de lugar)",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 910: O livro traz \"רָאֲמָה, II. רָאמוֹת, רָאמַת v. רום, II. רמה.\", a última sem vogais.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1300,9 +1300,9 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
       "translation_note": "O link ‹34› (Ec 17:10) parece erro da fonte por Ec 7:10",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "número do versículo de Juízes 20 logo após \"f. רִאשֹׁנָה\", na lista de formas de רִאשׁוֹן",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 911: O livro traz \"f. רִאשֹׁנָה Ju 20:37 +\".",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 9076,
@@ -1377,7 +1377,7 @@ window.ScripturaBDBHpt.batch091={
       "ordinal": 9080,
       "headword": "מְרַאֲשׁוֹת²",
       "ref": "BDB, מְרַאֲשׁוֹת²",
-      "html": "† <big>[<span dir=\"rtl\">מְרַאֲשׁוֹת</span>]</big>  <strong>substantivo</strong> [<strong>feminino</strong>] <strong>plural denominativo lugar junto à cabeça, cabeceira</strong>;—só com sufixo <span dir=\"rtl\">מְרַאֲשֹׁתָיו</span> como advérbio, <em>à sua cabeceira</em> (de quem está deitado) <a data-ref=\"Genesis 28:11\" href=\"/Genesis.28.11\">Gn 28:11</a>, <a data-ref=\"Genesis 28:18\" href=\"/Genesis.28.18\">18</a> (E), <a data-ref=\"I Samuel 19:13\" href=\"/I_Samuel.19.13\">1 S 19:13</a>, <a data-ref=\"I Samuel 19:16\" href=\"/I_Samuel.19.16\">16</a>; <a data-ref=\"I Kings 19:6\" href=\"/I_Kings.19.6\">1 K 19:6</a>; assim Qr <a data-ref=\"I Samuel 26:7\" href=\"/I_Samuel.26.7\">1 S 26:7</a>, <a data-ref=\"I Samuel 26:11\" href=\"/I_Samuel.26.11\">11</a>, <a data-ref=\"I Samuel 26:16\" href=\"/I_Samuel.26.16\">16</a> (Kt <span dir=\"rtl\">מראשׁתו</span>); no v. <a data-ref=\"I Samuel 26:12\" href=\"/I_Samuel.26.12\">12</a> leia-se <span dir=\"rtl\">מִמְּרַאֲשֹׁתָיו</span>, 𝔊 We Dr HPS, em lugar do TM <span dir=\"rtl\">מֵרַאֲשֹׁתֵי שָׁאוּל</span>; <span dir=\"rtl\">מַרְאֲשׁוֹתֵיכֶם</span> <a data-ref=\"Jeremiah 13:18\" href=\"/Jeremiah.13.18\">Je 13:18</a> (<em>toucados</em> AV<sup>m</sup> RV), leia-se <span dir=\"rtl\">מֵרָאשֵׁיכֶם</span>, <em>das vossas cabeças</em>, 𝔅 𝔖 𝔙 Gie Buhl Co<sup>Hpt</sup> (cf., já, Thes).",
+      "html": "† <big>[<span dir=\"rtl\">מְרַאֲשׁוֹת</span>]</big>  <strong>substantivo</strong> [<strong>feminino</strong>] <strong>plural denominativo lugar junto à cabeça, cabeceira</strong>;—só com sufixo <span dir=\"rtl\">מְרַאֲשֹׁתָיו</span> como advérbio, <em>à sua cabeceira</em> (de quem está deitado) <a data-ref=\"Genesis 28:11\" href=\"/Genesis.28.11\">Gn 28:11</a>, <a data-ref=\"Genesis 28:18\" href=\"/Genesis.28.18\">18</a> (E), <a data-ref=\"I Samuel 19:13\" href=\"/I_Samuel.19.13\">1 S 19:13</a>, <a data-ref=\"I Samuel 19:16\" href=\"/I_Samuel.19.16\">16</a>; <a data-ref=\"I Kings 19:6\" href=\"/I_Kings.19.6\">1 K 19:6</a>; assim Qr <a data-ref=\"I Samuel 26:7\" href=\"/I_Samuel.26.7\">1 S 26:7</a>, <a data-ref=\"I Samuel 26:11\" href=\"/I_Samuel.26.11\">11</a>, <a data-ref=\"I Samuel 26:16\" href=\"/I_Samuel.26.16\">16</a> (Kt <span dir=\"rtl\">מראשׁתו</span>); no v. <a data-ref=\"I Samuel 26:12\" href=\"/I_Samuel.26.12\">12</a> leia-se <span dir=\"rtl\">מִמְּרַאֲשֹׁתָיו</span>, 𝔊 We Dr HPS, em lugar do TM <span dir=\"rtl\">מֵרַאֲשֹׁתֵי שָׁאוּל</span>; <span dir=\"rtl\">מַרְאֲשׁוֹתֵיכֶם</span> <a data-ref=\"Jeremiah 13:18\" href=\"/Jeremiah.13.18\">Je 13:18</a> (<em>toucados</em> AV<sup>m</sup> RV), leia-se <span dir=\"rtl\">מֵרָאשֵׁיכֶם</span>, <em>das vossas cabeças</em>, 𝔊 𝔖 𝔙 Gie Buhl Co<sup>Hpt</sup> (cf., já, Thes).",
       "source_blob_sha": "37306f5c465ea10703a87407431d68ad1a98b362",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1388,8 +1388,8 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em Je 13:18, a sigla antes de 𝔖 𝔙 é 𝔊 ou 𝔅?",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 912: O livro traz \"from your heads, 𝔊 𝔖 𝔙 Gie Buhl Co^{Hpt}\".",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1578,8 +1578,8 @@ window.ScripturaBDBHpt.batch091={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "confirmar se em רֹב 1, 'of things', depois de Ez 27:18, está impresso Lv 25:16",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 914: O livro traz \"of things Is 1:11 47:12 Ez 27:18 Lv 27:16 Pr 10:19\"; Lv 25:16 só no fim do artigo.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

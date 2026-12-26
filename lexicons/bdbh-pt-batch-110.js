@@ -759,7 +759,7 @@ window.ScripturaBDBHpt.batch110={
       "ordinal": 10945,
       "headword": "תפל",
       "ref": "BDB, תפל",
-      "html": "I. <big><big><span dir=\"rtl\">תפל</span></big></big>  <strong>(</strong>raiz do seguinte; hebraico pós-bíblico <span dir=\"rtl\">תָּפַל</span>, 𝔗 <span dir=\"rtl\">אִיתַּפַּל</span>, no Midraxe, explicação de <a data-ref=\"Deuteronomy 1:1\" href=\"/Deuteronomy.1.1\">Dt 1:1</a>; sobre <a data-ref=\"II Samuel 22:27\" href=\"/II_Samuel.22.27\">2 S 22:27</a> <span dir=\"rtl\">תִּתַּפָּ֑ל</span> ver <a data-ref=\"BDB, פָּתַל\" href=\"/BDB,_פָּתַל\", dir=\"rtl\">פָּתַל</a>; hebraico pós-bíblico <span dir=\"rtl\">תָּפֵל</span> <em>sem sal</em>, de peixe, <span dir=\"rtl\">תִּפְלָה</span>—hebraico bíblico; o árabe <span dir=\"rtl\">تَفَلَ</span> é <em>cuspir</em>, <span dir=\"rtl\">تُفْلٌ</span> <em>saliva</em><strong>)</strong>.",
+      "html": "I. <big><big><span dir=\"rtl\">תפל</span></big></big>  <strong>(</strong>raiz do seguinte; hebraico pós-bíblico <span dir=\"rtl\">תָּפַל</span>, 𝔗 <span dir=\"rtl\">אִיתַּפַּל</span>, no Midraxe, explicação de <a data-ref=\"Deuteronomy 1:1\" href=\"/Deuteronomy.1.1\">Dt 1:1</a>; sobre <a data-ref=\"II Samuel 22:27\" href=\"/II_Samuel.22.27\">2 S 22:27</a> <span dir=\"rtl\">תִּתַּפָּ֑ל</span> ver <a data-ref=\"BDB, פָּתַל\" href=\"/BDB,_פָּתַל\", dir=\"rtl\">פָּתַל</a>; hebraico pós-bíblico <span dir=\"rtl\">תָּפֵל</span> <em>sem sal</em>, de peixe, <span dir=\"rtl\">תִּפְלָה</span> = hebraico bíblico; o árabe <span dir=\"rtl\">تَفَلَ</span> é <em>cuspir</em>, <span dir=\"rtl\">تُفْلٌ</span> <em>saliva</em><strong>)</strong>.",
       "source_blob_sha": "49e6ec3642730cd1dbd556cc2260b3fd2a4ccbe6",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -771,8 +771,8 @@ window.ScripturaBDBHpt.batch110={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
       "translation_note": "\"תִּפְלָה—BH\" é provavelmente \"= BH\" (igual ao hebraico bíblico); o travessão da fonte foi mantido.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em \"NH תָּפֵל unsalted, of fish, תִּפְלָה—BH\", ver se o sinal antes de BH é \"=\" ou travessão.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1074: NH תָּפֵל unsalted, of fish, תִּפְלָה = BH; Ar.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1018,7 +1018,7 @@ window.ScripturaBDBHpt.batch110={
       "ordinal": 10960,
       "headword": "תֹּ֫פֶת³",
       "ref": "BDB, תֹּ֫פֶת³",
-      "html": "† II. <big><span dir=\"rtl\">תֹּ֫פֶת</span></big>  <strong>nome próprio de lugar</strong> no vale de <span dir=\"rtl\">בֶּן־חִנֹּם</span>, ao sul de Jerusalém <strong>(</strong>etimologia duvidosa, ver GFM<sup>Ency. Bib. Molech</sup>; RS<sup>Sem. i. 357, 2.ª ed. 372, 377</sup> e outros pensam que é aramaico, = 9, cf. <a data-ref=\"BDB, שָׁפַת\" href=\"/BDB,_שָׁפַת\", dir=\"rtl\">שׁפת</a><strong>)</strong>;—com artigo <span dir=\"rtl\">הַתּ׳</span> <a data-ref=\"II Kings 23:10\" href=\"/II_Kings.23.10\">2 K 23:10</a> + 5 vezes, artigo omitido <a data-ref=\"Jeremiah 7:32\" href=\"/Jeremiah.7.32\">Je 7:32</a>; <a data-ref=\"Jeremiah 19:11\" href=\"/Jeremiah.19.11\">19:11</a>, <a data-ref=\"Jeremiah 19:12\" href=\"/Jeremiah.19.12\">12</a>;—lugar de sacrifício de crianças <a data-ref=\"Jeremiah 7:31\" href=\"/Jeremiah.7.31\">Je 7:31</a>, cf. versículo <a data-ref=\"Jeremiah 7:32\" href=\"/Jeremiah.7.32\">32a</a>; <a data-ref=\"Jeremiah 19:6\" href=\"/Jeremiah.19.6\">19:6</a> (cf. versículo <a data-ref=\"Jeremiah 19:5\" href=\"/Jeremiah.19.5\">5</a>), <a data-ref=\"II Kings 23:10\" href=\"/II_Kings.23.10\">2 K 23:10</a>; que se tornará lugar de sepultamento <a data-ref=\"Jeremiah 7:32\" href=\"/Jeremiah.7.32\">Je 7:32</a>b; <a data-ref=\"Jeremiah 19:11\" href=\"/Jeremiah.19.11\">19:11</a>; em símile da cidade profanada versículo <a data-ref=\"Jeremiah 7:12\" href=\"/Jeremiah.7.12\">12</a>, <a data-ref=\"Jeremiah 7:13\" href=\"/Jeremiah.7.13\">13</a> (<span dir=\"rtl\">מְקוֹם הַתּ׳</span>); cenário de uma profecia de Jeremias, versículo <a data-ref=\"Jeremiah 7:14\" href=\"/Jeremiah.7.14\">14</a>;—Ταφες, Ταφεθ (cf. Lag<sup>BN 78</sup>), 𝔊L <a data-ref=\"II Kings 23:10\" href=\"/II_Kings.23.10\">2 K 23:10</a> Θαφφεθ.—Ver GFM<sup> loc. cit.</sup> Salmond<sup>Hast.DB Tophet</sup>.",
+      "html": "† II. <big><span dir=\"rtl\">תֹּ֫פֶת</span></big>  <strong>nome próprio de lugar</strong> no vale de <span dir=\"rtl\">בֶּן־חִנֹּם</span>, ao sul de Jerusalém <strong>(</strong>etimologia duvidosa, ver GFM<sup>Ency. Bib. Molech</sup>; RS<sup>Sem. i. 357, 2.ª ed. 372, 377</sup> e outros pensam que é aramaico, = <em>lugar do fogo</em>, cf. <a data-ref=\"BDB, שָׁפַת\" href=\"/BDB,_שָׁפַת\", dir=\"rtl\">שׁפת</a><strong>)</strong>;—com artigo <span dir=\"rtl\">הַתּ׳</span> <a data-ref=\"II Kings 23:10\" href=\"/II_Kings.23.10\">2 K 23:10</a> + 5 vezes, artigo omitido <a data-ref=\"Jeremiah 7:32\" href=\"/Jeremiah.7.32\">Je 7:32</a>; <a data-ref=\"Jeremiah 19:11\" href=\"/Jeremiah.19.11\">19:11</a>, <a data-ref=\"Jeremiah 19:12\" href=\"/Jeremiah.19.12\">12</a>;—lugar de sacrifício de crianças <a data-ref=\"Jeremiah 7:31\" href=\"/Jeremiah.7.31\">Je 7:31</a>, cf. versículo <a data-ref=\"Jeremiah 7:32\" href=\"/Jeremiah.7.32\">32a</a>; <a data-ref=\"Jeremiah 19:6\" href=\"/Jeremiah.19.6\">19:6</a> (cf. versículo <a data-ref=\"Jeremiah 19:5\" href=\"/Jeremiah.19.5\">5</a>), <a data-ref=\"II Kings 23:10\" href=\"/II_Kings.23.10\">2 K 23:10</a>; que se tornará lugar de sepultamento <a data-ref=\"Jeremiah 7:32\" href=\"/Jeremiah.7.32\">Je 7:32</a>b; <a data-ref=\"Jeremiah 19:11\" href=\"/Jeremiah.19.11\">19:11</a>; em símile da cidade profanada versículo <a data-ref=\"Jeremiah 7:12\" href=\"/Jeremiah.7.12\">12</a>, <a data-ref=\"Jeremiah 7:13\" href=\"/Jeremiah.7.13\">13</a> (<span dir=\"rtl\">מְקוֹם הַתּ׳</span>); cenário de uma profecia de Jeremias, versículo <a data-ref=\"Jeremiah 7:14\" href=\"/Jeremiah.7.14\">14</a>;—Ταφες, Ταφεθ (cf. Lag<sup>BN 78</sup>), 𝔊L <a data-ref=\"II Kings 23:10\" href=\"/II_Kings.23.10\">2 K 23:10</a> Θαφφεθ.—Ver GFM<sup> loc. cit.</sup> Salmond<sup>Hast.DB Tophet</sup>.",
       "source_blob_sha": "49e6ec3642730cd1dbd556cc2260b3fd2a4ccbe6",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1030,9 +1030,9 @@ window.ScripturaBDBHpt.batch110={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
       "translation_note": "\"= 9\" é defeito da fonte: perdeu-se a palavra aramaica ou sua glosa; mantido literalmente.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "O que está impresso depois de \"think Aramaic, =\" e antes de \"cf. שׁפת\".",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1075: al. think Aram., = fire-place, cf. שׁפת",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 10961,
@@ -1169,8 +1169,8 @@ window.ScripturaBDBHpt.batch110={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T041",
       "translation_note": "\"חֵרִיעַ\" na fonte, provavelmente erro por הֵרִיעַ; conservado.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Sentido 2: ver se está הֵרִיעַ (e não חֵרִיעַ); sentido 3: ver se falta \"6:1\" depois de ת׳ לַזָּר כַּפֶּיךָ.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1075: opp. חֵרִיעַ sound an alarm; ת׳ לַזָּר כַּפֶּיךָ, ת׳ כַּף 17:18 22:26",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

@@ -167,8 +167,8 @@ window.ScripturaBDBHpt.batch086={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08510-08519-rascunhos.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir se em Ct 7:5 está 'town' ou 'tower'."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 859: traz \"Ct 7:5 the town which looketh toward (פְּנֵי) Damascus\"."
     },
     {
       "ordinal": 8511,
@@ -399,8 +399,8 @@ window.ScripturaBDBHpt.batch086={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08521-08524-rascunhos.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a vocalização da forma absoluta de 1 K 17:12."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 860: traz צַפּ֑חַתּ, com atnah sob o פ, sem qamets visível, e ponto no ת final."
     },
     {
       "ordinal": 8525,
@@ -470,7 +470,7 @@ window.ScripturaBDBHpt.batch086={
       "ordinal": 8529,
       "headword": "צָפַן",
       "ref": "BDB, צָפַן",
-      "html": "† <big><big><span dir=\"rtl\">צָפַן</span></big></big>  <strong>v.</strong> esconder, entesourar <strong>(</strong>hebraico pós-bíblico id.<em>;</em> TelAm. <em>ṣapânu; pôr-se</em>, do sol<strong>)</strong>;—<br><strong>Qal</strong>  Perf. 3ª m.s. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a>: 2ª m.s. <span dir=\"rtl\">צָפַנְתָּ</span> <a data-ref=\"Job 10:13\" href=\"/Job.10.13\">Jb 10:13</a> +, etc.; Imperf. <span dir=\"rtl\">יִצְפֹּן</span> <a data-ref=\"Job 21:19\" href=\"/Job.21.19\">Jb 21:19</a> + <a data-ref=\"Proverbs 2:7\" href=\"/Proverbs.2.7\">Pr 2:7</a> Qr (Kt <span dir=\"rtl\">וצפן</span>), sf. <span dir=\"rtl\">יִּצְפְּנֵנִי</span> <a data-ref=\"Psalms 27:5\" href=\"/Psalms.27.5\">ψ 27:5</a>, etc.; Part. ativo pl. suf. <span dir=\"rtl\">צֹפְנֶיהָ</span> <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a>; passivo <span dir=\"rtl\">צָפוּן</span> <a data-ref=\"Proverbs 13:22\" href=\"/Proverbs.13.22\">Pr. 13:22</a> +, <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Kt; f. <span dir=\"rtl\">צְפוּנָה</span> <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a>, etc.;— <strong>1.</strong>  trans. <em>esconder</em>, c. acus. de pessoa <a data-ref=\"Exodus 2:2\" href=\"/Exodus.2.2\">Ex 2:2</a> (E), <a data-ref=\"Joshua 2:4\" href=\"/Joshua.2.4\">Jos 2:4</a> (JE), de <em>esconder</em> uma mulher contenciosa, como esconder o vento <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a><sup>(×2)</sup> (se a leitura for correta; cf. Toy); de <span dir=\"rtl\">י׳</span> <em>esconder</em> seus servos (do mal) <a data-ref=\"Psalms 27:5\" href=\"/Psalms.27.5\">ψ 27:5</a>; <a data-ref=\"Psalms 31:21\" href=\"/Psalms.31.21\">31:21</a>: = <em>entesourar</em> algo, <a data-ref=\"Proverbs 10:14\" href=\"/Proverbs.10.14\">Pr 10:14</a>, + <span dir=\"rtl\">אִתְּךָ</span> <em>contigo mesmo</em>, sob tua própria guarda <a data-ref=\"Proverbs 2:1\" href=\"/Proverbs.2.1\">2:1</a> = <a data-ref=\"Proverbs 7:1\" href=\"/Proverbs.7.1\">7:1</a>, no (<span dir=\"rtl\">ב</span>) coração <a data-ref=\"Job 10:13\" href=\"/Job.10.13\">Jb 10:13</a> (suj. <span dir=\"rtl\">י׳</span>; de propósitos secretos), <a data-ref=\"Psalms 119:11\" href=\"/Psalms.119.11\">ψ 119:11</a>, cf. <a data-ref=\"Job 23:12\" href=\"/Job.23.12\">Jb 23:12</a>; + <span dir=\"rtl\">ל</span> de pessoa <a data-ref=\"Proverbs 13:22\" href=\"/Proverbs.13.22\">Pr 13:22</a>; <a data-ref=\"Song of Songs 7:14\" href=\"/Song_of_Songs.7.14\">Ct 7:14</a>, suj. <span dir=\"rtl\">י׳</span> <a data-ref=\"Job 21:19\" href=\"/Job.21.19\">Jb 21:19</a> <em>reservar</em> castigo; bênçãos <a data-ref=\"Psalms 31:20\" href=\"/Psalms.31.20\">ψ 31:20</a>; <a data-ref=\"Proverbs 2:7\" href=\"/Proverbs.2.7\">Pr 2:7</a>; + <span dir=\"rtl\">מִן</span> <a data-ref=\"Job 17:4\" href=\"/Job.17.4\">Jb 17:4</a> <em>tu</em> [Deus] <em>entesouraste</em> o coração deles <em>longe do</em> entendimento, guardaste-o afastado deste; pass., do pecado <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a> (abs.; ‖ <span dir=\"rtl\">צָרוּר</span>); leia-se possivelmente <span dir=\"rtl\">צָפוּן</span> em vez de <span dir=\"rtl\">צָפוּ</span> <a data-ref=\"Job 15:22\" href=\"/Job.15.22\">Jb 15:22</a> <em>reservado</em> para (<span dir=\"rtl\">אֱלֵי</span>) a espada (veja <a data-ref=\"BDB, צָפָה³\" href=\"/BDB,_צָפָה³\", dir=\"rtl\">I. צפה</a>); <span dir=\"rtl\">צָפוּן</span> = <em>lugar precioso, estimado</em> (isto é, Jerusalém) <a data-ref=\"Ezekiel 7:22\" href=\"/Ezekiel.7.22\">Ez 7:22</a>; = <em>tesouro</em> <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Qr (Kt <span dir=\"rtl\">צפינך</span>, veja <span dir=\"rtl\">צפין</span>), <a data-ref=\"Job 20:26\" href=\"/Job.20.26\">Jb 20:26</a> (sobre o texto duvidoso veja Bu); pl. dos <em>preciosos</em> de <span dir=\"rtl\">י׳</span>, seus santos <a data-ref=\"Psalms 83:4\" href=\"/Psalms.83.4\">ψ 83:4</a>. <strong>2.</strong>  intrans. <em>estar escondido, ficar à espreita</em>, abs. <a data-ref=\"Psalms 56:7\" href=\"/Psalms.56.7\">ψ 56:7</a>, c. <span dir=\"rtl\">ל</span> de pessoa <a data-ref=\"Proverbs 1:11\" href=\"/Proverbs.1.11\">Pr 1:11</a>, <a data-ref=\"Proverbs 1:18\" href=\"/Proverbs.1.18\">18</a> e (dos olhos do ímpio) <a data-ref=\"Psalms 10:8\" href=\"/Psalms.10.8\">ψ 10:8</a>.<br><strong>Niph.</strong>  Perf. 3ª m.s. <span dir=\"rtl\">נִצְפַּן</span> <a data-ref=\"Jeremiah 16:17\" href=\"/Jeremiah.16.17\">Je 16:17</a> <em>estar escondido</em> de diante dos (<span dir=\"rtl\">מִנֶּגֶד</span>) olhos de <span dir=\"rtl\">י׳</span> (‖ <span dir=\"rtl\">נִסְתְּרוּ</span>); 3ª pl. <span dir=\"rtl\">נִצְפְּנוּ</span> <a data-ref=\"Job 24:1\" href=\"/Job.24.1\">Jb 24:1</a> + <span dir=\"rtl\">מִשַּׁי</span> <em>reservados da parte de Shadday; reservados</em> para (<span dir=\"rtl\">ל</span>) alguém <a data-ref=\"Job 15:20\" href=\"/Job.15.20\">15:20</a>.<br><strong>Hiph.</strong>  <em>esconder</em>, = <strong>Qal:</strong> Imperf. 2ª m.s. suf. <span dir=\"rtl\">תַּצְפִּנֵנִי</span> <a data-ref=\"Job 14:13\" href=\"/Job.14.13\">Jb 14:13</a>, c. <span dir=\"rtl\">ב</span> locativo; 3ª m.pl. <span dir=\"rtl\">יצפינו</span> <a data-ref=\"Psalms 56:7\" href=\"/Psalms.56.7\">ψ 56:7</a> Kt (mas &lt; Qr veja <strong>Qal</strong>); Inf. cstr. sf. <span dir=\"rtl\">הַצְּפִינוֹ</span> (Ges<sup>§ 20 h</sup>) <a data-ref=\"Exodus 2:3\" href=\"/Exodus.2.3\">Ex 2:3</a> <em>escondê-lo</em>.",
+      "html": "† <big><big><span dir=\"rtl\">צָפַן</span></big></big>  <strong>v.</strong> esconder, entesourar <strong>(</strong>hebraico pós-bíblico id.<em>;</em> TelAm. <em>ṣapânu; pôr-se</em>, do sol<strong>)</strong>;—<br><strong>Qal</strong>  Perf. 3ª m.s. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a>: 2ª m.s. <span dir=\"rtl\">צָפַנְתָּ</span> <a data-ref=\"Job 10:13\" href=\"/Job.10.13\">Jb 10:13</a> +, etc.; Imperf. <span dir=\"rtl\">יִצְפֹּן</span> <a data-ref=\"Job 21:19\" href=\"/Job.21.19\">Jb 21:19</a> + <a data-ref=\"Proverbs 2:7\" href=\"/Proverbs.2.7\">Pr 2:7</a> Qr (Kt <span dir=\"rtl\">וצפן</span>), sf. <span dir=\"rtl\">יִצְפְּנֵנִי</span> <a data-ref=\"Psalms 27:5\" href=\"/Psalms.27.5\">ψ 27:5</a>, etc.; Part. ativo pl. suf. <span dir=\"rtl\">צֹפְנֶיהָ</span> <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a>; passivo <span dir=\"rtl\">צָפוּן</span> <a data-ref=\"Proverbs 13:22\" href=\"/Proverbs.13.22\">Pr. 13:22</a> +, <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Kt; f. <span dir=\"rtl\">צְפוּנָה</span> <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a>, etc.;— <strong>1.</strong>  trans. <em>esconder</em>, c. acus. de pessoa <a data-ref=\"Exodus 2:2\" href=\"/Exodus.2.2\">Ex 2:2</a> (E), <a data-ref=\"Joshua 2:4\" href=\"/Joshua.2.4\">Jos 2:4</a> (JE), de <em>esconder</em> uma mulher contenciosa, como esconder o vento <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a><sup>(×2)</sup> (se a leitura for correta; cf. Toy); de <span dir=\"rtl\">י׳</span> <em>esconder</em> seus servos (do mal) <a data-ref=\"Psalms 27:5\" href=\"/Psalms.27.5\">ψ 27:5</a>; <a data-ref=\"Psalms 31:21\" href=\"/Psalms.31.21\">31:21</a>: = <em>entesourar</em> algo, <a data-ref=\"Proverbs 10:14\" href=\"/Proverbs.10.14\">Pr 10:14</a>, + <span dir=\"rtl\">אִתְּךָ</span> <em>contigo mesmo</em>, sob tua própria guarda <a data-ref=\"Proverbs 2:1\" href=\"/Proverbs.2.1\">2:1</a> = <a data-ref=\"Proverbs 7:1\" href=\"/Proverbs.7.1\">7:1</a>, no (<span dir=\"rtl\">ב</span>) coração <a data-ref=\"Job 10:13\" href=\"/Job.10.13\">Jb 10:13</a> (suj. <span dir=\"rtl\">י׳</span>; de propósitos secretos), <a data-ref=\"Psalms 119:11\" href=\"/Psalms.119.11\">ψ 119:11</a>, cf. <a data-ref=\"Job 23:12\" href=\"/Job.23.12\">Jb 23:12</a>; + <span dir=\"rtl\">ל</span> de pessoa <a data-ref=\"Proverbs 13:22\" href=\"/Proverbs.13.22\">Pr 13:22</a>; <a data-ref=\"Song of Songs 7:14\" href=\"/Song_of_Songs.7.14\">Ct 7:14</a>, suj. <span dir=\"rtl\">י׳</span> <a data-ref=\"Job 21:19\" href=\"/Job.21.19\">Jb 21:19</a> <em>reservar</em> castigo; bênçãos <a data-ref=\"Psalms 31:20\" href=\"/Psalms.31.20\">ψ 31:20</a>; <a data-ref=\"Proverbs 2:7\" href=\"/Proverbs.2.7\">Pr 2:7</a>; + <span dir=\"rtl\">מִן</span> <a data-ref=\"Job 17:4\" href=\"/Job.17.4\">Jb 17:4</a> <em>tu</em> [Deus] <em>entesouraste</em> o coração deles <em>longe do</em> entendimento, guardaste-o afastado deste; pass., do pecado <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a> (abs.; ‖ <span dir=\"rtl\">צָרוּר</span>); leia-se possivelmente <span dir=\"rtl\">צָפוּן</span> em vez de <span dir=\"rtl\">צָפוּ</span> <a data-ref=\"Job 15:22\" href=\"/Job.15.22\">Jb 15:22</a> <em>reservado</em> para (<span dir=\"rtl\">אֱלֵי</span>) a espada (veja <a data-ref=\"BDB, צָפָה³\" href=\"/BDB,_צָפָה³\", dir=\"rtl\">I. צפה</a>); <span dir=\"rtl\">צָפוּן</span> = <em>lugar precioso, estimado</em> (isto é, Jerusalém) <a data-ref=\"Ezekiel 7:22\" href=\"/Ezekiel.7.22\">Ez 7:22</a>; = <em>tesouro</em> <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Qr (Kt <span dir=\"rtl\">צפינך</span>, veja <span dir=\"rtl\">צפין</span>), <a data-ref=\"Job 20:26\" href=\"/Job.20.26\">Jb 20:26</a> (sobre o texto duvidoso veja Bu); pl. dos <em>preciosos</em> de <span dir=\"rtl\">י׳</span>, seus santos <a data-ref=\"Psalms 83:4\" href=\"/Psalms.83.4\">ψ 83:4</a>. <strong>2.</strong>  intrans. <em>estar escondido, ficar à espreita</em>, abs. <a data-ref=\"Psalms 56:7\" href=\"/Psalms.56.7\">ψ 56:7</a>, c. <span dir=\"rtl\">ל</span> de pessoa <a data-ref=\"Proverbs 1:11\" href=\"/Proverbs.1.11\">Pr 1:11</a>, <a data-ref=\"Proverbs 1:18\" href=\"/Proverbs.1.18\">18</a> e (dos olhos do ímpio) <a data-ref=\"Psalms 10:8\" href=\"/Psalms.10.8\">ψ 10:8</a>.<br><strong>Niph.</strong>  Perf. 3ª m.s. <span dir=\"rtl\">נִצְפַּן</span> <a data-ref=\"Jeremiah 16:17\" href=\"/Jeremiah.16.17\">Je 16:17</a> <em>estar escondido</em> de diante dos (<span dir=\"rtl\">מִנֶּגֶד</span>) olhos de <span dir=\"rtl\">י׳</span> (‖ <span dir=\"rtl\">נִסְתְּרוּ</span>); 3ª pl. <span dir=\"rtl\">נִצְפְּנוּ</span> <a data-ref=\"Job 24:1\" href=\"/Job.24.1\">Jb 24:1</a> + <span dir=\"rtl\">מִשַּׁדַּי</span> <em>reservados da parte de Shadday; reservados</em> para (<span dir=\"rtl\">ל</span>) alguém <a data-ref=\"Job 15:20\" href=\"/Job.15.20\">15:20</a>.<br><strong>Hiph.</strong>  <em>esconder</em>, = <strong>Qal:</strong> Imperf. 2ª m.s. suf. <span dir=\"rtl\">תַּצְפִּנֵנִי</span> <a data-ref=\"Job 14:13\" href=\"/Job.14.13\">Jb 14:13</a>, c. <span dir=\"rtl\">ב</span> locativo; 3ª m.pl. <span dir=\"rtl\">יצפינו</span> <a data-ref=\"Psalms 56:7\" href=\"/Psalms.56.7\">ψ 56:7</a> Kt (mas &lt; Qr veja <strong>Qal</strong>); Inf. cstr. sf. <span dir=\"rtl\">הַצְּפִינוֹ</span> (Ges<sup>§ 20 h</sup>) <a data-ref=\"Exodus 2:3\" href=\"/Exodus.2.3\">Ex 2:3</a> <em>escondê-lo</em>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -482,8 +482,8 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08529-rascunho.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a forma hebraica citada em Jb 24:1 (מִשַּׁי ou מִשַּׁדַּי).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 860: traz נִצְפְּנוּ Jb 24:1 + מִשַּׁדַּי; e, em ψ 27:5, יִצְפְּנֵנִי, sem daguesh no yod.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -817,8 +817,8 @@ window.ScripturaBDBHpt.batch086={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08549-08553-rascunhos.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o que vem entre '+ 10 t.' e ψ 84:4 na acepção 1."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 862: traz \"Lv 14:5 + 10 t. Ps. 84:4;\", sem pontuação nem texto intermediário."
     },
     {
       "ordinal": 8550,
@@ -890,18 +890,18 @@ window.ScripturaBDBHpt.batch086={
       "ordinal": 8554,
       "headword": "צפר³",
       "ref": "BDB, צפר³",
-      "html": "IV. <big><big><span dir=\"rtl\">צפר</span></big></big>  <strong>(</strong>√ do seguinte; sentido duvidoso; hebraico pós-bíblico = hebr. bíblico; assim árabe <span dir=\"rtl\">ظُفُرٌ</span>, <span dir=\"rtl\">ظُفْرٌ</span>, etiópico ጽፍር:, assírio <em>ṣupru;</em> aramaico <span dir=\"rtl\">טְפַר</span>, <span dir=\"rtl\">מוּפְרָא</span>, <span dir=\"rtl\">ܛܶܦܪܳܐ</span>, todos <em>unha</em><strong>)</strong>.",
+      "html": "IV. <big><big><span dir=\"rtl\">צפר</span></big></big>  <strong>(</strong>√ do seguinte; sentido duvidoso; hebraico pós-bíblico = hebr. bíblico; assim árabe <span dir=\"rtl\">ظُفُرٌ</span>, <span dir=\"rtl\">ظُفْرٌ</span>, etiópico ጽፍር:, assírio <em>ṣupru;</em> aramaico <span dir=\"rtl\">טְפַר</span>, <span dir=\"rtl\">טוּפְרָא</span>, <span dir=\"rtl\">ܛܶܦܪܳܐ</span>, todos <em>unha</em><strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "IV. צפר ( √ do seguinte; sentido duvidoso; hebraico pós-bíblico = hebr. bíblico; assim árabe ظُفُرٌ , ظُفْرٌ , etiópico ጽፍር:, assírio ṣupru; aramaico טְפַר , מוּפְרָא , ܛܶܦܪܳܐ , todos unha ) .",
+      "preview": "IV. צפר (√ do seguinte; sentido duvidoso; árabe ظُفُرٌ, etiópico ጽፍር:, assírio ṣupru, aramaico טְפַר, טוּפְרָא, todos unha)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "A segunda forma aramaica: מוּפְרָא ou טוּפְרָא.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 862: traz Aram. טְפַר, טוּפְרָא, seguidas da forma siríaca.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1146,8 +1146,8 @@ window.ScripturaBDBHpt.batch086={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08569-rascunho.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o numeral de צרר na remissão final de ii. צֹר (III ou V).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 863: traz \"II. צֹר (flint, knife) v. III. צרר\"; o numeral é do próprio livro.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1186,18 +1186,18 @@ window.ScripturaBDBHpt.batch086={
       "ordinal": 8572,
       "headword": "צָרָב",
       "ref": "BDB, צָרָב",
-      "html": "† <big>[<span dir=\"rtl\">צָרָב</span>]</big>  <strong>adj. ardente, abrasador (</strong>= *<span dir=\"rtl\">צַדָּב</span> Thes al.<strong>)</strong>;—<span dir=\"rtl\">כְּאֵשׁ צָרָ֑בֶת</span> <a data-ref=\"Proverbs 16:27\" href=\"/Proverbs.16.27\">Pr 16:27</a> (símile de palavras).",
+      "html": "† <big>[<span dir=\"rtl\">צָרָב</span>]</big>  <strong>adj. ardente, abrasador (</strong>= *<span dir=\"rtl\">צַרָּב</span> Thes al.<strong>)</strong>;—<span dir=\"rtl\">כְּאֵשׁ צָרָ֑בֶת</span> <a data-ref=\"Proverbs 16:27\" href=\"/Proverbs.16.27\">Pr 16:27</a> (símile de palavras).",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† [ צָרָב ] adj. ardente, abrasador ( = * צַדָּב Thes al. ) ;— כְּאֵשׁ צָרָ֑בֶת Pr 16:27 (símile de palavras).",
+      "preview": "† [צָרָב] adj. ardente, abrasador (= *צַרָּב Thes al.);—כְּאֵשׁ צָרָ֑בֶת Pr 16:27 (símile de palavras).",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "A forma com asterisco: צַדָּב ou צַרָּב.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 863: traz (= *צַרָּב Thes al.), com resh pontuado.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1348,18 +1348,18 @@ window.ScripturaBDBHpt.batch086={
       "ordinal": 8582,
       "headword": "צרח",
       "ref": "BDB, צרח",
-      "html": "II. <big><big><span dir=\"rtl\">צרח</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ضَرَحَ</span> um <span dir=\"rtl\">ضَرِيح</span>, também <em>fender</em> o solo, <em>rasgar, abrir;</em> <span dir=\"rtl\">ضَرِيحٌ</span> <em>câmara sepulcral</em> (com nichos para cadáveres); Nab. <span dir=\"rtl\">צריחה</span> (cf. Nö em Eut<sup>Nab Inschr. 55</sup> Dr<sup>Sm. 76</sup>)<strong>)</strong>.",
+      "html": "II. <big><big><span dir=\"rtl\">צרח</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ضَرَحَ</span> <em>cavar</em> um <span dir=\"rtl\">ضَرِيح</span>, também <em>fender</em> o solo, <em>rasgar, abrir;</em> <span dir=\"rtl\">ضَرِيحٌ</span> <em>câmara sepulcral</em> (com nichos para cadáveres); Nab. <span dir=\"rtl\">צריחה</span> (cf. Nö em Eut<sup>Nab Inschr. 55</sup> Dr<sup>Sm. 76</sup>)<strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "II. צרח ( √ do seguinte; cf. árabe ضَرَحَ um ضَرِيح , também fender o solo, rasgar, abrir; ضَرِيحٌ câmara sepulcral (com nichos para cadáveres); Nab. צריחה (cf. Nö em Eut Nab Inschr. 55 Dr Sm. 76 ) ) .",
+      "preview": "II. צרח (√ do seguinte; cf. árabe ضَرَحَ cavar um ضَرِيح, também fender o solo, rasgar, abrir; ضَرِيحٌ câmara sepulcral)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver se há verbo inglês em itálico entre ضَرَحَ e 'a ضَرِيح'.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 863: traz \"cf. Ar. ضَرَحَ dig a ضَرِيح, also cleave the ground\", com dig em itálico.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -42,7 +42,7 @@ window.ScripturaBDBHpt.batch096={
       "ordinal": 9503,
       "headword": "רפשׁ",
       "ref": "BDB, רפשׁ",
-      "html": "<big><big><span dir=\"rtl\">רפשׁ</span></big></big>  <strong>(</strong>√ do seguinte; hebraico pós-bíblico <span dir=\"rtl\">רֶפֶשׁ</span> = hebraico bíblico; Schulthess <sup>71 f.</sup> compara árabe <span dir=\"rtl\">رَفَثَ</span> <em>falar</em> ou <em>agir obscenamente</em>, e um siríaco <span dir=\"rtl\">ܪܶܦܬܶܐ</span> <em>matar, refugo</em> (não consta em PS Brock e outros)<strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">רפשׁ</span></big></big>  <strong>(</strong>√ do seguinte; hebraico pós-bíblico <span dir=\"rtl\">רֶפֶשׁ</span> = hebraico bíblico; Schulthess <sup>71 f.</sup> compara árabe <span dir=\"rtl\">رَفَثَ</span> <em>falar</em> ou <em>agir obscenamente</em>, e um siríaco <span dir=\"rtl\">ܪ</span>̈<span dir=\"rtl\">ܶܦܬܶܐ</span> <em>escória, refugo</em> (não consta em PS Brock e outros)<strong>)</strong>.",
       "source_blob_sha": "27dca47c16e26f6d4316b9901407ebc12c3da157",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -54,9 +54,9 @@ window.ScripturaBDBHpt.batch096={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "\"slay, refuse\" como sentido do siríaco é suspeito (talvez \"clay, refuse\", barro, refugo); traduzido conforme a fonte.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "ver a glosa inglesa da palavra siríaca ܪܶܦܬܶܐ: 'slay' ou 'slag', e a própria forma siríaca",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 952: o livro traz ܪ̈ܶܦܬܶܐ slag, refuse, com os dois pontos do plural sobre o rish",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 9504,
@@ -229,8 +229,8 @@ window.ScripturaBDBHpt.batch096={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T021",
       "translation_note": "A fonte traz זְר׳ (provável erro por וְר׳) e, no Pual, תְּרָצְהוּ (provável erro por תְּרָצְחוּ); letras mantidas.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "números de Js 21 após 13, 21, 27, 32: '36 (van d. H., Baer, v 38 Gi)'?",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 953: o livro traz 21:13.21.27.32.26 (van d. H., Baer, v 38 Gi; all P)",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -861,8 +861,8 @@ window.ScripturaBDBHpt.batch096={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T022",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "em Js 13.21, a sigla antes de Οροκομ: 𝔊 ou 𝔊L",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 955: o livro traz Jos 13:21 (Ροβοκ, A Ροκομ, 𝔊 Οροκομ), sem L",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

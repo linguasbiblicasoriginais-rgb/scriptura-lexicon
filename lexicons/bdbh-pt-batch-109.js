@@ -54,8 +54,8 @@ window.ScripturaBDBHpt.batch109={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T040",
       "translation_note": "Fonte: \"ת׳ גֶפְשׁ\" (Êx 21.23) é erro de digitalização por נֶפֶשׁ, mantido; falta o parêntese de abertura antes de \"𝔊 ἀνθʼ ὧν often\", restituído; ‹196›:‹197› é a citação única Ez 10.2 partida; \"Biblical Aramaic 𝔗\" mantido como está.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "III. 2 a: conferir se as duas citações \"Gn 1:7\" são Gn 1:9 no impresso",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1066: מִתַּחַת הַשָּׁמַיִם † Gn 1:7; Rarely = תַּחַת or מִתַּחַת לְ׳, Gn 1:7 (P)",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -177,8 +177,8 @@ window.ScripturaBDBHpt.batch109={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T040",
       "translation_note": "Fonte com parêntese não fechado depois de \"Ency. Bib. ishmael\"; restituído.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "conferir se a raiz de \"south country\" é ימא ou ימן",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1066: = south country, √ ימא (cf. II. תֵּימָן acc. to Nö)",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1402,7 +1402,7 @@ window.ScripturaBDBHpt.batch109={
       "ordinal": 10882,
       "headword": "תֹּם²",
       "ref": "BDB, תֹּם²",
-      "html": "† <big><span dir=\"rtl\">תֹּם</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>]<strong>: completude, integridade</strong>;—<span dir=\"rtl\">תֹּם</span> absoluto <a data-ref=\"Proverbs 10:29\" href=\"/Proverbs.10.29\">Pr 10:29</a> +; construto <a data-ref=\"Job 4:6\" href=\"/Job.4.6\">Jb 4:6</a> <a data-ref=\"Psalms 78:72\" href=\"/Psalms.78.72\">ψ 78:72</a>, construto também <span dir=\"rtl\">תָּם־</span> <a data-ref=\"Proverbs 13:6\" href=\"/Proverbs.13.6\">Pr 13:6</a> + 4 vezes; com sufixo <span dir=\"rtl\">תֻּמִּי</span> <a data-ref=\"Psalms 26:1\" href=\"/Psalms.26.1\">ψ 26:1</a> + 11 vezes com sufixo; plural <span dir=\"rtl\">תֻּמִּים</span> <a data-ref=\"Exodus 28:30\" href=\"/Exodus.28.30\">Ex 28:30</a> + 3 vezes; com sufixo <span dir=\"rtl\">תֻּמֶּיךָ</span> <a data-ref=\"Deuteronomy 33:8\" href=\"/Deuteronomy.33.8\">Dt 33:8</a>;—<br><strong>1.</strong>  <em>completude, plenitude:</em> <span dir=\"rtl\">כְּתֻמָּם</span> <a data-ref=\"Isaiah 47:9\" href=\"/Isaiah.47.9\">Is 47:9</a> 2 <span dir=\"rtl\">בְּעֶצֶם תֻּמּוֹ</span> <a data-ref=\"Job 21:23\" href=\"/Job.21.23\">Jb 21:23</a> <em>na sua própria plenitude</em>.<br><strong>2.</strong>  <em>inocência, simplicidade:</em> <span dir=\"rtl\">הלכים לתמם</span> <a data-ref=\"II Samuel 15:11\" href=\"/II_Samuel.15.11\">2 S 15:11</a>; <span dir=\"rtl\">מָשַׁךְ בַּקֶּשֶׁת לְתֻמּוֹ</span> <a data-ref=\"I Kings 22:34\" href=\"/I_Kings.22.34\">1 K 22:34</a> = <a data-ref=\"II Chronicles 18:33\" href=\"/II_Chronicles.18.33\">2 Ch 18:33</a>, isto é, sem alvo definido.<br><strong>3.</strong>  <em>integridade:</em> <span dir=\"rtl\">תֹּם לֵבָב</span> <em>integridade de mente</em> <a data-ref=\"Genesis 20:5\" href=\"/Genesis.20.5\">Gn 20:5</a>, <a data-ref=\"Genesis 20:6\" href=\"/Genesis.20.6\">6</a> (E), <a data-ref=\"I Kings 9:4\" href=\"/I_Kings.9.4\">1 K 9:4</a> <a data-ref=\"Psalms 78:72\" href=\"/Psalms.78.72\">ψ 78:72</a>; <a data-ref=\"Psalms 101:2\" href=\"/Psalms.101.2\">101:2</a>; <span dir=\"rtl\">תָּם־דֶּרֶךְ</span> <a data-ref=\"Proverbs 13:6\" href=\"/Proverbs.13.6\">Pr 13:6</a>; <a data-ref=\"Job 4:6\" href=\"/Job.4.6\">Jb 4:6</a>; (<span dir=\"rtl\">הת</span>)<span dir=\"rtl\">הלך בַּתֹּם</span> <a data-ref=\"Proverbs 10:9\" href=\"/Proverbs.10.9\">Pr 10:9</a>, <span dir=\"rtl\">בְּתֻמּוֹ</span> <a data-ref=\"Proverbs 19:1\" href=\"/Proverbs.19.1\">19:1</a>; <a data-ref=\"Proverbs 20:7\" href=\"/Proverbs.20.7\">20:7</a>; <a data-ref=\"Proverbs 28:6\" href=\"/Proverbs.28.6\">28:6</a>, <span dir=\"rtl\">בְּתֻמִּי</span> <a data-ref=\"Psalms 26:1\" href=\"/Psalms.26.1\">ψ 26:1</a>, <a data-ref=\"Psalms 26:11\" href=\"/Psalms.26.11\">11</a>; <span dir=\"rtl\">הֹלְכֵי תֹם</span> <a data-ref=\"Proverbs 2:7\" href=\"/Proverbs.2.7\">Pr 2:7</a>; <span dir=\"rtl\">תֹּם רָישֶׁר</span> <a data-ref=\"Psalms 25:21\" href=\"/Psalms.25.21\">ψ 25:21</a>; <span dir=\"rtl\">בְּתֻמִּי</span> <a data-ref=\"Psalms 41:13\" href=\"/Psalms.41.13\">41:13</a>; <span dir=\"rtl\">כְּתֻמִּי</span> <a data-ref=\"Psalms 7:9\" href=\"/Psalms.7.9\">7:9</a>; <span dir=\"rtl\">מָעוֹז לַתֹּם</span> <a data-ref=\"Proverbs 10:29\" href=\"/Proverbs.10.29\">Pr 10:29</a>.<br><strong>4.</strong>  <span dir=\"rtl\">תֻּמִּים</span> em <span dir=\"rtl\">אוּרִים וְתֻמִּים</span> (sentido duvidoso, ver <span dir=\"rtl\">אורים</span>) <a data-ref=\"Deuteronomy 33:8\" href=\"/Deuteronomy.33.8\">Dt 33:8</a>, <a data-ref=\"Exodus 28:30\" href=\"/Exodus.28.30\">Ex 28:30</a> (P) <a data-ref=\"Leviticus 8:8\" href=\"/Leviticus.8.8\">Lv 8:8</a> (P), <a data-ref=\"Ezra 2:63\" href=\"/Ezra.2.63\">Ezr 2:63</a> = <a data-ref=\"Nehemiah 7:64\" href=\"/Nehemiah.7.64\">Ne 7:65</a>; + <a data-ref=\"I Samuel 14:41\" href=\"/I_Samuel.14.41\">1 S 14:41</a> (em lugar de <span dir=\"rtl\">תָּמִים</span>) We Dr Bu HPS; também <a data-ref=\"Hosea 3:4\" href=\"/Hosea.3.4\">Ho 3:4</a> (em lugar de <span dir=\"rtl\">תרפים</span>) Che<sup>JQ, July 1899, 564</sup> e <a data-ref=\"Hosea 4:5\" href=\"/Hosea.4.5\">4:5</a> (<span dir=\"rtl\">תֻּמֶּ֑יךָ</span> em lugar de <span dir=\"rtl\">אִמֶּ֑ךָ</span>) Ruben<sup>JQ, April 1899, 44</sup> Che<sup> l.c.</sup>.",
+      "html": "† <big><span dir=\"rtl\">תֹּם</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>]<strong>: completude, integridade</strong>;—<span dir=\"rtl\">תֹּם</span> absoluto <a data-ref=\"Proverbs 10:29\" href=\"/Proverbs.10.29\">Pr 10:29</a> +; construto <a data-ref=\"Job 4:6\" href=\"/Job.4.6\">Jb 4:6</a> <a data-ref=\"Psalms 78:72\" href=\"/Psalms.78.72\">ψ 78:72</a>, construto também <span dir=\"rtl\">תָּם־</span> <a data-ref=\"Proverbs 13:6\" href=\"/Proverbs.13.6\">Pr 13:6</a> + 4 vezes; com sufixo <span dir=\"rtl\">תֻּמִּי</span> <a data-ref=\"Psalms 26:1\" href=\"/Psalms.26.1\">ψ 26:1</a> + 11 vezes com sufixo; plural <span dir=\"rtl\">תֻּמִּים</span> <a data-ref=\"Exodus 28:30\" href=\"/Exodus.28.30\">Ex 28:30</a> + 3 vezes; com sufixo <span dir=\"rtl\">תֻּמֶּיךָ</span> <a data-ref=\"Deuteronomy 33:8\" href=\"/Deuteronomy.33.8\">Dt 33:8</a>;—<br><strong>1.</strong>  <em>completude, plenitude:</em> <span dir=\"rtl\">כְּתֻמָּם</span> <a data-ref=\"Isaiah 47:9\" href=\"/Isaiah.47.9\">Is 47:9</a> <em>segundo a sua plena medida;</em> <span dir=\"rtl\">בְּעֶצֶם תֻּמּוֹ</span> <a data-ref=\"Job 21:23\" href=\"/Job.21.23\">Jb 21:23</a> <em>na sua própria plenitude</em>.<br><strong>2.</strong>  <em>inocência, simplicidade:</em> <span dir=\"rtl\">הלכים לתמם</span> <a data-ref=\"II Samuel 15:11\" href=\"/II_Samuel.15.11\">2 S 15:11</a>; <span dir=\"rtl\">מָשַׁךְ בַּקֶּשֶׁת לְתֻמּוֹ</span> <a data-ref=\"I Kings 22:34\" href=\"/I_Kings.22.34\">1 K 22:34</a> = <a data-ref=\"II Chronicles 18:33\" href=\"/II_Chronicles.18.33\">2 Ch 18:33</a>, isto é, sem alvo definido.<br><strong>3.</strong>  <em>integridade:</em> <span dir=\"rtl\">תֹּם לֵבָב</span> <em>integridade de mente</em> <a data-ref=\"Genesis 20:5\" href=\"/Genesis.20.5\">Gn 20:5</a>, <a data-ref=\"Genesis 20:6\" href=\"/Genesis.20.6\">6</a> (E), <a data-ref=\"I Kings 9:4\" href=\"/I_Kings.9.4\">1 K 9:4</a> <a data-ref=\"Psalms 78:72\" href=\"/Psalms.78.72\">ψ 78:72</a>; <a data-ref=\"Psalms 101:2\" href=\"/Psalms.101.2\">101:2</a>; <span dir=\"rtl\">תָּם־דֶּרֶךְ</span> <a data-ref=\"Proverbs 13:6\" href=\"/Proverbs.13.6\">Pr 13:6</a>; <a data-ref=\"Job 4:6\" href=\"/Job.4.6\">Jb 4:6</a>; (<span dir=\"rtl\">הת</span>)<span dir=\"rtl\">הלך בַּתֹּם</span> <a data-ref=\"Proverbs 10:9\" href=\"/Proverbs.10.9\">Pr 10:9</a>, <span dir=\"rtl\">בְּתֻמּוֹ</span> <a data-ref=\"Proverbs 19:1\" href=\"/Proverbs.19.1\">19:1</a>; <a data-ref=\"Proverbs 20:7\" href=\"/Proverbs.20.7\">20:7</a>; <a data-ref=\"Proverbs 28:6\" href=\"/Proverbs.28.6\">28:6</a>, <span dir=\"rtl\">בְּתֻמִּי</span> <a data-ref=\"Psalms 26:1\" href=\"/Psalms.26.1\">ψ 26:1</a>, <a data-ref=\"Psalms 26:11\" href=\"/Psalms.26.11\">11</a>; <span dir=\"rtl\">הֹלְכֵי תֹם</span> <a data-ref=\"Proverbs 2:7\" href=\"/Proverbs.2.7\">Pr 2:7</a>; <span dir=\"rtl\">תֹּם וָיֹשֶׁר</span> <a data-ref=\"Psalms 25:21\" href=\"/Psalms.25.21\">ψ 25:21</a>; <span dir=\"rtl\">בְּתֻמִּי</span> <a data-ref=\"Psalms 41:13\" href=\"/Psalms.41.13\">41:13</a>; <span dir=\"rtl\">כְּתֻמִּי</span> <a data-ref=\"Psalms 7:9\" href=\"/Psalms.7.9\">7:9</a>; <span dir=\"rtl\">מָעוֹז לַתֹּם</span> <a data-ref=\"Proverbs 10:29\" href=\"/Proverbs.10.29\">Pr 10:29</a>.<br><strong>4.</strong>  <span dir=\"rtl\">תֻּמִּים</span> em <span dir=\"rtl\">אוּרִים וְתֻמִּים</span> (sentido duvidoso, ver <span dir=\"rtl\">אורים</span>) <a data-ref=\"Deuteronomy 33:8\" href=\"/Deuteronomy.33.8\">Dt 33:8</a>, <a data-ref=\"Exodus 28:30\" href=\"/Exodus.28.30\">Ex 28:30</a> (P) <a data-ref=\"Leviticus 8:8\" href=\"/Leviticus.8.8\">Lv 8:8</a> (P), <a data-ref=\"Ezra 2:63\" href=\"/Ezra.2.63\">Ezr 2:63</a> = <a data-ref=\"Nehemiah 7:64\" href=\"/Nehemiah.7.64\">Ne 7:65</a>; + <a data-ref=\"I Samuel 14:41\" href=\"/I_Samuel.14.41\">1 S 14:41</a> (em lugar de <span dir=\"rtl\">תָּמִים</span>) We Dr Bu HPS; também <a data-ref=\"Hosea 3:4\" href=\"/Hosea.3.4\">Ho 3:4</a> (em lugar de <span dir=\"rtl\">תרפים</span>) Che<sup>JQ, July 1899, 564</sup> e <a data-ref=\"Hosea 4:5\" href=\"/Hosea.4.5\">4:5</a> (<span dir=\"rtl\">תֻּמֶּ֑יךָ</span> em lugar de <span dir=\"rtl\">אִמֶּ֑ךָ</span>) Ruben<sup>JQ, April 1899, 44</sup> Che<sup> l.c.</sup>.",
       "source_blob_sha": "da0e0236bb1e7020f504c18263b0f09eaf55e07d",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1414,9 +1414,9 @@ window.ScripturaBDBHpt.batch109={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T040",
       "translation_note": "O \"2\" solto depois de Is 47:9 está na fonte (sentido incerto) e foi mantido. רָישֶׁר parece erro de digitalização por וָיֹשֶׁר; mantido.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em תֹּם 1, ver o que segue Is 47:9: sigla Is², ponto e vírgula ou número.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1070: כְּתֻמָּם Is 47:9 acc. to their full measure; בְּעֶצֶם תֻּמּוֹ Jb 21:23; תֹּם וָיֹשֶׁר ψ 25:21",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 10883,
@@ -1558,7 +1558,7 @@ window.ScripturaBDBHpt.batch109={
       "ordinal": 10891,
       "headword": "תמר",
       "ref": "BDB, תמר",
-      "html": "<big><big><span dir=\"rtl\">תמר</span></big></big>  <strong>(</strong>√ do seguinte; cf. talvez árabe <span dir=\"rtl\">اِتّمَأَرَّ</span> <em>estar ereto, rígido</em> (por exemplo, de lança), assim Buhl<sup>13</sup>, que deriva daí <span dir=\"rtl\">תמר</span> <em>palmeira</em>, e também <span dir=\"rtl\">תִּימָרָה</span>, hebraico pós-bíblico <span dir=\"rtl\">תִּמָּרָה</span> <em>coluna</em> de fumaça, hebraico pós-bíblico <span dir=\"rtl\">תִּמּוּר</span> <em>movimento ascendente</em>, etc., mas estes são denominativos de <span dir=\"rtl\">תָּמָר</span> Levy<sup>NHWB</sup> Buhl<sup>14</sup>; cf. árabe <span dir=\"rtl\">تَمْرٌ</span> <em>tâmara</em>, etiópico ተምር: <em>tamareira</em> idem, ተመርት 5, aramaico <span dir=\"rtl\">תַּמְרָא</span>, <span dir=\"rtl\">ܬܡܰܪܬܳܐ</span> 5, hebraico pós-bíblico <span dir=\"rtl\">תָּמָר</span> <em>tâmara</em> (<em>tamareira</em>)<strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">תמר</span></big></big>  <strong>(</strong>√ do seguinte; cf. talvez árabe <span dir=\"rtl\">اِتّمَأَرَّ</span> <em>estar ereto, rígido</em> (por exemplo, de lança), assim Buhl<sup>13</sup>, que deriva daí <span dir=\"rtl\">תמר</span> <em>palmeira</em>, e também <span dir=\"rtl\">תִּימָרָה</span>, hebraico pós-bíblico <span dir=\"rtl\">תִּמָּרָה</span> <em>coluna</em> de fumaça, hebraico pós-bíblico <span dir=\"rtl\">תִּמּוּר</span> <em>movimento ascendente</em>, etc., mas estes são denominativos de <span dir=\"rtl\">תָּמָר</span> Levy<sup>NHWB</sup> Buhl<sup>14</sup>; cf. árabe <span dir=\"rtl\">تَمْرٌ</span> <em>tâmara</em>, etiópico ተምር: idem, ተመርት: <em>tamareira</em>, aramaico <span dir=\"rtl\">תַּמְרָא</span>, <span dir=\"rtl\">ܬܡܰܪܬܳܐ</span> <em>tamareira</em>, hebraico pós-bíblico <span dir=\"rtl\">תָּמָר</span> <em>tâmara</em> (<em>tamareira</em>)<strong>)</strong>.",
       "source_blob_sha": "da0e0236bb1e7020f504c18263b0f09eaf55e07d",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1570,9 +1570,9 @@ window.ScripturaBDBHpt.batch109={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T040",
       "translation_note": "O \"5\" depois das formas etiópica e siríaca parece erro de digitalização (talvez por \"id.\"); mantido.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "O que está impresso no lugar do \"5\" depois das formas etíope ተመርት e siríaca ܬܡܰܪܬܳܐ.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1071: Eth. ተምር: id., ተመርት: date-palm, Aram. תַּמְרָא, ܬܡܰܪܬܳܐ date-palm, NH תָּמָר date(-palm)",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 10892,
@@ -1625,8 +1625,8 @@ window.ScripturaBDBHpt.batch109={
       "translator": "T040",
       "translation_note": "O rótulo de ‹9› (2 Ch 3:9) parece ser 1Cr 3.9.",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "No fim do verbete, o que antecede \"p. 346\" e se falta remissão a חצצון תמר."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1071: בַּעַל תָּמָר v. בַּעַל (s. p. 346). Fim do artigo"
     },
     {
       "ordinal": 10895,

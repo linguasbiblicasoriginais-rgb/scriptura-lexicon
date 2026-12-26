@@ -230,8 +230,8 @@ window.ScripturaBDBHpt.batch088={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-088-08714-rascunho-retido.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Qal 2, 'c. ב pers.': a série traz mesmo Mi 7:6 duas vezes, antes e depois de Sl 27:12?",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 878: O próprio livro repete a citação: 'c. ב pers. Mi 7:6 ψ 27:12 (false witness), Mi 7:6'.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1012,8 +1012,8 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08761-08764-decisoes.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "conferir se o gênero de קְטוֹרָה é n.f. e não n.m.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 882: O livro traz 'קְטוֹרָה n.m. smoke of sacrifice'.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1200,11 +1200,11 @@ window.ScripturaBDBHpt.batch088={
       "ordinal": 8774,
       "headword": "קִיא",
       "ref": "BDB, קִיא",
-      "html": "† <big><big>[<span dir=\"rtl\">קִיא</span> Nö<sup>ZMG <span dir=\"rtl\"></span>xxxvii <span dir=\"rtl\"></span>(1883), <span dir=\"rtl\"></span>539</sup>]</big></big>  <strong>v. vomitar, expelir, regurgitar (</strong>hebraico pós-bíblico id., Hiph.; assírio <em>ḳâʾu, cuspir</em> Meissn<sup>Suppl. 83</sup>; árabe <span dir=\"rtl\">قَاءَ</span> <em>vomitar;</em> etíope [[ቀይአ",
+      "html": "† <big><big>[<span dir=\"rtl\">קִיא</span> Nö<sup>ZMG <span dir=\"rtl\"></span>xxxvii <span dir=\"rtl\"></span>(1883), <span dir=\"rtl\"></span>539</sup>]</big></big>  <strong>v. vomitar, expelir, regurgitar (</strong>hebraico pós-bíblico id., Hiph.; assírio <em>ḳâʾu, cuspir</em> Meissn<sup>Suppl. 83</sup>; árabe <span dir=\"rtl\">قَاءَ</span> <em>vomitar;</em> etíope [ቀይአ:] ቄአ: <em>vomitar</em><strong>)</strong>;—<br><strong>Qal</strong>  Pt. f. <span dir=\"rtl\">קָאָה</span> <a data-bdbh-impresso=\"1\" data-ref=\"Leviticus 18:28\" href=\"/Leviticus.18.28\">Lv 18:28</a>, mas leia-se prov. <span dir=\"rtl\">קָ֫אָה</span>, Pf. 3 fs. (Di Baen); Impf. (<strong>Qal</strong> ou <strong>Hiph.</strong>) 3 ms. <span dir=\"rtl\">וַיָּקִא</span> <a data-bdbh-impresso=\"1\" data-ref=\"Jonah 2:11\" href=\"/Jonah.2.11\">Jn 2:11</a>, suf. <span dir=\"rtl\">וַיְקִיאֶנּוּ</span> <a data-bdbh-impresso=\"1\" data-ref=\"Job 20:15\" href=\"/Job.20.15\">Jb 20:15</a>; 3 fs. <span dir=\"rtl\">תָּקִיא</span> <a data-bdbh-impresso=\"1\" data-ref=\"Leviticus 18:28\" href=\"/Leviticus.18.28\">Lv 18:28</a> <a data-bdbh-impresso=\"1\" data-ref=\"Leviticus 20:22\" href=\"/Leviticus.20.22\">20:22</a>, <span dir=\"rtl\">וַתָּקִא</span> <a data-bdbh-impresso=\"1\" data-ref=\"Leviticus 18:25\" href=\"/Leviticus.18.25\">18:25</a>; 2 ms. suf. <span dir=\"rtl\">תְּקִיאֶנָּה</span> <a data-bdbh-impresso=\"1\" data-ref=\"Proverbs 23:8\" href=\"/Proverbs.23.8\">Pr 23:8</a>;<br><strong>Hiph.</strong>  Pf. suf. consec. <span dir=\"rtl\">וַהֲקִאֹתוֹ</span> <a data-bdbh-impresso=\"1\" data-ref=\"Proverbs 25:16\" href=\"/Proverbs.25.16\">25:16</a>; todos <em>vomitar</em>:—com ac., lit. <a data-bdbh-impresso=\"1\" data-ref=\"Proverbs 23:8\" href=\"/Proverbs.23.8\">Pr 23:8</a> <a data-bdbh-impresso=\"1\" data-ref=\"Proverbs 25:16\" href=\"/Proverbs.25.16\">25:16</a> <a data-bdbh-impresso=\"1\" data-ref=\"Jonah 2:11\" href=\"/Jonah.2.11\">Jn 2:11</a>; fig. da terra que expulsa os habitantes <a data-bdbh-impresso=\"1\" data-ref=\"Leviticus 18:25\" href=\"/Leviticus.18.25\">Lv 18:25</a>, <a data-bdbh-impresso=\"1\" data-ref=\"Leviticus 18:28\" href=\"/Leviticus.18.28\">28</a><sup>(×2)</sup> <a data-bdbh-impresso=\"1\" data-ref=\"Leviticus 20:22\" href=\"/Leviticus.20.22\">20:22</a> (todos H); de <em>regurgitar</em> riquezas <a data-bdbh-impresso=\"1\" data-ref=\"Job 20:15\" href=\"/Job.20.15\">Jb 20:15</a>.",
       "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "קִיא: verbo; vomitar, expelir, regurgitar (artigo incompleto na fonte digital)",
+      "preview": "קִיא: verbo; vomitar, expelir, regurgitar; literal e figurado, da terra que expulsa os habitantes e de riquezas devolvidas",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1212,9 +1212,9 @@ window.ScripturaBDBHpt.batch088={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-088-08766-08777-08774-fragmento.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Copiar o artigo קיא inteiro a partir do etíope: formas, acepções e citações do Qal e do Hifil.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 883: O livro completa o artigo depois do etíope: Qal, Impf. (Qal ou Hiph.), Hiph. e os usos literal e figurado, até Jb 20:15.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8775,

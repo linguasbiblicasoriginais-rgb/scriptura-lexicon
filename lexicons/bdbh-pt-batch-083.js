@@ -70,9 +70,9 @@ window.ScripturaBDBHpt.batch083={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08204-rascunho.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "ver em 1 b a lista '1 S 25:2, 5, 18': se o 5 existe, é outro número ou pertence a 'cinco 1 S 25:18'",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 838: traz 1 S 25:2.5.18 em sobrescrito; o 5 é versículo citado pelo próprio livro.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8205,
@@ -1036,9 +1036,9 @@ window.ScripturaBDBHpt.batch083={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08261-08270-admissao-parcial.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ler as formas árabe, assíria e de Tel el-Amarna que precedem \"back\" em II. צֹהַר.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 844: traz só as siglas \"cf. Ar. As. TelAm. back\", sem formas; estas estão na raiz צהר, p. 843.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8264,

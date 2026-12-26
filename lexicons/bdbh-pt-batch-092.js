@@ -25,7 +25,7 @@ window.ScripturaBDBHpt.batch092={
       "ordinal": 9102,
       "headword": "רָבַד",
       "ref": "BDB, רָבַד",
-      "html": "† II. <big><big>[<span dir=\"rtl\">רָבַד</span>]</big></big>  <strong>verbo estender cobertas, adornar (</strong>cf. árabe <span dir=\"rtl\">رَبَدَ</span> V <em>mostrar manchas de cor, nublar-se</em> (do céu); hebraico pós-bíblico <span dir=\"rtl\">רֹבֶד</span> <em>pavimento, terraço pavimentado</em>, 𝔗 <span dir=\"rtl\">רוֹבֵדָא</span> <em>pavimento</em><strong>)</strong>;—<br><strong>Qal</strong>  perfeito 1.ª pessoa singular <span dir=\"rtl\">מַרְבַדִּים רָבַדְתִּי עַרְשִׂי</span> <a data-ref=\"Proverbs 7:16\" href=\"/Proverbs.7.16\">Pr 7:16</a> <em>com cobertas</em> (colchas) <em>cobri o meu leito;</em> leia-se também imperfeito 3.ª pessoa masculina singular <span dir=\"rtl\">וַיִּרְבְּדוּ לְשָׁאוּל</span> <a data-ref=\"I Samuel 9:25\" href=\"/I_Samuel.9.25\">1 S 9:25</a> 𝔅 Th We Dr e outros (em lugar do TM <span dir=\"rtl\">וַיְדַבֵּר עִם שׁ׳</span>), com objeto omitido.",
+      "html": "† II. <big><big>[<span dir=\"rtl\">רָבַד</span>]</big></big>  <strong>verbo estender cobertas, adornar (</strong>cf. árabe <span dir=\"rtl\">رَبَدَ</span> V <em>mostrar manchas de cor, nublar-se</em> (do céu); hebraico pós-bíblico <span dir=\"rtl\">רֹבֶד</span> <em>pavimento, terraço pavimentado</em>, 𝔗 <span dir=\"rtl\">רוֹבֵדָא</span> <em>pavimento</em><strong>)</strong>;—<br><strong>Qal</strong>  perfeito 1.ª pessoa singular <span dir=\"rtl\">מַרְבַדִּים רָבַדְתִּי עַרְשִׂי</span> <a data-ref=\"Proverbs 7:16\" href=\"/Proverbs.7.16\">Pr 7:16</a> <em>com cobertas</em> (colchas) <em>cobri o meu leito;</em> leia-se também imperfeito 3.ª pessoa masculina singular <span dir=\"rtl\">וַיִּרְבְּדוּ לְשָׁאוּל</span> <a data-ref=\"I Samuel 9:25\" href=\"/I_Samuel.9.25\">1 S 9:25</a> 𝔊 Th We Dr e outros (em lugar do TM <span dir=\"rtl\">וַיְדַבֵּר עִם שׁ׳</span>), com objeto omitido.",
       "source_blob_sha": "1a58eb57f7ef1b6c7e12aa90105eff413176e63a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -37,8 +37,8 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
       "translation_note": "a fonte classifica וַיִּרְבְּדוּ como 3 ms., embora a forma seja plural",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 1 S 9:25, a sigla antes de Th We Dr é 𝔊 ou 𝔅?",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 914: O livro traz \"1 S 9:25 𝔊 Th We Dr al.\".",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -108,8 +108,8 @@ window.ScripturaBDBHpt.batch092={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T014",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Is 9:6, fim da acepção 2: vocalização da leitura de Du, que na fonte digital (לְמַרְבֵּה) é igual à forma do texto",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 916: O livro traz לְמַרְבֵּה nas duas ocorrências, no texto e na leitura de Du.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -923,7 +923,7 @@ window.ScripturaBDBHpt.batch092={
       "ordinal": 9154,
       "headword": "רָגַן",
       "ref": "BDB, רָגַן",
-      "html": "† <big><big><span dir=\"rtl\">רָגַן</span></big></big>  <strong>verbo murmurar, sussurrar (</strong>hebraico pós-bíblico idem<em>;</em> 𝔗 Itpeel <em>falar mal pelas costas, caluniar</em><strong>)</strong>;—<br><strong>1.</strong>  <em>murmurar</em> (com rebeldia): <strong>Qal</strong>  particípio plural <span dir=\"rtl\">רוֹגְנִים</span> <a data-ref=\"Isaiah 29:24\" href=\"/Isaiah.29.24\">Is 29:24</a> <em>murmuradores;</em> <strong>Nifal</strong>  imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">וַיֵּרָֽגְנוּ</span> <a data-ref=\"Psalms 106:25\" href=\"/Psalms.106.25\">ψ 106:25</a> <em>e murmuraram</em> em suas tendas, assim 2.ª pessoa masculina plural <span dir=\"rtl\">וַיֵרָֽגְנוּ</span> <a data-ref=\"Deuteronomy 1:27\" href=\"/Deuteronomy.1.27\">Dt 1:27</a>.<br><strong>2.</strong>  <em>sussurrar</em> (maliciosamente), <em>falar mal pelas costas, caluniar:</em> <strong>Nifal</strong>  particípio <span dir=\"rtl\">נִרְגָּן</span> <em>difamador</em> <a data-ref=\"Proverbs 16:28\" href=\"/Proverbs.16.28\">Pr 16:28</a>; <a data-ref=\"Proverbs 18:8\" href=\"/Proverbs.18.8\">18:8</a>; <a data-ref=\"Proverbs 26:20\" href=\"/Proverbs.26.20\">26:20</a>, <a data-ref=\"Proverbs 26:22\" href=\"/Proverbs.26.22\">22</a>.",
+      "html": "† <big><big><span dir=\"rtl\">רָגַן</span></big></big>  <strong>verbo murmurar, sussurrar (</strong>hebraico pós-bíblico idem<em>;</em> 𝔗 Itpeel <em>falar mal pelas costas, caluniar</em><strong>)</strong>;—<br><strong>1.</strong>  <em>murmurar</em> (com rebeldia): <strong>Qal</strong>  particípio plural <span dir=\"rtl\">רוֹגְנִים</span> <a data-ref=\"Isaiah 29:24\" href=\"/Isaiah.29.24\">Is 29:24</a> <em>murmuradores;</em> <strong>Nifal</strong>  imperfeito 3.ª pessoa masculina plural <span dir=\"rtl\">וַיֵּרָֽגְנוּ</span> <a data-ref=\"Psalms 106:25\" href=\"/Psalms.106.25\">ψ 106:25</a> <em>e murmuraram</em> em suas tendas, assim 2.ª pessoa masculina plural <span dir=\"rtl\">וַתֵּרָֽגְנוּ</span> <a data-ref=\"Deuteronomy 1:27\" href=\"/Deuteronomy.1.27\">Dt 1:27</a>.<br><strong>2.</strong>  <em>sussurrar</em> (maliciosamente), <em>falar mal pelas costas, caluniar:</em> <strong>Nifal</strong>  particípio <span dir=\"rtl\">נִרְגָּן</span> <em>difamador</em> <a data-ref=\"Proverbs 16:28\" href=\"/Proverbs.16.28\">Pr 16:28</a>; <a data-ref=\"Proverbs 18:8\" href=\"/Proverbs.18.8\">18:8</a>; <a data-ref=\"Proverbs 26:20\" href=\"/Proverbs.26.20\">26:20</a>, <a data-ref=\"Proverbs 26:22\" href=\"/Proverbs.26.22\">22</a>.",
       "source_blob_sha": "1a58eb57f7ef1b6c7e12aa90105eff413176e63a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -935,8 +935,8 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
       "translation_note": "a forma dada como 2.ª pessoa plural de Dt 1.27 aparece na fonte com וַיֵ (esperava-se וַתֵּ); mantida",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Forma da 2.ª masc. pl. do Nifal citada para Dt 1.27 (וַתֵּרָגְנוּ?).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 920: O livro traz \"so 2 mpl. וַתֵּרָֽגְנוּ Dt 1:27\".",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -960,7 +960,7 @@ window.ScripturaBDBHpt.batch092={
       "ordinal": 9156,
       "headword": "רֶ֫גַע",
       "ref": "BDB, רֶ֫גַע",
-      "html": "† <big><span dir=\"rtl\">רֶ֫גַע</span></big>  <strong>substantivo masculino momento (</strong>hebraico pós-bíblico idem<em>;</em> 𝔗 <span dir=\"rtl\">רינעא</span> <a data-ref=\"Ecclesiastes 9:12\" href=\"/Ecclesiastes.9.12\">Ec 9:12</a>: provavelmente, em sentido próprio, um <em>movimento</em>, isto é, <em>piscar</em>, do olho; cf. <em>momentum</em>, isto é, <em>movimentum</em><strong>)</strong>;—absoluto <span dir=\"rtl\">ר׳</span>, <span dir=\"rtl\">רָ֑גַע</span> <a data-ref=\"Numbers 16:21\" href=\"/Numbers.16.21\">Nu 16:21</a> +, plural <span dir=\"rtl\">רְגָעִים</span>;—<br><strong>a.</strong>  <a data-ref=\"Psalms 30:6\" href=\"/Psalms.30.6\">ψ 30:6</a> <span dir=\"rtl\">ר׳ בְּאַפּוֹ</span> um <em>momento</em> (passa-se) na sua ira (oposto a <span dir=\"rtl\">היים ברצונו</span>); <a data-ref=\"Isaiah 54:7\" href=\"/Isaiah.54.7\">Is 54:7</a> <span dir=\"rtl\">בְּר׳ קָטֹן</span> durante <em>um breve momento</em>.<br><strong>b.</strong>  geralmente em expressões adverbiais:—(<em>a</em>) como acusativo adverbial, (α) <a data-ref=\"Exodus 33:5\" href=\"/Exodus.33.5\">Ex 33:5</a> <span dir=\"rtl\">ר׳ אֶהָד</span> <em>por um só momento</em>, assim <span dir=\"rtl\">ר׳</span> sozinho <a data-ref=\"Isaiah 54:8\" href=\"/Isaiah.54.8\">Is 54:8</a>; repetido <a data-ref=\"Jeremiah 18:7\" href=\"/Jeremiah.18.7\">Je 18:7</a>, <a data-ref=\"Jeremiah 18:9\" href=\"/Jeremiah.18.9\">9</a> <span dir=\"rtl\">רֶגַע</span> … <span dir=\"rtl\">רֶגַע</span> <em>num momento</em> … <em>noutro momento;</em> (β) <em>num momento, de repente</em>, <a data-ref=\"Psalms 6:11\" href=\"/Psalms.6.11\">ψ 6:11</a> <span dir=\"rtl\">יָשׁוּבוּ יֵבשׁוּ רָ֑גַע</span>, <a data-ref=\"Jeremiah 4:20\" href=\"/Jeremiah.4.20\">Je 4:20</a>; <a data-ref=\"Isaiah 47:9\" href=\"/Isaiah.47.9\">Is 47:9</a>; <a data-ref=\"Job 34:20\" href=\"/Job.34.20\">Jb 34:20</a>. (<em>b</em>) <span dir=\"rtl\">בְּרֶגַע</span> <em>num momento</em> <a data-ref=\"Job 21:13\" href=\"/Job.21.13\">Jb 21:13</a> <span dir=\"rtl\">ובר׳ שְׁאוֹל יֵחַ֫תּוּ</span> (de morte rápida e sem dor; mas ver <a data-ref=\"Job 34:20\" href=\"/Job.34.20\">34:20</a> <a data-ref=\"Psalms 73:19\" href=\"/Psalms.73.19\">ψ 73:19</a>: Hoffm Buhl Beer Bu Du [cf. 𝔊 ἐν ἀναπαύσει, 𝔗 <span dir=\"rtl\">בְּמַרְגּוֹעָא</span>] tomam <span dir=\"rtl\">רֶגַע</span> (ou leem <span dir=\"rtl\">רְגֹעַ</span>) como substantivo [√ II. <span dir=\"rtl\">רָגַע</span>] <em>em tranquilidade</em>, de morte serena). Assim (<em>c</em>) <span dir=\"rtl\">בִּר׳</span> <a data-ref=\"Numbers 16:21\" href=\"/Numbers.16.21\">Nu 16:21</a> = <a data-ref=\"Numbers 17:10\" href=\"/Numbers.17.10\">17:10</a> <span dir=\"rtl\">יַאֲכַלֶּה אֹתָם בְּרָ֑גַע</span>, <a data-ref=\"Psalms 73:19\" href=\"/Psalms.73.19\">ψ 73:19</a>. (<em>d</em>) <span dir=\"rtl\">בְּמוֹ ר׳</span> <a data-ref=\"Lamentations 4:6\" href=\"/Lamentations.4.6\">La 4:6</a>. (<em>e</em>) <span dir=\"rtl\">עֲדֵי רָ֑גַע</span> enquanto dura <em>um momento</em> <a data-ref=\"Job 20:5\" href=\"/Job.20.5\">Jb 20:5</a>. (<em>f</em>) <span dir=\"rtl\">כִּמְעַט ר׳</span> <em>como</em> a pequenez de <em>um momento</em> = <em>por</em> um breve <em>momento</em> <a data-ref=\"Isaiah 26:20\" href=\"/Isaiah.26.20\">Is 26:20</a>; <a data-ref=\"Ezra 9:8\" href=\"/Ezra.9.8\">Ezr 9:8</a>. (<em>g</em>) plural <span dir=\"rtl\">לִרְגָעִים</span> <em>a momentos, a cada momento</em>, <a data-ref=\"Isaiah 27:3\" href=\"/Isaiah.27.3\">Is 27:3</a>; <a data-ref=\"Ezekiel 26:16\" href=\"/Ezekiel.26.16\">Ez 26:16</a> <span dir=\"rtl\">וְהָֽרְדוּ ל׳</span> (assim <a data-ref=\"Ezekiel 32:10\" href=\"/Ezekiel.32.10\">32:10</a>), <a data-ref=\"Job 7:18\" href=\"/Job.7.18\">Jb 7:18</a> (‖ <span dir=\"rtl\">לִבְקָרִים</span>).",
+      "html": "† <big><span dir=\"rtl\">רֶ֫גַע</span></big>  <strong>substantivo masculino momento (</strong>hebraico pós-bíblico idem<em>;</em> 𝔗 <span dir=\"rtl\">רינעא</span> <a data-ref=\"Ecclesiastes 9:12\" href=\"/Ecclesiastes.9.12\">Ec 9:12</a>: provavelmente, em sentido próprio, um <em>movimento</em>, isto é, <em>piscar</em>, do olho; cf. <em>momentum</em>, isto é, <em>movimentum</em><strong>)</strong>;—absoluto <span dir=\"rtl\">ר׳</span>, <span dir=\"rtl\">רָ֑גַע</span> <a data-ref=\"Numbers 16:21\" href=\"/Numbers.16.21\">Nu 16:21</a> +, plural <span dir=\"rtl\">רְגָעִים</span>;—<br><strong>a.</strong>  <a data-ref=\"Psalms 30:6\" href=\"/Psalms.30.6\">ψ 30:6</a> <span dir=\"rtl\">ר׳ בְּאַפּוֹ</span> um <em>momento</em> (passa-se) na sua ira (oposto a <span dir=\"rtl\">חיים ברצונו</span>); <a data-ref=\"Isaiah 54:7\" href=\"/Isaiah.54.7\">Is 54:7</a> <span dir=\"rtl\">בְּר׳ קָטֹן</span> durante <em>um breve momento</em>.<br><strong>b.</strong>  geralmente em expressões adverbiais:—(<em>a</em>) como acusativo adverbial, (α) <a data-ref=\"Exodus 33:5\" href=\"/Exodus.33.5\">Ex 33:5</a> <span dir=\"rtl\">ר׳ אֶחָד</span> <em>por um só momento</em>, assim <span dir=\"rtl\">ר׳</span> sozinho <a data-ref=\"Isaiah 54:8\" href=\"/Isaiah.54.8\">Is 54:8</a>; repetido <a data-ref=\"Jeremiah 18:7\" href=\"/Jeremiah.18.7\">Je 18:7</a>, <a data-ref=\"Jeremiah 18:9\" href=\"/Jeremiah.18.9\">9</a> <span dir=\"rtl\">רֶגַע</span> … <span dir=\"rtl\">רֶגַע</span> <em>num momento</em> … <em>noutro momento;</em> (β) <em>num momento, de repente</em>, <a data-ref=\"Psalms 6:11\" href=\"/Psalms.6.11\">ψ 6:11</a> <span dir=\"rtl\">יָשׁוּבוּ יֵבשׁוּ רָ֑גַע</span>, <a data-ref=\"Jeremiah 4:20\" href=\"/Jeremiah.4.20\">Je 4:20</a>; <a data-ref=\"Isaiah 47:9\" href=\"/Isaiah.47.9\">Is 47:9</a>; <a data-ref=\"Job 34:20\" href=\"/Job.34.20\">Jb 34:20</a>. (<em>b</em>) <span dir=\"rtl\">בְּרֶגַע</span> <em>num momento</em> <a data-ref=\"Job 21:13\" href=\"/Job.21.13\">Jb 21:13</a> <span dir=\"rtl\">ובר׳ שְׁאוֹל יֵחַ֫תּוּ</span> (de morte rápida e sem dor; mas ver <a data-ref=\"Job 34:20\" href=\"/Job.34.20\">34:20</a> <a data-ref=\"Psalms 73:19\" href=\"/Psalms.73.19\">ψ 73:19</a>: Hoffm Buhl Beer Bu Du [cf. 𝔊 ἐν ἀναπαύσει, 𝔗 <span dir=\"rtl\">בְּמַרְגּוֹעָא</span>] tomam <span dir=\"rtl\">רֶגַע</span> (ou leem <span dir=\"rtl\">רְגֹעַ</span>) como substantivo [√ II. <span dir=\"rtl\">רָגַע</span>] <em>em tranquilidade</em>, de morte serena). Assim (<em>c</em>) <span dir=\"rtl\">כְּר׳</span> <a data-ref=\"Numbers 16:21\" href=\"/Numbers.16.21\">Nu 16:21</a> = <a data-ref=\"Numbers 17:10\" href=\"/Numbers.17.10\">17:10</a> <span dir=\"rtl\">וַאֲכַלֶּה אֹתָם כְּרָ֑גַע</span>, <a data-ref=\"Psalms 73:19\" href=\"/Psalms.73.19\">ψ 73:19</a>. (<em>d</em>) <span dir=\"rtl\">כְּמוֹ ר׳</span> <a data-ref=\"Lamentations 4:6\" href=\"/Lamentations.4.6\">La 4:6</a>. (<em>e</em>) <span dir=\"rtl\">עֲדֵי רָ֑גַע</span> enquanto dura <em>um momento</em> <a data-ref=\"Job 20:5\" href=\"/Job.20.5\">Jb 20:5</a>. (<em>f</em>) <span dir=\"rtl\">כִּמְעַט ר׳</span> <em>como</em> a pequenez de <em>um momento</em> = <em>por</em> um breve <em>momento</em> <a data-ref=\"Isaiah 26:20\" href=\"/Isaiah.26.20\">Is 26:20</a>; <a data-ref=\"Ezra 9:8\" href=\"/Ezra.9.8\">Ezr 9:8</a>. (<em>g</em>) plural <span dir=\"rtl\">לִרְגָעִים</span> <em>a momentos, a cada momento</em>, <a data-ref=\"Isaiah 27:3\" href=\"/Isaiah.27.3\">Is 27:3</a>; <a data-ref=\"Ezekiel 26:16\" href=\"/Ezekiel.26.16\">Ez 26:16</a> <span dir=\"rtl\">וְחָֽרְדוּ ל׳</span> (assim <a data-ref=\"Ezekiel 32:10\" href=\"/Ezekiel.32.10\">32:10</a>), <a data-ref=\"Job 7:18\" href=\"/Job.7.18\">Jb 7:18</a> (‖ <span dir=\"rtl\">לִבְקָרִים</span>).",
       "source_blob_sha": "1a58eb57f7ef1b6c7e12aa90105eff413176e63a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -972,8 +972,8 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
       "translation_note": "a fonte traz רינעא por ריגעא, היים por חיים, אֶהָד por אֶחָד e וְהָֽרְדוּ por וְחָֽרְדוּ; mantidos",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em b (c) e (d), se o impresso traz כְּר׳, כְּרָגַע e כְּמוֹ em vez de ב, e a forma do Targum em Ec 9.12.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 921: O livro traz 𝔗 רינעא (com nun), חיים, אֶחָד, (c) כְּר׳ e וַאֲכַלֶּה אֹתָם כְּרָגַע, (d) כְּמוֹ ר׳, (g) וְחָֽרְדוּ.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1326,7 +1326,7 @@ window.ScripturaBDBHpt.batch092={
       "ordinal": 9177,
       "headword": "מֻרְדָּף²",
       "ref": "BDB, מֻרְדָּף²",
-      "html": "† <big><span dir=\"rtl\">מֻרְדָּף</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>perseguição</strong> (si vera l.) <strong>(</strong>formado como particípio <strong>Hofal</strong><strong>)</strong>;—<a data-ref=\"Isaiah 14:6\" href=\"/Isaiah.14.6\">Is 14:6</a>, mas 𝔙 𝔙 <span dir=\"rtl\">מְרַדֵּף</span> (Dat.).",
+      "html": "† <big><span dir=\"rtl\">מֻרְדָּף</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>perseguição</strong> (si vera l.) <strong>(</strong>formado como particípio <strong>Hofal</strong><strong>)</strong>;—<a data-ref=\"Isaiah 14:6\" href=\"/Isaiah.14.6\">Is 14:6</a>, mas 𝔙 𝔓 <span dir=\"rtl\">מְרַדֵּף</span> (Dat.).",
       "source_blob_sha": "1a58eb57f7ef1b6c7e12aa90105eff413176e63a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1338,9 +1338,9 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
       "translation_note": "a fonte repete a sigla 𝔙; a primeira é provavelmente outra versão; mantido",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Quais siglas de versões vêm antes de מְרַדֵּף e se segue mesmo '(Dat.)'.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 923: O livro traz \"but 𝔙 𝔓 מְרַדֵּף (Dat.)\": a segunda sigla é um P gótico.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 9178,
@@ -1621,11 +1621,11 @@ window.ScripturaBDBHpt.batch092={
       "ordinal": 9194,
       "headword": "מָרוּד²",
       "ref": "BDB, מָרוּד²",
-      "html": "† <big>[<span dir=\"rtl\">מָרוּד</span>, <span dir=\"rtl\"></span>Kö<sup>ii. <span dir=\"rtl\"></span>1, <span dir=\"rtl\"></span>127 <span dir=\"rtl\"></span>f.</sup>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "html": "† <big>[<span dir=\"rtl\">מָרוּד</span>, <span dir=\"rtl\"></span>Kö<sup>ii. <span dir=\"rtl\"></span>1, <span dir=\"rtl\"></span>127 <span dir=\"rtl\"></span>f.</sup>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>inquietação, vida errante</strong> (?);—com sufixo <span dir=\"rtl\">עָנְיִי וּמְרוּדִי</span> <a data-bdbh-impresso=\"1\" data-ref=\"Lamentations 3:19\" href=\"/Lamentations.3.19\">Lm 3:19</a>; plural com sufixo <span dir=\"rtl\">יְמֵי עָנְיָהּ וּמְרוּדֶיהָ</span> <a data-bdbh-impresso=\"1\" data-ref=\"Lamentations 1:7\" href=\"/Lamentations.1.7\">Lm 1:7</a> (leia-se provavelmente <span dir=\"rtl\">מְרוּדָהּ</span> Nö<sup>ZMG xxxvii (1883), 539</sup>); plural <span dir=\"rtl\">וַעֲנִיִים מְרוּדִים</span> <a data-bdbh-impresso=\"1\" data-ref=\"Isaiah 58:7\" href=\"/Isaiah.58.7\">Is 58:7</a>, geralmente em sentido concreto <em>os pobres errantes</em> (sem lar) (Di considera-o antigo particípio passivo Qal; Che<sup>Comm.</sup> lê Hofal <span dir=\"rtl\">מוּרָדִים</span>; Buhl<sup>Lex</sup> Hifil <span dir=\"rtl\">מְרִידִים</span>; Kö<sup>ii. 1, 128</sup> toma o TM como abstrato pelo concreto [aposto de <span dir=\"rtl\">וַע׳</span>]; assim Du Che<sup>Hpt</sup> [<span dir=\"rtl\">וַע׳</span> glosa], leia-se talvez o particípio <span dir=\"rtl\">רָדִים</span> (<span dir=\"rtl\">מ</span> por ditografia)).",
       "source_blob_sha": "1a58eb57f7ef1b6c7e12aa90105eff413176e63a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "מָרוּד: substantivo masculino",
+      "preview": "מָרוּד: substantivo masculino; inquietação, vida errante (?); em Is 58.7, os pobres errantes, sem lar",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -1633,9 +1633,9 @@ window.ScripturaBDBHpt.batch092={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T016",
       "translation_note": "fonte truncada",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Texto completo do verbete [מָרוּד] depois de 'n.[m.', sob a raiz רוד.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 924: Verbete completo no alto da coluna esquerda, de \"restlessness, straying (?)\" até \"read perhaps pt. רָדִים (מ dittogr.))\".",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 9195,
