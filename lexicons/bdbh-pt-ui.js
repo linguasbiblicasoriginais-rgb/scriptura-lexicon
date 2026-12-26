@@ -36,6 +36,7 @@
   const encode=s=>String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;")
      .replace(/</g,"&lt;").replace(/>/g,"&gt;");
   const hebrewTip="Forma hebraica citada pelo BDB-H; examine a acepção e o contexto para determinar seu sentido.";
+  const aramaicTip="Forma aramaica ou hebraica citada pelo BDB na seção aramaica; examine a acepção e o contexto para determinar seu sentido.";
   const syriacTip="Forma siríaca preservada da fonte comparativa do BDB-H; consulte o contexto da discussão etimológica.";
   const destinations=window.ScripturaBDBHptDestinos;
   if(!destinations)throw Error("BDB-H/PT: tabela de destinos (bdbh-pt-destinos.js) deve preceder o formatador");
@@ -64,8 +65,8 @@
       +' data-tooltip-type="hebrew" data-tooltip-label="'+encode(originalLabel)+'"'
       +' data-meanings="'+encode(tip)+'" lang="'+(aramaic?"arc":"he")+'" dir="rtl">'+label+'</a>';
   }
-  function transformAnchors(html,ordinal){
-    const table=destinations[ordinal]||[],seen=new Map();
+  function transformAnchors(html,ordinal,aramaic){
+    const table=(aramaic?window.ScripturaBDBAptDestinos||{}:destinations)[ordinal]||[],seen=new Map();
     return html.replace(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi,function(original,attrs,label,offset){
       const refMatch=attrs.match(/\bdata-ref="([^"]*)"/),urlMatch=attrs.match(/\bhref="([^"]*)"/);
       if(!refMatch||!urlMatch) return original;
@@ -142,13 +143,14 @@
          +' data-tooltip-text="'+encode(full+open+explanation)+'">'+encode(readable)+'</a>';
     });
   }
-  function enrichScriptTokens(html){
+  function enrichScriptTokens(html,aramaic){
+    const lang=aramaic?"arc":"he",tip=aramaic?aramaicTip:hebrewTip;
     // Primeiro, preservar a direção da escrita original em cada span existente.
     html=html.replace(/<span\s+dir="rtl">([\s\S]*?)<\/span>/gi,function(original,content){
       if(/[\u0590-\u05ff]/u.test(content)){
-        return '<span class="hebrew hebrew-token bdbh-pt-hebrew tooltip-trigger" lang="he" dir="rtl"'
+        return '<span class="hebrew hebrew-token bdbh-pt-hebrew tooltip-trigger" lang="'+lang+'" dir="rtl"'
           +' tabindex="0" data-tooltip-type="hebrew" data-tooltip-label="'+encode(content.replace(/<[^>]*>/g,""))+'"'
-          +' data-meanings="'+encode(hebrewTip)+'">'+content+'</span>';
+          +' data-meanings="'+encode(tip)+'">'+content+'</span>';
       }
       if(/[\u0700-\u074f]/u.test(content)){
         return '<span class="syriac syriac-token bdbh-pt-syriac tooltip-trigger" lang="syr" dir="rtl"'
@@ -176,9 +178,9 @@
         out.push(piece);
       }else if(/[\u0590-\u05ff]/u.test(piece)&&!stack.some(item=>item.protected)){
         out.push(piece.replace(/[\u0590-\u05ff]+(?:\s+[\u0590-\u05ff]+)*/gu,function(word){
-          return '<bdi class="hebrew hebrew-token bdbh-pt-hebrew tooltip-trigger" lang="he" dir="rtl"'
+          return '<bdi class="hebrew hebrew-token bdbh-pt-hebrew tooltip-trigger" lang="'+lang+'" dir="rtl"'
             +' tabindex="0" data-tooltip-type="hebrew" data-tooltip-label="'+encode(word)+'"'
-            +' data-meanings="'+encode(hebrewTip)+'">'+word+'</bdi>';
+            +' data-meanings="'+encode(tip)+'">'+word+'</bdi>';
         }));
       }else out.push(piece);
     }
@@ -186,7 +188,8 @@
   }
   function format(html,record){
     if(!record||record.translation_status!=="TRADUCAO_INTEGRAL")throw Error("BDB-H/PT: tradução não integral");
-    const converted=enrichScriptTokens(transformAnchors(String(html),record.ordinal));
+    const aramaic=/^BDB Aramaic, /.test(record.ref||"");
+    const converted=enrichScriptTokens(transformAnchors(String(html),record.ordinal,aramaic),aramaic);
     if(/<a\b[^>]*\shref="\//.test(converted))throw Error("BDB-H/PT: rota importada não corrigida");
     return converted;
   }

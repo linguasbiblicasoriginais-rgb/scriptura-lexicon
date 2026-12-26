@@ -6,8 +6,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import *
 a = sys.argv; pasta, arq = a[1], a[2]; op = lambda k: a[a.index(k) + 1] if k in a else None
 D = json.load(open(os.path.join(pasta, 'dados.json'))); F = D['fonte']
-ID = {l[0]: l[1] for l in D['livros']}; LEMAS = {f['ref'] for f in F}
-TAB = os.path.join(RAIZ, 'lexicons', 'bdbh-pt-destinos.js')
+ID = {l[0]: l[1] for l in D['livros']}; LEMAS = set(D.get('lemas') or [f['ref'] for f in F])
+TAB = os.path.join(RAIZ, 'lexicons', SIG + '-pt-destinos.js')
 def ler_tab():
     t = open(TAB, encoding='utf-8').read(); i = t.index('Object.freeze({') + 14
     corpo = t[i + 1:t.rindex('})')]

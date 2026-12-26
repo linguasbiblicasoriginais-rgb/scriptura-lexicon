@@ -86,6 +86,6 @@ elif cmd == 'admitir':
                 ob['records'].append({'ordinal': o, 'headword': F[o - 1]['headword'], 'ref': F[o - 1]['ref'], 'html': montar(o, x['pt']),
                     'source_blob_sha': ob['sourceBlobSha'], 'translation_status': 'RASCUNHO', 'collation_status': 'COLACIONADO', 'preview': x['resumo'],
                     'validation_status': 'VALIDADO_ESTATICAMENTE', 'audit_status': 'BLOQUEADA', 'publication_status': 'PREPARADO', 'integration_status': 'NAO_INTEGRADO',
-                    'editorial_evidence': 'auditoria/bdbh-pt/', 'translator': nome, **({'translation_note': x['nota']} if x.get('nota') else {})})
+                    'editorial_evidence': f'auditoria/{SIG}-pt/', 'translator': nome, **({'translation_note': x['nota']} if x.get('nota') else {})})
             ob['records'].sort(key=lambda r: r['ordinal']); salvar(n, ob)
         print(nome, 'ADMITIDO', len(v))

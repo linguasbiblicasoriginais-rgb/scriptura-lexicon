@@ -1,6 +1,11 @@
 """BDB-H/PT: utilidades comuns da revisão (forma compacta reversível dos artigos)."""
-import json, os, re, collections, hashlib
+import json, os, re, sys, collections, hashlib
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+# As mesmas ferramentas servem à seção aramaica (BDB-A, 863 artigos): basta que o nome da pasta de trabalho contenha "bdba".
+ARAM = any('bdba' in a for a in sys.argv[1:])
+SIG = 'bdba' if ARAM else 'bdbh'
+TOTAL = 863 if ARAM else 11015
+FICHAS_DIR = os.path.join(RAIZ, 'auditoria', SIG + '-pt')
 RTL = '\u0590-\u05ff\u0600-\u06ff\u0700-\u074f\u0750-\u077f\u0800-\u083f\ufb1d-\ufdff\ufe70-\ufeff'
 ABRE = {'strong': '<b>', 'em': '<i>', 'sup': '^{', 'sub': '_{'}
 FECHA = {'strong': '</b>', 'em': '</i>', 'sup': '}', 'sub': '}'}
@@ -88,22 +93,25 @@ def editar(html, velho, novo):
     if antes != depois: raise ValueError('links perdidos ou repetidos: ' + velho[:60])
     return ''.join(h for c, h in ps[:a]) + expandir(novo, anc, prof == 0) + ''.join(h for c, h in ps[b + 1:])
 
-def modulo(n): return os.path.join(RAIZ, 'lexicons', f'bdbh-pt-batch-{n:03d}.js')
+def modulo(n): return os.path.join(RAIZ, 'lexicons', f'{SIG}-pt-batch-{n:03d}.js')
 
 # Traduções ainda não revistas ficam fora do site, em auditoria/bdbh-pt/rascunhos/NNN.json, com translation_status RASCUNHO.
 # carregar() junta os dois conjuntos; salvar() devolve cada registro ao seu lugar e publica o que deixou de ser rascunho.
-def rascunhos(n): return os.path.join(RAIZ, 'auditoria', 'bdbh-pt', 'rascunhos', f'{n:03d}.json')
+def rascunhos(n): return os.path.join(FICHAS_DIR, 'rascunhos', f'{n:03d}.json')
 
 def carregar(n):
     if os.path.exists(modulo(n)):
         t = open(modulo(n), encoding='utf-8').read()
     else:  # módulo novo: mesmo rodapé dos anteriores
-        t = open(modulo(90), encoding='utf-8').read(); k = 'window.ScripturaBDBHpt.batch090='; i = t.index(k) + len(k)
-        o, e = json.JSONDecoder().raw_decode(t, i); fonte = open(os.path.join(RAIZ, 'lexicons', f'bdbh-batch-{n:03d}.js'), 'rb').read()
+        t = open(os.path.join(RAIZ, 'lexicons', 'bdbh-pt-batch-090.js'), encoding='utf-8').read(); k = 'window.ScripturaBDBHpt.batch090='; i = t.index(k) + len(k)
+        o, e = json.JSONDecoder().raw_decode(t, i); fonte = open(os.path.join(RAIZ, 'lexicons', f'{SIG}-batch-{n:03d}.js'), 'rb').read()
         blob = hashlib.sha1(b'blob %d\0' % len(fonte) + fonte).hexdigest()
-        novo = {'sourceModule': f'bdbh-batch-{n:03d}', 'sourceBlobSha': blob, 'records': []}
+        novo = {'sourceModule': f'{SIG}-batch-{n:03d}', 'sourceBlobSha': blob, 'records': []}
         t = t[:i].replace('batch090', f'batch{n:03d}') + json.dumps(novo) + re.sub(r'(batch-?|Pt)090', lambda m: f'{m[1]}{n:03d}', t[e:])
-    k = f'window.ScripturaBDBHpt.batch{n:03d}='
+        if ARAM:
+            for a, b in (('ScripturaBDBHpt.', 'ScripturaBDBApt.'), ('ScripturaBDBHpt=window.ScripturaBDBHpt|', 'ScripturaBDBApt=window.ScripturaBDBApt|'), ('data-bdbh-ordinal', 'data-bdba-ordinal'),
+                         ('bdbh-batch-', 'bdba-batch-'), ('overlayBdbhPt', 'overlayBdbaPt'), ('BDB-H/PT', 'BDB-A/PT')): t = t.replace(a, b)
+    k = f'window.ScripturaBDB{"A" if ARAM else "H"}pt.batch{n:03d}='
     i = t.index(k) + len(k); o, e = json.JSONDecoder().raw_decode(t, i)
     if os.path.exists(rascunhos(n)): o['records'] = sorted(o['records'] + json.load(open(rascunhos(n), encoding='utf-8')), key=lambda r: r['ordinal'])
     return t, i, e, o
@@ -119,6 +127,6 @@ def salvar(n, o):
 
 def listar(n):
     """Garante o módulo no manifesto, logo depois da fonte correspondente."""
-    p = os.path.join(RAIZ, 'lexicon-modules.json'); s = open(p, encoding='utf-8').read(); nome = f'lexicons/bdbh-pt-batch-{n:03d}.js'
+    p = os.path.join(RAIZ, 'lexicon-modules.json'); s = open(p, encoding='utf-8').read(); nome = f'lexicons/{SIG}-pt-batch-{n:03d}.js'
     if nome in s: return
     m = json.loads(s); m.insert(m.index(nome.replace('-pt-', '-')) + 1, nome); open(p, 'w', encoding='utf-8').write(json.dumps(m, ensure_ascii=False, indent=2) + '\n')

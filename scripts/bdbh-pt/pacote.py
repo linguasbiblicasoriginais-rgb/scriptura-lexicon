@@ -44,7 +44,7 @@ for o in ORD:
     for n, (ref, lab) in enumerate(ls, 1):
         vis[ref] += 1; d = tab.get((ref, vis[ref])); alvo = d[3] if d else ref
         if ref.startswith('BDB'): 
-            if d: L.append(f'LINK {n} {lab} → {alvo}')
+            if d or ARAM: L.append(f'LINK {n} {lab} → {alvo}')
             continue
         if d and alvo is None: L.append(f'LINK {n} «{lab}» sem destino ({d[4]})'); continue
         t = verso(alvo)

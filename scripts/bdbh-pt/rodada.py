@@ -7,7 +7,7 @@ import sys, os, glob, subprocess, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import *
 cmd, pasta, resto = sys.argv[1], sys.argv[2], sys.argv[3:]
-AQUI = os.path.dirname(os.path.abspath(__file__)); FICHAS = os.path.join(RAIZ, 'auditoria', 'bdbh-pt'); R = os.path.join(pasta, 'r')
+AQUI = os.path.dirname(os.path.abspath(__file__)); FICHAS = FICHAS_DIR; R = os.path.join(pasta, 'r')
 os.makedirs(R, exist_ok=True)
 def rodar(*a): return subprocess.run([sys.executable, '-I', os.path.join(AQUI, a[0]), *a[1:]], capture_output=True, text=True)
 def fases():
@@ -39,7 +39,7 @@ elif cmd == 'preparar':
                f'Validar (na raiz do repositório): python3 -I scripts/bdbh-pt/aplicar.py {pasta} {R}/{nome}.json --validar {alcance}\n{extra}\n')
         open(arq, 'w', encoding='utf-8').write(cab + t); feitos.append((nome, len(t)))
     tam = lambda o: len(compacto(F[o - 1]['html'])) + len(compacto(PT[str(o)]['html']))
-    fila = [o for o in sorted(rev) if o not in aud and (any(r != 'A' for r in rev[o]) or (o <= 8920 and PT[str(o)].get('translator'))  # retidos
+    fila = [o for o in sorted(rev) if o not in aud and (any(r != 'A' for r in rev[o]) or (not ARAM and o <= 8920 and PT[str(o)].get('translator'))  # retidos
             or len(re.sub('<[^>]*>', '', F[o - 1]['html'])) >= 1500 or len(links(F[o - 1]['html'])) >= 40)]
     pend = {}
     for nome, f in fases():
@@ -57,6 +57,7 @@ elif cmd == 'preparar':
         if soma + tam(o) > 60000: fecha()
         grupo.append(o); soma += tam(o)
     fecha(); n = 0
+    i = 0
     for i, p in enumerate(json.load(open(os.path.join(FICHAS, 'plano-retrospectiva.json'))), 1):
         if n >= int(resto[0]): break
         if f'L{i:03d}' in nomes: continue
@@ -71,14 +72,14 @@ elif cmd == 'preparar':
         k += 1; t = ','.join(map(str, l)); pacote(f'L{k:03d}', t, '-', '--lista ' + t)
     for x in feitos: print(*x)
 elif cmd == 'estado':
-    rev, aud = situacao(); tot = 11015; pct = lambda n, d: round(100 * n / d, 2)
+    rev, aud = situacao(); tot = TOTAL; pct = lambda n, d: round(100 * n / d, 2)
     marc = pend = trad = 0; vistos = 0
-    for arq in glob.glob(os.path.join(RAIZ, 'lexicons', 'bdbh-pt-batch-*.js')):
+    for arq in glob.glob(os.path.join(RAIZ, 'lexicons', SIG + '-pt-batch-*.js')):
         for r in carregar(int(arq[-6:-3]))[3]['records']:
             if r['translation_status'] == 'RASCUNHO': continue
             trad += 1; marc += r.get('printed_check_status') == 'CONFERIR_NO_IMPRESSO'; pend += r.get('review_status') == 'PENDENCIA_DOCUMENTADA'
     ras = sum(len(json.load(open(a, encoding='utf-8'))) for a in glob.glob(os.path.join(FICHAS, 'rascunhos', '*.json')))
-    p = os.path.join(RAIZ, 'lexicons', 'bdbh-pt-progress.json'); J = json.load(open(p))
+    p = os.path.join(RAIZ, 'lexicons', SIG + '-pt-progress.json'); J = json.load(open(p)) if os.path.exists(p) else {}
     planos = json.load(open(os.path.join(FICHAS, 'plano-retrospectiva.json'))); nomes = {n for n, _ in fases()}
     prox = next((q[0] for i, q in enumerate(planos, 1) if f'L{i:03d}' not in nomes), None)
     J['retrospectiva'] = {'atualizado': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
@@ -86,7 +87,7 @@ elif cmd == 'estado':
         'rascunhos_a_rever': ras, 'revisao_combinada': len(rev), 'revisao_combinada_pct_dos_traduzidos': pct(len(rev), trad), 'revisao_combinada_pct_do_total': pct(len(rev), tot),
         'auditoria_independente': len(aud), 'pendencia_documentada': pend, 'conferir_no_impresso': marc,
         'criterio_de_complexidade': 'fonte com 1.500 caracteres ou mais, ou 40 links ou mais',
-        'proximo_ordinal': prox, 'fichas': 'auditoria/bdbh-pt/',
-        'retomada': 'node scripts/bdbh-pt/extrair.js PASTA && python3 -I scripts/bdbh-pt/rodada.py preparar PASTA 10'}
+        'proximo_ordinal': prox, 'fichas': f'auditoria/{SIG}-pt/',
+        'retomada': 'node scripts/bdbh-pt/extrair.js PASTA' + (' bdba' if ARAM else '') + ' && python3 -I scripts/bdbh-pt/rodada.py preparar PASTA 10'}
     json.dump(J, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=2); open(p, 'a').write('\n')
     print(json.dumps(J['retrospectiva'], ensure_ascii=False))

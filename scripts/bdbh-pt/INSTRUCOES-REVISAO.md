@@ -55,3 +55,6 @@ O auditor não fez a tradução nem a revisão do artigo e repete a conferência
 **Critério de complexidade:** texto da fonte com 1.500 caracteres ou mais, ou 40 links ou mais.
 
 **Uniformidade.** Fora de títulos de obras: NH = "hebraico pós-bíblico"; BH = "hebraico bíblico"; "2nd ed." = "2.ª ed."; "der. spec." = "nos troncos derivados"; nome divino em tradução = YHWH. O PT já foi normalizado nesses pontos.
+
+## Seção aramaica (BDB-A)
+Valem as mesmas normas. Pasta de trabalho com "bdba" no nome; ordinais próprios, de 1 a 863. Troncos: Pe. = Peal; Peʿil = Peil; Pa. = Pael; Haph. = Hafel; Aph. = Afel; Hoph. = Hofal; Hithpe./Ithpe. = Hitpeel/Itpeel; Hithpa./Ithpa. = Hitpaal/Itpaal; Shaph. = Shafel. emph. = enfático (estado enfático); det. = determinado; abs. = absoluto; cstr. = construto; juss. = jussivo. BH = "hebraico bíblico"; BAram. = "aramaico bíblico"; Old Aramaic = "aramaico antigo"; Egyptian Aramaic = "aramaico egípcio"; Palm. = "palmireno"; Nab. = "nabateu"; Pers. = "persa"; Mand. = "mandeu". K, D, M, Me, Nö, Str, S-C, Lzb, Behrm, Bev são siglas de autores e ficam. "p. 3" remete à página do livro.

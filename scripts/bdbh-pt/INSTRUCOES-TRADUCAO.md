@@ -19,3 +19,6 @@ A tradução conserva: todos os `‹n›`, **na mesma ordem**; todas as `¶`; a 
 ## Saída (JSON, único arquivo que você escreve)
 {"artigos":[{"o":8921,"pt":"texto compacto traduzido","resumo":"lema: classe; sentidos principais (até 160 caracteres)","nota":"opcional: defeito da fonte ou dúvida"}]}
 Grave por partes com um script Python (`python3 -I`), para não perder trabalho num pacote longo, e rode o comando de validação do cabeçalho até sair "VALIDO". Antes de terminar, releia sua tradução de cada artigo contra a fonte.
+
+## Seção aramaica (BDB-A)
+Valem as mesmas normas. Pasta de trabalho com "bdba" no nome; ordinais próprios, de 1 a 863. Troncos: Pe. = Peal; Peʿil = Peil; Pa. = Pael; Haph. = Hafel; Aph. = Afel; Hoph. = Hofal; Hithpe./Ithpe. = Hitpeel/Itpeel; Hithpa./Ithpa. = Hitpaal/Itpaal; Shaph. = Shafel. emph. = enfático (estado enfático); det. = determinado; abs. = absoluto; cstr. = construto; juss. = jussivo. BH = "hebraico bíblico"; BAram. = "aramaico bíblico"; Old Aramaic = "aramaico antigo"; Egyptian Aramaic = "aramaico egípcio"; Palm. = "palmireno"; Nab. = "nabateu"; Pers. = "persa"; Mand. = "mandeu". K, D, M, Me, Nö, Str, S-C, Lzb, Behrm, Bev são siglas de autores e ficam. "p. 3" remete à página do livro.
