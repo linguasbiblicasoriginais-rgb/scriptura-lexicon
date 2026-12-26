@@ -1,0 +1,1072 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L121",
+   "quando": "2026-12-25T01:21:05+00:00",
+   "resultado": {
+    "A": 95,
+    "C": 9
+   },
+   "artigos": [
+    {
+     "o": 5233,
+     "r": "A",
+     "nota": "𝔊 ἀλλογενεῖς, Dt 23:3 e Zc 9:6 conferem; formas aramaica e pós-bíblica no lugar",
+     "fonte_sha": "0d310f8493d029b5",
+     "pt_antes": "561061f5c9f89b47",
+     "pt_depois": "561061f5c9f89b47",
+     "links": 2
+    },
+    {
+     "o": 5234,
+     "r": "A",
+     "nota": "siríaco ܐܶܬܡܙܰܪ e árabe مَزَرَ junto da língua certa; latim mantido",
+     "fonte_sha": "131114bcccd41b5d",
+     "pt_antes": "fb0c22c1f8caf747",
+     "pt_depois": "fb0c22c1f8caf747",
+     "links": 0
+    },
+    {
+     "o": 5235,
+     "r": "A",
+     "nota": "leituras de Vollers, Prince, Gr e Dl conferem; 𝔊 duplicado vem da fonte",
+     "fonte": [
+      "'𝔊 (ἔνεδρα), 𝔊 𝔙 ambush': a sigla 𝔊 aparece duas vezes; a segunda deve ser outra versão"
+     ],
+     "impresso": "qual sigla está antes de 𝔙 em '𝔊 (ἔνεδρα), 𝔊 𝔙 ambush' (𝔖?)",
+     "fonte_sha": "16384f2b1b447f04",
+     "pt_antes": "0de057705c2bf175",
+     "pt_depois": "0de057705c2bf175",
+     "links": 2
+    },
+    {
+     "o": 5236,
+     "r": "A",
+     "nota": "מִזְרֶה: remissão a זרה, destino abre o verbete certo",
+     "fonte_sha": "af85a48b1ba9c4c6",
+     "pt_antes": "af85a48b1ba9c4c6",
+     "pt_depois": "af85a48b1ba9c4c6",
+     "links": 1
+    },
+    {
+     "o": 5238,
+     "r": "A",
+     "nota": "מִזְרָח: remissão a זרח, destino abre o verbete certo",
+     "fonte_sha": "5a5cd0d2efc52dd6",
+     "pt_antes": "5a5cd0d2efc52dd6",
+     "pt_depois": "5a5cd0d2efc52dd6",
+     "links": 1
+    },
+    {
+     "o": 5239,
+     "r": "A",
+     "nota": "מִזָרִים: remissão a זרה, destino abre o verbete certo",
+     "fonte_sha": "79a3458e7d789e1f",
+     "pt_antes": "79a3458e7d789e1f",
+     "pt_depois": "79a3458e7d789e1f",
+     "links": 1
+    },
+    {
+     "o": 5240,
+     "r": "C",
+     "nota": "I. זרע é 'semear'; o segundo link abria a II, raiz de 'braço'",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, זָרַע",
+       "tipo": "lexico",
+       "por": "a remissão é a I. זרע, 'semear'; BDB, זרע é a II, raiz de 'braço'"
+      }
+     ],
+     "fonte_sha": "ae359e9d95af3ce6",
+     "pt_antes": "ae359e9d95af3ce6",
+     "pt_depois": "ae359e9d95af3ce6",
+     "links": 2
+    },
+    {
+     "o": 5241,
+     "r": "A",
+     "nota": "מִזְרָק: remissão a זרק, destino abre o verbete certo",
+     "fonte_sha": "16e51d82c589900f",
+     "pt_antes": "16e51d82c589900f",
+     "pt_depois": "16e51d82c589900f",
+     "links": 1
+    },
+    {
+     "o": 5242,
+     "r": "A",
+     "nota": "מֵחַ: remissão a מחח, destino abre o verbete certo",
+     "fonte_sha": "4764ecb785d736a8",
+     "pt_antes": "4764ecb785d736a8",
+     "pt_depois": "4764ecb785d736a8",
+     "links": 1
+    },
+    {
+     "o": 5243,
+     "r": "A",
+     "nota": "Qal e Pi., Sl 98:8, Is 55:12 e Ez 25:6 conferem",
+     "fonte_sha": "631f12f7d83cf76e",
+     "pt_antes": "72955ad19230a8dc",
+     "pt_depois": "72955ad19230a8dc",
+     "links": 3
+    },
+    {
+     "o": 5244,
+     "r": "A",
+     "nota": "מַחֲבֵא: remissão a חבא, destino abre o verbete certo",
+     "fonte_sha": "252647adcb16971e",
+     "pt_antes": "252647adcb16971e",
+     "pt_depois": "252647adcb16971e",
+     "links": 1
+    },
+    {
+     "o": 5245,
+     "r": "A",
+     "nota": "colchete aberto em [מְחַבְרָה é da fonte; destino חָבַר certo",
+     "fonte": [
+      "colchete aberto sem fechamento em '[מְחַבְרָה v.'"
+     ],
+     "fonte_sha": "c65a3f5dd8c23623",
+     "pt_antes": "c65a3f5dd8c23623",
+     "pt_depois": "c65a3f5dd8c23623",
+     "links": 1
+    },
+    {
+     "o": 5246,
+     "r": "A",
+     "nota": "מַחֲבַת: remissão a חבת, destino abre o verbete certo",
+     "fonte_sha": "bea3dcbef2c9539e",
+     "pt_antes": "bea3dcbef2c9539e",
+     "pt_depois": "bea3dcbef2c9539e",
+     "links": 1
+    },
+    {
+     "o": 5247,
+     "r": "A",
+     "nota": "מַחֲגֹ֫רֶת: remissão a חגר, destino abre o verbete certo",
+     "fonte_sha": "6be82759ca6e68f9",
+     "pt_antes": "6be82759ca6e68f9",
+     "pt_depois": "6be82759ca6e68f9",
+     "links": 1
+    },
+    {
+     "o": 5248,
+     "r": "A",
+     "nota": "três troncos, 51 links e emenda מֹחוֹת de Pr 31:3 conferidos",
+     "fonte_sha": "59bf03a596f8e613",
+     "pt_antes": "4680764598eae6b5",
+     "pt_depois": "4680764598eae6b5",
+     "links": 51
+    },
+    {
+     "o": 5249,
+     "r": "A",
+     "nota": "Nu 34:11, siríaco ܡܚܰܥ, árabe مخض e crítica a Di conferem",
+     "fonte_sha": "3c34f4472bd99fc5",
+     "pt_antes": "e74a7c5818c2862b",
+     "pt_depois": "e74a7c5818c2862b",
+     "links": 1
+    },
+    {
+     "o": 5250,
+     "r": "A",
+     "nota": "Ez 26:9 e forma מחיו do Eclesiástico, com margem מוסר, conferem",
+     "fonte_sha": "de5c1072b2ba033e",
+     "pt_antes": "c4f93c094d4ef7ca",
+     "pt_depois": "c4f93c094d4ef7ca",
+     "links": 1
+    },
+    {
+     "o": 5251,
+     "r": "A",
+     "nota": "מָחָה: remissão a מֹחַ e מחח, destino abre o verbete certo",
+     "fonte_sha": "2d1ef161bfe8cdec",
+     "pt_antes": "859902fba1d42be5",
+     "pt_depois": "859902fba1d42be5",
+     "links": 2
+    },
+    {
+     "o": 5252,
+     "r": "C",
+     "nota": "remete ao verbo חוג, 'traçar círculo'; link abria o substantivo homógrafo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חוּג",
+       "tipo": "lexico",
+       "por": "a remissão é ao verbo-raiz חוג; o link abria o substantivo חוּג, 'abóbada'"
+      }
+     ],
+     "fonte_sha": "f0abd58b91739de5",
+     "pt_antes": "f0abd58b91739de5",
+     "pt_depois": "f0abd58b91739de5",
+     "links": 1
+    },
+    {
+     "o": 5253,
+     "r": "A",
+     "nota": "empréstimo assírio maḫâzu, 𝔗 e siríaco no lugar; Sl 107:30 confere",
+     "fonte_sha": "16d3569f97978c35",
+     "pt_antes": "e062e20317d66820",
+     "pt_depois": "e062e20317d66820",
+     "links": 1
+    },
+    {
+     "o": 5254,
+     "r": "C",
+     "nota": "leituras gregas, etimologias de Bu, Kerber e DHM conferem; 'especially' ficara em inglês",
+     "edicoes": [
+      {
+       "de": "CIS^{i. 132, 4; especially p. 163 b}",
+       "para": "CIS^{i. 132, 4; especialmente p. 163 b}",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "b6977a2e55b1eb2f",
+     "pt_antes": "4957bd2c13ddfc01",
+     "pt_depois": "c2b6bc4e3b341bf3",
+     "links": 2
+    },
+    {
+     "o": 5255,
+     "r": "A",
+     "nota": "מַחֲוִים: remissão a II. חוה, destino no homônimo pedido",
+     "fonte_sha": "1b49fd9395a31cb9",
+     "pt_antes": "a5b1dd6e0389e022",
+     "pt_depois": "a5b1dd6e0389e022",
+     "links": 1
+    },
+    {
+     "o": 5256,
+     "r": "A",
+     "nota": "מָחוֹל: remissão a I. חול, destino no homônimo pedido",
+     "fonte_sha": "e7f8e4a8f0e1ab8d",
+     "pt_antes": "e7f8e4a8f0e1ab8d",
+     "pt_depois": "e7f8e4a8f0e1ab8d",
+     "links": 1
+    },
+    {
+     "o": 5257,
+     "r": "A",
+     "nota": "pai de Hemã, 1Rs 5:11; três formas gregas conferem",
+     "fonte_sha": "6e0f177ad92b422a",
+     "pt_antes": "b926d056b806c943",
+     "pt_depois": "b926d056b806c943",
+     "links": 1
+    },
+    {
+     "o": 5258,
+     "r": "A",
+     "nota": "מְחוֹלָה: remissão a אָבֵל e מְחֹלָה, destino abre o verbete certo",
+     "fonte_sha": "6356d5d7602f1cf0",
+     "pt_antes": "cbb89924d90fec22",
+     "pt_depois": "cbb89924d90fec22",
+     "links": 2
+    },
+    {
+     "o": 5259,
+     "r": "A",
+     "nota": "מַחֲזֶה: remissão a חזה, destino abre o verbete certo",
+     "fonte_sha": "e27c5f67106f65cb",
+     "pt_antes": "e27c5f67106f65cb",
+     "pt_depois": "e27c5f67106f65cb",
+     "links": 1
+    },
+    {
+     "o": 5260,
+     "r": "A",
+     "nota": "árabe مخّ tronco IV, 'ser gordo', 'conter medula', confere",
+     "fonte_sha": "6f4a277705edd282",
+     "pt_antes": "195f83f2df062268",
+     "pt_depois": "195f83f2df062268",
+     "links": 0
+    },
+    {
+     "o": 5261,
+     "r": "A",
+     "nota": "fenício מח, emenda חֳרָבוֹת de Is 5:17 e Sl 66:15 conferem",
+     "fonte_sha": "acbe7cb99425b4bf",
+     "pt_antes": "e6aec6033fb35c24",
+     "pt_depois": "e6aec6033fb35c24",
+     "links": 2
+    },
+    {
+     "o": 5263,
+     "r": "A",
+     "nota": "Pual מְמֻחָיִם, denominativo, Is 25:6 confere",
+     "fonte_sha": "618a0b8b2771ddc2",
+     "pt_antes": "089598d00e7f7593",
+     "pt_depois": "089598d00e7f7593",
+     "links": 1
+    },
+    {
+     "o": 5264,
+     "r": "A",
+     "nota": "מְחִי: remissão a II. מחה, destino no homônimo pedido",
+     "fonte_sha": "60b0b2f5ad030e0f",
+     "pt_antes": "60b0b2f5ad030e0f",
+     "pt_depois": "60b0b2f5ad030e0f",
+     "links": 1
+    },
+    {
+     "o": 5265,
+     "r": "A",
+     "nota": "Ne 7:54 traz בני מחידא no UXLC; formas gregas conferem",
+     "fonte_sha": "2a7a8e9528d4c40d",
+     "pt_antes": "e4cf714b7d31df14",
+     "pt_depois": "e4cf714b7d31df14",
+     "links": 2
+    },
+    {
+     "o": 5266,
+     "r": "A",
+     "nota": "מִחְיָה: remissão a חיה, sem link também na fonte",
+     "fonte_sha": "485c5e44b413e018",
+     "pt_antes": "485c5e44b413e018",
+     "pt_depois": "485c5e44b413e018",
+     "links": 0
+    },
+    {
+     "o": 5267,
+     "r": "A",
+     "nota": "מְחִיָּיאֵל: remissão a מְחוּיָאֵל, destino abre o verbete certo",
+     "fonte_sha": "1a3789dc40d1c21d",
+     "pt_antes": "1a3789dc40d1c21d",
+     "pt_depois": "1a3789dc40d1c21d",
+     "links": 1
+    },
+    {
+     "o": 5268,
+     "r": "A",
+     "nota": "filha de Zelofeade e nome gileadita; 1Cr 7:18 confere",
+     "fonte_sha": "f72f209c43f7badb",
+     "pt_antes": "3d23e5efcefe715b",
+     "pt_depois": "3d23e5efcefe715b",
+     "links": 5
+    },
+    {
+     "o": 5269,
+     "r": "A",
+     "nota": "מַחֲלֶה: remissão a I. חלה, destino no homônimo pedido",
+     "fonte_sha": "d920068c7549367c",
+     "pt_antes": "d920068c7549367c",
+     "pt_depois": "d920068c7549367c",
+     "links": 1
+    },
+    {
+     "o": 5270,
+     "r": "A",
+     "nota": "מְחֹלָה: remissão a I. חול, destino no homônimo pedido",
+     "fonte_sha": "c7d4c2beef740bbe",
+     "pt_antes": "c7d4c2beef740bbe",
+     "pt_depois": "c7d4c2beef740bbe",
+     "links": 1
+    },
+    {
+     "o": 5271,
+     "r": "A",
+     "nota": "מְחִלָּה: remissão a I. חלל, destino no homônimo pedido",
+     "fonte_sha": "45e4074641de5744",
+     "pt_antes": "45e4074641de5744",
+     "pt_depois": "45e4074641de5744",
+     "links": 1
+    },
+    {
+     "o": 5272,
+     "r": "A",
+     "nota": "primeiro marido de Rute; quatro citações de Rute conferem",
+     "fonte_sha": "610680ea3a5cccdf",
+     "pt_antes": "e396ccc94b67efee",
+     "pt_depois": "e396ccc94b67efee",
+     "links": 4
+    },
+    {
+     "o": 5273,
+     "r": "A",
+     "nota": "dois homônimos, filho de Merari e filho de Musi, com listas separadas",
+     "fonte_sha": "2ba2fe5e5ec028e6",
+     "pt_antes": "1a48d8b8d4dfadc6",
+     "pt_depois": "1a48d8b8d4dfadc6",
+     "links": 11
+    },
+    {
+     "o": 5274,
+     "r": "A",
+     "nota": "gentílico coletivo com artigo; Nu 3:33 e 26:58 conferem",
+     "fonte_sha": "e5696b048c8e97fb",
+     "pt_antes": "3fbe807f73b1e943",
+     "pt_depois": "3fbe807f73b1e943",
+     "links": 2
+    },
+    {
+     "o": 5275,
+     "r": "A",
+     "nota": "מַחֲלֻיִים: remissão a מַחֲלוּי e I. חלה, destino no homônimo pedido",
+     "fonte_sha": "d261df0f84f82025",
+     "pt_antes": "7f5a0bcdb7534d02",
+     "pt_depois": "7f5a0bcdb7534d02",
+     "links": 2
+    },
+    {
+     "o": 5276,
+     "r": "A",
+     "nota": "מַחֲלָף: remissão a חלף, destino abre o verbete certo",
+     "fonte_sha": "f91d296b6aff226a",
+     "pt_antes": "f91d296b6aff226a",
+     "pt_depois": "f91d296b6aff226a",
+     "links": 1
+    },
+    {
+     "o": 5277,
+     "r": "A",
+     "nota": "מַחֲלָצוֹת: remissão a מַחֲלָצָה e I. חלץ, destino no homônimo pedido",
+     "fonte_sha": "174e700ee8d7d3de",
+     "pt_antes": "260f6078beb989fb",
+     "pt_depois": "260f6078beb989fb",
+     "links": 2
+    },
+    {
+     "o": 5278,
+     "r": "A",
+     "nota": "מַחְלְקוֹת: remissão a II. חלק, destino no homônimo pedido",
+     "fonte_sha": "9414bf0be30e2427",
+     "pt_antes": "9414bf0be30e2427",
+     "pt_depois": "9414bf0be30e2427",
+     "links": 1
+    },
+    {
+     "o": 5279,
+     "r": "A",
+     "nota": "מַחֲלֹ֫קֶת: remissão a I. חלק, destino no homônimo pedido",
+     "fonte_sha": "61408f68c4ce8e83",
+     "pt_antes": "61408f68c4ce8e83",
+     "pt_depois": "61408f68c4ce8e83",
+     "links": 1
+    },
+    {
+     "o": 5280,
+     "r": "A",
+     "nota": "מַחֲלַת: remissão a II. חלה, destino no homônimo pedido",
+     "fonte_sha": "bc82987622168045",
+     "pt_antes": "1d462cd97665fa2c",
+     "pt_depois": "1d462cd97665fa2c",
+     "links": 1
+    },
+    {
+     "o": 5281,
+     "r": "A",
+     "nota": "filha de Ismael e neta de Davi; formas gregas conferem",
+     "fonte_sha": "76d0725ac4bb3550",
+     "pt_antes": "d234fbebeff7c7f8",
+     "pt_depois": "d234fbebeff7c7f8",
+     "links": 2
+    },
+    {
+     "o": 5282,
+     "r": "A",
+     "nota": "מְחֹלַת: remissão a מְחוֹלָה e I. חול, destino no homônimo pedido",
+     "fonte_sha": "002b9508954e7ea3",
+     "pt_antes": "9506257adf32377e",
+     "pt_depois": "9506257adf32377e",
+     "links": 2
+    },
+    {
+     "o": 5283,
+     "r": "C",
+     "nota": "nome próprio ʿAdriel estava em transliteração não portuguesa; gregas conferem",
+     "edicoes": [
+      {
+       "de": "de <i>ʿAdriel</i> ‹1›",
+       "para": "de <i>Adriel</i> ‹1›",
+       "por": "nome bíblico na forma portuguesa usual, como Barzilai no mesmo artigo"
+      }
+     ],
+     "fonte_sha": "00b78dd8081c2fe6",
+     "pt_antes": "27428fa9bbb61368",
+     "pt_depois": "17c3a5f925b43eef",
+     "links": 2
+    },
+    {
+     "o": 5284,
+     "r": "C",
+     "nota": "glosa de Ew De Hup estava com ordem quebrada; emenda de Sl 55:22 confere",
+     "edicoes": [
+      {
+       "de": "<i>semelhantes a coalhada</i> (isto é, suaves, hipócritas) <i>palavras, suaves são as palavras de manteiga de sua boca;</i>",
+       "para": "<i>palavras semelhantes a coalhada</i> (isto é, suaves, hipócritas), <i>suaves são as palavras de manteiga de sua boca;</i>",
+       "por": "ordem inglesa adjetivo–substantivo deixava a frase quebrada"
+      }
+     ],
+     "fonte_sha": "e98fb43c36ff1019",
+     "pt_antes": "1bedccf3026b1ce0",
+     "pt_depois": "e7e625739329d90e",
+     "links": 1
+    },
+    {
+     "o": 5285,
+     "r": "A",
+     "nota": "מַחְמַד: remissão a חמד, destino abre o verbete certo",
+     "fonte_sha": "41dde117b118040c",
+     "pt_antes": "41dde117b118040c",
+     "pt_depois": "41dde117b118040c",
+     "links": 1
+    },
+    {
+     "o": 5286,
+     "r": "A",
+     "nota": "מַחְמָל: remissão a חמל, destino abre o verbete certo",
+     "fonte_sha": "79f6172cbfc1dafb",
+     "pt_antes": "79f6172cbfc1dafb",
+     "pt_depois": "79f6172cbfc1dafb",
+     "links": 1
+    },
+    {
+     "o": 5287,
+     "r": "C",
+     "nota": "I. חמץ é 'fermentar'; link abria II. חמץ, 'ser vermelho'",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חָמֵץ",
+       "tipo": "lexico",
+       "por": "a remissão pede I. חמץ, 'ser fermentado'; BDB, חמץ é a II, 'ser vermelho'"
+      }
+     ],
+     "fonte_sha": "ff8e8d84b8af1bc1",
+     "pt_antes": "ff8e8d84b8af1bc1",
+     "pt_depois": "ff8e8d84b8af1bc1",
+     "links": 1
+    },
+    {
+     "o": 5288,
+     "r": "A",
+     "nota": "מַחֲנֶה: remissão a חנה, destino abre o verbete certo",
+     "fonte_sha": "83f7ce35a60e455f",
+     "pt_antes": "83f7ce35a60e455f",
+     "pt_depois": "83f7ce35a60e455f",
+     "links": 1
+    },
+    {
+     "o": 5289,
+     "r": "A",
+     "nota": "מַחֲנָק: remissão a חנק, destino abre o verbete certo",
+     "fonte_sha": "25e268abac8a9c58",
+     "pt_antes": "25e268abac8a9c58",
+     "pt_depois": "25e268abac8a9c58",
+     "links": 1
+    },
+    {
+     "o": 5290,
+     "r": "A",
+     "nota": "מַחְסֶה: remissão a חסה, destino abre o verbete certo",
+     "fonte_sha": "7681cc962ddbae98",
+     "pt_antes": "7681cc962ddbae98",
+     "pt_depois": "7681cc962ddbae98",
+     "links": 1
+    },
+    {
+     "o": 5291,
+     "r": "A",
+     "nota": "מַחְסוֹם: remissão a חסם, destino abre o verbete certo",
+     "fonte_sha": "1e606c1141d54d5c",
+     "pt_antes": "1e606c1141d54d5c",
+     "pt_depois": "1e606c1141d54d5c",
+     "links": 1
+    },
+    {
+     "o": 5292,
+     "r": "A",
+     "nota": "מַחְסוֹר: remissão a חסר, destino abre o verbete certo",
+     "fonte_sha": "3c4b64dc3bc59441",
+     "pt_antes": "3c4b64dc3bc59441",
+     "pt_depois": "3c4b64dc3bc59441",
+     "links": 1
+    },
+    {
+     "o": 5293,
+     "r": "A",
+     "nota": "מַחְסֵיָה: remissão a חסה, destino abre o verbete certo",
+     "fonte_sha": "8ed9fa38ee6e0846",
+     "pt_antes": "8ed9fa38ee6e0846",
+     "pt_depois": "8ed9fa38ee6e0846",
+     "links": 1
+    },
+    {
+     "o": 5294,
+     "r": "A",
+     "nota": "Sl 58:11 traz פעמיו ירחץ בדם, paralelo pedido para תִּרְחַץ; cognatos conferem",
+     "fonte_sha": "bf2e27da2aab3b5d",
+     "pt_antes": "5efe9986c527ea1b",
+     "pt_depois": "5efe9986c527ea1b",
+     "links": 21
+    },
+    {
+     "o": 5295,
+     "r": "A",
+     "nota": "Is 30:26, paralelo חָבַשׁ שֶׁבֶר עַמּוֹ, confere",
+     "fonte_sha": "0482dea2745f37b2",
+     "pt_antes": "515f2027e2a16070",
+     "pt_depois": "515f2027e2a16070",
+     "links": 1
+    },
+    {
+     "o": 5296,
+     "r": "A",
+     "nota": "מַחְצֵב: remissão a חצב, destino abre o verbete certo",
+     "fonte_sha": "bf400ad6dc571d4c",
+     "pt_antes": "bf400ad6dc571d4c",
+     "pt_depois": "bf400ad6dc571d4c",
+     "links": 1
+    },
+    {
+     "o": 5297,
+     "r": "A",
+     "nota": "מֶחֱצָה: remissão a חצה, destino abre o verbete certo",
+     "fonte_sha": "f2b4f5e2df0cc0e8",
+     "pt_antes": "f2b4f5e2df0cc0e8",
+     "pt_depois": "f2b4f5e2df0cc0e8",
+     "links": 1
+    },
+    {
+     "o": 5298,
+     "r": "A",
+     "nota": "Jz 5:26, três sinônimos paralelos e cognatos conferem",
+     "fonte_sha": "51f32e1de9b52e06",
+     "pt_antes": "8863a83b8f568141",
+     "pt_depois": "8863a83b8f568141",
+     "links": 1
+    },
+    {
+     "o": 5299,
+     "r": "A",
+     "nota": "מֶחְקָר: remissão a חקר, destino abre o verbete certo",
+     "fonte_sha": "afba8b038c697208",
+     "pt_antes": "afba8b038c697208",
+     "pt_depois": "afba8b038c697208",
+     "links": 1
+    },
+    {
+     "o": 5300,
+     "r": "A",
+     "nota": "assírio maḫâru, sabeu מחֿר e נחלת conferem",
+     "fonte_sha": "3581646d4db7a883",
+     "pt_antes": "d621302c66db484a",
+     "pt_depois": "d621302c66db484a",
+     "links": 0
+    },
+    {
+     "o": 5301,
+     "r": "A",
+     "nota": "subst. e advérbio, כָּעֵת מָחָר e לְמָחָר com as 39 citações conferidos",
+     "fonte_sha": "702af1643c5f8431",
+     "pt_antes": "8d7d0822735e7104",
+     "pt_depois": "8d7d0822735e7104",
+     "links": 39
+    },
+    {
+     "o": 5302,
+     "r": "A",
+     "nota": "מִמָּחֳרַת, emenda de 1Sm 20:27 e conjectura לְהַחֲרִימָם conferem",
+     "fonte": [
+      "'וְעְד־הָעֶרֶב' por וְעַד־הָעֶרֶב (1Sm 30:17)"
+     ],
+     "fonte_sha": "39b76c4aa339e1d6",
+     "pt_antes": "928f52f1418d4f2b",
+     "pt_depois": "928f52f1418d4f2b",
+     "links": 34
+    },
+    {
+     "o": 5303,
+     "r": "A",
+     "nota": "preço e paga separados; Ciro negado e Antíoco afirmado conferem",
+     "fonte": [
+      "'(‖ שֹׁחַר)' por שֹׁחַד (Mq 3:11 e Is 45:13 trazem שֹׁחַד)"
+     ],
+     "fonte_sha": "63145f947e01b9e2",
+     "pt_antes": "6363be87f68fe85e",
+     "pt_depois": "6363be87f68fe85e",
+     "links": 19
+    },
+    {
+     "o": 5304,
+     "r": "A",
+     "nota": "nome próprio, 1Cr 4:11, 𝔊 Μα(χ)ειρ confere",
+     "fonte_sha": "946250e602ec627e",
+     "pt_antes": "946250e602ec627e",
+     "pt_depois": "946250e602ec627e",
+     "links": 1
+    },
+    {
+     "o": 5305,
+     "r": "A",
+     "nota": "מַחֲרָאָה: remissão a חרא, destino abre o verbete certo",
+     "fonte_sha": "085f6f4b17c815fa",
+     "pt_antes": "085f6f4b17c815fa",
+     "pt_depois": "085f6f4b17c815fa",
+     "links": 1
+    },
+    {
+     "o": 5306,
+     "r": "A",
+     "nota": "מַחֲרֵ֫שָׁה: remissão a I. חרשׁ, destino no homônimo pedido",
+     "fonte_sha": "a5da792835866d0f",
+     "pt_antes": "a5da792835866d0f",
+     "pt_depois": "a5da792835866d0f",
+     "links": 1
+    },
+    {
+     "o": 5307,
+     "r": "A",
+     "nota": "מַחְשֹׂף: remissão a חשׂף, destino abre o verbete certo",
+     "fonte_sha": "13a1ab1a292ebcd6",
+     "pt_antes": "13a1ab1a292ebcd6",
+     "pt_depois": "13a1ab1a292ebcd6",
+     "links": 1
+    },
+    {
+     "o": 5308,
+     "r": "A",
+     "nota": "מַחֲשָׁבָה: remissão a חשׁב, destino abre o verbete certo",
+     "fonte_sha": "b32e89a9a09e6543",
+     "pt_antes": "b32e89a9a09e6543",
+     "pt_depois": "b32e89a9a09e6543",
+     "links": 1
+    },
+    {
+     "o": 5309,
+     "r": "A",
+     "nota": "מַחְשַׁךְ: remissão a חשׁך, destino abre o verbete certo",
+     "fonte_sha": "b6dc0ec6053bd3b6",
+     "pt_antes": "b6dc0ec6053bd3b6",
+     "pt_depois": "b6dc0ec6053bd3b6",
+     "links": 1
+    },
+    {
+     "o": 5310,
+     "r": "A",
+     "nota": "מַ֫חַת: remissão a חתה, destino abre o verbete certo",
+     "fonte_sha": "8e270875fc0ed8f7",
+     "pt_antes": "8e270875fc0ed8f7",
+     "pt_depois": "8e270875fc0ed8f7",
+     "links": 1
+    },
+    {
+     "o": 5311,
+     "r": "A",
+     "nota": "מְחִתָּה: remissão a חתת, destino abre o verbete certo",
+     "fonte_sha": "24f5a6951a1e6c5a",
+     "pt_antes": "24f5a6951a1e6c5a",
+     "pt_depois": "24f5a6951a1e6c5a",
+     "links": 1
+    },
+    {
+     "o": 5312,
+     "r": "A",
+     "nota": "מַחְתֶּ֫רֶת: remissão a חתר, destino abre o verbete certo",
+     "fonte_sha": "852880d1bc3e8c10",
+     "pt_antes": "852880d1bc3e8c10",
+     "pt_depois": "852880d1bc3e8c10",
+     "links": 1
+    },
+    {
+     "o": 5313,
+     "r": "A",
+     "nota": "מַט: remissão a מַ֫טָּה e נטה, destino abre o verbete certo",
+     "fonte_sha": "4e478c004b124922",
+     "pt_antes": "6631c8ef06f112c8",
+     "pt_depois": "6631c8ef06f112c8",
+     "links": 2
+    },
+    {
+     "o": 5314,
+     "r": "A",
+     "nota": "מַטְאֲטֵא: remissão a טֵאטֵא, destino abre o verbete certo",
+     "fonte_sha": "86fc8debd9df536f",
+     "pt_antes": "86fc8debd9df536f",
+     "pt_depois": "86fc8debd9df536f",
+     "links": 1
+    },
+    {
+     "o": 5315,
+     "r": "A",
+     "nota": "מַטְבֵּחַ: remissão a טבח, destino abre o verbete certo",
+     "fonte_sha": "db8be2a444369d92",
+     "pt_antes": "db8be2a444369d92",
+     "pt_depois": "db8be2a444369d92",
+     "links": 1
+    },
+    {
+     "o": 5316,
+     "r": "A",
+     "nota": "מַטֶּה: remissão a נטה, destino abre o verbete certo",
+     "fonte_sha": "4fe31dbf62f53b2e",
+     "pt_antes": "4fe31dbf62f53b2e",
+     "pt_depois": "4fe31dbf62f53b2e",
+     "links": 1
+    },
+    {
+     "o": 5317,
+     "r": "A",
+     "nota": "מַטְוֶה: remissão a טוה, destino abre o verbete certo",
+     "fonte_sha": "7457fadf73f848cc",
+     "pt_antes": "7457fadf73f848cc",
+     "pt_depois": "7457fadf73f848cc",
+     "links": 1
+    },
+    {
+     "o": 5318,
+     "r": "A",
+     "nota": "árabe مَطَلَ e مَمْطُولٌ com glosas de Frey e Lane conferem",
+     "fonte_sha": "235e65c3352eb5a5",
+     "pt_antes": "4f0ffec4e99f3b82",
+     "pt_depois": "4f0ffec4e99f3b82",
+     "links": 0
+    },
+    {
+     "o": 5319,
+     "r": "A",
+     "nota": "Jó 40:18, ossos do hipopótamo, 𝔗 מְטָל confere",
+     "fonte_sha": "a2975259afb4730e",
+     "pt_antes": "975669054a17b7ee",
+     "pt_depois": "975669054a17b7ee",
+     "links": 1
+    },
+    {
+     "o": 5320,
+     "r": "A",
+     "nota": "מַטְמוֹן: remissão a טמן, destino abre o verbete certo",
+     "fonte_sha": "8cfd3c3349281145",
+     "pt_antes": "8cfd3c3349281145",
+     "pt_depois": "8cfd3c3349281145",
+     "links": 1
+    },
+    {
+     "o": 5321,
+     "r": "A",
+     "nota": "מַטָּע: remissão a נטע, destino abre o verbete certo",
+     "fonte_sha": "b91698a0f67b6668",
+     "pt_antes": "b91698a0f67b6668",
+     "pt_depois": "b91698a0f67b6668",
+     "links": 1
+    },
+    {
+     "o": 5322,
+     "r": "A",
+     "nota": "remissão a טָעַם, já corrigida na tabela; מַטִעַמִּים é grafia da fonte",
+     "fonte": [
+      "'מַטִעַמִּים' por מַטְעַמִּים"
+     ],
+     "fonte_sha": "7d1c9d5f3477ad15",
+     "pt_antes": "7d1c9d5f3477ad15",
+     "pt_depois": "7d1c9d5f3477ad15",
+     "links": 1
+    },
+    {
+     "o": 5323,
+     "r": "A",
+     "nota": "מִטְפַּ֫חַת: remissão a טפח, destino abre o verbete certo",
+     "fonte_sha": "0517715d56d9fc62",
+     "pt_antes": "0517715d56d9fc62",
+     "pt_depois": "0517715d56d9fc62",
+     "links": 1
+    },
+    {
+     "o": 5324,
+     "r": "A",
+     "nota": "42 links, acusativo cognato de Is 5:6 e símiles conferidos",
+     "fonte_sha": "ddfccc7323a13eaa",
+     "pt_antes": "5c0b34263498203a",
+     "pt_depois": "5c0b34263498203a",
+     "links": 42
+    },
+    {
+     "o": 5325,
+     "r": "C",
+     "nota": "וַיַּמְטֵר está em Êx 9:23, não 9:3; demais formas conferem",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Exodus 9:23",
+       "tipo": "emenda",
+       "por": "וַיַּמְטֵר יְהוָה בָּרָד está em Êx 9:23; 9:3 trata da peste e não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "'Ex 9:3' por Ex 9:23, em וַיַּמְטֵר"
+     ],
+     "fonte_sha": "1f3d80dd54f7c062",
+     "pt_antes": "866010e26971f78f",
+     "pt_depois": "866010e26971f78f",
+     "links": 30
+    },
+    {
+     "o": 5326,
+     "r": "A",
+     "nota": "1Sm 10:21 a e b, siglas e 𝔊 Ματταρι conferem",
+     "fonte_sha": "5f1a115efa0700cd",
+     "pt_antes": "40905f1927e119d7",
+     "pt_depois": "40905f1927e119d7",
+     "links": 2
+    },
+    {
+     "o": 5327,
+     "r": "A",
+     "nota": "מַטָּרָא: remissão a נטר, destino abre o verbete certo",
+     "fonte_sha": "d6f63a148324fbe9",
+     "pt_antes": "d6f63a148324fbe9",
+     "pt_depois": "d6f63a148324fbe9",
+     "links": 1
+    },
+    {
+     "o": 5328,
+     "r": "A",
+     "nota": "מַטְרֵד: remissão a טרד, destino abre o verbete certo",
+     "fonte_sha": "9863ee5aa5a579d3",
+     "pt_antes": "9863ee5aa5a579d3",
+     "pt_depois": "9863ee5aa5a579d3",
+     "links": 1
+    },
+    {
+     "o": 5329,
+     "r": "C",
+     "nota": "250 links conferidos; três do dilúvio herdaram capítulo 8; 'or' por 'of' na fonte",
+     "refs": [
+      {
+       "n": 134,
+       "alvo": "Genesis 7:18",
+       "tipo": "contexto",
+       "por": "segue 7:6, 17; Gn 7:18 traz המים duas vezes, como pede (×2); 8:18 não traz"
+      },
+      {
+       "n": 135,
+       "alvo": "Genesis 7:19",
+       "tipo": "contexto",
+       "por": "segue 7:6, 17, 18; Gn 7:19 traz והמים גברו; 8:19 não traz a palavra"
+      },
+      {
+       "n": 138,
+       "alvo": "Genesis 9:15",
+       "tipo": "contexto",
+       "por": "segue 9:11; Gn 9:15 traz המים למבול; 8:15 não traz a palavra"
+      }
+     ],
+     "edicoes": [
+      {
+       "de": "‹218› ou nações que se precipitam",
+       "para": "‹218› de nações que se precipitam",
+       "por": "'or' é erro tipográfico de 'of': Is 17:12–13 compara as nações ao estrondo das águas"
+      },
+      {
+       "de": "<i>viva</i> (isto é, corrente) <i>água</i>",
+       "para": "<i>água viva</i> (isto é, corrente)",
+       "por": "ordem inglesa adjetivo–substantivo"
+      }
+     ],
+     "fonte": [
+      "'Is 17:12, 13 or rushing nations' por 'of rushing nations'",
+      "'ZMG xiii, 1888': o volume de 1888 é o xlii"
+     ],
+     "fonte_sha": "c701a089d7911dc3",
+     "pt_antes": "c10094459caa16b7",
+     "pt_depois": "e117f3d9f281a202",
+     "links": 250
+    },
+    {
+     "o": 5330,
+     "r": "A",
+     "nota": "edomita, Gn 36:39 e 1Cr 1:50, formas gregas conferem",
+     "fonte_sha": "8ff10d0c66780c3d",
+     "pt_antes": "4d6ca7b963babd00",
+     "pt_depois": "4d6ca7b963babd00",
+     "links": 2
+    },
+    {
+     "o": 5331,
+     "r": "A",
+     "nota": "Js 19:46, 𝔊 ἀπὸ θαλάσσης e מִיָּם conferem",
+     "fonte_sha": "e97265f84de2fc17",
+     "pt_antes": "9b4c8201bd13db40",
+     "pt_depois": "9b4c8201bd13db40",
+     "links": 1
+    },
+    {
+     "o": 5333,
+     "r": "A",
+     "nota": "onze homônimos; 1Cr 12:21 traz ומיכאל na numeração do UXLC",
+     "fonte": [
+      "lema '† מִיכָאֵל' repetido"
+     ],
+     "fonte_sha": "110b72aa4eba587c",
+     "pt_antes": "c1e5ff4b20d79677",
+     "pt_depois": "c1e5ff4b20d79677",
+     "links": 13
+    },
+    {
+     "o": 5334,
+     "r": "A",
+     "nota": "príncipe de Josafá; 2Cr 13:2 como leitura errônea de מַעֲכָה confere",
+     "fonte_sha": "9fb25834f24885bc",
+     "pt_antes": "77a7cb5abda35a83",
+     "pt_depois": "77a7cb5abda35a83",
+     "links": 3
+    },
+    {
+     "o": 5335,
+     "r": "A",
+     "nota": "efraimita, filho de Inlá e contemporâneo de Jeremias conferem",
+     "fonte_sha": "2bd0a5afcef6e071",
+     "pt_antes": "821b0411b6fbb416",
+     "pt_depois": "821b0411b6fbb416",
+     "links": 9
+    },
+    {
+     "o": 5336,
+     "r": "A",
+     "nota": "Ne 11:22 traz בן מיכא, forma pedida pela remissão",
+     "fonte_sha": "3f4ad420cd6a45f3",
+     "pt_antes": "7d404a73d22f92e9",
+     "pt_depois": "7d404a73d22f92e9",
+     "links": 8
+    },
+    {
+     "o": 5337,
+     "r": "A",
+     "nota": "sete homônimos; 1Cr 9:40 e 2Sm 9:12 trazem o filho de Mefibosete",
+     "fonte_sha": "91736ebb7a68e728",
+     "pt_antes": "3afab498582d2ae0",
+     "pt_depois": "3afab498582d2ae0",
+     "links": 21
+    },
+    {
+     "o": 5338,
+     "r": "A",
+     "nota": "Ne 11:17 (מיכה) e 12:35 (מיכיה) são variantes do mesmo homem",
+     "fonte_sha": "db15633e27b82b18",
+     "pt_antes": "8a5067fed11a8813",
+     "pt_depois": "8a5067fed11a8813",
+     "links": 6
+    },
+    {
+     "o": 5339,
+     "r": "C",
+     "nota": "artigo inglês 'a' virara letra de subdivisão; lista de Tutmés confere",
+     "edicoes": [
+      {
+       "de": "<b>1.</b>  a. primo de Moisés",
+       "para": "<b>1.</b>  um primo de Moisés",
+       "por": "'a.' é o artigo inglês com ponto espúrio, não subdivisão"
+      }
+     ],
+     "fonte": [
+      "'a. cousin of Moses' por 'a cousin of Moses'"
+     ],
+     "fonte_sha": "3358c7c552973708",
+     "pt_antes": "2702722061656ecc",
+     "pt_depois": "436fd2eccebc9549",
+     "links": 9
+    }
+   ]
+  }
+ ]
+}

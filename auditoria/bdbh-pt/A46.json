@@ -1,0 +1,114 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A46",
+   "quando": "2026-12-24T23:57:46+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 4
+   },
+   "artigos": [
+    {
+     "o": 2981,
+     "r": "C",
+     "nota": "'take/keep hold' vertido como posse/segurança; dois links trocados no Piel; demais links conferidos",
+     "edicoes": [
+      {
+       "de": "especialmente <i>tomar</i> ou <i>manter seguro</i>, <i>apoderar-se, agarrar:</i> <b>a.</b>  <i>tomar posse</i> de, <i>agarrar, apanhar</i>",
+       "para": "especialmente <i>pegar</i> ou <i>manter agarrado</i>, <i>apoderar-se, agarrar:</i> <b>a.</b>  <i>segurar</i>, <i>agarrar, apanhar</i>",
+       "por": "take/keep hold of = pegar, segurar; 'manter seguro' e 'tomar posse' dão outro sentido"
+      },
+      {
+       "de": "<i>ter</i> ou <i>manter seguro</i>, seguido de בְּ ‹256›",
+       "para": "<i>ter</i> ou <i>manter agarrado</i>, seguido de בְּ ‹256›",
+       "por": "keep hold of não é 'manter em segurança'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 102,
+       "alvo": "II Kings 12:8",
+       "tipo": "emenda",
+       "por": "a forma citada, מְחַזְּקִים, está em 12:8; 12:9 só traz o infinitivo חַזֵּק"
+      },
+      {
+       "n": 153,
+       "alvo": "II Samuel 11:25",
+       "tipo": "emenda",
+       "por": "15:5 traz Hifil (וְהֶחֱזִיק), já citado no Hifil; o único Piel com acusativo 'encorajar' em 2 Samuel é וְחַזְּקֵהוּ, 11:25"
+      }
+     ],
+     "fonte": [
+      "2 K 12:9 para מְחַזְּקִים: a forma está em 12:8",
+      "2 S 15:5 no Piel 3: o versículo tem Hifil; o Piel está em 11:25"
+     ],
+     "fonte_sha": "c39e930ae02a0e4a",
+     "pt_antes": "e48c2d322c9c74b0",
+     "pt_depois": "8a22dc7c5ac1d90b",
+     "links": 313
+    },
+    {
+     "o": 2982,
+     "r": "A",
+     "nota": "𝔊 Co, supressões e predicativo/atributivo conferem; Jz 18.26 correto para חֲזָקִים",
+     "fonte_sha": "129ec23b561f8792",
+     "pt_antes": "40750475d706c23c",
+     "pt_depois": "40750475d706c23c",
+     "links": 62
+    },
+    {
+     "o": 2997,
+     "r": "A",
+     "nota": "quatro troncos, glosas e links conferidos; particípio חֹטֵאת corretamente feminino singular",
+     "fonte": [
+      "'sf. חֹטֵאת' Ez 18:4, 20: é fs. (feminino singular), não sufixo; a tradução já traz o sentido certo",
+      "'for feiting' por 'forfeiting'"
+     ],
+     "fonte_sha": "7d3d909f61b6e6a2",
+     "pt_antes": "a73181f6a4ecba5a",
+     "pt_depois": "a73181f6a4ecba5a",
+     "links": 308
+    },
+    {
+     "o": 2998,
+     "r": "A",
+     "nota": "três acepções e parênteses de culpa/punição conferem; 2 Rs 14.6 provado pelo texto",
+     "fonte_sha": "a0224e9ee7f263c8",
+     "pt_antes": "c1aa2fae2d7e9eca",
+     "pt_depois": "c1aa2fae2d7e9eca",
+     "links": 47
+    },
+    {
+     "o": 3002,
+     "r": "A",
+     "nota": "ritual de P, graus a–c, altares e verbos de expiação conferem; Nm 8.8 correto",
+     "fonte": [
+      "'as s 1:18' por 'as Is 1:18'",
+      "'its blood upt on' por 'put on'"
+     ],
+     "fonte_sha": "75da83fdf333bd46",
+     "pt_antes": "a4c1ec59f38aa743",
+     "pt_depois": "a4c1ec59f38aa743",
+     "links": 351
+    },
+    {
+     "o": 3005,
+     "r": "C",
+     "nota": "glosa inicial partida; restante e remissão a חטב conferem",
+     "edicoes": [
+      {
+       "de": "<b>substantivo feminino plural: de cor escura</b>, tecidos, somente em",
+       "para": "<b>substantivo feminino plural: tecidos de cor escura</b>, somente em",
+       "por": "dark-hued stuffs é uma só glosa; a vírgula a partia"
+      }
+     ],
+     "fonte_sha": "4ad23fafdb3cdf34",
+     "pt_antes": "2fefebbf13aa8271",
+     "pt_depois": "18e698fed431441f",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L166",
+   "quando": "2026-12-25T06:25:15+00:00",
+   "resultado": {
+    "C": 3,
+    "A": 3,
+    "P": 4
+   },
+   "artigos": [
+    {
+     "o": 4762,
+     "r": "C",
+     "nota": "seis links corrigidos; tradução, siglas e formas hebraicas conferem com a fonte",
+     "refs": [
+      {
+       "n": 28,
+       "alvo": "Exodus 20:15",
+       "tipo": "contexto",
+       "por": "segue Ex 20:3 e cita לא תגנב, que no UXLC é Ex 20:15; Gn 3:13 não tem לא"
+      },
+      {
+       "n": 101,
+       "alvo": "BDB, וְ",
+       "tipo": "lexico",
+       "por": "trata do uso interrogativo do waw hebraico (וְ 1 f), não do verbete aramaico"
+      },
+      {
+       "n": 121,
+       "alvo": "Exodus 4:10",
+       "tipo": "emenda",
+       "por": "לא איש דברים אנכי está em Ex 4:10; 4:16 não tem a frase"
+      },
+      {
+       "n": 242,
+       "alvo": "Psalms 59:5",
+       "tipo": "emenda",
+       "por": "בלי עון está em Sl 59:5 no UXLC; 59:4 é a citação anterior"
+      },
+      {
+       "n": 248,
+       "alvo": "Job 6:15",
+       "tipo": "contexto",
+       "por": "o נחל de que fala o contexto de Jó 6:21 está em Jó 6:15, não em 24:15"
+      },
+      {
+       "n": 305,
+       "alvo": "Isaiah 40:28",
+       "tipo": "emenda",
+       "por": "lista de הלוא/הלא; Is 40:23 não tem a partícula, 40:28 tem הלוא ידעת"
+      }
+     ],
+     "fonte": [
+      "'by not-goods' por 'not-gods' (Jr 5:7, בלא אלהים); traduzido 'não-deuses'",
+      "'Ex 4:16' por 4:10",
+      "'Is 40:21, 23' por 40:21, 28",
+      "'(a) ... (β)': o primeiro item da série grega aparece como 'a' em vez de 'α'"
+     ],
+     "fonte_sha": "f06eda09eb9f9688",
+     "pt_antes": "e504cd71df356dc4",
+     "pt_depois": "e504cd71df356dc4",
+     "links": 375
+    },
+    {
+     "o": 4791,
+     "r": "C",
+     "nota": "três links corrigidos; as onze seções e as glosas de לבב conferem",
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "Nahum 2:8",
+       "tipo": "versificacao",
+       "por": "מתפפת על לבבהן é Na 2:8 no UXLC"
+      },
+      {
+       "n": 98,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "יהיה לי עליכם לבב ליחד é 1 Cr 12:18 no UXLC"
+      },
+      {
+       "n": 216,
+       "alvo": "Isaiah 14:13",
+       "tipo": "emenda",
+       "por": "ואתה אמרת בלבבך está em Is 14:13; 14:3 não tem לבב"
+      }
+     ],
+     "fonte": [
+      "'Is 14:3' por 14:13",
+      "cabeçalho '† לֵבָב_{251}' repetido"
+     ],
+     "fonte_sha": "ebf5579818ff4971",
+     "pt_antes": "b472e74136bd8752",
+     "pt_depois": "b472e74136bd8752",
+     "links": 267
+    },
+    {
+     "o": 4808,
+     "r": "A",
+     "nota": "remissão a II. לבנה, Ne 7:48, Ed 2:45 e formas gregas conferem",
+     "fonte_sha": "7faaf9e1255fc980",
+     "pt_antes": "3ad2f312eddd563f",
+     "pt_depois": "3ad2f312eddd563f",
+     "links": 2
+    },
+    {
+     "o": 4826,
+     "r": "A",
+     "nota": "Lida, distância e direção, 1Mc e At, formas gregas conferem",
+     "fonte_sha": "1ebd2175506d2330",
+     "pt_antes": "ba2c4336eba46942",
+     "pt_depois": "ba2c4336eba46942",
+     "links": 4
+    },
+    {
+     "o": 4865,
+     "r": "A",
+     "nota": "tábuas, pranchas, chapas; siglas E, J, P e Dt 5:22 conferem",
+     "fonte": [
+      "parêntese de fechamento sobrando em 'לוּחֹת (לֻחוֹת), לֻחֹת)'"
+     ],
+     "fonte_sha": "d29019f28cc732f6",
+     "pt_antes": "6fb9ea37ba9dcfd7",
+     "pt_depois": "6fb9ea37ba9dcfd7",
+     "links": 60
+    },
+    {
+     "o": 4873,
+     "r": "C",
+     "nota": "'om. וְ' corrigido e quatro links acertados",
+     "edicoes": [
+      {
+       "de": "(omita-se וְ; 𝔙 BeRy Ryle)",
+       "para": "(omitido וְ; 𝔙 BeRy Ryle)",
+       "por": "om. informa que o waw é omitido pelas autoridades citadas; não é ordem"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Judges 17:7",
+       "tipo": "emenda",
+       "por": "והוא לוי está em Jz 17:7; 17:1 fala de Mica"
+      },
+      {
+       "n": 28,
+       "alvo": "Deuteronomy 16:11",
+       "tipo": "emenda",
+       "por": "והלוי אשר בשעריך está em Dt 16:11; 16:1 não menciona o levita"
+      },
+      {
+       "n": 30,
+       "alvo": "Deuteronomy 26:11",
+       "tipo": "emenda",
+       "por": "אתה והלוי está em Dt 26:11; 26:10 não menciona o levita"
+      },
+      {
+       "n": 40,
+       "alvo": "I Chronicles 12:27",
+       "tipo": "versificacao",
+       "por": "v. 26 da ed. van der Hooght é בני הלוי, 12:27 no UXLC"
+      }
+     ],
+     "fonte": [
+      "'Ju 17:1' por 17:7",
+      "'Dt 16:1' por 16:11",
+      "'Dt 26:10' por 26:11"
+     ],
+     "fonte_sha": "b1400be9d8ba3d3b",
+     "pt_antes": "850ee08fd07d5088",
+     "pt_depois": "db020afab071e141",
+     "links": 167
+    },
+    {
+     "o": 4943,
+     "r": "P",
+     "nota": "fonte truncada logo após a classe; PT reproduz o que há",
+     "fonte": [
+      "artigo termina em 'n.[m.'"
+     ],
+     "impresso": "Artigo [מַלְמָד, מַלְמֵד] inteiro: a fonte para em 'n.[m.'; faltam glosa, formas e citações.",
+     "fonte_sha": "12e548c655faed10",
+     "pt_antes": "ce127a4366081d92",
+     "pt_depois": "ce127a4366081d92",
+     "links": 0
+    },
+    {
+     "o": 5014,
+     "r": "P",
+     "nota": "trecho existente confere; fonte truncada após 'usually'",
+     "fonte": [
+      "artigo termina em 'of moral stain; usually'",
+      "'appar.original' sem espaço"
+     ],
+     "impresso": "Final do artigo מאוּם, depois de 'Jb 31:7 of moral stain; usually': falta a continuação.",
+     "fonte_sha": "3aa5b83002aad5d8",
+     "pt_antes": "b593c5f548b42f66",
+     "pt_depois": "b593c5f548b42f66",
+     "links": 3
+    },
+    {
+     "o": 5425,
+     "r": "P",
+     "nota": "fonte truncada logo após a classe; PT reproduz o que há",
+     "fonte": [
+      "artigo termina em 'n.[m.'"
+     ],
+     "impresso": "Artigo I. [מֶלַח ou מָלָח] inteiro: a fonte para em 'n.[m.'; faltam glosa, formas e citações.",
+     "fonte_sha": "5e65148b57e74b80",
+     "pt_antes": "a18dc2c18abf53cc",
+     "pt_depois": "a18dc2c18abf53cc",
+     "links": 0
+    },
+    {
+     "o": 5438,
+     "r": "P",
+     "nota": "quatro links corrigidos; restam 2Sm 13:17 e Jz 9:5 sem prova",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "é a linha 4 da Estela de Mesa (MI), não versículo de Neemias"
+      },
+      {
+       "n": 158,
+       "alvo": "I Chronicles 28:4",
+       "tipo": "emenda",
+       "por": "להיות למלך על ישראל está em 1 Cr 28:4; 2 Cr 28:4 não tem מלך"
+      },
+      {
+       "n": 205,
+       "alvo": "BDB, בַּ֫יִת",
+       "tipo": "lexico",
+       "por": "remete a בית 'casa' (casa do rei), não ao topônimo de Is 15:2"
+      },
+      {
+       "n": 209,
+       "alvo": "BDB, אָב²",
+       "tipo": "lexico",
+       "por": "os nomes em אבי־ remetem ao substantivo 'pai'; o outro verbete é só remissão a אבה"
+      }
+     ],
+     "fonte": [
+      "'following a very' por 'verb'; traduzido 'verbo'",
+      "'1:4' por linha 4 da inscrição de Mesa",
+      "'2 Ch 28:4' por 1 Ch 28:4",
+      "מֶלָךְ com qamets em Jb 18:14 e Ec 1:1; o UXLC traz מֶלֶךְ",
+      "'עוֹלָם מ׳' em ordem invertida (Jr 10:10 מלך עולם)"
+     ],
+     "impresso": "Conferir '2 S 13:17' (talvez 13:27, acréscimo da 𝔊), 'cf. also Ju 9:5' (talvez 9:6) e o número antes de המלכן na inscrição de Mesa (linha 4).",
+     "fonte_sha": "4aa270d712f9cf82",
+     "pt_antes": "e7dc82e760b5cb28",
+     "pt_depois": "e7dc82e760b5cb28",
+     "links": 209
+    }
+   ]
+  }
+ ]
+}

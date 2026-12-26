@@ -1,0 +1,569 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L183",
+   "quando": "2026-12-25T11:20:19+00:00",
+   "resultado": {
+    "C": 17,
+    "A": 4
+   },
+   "artigos": [
+    {
+     "o": 6992,
+     "r": "C",
+     "nota": "itálico vazio em 2 S 23:19, 'com há paz', Ne 13:9 e remissões internas corrigidos",
+     "edicoes": [
+      {
+       "de": "com há paz עַד זְנוּנֵי אִיזֶבֶל",
+       "para": "que é a paz עַד זְנוּנֵי אִיזֶבֶל",
+       "por": "fonte 'with is peace' é erro por 'what is peace' (2 Rs 9:22 מה השלום)"
+      },
+      {
+       "de": "não <i>alcançou</i> (em proeza) <i></i> os três",
+       "para": "não <i>chegou</i> (em proeza) <i>até</i> os três",
+       "por": "itálico vazio: faltava traduzir 'unto'"
+      },
+      {
+       "de": "Com a força de <i>até o fim de, para</i>",
+       "para": "Com a força de <i>perto do fim de, para</i>",
+       "por": "'towards the end of' não é 'até o fim de'"
+      },
+      {
+       "de": "raramente de <i>futuro</i> tempo (o",
+       "para": "raramente de tempo <i>futuro</i> (o",
+       "por": "ordem de palavras inglesa (adjetivo antes de 'tempo')"
+      },
+      {
+       "de": "geralmente de <i>futuro</i> tempo, ‹181›",
+       "para": "geralmente de tempo <i>futuro</i>, ‹181›",
+       "por": "ordem de palavras inglesa (adjetivo antes de 'tempo')"
+      },
+      {
+       "de": "raramente de <i>passado</i> tempo, ‹190›",
+       "para": "raramente de tempo <i>passado</i>, ‹190›",
+       "por": "ordem de palavras inglesa (adjetivo antes de 'tempo')"
+      },
+      {
+       "de": "com perf., de <i>passado</i> tempo, ‹199›",
+       "para": "com perf., de tempo <i>passado</i>, ‹199›",
+       "por": "ordem de palavras inglesa (adjetivo antes de 'tempo')"
+      },
+      {
+       "de": "com imperf., de <i>futuro</i> tempo, ‹212›",
+       "para": "com imperf., de tempo <i>futuro</i>, ‹212›",
+       "por": "ordem de palavras inglesa (adjetivo antes de 'tempo')"
+      },
+      {
+       "de": "do <i>passado</i> tempo (raro), ‹222›",
+       "para": "do <i>passado</i> (raro), ‹222›",
+       "por": "ordem de palavras inglesa (adjetivo antes de 'tempo')"
+      },
+      {
+       "de": "‹213›, <b>12 a</b> (<i>b</i>) <i>fim</i>)",
+       "para": "‹213›, <b>I 2 a</b> (<i>b</i>) <i>fim</i>)",
+       "por": "'12 a' é 'I 2 a': seção I, 2 a (b), que termina com Jz 16:2"
+      },
+      {
+       "de": "(raro: cf. <b>12 b</b>)",
+       "para": "(raro: cf. <b>I 2 b</b>)",
+       "por": "'12 b' é 'I 2 b' (sentido 'durante')"
+      },
+      {
+       "de": "<i>antes ainda</i> (de tempo passado)",
+       "para": "<i>antes mesmo que</i> (de tempo passado)",
+       "por": "'ere yet' é conjunção"
+      },
+      {
+       "de": "que) não fizeste, etc.",
+       "para": "que) não puseste, etc.",
+       "por": "'thou didst not' é auxiliar de שַׂמְתְּ, 'pôr'"
+      },
+      {
+       "de": "v. 1. ‹250›",
+       "para": "v. I. ‹250›",
+       "por": "'1.' é o numeral romano do homônimo I. עַד"
+      }
+     ],
+     "refs": [
+      {
+       "n": 86,
+       "alvo": "Nehemiah 13:19",
+       "tipo": "emenda",
+       "por": "13:19 traz עד אחר השבת, a frase citada; 13:9 não"
+      },
+      {
+       "n": 250,
+       "alvo": "BDB, עַד²",
+       "tipo": "lexico",
+       "por": "I. עַד 'perpetuidade' cita Is 47:7; o alvo atual é só uma remissão"
+      }
+     ],
+     "fonte": [
+      "'with is peace' por 'what is peace'",
+      "'proposes as far as' por 'prop.' (propriamente)",
+      "Ne 13:9 por 13:19",
+      "'12 a' e '12 b' por 'I 2 a' e 'I 2 b'; '1. עַד' por 'I. עַד'",
+      "עַר לְבוֹא por עַד לְבוֹא; עַד אֲשֶׂר por אֲשֶׁר (mantidos)",
+      "'strengthened from' por 'form'",
+      "parêntese aberto em '(sq. אֵין'"
+     ],
+     "fonte_sha": "3c8e0b353af179a2",
+     "pt_antes": "3353a5393f7647af",
+     "pt_depois": "b8b6652cfa062bf4",
+     "links": 286
+    },
+    {
+     "o": 6993,
+     "r": "C",
+     "nota": "Ned. 9:10 é tratado Nedarim, não Eclesiastes",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Ned. 9:10 é a Mishná, tratado Nedarim"
+      }
+     ],
+     "fonte_sha": "01fac3e53cfd9e79",
+     "pt_antes": "5e476a18bed3569d",
+     "pt_depois": "5e476a18bed3569d",
+     "links": 3
+    },
+    {
+     "o": 6996,
+     "r": "C",
+     "nota": "remissão a I. עַד corrigida; Ez 16:7 e ψ 103:5 conferem",
+     "edicoes": [
+      {
+       "de": "(cf. 1. ‹15›)",
+       "para": "(cf. I. ‹15›)",
+       "por": "'1.' é o numeral do homônimo I. עַד"
+      }
+     ],
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "BDB, עַד²",
+       "tipo": "lexico",
+       "por": "I. עַד 'perpetuidade, tempo'; o alvo atual é só remissão"
+      }
+     ],
+     "fonte": [
+      "'1. עַד' por 'I. עַד'",
+      "colchete/parêntese descasados em ψ 103:5"
+     ],
+     "fonte_sha": "f066077be8aee18a",
+     "pt_antes": "1370a59469e0e11b",
+     "pt_depois": "548edf2252409b18",
+     "links": 21
+    },
+    {
+     "o": 7007,
+     "r": "C",
+     "nota": "remissão aponta para II. עדה, raiz de adornar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עָדָה²",
+       "tipo": "lexico",
+       "por": "עֲדִיתַיִם vem no BDB após II. עָדָה, עֲדִי e עֲדָיָה"
+      }
+     ],
+     "fonte_sha": "a9069c7366db192d",
+     "pt_antes": "4def7ae9431f5b94",
+     "pt_depois": "4def7ae9431f5b94",
+     "links": 1
+    },
+    {
+     "o": 7011,
+     "r": "C",
+     "nota": "13 milhas não é citação; remissão a 'caverna' corrigida",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "BDB, מְעָרָה²",
+       "tipo": "lexico",
+       "por": "מְעָרָה 'caverna' é o verbete sob I. ערר; 1 Sm 22:1 traz מערת עדלם"
+      },
+      {
+       "n": 11,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'c. 13 miles' é distância"
+      }
+     ],
+     "fonte": [
+      "מְעָדַת por מְעָרַת (1 Sm 22:1 מְעָרַת עֲדֻלָּם), mantido",
+      "מְצָרָה por מְעָרָה, mantido"
+     ],
+     "fonte_sha": "521153abf131ef72",
+     "pt_antes": "eee0ad400bec8dc0",
+     "pt_depois": "eee0ad400bec8dc0",
+     "links": 11
+    },
+    {
+     "o": 7017,
+     "r": "C",
+     "nota": "Ne 12:5 não traz עדנא; é 12:15",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Nehemiah 12:15",
+       "tipo": "emenda",
+       "por": "12:15 לחרם עדנא; 12:5 não traz o nome"
+      }
+     ],
+     "fonte": [
+      "Ne 12:5 por 12:15"
+     ],
+     "fonte_sha": "5725406203e4e57c",
+     "pt_antes": "24cba167f6ef54ac",
+     "pt_depois": "24cba167f6ef54ac",
+     "links": 2
+    },
+    {
+     "o": 7020,
+     "r": "A",
+     "nota": "Is 47:8 e emenda de 2 Sm 23:8 com o paralelo conferem",
+     "fonte_sha": "ad8592f2fb416e33",
+     "pt_antes": "c24f3b6732bb96c6",
+     "pt_depois": "c24f3b6732bb96c6",
+     "links": 3
+    },
+    {
+     "o": 7023,
+     "r": "A",
+     "nota": "três citações e glosas conferem; וִינִיתֶךָ mantido como na fonte",
+     "fonte": [
+      "וִינִיתֶ֑ךָ por וִינִיחֶ֑ךָ (Pv 29:17)"
+     ],
+     "fonte_sha": "e471fa8626bac68f",
+     "pt_antes": "58b9eb07a2167245",
+     "pt_depois": "58b9eb07a2167245",
+     "links": 3
+    },
+    {
+     "o": 7024,
+     "r": "C",
+     "nota": "Gn 2, 8 é um só versículo, partido em dois links",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 2:8",
+       "tipo": "partida",
+       "por": "COT sobre Gn 2, 8"
+      },
+      {
+       "n": 2,
+       "alvo": "Genesis 2:8",
+       "tipo": "partida",
+       "por": "COT sobre Gn 2, 8"
+      }
+     ],
+     "fonte_sha": "f1d0ea6335308758",
+     "pt_antes": "6ea4b41a2ec9c848",
+     "pt_depois": "6ea4b41a2ec9c848",
+     "links": 3
+    },
+    {
+     "o": 7031,
+     "r": "C",
+     "nota": "números de van d. H. ajustados ao UXLC em 1 Cr 12",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Chronicles 12:34",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght, um versículo a menos que o UXLC"
+      },
+      {
+       "n": 6,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght, um versículo a menos que o UXLC"
+      },
+      {
+       "n": 7,
+       "alvo": "I Chronicles 12:22",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght, um versículo a menos que o UXLC"
+      },
+      {
+       "n": 8,
+       "alvo": "I Chronicles 12:23",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght, um versículo a menos que o UXLC"
+      },
+      {
+       "n": 10,
+       "alvo": "I Chronicles 12:39",
+       "tipo": "versificacao",
+       "por": "numeração de van der Hooght, um versículo a menos que o UXLC"
+      }
+     ],
+     "fonte": [
+      "לַעֲוֹר parece erro por לַעֲזֹר (cf. עזר nos vv. 18, 22, 23), mantido"
+     ],
+     "impresso": "se a variante dos códices é לַעֲזֹר e não לַעֲוֹר",
+     "fonte_sha": "b60b81ec0131087f",
+     "pt_antes": "ac58e38654077b33",
+     "pt_depois": "ac58e38654077b33",
+     "links": 12
+    },
+    {
+     "o": 7036,
+     "r": "C",
+     "nota": "Gn 29, 2 partido; Jr 31:24 e Gn 32 conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 29:2",
+       "tipo": "partida",
+       "por": "Gn 29, 2 é a nota de gênero"
+      },
+      {
+       "n": 2,
+       "alvo": "Genesis 29:2",
+       "tipo": "partida",
+       "por": "Gn 29, 2 é a nota de gênero"
+      }
+     ],
+     "fonte": [
+      "הָעִוִּים por הָעִזִּים (Ct 4:1), mantido",
+      "זֹאן por צֹאן (Jr 13:20), mantido"
+     ],
+     "fonte_sha": "25e27d455a0b1214",
+     "pt_antes": "84ec7884af5773ab",
+     "pt_depois": "84ec7884af5773ab",
+     "links": 45
+    },
+    {
+     "o": 7040,
+     "r": "C",
+     "nota": "'Arabic' ficara em inglês",
+     "edicoes": [
+      {
+       "de": "Arabic عَدَسٌ",
+       "para": "árabe عَدَسٌ",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "נְוִיד por נְזִיד (Gn 25:34), mantido"
+     ],
+     "resumo": "† [עֲדָשָׁה] s. f. lentilha; pl. עֲדָשִׁים, em cultivo e como alimento; guisado de lentilhas (Gn 25:34).",
+     "fonte_sha": "6e82a20e6a6f0e26",
+     "pt_antes": "e5cabc59a1b997f6",
+     "pt_depois": "3472129479d9674f",
+     "links": 4
+    },
+    {
+     "o": 7043,
+     "r": "C",
+     "nota": "Is 19, 1 partido; remissões a עבר e I. עָב corrigidas",
+     "edicoes": [
+      {
+       "de": "‹42›. 1. עָב v. p. 712",
+       "para": "‹42›. I. עָב v. p. 712",
+       "por": "'1.' é o numeral do homônimo I. עָב"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Isaiah 19:1",
+       "tipo": "partida",
+       "por": "Is 19, 1 é a nota de gênero"
+      },
+      {
+       "n": 2,
+       "alvo": "Isaiah 19:1",
+       "tipo": "partida",
+       "por": "Is 19, 1 é a nota de gênero"
+      },
+      {
+       "n": 13,
+       "alvo": "BDB, עָבַר",
+       "tipo": "lexico",
+       "por": "o Qal de עָבַר discute ψ 18:13 e del. עָבָיו; עָבַר² só tem Hitpael"
+      }
+     ],
+     "fonte": [
+      "'1. עָב' por 'I. עָב'"
+     ],
+     "fonte_sha": "c877eba5ee639a73",
+     "pt_antes": "eb556d24e4582d37",
+     "pt_depois": "ec2255829c0fad2f",
+     "links": 42
+    },
+    {
+     "o": 7050,
+     "r": "C",
+     "nota": "remissão deve abrir o verbo עגב, raiz de עוּגָב",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עָגַב",
+       "tipo": "lexico",
+       "por": "o verbete עוּגָב diz 'from above √', isto é, o verbo עָגַב"
+      }
+     ],
+     "fonte_sha": "dc1d9206dd06ba8e",
+     "pt_antes": "acbe734754b0091b",
+     "pt_depois": "acbe734754b0091b",
+     "links": 1
+    },
+    {
+     "o": 7052,
+     "r": "C",
+     "nota": "glosa de מֵעוֹדִי corrigida; 3 f. pl. e 1 Sm 16:11, 18:8 conferem",
+     "edicoes": [
+      {
+       "de": "<i>desde que eu era</i> (<i>tu eras</i>) até este dia",
+       "para": "<i>desde que existo</i> (<i>existes</i>) até este dia",
+       "por": "'ever since I was' = desde que existo; 'desde que eu era' não faz sentido"
+      }
+     ],
+     "fonte": [
+      "עוֹר אֲנִי por עוֹד אֲנִי (2 Sm 14:32), mantido",
+      "ונו׳ por וגו׳ (Gn 40:13), mantido"
+     ],
+     "fonte_sha": "5f35a3b209add2f4",
+     "pt_antes": "a41928a6dbc6d952",
+     "pt_depois": "337dd0131653f874",
+     "links": 193
+    },
+    {
+     "o": 7054,
+     "r": "A",
+     "nota": "Ex 20:16, Dt 5:20 e as falsas testemunhas de Provérbios conferem",
+     "fonte_sha": "fec43b483f686a57",
+     "pt_antes": "d79f4eb4d3560f36",
+     "pt_depois": "d79f4eb4d3560f36",
+     "links": 67
+    },
+    {
+     "o": 7060,
+     "r": "C",
+     "nota": "Is 24:1: YHWH é o sujeito que deforma",
+     "edicoes": [
+      {
+       "de": "<i>sua superfície será deformada</i>",
+       "para": "<i>ele deformará a sua superfície</i>",
+       "por": "fonte 'will be distort' é 'will he distort': Piel ativo, suj. YHWH"
+      }
+     ],
+     "fonte": [
+      "'will be distort' por 'will he distort'",
+      "הֶעֱזוּ por הֶעֱווּ (Jr 3:21) e נַעֲוִה por נַעֲוֵה (Pv 12:8), mantidos"
+     ],
+     "fonte_sha": "05b2663e282db9fb",
+     "pt_antes": "b7c5c1afec9c5be7",
+     "pt_depois": "f80f63560d53e3d9",
+     "links": 11
+    },
+    {
+     "o": 7066,
+     "r": "C",
+     "nota": "248 links conferidos; item 'c.' lido como 'com', e נשׁא II",
+     "edicoes": [
+      {
+       "de": "(P); com מות <i>morrer</i>",
+       "para": "(P); c. מות <i>morrer</i>",
+       "por": "'c.' é a terceira letra da enumeração, não 'com'"
+      },
+      {
+       "de": "<b>c.</b>  (i) expressões de castigo",
+       "para": "<b>c.</b>  (1) expressões de castigo",
+       "por": "'(i)' é '(1)': seguem (2) a (6)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 98,
+       "alvo": "BDB, נָשָׁה²",
+       "tipo": "lexico",
+       "por": "II. נָשָׁה Hiph. discute Jó 11:6 'fazer esquecer'"
+      },
+      {
+       "n": 99,
+       "alvo": "BDB, נָשָׁה²",
+       "tipo": "lexico",
+       "por": "II. נָשָׁה Hiph. discute Jó 11:6 'fazer esquecer'"
+      }
+     ],
+     "fonte": [
+      "2 c: subitens a, b, c digitalizados como d., e., c.",
+      "'(i)' por '(1)'",
+      "מִבְשׁוֹל por מִכְשׁוֹל (Ez 7:19), mantido",
+      "‖ חמם em Ez 9:9 parece erro por חמס; o TM traz דמים"
+     ],
+     "impresso": "letras dos subitens de 2 c (a, b, c em vez de d, e, c) e a palavra paralela em Ez 9:9 (חמם ou חמס)",
+     "fonte_sha": "b92ee534d4961dc2",
+     "pt_antes": "cd90c4668c4b00ba",
+     "pt_depois": "3082dfa2a8057a78",
+     "links": 248
+    },
+    {
+     "o": 7068,
+     "r": "C",
+     "nota": "numeral de I. עַוָּה; Ptol v. 15 não é citação bíblica",
+     "edicoes": [
+      {
+       "de": "Alepo.—i. עַוָּה",
+       "para": "Alepo.—I. עַוָּה",
+       "por": "numeral romano do homônimo"
+      }
+     ],
+     "fonte": [
+      "'Tab. Pent.' por 'Tab. Peut.' (Peutingeriana), mantido",
+      "'i.' por 'I.'"
+     ],
+     "fonte_sha": "eb028697821c2800",
+     "pt_antes": "36451a8e8321832a",
+     "pt_depois": "1db44991dd523c10",
+     "links": 7
+    },
+    {
+     "o": 7072,
+     "r": "C",
+     "nota": "'proposes' de מְעוֹזִי e itálico de proteção; Dn 11 confere",
+     "edicoes": [
+      {
+       "de": "(leia-se provavelmente מְעוֹזִי, etc.)",
+       "para": "(leia-se propriamente מְעוֹזִי, etc.)",
+       "por": "fonte 'proposes' vem de 'prop.', não 'prob.'"
+      },
+      {
+       "de": "fig. da <i>proteção humana</i>",
+       "para": "fig. da <i>proteção</i> humana",
+       "por": "só 'protection' está em itálico na fonte"
+      }
+     ],
+     "fonte": [
+      "'read proposes מְעוֹזִי' por 'read prop.'",
+      "בְּמָעֻוִּי por בְּמָעֻזִּי (Is 27:5) e עָז־ por עֹז־ (ψ 28:8), mantidos"
+     ],
+     "impresso": "se antes de מְעוֹזִי está 'read prop.' ou 'read prob.'",
+     "fonte_sha": "23181b6927f863da",
+     "pt_antes": "5289c70ab5e71391",
+     "pt_depois": "5f0ba1d98fe96dfe",
+     "links": 49
+    },
+    {
+     "o": 7077,
+     "r": "A",
+     "nota": "Is 65:20 e 49:15 conferem; בֶּז־ mantido como na fonte",
+     "fonte": [
+      "בֶּז־בִּטְנָהּ por בֶּן־בִּטְנָהּ (Is 49:15)"
+     ],
+     "fonte_sha": "7f738e6de9befe6b",
+     "pt_antes": "4a350bdf8a120d70",
+     "pt_depois": "4a350bdf8a120d70",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

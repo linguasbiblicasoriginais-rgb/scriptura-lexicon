@@ -1,0 +1,484 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L070",
+   "quando": "2026-12-24T23:54:26+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 38,
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 2789,
+     "r": "P",
+     "nota": "Js 2:14 não contém o lema; destino da prova do gênero masculino incerto",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Job 21:17",
+       "tipo": "emenda",
+       "por": "Jó 21:17 traz חבלים; 21:7 não; o próprio artigo cita 21:17 abaixo"
+      }
+     ],
+     "impresso": "Citação sobrescrita após n.m.: 'Jos 2:14' ou Jos 17:14 (חבל אחד)?",
+     "fonte": [
+      "'n.m. Jos 2:14': o versículo não tem חבל; possível erro por Jos 17:14",
+      "'Jb 21:7' é erro por Jb 21:17",
+      "'without היס' é erro por הים",
+      "marca HTML quebrada na remissão a חֵבֶל desloca os rótulos dos links no EN; o PT está na ordem certa"
+     ],
+     "fonte_sha": "436f8a3f52cb49b3",
+     "pt_antes": "ee4be64bebcff834",
+     "pt_depois": "ee4be64bebcff834",
+     "links": 66
+    },
+    {
+     "o": 2790,
+     "r": "A",
+     "nota": "dores de parto; Jb 21:17 'preferível a' correto; formas conferem",
+     "fonte_sha": "c697e690bc14cd2a",
+     "pt_antes": "0b308178dc1f40a0",
+     "pt_depois": "0b308178dc1f40a0",
+     "links": 18
+    },
+    {
+     "o": 2791,
+     "r": "A",
+     "nota": "penhor; três citações de Ezequiel e acusativo cognato conferem",
+     "fonte_sha": "9b00bc48b024f570",
+     "pt_antes": "8e10bc6f553e7dce",
+     "pt_depois": "8e10bc6f553e7dce",
+     "links": 3
+    },
+    {
+     "o": 2792,
+     "r": "A",
+     "nota": "idem remete a penhor; Lg BN 179 e forma sufixada conferem",
+     "fonte_sha": "47d19442026fddc9",
+     "pt_antes": "d70354f023ab60ee",
+     "pt_depois": "d70354f023ab60ee",
+     "links": 1
+    },
+    {
+     "o": 2793,
+     "r": "A",
+     "nota": "mastro; símile de Pr 23:34 e leitura 𝔊 𝔙 conferem",
+     "fonte": [
+      "בְּרֹאֹשׁ em Pr 23:34 tem holem duplicado (esperado בְּרֹאשׁ)"
+     ],
+     "fonte_sha": "9811870e656f657b",
+     "pt_antes": "6068b52da5af4332",
+     "pt_depois": "6068b52da5af4332",
+     "links": 1
+    },
+    {
+     "o": 2794,
+     "r": "A",
+     "nota": "marinheiro; coletivo de Jn 1:6 = capitão confere",
+     "fonte_sha": "f82b64702b81d666",
+     "pt_antes": "c39ea38b19ad66dc",
+     "pt_depois": "c39ea38b19ad66dc",
+     "links": 5
+    },
+    {
+     "o": 2795,
+     "r": "A",
+     "nota": "união; segundo bordão de Zacarias e remissão a חָבַל 1 conferem",
+     "fonte_sha": "46999ebfa7c971d9",
+     "pt_antes": "66bf075fea0d7be0",
+     "pt_depois": "66bf075fea0d7be0",
+     "links": 3
+    },
+    {
+     "o": 2796,
+     "r": "A",
+     "nota": "direção/conselho; paralelos e oposto de Pr 12:5 conferem",
+     "fonte_sha": "df8fc866ba061314",
+     "pt_antes": "0b882672ad78fe40",
+     "pt_depois": "0b882672ad78fe40",
+     "links": 11
+    },
+    {
+     "o": 2797,
+     "r": "C",
+     "nota": "'even with' de Mq 2:10 é explicativo, não concessivo",
+     "edicoes": [
+      {
+       "de": "<i>que destrói</i>, mesmo com grave destruição;",
+       "para": "<i>que destrói</i>, e isso com grave destruição;",
+       "por": "'even' é enfático-explicativo; 'mesmo com' dava sentido concessivo"
+      }
+     ],
+     "fonte_sha": "f1dda7e22293a6d3",
+     "pt_antes": "5ecc756909c5b7e5",
+     "pt_depois": "0ea3dc37e0dca733",
+     "links": 15
+    },
+    {
+     "o": 2798,
+     "r": "A",
+     "nota": "destruição; Mq 2:10 e remissão ao Piel conferem",
+     "fonte_sha": "5f63d82d03eb7827",
+     "pt_antes": "f99e244726ed7cbf",
+     "pt_depois": "f99e244726ed7cbf",
+     "links": 2
+    },
+    {
+     "o": 2799,
+     "r": "A",
+     "nota": "cólquico/croco; assírio, siríaco e narciso de Che conferem",
+     "fonte_sha": "fded4f125c88ef3e",
+     "pt_antes": "862903be2d032cfe",
+     "pt_depois": "862903be2d032cfe",
+     "links": 4
+    },
+    {
+     "o": 2800,
+     "r": "A",
+     "nota": "recabita de Jr 35:3; forma grega confere",
+     "fonte_sha": "4e0a938e40af077f",
+     "pt_antes": "1916c19bd5403cd8",
+     "pt_depois": "1916c19bd5403cd8",
+     "links": 1
+    },
+    {
+     "o": 2801,
+     "r": "A",
+     "nota": "Qal e Piel; mandeu, siríaco moderno e árabe junto dos termos certos",
+     "fonte": [
+      "𝔗 חַבֵּקֹ traz holem final espúrio (esperado חַבֵּק)"
+     ],
+     "fonte_sha": "5f69f382432c68d5",
+     "pt_antes": "7e7dd892938dd0cd",
+     "pt_depois": "7e7dd892938dd0cd",
+     "links": 27
+    },
+    {
+     "o": 2802,
+     "r": "A",
+     "nota": "cruzar das mãos; Pr 6:10 e 24:33 conferem",
+     "fonte_sha": "7dd80ca89d76cf0a",
+     "pt_antes": "8d6de2dc13cbfbd5",
+     "pt_depois": "8d6de2dc13cbfbd5",
+     "links": 3
+    },
+    {
+     "o": 2803,
+     "r": "A",
+     "nota": "Habacuque; planta assíria e forma do Iêmen conferem",
+     "fonte_sha": "351796741274892a",
+     "pt_antes": "36cde7d225f56316",
+     "pt_depois": "36cde7d225f56316",
+     "links": 2
+    },
+    {
+     "o": 2804,
+     "r": "C",
+     "nota": "Perfeito Piel חִבַּר é de Êx 36:10, não do Salmo 36",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Exodus 36:10",
+       "tipo": "contexto",
+       "por": "Êx 36:10 traz ויחבר/חבר; Sl 36:10 não tem o verbo; livro herdado errado"
+      }
+     ],
+     "fonte": [
+      "'36:10' sem livro, após ψ 58:6; é Êx 36:10"
+     ],
+     "fonte_sha": "943cd5ce1df28ba3",
+     "pt_antes": "399f0a889d95b13f",
+     "pt_depois": "399f0a889d95b13f",
+     "links": 51
+    },
+    {
+     "o": 2805,
+     "r": "C",
+     "nota": "inglês residual 'and' na bibliografia de Sayce",
+     "edicoes": [
+      {
+       "de": "145 ff. and Rel. Bab",
+       "para": "145 ff. e Rel. Bab",
+       "por": "conjunção inglesa não traduzida"
+      }
+     ],
+     "fonte_sha": "cd7e8f74b5deba78",
+     "pt_antes": "85339b6169ebb872",
+     "pt_depois": "7e9c795b89ee982c",
+     "links": 12
+    },
+    {
+     "o": 2806,
+     "r": "A",
+     "nota": "quatro portadores do nome; variantes gregas nos lugares certos",
+     "fonte_sha": "bc764a4c0764ea54",
+     "pt_antes": "ff83fce86b2b78cc",
+     "pt_depois": "ff83fce86b2b78cc",
+     "links": 10
+    },
+    {
+     "o": 2807,
+     "r": "C",
+     "nota": "texto confere; resumo não dizia o sentido",
+     "resumo": "חֶבְרִי: adjetivo gentílico: heberita, da família de Héber.",
+     "fonte_sha": "a390f40c6ad47bbd",
+     "pt_antes": "74e273eb5b7f7a92",
+     "pt_depois": "74e273eb5b7f7a92",
+     "links": 1
+    },
+    {
+     "o": 2808,
+     "r": "A",
+     "nota": "Jó 34:8, tradução e paralelo conferem",
+     "fonte_sha": "6012a78ad03e3e7b",
+     "pt_antes": "4c48fc52a72cb04f",
+     "pt_depois": "4c48fc52a72cb04f",
+     "links": 1
+    },
+    {
+     "o": 2809,
+     "r": "A",
+     "nota": "acepções 2a–f; Ketib/Qere de Ezequiel e crítica a Geiger conferem",
+     "fonte_sha": "9aef5040caffe1cb",
+     "pt_antes": "5a9a6ddb710d18eb",
+     "pt_depois": "5a9a6ddb710d18eb",
+     "links": 24
+    },
+    {
+     "o": 2810,
+     "r": "A",
+     "nota": "consorte; Ml 2:14 e paralelo conferem",
+     "fonte_sha": "7feccde7e989611b",
+     "pt_antes": "7e42907d851d8ab5",
+     "pt_depois": "7e42907d851d8ab5",
+     "links": 1
+    },
+    {
+     "o": 2811,
+     "r": "A",
+     "nota": "peça que une; citações de Êx 26 e 36 conferem",
+     "fonte_sha": "22f7decdab8d83bb",
+     "pt_antes": "c637d265ba3edabc",
+     "pt_depois": "c637d265ba3edabc",
+     "links": 4
+    },
+    {
+     "o": 2812,
+     "r": "A",
+     "nota": "sócios; interrogação de Jó 40:30 mantida",
+     "fonte_sha": "65d8cd092d64cc0e",
+     "pt_antes": "c8df21e6ec0ad010",
+     "pt_depois": "c8df21e6ec0ad010",
+     "links": 1
+    },
+    {
+     "o": 2813,
+     "r": "A",
+     "nota": "vergão/golpe; formas e nota sobre Gn 4:23 conferem",
+     "fonte_sha": "7e9ba985a934e1ca",
+     "pt_antes": "eca01d9b94f9eeb0",
+     "pt_depois": "eca01d9b94f9eeb0",
+     "links": 11
+    },
+    {
+     "o": 2814,
+     "r": "A",
+     "nota": "listras da pantera; dúvida 'tigre?' mantida",
+     "fonte_sha": "3b8e88b34e2aabb8",
+     "pt_antes": "3fe3eeeeba848d5e",
+     "pt_depois": "3fe3eeeeba848d5e",
+     "links": 1
+    },
+    {
+     "o": 2815,
+     "r": "C",
+     "nota": "versículos de van d. H. em 1 Cr 12 ajustados à numeração do UXLC",
+     "refs": [
+      {
+       "n": 63,
+       "alvo": "I Chronicles 12:24",
+       "tipo": "versificacao",
+       "por": "v. 23 de van d. H. = 12:24 no UXLC, que traz חברונה"
+      },
+      {
+       "n": 64,
+       "alvo": "I Chronicles 12:39",
+       "tipo": "versificacao",
+       "por": "v. 38 de van d. H. = 12:39 no UXLC, que traz חברונה"
+      }
+     ],
+     "fonte_sha": "31512fa8068fc67e",
+     "pt_antes": "d6047fd9d8778eb9",
+     "pt_depois": "d6047fd9d8778eb9",
+     "links": 68
+    },
+    {
+     "o": 2816,
+     "r": "A",
+     "nota": "neto de Levi e nome calebita; paralelos de 1 Cr conferem",
+     "fonte_sha": "1c38d89cad567186",
+     "pt_antes": "387c4ff5d2f100a6",
+     "pt_depois": "387c4ff5d2f100a6",
+     "links": 9
+    },
+    {
+     "o": 2817,
+     "r": "A",
+     "nota": "hebronita; sempre com artigo, coletivo; citações conferem",
+     "fonte_sha": "0e134b87f17027a5",
+     "pt_antes": "24e669386dd885c7",
+     "pt_depois": "24e669386dd885c7",
+     "links": 5
+    },
+    {
+     "o": 2818,
+     "r": "A",
+     "nota": "duas acepções; ombreiras do éfode e cortinas conferem",
+     "fonte_sha": "21e0f639a1ceab39",
+     "pt_antes": "f0689c6a33333e2b",
+     "pt_depois": "f0689c6a33333e2b",
+     "links": 13
+    },
+    {
+     "o": 2819,
+     "r": "A",
+     "nota": "grampos de ferro e ligação de madeira distinguidos corretamente",
+     "fonte_sha": "4640375c8ffb858d",
+     "pt_antes": "30ab99aa909bcbbb",
+     "pt_depois": "30ab99aa909bcbbb",
+     "links": 2
+    },
+    {
+     "o": 2820,
+     "r": "A",
+     "nota": "rio Habor; 'erroneamente' de 1 Cr 5:26 e Eufrates conferem",
+     "fonte_sha": "8e7d2ed9a73577b7",
+     "pt_antes": "496eb2c6c2a3f1ce",
+     "pt_depois": "496eb2c6c2a3f1ce",
+     "links": 4
+    },
+    {
+     "o": 2821,
+     "r": "A",
+     "nota": "remissão a חַבּוּרָה confere",
+     "fonte_sha": "40586cba32e844b2",
+     "pt_antes": "4118816f22b20c36",
+     "pt_depois": "4118816f22b20c36",
+     "links": 1
+    },
+    {
+     "o": 2822,
+     "r": "A",
+     "nota": "58 links, troncos e emenda de 2 S 19:27 conferem",
+     "fonte": [
+      "'‖ רָכָּא' em Os 6:1 é erro por רָפָא",
+      "אֶהֱבֹשׁ em Ez 34:16 é erro por אֶחֱבֹשׁ",
+      "Is 30:26 citado duas vezes seguidas (‹50› e ‹51›)"
+     ],
+     "fonte_sha": "6321fd6c5de530e2",
+     "pt_antes": "519547953a91efb6",
+     "pt_depois": "519547953a91efb6",
+     "links": 58
+    },
+    {
+     "o": 2823,
+     "r": "A",
+     "nota": "raiz; três formas árabes e sentidos conferem",
+     "fonte_sha": "e420b291e755ddaf",
+     "pt_antes": "313143856aa21118",
+     "pt_depois": "313143856aa21118",
+     "links": 0
+    },
+    {
+     "o": 2824,
+     "r": "A",
+     "nota": "bolos achatados; 1 Cr 9:31 confere",
+     "fonte_sha": "586d93756abd6bc5",
+     "pt_antes": "b5032452515ac304",
+     "pt_depois": "b5032452515ac304",
+     "links": 1
+    },
+    {
+     "o": 2825,
+     "r": "A",
+     "nota": "chapa; oferta assada e muro de ferro de Ez 4:3 conferem",
+     "fonte_sha": "bd83bafc052f9823",
+     "pt_antes": "75890793b6fd5857",
+     "pt_depois": "75890793b6fd5857",
+     "links": 8
+    },
+    {
+     "o": 2826,
+     "r": "A",
+     "nota": "remissão a חגג confere",
+     "fonte_sha": "de09e0cff5f11a28",
+     "pt_antes": "2804481975869eb5",
+     "pt_depois": "2804481975869eb5",
+     "links": 1
+    },
+    {
+     "o": 2827,
+     "r": "A",
+     "nota": "raiz duvidosa; árabe, siríaco e interrogação final conferem",
+     "fonte_sha": "74663cd17b76b079",
+     "pt_antes": "0f4b5a358867a0d7",
+     "pt_depois": "0f4b5a358867a0d7",
+     "links": 0
+    },
+    {
+     "o": 2828,
+     "r": "A",
+     "nota": "Ec 12:5 com as duas interpretações e ressalva conferem",
+     "fonte": [
+      "'חארץ' em 2 Cr 7:13 é erro por הארץ"
+     ],
+     "fonte_sha": "0ab735e4baa6a355",
+     "pt_antes": "8bdbbfff8fdcc247",
+     "pt_depois": "8bdbbfff8fdcc247",
+     "links": 7
+    },
+    {
+     "o": 2829,
+     "r": "A",
+     "nota": "Ne 7:48 serve: 𝔊L traz os dois nomes",
+     "fonte_sha": "fd72ae342486ea39",
+     "pt_antes": "37b938c3286443a7",
+     "pt_depois": "37b938c3286443a7",
+     "links": 4
+    },
+    {
+     "o": 2830,
+     "r": "A",
+     "nota": "Ne 7:48 traz חגבה, variante do lema; citação legítima",
+     "fonte_sha": "11cb532de7e83821",
+     "pt_antes": "1c40b70d869adcc4",
+     "pt_depois": "1c40b70d869adcc4",
+     "links": 1
+    },
+    {
+     "o": 2831,
+     "r": "A",
+     "nota": "Ed 2:45 e remissão ao precedente conferem",
+     "fonte_sha": "7e428c51562ac9c6",
+     "pt_antes": "33785b86d1da199e",
+     "pt_depois": "33785b86d1da199e",
+     "links": 1
+    },
+    {
+     "o": 2832,
+     "r": "A",
+     "nota": "três acepções e siglas de fontes conferem; REFs contêm o verbo",
+     "fonte": [
+      "תְּהָגֻּ֫הוּ em Êx 12:14 é erro por תְּחָגֻּהוּ"
+     ],
+     "fonte_sha": "4bf7934ae1dcf9fb",
+     "pt_antes": "b5b80aa50a13906d",
+     "pt_depois": "b5b80aa50a13906d",
+     "links": 30
+    }
+   ]
+  }
+ ]
+}

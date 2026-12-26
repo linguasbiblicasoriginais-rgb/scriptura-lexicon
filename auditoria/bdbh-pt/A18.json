@@ -1,0 +1,129 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A18",
+   "quando": "2026-12-24T18:58:21+00:00",
+   "resultado": {
+    "A": 7,
+    "P": 1,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 1256,
+     "r": "A",
+     "nota": "75 links, vocalização e três usos com preposição conferem; v 20 = Dt 17:20",
+     "fonte": [
+      "\"an account of not\" por \"on account of not\"; traduzido pelo sentido",
+      "\"(לָהֶם) עַד־בִּלְתִּי הִשְׁאִיר־לוֹ\": parêntese variante de לוֹ deslocado para o início"
+     ],
+     "fonte_sha": "b71cc2c93c2377eb",
+     "pt_antes": "136b416519eff4a8",
+     "pt_depois": "136b416519eff4a8",
+     "links": 75
+    },
+    {
+     "o": 1263,
+     "r": "P",
+     "nota": "tradução confere; falta decidir a ordem das palavras na conjectura de Hoffmann",
+     "fonte": [
+      "\"conj. אצר בלט שׁ[ר]\": ordem incompatível com a glosa \"Balaṭ protect the king\"; esperado בלט שׁ[ר] אצר"
+     ],
+     "impresso": "ordem das três palavras hebraicas na conjectura de Hoffmann (ZA 1887, 56), antes de Balaṭ",
+     "fonte_sha": "a08b515144fb9aec",
+     "pt_antes": "503baeb0ae09c680",
+     "pt_depois": "503baeb0ae09c680",
+     "links": 4
+    },
+    {
+     "o": 1265,
+     "r": "A",
+     "nota": "Sl 92:11, Os 7:8 e Is 64:5 conferem, com as derivações de Ew, Now, De e Di",
+     "fonte_sha": "be1a796cc2e08ffb",
+     "pt_antes": "2f142f60a318ac73",
+     "pt_depois": "2f142f60a318ac73",
+     "links": 49
+    },
+    {
+     "o": 1274,
+     "r": "A",
+     "nota": "100 links conferem; Sl 69:16 provado por מצולה; \"3 fpl.\" não é citação",
+     "fonte": [
+      "ψ 69:19 por 69:16",
+      "Jó 8:18 citado como ממקמו; UXLC traz ממקומו"
+     ],
+     "fonte_sha": "75e3137b7acc3be3",
+     "pt_antes": "06212708891ceee3",
+     "pt_depois": "06212708891ceee3",
+     "links": 100
+    },
+    {
+     "o": 1281,
+     "r": "C",
+     "nota": "nome moderno colava na contagem \"+ 2 vezes\"; 1Cr 6:55 confere",
+     "edicoes": [
+      {
+       "de": "‹2› + 2 vezes moderna <i>Belʿame</i>",
+       "para": "‹2› + 2 vezes; moderna <i>Belʿame</i>",
+       "por": "sem pontuação, lia-se \"2 vezes moderna\"; o nome moderno é outra informação"
+      }
+     ],
+     "fonte": [
+      "falta pontuação entre \"+ 2 times\" e \"mod.\""
+     ],
+     "fonte_sha": "54d1761728f01b8a",
+     "pt_antes": "f8eeb5beda4cf802",
+     "pt_depois": "95e848cbb9d2f64a",
+     "links": 2
+    },
+    {
+     "o": 1282,
+     "r": "A",
+     "nota": "Poel sem מ, paralelos de בקק e Pual de Na 2:11 conferem",
+     "fonte_sha": "2dfb7191214808d8",
+     "pt_antes": "e962790560e62161",
+     "pt_depois": "e962790560e62161",
+     "links": 5
+    },
+    {
+     "o": 1287,
+     "r": "A",
+     "nota": "99 links, quatro acepções e subitens a–e conferem; 2Cr 17:6 provado pela citação",
+     "fonte": [
+      "2 Ch 17:16 por 17:6",
+      "\"chaples\" e \"complier\" por \"chapels\" e \"compiler\"",
+      "parêntese sem abertura após 2 Ch 21:11 (\"not mountains ℌ)\")"
+     ],
+     "fonte_sha": "921d125fa1bb6476",
+     "pt_antes": "754e04ee7a11936b",
+     "pt_depois": "754e04ee7a11936b",
+     "links": 99
+    },
+    {
+     "o": 1292,
+     "r": "A",
+     "nota": "667 links na ordem; escritas originais idênticas; citações corrigidas conferidas no UXLC",
+     "fonte": [
+      "\"Ju 6:1\" é a contagem \"Ju 61\" (61 vezes em Juízes)",
+      "\"interpr. Arabic\" é abreviatura latina (Arab.) mal expandida no título de Rö",
+      "\"(הַ)יּוֹנָה בְּנֵי\" por בְּנֵי (הַ)יּוֹנָה e \"בִּן־נוּן (ישׁוע, הושׁע) יהושׁע\": ordem invertida, sentido evidente"
+     ],
+     "fonte_sha": "0f71b89e49ed0a5a",
+     "pt_antes": "50fa1020d67e272f",
+     "pt_depois": "50fa1020d67e272f",
+     "links": 667
+    },
+    {
+     "o": 1306,
+     "r": "A",
+     "nota": "Js 19:45, forma assíria e direção \"S. of E.\" de Jafa conferem",
+     "fonte_sha": "8fd9988f3e66e7ca",
+     "pt_antes": "8397bf073a4843dd",
+     "pt_depois": "8397bf073a4843dd",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

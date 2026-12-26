@@ -1,0 +1,541 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L230",
+   "quando": "2026-12-25T16:27:44+00:00",
+   "resultado": {
+    "C": 10,
+    "A": 29
+   },
+   "artigos": [
+    {
+     "o": 10183,
+     "r": "C",
+     "nota": "três citações erradas; glosa do Nifal/Pual com acréscimo e agramatical",
+     "edicoes": [
+      {
+       "de": "= <i>ser deitada com</i>, ser possuída (sexualmente; sujeito mulher)",
+       "para": "= <i>ser possuída</i> (sexualmente; sujeito mulher)",
+       "por": "glosa única no EN; \"ser deitada com\" não é português e a segunda glosa era acréscimo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 28,
+       "alvo": "Deuteronomy 6:7",
+       "tipo": "emenda",
+       "por": "Dt 7:7 não tem שכב; 6:7 traz וּבְשָׁכְבְּךָ (deitar para dormir), já citado no artigo"
+      },
+      {
+       "n": 40,
+       "alvo": "II Samuel 4:5",
+       "tipo": "contexto",
+       "por": "2 S 4:5: שֹׁכֵב אֵת מִשְׁכַּב הַצָּהֳרָיִם, o acusativo cognato do repouso do meio-dia"
+      },
+      {
+       "n": 52,
+       "alvo": "II Samuel 13:31",
+       "tipo": "emenda",
+       "por": "2 S 13:31: וַיִּשְׁכַּב אָרְצָה, luto de Davi; 13:21 não tem שכב"
+      }
+     ],
+     "fonte": [
+      "\"read וַיִּשְׁכַּב) also (for\": parênteses trocados; a tradução traz a ordem certa",
+      "\"מִשְׁכְּבֵי אִשָּׁח\" por אִשָּׁה",
+      "\"Dt 7:7\" por 6:7; \"2 S 13:21\" por 13:31; \"4:5\" sem o livro (2 S)"
+     ],
+     "fonte_sha": "61b1681793d1739c",
+     "pt_antes": "21bdca28e4bc12a5",
+     "pt_depois": "a804535fdbd34ae8",
+     "links": 153
+    },
+    {
+     "o": 10184,
+     "r": "C",
+     "nota": "grafia de \"sêmen\"; citações de Lv, Nm e Êx conferem",
+     "edicoes": [
+      {
+       "de": "(= <i>semen</i>)",
+       "para": "(= <i>sêmen</i>)",
+       "por": "ortografia portuguesa"
+      }
+     ],
+     "fonte_sha": "6a7dbb3a135c1745",
+     "pt_antes": "afc267b3b2172dc4",
+     "pt_depois": "843681b146b6d39a",
+     "links": 9
+    },
+    {
+     "o": 10185,
+     "r": "A",
+     "nota": "quatro citações com נָתַן e siglas P/H conferem",
+     "fonte_sha": "4c177611a96e73e2",
+     "pt_antes": "4db2164e82669e0d",
+     "pt_depois": "4db2164e82669e0d",
+     "links": 4
+    },
+    {
+     "o": 10186,
+     "r": "C",
+     "nota": "citação Lv 15:4 partida em dois links; demais conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Leviticus 15:4",
+       "tipo": "partida",
+       "por": "\"Lv 15\" e \"4\" são a citação única Lv 15:4 (gênero masculino de מִשְׁכָּב)"
+      },
+      {
+       "n": 2,
+       "alvo": "Leviticus 15:4",
+       "tipo": "partida",
+       "por": "segunda metade de Lv 15:4"
+      }
+     ],
+     "fonte": [
+      "\"מִשְׁכַּב (אִישׁ לְ) יֹּדַעַת זָכָר\": ordem embaralhada; cf. Jz 21:11 יֹדַעַת מִשְׁכַּב־זָכָר e 21:12",
+      "\"מ׳ דֹּרִים\" por דֹּדִים (Ez 23:17)"
+     ],
+     "impresso": "Ordem das palavras hebraicas na acepção 2b, em Jz 21:11 (יֹדַעַת ... מִשְׁכַּב זָכָר).",
+     "fonte_sha": "fb43a71f7b25c5a8",
+     "pt_antes": "67b3c711843f3c82",
+     "pt_depois": "67b3c711843f3c82",
+     "links": 38
+    },
+    {
+     "o": 10187,
+     "r": "A",
+     "nota": "leituras de Aq, Theod, Jer e מַאֲשִׁיכִים conferem",
+     "fonte_sha": "3df891ef05f3c331",
+     "pt_antes": "bc5c12963b9aa020",
+     "pt_depois": "bc5c12963b9aa020",
+     "links": 2
+    },
+    {
+     "o": 10188,
+     "r": "C",
+     "nota": "duas citações erradas (Pv 4 e Is 65); demais conferem",
+     "refs": [
+      {
+       "n": 53,
+       "alvo": "Proverbs 4:5",
+       "tipo": "emenda",
+       "por": "Pv 4:5: קְנֵה בִינָה אַל־תִּשְׁכַּח, com בִּינָה subentendido; 4:6 não tem שכח"
+      },
+      {
+       "n": 78,
+       "alvo": "Isaiah 65:16",
+       "tipo": "emenda",
+       "por": "Is 65:16: נִשְׁכְּחוּ הַצָּרוֹת, Nifal com sujeito coisa; 65:11 tem o adjetivo הַשְּׁכֵחִים"
+      }
+     ],
+     "fonte": [
+      "\"נִשְׁכַּה\" por נִשְׁכַּח",
+      "\"שָׁכֹהַ תִּשׁ׳\" por שָׁכֹחַ",
+      "\"Pr 4:6\" por 4:5; \"Is 65:11\" por 65:16"
+     ],
+     "fonte_sha": "c958bdca0de7c12b",
+     "pt_antes": "bf91e0df7da2c8b2",
+     "pt_depois": "bf91e0df7da2c8b2",
+     "links": 88
+    },
+    {
+     "o": 10189,
+     "r": "A",
+     "nota": "Is 65:11 e Sl 9:18 conferem; particípio distinguido do adjetivo",
+     "fonte_sha": "bffcc8797abcd64d",
+     "pt_antes": "03532092fb547ff3",
+     "pt_depois": "03532092fb547ff3",
+     "links": 4
+    },
+    {
+     "o": 10190,
+     "r": "A",
+     "nota": "tronco V árabe, leituras de Dr e Du e cinco citações conferem",
+     "fonte_sha": "fe30be6790a4123c",
+     "pt_antes": "76d3703c69c08654",
+     "pt_depois": "76d3703c69c08654",
+     "links": 5
+    },
+    {
+     "o": 10191,
+     "r": "A",
+     "nota": "Piel 1 e 2, Ez 21:19 lido por Co e Jr 50:9 conferem",
+     "fonte_sha": "719fc271e4db658f",
+     "pt_antes": "0602eaeeb42500c1",
+     "pt_depois": "0602eaeeb42500c1",
+     "links": 36
+    },
+    {
+     "o": 10192,
+     "r": "A",
+     "nota": "Is 47:8-9 e Sl 35:12 conferem",
+     "fonte_sha": "7261b41015fcd9ec",
+     "pt_antes": "d033b9e09e2bf77a",
+     "pt_depois": "d033b9e09e2bf77a",
+     "links": 3
+    },
+    {
+     "o": 10193,
+     "r": "A",
+     "nota": "forma שְׁכוּלָה e Is 49:21 conferem",
+     "fonte_sha": "872d2182ebf87f3c",
+     "pt_antes": "60e192f22c656d48",
+     "pt_depois": "60e192f22c656d48",
+     "links": 1
+    },
+    {
+     "o": 10194,
+     "r": "A",
+     "nota": "símiles da ursa e do rebanho conferem",
+     "fonte": [
+      "\"שַׁבֻּלָה אֵין בָּהֶם\" por שַׁכֻּלָה (Ct 4:2)"
+     ],
+     "fonte_sha": "25f56bb89e2ed86b",
+     "pt_antes": "be1ff0ee9d32013c",
+     "pt_depois": "be1ff0ee9d32013c",
+     "links": 6
+    },
+    {
+     "o": 10195,
+     "r": "A",
+     "nota": "plural abstrato e Is 49:20 conferem",
+     "fonte_sha": "df0cb378576a5806",
+     "pt_antes": "7564f499ab251906",
+     "pt_depois": "7564f499ab251906",
+     "links": 1
+    },
+    {
+     "o": 10196,
+     "r": "A",
+     "nota": "\"read <\" vertido como leitura preferível; 2Rs 2:21 e 2:19 conferem",
+     "fonte_sha": "699ba583640ba81c",
+     "pt_antes": "7a33846bf4a92151",
+     "pt_depois": "7a33846bf4a92151",
+     "links": 2
+    },
+    {
+     "o": 10197,
+     "r": "A",
+     "nota": "etíope e árabe junto das glosas certas",
+     "fonte_sha": "87c7d58d0affc1be",
+     "pt_antes": "95bd9e7a4c9dd295",
+     "pt_depois": "95bd9e7a4c9dd295",
+     "links": 0
+    },
+    {
+     "o": 10198,
+     "r": "A",
+     "nota": "ombro e costas, Sf 3:9, Is 9:3 e Sl 18:41 conferem",
+     "fonte": [
+      "\"before ב\": a regra sobre a vogal de שֶׁכֶם pede provavelmente כ"
+     ],
+     "impresso": "Letra hebraica depois de \"before\" na observação sobre a vogal (ב ou כ).",
+     "fonte_sha": "ef592cafe7da5f30",
+     "pt_antes": "c47bcf0544d06d9b",
+     "pt_depois": "c47bcf0544d06d9b",
+     "links": 32
+    },
+    {
+     "o": 10199,
+     "r": "A",
+     "nota": "remissão ao verbete precedente",
+     "fonte_sha": "d8333e13af4e028a",
+     "pt_antes": "bb7abbb827ad75f1",
+     "pt_depois": "bb7abbb827ad75f1",
+     "links": 0
+    },
+    {
+     "o": 10200,
+     "r": "A",
+     "nota": "cidade, distrito e filho de Hamor; contagens 49 e 14 conferem",
+     "fonte_sha": "d7109ae764f7b943",
+     "pt_antes": "5825a82295a73e8b",
+     "pt_depois": "5825a82295a73e8b",
+     "links": 19
+    },
+    {
+     "o": 10201,
+     "r": "A",
+     "nota": "Nm 26:31, 1Cr 7:19 e Js 17:2 conferem",
+     "fonte_sha": "27082e5192afdbe4",
+     "pt_antes": "8acb099e396580ec",
+     "pt_depois": "8acb099e396580ec",
+     "links": 3
+    },
+    {
+     "o": 10202,
+     "r": "A",
+     "nota": "gentílico coletivo com artigo em Nm 26:31",
+     "fonte_sha": "8717c7954c3cf0b9",
+     "pt_antes": "b9187a2f9ee2c0d1",
+     "pt_depois": "b9187a2f9ee2c0d1",
+     "links": 1
+    },
+    {
+     "o": 10203,
+     "r": "C",
+     "nota": "duas citações erradas (Jz 6 e Jr 35); demais conferem",
+     "refs": [
+      {
+       "n": 24,
+       "alvo": "Judges 6:38",
+       "tipo": "emenda",
+       "por": "Jz 6:38: וַיַּשְׁכֵּם מִמָּחֳרָת; 6:28 tem בַּבֹּקֶר"
+      },
+      {
+       "n": 30,
+       "alvo": "Jeremiah 35:14",
+       "tipo": "emenda",
+       "por": "Jr 35:14: דִּבַּרְתִּי ... הַשְׁכֵּם וְדַבֵּר; 35:15 tem הַשְׁכֵּים וְשָׁלֹחַ, citado adiante"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)",
+      "\"שֵׁבָר יִרְרֹּפוּ\" por שֵׁכָר יִרְדֹּפוּ (Is 5:11)",
+      "\"בַּעֲלוֹת הַשַּׁחַר\": o texto de Js 6:15 e 1 S 9:26 tem כַּעֲלוֹת",
+      "\"Ju 6:28\" por 6:38; \"Je 35:15\" por 35:14"
+     ],
+     "fonte_sha": "c19edf950fb088f4",
+     "pt_antes": "fe5487537885c6ba",
+     "pt_depois": "fe5487537885c6ba",
+     "links": 45
+    },
+    {
+     "o": 10204,
+     "r": "C",
+     "nota": "forma \"3 fpl.\", ordem em Sl 7:6 e versículo herdado de Is 57",
+     "edicoes": [
+      {
+       "de": "‹7› feminina plural תִּשְׁכֹּ֑נָּה",
+       "para": "‹7›.ª pessoa feminina plural תִּשְׁכֹּ֑נָּה",
+       "por": "\"3 fpl.\" = 3.ª pessoa feminina plural; o 3 é a pessoa"
+      },
+      {
+       "de": "<i>deite no pó a minha honra</i> (da morte)",
+       "para": "<i>deite a minha honra no pó</i> (da morte)",
+       "por": "\"(of death)\" qualifica o pó, não a honra"
+      }
+     ],
+     "refs": [
+      {
+       "n": 86,
+       "alvo": "Isaiah 57:15",
+       "tipo": "contexto",
+       "por": "Is 57:15: מָרוֹם וְקָדוֹשׁ אֶשְׁכּוֹן; 33:15 não tem שכן"
+      }
+     ],
+     "fonte_sha": "5aef8e3cfd4a5ff8",
+     "pt_antes": "8b3a748112a7dc0c",
+     "pt_depois": "6c02fb2163659f0a",
+     "links": 134
+    },
+    {
+     "o": 10205,
+     "r": "A",
+     "nota": "Dt 12:5 e remissão ao Piel conferem",
+     "fonte_sha": "5e13f9163bc62356",
+     "pt_antes": "80d1bb88ffc87a18",
+     "pt_depois": "80d1bb88ffc87a18",
+     "links": 3
+    },
+    {
+     "o": 10206,
+     "r": "C",
+     "nota": "Jr 11:14 corrigido para 12:14; demais vizinhos conferem",
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Jeremiah 12:14",
+       "tipo": "emenda",
+       "por": "Jr 12:14: כָּל־שְׁכֵנַי הָרָעִים, YHWH fala dos seus vizinhos; 11:14 não tem שכן"
+      }
+     ],
+     "fonte": [
+      "\"הֶרְפָּה\" por חֶרְפָּה (Sl 44:14)",
+      "\"Je 11:14\" por 12:14"
+     ],
+     "fonte_sha": "36d6488e6587b4c9",
+     "pt_antes": "e4fd4789e18b2f6f",
+     "pt_depois": "e4fd4789e18b2f6f",
+     "links": 26
+    },
+    {
+     "o": 10207,
+     "r": "C",
+     "nota": "Sl 46:6 corrigido para 46:5; acepções e listas de P conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Psalms 46:5",
+       "tipo": "emenda",
+       "por": "Sl 46:5: קְדֹשׁ מִשְׁכְּנֵי עֶלְיוֹן, citado em 2a; 46:6 não tem משכן"
+      }
+     ],
+     "fonte": [
+      "\"ψ 46:6\" por 46:5"
+     ],
+     "fonte_sha": "dae9d382a69307e3",
+     "pt_antes": "42aeb904f8b83fa0",
+     "pt_depois": "42aeb904f8b83fa0",
+     "links": 68
+    },
+    {
+     "o": 10208,
+     "r": "C",
+     "nota": "acréscimo \"Jeconias\" passa a colchetes; formas hebraicas trocadas na fonte",
+     "edicoes": [
+      {
+       "de": "Joaquim (Jeconias)",
+       "para": "Joaquim [Jeconias]",
+       "por": "esclarecimento nosso vai entre colchetes"
+      }
+     ],
+     "fonte": [
+      "\"—שְׁבַנְיָה, Σεχενια(ς)\": o lema pede שְׁכַנְיָה",
+      "\"cf. שְׁכַנְיָה 3 Ne 10:5; 12:14\": os dois versículos têm שְׁבַנְיָה"
+     ],
+     "impresso": "Forma após o cabeçalho (שְׁבַנְיָה ou שְׁכַנְיָה) e forma na remissão de 5a a Ne 10:5.",
+     "fonte_sha": "1e39d52af1fcd6d4",
+     "pt_antes": "71eaa00699fa94a4",
+     "pt_depois": "140a345db746e0fb",
+     "links": 12
+    },
+    {
+     "o": 10209,
+     "r": "C",
+     "nota": "51:21 é de Isaías, não de Jeremias; demais troncos conferem",
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "Isaiah 51:21",
+       "tipo": "contexto",
+       "por": "Is 51:21: שְׁכֻרַת וְלֹא מִיָּיִן, as palavras citadas; Jr 51:21 não as tem"
+      }
+     ],
+     "fonte": [
+      "\"51:21\" depois de Je 25:27 sem o livro (Is)"
+     ],
+     "fonte_sha": "055a834a32a7353f",
+     "pt_antes": "521c0ac4632d6c48",
+     "pt_depois": "521c0ac4632d6c48",
+     "links": 29
+    },
+    {
+     "o": 10210,
+     "r": "A",
+     "nota": "proibições, usos permitidos e Nm 28:7/28:14 (יַיִן) conferem",
+     "fonte_sha": "638d3fdf047f41c1",
+     "pt_antes": "b10d0291c7541cbf",
+     "pt_depois": "b10d0291c7541cbf",
+     "links": 22
+    },
+    {
+     "o": 10211,
+     "r": "A",
+     "nota": "formas, símiles e uso substantivado conferem",
+     "fonte_sha": "ae4772c2716802a5",
+     "pt_antes": "86406a1ee6cc99aa",
+     "pt_depois": "86406a1ee6cc99aa",
+     "links": 19
+    },
+    {
+     "o": 10212,
+     "r": "A",
+     "nota": "Jr 13:13, Ez 23:33 e 39:19 conferem; leitura שִׁבָּרוֹן preservada",
+     "fonte_sha": "2e5bec582a23e373",
+     "pt_antes": "f27188d99d7b52ef",
+     "pt_depois": "f27188d99d7b52ef",
+     "links": 3
+    },
+    {
+     "o": 10213,
+     "r": "A",
+     "nota": "fronteira noroeste de Judá, Js 15:11, formas gregas conferem",
+     "fonte_sha": "c3e0ee3fd76cb8e4",
+     "pt_antes": "8907a51325dc0811",
+     "pt_depois": "8907a51325dc0811",
+     "links": 1
+    },
+    {
+     "o": 10214,
+     "r": "A",
+     "nota": "raiz do seguinte, significado desconhecido",
+     "fonte_sha": "1751df4ec25e6b03",
+     "pt_antes": "1d85b10959609ac4",
+     "pt_depois": "1d85b10959609ac4",
+     "links": 0
+    },
+    {
+     "o": 10215,
+     "r": "A",
+     "nota": "Sl 72:10 e Ez 27:15 conferem",
+     "fonte_sha": "dcc914561ba60d6c",
+     "pt_antes": "3d8530d1269ac154",
+     "pt_depois": "3d8530d1269ac154",
+     "links": 2
+    },
+    {
+     "o": 10216,
+     "r": "A",
+     "nota": "versões e emenda paralela a 1Cr 13:10 conferem",
+     "fonte": [
+      "\"שָׁלַ[ה יָדוֹ עַל] [אֲשֶׁר] עַל\": ordem embaralhada e ה por ח; 1 Cr 13:10 tem עַל אֲשֶׁר־שָׁלַח יָדוֹ עַל",
+      "marca \"<span dir=rtl>\" intrusa no EN"
+     ],
+     "impresso": "Ordem e colchetes do fragmento hebraico reconstruído no fim do verbete.",
+     "fonte_sha": "6ebadd9a16d21583",
+     "pt_antes": "4e8f6944a4cf18e0",
+     "pt_depois": "4e8f6944a4cf18e0",
+     "links": 2
+    },
+    {
+     "o": 10217,
+     "r": "A",
+     "nota": "remissão a שֶׁ· 4 d; três citações conferem",
+     "fonte_sha": "f1f6f623eff3be3c",
+     "pt_antes": "875f7f75ea4ef66d",
+     "pt_depois": "875f7f75ea4ef66d",
+     "links": 3
+    },
+    {
+     "o": 10218,
+     "r": "A",
+     "nota": "lapsus calami em Jó 21:23 confere",
+     "fonte_sha": "62ce2bd3b53dd747",
+     "pt_antes": "44f77f63808ce27b",
+     "pt_depois": "44f77f63808ce27b",
+     "links": 1
+    },
+    {
+     "o": 10219,
+     "r": "A",
+     "nota": "Pual, espigas de Êx 26:17 e 36:22 conferem",
+     "fonte_sha": "322cd40b0dbae5f3",
+     "pt_antes": "c83cd8a92ed051c3",
+     "pt_depois": "c83cd8a92ed051c3",
+     "links": 4
+    },
+    {
+     "o": 10220,
+     "r": "A",
+     "nota": "1Rs 7:28-29 confere; \"<\" vertido por \"melhor\"",
+     "fonte_sha": "34d755e4131aefd5",
+     "pt_antes": "3f6824e62e2e50d3",
+     "pt_depois": "3f6824e62e2e50d3",
+     "links": 3
+    },
+    {
+     "o": 10221,
+     "r": "A",
+     "nota": "cognatos de neve e Eclo 43:17 conferem",
+     "fonte_sha": "d2bcf72c2a3509e5",
+     "pt_antes": "87106cfc74c6d596",
+     "pt_depois": "87106cfc74c6d596",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

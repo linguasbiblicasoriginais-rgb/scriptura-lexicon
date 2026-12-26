@@ -1,0 +1,345 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L210",
+   "quando": "2026-12-25T16:21:13+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 16
+   },
+   "artigos": [
+    {
+     "o": 8931,
+     "r": "C",
+     "nota": "oito links corrigidos; pessoa verbal incompleta; glosa duplicada em 2 a",
+     "edicoes": [
+      {
+       "de": "‹11› feminina plural",
+       "para": "‹11›.ª pessoa feminina plural",
+       "por": "\"2 fpl.\" = 2.ª pessoa feminina plural; faltava \"pessoa\""
+      },
+      {
+       "de": "<i>chamar por</i> alguém, <i>clamar a</i> alguém",
+       "para": "<i>clamar a</i> alguém",
+       "por": "a fonte traz uma só glosa, \"call unto some one\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 47,
+       "alvo": "I Samuel 24:9",
+       "tipo": "versificacao",
+       "por": "ויקרא אחרי שאול לאמר está em 24.9 no UXLC (24.8 na edição de Gi)"
+      },
+      {
+       "n": 48,
+       "alvo": "I Samuel 24:9",
+       "tipo": "contexto",
+       "por": "\"v 9 van d. H. Baer\" continua 24.8 de Gi, não o capítulo 20"
+      },
+      {
+       "n": 55,
+       "alvo": "BDB, שְׁמוּאֵל",
+       "tipo": "lexico",
+       "por": "o verbete do nome próprio Samuel; o link abria uma simples remissão a שֵׁם"
+      },
+      {
+       "n": 87,
+       "alvo": "Micah 6:9",
+       "tipo": "emenda",
+       "por": "קול יהוה לעיר יקרא (sujeito YHWH, com ל) está em 6.9; 6.8 não tem קרא"
+      },
+      {
+       "n": 330,
+       "alvo": "Isaiah 65:15",
+       "tipo": "emenda",
+       "por": "ולעבדיו יקרא שם אחר está em 65.15; 65.11 não tem קרא"
+      },
+      {
+       "n": 373,
+       "alvo": "Genesis 17:5",
+       "tipo": "emenda",
+       "por": "ולא יקרא עוד את שמך אברם; Ezequiel 20.29 repete a citação anterior e não tem את שמך"
+      },
+      {
+       "n": 410,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías; as citações do Pual são de Is 48 a 65"
+      }
+     ],
+     "fonte": [
+      "\"Mi 6:8\" por 6:9",
+      "\"65:11\" por 65:15",
+      "\"אֶת־שִׁמְךָ Ez 20:29\" repete a citação anterior; o texto é de Gn 17:5",
+      "\"eárly\" por \"early\"",
+      "\"velrei\" por \"vel rei\"",
+      "\"Is 2\" por Is²"
+     ],
+     "fonte_sha": "e6b0b8d852233b30",
+     "pt_antes": "08f266cf030aad65",
+     "pt_depois": "3af1aaf2fb992295",
+     "links": 417
+    },
+    {
+     "o": 8932,
+     "r": "A",
+     "nota": "Je 17:11 marca o gênero; siglas de Gray, Tristram e Bochart conferem",
+     "fonte_sha": "6d17cbde86cccbd8",
+     "pt_antes": "d53390c4cb458b2d",
+     "pt_depois": "d53390c4cb458b2d",
+     "links": 4
+    },
+    {
+     "o": 8933,
+     "r": "A",
+     "nota": "dois levitas; formas gregas e קֹרֵא de 1 Cr 26.1 conferem",
+     "fonte_sha": "d53bf91542d78432",
+     "pt_antes": "714c6e3a1c58a4dc",
+     "pt_depois": "714c6e3a1c58a4dc",
+     "links": 3
+    },
+    {
+     "o": 8934,
+     "r": "A",
+     "nota": "Ketiv e Qerê de Nm 1.16 e 26.9 na ordem da fonte",
+     "fonte_sha": "6309e3c2f309b4f5",
+     "pt_antes": "08238fb22fb680d3",
+     "pt_depois": "08238fb22fb680d3",
+     "links": 3
+    },
+    {
+     "o": 8935,
+     "r": "A",
+     "nota": "hápax de Jn 3.2; classe e glosa conferem",
+     "fonte_sha": "041651b0b7d85f12",
+     "pt_antes": "664fb36f9e534f18",
+     "pt_depois": "664fb36f9e534f18",
+     "links": 1
+    },
+    {
+     "o": 8936,
+     "r": "A",
+     "nota": "três sentidos completos; 4.5 é Isaías; Lv 23 e Nm 28 e 29 corretos",
+     "fonte_sha": "3f4ee512df9b8eaf",
+     "pt_antes": "f4b07d4209324383",
+     "pt_depois": "f4b07d4209324383",
+     "links": 17
+    },
+    {
+     "o": 8937,
+     "r": "C",
+     "nota": "Jó 4.14, homônimo de סגר e pessoa verbal corrigidos",
+     "edicoes": [
+      {
+       "de": "‹7› feminina plural",
+       "para": "‹7›.ª pessoa feminina plural",
+       "por": "\"3 fpl.\" = 3.ª pessoa feminina plural; faltava \"pessoa\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Job 4:14",
+       "tipo": "emenda",
+       "por": "פחד קראני está em 4.14, citado também no sentido 2; 4.2 não tem a forma"
+      },
+      {
+       "n": 27,
+       "alvo": "BDB, סָגַר",
+       "tipo": "lexico",
+       "por": "\"v. I. סגר 2 b\" é o verbo I (fechar); o link abria a raiz II"
+      }
+     ],
+     "fonte": [
+      "\"Jb 4:2\" por 4:14"
+     ],
+     "fonte_sha": "a8d9fd14becd30c5",
+     "pt_antes": "ca75961322e27ef1",
+     "pt_depois": "929372d8ecfea89d",
+     "links": 65
+    },
+    {
+     "o": 8938,
+     "r": "A",
+     "nota": "remissão a II. קרא abre o verbo certo",
+     "fonte_sha": "aa6a9e5372171ed0",
+     "pt_antes": "7a83324b28961d40",
+     "pt_depois": "7a83324b28961d40",
+     "links": 1
+    },
+    {
+     "o": 8939,
+     "r": "C",
+     "nota": "Js 3.4 em lugar de 3.3; demais citações herdadas conferem",
+     "refs": [
+      {
+       "n": 39,
+       "alvo": "Joshua 3:4",
+       "tipo": "emenda",
+       "por": "אל תקרבו אליו está em 3.4; 3.3 não tem קרב"
+      }
+     ],
+     "fonte": [
+      "\"Jos 3:3\" por 3:4",
+      "\"for selection by let\" por \"by lot\" (traduzido \"por sorte\")",
+      "\"לְפְנֵי\" (duas vezes, Hiph. 2) por לִפְנֵי; conservado na tradução"
+     ],
+     "fonte_sha": "0727de6e9d0b7e0d",
+     "pt_antes": "631a909320eef456",
+     "pt_depois": "631a909320eef456",
+     "links": 202
+    },
+    {
+     "o": 8940,
+     "r": "A",
+     "nota": "predicado e uso cultual conferem; vocalização do plural conservada",
+     "fonte": [
+      "\"קְרִבִים Ez 40:46; 45:4\": o UXLC traz הַקְּרֵבִים, e o próprio artigo escreve קְרֵבִים adiante"
+     ],
+     "fonte_sha": "4bbd57a266b0cf3d",
+     "pt_antes": "d1489c5c4093b212",
+     "pt_depois": "d1489c5c4093b212",
+     "links": 14
+    },
+    {
+     "o": 8941,
+     "r": "A",
+     "nota": "v 19 é Sl 55.19; emenda בְּקִרְבָּם de 2 Sm 17.11 confere",
+     "fonte_sha": "49b754b1bf85aa66",
+     "pt_antes": "fe4896cdfcbf875a",
+     "pt_depois": "fe4896cdfcbf875a",
+     "links": 11
+    },
+    {
+     "o": 8942,
+     "r": "A",
+     "nota": "expressão קִרְבַת אֱלֹהִים e as duas citações conferem",
+     "fonte_sha": "af7bc1049a906d3e",
+     "pt_antes": "2bb55c15a3c3032e",
+     "pt_depois": "2bb55c15a3c3032e",
+     "links": 2
+    },
+    {
+     "o": 8943,
+     "r": "C",
+     "nota": "três links corrigidos; 22.12 é Salmos; glosas de Jó 17.12 conferem",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "v. 40 de van d. H. = 12.41 no UXLC (וגם הקרובים אליהם)"
+      },
+      {
+       "n": 42,
+       "alvo": "Psalms 15:3",
+       "tipo": "rotulo",
+       "por": "o rótulo é Sl 15.3 (לא נשא על קרבו); o link abria Levítico 15.3"
+      },
+      {
+       "n": 55,
+       "alvo": "Isaiah 50:8",
+       "tipo": "emenda",
+       "por": "קרוב מצדיקי está em 50.8; 50.3 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "\"Is 50:3\" por 50:8"
+     ],
+     "fonte_sha": "74efa9aa9c5f3a2e",
+     "pt_antes": "bd425b334d27b064",
+     "pt_depois": "bd425b334d27b064",
+     "links": 83
+    },
+    {
+     "o": 8944,
+     "r": "A",
+     "nota": "citações de Lv e Nm conferem; remissão \"(5)\" mantida como na fonte",
+     "fonte": [
+      "\"v. √ Hiph. 2 b (5)\": em I. קרב o acusativo cognato קָרְבָּן está no item (6), não no (5)"
+     ],
+     "fonte_sha": "a3aa0fdd03bfa5a5",
+     "pt_antes": "29316307cfa7c700",
+     "pt_depois": "29316307cfa7c700",
+     "links": 23
+    },
+    {
+     "o": 8945,
+     "r": "A",
+     "nota": "oferta de lenha nas duas passagens de Neemias",
+     "fonte_sha": "398d7745b3dae80a",
+     "pt_antes": "1dabbeffb9928576",
+     "pt_depois": "1dabbeffb9928576",
+     "links": 2
+    },
+    {
+     "o": 8946,
+     "r": "A",
+     "nota": "raiz com cognatos; árabe قَلْبٌ, coração, junto do termo certo",
+     "fonte_sha": "8f3ce65a6ff41627",
+     "pt_antes": "8db4e84d0fc2f9cb",
+     "pt_depois": "8db4e84d0fc2f9cb",
+     "links": 0
+    },
+    {
+     "o": 8947,
+     "r": "A",
+     "nota": "citações herdadas de Salmos, Ezequiel e Levítico conferem; כלה Piel é o verbo",
+     "fonte_sha": "bf6bf861b0b07d31",
+     "pt_antes": "9371b4cceaa957cf",
+     "pt_depois": "9371b4cceaa957cf",
+     "links": 109
+    },
+    {
+     "o": 8948,
+     "r": "A",
+     "nota": "leitura קַרְדֻּמּוֹ de Jz 9.48 e grego ἀξίνην conferem",
+     "fonte_sha": "3d94f7e6592d7853",
+     "pt_antes": "95384cbcd9caa209",
+     "pt_depois": "95384cbcd9caa209",
+     "links": 6
+    },
+    {
+     "o": 8949,
+     "r": "A",
+     "nota": "simples remissão a קרר, ser frio",
+     "fonte_sha": "3ede4979538f6b0e",
+     "pt_antes": "a76c11bc58c8062b",
+     "pt_depois": "a76c11bc58c8062b",
+     "links": 1
+    },
+    {
+     "o": 8950,
+     "r": "C",
+     "nota": "v 15 é Eclesiastes 2.15; troncos e glosas conferem",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "Ecclesiastes 2:15",
+       "tipo": "contexto",
+       "por": "\"2:14, cf. v 15\": גם אני יקרני está em 2.15; 9.15 não tem o lema"
+      }
+     ],
+     "fonte_sha": "c4379fed8a50731d",
+     "pt_antes": "081c99666ca8347f",
+     "pt_depois": "081c99666ca8347f",
+     "links": 36
+    },
+    {
+     "o": 8951,
+     "r": "A",
+     "nota": "acidente da noite, Dt 23.11; Lv 15.16 é paralelo de contexto",
+     "fonte": [
+      "\"מִקְרֵה לַיְלָה\" por מִקְּרֵה־לָיְלָה (מִן + קָרֶה), como no UXLC; falta o daguesh"
+     ],
+     "fonte_sha": "9a1b3d305f35f308",
+     "pt_antes": "005c237429ad254c",
+     "pt_depois": "005c237429ad254c",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

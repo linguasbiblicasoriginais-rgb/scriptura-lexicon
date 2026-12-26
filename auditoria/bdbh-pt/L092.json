@@ -1,0 +1,416 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L092",
+   "quando": "2026-12-25T00:01:24+00:00",
+   "resultado": {
+    "C": 7,
+    "A": 22
+   },
+   "artigos": [
+    {
+     "o": 3799,
+     "r": "C",
+     "nota": "\"DB\" duplicado na sigla de Smith; \"and\" residual",
+     "edicoes": [
+      {
+       "de": "Smith^{ DB} DB (art.",
+       "para": "Smith^{ DB} (art.",
+       "por": "sigla DB duplicada, ausente na fonte"
+      },
+      {
+       "de": "150, and Pl. v. vii.",
+       "para": "150, e Pl. v. vii.",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "971f8237524ba8d0",
+     "pt_antes": "6cfa31bd2b1a7372",
+     "pt_depois": "4ffbab28d525223f",
+     "links": 7
+    },
+    {
+     "o": 3800,
+     "r": "C",
+     "nota": "Gate com Asquelom é 2 Sm 1.20, não 1 Sm 1.20",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "II Samuel 1:20",
+       "tipo": "emenda",
+       "por": "2 Sm 1.20 traz אל תגידו בגת ... אשקלון; 1 Sm 1.20 trata do nascimento de Samuel"
+      }
+     ],
+     "fonte": [
+      "\"1 S 1:20\" por 2 S 1:20"
+     ],
+     "fonte_sha": "1a5f5db2cd2f76dd",
+     "pt_antes": "338cf284d40bf1c1",
+     "pt_depois": "338cf284d40bf1c1",
+     "links": 35
+    },
+    {
+     "o": 3801,
+     "r": "A",
+     "nota": "El-Meshhed, 3 milhas, Rob e Bd conferem; Jonas em 2 Rs 14.25",
+     "fonte_sha": "9c2d312ce9744899",
+     "pt_antes": "e9cb8d3b9fa05cd1",
+     "pt_depois": "e9cb8d3b9fa05cd1",
+     "links": 2
+    },
+    {
+     "o": 3802,
+     "r": "A",
+     "nota": "Dã, cidade levítica e emenda יבלעם em Manassés conferem",
+     "fonte_sha": "9a586d92b94c3540",
+     "pt_antes": "695d1362d2ce1842",
+     "pt_depois": "695d1362d2ce1842",
+     "links": 4
+    },
+    {
+     "o": 3803,
+     "r": "C",
+     "nota": "הגתים com Itai é 2 Sm 15.18",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "II Samuel 15:18",
+       "tipo": "emenda",
+       "por": "2 Sm 15.18 traz וכל הגתים; 1 Sm 15.18 trata de Amaleque"
+      }
+     ],
+     "fonte": [
+      "\"1 S 15:18\" por 2 S 15:18"
+     ],
+     "fonte_sha": "8b8390ec5f0f56e4",
+     "pt_antes": "1fce2b2f0cd363a8",
+     "pt_depois": "1fce2b2f0cd363a8",
+     "links": 10
+    },
+    {
+     "o": 3804,
+     "r": "A",
+     "nota": "três títulos de salmos; lira 𝔗, melodia Ew Ol De, lagares 𝔊 𝔙",
+     "fonte_sha": "77a6d19b8738ff83",
+     "pt_antes": "13ca488c8a243377",
+     "pt_depois": "13ca488c8a243377",
+     "links": 3
+    },
+    {
+     "o": 3805,
+     "r": "A",
+     "nota": "Ne 11.33 e forma גתימה em 2 Sm 4.3 conferem",
+     "fonte_sha": "52cc55fbab9dd634",
+     "pt_antes": "48ae802bb1196ed0",
+     "pt_depois": "48ae802bb1196ed0",
+     "links": 2
+    },
+    {
+     "o": 3806,
+     "r": "C",
+     "nota": "versículo 12 com בְּ instrumental é Is 47.12",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Isaiah 47:12",
+       "tipo": "contexto",
+       "por": "segue Is 47.15; Is 47.12 traz באשר יגעת, e Is 62.12 não tem o verbo"
+      }
+     ],
+     "fonte_sha": "b5dcb25c8e55e4ef",
+     "pt_antes": "bed6ca6d75f73190",
+     "pt_depois": "bed6ca6d75f73190",
+     "links": 45
+    },
+    {
+     "o": 3807,
+     "r": "A",
+     "nota": "Jó 20.18 com paralelo תמורה; colchetes de gênero mantidos",
+     "fonte_sha": "50149d3d78705d9e",
+     "pt_antes": "e97278d7791b0de9",
+     "pt_depois": "e97278d7791b0de9",
+     "links": 1
+    },
+    {
+     "o": 3808,
+     "r": "A",
+     "nota": "Dt 25.18, 2 Sm 17.2 e glosa de Ec 1.8 conferem",
+     "fonte_sha": "1e66884ed4f4910b",
+     "pt_antes": "fc94b8cc3250efd1",
+     "pt_depois": "fc94b8cc3250efd1",
+     "links": 3
+    },
+    {
+     "o": 3809,
+     "r": "A",
+     "nota": "formação tardia, Dr e Siegf; Ec 12.12 traduzido certo",
+     "fonte_sha": "697e960d55a497e9",
+     "pt_antes": "2c9c1e447edad752",
+     "pt_depois": "2c9c1e447edad752",
+     "links": 1
+    },
+    {
+     "o": 3810,
+     "r": "A",
+     "nota": "plural construto יגיעי כח em Jó 3.17 confere",
+     "fonte_sha": "3f5f811302049eec",
+     "pt_antes": "c52412cb2ed9c606",
+     "pt_depois": "c52412cb2ed9c606",
+     "links": 1
+    },
+    {
+     "o": 3811,
+     "r": "A",
+     "nota": "formas com sufixo e paralelos de Ag 1.11 completos",
+     "fonte_sha": "3b3ec5bb00112707",
+     "pt_antes": "97127c83a277b86d",
+     "pt_depois": "97127c83a277b86d",
+     "links": 27
+    },
+    {
+     "o": 3812,
+     "r": "A",
+     "nota": "nome fenício, árabe وَجِرَ e glosa latina intactos",
+     "fonte_sha": "53d0cae182c027a5",
+     "pt_antes": "d62da14e6384ab75",
+     "pt_depois": "d62da14e6384ab75",
+     "links": 8
+    },
+    {
+     "o": 3813,
+     "r": "A",
+     "nota": "adjetivo verbal; Jr 22.25 e 39.17 conferem",
+     "fonte_sha": "fb48b857994b680b",
+     "pt_antes": "21090ffc44f81273",
+     "pt_depois": "21090ffc44f81273",
+     "links": 2
+    },
+    {
+     "o": 3814,
+     "r": "C",
+     "nota": "siríaco sem seyame, assírio de Is 10.32, pregnante, seis remissões; algarismos soltos 9 e 11",
+     "edicoes": [
+      {
+       "de": "(𝔖 ܐܻܝܕܰܗܳܬܳܐ)",
+       "para": "(𝔖 ܐܻܝ̈ܕܰܗܳܬܳܐ)",
+       "por": "faltava o sinal de plural siríaco (seyame) da fonte"
+      },
+      {
+       "de": "(assírio, em desafio)",
+       "para": "(o assírio, em desafio)",
+       "por": "designa o invasor assírio, sujeito de Is 10.32, não a língua"
+      },
+      {
+       "de": "(suprimir segundo Co como glosa)",
+       "para": "(Co suprime como glosa)",
+       "por": "\"del. Co\" relata o que Co faz"
+      },
+      {
+       "de": "também ‹336›, que se leia",
+       "para": "também ‹336›, onde se leia",
+       "por": "regência errada em \"which read\""
+      },
+      {
+       "de": "‹445›‹446›^{(×2)}",
+       "para": "‹445›, ‹446›^{(×2)}",
+       "por": "vírgula da fonte perdida"
+      },
+      {
+       "de": "em sentido pleno יִשְׁפְּטֵנִי מִיָּדֶ֑ךָ",
+       "para": "em construção pregnante יִשְׁפְּטֵנִי מִיָּדֶ֑ךָ",
+       "por": "\"pregn.\" é construção pregnante"
+      }
+     ],
+     "refs": [
+      {
+       "n": 47,
+       "alvo": "BDB, אִטֵּר",
+       "tipo": "lexico",
+       "por": "trata do canhoto, אטר יד ימינו (Jz 20.16); אטד é o espinheiro"
+      },
+      {
+       "n": 202,
+       "alvo": "Exodus 9:3",
+       "tipo": "contexto",
+       "por": "mão contra o gado, em J: Êx 9.3 traz יד יהוה הויה במקנך"
+      },
+      {
+       "n": 204,
+       "alvo": "Exodus 9:3",
+       "tipo": "contexto",
+       "por": "a peste do gado (J) está em Êx 9.3: דבר כבד מאד"
+      },
+      {
+       "n": 362,
+       "alvo": "I Samuel 24:12",
+       "tipo": "emenda",
+       "por": "a frase אין בידי רעה ופשע está em 1 Sm 24.12, não em 14.12"
+      },
+      {
+       "n": 416,
+       "alvo": "II Kings 17:13",
+       "tipo": "emenda",
+       "por": "17.13 traz ביד כל נביאי; 17.18 não tem יד"
+      },
+      {
+       "n": 417,
+       "alvo": "II Kings 17:23",
+       "tipo": "emenda",
+       "por": "17.23 traz ביד כל עבדיו הנביאים; 17.28 não tem יד"
+      }
+     ],
+     "fonte": [
+      "\"אִטֵּד\" e \"אטד\" por אטר",
+      "\"משׁת\" por משׁח (Nm 3.3)",
+      "\"1 S 14:12\" por 1 S 24:12",
+      "\"17:18, 28\" por 2 K 17:13, 23",
+      "\"אֲשֶׁד\" por אשר e \"הַגֶּדֹלָה\" por הַגְּדֹלָה (Êx 14.31)",
+      "\"רְפֵי יָדַיִם\" por רפה (2 Sm 17.2)",
+      "algarismos soltos: \"יָדֶיךָ 9 Je 38:12\" e \"17:2 11\""
+     ],
+     "impresso": "Ver os algarismos soltos \"9\" antes de Jr 38.12 (1.b) e \"11\" depois de 2 Sm 17.2 (1.e).",
+     "fonte_sha": "a4102aeb49f35249",
+     "pt_antes": "254c8fcb3ea98083",
+     "pt_depois": "b810f4d3f3e85ae9",
+     "links": 523
+    },
+    {
+     "o": 3815,
+     "r": "A",
+     "nota": "variantes 𝔊, 𝔊L e siríaca de Js 19.15 intactas",
+     "fonte_sha": "38514900d4ae7826",
+     "pt_antes": "0030a944b4824360",
+     "pt_depois": "0030a944b4824360",
+     "links": 1
+    },
+    {
+     "o": 3816,
+     "r": "A",
+     "nota": "remissão a דבש, p. 185b, confere",
+     "fonte_sha": "3f0b54f6b5157d95",
+     "pt_antes": "92d74dcaa2e4e945",
+     "pt_depois": "92d74dcaa2e4e945",
+     "links": 1
+    },
+    {
+     "o": 3817,
+     "r": "A",
+     "nota": "três citações trazem ידו גורל; hipótese do Piel de ידה mantida",
+     "fonte_sha": "5b3c9a2534934d68",
+     "pt_antes": "af45a59c4d6b6993",
+     "pt_depois": "af45a59c4d6b6993",
+     "links": 3
+    },
+    {
+     "o": 3818,
+     "r": "A",
+     "nota": "árabe, siríaco Pael e epíteto sabeu ודת conferem",
+     "fonte_sha": "caf5059a9af1abe8",
+     "pt_antes": "f13d903b2d417d7f",
+     "pt_depois": "f13d903b2d417d7f",
+     "links": 1
+    },
+    {
+     "o": 3819,
+     "r": "C",
+     "nota": "\"used by proph. of י׳\" estava ambíguo",
+     "edicoes": [
+      {
+       "de": "empregado pelo profeta de י׳ sob figura de lavrador",
+       "para": "empregado pelo profeta a respeito de י׳, sob figura de lavrador",
+       "por": "\"of\" liga-se a \"used\"; o texto dizia \"profeta de י׳\""
+      }
+     ],
+     "fonte_sha": "4650a35da714bc0c",
+     "pt_antes": "e0813c999c412d63",
+     "pt_depois": "c1429590f0666db6",
+     "links": 16
+    },
+    {
+     "o": 3820,
+     "r": "A",
+     "nota": "Jr 12.7, fala de י׳, objeto de amor confere",
+     "fonte_sha": "d5bb56d8f36f9a00",
+     "pt_antes": "868acebda0b0456f",
+     "pt_depois": "868acebda0b0456f",
+     "links": 1
+    },
+    {
+     "o": 3821,
+     "r": "A",
+     "nota": "mãe de Josias; formas gregas intactas",
+     "fonte_sha": "be28f8f02d96154d",
+     "pt_antes": "8e23b13096220cda",
+     "pt_depois": "8e23b13096220cda",
+     "links": 1
+    },
+    {
+     "o": 3822,
+     "r": "A",
+     "nota": "Salomão, Natã e sabeu ודדאל conferem",
+     "fonte_sha": "d39f235ebe129b9a",
+     "pt_antes": "ab5fdeae6d2c165c",
+     "pt_depois": "ab5fdeae6d2c165c",
+     "links": 1
+    },
+    {
+     "o": 3823,
+     "r": "A",
+     "nota": "Ed 10.43: UXLC traz o Qere ידי; formas gregas intactas",
+     "fonte_sha": "6d3b17708423eb7c",
+     "pt_antes": "26ee36eb8de00b59",
+     "pt_depois": "26ee36eb8de00b59",
+     "links": 2
+    },
+    {
+     "o": 3824,
+     "r": "A",
+     "nota": "remissão a ידו, onde está o Qere, confere",
+     "fonte_sha": "885abc4428c2ce41",
+     "pt_antes": "321d8ae9914ecdcf",
+     "pt_depois": "321d8ae9914ecdcf",
+     "links": 1
+    },
+    {
+     "o": 3825,
+     "r": "A",
+     "nota": "Nm 11.26-27 com Eldade; 𝔊 Μωδαδ",
+     "fonte_sha": "2a0a850842d7fe67",
+     "pt_antes": "46d4a2a6a0204ada",
+     "pt_depois": "46d4a2a6a0204ada",
+     "links": 2
+    },
+    {
+     "o": 3827,
+     "r": "A",
+     "nota": "Ne 12.8; leituras de Ew e Ol mantidas com a dúvida",
+     "fonte_sha": "cf74b419f4d47d11",
+     "pt_antes": "2ca23ff69fbd0859",
+     "pt_depois": "2ca23ff69fbd0859",
+     "links": 1
+    },
+    {
+     "o": 3828,
+     "r": "C",
+     "nota": "terceiro Hodavias está em Ed 2.40",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Ezra 2:40",
+       "tipo": "emenda",
+       "por": "Ed 2.40 traz לבני הודויה; Ed 2.10 lista os filhos de Bani"
+      }
+     ],
+     "fonte": [
+      "\"Ezr 2:10\" por Ezr 2:40"
+     ],
+     "fonte_sha": "8314b1a751ef3fee",
+     "pt_antes": "fb74b45609a188e3",
+     "pt_depois": "fb74b45609a188e3",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}

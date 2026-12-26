@@ -1,0 +1,228 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A17",
+   "quando": "2026-12-24T18:58:21+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 14,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 1165,
+     "r": "P",
+     "nota": "Js 22.15 não traz בית e o destino certo não tem prova; demais links conferidos",
+     "impresso": "Em בַּיִת 5.a, lista de P depois de Nu 18:31: conferir a citação 'Jos 22:15'.",
+     "edicoes": [
+      {
+       "de": "<i>dentro de</i> o véu ‹516›",
+       "para": "<i>dentro do</i> véu ‹516›",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "(o que está) <i>dentro de</i> o véu;",
+       "para": "(o que está) <i>dentro do</i> véu;",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "‹57› e seguintes;",
+       "para": "‹57›;",
+       "por": "o rótulo do link já traz '40f.'; 'e seguintes' duplicava"
+      }
+     ],
+     "refs": [
+      {
+       "n": 111,
+       "alvo": "Jeremiah 52:11",
+       "tipo": "emenda",
+       "por": "בית הפקדת está em Jr 52.11; 52.31 traz בית הכלוא"
+      }
+     ],
+     "fonte": [
+      "'Jos 22:15' não contém בית",
+      "'Je 52:31' para בּ׳ הַפְּקֻדּוֹת: o texto está em 52:11",
+      "'אֲשֶׁד הַנָּשִׁים' por אֲשֶׁר (2 Rs 23.7)",
+      "'בֵּיהֶ֑ךָ' por בֵּיתֶךָ (1 Rs 13.8)",
+      "'בֵּיתעֲבָדִים' sem maqqef",
+      "'הוּץ' por חוּץ em מוֹלֶדֶת הוּץ",
+      "'+שְׁנֵי' em lugar de †"
+     ],
+     "fonte_sha": "e22b384201b19025",
+     "pt_antes": "efcd3313476917f2",
+     "pt_depois": "3bb262c5d7fd0843",
+     "links": 524
+    },
+    {
+     "o": 1180,
+     "r": "A",
+     "nota": "𝔊 e 𝔊L, latim de Jerônimo e as duas localidades conferem",
+     "fonte_sha": "ad6ba04c2894697e",
+     "pt_antes": "cd2b709b14513c3a",
+     "pt_depois": "cd2b709b14513c3a",
+     "links": 5
+    },
+    {
+     "o": 1182,
+     "r": "A",
+     "nota": "remissão a בֵּית הָרָם confere",
+     "fonte_sha": "04acada3c3c0089b",
+     "pt_antes": "868682b130afaa76",
+     "pt_depois": "868682b130afaa76",
+     "links": 1
+    },
+    {
+     "o": 1184,
+     "r": "A",
+     "nota": "superior e inferior, dual em 𝔊 e links de Macabeus conferem",
+     "fonte_sha": "3e83072abeb9bf98",
+     "pt_antes": "76337d376fd5f8da",
+     "pt_depois": "76337d376fd5f8da",
+     "links": 27
+    },
+    {
+     "o": 1190,
+     "r": "A",
+     "nota": "glosa de Gn 35.19 e 48.7, contagens e Zebulom conferem",
+     "fonte": [
+      "'Ju 12:8 = 11 times': provável '+ 11 times'"
+     ],
+     "fonte_sha": "34a13b501874be79",
+     "pt_antes": "14e7599e4526a26c",
+     "pt_depois": "14e7599e4526a26c",
+     "links": 26
+    },
+    {
+     "o": 1195,
+     "r": "A",
+     "nota": "leitura proposta em 2 Sm 20.14 e remissão a אָבֵל² conferem",
+     "fonte_sha": "4c575187d169c85f",
+     "pt_antes": "1464f0ae52d29d56",
+     "pt_depois": "1464f0ae52d29d56",
+     "links": 6
+    },
+    {
+     "o": 1196,
+     "r": "A",
+     "nota": "versões RV, RVm e autores conferem; Cedrom correto",
+     "fonte_sha": "a83a242504edea09",
+     "pt_antes": "636e78290686525d",
+     "pt_depois": "636e78290686525d",
+     "links": 1
+    },
+    {
+     "o": 1200,
+     "r": "A",
+     "nota": "Ne 7.28 e 1 Cr 12.3 trazem עזמות",
+     "fonte": [
+      "'1 Ch 12:13': o nome está em 12:3"
+     ],
+     "fonte_sha": "c693b9819ccb823b",
+     "pt_antes": "9140ffeedb91e656",
+     "pt_depois": "9140ffeedb91e656",
+     "links": 4
+    },
+    {
+     "o": 1214,
+     "r": "A",
+     "nota": "quatro cidades e contagens conferem; Js 15.10 traz בית שמש",
+     "fonte": [
+      "'Jos 15:19': o texto está em 15:10"
+     ],
+     "fonte_sha": "f8ff127a52cb7454",
+     "pt_antes": "ba8ad264115d863b",
+     "pt_depois": "ba8ad264115d863b",
+     "links": 22
+    },
+    {
+     "o": 1220,
+     "r": "A",
+     "nota": "paradigma, seis usos do Qal, Piel e 155 links conferem",
+     "fonte": [
+      "'Gn 43:14' por 45:14",
+      "'Ho 4:5' por 12:5",
+      "'burden.annoy' por 'burden, annoy'"
+     ],
+     "fonte_sha": "ceee94a9c03068b5",
+     "pt_antes": "c903875208df19c9",
+     "pt_depois": "c903875208df19c9",
+     "links": 155
+    },
+    {
+     "o": 1222,
+     "r": "C",
+     "nota": "link 32 levava à raiz אבל 'verdejar', não a 'luto'",
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "BDB, אֵ֫בֶל",
+       "tipo": "lexico",
+       "por": "בְּכִי אֵבֶל מֹשֶׁה (Dt 34.8) é אֵבֶל 'luto'; 'BDB, אבל' é a raiz II 'verdejar'"
+      }
+     ],
+     "fonte_sha": "27719cf9f3ffa311",
+     "pt_antes": "7dcfd3c3a2b114d3",
+     "pt_depois": "7dcfd3c3a2b114d3",
+     "links": 45
+    },
+    {
+     "o": 1225,
+     "r": "A",
+     "nota": "Betel, formas gregas e Alom-Bacute conferem",
+     "fonte": [
+      "'near Pethel' por Bethel",
+      "'ἐμὶ Βαιθηλ' por ἐπὶ"
+     ],
+     "fonte_sha": "9c370ca48927a7e4",
+     "pt_antes": "b5f40185657b530c",
+     "pt_depois": "b5f40185657b530c",
+     "links": 7
+    },
+    {
+     "o": 1227,
+     "r": "A",
+     "nota": "indivíduos, coletivos, plurais e usos figurados conferem; Êx 34.20 certo",
+     "fonte": [
+      "'34:2' por 34:20"
+     ],
+     "fonte_sha": "39efe3f1beb13011",
+     "pt_antes": "e71bbd2c1280bac3",
+     "pt_depois": "e71bbd2c1280bac3",
+     "links": 60
+    },
+    {
+     "o": 1243,
+     "r": "A",
+     "nota": "idem preservado; Ne 10.9 traz בלגי",
+     "fonte_sha": "40009d23118c7990",
+     "pt_antes": "37c034c18d1d2d2d",
+     "pt_depois": "37c034c18d1d2d2d",
+     "links": 1
+    },
+    {
+     "o": 1251,
+     "r": "A",
+     "nota": "inscrições do CIS, sentido 'mal' em Is 40.24 e links conferem",
+     "fonte_sha": "69f9af7bb0a3b236",
+     "pt_antes": "2ac8105842fa1e48",
+     "pt_depois": "2ac8105842fa1e48",
+     "links": 52
+    },
+    {
+     "o": 1252,
+     "r": "A",
+     "nota": "preposições בִּבְלִי, לִבְלִי, מִבְּלִי e Dt 28.55 conferem",
+     "fonte": [
+      "'28:25' por 28:55",
+      "parêntese deslocado em '(though here the sense) (α) would be admissible)'"
+     ],
+     "fonte_sha": "c4e27aa8fb191d55",
+     "pt_antes": "fd14e96594cd14b9",
+     "pt_depois": "fd14e96594cd14b9",
+     "links": 62
+    }
+   ]
+  }
+ ]
+}

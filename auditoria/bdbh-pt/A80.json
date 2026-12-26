@@ -1,0 +1,364 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A80",
+   "quando": "2026-12-25T01:32:44+00:00",
+   "resultado": {
+    "A": 30,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 6725,
+     "r": "A",
+     "nota": "Is 49:12; emenda סְוֵנִים/סְוָנִים e siglas de Richthofen, Yule e Che conferidas",
+     "fonte_sha": "9c223164641acda3",
+     "pt_antes": "156bc3a3d1e6ebea",
+     "pt_depois": "156bc3a3d1e6ebea",
+     "links": 1
+    },
+    {
+     "o": 6743,
+     "r": "A",
+     "nota": "dois lugares separados; Jz 7:22 é paralelo para o vau de Adama",
+     "fonte": [
+      "\"Σοκξωθ\" no fim do n. 2: erro tipográfico evidente por Σοκχωθ"
+     ],
+     "fonte_sha": "92c47af259bc9d1f",
+     "pt_antes": "7f9a6dc269605cef",
+     "pt_depois": "7f9a6dc269605cef",
+     "links": 17
+    },
+    {
+     "o": 6771,
+     "r": "A",
+     "nota": "regência de לְ (pecado/pecador), JE/P e Niphal de Levítico conferidos",
+     "fonte_sha": "c3b987e42ba6d3d6",
+     "pt_antes": "b0e7c95a0bc1722b",
+     "pt_depois": "b0e7c95a0bc1722b",
+     "links": 58
+    },
+    {
+     "o": 6783,
+     "r": "A",
+     "nota": "ordem do hebraico de Jr 6:9 restaurada; יָד junto de יָֽדְךָ",
+     "fonte": [
+      "ordem embaralhada: \"כְּבוֹצֵר (read prob. יָד) הָשֵׁב יָֽדְךָ עַל־סַלְסִלּוֹת\""
+     ],
+     "fonte_sha": "e6f640adff039a52",
+     "pt_antes": "521ddf5ad511c5f1",
+     "pt_depois": "521ddf5ad511c5f1",
+     "links": 1
+    },
+    {
+     "o": 6801,
+     "r": "A",
+     "nota": "נִסְמָן como ditografia de כֻּסֶּמֶת; duas glosas de Is 28:25 presentes",
+     "fonte_sha": "95bf7c478cdec3e4",
+     "pt_antes": "c1216aa5300ac7a9",
+     "pt_depois": "c1216aa5300ac7a9",
+     "links": 1
+    },
+    {
+     "o": 6846,
+     "r": "A",
+     "nota": "prop. = propriamente; Ez 13:18, 21 conferidos",
+     "fonte": [
+      "\"proposes\" por prop. (propriamente)"
+     ],
+     "fonte_sha": "980b0cbb54901bcf",
+     "pt_antes": "da29f192a6cadddc",
+     "pt_depois": "da29f192a6cadddc",
+     "links": 2
+    },
+    {
+     "o": 6848,
+     "r": "A",
+     "nota": "safira/lápis-lazúli em Jó 28:6 e Êx 24:10; siríaco e grego intactos",
+     "fonte": [
+      "parêntese aberto em \"(in theoph.\" não fecha"
+     ],
+     "fonte_sha": "bf487cb6e479d8bf",
+     "pt_antes": "8fbfa4f38f55a030",
+     "pt_depois": "8fbfa4f38f55a030",
+     "links": 16
+    },
+    {
+     "o": 6861,
+     "r": "A",
+     "nota": "remissão a סְפֹרָה e supressão como glosa por Bi Che Hup-Now Du",
+     "fonte_sha": "d6ea507bd763c9d2",
+     "pt_antes": "f09e52e49ff86923",
+     "pt_depois": "f09e52e49ff86923",
+     "links": 2
+    },
+    {
+     "o": 6863,
+     "r": "A",
+     "nota": "três acepções, siglas Gie GFM e ressalva sobre 2 Rs 25:19 conferidas",
+     "fonte": [
+      "\"proposes pt.\" por prop. pt.",
+      "\"muster-cfier\" por muster-officer",
+      "\"משְׁבִים\" em Jz 5:14; o UXLC traz מֹשְׁכִים"
+     ],
+     "fonte_sha": "9dff733449bd676a",
+     "pt_antes": "bef92fe1b87a5d19",
+     "pt_depois": "bef92fe1b87a5d19",
+     "links": 69
+    },
+    {
+     "o": 6874,
+     "r": "A",
+     "nota": "2 Sm 4:6 é emenda segundo 𝔊; crítica \">\" bem vertida",
+     "fonte": [
+      "\"סֹלְקָה, Qal Pt.\": letras trocadas, provavelmente סֹקְלָה",
+      "\"סְקִילָא\" em NH; espera-se סְקִילָה"
+     ],
+     "impresso": "No Piel 2, se a leitura da maioria em 2 S 4:6 é סֹקְלָה (Qal Pt.) e não סֹלְקָה.",
+     "fonte_sha": "3dff65e05657f165",
+     "pt_antes": "b4375e69491eb9b9",
+     "pt_depois": "b4375e69491eb9b9",
+     "links": 36
+    },
+    {
+     "o": 6887,
+     "r": "A",
+     "nota": "1 Cr 12:20 no UXLC e v. 19 em van d. H.; contagens conferidas",
+     "fonte_sha": "9105d3ec5f4766dd",
+     "pt_antes": "ce8ef1bb93f1dd6d",
+     "pt_depois": "ce8ef1bb93f1dd6d",
+     "links": 14
+    },
+    {
+     "o": 6896,
+     "r": "A",
+     "nota": "114 citações e regências de מִן/מִפְּנֵי do Niphal e Hiphil conferidas",
+     "fonte": [
+      "árabe e siríaco conferem; \"id.<i>;</i>\" só formatação deslocada"
+     ],
+     "fonte_sha": "e82f024a70b06c51",
+     "pt_antes": "34301f7ead48dd3c",
+     "pt_depois": "34301f7ead48dd3c",
+     "links": 114
+    },
+    {
+     "o": 6909,
+     "r": "C",
+     "nota": "302 citações conferidas; corrigida a frase \"em (na terra do) Egito\"",
+     "edicoes": [
+      {
+       "de": "<i>e lembrar-te-ás de que foste escravo em</i> (na terra do) <i>Egito</i>",
+       "para": "<i>e lembrar-te-ás de que foste escravo no</i> (na terra do) <i>Egito</i>",
+       "por": "preposição truncada: \"em (na terra do) Egito\" não é português; EN \"in (the land of) Egypt\""
+      }
+     ],
+     "fonte": [
+      "\"מצרים (ארץ)ב\": ordem invertida de ב(ארץ) מצרים",
+      "\"Est ‹81 3:3›\": nome do livro fora do link"
+     ],
+     "fonte_sha": "9f48f0b67498b8bb",
+     "pt_antes": "c1a7557c72769198",
+     "pt_depois": "a3806fc9922f87ca",
+     "links": 302
+    },
+    {
+     "o": 6918,
+     "r": "A",
+     "nota": "expoentes 16, 23, 33 e 14 são versículos; Nm 4:4 e 3:26 conferidos",
+     "fonte": [
+      "\"30^{16}\", \"6^{33}\", \"ψ 104^{23}\", \"ψ 104^{14}\": versículo separado do capítulo como expoente",
+      "\"v 4\" depois de 2 Cr 31:2 remete a Nm 4:4"
+     ],
+     "fonte_sha": "fa2ac1f8cea1a989",
+     "pt_antes": "5fd4a7a1341059d7",
+     "pt_depois": "5fd4a7a1341059d7",
+     "links": 141
+    },
+    {
+     "o": 6922,
+     "r": "A",
+     "nota": "dois homens; nabateu e palmireno desdobrados; formas gregas intactas",
+     "fonte_sha": "85d6ceebe419a774",
+     "pt_antes": "a00dceb08fc40987",
+     "pt_depois": "a00dceb08fc40987",
+     "links": 3
+    },
+    {
+     "o": 6927,
+     "r": "A",
+     "nota": "Jó 15:26, mar de fundição e emenda בַּעֲבִי em Êx 19:9 conferidos",
+     "fonte_sha": "34b6facc240746bd",
+     "pt_antes": "5f25a9d52b47b91a",
+     "pt_depois": "5f25a9d52b47b91a",
+     "links": 6
+    },
+    {
+     "o": 6938,
+     "r": "A",
+     "nota": "posição de Ebal e Gerizim e dúvida sobre a raiz conferidas",
+     "fonte_sha": "0eca90740c6b21e4",
+     "pt_antes": "73a1ffff58d74ef2",
+     "pt_depois": "73a1ffff58d74ef2",
+     "links": 4
+    },
+    {
+     "o": 6944,
+     "r": "A",
+     "nota": "letras a/b mantidas nas acepções 1 e 2; emendas de 1 Sm 13:7 conferidas",
+     "fonte_sha": "a44eb58fc572b4a8",
+     "pt_antes": "cacf7a874fd9dc5a",
+     "pt_depois": "cacf7a874fd9dc5a",
+     "links": 44
+    },
+    {
+     "o": 6952,
+     "r": "A",
+     "nota": "assírio ebûru e siríaco ܥܒܽܘܪܳܐ junto das línguas certas",
+     "fonte_sha": "24afa43faf3cdaeb",
+     "pt_antes": "c124001ee704be15",
+     "pt_depois": "c124001ee704be15",
+     "links": 2
+    },
+    {
+     "o": 6958,
+     "r": "A",
+     "nota": "remissão de II. עָב leva ao verbete da nuvem, correto",
+     "fonte_sha": "ad2b159a89cc23d0",
+     "pt_antes": "69617ae7c41b6c05",
+     "pt_depois": "69617ae7c41b6c05",
+     "links": 8
+    },
+    {
+     "o": 6967,
+     "r": "A",
+     "nota": "vítima, imagem de Horebe e bezerros de Jeroboão; cognatos e remissões conferidos",
+     "fonte_sha": "f9d241345146abd8",
+     "pt_antes": "98b875cca340b8e3",
+     "pt_depois": "98b875cca340b8e3",
+     "links": 47
+    },
+    {
+     "o": 6975,
+     "r": "A",
+     "nota": "remissão a עֵין ע׳ em Ez 47:10",
+     "fonte_sha": "4657287976a1de79",
+     "pt_antes": "b992fdc7fd231c72",
+     "pt_depois": "b992fdc7fd231c72",
+     "links": 1
+    },
+    {
+     "o": 7013,
+     "r": "A",
+     "nota": "glosas latinas mantidas com tradução entre colchetes",
+     "fonte_sha": "6d598e1fe9320fd1",
+     "pt_antes": "81043915cdb0e8d8",
+     "pt_depois": "81043915cdb0e8d8",
+     "links": 0
+    },
+    {
+     "o": 7029,
+     "r": "A",
+     "nota": "remissão a II. עֲרוֹעֵר sob II. ערר",
+     "fonte_sha": "e5f3cef8cd124381",
+     "pt_antes": "e5f3cef8cd124381",
+     "pt_depois": "e5f3cef8cd124381",
+     "links": 2
+    },
+    {
+     "o": 7037,
+     "r": "A",
+     "nota": "nabateu עדרו e árabe غُدَرُ; variantes gregas intactas",
+     "fonte_sha": "3208ce2650e1dd24",
+     "pt_antes": "428928fcfcf60415",
+     "pt_depois": "428928fcfcf60415",
+     "links": 2
+    },
+    {
+     "o": 7056,
+     "r": "A",
+     "nota": "três acepções do Hiphil e regências com בְּ conferidas",
+     "fonte": [
+      "\"Hoph. Pt. 3 ms. וְהוּעַד consec.\": a forma é perfeito (Pf.), não particípio",
+      "\"ואת הארץ את השׁמים\": ordem invertida de את השׁמים ואת הארץ"
+     ],
+     "fonte_sha": "b80385fa20926d8a",
+     "pt_antes": "69ca3759aca716b2",
+     "pt_depois": "69ca3759aca716b2",
+     "links": 51
+    },
+    {
+     "o": 7058,
+     "r": "A",
+     "nota": "arca, tenda e títulos de salmos; 2 Sm 1:10 apoia הַצְּעָדוֹת",
+     "fonte_sha": "2d533480caa5b20d",
+     "pt_antes": "e41c9e9375edb55c",
+     "pt_depois": "e41c9e9375edb55c",
+     "links": 66
+    },
+    {
+     "o": 7059,
+     "r": "A",
+     "nota": "Is 8:16, 20 e Rt 4:7; crítica de Buhl mantida",
+     "fonte_sha": "512650464a99dea3",
+     "pt_antes": "b67c90168b3f541d",
+     "pt_depois": "b67c90168b3f541d",
+     "links": 3
+    },
+    {
+     "o": 7064,
+     "r": "A",
+     "nota": "supressão de מ׳ atribuída a 𝔊 Lag Che SS Buhl",
+     "fonte_sha": "40b076c375480b0f",
+     "pt_antes": "6a000c688f16c6f2",
+     "pt_depois": "6a000c688f16c6f2",
+     "links": 1
+    },
+    {
+     "o": 7065,
+     "r": "A",
+     "nota": "árabe e etíope conferidos; Dr sobre 1 S 20, 30",
+     "fonte": [
+      "\"Dr 18 20, 30\" por Dr 1 S 20, 30"
+     ],
+     "fonte_sha": "f56caa0e592d1c9c",
+     "pt_antes": "3bad45d6362550d9",
+     "pt_depois": "3bad45d6362550d9",
+     "links": 0
+    },
+    {
+     "o": 7099,
+     "r": "A",
+     "nota": "Kt/Qr de Pv 23:5, Poel e Hitpoel conferidos",
+     "fonte": [
+      "\"عَاىَٔفٌ\" e \"عَاَفَ\": codificação árabe defeituosa de عَائِفٌ e عَافَ"
+     ],
+     "fonte_sha": "232b827bfcc17ccc",
+     "pt_antes": "ad3d867200ddf5a8",
+     "pt_depois": "ad3d867200ddf5a8",
+     "links": 42
+    },
+    {
+     "o": 7110,
+     "r": "C",
+     "nota": "abreviação inglesa de Crônicas corrigida; Arã em vez de \"Aramaic\" correto",
+     "edicoes": [
+      {
+       "de": "𝔊L Ch Ουζ",
+       "para": "𝔊L Cr Ουζ",
+       "por": "\"Ch\" é abreviação inglesa de Crônicas; em português, Cr"
+      }
+     ],
+     "fonte": [
+      "\"‘son’ of Aramaic\" por Aram (Gn 10:23)",
+      "vírgula dupla depois de عَوْض"
+     ],
+     "fonte_sha": "2b532205e0b846f0",
+     "pt_antes": "cfefe14790e65ca1",
+     "pt_depois": "c6c7e394bec0d5ea",
+     "links": 8
+    }
+   ]
+  }
+ ]
+}

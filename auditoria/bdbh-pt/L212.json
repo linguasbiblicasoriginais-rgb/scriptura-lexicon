@@ -1,0 +1,595 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L212",
+   "quando": "2026-12-25T16:21:15+00:00",
+   "resultado": {
+    "C": 6,
+    "A": 37,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 9208,
+     "r": "C",
+     "nota": "três versículos com capítulo herdado errado e resíduo \"7\" sobrescrito",
+     "edicoes": [
+      {
+       "de": "machado ‹186›^{7}",
+       "para": "machado ‹186›",
+       "por": "o sobrescrito 7 é o versículo de 2 Rs 6.7, já contido no link"
+      }
+     ],
+     "refs": [
+      {
+       "n": 71,
+       "alvo": "Psalms 140:10",
+       "tipo": "contexto",
+       "por": "\"junte-se ירומו ao v. 10\": ירומו é a última palavra de Sl 140.9, logo v. 10 do mesmo salmo, não Sl 89"
+      },
+      {
+       "n": 234,
+       "alvo": "Numbers 18:28",
+       "tipo": "contexto",
+       "por": "segue Nm 18.26; 18.28 traz תרימו ... תרומת יהוה; 31.52 foi só intercalado"
+      },
+      {
+       "n": 235,
+       "alvo": "Numbers 18:29",
+       "tipo": "contexto",
+       "por": "segue Nm 18.26, 28; 18.29 traz תרימו את כל תרומת יהוה; 31.29 não tem o verbo"
+      },
+      {
+       "n": 241,
+       "alvo": "II Chronicles 35:9",
+       "tipo": "contexto",
+       "por": "segue 2 Cr 35.7, 8; 35.9 traz הרימו ללוים לפסחים; 30.9 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"6^{7}\" por 2 K 6:7",
+      "תְּרִמֵם como emenda de Jó 17.4: forma duvidosa, talvez תְּרֹמְמֵם",
+      "colchete aberto em \"[Bae conj.\" sem fechamento",
+      "עַל־כַּל־ por עַל־כָּל־; עָל por עַל",
+      "(לַמָּרוֹם) está junto de La 2:17, mas a palavra ocorre em Sl 75.6"
+     ],
+     "impresso": "Pōʿlēl 2 c: forma hebraica proposta para Jó 17.4 (a fonte traz תְּרִמֵם); Hifil 1 f: a que citação pertence (לַמָּרוֹם).",
+     "fonte_sha": "08ab915d3c730e4f",
+     "pt_antes": "65698ff55e7d65a9",
+     "pt_depois": "4de37e2cf70c979c",
+     "links": 250
+    },
+    {
+     "o": 9209,
+     "r": "A",
+     "nota": "\"proposes inf.\" já traduzido como \"propriamente infinitivo\"",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)",
+      "גֹּבַתּ por גֹּבַהּ (Je 48:29)"
+     ],
+     "fonte_sha": "562cae0239b4ec0f",
+     "pt_antes": "758d9f6c9416b53d",
+     "pt_depois": "758d9f6c9416b53d",
+     "links": 6
+    },
+    {
+     "o": 9210,
+     "r": "A",
+     "nota": "advérbio de direção; sujeito תְּהוֹם e remissão a מָרוֹם 2 conferem",
+     "fonte_sha": "b62f06150265cc1b",
+     "pt_antes": "47c7cf597bc1043a",
+     "pt_depois": "47c7cf597bc1043a",
+     "links": 1
+    },
+    {
+     "o": 9211,
+     "r": "A",
+     "nota": "formas gregas conferem; v. 31 é Jz 9.31 (תרמה)",
+     "fonte": [
+      "\"q. l.\" parece erro por \"q.v.\""
+     ],
+     "impresso": "A sigla antes de \"perhaps also v 31\": \"q. l.\" ou \"q.v.\".",
+     "fonte_sha": "c33479b978686681",
+     "pt_antes": "99f80dbb8f8e4ceb",
+     "pt_depois": "99f80dbb8f8e4ceb",
+     "links": 3
+    },
+    {
+     "o": 9212,
+     "r": "A",
+     "nota": "advérbio de Mq 2.3 confere",
+     "fonte_sha": "9da751ad1ddc624a",
+     "pt_antes": "aadf3bc8d755b433",
+     "pt_depois": "aadf3bc8d755b433",
+     "links": 1
+    },
+    {
+     "o": 9213,
+     "r": "A",
+     "nota": "\"J.\" corretamente desenvolvido como Jerameel; versículos de 1 Cr 2 conferem",
+     "fonte_sha": "2b8b7a1269a48abb",
+     "pt_antes": "5c0a9a47a73bbc48",
+     "pt_depois": "5c0a9a47a73bbc48",
+     "links": 6
+    },
+    {
+     "o": 9214,
+     "r": "A",
+     "nota": "versículos de Ez 16 e leitura בָּמָה de HPS conferem",
+     "fonte_sha": "2e08e8dc32f04887",
+     "pt_antes": "b402e58b187bf377",
+     "pt_depois": "b402e58b187bf377",
+     "links": 6
+    },
+    {
+     "o": 9215,
+     "r": "C",
+     "nota": "Jz 19.3 não cita Ramá; remissão a רָמוֹת abria verbete errado",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "Judges 19:13",
+       "tipo": "emenda",
+       "por": "19.3 não traz o nome; 19.13 traz או ברמה"
+      },
+      {
+       "n": 39,
+       "alvo": "BDB, רָ(א)מוֹת",
+       "tipo": "lexico",
+       "por": "\"רָמוֹת 1\" é II. רָ(א)מוֹת 1, em Gileade; o alvo atual é a mera remissão רָמוּת"
+      }
+     ],
+     "fonte": [
+      "Ju 19:3 por 19:13"
+     ],
+     "fonte_sha": "d26671659506d357",
+     "pt_antes": "811ecba11f65be87",
+     "pt_depois": "811ecba11f65be87",
+     "links": 39
+    },
+    {
+     "o": 9216,
+     "r": "A",
+     "nota": "pergunta \"de qual Ramá?\" e formas gregas conferem",
+     "fonte_sha": "542aeb984fff28a3",
+     "pt_antes": "683ace7b784a1cc7",
+     "pt_depois": "683ace7b784a1cc7",
+     "links": 1
+    },
+    {
+     "o": 9217,
+     "r": "A",
+     "nota": "três combinações, formas gregas e remissão a מִצְפֶּה 3 conferem",
+     "fonte_sha": "b9f84693303a8408",
+     "pt_antes": "b97dea6d1cd7d2db",
+     "pt_depois": "b97dea6d1cd7d2db",
+     "links": 6
+    },
+    {
+     "o": 9218,
+     "r": "A",
+     "nota": "distâncias, direções e abreviaturas de Filadélfia conferem; Gn 31.54 é comentário de Di",
+     "fonte_sha": "2838018c7b9fcd7b",
+     "pt_antes": "71a51f18d7fd1aa1",
+     "pt_depois": "71a51f18d7fd1aa1",
+     "links": 16
+    },
+    {
+     "o": 9219,
+     "r": "A",
+     "nota": "remissão a II. רָמָה 2 confere",
+     "fonte_sha": "0db348b882f29c8d",
+     "pt_antes": "a003fffaf71c3e71",
+     "pt_depois": "a003fffaf71c3e71",
+     "links": 1
+    },
+    {
+     "o": 9220,
+     "r": "A",
+     "nota": "forma com sufixo de Ez 32.5 confere",
+     "fonte_sha": "95cf288210942e06",
+     "pt_antes": "c47d975972614116",
+     "pt_depois": "c47d975972614116",
+     "links": 1
+    },
+    {
+     "o": 9221,
+     "r": "A",
+     "nota": "\">\" como preferível a Ki Baer Gi; plural de Sl 149.6 confere",
+     "fonte_sha": "87f753cfdb38a019",
+     "pt_antes": "7f119908334204fd",
+     "pt_depois": "7f119908334204fd",
+     "links": 2
+    },
+    {
+     "o": 9222,
+     "r": "A",
+     "nota": "forma com sufixo e glosa de Is 33.3 conferem",
+     "fonte_sha": "3e514d9a9d074a8f",
+     "pt_antes": "5857d78b49f4d0e8",
+     "pt_depois": "5857d78b49f4d0e8",
+     "links": 1
+    },
+    {
+     "o": 9223,
+     "r": "C",
+     "nota": "\"v 3\" aponta para 1 Cr 25.31, não 25.3",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "I Chronicles 25:31",
+       "tipo": "emenda",
+       "por": "25.3 trata de Jedutum; só 25.31 traz לרוממתי עזר"
+      }
+     ],
+     "fonte": [
+      "\"v 3\" por \"v 31\" (1 Ch 25:31)"
+     ],
+     "fonte_sha": "3189efdd6bc4175e",
+     "pt_antes": "8ba4bffe905a9268",
+     "pt_depois": "8ba4bffe905a9268",
+     "links": 3
+    },
+    {
+     "o": 9224,
+     "r": "A",
+     "nota": "remissão a 1 c confere; parênteses invertidos como na fonte",
+     "fonte": [
+      "רָ)א(מוֹת por רָ(א)מוֹת"
+     ],
+     "fonte_sha": "26d5fd1e8c9f8383",
+     "pt_antes": "2392a7097497478f",
+     "pt_depois": "2392a7097497478f",
+     "links": 0
+    },
+    {
+     "o": 9225,
+     "r": "A",
+     "nota": "quatro acepções e série de citações conferem; duas formas hebraicas corrompidas na fonte",
+     "fonte": [
+      "מיכִּרַ antes de בַּמְּרוֹמִים (Ec 10:6): o texto bíblico traz נִתַּן הַסֶּכֶל; forma corrompida",
+      "מַריוֹם, leitura de Du em Sl 56.3: forma duvidosa",
+      "ישְׁבֵי por יֹשְׁבֵי"
+     ],
+     "impresso": "Sentido 1: palavra antes de בַּמְּרוֹמִים (Ec 10.6), na fonte מיכִּרַ; sentido 3: leitura de Du, na fonte מַריוֹם.",
+     "fonte_sha": "c87962a3d8e78095",
+     "pt_antes": "da11e4c2609bc53f",
+     "pt_depois": "da11e4c2609bc53f",
+     "links": 63
+    },
+    {
+     "o": 9226,
+     "r": "A",
+     "nota": "falta na fonte o número de ocorrências com לָקַח; \"propõe\" de JPPet está certo",
+     "fonte": [
+      "\"proposes something lifted off\" por prop. (= propriamente)",
+      "\"Na 12:44\" por Ne 12:44",
+      "\"+ times\" sem o número",
+      "חִקְרִיב por הִקְרִיב; הַקֹּדֶשׂ por הַקֹּדֶשׁ; הָאָרְץ por הָאָרֶץ",
+      "terminações deslocadas: מַתְכֶם-, מָתָם-, מֹת-"
+     ],
+     "impresso": "Fim do artigo: número perdido em \"לָקַח Ex 25:2 (×2) + ... times\"; terminações abreviadas no início (מַתְכֶם-, מָתָם-, מֹת-).",
+     "fonte_sha": "4fb93ac12be57735",
+     "pt_antes": "c29024b694a2c812",
+     "pt_depois": "c29024b694a2c812",
+     "links": 83
+    },
+    {
+     "o": 9227,
+     "r": "A",
+     "nota": "denominativo, forma e leitura provável תְּרוּמָה conferem",
+     "fonte_sha": "6918b9bf43190b1c",
+     "pt_antes": "1fc998b240adbde5",
+     "pt_depois": "1fc998b240adbde5",
+     "links": 1
+    },
+    {
+     "o": 9228,
+     "r": "A",
+     "nota": "construções árabes, conjectura מִתְעוֹרֵר e remissões conferem",
+     "fonte": [
+      "מִמְרוֹנֵן por מִתְרוֹנֵן (Sl 78.65, UXLC)"
+     ],
+     "fonte_sha": "0ca5d9811fd0e82c",
+     "pt_antes": "5c0a3787e65b229b",
+     "pt_depois": "5c0a3787e65b229b",
+     "links": 4
+    },
+    {
+     "o": 9229,
+     "r": "A",
+     "nota": "seis acepções do Hifil, Pōʿlal e Hitpōʿl.; Sl 60.10 e 108.10 distintos",
+     "fonte": [
+      "לאֹ por לֹא (Is 16:10)"
+     ],
+     "fonte_sha": "42fa2916baee592d",
+     "pt_antes": "a9fe96a7a59d2642",
+     "pt_depois": "a9fe96a7a59d2642",
+     "links": 56
+    },
+    {
+     "o": 9230,
+     "r": "C",
+     "nota": "as duas remissões finais abriam verbetes errados",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, רָעָה²",
+       "tipo": "lexico",
+       "por": "II. רֵעַ (amigo) está sob II. רעה; o alvo atual abre só a raiz III"
+      },
+      {
+       "n": 5,
+       "alvo": "BDB, רעע",
+       "tipo": "lexico",
+       "por": "דעע é erro por רעע; רַע, רֹעַ remetem a I. רעע; o alvo atual é דָּם"
+      }
+     ],
+     "fonte": [
+      "דעע por רעע",
+      "remissão única para dois homônimos (II e III רעה)"
+     ],
+     "fonte_sha": "dcd254a1fe37add8",
+     "pt_antes": "4a17a6e7b24e2427",
+     "pt_depois": "4a17a6e7b24e2427",
+     "links": 5
+    },
+    {
+     "o": 9231,
+     "r": "A",
+     "nota": "sentidos 1 a 4 e abreviaturas de data e fonte P/H conferem",
+     "fonte": [
+      "יוֹם תֹ por יוֹם ת׳ (Nu 29:1)"
+     ],
+     "fonte_sha": "04c1fc7da1476fa1",
+     "pt_antes": "436079b695e8252c",
+     "pt_depois": "436079b695e8252c",
+     "links": 36
+    },
+    {
+     "o": 9232,
+     "r": "A",
+     "nota": "raiz e equivalência com רפא conferem",
+     "fonte_sha": "94b5af1bfda0577e",
+     "pt_antes": "c4b92ca490fa1d3d",
+     "pt_depois": "c4b92ca490fa1d3d",
+     "links": 0
+    },
+    {
+     "o": 9233,
+     "r": "A",
+     "nota": "glosa única de Ez 47.12 confere",
+     "fonte_sha": "3d6051595e7a2c80",
+     "pt_antes": "abb2c5e8ad3c54cf",
+     "pt_depois": "abb2c5e8ad3c54cf",
+     "links": 1
+    },
+    {
+     "o": 9234,
+     "r": "C",
+     "nota": "dois versículos errados e sinal de preferência omitido",
+     "edicoes": [
+      {
+       "de": "e cf. <b>Hifil</b> abaixo)",
+       "para": "e cf., como preferível, <b>Hifil</b> abaixo)",
+       "por": "a fonte traz \"cf.> Hiph.\"; o sinal de preferência fora omitido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 51,
+       "alvo": "Psalms 119:32",
+       "tipo": "emenda",
+       "por": "119.132 não tem o verbo; 119.32 traz דרך מצותיך ארוץ"
+      },
+      {
+       "n": 109,
+       "alvo": "Esther 8:14",
+       "tipo": "contexto",
+       "por": "segue 8.10; 8.14 traz הרצים רכבי הרכש"
+      }
+     ],
+     "fonte": [
+      "ψ 119:132 por 119:32",
+      "\"proposes 3, as royal escort\": prop. (= propriamente) seguido de \"3\" sem sentido, omitido na tradução",
+      "\"cf.> Hiph.\": sinal duvidoso"
+     ],
+     "impresso": "Qal 2 a: o que está entre \"prop.\" e \"as royal escort\" (na fonte, \"3,\"); Qal 1, em 2 Rs 23.12: se há \">\" antes de \"Hiph. infr.\".",
+     "fonte_sha": "0b3776de457c63a8",
+     "pt_antes": "8f0ebe8d6c2abc03",
+     "pt_depois": "563fb17b1c52d015",
+     "links": 117
+    },
+    {
+     "o": 9235,
+     "r": "A",
+     "nota": "duas glosas e citação de Ec 9.11 conferem",
+     "fonte_sha": "bfa2c6d0f8594c7f",
+     "pt_antes": "6ad68e18db5ecc7f",
+     "pt_depois": "6ad68e18db5ecc7f",
+     "links": 1
+    },
+    {
+     "o": 9236,
+     "r": "A",
+     "nota": "Qr preferível ao Kt em Jr 8.6; remissão a רצץ confere",
+     "fonte_sha": "2d711b924d2e0975",
+     "pt_antes": "523b47b6fa2aec65",
+     "pt_depois": "523b47b6fa2aec65",
+     "links": 6
+    },
+    {
+     "o": 9237,
+     "r": "A",
+     "nota": "remissão a II. רֹאשׁ, veneno, confere",
+     "fonte_sha": "a3dc56847e67afc3",
+     "pt_antes": "944941e7f34ef860",
+     "pt_depois": "944941e7f34ef860",
+     "links": 2
+    },
+    {
+     "o": 9238,
+     "r": "P",
+     "nota": "artigo truncado na fonte após o início da etimologia; faltam formas, sentidos e citações",
+     "fonte": [
+      "texto interrompido em \"related to ירשׁ [cf. Qal 3, Niph. Hiph. 3\"; todo o corpo do verbete falta"
+     ],
+     "impresso": "O artigo inteiro רוּשׁ/רִישׁ: a fonte digital só traz o cabeçalho e o começo da etimologia.",
+     "fonte_sha": "ef33d7a6908c60e2",
+     "pt_antes": "2a6fb127c85b5bef",
+     "pt_depois": "2a6fb127c85b5bef",
+     "links": 0
+    },
+    {
+     "o": 9239,
+     "r": "A",
+     "nota": "três grafias com sufixos e citações de Provérbios conferem",
+     "fonte_sha": "6f0b94a192ac0c22",
+     "pt_antes": "dca4d94239fe8842",
+     "pt_depois": "dca4d94239fe8842",
+     "links": 8
+    },
+    {
+     "o": 9240,
+     "r": "C",
+     "nota": "Rute remete à raiz II. רעה, não III",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רָעָה²",
+       "tipo": "lexico",
+       "por": "o nome deriva de רְעוּת, amizade, da raiz II; o alvo atual abre a III"
+      }
+     ],
+     "fonte_sha": "95c02112fbe765e3",
+     "pt_antes": "5f96df01d57f8869",
+     "pt_depois": "5f96df01d57f8869",
+     "links": 1
+    },
+    {
+     "o": 9241,
+     "r": "A",
+     "nota": "\"<\" como preferível רִזָה; glosas latina e grega conferem",
+     "fonte": [
+      "יֵרָוֶה por יֵרָזֶה (Is 17:4, UXLC)",
+      "\"𝔊 is ἑξολεθρεύσει\""
+     ],
+     "fonte_sha": "380f3feb0c991325",
+     "pt_antes": "0ae6ac4cef7697f7",
+     "pt_depois": "0ae6ac4cef7697f7",
+     "links": 2
+    },
+    {
+     "o": 9242,
+     "r": "A",
+     "nota": "ovelha em Ez 34.20 e terra em Nm 13.20 conferem",
+     "fonte_sha": "a36a22cb1a35a906",
+     "pt_antes": "c3af13e5b7b75d9e",
+     "pt_depois": "c3af13e5b7b75d9e",
+     "links": 2
+    },
+    {
+     "o": 9243,
+     "r": "A",
+     "nota": "exclamação dupla de Is 24.16 confere",
+     "fonte_sha": "8afe7ba5ce9f6310",
+     "pt_antes": "d48b8e3d380149fa",
+     "pt_depois": "d48b8e3d380149fa",
+     "links": 1
+    },
+    {
+     "o": 9244,
+     "r": "A",
+     "nota": "três sentidos e remissão a רזן conferem",
+     "fonte_sha": "f87fbb13d38d5163",
+     "pt_antes": "985f22252379ec9a",
+     "pt_depois": "985f22252379ec9a",
+     "links": 4
+    },
+    {
+     "o": 9245,
+     "r": "A",
+     "nota": "interrogação e glosa talmúdica conferem",
+     "fonte": [
+      "מְרֻוָּח: ו por ז (raiz רזח)"
+     ],
+     "fonte_sha": "442b182632e24203",
+     "pt_antes": "2aa6656da41236b3",
+     "pt_depois": "2aa6656da41236b3",
+     "links": 0
+    },
+    {
+     "o": 9246,
+     "r": "A",
+     "nota": "\">\" rejeita a explicação usual \"mês\"; dois sentidos conferem",
+     "fonte": [
+      "מַרְוְחָא por מַרְזְחָא",
+      "מִרְוַח por מִרְזַח (Am 6:7, UXLC)"
+     ],
+     "fonte_sha": "13bab1b779031380",
+     "pt_antes": "5c33d720f90d5b9d",
+     "pt_depois": "5c33d720f90d5b9d",
+     "links": 3
+    },
+    {
+     "o": 9247,
+     "r": "A",
+     "nota": "remissão a רזה confere",
+     "fonte_sha": "2fb8a63f975a8723",
+     "pt_antes": "10f66f8bef5c16e9",
+     "pt_depois": "10f66f8bef5c16e9",
+     "links": 1
+    },
+    {
+     "o": 9248,
+     "r": "A",
+     "nota": "variante dos códices, transposição e leitura יְרוּמוּן conferem",
+     "fonte": [
+      "רְמַו por רְמַז; רֶמֶר por רֶמֶז"
+     ],
+     "fonte_sha": "a2d7a5b2e49c86a6",
+     "pt_antes": "5e033a98fd52d4cf",
+     "pt_depois": "5e033a98fd52d4cf",
+     "links": 3
+    },
+    {
+     "o": 9249,
+     "r": "A",
+     "nota": "\"NH = BH\" e particípios plurais conferem; Eclo 44.4",
+     "fonte": [
+      "רֹווֵן por רוֹזֵן"
+     ],
+     "fonte_sha": "07ec7e978bd46816",
+     "pt_antes": "bb7ba6369cdc6b91",
+     "pt_depois": "bb7ba6369cdc6b91",
+     "links": 7
+    },
+    {
+     "o": 9250,
+     "r": "A",
+     "nota": "homônimo I remete a רזה; Pv 14.28 confere",
+     "fonte": [
+      "\"1. רָווֹן\" por \"I. רָזוֹן\""
+     ],
+     "fonte_sha": "20c07c66fee1f804",
+     "pt_antes": "5d25e73c6a38362e",
+     "pt_depois": "5d25e73c6a38362e",
+     "links": 2
+    },
+    {
+     "o": 9251,
+     "r": "A",
+     "nota": "1 Rs 11.14 e 11.23 na 𝔊; identificação com חֶזְיוֹן confere",
+     "fonte": [
+      "\"indentified\" por \"identified\""
+     ],
+     "fonte_sha": "3dc6793c64f8125b",
+     "pt_antes": "104aef876e467cc6",
+     "pt_depois": "104aef876e467cc6",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

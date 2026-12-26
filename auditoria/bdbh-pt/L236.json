@@ -1,0 +1,854 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L236",
+   "quando": "2026-12-25T21:17:53+00:00",
+   "resultado": {
+    "A": 63,
+    "C": 9,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 10445,
+     "r": "A",
+     "nota": "contagens 82/72, correção de Ne 3:30 e 1 Cr 6:13 conferidas",
+     "fonte_sha": "d3af978cfd63fe82",
+     "pt_antes": "0e23c98279c1e3ed",
+     "pt_depois": "0e23c98279c1e3ed",
+     "links": 14
+    },
+    {
+     "o": 10446,
+     "r": "C",
+     "nota": "texto confere; dois falsos links em trechos hebraicos citados",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "trecho hebraico de Gn 43:15 citado, não remissão a verbete"
+      },
+      {
+       "n": 45,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "trecho hebraico de Ne 11:9 citado; o link abria o próprio artigo"
+      }
+     ],
+     "fonte_sha": "81d446f70cafe9fc",
+     "pt_antes": "628b6e50f49bad91",
+     "pt_depois": "628b6e50f49bad91",
+     "links": 46
+    },
+    {
+     "o": 10447,
+     "r": "A",
+     "nota": "leitura de Du e glosa do Sl 68:18 conferem",
+     "fonte_sha": "9cc4945221392ad0",
+     "pt_antes": "2fd9aa3d741e4037",
+     "pt_depois": "2fd9aa3d741e4037",
+     "links": 1
+    },
+    {
+     "o": 10448,
+     "r": "A",
+     "nota": "remissão a יָשֵׁן confere",
+     "fonte_sha": "5422db05c3bb9bc7",
+     "pt_antes": "7d29ea0ef18acb23",
+     "pt_depois": "7d29ea0ef18acb23",
+     "links": 1
+    },
+    {
+     "o": 10449,
+     "r": "C",
+     "nota": "remissão deve abrir a raiz hebraica, não a aramaica",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שָׁנַן",
+       "tipo": "lexico",
+       "por": "raiz hebraica שׁנן, artigo seguinte"
+      }
+     ],
+     "fonte_sha": "20e0b71d806c0f7c",
+     "pt_antes": "07b7bcd32474e8bd",
+     "pt_depois": "07b7bcd32474e8bd",
+     "links": 1
+    },
+    {
+     "o": 10450,
+     "r": "A",
+     "nota": "formas de Qal, Piel e Hitpoel e cognatos conferem",
+     "fonte_sha": "81cab2601ef45ad3",
+     "pt_antes": "531aefc8805cb02c",
+     "pt_depois": "531aefc8805cb02c",
+     "links": 9
+    },
+    {
+     "o": 10451,
+     "r": "C",
+     "nota": "texto confere; link de II. רעע corrigido; citação ausente em 1 b",
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "BDB, רָעַע²",
+       "tipo": "lexico",
+       "por": "a fonte pede II. רעע (quebrar), não רֹעַ"
+      }
+     ],
+     "fonte": [
+      "'of Isr. shattered by י׳' termina sem citação antes de c."
+     ],
+     "impresso": "Fim de 1 b: qual citação segue 'of Isr. shattered by י׳' (talvez Lm 3:16)?",
+     "fonte_sha": "496a9034fea3022e",
+     "pt_antes": "6a58af3aa80f300b",
+     "pt_depois": "6a58af3aa80f300b",
+     "links": 59
+    },
+    {
+     "o": 10452,
+     "r": "A",
+     "nota": "1 Sm 7:12 e remissão a יְשָׁנָה, p. 446a, conferem",
+     "fonte_sha": "3f980da9a1d2db36",
+     "pt_antes": "3a29cd515d3dccfd",
+     "pt_depois": "3a29cd515d3dccfd",
+     "links": 2
+    },
+    {
+     "o": 10453,
+     "r": "A",
+     "nota": "quatro citações e paralelos do Saltério conferem",
+     "fonte_sha": "141e0d156368d925",
+     "pt_antes": "22bf44c22293cd1b",
+     "pt_depois": "22bf44c22293cd1b",
+     "links": 6
+    },
+    {
+     "o": 10454,
+     "r": "A",
+     "nota": "crítica '<' vertida como preferível ler; siglas conferem",
+     "fonte_sha": "a838337f92989525",
+     "pt_antes": "169cccebbd20b44a",
+     "pt_depois": "169cccebbd20b44a",
+     "links": 3
+    },
+    {
+     "o": 10455,
+     "r": "A",
+     "nota": "1 Rs 18:46 e cognato talmúdico conferem",
+     "fonte": [
+      "a fonte traz וַיְשַׁנֵּם; 1 Rs 18:46 tem וַיְשַׁנֵּס (samec trocado por mem final)"
+     ],
+     "fonte_sha": "107281f35af23fd0",
+     "pt_antes": "90c39d3083018e9e",
+     "pt_depois": "90c39d3083018e9e",
+     "links": 1
+    },
+    {
+     "o": 10456,
+     "r": "A",
+     "nota": "remissão a יָשֵׁן confere",
+     "fonte_sha": "3d84564c503f969c",
+     "pt_antes": "5ee00ecce04eb681",
+     "pt_depois": "5ee00ecce04eb681",
+     "links": 1
+    },
+    {
+     "o": 10457,
+     "r": "A",
+     "nota": "identificações com Šumêr, Sangar e Šanḫar conferem",
+     "fonte_sha": "378d1d2d4832241a",
+     "pt_antes": "b590e665f47fec97",
+     "pt_depois": "b590e665f47fec97",
+     "links": 10
+    },
+    {
+     "o": 10458,
+     "r": "A",
+     "nota": "remissão dupla a שֵׁנָה e יָשֵׁן confere",
+     "fonte_sha": "c0a8758dd10af088",
+     "pt_antes": "3f62fe59bd7b9645",
+     "pt_depois": "3f62fe59bd7b9645",
+     "links": 2
+    },
+    {
+     "o": 10459,
+     "r": "A",
+     "nota": "Qr de Jr 30:16 e leitura proposta de Is 42:24 conferem",
+     "fonte": [
+      "עַם־בָּזוּז זְשָׁסוּי: Is 42:22 tem וְשָׁסוּי (vav trocado por zain)"
+     ],
+     "fonte_sha": "7a88a9929d69a63a",
+     "pt_antes": "10c862ef6dcfc0e1",
+     "pt_depois": "10c862ef6dcfc0e1",
+     "links": 14
+    },
+    {
+     "o": 10460,
+     "r": "A",
+     "nota": "Qal e Nifal, Kt aramaico de Jr 30:16 conferem",
+     "fonte_sha": "6f895feeb2209fd6",
+     "pt_antes": "012384e33f4b1584",
+     "pt_depois": "012384e33f4b1584",
+     "links": 7
+    },
+    {
+     "o": 10461,
+     "r": "C",
+     "nota": "Habacuque lido como Jó na lista de הָיָה לִמְשִׁסָּה",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Habakkuk 2:7",
+       "tipo": "emenda",
+       "por": "Hc 2:7 tem וְהָיִיתָ לִמְשִׁסּוֹת, já citado no artigo; Jó 2:7 não tem a palavra"
+      }
+     ],
+     "fonte": [
+      "'Jb 2:7' por Hb 2:7"
+     ],
+     "fonte_sha": "f1bca459fa532f2e",
+     "pt_antes": "87f35a469b3523e1",
+     "pt_depois": "87f35a469b3523e1",
+     "links": 10
+    },
+    {
+     "o": 10462,
+     "r": "A",
+     "nota": "acusativo cognato e crítica de 1 Sm 24:8 conferem",
+     "fonte_sha": "609995b35bb019eb",
+     "pt_antes": "a3ccd89025dfdebd",
+     "pt_depois": "a3ccd89025dfdebd",
+     "links": 9
+    },
+    {
+     "o": 10463,
+     "r": "A",
+     "nota": "construto em Lv 11:3 e 11:7 confere",
+     "fonte_sha": "d26799bd605df1dd",
+     "pt_antes": "a467bfa79598bf54",
+     "pt_depois": "a467bfa79598bf54",
+     "links": 4
+    },
+    {
+     "o": 10464,
+     "r": "A",
+     "nota": "consulta duvidosa de Gr Dr HPS sobre 1 Sm 15:33 confere",
+     "fonte_sha": "a5823394540e06fc",
+     "pt_antes": "5be136b03e71349c",
+     "pt_depois": "5be136b03e71349c",
+     "links": 1
+    },
+    {
+     "o": 10465,
+     "r": "A",
+     "nota": "regências, Hifil do Sl 39:14 e Hitpael de Is 41 conferem",
+     "fonte": [
+      "Ges^{§ 751}: provável § 75 l",
+      "יְשַׁזְּעוּ: Sl 18:42 tem יְשַׁוְּעוּ (vav trocado por zain)"
+     ],
+     "fonte_sha": "c4d9bfcf81f6c75e",
+     "pt_antes": "1f9766af8c68d7f2",
+     "pt_depois": "1f9766af8c68d7f2",
+     "links": 29
+    },
+    {
+     "o": 10466,
+     "r": "A",
+     "nota": "árabe ثَعِطَ, tronco II, confere",
+     "fonte_sha": "a0a029bc2cf7adf6",
+     "pt_antes": "696abc5052705f40",
+     "pt_depois": "696abc5052705f40",
+     "links": 0
+    },
+    {
+     "o": 10467,
+     "r": "A",
+     "nota": "construto de Jr 47:3 confere",
+     "fonte_sha": "cea0122e6d2013cd",
+     "pt_antes": "c96e52369c50cb70",
+     "pt_depois": "c96e52369c50cb70",
+     "links": 1
+    },
+    {
+     "o": 10468,
+     "r": "A",
+     "nota": "etimologia copta de Kn e definições de Dt/Lv conferem",
+     "fonte_sha": "7f91f359663a5d0e",
+     "pt_antes": "a2f7c57f032d6272",
+     "pt_depois": "a2f7c57f032d6272",
+     "links": 2
+    },
+    {
+     "o": 10469,
+     "r": "A",
+     "nota": "remissão a שֵׂעִיר confere",
+     "fonte_sha": "05ad3f890ce050db",
+     "pt_antes": "040ac324b0a46c8a",
+     "pt_depois": "040ac324b0a46c8a",
+     "links": 1
+    },
+    {
+     "o": 10470,
+     "r": "A",
+     "nota": "cognatos pós-bíblico e aramaico conferem",
+     "fonte_sha": "a804d13881e59347",
+     "pt_antes": "71d2a9b26c8832df",
+     "pt_depois": "71d2a9b26c8832df",
+     "links": 0
+    },
+    {
+     "o": 10471,
+     "r": "A",
+     "nota": "Is 40:12, 1 Rs 20:10 e Ez 13:19 conferem",
+     "fonte_sha": "bb3aaf9c45cfe3e5",
+     "pt_antes": "e026a86e5c43b642",
+     "pt_depois": "e026a86e5c43b642",
+     "links": 3
+    },
+    {
+     "o": 10472,
+     "r": "A",
+     "nota": "Nm 22:24, via entre vinhas, confere",
+     "fonte_sha": "e5561be2b2e76e3e",
+     "pt_antes": "cb82d53ba9674eaf",
+     "pt_depois": "cb82d53ba9674eaf",
+     "links": 1
+    },
+    {
+     "o": 10473,
+     "r": "A",
+     "nota": "cognatos árabes e aramaicos de raposa conferem",
+     "fonte_sha": "6e7feaa84cd17e18",
+     "pt_antes": "30e95bda76ae4bbb",
+     "pt_depois": "30e95bda76ae4bbb",
+     "links": 0
+    },
+    {
+     "o": 10474,
+     "r": "C",
+     "nota": "Ne 3:25 não tem o lema; é Ne 3:35, duas vezes",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Nehemiah 3:35",
+       "tipo": "emenda",
+       "por": "Ne 3:35 tem שׁוּעָל (raposa sobre o muro); 3:25 não tem"
+      },
+      {
+       "n": 6,
+       "alvo": "Nehemiah 3:35",
+       "tipo": "emenda",
+       "por": "Ne 3:35 tem שׁוּעָל (raposa sobre o muro); 3:25 não tem"
+      }
+     ],
+     "fonte": [
+      "'Ne 3:25' duas vezes por Ne 3:35"
+     ],
+     "fonte_sha": "aa5aba7580c74978",
+     "pt_antes": "1d08d1d1aab479ae",
+     "pt_depois": "1d08d1d1aab479ae",
+     "links": 11
+    },
+    {
+     "o": 10475,
+     "r": "A",
+     "nota": "1 Sm 13:17 e remissão a חֲצַר שׁוּעָל conferem",
+     "fonte_sha": "a2612b3118f24c44",
+     "pt_antes": "0c3241e4a676b5be",
+     "pt_depois": "0c3241e4a676b5be",
+     "links": 2
+    },
+    {
+     "o": 10476,
+     "r": "A",
+     "nota": "1 Cr 7:36 e formas gregas conferem",
+     "fonte_sha": "a9c38e6e452489bd",
+     "pt_antes": "4f99a44bcbbc3885",
+     "pt_depois": "4f99a44bcbbc3885",
+     "links": 1
+    },
+    {
+     "o": 10477,
+     "r": "A",
+     "nota": "Jz 1:35, 1 Rs 4:9, Js 19:42 e dupleta grega conferem",
+     "fonte_sha": "cbbe9594cfb043c7",
+     "pt_antes": "aa352ba0dbe38be5",
+     "pt_depois": "aa352ba0dbe38be5",
+     "links": 3
+    },
+    {
+     "o": 10478,
+     "r": "A",
+     "nota": "remissão ao artigo anterior confere",
+     "fonte_sha": "6a313138a4e299f5",
+     "pt_antes": "7079d0e903c1fbbf",
+     "pt_depois": "7079d0e903c1fbbf",
+     "links": 0
+    },
+    {
+     "o": 10479,
+     "r": "A",
+     "nota": "gentílico em 2 Sm 23:32 e 1 Cr 11:33 confere",
+     "fonte_sha": "2d425dbcc7ec145c",
+     "pt_antes": "cde5063b390b425f",
+     "pt_depois": "cde5063b390b425f",
+     "links": 2
+    },
+    {
+     "o": 10480,
+     "r": "A",
+     "nota": "formas gregas e identificação com שַׁעַלְבִים conferem",
+     "fonte_sha": "bcff461ea49b4498",
+     "pt_antes": "5b80210e48acd816",
+     "pt_depois": "5b80210e48acd816",
+     "links": 2
+    },
+    {
+     "o": 10481,
+     "r": "A",
+     "nota": "raiz suposta por Thes confere",
+     "fonte_sha": "d7a33b976b565175",
+     "pt_antes": "9d4be8d56bdeb2e9",
+     "pt_depois": "9d4be8d56bdeb2e9",
+     "links": 0
+    },
+    {
+     "o": 10482,
+     "r": "C",
+     "nota": "regência de Nm 21:15 corrigida; demais citações conferem",
+     "edicoes": [
+      {
+       "de": "<i>encosta-se</i> (sobre) <i>a fronteira</i>",
+       "para": "<i>encosta-se em</i> (sobre) <i>a fronteira</i>",
+       "por": "'leans to (upon) the border': faltava a preposição"
+      }
+     ],
+     "fonte": [
+      "לנְּבוּל: Nm 21:15 tem לִגְבוּל"
+     ],
+     "fonte_sha": "b97b0a57a962c84b",
+     "pt_antes": "9dc04e5be5460ebe",
+     "pt_depois": "e972ea099f0bc19e",
+     "links": 31
+    },
+    {
+     "o": 10483,
+     "r": "A",
+     "nota": "Js 15:52 e formas gregas conferem",
+     "fonte_sha": "2742df4dfa7d813b",
+     "pt_antes": "e1d0d75e89b823e7",
+     "pt_depois": "e1d0d75e89b823e7",
+     "links": 1
+    },
+    {
+     "o": 10484,
+     "r": "A",
+     "nota": "Is 3:1 como glosa e paralelos 2 Sm/Sl conferem",
+     "fonte_sha": "71ee4a9d9028fb2e",
+     "pt_antes": "db85e955ab62a6e5",
+     "pt_depois": "db85e955ab62a6e5",
+     "links": 3
+    },
+    {
+     "o": 10485,
+     "r": "A",
+     "nota": "par masculino/feminino de Is 3:1 confere",
+     "fonte_sha": "a98a61d090074323",
+     "pt_antes": "70c6b3d75dfa2109",
+     "pt_depois": "70c6b3d75dfa2109",
+     "links": 1
+    },
+    {
+     "o": 10486,
+     "r": "A",
+     "nota": "explicação do par de gêneros confere",
+     "fonte_sha": "7520845583e204ea",
+     "pt_antes": "4a2c1212f2a6571d",
+     "pt_depois": "4a2c1212f2a6571d",
+     "links": 0
+    },
+    {
+     "o": 10487,
+     "r": "A",
+     "nota": "cana quebrada em 2 Rs/Is e Sl 23:4 conferem",
+     "fonte_sha": "cd9d88331e8e8a6f",
+     "pt_antes": "34f4c3a151bb2417",
+     "pt_depois": "34f4c3a151bb2417",
+     "links": 16
+    },
+    {
+     "o": 10488,
+     "r": "C",
+     "nota": "'intended by Mas.' é o pretendido, não o entendido",
+     "edicoes": [
+      {
+       "de": "tenha sido o entendido pelos massoretas",
+       "para": "tenha sido o pretendido pelos massoretas",
+       "por": "'was intended by Mas.'"
+      }
+     ],
+     "fonte_sha": "dbc850cee62ed2fc",
+     "pt_antes": "aaad3a2a2952676b",
+     "pt_depois": "3b44f0a8ad7ff4fc",
+     "links": 7
+    },
+    {
+     "o": 10489,
+     "r": "A",
+     "nota": "Pilpel, Polpal e Hitpalpel e versículos do Sl 119 conferem",
+     "fonte_sha": "54150dbf3c28dcfd",
+     "pt_antes": "1ed0f7a15c3ec84a",
+     "pt_depois": "1ed0f7a15c3ec84a",
+     "links": 7
+    },
+    {
+     "o": 10490,
+     "r": "A",
+     "nota": "versículos do Sl 119 e Pv 8:30-31 conferem",
+     "fonte_sha": "cc635f870bd7d5d2",
+     "pt_antes": "99462bc97be927ae",
+     "pt_depois": "99462bc97be927ae",
+     "links": 15
+    },
+    {
+     "o": 10491,
+     "r": "A",
+     "nota": "1 Cr 2:49 e 2:47 conferem",
+     "fonte_sha": "b5a1cad8fe75d130",
+     "pt_antes": "97ad8880d457241a",
+     "pt_depois": "97ad8880d457241a",
+     "links": 2
+    },
+    {
+     "o": 10492,
+     "r": "A",
+     "nota": "cognatos de porta e empréstimo egípcio conferem",
+     "fonte": [
+      "ثَعْرٌ 'brecha': pela raiz ثَغَرَ do próprio artigo, deveria ser ثَغْرٌ"
+     ],
+     "fonte_sha": "c5600920012a2a72",
+     "pt_antes": "7ac5548e3048e869",
+     "pt_depois": "7ac5548e3048e869",
+     "links": 0
+    },
+    {
+     "o": 10493,
+     "r": "P",
+     "nota": "1 Cr 9:16 não tem רְחוֹב nem שַׁעַר; destino sem prova",
+     "refs": [
+      {
+       "n": 44,
+       "alvo": "BDB, פֶּ֫תַח",
+       "tipo": "lexico",
+       "por": "פ׳ abrevia פֶּתַח"
+      },
+      {
+       "n": 46,
+       "alvo": "BDB, דֶּ֫לֶת",
+       "tipo": "lexico",
+       "por": "ד׳ abrevia דֶּלֶת"
+      },
+      {
+       "n": 141,
+       "alvo": "BDB, רְחוֹב",
+       "tipo": "lexico",
+       "por": "ר׳ abrevia I. רְחוֹב, praça"
+      },
+      {
+       "n": 144,
+       "alvo": "Genesis 23:18",
+       "tipo": "contexto",
+       "por": "בָּאֵי שַׁעַר está em Gn 23:10 e 23:18; capítulo herdado errado"
+      },
+      {
+       "n": 175,
+       "alvo": "BDB, סוּר³",
+       "tipo": "lexico",
+       "por": "ס׳ abrevia II. סוּר, nome da porta"
+      },
+      {
+       "n": 185,
+       "alvo": "BDB, מַחֲנֶה",
+       "tipo": "lexico",
+       "por": "o alvo atual é só remissão; o verbete é מַחֲנֶה"
+      },
+      {
+       "n": 186,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "334 é número de página"
+      },
+      {
+       "n": 211,
+       "alvo": "Numbers 4:26",
+       "tipo": "emenda",
+       "por": "Nm 4:26 tem שַׁעַר הֶחָצֵר; 4:36 não"
+      }
+     ],
+     "fonte": [
+      "'Je 19:27' por Je 17:27",
+      "'1 Ch 9:16' sem רְחוֹב nem שַׁעַר; talvez 2 Cr 32:6 (רחוב שער העיר)",
+      "'Nu 4:36' por Nu 4:26",
+      "הנַּיִא por הַגַּיְא",
+      "הַיְשָׁנָח por הַיְשָׁנָה",
+      "הַמִּזְרָה por הַמִּזְרָח",
+      "שַׁעֲרִי הָעִיר por שַׁעֲרֵי הָעִיר"
+     ],
+     "impresso": "Seção 2 a, depois de Ne 8:16 (רְחוֹב שׁ׳): a citação é 1 Ch 9:16 ou 2 Ch 32:6?",
+     "fonte_sha": "f26398b0ee170772",
+     "pt_antes": "b57a5a42531591c5",
+     "pt_depois": "b57a5a42531591c5",
+     "links": 217
+    },
+    {
+     "o": 10494,
+     "r": "A",
+     "nota": "emenda de 2 Sm 4:6 e citações de 1 Cr 9 conferem",
+     "fonte_sha": "ed7b832ec3c131e2",
+     "pt_antes": "da69a7c8783ca3c2",
+     "pt_depois": "da69a7c8783ca3c2",
+     "links": 20
+    },
+    {
+     "o": 10495,
+     "r": "A",
+     "nota": "1 Cr 8:38 e 9:44 e formas gregas conferem",
+     "fonte_sha": "c73af03bb6294e44",
+     "pt_antes": "c8828b3d9abfeaf1",
+     "pt_depois": "c8828b3d9abfeaf1",
+     "links": 2
+    },
+    {
+     "o": 10496,
+     "r": "A",
+     "nota": "duas localidades, Js 19:6 e 15:32 conferem",
+     "fonte_sha": "821f27bc4ba864a9",
+     "pt_antes": "07a93d1b0a20e8eb",
+     "pt_depois": "07a93d1b0a20e8eb",
+     "links": 5
+    },
+    {
+     "o": 10497,
+     "r": "A",
+     "nota": "Pv 23:7 e leitura de De conferem",
+     "fonte_sha": "64e5a2e2274c204c",
+     "pt_antes": "62709f0ba596e565",
+     "pt_depois": "62709f0ba596e565",
+     "links": 1
+    },
+    {
+     "o": 10498,
+     "r": "A",
+     "nota": "Gn 26:12 e sentido 'propriamente' conferem",
+     "fonte": [
+      "'proposes reckoning' por prop. = propriamente"
+     ],
+     "fonte_sha": "8304b934fa500b47",
+     "pt_antes": "7efc79f899f86586",
+     "pt_depois": "7efc79f899f86586",
+     "links": 1
+    },
+    {
+     "o": 10499,
+     "r": "A",
+     "nota": "raiz sem comentário confere",
+     "fonte_sha": "458f101d006c2e5e",
+     "pt_antes": "6c4134c3663874c1",
+     "pt_depois": "6c4134c3663874c1",
+     "links": 0
+    },
+    {
+     "o": 10500,
+     "r": "A",
+     "nota": "figos de Jr 29:17 conferem",
+     "fonte": [
+      "'>horrid': sinal > espúrio, omitido na tradução"
+     ],
+     "fonte_sha": "52b2e420128adabb",
+     "pt_antes": "47c1e3b461ca7746",
+     "pt_depois": "47c1e3b461ca7746",
+     "links": 1
+    },
+    {
+     "o": 10501,
+     "r": "A",
+     "nota": "Jr 5:30 e 23:14 conferem",
+     "fonte_sha": "48274e89f3200658",
+     "pt_antes": "ced00daea5fb5e3f",
+     "pt_depois": "ced00daea5fb5e3f",
+     "links": 2
+    },
+    {
+     "o": 10502,
+     "r": "A",
+     "nota": "Qr de Os 6:10 preferido ao Kt confere",
+     "fonte_sha": "da12f08844565598",
+     "pt_antes": "737650753f0fdf04",
+     "pt_depois": "737650753f0fdf04",
+     "links": 2
+    },
+    {
+     "o": 10503,
+     "r": "A",
+     "nota": "Et 2:14 e forma grega Γαι conferem",
+     "fonte_sha": "4acaf5bbf11131d4",
+     "pt_antes": "6121438dcd21fefc",
+     "pt_depois": "6121438dcd21fefc",
+     "links": 1
+    },
+    {
+     "o": 10504,
+     "r": "A",
+     "nota": "Is 13:2, Jó 33:21 Qr/Kt e cognatos conferem",
+     "fonte_sha": "4a2ac3771e75c2cf",
+     "pt_antes": "102d38612339e4dd",
+     "pt_depois": "102d38612339e4dd",
+     "links": 4
+    },
+    {
+     "o": 10505,
+     "r": "A",
+     "nota": "etimologia de Wetzst e versões de 2 Sm 17:29 conferem",
+     "fonte_sha": "e845fa988c225271",
+     "pt_antes": "0d24c15736ad1188",
+     "pt_depois": "0d24c15736ad1188",
+     "links": 1
+    },
+    {
+     "o": 10506,
+     "r": "A",
+     "nota": "Gn 36:23 e 1 Cr 1:40 conferem",
+     "fonte_sha": "bf3cee2db73270d5",
+     "pt_antes": "d1464fd76d155e1c",
+     "pt_depois": "d1464fd76d155e1c",
+     "links": 2
+    },
+    {
+     "o": 10507,
+     "r": "A",
+     "nota": "Kt de Jó 33:21 e lista de Jeremias conferem",
+     "fonte_sha": "c29f314b356d5331",
+     "pt_antes": "3dd1a2805c251821",
+     "pt_depois": "3dd1a2805c251821",
+     "links": 10
+    },
+    {
+     "o": 10508,
+     "r": "A",
+     "nota": "remissão ao verbete próprio confere",
+     "fonte_sha": "65089bd61af786a8",
+     "pt_antes": "4c3012a4ce9aa2d9",
+     "pt_depois": "4c3012a4ce9aa2d9",
+     "links": 0
+    },
+    {
+     "o": 10509,
+     "r": "A",
+     "nota": "1 Cr 8:16 e remissão à p. 448b conferem",
+     "fonte_sha": "243668e3f01c0a7c",
+     "pt_antes": "067a8048b02d9885",
+     "pt_depois": "067a8048b02d9885",
+     "links": 1
+    },
+    {
+     "o": 10510,
+     "r": "A",
+     "nota": "cognatos de trípode e panela conferem",
+     "fonte_sha": "6fd43f957b39f7be",
+     "pt_antes": "1612fb516d110518",
+     "pt_depois": "1612fb516d110518",
+     "links": 1
+    },
+    {
+     "o": 10511,
+     "r": "A",
+     "nota": "Ez 24:3 (Co, Krae, Toy) e Is 26:12 conferem",
+     "fonte": [
+      "לָ֑גוּ: Is 26:12 tem לָ֑נוּ"
+     ],
+     "fonte_sha": "ccbb694992cf9bcc",
+     "pt_antes": "e830a9e25475ce31",
+     "pt_depois": "e830a9e25475ce31",
+     "links": 5
+    },
+    {
+     "o": 10512,
+     "r": "A",
+     "nota": "porta do monturo em Neemias e paralelos conferem",
+     "fonte_sha": "cf92c124894dbf65",
+     "pt_antes": "d496d4ce82b9ac91",
+     "pt_depois": "d496d4ce82b9ac91",
+     "links": 8
+    },
+    {
+     "o": 10513,
+     "r": "A",
+     "nota": "Sl 68:14 e equivalência a מִשְׁפְּתַיִם conferem",
+     "fonte_sha": "8dbb55b8088aa7cc",
+     "pt_antes": "8150a609f529c638",
+     "pt_depois": "8150a609f529c638",
+     "links": 2
+    },
+    {
+     "o": 10514,
+     "r": "C",
+     "nota": "p. 1052 é o segundo verbete שְׁפַתַּיִם, não מוּלָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שְׁפַתַּ֫יִם²",
+       "tipo": "lexico",
+       "por": "II. שְׁפַתַּיִם, ganchos, é o verbete remetido"
+      }
+     ],
+     "fonte_sha": "1124c85ee220bd9c",
+     "pt_antes": "181a12d9a796b2fc",
+     "pt_depois": "181a12d9a796b2fc",
+     "links": 1
+    },
+    {
+     "o": 10515,
+     "r": "A",
+     "nota": "crítica a Ki e Thes e duas citações conferem",
+     "fonte_sha": "f2d83623e5173a42",
+     "pt_antes": "5ac85aa69e550975",
+     "pt_depois": "5ac85aa69e550975",
+     "links": 2
+    },
+    {
+     "o": 10516,
+     "r": "A",
+     "nota": "sabeu, árabe e latim conferem; 3:78 é edição e página de De",
+     "fonte_sha": "edc162f127e33d41",
+     "pt_antes": "1c19db37a662fcc2",
+     "pt_depois": "1c19db37a662fcc2",
+     "links": 0
+    },
+    {
+     "o": 10517,
+     "r": "C",
+     "nota": "construto está em Gn 16:8, não 16:2; demais citações conferem",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Genesis 16:8",
+       "tipo": "emenda",
+       "por": "Gn 16:8 tem שִׁפְחַת שָׂרַי; 16:2 só tem שִׁפְחָתִי"
+      }
+     ],
+     "fonte": [
+      "cstr. שִׁפְחַת 'v 2' por v 8",
+      "שִׁפְתָֽתְךָ por שִׁפְחָתְךָ"
+     ],
+     "fonte_sha": "a68be7a39029fee1",
+     "pt_antes": "f4b9e76fb9d41a2b",
+     "pt_depois": "f4b9e76fb9d41a2b",
+     "links": 75
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A32",
+   "quando": "2026-12-24T19:15:09+00:00",
+   "resultado": {
+    "A": 7,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 2345,
+     "r": "A",
+     "nota": "cinco pessoas, variantes gregas e 2 Cr 22.5-7 (rei de Israel) conferem",
+     "fonte": [
+      "\"2 Ch 2, 6, 7\" por 2 Ch 22:5, 6, 7; destinos já emendados"
+     ],
+     "fonte_sha": "d5fc6025751004ec",
+     "pt_antes": "9241065d0ef75980",
+     "pt_depois": "9241065d0ef75980",
+     "links": 45
+    },
+    {
+     "o": 2348,
+     "r": "A",
+     "nota": "nove portadores, grafias יְהוֹשֻׁעַ/יֵשׁוּעַ e variantes gregas conferem",
+     "fonte": [
+      "parêntese \"(later יֵשׁוּעַ,\" sem fechamento, mantido na tradução"
+     ],
+     "fonte_sha": "342e006d224d06aa",
+     "pt_antes": "7e4eff8ee7f850fa",
+     "pt_depois": "7e4eff8ee7f850fa",
+     "links": 86
+    },
+    {
+     "o": 2354,
+     "r": "A",
+     "nota": "etimologia fenícia/sinaítica, \"propõe\" (verbo legítimo) e onze portadores conferem",
+     "fonte_sha": "0310a98aa675d8e1",
+     "pt_antes": "fbbccc9f998c971a",
+     "pt_depois": "fbbccc9f998c971a",
+     "links": 21
+    },
+    {
+     "o": 2374,
+     "r": "C",
+     "nota": "\"Cr\" solto antes de 1 Cr 3.12 duplicava a sigla",
+     "edicoes": [
+      {
+       "de": "‹7› Cr ‹8›",
+       "para": "‹7› ‹8›",
+       "por": "\"Ch\" é resto do rótulo \"1 Ch 3:12\"; o link já exibe \"1Cr 3.12\", e o texto saía \"Cr 1Cr 3.12\""
+      }
+     ],
+     "fonte": [
+      "\"16:1 Ch 3:12\": falta o \"1\" de 1 Ch e o livro ficou fora do link"
+     ],
+     "fonte_sha": "02dd7053701e39f1",
+     "pt_antes": "c8c4aa1028837b59",
+     "pt_depois": "2d95a15a29f57711",
+     "links": 24
+    },
+    {
+     "o": 2378,
+     "r": "A",
+     "nota": "troncos, pessoas, emendas de Ol/Che/Lag e Sl 55.18 (ואהמה) conferem",
+     "fonte_sha": "d058cee0c73b8a6b",
+     "pt_antes": "1a18bf59c30bc209",
+     "pt_depois": "1a18bf59c30bc209",
+     "links": 11
+    },
+    {
+     "o": 2380,
+     "r": "A",
+     "nota": "remissão a הָמַם, raiz do nome, confere",
+     "fonte": [
+      "rótulo \"מם\" truncado, por המם"
+     ],
+     "fonte_sha": "3c99f5b2a375864f",
+     "pt_antes": "ebd189bf50d37707",
+     "pt_depois": "ebd189bf50d37707",
+     "links": 1
+    },
+    {
+     "o": 2381,
+     "r": "C",
+     "nota": "remissão a אוּן levava à raiz homônima errada; Hifil, glosas e Dt 1.43 conferem",
+     "fonte": [
+      "\"Aramaic NH הוֹן\": línguas justapostas sem separador; formas siríacas sem língua nomeada"
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, און²",
+       "tipo": "lexico",
+       "por": "o árabe citado é \"leve, fácil\"; II. און (med. و) é \"estar em repouso, à vontade\"; I. און (med. ى) é \"estar cansado\""
+      }
+     ],
+     "fonte_sha": "6364b74ba7c7ee93",
+     "pt_antes": "56a21d1f412c6d9b",
+     "pt_depois": "56a21d1f412c6d9b",
+     "links": 4
+    },
+    {
+     "o": 2384,
+     "r": "A",
+     "nota": "nome igual a יְהוֹ׳; remissão a יהוה sob הָיָה confere",
+     "fonte_sha": "ad86668f4162fe4b",
+     "pt_antes": "01940193236022bb",
+     "pt_depois": "01940193236022bb",
+     "links": 2
+    },
+    {
+     "o": 2387,
+     "r": "A",
+     "nota": "Poel תְּהוֹתֲתוּ, dialetal árabe, damasceno e leitura תְּהוֹלֲלוּ conferem",
+     "fonte_sha": "078db17574afd5b2",
+     "pt_antes": "f379aed851d433ca",
+     "pt_depois": "f379aed851d433ca",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

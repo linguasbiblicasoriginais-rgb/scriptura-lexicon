@@ -1,0 +1,397 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L030",
+   "quando": "2026-12-24T15:39:58+00:00",
+   "resultado": {
+    "C": 3,
+    "A": 20,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 1292,
+     "r": "C",
+     "nota": "nove destinos errados, inclusive contagem \"Ju 61\" lida como Jz 6.1",
+     "edicoes": [
+      {
+       "de": "25 J, 25 D), ‹290›, 73 em Samuel",
+       "para": "25 J, 25 D), ‹290› (isto é, 61 vezes em Juízes), 73 em Samuel",
+       "por": "\"Ju 61\" é contagem, como \"Hex 427\" e \"SK Ch 73\"; o UXLC tem 61 ocorrências de בני ישראל em Juízes"
+      }
+     ],
+     "refs": [
+      {
+       "n": 170,
+       "alvo": "Ezra 5:1",
+       "tipo": "emenda",
+       "por": "descendente: זכריה בר עדוא (neto de Ido); Ez 5.1 só traz בן אדם"
+      },
+      {
+       "n": 195,
+       "alvo": "Isaiah 8:6",
+       "tipo": "emenda",
+       "por": "בן רמליהו está em Is 8.6; 8.16 não o traz"
+      },
+      {
+       "n": 264,
+       "alvo": "Ezra 3:10",
+       "tipo": "emenda",
+       "por": "בני אסף está em Ed 3.10; 3.8 não o traz"
+      },
+      {
+       "n": 290,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "contagem de 61 ocorrências em Juízes, confirmada no UXLC"
+      },
+      {
+       "n": 320,
+       "alvo": "Numbers 26:19",
+       "tipo": "contexto",
+       "por": "בני יהודה ער ואונן está em Nm 26.19; Gn 26.19 trata dos poços de Isaque"
+      },
+      {
+       "n": 329,
+       "alvo": "Joshua 15:63",
+       "tipo": "emenda",
+       "por": "paralelo de Jz 1.21 com בני יהודה, citado também no verbete בנימין; 15.53 é lista de cidades"
+      },
+      {
+       "n": 342,
+       "alvo": "Joshua 21:9",
+       "tipo": "emenda",
+       "por": "ממטה בני יהודה está em Js 21.9; 21.1 não menciona Judá"
+      },
+      {
+       "n": 537,
+       "alvo": "Leviticus 1:5",
+       "tipo": "emenda",
+       "por": "בן הבקר só ocorre em Gn 18.8, Lv 1.5 e Nm 15.9; Lv 12.6 não o traz"
+      },
+      {
+       "n": 617,
+       "alvo": "I Chronicles 27:23",
+       "tipo": "emenda",
+       "por": "idade: למבן עשרים שנה ולמטה em 27.23; 27.3 é מן בני פרץ, sem idade"
+      }
+     ],
+     "fonte": [
+      "\"Ez 5:1\" por Ezr 5:1",
+      "\"Is 8:16\" por 8:6",
+      "\"Ezr 3:8\" por 3:10",
+      "\"Ju 6:1\" por Ju 61 (contagem)",
+      "\"26:19\" sem o livro Nu",
+      "\"Jos 15:53\" por 15:63",
+      "\"Jos 21:1\" por 21:9",
+      "\"Lv 12:6\" por 1:5 em בן הַבּ׳",
+      "\"1 Ch 27:3\" por 27:23",
+      "\"son of thy father\" no singular para בְּנֵי אָבִיךָ",
+      "parêntese de fechamento sobrando após בְּנֵי אַשְׁפָּתוֹ"
+     ],
+     "fonte_sha": "0f71b89e49ed0a5a",
+     "pt_antes": "75790530e716c121",
+     "pt_depois": "50fa1020d67e272f",
+     "links": 667
+    },
+    {
+     "o": 1293,
+     "r": "A",
+     "nota": "\"del.\" ligado a 𝔊 Be Öt; 1Cr 15.18 e 20 conferem",
+     "fonte_sha": "22a675ef59ddc263",
+     "pt_antes": "3068af094b6bbbf8",
+     "pt_depois": "3068af094b6bbbf8",
+     "links": 2
+    },
+    {
+     "o": 1294,
+     "r": "A",
+     "nota": "interrogação após a classe mantida; remissão a אבינדב correta",
+     "fonte_sha": "5eee7858d3ea4d6e",
+     "pt_antes": "478eec46d772e410",
+     "pt_depois": "478eec46d772e410",
+     "links": 2
+    },
+    {
+     "o": 1295,
+     "r": "A",
+     "nota": "Gn 35.18 e glosa \"filho da minha tristeza\" conferem",
+     "fonte_sha": "c0d65610cb1d2076",
+     "pt_antes": "3732725426767c0b",
+     "pt_depois": "3732725426767c0b",
+     "links": 1
+    },
+    {
+     "o": 1296,
+     "r": "A",
+     "nota": "alternativa \"de um homem\" ou \"de Geber\" mantida; 1Rs 4.13",
+     "fonte_sha": "df9cbd6b339d3ad2",
+     "pt_antes": "c68c497a9c276262",
+     "pt_depois": "c68c497a9c276262",
+     "links": 1
+    },
+    {
+     "o": 1297,
+     "r": "A",
+     "nota": "interrogação e glosa mantidas; 1Rs 4.9",
+     "fonte_sha": "112d0a4b566ffe9a",
+     "pt_antes": "7c031db21ce13f83",
+     "pt_depois": "7c031db21ce13f83",
+     "links": 1
+    },
+    {
+     "o": 1298,
+     "r": "A",
+     "nota": "três reis distinguidos; siríaco e citações de Reis e Crônicas conferem",
+     "fonte": [
+      "νἱὸς por υἱὸς (ny no lugar de ípsilon)"
+     ],
+     "fonte_sha": "2d812d552e5e4649",
+     "pt_antes": "941689194ee67949",
+     "pt_depois": "941689194ee67949",
+     "links": 27
+    },
+    {
+     "o": 1299,
+     "r": "A",
+     "nota": "trecho hebraico de 1Cr 4.20 intacto",
+     "fonte_sha": "4dfef57d9ea4f469",
+     "pt_antes": "17a3a8c19dfc73a8",
+     "pt_depois": "17a3a8c19dfc73a8",
+     "links": 1
+    },
+    {
+     "o": 1300,
+     "r": "A",
+     "nota": "\"Chur\" vertido como Hur; 1Rs 4.8",
+     "fonte_sha": "6cad2ea0d5b74981",
+     "pt_antes": "88a8d7c13c8cc5a7",
+     "pt_depois": "88a8d7c13c8cc5a7",
+     "links": 1
+    },
+    {
+     "o": 1301,
+     "r": "A",
+     "nota": "tradução proposta por AV/RV e leitura \"seu filho\" bem separadas",
+     "fonte_sha": "934669190875cce5",
+     "pt_antes": "95f6a262c4b2dc36",
+     "pt_depois": "95f6a262c4b2dc36",
+     "links": 2
+    },
+    {
+     "o": 1302,
+     "r": "A",
+     "nota": "glosa com \"homem\" entre parênteses mantida; 2Cr 17.7",
+     "fonte_sha": "1c60df50da0b921e",
+     "pt_antes": "c45459353d61597d",
+     "pt_depois": "c45459353d61597d",
+     "links": 1
+    },
+    {
+     "o": 1303,
+     "r": "A",
+     "nota": "1Cr 4.20 confere; tribo de Judá",
+     "fonte_sha": "748f011845e5c1c1",
+     "pt_antes": "dd8bb4c9c332d30c",
+     "pt_depois": "dd8bb4c9c332d30c",
+     "links": 1
+    },
+    {
+     "o": 1304,
+     "r": "A",
+     "nota": "glosa e 1Rs 4.10 conferem",
+     "fonte_sha": "4c7e2847f59f59d1",
+     "pt_antes": "ffe6212bd65286e5",
+     "pt_depois": "ffe6212bd65286e5",
+     "links": 1
+    },
+    {
+     "o": 1305,
+     "r": "A",
+     "nota": "filha mais nova de Ló; links de עמון e Gn 19.38 na ordem",
+     "fonte_sha": "47e6652b5bb0577e",
+     "pt_antes": "065e4392ddf97e8c",
+     "pt_depois": "065e4392ddf97e8c",
+     "links": 2
+    },
+    {
+     "o": 1306,
+     "r": "C",
+     "nota": "retirado esclarecimento editorial; direção \"S. of E.\" confere",
+     "edicoes": [
+      {
+       "de": "moderna (à época dos autores): <i>Ibn Abraḳ</i>",
+       "para": "moderna <i>Ibn Abraḳ</i>",
+       "por": "mod. = moderna; o esclarecimento editorial não consta da fonte"
+      }
+     ],
+     "fonte_sha": "8fd9988f3e66e7ca",
+     "pt_antes": "7dbb46c6684dd90e",
+     "pt_depois": "8397bf073a4843dd",
+     "links": 2
+    },
+    {
+     "o": 1307,
+     "r": "A",
+     "nota": "Dt 10.6, 1Cr 1.42 e Gn 36.27 trazem as formas citadas",
+     "fonte_sha": "47ab2b5f73ff2f17",
+     "pt_antes": "cd36b2be8bd770c9",
+     "pt_depois": "cd36b2be8bd770c9",
+     "links": 7
+    },
+    {
+     "o": 1308,
+     "r": "A",
+     "nota": "Kt/Qr de 1Cr 9.4 e paralelo Jz 1.21 com Js 15.63 conferem",
+     "fonte": [
+      "\"45:15\" por 43:15",
+      "\"Ju 21\" por Ju 1:21",
+      "\"בנימן בני קרץ\" por פרץ (1Cr 9.4)"
+     ],
+     "fonte_sha": "fcd5be8c3a0b818c",
+     "pt_antes": "079b7faeedbc558d",
+     "pt_depois": "079b7faeedbc558d",
+     "links": 101
+    },
+    {
+     "o": 1309,
+     "r": "A",
+     "nota": "Kt e Qr de 1Cr 27.12 distinguidos; 1Sm 9.4 traz ימיני",
+     "fonte": [
+      "בִּנָימִן com vocalização anômala, por בִּנְיָמִן"
+     ],
+     "fonte_sha": "cefea05d10146040",
+     "pt_antes": "23eade3dc023108f",
+     "pt_depois": "23eade3dc023108f",
+     "links": 10
+    },
+    {
+     "o": 1310,
+     "r": "A",
+     "nota": "interrogação da glosa e Ol § 277 b mantidas",
+     "fonte_sha": "41dfd2ab69baaae4",
+     "pt_antes": "cea42b1f3cbec8e7",
+     "pt_depois": "cea42b1f3cbec8e7",
+     "links": 1
+    },
+    {
+     "o": 1311,
+     "r": "P",
+     "nota": "\"Lv 19:9\" não serve: pode ser 18.9 ou 19.29; oito destinos corrigidos",
+     "refs": [
+      {
+       "n": 36,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "remete a בֵּן \"filho\", não ao levita homônimo"
+      },
+      {
+       "n": 132,
+       "alvo": "II Samuel 1:24",
+       "tipo": "emenda",
+       "por": "בנות ישראל em poesia está em 2Sm 1.24; 1Sm 1.24 não o traz"
+      },
+      {
+       "n": 139,
+       "alvo": "Ezekiel 13:17",
+       "tipo": "emenda",
+       "por": "בנות עמך está em Ez 13.17; 13.7 não o traz"
+      },
+      {
+       "n": 154,
+       "alvo": "Jeremiah 4:31",
+       "tipo": "emenda",
+       "por": "קול בת ציון está em Jr 4.31; 4.13 não o traz"
+      },
+      {
+       "n": 182,
+       "alvo": "Jeremiah 51:33",
+       "tipo": "emenda",
+       "por": "בת בבל כגרן está em Jr 51.33; 51.23 não o traz"
+      },
+      {
+       "n": 262,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "remete a בֵּן, acepção 5 (בֵּן פֹּרָת), não ao levita"
+      },
+      {
+       "n": 267,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "remete a בֵּן \"filho\", acepção 9 (idade)"
+      },
+      {
+       "n": 268,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "\"9\" é a acepção 9 de בֵּן \"filho\""
+      }
+     ],
+     "fonte": [
+      "\"Lv 19:9\" não traz בת",
+      "\"1 S 1:24\" por 2 S 1:24",
+      "\"Ez 13:7\" por 13:17",
+      "\"Je 4:13\" por 4:31",
+      "\"Je 51:23\" por 51:33",
+      "בְּחוּלַת por בְּתוּלַת (Jr 14.17)",
+      "\"Cf. בֵּן. 9\": ponto separa o lema do número da acepção"
+     ],
+     "impresso": "Acepção 1, filha gerada por homem: conferir \"Lv 19:9\" entre \"28:2\" e \"Dt 27:22\" (18:9 ou 19:29?)",
+     "fonte_sha": "79003f647915e148",
+     "pt_antes": "187e292f143203c8",
+     "pt_depois": "187e292f143203c8",
+     "links": 269
+    },
+    {
+     "o": 1312,
+     "r": "A",
+     "nota": "Hesbom ou sua porta; paralelo חשבון em Ct 7.5",
+     "fonte_sha": "799206a657c8065a",
+     "pt_antes": "3649709e2d48bf57",
+     "pt_depois": "3649709e2d48bf57",
+     "links": 1
+    },
+    {
+     "o": 1313,
+     "r": "C",
+     "nota": "retirada nota intrusa sobre \"afterwords\"; Sl 51.2 confere",
+     "edicoes": [
+      {
+       "de": "depois de Davi [na fonte digital: afterwords], e mãe",
+       "para": "depois de Davi, e mãe",
+       "por": "texto editorial intruso"
+      }
+     ],
+     "fonte": [
+      "\"afterwords\" por afterwards",
+      "\"ψ 50:2\" por 51:2"
+     ],
+     "fonte_sha": "847a78941ad9ae16",
+     "pt_antes": "7161f988bef935b9",
+     "pt_depois": "bf95ae15b7fa92bf",
+     "links": 11
+    },
+    {
+     "o": 1314,
+     "r": "A",
+     "nota": "erro textual atribuído a בַּת־שֶׁ֫וַע; Gn 38.2 e 12 sem nome próprio",
+     "fonte_sha": "0b60df548341e368",
+     "pt_antes": "00e91003cfc10618",
+     "pt_depois": "00e91003cfc10618",
+     "links": 6
+    },
+    {
+     "o": 1315,
+     "r": "A",
+     "nota": "glosa com interrogação e nome fenício בתבעל mantidos; 1Cr 4.18",
+     "fonte_sha": "019be223189be28d",
+     "pt_antes": "35c068a38c306e59",
+     "pt_depois": "35c068a38c306e59",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

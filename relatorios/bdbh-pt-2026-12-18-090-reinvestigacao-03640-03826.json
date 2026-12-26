@@ -1,0 +1,27 @@
+{
+  "module": "090",
+  "ordinals": [
+    3640,
+    3826
+  ],
+  "previous": {
+    "path": "relatorios/bdbh-pt-2026-12-17-089-reinvestigacao-03640-03826.json",
+    "blob": "beb6ffb51c71290bf04906d123e31d04fc40edc0"
+  },
+  "attempts": [
+    {
+      "ordinal": 3640,
+      "url": "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/379",
+      "result": "Página devolvida, marcada 'needs to be proofread', sem transcrição do artigo nas linhas, imagem apenas vinculada. Não houve inspeção da imagem legível."
+    },
+    {
+      "ordinal": 3826,
+      "url": "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/412",
+      "result": "Ferramenta de pesquisa retornou Internal Error; página não acessível por essa via."
+    }
+  ],
+  "facsimile_verified": false,
+  "decision": "MANTIDOS_RETIDOS_SEM_PROVA_VISUAL",
+  "regularizations": 0,
+  "source_preserved": true
+}

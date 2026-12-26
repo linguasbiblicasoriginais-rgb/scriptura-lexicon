@@ -1,0 +1,164 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A134",
+   "quando": "2026-12-25T21:22:17+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 7,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 8983,
+     "r": "C",
+     "nota": "dual e plural, figuras e altar conferidos; Zc 2:2 (×3) corrigido para 2:4",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "Zechariah 2:4",
+       "tipo": "emenda",
+       "por": "chifres das nações três vezes só em 2:4 (הקרנות, קרנות הגוים, קרן); 2:2 tem uma ocorrência"
+      }
+     ],
+     "fonte": [
+      "1a: \"Zc 2:2 (×3)\", mas as três ocorrências estão em 2:4",
+      "\"symbl\" por symbol"
+     ],
+     "impresso": "Sentido 1a, chifres das nações: ver se a citação com (×3) é Zc 2:4, e não 2:2.",
+     "fonte_sha": "22743663c3746bdf",
+     "pt_antes": "771de7a84a91cfd3",
+     "pt_depois": "771de7a84a91cfd3",
+     "links": 80
+    },
+    {
+     "o": 8991,
+     "r": "A",
+     "nota": "ψ 35:15 com קָרְאוּ, árabe قَرَعَ e regências מֵעַל/מִיַּד/מִן conferem",
+     "fonte_sha": "83cf132ee6d469c0",
+     "pt_antes": "7638e53daa2fd03b",
+     "pt_depois": "7638e53daa2fd03b",
+     "links": 54
+    },
+    {
+     "o": 8996,
+     "r": "C",
+     "nota": "\"extreme S. border\" trazia o extremo aplicado à fronteira, não ao sul",
+     "edicoes": [
+      {
+       "de": "no extremo da fronteira sul de Judá",
+       "para": "na fronteira do extremo sul de Judá",
+       "por": "\"on extreme S. border\": extremo qualifica o sul; o texto dizia a ponta da fronteira"
+      }
+     ],
+     "fonte": [
+      "\"Jos 15:13\" por 15:3, já tratado na tabela"
+     ],
+     "fonte_sha": "f865a8c66f58d529",
+     "pt_antes": "5f0dd199579e56e0",
+     "pt_depois": "08a371fff477ff1f",
+     "links": 1
+    },
+    {
+     "o": 9006,
+     "r": "A",
+     "nota": "convés de Tiro, tabernáculo e intervalo Êx 26–40 conferem",
+     "fonte_sha": "ab74bfde88b5578e",
+     "pt_antes": "3602c12fa1c715d0",
+     "pt_depois": "3602c12fa1c715d0",
+     "links": 13
+    },
+    {
+     "o": 9008,
+     "r": "P",
+     "nota": "glosa árabe e sentido do \"2\" solto antes de \"Ethiopic\" seguem sem prova",
+     "fonte": [
+      "\"Arabic قَشْوَةٌ: 2 Ethiopic ቀሡት\": parece faltar a glosa árabe; o \"2\" solto não consta da tradução"
+     ],
+     "impresso": "Ver o que há entre o árabe قَشْوَةٌ e o etíope ቀሡት: glosa perdida e o algarismo 2.",
+     "fonte_sha": "d58cec2b8499d719",
+     "pt_antes": "5a54bc0794714b1c",
+     "pt_depois": "5a54bc0794714b1c",
+     "links": 0
+    },
+    {
+     "o": 9009,
+     "r": "P",
+     "nota": "falta a forma com sufixo; o UXLC traz וּקְשׂוֹתָיו em Êx 25:29",
+     "fonte": [
+      "\"2 sf. (of table) Ex 25:29\": forma hebraica ausente e \"2\" solto",
+      "glosa \"jars of the drink-offering;\" dentro do rótulo do link Nu 4:7",
+      "\"1 Ch 28:19\" por 28:17, já tratado na tabela"
+     ],
+     "impresso": "Ver a forma com sufixo antes de \"(of table) Ex 25:29\" e o algarismo 2 solto.",
+     "fonte_sha": "7d1fec1501c37a36",
+     "pt_antes": "35b6fe3959b3f56f",
+     "pt_depois": "35b6fe3959b3f56f",
+     "links": 4
+    },
+    {
+     "o": 9019,
+     "r": "A",
+     "nota": "regências אֶל, עַל, ל, ב e objeção sobre אָזְנֶךָ conferem",
+     "fonte_sha": "2d7c742adf7a49fc",
+     "pt_antes": "6bfa00ad50624953",
+     "pt_depois": "6bfa00ad50624953",
+     "links": 42
+    },
+    {
+     "o": 9023,
+     "r": "A",
+     "nota": "quatro troncos, Is 8:21 e lista da cerviz endurecida conferem",
+     "fonte": [
+      "\"Pharach\" por Pharaoh; traduzido Faraó"
+     ],
+     "fonte_sha": "59b7ef7d661fe5e5",
+     "pt_antes": "4e93ee7295232499",
+     "pt_depois": "4e93ee7295232499",
+     "links": 39
+    },
+    {
+     "o": 9024,
+     "r": "A",
+     "nota": "comparativo de 2 Sm 3:39, קְשֵׁה יוֹם e 1 Rs 14:6 conferem; עַוָּה mantido como na fonte",
+     "fonte": [
+      "2b, Ct 8:6: \"‖ עַוָּה\"; o versículo traz עַזָּה",
+      "\"2 S 3:29\" por 3:39 e \"Gn 49:9\" por 49:7, já tratados na tabela"
+     ],
+     "impresso": "Sentido 2b, Ct 8:6: ver se o paralelo impresso é עַזָּה, e não עַוָּה.",
+     "fonte_sha": "ed96d64d4ecfd5e8",
+     "pt_antes": "2ba05942bb976e70",
+     "pt_depois": "2ba05942bb976e70",
+     "links": 46
+    },
+    {
+     "o": 9035,
+     "r": "A",
+     "nota": "\"proposes\" vertido por propriamente; Piel, Pual e Hitpael conferem",
+     "fonte": [
+      "\"proposes well-knit\" por prop. (propriamente)",
+      "\"Qal 1 c. Hithp.\" em um só negrito, sem quebra antes do Hitpael",
+      "\"קשְׁרִים\" sem holem"
+     ],
+     "fonte_sha": "f4564282dabb0399",
+     "pt_antes": "ddd6ffba1e13d6fa",
+     "pt_depois": "ddd6ffba1e13d6fa",
+     "links": 55
+    },
+    {
+     "o": 9042,
+     "r": "A",
+     "nota": "cognatos, transposição de 1 Sm 31:3 e glosa em 2 Sm 1:18 conferem",
+     "fonte": [
+      "\"Gn 21:21\" por 21:20, já tratado na tabela"
+     ],
+     "fonte_sha": "47fe43e8f362d4aa",
+     "pt_antes": "6760377d6dd6f749",
+     "pt_depois": "6760377d6dd6f749",
+     "links": 96
+    }
+   ]
+  }
+ ]
+}

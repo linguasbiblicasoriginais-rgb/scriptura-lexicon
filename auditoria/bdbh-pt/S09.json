@@ -1,0 +1,372 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S09",
+   "quando": "2026-12-25T21:22:18+00:00",
+   "resultado": {
+    "C": 20
+   },
+   "artigos": [
+    {
+     "o": 4409,
+     "r": "C",
+     "nota": "Remissão à p. 92: topônimo pleno, não o verbete-remissão",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, בֵּרוֹ֫תָה",
+       "tipo": "lexico",
+       "por": "p. 92 e Furrer ZPV viii, 34 estão neste verbete"
+      }
+     ],
+     "fonte_sha": "623a590af0d4521c",
+     "pt_antes": "41841ca659ccb392",
+     "pt_depois": "41841ca659ccb392",
+     "links": 3
+    },
+    {
+     "o": 4440,
+     "r": "C",
+     "nota": "Remissão a falsidade: substantivo, não a raiz",
+     "refs": [
+      {
+       "n": 37,
+       "alvo": "BDB, שֶׁ֫קֶר",
+       "tipo": "lexico",
+       "por": "sinônimo nominal de כָּזָב, vocalizado שֶׁקֶר"
+      }
+     ],
+     "fonte_sha": "a3a0c6b97f75f41f",
+     "pt_antes": "0e72e5b0176e1b90",
+     "pt_depois": "0e72e5b0176e1b90",
+     "links": 43
+    },
+    {
+     "o": 4454,
+     "r": "C",
+     "nota": "חַיִל riqueza: substantivo pleno, não a remissão",
+     "refs": [
+      {
+       "n": 136,
+       "alvo": "BDB, חַ֫יִל",
+       "tipo": "lexico",
+       "por": "glosa wealth é do substantivo חַיִל"
+      }
+     ],
+     "fonte_sha": "8432e6112ef41b08",
+     "pt_antes": "1a20f5b895cac9a5",
+     "pt_depois": "1a20f5b895cac9a5",
+     "links": 138
+    },
+    {
+     "o": 4480,
+     "r": "C",
+     "nota": "Remissões ao Piel de I. כלה, não a II. כלה",
+     "refs": [
+      {
+       "n": 25,
+       "alvo": "BDB, כָּלָה",
+       "tipo": "lexico",
+       "por": "Pi. só existe no verbo I. כָּלָה"
+      },
+      {
+       "n": 33,
+       "alvo": "BDB, כָּלָה",
+       "tipo": "lexico",
+       "por": "Pi. só existe no verbo I. כָּלָה"
+      }
+     ],
+     "fonte_sha": "c9581e9074b935d3",
+     "pt_antes": "edb7d39bbccab35f",
+     "pt_depois": "edb7d39bbccab35f",
+     "links": 33
+    },
+    {
+     "o": 4483,
+     "r": "C",
+     "nota": "II. מִכְלָה deriva de I. כלה, estar completo",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, כָּלָה",
+       "tipo": "lexico",
+       "por": "II. מִכְלָה (completude) é derivado de I. כָּלָה"
+      }
+     ],
+     "fonte_sha": "a300f12d2b2d77db",
+     "pt_antes": "1d0b2bd542575c8d",
+     "pt_depois": "1d0b2bd542575c8d",
+     "links": 4
+    },
+    {
+     "o": 4493,
+     "r": "C",
+     "nota": "Comparação de raiz: verbo כלא, não o substantivo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, כָּלָא",
+       "tipo": "lexico",
+       "por": "root-meaning enclose: verbo כָּלָא"
+      }
+     ],
+     "fonte_sha": "06f081a65f4733cc",
+     "pt_antes": "8c9216efa3196bd8",
+     "pt_depois": "8c9216efa3196bd8",
+     "links": 229
+    },
+    {
+     "o": 4495,
+     "r": "C",
+     "nota": "Remissão ao verbo I. כלה, Qal 2 b",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, כָּלָה",
+       "tipo": "lexico",
+       "por": "o texto diz vb. כלה Qal 2 b"
+      }
+     ],
+     "fonte_sha": "2ceb8b518044e702",
+     "pt_antes": "528c1db839414d4b",
+     "pt_depois": "528c1db839414d4b",
+     "links": 3
+    },
+    {
+     "o": 4514,
+     "r": "C",
+     "nota": "Remissão interna ao sentido 2 a do próprio כֹּל",
+     "refs": [
+      {
+       "n": 138,
+       "alvo": "BDB, כֹּל²",
+       "tipo": "lexico",
+       "por": "o sentido 2 a e 1 Cr 29:11 estão neste verbete"
+      }
+     ],
+     "fonte_sha": "90713d8bee2654de",
+     "pt_antes": "dbe667041868f7c3",
+     "pt_depois": "dbe667041868f7c3",
+     "links": 341
+    },
+    {
+     "o": 4623,
+     "r": "C",
+     "nota": "Ouro: substantivo; fundição: verbete pleno",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "BDB, זָהָב",
+       "tipo": "lexico",
+       "por": "glosa gold: substantivo זָהָב"
+      },
+      {
+       "n": 157,
+       "alvo": "BDB, הִתּוּךְ²",
+       "tipo": "lexico",
+       "por": "verbete pleno (melting, √ נתך), não a remissão"
+      }
+     ],
+     "fonte_sha": "14f698733c314ad9",
+     "pt_antes": "00a52ff34ede1818",
+     "pt_depois": "00a52ff34ede1818",
+     "links": 200
+    },
+    {
+     "o": 4719,
+     "r": "C",
+     "nota": "מִכְשׁוֹל: verbete pleno, não a remissão",
+     "refs": [
+      {
+       "n": 101,
+       "alvo": "BDB, מִכְשׁוֹל",
+       "tipo": "lexico",
+       "por": "substantivo pleno; o outro só remete a כשׁל"
+      }
+     ],
+     "fonte_sha": "31c407da9ecdf738",
+     "pt_antes": "f927aa2889d37070",
+     "pt_depois": "f927aa2889d37070",
+     "links": 101
+    },
+    {
+     "o": 4723,
+     "r": "C",
+     "nota": "מִכְשׁוֹל 2 c: verbete pleno, não a remissão",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, מִכְשׁוֹל",
+       "tipo": "lexico",
+       "por": "só o verbete pleno tem o sentido 2 c"
+      }
+     ],
+     "fonte_sha": "31d9ee51dcdc14e9",
+     "pt_antes": "755713f414111007",
+     "pt_depois": "755713f414111007",
+     "links": 3
+    },
+    {
+     "o": 4748,
+     "r": "C",
+     "nota": "תַּשְׁבֵּץ: verbete pleno, não a remissão",
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "BDB, תַּשְׁבֵּץ",
+       "tipo": "lexico",
+       "por": "verbete pleno cita a túnica de Êx 28:4"
+      }
+     ],
+     "fonte_sha": "9809f48b8c247ea8",
+     "pt_antes": "5e3ccc0c92a824b7",
+     "pt_depois": "5e3ccc0c92a824b7",
+     "links": 47
+    },
+    {
+     "o": 4760,
+     "r": "C",
+     "nota": "חוץ na locução מִחוּץ לְ: substantivo, não a raiz",
+     "refs": [
+      {
+       "n": 806,
+       "alvo": "BDB, חוּץ",
+       "tipo": "lexico",
+       "por": "locução preposicional usa o substantivo חוּץ"
+      }
+     ],
+     "fonte_sha": "fe5e518e61a2b7bb",
+     "pt_antes": "cd8709ea1d504151",
+     "pt_depois": "cd8709ea1d504151",
+     "links": 1605
+    },
+    {
+     "o": 4906,
+     "r": "C",
+     "nota": "מִשְׁעָן pleno, não a remissão",
+     "refs": [
+      {
+       "n": 76,
+       "alvo": "BDB, מִשְׁעָן²",
+       "tipo": "lexico",
+       "por": "substantivo pleno (support, staff), não a remissão"
+      }
+     ],
+     "fonte_sha": "661263aeaf4af207",
+     "pt_antes": "d9da7353cfd38e71",
+     "pt_depois": "d9da7353cfd38e71",
+     "links": 172
+    },
+    {
+     "o": 4947,
+     "r": "C",
+     "nota": "Lemuel, rei de Massa: topônimo, não oráculo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מַשָּׂא",
+       "tipo": "lexico",
+       "por": "I. מַשָּׂא: realm of king Lemuel Pr 31:1"
+      }
+     ],
+     "fonte_sha": "c19b78d4432fb969",
+     "pt_antes": "0f63d73494d0ef97",
+     "pt_depois": "0f63d73494d0ef97",
+     "links": 3
+    },
+    {
+     "o": 4948,
+     "r": "C",
+     "nota": "Leitura לַשְּׂמֹאל: substantivo esquerda, não o verbo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, שְׂמֹאל",
+       "tipo": "lexico",
+       "por": "a forma lida é o substantivo שְׂמֹאל com artigo"
+      }
+     ],
+     "fonte_sha": "aa6998d89349be26",
+     "pt_antes": "7718cbe853ec9698",
+     "pt_depois": "7718cbe853ec9698",
+     "links": 2
+    },
+    {
+     "o": 4973,
+     "r": "C",
+     "nota": "Doçura dos lábios: substantivo מֶתֶק, não o verbo",
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "BDB, מֶ֫תֶק",
+       "tipo": "lexico",
+       "por": "מֶתֶק שְׂפָתַיִם Pr 16:21 está neste substantivo"
+      }
+     ],
+     "fonte_sha": "7ab6cbd4e36564d0",
+     "pt_antes": "32e343bae93aa8f2",
+     "pt_depois": "32e343bae93aa8f2",
+     "links": 15
+    },
+    {
+     "o": 4995,
+     "r": "C",
+     "nota": "Caluniador: verbo לָשַׁן; em segredo: סֵתֶר",
+     "refs": [
+      {
+       "n": 66,
+       "alvo": "BDB, לָשַׁן",
+       "tipo": "lexico",
+       "por": "particípio Poel de לָשַׁן, caluniar; hoje abre o próprio verbete"
+      },
+      {
+       "n": 69,
+       "alvo": "BDB, סֵ֫תֶר",
+       "tipo": "lexico",
+       "por": "לְשׁוֹן סֵתֶר Pr 25:23: substantivo"
+      }
+     ],
+     "fonte_sha": "cc8054b87232dac6",
+     "pt_antes": "b55ecf6fa9f4d3b2",
+     "pt_depois": "b55ecf6fa9f4d3b2",
+     "links": 134
+    },
+    {
+     "o": 5017,
+     "r": "C",
+     "nota": "מָאוֹר luz: verbo אוֹר, não אוּר chama",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אוֹר",
+       "tipo": "lexico",
+       "por": "מָאוֹר deriva do verbo אוֹר, be light"
+      }
+     ],
+     "fonte_sha": "d931e2b51b3dbd6d",
+     "pt_antes": "d931e2b51b3dbd6d",
+     "pt_depois": "d931e2b51b3dbd6d",
+     "links": 1
+    },
+    {
+     "o": 5019,
+     "r": "C",
+     "nota": "Ketiv de מֵאָה cem, não a torre",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מֵאָה",
+       "tipo": "lexico",
+       "por": "מְאָיוֹת é plural do numeral cem"
+      }
+     ],
+     "fonte_sha": "d63a3ee12d05a023",
+     "pt_antes": "d63a3ee12d05a023",
+     "pt_depois": "d63a3ee12d05a023",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

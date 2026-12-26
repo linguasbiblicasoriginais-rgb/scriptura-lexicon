@@ -1,0 +1,233 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A145",
+   "quando": "2026-12-25T21:26:41+00:00",
+   "resultado": {
+    "A": 14,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 9912,
+     "r": "A",
+     "nota": "numeral, subdivisões 1–5, Qr preferível ao Kt e Ne 7 conferidos",
+     "fonte": [
+      "רָחְבָּתּ (1 Rs 6.6) por רָחְבָּהּ",
+      "בִּשְׁנַת עֶשְׂרִים רָשׁ׳ por וָשׁ׳ (1 Rs 16.10)",
+      "Ez 40:20 por 40:22"
+     ],
+     "fonte_sha": "a068a90f67f617ed",
+     "pt_antes": "2d914c63855d3032",
+     "pt_depois": "2d914c63855d3032",
+     "links": 99
+    },
+    {
+     "o": 9914,
+     "r": "A",
+     "nota": "combinações com unidades, centenas e milhares e os três falsos-links conferem",
+     "fonte": [
+      "Nu 26:32 por 26:22"
+     ],
+     "fonte_sha": "7b61133678143dd8",
+     "pt_antes": "df5109a259cf974b",
+     "pt_depois": "df5109a259cf974b",
+     "links": 51
+    },
+    {
+     "o": 9915,
+     "r": "A",
+     "nota": "sétimo: dia, mês, sorte, ano, sábado, vez; 1 Cr 12.12 confere",
+     "fonte_sha": "5439ddaaca450ea4",
+     "pt_antes": "55cff45ba50d6fa6",
+     "pt_depois": "55cff45ba50d6fa6",
+     "links": 25
+    },
+    {
+     "o": 9917,
+     "r": "A",
+     "nota": "dual, advérbio e remissão a I. שֶׁבַע conferem",
+     "fonte": [
+      "\"1. 2, Is 30:26\": \"2\" isolado no lugar da glosa da acepção 1"
+     ],
+     "impresso": "O que está impresso na acepção 1, antes de Is 30:26, onde a fonte traz só \"2,\".",
+     "fonte_sha": "5010b53b213b6c24",
+     "pt_antes": "8345215990174010",
+     "pt_depois": "8345215990174010",
+     "links": 8
+    },
+    {
+     "o": 9919,
+     "r": "C",
+     "nota": "sigla Hast.DB number restituída; Qal, Nifal e Hifil conferidos",
+     "edicoes": [
+      {
+       "de": "Kö^{Hast.DB Number, 565}",
+       "para": "Kö^{Hast.DB number, 565}",
+       "por": "a fonte traz \"number\" em minúscula, como nos demais artigos"
+      }
+     ],
+     "fonte": [
+      "לְהַשְׁבְּיעַ por לְהַשְׁבִּיעַ (1 Sm 20.17)",
+      "לַשָּׁ֑קְר por לַשָּׁ֑קֶר (Zc 5.4)",
+      "\"Reste ArabicHeid. 2\" por \"Reste Arab. Heid.²\""
+     ],
+     "fonte_sha": "fd7357561768ff0a",
+     "pt_antes": "f8440fd7537e8186",
+     "pt_depois": "eccf6ed34211829e",
+     "links": 173
+    },
+    {
+     "o": 9921,
+     "r": "A",
+     "nota": "topônimo em Simeão, supressão de וְשׁ׳ e paralelo 1 Cr 4.28 conferem",
+     "fonte": [
+      "1 Ch 4:23 por 4:28"
+     ],
+     "fonte_sha": "76ddcd38e5519fcd",
+     "pt_antes": "3022bb82d668a31d",
+     "pt_depois": "3022bb82d668a31d",
+     "links": 2
+    },
+    {
+     "o": 9923,
+     "r": "A",
+     "nota": "Hc 3.9: propostas de Hi, Ew, Now e Marti conferem",
+     "fonte": [
+      "\"read הַזּה\" (Js 2.17) sem vogal, igual às consoantes do TM הַזֶּה",
+      "\"currupt\" por \"corrupt\"",
+      "falta de pontuação antes de Ez 21:28 v. √"
+     ],
+     "impresso": "Vocalização e consoantes da leitura de Albrecht em Js 2.17 (\"read הַזּה\").",
+     "fonte_sha": "5b67cf7b0ed61035",
+     "pt_antes": "94381c3413c07023",
+     "pt_depois": "94381c3413c07023",
+     "links": 41
+    },
+    {
+     "o": 9932,
+     "r": "A",
+     "nota": "seis troncos, naufrágio, sentidos figurados e emendas de Jr, Is, Ez conferem",
+     "fonte": [
+      "Je 38:8 por 30:8; Je 48:28 por 48:38; Is 14:21 por 14:29; Ez 29:17 por 29:7",
+      "-בַר֥ com acento deslocado (Ez 32.28)",
+      "וְשָֽׁבְרְתִּ֫י com vocalização anômala (Ez 6.9)",
+      "\"ψ;\" separado de 46:10"
+     ],
+     "fonte_sha": "dd61d5a70d76e1e4",
+     "pt_antes": "537cf7e4c3f275db",
+     "pt_depois": "537cf7e4c3f275db",
+     "links": 148
+    },
+    {
+     "o": 9933,
+     "r": "A",
+     "nota": "Jó 41.17 com conjecturas e הַשְּׁבָרִים como pedreiras conferem",
+     "fonte": [
+      "שְׁכָרֶיהָ por שְׁבָרֶיהָ (Sl 60.4)",
+      "Je 4:5 por 4:6",
+      "Pr 17:19 partido em dois links"
+     ],
+     "fonte_sha": "b40f72e1e8019ecb",
+     "pt_antes": "395e95e0d618af94",
+     "pt_depois": "395e95e0d618af94",
+     "links": 53
+    },
+    {
+     "o": 9938,
+     "r": "A",
+     "nota": "vagas do mar, paralelo Sl 18.5 e remissão a I. שֶׁבֶר conferem",
+     "fonte_sha": "9dbcd82d3eea2e10",
+     "pt_antes": "30008250a2e7c05b",
+     "pt_depois": "30008250a2e7c05b",
+     "links": 8
+    },
+    {
+     "o": 9940,
+     "r": "A",
+     "nota": "comprar/vender cereal, ב de preço e versículos de Gn 42 conferem",
+     "fonte": [
+      "\"proposes cause to buy grain\" por prop. (= propriamente)"
+     ],
+     "fonte_sha": "a3caaf8b28cb1ef8",
+     "pt_antes": "b545e9b71e4e710b",
+     "pt_depois": "b545e9b71e4e710b",
+     "links": 31
+    },
+    {
+     "o": 9941,
+     "r": "A",
+     "nota": "cinco acepções do Hifil, Nifal e remissão ao denominativo conferem",
+     "fonte": [
+      "parêntese aberto em \"(= הֵסִיר מִן:\"",
+      "\"sub מֳהָר\" por טֳהָר, verbete que cita Sl 89.45",
+      "אֶח־ק׳ por אֶת־ק׳ (Is 30.11)",
+      "הִשְּׁבַּתָּ por הִשְׁבַּתָּ (Sl 89.45)"
+     ],
+     "fonte_sha": "6fee98d4387db1c4",
+     "pt_antes": "8aec9fcf6054e84b",
+     "pt_depois": "8aec9fcf6054e84b",
+     "links": 78
+    },
+    {
+     "o": 9943,
+     "r": "C",
+     "nota": "remissão שָׁבַת שַׁבָּת abria o próprio artigo; vai ao verbo denominativo",
+     "refs": [
+      {
+       "n": 91,
+       "alvo": "BDB, שָׁבַת²",
+       "tipo": "lexico",
+       "por": "a expressão verbal de Lv 23.32 é tratada em [שָׁבַת] verbo denominativo, que cita esse versículo; o link abria o próprio שַׁבָּת"
+      }
+     ],
+     "fonte": [
+      "סִמָּחְֽרַת por מִמָּחֳרַת (Lv 23.11)",
+      "Jen ZA iv \"1869\" por 1889",
+      "Toy \"TBL\" por JBL",
+      "Ez 44:24 partido em dois links"
+     ],
+     "fonte_sha": "d66103dcc1551fc3",
+     "pt_antes": "8c295ac4383bdc28",
+     "pt_depois": "8c295ac4383bdc28",
+     "links": 102
+    },
+    {
+     "o": 9967,
+     "r": "A",
+     "nota": "Qal a Hofal, críticas de Du e We e emendas de link conferem",
+     "fonte": [
+      "בָּנַד por בָּגַד (Is 33.1)",
+      "מִוְבְּחֹתָם por מִזְבְּחֹתָם (Os 10.2)",
+      "בָּל־מִבְצָרֶיךָ por כָּל־ (Os 10.14)",
+      "falta \"(\" antes de Ges^{§ 67 u}",
+      "Is 16:1 por 16:4; Zc 11:3 como \"33\""
+     ],
+     "fonte_sha": "24c1c8aa3e587699",
+     "pt_antes": "6b46385ade708289",
+     "pt_depois": "6b46385ade708289",
+     "links": 64
+    },
+    {
+     "o": 9974,
+     "r": "A",
+     "nota": "leituras de 𝔊 e Aq, hipótese assíria e remissão a I. שָׂרָה conferem",
+     "fonte_sha": "137481ba18f5b8d7",
+     "pt_antes": "08553887660eca97",
+     "pt_depois": "08553887660eca97",
+     "links": 2
+    },
+    {
+     "o": 9975,
+     "r": "A",
+     "nota": "três etimologias, preferências do BDB e אֵל שַׁדַּי em P conferem",
+     "fonte_sha": "642f512f79871cdd",
+     "pt_antes": "469097f345b2af3b",
+     "pt_depois": "469097f345b2af3b",
+     "links": 22
+    }
+   ]
+  }
+ ]
+}

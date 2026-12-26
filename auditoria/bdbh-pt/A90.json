@@ -1,0 +1,180 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A90",
+   "quando": "2026-12-25T11:14:17+00:00",
+   "resultado": {
+    "P": 9,
+    "A": 1,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 1422,
+     "r": "P",
+     "nota": "cabeçalho confere; fonte truncada após o gênero, sem sentido nem citações",
+     "fonte": [
+      "artigo truncado em «n.[m.»: falta todo o corpo"
+     ],
+     "impresso": "Copiar o corpo inteiro do artigo בְּקִיעַ: colchete final, glosas, formas e citações.",
+     "fonte_sha": "ffe3ab65ebea1639",
+     "pt_antes": "de80041cced25cd4",
+     "pt_depois": "de80041cced25cd4",
+     "links": 0
+    },
+    {
+     "o": 1642,
+     "r": "P",
+     "nota": "cabeçalho e «ou» conferem; falta todo o corpo de II. גדוד",
+     "fonte": [
+      "artigo truncado em «n.[m. or f.»: falta todo o corpo"
+     ],
+     "impresso": "Copiar o corpo inteiro do artigo II. גְּדוּד / גְּדוּדָה: glosas, formas e citações.",
+     "fonte_sha": "65c7be9e9398ebbd",
+     "pt_antes": "cc941db0e5eaa52e",
+     "pt_depois": "cc941db0e5eaa52e",
+     "links": 0
+    },
+    {
+     "o": 1981,
+     "r": "P",
+     "nota": "só lema e «nome próprio»; faltam identificação e citações de Gate",
+     "fonte": [
+      "artigo truncado em «n.pr.»: falta o restante"
+     ],
+     "impresso": "Copiar o corpo inteiro do artigo גַּת nome próprio: identificação, formas e citações.",
+     "fonte_sha": "9b9e5a4e27fef0f8",
+     "pt_antes": "947527a43bdaac28",
+     "pt_depois": "947527a43bdaac28",
+     "links": 0
+    },
+    {
+     "o": 1982,
+     "r": "P",
+     "nota": "só lema e «adjetivo gentílico»; faltam formas, artigo e citações",
+     "fonte": [
+      "artigo truncado em «adj.gent.»: falta o restante"
+     ],
+     "impresso": "Copiar o corpo inteiro do artigo גִּתִּי: formas, uso e citações.",
+     "fonte_sha": "6a5c7a331c497423",
+     "pt_antes": "8e0913c4cdf866a2",
+     "pt_depois": "8e0913c4cdf866a2",
+     "links": 0
+    },
+    {
+     "o": 1983,
+     "r": "P",
+     "nota": "só lema e «nome próprio de lugar»; faltam localização e citações",
+     "fonte": [
+      "artigo truncado em «n.pr.loc.»: falta o restante"
+     ],
+     "impresso": "Copiar o corpo inteiro do artigo גִּתַּיִם: localização, formas e citações.",
+     "fonte_sha": "3b67886bd10ed7fc",
+     "pt_antes": "5faa6167533e5f0b",
+     "pt_depois": "5faa6167533e5f0b",
+     "links": 0
+    },
+    {
+     "o": 2231,
+     "r": "P",
+     "nota": "«א protético» confere; falta todo o corpo após o gênero",
+     "fonte": [
+      "artigo truncado em «n.[m.»: falta todo o corpo"
+     ],
+     "impresso": "Copiar o corpo inteiro do artigo דַּרְכְּמוֹן / אֲדַרְכּוֹן: glosa, etimologia, formas e citações.",
+     "fonte_sha": "732ed056ad7c272e",
+     "pt_antes": "39ab2283a1ee4bc7",
+     "pt_depois": "39ab2283a1ee4bc7",
+     "links": 0
+    },
+    {
+     "o": 2724,
+     "r": "P",
+     "nota": "Qal e seis links conferem; faltam Piel e cabeçalho do Pual, «4» sem sentido",
+     "fonte": [
+      "«perhaps proposes 4, of gold»: trecho corrompido; falta o Piel (Ml 3:3) e o cabeçalho e a forma do Pual"
+     ],
+     "impresso": "Ler o trecho entre Jó 36:27 e 1Cr 28:18: Piel, cabeçalho e forma do Pual, e o que é «perhaps proposes 4».",
+     "fonte_sha": "326f46b0023d85f9",
+     "pt_antes": "3e3054217ef1c606",
+     "pt_depois": "3e3054217ef1c606",
+     "links": 6
+    },
+    {
+     "o": 3420,
+     "r": "P",
+     "nota": "cabeçalho e «ou» conferem; falta todo o corpo de חרא",
+     "fonte": [
+      "artigo truncado em «n.[m.»: falta todo o corpo"
+     ],
+     "impresso": "Copiar o corpo inteiro do artigo חֶרֶא / חֲרִי: glosa, formas e citações.",
+     "fonte_sha": "088b987be4ba2baf",
+     "pt_antes": "71c3622eee567a73",
+     "pt_depois": "71c3622eee567a73",
+     "links": 0
+    },
+    {
+     "o": 3826,
+     "r": "P",
+     "nota": "141 links e troncos conferem; só o início do Qal, Jr 50:14, está corrompido",
+     "fonte": [
+      "«Palm. ידתא 4 (arrows) at Je 50:14»: perdeu-se o cabeçalho do Qal, com a forma e a glosa",
+      "«ψ 142:7»: o texto está em 142:8 no UXLC"
+     ],
+     "impresso": "Ler o fim da etimologia e o início do Qal: o que segue «Palm. ידתא 4» e a forma e glosa de Jr 50:14.",
+     "fonte_sha": "b5612ab9adc15014",
+     "pt_antes": "6a1b93634c61ea2b",
+     "pt_depois": "6a1b93634c61ea2b",
+     "links": 141
+    },
+    {
+     "o": 4017,
+     "r": "A",
+     "nota": "Dt 5, Nm 22:15.19 e Sl 120:3 conferem; tronco, sufixos e siglas corretos",
+     "fonte_sha": "3c3ef9614ed5c0ce",
+     "pt_antes": "4fda84256d043838",
+     "pt_depois": "4fda84256d043838",
+     "links": 262
+    },
+    {
+     "o": 4163,
+     "r": "C",
+     "nota": "separada a 1.ª pessoa אֵרֵד da nota crítica a 1Sm 20:19",
+     "edicoes": [
+      {
+       "de": "cf. 𝔊 𝔖 𝔗 1.ª pessoa singular אֵרֵד ‹17›",
+       "para": "cf. 𝔊 𝔖 𝔗; 1.ª pessoa singular אֵרֵד ‹17›",
+       "por": "אֵרֵד (Gn 37:35) é a forma seguinte do paradigma, não a leitura das versões; a fonte perdeu a pontuação"
+      }
+     ],
+     "fonte": [
+      "«cf. 𝔊 𝔖 𝔗 1 s. אֵרֵד»: falta a pontuação antes de «1 s.»",
+      "«בֵּית־מֶלֶךְ יְהוּדָח» (Jr 22:1): erro por יְהוּדָה",
+      "«חֲיֹרדת» (Ec 3:21): erro evidente por הֲיֹרדת"
+     ],
+     "fonte_sha": "412cd16e174ac7e7",
+     "pt_antes": "fb06720fce9e53dd",
+     "pt_depois": "77221911b26b48c9",
+     "links": 337
+    },
+    {
+     "o": 4209,
+     "r": "C",
+     "nota": "glosa da AV em Nm 14:12 estava em inglês",
+     "edicoes": [
+      {
+       "de": "AV <i>disinherit;</i>",
+       "para": "AV <i>deserdar;</i>",
+       "por": "inglês residual; as demais glosas da AV são traduzidas na edição"
+      }
+     ],
+     "fonte_sha": "d8d2bc72654fa9fb",
+     "pt_antes": "4b56d0878aeecb14",
+     "pt_depois": "a6b725666b559613",
+     "links": 237
+    }
+   ]
+  }
+ ]
+}

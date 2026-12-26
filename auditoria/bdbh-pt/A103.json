@@ -1,0 +1,116 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A103",
+   "quando": "2026-12-25T11:14:16+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 5
+   },
+   "artigos": [
+    {
+     "o": 6591,
+     "r": "C",
+     "nota": "628 links conferidos; sorte por (= por) e Jr 38:7 corrigidos",
+     "edicoes": [
+      {
+       "de": "<i>lançar sortes sobre;</i>",
+       "para": "<i>lançar sortes por;</i>",
+       "por": "EN 'cast lots for'; ilustra justamente o sentido '= por' de עַל"
+      }
+     ],
+     "refs": [
+      {
+       "n": 383,
+       "alvo": "Jeremiah 38:7",
+       "tipo": "emenda",
+       "por": "Jr 38:11 não tem נתן; 38:7 traz נָתְנוּ אֶת־יִרְמְיָהוּ אֶל־הַבּוֹר, o sentido exigido (pôr na prisão, c. אֶל)"
+      }
+     ],
+     "fonte": [
+      "Jr 38:11 por 38:7",
+      "הַגֹּתֵן por הַנֹּתֵן (2 S 22:48)",
+      "בַּוּוֹנָה por בַּזּוֹנָה (Jl 4:3)",
+      "בִּבְבִי por בִּבְכִי (Gn 45:2)",
+      "הָאֲדָזִים por הָאֲרָזִים (1 K 10:27)",
+      "עַלִ־ por עַל־ (Lv 11:38)",
+      "'proposes' por prop. (Pr 12:12)"
+     ],
+     "fonte_sha": "07e5e8c0f24ce20d",
+     "pt_antes": "dde26a9032cc2eca",
+     "pt_depois": "306bd309232cd7e7",
+     "links": 628
+    },
+    {
+     "o": 6592,
+     "r": "A",
+     "nota": "oito indivíduos, contagens +6 e +10 e 1 Cr 3:5 conferem",
+     "fonte_sha": "6c3ca02e9246613c",
+     "pt_antes": "e5148e9834f987f2",
+     "pt_depois": "e5148e9834f987f2",
+     "links": 26
+    },
+    {
+     "o": 6594,
+     "r": "A",
+     "nota": "Ketiv/Qerê de Ed 8:17 e paralelos Ed 2 = Ne 7 conferem",
+     "fonte": [
+      "'proposes' por prop. (= propriamente); sentido já certo no PT"
+     ],
+     "fonte_sha": "9f328a97d25c5447",
+     "pt_antes": "7194c18bdaf5ddc2",
+     "pt_depois": "7194c18bdaf5ddc2",
+     "links": 23
+    },
+    {
+     "o": 6609,
+     "r": "A",
+     "nota": "troncos, Is 22:10 e glosas latinas sem tradução conferem",
+     "fonte": [
+      "Is 22:2 por 22:10 (וַתִּתְֿצוּ), já corrigido na tabela"
+     ],
+     "fonte_sha": "dd90026152a86686",
+     "pt_antes": "de141d93713c1706",
+     "pt_depois": "de141d93713c1706",
+     "links": 68
+    },
+    {
+     "o": 6610,
+     "r": "A",
+     "nota": "Qal a Hofal, si vera l. e glosa de Jz 20:31 conferem",
+     "fonte": [
+      "(כִון) por (מִן) em Qal 1",
+      "(מִוֹ sem parêntese final por (מִן) em Hiph. 1"
+     ],
+     "fonte_sha": "505f98dd37272092",
+     "pt_antes": "7239805c946d74a7",
+     "pt_depois": "7239805c946d74a7",
+     "links": 48
+    },
+    {
+     "o": 6615,
+     "r": "A",
+     "nota": "falso-link Eclo 3:9, oposições a נָטַע e leitura de Jr 18:14 conferem",
+     "fonte": [
+      "ponto intruso depois de יִנָּֽתְשׁוּ antes de Jr 18:14"
+     ],
+     "fonte_sha": "9235afb9376d262a",
+     "pt_antes": "a646430cee6f1100",
+     "pt_depois": "a646430cee6f1100",
+     "links": 35
+    },
+    {
+     "o": 6619,
+     "r": "C",
+     "nota": "texto confere; resumo tinha palavras coladas (somenteQal)",
+     "resumo": "† [סָאַן] vb., provavelmente denominativo: pisar, calcar; somente no Qal particípio סֹאֵן (Is 9:4).",
+     "fonte_sha": "733d55e387776e08",
+     "pt_antes": "80921af1d118ead8",
+     "pt_depois": "80921af1d118ead8",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

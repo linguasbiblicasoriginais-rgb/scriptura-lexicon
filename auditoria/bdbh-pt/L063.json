@@ -1,0 +1,219 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L063",
+   "quando": "2026-12-24T19:15:12+00:00",
+   "resultado": {
+    "A": 13,
+    "C": 3
+   },
+   "artigos": [
+    {
+     "o": 2542,
+     "r": "A",
+     "nota": "nome teofórico; dois portadores e suas citações conferem",
+     "fonte_sha": "72c4b9a2ef689db0",
+     "pt_antes": "41cf6151c29e0b0a",
+     "pt_depois": "41cf6151c29e0b0a",
+     "links": 2
+    },
+    {
+     "o": 2543,
+     "r": "A",
+     "nota": "sete grupos de portadores, distribuídos pelas duas grafias, conferem",
+     "fonte_sha": "6be9c15407a2a3b6",
+     "pt_antes": "da6d67c8fe9d9814",
+     "pt_depois": "da6d67c8fe9d9814",
+     "links": 9
+    },
+    {
+     "o": 2544,
+     "r": "C",
+     "nota": "Qal e Piel conferidos; frase ambígua do Piel 2 e Lv 22.5 corrigidos",
+     "edicoes": [
+      {
+       "de": "nos demais lugares de sacrifício a outras divindades",
+       "para": "nos demais lugares, a respeito de sacrifício a outras divindades",
+       "por": "\"elsewhere of sacrifice\": a tradução lia-se como \"em outros lugares de sacrifício\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 59,
+       "alvo": "Leviticus 22:29",
+       "tipo": "emenda",
+       "por": "זבח ליהוה: em Lv 22 o verbo só ocorre em 22:29 (\"תזבחו זבח תודה ליהוה\")"
+      }
+     ],
+     "fonte": [
+      "Lv 22:5 por 22:29",
+      "תִּוְבָּחֶנּוּ e נִוְבְּחָה com ו em lugar de ז (Dt 15:21; Êx 3:18)",
+      "†שְׁלָמְים por שְׁלָמִים"
+     ],
+     "fonte_sha": "ccec59a8de0775e0",
+     "pt_antes": "ca3728ba25919021",
+     "pt_depois": "05975997d339e46b",
+     "links": 118
+    },
+    {
+     "o": 2545,
+     "r": "C",
+     "nota": "texto e siglas H, P, JE conferem; duas citações erradas emendadas",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Exodus 34:15",
+       "tipo": "emenda",
+       "por": "forma זִבְחוֹ: Êx 34:15 traz \"ואכלת מזבחו\"; Ez 34:15 não tem a palavra"
+      },
+      {
+       "n": 83,
+       "alvo": "I Samuel 11:15",
+       "tipo": "emenda",
+       "por": "sacrifício perante Deus com Saul em Gilgal, 11:15, citado de novo em II.5; 11:5 não fala de sacrifício"
+      }
+     ],
+     "fonte": [
+      "Ez 34:15 por Êx 34:15",
+      "1 S 11:5 por 11:15",
+      "asterisco sem nota depois de \"feasts:\""
+     ],
+     "fonte_sha": "41256603964dcb33",
+     "pt_antes": "935ec26b45104976",
+     "pt_depois": "935ec26b45104976",
+     "links": 163
+    },
+    {
+     "o": 2546,
+     "r": "A",
+     "nota": "rei midianita; repetições de Juízes 8 e grafia grega conferem",
+     "fonte_sha": "c491312ab93eb75b",
+     "pt_antes": "79923f7fac4ff0d2",
+     "pt_depois": "79923f7fac4ff0d2",
+     "links": 9
+    },
+    {
+     "o": 2547,
+     "r": "C",
+     "nota": "treze seções, medidas e verbos conferem; dois destinos corrigidos",
+     "refs": [
+      {
+       "n": 40,
+       "alvo": "Exodus 20:24",
+       "tipo": "versificacao",
+       "por": "o intervalo 20:24–26 começa em 20:24 (מזבח אדמה), não em 20:26"
+      },
+      {
+       "n": 42,
+       "alvo": "Deuteronomy 27:6",
+       "tipo": "emenda",
+       "por": "\"אבנים שלמות תבנה את מזבח\" é Dt 27:6; 25:6 trata do levirato"
+      }
+     ],
+     "fonte": [
+      "Dt 25:6 por 27:6",
+      "lema com total repetido no início",
+      "\"$\" por \"&\" em três lugares (traduzido \"e\")",
+      "קִדַּשׂ por קִדַּשׁ",
+      "\"by a man of God at Bethel\" com Jz 21:4, onde quem constrói o altar é o povo (העם)"
+     ],
+     "fonte_sha": "3fa52a8f631054d7",
+     "pt_antes": "e46f6fce1639c07e",
+     "pt_depois": "e46f6fce1639c07e",
+     "links": 231
+    },
+    {
+     "o": 2548,
+     "r": "A",
+     "nota": "remissão a זבב confere",
+     "fonte_sha": "244d0a57577a6662",
+     "pt_antes": "a86dc4d5b0727051",
+     "pt_depois": "a86dc4d5b0727051",
+     "links": 1
+    },
+    {
+     "o": 2549,
+     "r": "A",
+     "nota": "raiz aramaica זבן; Dn 2.8 traz זבנין, citação legítima",
+     "fonte_sha": "3283c1c56432fe65",
+     "pt_antes": "5d7e927844c8f04c",
+     "pt_depois": "5d7e927844c8f04c",
+     "links": 2
+    },
+    {
+     "o": 2550,
+     "r": "A",
+     "nota": "\"> Nö\" e \"> AV al.\" vertidos como menos prováveis; línguas conferem",
+     "fonte_sha": "b90642e08b9d9b67",
+     "pt_antes": "83899bf838a82523",
+     "pt_depois": "83899bf838a82523",
+     "links": 7
+    },
+    {
+     "o": 2551,
+     "r": "A",
+     "nota": "emendas de Sl 49.15 e proposta de Cheyne conferem",
+     "fonte_sha": "2a9809b7d1026f2c",
+     "pt_antes": "ffa2529552fa9003",
+     "pt_depois": "ffa2529552fa9003",
+     "links": 6
+    },
+    {
+     "o": 2552,
+     "r": "A",
+     "nota": "oficial de Abimeleque; cinco citações de Juízes 9",
+     "fonte_sha": "b781f9b81945cdb9",
+     "pt_antes": "59500248c2fc7ddf",
+     "pt_depois": "59500248c2fc7ddf",
+     "links": 5
+    },
+    {
+     "o": 2553,
+     "r": "A",
+     "nota": "três grafias com contagens; filho, tribo e território conferem",
+     "fonte_sha": "9840cebd7665bb31",
+     "pt_antes": "4f8cf9657c985d3c",
+     "pt_depois": "4f8cf9657c985d3c",
+     "links": 48
+    },
+    {
+     "o": 2554,
+     "r": "A",
+     "nota": "gentílico e uso coletivo com artigo em Nm 26.27 conferem",
+     "fonte_sha": "2163a47da3ab1054",
+     "pt_antes": "04421c0e98f0d7dd",
+     "pt_depois": "04421c0e98f0d7dd",
+     "links": 3
+    },
+    {
+     "o": 2555,
+     "r": "A",
+     "nota": "raiz suposta, sentido e derivação alternativa de זגג conferem",
+     "fonte_sha": "dd10d740a53d2a27",
+     "pt_antes": "952f81d12c037f25",
+     "pt_depois": "952f81d12c037f25",
+     "links": 0
+    },
+    {
+     "o": 2556,
+     "r": "A",
+     "nota": "Nm 6.4, cognatos aramaico, siríaco e árabe para vidro conferem",
+     "fonte_sha": "93ff74feb20898b6",
+     "pt_antes": "dad82b85240eff99",
+     "pt_depois": "dad82b85240eff99",
+     "links": 1
+    },
+    {
+     "o": 2557,
+     "r": "A",
+     "nota": "dupla entrada זֶד, זָדוֹן e remissão a זיד conferem",
+     "fonte_sha": "bcf0943f70667f57",
+     "pt_antes": "12295dadd5346b36",
+     "pt_depois": "12295dadd5346b36",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

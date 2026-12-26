@@ -1,0 +1,395 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I15",
+   "quando": "2026-12-26T02:21:51+00:00",
+   "resultado": {
+    "C": 12,
+    "A": 4
+   },
+   "artigos": [
+    {
+     "o": 6048,
+     "r": "C",
+     "nota": "Jó 42:8: a palavra é נְבָלִים, com ב",
+     "edicoes": [
+      {
+       "de": "punir-vos como נְכָלִים",
+       "para": "punir-vos como נְבָלִים",
+       "por": "o impresso traz ב"
+      }
+     ],
+     "fonte": [
+      "\"נְכָלִים\": a fonte digital trocou ב por כ"
+     ],
+     "escaner": {
+      "pagina": 615,
+      "leitura": "O livro traz \"expose you and punish you as נְבָלִים (cf. 2 S 3:33, sub נָבָל)\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eec1997c7a192eb6",
+     "pt_antes": "86c7092de45b8e44",
+     "pt_depois": "5a7dfd85514f15d2",
+     "links": 19
+    },
+    {
+     "o": 6054,
+     "r": "C",
+     "nota": "plural construto impresso com vav: מַבּוּעֵי",
+     "edicoes": [
+      {
+       "de": "מַבּעֵי מַיִם",
+       "para": "מַבּוּעֵי מַיִם",
+       "por": "o impresso traz a forma plena, com shureq"
+      }
+     ],
+     "fonte": [
+      "\"מַבּעֵי\": a fonte digital perdeu o shureq"
+     ],
+     "escaner": {
+      "pagina": 616,
+      "leitura": "O livro traz \"pl. cstr. מַבּוּעֵי מַיִם Is 35:7 49:10\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "858632ade6a197f7",
+     "pt_antes": "aa59c9dbd143180e",
+     "pt_depois": "a6f2682fa3b6456c",
+     "links": 3
+    },
+    {
+     "o": 6074,
+     "r": "A",
+     "nota": "\"Is 19:22, cf. v 22\" está assim no livro; conservado",
+     "escaner": {
+      "pagina": 619,
+      "leitura": "O livro traz \"Is 19:22, cf. v 22\"; a repetição do versículo é do próprio BDB.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2468ada6f3da2f43",
+     "pt_antes": "62d63b074f93498e",
+     "pt_depois": "62d63b074f93498e",
+     "links": 67
+    },
+    {
+     "o": 6101,
+     "r": "C",
+     "nota": "artigo truncado, completado do impresso; dígito gasto entre colchetes em HWB 4[5]1",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> [<b>masculino</b>",
+       "para": "<b>substantivo</b> [<b>masculino</b>] <b>presente, dádiva</b> <b>(</b>provavelmente empréstimo do assírio, cf. assírio <i>nudnu</i>, <i>dote</i> Dl^{HWB 4[5]1}, √ <i>nadânu</i> = נתן, Dl^{Baer Ezech. xiv}<b>)</b>;—נְדָנַיִךְ ‹+Ezekiel 16:33|Ez 16:33›, de suborno dado por prostituta (‖ נֶ֑דֶה), metáf. de Jerusalém.",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada depois de \"n.[m.\""
+     ],
+     "resumo": "I. [נָדָן, נֶ֫דֶן, נֹ֫דֶן], subst. [masc.]: presente, dádiva; em Ez 16:33, suborno dado por prostituta, metáfora de Jerusalém",
+     "escaner": {
+      "pagina": 623,
+      "leitura": "Artigo completo na p. 623, col. direita: gift; sf. נְדָנַיִךְ Ez 16:33. O algarismo do meio de \"HWB 451\" está gasto na imagem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4c3d5a5844a4799e",
+     "pt_antes": "e0218bc49d5ec9d8",
+     "pt_depois": "822f057271ca245d",
+     "links": 0
+    },
+    {
+     "o": 6135,
+     "r": "A",
+     "nota": "Sl 59:12: a palavra impressa é הורידמו, como na tradução",
+     "escaner": {
+      "pagina": 626,
+      "leitura": "O livro traz \"so rd. for MT הורידמו 𝔖 Lag Dr\" em Sl 59:12.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d275063a3942715b",
+     "pt_antes": "ad01bfb6138abb89",
+     "pt_depois": "ad01bfb6138abb89",
+     "links": 50
+    },
+    {
+     "o": 6136,
+     "r": "C",
+     "nota": "artigo truncado, completado do impresso",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> [<b>masculino</b>",
+       "para": "<b>substantivo</b> [<b>masculino</b>] <b>vagueação</b> de fugitivo sem rumo;—somente suf. נֹדִי ‹+Psalms 56:9|ψ 56:9› <i>minha vagueação</i> (jogo de palavras com נֹאדֶ֑ךָ v.^{b}).",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada depois de \"n.[m.\""
+     ],
+     "resumo": "I. [נוֹד, נֹד], subst. [masc.]: vagueação de fugitivo sem rumo; somente נֹדִי, \"minha vagueação\" (Sl 56:9)",
+     "escaner": {
+      "pagina": 627,
+      "leitura": "Artigo completo na p. 627, col. esquerda: wandering of aimless fugitive; only sf. נֹדִי ψ 56:9.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f778cef3ca9628ac",
+     "pt_antes": "a498f38ec7d497d4",
+     "pt_depois": "27d6eedc7d4cf94d",
+     "links": 0
+    },
+    {
+     "o": 6156,
+     "r": "C",
+     "nota": "\"jwn\" é נוח; parêntese fecha depois de Kö",
+     "edicoes": [
+      {
+       "de": "<b>Hiph. A;)</b> propriamente Inf., Sta^{§ 621 c} Ba^{NB 90}, cf. Kö^{ii. 1, 402};",
+       "para": "<b>Hiph. A;</b> propriamente Inf., Sta^{§ 621 c} Ba^{NB 90}, cf. Kö^{ii. 1, 402}<b>)</b>;",
+       "por": "no impresso o parêntese fecha depois de Kö"
+      }
+     ],
+     "fonte": [
+      "\"jwn\" por נוח; \"proposes\" por prop.; parêntese fechado antes da hora"
+     ],
+     "escaner": {
+      "pagina": 629,
+      "leitura": "O livro traz \"(cf. נוח Hiph. A; prop. Inf., Sta Ba, cf. Kö ii. 1, 402);—\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "53ce324336983e58",
+     "pt_antes": "1f490aa091092d28",
+     "pt_depois": "cc2c542f0dbcc22c",
+     "links": 1
+    },
+    {
+     "o": 6179,
+     "r": "A",
+     "nota": "Pt.: נָעִים com Pv 22:19 está assim no livro; conservado",
+     "escaner": {
+      "pagina": 631,
+      "leitura": "O livro traz \"Pt. נָע Gn 4:12.14; נָעִים Pr 22:19; נָעוֹת 1 S 1:13\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9e3042d3154ef68a",
+     "pt_antes": "81082ca0c53003be",
+     "pt_depois": "81082ca0c53003be",
+     "links": 64
+    },
+    {
+     "o": 6274,
+     "r": "C",
+     "nota": "Niph. de Is 40:24 impresso com ט",
+     "edicoes": [
+      {
+       "de": "נִמָּ֑עוּ",
+       "para": "נִטָּ֑עוּ",
+       "por": "o impresso traz ט"
+      }
+     ],
+     "fonte": [
+      "\"נִמָּ֑עוּ\": a fonte digital trocou ט por מ"
+     ],
+     "escaner": {
+      "pagina": 642,
+      "leitura": "O livro traz \"Niph. Pf. 3 pl. נִטָּ֑עוּ Is 40:24\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "491ffae194380a07",
+     "pt_antes": "e0804ea203a69e85",
+     "pt_depois": "d1a8526b3faee16d",
+     "links": 83
+    },
+    {
+     "o": 6279,
+     "r": "A",
+     "nota": "etiópico ነጥበ confirmado; \"3 fpl.\" é gramática, não citação",
+     "escaner": {
+      "pagina": 642,
+      "leitura": "O livro traz \"Eth. ነጥበ id., ነጠፈ colare\"; a segunda letra das duas formas é diferente.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5aa8dbad069223c5",
+     "pt_antes": "d4cd15c992ecaca9",
+     "pt_depois": "d4cd15c992ecaca9",
+     "links": 33
+    },
+    {
+     "o": 6287,
+     "r": "C",
+     "nota": "as duas formas de 2 m. sg. são impressas com ט",
+     "edicoes": [
+      {
+       "de": "נָמַשְׁתָּ ‹3›",
+       "para": "נָטַשְׁתָּ ‹3›",
+       "por": "o impresso traz ט"
+      },
+      {
+       "de": "נָמַשְׁתָּה ‹4›",
+       "para": "נָטַשְׁתָּה ‹4›",
+       "por": "o impresso traz ט"
+      }
+     ],
+     "fonte": [
+      "\"נָמַשְׁתָּ\", \"נָמַשְׁתָּה\": a fonte digital trocou ט por מ"
+     ],
+     "escaner": {
+      "pagina": 643,
+      "leitura": "O livro traz \"2 ms. נָטַשְׁתָּ 1 S 17:28, נָטַשְׁתָּה Is 2:6\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b3255db66440052f",
+     "pt_antes": "97adb04e43e92e34",
+     "pt_depois": "8e8ae63d0ab20431",
+     "links": 58
+    },
+    {
+     "o": 6314,
+     "r": "C",
+     "nota": "Js 8:12 e 12:12 estão no livro; cinco formas hebraicas corrigidas",
+     "edicoes": [
+      {
+       "de": "מֻפִּים",
+       "para": "מֻכִּים",
+       "por": "o impresso traz כ"
+      },
+      {
+       "de": "וְהֻכָּת",
+       "para": "וְהֻכָּה",
+       "por": "o impresso traz ה final"
+      },
+      {
+       "de": "וַיּכֻּוּ",
+       "para": "וַיֻּכּוּ",
+       "por": "vogais fora do lugar; o impresso traz וַיֻּכּוּ"
+      },
+      {
+       "de": "עַד־כְּלֵּה",
+       "para": "עַד־כַּלֵּה",
+       "por": "o impresso traz patah"
+      },
+      {
+       "de": "בָּחֶם",
+       "para": "בָּהֶם",
+       "por": "o impresso traz ה"
+      }
+     ],
+     "fonte": [
+      "\"מֻפִּים\", \"וְהֻכָּת\", \"וַיּכֻּוּ\", \"עַד־כְּלֵּה\", \"בָּחֶם\": erros de digitação da fonte digital"
+     ],
+     "escaner": {
+      "pagina": 646,
+      "leitura": "O livro traz Jos 8:12 e 12:1.6.12 como na fonte; Hoph. pl. מֻכִּים, וְהֻכָּה, וַיֻּכּוּ; Hiph. עַד־כַּלֵּה e בָּהֶם.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "250db905b51680a0",
+     "pt_antes": "f66be3241d65651d",
+     "pt_depois": "fe1daa153e14038c",
+     "links": 395
+    },
+    {
+     "o": 6318,
+     "r": "C",
+     "nota": "Jr 15:18 é אֲנוּשָׁה; נַחֲלָה confirmado; remissão é a אכל",
+     "edicoes": [
+      {
+       "de": "מ׳ אֲנוּשָׁת",
+       "para": "מ׳ אֲנוּשָׁה",
+       "por": "o impresso traz ה final"
+      }
+     ],
+     "fonte": [
+      "\"אֲנוּשָׁת\" por אֲנוּשָׁה",
+      "remissão \"אבל\": o livro traz אכל",
+      "\"pl. מַכּוֹת abs.\" repetido: a fonte digital somou o texto da p. 646 e o dos Addenda (646b), que o substitui"
+     ],
+     "escaner": {
+      "pagina": 647,
+      "leitura": "O livro traz Je 15:18 \"(מ׳ אֲנוּשָׁה)\", \"נַחֲלָה severe\" e \"מַכֹּלֶת (v. אכל)\"; início do artigo na p. 646, com correção dos Addenda na p. 1125.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "507a515eba4fb6bb",
+     "pt_antes": "a4b6cd06e5faa246",
+     "pt_depois": "2732155b7412005e",
+     "links": 59
+    },
+    {
+     "o": 6331,
+     "r": "C",
+     "nota": "ordem refeita: texto da p. 648 e correções dos Addenda, p. 1125; traço sobre o ܪ não transcrito",
+     "edicoes": [
+      {
+       "de": "نَكِرَ no sentido de <i>ser mau, maligno</i>; <i>ignorar</i>, Qor 11:73; ii. <i>mudar, alterar</i>, de modo a não ser conhecido, <i>disfarçar</i> Qor 27:41; iv = i, também <i>negar</i>, Qor 16:85 <i>repudiar</i>.ii. <i>mudar, alterar</i> uma coisa;",
+       "para": "árabe نَكِرَ no sentido de <i>ser mau, maligno</i>; ii. <i>mudar, alterar</i> uma coisa [nos Addenda, leia-se: نَكُرَ <i>ignorar</i>, Qor 11:73; ii. <i>mudar, alterar</i>, de modo a não ser conhecido, <i>disfarçar</i> Qor 27:41; iv = i, também <i>negar</i>, Qor 16:85 <i>repudiar</i>];",
+       "por": "a fonte digital misturou o texto da p. 648 com a correção da p. 1125; o livro distingue نَكِرَ e نَكُرَ"
+      },
+      {
+       "de": "siríaco ܢܰܟܰܪ <i>rejeitar</i> é raro (duas vezes), e PS propõe ܢܘܽܟܪܳܝܳܐ <i>alienus</i> etc.;",
+       "para": "siríaco ܢܰܟܰܪ <i>rejeitar</i> é raro (duas vezes), e PS propõe ܢܰܟܪܝ <i>alienavit</i> em ambas as vezes; ܢܘܽܟܪܳܝܳܐ <i>alienus</i> etc.;",
+       "por": "PS propõe ܢܰܟܪܝ alienavit (p. 1125); ܢܘܽܟܪܳܝܳܐ alienus é outra forma, da p. 648"
+      }
+     ],
+     "fonte": [
+      "árabe: trechos da p. 648 e dos Addenda (648b) misturados; faltam \"Ar.\" e a forma نَكُرَ",
+      "\"PS proposes ܢܘܽܟܪܳܝܳܐ alienus\": perdeu-se \"ܢܟܪܝ alienavit each time\"",
+      "\"(proposes unknown, cf. Arabic √)\": nos Addenda pertence ao artigo נֵכָר, depois de \"foreign\", não a este"
+     ],
+     "escaner": {
+      "pagina": 648,
+      "leitura": "P. 648: Ar. نَكِرَ be bad, evil; II change, alter a thing; Syr. ܢܰܟܰܪ reject, ܢܘܽܟܪܳܝܳܐ alienus. P. 1125 (648b): rd. نَكُرَ be ignorant of; II; IV=I; PS prop. ܢܟܪܝ alienavit each time.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c76942cb885a87e6",
+     "pt_antes": "1665bf3b8f57cb20",
+     "pt_depois": "03dbecaed067c482",
+     "links": 0
+    },
+    {
+     "o": 6358,
+     "r": "C",
+     "nota": "o \"19\" solto antes de Ez 20:28 não está no livro",
+     "edicoes": [
+      {
+       "de": "‹36›, 19 ‹37›",
+       "para": "‹36›, ‹37›",
+       "por": "o impresso não traz o segundo \"19\""
+      }
+     ],
+     "fonte": [
+      "\"25, 19 Ez 20:28\": o 19 solto é resto da fonte digital"
+     ],
+     "escaner": {
+      "pagina": 650,
+      "leitura": "O livro traz \"Je 7:18 19:13 32:29 44:17.18.19.19.25 Ez 20:28 ψ 16:4\"; nada entre 25 e Ez.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c51c02a474b6fe48",
+     "pt_antes": "ef6f90d975e6bac1",
+     "pt_depois": "a71dcca4b02be445",
+     "links": 40
+    },
+    {
+     "o": 6409,
+     "r": "C",
+     "nota": "Qr impresso sem ה, com círculo; parêntese fecha depois da forma",
+     "edicoes": [
+      {
+       "de": "(Qr נַעֲ֯רָ provavelmente",
+       "para": "(Qr נַעֲ֯רָ) provavelmente",
+       "por": "no impresso o parêntese fecha depois da forma"
+      }
+     ],
+     "fonte": [
+      "parêntese aberto em \"(Qr\" não fechado pela fonte digital"
+     ],
+     "escaner": {
+      "pagina": 655,
+      "leitura": "O livro traz \"(Qr נַעֲרָ, com círculo sobre o ע) is prob. not original\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9589392a2b765cbb",
+     "pt_antes": "9c33e15060fdb864",
+     "pt_depois": "03bf83bab95aadfa",
+     "links": 69
+    }
+   ]
+  }
+ ]
+}

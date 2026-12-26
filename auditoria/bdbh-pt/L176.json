@@ -1,0 +1,142 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L176",
+   "quando": "2026-12-25T11:14:22+00:00",
+   "resultado": {
+    "C": 2,
+    "P": 2,
+    "A": 1
+   },
+   "artigos": [
+    {
+     "o": 6431,
+     "r": "C",
+     "nota": "seis destinos corrigidos; tradução, troncos e formas conferem com a fonte",
+     "refs": [
+      {
+       "n": 55,
+       "alvo": "II Kings 6:6",
+       "tipo": "contexto",
+       "por": "v. 6 segue 2Rs 6.5 (ferro caído na água); 6.6 traz אנה נפל; 2.6 não tem o verbo"
+      },
+      {
+       "n": 118,
+       "alvo": "II Chronicles 18:19",
+       "tipo": "emenda",
+       "por": "paralelo de 1Rs 22.20: ויעל ויפל ברמות גלעד está em 18.19; 18.9 não tem o verbo"
+      },
+      {
+       "n": 169,
+       "alvo": "Psalms 37:24",
+       "tipo": "emenda",
+       "por": "כי יפל לא יוטל está em 37.24; 37.34 não tem o verbo"
+      },
+      {
+       "n": 224,
+       "alvo": "I Chronicles 12:20",
+       "tipo": "versificacao",
+       "por": "v. 19 de van der Hooght = 12.20 no UXLC (ומִמנשה נפלו)"
+      },
+      {
+       "n": 225,
+       "alvo": "I Chronicles 12:21",
+       "tipo": "versificacao",
+       "por": "v. 20 de van der Hooght = 12.21 no UXLC (נפלו עליו ממנשה)"
+      },
+      {
+       "n": 360,
+       "alvo": "BDB, בְּ",
+       "tipo": "lexico",
+       "por": "remete à preposição hebraica I. בְּ, seção I 7 c, não ao verbete aramaico"
+      }
+     ],
+     "fonte": [
+      "2 Ch 18:9 por 18:19",
+      "ψ 37:34 por 37:24",
+      "'proposes drop young' por prop. (propriamente)",
+      "1 Ch 12:20, 21(×2): no UXLC o verbo ocorre duas vezes no v. 20 e uma no v. 21"
+     ],
+     "fonte_sha": "54dfe16d61ec7621",
+     "pt_antes": "5caeecaf2174e81c",
+     "pt_depois": "5caeecaf2174e81c",
+     "links": 379
+    },
+    {
+     "o": 6444,
+     "r": "P",
+     "nota": "Jó 27.3 não traz נפשׁ; provável 27.8, mas 27.2 também a tem",
+     "refs": [
+      {
+       "n": 25,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "remete à preposição hebraica עַל, seção 1 d, não ao verbete aramaico"
+      },
+      {
+       "n": 486,
+       "alvo": "BDB, לֵבָב",
+       "tipo": "lexico",
+       "por": "remete ao substantivo לֵבָב (coração), usado com נפשׁ, não à raiz לבב"
+      }
+     ],
+     "fonte": [
+      "Jb 27:3 não contém נפשׁ (3 b)",
+      "25:29 (1 S) e 49:37 (Je) sem link em 3 c",
+      "כמו שׁער בג׳ (Pr 23:7), por בנ׳ = בנפשׁו"
+     ],
+     "impresso": "Em 3 b, ver se a citação de Jó é 27:8 (ou 27:2) em vez de 27:3.",
+     "fonte_sha": "41eb5511f30b2326",
+     "pt_antes": "504a519da0c0d96d",
+     "pt_depois": "504a519da0c0d96d",
+     "links": 515
+    },
+    {
+     "o": 6530,
+     "r": "A",
+     "nota": "remissão abre רָגַן, verbo murmurar, raiz de נרגן",
+     "fonte_sha": "03d57342f555bfb7",
+     "pt_antes": "b8c07d21fb42380a",
+     "pt_depois": "b8c07d21fb42380a",
+     "links": 1
+    },
+    {
+     "o": 6618,
+     "r": "P",
+     "nota": "fonte truncada depois de n.[m.; faltam glosa, cognatos e citação (Is 9.4)",
+     "fonte": [
+      "verbete interrompido em 'n.[m.', sem sentido, etimologia nem referência"
+     ],
+     "impresso": "Transcrever o verbete inteiro de סְאוֹן: glosa, cognatos e citação de Is 9:4.",
+     "fonte_sha": "adfc12d4c0cd35c0",
+     "pt_antes": "11397d9f27866b66",
+     "pt_depois": "11397d9f27866b66",
+     "links": 0
+    },
+    {
+     "o": 6620,
+     "r": "C",
+     "nota": "'v.' de ver corrigido; resumo refeito; parêntese de 'not 𝔊' aberto na fonte",
+     "edicoes": [
+      {
+       "de": "e v. Ges^{§ 55 f.}",
+       "para": "e ver Ges^{§ 55 f.}",
+       "por": "v. = vide; em português 'v.' se lê 'versículo'"
+      }
+     ],
+     "resumo": "סֵאסֵא: verbo; Pilpel, só em Is 27.8: expulsando-a para longe; ou, segundo as versões, por medida exata (סְאָה)",
+     "fonte": [
+      "'(not 𝔊, Ges De cf. AV RV, which is…': parêntese não fechado, provavelmente depois de 𝔊",
+      "forma do TM sem o dagesh do primeiro ס que o UXLC traz (בְּסַּאסְּאָה)"
+     ],
+     "impresso": "Ver onde fecha o parêntese de '(not 𝔊' e a vocalização de בסאסאה nas duas formas citadas.",
+     "fonte_sha": "8105f43e976844e5",
+     "pt_antes": "53aa5e8d4747b5fb",
+     "pt_depois": "15b89f5e0cba88a8",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

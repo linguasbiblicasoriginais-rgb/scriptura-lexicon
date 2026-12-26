@@ -1,0 +1,256 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L107",
+   "quando": "2026-12-25T01:17:03+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 14
+   },
+   "artigos": [
+    {
+     "o": 4440,
+     "r": "C",
+     "nota": "ordem da glosa de Pv 23.3 corrigida; transposição de Co em Ez 13.8 confere",
+     "edicoes": [
+      {
+       "de": "<i>enganoso</i> (decepcionante) <i>pão</i>",
+       "para": "<i>pão enganoso</i> (decepcionante)",
+       "por": "ordem inglesa copiada; frase agramatical em português"
+      }
+     ],
+     "fonte_sha": "a3a0c6b97f75f41f",
+     "pt_antes": "ed991d072fd5725a",
+     "pt_depois": "53a331dbcad85ead",
+     "links": 43
+    },
+    {
+     "o": 4441,
+     "r": "A",
+     "nota": "localidade de Judá em Gn 38.5; remissão a Aczibe 1",
+     "fonte": [
+      "אַכְוִיב por אַכְזִיב"
+     ],
+     "fonte_sha": "a3a0e65f068f9881",
+     "pt_antes": "c861e976cbf579ef",
+     "pt_depois": "c861e976cbf579ef",
+     "links": 1
+    },
+    {
+     "o": 4442,
+     "r": "A",
+     "nota": "1Cr 4.22 e formas gregas conferem; remissão a אַכְזִיב 1",
+     "fonte_sha": "8b9075b0d1f83044",
+     "pt_antes": "3273a0f076d22b61",
+     "pt_depois": "3273a0f076d22b61",
+     "links": 1
+    },
+    {
+     "o": 4443,
+     "r": "A",
+     "nota": "mulher de Midiã, Nm 25.15 e 18; grego confere",
+     "fonte_sha": "e8fe121b1f7365e7",
+     "pt_antes": "d5e6396a1ceee052",
+     "pt_depois": "d5e6396a1ceee052",
+     "links": 2
+    },
+    {
+     "o": 4444,
+     "r": "A",
+     "nota": "elativo, oposto a אֵיתָן; Is 58.11 e Jó 6.15 servem à comparação",
+     "fonte_sha": "ba1f32f90f973cc5",
+     "pt_antes": "8a5053e558d49673",
+     "pt_depois": "8a5053e558d49673",
+     "links": 5
+    },
+    {
+     "o": 4445,
+     "r": "C",
+     "nota": "abreviação As. era assírio, não Aser",
+     "edicoes": [
+      {
+       "de": "ao sul de Tiro, em Aser; <i>Akzibi</i>",
+       "para": "ao sul de Tiro; em assírio, <i>Akzibi</i>",
+       "por": "\"in As.\" = in Assyrian, seguido da forma assíria e de COT; não é Aser"
+      }
+     ],
+     "fonte": [
+      "\"in As; Akzibi\" por \"in As. Akzibi\" (assírio)",
+      "אַכְוִ֫יבָה (Jos 19:29) por אַכְזִ֫יבָה"
+     ],
+     "fonte_sha": "dfbbb32ea314b46e",
+     "pt_antes": "4f497fd2b1725089",
+     "pt_depois": "a597a5ca8bd0afb8",
+     "links": 7
+    },
+    {
+     "o": 4446,
+     "r": "A",
+     "nota": "etpeel aramaico, siríaco, latim e persa junto das glosas certas",
+     "fonte_sha": "74add275f2b5a7cd",
+     "pt_antes": "ffce7c7234f75c85",
+     "pt_depois": "ffce7c7234f75c85",
+     "links": 1
+    },
+    {
+     "o": 4447,
+     "r": "A",
+     "nota": "veneno em Dt 32.33, homens e uso substantivado conferem",
+     "fonte_sha": "be1e17f46bc2aaa4",
+     "pt_antes": "0d40d534387f3bf0",
+     "pt_depois": "0d40d534387f3bf0",
+     "links": 4
+    },
+    {
+     "o": 4448,
+     "r": "A",
+     "nota": "leitura מוּסָר em Jr 30.14 e aposição com יוֹם י׳ conferem",
+     "fonte_sha": "0f11c043836df20c",
+     "pt_antes": "a311482f57ce9cfe",
+     "pt_depois": "a311482f57ce9cfe",
+     "links": 8
+    },
+    {
+     "o": 4449,
+     "r": "C",
+     "nota": "citação é Provérbios 27.4, não Isaías",
+     "edicoes": [
+      {
+       "de": " pr ‹1›",
+       "para": " ‹1›",
+       "por": "\"pr\" é a sigla inglesa de Provérbios, já dada pelo link corrigido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Proverbs 27:4",
+       "tipo": "contexto",
+       "por": "a fonte diz pr 27:4; Pv 27.4 traz אַכְזְרִיּוּת חֵמָה וְשֶׁטֶף אָף"
+      }
+     ],
+     "fonte": [
+      "\"pr 27:4\" ligado a Isaías 27:4"
+     ],
+     "fonte_sha": "08a6c5d2c9a1d0ce",
+     "pt_antes": "0c51644ea93a74e2",
+     "pt_depois": "b869a6c4e48d0e4d",
+     "links": 1
+    },
+    {
+     "o": 4450,
+     "r": "A",
+     "nota": "réptil impuro de Lv 11.30; camaleão em 𝔊 𝔙 AV",
+     "fonte_sha": "d999f57d9aa7af08",
+     "pt_antes": "5aec4caf3f568500",
+     "pt_depois": "5aec4caf3f568500",
+     "links": 1
+    },
+    {
+     "o": 4451,
+     "r": "A",
+     "nota": "remissão simples a כחח",
+     "fonte_sha": "7a6912f1d0407f44",
+     "pt_antes": "4a4b21d580452367",
+     "pt_depois": "4a4b21d580452367",
+     "links": 1
+    },
+    {
+     "o": 4452,
+     "r": "C",
+     "nota": "referência sem link a Jó estava com sigla inglesa; troncos conferem",
+     "edicoes": [
+      {
+       "de": "אֲכַחֵד Jb 27:11",
+       "para": "אֲכַחֵד Jó 27.11",
+       "por": "sigla inglesa residual em citação sem link"
+      }
+     ],
+     "fonte": [
+      "Jb 27:11 sem link na fonte",
+      "חַשְׁמִיד (1 K 13:34) por הִשְׁמִיד"
+     ],
+     "fonte_sha": "664f58ab794b6b02",
+     "pt_antes": "e800fde6f46e18a0",
+     "pt_depois": "3bd521995910b23e",
+     "links": 55
+    },
+    {
+     "o": 4453,
+     "r": "A",
+     "nota": "raiz suposta por Thes e Buhl; Ba propõe כוח",
+     "fonte_sha": "5d6201c5dd256945",
+     "pt_antes": "179b7d771b345e93",
+     "pt_depois": "179b7d771b345e93",
+     "links": 0
+    },
+    {
+     "o": 4454,
+     "r": "C",
+     "nota": "Jr 51.51 e Sl 116.6 não trazem כח; destinos achados no texto",
+     "refs": [
+      {
+       "n": 92,
+       "alvo": "Jeremiah 51:15",
+       "tipo": "emenda",
+       "por": "Jr 51.51 não tem כח; Jr 51.15 repete 10.12: עֹשֵׂה אֶרֶץ בְּכֹחוֹ"
+      },
+      {
+       "n": 124,
+       "alvo": "Psalms 111:6",
+       "tipo": "emenda",
+       "por": "Sl 111.6 traz exatamente כֹּחַ מַעֲשָׂיו; Sl 116.6 não"
+      }
+     ],
+     "fonte": [
+      "\"51:51\" por 51:15",
+      "\"ψ 116:6\" por ψ 111:6",
+      "כֹּתוֹ (Is 44:12) por כֹּחוֹ",
+      "parêntese aberto antes de cf. חַיִל não se fecha"
+     ],
+     "fonte_sha": "8432e6112ef41b08",
+     "pt_antes": "f4a4856ca036e44f",
+     "pt_depois": "f4a4856ca036e44f",
+     "links": 138
+    },
+    {
+     "o": 4455,
+     "r": "A",
+     "nota": "pintar os olhos; Co lê 3 pl. em Ez 23.40; línguas conferem",
+     "fonte_sha": "072410cc66a58d44",
+     "pt_antes": "c1bc581ac9cfd2aa",
+     "pt_depois": "c1bc581ac9cfd2aa",
+     "links": 2
+    },
+    {
+     "o": 4456,
+     "r": "A",
+     "nota": "Qal, Nifal, Piel em quatro sentidos e Hitpael conferem",
+     "fonte_sha": "b2e481ce688f714a",
+     "pt_antes": "e2a1eb0fce544c15",
+     "pt_depois": "e2a1eb0fce544c15",
+     "links": 34
+    },
+    {
+     "o": 4457,
+     "r": "A",
+     "nota": "mentira e magreza; Gn 41.27 e Ec 12.5 são citações do Targum",
+     "fonte_sha": "f9768a782cca4104",
+     "pt_antes": "fb4a624050207f90",
+     "pt_depois": "fb4a624050207f90",
+     "links": 14
+    },
+    {
+     "o": 4458,
+     "r": "A",
+     "nota": "adjetivo em Is 30.9; notas de formação Ba e Ges conferem",
+     "fonte_sha": "af14b12142af8ff2",
+     "pt_antes": "113982e0455e73ef",
+     "pt_depois": "113982e0455e73ef",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

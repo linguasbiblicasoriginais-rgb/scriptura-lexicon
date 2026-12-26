@@ -1,0 +1,398 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A79",
+   "quando": "2026-12-25T01:32:43+00:00",
+   "resultado": {
+    "A": 31,
+    "C": 4,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 6399,
+     "r": "A",
+     "nota": "glosa de נְעִים זְמִרוֹת, siglas e glosa latina entre colchetes conferem",
+     "fonte_sha": "d7c8477d650283fd",
+     "pt_antes": "20109d05663fd98d",
+     "pt_depois": "20109d05663fd98d",
+     "links": 3
+    },
+    {
+     "o": 6402,
+     "r": "A",
+     "nota": "cognatos siríaco, árabe e assírio, com o '(?)', conferem",
+     "fonte_sha": "e1bf82a38cf7e8da",
+     "pt_antes": "a1175053f79e331f",
+     "pt_depois": "a1175053f79e331f",
+     "links": 1
+    },
+    {
+     "o": 6407,
+     "r": "A",
+     "nota": "133 e 105 vezes, fontes J/E/P e 83 links conferem",
+     "fonte_sha": "bc59983fc5de285d",
+     "pt_antes": "7015cbcf774a7b60",
+     "pt_depois": "7015cbcf774a7b60",
+     "links": 83
+    },
+    {
+     "o": 6416,
+     "r": "A",
+     "nota": "três formas gregas e localização a leste de Efraim conferem",
+     "fonte_sha": "0f6567f2f9e96ab2",
+     "pt_antes": "13b5197a1ed8e0e5",
+     "pt_depois": "13b5197a1ed8e0e5",
+     "links": 1
+    },
+    {
+     "o": 6438,
+     "r": "A",
+     "nota": "Dn 12:7 nas duas leituras (Qal e Piel) e multiplicadores conferem",
+     "fonte_sha": "9ca4e99354b74b71",
+     "pt_antes": "fd3924c6ad2eebdc",
+     "pt_depois": "fd3924c6ad2eebdc",
+     "links": 14
+    },
+    {
+     "o": 6439,
+     "r": "A",
+     "nota": "n.[m.], glosa 'rompimento' das nuvens e teofania conferem",
+     "fonte_sha": "f97d4c7e66a01031",
+     "pt_antes": "21267785159db109",
+     "pt_depois": "21267785159db109",
+     "links": 1
+    },
+    {
+     "o": 6459,
+     "r": "A",
+     "nota": "leitura de 1 S 14:12 em lugar do TM e três acepções conferem",
+     "fonte_sha": "e076f16a8042bee2",
+     "pt_antes": "7194ff69e6e8ca52",
+     "pt_depois": "7194ff69e6e8ca52",
+     "links": 17
+    },
+    {
+     "o": 6463,
+     "r": "A",
+     "nota": "50 links, atribuições J/E/H e remissão ao Hofal conferem",
+     "fonte": [
+      "'set up (שׂים, הרים, חציב)': חציב parece erro por הציב (cf. Gn 35:20 ויצב e o par (שׂים, הציב) acima)"
+     ],
+     "fonte_sha": "f6edb39aeefa2628",
+     "pt_antes": "665b4deb0ca26f1b",
+     "pt_depois": "665b4deb0ca26f1b",
+     "links": 50
+    },
+    {
+     "o": 6488,
+     "r": "A",
+     "nota": "96 links, cinco acepções e leituras de Di e Che conferem",
+     "fonte": [
+      "'m. sf. תִּנְצְרֶ֑כָּה' (Pr 2:11): a forma é 3 fs., sujeito תבונה"
+     ],
+     "fonte_sha": "284a3e8fbd5b5853",
+     "pt_antes": "c2625ef95a31cfa6",
+     "pt_depois": "c2625ef95a31cfa6",
+     "links": 96
+    },
+    {
+     "o": 6494,
+     "r": "A",
+     "nota": "Siloé, sinaítico, árabe e 1 Ch 12:32 conforme van d. H conferem",
+     "fonte": [
+      "'וְיִּקֹּב' em 2 K 12:10: o texto é וַיִּקֹּב"
+     ],
+     "fonte_sha": "5412139642ae7d37",
+     "pt_antes": "557eb9416b997457",
+     "pt_depois": "557eb9416b997457",
+     "links": 27
+    },
+    {
+     "o": 6509,
+     "r": "A",
+     "nota": "formas de דם נקי e remissão a מִן 2 d conferem",
+     "fonte_sha": "1437ddfb832310c4",
+     "pt_antes": "e7c40d4e8e0a6993",
+     "pt_depois": "e7c40d4e8e0a6993",
+     "links": 45
+    },
+    {
+     "o": 6519,
+     "r": "A",
+     "nota": "'como (no) varejamento' e símile da escassez conferem",
+     "fonte_sha": "014c05a2cde8f095",
+     "pt_antes": "fc7167216ed5c038",
+     "pt_depois": "fc7167216ed5c038",
+     "links": 2
+    },
+    {
+     "o": 6538,
+     "r": "A",
+     "nota": "acepções 1 a 4 e crítica a Öt conferem; מְשֹׁהַ como na fonte",
+     "fonte": [
+      "'read מְשֹׁהַ' em Ho 8:10: provável erro por מְשֹׁחַ ('ungir')"
+     ],
+     "impresso": "Em Ho 8:10 (acepção 1, fim), ver se a forma após 'read' é מְשֹׁחַ e não מְשֹׁהַ.",
+     "fonte_sha": "aa4a64175f94639c",
+     "pt_antes": "d1883311f9cab4c4",
+     "pt_depois": "d1883311f9cab4c4",
+     "links": 41
+    },
+    {
+     "o": 6560,
+     "r": "A",
+     "nota": "Dt 15:2 traduzido com sujeito e regência corretos",
+     "fonte_sha": "495bef0b939cb954",
+     "pt_antes": "4bbc9db917cd9d0c",
+     "pt_depois": "4bbc9db917cd9d0c",
+     "links": 1
+    },
+    {
+     "o": 6561,
+     "r": "A",
+     "nota": "leituras de Is 44:21, Mi 6:10 e Jb 11:6 conferem",
+     "fonte_sha": "e632492615cceb31",
+     "pt_antes": "46285096302ece0e",
+     "pt_depois": "46285096302ece0e",
+     "links": 11
+    },
+    {
+     "o": 6570,
+     "r": "A",
+     "nota": "glosas latinas, colchetes nossos e tronco Piel conferem",
+     "fonte_sha": "b268b616ea42b126",
+     "pt_antes": "314546108033d4e1",
+     "pt_depois": "314546108033d4e1",
+     "links": 11
+    },
+    {
+     "o": 6571,
+     "r": "A",
+     "nota": "'V.' é o tronco árabe V, corretamente entendido",
+     "fonte": [
+      "'v. seek a thing' é o tronco árabe V, não 'veja'"
+     ],
+     "fonte_sha": "877661727118f606",
+     "pt_antes": "27074e82a4dbfa6c",
+     "pt_depois": "27074e82a4dbfa6c",
+     "links": 1
+    },
+    {
+     "o": 6575,
+     "r": "A",
+     "nota": "'propriamente' por prop. correto; 1 S 30:17 e emenda conferem",
+     "fonte": [
+      "'proposes twilight-breeze' é expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "bee5c7685864e5e9",
+     "pt_antes": "189d88c5ada96e9b",
+     "pt_depois": "189d88c5ada96e9b",
+     "links": 18
+    },
+    {
+     "o": 6577,
+     "r": "C",
+     "nota": "ponto intruso após 'pessoa' no Piel; o resto confere",
+     "edicoes": [
+      {
+       "de": "c. לְ pessoa. ‹43›",
+       "para": "c. לְ pessoa ‹43›",
+       "por": "ponto da abreviação 'pers.' sobrou e corta a frase"
+      }
+     ],
+     "fonte_sha": "6cc6d6faaf52b58f",
+     "pt_antes": "75cc91a0ac155daa",
+     "pt_depois": "600ea04a96b69d1c",
+     "links": 49
+    },
+    {
+     "o": 6579,
+     "r": "A",
+     "nota": "supressões de רוֹמֵי e do versículo atribuídas aos autores certos",
+     "fonte_sha": "00ba356f38072cca",
+     "pt_antes": "a129e648be89c2d5",
+     "pt_depois": "a129e648be89c2d5",
+     "links": 3
+    },
+    {
+     "o": 6597,
+     "r": "A",
+     "nota": "presentes de casamento, ofertas e אִישׁ מַתָּן conferem",
+     "fonte_sha": "427761daa02e377e",
+     "pt_antes": "7af93e6dc6cb3669",
+     "pt_depois": "7af93e6dc6cb3669",
+     "links": 9
+    },
+    {
+     "o": 6603,
+     "r": "A",
+     "nota": "homônimos 1 a 4 e cronologia de Ezequias a Neemias conferem",
+     "fonte_sha": "fe1dd524044a7a00",
+     "pt_antes": "7db691ac68fe6b56",
+     "pt_depois": "7db691ac68fe6b56",
+     "links": 21
+    },
+    {
+     "o": 6607,
+     "r": "A",
+     "nota": "Jb 30:13 e equivalência com נָתַץ conferem",
+     "fonte_sha": "74836b106b9f6ef1",
+     "pt_antes": "415113e40e7f0ffa",
+     "pt_depois": "415113e40e7f0ffa",
+     "links": 1
+    },
+    {
+     "o": 6608,
+     "r": "A",
+     "nota": "forma aramaica(?) e crítica '<' por נִתָּ֑צוּ conferem",
+     "fonte_sha": "06f6cc8e2e9f593d",
+     "pt_antes": "e32f60638b643002",
+     "pt_depois": "e32f60638b643002",
+     "links": 1
+    },
+    {
+     "o": 6621,
+     "r": "A",
+     "nota": "Kt/Qr de Ez 23:42, ditografia e Na 1:10 conferem",
+     "fonte_sha": "0fc2c2c05222951d",
+     "pt_antes": "14f1b1f654c0d0eb",
+     "pt_depois": "14f1b1f654c0d0eb",
+     "links": 14
+    },
+    {
+     "o": 6623,
+     "r": "A",
+     "nota": "Ho 4:18, grego e conjetura de Houtsma conferem",
+     "fonte_sha": "b1091c4816d68d5c",
+     "pt_antes": "a12a3298d6a55b8e",
+     "pt_depois": "a12a3298d6a55b8e",
+     "links": 7
+    },
+    {
+     "o": 6634,
+     "r": "P",
+     "nota": "falta a forma após 'sobre' antes de Kö; o resto confere",
+     "fonte": [
+      "'on—Kö^{ii. 1, 512}': falta a forma comentada"
+     ],
+     "impresso": "Ver a forma ou o sinal entre 'on' e 'Kö ii. 1, 512', no fim do artigo.",
+     "fonte_sha": "b12606418f9e2b54",
+     "pt_antes": "bf4187b777fe1c4d",
+     "pt_depois": "bf4187b777fe1c4d",
+     "links": 2
+    },
+    {
+     "o": 6639,
+     "r": "A",
+     "nota": "1 K 5:29, emenda סֵ֫בֶל, grego e latim conferem",
+     "fonte_sha": "83e8853a13b35241",
+     "pt_antes": "ce8ec0f91220aa8e",
+     "pt_depois": "ce8ec0f91220aa8e",
+     "links": 6
+    },
+    {
+     "o": 6668,
+     "r": "A",
+     "nota": "Mi 2:6, emendas de Now e Buhl e Hofal conferem",
+     "fonte_sha": "e9b2cafd328b99a1",
+     "pt_antes": "4f23cd341a75af87",
+     "pt_depois": "4f23cd341a75af87",
+     "links": 39
+    },
+    {
+     "o": 6694,
+     "r": "A",
+     "nota": "paralelos, símiles e verbo גָּנַב conferem nos 19 links",
+     "fonte": [
+      "'כְּסַעַר בְּיוֹם ס׳' em Am 1:14: o texto é בְּסַעַר"
+     ],
+     "fonte_sha": "88443a47a538e42b",
+     "pt_antes": "5377c17c7096d6b1",
+     "pt_depois": "5377c17c7096d6b1",
+     "links": 19
+    },
+    {
+     "o": 6696,
+     "r": "A",
+     "nota": "dissimilação de מוּל, emenda מִיַּם סוּף e versões conferem",
+     "fonte_sha": "38628f3624bc7f68",
+     "pt_antes": "1a2cda582c1d1ab6",
+     "pt_depois": "1a2cda582c1d1ab6",
+     "links": 2
+    },
+    {
+     "o": 6700,
+     "r": "C",
+     "nota": "resumo trazia 'suprima-se' onde We, Kmp e Benz suprimem",
+     "resumo": "סוּר³: II. סוּר n. pr. de uma porta do templo, שַׁעַר ס׳ (2 K 11:6); We, Kmp e Benz suprimem o versículo como glosa",
+     "fonte_sha": "12c951e7afebadf9",
+     "pt_antes": "3b29fd385f581456",
+     "pt_depois": "3b29fd385f581456",
+     "links": 3
+    },
+    {
+     "o": 6701,
+     "r": "A",
+     "nota": "três acepções e remissão ao verbo em Is 14:25 conferem",
+     "fonte_sha": "0532354617a87e4d",
+     "pt_antes": "0e85aea249da1eff",
+     "pt_depois": "0e85aea249da1eff",
+     "links": 10
+    },
+    {
+     "o": 6709,
+     "r": "A",
+     "nota": "paralelo שָׁחִיס de Is 37:30 e Estrabão conferem",
+     "fonte_sha": "30bdfeecd59fb7ed",
+     "pt_antes": "588628a0a204ceb6",
+     "pt_depois": "588628a0a204ceb6",
+     "links": 2
+    },
+    {
+     "o": 6710,
+     "r": "C",
+     "nota": "resumo dava סֹחֵף como perfeito; é particípio, como no corpo",
+     "fonte": [
+      "'Qal Pf. מָטָר סֹחֵף': a forma é particípio (Pt.); a tradução traz 'Part.'"
+     ],
+     "resumo": "סָחַף: [סָחַף] v. prostrar, derrubar; Qal part., chuva que derruba o cereal (Pr 28:3); Niph., ser prostrado (Je 46:15, texto duvidoso)",
+     "fonte_sha": "90643be98c2084d9",
+     "pt_antes": "990b0e0823e832a9",
+     "pt_depois": "990b0e0823e832a9",
+     "links": 2
+    },
+    {
+     "o": 6711,
+     "r": "P",
+     "nota": "'4 PS' sugere forma siríaca perdida; o resto confere",
+     "fonte": [
+      "'אַסְחַר 4 PS^{2593}': o '4' parece resto de forma siríaca perdida"
+     ],
+     "impresso": "Ver o que está entre אַסְחַר e 'PS 2593' na etimologia, onde a fonte traz '4'.",
+     "fonte_sha": "6cd0d151b4046b0c",
+     "pt_antes": "f8745334a25d84ec",
+     "pt_depois": "f8745334a25d84ec",
+     "links": 36
+    },
+    {
+     "o": 6723,
+     "r": "C",
+     "nota": "vírgula entre sujeito e verbo; 40 links e siglas conferem",
+     "edicoes": [
+      {
+       "de": "(cf. também ‹38›), levaram",
+       "para": "(cf. também ‹38›) levaram",
+       "por": "vírgula separava o sujeito do verbo"
+      }
+     ],
+     "fonte_sha": "175c0cf277dd3be4",
+     "pt_antes": "132e2dee33564b46",
+     "pt_depois": "669f7cf291edc428",
+     "links": 40
+    }
+   ]
+  }
+ ]
+}

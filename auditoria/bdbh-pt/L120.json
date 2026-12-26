@@ -1,0 +1,998 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L120",
+   "quando": "2026-12-25T01:21:04+00:00",
+   "resultado": {
+    "A": 84,
+    "C": 11
+   },
+   "artigos": [
+    {
+     "o": 5137,
+     "r": "A",
+     "nota": "Is 8:1 e 8:3; glosa literal do nome conferida",
+     "fonte_sha": "2e9d169cacbdcb83",
+     "pt_antes": "887e08984474d6d5",
+     "pt_depois": "887e08984474d6d5",
+     "links": 2
+    },
+    {
+     "o": 5138,
+     "r": "A",
+     "nota": "glosas assírias enviar/missiva/presente conferem",
+     "fonte_sha": "a5d73fdde44f977d",
+     "pt_antes": "e727d4a289a44f39",
+     "pt_depois": "e727d4a289a44f39",
+     "links": 0
+    },
+    {
+     "o": 5139,
+     "r": "A",
+     "nota": "árabe mahr, aramaico e três refs. conferem; Dt 22:23 é nota de Dr",
+     "fonte_sha": "8a201b155b705639",
+     "pt_antes": "a559e848f36dfcc0",
+     "pt_depois": "a559e848f36dfcc0",
+     "links": 4
+    },
+    {
+     "o": 5140,
+     "r": "A",
+     "nota": "Sl 16:4 'obter em troca' e texto duvidoso mantidos",
+     "fonte_sha": "a60a6cfca560460e",
+     "pt_antes": "974b2647e6c83227",
+     "pt_depois": "974b2647e6c83227",
+     "links": 2
+    },
+    {
+     "o": 5141,
+     "r": "A",
+     "nota": "remissão a תלל: abre o verbete certo",
+     "fonte_sha": "880ee87443ed084b",
+     "pt_antes": "880ee87443ed084b",
+     "pt_depois": "880ee87443ed084b",
+     "links": 1
+    },
+    {
+     "o": 5142,
+     "r": "A",
+     "nota": "formas árabes, etiópica, siríaca e sabeia nas línguas certas",
+     "fonte_sha": "9081f8cfeb7dca05",
+     "pt_antes": "c7d8888b26320247",
+     "pt_depois": "c7d8888b26320247",
+     "links": 0
+    },
+    {
+     "o": 5143,
+     "r": "A",
+     "nota": "glosa água e identidade com מַי conferem",
+     "fonte_sha": "6779be418c803220",
+     "pt_antes": "bf1a88724b574b0d",
+     "pt_depois": "bf1a88724b574b0d",
+     "links": 0
+    },
+    {
+     "o": 5144,
+     "r": "C",
+     "nota": "dois versículos de שְׂדֵה מוֹאָב emendados e inglês residual removido",
+     "edicoes": [
+      {
+       "de": "Schr^{ COT Gloss., and on Gn 19, 37}",
+       "para": "Schr^{ COT Gloss., e sobre Gn 19, 37}",
+       "por": "inglês residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Genesis 36:35",
+       "tipo": "emenda",
+       "por": "36:35 traz בשדה מואב; 36:25 não"
+      },
+      {
+       "n": 21,
+       "alvo": "Numbers 21:20",
+       "tipo": "emenda",
+       "por": "21:20 traz בשדה מואב; 15:20 não"
+      }
+     ],
+     "fonte": [
+      "Gn 36:25 por 36:35",
+      "Nu 15:20 por 21:20"
+     ],
+     "fonte_sha": "a2092756cba31285",
+     "pt_antes": "8213f79b3683689b",
+     "pt_depois": "7a2b5830772b5f35",
+     "links": 51
+    },
+    {
+     "o": 5145,
+     "r": "A",
+     "nota": "flexões, coletivo e usos em Rute conferidos",
+     "fonte_sha": "6c130c35aab95b43",
+     "pt_antes": "22d58ded92ea5a23",
+     "pt_depois": "22d58ded92ea5a23",
+     "links": 26
+    },
+    {
+     "o": 5146,
+     "r": "C",
+     "nota": "link abria circuncidar; מוֹאל é variante de I. מוּל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מוּל",
+       "tipo": "lexico",
+       "por": "מוֹאל (Ne 12:38) é tratado em I. מוּל, frente"
+      }
+     ],
+     "fonte_sha": "a2770e18a6a67190",
+     "pt_antes": "a2770e18a6a67190",
+     "pt_depois": "a2770e18a6a67190",
+     "links": 1
+    },
+    {
+     "o": 5147,
+     "r": "A",
+     "nota": "remissão a מָבוֹא e בוא: abre o verbete certo",
+     "fonte_sha": "a28d8356f5c6040b",
+     "pt_antes": "e268be57bf39636e",
+     "pt_depois": "e268be57bf39636e",
+     "links": 2
+    },
+    {
+     "o": 5148,
+     "r": "A",
+     "nota": "Qal/Niph./Poel/Hitpoel; ‹31› é '3 f. pl.', já sem destino",
+     "fonte": [
+      "'Poʿ. Hithpoʿl.' com 'Poʿ.' sobrando e 'Ni. inf. abs.' (Is 14:31) deslocado para o fim"
+     ],
+     "fonte_sha": "df6518b85d82586a",
+     "pt_antes": "b13c6981f8f2faac",
+     "pt_depois": "b13c6981f8f2faac",
+     "links": 36
+    },
+    {
+     "o": 5149,
+     "r": "A",
+     "nota": "forma secundária de מדד; glosas árabes conferem",
+     "fonte_sha": "ebd5f4f13fc8c716",
+     "pt_antes": "6acf9b24ee0643da",
+     "pt_depois": "6acf9b24ee0643da",
+     "links": 0
+    },
+    {
+     "o": 5150,
+     "r": "C",
+     "nota": "sujeito da supressão, sigla TM e ordem da glosa 2c",
+     "edicoes": [
+      {
+       "de": "(suprimido 𝔖 Co ToyHpt^{.} Berthol)",
+       "para": "(suprimido por 𝔖 Co ToyHpt^{.} Berthol)",
+       "por": "são os autores que suprimem; faltava a regência"
+      },
+      {
+       "de": "(e ‹102› MT, mas",
+       "para": "(e ‹102› TM, mas",
+       "por": "sigla inglesa residual"
+      },
+      {
+       "de": "<i>diário</i> (manhã e tarde) <i>holocausto</i>",
+       "para": "<i>holocausto diário</i> (manhã e tarde)",
+       "por": "ordem inglesa das palavras"
+      }
+     ],
+     "fonte": [
+      "אֲרֻחַת מ׳ por אֲרֻחַת ת׳ (2 K 25:30 traz ארחת תמיד)"
+     ],
+     "fonte_sha": "c7033a44c3ada3b2",
+     "pt_antes": "bf9029706249d5f9",
+     "pt_depois": "34b3489c494492d0",
+     "links": 107
+    },
+    {
+     "o": 5151,
+     "r": "A",
+     "nota": "suposição de Ke Or e remissão a מדד Po.",
+     "fonte_sha": "21d2af5dc90d9114",
+     "pt_antes": "2a43802c0a918e47",
+     "pt_depois": "2a43802c0a918e47",
+     "links": 2
+    },
+    {
+     "o": 5152,
+     "r": "A",
+     "nota": "remissão simples a ידע, sem link",
+     "fonte_sha": "a236b8fe48f26e07",
+     "pt_antes": "a236b8fe48f26e07",
+     "pt_depois": "a236b8fe48f26e07",
+     "links": 0
+    },
+    {
+     "o": 5153,
+     "r": "C",
+     "nota": "'read' residual em Sl 140:11; demais troncos e refs. conferem",
+     "edicoes": [
+      {
+       "de": "< read <span dir=\"rtl\">",
+       "para": "< leia-se <span dir=\"rtl\">",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "f8d395cceda61d20",
+     "pt_antes": "792ed467df5c647b",
+     "pt_depois": "c679a53107715fa4",
+     "links": 53
+    },
+    {
+     "o": 5154,
+     "r": "A",
+     "nota": "três acepções, negação e Na 1:13 conferem",
+     "fonte_sha": "38dfa8d295f2c19d",
+     "pt_antes": "77ccad5b1fa433a6",
+     "pt_depois": "77ccad5b1fa433a6",
+     "links": 9
+    },
+    {
+     "o": 5155,
+     "r": "A",
+     "nota": "versículos soltos de Jr 27–28 e homônimo עֹל (jugo) conferem",
+     "fonte_sha": "ec0a79eb86098050",
+     "pt_antes": "7b24a06ca045ff33",
+     "pt_depois": "7b24a06ca045ff33",
+     "links": 25
+    },
+    {
+     "o": 5156,
+     "r": "A",
+     "nota": "glosas aramaicas e siríacas; Lv 25 e 27 com siglas H/P",
+     "fonte_sha": "8437ad428fe3feff",
+     "pt_antes": "a2d67305c82af28a",
+     "pt_depois": "a2d67305c82af28a",
+     "links": 6
+    },
+    {
+     "o": 5157,
+     "r": "C",
+     "nota": "Êx 28:37 e dois ajustes gramaticais",
+     "edicoes": [
+      {
+       "de": "de posição, <i>junto a</i> (v. מן <b>1 c</b>) <i>frente de</i>",
+       "para": "de posição, <i>junto à</i> (v. מן <b>1 c</b>) <i>frente de</i>",
+       "por": "faltava o artigo"
+      },
+      {
+       "de": "ide a eles",
+       "para": "vai a eles",
+       "por": "וּבָאתָ é singular, dirigido a Davi"
+      }
+     ],
+     "refs": [
+      {
+       "n": 24,
+       "alvo": "Exodus 28:37",
+       "tipo": "contexto",
+       "por": "28:37 traz אל מול פני המצנפת; 39:37 não; o 39:18 era só paralelo"
+      }
+     ],
+     "fonte_sha": "7b21180648ead513",
+     "pt_antes": "d82551f124895f68",
+     "pt_depois": "048297319873e37f",
+     "links": 37
+    },
+    {
+     "o": 5158,
+     "r": "A",
+     "nota": "Hiph. do Sl 118 com De, Che, Bae e gregos conferido",
+     "fonte_sha": "096907430a3397ec",
+     "pt_antes": "365ecf403cd2b966",
+     "pt_depois": "365ecf403cd2b966",
+     "links": 61
+    },
+    {
+     "o": 5159,
+     "r": "A",
+     "nota": "Ex 4:26 'por causa da/em relação à' confere",
+     "fonte_sha": "281950e32207d955",
+     "pt_antes": "d46470597ccb4977",
+     "pt_depois": "d46470597ccb4977",
+     "links": 1
+    },
+    {
+     "o": 5160,
+     "r": "A",
+     "nota": "remissão a ילד: abre o verbete certo",
+     "fonte_sha": "976c288ce0da25ec",
+     "pt_antes": "976c288ce0da25ec",
+     "pt_depois": "976c288ce0da25ec",
+     "links": 1
+    },
+    {
+     "o": 5161,
+     "r": "A",
+     "nota": "remissão a מְאוּם: abre o verbete certo",
+     "fonte_sha": "d808a9b737186b52",
+     "pt_antes": "d808a9b737186b52",
+     "pt_depois": "d808a9b737186b52",
+     "links": 1
+    },
+    {
+     "o": 5162,
+     "r": "A",
+     "nota": "remissão a מְמוּכָן: abre o verbete certo",
+     "fonte_sha": "34c98dfd2159f380",
+     "pt_antes": "34c98dfd2159f380",
+     "pt_depois": "34c98dfd2159f380",
+     "links": 1
+    },
+    {
+     "o": 5163,
+     "r": "A",
+     "nota": "remissão a מין: abre o verbete certo",
+     "fonte_sha": "4eb963e808335694",
+     "pt_antes": "4eb963e808335694",
+     "pt_depois": "4eb963e808335694",
+     "links": 1
+    },
+    {
+     "o": 5164,
+     "r": "A",
+     "nota": "remissão a סבב: abre o verbete certo",
+     "fonte_sha": "4bbd2289e6d25fd2",
+     "pt_antes": "4bbd2289e6d25fd2",
+     "pt_depois": "4bbd2289e6d25fd2",
+     "links": 1
+    },
+    {
+     "o": 5165,
+     "r": "A",
+     "nota": "remissão a יסד: abre o verbete certo",
+     "fonte_sha": "ef42f9df0fd26a1b",
+     "pt_antes": "ef42f9df0fd26a1b",
+     "pt_depois": "ef42f9df0fd26a1b",
+     "links": 1
+    },
+    {
+     "o": 5166,
+     "r": "A",
+     "nota": "remissão a סכך: abre o verbete certo",
+     "fonte_sha": "d55c149513625b08",
+     "pt_antes": "d55c149513625b08",
+     "pt_depois": "d55c149513625b08",
+     "links": 1
+    },
+    {
+     "o": 5167,
+     "r": "A",
+     "nota": "remissão a אסר: abre o verbete certo",
+     "fonte_sha": "112f0e9201d1a103",
+     "pt_antes": "112f0e9201d1a103",
+     "pt_depois": "112f0e9201d1a103",
+     "links": 1
+    },
+    {
+     "o": 5168,
+     "r": "A",
+     "nota": "remissão a יסר: abre o verbete certo",
+     "fonte_sha": "feee40e455feb813",
+     "pt_antes": "feee40e455feb813",
+     "pt_depois": "feee40e455feb813",
+     "links": 1
+    },
+    {
+     "o": 5169,
+     "r": "A",
+     "nota": "remissão a יעד e colchetes conferem",
+     "fonte_sha": "217271462b0a719e",
+     "pt_antes": "217271462b0a719e",
+     "pt_depois": "217271462b0a719e",
+     "links": 0
+    },
+    {
+     "o": 5170,
+     "r": "A",
+     "nota": "remissão a מַֽעַדְיָה: abre o verbete certo",
+     "fonte_sha": "d57ac8656c4b9920",
+     "pt_antes": "d57ac8656c4b9920",
+     "pt_depois": "d57ac8656c4b9920",
+     "links": 1
+    },
+    {
+     "o": 5171,
+     "r": "A",
+     "nota": "remissão a מעד: abre o verbete certo",
+     "fonte_sha": "21399378d744602f",
+     "pt_antes": "21399378d744602f",
+     "pt_depois": "21399378d744602f",
+     "links": 1
+    },
+    {
+     "o": 5172,
+     "r": "A",
+     "nota": "remissão a II. עוף: abre o verbete certo",
+     "fonte_sha": "0d4788a1dfb37e19",
+     "pt_antes": "0d4788a1dfb37e19",
+     "pt_depois": "0d4788a1dfb37e19",
+     "links": 1
+    },
+    {
+     "o": 5173,
+     "r": "A",
+     "nota": "remissão a יעץ: abre o verbete certo",
+     "fonte_sha": "8f6cf840733086d1",
+     "pt_antes": "8f6cf840733086d1",
+     "pt_depois": "8f6cf840733086d1",
+     "links": 1
+    },
+    {
+     "o": 5174,
+     "r": "A",
+     "nota": "remissão a עוק: abre o verbete certo",
+     "fonte_sha": "6fba35222e11dbcd",
+     "pt_antes": "6fba35222e11dbcd",
+     "pt_depois": "6fba35222e11dbcd",
+     "links": 1
+    },
+    {
+     "o": 5175,
+     "r": "C",
+     "nota": "link abria II. פזז, ágil",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, פָּזַז",
+       "tipo": "lexico",
+       "por": "מוּפָז é Hoph. de I. פזז, refinar"
+      }
+     ],
+     "fonte_sha": "10ab9dfb31b3cd7f",
+     "pt_antes": "10ab9dfb31b3cd7f",
+     "pt_depois": "10ab9dfb31b3cd7f",
+     "links": 1
+    },
+    {
+     "o": 5176,
+     "r": "A",
+     "nota": "remissão a מיפעת e יפע: abre o verbete certo",
+     "fonte_sha": "11f2a0d03a809141",
+     "pt_antes": "79a3d8a0b29e0059",
+     "pt_depois": "79a3d8a0b29e0059",
+     "links": 2
+    },
+    {
+     "o": 5177,
+     "r": "A",
+     "nota": "remissão a אפת: abre o verbete certo",
+     "fonte_sha": "69b20e80b94a868e",
+     "pt_antes": "69b20e80b94a868e",
+     "pt_depois": "69b20e80b94a868e",
+     "links": 1
+    },
+    {
+     "o": 5178,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido confere",
+     "fonte_sha": "abd9acc104725278",
+     "pt_antes": "fc1f1b6344c1877e",
+     "pt_depois": "fc1f1b6344c1877e",
+     "links": 0
+    },
+    {
+     "o": 5179,
+     "r": "A",
+     "nota": "palha sempre com כְּ; paralelos e Is 41:15 conferem",
+     "fonte_sha": "91b53e34e26d4ff0",
+     "pt_antes": "18b2ac8365d4e461",
+     "pt_depois": "18b2ac8365d4e461",
+     "links": 11
+    },
+    {
+     "o": 5180,
+     "r": "A",
+     "nota": "remissão a יצא: abre o verbete certo",
+     "fonte_sha": "f087640383b14c92",
+     "pt_antes": "f087640383b14c92",
+     "pt_depois": "f087640383b14c92",
+     "links": 1
+    },
+    {
+     "o": 5181,
+     "r": "A",
+     "nota": "remissão a יצק: abre o verbete certo",
+     "fonte_sha": "8135257ef5dcb76a",
+     "pt_antes": "8135257ef5dcb76a",
+     "pt_depois": "8135257ef5dcb76a",
+     "links": 1
+    },
+    {
+     "o": 5182,
+     "r": "A",
+     "nota": "link já corrigido na tabela para צוּק (I)",
+     "fonte_sha": "9d9491f3c860c009",
+     "pt_antes": "9d9491f3c860c009",
+     "pt_depois": "9d9491f3c860c009",
+     "links": 1
+    },
+    {
+     "o": 5183,
+     "r": "A",
+     "nota": "Pael e Afel aramaicos; Sl 73:8 confere",
+     "fonte_sha": "52d3333fc49892a9",
+     "pt_antes": "8623ad2a2489b2b7",
+     "pt_depois": "8623ad2a2489b2b7",
+     "links": 1
+    },
+    {
+     "o": 5184,
+     "r": "A",
+     "nota": "remissão a יקד: abre o verbete certo",
+     "fonte_sha": "10f3d41ea6fc7e7c",
+     "pt_antes": "10f3d41ea6fc7e7c",
+     "pt_depois": "10f3d41ea6fc7e7c",
+     "links": 1
+    },
+    {
+     "o": 5185,
+     "r": "A",
+     "nota": "remissão a יקשׁ: abre o verbete certo",
+     "fonte_sha": "5a8c779277470ce7",
+     "pt_antes": "5a8c779277470ce7",
+     "pt_depois": "5a8c779277470ce7",
+     "links": 1
+    },
+    {
+     "o": 5186,
+     "r": "A",
+     "nota": "trocar/mudar; 'propõem' cabe a Krochm e Gr; Sl 46:7b confere",
+     "fonte_sha": "4a8590ef39918b03",
+     "pt_antes": "24959492f35ef874",
+     "pt_depois": "24959492f35ef874",
+     "links": 22
+    },
+    {
+     "o": 5187,
+     "r": "A",
+     "nota": "Jó 20:18 com emenda de Bu e Jó 15:31 conferem",
+     "fonte_sha": "0c22a20af6a3814e",
+     "pt_antes": "e22e1c05277d1c74",
+     "pt_depois": "e22e1c05277d1c74",
+     "links": 9
+    },
+    {
+     "o": 5188,
+     "r": "A",
+     "nota": "remissão a מרר: abre o verbete certo",
+     "fonte_sha": "e8ad4930dc3ed1d7",
+     "pt_antes": "e8ad4930dc3ed1d7",
+     "pt_depois": "e8ad4930dc3ed1d7",
+     "links": 1
+    },
+    {
+     "o": 5189,
+     "r": "C",
+     "nota": "link abria o adjetivo remissivo, não o verbo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, יָרֵא",
+       "tipo": "lexico",
+       "por": "raiz de מוֹרָא; o verbete ירא² só remete ao verbo"
+      }
+     ],
+     "fonte_sha": "413418593f778b4b",
+     "pt_antes": "413418593f778b4b",
+     "pt_depois": "413418593f778b4b",
+     "links": 1
+    },
+    {
+     "o": 5190,
+     "r": "A",
+     "nota": "trenó de debulha, relha e grade; Araúna e Davi conferem",
+     "fonte": [
+      "نَيرٌجْ com vogais impossíveis (provável نَيْرَجٌ)"
+     ],
+     "impresso": "vogais da segunda forma árabe, depois de نَوْرَجٌ (fonte: نَيرٌجْ)",
+     "fonte_sha": "29fad9d83e110d70",
+     "pt_antes": "a1a25debe5f542af",
+     "pt_depois": "a1a25debe5f542af",
+     "links": 7
+    },
+    {
+     "o": 5191,
+     "r": "A",
+     "nota": "remissão a ירד: abre o verbete certo",
+     "fonte_sha": "98984a29867247c2",
+     "pt_antes": "98984a29867247c2",
+     "pt_depois": "98984a29867247c2",
+     "links": 1
+    },
+    {
+     "o": 5192,
+     "r": "C",
+     "nota": "link abria o adjetivo remissivo, não o verbo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, יָרֵא",
+       "tipo": "lexico",
+       "por": "raiz de I. מוֹרָה; o verbete ירא² só remete ao verbo"
+      }
+     ],
+     "fonte_sha": "87a4dd619f04e37a",
+     "pt_antes": "87a4dd619f04e37a",
+     "pt_depois": "87a4dd619f04e37a",
+     "links": 1
+    },
+    {
+     "o": 5193,
+     "r": "A",
+     "nota": "navalha; hipótese de We e três refs. conferem",
+     "fonte_sha": "3f67c728d04d5f9f",
+     "pt_antes": "5456fc24dbcda429",
+     "pt_depois": "5456fc24dbcda429",
+     "links": 3
+    },
+    {
+     "o": 5194,
+     "r": "A",
+     "nota": "remissão a ירה: abre o verbete certo",
+     "fonte_sha": "01410d174367fd3d",
+     "pt_antes": "01410d174367fd3d",
+     "pt_depois": "01410d174367fd3d",
+     "links": 1
+    },
+    {
+     "o": 5195,
+     "r": "A",
+     "nota": "remissão a מֹרִיָּה: abre o verbete certo",
+     "fonte_sha": "ec577c7ecc7449fc",
+     "pt_antes": "ec577c7ecc7449fc",
+     "pt_depois": "ec577c7ecc7449fc",
+     "links": 1
+    },
+    {
+     "o": 5196,
+     "r": "A",
+     "nota": "remissão a ירשׁ: abre o verbete certo",
+     "fonte_sha": "2cbd35a329fe68c0",
+     "pt_antes": "2cbd35a329fe68c0",
+     "pt_depois": "2cbd35a329fe68c0",
+     "links": 1
+    },
+    {
+     "o": 5197,
+     "r": "A",
+     "nota": "Qal/Hiph., Qr/Kt de Pr 17:13 e Mq 2:4 conferem",
+     "fonte_sha": "4c4b4d49967fa32c",
+     "pt_antes": "3aa057fc203b5e39",
+     "pt_depois": "3aa057fc203b5e39",
+     "links": 26
+    },
+    {
+     "o": 5198,
+     "r": "A",
+     "nota": "Jz 16:26 Qr/Kt e emenda וַהֲמִשֵּׁנִי conferem",
+     "fonte_sha": "fa35d782d3b8ba45",
+     "pt_antes": "7fcf2fbecd782e64",
+     "pt_depois": "7fcf2fbecd782e64",
+     "links": 5
+    },
+    {
+     "o": 5199,
+     "r": "A",
+     "nota": "remissão a ישׁב: abre o verbete certo",
+     "fonte_sha": "bb7e9ba71cd5059a",
+     "pt_antes": "bb7e9ba71cd5059a",
+     "pt_depois": "bb7e9ba71cd5059a",
+     "links": 1
+    },
+    {
+     "o": 5200,
+     "r": "A",
+     "nota": "levita filho de Merari; formas gregas intactas",
+     "fonte_sha": "90957f94cee0aa24",
+     "pt_antes": "755ed43b020e72b0",
+     "pt_depois": "755ed43b020e72b0",
+     "links": 8
+    },
+    {
+     "o": 5201,
+     "r": "A",
+     "nota": "artigo e coletivo; Nm 3:33 e 26:58",
+     "fonte_sha": "5a42c2bb09db5d38",
+     "pt_antes": "8620aeb703c86e75",
+     "pt_depois": "8620aeb703c86e75",
+     "links": 2
+    },
+    {
+     "o": 5202,
+     "r": "A",
+     "nota": "remissão a ישׁע: abre o verbete certo",
+     "fonte_sha": "d7c7379db0497b25",
+     "pt_antes": "d7c7379db0497b25",
+     "pt_depois": "d7c7379db0497b25",
+     "links": 1
+    },
+    {
+     "o": 5204,
+     "r": "A",
+     "nota": "três acepções; pena capital e portas da morte conferem",
+     "fonte_sha": "a838b9a42d63c62a",
+     "pt_antes": "892f35b9afc234f1",
+     "pt_depois": "892f35b9afc234f1",
+     "links": 60
+    },
+    {
+     "o": 5205,
+     "r": "A",
+     "nota": "Sl 73:4 e as duas remissões conferem",
+     "fonte_sha": "0ee3cdb463f0f7ee",
+     "pt_antes": "26359e2ee27577a1",
+     "pt_depois": "26359e2ee27577a1",
+     "links": 3
+    },
+    {
+     "o": 5206,
+     "r": "A",
+     "nota": "Jr 16:4, Ez 28:8 e Qr de 2 Rs 11:2 conferem",
+     "fonte_sha": "dfd9caa4ef7921aa",
+     "pt_antes": "1e4a6a62ea0465de",
+     "pt_depois": "1e4a6a62ea0465de",
+     "links": 4
+    },
+    {
+     "o": 5207,
+     "r": "A",
+     "nota": "'filhos da morte' e remissão à acepção 2 conferem",
+     "fonte_sha": "614dd9b45a75002f",
+     "pt_antes": "759f6f59252ec8ba",
+     "pt_depois": "759f6f59252ec8ba",
+     "links": 3
+    },
+    {
+     "o": 5208,
+     "r": "A",
+     "nota": "remissão a יתר: abre o verbete certo",
+     "fonte_sha": "7a26c8d359a86395",
+     "pt_antes": "7a26c8d359a86395",
+     "pt_depois": "7a26c8d359a86395",
+     "links": 1
+    },
+    {
+     "o": 5209,
+     "r": "A",
+     "nota": "remissão a זבח: abre o verbete certo",
+     "fonte_sha": "51fa0b9e273c55e0",
+     "pt_antes": "51fa0b9e273c55e0",
+     "pt_depois": "51fa0b9e273c55e0",
+     "links": 1
+    },
+    {
+     "o": 5210,
+     "r": "A",
+     "nota": "remissão a זְבֻל e זבל: abre o verbete certo",
+     "fonte_sha": "75ca40795fbdaa5f",
+     "pt_antes": "ca6f1eb616937331",
+     "pt_depois": "ca6f1eb616937331",
+     "links": 2
+    },
+    {
+     "o": 5211,
+     "r": "A",
+     "nota": "siríaco, targum e árabe denominativo conferem",
+     "fonte_sha": "8776c84abb872564",
+     "pt_antes": "d5a5542e55c4d520",
+     "pt_depois": "d5a5542e55c4d520",
+     "links": 0
+    },
+    {
+     "o": 5212,
+     "r": "A",
+     "nota": "vinho misturado; nota da Tosafoth confere",
+     "fonte_sha": "166f54b7c2c7e59d",
+     "pt_antes": "7e2181f1571ad7cc",
+     "pt_depois": "7e2181f1571ad7cc",
+     "links": 1
+    },
+    {
+     "o": 5213,
+     "r": "A",
+     "nota": "árabe mazza e nota de Dr em Dt 32:24 conferem",
+     "fonte_sha": "e1a44f5224f58988",
+     "pt_antes": "111b25ead33c2085",
+     "pt_depois": "111b25ead33c2085",
+     "links": 1
+    },
+    {
+     "o": 5214,
+     "r": "A",
+     "nota": "Is 5:13 é emenda de Ew e outros, legítima",
+     "fonte_sha": "c10295d4aba75fcd",
+     "pt_antes": "850d9e85fee73f4e",
+     "pt_depois": "850d9e85fee73f4e",
+     "links": 2
+    },
+    {
+     "o": 5215,
+     "r": "A",
+     "nota": "neto de Esaú; variantes gregas conferem",
+     "fonte_sha": "a2bcc8cf0d408347",
+     "pt_antes": "b1336901472ad7a7",
+     "pt_depois": "b1336901472ad7a7",
+     "links": 3
+    },
+    {
+     "o": 5216,
+     "r": "A",
+     "nota": "remissão a זוה: abre o verbete certo",
+     "fonte_sha": "c1fdca39cec73bf3",
+     "pt_antes": "c1fdca39cec73bf3",
+     "pt_depois": "c1fdca39cec73bf3",
+     "links": 1
+    },
+    {
+     "o": 5217,
+     "r": "A",
+     "nota": "remissão a זוז: abre o verbete certo",
+     "fonte_sha": "8a08744308c40834",
+     "pt_antes": "8a08744308c40834",
+     "pt_depois": "8a08744308c40834",
+     "links": 1
+    },
+    {
+     "o": 5218,
+     "r": "A",
+     "nota": "remissão a זון: abre o verbete certo",
+     "fonte_sha": "81aea91b1d7268b3",
+     "pt_antes": "81aea91b1d7268b3",
+     "pt_depois": "81aea91b1d7268b3",
+     "links": 1
+    },
+    {
+     "o": 5219,
+     "r": "A",
+     "nota": "remissão a זוּר: abre o verbete certo",
+     "fonte_sha": "67cf7fd15989647f",
+     "pt_antes": "67cf7fd15989647f",
+     "pt_depois": "67cf7fd15989647f",
+     "links": 1
+    },
+    {
+     "o": 5220,
+     "r": "A",
+     "nota": "remissão a II. מזר: abre o verbete certo",
+     "fonte_sha": "bd60fdab76eeb3e0",
+     "pt_antes": "c4632dfc38803abb",
+     "pt_depois": "c4632dfc38803abb",
+     "links": 1
+    },
+    {
+     "o": 5221,
+     "r": "A",
+     "nota": "empréstimo egípcio; Sl 109:19 e Is 23:10 conferem",
+     "fonte_sha": "8cfa8c6a5baa82e6",
+     "pt_antes": "bef9e6eb8953da25",
+     "pt_depois": "bef9e6eb8953da25",
+     "links": 2
+    },
+    {
+     "o": 5222,
+     "r": "C",
+     "nota": "resumo traduzia a citação, não o lema",
+     "resumo": "מְזִיחַ: subst. m., cinto; somente no constructo (Jó 12:21).",
+     "fonte_sha": "f9120e97a585305a",
+     "pt_antes": "08976359e465840f",
+     "pt_depois": "08976359e465840f",
+     "links": 1
+    },
+    {
+     "o": 5223,
+     "r": "C",
+     "nota": "link abria a raiz de 'pontudo', não o verbo ouvir",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אָזַן",
+       "tipo": "lexico",
+       "por": "מֵזִין (Pr 17:4) é particípio Hiph. de I. אָזַן"
+      }
+     ],
+     "fonte_sha": "3067eb8d58a4c8d8",
+     "pt_antes": "3067eb8d58a4c8d8",
+     "pt_depois": "3067eb8d58a4c8d8",
+     "links": 1
+    },
+    {
+     "o": 5224,
+     "r": "C",
+     "nota": "link abria זָכָר, macho",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, זָכַר",
+       "tipo": "lexico",
+       "por": "מַזְכִּיר vem do verbo זָכַר, lembrar"
+      }
+     ],
+     "fonte_sha": "b01189dd1d7a05aa",
+     "pt_antes": "b01189dd1d7a05aa",
+     "pt_depois": "b01189dd1d7a05aa",
+     "links": 1
+    },
+    {
+     "o": 5225,
+     "r": "A",
+     "nota": "Jó 38:32 traz מזרות, comparação legítima; línguas conferem",
+     "fonte_sha": "f22ed25d96f91ff1",
+     "pt_antes": "7471386254382c34",
+     "pt_depois": "7471386254382c34",
+     "links": 2
+    },
+    {
+     "o": 5226,
+     "r": "A",
+     "nota": "remissão a זלג: abre o verbete certo",
+     "fonte_sha": "0f444bbf932c6493",
+     "pt_antes": "0f444bbf932c6493",
+     "pt_depois": "0f444bbf932c6493",
+     "links": 1
+    },
+    {
+     "o": 5227,
+     "r": "A",
+     "nota": "remissão a זמם: abre o verbete certo",
+     "fonte_sha": "806069edef6b6567",
+     "pt_antes": "806069edef6b6567",
+     "pt_depois": "806069edef6b6567",
+     "links": 1
+    },
+    {
+     "o": 5228,
+     "r": "A",
+     "nota": "remissão a I. זמר: abre o verbete certo",
+     "fonte_sha": "0442f54bd2b04ba4",
+     "pt_antes": "0442f54bd2b04ba4",
+     "pt_depois": "0442f54bd2b04ba4",
+     "links": 1
+    },
+    {
+     "o": 5229,
+     "r": "A",
+     "nota": "remissão a II. זמר: abre o verbete certo",
+     "fonte_sha": "10bcfb2fdacd9804",
+     "pt_antes": "10bcfb2fdacd9804",
+     "pt_depois": "10bcfb2fdacd9804",
+     "links": 1
+    },
+    {
+     "o": 5230,
+     "r": "A",
+     "nota": "remissão a זוע: abre o verbete certo",
+     "fonte_sha": "26e6d2fd46ffcc7d",
+     "pt_antes": "26e6d2fd46ffcc7d",
+     "pt_depois": "26e6d2fd46ffcc7d",
+     "links": 1
+    },
+    {
+     "o": 5231,
+     "r": "A",
+     "nota": "remissão a זער: abre o verbete certo",
+     "fonte_sha": "cf3a6ac2bb566f7c",
+     "pt_antes": "cf3a6ac2bb566f7c",
+     "pt_depois": "cf3a6ac2bb566f7c",
+     "links": 1
+    },
+    {
+     "o": 5232,
+     "r": "A",
+     "nota": "três línguas e glosas 'estragado/pútrido' conferem",
+     "fonte_sha": "418472cb470b78e3",
+     "pt_antes": "eb48fe1daf42c841",
+     "pt_depois": "eb48fe1daf42c841",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

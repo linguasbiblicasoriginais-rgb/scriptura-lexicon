@@ -1,0 +1,592 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A02",
+   "quando": "2026-12-24T15:31:23+00:00",
+   "resultado": {
+    "C": 37,
+    "P": 2,
+    "A": 6
+   },
+   "artigos": [
+    {
+     "o": 168,
+     "r": "C",
+     "nota": "contagens, troncos e Je 5:31 conferem; só o resumo era genérico",
+     "resumo": "אָהֵב: verbo, amar; amor humano, apetites, amor a Deus e amor divino; nifal, ser amável; piel, amigos ou amantes.",
+     "fonte_sha": "5df7348403a49a03",
+     "pt_antes": "297e24bac436d4b8",
+     "pt_depois": "297e24bac436d4b8",
+     "links": 226
+    },
+    {
+     "o": 169,
+     "r": "C",
+     "nota": "amores em Os 8.9 e corça de Pv 5.19 conferem; resumo refeito",
+     "resumo": "אַ֫הַב: substantivo masculino, só no plural; amores, relações amorosas; corça amorosa (Pv 5.19).",
+     "fonte": [
+      "יַעֲלַת הֵן por יַעֲלַת חֵן (Pr 5:19)"
+     ],
+     "fonte_sha": "e4ca01652f5c54ee",
+     "pt_antes": "372bcd10b1256099",
+     "pt_depois": "372bcd10b1256099",
+     "links": 2
+    },
+    {
+     "o": 175,
+     "r": "C",
+     "nota": "interjeição e fórmula com אֲדֹנָי conferem; resumo refeito",
+     "resumo": "אֲהָהּ: interjeição, ai!; com ל, ai do dia!; frequente em «ai, Senhor YHWH!».",
+     "fonte_sha": "f63865803885047a",
+     "pt_antes": "27caf83e988e9c51",
+     "pt_depois": "27caf83e988e9c51",
+     "links": 15
+    },
+    {
+     "o": 179,
+     "r": "C",
+     "nota": "'v' lido como 'ver' e 'afar off' enfraquecido; resto confere",
+     "edicoes": [
+      {
+       "de": "fora do acampamento, a certa distância, na qual",
+       "para": "fora do acampamento, bem longe, na qual",
+       "por": "'afar off' (Êx 33.7, הַרְחֵק) = longe"
+      },
+      {
+       "de": "chamada א׳ יוֹסֵף; ver o versículo ‹75›",
+       "para": "chamada א׳ יוֹסֵף no versículo ‹75›",
+       "por": "'v' da fonte = versículo, não 'ver'"
+      },
+      {
+       "de": "(הָא׳); ver os versículos ‹82›",
+       "para": "(הָא׳), versículos ‹82›",
+       "por": "'v' da fonte = versículo, não 'ver'"
+      }
+     ],
+     "resumo": "אֹ֫הֶל: substantivo masculino, tenda; morada, habitação; a tenda sagrada, tenda do encontro.",
+     "fonte": [
+      "בֵּיתִי א׳ com ordem invertida; ψ 132:3 traz אֹהֶל בֵּיתִי"
+     ],
+     "fonte_sha": "08b6a2b70aff953d",
+     "pt_antes": "801ce684aa15c926",
+     "pt_depois": "4355a63489eefb5d",
+     "links": 98
+    },
+    {
+     "o": 182,
+     "r": "C",
+     "nota": "glosa 'tenda do pai' e paralelos fenícios e sabeus conferem; resumo refeito",
+     "resumo": "אָהֳלִיאָב: nome próprio masculino, Aoliabe («tenda do pai»), auxiliar de Bezalel no tabernáculo.",
+     "fonte_sha": "b2ec43deba89a47f",
+     "pt_antes": "093a973724997dfd",
+     "pt_depois": "093a973724997dfd",
+     "links": 5
+    },
+    {
+     "o": 187,
+     "r": "C",
+     "nota": "contagens por livro e 1 Cr 12.28 conferem; resumo refeito",
+     "resumo": "אַהֲרֹן: nome próprio masculino, Arão, irmão mais velho de Moisés, sacerdote; também a casa e os filhos de Arão.",
+     "fonte_sha": "c7b849dd6a97226a",
+     "pt_antes": "4edd78883111391c",
+     "pt_depois": "4edd78883111391c",
+     "links": 48
+    },
+    {
+     "o": 188,
+     "r": "C",
+     "nota": "Êx 21.36 é versículo, não remissão 'ver'; quatro acepções conferem",
+     "edicoes": [
+      {
+       "de": "etc.; ver o versículo ‹18›",
+       "para": "etc., versículo ‹18›",
+       "por": "'v' da fonte = versículo, não 'ver'"
+      }
+     ],
+     "resumo": "אוֹ: conjunção, ou; ou antes; ou se; se porventura; com jussivo, ou então, a menos que.",
+     "fonte_sha": "75248f0b6ec1a7f1",
+     "pt_antes": "b88f2a78dd51b45f",
+     "pt_depois": "4889fb8c35984946",
+     "links": 32
+    },
+    {
+     "o": 191,
+     "r": "C",
+     "nota": "quatro acepções e crítica de RS conferem; resumo refeito",
+     "resumo": "אוֹב: substantivo masculino; odre de couro; necromante; fantasma; necromancia.",
+     "fonte": [
+      "marca quebrada na fonte: RS<sup>JPh. xiv, 127 f}"
+     ],
+     "fonte_sha": "7887ab8eddcc19ee",
+     "pt_antes": "6d484ccfb1efb6aa",
+     "pt_depois": "6d484ccfb1efb6aa",
+     "links": 20
+    },
+    {
+     "o": 196,
+     "r": "P",
+     "nota": "árabe أَوَى não significa calamidade; provável troca com o de אוה; conferir impresso",
+     "edicoes": [
+      {
+       "de": "de Hazor, ver o versículo ‹14›",
+       "para": "de Hazor, versículo ‹14›",
+       "por": "'v' da fonte = versículo, não 'ver'"
+      },
+      {
+       "de": "(o sufixo se refere à privação, à dor etc.)",
+       "para": "(o sufixo se refere ao luto, à dor etc.)",
+       "por": "bereavement = perda de entes queridos, luto; não 'privação'"
+      },
+      {
+       "de": "יוֹם אֹבֶד יוֹם צָרָה; ver os versículos ‹33›",
+       "para": "יוֹם אֹבֶד יוֹם צָרָה, versículos ‹33›",
+       "por": "'v' da fonte = versículo, não 'ver'"
+      },
+      {
+       "de": "יוֹם יהוה; ver o versículo ‹35›",
+       "para": "יוֹם יהוה, versículo ‹35›",
+       "por": "'v' da fonte = versículo, não 'ver'"
+      }
+     ],
+     "resumo": "אֵיד: substantivo masculino, aflição, calamidade; nacional, do justo sofredor ou dos perversos.",
+     "fonte": [
+      "'(or أَوَى) calamity': أَوَى é 'recolher-se, abrigar-se', glosa dada em 198 a مُؤْيَدٌ; as duas formas árabes parecem trocadas entre 196 e 198"
+     ],
+     "fonte_sha": "c9b0bcbc6c8b5358",
+     "pt_antes": "2fb073472115e6ca",
+     "pt_depois": "261a2bbdbaf73b3e",
+     "links": 35
+    },
+    {
+     "o": 197,
+     "r": "C",
+     "nota": "assírio edu/editu, versões e Jó 36.30 conferem; resumo refeito",
+     "resumo": "אֵד: substantivo masculino, névoa (Gn 2.6; Jó 36.27); derivação duvidosa; talvez assírio edu, inundação.",
+     "fonte_sha": "9c65804973968906",
+     "pt_antes": "886867e582fb6602",
+     "pt_depois": "886867e582fb6602",
+     "links": 8
+    },
+    {
+     "o": 198,
+     "r": "P",
+     "nota": "árabe مُؤْيَدٌ não corresponde a 'dirigir-se'; provável أَوَى; conferir impresso",
+     "resumo": "אוה (I): raiz; árabe, dirigir-se a um lugar para habitar; estar ternamente inclinado.",
+     "fonte": [
+      "'مُؤْيَدٌ betake oneself': a glosa corresponde a أَوَى, forma que aparece deslocada em 196; provável troca entre os dois artigos"
+     ],
+     "fonte_sha": "ed686ab4d4d6bfbb",
+     "pt_antes": "139669926f7cdee2",
+     "pt_depois": "139669926f7cdee2",
+     "links": 0
+    },
+    {
+     "o": 199,
+     "r": "C",
+     "nota": "'v' lido como 'ver', Is 40.15 mal entendido e Is² não identificado",
+     "edicoes": [
+      {
+       "de": "de Elisá, ver o versículo ‹17›",
+       "para": "de Elisá, versículo ‹17›",
+       "por": "'v' da fonte = versículo, não 'ver'"
+      },
+      {
+       "de": "(à beira do mar ou no mar), ver os versículos ‹18›",
+       "para": "(à beira do mar ou no mar), versículos ‹18›",
+       "por": "'v' da fonte = versículo, não 'ver'"
+      },
+      {
+       "de": "assim frequentemente ‹30› incluindo",
+       "para": "assim frequentemente ‹30› (isto é, Is², o Dêutero-Isaías), incluindo",
+       "por": "'Is 2' é a sigla Is² (Is 40 em diante), como mostram as citações seguintes"
+      },
+      {
+       "de": "‖ הַיָּם וּמְלֹאוֹ); ver os versículos ‹35›",
+       "para": "‖ הַיָּם וּמְלֹאוֹ), versículo ‹35›",
+       "por": "'v' da fonte = versículo, não 'ver'; um só versículo"
+      },
+      {
+       "de": "(tomadas por י׳ como coisas pequenas)",
+       "para": "(erguidas por י׳ como coisas pequenas)",
+       "por": "'taken up' (Is 40.15, יִטּוֹל) = levantadas, não 'consideradas'"
+      }
+     ],
+     "resumo": "אִי: substantivo masculino, costa, região costeira; ilhas; terras habitáveis; sobretudo em textos tardios.",
+     "fonte": [
+      "'Is 2' por Is² (Dêutero-Isaías)"
+     ],
+     "fonte_sha": "a0fe06d8df26a896",
+     "pt_antes": "10f85ef482d5f5c5",
+     "pt_depois": "275621aa12cb241d",
+     "links": 45
+    },
+    {
+     "o": 201,
+     "r": "C",
+     "nota": "piel, hitpael e nota de Di sobre Nm 34 conferem; resumo refeito",
+     "resumo": "אָוָה: verbo; piel, desejar (sujeito geralmente נֶפֶשׁ); hitpael, desejar, ansiar por, cobiçar.",
+     "fonte_sha": "1fbfbe37dbdf1ffa",
+     "pt_antes": "9ea840d42bbe3195",
+     "pt_depois": "9ea840d42bbe3195",
+     "links": 43
+    },
+    {
+     "o": 202,
+     "r": "C",
+     "nota": "ketiv אוֹ e qerê אֵי bem distinguidos; resumo refeito",
+     "resumo": "אַו: substantivo masculino, desejo; ketiv de Pv 31.4; preferível o qerê אֵי.",
+     "fonte": [
+      "marca HTML solta na fonte: <span dir=\"rtl\"> antes de אֵי"
+     ],
+     "fonte_sha": "acadbd84836c6fa0",
+     "pt_antes": "80b1af3ced6e3308",
+     "pt_depois": "80b1af3ced6e3308",
+     "links": 1
+    },
+    {
+     "o": 203,
+     "r": "C",
+     "nota": "desejo natural, régio e divino conferem; resumo refeito",
+     "resumo": "אַוָּה: substantivo feminino, desejo, vontade; geralmente seguido de נֶפֶשׁ; também do beneplácito régio e divino.",
+     "fonte_sha": "8777c92289f5a61c",
+     "pt_antes": "0d88c85f1a0ba77e",
+     "pt_depois": "0d88c85f1a0ba77e",
+     "links": 9
+    },
+    {
+     "o": 208,
+     "r": "C",
+     "nota": "oito acepções e verbos regentes conferem; resumo refeito",
+     "resumo": "אוֹת: substantivo masculino, às vezes feminino; sinal, garantia; presságio; milagre; memorial; estandarte.",
+     "fonte_sha": "6c680d39681b5680",
+     "pt_antes": "a1e54a48f53e103b",
+     "pt_depois": "a1e54a48f53e103b",
+     "links": 87
+    },
+    {
+     "o": 210,
+     "r": "C",
+     "nota": "ocorrências por pessoa gramatical conferem no UXLC; resumo refeito",
+     "resumo": "אוֹי: interjeição, ai!; expressa pesar e desespero; com 2ª ou 3ª pessoa, frequentemente denúncia.",
+     "fonte_sha": "71f363f90d68f91a",
+     "pt_antes": "0c74e7588f7dfcad",
+     "pt_depois": "0c74e7588f7dfcad",
+     "links": 23
+    },
+    {
+     "o": 224,
+     "r": "C",
+     "nota": "pórticos do templo, do palácio e de Ezequiel conferem; resumo refeito",
+     "resumo": "אוּלָם: substantivo masculino, pórtico; do templo e do palácio de Salomão e do templo de Ezequiel.",
+     "fonte_sha": "1d92696d889066ef",
+     "pt_antes": "99f65004df89e7b9",
+     "pt_depois": "99f65004df89e7b9",
+     "links": 43
+    },
+    {
+     "o": 226,
+     "r": "C",
+     "nota": "sacrifícios (a) a (g) e Nm 29.8 conferem; resumo refeito",
+     "resumo": "אַ֫יִל: substantivo masculino, carneiro; alimento, lã, tributo; vítima sacrificial; peles tingidas de vermelho.",
+     "fonte_sha": "b73a26d72e67884f",
+     "pt_antes": "113374ffb59ab82c",
+     "pt_depois": "113374ffb59ab82c",
+     "links": 101
+    },
+    {
+     "o": 227,
+     "r": "C",
+     "nota": "ketiv, qerê e supressões de Co conferem; resumo refeito",
+     "resumo": "אַ֫יִל (II): substantivo masculino, pilar saliente, pilastra; nos templos de Salomão e de Ezequiel.",
+     "fonte_sha": "91216c435a22ffb4",
+     "pt_antes": "29b7cda0b95a3dde",
+     "pt_depois": "29b7cda0b95a3dde",
+     "links": 18
+    },
+    {
+     "o": 229,
+     "r": "C",
+     "nota": "sinais > de Co e de 'deuses' bem desenvolvidos; resumo refeito",
+     "resumo": "אַ֫יִל (IV): substantivo masculino, terebinto; marco de santuários idolátricos; figurado, os resgatados de Sião.",
+     "fonte_sha": "a052488288905fe6",
+     "pt_antes": "bd6bbbfade5a6c7c",
+     "pt_depois": "bd6bbbfade5a6c7c",
+     "links": 11
+    },
+    {
+     "o": 231,
+     "r": "C",
+     "nota": "12 fontes não é citação; formas e uádi conferem; resumo refeito",
+     "resumo": "אֵילִים: nome próprio de lugar, Elim; segunda estação de Israel no deserto; provavelmente uádi Gharandel.",
+     "fonte_sha": "5c52ed2087847208",
+     "pt_antes": "cf1b8304ca996ce2",
+     "pt_depois": "cf1b8304ca996ce2",
+     "links": 8
+    },
+    {
+     "o": 234,
+     "r": "C",
+     "nota": "terebintos nomeados e leitura דְּבוֹרָה em 1 Sm 10.3 conferem; resumo refeito",
+     "resumo": "אֵלוֹן: substantivo feminino, terebinto ou outra árvore alta; assinala santuários e designa lugares.",
+     "fonte_sha": "5c4fd788859c18d5",
+     "pt_antes": "ade4be09132be454",
+     "pt_depois": "ade4be09132be454",
+     "links": 21
+    },
+    {
+     "o": 244,
+     "r": "C",
+     "nota": "prótase de Os 8.7 e לוּלֵי em Nm 22.33 conferem; resumo refeito",
+     "resumo": "אוּלַי (II): advérbio, porventura, talvez; exprime esperança, medo ou dúvida; se porventura.",
+     "fonte_sha": "eca5910fc30947ba",
+     "pt_antes": "92c934a1b88d450b",
+     "pt_depois": "92c934a1b88d450b",
+     "links": 18
+    },
+    {
+     "o": 248,
+     "r": "C",
+     "nota": "três acepções e as duas leituras de Is 1.13 conferem; resumo refeito",
+     "resumo": "אָ֫וֶן: substantivo masculino, aflição, tristeza; idolatria, ídolos; iniquidade, impiedade.",
+     "fonte_sha": "584880bbf9f587aa",
+     "pt_antes": "06c011434ff1801d",
+     "pt_depois": "06c011434ff1801d",
+     "links": 63
+    },
+    {
+     "o": 258,
+     "r": "C",
+     "nota": "emendas de Klo, Siegf, Gie e Du conferem; resumo refeito",
+     "resumo": "אוּפָז: nome próprio de lugar, desconhecido e duvidoso, de onde vinha ouro; talvez ler אוֹפִיר ou מוּפָז.",
+     "fonte_sha": "8860d6848415d15f",
+     "pt_antes": "462d38b02b4d7376",
+     "pt_depois": "462d38b02b4d7376",
+     "links": 14
+    },
+    {
+     "o": 259,
+     "r": "C",
+     "nota": "teorias (a) a (e) e variantes da 𝔊 conferem; resumo refeito",
+     "resumo": "אוֹפִיר: nome próprio, Ofir; filho de Joctã; terra de onde Salomão trazia ouro; ouro fino.",
+     "fonte": [
+      "כֶּחֶם א׳ por כֶּתֶם א׳ (Is 13:12)"
+     ],
+     "fonte_sha": "91bb8465510be4fe",
+     "pt_antes": "d55d56e7e67be17d",
+     "pt_depois": "d55d56e7e67be17d",
+     "links": 24
+    },
+    {
+     "o": 261,
+     "r": "C",
+     "nota": "cinco acepções do hifil e regências conferem; resumo refeito",
+     "resumo": "אוֹר: verbo; qal, clarear, brilhar; nifal, iluminar-se; hifil, dar luz, iluminar, acender, fazer resplandecer.",
+     "fonte": [
+      "חָכַמַת por חָכְמַת (Ec 8:1)"
+     ],
+     "fonte_sha": "bd2f9cdb2490daea",
+     "pt_antes": "bb3f5abbacf52620",
+     "pt_depois": "bb3f5abbacf52620",
+     "links": 60
+    },
+    {
+     "o": 262,
+     "r": "C",
+     "nota": "onze acepções conferem; frase sem nexo em Jz 19.25 corrigida",
+     "edicoes": [
+      {
+       "de": "(cf. עַד־הַבֹּקֶר o versículo ‹22›)",
+       "para": "(cf. עַד־הַבֹּקֶר no versículo ‹22›)",
+       "por": "faltava a preposição"
+      }
+     ],
+     "resumo": "אוֹר: substantivo, luz; luz do dia, aurora, luminares, relâmpago; luz da vida, prosperidade, instrução, do rosto.",
+     "fonte": [
+      "lema repetido no início: אוֹר_{121} אוֹר_{121}"
+     ],
+     "fonte_sha": "e593cff4c4c892dc",
+     "pt_antes": "8504a7a263e0e565",
+     "pt_depois": "2e8e28fe9ff90cd1",
+     "links": 69
+    },
+    {
+     "o": 264,
+     "r": "C",
+     "nota": "só plural אֹרֹת e Is 26.19 conferem; resumo refeito",
+     "resumo": "אוֹרָה (II): substantivo feminino, erva; somente no plural אֹרֹת, ervas (2 Rs 4.39).",
+     "fonte": [
+      "árabe اذوار ('lights & flowers') parece erro por انوار; mantido, conferir o impresso"
+     ],
+     "fonte_sha": "0a22b0b0e726df98",
+     "pt_antes": "94598ad4693ed4cc",
+     "pt_depois": "94598ad4693ed4cc",
+     "links": 6
+    },
+    {
+     "o": 265,
+     "r": "C",
+     "nota": "chama, fogo e Isaías do exílio conferem; resumo refeito",
+     "resumo": "אוּר: substantivo masculino, chama (Is 50.11); também o próprio fogo.",
+     "fonte_sha": "eb91ca42b11a9287",
+     "pt_antes": "a2c5e6e4c6e598ea",
+     "pt_depois": "a2c5e6e4c6e598ea",
+     "links": 5
+    },
+    {
+     "o": 266,
+     "r": "C",
+     "nota": "leitura איים e omissão da 𝔊 conferem; resumo refeito",
+     "resumo": "אֻרִים: substantivo masculino plural, região da luz, Oriente (Is 24.15); outros leem איים, costas.",
+     "fonte_sha": "ef5bbd10196706e5",
+     "pt_antes": "3b0a5c4fe5f237ec",
+     "pt_depois": "3b0a5c4fe5f237ec",
+     "links": 1
+    },
+    {
+     "o": 267,
+     "r": "C",
+     "nota": "teorias de Josefo, Fílon, Ew, Bähr e Ka conferem; resumo refeito",
+     "resumo": "אוּרִים: substantivo masculino, Urim; com os Tumim, no peitoral do sumo sacerdote, para decisões sagradas.",
+     "fonte": [
+      "הֲסִידֶךָ por חֲסִידֶךָ (Dt 33:8)",
+      "וּלְהֻמִּים por וּלְתֻמִּים (Ezr 2:63; Ne 7:65)"
+     ],
+     "fonte_sha": "0fcc0b60494a8f3a",
+     "pt_antes": "739b4ba88ec47517",
+     "pt_depois": "739b4ba88ec47517",
+     "links": 14
+    },
+    {
+     "o": 268,
+     "r": "C",
+     "nota": "pai do valente de Davi e remissão a Ur conferem; resumo refeito",
+     "resumo": "אוּר (II): nome próprio masculino, Ur («chama»), pai de um dos valentes de Davi (1 Cr 11.35).",
+     "fonte_sha": "816091372112c49c",
+     "pt_antes": "2a25816fff99d707",
+     "pt_depois": "2a25816fff99d707",
+     "links": 5
+    },
+    {
+     "o": 272,
+     "r": "C",
+     "nota": "duas glosas do nome e Jr 26.20 conferem; resumo refeito",
+     "resumo": "אוּרִיָּ֫הוּ: nome próprio masculino, Urias («chama de YHWH»), profeta morto por Jeoaquim.",
+     "fonte_sha": "a612dfaa3e6ef327",
+     "pt_antes": "5bcf43589fe6067d",
+     "pt_depois": "5bcf43589fe6067d",
+     "links": 2
+    },
+    {
+     "o": 275,
+     "r": "C",
+     "nota": "candelabro e Pv 15.30 conferem; resumo refeito",
+     "resumo": "מָאוֹר: substantivo masculino, luminar, luz, lâmpada; sol e lua; candelabro sagrado; luz dos olhos e do rosto.",
+     "fonte_sha": "1b0b6d81db21af3b",
+     "pt_antes": "a53c579a0afcdf46",
+     "pt_depois": "a53c579a0afcdf46",
+     "links": 22
+    },
+    {
+     "o": 276,
+     "r": "C",
+     "nota": "toca de víbora e alternativa 'globo ocular' conferem; resumo refeito",
+     "resumo": "מְאוּרָה: substantivo feminino, abertura para luz; toca de víbora (Is 11.8); outros, globo ocular.",
+     "fonte_sha": "6db7c9e5bd8c6ed6",
+     "pt_antes": "a09fbe50a7c38426",
+     "pt_depois": "a09fbe50a7c38426",
+     "links": 2
+    },
+    {
+     "o": 277,
+     "r": "C",
+     "nota": "Eupólemo, Muqayyar e distância conferem; resumo refeito",
+     "resumo": "אוּר (III): nome próprio de lugar, Ur dos Caldeus, no sul da Babilônia; pátria de Terá, pai de Abrão.",
+     "fonte_sha": "643240b4385a75f1",
+     "pt_antes": "bbe8afb68fd20e47",
+     "pt_depois": "bbe8afb68fd20e47",
+     "links": 7
+    },
+    {
+     "o": 282,
+     "r": "C",
+     "nota": "'proposes' = prop., propriamente; demais acepções e contagem conferem",
+     "edicoes": [
+      {
+       "de": "aramaico bíblico אֱדַיִן, propõe um substantivo = <i>tempo:</i>",
+       "para": "aramaico bíblico אֱדַיִן, propriamente um substantivo = <i>tempo:</i>",
+       "por": "prop. = propriamente; expansão digital errada"
+      }
+     ],
+     "fonte": [
+      "'proposes a subst.' por 'prop. a subst.' (= properly)"
+     ],
+     "fonte_sha": "54adb11a3c939df9",
+     "pt_antes": "452dd7a472dc6fde",
+     "pt_depois": "01fcde04fafade8a",
+     "links": 73
+    },
+    {
+     "o": 288,
+     "r": "A",
+     "nota": "Ez 27.19 com leitura מֵאוּזָל e formas do qal conferem",
+     "fonte_sha": "0322acbaceb86bce",
+     "pt_antes": "73a47ed1b33a2c8b",
+     "pt_depois": "73a47ed1b33a2c8b",
+     "links": 12
+    },
+    {
+     "o": 292,
+     "r": "A",
+     "nota": "usos humanos, divinos e Pv 23.12 conferem",
+     "fonte": [
+      "אָוְנוֹ por אָזְנוֹ (ψ 58:5)"
+     ],
+     "fonte_sha": "9abcd47f2db4afaf",
+     "pt_antes": "205700f0a5467bc4",
+     "pt_depois": "205700f0a5467bc4",
+     "links": 126
+    },
+    {
+     "o": 293,
+     "r": "A",
+     "nota": "paralelos com שׁמע e regências de coisa e pessoa conferem",
+     "fonte": [
+      "‖ שׁטע por ‖ שׁמע (Dt 1:45)"
+     ],
+     "fonte_sha": "714e3238af50cdf0",
+     "pt_antes": "7d4d1e909ca26b7f",
+     "pt_depois": "7d4d1e909ca26b7f",
+     "links": 53
+    },
+    {
+     "o": 294,
+     "r": "A",
+     "nota": "etimologia interrogativa e variante אֵזֹר de Dt 23.14 conferem",
+     "fonte_sha": "66db359117ad9b60",
+     "pt_antes": "4fec0e7110964ee7",
+     "pt_depois": "4fec0e7110964ee7",
+     "links": 1
+    },
+    {
+     "o": 311,
+     "r": "A",
+     "nota": "vox nihili em Ez 18.10 e emendas de Ez 21.20 conferem",
+     "fonte_sha": "2640a60a88a7997e",
+     "pt_antes": "04be0838fd4195f9",
+     "pt_depois": "04be0838fd4195f9",
+     "links": 5
+    },
+    {
+     "o": 312,
+     "r": "A",
+     "nota": "análise dos massoretas e nota de Ki conferem",
+     "fonte_sha": "8035654bbb64ed14",
+     "pt_antes": "b1c3a6902551cf6a",
+     "pt_depois": "b1c3a6902551cf6a",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,604 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L101",
+   "quando": "2026-12-25T00:05:16+00:00",
+   "resultado": {
+    "C": 6,
+    "A": 45
+   },
+   "artigos": [
+    {
+     "o": 4170,
+     "r": "C",
+     "nota": "del. We era ordem; agora We suprime",
+     "edicoes": [
+      {
+       "de": "(suprima We)",
+       "para": "(We suprime)",
+       "por": "del. We = We suprime, não imperativo"
+      }
+     ],
+     "fonte_sha": "6305919e6dc396b8",
+     "pt_antes": "a8d34bffda281c57",
+     "pt_depois": "ddcb5dd8397c529f",
+     "links": 5
+    },
+    {
+     "o": 4171,
+     "r": "C",
+     "nota": "citação do cabeçalho partida; terebinto e colina conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Isaiah 30:20",
+       "tipo": "partida",
+       "por": "Is 30:20 partido em dois links; o versículo traz מוריך"
+      },
+      {
+       "n": 2,
+       "alvo": "Isaiah 30:20",
+       "tipo": "partida",
+       "por": "segunda metade de Is 30:20"
+      }
+     ],
+     "fonte_sha": "c68ed0378c5922aa",
+     "pt_antes": "536097c5e787a630",
+     "pt_depois": "536097c5e787a630",
+     "links": 10
+    },
+    {
+     "o": 4172,
+     "r": "C",
+     "nota": "prop., but residual, sintaxe em 1c; Mq e Dt emendados",
+     "fonte": [
+      "'proposes direction' por prop. direction",
+      "'Mi 4:4' por Mi 4:2",
+      "'Dr on Dt 1:10' por Dt 1:5"
+     ],
+     "impresso": "Em 3, no fim, ver se Dr remete a Dt 1:5 ou 1:10; em 1d, se está Mi 4:2.",
+     "edicoes": [
+      {
+       "de": "(propõe <i>orientação</i>)",
+       "para": "(propriamente <i>orientação</i>)",
+       "por": "'proposes' é expansão errada de prop."
+      },
+      {
+       "de": "but Ew^{Gesch. iii, 180}",
+       "para": "mas Ew^{Gesch. iii, 180}",
+       "por": "inglês residual"
+      },
+      {
+       "de": "<i>um corpo de profético</i> (ou às vezes talvez sacerdotal) <i>ensinamento</i>",
+       "para": "<i>um corpo de ensinamento profético</i> (ou às vezes talvez sacerdotal)",
+       "por": "frase agramatical, calcada na ordem inglesa"
+      }
+     ],
+     "refs": [
+      {
+       "n": 51,
+       "alvo": "Micah 4:2",
+       "tipo": "emenda",
+       "por": "paralelo de Is 2:3: כי מציון תצא תורה está em Mq 4:2; 4:4 não tem תורה"
+      },
+      {
+       "n": 228,
+       "alvo": "Deuteronomy 1:5",
+       "tipo": "emenda",
+       "por": "התורה הזאת está em Dt 1:5, única ocorrência no capítulo; 1:10 não a tem"
+      }
+     ],
+     "fonte_sha": "b67bf1bb17a450ef",
+     "pt_antes": "1787dad96edcb16e",
+     "pt_depois": "b4d1175952140358",
+     "links": 230
+    },
+    {
+     "o": 4173,
+     "r": "A",
+     "nota": "Yah ensina; Gade em 1 Cr 5:13; grego intacto",
+     "fonte_sha": "b89e9e0119d2080e",
+     "pt_antes": "c92633d5e0d28dc7",
+     "pt_depois": "c92633d5e0d28dc7",
+     "links": 1
+    },
+    {
+     "o": 4174,
+     "r": "A",
+     "nota": "fundado por Ēl; deserto perto de Ziz; não identificado",
+     "fonte_sha": "7875b368605bcf50",
+     "pt_antes": "f28cd4bcd7e795e9",
+     "pt_depois": "f28cd4bcd7e795e9",
+     "links": 1
+    },
+    {
+     "o": 4175,
+     "r": "A",
+     "nota": "Issacar; três formas gregas e 𝔊L conferem",
+     "fonte_sha": "57950153dee65aca",
+     "pt_antes": "04828380d43fac5f",
+     "pt_depois": "04828380d43fac5f",
+     "links": 1
+    },
+    {
+     "o": 4176,
+     "r": "A",
+     "nota": "turmas levíticas; quatro formas gregas e remissão",
+     "fonte_sha": "ff91866e2811232c",
+     "pt_antes": "140b229e7fb4508c",
+     "pt_depois": "140b229e7fb4508c",
+     "links": 4
+    },
+    {
+     "o": 4177,
+     "r": "C",
+     "nota": "Arabic residual; crítica < Ew e latim conservados",
+     "fonte": [
+      "'Impf. 3 mpl. תִּרְהוּ': a forma é de 2.ª m. pl.",
+      "marca <span dir=\"rtl\"> aberta e não fechada antes de תִּֽרְאוּ"
+     ],
+     "edicoes": [
+      {
+       "de": "cf. Arabic",
+       "para": "cf. árabe",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "fadc3de78f943e3b",
+     "pt_antes": "755feb68cff4d7e4",
+     "pt_depois": "ece8242b51e12616",
+     "links": 1
+    },
+    {
+     "o": 4178,
+     "r": "C",
+     "nota": "siglas inglesas na contagem; Js 18:28 e Ed 2:1 emendados",
+     "fonte": [
+      "'8:28' por 18:28 (Josué)",
+      "'2:11' por 2:1 (Esdras)",
+      "'1 K 23:1' por 2 K 23:1"
+     ],
+     "edicoes": [
+      {
+       "de": "mencionada S 31 vezes, K 92 vezes, Ch 151 vezes, Ezr 25 vezes, Ne 38 vezes",
+       "para": "mencionada Sm 31 vezes, Rs 92 vezes, Cr 151 vezes, Ed 25 vezes, Ne 38 vezes",
+       "por": "siglas inglesas de livros bíblicos"
+      },
+      {
+       "de": "Je 107 vezes",
+       "para": "Jr 107 vezes",
+       "por": "sigla inglesa de Jeremias"
+      }
+     ],
+     "refs": [
+      {
+       "n": 28,
+       "alvo": "Joshua 18:28",
+       "tipo": "emenda",
+       "por": "Js 18:28 traz והיבוסי היא ירושלם; 8:28 trata de Ai"
+      },
+      {
+       "n": 39,
+       "alvo": "Ezra 2:1",
+       "tipo": "emenda",
+       "por": "Ed 2:1 traz וישובו לירושלם, o regresso dos exilados; 2:11 não cita Jerusalém"
+      }
+     ],
+     "fonte_sha": "e32098412306c82d",
+     "pt_antes": "61de5c509d54fdb3",
+     "pt_depois": "72fa651107665dcb",
+     "links": 41
+    },
+    {
+     "o": 4179,
+     "r": "A",
+     "nota": "MV Buhl = ארח; lua como errante; Lag",
+     "fonte_sha": "85747cd0f49307d7",
+     "pt_antes": "e858fe64d2fbc6d4",
+     "pt_depois": "e858fe64d2fbc6d4",
+     "links": 0
+    },
+    {
+     "o": 4180,
+     "r": "A",
+     "nota": "grupos sol/estrelas, 30 links e cognatos conferem",
+     "fonte_sha": "6ee9acb3cca09b70",
+     "pt_antes": "c753cc3092573b71",
+     "pt_depois": "c753cc3092573b71",
+     "links": 30
+    },
+    {
+     "o": 4181,
+     "r": "A",
+     "nota": "cognatos, ziv/bul/etanim e 1 Rs 6:1 conferem",
+     "fonte": [
+      "'בְּמִסְפַּי יְרָחִים' por בְּמִסְפַּר (Jó 3:6)"
+     ],
+     "fonte_sha": "88989b761cc3c00d",
+     "pt_antes": "d553989f64371050",
+     "pt_depois": "d553989f64371050",
+     "links": 21
+    },
+    {
+     "o": 4182,
+     "r": "A",
+     "nota": "filho de Joctã; formas 𝔊 e 𝔊L nos dois versículos",
+     "fonte_sha": "efd57f4442ec8a4c",
+     "pt_antes": "11d5e1633bb77bd5",
+     "pt_depois": "11d5e1633bb77bd5",
+     "links": 2
+    },
+    {
+     "o": 4183,
+     "r": "A",
+     "nota": "gadita; Ιδαι e Αρουε",
+     "fonte_sha": "b31bac4a0fc97c41",
+     "pt_antes": "a9f3924282e8ac16",
+     "pt_depois": "a9f3924282e8ac16",
+     "links": 1
+    },
+    {
+     "o": 4184,
+     "r": "A",
+     "nota": "remissão a יריחו",
+     "fonte_sha": "f8db9b9400b7a621",
+     "pt_antes": "12c3cc467ab726e0",
+     "pt_depois": "12c3cc467ab726e0",
+     "links": 1
+    },
+    {
+     "o": 4185,
+     "r": "A",
+     "nota": "dois lemas remetidos a רחם",
+     "fonte_sha": "43c4182d5035384c",
+     "pt_antes": "02ff3cb74363d3dd",
+     "pt_depois": "02ff3cb74363d3dd",
+     "links": 1
+    },
+    {
+     "o": 4186,
+     "r": "A",
+     "nota": "escravo egípcio; versículos 34 e 35; gregos",
+     "fonte_sha": "19acbeebdd8a2c43",
+     "pt_antes": "22dab83da52fe4a5",
+     "pt_depois": "22dab83da52fe4a5",
+     "links": 2
+    },
+    {
+     "o": 4187,
+     "r": "A",
+     "nota": "latim de Frey, RVm, crítica יָרַטְתָּ e Di conferem",
+     "fonte_sha": "82b03428abea4798",
+     "pt_antes": "c1dee2397bf119c8",
+     "pt_depois": "c1dee2397bf119c8",
+     "links": 3
+    },
+    {
+     "o": 4189,
+     "r": "A",
+     "nota": "raiz de sentido duvidoso",
+     "fonte_sha": "a3a0032949f0dbab",
+     "pt_antes": "fcfd131656de614a",
+     "pt_depois": "fcfd131656de614a",
+     "links": 0
+    },
+    {
+     "o": 4190,
+     "r": "A",
+     "nota": "três acepções; 2 S 3:27 vale pela emenda ירך השער",
+     "fonte_sha": "e9521c9613b9e97f",
+     "pt_antes": "05e01dcb9b7c2f36",
+     "pt_depois": "05e01dcb9b7c2f36",
+     "links": 43
+    },
+    {
+     "o": 4191,
+     "r": "A",
+     "nota": "Lag propõe יר׳ רצון é legítimo; Kt/Qr conferem",
+     "fonte": [
+      "'border of the his territory': artigo sobrando"
+     ],
+     "fonte_sha": "cca91ecf77690e86",
+     "pt_antes": "45ccd8fd0c783923",
+     "pt_depois": "45ccd8fd0c783923",
+     "links": 36
+    },
+    {
+     "o": 4192,
+     "r": "A",
+     "nota": "duas cidades; Issacar levítica; remissão 1 c, p. 928b",
+     "fonte_sha": "e319f0f09503ffc8",
+     "pt_antes": "f3e9e03fc3bcb66a",
+     "pt_depois": "f3e9e03fc3bcb66a",
+     "links": 8
+    },
+    {
+     "o": 4193,
+     "r": "A",
+     "nota": "esposas estrangeiras, Ed 10:33",
+     "fonte_sha": "e995418c90b9288e",
+     "pt_antes": "6fad099e06303f64",
+     "pt_depois": "6fad099e06303f64",
+     "links": 1
+    },
+    {
+     "o": 4194,
+     "r": "A",
+     "nota": "dez homônimos e gregos conferem; igualdade levítica suspeita",
+     "fonte": [
+      "2 b '1 Ch 25:22 = c. 24:30': pelo texto, 24:30 corresponde a 23:23 (filhos de Musi) e 25:22 a 25:4 (Hemã)"
+     ],
+     "impresso": "Em 2, ver a quais citações se ligam os sinais = entre 1 Cr 23:23, 25:22, 24:30 e 25:4.",
+     "fonte_sha": "4726205990c2746f",
+     "pt_antes": "39274a2e9830078b",
+     "pt_depois": "39274a2e9830078b",
+     "links": 13
+    },
+    {
+     "o": 4195,
+     "r": "A",
+     "nota": "dois lemas remetidos a רמה",
+     "fonte_sha": "56fe1886809df2e2",
+     "pt_antes": "bb50d1ed91ae3c39",
+     "pt_depois": "bb50d1ed91ae3c39",
+     "links": 1
+    },
+    {
+     "o": 4196,
+     "r": "A",
+     "nota": "dois cognatos árabes e 𝔗; 3.ª f. sing.",
+     "fonte_sha": "43ccfefc4e6d546d",
+     "pt_antes": "38422aa9a3258e10",
+     "pt_depois": "38422aa9a3258e10",
+     "links": 1
+    },
+    {
+     "o": 4197,
+     "r": "A",
+     "nota": "contagens, lista dos ‖ אהל e símile de Sl 104",
+     "fonte_sha": "7ffd3f6d7a88db3a",
+     "pt_antes": "657631339dd9bf18",
+     "pt_depois": "657631339dd9bf18",
+     "links": 23
+    },
+    {
+     "o": 4198,
+     "r": "A",
+     "nota": "leitura בת־יר׳ por ואת־יר׳; (?) mantido",
+     "fonte_sha": "594c1ac16d11121f",
+     "pt_antes": "6d7cb621614cb9b2",
+     "pt_depois": "6d7cb621614cb9b2",
+     "links": 1
+    },
+    {
+     "o": 4199,
+     "r": "A",
+     "nota": "remissão a רפא",
+     "fonte_sha": "20ef9446635ae7f3",
+     "pt_antes": "a88861f66e1a6838",
+     "pt_depois": "a88861f66e1a6838",
+     "links": 1
+    },
+    {
+     "o": 4200,
+     "r": "A",
+     "nota": "cognatos árabes, sabeu e etíope junto dos termos certos",
+     "fonte_sha": "aba2ba15cb15c44f",
+     "pt_antes": "8d696e3fd260ebe9",
+     "pt_depois": "8d696e3fd260ebe9",
+     "links": 0
+    },
+    {
+     "o": 4201,
+     "r": "A",
+     "nota": "siríaco com Nö e Löw; quatro construções de ירק",
+     "fonte_sha": "c8a3545cfaabe87d",
+     "pt_antes": "900e33e577788ceb",
+     "pt_depois": "900e33e577788ceb",
+     "links": 10
+    },
+    {
+     "o": 4202,
+     "r": "A",
+     "nota": "par Is 37:27 = 2 Rs 19:26; coletivo mantido",
+     "fonte_sha": "6fc69021f56e9ff4",
+     "pt_antes": "c0f2f3e980ccb47f",
+     "pt_depois": "c0f2f3e980ccb47f",
+     "links": 8
+    },
+    {
+     "o": 4203,
+     "r": "A",
+     "nota": "מי הי׳ em Js 19:46; remissão a מי",
+     "fonte_sha": "470dd91b23b26223",
+     "pt_antes": "ceaec5ca21c4a189",
+     "pt_depois": "ceaec5ca21c4a189",
+     "links": 2
+    },
+    {
+     "o": 4204,
+     "r": "A",
+     "nota": "alimento do asno selvagem, Jó 39:8",
+     "fonte_sha": "d7639fee23ebf9e8",
+     "pt_antes": "6b62c905643fe99f",
+     "pt_depois": "6b62c905643fe99f",
+     "links": 1
+    },
+    {
+     "o": 4205,
+     "r": "A",
+     "nota": "ferrugem ‖ שדפון; palidez em Jr 30:6",
+     "fonte_sha": "d2e732b1f7dc12fc",
+     "pt_antes": "6b5741116e089f84",
+     "pt_depois": "6b5741116e089f84",
+     "links": 6
+    },
+    {
+     "o": 4206,
+     "r": "A",
+     "nota": "manchas de Levítico; brilho do ouro segundo Che",
+     "fonte_sha": "19f2ae00449e0fba",
+     "pt_antes": "4ff73365d68af59a",
+     "pt_depois": "4ff73365d68af59a",
+     "links": 6
+    },
+    {
+     "o": 4207,
+     "r": "A",
+     "nota": "רקם no v. b e no v. 43 conferem",
+     "fonte_sha": "b8817f466c129ee5",
+     "pt_antes": "205e94c1fbe7614b",
+     "pt_depois": "205e94c1fbe7614b",
+     "links": 2
+    },
+    {
+     "o": 4208,
+     "r": "A",
+     "nota": "etíope, árabe robigo; sinal de desprezo",
+     "fonte_sha": "e9a0adf9d9a58cdb",
+     "pt_antes": "7db61318792c2e47",
+     "pt_depois": "7db61318792c2e47",
+     "links": 4
+    },
+    {
+     "o": 4210,
+     "r": "A",
+     "nota": "Edom e Seir, Nm 24:18; JE",
+     "fonte": [
+      "'אֱדוֹם יְרֵשַׁה' com patah, por יְרֵשָׁה (Nm 24:18)"
+     ],
+     "fonte_sha": "80fdc5599a91cb9d",
+     "pt_antes": "bb14c6c7e1fa68c4",
+     "pt_depois": "bb14c6c7e1fa68c4",
+     "links": 1
+    },
+    {
+     "o": 4211,
+     "r": "A",
+     "nota": "casada?; mãe de Jotão; duas grafias",
+     "fonte_sha": "ec1c4453ad0dc58b",
+     "pt_antes": "daf282037a9408b8",
+     "pt_depois": "daf282037a9408b8",
+     "links": 2
+    },
+    {
+     "o": 4212,
+     "r": "A",
+     "nota": "crítica ארשת de Sl 61:6 e Bu conferem",
+     "fonte": [
+      "marca <span dir=\"rtl\"> aberta e não fechada antes de אֲרֶשֶׁת"
+     ],
+     "fonte_sha": "535ad39e5a30f922",
+     "pt_antes": "a9876f6aa389ca47",
+     "pt_depois": "a9876f6aa389ca47",
+     "links": 19
+    },
+    {
+     "o": 4213,
+     "r": "A",
+     "nota": "divisões (1)-(3) e a/b; altar e verbo פרשׂ/טמן",
+     "fonte_sha": "fc59fd7df3e46717",
+     "pt_antes": "35881b548916ff1b",
+     "pt_depois": "35881b548916ff1b",
+     "links": 33
+    },
+    {
+     "o": 4214,
+     "r": "A",
+     "nota": "abetouros; leitura מורישׁיהם; Di e Buhl",
+     "fonte_sha": "6fae67835a7a4137",
+     "pt_antes": "afc91e387b990777",
+     "pt_depois": "afc91e387b990777",
+     "links": 3
+    },
+    {
+     "o": 4215,
+     "r": "A",
+     "nota": "terra e povo distinguidos; dez links",
+     "fonte_sha": "02588e36282590d9",
+     "pt_antes": "269291b0f7151a93",
+     "pt_depois": "269291b0f7151a93",
+     "links": 10
+    },
+    {
+     "o": 4216,
+     "r": "A",
+     "nota": "vocativo segundo We; sinal > mantido",
+     "fonte_sha": "a1e4ede7664318bb",
+     "pt_antes": "4fa6821f77290aa9",
+     "pt_depois": "4fa6821f77290aa9",
+     "links": 1
+    },
+    {
+     "o": 4217,
+     "r": "A",
+     "nota": "duas grafias; Mq 1:1 e Jr 26:18",
+     "fonte_sha": "f42256cb0b589c5c",
+     "pt_antes": "22da3ecebe54003e",
+     "pt_depois": "22da3ecebe54003e",
+     "links": 2
+    },
+    {
+     "o": 4218,
+     "r": "A",
+     "nota": "listas com דגן e יצהר; Os 9:1 vale por דגן",
+     "fonte_sha": "bdb8a92bd3dac688",
+     "pt_antes": "eb69154b7532c69c",
+     "pt_depois": "eb69154b7532c69c",
+     "links": 47
+    },
+    {
+     "o": 4219,
+     "r": "A",
+     "nota": "Kt de Gn 24:33; remissões שׂום/שׂים",
+     "fonte_sha": "4ed4257237103dec",
+     "pt_antes": "a1a74d8c6ce13bbf",
+     "pt_depois": "a1a74d8c6ce13bbf",
+     "links": 6
+    },
+    {
+     "o": 4220,
+     "r": "A",
+     "nota": "remissão a שׂרה I",
+     "fonte_sha": "e8a5ddd748bae97f",
+     "pt_antes": "1b69058fe27330c9",
+     "pt_depois": "1b69058fe27330c9",
+     "links": 1
+    },
+    {
+     "o": 4221,
+     "r": "A",
+     "nota": "filho de Asafe; = אשׂראלה no v. 2",
+     "fonte_sha": "e8585609bfdb0cd9",
+     "pt_antes": "3241b3d7e47d145c",
+     "pt_depois": "3241b3d7e47d145c",
+     "links": 2
+    },
+    {
+     "o": 4222,
+     "r": "C",
+     "nota": "versículos de van d. H. ajustados; etimologias conferem",
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "I Chronicles 12:33",
+       "tipo": "versificacao",
+       "por": "v. 32 de van d. H. = 12:33 no UXLC (ומבני יששכר)"
+      },
+      {
+       "n": 45,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "v. 40 de van d. H. = 12:41 no UXLC (עד יששכר)"
+      }
+     ],
+     "fonte_sha": "ea8fe4e5d603eccf",
+     "pt_antes": "54fb4a931eb534f7",
+     "pt_depois": "54fb4a931eb534f7",
+     "links": 48
+    }
+   ]
+  }
+ ]
+}

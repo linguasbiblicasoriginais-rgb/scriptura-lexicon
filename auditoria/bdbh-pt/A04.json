@@ -1,0 +1,271 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A04",
+   "quando": "2026-12-24T15:35:32+00:00",
+   "resultado": {
+    "A": 20,
+    "C": 3,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 397,
+     "r": "A",
+     "nota": "sufixos, אֵי־זֶה, אֵי־מִזֶּה e אֵי־לָזֹאת conferidos; Jó 38.19 e 38.24 corretos",
+     "fonte_sha": "0c33eaaa52ca4d5d",
+     "pt_antes": "b6cb5531b057ae2b",
+     "pt_depois": "b6cb5531b057ae2b",
+     "links": 43
+    },
+    {
+     "o": 399,
+     "r": "A",
+     "nota": "protesto na 1ª pessoa, lamento, satisfação e glosa alternativa de Jr 9.6 conferidos",
+     "fonte_sha": "dccbe62e7ca74f3d",
+     "pt_antes": "d1785d8b88433504",
+     "pt_depois": "d1785d8b88433504",
+     "links": 35
+    },
+    {
+     "o": 400,
+     "r": "A",
+     "nota": "três sentidos conferidos; sigla K³ de 2 Rs 6.13 mantida como na fonte",
+     "fonte": [
+      "«(K^{3} אֵיכֹה) Kt»: sigla e posição do ketiv/qerê aparentemente corrompidas em 2 Rs 6.13"
+     ],
+     "impresso": "Em BDB אֵיכָה, 3, ver o que está no lugar de «(K³ אֵיכֹה) Kt» junto a 2 Rs 6.13.",
+     "fonte_sha": "6ba19400eb761ccc",
+     "pt_antes": "fbd0dcee97b21580",
+     "pt_depois": "fbd0dcee97b21580",
+     "links": 17
+    },
+    {
+     "o": 403,
+     "r": "A",
+     "nota": "Jó 2.2 traz mesmo אֵי מִזֶּה; oposição de estilo e Js 2.4 conferidas",
+     "fonte_sha": "2e87adc60d69a896",
+     "pt_antes": "f3cd5cab1db32781",
+     "pt_depois": "f3cd5cab1db32781",
+     "links": 18
+    },
+    {
+     "o": 404,
+     "r": "A",
+     "nota": "ketiv/qerê de 2 Rs 5.25 e usos a–d conferidos; 1 Sm 27.10 é variante versional",
+     "fonte_sha": "a2e6476e1190d8af",
+     "pt_antes": "27997a56e065633f",
+     "pt_depois": "27997a56e065633f",
+     "links": 28
+    },
+    {
+     "o": 406,
+     "r": "A",
+     "nota": "glosa de Ec 4.10 e grafia massorética em uma só palavra conferidas",
+     "fonte_sha": "c0c915b0eaa99a5b",
+     "pt_antes": "f2000bb3f30ad00a",
+     "pt_depois": "f2000bb3f30ad00a",
+     "links": 2
+    },
+    {
+     "o": 410,
+     "r": "A",
+     "nota": "glosa «ilha, costa» e remissão a I. אָוָה conferidas",
+     "fonte_sha": "2bfbd9410f3be5e5",
+     "pt_antes": "4afa1686a295707c",
+     "pt_depois": "4afa1686a295707c",
+     "links": 1
+    },
+    {
+     "o": 413,
+     "r": "A",
+     "nota": "remissão simples a I. אָוָה confere",
+     "fonte_sha": "bb029f4de97f889e",
+     "pt_antes": "85dd5264f3992a64",
+     "pt_depois": "85dd5264f3992a64",
+     "links": 1
+    },
+    {
+     "o": 414,
+     "r": "C",
+     "nota": "glosa acrescentada ao cabeçalho retirada; Êx 23.5, Sl 55.14 e 68.2 conferem",
+     "edicoes": [
+      {
+       "de": "<b>verbo: ser hostil a, tratar como inimigo</b>",
+       "para": "<b>verbo: ser hostil a</b>",
+       "por": "o cabeçalho do EN traz só «be hostile to»; a segunda glosa pertence ao Qal, onde já está"
+      }
+     ],
+     "fonte_sha": "b86ea3461a45258a",
+     "pt_antes": "41fe8815b40b9b10",
+     "pt_depois": "100d80b485bf3746",
+     "links": 63
+    },
+    {
+     "o": 415,
+     "r": "C",
+     "nota": "«hostilidade» acrescentada ao cabeçalho retirada; homens, serpente e povos conferidos",
+     "edicoes": [
+      {
+       "de": "<b>subst. fem.: inimizade, hostilidade</b>",
+       "para": "<b>subst. fem.: inimizade</b>",
+       "por": "o cabeçalho do EN traz só «enmity»; «hostilidade pessoal» já aparece no corpo"
+      }
+     ],
+     "fonte_sha": "1a032546473eefe4",
+     "pt_antes": "e36e9e51812df0d7",
+     "pt_depois": "68217f68b7e9c53c",
+     "links": 8
+    },
+    {
+     "o": 416,
+     "r": "A",
+     "nota": "etimologias de Thes e Ew, sentido passivo e 48 ocorrências conferidos",
+     "fonte_sha": "67c2ca8ecdef7181",
+     "pt_antes": "3e87cce7b1789243",
+     "pt_depois": "3e87cce7b1789243",
+     "links": 8
+    },
+    {
+     "o": 422,
+     "r": "A",
+     "nota": "nove formas e duas remissões conferidas; אִילוֹ remete a III. אִי (Ec 4.10)",
+     "fonte_sha": "352a18b6c5806af1",
+     "pt_antes": "dec715d01e02ba91",
+     "pt_depois": "dec715d01e02ba91",
+     "links": 2
+    },
+    {
+     "o": 427,
+     "r": "A",
+     "nota": "paralelos de Sl 88.17 e 55.6, cavalo, crocodilo e ídolos conferidos",
+     "fonte_sha": "7ac37c144f1e6fc0",
+     "pt_antes": "02a5700897bdaca4",
+     "pt_depois": "02a5700897bdaca4",
+     "links": 28
+    },
+    {
+     "o": 428,
+     "r": "A",
+     "nota": "três grafias e a glosa «terrores» conferidas",
+     "fonte_sha": "a54fcf582bebbe0f",
+     "pt_antes": "98432103df07ad97",
+     "pt_depois": "98432103df07ad97",
+     "links": 3
+    },
+    {
+     "o": 430,
+     "r": "A",
+     "nota": "seis seções e subdivisões α–δ conferidas; «proposes» vertido como «propriamente»",
+     "fonte": [
+      "«proposes nothing», «proposes ‘there is nought of’» e «proposes away from»: expansão errada de prop. = propriamente",
+      "«As. iûnu»: provável erro por iânu"
+     ],
+     "impresso": "Em BDB II. אַיִן, cabeçalho, ver a vogal da forma assíria: iûnu ou iânu.",
+     "fonte_sha": "e1d45b327dab30b4",
+     "pt_antes": "dccda27d35db9e2d",
+     "pt_depois": "dccda27d35db9e2d",
+     "links": 170
+    },
+    {
+     "o": 435,
+     "r": "A",
+     "nota": "homem/marido/guerreiro/distributivo conferidos; Ez 24.17, 22 e Os 9.4 combinam com as emendas",
+     "fonte_sha": "ea2d58a0138f9d8a",
+     "pt_antes": "33d8cf000a5791dc",
+     "pt_depois": "33d8cf000a5791dc",
+     "links": 162
+    },
+    {
+     "o": 436,
+     "r": "A",
+     "nota": "2 Sm 4.1-2 traz só «filho de Saul», coerente com 𝔊; emenda de 23.8 confere",
+     "fonte_sha": "d3a2abdbe4194256",
+     "pt_antes": "78ce13a7e2159bb6",
+     "pt_depois": "78ce13a7e2159bb6",
+     "links": 20
+    },
+    {
+     "o": 440,
+     "r": "A",
+     "nota": "qerê de Ez 40.15 e dupla remissão conferidos",
+     "fonte_sha": "4539a95ee651daa0",
+     "pt_antes": "156c3c95bc8f760b",
+     "pt_depois": "156c3c95bc8f760b",
+     "links": 3
+    },
+    {
+     "o": 442,
+     "r": "A",
+     "nota": "remissão a אִי sob I. אוה confere",
+     "fonte_sha": "1b723f793d045198",
+     "pt_antes": "d29b67243303423a",
+     "pt_depois": "d29b67243303423a",
+     "links": 2
+    },
+    {
+     "o": 444,
+     "r": "A",
+     "nota": "autoridades da nota final (Ges, Ew, Hi, De, Che, Di) conferidas uma a uma",
+     "fonte_sha": "136f1c5915d7c312",
+     "pt_antes": "076aac3e8377a134",
+     "pt_depois": "076aac3e8377a134",
+     "links": 83
+    },
+    {
+     "o": 445,
+     "r": "A",
+     "nota": "dúvida sobre Babilônia setentrional, Agade e siglas Dl, COT, Tiele conferidas",
+     "fonte_sha": "8a03ebe8db490dc8",
+     "pt_antes": "96a5cb74811fedf0",
+     "pt_depois": "96a5cb74811fedf0",
+     "links": 2
+    },
+    {
+     "o": 448,
+     "r": "A",
+     "nota": "versículos de 1 Sm 21, quinze ocorrências e siríaco «ira» conferidos",
+     "fonte_sha": "bf82e5639b5416f1",
+     "pt_antes": "3bf145cda77362bd",
+     "pt_depois": "3bf145cda77362bd",
+     "links": 7
+    },
+    {
+     "o": 449,
+     "r": "P",
+     "nota": "Lv 16.25 não fala de fogo devorador; Nm 16.35 (וַתֹּאכַל) serve, mas livro e versículo divergem: falta prova",
+     "fonte": [
+      "«Lv 10:2; 16:25»: citação errada para fogo vindo de י׳; provável Nm 16.35",
+      "«Aramaic أَكَلَ»: a forma é árabe; a tradução traz «árabe»",
+      "«לִהָכִיל» em Ez 21.33: o texto massorético vocaliza לְהָכִיל"
+     ],
+     "impresso": "Em אָכַל, Qal 3 (fogo), ler a citação entre Lv 10.2 e Jz 9.15 s.: Nm 16.35?",
+     "fonte_sha": "3c8a38fef18f195a",
+     "pt_antes": "9763440b52d4f20e",
+     "pt_depois": "9763440b52d4f20e",
+     "links": 244
+    },
+    {
+     "o": 450,
+     "r": "C",
+     "nota": "«27» sobrescrito é o versículo 27 (Sl 104.27, אָכְלָם); demais citações conferem",
+     "edicoes": [
+      {
+       "de": "(‖ טרף)^{27}",
+       "para": "(‖ טרף), versículo 27",
+       "por": "o sobrescrito é número de versículo: Sl 104.27 traz אכלם, alimento dos animais"
+      }
+     ],
+     "fonte": [
+      "«(‖ טרף)^{27}»: versículo 27 do Sl 104 ficou como sobrescrito solto, sem link"
+     ],
+     "fonte_sha": "03c86a8039740093",
+     "pt_antes": "20aa025f822cd43f",
+     "pt_depois": "ed8508325bec3756",
+     "links": 32
+    }
+   ]
+  }
+ ]
+}

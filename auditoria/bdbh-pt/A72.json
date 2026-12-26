@@ -1,0 +1,231 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A72",
+   "quando": "2026-12-25T01:26:05+00:00",
+   "resultado": {
+    "A": 15,
+    "C": 3
+   },
+   "artigos": [
+    {
+     "o": 4771,
+     "r": "A",
+     "nota": "Lia; comparações árabe e assíria, siglas e contagem +15 conferem",
+     "fonte_sha": "c4de7ced1693e9a1",
+     "pt_antes": "0c25301bda0164f2",
+     "pt_depois": "0c25301bda0164f2",
+     "links": 25
+    },
+    {
+     "o": 4776,
+     "r": "A",
+     "nota": "três acepções, siglas J/E/P e forma מַלְאָכֵכֵה de Na 2 conferem",
+     "fonte_sha": "b439631ba9c72be5",
+     "pt_antes": "5bbf33964e9a76c2",
+     "pt_depois": "5bbf33964e9a76c2",
+     "links": 127
+    },
+    {
+     "o": 4777,
+     "r": "A",
+     "nota": "seis acepções e remissões de P e Chr conferem",
+     "fonte": [
+      "acepção 6b: 'ם הַקֹּדֶשׁ' por 'מ׳ הַקֹּדֶשׁ' (Ex 36:4 מלאכת הקדש)"
+     ],
+     "fonte_sha": "6e17c5ce89f0acd7",
+     "pt_antes": "d700ab8cc2949229",
+     "pt_depois": "d700ab8cc2949229",
+     "links": 105
+    },
+    {
+     "o": 4790,
+     "r": "A",
+     "nota": "distribuição literária dos oito itens confere; glosa alemã entre colchetes",
+     "fonte_sha": "6803fc76f1546387",
+     "pt_antes": "abf7a63cf8beefc8",
+     "pt_depois": "abf7a63cf8beefc8",
+     "links": 11
+    },
+    {
+     "o": 4792,
+     "r": "C",
+     "nota": "dez acepções conferidas; dependência de Jeremias em שרירות לב",
+     "edicoes": [
+      {
+       "de": "‹330› após ‹331›",
+       "para": "‹330› conforme ‹331›",
+       "por": "'after Je 3:17' indica dependência do modelo de Jeremias, não sequência"
+      }
+     ],
+     "fonte": [
+      "6a: 'אֶהָד' por 'אֶחָד' (Ez 11:19)",
+      "6d: 'יֶהֱזַק' por 'יֶחֱזַק' (Ex 7:13)"
+     ],
+     "fonte_sha": "1ba370951ff027cd",
+     "pt_antes": "80b726e877bb3f9b",
+     "pt_depois": "982cb64e4fdf84d1",
+     "links": 446
+    },
+    {
+     "o": 4798,
+     "r": "A",
+     "nota": "remissão a בַּד sob בדד, p. 94, confere",
+     "fonte_sha": "93fc7780a4ce7569",
+     "pt_antes": "d4aa02e583df54cb",
+     "pt_depois": "d4aa02e583df54cb",
+     "links": 2
+    },
+    {
+     "o": 4800,
+     "r": "A",
+     "nota": "Nifal, glosas latinas do siríaco e três citações conferem",
+     "fonte_sha": "25058843973f206e",
+     "pt_antes": "f55f56e02f0525fe",
+     "pt_depois": "f55f56e02f0525fe",
+     "links": 3
+    },
+    {
+     "o": 4804,
+     "r": "A",
+     "nota": "madeira, cabras, maná, dentes, cavalos e pele conferem",
+     "fonte_sha": "7a4a7732699c797b",
+     "pt_antes": "301bc712dfdd3e71",
+     "pt_depois": "301bc712dfdd3e71",
+     "links": 40
+    },
+    {
+     "o": 4809,
+     "r": "A",
+     "nota": "cidade de Judá e estação no deserto; formas gregas conferem",
+     "fonte_sha": "c1734b02d4c698ce",
+     "pt_antes": "9771895900f6cd18",
+     "pt_depois": "9771895900f6cd18",
+     "links": 18
+    },
+    {
+     "o": 4810,
+     "r": "A",
+     "nota": "olíbano; emenda para Ex 30:34 confirmada pelo texto",
+     "fonte": [
+      "'Ex 30:24' por 30:34",
+      "'גִּבְעַת חַלְּבוֹנָה' por 'הַלְּבוֹנָה' (Ct 4:6)"
+     ],
+     "fonte_sha": "bd80a03adee401c4",
+     "pt_antes": "68561820069f7e5e",
+     "pt_depois": "68561820069f7e5e",
+     "links": 24
+    },
+    {
+     "o": 4814,
+     "r": "A",
+     "nota": "usos com e sem artigo, cedros e casa da floresta conferem",
+     "fonte": [
+      "'לְבָב֫וֹנָה' por 'לְבָנ֫וֹנָה' (1 Rs 5:28)",
+      "'בָּל־הַלּ׳' por 'כָּל־הַלּ׳' (Js 13:5)"
+     ],
+     "fonte_sha": "867bee120a2cdfc0",
+     "pt_antes": "7bcee0594996d9dc",
+     "pt_depois": "7bcee0594996d9dc",
+     "links": 87
+    },
+    {
+     "o": 4821,
+     "r": "C",
+     "nota": "Qal, Pual e Hifil conferidos; regência da pastagem revestida de rebanhos",
+     "edicoes": [
+      {
+       "de": "de pastagem, de rebanhos ‹57›",
+       "para": "de pastagem, com rebanhos ‹57›",
+       "por": "'of pasture, with flocks': a pastagem é o sujeito, os rebanhos são a veste"
+      }
+     ],
+     "fonte": [
+      "'Lv 16:3' por 6:3",
+      "'1 S 1:24' por 2 S 1:24",
+      "'3 fpl.' partido em falso link"
+     ],
+     "fonte_sha": "01995cfe203f4b69",
+     "pt_antes": "5fe6e7e001cc9b46",
+     "pt_depois": "3112630498924eb5",
+     "links": 146
+    },
+    {
+     "o": 4822,
+     "r": "A",
+     "nota": "vestes de princesa, guerreiro, enlutados e usos figurados conferem",
+     "fonte": [
+      "'לְבוּשׁוּ' por 'לְבוּשׁוֹ' (Is 63:1)"
+     ],
+     "fonte_sha": "fcbe770068e7f234",
+     "pt_antes": "68555118dcb81ebf",
+     "pt_depois": "68555118dcb81ebf",
+     "links": 44
+    },
+    {
+     "o": 4823,
+     "r": "A",
+     "nota": "Ez 16:13 e 2 Cr 9:4 a/b confirmados pelo texto",
+     "fonte": [
+      "'Ez 16:3' por 16:13",
+      "'2 Ch 9:4 b' partido em dois links"
+     ],
+     "fonte_sha": "329e46c4461bf0b7",
+     "pt_antes": "21cd65c92fca9bb6",
+     "pt_depois": "21cd65c92fca9bb6",
+     "links": 15
+    },
+    {
+     "o": 4825,
+     "r": "A",
+     "nota": "medida, 1/12 de him, siríaco e árabe conferem",
+     "fonte_sha": "0d940285d83bd7c8",
+     "pt_antes": "37572ffd10fa564c",
+     "pt_depois": "37572ffd10fa564c",
+     "links": 10
+    },
+    {
+     "o": 4848,
+     "r": "A",
+     "nota": "construções de לוּ e emendas de לֹא para לֻא conferem",
+     "fonte": [
+      "'לוּ יִשְׁמְמֵנוּ' por 'לוּ יִשְׂטְמֵנוּ' (Gn 50:15)"
+     ],
+     "fonte_sha": "f9d0c7f165c3947a",
+     "pt_antes": "31fbc05ba02b7141",
+     "pt_depois": "31fbc05ba02b7141",
+     "links": 35
+    },
+    {
+     "o": 4872,
+     "r": "C",
+     "nota": "etimologias, família e tribo conferidas; regência diante de 'a arca'",
+     "edicoes": [
+      {
+       "de": "<i>ligados a, servindo junto de</i> a arca",
+       "para": "<i>ligados à, servindo junto à</i> arca",
+       "por": "erro de português: preposição sem contração com o artigo"
+      }
+     ],
+     "fonte": [
+      "'Gn 35:23' aparece duas vezes, uma sob J e outra sob P"
+     ],
+     "fonte_sha": "371db00a869f8aab",
+     "pt_antes": "29ecf40fc114f13d",
+     "pt_depois": "a08701926ecda634",
+     "links": 64
+    },
+    {
+     "o": 4877,
+     "r": "A",
+     "nota": "laçadas das cortinas, colchetes e multiplicadores conferem",
+     "fonte_sha": "2ceab3a7f97bff5e",
+     "pt_antes": "b3f54a85add1b705",
+     "pt_depois": "b3f54a85add1b705",
+     "links": 11
+    }
+   ]
+  }
+ ]
+}

@@ -5,6 +5,24 @@ window.ScripturaBDBHpt.batch086={
   "sourceBlobSha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
   "records": [
     {
+      "ordinal": 8501,
+      "headword": "צָעִיר",
+      "ref": "BDB, צָעִיר",
+      "html": "† I. <big><span dir=\"rtl\">צָעִיר</span></big>  <strong>adj. pequeno, insignificante, jovem</strong>;—abs. <span dir=\"rtl\">צָעִיר</span> <a data-ref=\"Genesis 25:23\" href=\"/Genesis.25.23\">Gn 25:23</a> +; f. <span dir=\"rtl\">צְעִירָה</span> <a data-ref=\"Genesis 19:31\" href=\"/Genesis.19.31\">Gn 19:31</a> +; <span dir=\"rtl\">צְעִרָה</span> <a data-ref=\"I Samuel 9:21\" href=\"/I_Samuel.9.21\">1 S 9:21</a>; mpl. <span dir=\"rtl\">צְעִירִים</span> <a data-ref=\"Job 30:1\" href=\"/Job.30.1\">Jb 30:1</a>; sf. <span dir=\"rtl\">צְעִירֶיהָ</span> <a data-ref=\"Jeremiah 48:4\" href=\"/Jeremiah.48.4\">Je 48:4</a> Qr (Kt <span dir=\"rtl\">צעוריה</span>; mas veja <a data-ref=\"BDB, צֹ֫עַר\" href=\"/BDB,_צֹ֫עַר\", dir=\"rtl\">צֹעַר</a>); <span dir=\"rtl\">צְעִירֵיהֶם</span> <a data-ref=\"Jeremiah 14:3\" href=\"/Jeremiah.14.3\">Je 14:3</a> (Kt <span dir=\"rtl\">צעוריהם</span>), etc.;—<br><strong>1.</strong> <strong>a.</strong>  <em>pequeno</em>, com a ideia de <em>insignificância</em> <a data-ref=\"Judges 6:15\" href=\"/Judges.6.15\">Ju 6:15</a> (‖ <span dir=\"rtl\">הַדַּל</span>), cf. <a data-ref=\"I Samuel 9:21\" href=\"/I_Samuel.9.21\">1 S 9:21</a> (‖ <span dir=\"rtl\">קְטַנֵּי</span>), <a data-ref=\"Micah 5:1\" href=\"/Micah.5.1\">Mi 5:1</a> <a data-ref=\"Psalms 68:28\" href=\"/Psalms.68.28\">ψ 68:28</a>; <a data-ref=\"Isaiah 60:22\" href=\"/Isaiah.60.22\">Is 60:22</a> (oposto a <span dir=\"rtl\">גוי עצום</span>); de um chifre na visão <a data-ref=\"Daniel 8:9\" href=\"/Daniel.8.9\">Dn 8:9</a>, leia-se provavelmente <span dir=\"rtl\">אחרת צעירה</span> em lugar de <span dir=\"rtl\">אחת מִצְּעִירָה</span>, cf. Bev Dr; <span dir=\"rtl\">צְעִירֵי הַצֹּאן</span> <a data-ref=\"Jeremiah 49:20\" href=\"/Jeremiah.49.20\">Je 49:20</a>; <a data-ref=\"Jeremiah 50:45\" href=\"/Jeremiah.50.45\">50:45</a> (fig. de cativos indefesos). <strong>b.</strong>  <em>insignificante, de condição humilde</em>, <a data-ref=\"Psalms 119:141\" href=\"/Psalms.119.141\">ψ 119:141</a> (‖ <span dir=\"rtl\">נִבְוֶה</span>), <a data-ref=\"Jeremiah 14:3\" href=\"/Jeremiah.14.3\">Je 14:3</a> (como subst.); sobre <a data-ref=\"Jeremiah 48:4\" href=\"/Jeremiah.48.4\">Je 48:4</a> veja <a ,=\"\" data-ref=\"BDB, צֹ֫עַר\" dir=\"rtl\" href=\"/BDB,_צֹ֫עַר\">צֹעַר</a>.<br><strong>2.</strong>  mais frequentemente quanto à idade, <em>jovem</em> (geralmente c. art., o <em>mais jovem, o caçula</em>, como subst.), de filho (irmão), oposto a <span dir=\"rtl\">הַבְּכוֹר</span> <a data-ref=\"Genesis 43:33\" href=\"/Genesis.43.33\">Gn 43:33</a>; <a data-ref=\"Genesis 48:14\" href=\"/Genesis.48.14\">48:14</a> (ambos J), <a data-ref=\"Joshua 6:26\" href=\"/Joshua.6.26\">Jos 6:26</a>; <a data-ref=\"I Kings 16:34\" href=\"/I_Kings.16.34\">1 K 16:34</a>, oposto a <span dir=\"rtl\">רַב</span> <a data-ref=\"Genesis 25:23\" href=\"/Genesis.25.23\">Gn 25:23</a> (J), cf. <span dir=\"rtl\">צ׳ אני לְיָמִים ואתם יְשִׁישִׁים</span> <a data-ref=\"Job 32:6\" href=\"/Job.32.6\">Jb 32:6</a>, cf. <a data-ref=\"Job 30:1\" href=\"/Job.30.1\">30:1</a>; de filha (irmã), oposto a <span dir=\"rtl\">הַבְּכִירָה</span> <a data-ref=\"Genesis 19:31\" href=\"/Genesis.19.31\">Gn 19:31</a>, <a data-ref=\"Genesis 19:34\" href=\"/Genesis.19.34\">34</a>, <a data-ref=\"Genesis 19:35\" href=\"/Genesis.19.35\">35</a>, <a data-ref=\"Genesis 19:38\" href=\"/Genesis.19.38\">38</a> (J) <a data-ref=\"Genesis 29:26\" href=\"/Genesis.29.26\">29:26</a> (E); aqui se inclui <span dir=\"rtl\">צְעִירִים מִמֶּנִּי לימים</span> <a data-ref=\"Job 30:1\" href=\"/Job.30.1\">Jb 30:1</a>, se a leitura for correta; GHBWr Siegf Bu suprimem <span dir=\"rtl\">ממני לימים</span>; 𝔊 ἐλάχιστοι; coloque-se então sob <strong>1 b.</strong>",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† I. צָעִיר adj. pequeno, insignificante, jovem;—abs. צָעִיר Gn 25:23 +; f. צְעִירָה Gn 19:31 +; צְעִרָה 1 S 9:21; mpl. צְעִירִים Jb 30:1; sf. צְעִירֶיהָ Je 48:4 Qr (Kt צעוריה; mas veja צֹעַר);",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08501-rascunho.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
       "ordinal": 8502,
       "headword": "צָעִיר²",
       "ref": "BDB, צָעִיר²",
@@ -17,7 +35,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8503,
@@ -32,7 +51,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8504,
@@ -47,7 +67,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8505,
@@ -62,7 +83,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8506,
@@ -77,7 +99,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8507,
@@ -92,22 +115,24 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8508,
       "headword": "צָפַד",
       "ref": "BDB, צָפַד",
-      "html": "† <big><big><span dir=\"rtl\">צָפַד</span></big></big>  <strong>v. juntar-se, contrair-se (</strong>hebr. pós-bíblico id., trans.; árabe <span dir=\"rtl\">صَفَدَ</span> <em>prender firmemente, agrilhoar</em>, cf. Nö<sup>M § 46</sup> que compara o mandaico <span dir=\"rtl\">סאפטים</span> <em>grilhões</em><strong>)</strong>;—<br><strong>Qal</strong>  Perf. 3ª m.s. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Lamentations 4:8\" href=\"/Lamentations.4.8\">La 4:8</a> a pele deles <em>se contrai, se enruga</em>, sobre <span dir=\"rtl\">(עַל)</span> seus ossos.",
+      "html": "† <big><big><span dir=\"rtl\">צָפַד</span></big></big>  <strong>v. juntar-se, contrair-se (</strong>hebraico pós-bíblico id., trans.; árabe <span dir=\"rtl\">صَفَدَ</span> <em>prender firmemente, agrilhoar</em>, cf. Nö<sup>M § 46</sup> que compara o mandaico <span dir=\"rtl\">סאפטים</span> <em>grilhões</em><strong>)</strong>;—<br><strong>Qal</strong>  Perf. 3ª m.s. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Lamentations 4:8\" href=\"/Lamentations.4.8\">La 4:8</a> a pele deles <em>se contrai, se enruga</em>, sobre <span dir=\"rtl\">(עַל)</span> seus ossos.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† צָפַד v. juntar-se, contrair-se ( hebr. pós-bíblico id., trans.; árabe صَفَدَ prender firmemente, agrilhoar , cf. Nö M § 46 que compara o mandaico סאפטים grilhões ) ;— Qal Perf. 3ª m.s. צ׳ La 4:8 a pele deles se contrai, se enruga , sobre (עַל) seus ossos.",
+      "preview": "† צָפַד v. juntar-se, contrair-se ( hebraico pós-bíblico id., trans.; árabe صَفَدَ prender firmemente, agrilhoar , cf. Nö M § 46 que compara o mandaico סאפטים grilhões ) ;— Qal Perf. 3ª m.s. צ׳ La 4:8 a pele deles se contrai, se enruga , sobre (עַל) seus ossos.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8509,
@@ -122,7 +147,28 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8510,
+      "headword": "צָפָה³",
+      "ref": "BDB, צָפָה³",
+      "html": "I. <big><big>[<span dir=\"rtl\">צָפָה</span></big></big><sub>37</sub>]  <strong>v.</strong> olhar para fora ou ao redor, espiar, vigiar <strong>(</strong>hebraico pós-bíblico id., Pi. <em>esperar;</em> etiópico ሰፈወ: iii. 2 <em>esperar</em><strong>)</strong>;—<br><strong>Qal</strong><sub>28</sub>  Imperf. 3ª m.s. juss. <span dir=\"rtl\">יִ֫צֶף בֵּינִי וּבֵינֶ֑ךָ</span> <a data-ref=\"Genesis 31:49\" href=\"/Genesis.31.49\">Gn 31:49</a> (J) <em>que</em> <span dir=\"rtl\">י׳</span> <em>vigie entre mim e ti</em> (para que a aliança seja guardada = <span dir=\"rtl\">א׳ עֵד וגו׳</span> v <a data-ref=\"Genesis 31:50\" href=\"/Genesis.31.50\">50</a>); 3ª f.pl. <span dir=\"rtl\">עֵינָיו בַּגּוֹיִם תִּצְפֶּי֑נָה</span> <a data-ref=\"Psalms 66:7\" href=\"/Psalms.66.7\">ψ 66:7</a> <em>seus olhos vigiam as nações;</em> Part. ativo <span dir=\"rtl\">צוֹפֶה רָשָׁע לַצַּדִּיק</span> <a data-ref=\"Psalms 37:32\" href=\"/Psalms.37.32\">ψ 37:32</a> <em>um ímpio espia o justo;</em> <a data-ref=\"Song of Songs 7:5\" href=\"/Song_of_Songs.7.5\">Ct 7:5</a> a cidade <em>que olha</em> em direção a (<span dir=\"rtl\">פְּנֵי</span>) Damasco; f. <span dir=\"rtl\">צוֹפִיָּה</span> <a data-ref=\"Proverbs 31:27\" href=\"/Proverbs.31.27\">Pr 31:27</a> <em>ela vigia</em> (c. acus.); pl. <span dir=\"rtl\">עֵינֵי י׳ צֹפוֹת רָעִים וְטוֹבִים</span> <a data-ref=\"Proverbs 15:3\" href=\"/Proverbs.15.3\">Pr 15:3</a>; em outros lugares como subst. <em>sentinela</em>, abs. <span dir=\"rtl\">צֹפֶה</span> <a data-ref=\"II Samuel 13:34\" href=\"/II_Samuel.13.34\">2 S 13:34</a> +; pl. <span dir=\"rtl\">צֹפִים</span> <a data-ref=\"I Samuel 14:16\" href=\"/I_Samuel.14.16\">1 S 14:16</a>; +, sf. <span dir=\"rtl\">צֹפָיו</span> <a data-ref=\"Isaiah 56:10\" href=\"/Isaiah.56.10\">Is 56:10</a> Qr (Kt <span dir=\"rtl\">צפו</span>), <span dir=\"rtl\">צֹפַיִךְ</span> <a data-ref=\"Isaiah 52:8\" href=\"/Isaiah.52.8\">Is 52:8</a>;—<a data-ref=\"I Samuel 14:16\" href=\"/I_Samuel.14.16\">1 S 14:16</a> <a data-ref=\"II Samuel 13:34\" href=\"/II_Samuel.13.34\">2 S 13:34</a> + 8 vezes SK, <a data-ref=\"Ezekiel 33:2\" href=\"/Ezekiel.33.2\">Ez 33:2</a>, <a data-ref=\"Ezekiel 33:6\" href=\"/Ezekiel.33.6\">6</a><sup>(×2)</sup>; <a data-ref=\"Isaiah 52:8\" href=\"/Isaiah.52.8\">Is 52:8</a>, assim em <span dir=\"rtl\">שְׂדֵה צֹפִים</span> <a data-ref=\"Numbers 23:14\" href=\"/Numbers.23.14\">Nu 23:14</a> (JE); fig. de profetas <a data-ref=\"Hosea 9:8\" href=\"/Hosea.9.8\">Ho 9:8</a>; <a data-ref=\"Jeremiah 6:17\" href=\"/Jeremiah.6.17\">Je 6:17</a>; <a data-ref=\"Ezekiel 3:17\" href=\"/Ezekiel.3.17\">Ez 3:17</a>; <a data-ref=\"Ezekiel 33:7\" href=\"/Ezekiel.33.7\">33:7</a>; <a data-ref=\"Isaiah 56:10\" href=\"/Isaiah.56.10\">Is 56:10</a>;—<span dir=\"rtl\">צוֹפִים</span> <a data-ref=\"I Samuel 1:1\" href=\"/I_Samuel.1.1\">1 S 1:1</a> veja <a ,=\"\" data-ref=\"BDB, צוּפִי\" dir=\"rtl\" href=\"/BDB,_צוּפִי\">צוּפִי</a>; Part. passivo <span dir=\"rtl\">צָפוּ</span> (Codd. e Qr <span dir=\"rtl\">צָפוּי</span>), <a data-ref=\"Job 15:22\" href=\"/Job.15.22\">Jb 15:22</a> <em>espiado</em> (e levado) <em>para</em> (<span dir=\"rtl\">אֱלֵי</span>) a espada (Ew Bi Perles<sup>Anal. 29</sup> <span dir=\"rtl\">צָפוּן</span> cf. Di Bu).<br>†<strong>Pi.</strong>  Perf. 1ª pl. <span dir=\"rtl\">צִפִּינוּ</span> <a data-ref=\"Lamentations 4:17\" href=\"/Lamentations.4.17\">La 4:17</a>; Imperf. 1ª s. <span dir=\"rtl\">אֲצַפֶּה</span> <a data-ref=\"Micah 7:7\" href=\"/Micah.7.7\">Mi 7:7</a> +; Imper. m.s. <span dir=\"rtl\">צַפֵּה</span> <a data-ref=\"Nahum 2:2\" href=\"/Nahum.2.2\">Na 2:2</a>, f.s. <span dir=\"rtl\">צַפִּי</span> <a data-ref=\"Jeremiah 48:19\" href=\"/Jeremiah.48.19\">Je 48:19</a>; Part. <span dir=\"rtl\">מְצַפֶּה</span> <a data-ref=\"I Samuel 4:13\" href=\"/I_Samuel.4.13\">1 S 4:13</a>; <a data-ref=\"Isaiah 21:6\" href=\"/Isaiah.21.6\">Is 21:6</a>; pl. sf. <span dir=\"rtl\">מְצַפֶּיךָ</span> <a data-ref=\"Micah 7:4\" href=\"/Micah.7.4\">Mi 7:4</a>;—<em>vigiar</em> (<em>atentamente</em>), <span dir=\"rtl\">אֶל־דֶּרֶךְ עִמְדִי וְצ׳</span> <a data-ref=\"Jeremiah 48:19\" href=\"/Jeremiah.48.19\">Je 48:19</a>, <span dir=\"rtl\">צ׳־דֶרֶךְ</span> <a data-ref=\"Nahum 2:2\" href=\"/Nahum.2.2\">Na 2:2</a>; + <span dir=\"rtl\">אֶל</span> da pessoa esperada <a data-ref=\"Lamentations 4:17\" href=\"/Lamentations.4.17\">La 4:17</a>; fig. <span dir=\"rtl\">אֲצַפֶּה בְּי׳</span> <a data-ref=\"Micah 7:7\" href=\"/Micah.7.7\">Mi 7:7</a>; abs. lit. <a data-ref=\"I Samuel 4:13\" href=\"/I_Samuel.4.13\">1 S 4:13</a>; fig. <a data-ref=\"Habakkuk 2:1\" href=\"/Habakkuk.2.1\">Hb 2:1</a> <em>olharei adiante</em>, para ver (<span dir=\"rtl\">לִרְאוֹת</span>) o que ele dirá; <a data-ref=\"Psalms 5:4\" href=\"/Psalms.5.4\">ψ 5:4</a> <em>ficarei à espreita</em> (com expectativa); part. como subst. = <em>sentinela</em> <a data-ref=\"Isaiah 21:6\" href=\"/Isaiah.21.6\">Is 21:6</a>; <a data-ref=\"Micah 7:4\" href=\"/Micah.7.4\">Mi 7:4</a>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I. [צָפָה37] v. olhar para fora ou ao redor, espiar, vigiar (hebraico pós-bíblico id., Pi. esperar; etiópico ሰፈወ: iii. 2 esperar);—Qal28 Imperf. 3ª m.s. juss. יִ֫צֶף בֵּינִי וּבֵינֶ֑ךָ Gn 31:49 (J) que",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08510-08519-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 859: traz \"Ct 7:5 the town which looketh toward (פְּנֵי) Damascus\"."
     },
     {
       "ordinal": 8511,
@@ -137,7 +183,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8512,
@@ -152,7 +199,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8513,
@@ -167,7 +215,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8514,
@@ -182,7 +231,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8515,
@@ -197,7 +247,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8516,
@@ -212,7 +263,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8517,
@@ -227,13 +279,14 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8518,
       "headword": "מִצְפָּה",
       "ref": "BDB, מִצְפָּה",
-      "html": "<big><span dir=\"rtl\">מִצְפָּה</span></big><sub>38</sub>  <strong>n.pr.loc. (</strong>propõe-se <em>ponto de observação</em> ou <em>altura de observação;</em> c. art. (exceto <a data-ref=\"Hosea 5:1\" href=\"/Hosea.5.1\">Ho 5:1</a>)<strong>)</strong>;—<br>†<strong>1.</strong>  em Gileade, explicado como nome dado ao montão de pedras de Labão, ao N. do Jaboque <a data-ref=\"Genesis 31:49\" href=\"/Genesis.31.49\">Gn 31:49</a> (sobre o texto veja Ball Holz; 𝔊 ἡ ὅρασις).<br>†<strong>2.</strong>  provavelmente ao S. do Jaboque, <a data-ref=\"Judges 10:17\" href=\"/Judges.10.17\">Ju 10:17</a> (ἡ σκοπιά), <a data-ref=\"Judges 11:11\" href=\"/Judges.11.11\">11:11</a>, <a data-ref=\"Judges 11:34\" href=\"/Judges.11.34\">34</a> (Μασσηφα; assim 𝔊L <a data-ref=\"Judges 10:17\" href=\"/Judges.10.17\">10:17</a>), <a data-ref=\"Hosea 5:1\" href=\"/Hosea.5.1\">Ho 5:1</a> (ἡ σκοπιά); aparentemente = ii. <span dir=\"rtl\">מִצְפֶּה</span> <strong>3</strong>, Buhl<sup>Geogr. 262</sup> (<span dir=\"rtl\">-פֶּה</span>, -<span dir=\"rtl\">פָּה</span>, parecem alternar-se); localização desconhecida; veja a conjectura em Buhl<sup>l.c.</sup>, cf. GASm<sup>Geogr. 586</sup>.<br>†<strong>3.</strong>  perto do Hermom, <span dir=\"rtl\">אֶרֶץ הַמּ׳</span> <a data-ref=\"Joshua 11:3\" href=\"/Joshua.11.3\">Jos 11:3</a>, Μασευμαν, Μασσηφα(θ), = <span dir=\"rtl\">בִּקְעַת־מִצְפֶּה</span> v <a data-ref=\"Joshua 11:8\" href=\"/Joshua.11.8\">8</a>, Μασσωχ, Μασσηφα; veja Buhl<sup>Geogr. 240</sup>.<br><strong>4.</strong>  antigo lugar sagrado em Benjamim, Μασσηφα, etc.;—<span dir=\"rtl\">הַמּ׳</span> <a data-ref=\"Judges 20:1\" href=\"/Judges.20.1\">Ju 20:1</a> +, <span dir=\"rtl\">הַמִּצְפָּ֫תָה</span> <a data-ref=\"I Samuel 7:5\" href=\"/I_Samuel.7.5\">1 S 7:5</a> +;—<a data-ref=\"Judges 20:1\" href=\"/Judges.20.1\">Ju 20:1</a>, <a data-ref=\"Judges 20:3\" href=\"/Judges.20.3\">3</a>; <a data-ref=\"Judges 21:1\" href=\"/Judges.21.1\">21:1</a>, <a data-ref=\"Judges 21:5\" href=\"/Judges.21.5\">5</a>, <a data-ref=\"Judges 21:8\" href=\"/Judges.21.8\">8</a>; <a data-ref=\"I Samuel 7:5\" href=\"/I_Samuel.7.5\">1 S 7:5</a> + 7 vezes <a data-ref=\"I Samuel 7\" href=\"/I_Samuel.7\">1 S 7</a>, <a data-ref=\"I Samuel 10\" href=\"/I_Samuel.10\">10</a>; <a data-ref=\"I Kings 15:22\" href=\"/I_Kings.15.22\">1 K 15:22</a> = <a data-ref=\"II Chronicles 16:6\" href=\"/II_Chronicles.16.6\">2 Ch 16:6</a>; <a data-ref=\"II Kings 25:23\" href=\"/II_Kings.25.23\">2 K 25:23</a>, <a data-ref=\"II Kings 25:25\" href=\"/II_Kings.25.25\">25</a>; <a data-ref=\"Jeremiah 40:6\" href=\"/Jeremiah.40.6\">Je 40:6</a> + 12 vezes <a data-ref=\"Jeremiah 40\" href=\"/Jeremiah.40\">40</a>, <a data-ref=\"Jeremiah 41\" href=\"/Jeremiah.41\">41</a>, <a data-ref=\"Nehemiah 3:7\" href=\"/Nehemiah.3.7\">Ne 3:7</a>, <a data-ref=\"Nehemiah 3:15\" href=\"/Nehemiah.3.15\">15</a>, <a data-ref=\"Nehemiah 3:19\" href=\"/Nehemiah.3.19\">19</a>; = <span dir=\"rtl\">הַמִּצְפֶּה</span> <a data-ref=\"Joshua 18:26\" href=\"/Joshua.18.26\">Jos 18:26</a>;—atual <em>Nabî Samwîn</em>, 5 milhas a NO de Jerusalém, veja Buhl<sup>Geogr. 167 f.</sup>.",
+      "html": "<big><span dir=\"rtl\">מִצְפָּה</span></big><sub>38</sub>  <strong>n.pr.loc. (</strong>propriamente <em>ponto de observação</em> ou <em>altura de observação;</em> c. art. (exceto <a data-ref=\"Hosea 5:1\" href=\"/Hosea.5.1\">Ho 5:1</a>)<strong>)</strong>;—<br>†<strong>1.</strong>  em Gileade, explicado como nome dado ao montão de pedras de Labão, ao N. do Jaboque <a data-ref=\"Genesis 31:49\" href=\"/Genesis.31.49\">Gn 31:49</a> (sobre o texto veja Ball Holz; 𝔊 ἡ ὅρασις).<br>†<strong>2.</strong>  provavelmente ao S. do Jaboque, <a data-ref=\"Judges 10:17\" href=\"/Judges.10.17\">Ju 10:17</a> (ἡ σκοπιά), <a data-ref=\"Judges 11:11\" href=\"/Judges.11.11\">11:11</a>, <a data-ref=\"Judges 11:34\" href=\"/Judges.11.34\">34</a> (Μασσηφα; assim 𝔊L <a data-ref=\"Judges 10:17\" href=\"/Judges.10.17\">10:17</a>), <a data-ref=\"Hosea 5:1\" href=\"/Hosea.5.1\">Ho 5:1</a> (ἡ σκοπιά); aparentemente = ii. <span dir=\"rtl\">מִצְפֶּה</span> <strong>3</strong>, Buhl<sup>Geogr. 262</sup> (<span dir=\"rtl\">-פֶּה</span>, -<span dir=\"rtl\">פָּה</span>, parecem alternar-se); localização desconhecida; veja a conjectura em Buhl<sup>l.c.</sup>, cf. GASm<sup>Geogr. 586</sup>.<br>†<strong>3.</strong>  perto do Hermom, <span dir=\"rtl\">אֶרֶץ הַמּ׳</span> <a data-ref=\"Joshua 11:3\" href=\"/Joshua.11.3\">Jos 11:3</a>, Μασευμαν, Μασσηφα(θ), = <span dir=\"rtl\">בִּקְעַת־מִצְפֶּה</span> v <a data-ref=\"Joshua 11:8\" href=\"/Joshua.11.8\">8</a>, Μασσωχ, Μασσηφα; veja Buhl<sup>Geogr. 240</sup>.<br><strong>4.</strong>  antigo lugar sagrado em Benjamim, Μασσηφα, etc.;—<span dir=\"rtl\">הַמּ׳</span> <a data-ref=\"Judges 20:1\" href=\"/Judges.20.1\">Ju 20:1</a> +, <span dir=\"rtl\">הַמִּצְפָּ֫תָה</span> <a data-ref=\"I Samuel 7:5\" href=\"/I_Samuel.7.5\">1 S 7:5</a> +;—<a data-ref=\"Judges 20:1\" href=\"/Judges.20.1\">Ju 20:1</a>, <a data-ref=\"Judges 20:3\" href=\"/Judges.20.3\">3</a>; <a data-ref=\"Judges 21:1\" href=\"/Judges.21.1\">21:1</a>, <a data-ref=\"Judges 21:5\" href=\"/Judges.21.5\">5</a>, <a data-ref=\"Judges 21:8\" href=\"/Judges.21.8\">8</a>; <a data-ref=\"I Samuel 7:5\" href=\"/I_Samuel.7.5\">1 S 7:5</a> + 7 vezes <a data-ref=\"I Samuel 7\" href=\"/I_Samuel.7\">1 S 7</a>, <a data-ref=\"I Samuel 10\" href=\"/I_Samuel.10\">10</a>; <a data-ref=\"I Kings 15:22\" href=\"/I_Kings.15.22\">1 K 15:22</a> = <a data-ref=\"II Chronicles 16:6\" href=\"/II_Chronicles.16.6\">2 Ch 16:6</a>; <a data-ref=\"II Kings 25:23\" href=\"/II_Kings.25.23\">2 K 25:23</a>, <a data-ref=\"II Kings 25:25\" href=\"/II_Kings.25.25\">25</a>; <a data-ref=\"Jeremiah 40:6\" href=\"/Jeremiah.40.6\">Je 40:6</a> + 12 vezes <a data-ref=\"Jeremiah 40\" href=\"/Jeremiah.40\">40</a>, <a data-ref=\"Jeremiah 41\" href=\"/Jeremiah.41\">41</a>, <a data-ref=\"Nehemiah 3:7\" href=\"/Nehemiah.3.7\">Ne 3:7</a>, <a data-ref=\"Nehemiah 3:15\" href=\"/Nehemiah.3.15\">15</a>, <a data-ref=\"Nehemiah 3:19\" href=\"/Nehemiah.3.19\">19</a>; = <span dir=\"rtl\">הַמִּצְפֶּה</span> <a data-ref=\"Joshua 18:26\" href=\"/Joshua.18.26\">Jos 18:26</a>;—atual <em>Nabî Samwîn</em>, 5 milhas a NO de Jerusalém, veja Buhl<sup>Geogr. 167 f.</sup>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -242,7 +295,26 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 8519,
+      "headword": "צָפָה⁴",
+      "ref": "BDB, צָפָה⁴",
+      "html": "† II. <big><big>[<span dir=\"rtl\">צָפָה</span></big></big><sub>47</sub>]  <strong>v. estender, revestir (</strong>hebraico pós-bíblico Pi. = hebr. bíblico<strong>)</strong>;—<br><strong>Qal</strong>  Inf. abs. <span dir=\"rtl\">הַצָּפִית צָפֹה</span> <a data-ref=\"Isaiah 21:5\" href=\"/Isaiah.21.5\">Is 21:5</a> <em>eles estendem o tapete!</em> ou algo semelhante, assim a maioria dos modernos, veja <a ,=\"\" data-ref=\"BDB, צָפִית²\" dir=\"rtl\" href=\"/BDB,_צָפִית²\">צָפִית</a>.<br><strong>Pi.</strong>  <em>revestir, recobrir com metal:</em> Perf. 3ª m.s. <span dir=\"rtl\">צִפָּה</span> <a data-ref=\"I Kings 6:15\" href=\"/I_Kings.6.15\">1 K 6:15</a> +; 2ª m.s. <span dir=\"rtl\">וְצִפִּיתָ֫</span> <a data-ref=\"Exodus 25:11\" href=\"/Exodus.25.11\">Ex 25:11</a> +; Imperf. 3ª m.s. <span dir=\"rtl\">וַיְצַף</span> <a data-ref=\"I Kings 6:20\" href=\"/I_Kings.6.20\">1 K 6:20</a> +, sf. <span dir=\"rtl\">וַיְצַפֵּהוּ</span> v <a data-ref=\"I Kings 6:20\" href=\"/I_Kings.6.20\">20</a> +; 2ª m.s. <span dir=\"rtl\">תְּצַפֶּה</span> <a data-ref=\"Exodus 26:29\" href=\"/Exodus.26.29\">Ex 26:29</a>; 3ª m.pl. <span dir=\"rtl\">וַיְצַפּוּ</span> <a data-ref=\"II Chronicles 3:10\" href=\"/II_Chronicles.3.10\">2 Ch 3:10</a>, etc.;—<em>revestir</em>, especialmente <em>recobrir</em> algo <em>com</em> metal (ouro, bronze), geralmente 2 acus.: <a data-ref=\"I Kings 6:20\" href=\"/I_Kings.6.20\">1 K 6:20</a><sup>(×2)</sup> + 6 vezes <a data-ref=\"I Kings 6\" href=\"/I_Kings.6\">1 K 6</a>, + <a data-ref=\"I Kings 10:18\" href=\"/I_Kings.10.18\">10:18</a>, ‖ <a data-ref=\"II Chronicles 3:4\" href=\"/II_Chronicles.3.4\">2 Ch 3:4</a>, <a data-ref=\"II Chronicles 3:10\" href=\"/II_Chronicles.3.10\">10</a>; <a data-ref=\"II Chronicles 4:9\" href=\"/II_Chronicles.4.9\">4:9</a>; <a data-ref=\"II Chronicles 9:17\" href=\"/II_Chronicles.9.17\">9:17</a>; <a data-ref=\"Exodus 25:11\" href=\"/Exodus.25.11\">Ex 25:11</a>, <a data-ref=\"Exodus 25:13\" href=\"/Exodus.25.13\">13</a> + 24 vezes <a data-ref=\"Exodus 25-38\" href=\"/Exodus.25-38\">Ex 25–38</a> (todos P); <em>revestir, incrustar com</em> pedras preciosas, 2 acus. <a data-ref=\"II Chronicles 3:6\" href=\"/II_Chronicles.3.6\">2 Ch 3:6</a>; também <em>recobrir com metal</em>, acus. do material omitido, <a data-ref=\"I Kings 6:15\" href=\"/I_Kings.6.15\">1 K 6:15</a>; <a data-ref=\"II Kings 18:16\" href=\"/II_Kings.18.16\">2 K 18:16</a>; <a data-ref=\"Exodus 25:11\" href=\"/Exodus.25.11\">Ex 25:11</a>; <a data-ref=\"Exodus 38:28\" href=\"/Exodus.38.28\">38:28</a>; acus. do objeto direto omitido <a data-ref=\"I Kings 6:32\" href=\"/I_Kings.6.32\">1 K 6:32</a>, <a data-ref=\"I Kings 6:35\" href=\"/I_Kings.6.35\">35</a>; c. acus. + <span dir=\"rtl\">ב</span> do material v <a data-ref=\"I Kings 6:15\" href=\"/I_Kings.6.15\">15</a> <em>revestiu o piso da casa com madeira</em>.<br>†<strong>Pu.</strong>  Part. <span dir=\"rtl\">מְצֻפֶּה</span> <a data-ref=\"Proverbs 26:23\" href=\"/Proverbs.26.23\">Pr 26:23</a> prata impura (Toy) <em>aplicada sobre</em> (<span dir=\"rtl\">עַל</span>) um caco de cerâmica; pl. <span dir=\"rtl\">מְצֻפִּים זָהָב</span> <a data-ref=\"Exodus 26:32\" href=\"/Exodus.26.32\">Ex 26:32</a>, colunas <em>revestidas de ouro</em>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† II. [צָפָה47] v. estender, revestir (hebraico pós-bíblico Pi. = hebr. bíblico);—Qal Inf. abs. הַצָּפִית צָפֹה Is 21:5 eles estendem o tapete! ou algo semelhante, assim a maioria dos modernos, veja",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08510-08519-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8520,
@@ -257,7 +329,26 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8521,
+      "headword": "צָפִית",
+      "ref": "BDB, צָפִית",
+      "html": "† <big><span dir=\"rtl\">צָפִית</span></big>  <strong>s.f. tapete, carpete (</strong><em>estendido</em><strong>)</strong>;—<span dir=\"rtl\">הַצָּפִית צָפֹה</span> <a data-ref=\"Isaiah 21:5\" href=\"/Isaiah.21.5\">Is 21:5</a>, assim atualmente a maioria, veja especialmente Che<sup>Intr. Is. 126</sup>; > <em>vigia, observação</em> (I. <span dir=\"rtl\">צפה</span>), Ges De al.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צָפִית s.f. tapete, carpete (estendido);—הַצָּפִית צָפֹה Is 21:5, assim atualmente a maioria, veja especialmente CheIntr. Is. 126; > vigia, observação (I. צפה), Ges De al.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08521-08524-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8522,
@@ -272,7 +363,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8523,
@@ -287,7 +379,28 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8524,
+      "headword": "צַפַּ֫חַת",
+      "ref": "BDB, צַפַּ֫חַת",
+      "html": "† <big><span dir=\"rtl\">צַפַּ֫חַת</span></big>  <strong>s.f. jarro, bilha</strong>, de forma achatada ou larga;—abs. <span dir=\"rtl\">צַפּ֑חַתּ</span> <a data-ref=\"I Kings 17:12\" href=\"/I_Kings.17.12\">1 K 17:12</a>; cstr. <span dir=\"rtl\">צַפַּחַת</span> <a data-ref=\"I Samuel 26:11\" href=\"/I_Samuel.26.11\">1 S 26:11</a> +;—<em>jarro</em> ou <em>bilha</em> para água <a data-ref=\"I Samuel 26:11\" href=\"/I_Samuel.26.11\">1 S 26:11</a>, <a data-ref=\"I Samuel 26:12\" href=\"/I_Samuel.26.12\">12</a>, <a data-ref=\"I Samuel 26:16\" href=\"/I_Samuel.26.16\">16</a>; <a data-ref=\"I Kings 19:6\" href=\"/I_Kings.19.6\">1 K 19:6</a>; para azeite <a data-ref=\"I Kings 17:12\" href=\"/I_Kings.17.12\">1 K 17:12</a>, <a data-ref=\"I Kings 17:14\" href=\"/I_Kings.17.14\">14</a>, <a data-ref=\"I Kings 17:16\" href=\"/I_Kings.17.16\">16</a> (sobre o verbo masc. <span dir=\"rtl\">חָסֵר</span> veja Ew<sup>§ 317 c</sup>, mas leia-se provavelmente <span dir=\"rtl\">חָסֵ֑רָה</span> SS Albr<sup>ZAW xvi (1896), 89</sup>, cf. v <a data-ref=\"I Kings 17:14\" href=\"/I_Kings.17.14\">14</a>).",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צַפַּ֫חַת s.f. jarro, bilha, de forma achatada ou larga;—abs. צַפּ֑חַתּ 1 K 17:12; cstr. צַפַּחַת 1 S 26:11 +;—jarro ou bilha para água 1 S 26:11, 12, 16; 1 K 19:6; para azeite 1 K 17:12, 14, 16",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08521-08524-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 860: traz צַפּ֑חַתּ, com atnah sob o פ, sem qamets visível, e ponto no ת final."
     },
     {
       "ordinal": 8525,
@@ -302,7 +415,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8526,
@@ -317,7 +431,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8527,
@@ -332,7 +447,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8528,
@@ -347,13 +463,34 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8529,
+      "headword": "צָפַן",
+      "ref": "BDB, צָפַן",
+      "html": "† <big><big><span dir=\"rtl\">צָפַן</span></big></big>  <strong>v.</strong> esconder, entesourar <strong>(</strong>hebraico pós-bíblico id.<em>;</em> TelAm. <em>ṣapânu; pôr-se</em>, do sol<strong>)</strong>;—<br><strong>Qal</strong>  Perf. 3ª m.s. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a>: 2ª m.s. <span dir=\"rtl\">צָפַנְתָּ</span> <a data-ref=\"Job 10:13\" href=\"/Job.10.13\">Jb 10:13</a> +, etc.; Imperf. <span dir=\"rtl\">יִצְפֹּן</span> <a data-ref=\"Job 21:19\" href=\"/Job.21.19\">Jb 21:19</a> + <a data-ref=\"Proverbs 2:7\" href=\"/Proverbs.2.7\">Pr 2:7</a> Qr (Kt <span dir=\"rtl\">וצפן</span>), sf. <span dir=\"rtl\">יִצְפְּנֵנִי</span> <a data-ref=\"Psalms 27:5\" href=\"/Psalms.27.5\">ψ 27:5</a>, etc.; Part. ativo pl. suf. <span dir=\"rtl\">צֹפְנֶיהָ</span> <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a>; passivo <span dir=\"rtl\">צָפוּן</span> <a data-ref=\"Proverbs 13:22\" href=\"/Proverbs.13.22\">Pr. 13:22</a> +, <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Kt; f. <span dir=\"rtl\">צְפוּנָה</span> <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a>, etc.;— <strong>1.</strong>  trans. <em>esconder</em>, c. acus. de pessoa <a data-ref=\"Exodus 2:2\" href=\"/Exodus.2.2\">Ex 2:2</a> (E), <a data-ref=\"Joshua 2:4\" href=\"/Joshua.2.4\">Jos 2:4</a> (JE), de <em>esconder</em> uma mulher contenciosa, como esconder o vento <a data-ref=\"Proverbs 27:16\" href=\"/Proverbs.27.16\">Pr 27:16</a><sup>(×2)</sup> (se a leitura for correta; cf. Toy); de <span dir=\"rtl\">י׳</span> <em>esconder</em> seus servos (do mal) <a data-ref=\"Psalms 27:5\" href=\"/Psalms.27.5\">ψ 27:5</a>; <a data-ref=\"Psalms 31:21\" href=\"/Psalms.31.21\">31:21</a>: = <em>entesourar</em> algo, <a data-ref=\"Proverbs 10:14\" href=\"/Proverbs.10.14\">Pr 10:14</a>, + <span dir=\"rtl\">אִתְּךָ</span> <em>contigo mesmo</em>, sob tua própria guarda <a data-ref=\"Proverbs 2:1\" href=\"/Proverbs.2.1\">2:1</a> = <a data-ref=\"Proverbs 7:1\" href=\"/Proverbs.7.1\">7:1</a>, no (<span dir=\"rtl\">ב</span>) coração <a data-ref=\"Job 10:13\" href=\"/Job.10.13\">Jb 10:13</a> (suj. <span dir=\"rtl\">י׳</span>; de propósitos secretos), <a data-ref=\"Psalms 119:11\" href=\"/Psalms.119.11\">ψ 119:11</a>, cf. <a data-ref=\"Job 23:12\" href=\"/Job.23.12\">Jb 23:12</a>; + <span dir=\"rtl\">ל</span> de pessoa <a data-ref=\"Proverbs 13:22\" href=\"/Proverbs.13.22\">Pr 13:22</a>; <a data-ref=\"Song of Songs 7:14\" href=\"/Song_of_Songs.7.14\">Ct 7:14</a>, suj. <span dir=\"rtl\">י׳</span> <a data-ref=\"Job 21:19\" href=\"/Job.21.19\">Jb 21:19</a> <em>reservar</em> castigo; bênçãos <a data-ref=\"Psalms 31:20\" href=\"/Psalms.31.20\">ψ 31:20</a>; <a data-ref=\"Proverbs 2:7\" href=\"/Proverbs.2.7\">Pr 2:7</a>; + <span dir=\"rtl\">מִן</span> <a data-ref=\"Job 17:4\" href=\"/Job.17.4\">Jb 17:4</a> <em>tu</em> [Deus] <em>entesouraste</em> o coração deles <em>longe do</em> entendimento, guardaste-o afastado deste; pass., do pecado <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a> (abs.; ‖ <span dir=\"rtl\">צָרוּר</span>); leia-se possivelmente <span dir=\"rtl\">צָפוּן</span> em vez de <span dir=\"rtl\">צָפוּ</span> <a data-ref=\"Job 15:22\" href=\"/Job.15.22\">Jb 15:22</a> <em>reservado</em> para (<span dir=\"rtl\">אֱלֵי</span>) a espada (veja <a data-ref=\"BDB, צָפָה³\" href=\"/BDB,_צָפָה³\", dir=\"rtl\">I. צפה</a>); <span dir=\"rtl\">צָפוּן</span> = <em>lugar precioso, estimado</em> (isto é, Jerusalém) <a data-ref=\"Ezekiel 7:22\" href=\"/Ezekiel.7.22\">Ez 7:22</a>; = <em>tesouro</em> <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Qr (Kt <span dir=\"rtl\">צפינך</span>, veja <span dir=\"rtl\">צפין</span>), <a data-ref=\"Job 20:26\" href=\"/Job.20.26\">Jb 20:26</a> (sobre o texto duvidoso veja Bu); pl. dos <em>preciosos</em> de <span dir=\"rtl\">י׳</span>, seus santos <a data-ref=\"Psalms 83:4\" href=\"/Psalms.83.4\">ψ 83:4</a>. <strong>2.</strong>  intrans. <em>estar escondido, ficar à espreita</em>, abs. <a data-ref=\"Psalms 56:7\" href=\"/Psalms.56.7\">ψ 56:7</a>, c. <span dir=\"rtl\">ל</span> de pessoa <a data-ref=\"Proverbs 1:11\" href=\"/Proverbs.1.11\">Pr 1:11</a>, <a data-ref=\"Proverbs 1:18\" href=\"/Proverbs.1.18\">18</a> e (dos olhos do ímpio) <a data-ref=\"Psalms 10:8\" href=\"/Psalms.10.8\">ψ 10:8</a>.<br><strong>Niph.</strong>  Perf. 3ª m.s. <span dir=\"rtl\">נִצְפַּן</span> <a data-ref=\"Jeremiah 16:17\" href=\"/Jeremiah.16.17\">Je 16:17</a> <em>estar escondido</em> de diante dos (<span dir=\"rtl\">מִנֶּגֶד</span>) olhos de <span dir=\"rtl\">י׳</span> (‖ <span dir=\"rtl\">נִסְתְּרוּ</span>); 3ª pl. <span dir=\"rtl\">נִצְפְּנוּ</span> <a data-ref=\"Job 24:1\" href=\"/Job.24.1\">Jb 24:1</a> + <span dir=\"rtl\">מִשַּׁדַּי</span> <em>reservados da parte de Shadday; reservados</em> para (<span dir=\"rtl\">ל</span>) alguém <a data-ref=\"Job 15:20\" href=\"/Job.15.20\">15:20</a>.<br><strong>Hiph.</strong>  <em>esconder</em>, = <strong>Qal:</strong> Imperf. 2ª m.s. suf. <span dir=\"rtl\">תַּצְפִּנֵנִי</span> <a data-ref=\"Job 14:13\" href=\"/Job.14.13\">Jb 14:13</a>, c. <span dir=\"rtl\">ב</span> locativo; 3ª m.pl. <span dir=\"rtl\">יצפינו</span> <a data-ref=\"Psalms 56:7\" href=\"/Psalms.56.7\">ψ 56:7</a> Kt (mas &lt; Qr veja <strong>Qal</strong>); Inf. cstr. sf. <span dir=\"rtl\">הַצְּפִינוֹ</span> (Ges<sup>§ 20 h</sup>) <a data-ref=\"Exodus 2:3\" href=\"/Exodus.2.3\">Ex 2:3</a> <em>escondê-lo</em>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צָפַן v. esconder, entesourar (hebraico pós-bíblico id.; TelAm. ṣapânu; pôr-se, do sol);—Qal Perf. 3ª m.s. צ׳ Pr 27:16: 2ª m.s. צָפַנְתָּ Jb 10:13 +, etc.; Imperf. יִצְפֹּן Jb 21:19 + Pr 2:7 Qr (Kt",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08529-rascunho.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 860: traz נִצְפְּנוּ Jb 24:1 + מִשַּׁדַּי; e, em ψ 27:5, יִצְפְּנֵנִי, sem daguesh no yod.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8530,
       "headword": "צָפִין",
       "ref": "BDB, צָפִין",
-      "html": "† <big>[<span dir=\"rtl\">צָפִין</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>tesouro</strong>;—sf. <span dir=\"rtl\">צְפִינְךָ</span> <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Kt < <span dir=\"rtl\">צְפוּנְךָ</span> Qr, veja <a data-ref=\"BDB, צָפַן\" href=\"/BDB,_צָפַן\", dir=\"rtl\">צפן</a> part. passivo.",
+      "html": "† <big>[<span dir=\"rtl\">צָפִין</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>tesouro</strong>;—sf. <span dir=\"rtl\">צְפִינְךָ</span> <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Kt &lt; <span dir=\"rtl\">צְפוּנְךָ</span> Qr, veja <a data-ref=\"BDB, צָפַן\" href=\"/BDB,_צָפַן\", dir=\"rtl\">צפן</a> part. passivo.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -362,7 +499,26 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08529-08530-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08529-08530-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8531,
+      "headword": "צָפוֹן",
+      "ref": "BDB, צָפוֹן",
+      "html": "I. <big><span dir=\"rtl\">צָפוֹן</span></big><sub>153</sub>  <strong>s.f.</strong> <a data-ref=\"Isaiah 43:6\" href=\"/Isaiah.43.6\">Is 43:6</a> norte <strong>(</strong>como o <em>oculto, escuro;</em> cf. Thes Lewy<sup>Fremdw. 188 f.</sup>; talvez fen. <span dir=\"rtl\">צפל</span> <em>norte</em><strong>)</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Jeremiah 25:26\" href=\"/Jeremiah.25.26\">Je 25:26</a> +, <span dir=\"rtl\">צָפֹ֫נָה</span> <em>para o norte</em> <a data-ref=\"Genesis 13:14\" href=\"/Genesis.13.14\">Gn 13:14</a> +, mais frequentemente <span dir=\"rtl\">צָפ֫וֹנָה</span> <a data-ref=\"Jeremiah 3:12\" href=\"/Jeremiah.3.12\">Je 3:12</a> +, também <span dir=\"rtl\">צָפ֫וֹנָה</span> = <span dir=\"rtl\">צָפוֹן</span> <a data-ref=\"Jeremiah 1:13\" href=\"/Jeremiah.1.13\">Je 1:13</a> + (após preposições e estado constr.; cf. Ges<sup>§ 90 e</sup>); constr. <span dir=\"rtl\">מִצְּפוֹן לְ</span> <a data-ref=\"Joshua 8:11\" href=\"/Joshua.8.11\">Jos 8:11</a> +, também <span dir=\"rtl\">מִצְּפוֹן</span> <a data-ref=\"Joshua 19:14\" href=\"/Joshua.19.14\">19:14</a> Gi (cf. Benn; van d. H. Baer <span dir=\"rtl\">מִצָּ׳</span>), <span dir=\"rtl\">מִצְּפ֫וֹנָה לְ</span> <a data-ref=\"Judges 21:19\" href=\"/Judges.21.19\">Ju 21:19</a>; (<span dir=\"rtl\">צ׳</span> ocorre com maior frequência em Ez [46 vezes], Js [25 vezes], Jr [25 vezes], Dn [9 vezes]);—<em>norte</em> (oposto a S., E., O.) <a data-ref=\"Genesis 13:14\" href=\"/Genesis.13.14\">Gn 13:14</a>; <a data-ref=\"Genesis 28:14\" href=\"/Genesis.28.14\">28:14</a> (ambos J), <a data-ref=\"Exodus 27:11\" href=\"/Exodus.27.11\">Ex 27:11</a> (P), +; <span dir=\"rtl\">פְּאַת צ׳</span> <em>lado norte</em> <a data-ref=\"Exodus 26:20\" href=\"/Exodus.26.20\">Ex 26:20</a> <a data-ref=\"Joshua 15:5\" href=\"/Joshua.15.5\">Jos 15:5</a> + (veja <a data-ref=\"BDB, פֵּאָה\" href=\"/BDB,_פֵּאָה\", dir=\"rtl\">פֵּאָה</a>); assim <span dir=\"rtl\">צֶלַע צ׳</span> <a data-ref=\"Exodus 26:35\" href=\"/Exodus.26.35\">Ex 26:35</a>, <span dir=\"rtl\">רוּחַ הַצּ׳</span> <a data-ref=\"Ezekiel 42:17\" href=\"/Ezekiel.42.17\">Ez 42:17</a>, cf. <span dir=\"rtl\">עַל־יֶרֶךְ הַמִּזְבֵּחַ צָפ֫וֹנָה</span> <a data-ref=\"II Kings 16:14\" href=\"/II_Kings.16.14\">2 K 16:14</a>; <span dir=\"rtl\">גְּבוּל צ׳</span> <a data-ref=\"Numbers 34:7\" href=\"/Numbers.34.7\">Nu 34:7</a>, <a data-ref=\"Numbers 34:9\" href=\"/Numbers.34.9\">9</a> <em>limite norte;</em> <span dir=\"rtl\">יַרְכְּתֵי צ׳</span> <em>partes remotas do norte</em> <a data-ref=\"Isaiah 14:13\" href=\"/Isaiah.14.13\">Is 14:13</a> (como morada divina), <a data-ref=\"Ezekiel 38:6\" href=\"/Ezekiel.38.6\">Ez 38:6</a>, <a data-ref=\"Ezekiel 38:15\" href=\"/Ezekiel.38.15\">15</a> + (veja [<a data-ref=\"BDB, יַרְכָה\" href=\"/BDB,_יַרְכָה\", dir=\"rtl\">יַרְכָה</a>]); <span dir=\"rtl\">שַׁעַר הַצּ׳</span> <a data-ref=\"Ezekiel 40:35\" href=\"/Ezekiel.40.35\">Ez 40:35</a> +, <span dir=\"rtl\">פֶּתַח צ׳</span> <a data-ref=\"Ezekiel 42:2\" href=\"/Ezekiel.42.2\">42:2</a>; <span dir=\"rtl\">רוּחַ צ׳</span> <a data-ref=\"Proverbs 25:23\" href=\"/Proverbs.25.23\">Pr 25:23</a> <em>vento norte</em>, e assim <span dir=\"rtl\">צ׳</span> isoladamente <a data-ref=\"Song of Songs 4:16\" href=\"/Song_of_Songs.4.16\">Ct 4:16</a>; <em>para o norte</em> é <span dir=\"rtl\">צָפ֫וֹנָה</span> <a data-ref=\"Joshua 13:3\" href=\"/Joshua.13.3\">Jos 13:3</a> + (veja também supra), e <span dir=\"rtl\">אֶל־צָפוֹן</span> <a data-ref=\"Ecclesiastes 1:6\" href=\"/Ecclesiastes.1.6\">Ec 1:6</a>, <span dir=\"rtl\">אֶל־הַצּ׳</span> <a data-ref=\"Ezekiel 42:1\" href=\"/Ezekiel.42.1\">Ez 42:1</a>, <span dir=\"rtl\">אֶל־הַצָּפ֫וֹנָה</span> <a data-ref=\"Ezekiel 8:14\" href=\"/Ezekiel.8.14\">8:14</a>, <span dir=\"rtl\">לַצָּפוֹן</span> <a data-ref=\"Ezekiel 40:23\" href=\"/Ezekiel.40.23\">40:23</a>, <span dir=\"rtl\">דֶּרֶךְ הַצָּפוֹן</span> vers. <a data-ref=\"Ezekiel 42:20\" href=\"/Ezekiel.42.20\">20</a>, <span dir=\"rtl\">ד׳ צָפ֫וֹנָה</span> <a data-ref=\"Ezekiel 8:5\" href=\"/Ezekiel.8.5\">8:5</a><sup>(×2)</sup> +, etc.; especialmente (em Jr, Ez etc.) da direção de onde viriam os invasores, p. ex., o assírio <a data-ref=\"Isaiah 14:31\" href=\"/Isaiah.14.31\">Is 14:31</a>, cf. <a data-ref=\"Zephaniah 2:13\" href=\"/Zephaniah.2.13\">Zp 2:13</a>, os babilônios <a data-ref=\"Jeremiah 6:1\" href=\"/Jeremiah.6.1\">Je 6:1</a>, <a data-ref=\"Jeremiah 6:22\" href=\"/Jeremiah.6.22\">22</a>; <a data-ref=\"Jeremiah 15:12\" href=\"/Jeremiah.15.12\">15:12</a>; <a data-ref=\"Jeremiah 46:20\" href=\"/Jeremiah.46.20\">46:20</a>, <a data-ref=\"Jeremiah 46:24\" href=\"/Jeremiah.46.24\">24</a> (<span dir=\"rtl\">עַם־צ׳</span>), <a data-ref=\"Jeremiah 47:2\" href=\"/Jeremiah.47.2\">47:2</a>, <a data-ref=\"Ezekiel 26:7\" href=\"/Ezekiel.26.7\">Ez 26:7</a>, Ciro contra a Babilônia <a data-ref=\"Isaiah 41:25\" href=\"/Isaiah.41.25\">Is 41:25</a>, cf. <a data-ref=\"Jeremiah 50:3\" href=\"/Jeremiah.50.3\">Je 50:3</a>, <a data-ref=\"Jeremiah 50:9\" href=\"/Jeremiah.50.9\">9</a>, <a data-ref=\"Jeremiah 50:41\" href=\"/Jeremiah.50.41\">41</a>; <a data-ref=\"Jeremiah 51:48\" href=\"/Jeremiah.51.48\">51:48</a>; mais vagamente, <a data-ref=\"Jeremiah 1:14\" href=\"/Jeremiah.1.14\">Je 1:14</a>, <a data-ref=\"Jeremiah 1:15\" href=\"/Jeremiah.1.15\">15</a> (<span dir=\"rtl\">מַמְלְכוֹת צ׳</span>), <a data-ref=\"Jeremiah 4:6\" href=\"/Jeremiah.4.6\">4:6</a>; <a data-ref=\"Jeremiah 10:22\" href=\"/Jeremiah.10.22\">10:22</a>; <a data-ref=\"Jeremiah 13:20\" href=\"/Jeremiah.13.20\">13:20</a>; <a data-ref=\"Jeremiah 25:9\" href=\"/Jeremiah.25.9\">25:9</a>, <a data-ref=\"Jeremiah 25:26\" href=\"/Jeremiah.25.26\">26</a> (<span dir=\"rtl\">מַלְכֵי הַצּ׳</span>); da hoste de Gogue <a data-ref=\"Ezekiel 38:6\" href=\"/Ezekiel.38.6\">Ez 38:6</a>, <a data-ref=\"Ezekiel 38:15\" href=\"/Ezekiel.38.15\">15</a>; <a data-ref=\"Ezekiel 39:2\" href=\"/Ezekiel.39.2\">39:2</a>; <span dir=\"rtl\">נְסִיכֵי צ׳</span> <a data-ref=\"Ezekiel 32:30\" href=\"/Ezekiel.32.30\">32:30</a> (aparentemente de príncipes mais próximos [arameus?]); <span dir=\"rtl\">אֶרֶץ צ׳</span> <a data-ref=\"Jeremiah 31:8\" href=\"/Jeremiah.31.8\">Je 31:8</a> é a região de Carquemis, mas <a data-ref=\"Zechariah 2:10\" href=\"/Zechariah.2.10\">Zc 2:10</a>; <a data-ref=\"Zechariah 6:6\" href=\"/Zechariah.6.6\">6:6</a>, <a data-ref=\"Zechariah 6:8\" href=\"/Zechariah.6.8\">8</a><sup>(×2)</sup> da Babilônia; <span dir=\"rtl\">מֵאֶרֶץ צ׳</span> (às vezes + outros países) os exilados e dispersos hão de retornar <a data-ref=\"Jeremiah 3:18\" href=\"/Jeremiah.3.18\">Je 3:18</a>; <a data-ref=\"Jeremiah 16:15\" href=\"/Jeremiah.16.15\">16:15</a> = <a data-ref=\"Jeremiah 23:8\" href=\"/Jeremiah.23.8\">23:8</a>; <a data-ref=\"Jeremiah 31:8\" href=\"/Jeremiah.31.8\">31:8</a>, cf. <a data-ref=\"Isaiah 43:6\" href=\"/Isaiah.43.6\">Is 43:6</a>; <a data-ref=\"Isaiah 49:12\" href=\"/Isaiah.49.12\">49:12</a>; <span dir=\"rtl\">מֶלֶךְ הַצּ׳</span> <a data-ref=\"Daniel 11:6\" href=\"/Daniel.11.6\">Dn 11:6</a>, <a data-ref=\"Daniel 11:7\" href=\"/Daniel.11.7\">7</a>, <a data-ref=\"Daniel 11:8\" href=\"/Daniel.11.8\">8</a>, <a data-ref=\"Daniel 11:11\" href=\"/Daniel.11.11\">11</a>, <a data-ref=\"Daniel 11:13\" href=\"/Daniel.11.13\">13</a>, <a data-ref=\"Daniel 11:15\" href=\"/Daniel.11.15\">15</a>, <a data-ref=\"Daniel 11:40\" href=\"/Daniel.11.40\">40</a> designa os sucessivos selêucidas.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I. צָפוֹן153 s.f. Is 43:6 norte (como o oculto, escuro; cf. Thes LewyFremdw. 188 f.; talvez fen. צפל norte);—abs. צ׳ Je 25:26 +, צָפֹ֫נָה para o norte Gn 13:14 +, mais frequentemente צָפ֫וֹנָה Je",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08531-rascunho.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8532,
@@ -377,7 +533,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8533,
@@ -392,7 +549,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8534,
@@ -407,13 +565,50 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8535,
+      "headword": "צְפַנְיָה(וּ)",
+      "ref": "BDB, צְפַנְיָה(וּ)",
+      "html": "† <big><span dir=\"rtl\">צְפַנְיָה(וּ)</span></big>  <strong>n.pr.m.</strong> Σοφονιας <strong>(</strong><span dir=\"rtl\">י׳</span> <em>entesourou;</em> hebr. antigo <span dir=\"rtl\">צפניהו</span>, fen. <span dir=\"rtl\">צפנבעל</span><strong>)</strong>;—<br><strong>1.</strong>  sacerdote, -<span dir=\"rtl\">יָה</span> <a data-ref=\"Jeremiah 21:1\" href=\"/Jeremiah.21.1\">Je 21:1</a>; <a data-ref=\"Jeremiah 22:25\" href=\"/Jeremiah.22.25\">22:25</a>, <a data-ref=\"Jeremiah 22:29\" href=\"/Jeremiah.22.29\">29</a>; <a data-ref=\"Jeremiah 52:24\" href=\"/Jeremiah.52.24\">52:24</a> = -<span dir=\"rtl\">יָהוּ</span> <a data-ref=\"II Kings 25:18\" href=\"/II_Kings.25.18\">2 K 25:18</a> (𝔊L Σαφανιας), <a data-ref=\"Jeremiah 37:3\" href=\"/Jeremiah.37.3\">Je 37:3</a>. Nos demais casos -<span dir=\"rtl\">יָה</span>:<br><strong>2.</strong>  o profeta <a data-ref=\"Zephaniah 1:1\" href=\"/Zephaniah.1.1\">Zp 1:1</a>.<br><strong>3.</strong>  um judeu <a data-ref=\"Zechariah 6:10-14\" href=\"/Zechariah.6.10-14\">Zc 6:10–14</a>.<br><strong>4.</strong>  antepassado de Hemã <a data-ref=\"I Chronicles 6:21\" href=\"/I_Chronicles.6.21\">1 Ch 6:21</a> (Σαφανιας; = <span dir=\"rtl\">אוּרִיאֵל</span> vers. <a data-ref=\"I Chronicles 6:9\" href=\"/I_Chronicles.6.9\">9</a>).",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צְפַנְיָה(וּ) n.pr.m. Σοφονιας (י׳ entesourou; hebr. antigo צפניהו, fen. צפנבעל);—1. sacerdote, -יָה Je 21:1; 22:25, 29; 52:24 = -יָהוּ 2 K 25:18 (𝔊L Σαφανιας), Je 37:3. Nos demais casos -יָה:2. o",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 8536,
+      "headword": "מַצְפּוֹן",
+      "ref": "BDB, מַצְפּוֹן",
+      "html": "† <big>[<span dir=\"rtl\">מַצְפּוֹן</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>tesouro oculto, tesouro</strong>;—sf. <span dir=\"rtl\">מַצְפּוּנָיו</span> <a data-ref=\"Obadiah 1:6\" href=\"/Obadiah.1.6\">Ob 6</a> <em>seus tesouros</em>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [מַצְפּוֹן] s.[m.] tesouro oculto, tesouro;—sf. מַצְפּוּנָיו Ob 6 seus tesouros.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8537,
       "headword": "צָֽפְנַת פַּעְנֵחַ",
       "ref": "BDB, צָֽפְנַת פַּעְנֵחַ",
-      "html": "† <big><span dir=\"rtl\">צָֽפְנַת פַּעְנֵחַ</span></big>  <strong>n.pr.m. (</strong>< vocalização <em>Ṣapnĕtĕph ʿōnḫ</em>, isto é, <em>o deus fala e ele vive</em>, egípcio <em>D̲(d)-pnt(r)-ĕf-ʿnḫ</em>, veja Steind<sup>ÄZ 1889, 41 f.; 1892, 50 ff.</sup>, assim Eb<sup>Smith DB (2), 1798 b</sup> Brugsch, veja Dr<sup>Hast. ii. 775 a n. §</sup>, Crum<sup>ib. i. 665 b</sup> Griffith<sup>ib. iii. 819 b</sup><strong>)</strong>;—nome egípcio dado a José <a data-ref=\"Genesis 41:45\" href=\"/Genesis.41.45\">Gn 41:45</a>, Ψονθομφανηχ, 𝔊L Ψομ´.",
+      "html": "† <big><span dir=\"rtl\">צָֽפְנַת פַּעְנֵחַ</span></big>  <strong>n.pr.m. (</strong>&lt; vocalização <em>Ṣapnĕtĕph ʿōnḫ</em>, isto é, <em>o deus fala e ele vive</em>, egípcio <em>D̲(d)-pnt(r)-ĕf-ʿnḫ</em>, veja Steind<sup>ÄZ 1889, 41 f.; 1892, 50 ff.</sup>, assim Eb<sup>Smith DB (2), 1798 b</sup> Brugsch, veja Dr<sup>Hast. ii. 775 a n. §</sup>, Crum<sup>ib. i. 665 b</sup> Griffith<sup>ib. iii. 819 b</sup><strong>)</strong>;—nome egípcio dado a José <a data-ref=\"Genesis 41:45\" href=\"/Genesis.41.45\">Gn 41:45</a>, Ψονθομφανηχ, 𝔊L Ψομ´.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -422,22 +617,24 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8538,
       "headword": "צפע",
       "ref": "BDB, צפע",
-      "html": "I. <big><big><span dir=\"rtl\">צפע</span></big></big>  <strong>(</strong>√ do seguinte; sentido duvidoso, talvez <em>sibilar</em>, onomatop., assim Thes; hebr. pós-bíblico <span dir=\"rtl\">צִפְעוֹן</span> = hebr. bíblico<strong>)</strong>.",
+      "html": "I. <big><big><span dir=\"rtl\">צפע</span></big></big>  <strong>(</strong>√ do seguinte; sentido duvidoso, talvez <em>sibilar</em>, onomatop., assim Thes; hebraico pós-bíblico <span dir=\"rtl\">צִפְעוֹן</span> = hebr. bíblico<strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "I. צפע ( √ do seguinte; sentido duvidoso, talvez sibilar , onomatop., assim Thes; hebr. pós-bíblico צִפְעוֹן = hebr. bíblico ) .",
+      "preview": "I. צפע ( √ do seguinte; sentido duvidoso, talvez sibilar , onomatop., assim Thes; hebraico pós-bíblico צִפְעוֹן = hebr. bíblico ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8539,
@@ -452,13 +649,14 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8540,
       "headword": "צִפְעוֹנִי",
       "ref": "BDB, צִפְעוֹנִי",
-      "html": "† <big><span dir=\"rtl\">צִפְעוֹנִי</span></big>  <strong>s.m.</strong> id.<em>;</em>—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Isaiah 11:8\" href=\"/Isaiah.11.8\">Is 11:8</a> (‖ <span dir=\"rtl\">פָּ֑תֶן</span>), <span dir=\"rtl\">בֵּיצֵי צ׳</span> <a data-ref=\"Isaiah 59:5\" href=\"/Isaiah.59.5\">59:5</a>; <span dir=\"rtl\">כְּצִפְעֹנִי</span> <a data-ref=\"Proverbs 23:32\" href=\"/Proverbs.23.32\">Pr 23:32</a> (símile; ‖ <span dir=\"rtl\">נָחָשׁ</span>); pl. <span dir=\"rtl\">צִפְעֹנִים</span> <a data-ref=\"Jeremiah 8:17\" href=\"/Jeremiah.8.17\">Je 8:17</a> (em aposição a <span dir=\"rtl\">נְחָשִׁים</span>); identificação duvidosa; TristrNHB <sup>275</sup> (‘possivelmente’) <em>daboia xanthina</em>, uma víbora venenosa, mas as víboras não põem ovos Furrer<sup>Ri HWB 2, 1423</sup>; Further propõe <em>ailurophis vivax</em>.",
+      "html": "† <big><span dir=\"rtl\">צִפְעוֹנִי</span></big>  <strong>s.m.</strong> id.<em>;</em>—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Isaiah 11:8\" href=\"/Isaiah.11.8\">Is 11:8</a> (‖ <span dir=\"rtl\">פָּ֑תֶן</span>), <span dir=\"rtl\">בֵּיצֵי צ׳</span> <a data-ref=\"Isaiah 59:5\" href=\"/Isaiah.59.5\">59:5</a>; <span dir=\"rtl\">כְּצִפְעֹנִי</span> <a data-ref=\"Proverbs 23:32\" href=\"/Proverbs.23.32\">Pr 23:32</a> (símile; ‖ <span dir=\"rtl\">נָחָשׁ</span>); pl. <span dir=\"rtl\">צִפְעֹנִים</span> <a data-ref=\"Jeremiah 8:17\" href=\"/Jeremiah.8.17\">Je 8:17</a> (em aposição a <span dir=\"rtl\">נְחָשִׁים</span>); identificação duvidosa; TristrNHB <sup>275</sup> (‘possivelmente’) <em>daboia xanthina</em>, uma víbora venenosa, mas as víboras não põem ovos Furrer<sup>Ri HWB 2, 1423</sup>; Furrer propõe <em>ailurophis vivax</em>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -467,7 +665,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8541,
@@ -482,7 +681,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8542,
@@ -497,7 +697,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8543,
@@ -512,22 +713,60 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8544,
+      "headword": "צְפִיעָה",
+      "ref": "BDB, צְפִיעָה",
+      "html": "† <big>[<span dir=\"rtl\">צְפִיעָה</span>]</big>  <strong>s.f.</strong> duvidoso; aparentemente, pelo contexto, <strong>rebento</strong>;—pl. <span dir=\"rtl\">הַצְּפִיעוֹת</span> <a data-ref=\"Isaiah 22:24\" href=\"/Isaiah.22.24\">Is 22:24</a> (fig.; ‖ <span dir=\"rtl\">הַצֶּאֱצָאִים</span>).",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [צְפִיעָה] s.f. duvidoso; aparentemente, pelo contexto, rebento;—pl. הַצְּפִיעוֹת Is 22:24 (fig.; ‖ הַצֶּאֱצָאִים).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08544-08545-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 8545,
+      "headword": "צָפַף",
+      "ref": "BDB, צָפַף",
+      "html": "† <big><big>[<span dir=\"rtl\">צָפַף</span>]</big></big>  <strong>v. </strong><br><strong>Pilp.</strong>  <strong> chilrear, piar (</strong>onomatop.; hebraico pós-bíblico Pilp. id.<em>;</em> aram. judaico <span dir=\"rtl\">צַפְצֵף</span> <em>chilrear;</em> árabe <span dir=\"rtl\">صُفْصُفٌ</span> <em>pardal</em>, etc.<strong>)</strong>;—Imperf. 3ª f.s. <span dir=\"rtl\">תְּצַפְצֵף</span> <a data-ref=\"Isaiah 29:4\" href=\"/Isaiah.29.4\">Is 29:4</a>, <a data-ref=\"Isaiah 29:1\" href=\"/Isaiah.29.1\">1</a>ª s. <span dir=\"rtl\">אֲצַפְצֵף</span> <a data-ref=\"Isaiah 38:14\" href=\"/Isaiah.38.14\">38:14</a>; Part. <span dir=\"rtl\">מְצַפְצֵף</span> <a data-ref=\"Isaiah 10:14\" href=\"/Isaiah.10.14\">10:14</a>, pl. <span dir=\"rtl\">הַמְצַפְצְפִים</span> <a data-ref=\"Isaiah 8:19\" href=\"/Isaiah.8.19\">8:19</a>;—<em>chilrear, piar:</em> <strong>1.</strong>  de aves <a data-ref=\"Isaiah 10:14\" href=\"/Isaiah.10.14\">Is 10:14</a> (fig. de povos conquistados); de lamentação, <span dir=\"rtl\">כְּסוּס</span> … <span dir=\"rtl\">אֲצ׳</span> <a data-ref=\"Isaiah 38:14\" href=\"/Isaiah.38.14\">38:14</a> (‖ <span dir=\"rtl\">אֶהְגֶּה כַּיּוֹנָה</span>). <strong>2.</strong>  de espíritos, fantasmas <a data-ref=\"Isaiah 8:19\" href=\"/Isaiah.8.19\">Is 8:19</a> (+ <span dir=\"rtl\">הַמַּהְגִּים</span>), <span dir=\"rtl\">מֵעָפָר אִמְרָתֵךְ תְּצ׳</span> <a data-ref=\"Isaiah 29:4\" href=\"/Isaiah.29.4\">29:4</a> (como a de um espírito).",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [צָפַף] v. Pilp. chilrear, piar (onomatop.; hebraico pós-bíblico Pilp. id.; aram. judaico צַפְצֵף chilrear; árabe صُفْصُفٌ pardal, etc.);—Imperf. 3ª f.s. תְּצַפְצֵף Is 29:4, 1ª s. אֲצַפְצֵף 38:14;",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08544-08545-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8546,
       "headword": "צַפְצָפָה",
       "ref": "BDB, צַפְצָפָה",
-      "html": "† <big><span dir=\"rtl\">צַפְצָפָה</span></big>  <strong>s.f.</strong> uma espécie de <strong>salgueiro (</strong>? onomatop., de <em>farfalhar;</em> hebr. pós-bíblico id.<em>;</em> árabe <span dir=\"rtl\">صَفْصَافٌ</span> <strong>)</strong>;—<a data-ref=\"Ezekiel 17:5\" href=\"/Ezekiel.17.5\">Ez 17:5</a>.",
+      "html": "† <big><span dir=\"rtl\">צַפְצָפָה</span></big>  <strong>s.f.</strong> uma espécie de <strong>salgueiro (</strong>? onomatop., de <em>farfalhar;</em> hebraico pós-bíblico id.<em>;</em> árabe <span dir=\"rtl\">صَفْصَافٌ</span> <strong>)</strong>;—<a data-ref=\"Ezekiel 17:5\" href=\"/Ezekiel.17.5\">Ez 17:5</a>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† צַפְצָפָה s.f. uma espécie de salgueiro ( ? onomatop., de farfalhar; hebr. pós-bíblico id. ; árabe صَفْصَافٌ ) ;— Ez 17:5 .",
+      "preview": "† צַפְצָפָה s.f. uma espécie de salgueiro ( ? onomatop., de farfalhar; hebraico pós-bíblico id. ; árabe صَفْصَافٌ ) ;— Ez 17:5 .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8547,
@@ -542,22 +781,44 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8548,
       "headword": "צפר",
       "ref": "BDB, צפר",
-      "html": "II. <big><big><span dir=\"rtl\">צפר</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">صَفَرَ</span> <em>piar, chilrear, assobiar</em> (geralmente de ave; onomatop.); assírio <em>ṣapâru</em> é <em>gritar, uivar;</em> hebr. pós-bíblico <span dir=\"rtl\">צִפּוֹר</span> = hebr. bíblico, assim fen. <span dir=\"rtl\">צפר</span>, 𝔗 <span dir=\"rtl\">צִפַּר</span>, siríaco <span dir=\"rtl\">ܨܶܦܰܪ</span>, mandaico <span dir=\"rtl\">ציפאר</span>, <span dir=\"rtl\">ציפרא</span> Nö<sup>M§ 102</sup>; também árabe <span dir=\"rtl\">عُصْفُورٌ</span> <em>pardal</em>, etc., e (talvez) assírio <em>iṣṣuru</em>, <em>ave</em><strong>)</strong>.",
+      "html": "II. <big><big><span dir=\"rtl\">צפר</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">صَفَرَ</span> <em>piar, chilrear, assobiar</em> (geralmente de ave; onomatop.); assírio <em>ṣapâru</em> é <em>gritar, uivar;</em> hebraico pós-bíblico <span dir=\"rtl\">צִפּוֹר</span> = hebr. bíblico, assim fen. <span dir=\"rtl\">צפר</span>, 𝔗 <span dir=\"rtl\">צִפַּר</span>, siríaco <span dir=\"rtl\">ܨܶܦܰܪ</span>, mandaico <span dir=\"rtl\">ציפאר</span>, <span dir=\"rtl\">ציפרא</span> Nö<sup>M§ 102</sup>; também árabe <span dir=\"rtl\">عُصْفُورٌ</span> <em>pardal</em>, etc., e (talvez) assírio <em>iṣṣuru</em>, <em>ave</em><strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "II. צפר ( √ do seguinte; cf. árabe صَفَرَ piar, chilrear, assobiar (geralmente de ave; onomatop.); assírio ṣapâru é gritar, uivar; hebr. pós-bíblico צִפּוֹר = hebr. bíblico, assim fen. צפר , 𝔗 צִפַּר , siríaco ܨܶܦܰܪ , mandaico ציפאר , ציפרא Nö M§ 102 ; também árabe عُصْفُورٌ pardal , etc., e (talvez) assírio iṣṣuru , ave ) .",
+      "preview": "II. צפר ( √ do seguinte; cf. árabe صَفَرَ piar, chilrear, assobiar (geralmente de ave; onomatop.); assírio ṣapâru é gritar, uivar; hebraico pós-bíblico צִפּוֹר = hebr. bíblico, assim fen. צפר , 𝔗 צִפַּר , siríaco ܨܶܦܰܪ , mandaico ציפאר , ציפרא Nö M§ 102 ; também árabe عُصْفُورٌ pardal , etc., e (talvez) assírio iṣṣuru , ave ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8549,
+      "headword": "צִפּוֹר",
+      "ref": "BDB, צִפּוֹר",
+      "html": "I. <big><span dir=\"rtl\">צִפּוֹר</span>, <span dir=\"rtl\">צִפֹּר</span></big>  <strong>s.f.</strong> <a data-ref=\"Amos 3:5\" href=\"/Amos.3.5\">Am 3:5</a> (<strong>m.</strong> <a data-ref=\"Psalms 102:8\" href=\"/Psalms.102.8\">ψ 102:8</a>, cf. Kö<sup>Synt.§ 252 a</sup>, assim <a data-ref=\"Psalms 104:17\" href=\"/Psalms.104.17\">104:17</a>, contudo cf. Albr<sup>ZAW xvi (1896), 71</sup>), <strong>ave</strong>;—abs. <span dir=\"rtl\">צִפּוֹר</span> <a data-ref=\"Hosea 11:11\" href=\"/Hosea.11.11\">Ho 11:11</a> + 15 vezes, <span dir=\"rtl\">צִפֹּר</span> <a data-ref=\"Genesis 15:10\" href=\"/Genesis.15.10\">Gn 15:10</a> + 11 vezes, constr. <span dir=\"rtl\">צִפּוֹר</span> <a data-ref=\"Deuteronomy 4:17\" href=\"/Deuteronomy.4.17\">Dt 4:17</a> + 5 vezes, <span dir=\"rtl\">צִפֹּר</span> <a data-ref=\"Psalms 8:9\" href=\"/Psalms.8.9\">ψ 8:9</a>; pl. <span dir=\"rtl\">צִפֳּרִים</span> <a data-ref=\"Leviticus 14:4\" href=\"/Leviticus.14.4\">Lv 14:4</a> + 5 vezes;—<br><strong>1.</strong>  uma só <em>ave</em>, <a data-ref=\"Amos 3:5\" href=\"/Amos.3.5\">Am 3:5</a>; <a data-ref=\"Hosea 11:11\" href=\"/Hosea.11.11\">Ho 11:11</a> (símile; ‖ <span dir=\"rtl\">יוֹנָה</span>), <a data-ref=\"Lamentations 3:52\" href=\"/Lamentations.3.52\">La 3:52</a>; <a data-ref=\"Job 40:29\" href=\"/Job.40.29\">Jb 40:29</a> <a data-ref=\"Psalms 102:8\" href=\"/Psalms.102.8\">ψ 102:8</a>; <a data-ref=\"Psalms 124:7\" href=\"/Psalms.124.7\">124:7</a> <a data-ref=\"Proverbs 6:5\" href=\"/Proverbs.6.5\">Pr 6:5</a>; <a data-ref=\"Proverbs 7:23\" href=\"/Proverbs.7.23\">7:23</a>; <a data-ref=\"Proverbs 26:2\" href=\"/Proverbs.26.2\">26:2</a>; <a data-ref=\"Proverbs 27:8\" href=\"/Proverbs.27.8\">27:8</a> (todos símiles), <a data-ref=\"Leviticus 14:5\" href=\"/Leviticus.14.5\">Lv 14:5</a> + 10 vezes <a data-ref=\"Psalms 84:4\" href=\"/Psalms.84.4\">Ps. 84:4</a>; <span dir=\"rtl\">כָּל־צ׳ כָּנָף</span> <a data-ref=\"Deuteronomy 4:17\" href=\"/Deuteronomy.4.17\">Dt 4:17</a>, <span dir=\"rtl\">כָּל־צ׳ טְהוֹרָה</span> <a data-ref=\"Deuteronomy 14:11\" href=\"/Deuteronomy.14.11\">14:11</a> (<span dir=\"rtl\">כל</span> distrib.); <span dir=\"rtl\">קַן־צ׳</span> <a data-ref=\"Deuteronomy 22:6\" href=\"/Deuteronomy.22.6\">22:6</a> <em>ninho de ave</em>, <span dir=\"rtl\">קוֹל הַצּ׳</span> <a data-ref=\"Ecclesiastes 12:4\" href=\"/Ecclesiastes.12.4\">Ec 12:4</a>; pl. <a data-ref=\"Isaiah 31:5\" href=\"/Isaiah.31.5\">Is 31:5</a> (símile), <a data-ref=\"Nehemiah 5:18\" href=\"/Nehemiah.5.18\">Ne 5:18</a>; <a data-ref=\"Leviticus 14:4\" href=\"/Leviticus.14.4\">Lv 14:4</a> (<span dir=\"rtl\">שְׁתֵּי צִפֳּרִים</span>, na purificação; cf. We<sup>Heid. 2. 171</sup> RS<sup>Sem. i. 402, 2.ª ed. 422</sup>), vers. <a data-ref=\"Leviticus 14:49\" href=\"/Leviticus.14.49\">49</a> (id.), <a data-ref=\"Psalms 104:17\" href=\"/Psalms.104.17\">ψ 104:17</a> <a data-ref=\"Ecclesiastes 9:12\" href=\"/Ecclesiastes.9.12\">Ec 9:12</a>.<br><strong>2.</strong>  menos frequentemente coletivo, quer definido <a data-ref=\"Genesis 15:10\" href=\"/Genesis.15.10\">Gn 15:10</a> (duas), quer indefinido <a data-ref=\"Psalms 11:1\" href=\"/Psalms.11.1\">ψ 11:1</a> (fig.), <span dir=\"rtl\">צִפֹּר שָׁמַיִם</span> <a data-ref=\"Psalms 8:9\" href=\"/Psalms.8.9\">8:9</a>, especialmente <span dir=\"rtl\">צ׳</span> (<span dir=\"rtl\">כָּל־</span>)<span dir=\"rtl\">כָּנָף</span> <a data-ref=\"Ezekiel 39:17\" href=\"/Ezekiel.39.17\">Ez 39:17</a> <a data-ref=\"Psalms 148:10\" href=\"/Psalms.148.10\">ψ 148:10</a>, <span dir=\"rtl\">כֹּל צ׳ כָּל־כָּנָף</span> <a data-ref=\"Genesis 7:14\" href=\"/Genesis.7.14\">Gn 7:14</a>; <a data-ref=\"Ezekiel 17:23\" href=\"/Ezekiel.17.23\">Ez 17:23</a>, também redundantemente com <span dir=\"rtl\">עַיִט</span>, <span dir=\"rtl\">עֵיט צ׳ כָּל־כָּנָף</span> <a data-ref=\"Ezekiel 39:4\" href=\"/Ezekiel.39.4\">Ez 39:4</a> <em>aves de rapina de toda espécie</em>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I. צִפּוֹר, צִפֹּר s.f. Am 3:5 (m. ψ 102:8, cf. KöSynt.§ 252 a, assim 104:17, contudo cf. AlbrZAW xvi (1896), 71), ave;—abs. צִפּוֹר Ho 11:11 + 15 vezes, צִפֹּר Gn 15:10 + 11 vezes, constr. צִפּוֹר",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08549-08553-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 862: traz \"Lv 14:5 + 10 t. Ps. 84:4;\", sem pontuação nem texto intermediário."
     },
     {
       "ordinal": 8550,
@@ -572,7 +833,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8551,
@@ -587,52 +849,76 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8552,
       "headword": "צפר²",
       "ref": "BDB, צפר²",
-      "html": "III. <big><big><span dir=\"rtl\">צפר</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ضَفَرَ</span> <em>entrelaçar, trançar</em>, etiópico ፀፈረ: id.<em>;</em> hebr. pós-bíblico <span dir=\"rtl\">צְפִירָה</span> = <em>borda</em> de cesto<strong>)</strong>.",
+      "html": "III. <big><big><span dir=\"rtl\">צפר</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ضَفَرَ</span> <em>entrelaçar, trançar</em>, etiópico ፀፈረ: id.<em>;</em> hebraico pós-bíblico <span dir=\"rtl\">צְפִירָה</span> = <em>borda</em> de cesto<strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "III. צפר ( √ do seguinte; cf. árabe ضَفَرَ entrelaçar, trançar , etiópico ፀፈረ: id. ; hebr. pós-bíblico צְפִירָה = borda de cesto ) .",
+      "preview": "III. צפר ( √ do seguinte; cf. árabe ضَفَرَ entrelaçar, trançar , etiópico ፀፈረ: id. ; hebraico pós-bíblico צְפִירָה = borda de cesto ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8553,
+      "headword": "צְפִירָה",
+      "ref": "BDB, צְפִירָה",
+      "html": "† <big><span dir=\"rtl\">צְפִירָה</span></big>  <strong>s.f. trança, grinalda</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Ezekiel 7:7\" href=\"/Ezekiel.7.7\">Ez 7:7</a>, <span dir=\"rtl\">צְפִרָה</span> vers. <a data-ref=\"Ezekiel 7:10\" href=\"/Ezekiel.7.10\">10</a>; constr. <span dir=\"rtl\">צְפִירַת</span> <a data-ref=\"Isaiah 28:5\" href=\"/Isaiah.28.5\">Is 28:5</a>;—<em>grinalda, pequena coroa, diadema</em>, <span dir=\"rtl\">צ׳ תִּפְאָרַה</span> <a data-ref=\"Isaiah 28:5\" href=\"/Isaiah.28.5\">Is 28:5</a> (fig. de <span dir=\"rtl\">י׳</span>; ‖ <span dir=\"rtl\">עֲטֶרֶת צְבִי</span>).—<span dir=\"rtl\">צ׳</span> <a data-ref=\"Ezekiel 7:7\" href=\"/Ezekiel.7.7\">Ez 7:7</a>, <a data-ref=\"Ezekiel 7:10\" href=\"/Ezekiel.7.10\">10</a> é duvidoso; AV <em>manhã</em> (como Ki, do aramaico) é inadequado; a maioria (seguindo AW <span dir=\"rtl\">دَوْرٌ</span>) <em>destino funesto, fado</em> (como algo que <em>chega em seu giro</em> a alguém, cf. RV Da Toy), mas veja Dr<sup>Hast. ii. 176 n.</sup>; <em>diadema</em> é possível no vers. <a data-ref=\"Ezekiel 7:10\" href=\"/Ezekiel.7.10\">10</a> (‖ <span dir=\"rtl\">הַמַּטֶּה</span>; da casa real de Judá Co Berthol; ou de Jerusalém Krae), mas não no vers. <a data-ref=\"Ezekiel 7:7\" href=\"/Ezekiel.7.7\">7</a>; conjecturas em Co Berthol Krae.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צְפִירָה s.f. trança, grinalda;—abs. צ׳ Ez 7:7, צְפִרָה vers. 10; constr. צְפִירַת Is 28:5;—grinalda, pequena coroa, diadema, צ׳ תִּפְאָרַה Is 28:5 (fig. de י׳; ‖ עֲטֶרֶת צְבִי).—צ׳ Ez 7:7, 10 é",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08549-08553-rascunhos.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8554,
       "headword": "צפר³",
       "ref": "BDB, צפר³",
-      "html": "IV. <big><big><span dir=\"rtl\">צפר</span></big></big>  <strong>(</strong>√ do seguinte; sentido duvidoso; hebr. pós-bíblico = hebr. bíblico; assim árabe <span dir=\"rtl\">ظُفُرٌ</span>, <span dir=\"rtl\">ظُفْرٌ</span>, etiópico ጽፍር:, assírio <em>ṣupru;</em> aramaico <span dir=\"rtl\">טְפַר</span>, <span dir=\"rtl\">מוּפְרָא</span>, <span dir=\"rtl\">ܛܶܦܪܳܐ</span>, todos <em>unha</em><strong>)</strong>.",
+      "html": "IV. <big><big><span dir=\"rtl\">צפר</span></big></big>  <strong>(</strong>√ do seguinte; sentido duvidoso; hebraico pós-bíblico = hebr. bíblico; assim árabe <span dir=\"rtl\">ظُفُرٌ</span>, <span dir=\"rtl\">ظُفْرٌ</span>, etiópico ጽፍር:, assírio <em>ṣupru;</em> aramaico <span dir=\"rtl\">טְפַר</span>, <span dir=\"rtl\">טוּפְרָא</span>, <span dir=\"rtl\">ܛܶܦܪܳܐ</span>, todos <em>unha</em><strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "IV. צפר ( √ do seguinte; sentido duvidoso; hebr. pós-bíblico = hebr. bíblico; assim árabe ظُفُرٌ , ظُفْرٌ , etiópico ጽፍር:, assírio ṣupru; aramaico טְפַר , מוּפְרָא , ܛܶܦܪܳܐ , todos unha ) .",
+      "preview": "IV. צפר (√ do seguinte; sentido duvidoso; árabe ظُفُرٌ, etiópico ጽፍር:, assírio ṣupru, aramaico טְפַר, טוּפְרָא, todos unha)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 862: traz Aram. טְפַר, טוּפְרָא, seguidas da forma siríaca.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8555,
       "headword": "צִפֹּ֫רֶן",
       "ref": "BDB, צִפֹּ֫רֶן",
-      "html": "† <big><span dir=\"rtl\">צִפֹּ֫רֶן</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>unha</strong> (do dedo), <strong>ponta de estilete</strong>;—constr. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Jeremiah 17:1\" href=\"/Jeremiah.17.1\">Je 17:1</a>; pl. sf. <span dir=\"rtl\">צִפָּרְנֶיהָ</span> <a data-ref=\"Deuteronomy 21:12\" href=\"/Deuteronomy.21.12\">Dt 21:12</a>;—<br><strong>1.</strong>  <em>unha do dedo</em> <a data-ref=\"Deuteronomy 21:12\" href=\"/Deuteronomy.21.12\">Dt 21:12</a> (cf. RS<sup>K 178; Sem. i. 407, 2nd ed. 428</sup> We<sup>Heid. 2. 171</sup>).<br><strong>2.</strong>  em sentido transferido, <span dir=\"rtl\">בְּצ׳ שָׁמִיר</span> <a data-ref=\"Jeremiah 17:1\" href=\"/Jeremiah.17.1\">Je 17:1</a> <em>com uma ponta de diamante</em> (cf. Plin<sup>NH 37, 4</sup>).",
+      "html": "† <big><span dir=\"rtl\">צִפֹּ֫רֶן</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>unha</strong> (do dedo), <strong>ponta de estilete</strong>;—constr. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Jeremiah 17:1\" href=\"/Jeremiah.17.1\">Je 17:1</a>; pl. sf. <span dir=\"rtl\">צִפָּרְנֶיהָ</span> <a data-ref=\"Deuteronomy 21:12\" href=\"/Deuteronomy.21.12\">Dt 21:12</a>;—<br><strong>1.</strong>  <em>unha do dedo</em> <a data-ref=\"Deuteronomy 21:12\" href=\"/Deuteronomy.21.12\">Dt 21:12</a> (cf. RS<sup>K 178; Sem. i. 407, 2.ª ed. 428</sup> We<sup>Heid. 2. 171</sup>).<br><strong>2.</strong>  em sentido transferido, <span dir=\"rtl\">בְּצ׳ שָׁמִיר</span> <a data-ref=\"Jeremiah 17:1\" href=\"/Jeremiah.17.1\">Je 17:1</a> <em>com uma ponta de diamante</em> (cf. Plin<sup>NH 37, 4</sup>).",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† צִפֹּ֫רֶן s. [ m. ] unha (do dedo), ponta de estilete ;—constr. צ׳ Je 17:1 ; pl. sf. צִפָּרְנֶיהָ Dt 21:12 ;— 1. unha do dedo Dt 21:12 (cf. RS K 178; Sem. i. 407, 2nd ed. 428 We Heid. 2. 171 ). 2. em sentido transferido, בְּצ׳ שָׁמִיר Je 17:1 com uma ponta de diamante (cf. Plin NH 37, 4 ).",
+      "preview": "† צִפֹּ֫רֶן s. [ m. ] unha (do dedo), ponta de estilete ;—constr. צ׳ Je 17:1 ; pl. sf. צִפָּרְנֶיהָ Dt 21:12 ;— 1. unha do dedo Dt 21:12 (cf. RS K 178; Sem. i. 407, 2.ª ed. 428 We Heid. 2. 171 ). 2. em sentido transferido, בְּצ׳ שָׁמִיר Je 17:1 com uma ponta de diamante (cf. Plin hebraico pós-bíblico 37, 4 ).",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8556,
@@ -647,7 +933,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8557,
@@ -662,7 +949,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8558,
@@ -677,7 +965,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8559,
@@ -692,7 +981,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8560,
@@ -707,7 +997,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8561,
@@ -722,7 +1013,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8562,
@@ -737,7 +1029,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8563,
@@ -752,7 +1045,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8564,
@@ -767,7 +1061,26 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8565,
+      "headword": "צִֽקְלַג",
+      "ref": "BDB, צִֽקְלַג",
+      "html": "† <big><span dir=\"rtl\">צִֽקְלַג</span></big>  e (<a data-ref=\"I Chronicles 12:1\" href=\"/I_Chronicles.12.1\">1 Ch 12:1</a>, <a data-ref=\"I Chronicles 12:21\" href=\"/I_Chronicles.12.21\">21</a> <span dir=\"rtl\">צִיק׳</span>) <strong>n.pr.loc.</strong> (<span dir=\"rtl\">צִֽקְלָ֑ג</span> <a data-ref=\"I Samuel 27:6\" href=\"/I_Samuel.27.6\">1 S 27:6</a> a +, <span dir=\"rtl\">צִֽקְלָג֖</span> <a data-ref=\"II Samuel 2:1\" href=\"/II_Samuel.2.1\">2 S 2:1</a>, <span dir=\"rtl\">צִיקְלָ֔ג</span> <a data-ref=\"I Chronicles 12:1\" href=\"/I_Chronicles.12.1\">1 Ch 12:1</a>);—atribuída a Judá <a data-ref=\"Joshua 15:31\" href=\"/Joshua.15.31\">Jos 15:31</a>, a Simeão <a data-ref=\"Joshua 19:5\" href=\"/Joshua.19.5\">19:5</a>; cidade filisteia dada a Davi <a data-ref=\"I Samuel 27:6\" href=\"/I_Samuel.27.6\">1 S 27:6</a><sup>(×2)</sup>; <a data-ref=\"I Samuel 30:1\" href=\"/I_Samuel.30.1\">30:1</a><sup>(×3)</sup>, <a data-ref=\"I Samuel 30:14\" href=\"/I_Samuel.30.14\">14</a>, <a data-ref=\"I Samuel 30:26\" href=\"/I_Samuel.30.26\">26</a>; <a data-ref=\"II Samuel 1:1\" href=\"/II_Samuel.1.1\">2 S 1:1</a>; <a data-ref=\"II Samuel 4:10\" href=\"/II_Samuel.4.10\">4:10</a>; <a data-ref=\"I Chronicles 4:30\" href=\"/I_Chronicles.4.30\">1 Ch 4:30</a>; <a data-ref=\"I Chronicles 12:1\" href=\"/I_Chronicles.12.1\">12:1</a>, <a data-ref=\"I Chronicles 12:21\" href=\"/I_Chronicles.12.21\">21</a> (van d. H., vers. <a data-ref=\"I Chronicles 12:20\" href=\"/I_Chronicles.12.20\">20</a>); Σεκελακ, Σικελαγ, etc.; geralmente identificada com <em>Zuheilikah</em>, 19 milhas a sudoeste de <em>Bêt</em> Jibrin, 11 milhas a leste-sudeste de Gaza (cf. Buhl<sup>Geogr. 185</sup>).",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צִֽקְלַג e (1 Ch 12:1, 21 צִיק׳) n.pr.loc. (צִֽקְלָ֑ג 1 S 27:6 a +, צִֽקְלָג֖ 2 S 2:1, צִיקְלָ֔ג 1 Ch 12:1);—atribuída a Judá Jos 15:31, a Simeão 19:5; cidade filisteia dada a Davi 1 S 27:6(×2);",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08565-rascunho.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8566,
@@ -782,7 +1095,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8567,
@@ -797,7 +1111,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8568,
@@ -812,7 +1127,28 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08561-08568-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8569,
+      "headword": "צֹר",
+      "ref": "BDB, צֹר",
+      "html": "† I. <big><span dir=\"rtl\">צֹר</span>, <span dir=\"rtl\">צוֹר</span></big>  <strong>n.pr.loc.</strong> Τυρος: <strong>Tiro</strong>, célebre cidade fenícia <strong>(</strong>fenício <span dir=\"rtl\">צר</span>; assírio <em>Ṣurru</em>, assim TelAm; egípcio <em>Ḏa-(ï̥)rạ, Ḏa-ru̥</em> WMM<sup>As. u. Eur. 185</sup><strong>)</strong>;—<span dir=\"rtl\">צֹר</span> <a data-ref=\"II Samuel 24:7\" href=\"/II_Samuel.24.7\">2 S 24:7</a> + 32 vezes, <span dir=\"rtl\">צוֹר</span> <a data-ref=\"I Kings 5:15\" href=\"/I_Kings.5.15\">1 K 5:15</a> + 8 vezes (Gi);—cidade de Hirão, amigo de Davi e Salomão <a data-ref=\"II Samuel 5:11\" href=\"/II_Samuel.5.11\">2 S 5:11</a>; <a data-ref=\"I Kings 5:15\" href=\"/I_Kings.5.15\">1 K 5:15</a>; <a data-ref=\"I Kings 9:11\" href=\"/I_Kings.9.11\">9:11</a>, <a data-ref=\"I Kings 9:12\" href=\"/I_Kings.9.12\">12</a>; <a data-ref=\"I Chronicles 14:1\" href=\"/I_Chronicles.14.1\">1 Ch 14:1</a>; <a data-ref=\"II Chronicles 2:2\" href=\"/II_Chronicles.2.2\">2 Ch 2:2</a>, <a data-ref=\"II Chronicles 2:10\" href=\"/II_Chronicles.2.10\">10</a>; do artífice Hirão <a data-ref=\"I Kings 7:13\" href=\"/I_Kings.7.13\">1 K 7:13</a>; <span dir=\"rtl\">בַּת־צֹר</span> <a data-ref=\"Psalms 45:13\" href=\"/Psalms.45.13\">ψ 45:13</a> da cidade personificada (outra interpretação em Che); <span dir=\"rtl\">צ׳</span> também no nome da fortaleza fenícia, <span dir=\"rtl\">מִבְצַר־צ׳</span> <a data-ref=\"II Samuel 24:7\" href=\"/II_Samuel.24.7\">2 S 24:7</a>, <span dir=\"rtl\">עִיר מ׳ צ׳</span> <a data-ref=\"Joshua 19:29\" href=\"/Joshua.19.29\">Jos 19:29</a> (P); ameaçada pelos profetas <a data-ref=\"Amos 1:9\" href=\"/Amos.1.9\">Am 1:9</a>, <a data-ref=\"Amos 1:10\" href=\"/Amos.1.10\">10</a> e (com referência especial à grandeza comercial) <a data-ref=\"Isaiah 23:1\" href=\"/Isaiah.23.1\">Is 23:1</a> (<span dir=\"rtl\">מַשָּׂא צֹר</span>), v <a data-ref=\"Isaiah 23:5\" href=\"/Isaiah.23.5\">5</a>, <a data-ref=\"Isaiah 23:8\" href=\"/Isaiah.23.8\">8</a>, <a data-ref=\"Isaiah 23:15\" href=\"/Isaiah.23.15\">15</a><sup>(×2)</sup>, <a data-ref=\"Isaiah 23:17\" href=\"/Isaiah.23.17\">17</a> <a data-ref=\"Jeremiah 25:22\" href=\"/Jeremiah.25.22\">Je 25:22</a> (<span dir=\"rtl\">מַלְכֵי־צֹר</span>), <a data-ref=\"Jeremiah 27:3\" href=\"/Jeremiah.27.3\">27:3</a> (<span dir=\"rtl\">מֶלֶךְ צֹר</span>), <a data-ref=\"Jeremiah 47:4\" href=\"/Jeremiah.47.4\">47:4</a> <a data-ref=\"Ezekiel 26:2\" href=\"/Ezekiel.26.2\">Ez 26:2</a>, <a data-ref=\"Ezekiel 26:3\" href=\"/Ezekiel.26.3\">3</a>, <a data-ref=\"Ezekiel 26:4\" href=\"/Ezekiel.26.4\">4</a>, <a data-ref=\"Ezekiel 26:7\" href=\"/Ezekiel.26.7\">7</a>, <a data-ref=\"Ezekiel 26:15\" href=\"/Ezekiel.26.15\">15</a>; <a data-ref=\"Ezekiel 27:2\" href=\"/Ezekiel.27.2\">27:2</a>, <a data-ref=\"Ezekiel 27:3\" href=\"/Ezekiel.27.3\">3</a><sup>(×2)</sup>, <a data-ref=\"Ezekiel 27:8\" href=\"/Ezekiel.27.8\">8</a>, <a data-ref=\"Ezekiel 27:32\" href=\"/Ezekiel.27.32\">32</a>; <a data-ref=\"Ezekiel 28:2\" href=\"/Ezekiel.28.2\">28:2</a> (<span dir=\"rtl\">נְגִיד צֹר</span>), v <a data-ref=\"Ezekiel 28:12\" href=\"/Ezekiel.28.12\">12</a> (<span dir=\"rtl\">מֶלֶךְ צוֹר</span>); sitiada por Nabucodonosor <a data-ref=\"Ezekiel 29:18\" href=\"/Ezekiel.29.18\">29:18</a>, <a data-ref=\"Ezekiel 29:18\" href=\"/Ezekiel.29.18\">18</a>; cf. <a data-ref=\"Zechariah 9:2\" href=\"/Zechariah.9.2\">Zc 9:2</a>, <a data-ref=\"Zechariah 9:3\" href=\"/Zechariah.9.3\">3</a>; <a data-ref=\"Joshua 4:4\" href=\"/Joshua.4.4\">Jo 4:4</a> <a data-ref=\"Psalms 83:8\" href=\"/Psalms.83.8\">ψ 83:8</a> (<span dir=\"rtl\">ישְׁבֵי צ׳</span>); dos tírios como prosélitos <a data-ref=\"Psalms 87:4\" href=\"/Psalms.87.4\">ψ 87:4</a> (predição);—<span dir=\"rtl\">לְצוֹר</span> <a data-ref=\"Hosea 9:13\" href=\"/Hosea.9.13\">Ho 9:13</a> está provavelmente corrompido, leia-se <span dir=\"rtl\">לָצוּד</span> ou <span dir=\"rtl\">לָצַיִד</span> 𝔊 We GASm, cf. Now.—<span dir=\"rtl\">צ׳</span> frequentemente + <span dir=\"rtl\">צִידוֹן</span> veja esse verbete;—sobre Tiro, veja Pietschm<sup>Phön. 60 ff.</sup> Rob<sup>BR ii. 461 ff.</sup> de Luynes<sup>Voyage à la Mer Morte (1874) i. 28 ff., e Pl. xiii–xviii</sup> Bd<sup>Pal. 3 (1898), 307 ff.</sup>—ii. <span dir=\"rtl\">צֹר</span> (<em>sílex, faca</em>) veja <a data-ref=\"BDB, צָרַר³\" href=\"/BDB,_צָרַר³\", dir=\"rtl\">III. צרר</a>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† I. צֹר, צוֹר n.pr.loc. Τυρος: Tiro, célebre cidade fenícia (fenício צר; assírio Ṣurru, assim TelAm; egípcio Ḏa-(ï̥)rạ, Ḏa-ru̥ WMMAs. u. Eur. 185);—צֹר 2 S 24:7 + 32 vezes, צוֹר 1 K 5:15 + 8 vezes",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08569-rascunho.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 863: traz \"II. צֹר (flint, knife) v. III. צרר\"; o numeral é do próprio livro.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8570,
@@ -827,13 +1163,14 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8571,
       "headword": "צָרַב",
       "ref": "BDB, צָרַב",
-      "html": "† <big><big>[<span dir=\"rtl\">צָרַב</span>]</big></big>  <strong>vb. queimar, chamuscar (</strong>assírio <em>ṣarâbu</em>, <em>queimar;</em> Frä<sup>ZA iii. 52</sup> BA<sup>ES 32</sup> compare árabe <span dir=\"rtl\">ضَرِمَ</span> <em>acender-se, arder;</em> cf. também <a data-ref=\"BDB, זָרַב\" href=\"/BDB,_זָרַב\", dir=\"rtl\">זרב</a><strong>)</strong>;—<br><strong>Niph.</strong>  Pf. 3 pl. consec. <span dir=\"rtl\">וְנִצְרְבוּ</span> <a data-ref=\"Ezekiel 21:3\" href=\"/Ezekiel.21.3\">Ez 21:3</a> todos os rostos <em>serão chamuscados</em>.",
+      "html": "† <big><big>[<span dir=\"rtl\">צָרַב</span>]</big></big>  <strong>vb. queimar, chamuscar (</strong>assírio <em>ṣarâbu</em>, <em>queimar;</em> Frä<sup>ZA iii. 52</sup> BA<sup>ES 32</sup> comparam o árabe <span dir=\"rtl\">ضَرِمَ</span> <em>acender-se, arder;</em> cf. também <a data-ref=\"BDB, זָרַב\" href=\"/BDB,_זָרַב\", dir=\"rtl\">זרב</a><strong>)</strong>;—<br><strong>Niph.</strong>  Pf. 3 pl. consec. <span dir=\"rtl\">וְנִצְרְבוּ</span> <a data-ref=\"Ezekiel 21:3\" href=\"/Ezekiel.21.3\">Ez 21:3</a> todos os rostos <em>serão chamuscados</em>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -842,22 +1179,26 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8572,
       "headword": "צָרָב",
       "ref": "BDB, צָרָב",
-      "html": "† <big>[<span dir=\"rtl\">צָרָב</span>]</big>  <strong>adj. ardente, abrasador (</strong>= *<span dir=\"rtl\">צַדָּב</span> Thes al.<strong>)</strong>;—<span dir=\"rtl\">כְּאֵשׁ צָרָ֑בֶת</span> <a data-ref=\"Proverbs 16:27\" href=\"/Proverbs.16.27\">Pr 16:27</a> (símile de palavras).",
+      "html": "† <big>[<span dir=\"rtl\">צָרָב</span>]</big>  <strong>adj. ardente, abrasador (</strong>= *<span dir=\"rtl\">צַרָּב</span> Thes al.<strong>)</strong>;—<span dir=\"rtl\">כְּאֵשׁ צָרָ֑בֶת</span> <a data-ref=\"Proverbs 16:27\" href=\"/Proverbs.16.27\">Pr 16:27</a> (símile de palavras).",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† [ צָרָב ] adj. ardente, abrasador ( = * צַדָּב Thes al. ) ;— כְּאֵשׁ צָרָ֑בֶת Pr 16:27 (símile de palavras).",
+      "preview": "† [צָרָב] adj. ardente, abrasador (= *צַרָּב Thes al.);—כְּאֵשׁ צָרָ֑בֶת Pr 16:27 (símile de palavras).",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 863: traz (= *צַרָּב Thes al.), com resh pontuado.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8573,
@@ -872,7 +1213,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8574,
@@ -887,7 +1229,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8575,
@@ -902,7 +1245,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8576,
@@ -917,22 +1261,24 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8577,
       "headword": "צרה",
       "ref": "BDB, צרה",
-      "html": "<big><big><span dir=\"rtl\">צרה</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ضَرَا</span> (<span dir=\"rtl\">و</span>, <span dir=\"rtl\">ى</span>) de veia, <em>verter sangue, sangrar</em>, <span dir=\"rtl\">ضَرْوٌ</span> uma árvore odorífera, ou sua goma, cf. Hom<sup>A. und A. i. 4</sup>, Sab. <span dir=\"rtl\">צֿרו</span> SabDenkm <sup>83</sup>; (siríaco <span dir=\"rtl\">ܨܰܪܘܳܐ</span> <em>fructus pini</em>, etc. é empréstimo); NH = BH; quanto à forma, compare o grego στύραξ (dificilmente ‖ quanto ao sentido, Lag<sup>M. i. 234, 384</sup>, veja Ency. Bib. abaixo), cf. Lewy<sup>Fremdw. 41</sup><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">צרה</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ضَرَا</span> (<span dir=\"rtl\">و</span>, <span dir=\"rtl\">ى</span>) de veia, <em>verter sangue, sangrar</em>, <span dir=\"rtl\">ضَرْوٌ</span> uma árvore odorífera, ou sua goma, cf. Hom<sup>A. und A. i. 4</sup>, Sab. <span dir=\"rtl\">צֿרו</span> SabDenkm <sup>83</sup>; (siríaco <span dir=\"rtl\">ܨܰܪܘܳܐ</span> <em>fructus pini</em>, etc. é empréstimo); hebraico pós-bíblico = hebraico bíblico; quanto à forma, compare o grego στύραξ (dificilmente ‖ quanto ao sentido, Lag<sup>M. i. 234, 384</sup>, veja Ency. Bib. abaixo), cf. Lewy<sup>Fremdw. 41</sup><strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "צרה ( √ do seguinte; cf. árabe ضَرَا ( و , ى ) de veia, verter sangue, sangrar , ضَرْوٌ uma árvore odorífera, ou sua goma, cf. Hom A. und A. i. 4 , Sab. צֿרו SabDenkm 83 ; (siríaco ܨܰܪܘܳܐ fructus pini , etc. é empréstimo); NH = BH; quanto à forma, compare o grego στύραξ (dificilmente ‖ quanto ao sentido, Lag M. i. 234, 384 , veja Ency. Bib. abaixo), cf. Lewy Fremdw. 41 ) .",
+      "preview": "צרה ( √ do seguinte; cf. árabe ضَرَا ( و , ى ) de veia, verter sangue, sangrar , ضَرْوٌ uma árvore odorífera, ou sua goma, cf. Hom A. und A. i. 4 , Sab. צֿרו SabDenkm 83 ; (siríaco ܨܰܪܘܳܐ fructus pini , etc. é empréstimo); hebraico pós-bíblico = hebraico bíblico; quanto à forma, compare o grego στύραξ (dificilmente ‖ quanto ao sentido, Lag M. i. 234, 384 , veja Ency. Bib. abaixo), cf. Lewy Fremdw. 41 ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8578,
@@ -947,7 +1293,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8579,
@@ -962,13 +1309,14 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8580,
       "headword": "צְרוּיָה",
       "ref": "BDB, צְרוּיָה",
-      "html": "† <big><span dir=\"rtl\">צְרוּיָה</span></big>  <strong>n.pr.f.</strong> Σαρουια: mãe de Abisai, Joabe e Asael;—<span dir=\"rtl\">צ׳</span> <a data-ref=\"I Samuel 26:6\" href=\"/I_Samuel.26.6\">1 S 26:6</a> +, <span dir=\"rtl\">צְרֻיָה</span> <a data-ref=\"II Samuel 14:1\" href=\"/II_Samuel.14.1\">2 S 14:1</a>; <a data-ref=\"II Samuel 16:10\" href=\"/II_Samuel.16.10\">16:10</a>; <a data-ref=\"II Samuel 23:37\" href=\"/II_Samuel.23.37\">23:37</a>;—segundo <a data-ref=\"I Chronicles 2:16\" href=\"/I_Chronicles.2.16\">1 Ch 2:16</a> a era irmã de Davi; chamada <span dir=\"rtl\">אֵם יוֹאָב</span> <a data-ref=\"II Samuel 17:25\" href=\"/II_Samuel.17.25\">2 S 17:25</a>; em outras passagens após o cstr. <span dir=\"rtl\">בֶּן־ (בְּנֵי)</span>: <span dir=\"rtl\">בֶּן־צ׳</span> de Abisai <a data-ref=\"I Samuel 26:6\" href=\"/I_Samuel.26.6\">1 S 26:6</a>; <a data-ref=\"II Samuel 16:9\" href=\"/II_Samuel.16.9\">2 S 16:9</a>; <a data-ref=\"II Samuel 18:2\" href=\"/II_Samuel.18.2\">18:2</a>; <a data-ref=\"II Samuel 19:22\" href=\"/II_Samuel.19.22\">19:22</a>; <a data-ref=\"II Samuel 21:17\" href=\"/II_Samuel.21.17\">21:17</a>; <a data-ref=\"I Chronicles 18:12\" href=\"/I_Chronicles.18.12\">1 Ch 18:12</a>; de Joabe <a data-ref=\"II Samuel 2:13\" href=\"/II_Samuel.2.13\">2 S 2:13</a>; <a data-ref=\"II Samuel 8:16\" href=\"/II_Samuel.8.16\">8:16</a> = <a data-ref=\"I Chronicles 18:15\" href=\"/I_Chronicles.18.15\">1 Ch 18:15</a>; <a data-ref=\"II Samuel 14:1\" href=\"/II_Samuel.14.1\">2 S 14:1</a>; <a data-ref=\"II Samuel 23:18\" href=\"/II_Samuel.23.18\">23:18</a> e v <a data-ref=\"II Samuel 23:37\" href=\"/II_Samuel.23.37\">37</a> = <a data-ref=\"I Chronicles 11:39\" href=\"/I_Chronicles.11.39\">1 Ch 11:39</a>; <a data-ref=\"I Kings 1:7\" href=\"/I_Kings.1.7\">1 K 1:7</a>; <a data-ref=\"I Kings 2:5\" href=\"/I_Kings.2.5\">2:5</a>, <a data-ref=\"I Kings 2:22\" href=\"/I_Kings.2.22\">22</a>; <a data-ref=\"I Chronicles 11:6\" href=\"/I_Chronicles.11.6\">1 Ch 11:6</a>; <a data-ref=\"I Chronicles 26:28\" href=\"/I_Chronicles.26.28\">26:28</a>; <a data-ref=\"I Chronicles 27:24\" href=\"/I_Chronicles.27.24\">27:24</a>; pl. dos três <a data-ref=\"II Samuel 2:18\" href=\"/II_Samuel.2.18\">2 S 2:18</a>; <a data-ref=\"I Chronicles 2:16\" href=\"/I_Chronicles.2.16\">1 Ch 2:16</a>; Abisai e Joabe <a data-ref=\"II Samuel 3:39\" href=\"/II_Samuel.3.39\">2 S 3:39</a>; <a data-ref=\"II Samuel 16:10\" href=\"/II_Samuel.16.10\">16:10</a>; <a data-ref=\"II Samuel 19:23\" href=\"/II_Samuel.19.23\">19:23</a>.",
+      "html": "† <big><span dir=\"rtl\">צְרוּיָה</span></big>  <strong>n.pr.f.</strong> Σαρουια: mãe de Abisai, Joabe e Asael;—<span dir=\"rtl\">צ׳</span> <a data-ref=\"I Samuel 26:6\" href=\"/I_Samuel.26.6\">1 S 26:6</a> +, <span dir=\"rtl\">צְרֻיָה</span> <a data-ref=\"II Samuel 14:1\" href=\"/II_Samuel.14.1\">2 S 14:1</a>; <a data-ref=\"II Samuel 16:10\" href=\"/II_Samuel.16.10\">16:10</a>; <a data-ref=\"II Samuel 23:37\" href=\"/II_Samuel.23.37\">23:37</a>;—segundo <a data-ref=\"I Chronicles 2:16\" href=\"/I_Chronicles.2.16\">1 Ch 2:16</a> a, ela era irmã de Davi; chamada <span dir=\"rtl\">אֵם יוֹאָב</span> <a data-ref=\"II Samuel 17:25\" href=\"/II_Samuel.17.25\">2 S 17:25</a>; em outras passagens após o cstr. <span dir=\"rtl\">בֶּן־ (בְּנֵי)</span>: <span dir=\"rtl\">בֶּן־צ׳</span> de Abisai <a data-ref=\"I Samuel 26:6\" href=\"/I_Samuel.26.6\">1 S 26:6</a>; <a data-ref=\"II Samuel 16:9\" href=\"/II_Samuel.16.9\">2 S 16:9</a>; <a data-ref=\"II Samuel 18:2\" href=\"/II_Samuel.18.2\">18:2</a>; <a data-ref=\"II Samuel 19:22\" href=\"/II_Samuel.19.22\">19:22</a>; <a data-ref=\"II Samuel 21:17\" href=\"/II_Samuel.21.17\">21:17</a>; <a data-ref=\"I Chronicles 18:12\" href=\"/I_Chronicles.18.12\">1 Ch 18:12</a>; de Joabe <a data-ref=\"II Samuel 2:13\" href=\"/II_Samuel.2.13\">2 S 2:13</a>; <a data-ref=\"II Samuel 8:16\" href=\"/II_Samuel.8.16\">8:16</a> = <a data-ref=\"I Chronicles 18:15\" href=\"/I_Chronicles.18.15\">1 Ch 18:15</a>; <a data-ref=\"II Samuel 14:1\" href=\"/II_Samuel.14.1\">2 S 14:1</a>; <a data-ref=\"II Samuel 23:18\" href=\"/II_Samuel.23.18\">23:18</a> e v <a data-ref=\"II Samuel 23:37\" href=\"/II_Samuel.23.37\">37</a> = <a data-ref=\"I Chronicles 11:39\" href=\"/I_Chronicles.11.39\">1 Ch 11:39</a>; <a data-ref=\"I Kings 1:7\" href=\"/I_Kings.1.7\">1 K 1:7</a>; <a data-ref=\"I Kings 2:5\" href=\"/I_Kings.2.5\">2:5</a>, <a data-ref=\"I Kings 2:22\" href=\"/I_Kings.2.22\">22</a>; <a data-ref=\"I Chronicles 11:6\" href=\"/I_Chronicles.11.6\">1 Ch 11:6</a>; <a data-ref=\"I Chronicles 26:28\" href=\"/I_Chronicles.26.28\">26:28</a>; <a data-ref=\"I Chronicles 27:24\" href=\"/I_Chronicles.27.24\">27:24</a>; pl. dos três <a data-ref=\"II Samuel 2:18\" href=\"/II_Samuel.2.18\">2 S 2:18</a>; <a data-ref=\"I Chronicles 2:16\" href=\"/I_Chronicles.2.16\">1 Ch 2:16</a>; Abisai e Joabe <a data-ref=\"II Samuel 3:39\" href=\"/II_Samuel.3.39\">2 S 3:39</a>; <a data-ref=\"II Samuel 16:10\" href=\"/II_Samuel.16.10\">16:10</a>; <a data-ref=\"II Samuel 19:23\" href=\"/II_Samuel.19.23\">19:23</a>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -977,37 +1325,42 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08576-08580-admissao.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8581,
       "headword": "צָרַח",
       "ref": "BDB, צָרַח",
-      "html": "† I. <big><big><span dir=\"rtl\">צָרַח</span></big></big>  <strong>vb. gritar, bramir (</strong>NH id., <em>gritar</em> (do corvo); assírio <em>ṣarâḫu</em>, <em>gritar em voz alta</em>, árabe <span dir=\"rtl\">صَرَخَ</span>, etíope ጸርኀ: 𝔗 <span dir=\"rtl\">צְרַח</span> Aph. (do urso), siríaco <span dir=\"rtl\">ܨܪܰܚ</span> especialmente Aph. e derivados<strong>)</strong>;—<br><strong>Qal</strong>  Pt. act. <span dir=\"rtl\">מַר צֹרֵחַ שָׁם גִּבּוֹר</span> <a data-ref=\"Zephaniah 1:14\" href=\"/Zephaniah.1.14\">Zp 1:14</a> <em>ali brame amargamente um herói</em>, mas abrupto no contexto e improvável; Gr (em parte segundo 𝔊) conjectura <span dir=\"rtl\">קוֹל י׳ יִצְרַח כַּגִּבּוֹר</span> (cf. <strong>Hiph.</strong>).<br><strong>Hiph.</strong>  Impf. 3 ms. <span dir=\"rtl\">יַצְרִיחַ</span> <a data-ref=\"Isaiah 42:13\" href=\"/Isaiah.42.13\">Is 42:13</a> <em>soltar um bramido</em> (de <span dir=\"rtl\">י׳</span>, indo à batalha; ‖ <span dir=\"rtl\">יָרִיעַ</span>).",
+      "html": "† I. <big><big><span dir=\"rtl\">צָרַח</span></big></big>  <strong>vb. gritar, bramir (</strong>hebraico pós-bíblico id., <em>gritar</em> (do corvo); assírio <em>ṣarâḫu</em>, <em>gritar em voz alta</em>, árabe <span dir=\"rtl\">صَرَخَ</span>, etíope ጸርኀ: 𝔗 <span dir=\"rtl\">צְרַח</span> Aph. (do urso), siríaco <span dir=\"rtl\">ܨܪܰܚ</span> especialmente Aph. e derivados<strong>)</strong>;—<br><strong>Qal</strong>  Pt. act. <span dir=\"rtl\">מַר צֹרֵחַ שָׁם גִּבּוֹר</span> <a data-ref=\"Zephaniah 1:14\" href=\"/Zephaniah.1.14\">Zp 1:14</a> <em>ali brame amargamente um herói</em>, mas abrupto no contexto e improvável; Gr (em parte segundo 𝔊) conjectura <span dir=\"rtl\">קוֹל י׳ יִצְרַח כַּגִּבּוֹר</span> (cf. <strong>Hiph.</strong>).<br><strong>Hiph.</strong>  Impf. 3 ms. <span dir=\"rtl\">יַצְרִיחַ</span> <a data-ref=\"Isaiah 42:13\" href=\"/Isaiah.42.13\">Is 42:13</a> <em>soltar um bramido</em> (de <span dir=\"rtl\">י׳</span>, indo à batalha; ‖ <span dir=\"rtl\">יָרִיעַ</span>).",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. צָרַח vb. gritar, bramir ( NH id., gritar (do corvo); assírio ṣarâḫu , gritar em voz alta , árabe صَرَخَ , etíope ጸርኀ: 𝔗 צְרַח Aph. (do urso), siríaco ܨܪܰܚ especialmente Aph. e derivados ) ;— Qal Pt. act. מַר צֹרֵחַ שָׁם גִּבּוֹר Zp 1:14 ali brame amargamente um herói , mas abrupto no contexto e improvável; Gr (em parte segundo 𝔊) conjectura קוֹל י׳ יִצְרַח כַּגִּבּוֹר (cf. Hiph. ). Hiph. Impf. 3 ms. יַצְרִיחַ Is 42:13 soltar um bramido (de י׳ , indo à batalha; ‖ יָרִיעַ ).",
+      "preview": "† I. צָרַח vb. gritar, bramir ( hebraico pós-bíblico id., gritar (do corvo); assírio ṣarâḫu , gritar em voz alta , árabe صَرَخَ , etíope ጸርኀ: 𝔗 צְרַח Aph. (do urso), siríaco ܨܪܰܚ especialmente Aph. e derivados ) ;— Qal Pt. act. מַר צֹרֵחַ שָׁם גִּבּוֹר Zp 1:14 ali brame amargamente um herói , mas abrupto no contexto e improvável; Gr (em parte segundo 𝔊) conjectura קוֹל י׳ יִצְרַח כַּגִּבּוֹר (cf. Hiph. ). Hiph. Impf. 3 ms. יַצְרִיחַ Is 42:13 soltar um bramido (de י׳ , indo à batalha; ‖ יָרִיעַ ).",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8582,
       "headword": "צרח",
       "ref": "BDB, צרח",
-      "html": "II. <big><big><span dir=\"rtl\">צרח</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ضَرَحَ</span> um <span dir=\"rtl\">ضَرِيح</span>, também <em>fender</em> o solo, <em>rasgar, abrir;</em> <span dir=\"rtl\">ضَرِيحٌ</span> <em>câmara sepulcral</em> (com nichos para cadáveres); Nab. <span dir=\"rtl\">צריחה</span> (cf. Nö em Eut<sup>Nab Inschr. 55</sup> Dr<sup>Sm. 76</sup>)<strong>)</strong>.",
+      "html": "II. <big><big><span dir=\"rtl\">צרח</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ضَرَحَ</span> <em>cavar</em> um <span dir=\"rtl\">ضَرِيح</span>, também <em>fender</em> o solo, <em>rasgar, abrir;</em> <span dir=\"rtl\">ضَرِيحٌ</span> <em>câmara sepulcral</em> (com nichos para cadáveres); Nab. <span dir=\"rtl\">צריחה</span> (cf. Nö em Eut<sup>Nab Inschr. 55</sup> Dr<sup>Sm. 76</sup>)<strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "II. צרח ( √ do seguinte; cf. árabe ضَرَحَ um ضَرِيح , também fender o solo, rasgar, abrir; ضَرِيحٌ câmara sepulcral (com nichos para cadáveres); Nab. צריחה (cf. Nö em Eut Nab Inschr. 55 Dr Sm. 76 ) ) .",
+      "preview": "II. צרח (√ do seguinte; cf. árabe ضَرَحَ cavar um ضَرِيح, também fender o solo, rasgar, abrir; ضَرِيحٌ câmara sepulcral)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 863: traz \"cf. Ar. ضَرَحَ dig a ضَرِيح, also cleave the ground\", com dig em itálico.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8583,
@@ -1022,7 +1375,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8584,
@@ -1037,7 +1391,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8585,
@@ -1052,37 +1407,58 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8586,
       "headword": "צרך",
       "ref": "BDB, צרך",
-      "html": "<big><big><span dir=\"rtl\">צרך</span></big></big>  <strong>(</strong>√ do seguinte; NH <span dir=\"rtl\">צָרַךְ</span> <em>ter necessidade de;</em> árabe <span dir=\"rtl\">ضَرَكَ</span> <em>ser necessitado</em>, assim aramaico <span dir=\"rtl\">צְרַךְ</span>, <span dir=\"rtl\">ܨܪܰܟ</span> (<span dir=\"rtl\">צ</span>, ܨ = ض !); ChrPal. <span dir=\"rtl\">ܨܘ݂ܪܟܐ</span> χρεία<strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">צרך</span></big></big>  <strong>(</strong>√ do seguinte; hebraico pós-bíblico <span dir=\"rtl\">צָרַךְ</span> <em>ter necessidade de;</em> árabe <span dir=\"rtl\">ضَرَكَ</span> <em>ser necessitado</em>, assim aramaico <span dir=\"rtl\">צְרַךְ</span>, <span dir=\"rtl\">ܨܪܰܟ</span> (<span dir=\"rtl\">צ</span>, ܨ = ض !); ChrPal. <span dir=\"rtl\">ܨܘ݂ܪܟܐ</span> χρεία<strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "צרך ( √ do seguinte; NH צָרַךְ ter necessidade de; árabe ضَرَكَ ser necessitado , assim aramaico צְרַךְ , ܨܪܰܟ ( צ , ܨ = ض !); ChrPal. ܨܘ݂ܪܟܐ χρεία ) .",
+      "preview": "צרך ( √ do seguinte; hebraico pós-bíblico צָרַךְ ter necessidade de; árabe ضَرَكَ ser necessitado , assim aramaico צְרַךְ , ܨܪܰܟ ( צ , ܨ = ض !); ChrPal. ܨܘ݂ܪܟܐ χρεία ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8587,
+      "headword": "צֹ֫רֶךְ",
+      "ref": "BDB, צֹ֫רֶךְ",
+      "html": "† <big>[<span dir=\"rtl\">צֹ֫רֶךְ</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>necessidade</strong> (aramaico);—sf. <span dir=\"rtl\">כְּכָל־צָרְכֶּ֑ךָ</span> <a data-ref=\"II Chronicles 2:15\" href=\"/II_Chronicles.2.15\">2 Ch 2:15</a> <em>conforme toda a tua necessidade</em>, cf. Eclo <a data-ref=\"Ben Sira 8:9\" href=\"/Ben_Sira.8.9\">8:9</a> + frequentemente.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [צֹ֫רֶךְ] n.[m.] necessidade (aramaico);—sf. כְּכָל־צָרְכֶּ֑ךָ 2 Ch 2:15 conforme toda a tua necessidade, cf. Eclo 8:9 + frequentemente.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08587-rascunho.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8588,
       "headword": "צרע",
       "ref": "BDB, צרע",
-      "html": "<big><big><span dir=\"rtl\">צרע</span></big></big>  <strong>(</strong>√ do seguinte; cf. talvez árabe <span dir=\"rtl\">صَرَعَ</span> <em>derrubar, prostrar;</em> Sab. <span dir=\"rtl\">צֿרע</span> <em>humilhar-se</em>, DHM<sup>Hofm. No. 6, 1.8</sup> Mordtm<sup>Him. Inschr. 71</sup>; vbs. denom. em NH 𝔗<strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">צרע</span></big></big>  <strong>(</strong>√ do seguinte; cf. talvez árabe <span dir=\"rtl\">صَرَعَ</span> <em>derrubar, prostrar;</em> Sab. <span dir=\"rtl\">צֿרע</span> <em>humilhar-se</em>, DHM<sup>Hofm. No. 6, 1.8</sup> Mordtm<sup>Him. Inschr. 71</sup>; vbs. denom. em hebraico pós-bíblico 𝔗<strong>)</strong>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "צרע ( √ do seguinte; cf. talvez árabe صَرَعَ derrubar, prostrar; Sab. צֿרע humilhar-se , DHM Hofm. No. 6, 1.8 Mordtm Him. Inschr. 71 ; vbs. denom. em NH 𝔗 ) .",
+      "preview": "צרע ( √ do seguinte; cf. talvez árabe صَرَعَ derrubar, prostrar; Sab. צֿרע humilhar-se , DHM Hofm. No. 6, 1.8 Mordtm Him. Inschr. 71 ; vbs. denom. em hebraico pós-bíblico 𝔗 ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8589,
@@ -1097,7 +1473,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8590,
@@ -1112,22 +1489,24 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8591,
       "headword": "צִרְעָה",
       "ref": "BDB, צִרְעָה",
-      "html": "† <big><span dir=\"rtl\">צִרְעָה</span></big>  <strong>n.f. colet. vespões (</strong>? no sentido de <em>ferir, prostrar;</em> hebr. novo = hebr. bíblico<strong>)</strong>;—aliados de Israel;—<span dir=\"rtl\">הַצּ׳</span> <a data-ref=\"Exodus 23:28\" href=\"/Exodus.23.28\">Ex 23:28</a>; <a data-ref=\"Joshua 24:12\" href=\"/Joshua.24.12\">Jos 24:12</a> (ambos E), <a data-ref=\"Deuteronomy 7:20\" href=\"/Deuteronomy.7.20\">Dt 7:20</a>.",
+      "html": "† <big><span dir=\"rtl\">צִרְעָה</span></big>  <strong>n.f. colet. vespões (</strong>? no sentido de <em>ferir, prostrar;</em> hebraico pós-bíblico = hebr. bíblico<strong>)</strong>;—aliados de Israel;—<span dir=\"rtl\">הַצּ׳</span> <a data-ref=\"Exodus 23:28\" href=\"/Exodus.23.28\">Ex 23:28</a>; <a data-ref=\"Joshua 24:12\" href=\"/Joshua.24.12\">Jos 24:12</a> (ambos E), <a data-ref=\"Deuteronomy 7:20\" href=\"/Deuteronomy.7.20\">Dt 7:20</a>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† צִרְעָה n.f. colet. vespões ( ? no sentido de ferir, prostrar; hebr. novo = hebr. bíblico ) ;—aliados de Israel;— הַצּ׳ Ex 23:28 ; Jos 24:12 (ambos E), Dt 7:20 .",
+      "preview": "† צִרְעָה n.f. colet. vespões ( ? no sentido de ferir, prostrar; hebraico pós-bíblico = hebr. bíblico ) ;—aliados de Israel;— הַצּ׳ Ex 23:28 ; Jos 24:12 (ambos E), Dt 7:20 .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8592,
@@ -1142,13 +1521,14 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8593,
       "headword": "צָרְעָה",
       "ref": "BDB, צָרְעָה",
-      "html": "† <big><span dir=\"rtl\">צָרְעָה</span></big>  <strong>n.pr.loc.</strong> Σαραα, etc. (cf. também Lag<sup>BN 85</sup>), na Sefelá de Judá <strong>(</strong>TelAm. <em>Ṣarḫa</em>, mencionada juntamente com <em>Aialuna</em>, Ajalon<strong>)</strong>;—<a data-ref=\"Joshua 15:33\" href=\"/Joshua.15.33\">Jos 15:33</a>, mas atribuída à tribo de Dã em <a data-ref=\"Joshua 19:41\" href=\"/Joshua.19.41\">Dan 19:41</a>; <a data-ref=\"Judges 13:2\" href=\"/Judges.13.2\">Ju 13:2</a>, <a data-ref=\"Judges 13:25\" href=\"/Judges.13.25\">25</a>; <a data-ref=\"Judges 16:31\" href=\"/Judges.16.31\">16:31</a>; <a data-ref=\"Judges 18:2\" href=\"/Judges.18.2\">18:2</a>, <a data-ref=\"Judges 18:8\" href=\"/Judges.18.8\">8</a>, <a data-ref=\"Judges 18:11\" href=\"/Judges.18.11\">11</a>; <a data-ref=\"II Chronicles 11:10\" href=\"/II_Chronicles.11.10\">2 Ch 11:10</a> <a data-ref=\"Nehemiah 11:29\" href=\"/Nehemiah.11.29\">Ne 11:29</a>; mod. <em>Ṣarʿa</em>, 15 milhas a oeste de Jerusalém, cf. GASm<sup>Geogr. 218</sup> Buhl<sup>Geogr. 195</sup>.",
+      "html": "† <big><span dir=\"rtl\">צָרְעָה</span></big>  <strong>n.pr.loc.</strong> Σαραα, etc. (cf. também Lag<sup>BN 85</sup>), na Sefelá de Judá <strong>(</strong>TelAm. <em>Ṣarḫa</em>, mencionada juntamente com <em>Aialuna</em>, Aijalom<strong>)</strong>;—<a data-ref=\"Joshua 15:33\" href=\"/Joshua.15.33\">Jos 15:33</a>, mas atribuída à tribo de Dã em <a data-ref=\"Joshua 19:41\" href=\"/Joshua.19.41\">Dan 19:41</a>; <a data-ref=\"Judges 13:2\" href=\"/Judges.13.2\">Ju 13:2</a>, <a data-ref=\"Judges 13:25\" href=\"/Judges.13.25\">25</a>; <a data-ref=\"Judges 16:31\" href=\"/Judges.16.31\">16:31</a>; <a data-ref=\"Judges 18:2\" href=\"/Judges.18.2\">18:2</a>, <a data-ref=\"Judges 18:8\" href=\"/Judges.18.8\">8</a>, <a data-ref=\"Judges 18:11\" href=\"/Judges.18.11\">11</a>; <a data-ref=\"II Chronicles 11:10\" href=\"/II_Chronicles.11.10\">2 Ch 11:10</a> <a data-ref=\"Nehemiah 11:29\" href=\"/Nehemiah.11.29\">Ne 11:29</a>; mod. <em>Ṣarʿa</em>, 15 milhas a oeste de Jerusalém, cf. GASm<sup>Geogr. 218</sup> Buhl<sup>Geogr. 195</sup>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1157,7 +1537,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8594,
@@ -1172,7 +1553,8 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8595,
@@ -1187,22 +1569,24 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8596,
       "headword": "צָרַף",
       "ref": "BDB, צָרַף",
-      "html": "† <big><big><span dir=\"rtl\">צָרַף</span></big></big>  <strong>vb.</strong> fundir, refinar, provar <strong>(</strong>hebr. novo id.<em>;</em> fen. <span dir=\"rtl\">מצרף</span> <em>fundidor:</em> assírio <em>ṣurrupu</em>, <em>refinado</em>, <em>ṣarpu</em>, <em>prata</em>, <em>naṣraptu</em>, <em>cadinho;</em> árabe <span dir=\"rtl\">صِرْفٌ</span> é <em>puro, não misturado</em> (especialmente de vinho);* muito duvidoso é o sab. <span dir=\"rtl\">צדף</span> <em>prata, dinheiro</em>, cf. Mordtm<sup>Him. Inschr. pp. 14, 29</sup> CIS <sup>iv, No. 291, l. 1</sup><strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 ms. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Jeremiah 6:29\" href=\"/Jeremiah.6.29\">Je 6:29</a>, suf. <span dir=\"rtl\">צְרָפָ֑תְהוּ</span> <a data-ref=\"Psalms 105:19\" href=\"/Psalms.105.19\">ψ 105:19</a>; 2 ms. suf. <span dir=\"rtl\">צְרַפְתָּנִי</span> <a data-ref=\"Psalms 17:3\" href=\"/Psalms.17.3\">ψ 17:3</a>, etc.; Impf. 1 s. <span dir=\"rtl\">אֶצְרֹף</span> <a data-ref=\"Isaiah 1:25\" href=\"/Isaiah.1.25\">Is 1:25</a>, suf. <span dir=\"rtl\">אֶצְרְפֶנּוּ</span> <a data-ref=\"Judges 7:4\" href=\"/Judges.7.4\">Ju 7:4</a>; Imv. ms. <span dir=\"rtl\">צרופה</span> <a data-ref=\"Psalms 26:2\" href=\"/Psalms.26.2\">ψ 26:2</a> Kt, <span dir=\"rtl\">צָרְפָה</span> Qr; Inf. abs. <span dir=\"rtl\">צָרוֹף</span> <a data-ref=\"Jeremiah 6:29\" href=\"/Jeremiah.6.29\">Je 6:29</a>; constr. <span dir=\"rtl\">לִצְרוֹף</span> <a data-ref=\"Daniel 11:35\" href=\"/Daniel.11.35\">Dn 11:35</a>, etc.; Pt. at. suf. <span dir=\"rtl\">צוֹרְפָם</span> <a data-ref=\"Jeremiah 9:6\" href=\"/Jeremiah.9.6\">Je 9:6</a>, etc.; pass. <span dir=\"rtl\">צָרוּף</span> <a data-ref=\"Psalms 12:7\" href=\"/Psalms.12.7\">ψ 12:7</a>, etc.;— <strong>1.</strong>  <em>fundir, refinar:</em> <a data-ref=\"Jeremiah 6:29\" href=\"/Jeremiah.6.29\">Je 6:29</a><sup>(×2)</sup> <em>em vão fundiu continuamente</em> (inf. abs.; fig. de purificar o povo); assim <em>eliminar por fundição</em> <a data-ref=\"Isaiah 1:25\" href=\"/Isaiah.1.25\">Is 1:25</a> (ac. de escória; fig.); de prata <a data-ref=\"Zechariah 13:9\" href=\"/Zechariah.13.9\">Zc 13:9</a> <a data-ref=\"Psalms 66:10\" href=\"/Psalms.66.10\">ψ 66:10</a>, <span dir=\"rtl\">כֶּסֶף צָרוּף בַּעֲלִיל</span> <a data-ref=\"Psalms 12:7\" href=\"/Psalms.12.7\">12:7</a> (todos sím.); de <span dir=\"rtl\">אִמְרַת י׳</span> <a data-ref=\"Psalms 18:31\" href=\"/Psalms.18.31\">ψ 18:31</a> = <a data-ref=\"II Samuel 22:31\" href=\"/II_Samuel.22.31\">2 S 22:31</a>, <a data-ref=\"Psalms 119:140\" href=\"/Psalms.119.140\">ψ 119:140</a> <a data-ref=\"Proverbs 30:5\" href=\"/Proverbs.30.5\">Pr 30:5</a> <span dir=\"rtl\">(אִמְרַת אֱלוֹהַּ)</span>; <em>refinar</em> (homens, por provações) <a data-ref=\"Daniel 11:35\" href=\"/Daniel.11.35\">Dn 11:35</a> (+ <span dir=\"rtl\">לְבָרֵר</span>, <span dir=\"rtl\">לַלְבֵּן</span>). <strong>2.</strong>  <em>provar</em> <a data-ref=\"Judges 7:4\" href=\"/Judges.7.4\">Ju 7:4</a> <em>eu os provarei</em> (os guerreiros) <em>para ti</em> (<span dir=\"rtl\">י׳</span> suj.);—talvez também v. <a data-ref=\"Judges 7:3\" href=\"/Judges.7.3\">3</a> (v. <a data-ref=\"BDB, צָפַר\" href=\"/BDB,_צָפַר\", dir=\"rtl\">I. צפר</a>); mais geralmente, de <span dir=\"rtl\">י׳</span> <em>provar, pôr à prova</em> (os corações dos) homens (frequentemente ‖ <span dir=\"rtl\">בָּחַן</span>) <a data-ref=\"Jeremiah 9:6\" href=\"/Jeremiah.9.6\">Je 9:6</a>; <a data-ref=\"Isaiah 48:10\" href=\"/Isaiah.48.10\">Is 48:10</a>; <a data-ref=\"Zechariah 13:9\" href=\"/Zechariah.13.9\">Zc 13:9</a> <a data-ref=\"Psalms 17:3\" href=\"/Psalms.17.3\">ψ 17:3</a>; <a data-ref=\"Psalms 26:2\" href=\"/Psalms.26.2\">26:2</a>; <a data-ref=\"Psalms 66:10\" href=\"/Psalms.66.10\">66:10</a>. <strong>3.</strong>  <em>provar</em> (e comprovar a veracidade de) um homem (suj. a palavra de <span dir=\"rtl\">י׳</span>) <a data-ref=\"Psalms 105:19\" href=\"/Psalms.105.19\">ψ 105:19</a>. <strong>4.</strong>  Pt. at. como subst. <em>fundidor, refinador</em>, daí = <em>ourives</em> <a data-ref=\"Judges 17:4\" href=\"/Judges.17.4\">Ju 17:4</a>; <a data-ref=\"Jeremiah 10:9\" href=\"/Jeremiah.10.9\">Je 10:9</a>, <a data-ref=\"Jeremiah 10:14\" href=\"/Jeremiah.10.14\">14</a>; <a data-ref=\"Jeremiah 51:17\" href=\"/Jeremiah.51.17\">51:17</a>; <a data-ref=\"Isaiah 40:19\" href=\"/Isaiah.40.19\">Is 40:19</a><sup>(×2)</sup> (mas talvez suprimir v.<sup>b</sup>, cf. Du Che Marti), <a data-ref=\"Isaiah 41:7\" href=\"/Isaiah.41.7\">41:7</a>; <a data-ref=\"Isaiah 46:6\" href=\"/Isaiah.46.6\">46:6</a> <a data-ref=\"Proverbs 25:4\" href=\"/Proverbs.25.4\">Pr 25:4</a>; como corporação <a data-ref=\"Nehemiah 3:8\" href=\"/Nehemiah.3.8\">Ne 3:8</a>, <a data-ref=\"Nehemiah 3:32\" href=\"/Nehemiah.3.32\">32</a>.<br><strong>Niph.</strong>  Impf. 3 mpl. <span dir=\"rtl\">יִצָּֽרְפוּ</span> <a data-ref=\"Daniel 12:10\" href=\"/Daniel.12.10\">Dn 12:10</a> muitos <em>serão refinados</em> (pelo sofrimento; + <span dir=\"rtl\">יִתְבָּֽרְרוּ</span>, <span dir=\"rtl\">יִתְלַבְּנוּ</span>).<br><strong>Pi.</strong>  Pt. <span dir=\"rtl\">מְצָרֵף</span> como subst. <em>um refinador</em>, <span dir=\"rtl\">כְּאֵשׁ מ׳</span> <a data-ref=\"Malachi 3:2\" href=\"/Malachi.3.2\">Mal 3:2</a> (sím. de <span dir=\"rtl\">י׳</span>), cf. <span dir=\"rtl\">מְ׳</span> isolado v. <a data-ref=\"Malachi 3:3\" href=\"/Malachi.3.3\">3</a> (+ <span dir=\"rtl\">מְטַהֵר כֶּסֶף</span>).",
+      "html": "† <big><big><span dir=\"rtl\">צָרַף</span></big></big>  <strong>vb.</strong> fundir, refinar, provar <strong>(</strong>hebraico pós-bíblico id.<em>;</em> fen. <span dir=\"rtl\">מצרף</span> <em>fundidor:</em> assírio <em>ṣurrupu</em>, <em>refinado</em>, <em>ṣarpu</em>, <em>prata</em>, <em>naṣraptu</em>, <em>cadinho;</em> árabe <span dir=\"rtl\">صِرْفٌ</span> é <em>puro, não misturado</em> (especialmente de vinho);* muito duvidoso é o sab. <span dir=\"rtl\">צדף</span> <em>prata, dinheiro</em>, cf. Mordtm<sup>Him. Inschr. pp. 14, 29</sup> CIS <sup>iv, No. 291, l. 1</sup><strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 ms. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Jeremiah 6:29\" href=\"/Jeremiah.6.29\">Je 6:29</a>, suf. <span dir=\"rtl\">צְרָפָ֑תְהוּ</span> <a data-ref=\"Psalms 105:19\" href=\"/Psalms.105.19\">ψ 105:19</a>; 2 ms. suf. <span dir=\"rtl\">צְרַפְתָּנִי</span> <a data-ref=\"Psalms 17:3\" href=\"/Psalms.17.3\">ψ 17:3</a>, etc.; Impf. 1 s. <span dir=\"rtl\">אֶצְרֹף</span> <a data-ref=\"Isaiah 1:25\" href=\"/Isaiah.1.25\">Is 1:25</a>, suf. <span dir=\"rtl\">אֶצְרְפֶנּוּ</span> <a data-ref=\"Judges 7:4\" href=\"/Judges.7.4\">Ju 7:4</a>; Imv. ms. <span dir=\"rtl\">צרופה</span> <a data-ref=\"Psalms 26:2\" href=\"/Psalms.26.2\">ψ 26:2</a> Kt, <span dir=\"rtl\">צָרְפָה</span> Qr; Inf. abs. <span dir=\"rtl\">צָרוֹף</span> <a data-ref=\"Jeremiah 6:29\" href=\"/Jeremiah.6.29\">Je 6:29</a>; constr. <span dir=\"rtl\">לִצְרוֹף</span> <a data-ref=\"Daniel 11:35\" href=\"/Daniel.11.35\">Dn 11:35</a>, etc.; Pt. at. suf. <span dir=\"rtl\">צוֹרְפָם</span> <a data-ref=\"Jeremiah 9:6\" href=\"/Jeremiah.9.6\">Je 9:6</a>, etc.; pass. <span dir=\"rtl\">צָרוּף</span> <a data-ref=\"Psalms 12:7\" href=\"/Psalms.12.7\">ψ 12:7</a>, etc.;— <strong>1.</strong>  <em>fundir, refinar:</em> <a data-ref=\"Jeremiah 6:29\" href=\"/Jeremiah.6.29\">Je 6:29</a><sup>(×2)</sup> <em>em vão fundiu continuamente</em> (inf. abs.; fig. de purificar o povo); assim <em>eliminar por fundição</em> <a data-ref=\"Isaiah 1:25\" href=\"/Isaiah.1.25\">Is 1:25</a> (ac. de escória; fig.); de prata <a data-ref=\"Zechariah 13:9\" href=\"/Zechariah.13.9\">Zc 13:9</a> <a data-ref=\"Psalms 66:10\" href=\"/Psalms.66.10\">ψ 66:10</a>, <span dir=\"rtl\">כֶּסֶף צָרוּף בַּעֲלִיל</span> <a data-ref=\"Psalms 12:7\" href=\"/Psalms.12.7\">12:7</a> (todos sím.); de <span dir=\"rtl\">אִמְרַת י׳</span> <a data-ref=\"Psalms 18:31\" href=\"/Psalms.18.31\">ψ 18:31</a> = <a data-ref=\"II Samuel 22:31\" href=\"/II_Samuel.22.31\">2 S 22:31</a>, <a data-ref=\"Psalms 119:140\" href=\"/Psalms.119.140\">ψ 119:140</a> <a data-ref=\"Proverbs 30:5\" href=\"/Proverbs.30.5\">Pr 30:5</a> <span dir=\"rtl\">(אִמְרַת אֱלוֹהַּ)</span>; <em>refinar</em> (homens, por provações) <a data-ref=\"Daniel 11:35\" href=\"/Daniel.11.35\">Dn 11:35</a> (+ <span dir=\"rtl\">לְבָרֵר</span>, <span dir=\"rtl\">לַלְבֵּן</span>). <strong>2.</strong>  <em>provar</em> <a data-ref=\"Judges 7:4\" href=\"/Judges.7.4\">Ju 7:4</a> <em>eu os provarei</em> (os guerreiros) <em>para ti</em> (<span dir=\"rtl\">י׳</span> suj.);—talvez também v. <a data-ref=\"Judges 7:3\" href=\"/Judges.7.3\">3</a> (v. <a data-ref=\"BDB, צָפַר\" href=\"/BDB,_צָפַר\", dir=\"rtl\">I. צפר</a>); mais geralmente, de <span dir=\"rtl\">י׳</span> <em>provar, pôr à prova</em> (os corações dos) homens (frequentemente ‖ <span dir=\"rtl\">בָּחַן</span>) <a data-ref=\"Jeremiah 9:6\" href=\"/Jeremiah.9.6\">Je 9:6</a>; <a data-ref=\"Isaiah 48:10\" href=\"/Isaiah.48.10\">Is 48:10</a>; <a data-ref=\"Zechariah 13:9\" href=\"/Zechariah.13.9\">Zc 13:9</a> <a data-ref=\"Psalms 17:3\" href=\"/Psalms.17.3\">ψ 17:3</a>; <a data-ref=\"Psalms 26:2\" href=\"/Psalms.26.2\">26:2</a>; <a data-ref=\"Psalms 66:10\" href=\"/Psalms.66.10\">66:10</a>. <strong>3.</strong>  <em>provar</em> (e comprovar a veracidade de) um homem (suj. a palavra de <span dir=\"rtl\">י׳</span>) <a data-ref=\"Psalms 105:19\" href=\"/Psalms.105.19\">ψ 105:19</a>. <strong>4.</strong>  Pt. at. como subst. <em>fundidor, refinador</em>, daí = <em>ourives</em> <a data-ref=\"Judges 17:4\" href=\"/Judges.17.4\">Ju 17:4</a>; <a data-ref=\"Jeremiah 10:9\" href=\"/Jeremiah.10.9\">Je 10:9</a>, <a data-ref=\"Jeremiah 10:14\" href=\"/Jeremiah.10.14\">14</a>; <a data-ref=\"Jeremiah 51:17\" href=\"/Jeremiah.51.17\">51:17</a>; <a data-ref=\"Isaiah 40:19\" href=\"/Isaiah.40.19\">Is 40:19</a><sup>(×2)</sup> (mas talvez suprimir v.<sup>b</sup>, cf. Du Che Marti), <a data-ref=\"Isaiah 41:7\" href=\"/Isaiah.41.7\">41:7</a>; <a data-ref=\"Isaiah 46:6\" href=\"/Isaiah.46.6\">46:6</a> <a data-ref=\"Proverbs 25:4\" href=\"/Proverbs.25.4\">Pr 25:4</a>; como corporação <a data-ref=\"Nehemiah 3:8\" href=\"/Nehemiah.3.8\">Ne 3:8</a>, <a data-ref=\"Nehemiah 3:32\" href=\"/Nehemiah.3.32\">32</a>.<br><strong>Niph.</strong>  Impf. 3 mpl. <span dir=\"rtl\">יִצָּֽרְפוּ</span> <a data-ref=\"Daniel 12:10\" href=\"/Daniel.12.10\">Dn 12:10</a> muitos <em>serão refinados</em> (pelo sofrimento; + <span dir=\"rtl\">יִתְבָּֽרְרוּ</span>, <span dir=\"rtl\">יִתְלַבְּנוּ</span>).<br><strong>Pi.</strong>  Pt. <span dir=\"rtl\">מְצָרֵף</span> como subst. <em>um refinador</em>, <span dir=\"rtl\">כְּאֵשׁ מ׳</span> <a data-ref=\"Malachi 3:2\" href=\"/Malachi.3.2\">Mal 3:2</a> (sím. de <span dir=\"rtl\">י׳</span>), cf. <span dir=\"rtl\">מְ׳</span> isolado v. <a data-ref=\"Malachi 3:3\" href=\"/Malachi.3.3\">3</a> (+ <span dir=\"rtl\">מְטַהֵר כֶּסֶף</span>).",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† צָרַף vb. fundir, refinar, provar ( hebr. novo id. ; fen. מצרף fundidor: assírio ṣurrupu , refinado , ṣarpu , prata , naṣraptu , cadinho; árabe صِرْفٌ é puro, não misturado (especialmente de vinho);* muito duvidoso é o sab. צדף prata, dinheiro , cf. Mordtm Him. Inschr. pp. 14, 29 CIS iv, No. 291, l. 1 ) ;— Qal Pf. 3 ms. צ׳ Je 6:29 , suf. צְרָפָ֑תְהוּ ψ 105:19 ; 2 ms. suf. צְרַפְתָּנִי ψ 17:3 , etc.; Impf. 1 s. אֶצְרֹף Is 1:25 , suf. אֶצְרְפֶנּוּ Ju 7:4 ; Imv. ms. צרופה ψ 26:2 Kt, צָרְפָה Qr; Inf. abs. צָרוֹף Je 6:29 ; constr. לִצְרוֹף Dn 11:35 , etc.; Pt. at. suf. צוֹרְפָם Je 9:6 , etc.; pass. צָרוּף ψ 12:7 , etc.;— 1. fundir, refinar: Je 6:29 (×2) em vão fundiu continuamente (inf. abs.; fig. de purificar o povo); assim eliminar por fundição Is 1:25 (ac. de escória; fig.); de prata Zc 13:9 ψ 66:10 , כֶּסֶף צָרוּף בַּעֲלִיל 12:7 (todos sím.); de אִמְרַת י׳ ψ 18:31 = 2 S 22:31 , ψ 119:140 Pr 30:5 (אִמְרַת אֱלוֹהַּ) ; refinar (homens, por provações) Dn 11:35 (+ לְבָרֵר , לַלְבֵּן ). 2. provar Ju 7:4 eu os provarei (os guerreiros) para ti ( י׳ suj.);—talvez também v. 3 (v. I. צפר ); mais geralmente, de י׳ provar, pôr à prova (os corações dos) homens (frequentemente ‖ בָּחַן ) Je 9:6 ; Is 48:10 ; Zc 13:9 ψ 17:3 ; 26:2 ; 66:10 . 3. provar (e comprovar a veracidade de) um homem (suj. a palavra de י׳ ) ψ 105:19 . 4. Pt. at. como subst. fundidor, refinador , daí = ourives Ju 17:4 ; Je 10:9 , 14 ; 51:17 ; Is 40:19 (×2) (mas talvez suprimir v. b , cf. Du Che Marti), 41:7 ; 46:6 Pr 25:4 ; como corporação Ne 3:8 , 32 . Niph. Impf. 3 mpl. יִצָּֽרְפוּ Dn 12:10 muitos serão refinados (pelo sofrimento; + יִתְבָּֽרְרוּ , יִתְלַבְּנוּ ). Pi. Pt. מְצָרֵף como subst. um refinador , כְּאֵשׁ מ׳ Mal 3:2 (sím. de י׳ ), cf. מְ׳ isolado v. 3 (+ מְטַהֵר כֶּסֶף ).",
+      "preview": "† צָרַף vb. fundir, refinar, provar ( hebraico pós-bíblico id. ; fen. מצרף fundidor: assírio ṣurrupu , refinado , ṣarpu , prata , naṣraptu , cadinho; árabe صِرْفٌ é puro, não misturado (especialmente de vinho);* muito duvidoso é o sab. צדף prata, dinheiro , cf. Mordtm Him. Inschr. pp. 14, 29 CIS iv, No. 291, l. 1 ) ;— Qal Pf. 3 ms. צ׳ Je 6:29 , suf. צְרָפָ֑תְהוּ ψ 105:19 ; 2 ms. suf. צְרַפְתָּנִי ψ 17:3 , etc.; Impf. 1 s. אֶצְרֹף Is 1:25 , suf. אֶצְרְפֶנּוּ Ju 7:4 ; Imv. ms. צרופה ψ 26:2 Kt, צָרְפָה Qr; Inf. abs. צָרוֹף Je 6:29 ; constr. לִצְרוֹף Dn 11:35 , etc.; Pt. at. suf. צוֹרְפָם Je 9:6 , etc.; pass. צָרוּף ψ 12:7 , etc.;— 1. fundir, refinar: Je 6:29 (×2) em vão fundiu continuamente (inf. abs.; fig. de purificar o povo); assim eliminar por fundição Is 1:25 (ac. de escória; fig.); de prata Zc 13:9 ψ 66:10 , כֶּסֶף צָרוּף בַּעֲלִיל 12:7 (todos sím.); de אִמְרַת י׳ ψ 18:31 = 2 S 22:31 , ψ 119:140 Pr 30:5 (אִמְרַת אֱלוֹהַּ) ; refinar (homens, por provações) Dn 11:35 (+ לְבָרֵר , לַלְבֵּן ). 2. provar Ju 7:4 eu os provarei (os guerreiros) para ti ( י׳ suj.);—talvez também v. 3 (v. I. צפר ); mais geralmente, de י׳ provar, pôr à prova (os corações dos) homens (frequentemente ‖ בָּחַן ) Je 9:6 ; Is 48:10 ; Zc 13:9 ψ 17:3 ; 26:2 ; 66:10 . 3. provar (e comprovar a veracidade de) um homem (suj. a palavra de י׳ ) ψ 105:19 . 4. Pt. at. como subst. fundidor, refinador , daí = ourives Ju 17:4 ; Je 10:9 , 14 ; 51:17 ; Is 40:19 (×2) (mas talvez suprimir v. b , cf. Du Che Marti), 41:7 ; 46:6 Pr 25:4 ; como corporação Ne 3:8 , 32 . Niph. Impf. 3 mpl. יִצָּֽרְפוּ Dn 12:10 muitos serão refinados (pelo sofrimento; + יִתְבָּֽרְרוּ , יִתְלַבְּנוּ ). Pi. Pt. מְצָרֵף como subst. um refinador , כְּאֵשׁ מ׳ Mal 3:2 (sím. de י׳ ), cf. מְ׳ isolado v. 3 (+ מְטַהֵר כֶּסֶף ).",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8597,
@@ -1217,37 +1601,58 @@ window.ScripturaBDBHpt.batch086={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8598,
+      "headword": "צָֽרְפַת",
+      "ref": "BDB, צָֽרְפַת",
+      "html": "† <big><span dir=\"rtl\">צָֽרְפַת</span></big>  <strong>n. pr. loc.</strong> Σαρεπτα: na costa ao S. de Sidom <strong>(</strong>? lugar de <em>fundição</em>; quanto à forma estranha cf. Lag<sup>BN 84</sup>; assírio <em>Ṣariptu</em> Dl<sup>Pa 284</sup> COT <a data-ref=\"I Kings 17\" href=\"/I_Kings.17\">1 K 17</a>, <a data-ref=\"I Kings 9\" href=\"/I_Kings.9\">9</a>; egípcio <em>Ḏa-ï̥ra-pu-ti̥</em> WMM<sup>As. u. Eur. 184</sup><strong>)</strong>;—<span dir=\"rtl\">צ׳</span> <a data-ref=\"Obadiah 1:20\" href=\"/Obadiah.1.20\">Ob 20</a>; <span dir=\"rtl\">צָֽרְפָ֫תָה</span> <a data-ref=\"I Kings 17:9\" href=\"/I_Kings.17.9\">1 K 17:9</a>, <a data-ref=\"I Kings 17:10\" href=\"/I_Kings.17.10\">10</a> (assim Gi; -<span dir=\"rtl\">פַ֫תָה</span> van d. H. Baer); mod. <em>Ṣarfend</em> Rob<sup>BR ii. 474 ff.</sup> Pietschm<sup>Phön. 58 f.</sup>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צָֽרְפַת n. pr. loc. Σαρεπτα: na costa ao S. de Sidom (? lugar de fundição; quanto à forma estranha cf. LagBN 84; assírio Ṣariptu DlPa 284 COT 1 K 17, 9; egípcio Ḏa-ï̥ra-pu-ti̥ WMMAs. u. Eur.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08598-rascunho.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8599,
       "headword": "מַצְרֵף²",
       "ref": "BDB, מַצְרֵף²",
-      "html": "† <big><span dir=\"rtl\">מַצְרֵף</span></big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>cadinho (</strong>propõe-se <em>lugar</em> ou <em>instrumento de refinação</em><strong>)</strong>; <span dir=\"rtl\">מ׳ לַכֶּסֶף וְכוּר לַזָּהָב</span> <a data-ref=\"Proverbs 17:3\" href=\"/Proverbs.17.3\">Pr 17:3</a>; <a data-ref=\"Proverbs 27:21\" href=\"/Proverbs.27.21\">27:21</a>.",
+      "html": "† <big><span dir=\"rtl\">מַצְרֵף</span></big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>cadinho (</strong>propriamente <em>lugar</em> ou <em>instrumento de refinação</em><strong>)</strong>; <span dir=\"rtl\">מ׳ לַכֶּסֶף וְכוּר לַזָּהָב</span> <a data-ref=\"Proverbs 17:3\" href=\"/Proverbs.17.3\">Pr 17:3</a>; <a data-ref=\"Proverbs 27:21\" href=\"/Proverbs.27.21\">27:21</a>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† מַצְרֵף subst. [ m. ] cadinho ( propõe-se lugar ou instrumento de refinação ) ; מ׳ לַכֶּסֶף וְכוּר לַזָּהָב Pr 17:3 ; 27:21 .",
+      "preview": "† מַצְרֵף subst. masc. cadinho (propriamente, lugar ou instrumento de refinação); Pr 17:3; 27:21.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8600,
       "headword": "צָרַר",
       "ref": "BDB, צָרַר",
-      "html": "I. <big><big><span dir=\"rtl\">צָרַר</span></big></big>  <strong>vb.</strong> atar, amarrar, ser restringido, estreito, escasso, apertado <strong>(</strong>hebr. novo id.<em>;</em> árabe <span dir=\"rtl\">صَرَّ</span> <em>atar, amarrar;</em> assim aramaico <span dir=\"rtl\">צְרַר</span>, <span dir=\"rtl\">ܨܰܪ</span> <strong>)</strong>;—<br><strong>A.</strong>  trans.: <strong>Qal</strong>  Pf. 3 ms. <span dir=\"rtl\">צָרַר</span> <a data-ref=\"Hosea 4:19\" href=\"/Hosea.4.19\">Ho 4:19</a>; <a data-ref=\"Proverbs 30:4\" href=\"/Proverbs.30.4\">Pr 30:4</a>; Imv. <span dir=\"rtl\">צוֹר</span> <a data-ref=\"Isaiah 8:16\" href=\"/Isaiah.8.16\">Is 8:16</a>; Inf. constr. <span dir=\"rtl\">צְרוֹר</span> <a data-ref=\"Proverbs 26:8\" href=\"/Proverbs.26.8\">Pr 26:8</a> (?); Pt. at. <span dir=\"rtl\">צֹרֵר</span> <a data-ref=\"Job 26:8\" href=\"/Job.26.8\">Jb 26:8</a>; pass. <span dir=\"rtl\">צָרוּר</span> <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a>, f. <span dir=\"rtl\">צְרוּרָה</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">1 S 25:29</a>; fpl. <span dir=\"rtl\">צְרֻרֹת</span> <a data-ref=\"Exodus 12:34\" href=\"/Exodus.12.34\">Ex 12:34</a>; <a data-ref=\"II Samuel 20:3\" href=\"/II_Samuel.20.3\">2 S 20:3</a>;—<em>atar</em> ou <em>amarrar</em>, de amassadeiras <a data-ref=\"Exodus 12:34\" href=\"/Exodus.12.34\">Ex 12:34</a> (E); fig. de uma vida preservada por <span dir=\"rtl\">י׳</span>, <span dir=\"rtl\">נֶפֶשׁ צְרוּרָה בִּצְרוֹר הַחַיִּים</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">1 S 25:29</a>; de preservar o ensino profético <a data-ref=\"Isaiah 8:16\" href=\"/Isaiah.8.16\">Is 8:16</a>; de retenção da culpa <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a>; de <span dir=\"rtl\">י׳</span> <em>atar</em> as águas em (uma veste de) nuvem <a data-ref=\"Proverbs 30:4\" href=\"/Proverbs.30.4\">Pr 30:4</a> <a data-ref=\"Job 26:8\" href=\"/Job.26.8\">Jb 26:8</a>; = <em>confinar</em> <a data-ref=\"II Samuel 20:3\" href=\"/II_Samuel.20.3\">2 S 20:3</a>;—<span dir=\"rtl\">צָרַר רוּחַ אֹתָהּ בִּכְנָפֶיהָ</span> <a data-ref=\"Hosea 4:19\" href=\"/Hosea.4.19\">Ho 4:19</a> (si vera l.) em sentido pregnante, <em>o vento envolveu-a em suas asas</em>, para levá-la embora; <span dir=\"rtl\">כִּצְרוֹר אֶבֶן</span> <a data-ref=\"Proverbs 26:8\" href=\"/Proverbs.26.8\">Pr 26:8</a> <em>como o ato de amarrar uma pedra</em>, mas ininteligível no contexto (v. Toy). <strong>Pu.</strong>  Pt. pl. <span dir=\"rtl\">מְצֹרָרִים</span> <a data-ref=\"Joshua 9:4\" href=\"/Joshua.9.4\">Jos 9:4</a> <em>amarrados</em> (consertados por amarração), de odres velhos de vinho.<br><strong>B.</strong>  intrans.: <strong>Qal</strong>  Pf. 3 fs. <span dir=\"rtl\">צָ֫רָה</span> <a data-ref=\"Isaiah 28:20\" href=\"/Isaiah.28.20\">Is 28:20</a>; Impf. 3 ms. <span dir=\"rtl\">יֵצַר</span> <a data-ref=\"Proverbs 4:12\" href=\"/Proverbs.4.12\">Pr 4:12</a>, <span dir=\"rtl\">יֵ֫צֶר לוֹ</span> <a data-ref=\"Job 20:22\" href=\"/Job.20.22\">Jb 20:22</a>, <span dir=\"rtl\">וַיֵּ֫צֶר</span> <a data-ref=\"Genesis 32:8\" href=\"/Genesis.32.8\">Gn 32:8</a> +, 2  fs. <span dir=\"rtl\">תֵּצְרִי</span> <a data-ref=\"Isaiah 49:19\" href=\"/Isaiah.49.19\">Is 49:19</a>;—<em>ser escasso, apertado;</em> de coberta de cama insuficiente <a data-ref=\"Isaiah 28:20\" href=\"/Isaiah.28.20\">Is 28:20</a> (em fig.); de terra demasiado pequena para <span dir=\"rtl\">(מִן)</span> seus habitantes <a data-ref=\"Isaiah 49:19\" href=\"/Isaiah.49.19\">Is 49:19</a> + <a data-ref=\"Joshua 19:47\" href=\"/Joshua.19.47\">Jos 19:47</a> (em lugar de <span dir=\"rtl\">וַיֵּצֵא</span>) Dr<sup>Expos. Jan. 1887, 59</sup> Benn, cf. 𝔊; de passos = <em>ser restringido</em>, ou impedido, <a data-ref=\"Proverbs 4:12\" href=\"/Proverbs.4.12\">Pr 4:12</a>; <a data-ref=\"Job 18:7\" href=\"/Job.18.7\">Jb 18:7</a> (ambos em fig.); especialmente impess. com ל de pessoa, <span dir=\"rtl\">וַיֵּצֶר לוֹ</span> <a data-ref=\"Genesis 32:8\" href=\"/Genesis.32.8\">Gn 32:8</a> <em>e foi-lhe estreito</em> = estava em apuros, angústia, assim <a data-ref=\"Judges 2:15\" href=\"/Judges.2.15\">Ju 2:15</a>; <a data-ref=\"II Samuel 13:2\" href=\"/II_Samuel.13.2\">2 S 13:2</a>; <a data-ref=\"Job 20:22\" href=\"/Job.20.22\">Jb 20:22</a>, também 3 fs. <span dir=\"rtl\">וַתֵּ֫צֶר לְ</span> <a data-ref=\"Judges 10:9\" href=\"/Judges.10.9\">Ju 10:9</a>; <a data-ref=\"I Samuel 30:6\" href=\"/I_Samuel.30.6\">1 S 30:6</a> (v. Dr).* <strong>Hiph.</strong>  Pf. 3 ms. <span dir=\"rtl\">וְהֵצַר</span> <a data-ref=\"Deuteronomy 28:52\" href=\"/Deuteronomy.28.52\">Dt 28:52</a>, <a data-ref=\"Deuteronomy 28:52\" href=\"/Deuteronomy.28.52\">52</a> consec.; 1 s. <span dir=\"rtl\">וַהֲצֵרֹתִי</span> <a data-ref=\"Jeremiah 10:18\" href=\"/Jeremiah.10.18\">Je 10:18</a>; <a data-ref=\"Zephaniah 1:17\" href=\"/Zephaniah.1.17\">Zp 1:17</a>; Impf. 3 ms. <span dir=\"rtl\">יָצַר־לוֹ</span> <a data-ref=\"I Kings 8:37\" href=\"/I_Kings.8.37\">1 K 8:37</a> = <a data-ref=\"II Chronicles 6:28\" href=\"/II_Chronicles.6.28\">2 Ch 6:28</a>, <span dir=\"rtl\">וַיָּ֫צַר</span> <a data-ref=\"II Chronicles 28:20\" href=\"/II_Chronicles.28.20\">2 Ch 28:20</a>; 3 mpl. <span dir=\"rtl\">וַיָּצֵרוּ</span> <a data-ref=\"Nehemiah 9:27\" href=\"/Nehemiah.9.27\">Ne 9:27</a>; Inf. constr. <span dir=\"rtl\">הָצֵר</span> <a data-ref=\"II Chronicles 28:22\" href=\"/II_Chronicles.28.22\">2 Ch 28:22</a>; <a data-ref=\"II Chronicles 33:12\" href=\"/II_Chronicles.33.12\">33:12</a>;—<em>tornar estreito</em> para, <em>apertar severamente</em>, <em>causar angústia</em> a, com ל de pessoa, <a data-ref=\"Jeremiah 10:18\" href=\"/Jeremiah.10.18\">Je 10:18</a> (suj. <span dir=\"rtl\">י׳</span>), <a data-ref=\"Zephaniah 1:17\" href=\"/Zephaniah.1.17\">Zp 1:17</a> (suj. id.); <a data-ref=\"Deuteronomy 28:52\" href=\"/Deuteronomy.28.52\">Dt 28:52</a><sup>(×2)</sup>; <a data-ref=\"I Kings 8:37\" href=\"/I_Kings.8.37\">1 K 8:37</a> = <a data-ref=\"II Chronicles 6:28\" href=\"/II_Chronicles.6.28\">2 Ch 6:28</a>; <a data-ref=\"Nehemiah 9:27\" href=\"/Nehemiah.9.27\">Ne 9:27</a> (todos suj. inimigo), <a data-ref=\"II Chronicles 28:20\" href=\"/II_Chronicles.28.20\">2 Ch 28:20</a> (suj. TP); suj. indef. <a data-ref=\"II Chronicles 28:22\" href=\"/II_Chronicles.28.22\">2 Ch 28:22</a> (mas ler <span dir=\"rtl\">כִּי אִם לִצָרָה לוֹ</span>, e ligar ao v. <a data-ref=\"II Chronicles 28:21\" href=\"/II_Chronicles.28.21\">21</a>, oposto a <span dir=\"rtl\">לְעֶזְרָה לוֹ</span>, 𝔊 Kit Buhl<sup>Lex</sup>), <a data-ref=\"II Chronicles 33:12\" href=\"/II_Chronicles.33.12\">33:12</a>.",
+      "html": "I. <big><big><span dir=\"rtl\">צָרַר</span></big></big>  <strong>vb.</strong> atar, amarrar, ser restringido, estreito, escasso, apertado <strong>(</strong>hebraico pós-bíblico id.<em>;</em> árabe <span dir=\"rtl\">صَرَّ</span> <em>atar, amarrar;</em> assim aramaico <span dir=\"rtl\">צְרַר</span>, <span dir=\"rtl\">ܨܰܪ</span> <strong>)</strong>;—<br><strong>A.</strong>  trans.: <strong>Qal</strong>  Pf. 3 ms. <span dir=\"rtl\">צָרַר</span> <a data-ref=\"Hosea 4:19\" href=\"/Hosea.4.19\">Ho 4:19</a>; <a data-ref=\"Proverbs 30:4\" href=\"/Proverbs.30.4\">Pr 30:4</a>; Imv. <span dir=\"rtl\">צוֹר</span> <a data-ref=\"Isaiah 8:16\" href=\"/Isaiah.8.16\">Is 8:16</a>; Inf. constr. <span dir=\"rtl\">צְרוֹר</span> <a data-ref=\"Proverbs 26:8\" href=\"/Proverbs.26.8\">Pr 26:8</a> (?); Pt. at. <span dir=\"rtl\">צֹרֵר</span> <a data-ref=\"Job 26:8\" href=\"/Job.26.8\">Jb 26:8</a>; pass. <span dir=\"rtl\">צָרוּר</span> <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a>, f. <span dir=\"rtl\">צְרוּרָה</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">1 S 25:29</a>; fpl. <span dir=\"rtl\">צְרֻרֹת</span> <a data-ref=\"Exodus 12:34\" href=\"/Exodus.12.34\">Ex 12:34</a>; <a data-ref=\"II Samuel 20:3\" href=\"/II_Samuel.20.3\">2 S 20:3</a>;—<em>atar</em> ou <em>amarrar</em>, de amassadeiras <a data-ref=\"Exodus 12:34\" href=\"/Exodus.12.34\">Ex 12:34</a> (E); fig. de uma vida preservada por <span dir=\"rtl\">י׳</span>, <span dir=\"rtl\">נֶפֶשׁ צְרוּרָה בִּצְרוֹר הַחַיִּים</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">1 S 25:29</a>; de preservar o ensino profético <a data-ref=\"Isaiah 8:16\" href=\"/Isaiah.8.16\">Is 8:16</a>; de retenção da culpa <a data-ref=\"Hosea 13:12\" href=\"/Hosea.13.12\">Ho 13:12</a>; de <span dir=\"rtl\">י׳</span> <em>atar</em> as águas em (uma veste de) nuvem <a data-ref=\"Proverbs 30:4\" href=\"/Proverbs.30.4\">Pr 30:4</a> <a data-ref=\"Job 26:8\" href=\"/Job.26.8\">Jb 26:8</a>; = <em>confinar</em> <a data-ref=\"II Samuel 20:3\" href=\"/II_Samuel.20.3\">2 S 20:3</a>;—<span dir=\"rtl\">צָרַר רוּחַ אֹתָהּ בִּכְנָפֶיהָ</span> <a data-ref=\"Hosea 4:19\" href=\"/Hosea.4.19\">Ho 4:19</a> (si vera l.) em sentido pregnante, <em>o vento envolveu-a em suas asas</em>, para levá-la embora; <span dir=\"rtl\">כִּצְרוֹר אֶבֶן</span> <a data-ref=\"Proverbs 26:8\" href=\"/Proverbs.26.8\">Pr 26:8</a> <em>como o ato de amarrar uma pedra</em>, mas ininteligível no contexto (v. Toy). <strong>Pu.</strong>  Pt. pl. <span dir=\"rtl\">מְצֹרָרִים</span> <a data-ref=\"Joshua 9:4\" href=\"/Joshua.9.4\">Jos 9:4</a> <em>amarrados</em> (consertados por amarração), de odres velhos de vinho.<br><strong>B.</strong>  intrans.: <strong>Qal</strong>  Pf. 3 fs. <span dir=\"rtl\">צָ֫רָה</span> <a data-ref=\"Isaiah 28:20\" href=\"/Isaiah.28.20\">Is 28:20</a>; Impf. 3 ms. <span dir=\"rtl\">יֵצַר</span> <a data-ref=\"Proverbs 4:12\" href=\"/Proverbs.4.12\">Pr 4:12</a>, <span dir=\"rtl\">יֵ֫צֶר לוֹ</span> <a data-ref=\"Job 20:22\" href=\"/Job.20.22\">Jb 20:22</a>, <span dir=\"rtl\">וַיֵּ֫צֶר</span> <a data-ref=\"Genesis 32:8\" href=\"/Genesis.32.8\">Gn 32:8</a> +, 2  fs. <span dir=\"rtl\">תֵּצְרִי</span> <a data-ref=\"Isaiah 49:19\" href=\"/Isaiah.49.19\">Is 49:19</a>;—<em>ser escasso, apertado;</em> de coberta de cama insuficiente <a data-ref=\"Isaiah 28:20\" href=\"/Isaiah.28.20\">Is 28:20</a> (em fig.); de terra demasiado pequena para <span dir=\"rtl\">(מִן)</span> seus habitantes <a data-ref=\"Isaiah 49:19\" href=\"/Isaiah.49.19\">Is 49:19</a> + <a data-ref=\"Joshua 19:47\" href=\"/Joshua.19.47\">Jos 19:47</a> (em lugar de <span dir=\"rtl\">וַיֵּצֵא</span>) Dr<sup>Expos. Jan. 1887, 59</sup> Benn, cf. 𝔊; de passos = <em>ser restringido</em>, ou impedido, <a data-ref=\"Proverbs 4:12\" href=\"/Proverbs.4.12\">Pr 4:12</a>; <a data-ref=\"Job 18:7\" href=\"/Job.18.7\">Jb 18:7</a> (ambos em fig.); especialmente impess. com ל de pessoa, <span dir=\"rtl\">וַיֵּצֶר לוֹ</span> <a data-ref=\"Genesis 32:8\" href=\"/Genesis.32.8\">Gn 32:8</a> <em>e foi-lhe estreito</em> = estava em apuros, angústia, assim <a data-ref=\"Judges 2:15\" href=\"/Judges.2.15\">Ju 2:15</a>; <a data-ref=\"II Samuel 13:2\" href=\"/II_Samuel.13.2\">2 S 13:2</a>; <a data-ref=\"Job 20:22\" href=\"/Job.20.22\">Jb 20:22</a>, também 3 fs. <span dir=\"rtl\">וַתֵּ֫צֶר לְ</span> <a data-ref=\"Judges 10:9\" href=\"/Judges.10.9\">Ju 10:9</a>; <a data-ref=\"I Samuel 30:6\" href=\"/I_Samuel.30.6\">1 S 30:6</a> (v. Dr).* <strong>Hiph.</strong>  Pf. 3 ms. <span dir=\"rtl\">וְהֵצַר</span> <a data-ref=\"Deuteronomy 28:52\" href=\"/Deuteronomy.28.52\">Dt 28:52</a>, <a data-ref=\"Deuteronomy 28:52\" href=\"/Deuteronomy.28.52\">52</a> consec.; 1 s. <span dir=\"rtl\">וַהֲצֵרֹתִי</span> <a data-ref=\"Jeremiah 10:18\" href=\"/Jeremiah.10.18\">Je 10:18</a>; <a data-ref=\"Zephaniah 1:17\" href=\"/Zephaniah.1.17\">Zp 1:17</a>; Impf. 3 ms. <span dir=\"rtl\">יָצַר־לוֹ</span> <a data-ref=\"I Kings 8:37\" href=\"/I_Kings.8.37\">1 K 8:37</a> = <a data-ref=\"II Chronicles 6:28\" href=\"/II_Chronicles.6.28\">2 Ch 6:28</a>, <span dir=\"rtl\">וַיָּ֫צַר</span> <a data-ref=\"II Chronicles 28:20\" href=\"/II_Chronicles.28.20\">2 Ch 28:20</a>; 3 mpl. <span dir=\"rtl\">וַיָּצֵרוּ</span> <a data-ref=\"Nehemiah 9:27\" href=\"/Nehemiah.9.27\">Ne 9:27</a>; Inf. constr. <span dir=\"rtl\">הָצֵר</span> <a data-ref=\"II Chronicles 28:22\" href=\"/II_Chronicles.28.22\">2 Ch 28:22</a>; <a data-ref=\"II Chronicles 33:12\" href=\"/II_Chronicles.33.12\">33:12</a>;—<em>tornar estreito</em> para, <em>apertar severamente</em>, <em>causar angústia</em> a, com ל de pessoa, <a data-ref=\"Jeremiah 10:18\" href=\"/Jeremiah.10.18\">Je 10:18</a> (suj. <span dir=\"rtl\">י׳</span>), <a data-ref=\"Zephaniah 1:17\" href=\"/Zephaniah.1.17\">Zp 1:17</a> (suj. id.); <a data-ref=\"Deuteronomy 28:52\" href=\"/Deuteronomy.28.52\">Dt 28:52</a><sup>(×2)</sup>; <a data-ref=\"I Kings 8:37\" href=\"/I_Kings.8.37\">1 K 8:37</a> = <a data-ref=\"II Chronicles 6:28\" href=\"/II_Chronicles.6.28\">2 Ch 6:28</a>; <a data-ref=\"Nehemiah 9:27\" href=\"/Nehemiah.9.27\">Ne 9:27</a> (todos suj. inimigo), <a data-ref=\"II Chronicles 28:20\" href=\"/II_Chronicles.28.20\">2 Ch 28:20</a> (suj. TP); suj. indef. <a data-ref=\"II Chronicles 28:22\" href=\"/II_Chronicles.28.22\">2 Ch 28:22</a> (mas ler <span dir=\"rtl\">כִּי אִם לִצָרָה לוֹ</span>, e ligar ao v. <a data-ref=\"II Chronicles 28:21\" href=\"/II_Chronicles.28.21\">21</a>, oposto a <span dir=\"rtl\">לְעֶזְרָה לוֹ</span>, 𝔊 Kit Buhl<sup>Lex</sup>), <a data-ref=\"II Chronicles 33:12\" href=\"/II_Chronicles.33.12\">33:12</a>.",
       "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "I. צָרַר vb. atar, amarrar, ser restringido, estreito, escasso, apertado ( hebr. novo id. ; árabe صَرَّ atar, amarrar; assim aramaico צְרַר , ܨܰܪ ) ;— A. trans.: Qal Pf. 3 ms. צָרַר Ho 4:19 ; Pr 30:4 ; Imv. צוֹר Is 8:16 ; Inf. constr. צְרוֹר Pr 26:8 (?); Pt. at. צֹרֵר Jb 26:8 ; pass. צָרוּר Ho 13:12 , f. צְרוּרָה 1 S 25:29 ; fpl. צְרֻרֹת Ex 12:34 ; 2 S 20:3 ;— atar ou amarrar , de amassadeiras Ex 12:34 (E); fig. de uma vida preservada por י׳ , נֶפֶשׁ צְרוּרָה בִּצְרוֹר הַחַיִּים 1 S 25:29 ; de preservar o ensino profético Is 8:16 ; de retenção da culpa Ho 13:12 ; de י׳ atar as águas em (uma veste de) nuvem Pr 30:4 Jb 26:8 ; = confinar 2 S 20:3 ;— צָרַר רוּחַ אֹתָהּ בִּכְנָפֶיהָ Ho 4:19 (si vera l.) em sentido pregnante, o vento envolveu-a em suas asas , para levá-la embora; כִּצְרוֹר אֶבֶן Pr 26:8 como o ato de amarrar uma pedra , mas ininteligível no contexto (v. Toy). Pu. Pt. pl. מְצֹרָרִים Jos 9:4 amarrados (consertados por amarração), de odres velhos de vinho. B. intrans.: Qal Pf. 3 fs. צָ֫רָה Is 28:20 ; Impf. 3 ms. יֵצַר Pr 4:12 , יֵ֫צֶר לוֹ Jb 20:22 , וַיֵּ֫צֶר Gn 32:8 +, 2 fs. תֵּצְרִי Is 49:19 ;— ser escasso, apertado; de coberta de cama insuficiente Is 28:20 (em fig.); de terra demasiado pequena para (מִן) seus habitantes Is 49:19 + Jos 19:47 (em lugar de וַיֵּצֵא ) Dr Expos. Jan. 1887, 59 Benn, cf. 𝔊; de passos = ser restringido , ou impedido, Pr 4:12 ; Jb 18:7 (ambos em fig.); especialmente impess. com ל de pessoa, וַיֵּצֶר לוֹ Gn 32:8 e foi-lhe estreito = estava em apuros, angústia, assim Ju 2:15 ; 2 S 13:2 ; Jb 20:22 , também 3 fs. וַתֵּ֫צֶר לְ Ju 10:9 ; 1 S 30:6 (v. Dr).* Hiph. Pf. 3 ms. וְהֵצַר Dt 28:52 , 52 consec.; 1 s. וַהֲצֵרֹתִי Je 10:18 ; Zp 1:17 ; Impf. 3 ms. יָצַר־לוֹ 1 K 8:37 = 2 Ch 6:28 , וַיָּ֫צַר 2 Ch 28:20 ; 3 mpl. וַיָּצֵרוּ Ne 9:27 ; Inf. constr. הָצֵר 2 Ch 28:22 ; 33:12 ;— tornar estreito para, apertar severamente , causar angústia a, com ל de pessoa, Je 10:18 (suj. י׳ ), Zp 1:17 (suj. id.); Dt 28:52 (×2) ; 1 K 8:37 = 2 Ch 6:28 ; Ne 9:27 (todos suj. inimigo), 2 Ch 28:20 (suj. TP); suj. indef. 2 Ch 28:22 (mas ler כִּי אִם לִצָרָה לוֹ , e ligar ao v. 21 , oposto a לְעֶזְרָה לוֹ , 𝔊 Kit Buhl Lex ), 33:12 .",
+      "preview": "I. צָרַר vb. atar, amarrar, ser restringido, estreito, escasso, apertado ( hebraico pós-bíblico id. ; árabe صَرَّ atar, amarrar; assim aramaico צְרַר , ܨܰܪ ) ;— A. trans.: Qal Pf. 3 ms. צָרַר Ho 4:19 ; Pr 30:4 ; Imv. צוֹר Is 8:16 ; Inf. constr. צְרוֹר Pr 26:8 (?); Pt. at. צֹרֵר Jb 26:8 ; pass. צָרוּר Ho 13:12 , f. צְרוּרָה 1 S 25:29 ; fpl. צְרֻרֹת Ex 12:34 ; 2 S 20:3 ;— atar ou amarrar , de amassadeiras Ex 12:34 (E); fig. de uma vida preservada por י׳ , נֶפֶשׁ צְרוּרָה בִּצְרוֹר הַחַיִּים 1 S 25:29 ; de preservar o ensino profético Is 8:16 ; de retenção da culpa Ho 13:12 ; de י׳ atar as águas em (uma veste de) nuvem Pr 30:4 Jb 26:8 ; = confinar 2 S 20:3 ;— צָרַר רוּחַ אֹתָהּ בִּכְנָפֶיהָ Ho 4:19 (si vera l.) em sentido pregnante, o vento envolveu-a em suas asas , para levá-la embora; כִּצְרוֹר אֶבֶן Pr 26:8 como o ato de amarrar uma pedra , mas ininteligível no contexto (v. Toy). Pu. Pt. pl. מְצֹרָרִים Jos 9:4 amarrados (consertados por amarração), de odres velhos de vinho. B. intrans.: Qal Pf. 3 fs. צָ֫רָה Is 28:20 ; Impf. 3 ms. יֵצַר Pr 4:12 , יֵ֫צֶר לוֹ Jb 20:22 , וַיֵּ֫צֶר Gn 32:8 +, 2 fs. תֵּצְרִי Is 49:19 ;— ser escasso, apertado; de coberta de cama insuficiente Is 28:20 (em fig.); de terra demasiado pequena para (מִן) seus habitantes Is 49:19 + Jos 19:47 (em lugar de וַיֵּצֵא ) Dr Expos. Jan. 1887, 59 Benn, cf. 𝔊; de passos = ser restringido , ou impedido, Pr 4:12 ; Jb 18:7 (ambos em fig.); especialmente impess. com ל de pessoa, וַיֵּצֶר לוֹ Gn 32:8 e foi-lhe estreito = estava em apuros, angústia, assim Ju 2:15 ; 2 S 13:2 ; Jb 20:22 , também 3 fs. וַתֵּ֫צֶר לְ Ju 10:9 ; 1 S 30:6 (v. Dr).* Hiph. Pf. 3 ms. וְהֵצַר Dt 28:52 , 52 consec.; 1 s. וַהֲצֵרֹתִי Je 10:18 ; Zp 1:17 ; Impf. 3 ms. יָצַר־לוֹ 1 K 8:37 = 2 Ch 6:28 , וַיָּ֫צַר 2 Ch 28:20 ; 3 mpl. וַיָּצֵרוּ Ne 9:27 ; Inf. constr. הָצֵר 2 Ch 28:22 ; 33:12 ;— tornar estreito para, apertar severamente , causar angústia a, com ל de pessoa, Je 10:18 (suj. י׳ ), Zp 1:17 (suj. id.); Dt 28:52 (×2) ; 1 K 8:37 = 2 Ch 6:28 ; Ne 9:27 (todos suj. inimigo), 2 Ch 28:20 (suj. TP); suj. indef. 2 Ch 28:22 (mas ler כִּי אִם לִצָרָה לוֹ , e ligar ao v. 21 , oposto a לְעֶזְרָה לוֹ , 𝔊 Kit Buhl Lex ), 33:12 .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };
@@ -1266,7 +1671,7 @@ function overlayBdbhPt086(mod,translations){
     if(sourceStart<0||sourceEnd<0||card.indexOf('<section class="entry-section" lang="en">',sourceStart+1)>=0)throw Error("BDB-H/PT: seção inglesa ambígua "+item.ordinal);
     const english=card.slice(sourceStart,sourceEnd+10);
     const status=item.collation_status==="COLACIONADO"?"COLACIONADO":"REVISAO";
-    const label=status==="COLACIONADO"?"Tradução portuguesa — colacionada (auditoria pendente)":"Tradução portuguesa — revisão editorial pendente";
+    const label=window.ScripturaBDBHptFormat.statusLabel(item);
     let portuguese=window.ScripturaBDBHptFormat.format(item.html,item);
     const section='<section class="entry-section bdbh-pt-section" lang="pt-BR" data-bdbh-ui="2026-11-15" data-bdbh-pt-state="'+status+'">'
       +'<div class="section-title">'+label+'</div><div class="entry-text">'+portuguese+'</div></section>';

@@ -1,0 +1,297 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L175",
+   "quando": "2026-12-25T11:14:21+00:00",
+   "resultado": {
+    "C": 7,
+    "A": 6,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 5625,
+     "r": "C",
+     "nota": "Maaca filho de Reumá está em Gn 22:24; demais pessoas e formas gregas conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 22:24",
+       "tipo": "emenda",
+       "por": "Reumá e Maaca (מַעֲכָה) só aparecem em Gn 22:24; o v. 22 lista Quésede e irmãos"
+      }
+     ],
+     "fonte": [
+      "\"Gn 22:22\" por Gn 22:24 na acepção 1 a"
+     ],
+     "fonte_sha": "3bff77d9e23ee476",
+     "pt_antes": "f30e967d4b9ba80c",
+     "pt_depois": "f30e967d4b9ba80c",
+     "links": 28
+    },
+    {
+     "o": 5687,
+     "r": "C",
+     "nota": "sufixo de Jz 21:14, dois '3 fpl.' partidos e quatro citações erradas; restante confere",
+     "edicoes": [
+      {
+       "de": "‹23› feminina plural תִּמְצֶאןָ",
+       "para": "‹23›.ª pessoa feminina plural תִּמְצֶאןָ",
+       "por": "\"3 fpl.\" partido por falso link: o número é a 3.ª pessoa"
+      },
+      {
+       "de": "‹310› feminina plural תִּמָּצֶ֑אינָה",
+       "para": "‹310›.ª pessoa feminina plural תִּמָּצֶ֑אינָה",
+       "por": "\"3 fpl.\" partido por falso link: o número é a 3.ª pessoa"
+      },
+      {
+       "de": "<i>não encontraram</i> o bastante <i>para si</i>",
+       "para": "<i>não encontraram</i> o bastante <i>para eles</i>",
+       "por": "\"for them\" (לָהֶם) são os benjamitas, não os israelitas, sujeito da frase; \"para si\" inverte o sentido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 207,
+       "alvo": "Genesis 44:8",
+       "tipo": "emenda",
+       "por": "dinheiro achado: הֵן כֶּסֶף אֲשֶׁר מָצָאנוּ está em Gn 44:8 (J); 4:8 não tem dinheiro nem o verbo"
+      },
+      {
+       "n": 239,
+       "alvo": "Numbers 15:32",
+       "tipo": "emenda",
+       "por": "וַיִּמְצְאוּ אִישׁ מְקֹשֵׁשׁ está em 15:32, seguido do v. 33 citado"
+      },
+      {
+       "n": 309,
+       "alvo": "II Chronicles 2:16",
+       "tipo": "emenda",
+       "por": "a forma וַיִּמָּצְאוּ está em 2:16, citado também em 2 f; 4:16 não tem o verbo"
+      },
+      {
+       "n": 362,
+       "alvo": "II Samuel 17:12",
+       "tipo": "emenda",
+       "por": "אֲשֶׁר נִמְצָא שָׁם, de Davi procurado, está em 17:12; 7:12 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"Gn 4:8\" por 44:8; \"Nu 15:22\" por 15:32; \"2 Ch 4:16\" por 2:16; \"2 S 7:12\" por 17:12",
+      "\"מ׳ הֵן בְּעֵינֵי\" e \"מָצָא הֵן\" por חֵן",
+      "\"(בתוב)\" por כתוב",
+      "\"JE 6:16\" por Je 6:16, sem link",
+      "\"arrivig\", \"befal\", \"i s.\" por \"arriving\", \"befall\", \"1 s.\""
+     ],
+     "fonte_sha": "45000f4e3c50e2ac",
+     "pt_antes": "c3aa1b435a27f3c3",
+     "pt_depois": "e87c078cbbb4020a",
+     "links": 475
+    },
+    {
+     "o": 5752,
+     "r": "C",
+     "nota": "remissão abria outra remissão; מִקְצָת é tratado em קְצָת hebraico, acepção 2",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, קְצָת",
+       "tipo": "lexico",
+       "por": "o verbete hebraico קְצָת trata מִקְצָת nas acepções 2 e 3; o alvo atual não existe na fonte (BDB Aramaic, קְצָת²)"
+      }
+     ],
+     "fonte_sha": "f698b975baf16a05",
+     "pt_antes": "59f3df9205fb6740",
+     "pt_depois": "59f3df9205fb6740",
+     "links": 1
+    },
+    {
+     "o": 5836,
+     "r": "C",
+     "nota": "homônimo: sob רוץ está I. מְרוּצָה 'corrida', não II. 'opressão'",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מְרוּצָה²",
+       "tipo": "lexico",
+       "por": "\"sub רוץ\" exige I. מְרוּצָה, corrida (que traz מְרֻצַת); o link abria II. מְרוּצָה, opressão"
+      }
+     ],
+     "fonte_sha": "a8a28ce8fe4dc6ca",
+     "pt_antes": "ec1e2d117d0e07c0",
+     "pt_depois": "ec1e2d117d0e07c0",
+     "links": 2
+    },
+    {
+     "o": 5845,
+     "r": "A",
+     "nota": "leituras divergentes de Is 38:17 e troncos árabes II e IV conferem",
+     "fonte": [
+      "\"the arches\" por \"the archers\" (Gn 49:23), traduzido \"os arqueiros\"",
+      "\"i s.\" por \"1 s.\""
+     ],
+     "fonte_sha": "8d1b90bd518d2523",
+     "pt_antes": "408e7bc3f170c62a",
+     "pt_depois": "408e7bc3f170c62a",
+     "links": 25
+    },
+    {
+     "o": 5846,
+     "r": "A",
+     "nota": "supressões de Co em Ez 3:14 e 27:31 e águas amargas de Nm 5 conferem",
+     "fonte": [
+      "\"wickdness\" por \"wickedness\""
+     ],
+     "fonte_sha": "e593ba3bb085eaee",
+     "pt_antes": "681dff7a5eb62186",
+     "pt_depois": "681dff7a5eb62186",
+     "links": 50
+    },
+    {
+     "o": 5867,
+     "r": "A",
+     "nota": "dual 'dupla rebelião' e hipótese babilônica Marrâtim conferem",
+     "fonte": [
+      "\"rebellian\" por \"rebellion\""
+     ],
+     "fonte_sha": "9d47ffb2fa1ac00c",
+     "pt_antes": "e6e34406f5aea35e",
+     "pt_depois": "e6e34406f5aea35e",
+     "links": 1
+    },
+    {
+     "o": 5882,
+     "r": "A",
+     "nota": "remissão a שׂפח abre a entrada homônima, que encaminha a III. ספח",
+     "fonte_sha": "b3f1dc6d935653ae",
+     "pt_antes": "d99e0d708a7f4982",
+     "pt_depois": "d99e0d708a7f4982",
+     "links": 1
+    },
+    {
+     "o": 5891,
+     "r": "A",
+     "nota": "remissão a מְשׁוֹאָה já corrigida na tabela de destinos",
+     "fonte_sha": "47c0808fea4d526a",
+     "pt_antes": "ec2dcc26800b53cc",
+     "pt_depois": "ec2dcc26800b53cc",
+     "links": 1
+    },
+    {
+     "o": 5923,
+     "r": "C",
+     "nota": "citação de מְשֹׁךְ חַסְדְּךָ corrigida para Sl 36:11; sete acepções conferem",
+     "refs": [
+      {
+       "n": 42,
+       "alvo": "Psalms 36:11",
+       "tipo": "emenda",
+       "por": "מְשֹׁךְ חַסְדְּךָ לְיֹדְעֶיךָ está em Sl 36:11, como o próprio artigo cita na lista de formas"
+      }
+     ],
+     "fonte": [
+      "\"ψ 36:10\" por 36:11 na acepção 5",
+      "\"מִשְׁבוּ\" por מִשְׁכוּ (Ex 12:21)",
+      "\"לֹצֲצִים\" por לֹצְצִים (Os 7:5)"
+     ],
+     "fonte_sha": "00116f87e8eb93c2",
+     "pt_antes": "8093ce20b7520570",
+     "pt_depois": "8093ce20b7520570",
+     "links": 59
+    },
+    {
+     "o": 5936,
+     "r": "C",
+     "nota": "três citações corrigidas pelo UXLC; preposições e particípio substantivado conferem",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Deuteronomy 15:6",
+       "tipo": "emenda",
+       "por": "a forma וּמָשַׁלְתָּ está em 15:6, citado também na acepção 1; 15:16 não tem o verbo"
+      },
+      {
+       "n": 7,
+       "alvo": "Isaiah 3:12",
+       "tipo": "emenda",
+       "por": "מָשְׁלוּ (וְנָשִׁים מָשְׁלוּ בוֹ) está em 3:12; 3:5 não tem o verbo"
+      },
+      {
+       "n": 45,
+       "alvo": "Proverbs 19:10",
+       "tipo": "emenda",
+       "por": "לְעֶבֶד מְשֹׁל בְּשָׂרִים está em 19:10; 19:20 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"Dt 15:16\" por 15:6; \"Is 3:5\" por 3:12; \"Pr 19:20\" por 19:10"
+     ],
+     "fonte_sha": "351312b56fa3801e",
+     "pt_antes": "091278088d8ad844",
+     "pt_depois": "091278088d8ad844",
+     "links": 95
+    },
+    {
+     "o": 5970,
+     "r": "C",
+     "nota": "'por todo' sem complemento no Piel; formas e conjectura de Jz 16:26 conferem",
+     "edicoes": [
+      {
+       "de": "ou <i>por todo, tatear:</i>",
+       "para": "ou <i>por inteiro, tatear:</i>",
+       "por": "\"por todo\" sem substantivo é agramatical; \"through\" = por inteiro"
+      }
+     ],
+     "resumo": "[מָשַׁשׁ]: verbo; apalpar, tatear; Piel: apalpar por inteiro, revistar, tatear (de cego); Hifil: apalpar, deixar tocar",
+     "fonte": [
+      "árabe مَسَّ \"fell\" por \"feel\", traduzido \"apalpar\"",
+      "\"יִמַשִׁשׁוּ\" por יְמַשְׁשׁוּ (Jó 5:14)"
+     ],
+     "fonte_sha": "951f16c95536d3c7",
+     "pt_antes": "2d75962d12caddca",
+     "pt_depois": "01891446d67dace5",
+     "links": 18
+    },
+    {
+     "o": 5973,
+     "r": "A",
+     "nota": "conjectura מְזֵי רָעָב em Is 5:13 e omissão em Sl 17:14 conferem",
+     "fonte": [
+      "\"גְּכוּרָתֵךְ\" por גְּבוּרָתֵךְ (Is 3:25)"
+     ],
+     "fonte_sha": "c7e547443b6ee0f6",
+     "pt_antes": "47efd2e9698c1c8e",
+     "pt_depois": "47efd2e9698c1c8e",
+     "links": 31
+    },
+    {
+     "o": 6101,
+     "r": "P",
+     "nota": "tradução cobre o que há; artigo truncado após a classe gramatical",
+     "fonte": [
+      "texto interrompido em \"n.[m.\"; faltam glosa, formas e citações"
+     ],
+     "impresso": "Transcrever o artigo inteiro I. נָדָן depois de \"n.[m.]\": glosa, formas e citações.",
+     "fonte_sha": "4c3d5a5844a4799e",
+     "pt_antes": "e0218bc49d5ec9d8",
+     "pt_depois": "e0218bc49d5ec9d8",
+     "links": 0
+    },
+    {
+     "o": 6136,
+     "r": "P",
+     "nota": "tradução cobre o que há; artigo truncado após \"n.[m.\"",
+     "fonte": [
+      "texto interrompido em \"n.[m.\"; faltam glosa, formas e citações"
+     ],
+     "impresso": "Transcrever o artigo inteiro I. נוֹד, נֹד depois de \"n.[m.]\": glosa, formas e citações.",
+     "fonte_sha": "f778cef3ca9628ac",
+     "pt_antes": "a498f38ec7d497d4",
+     "pt_depois": "a498f38ec7d497d4",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

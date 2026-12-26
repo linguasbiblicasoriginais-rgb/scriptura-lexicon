@@ -1,0 +1,162 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A57",
+   "quando": "2026-12-25T00:05:12+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 8,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 3837,
+     "r": "C",
+     "nota": "מִן de origem em Sl 119:152 estava ambíguo; troncos, glosas e links conferidos",
+     "edicoes": [
+      {
+       "de": "<i>há muito adquiri conhecimento de teus testemunhos de que</i>",
+       "para": "<i>há muito adquiri conhecimento a partir de teus testemunhos de que</i>",
+       "por": "\"out of thy testimonies\": o BDB ilustra מִן de origem; \"conhecimento de teus testemunhos\" inverte a relação"
+      }
+     ],
+     "fonte": [
+      "Qal 2: \"(read יֵדַע for MT יָדַע, Dr)\" está após 1 S 2:12 (onde o texto traz ידעו), mas cabe a 1 S 3:7 (טרם ידע)",
+      "Hiph. Imv.: \"חוֹדִיעֵנִי\" (Jb 10:2) por הוֹדִיעֵנִי",
+      "\"Is 56:11^{(×11)}\" e \"Is 29:12^{(×12)}\" por (×2); a tradução já traz ×2",
+      "\"1 Ch 18:8\" por 1 Ch 16:8 (= ψ 105:1); destino já corrigido"
+     ],
+     "fonte_sha": "dba671deaa485c38",
+     "pt_antes": "6afc52fbe418a9c8",
+     "pt_depois": "369736b9c060387c",
+     "links": 411
+    },
+    {
+     "o": 3839,
+     "r": "A",
+     "nota": "דֵּעִי em Jó 32:6, 10, 17 e 36:3; duas acepções e links conferem",
+     "fonte_sha": "859eee8fb1f3b8f2",
+     "pt_antes": "1f7c9db1c199209d",
+     "pt_depois": "1f7c9db1c199209d",
+     "links": 7
+    },
+    {
+     "o": 3841,
+     "r": "A",
+     "nota": "acepções 1a-f e 2a-d, paralelos e ×2 de Pv 18:15 conferem",
+     "impresso": "Em 1 e, se a citação após Pr 3:20 é 21:12 ou 22:12; em 2 a, a forma hebraica antes de Pr 22:20 (מֹצֵעוֹת ou מֹעֵצוֹת).",
+     "fonte": [
+      "\"proposes Inf.\" por prop. (= propriamente); a tradução já traz o sentido certo",
+      "\"‖ מֹצֵעוֹת\" (Pr 22:20): letras trocadas; o versículo traz מועצת",
+      "\"Pr 21:12\" não contém דעת; o destino adotado é Pr 22:12",
+      "\"18:15^{(×15)}\" por (×2)"
+     ],
+     "fonte_sha": "28cf658e79d12468",
+     "pt_antes": "37b61d62ddf227ca",
+     "pt_depois": "37b61d62ddf227ca",
+     "links": 113
+    },
+    {
+     "o": 3844,
+     "r": "A",
+     "nota": "três homônimos, formas gregas e versificação de 1 Cr 12:21 conferem",
+     "fonte_sha": "9dfb6add692f87c3",
+     "pt_antes": "49914b9d6e849254",
+     "pt_depois": "49914b9d6e849254",
+     "links": 7
+    },
+    {
+     "o": 3846,
+     "r": "A",
+     "nota": "etimologia dupla, emenda de 1 Sm 28:9 e paralelos com אוֹב conferem",
+     "fonte": [
+      "\"proposes either as\" por prop. (= propriamente); a tradução já traz o sentido certo"
+     ],
+     "fonte_sha": "2b0a9c5021b458af",
+     "pt_antes": "e9a75f970a183acf",
+     "pt_depois": "e9a75f970a183acf",
+     "links": 14
+    },
+    {
+     "o": 3849,
+     "r": "A",
+     "nota": "Dn 1:17 traz מדע והשכל, logo a remissão está certa",
+     "fonte": [
+      "\"v 7\" por v 17 (Dn 1:17); destino já corrigido"
+     ],
+     "fonte_sha": "a258941a84f22bb1",
+     "pt_antes": "729babd76b71abda",
+     "pt_depois": "729babd76b71abda",
+     "links": 9
+    },
+    {
+     "o": 3850,
+     "r": "C",
+     "nota": "corpo confere, com retórica de Jr 2:14; resumo tinha pontuação dupla",
+     "resumo": "מַדּוּעַ: advérbio interrogativo: por quê?, por que motivo?",
+     "fonte": [
+      "\"Ju 5:28^{(×28)}\" por (×2); a tradução já traz ×2",
+      "\"Ez 18, 19\": citação partida de Ez 18:19"
+     ],
+     "fonte_sha": "5a4b1facf3b597de",
+     "pt_antes": "9d6f89d3dca66310",
+     "pt_depois": "9d6f89d3dca66310",
+     "links": 28
+    },
+    {
+     "o": 3852,
+     "r": "P",
+     "nota": "falta decidir o \"ול\" antes de יהב na etimologia sabeia; imperativo plural corrigido",
+     "edicoes": [
+      {
+       "de": "<i>põe Urias na frente da batalha.</i>",
+       "para": "<i>ponde Urias na frente da batalha.</i>",
+       "por": "o imperativo citado é plural: הָבוּ em 2 S 11:15"
+      }
+     ],
+     "impresso": "Na etimologia, o que está impresso entre \"614 f.\" e יהב (a fonte traz \"ול\", talvez \"&\" mal lido).",
+     "fonte": [
+      "\"ול יהב Id.^{ib. 603}\": \"ול\" sem sentido no contexto, provável leitura errada de \"&\"",
+      "\"×15\", \"×41\", \"×1\", \"×7\", \"×28\" repetem o número do versículo em lugar de ×2; a tradução já traz ×2"
+     ],
+     "fonte_sha": "5062c6a246073521",
+     "pt_antes": "1161e11dcf9c228b",
+     "pt_depois": "47ce7fc1d81ca7f0",
+     "links": 37
+    },
+    {
+     "o": 3856,
+     "r": "A",
+     "nota": "duas vocalizações e remissão a הדה, p. 213a, conferem",
+     "fonte_sha": "863484e9577ef86c",
+     "pt_antes": "ff670f26b437bf4f",
+     "pt_depois": "ff670f26b437bf4f",
+     "links": 1
+    },
+    {
+     "o": 3860,
+     "r": "A",
+     "nota": "sete acepções pessoais, tribo, nação e território conferem; Jl 4:20 prova a emenda",
+     "fonte": [
+      "\"ארץ יְהוּדֶה\" (1 S 22:5) por יְהוּדָה: vogal final errada",
+      "\"Jo 4:30\" por 4:20; destino já corrigido"
+     ],
+     "fonte_sha": "e9e9dab896840838",
+     "pt_antes": "62a1baa2866f277c",
+     "pt_depois": "62a1baa2866f277c",
+     "links": 107
+    },
+    {
+     "o": 3861,
+     "r": "A",
+     "nota": "sequência de Ester, os ×2 e a forma הַיְּהוּדִיי֯ם conferem",
+     "fonte_sha": "d6fd52fc186592d8",
+     "pt_antes": "1f4460527021d53a",
+     "pt_depois": "1f4460527021d53a",
+     "links": 72
+    }
+   ]
+  }
+ ]
+}

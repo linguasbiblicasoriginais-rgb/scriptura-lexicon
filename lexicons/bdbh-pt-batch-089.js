@@ -17,7 +17,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8802,
@@ -32,7 +33,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8803,
@@ -47,7 +49,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8804,
@@ -62,7 +65,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8805,
@@ -77,22 +81,24 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8806,
       "headword": "קָלָה",
       "ref": "BDB, קָלָה",
-      "html": "† I. <big><big>[<span dir=\"rtl\">קָלָה</span>]</big></big>  <strong>v. assar, torrar (</strong>HN <span dir=\"rtl\">קָלָה</span> id. (raro), <span dir=\"rtl\">קָלִי</span> = HB; assírio <em>ḳalû</em>, ii. i, iii. i <em>queimar, consumir</em> Meissn<sup>Suppl. 84</sup>; sabeu <span dir=\"rtl\">קלאתם</span> <em>conflagratio, aestus</em> Os<sup>4. 1. 19. 20</sup> CIS <sup>iv. No. 74, 1, 20</sup>; árabe <span dir=\"rtl\">قَلَى</span> <em>fritar</em> ou <em>torrar</em> trigo; etíope ቀለወ: ቀለየ: <em>queimar, fritar</em>, assim 𝔗 <span dir=\"rtl\">קְלָא</span>, siríaco <span dir=\"rtl\">ܩܠܴܐ</span> <strong>)</strong>;—<br><strong>Qal</strong>  Perf. 3 m. s. com suf. <span dir=\"rtl\">קָלָם בָּאֵשׁ</span> <a data-ref=\"Jeremiah 29:22\" href=\"/Jeremiah.29.22\">Je 29:22</a> (acus. de pessoa) <em>ele os assou no fogo;</em> Part. pass. <span dir=\"rtl\">אָבִיב קָלוּי בָּאֵשׁ</span> <a data-ref=\"Leviticus 2:14\" href=\"/Leviticus.2.14\">Lv 2:14</a> (P) grão <em>torrado</em> no fogo; assim <span dir=\"rtl\">קָלוּי</span> isoladamente, como alimento comum, <a data-ref=\"Joshua 5:11\" href=\"/Joshua.5.11\">Jos 5:11</a> (P), veja-se <a ,=\"\" data-ref=\"BDB, קָלִי\" dir=\"rtl\" href=\"/BDB,_קָלִי\">קָלִי</a>.<br><strong>Niph.</strong>  Part. <span dir=\"rtl\">נִקְלֶה</span> como subst. <a data-ref=\"Psalms 38:8\" href=\"/Psalms.38.8\">ψ 38:8</a> meus lombos estão cheios <em>de ardor</em> (Vrss Bae <em>de desprezo</em>, <a data-ref=\"BDB, קָלָה²\" href=\"/BDB,_קָלָה²\", dir=\"rtl\">II. קלה</a>).",
+      "html": "† I. <big><big>[<span dir=\"rtl\">קָלָה</span>]</big></big>  <strong>v. assar, torrar (</strong>hebraico pós-bíblico <span dir=\"rtl\">קָלָה</span> id. (raro), <span dir=\"rtl\">קָלִי</span> = hebraico bíblico; assírio <em>ḳalû</em>, ii. i, iii. i <em>queimar, consumir</em> Meissn<sup>Suppl. 84</sup>; sabeu <span dir=\"rtl\">קלאתם</span> <em>conflagratio, aestus</em> Os<sup>4. 1. 19. 20</sup> CIS <sup>iv. No. 74, 1, 20</sup>; árabe <span dir=\"rtl\">قَلَى</span> <em>fritar</em> ou <em>torrar</em> trigo; etíope ቀለወ: ቀለየ: <em>queimar, fritar</em>, assim 𝔗 <span dir=\"rtl\">קְלָא</span>, siríaco <span dir=\"rtl\">ܩܠܴܐ</span> <strong>)</strong>;—<br><strong>Qal</strong>  Perf. 3 m. s. com suf. <span dir=\"rtl\">קָלָם בָּאֵשׁ</span> <a data-ref=\"Jeremiah 29:22\" href=\"/Jeremiah.29.22\">Je 29:22</a> (acus. de pessoa) <em>ele os assou no fogo;</em> Part. pass. <span dir=\"rtl\">אָבִיב קָלוּי בָּאֵשׁ</span> <a data-ref=\"Leviticus 2:14\" href=\"/Leviticus.2.14\">Lv 2:14</a> (P) grão <em>torrado</em> no fogo; assim <span dir=\"rtl\">קָלוּי</span> isoladamente, como alimento comum, <a data-ref=\"Joshua 5:11\" href=\"/Joshua.5.11\">Jos 5:11</a> (P), veja-se <a ,=\"\" data-ref=\"BDB, קָלִי\" dir=\"rtl\" href=\"/BDB,_קָלִי\">קָלִי</a>.<br><strong>Niph.</strong>  Part. <span dir=\"rtl\">נִקְלֶה</span> como subst. <a data-ref=\"Psalms 38:8\" href=\"/Psalms.38.8\">ψ 38:8</a> meus lombos estão cheios <em>de ardor</em> (Vrss Bae <em>de desprezo</em>, <a data-ref=\"BDB, קָלָה²\" href=\"/BDB,_קָלָה²\", dir=\"rtl\">II. קלה</a>).",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. [ קָלָה ] v. assar, torrar ( HN קָלָה id. (raro), קָלִי = HB; assírio ḳalû , ii. i, iii. i queimar, consumir Meissn Suppl. 84 ; sabeu קלאתם conflagratio, aestus Os 4. 1. 19. 20 CIS iv. No. 74, 1, 20 ; árabe قَلَى fritar ou torrar trigo; etíope ቀለወ: ቀለየ: queimar, fritar , ass",
+      "preview": "† I. [ קָלָה ] v. assar, torrar ( hebraico pós-bíblico קָלָה id. (raro), קָלִי = hebraico bíblico; assírio ḳalû , ii. i, iii. i queimar, consumir Meissn Suppl. 84 ; sabeu קלאתם conflagratio, aestus Os 4. 1. 19. 20 CIS iv. No. 74, 1, 20 ; árabe قَلَى fritar ou torrar trigo; etíope ቀለወ: ቀለየ: queimar, fritar , ass",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8807,
@@ -107,22 +113,24 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8808,
       "headword": "קָלָה²",
       "ref": "BDB, קָלָה²",
-      "html": "† II. <big><big>[<span dir=\"rtl\">קָלָה</span>]</big></big>  <strong>v.</strong><br><strong>Niph.</strong>  <strong> ser pouco estimado, desonrado (</strong>‖ forma de <span dir=\"rtl\">קלל</span>; cf. HN <span dir=\"rtl\">קָלוֹן</span>, 𝔗 <span dir=\"rtl\">קְלָנָא</span> <em>desonra, vergonha</em><strong>)</strong>;—Perf. 3 m. s. consecutivo <span dir=\"rtl\">וְנִקְלָה</span> <a data-ref=\"Isaiah 16:14\" href=\"/Isaiah.16.14\">Is 16:14</a> <a data-ref=\"Deuteronomy 25:3\" href=\"/Deuteronomy.25.3\">Dt 25:3</a>; Part. <span dir=\"rtl\">נִקְלֶה</span> <a data-ref=\"Isaiah 3:5\" href=\"/Isaiah.3.5\">Is 3:5</a> + 2 vezes;—<em>ser pouco estimado</em>, ser tido em pouca conta, <a data-ref=\"Isaiah 16:14\" href=\"/Isaiah.16.14\">Is 16:14</a> (glória de Moabe); <span dir=\"rtl\">אִישׁ רָשׁ וְנִקְלֶה</span> <a data-ref=\"I Samuel 18:23\" href=\"/I_Samuel.18.23\">1 S 18:23</a>; assim (Part. como subst.) <a data-ref=\"Isaiah 3:5\" href=\"/Isaiah.3.5\">Is 3:5</a> (op. <span dir=\"rtl\">נִכְבָּד</span>), <a data-ref=\"Proverbs 12:9\" href=\"/Proverbs.12.9\">Pr 12:9</a> (op. <span dir=\"rtl\">מִתְכַּבֵּד</span>); em sentido mais forte, <em>ser desonrado</em>, degradado, <a data-ref=\"Deuteronomy 25:3\" href=\"/Deuteronomy.25.3\">Dt 25:3</a> <span dir=\"rtl\">(לְעֵינֶיךָ)</span>.<br><strong>Hiph.</strong>  <em>tratar com desprezo, desonrar,</em> Part. <span dir=\"rtl\">מַקְלֶה אָבִיו וגו׳</span> <a data-ref=\"Deuteronomy 27:16\" href=\"/Deuteronomy.27.16\">Dt 27:16</a> <em>aquele que desonra</em> [isto é, op. <span dir=\"rtl\">כַּבֵּד</span> do 5º mandamento].",
+      "html": "† II. <big><big>[<span dir=\"rtl\">קָלָה</span>]</big></big>  <strong>v.</strong><br><strong>Niph.</strong>  <strong> ser pouco estimado, desonrado (</strong>‖ forma de <span dir=\"rtl\">קלל</span>; cf. hebraico pós-bíblico <span dir=\"rtl\">קָלוֹן</span>, 𝔗 <span dir=\"rtl\">קְלָנָא</span> <em>desonra, vergonha</em><strong>)</strong>;—Perf. 3 m. s. consecutivo <span dir=\"rtl\">וְנִקְלָה</span> <a data-ref=\"Isaiah 16:14\" href=\"/Isaiah.16.14\">Is 16:14</a> <a data-ref=\"Deuteronomy 25:3\" href=\"/Deuteronomy.25.3\">Dt 25:3</a>; Part. <span dir=\"rtl\">נִקְלֶה</span> <a data-ref=\"Isaiah 3:5\" href=\"/Isaiah.3.5\">Is 3:5</a> + 2 vezes;—<em>ser pouco estimado</em>, ser tido em pouca conta, <a data-ref=\"Isaiah 16:14\" href=\"/Isaiah.16.14\">Is 16:14</a> (glória de Moabe); <span dir=\"rtl\">אִישׁ רָשׁ וְנִקְלֶה</span> <a data-ref=\"I Samuel 18:23\" href=\"/I_Samuel.18.23\">1 S 18:23</a>; assim (Part. como subst.) <a data-ref=\"Isaiah 3:5\" href=\"/Isaiah.3.5\">Is 3:5</a> (op. <span dir=\"rtl\">נִכְבָּד</span>), <a data-ref=\"Proverbs 12:9\" href=\"/Proverbs.12.9\">Pr 12:9</a> (op. <span dir=\"rtl\">מִתְכַּבֵּד</span>); em sentido mais forte, <em>ser desonrado</em>, degradado, <a data-ref=\"Deuteronomy 25:3\" href=\"/Deuteronomy.25.3\">Dt 25:3</a> <span dir=\"rtl\">(לְעֵינֶיךָ)</span>.<br><strong>Hiph.</strong>  <em>tratar com desprezo, desonrar,</em> Part. <span dir=\"rtl\">מַקְלֶה אָבִיו וגו׳</span> <a data-ref=\"Deuteronomy 27:16\" href=\"/Deuteronomy.27.16\">Dt 27:16</a> <em>aquele que desonra</em> [isto é, op. <span dir=\"rtl\">כַּבֵּד</span> do 5º mandamento].",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† II. [ קָלָה ] v. Niph. ser pouco estimado, desonrado ( ‖ forma de קלל ; cf. HN קָלוֹן , 𝔗 קְלָנָא desonra, vergonha ) ;—Perf. 3 m. s. consecutivo וְנִקְלָה Is 16:14 Dt 25:3 ; Part. נִקְלֶה Is 3:5 + 2 vezes;— ser pouco estimado , ser tido em pouca conta, Is 16:14 (glória de Moa",
+      "preview": "† II. [ קָלָה ] v. Niph. ser pouco estimado, desonrado ( ‖ forma de קלל ; cf. hebraico pós-bíblico קָלוֹן , 𝔗 קְלָנָא desonra, vergonha ) ;—Perf. 3 m. s. consecutivo וְנִקְלָה Is 16:14 Dt 25:3 ; Part. נִקְלֶה Is 3:5 + 2 vezes;— ser pouco estimado , ser tido em pouca conta, Is 16:14 (glória de Moa",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8809,
@@ -137,7 +145,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8810,
@@ -152,22 +161,42 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8811,
       "headword": "קלט",
       "ref": "BDB, קלט",
-      "html": "I. <big><big><span dir=\"rtl\">קלט</span></big></big>  <strong>(</strong>√ do seguinte; HN <span dir=\"rtl\">קָלַט</span> <em>acolher, receber, abrigar</em>, assim 𝔗 <span dir=\"rtl\">קְלַט</span>; Ba<sup>ES 36</sup> cf. árabe <span dir=\"rtl\">قَلْتٌ</span> reservatório com ת, cf. <a data-ref=\"BDB, קָטַל\" href=\"/BDB,_קָטַל\", dir=\"rtl\">קטל</a>, <span dir=\"rtl\">קטן</span><strong>)</strong>.",
+      "html": "I. <big><big><span dir=\"rtl\">קלט</span></big></big>  <strong>(</strong>√ do seguinte; hebraico pós-bíblico <span dir=\"rtl\">קָלַט</span> <em>acolher, receber, abrigar</em>, assim 𝔗 <span dir=\"rtl\">קְלַט</span>; Ba<sup>ES 36</sup> cf. árabe <span dir=\"rtl\">قَلْتٌ</span> reservatório com ת, cf. <a data-ref=\"BDB, קָטַל\" href=\"/BDB,_קָטַל\", dir=\"rtl\">קטל</a>, <span dir=\"rtl\">קטן</span><strong>)</strong>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "I. קלט ( √ do seguinte; HN קָלַט acolher, receber, abrigar , assim 𝔗 קְלַט ; Ba ES 36 cf. árabe قَلْتٌ reservatório com ת, cf. קטל , קטן ) .",
+      "preview": "I. קלט ( √ do seguinte; hebraico pós-bíblico קָלַט acolher, receber, abrigar , assim 𝔗 קְלַט ; Ba ES 36 cf. árabe قَلْتٌ reservatório com ת, cf. קטל , קטן ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8812,
+      "headword": "מִקְלָט²",
+      "ref": "BDB, מִקְלָט²",
+      "html": "† <big><span dir=\"rtl\">מִקְלָט</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>refúgio, asilo</strong> (P Ch);—<span dir=\"rtl\">עָרֵי מ׳</span> cidades de refúgio <a data-ref=\"Numbers 35:11\" href=\"/Numbers.35.11\">Nu 35:11</a>, <a data-ref=\"Numbers 35:13\" href=\"/Numbers.35.13\">13</a>, <a data-ref=\"Numbers 35:14\" href=\"/Numbers.35.14\">14</a>, <span dir=\"rtl\">עָרֵי הַמּ׳</span> <a data-ref=\"Numbers 35:6\" href=\"/Numbers.35.6\">Nu 35:6</a>; <a data-ref=\"Joshua 20:2\" href=\"/Joshua.20.2\">Jos 20:2</a>, assim <a data-ref=\"I Chronicles 6:42\" href=\"/I_Chronicles.6.42\">1 Ch 6:42</a>, <a data-ref=\"I Chronicles 6:52\" href=\"/I_Chronicles.6.52\">52</a> (mas leia-se <span dir=\"rtl\">עִיר הַמּ׳</span>, conforme ‖ <a data-ref=\"Joshua 21:13\" href=\"/Joshua.21.13\">Jos 21:13</a>, <a data-ref=\"Joshua 21:21\" href=\"/Joshua.21.21\">21</a>, assim Be Kau Kit), <span dir=\"rtl\">לְמ׳</span> (depois de <span dir=\"rtl\">הָיָה</span>) <a data-ref=\"Numbers 35:12\" href=\"/Numbers.35.12\">Nu 35:12</a>, <a data-ref=\"Numbers 35:15\" href=\"/Numbers.35.15\">15</a>; <a data-ref=\"Joshua 20:3\" href=\"/Joshua.20.3\">Jos 20:3</a>; constr. na expressão <span dir=\"rtl\">עִיר מִקְלַט הָרֹצֵחַ</span> <a data-ref=\"Joshua 21:13\" href=\"/Joshua.21.13\">Jos 21:13</a>, <a data-ref=\"Joshua 21:21\" href=\"/Joshua.21.21\">21</a>, <a data-ref=\"Joshua 21:27\" href=\"/Joshua.21.27\">27</a>, <a data-ref=\"Joshua 21:32\" href=\"/Joshua.21.32\">32</a>, <a data-ref=\"Joshua 21:38\" href=\"/Joshua.21.38\">38</a> (Gi; v <a data-ref=\"Joshua 21:36\" href=\"/Joshua.21.36\">36</a> van d. H. Baer); suf. referente ao refugiado, <span dir=\"rtl\">עִיר מִקְלָטוֹ</span> <a data-ref=\"Numbers 35:25\" href=\"/Numbers.35.25\">Nu 35:25</a>, <a data-ref=\"Numbers 35:26\" href=\"/Numbers.35.26\">26</a>, <a data-ref=\"Numbers 35:27\" href=\"/Numbers.35.27\">27</a>, <a data-ref=\"Numbers 35:28\" href=\"/Numbers.35.28\">28</a>, <a data-ref=\"Numbers 35:32\" href=\"/Numbers.35.32\">32</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† מִקְלָט s.[m.] refúgio, asilo (P Ch);—עָרֵי מ׳ cidades de refúgio Nu 35:11, 13, 14, עָרֵי הַמּ׳ Nu 35:6; Jos 20:2, assim 1 Ch 6:42, 52 (mas leia-se עִיר הַמּ׳, conforme ‖ Jos 21:13, 21, assim Be",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08812-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8813,
@@ -182,7 +211,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8814,
@@ -197,7 +227,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8815,
@@ -212,7 +243,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8816,
@@ -227,7 +259,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8817,
@@ -242,7 +275,26 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8818,
+      "headword": "קָלַל",
+      "ref": "BDB, קָלַל",
+      "html": "<big><big>[<span dir=\"rtl\">קָלַל</span></big></big><sub>82</sub>]  <strong>v.</strong> ser leve, veloz, insignificante <strong>(</strong>prov. orig. <em>ser leve;</em> hebraico pós-bíblico [<span dir=\"rtl\">קָלַל</span>], <span dir=\"rtl\">קַל</span>, <span dir=\"rtl\">קִלֵּל</span> = hebraico bíblico; assírio <em>ḳalálu</em> ii. <em>desprezar, desonrar;</em> assim Tel Am (apar. cananeísmo); árabe <span dir=\"rtl\">قَلَّ</span> <em>ser pequeno, escasso;</em> sabeu <span dir=\"rtl\">קללם</span> <em>escasso</em> Hal <sup>143, 8 f.</sup> (cf. Fell<sup>ZMG liv (1900), 246</sup>); etíope ቀለለ: <em>ser leve, pequeno, fácil;</em> ii. <em>desprezar;</em> 𝔗 <span dir=\"rtl\">קְלַל</span>, siríaco <span dir=\"rtl\">ܩܰܠ</span>, = hebraico bíblico; também (veja-se <strong>Pilp.</strong>, etc.) árabe <span dir=\"rtl\">قَلْقَلَ</span> <em>sacudir</em>, ቈልቈለ: <em>vibrar, girar</em> (de espada), ቀልቀለ: v. <em>ser sacudido;</em>—Schwally<sup>ZAW xi (1891), 170 ff.</sup> considera <em>sacudir</em> o sentido original, veja-se <a data-ref=\"BDB, מקֵּל\" href=\"/BDB,_מקֵּל\", dir=\"rtl\">מַקֵּל</a><strong>)</strong>;—<br>†<strong>Qal</strong>  Perf. 2 ms. <span dir=\"rtl\">קַלּוֹתָ</span> <a data-ref=\"Nahum 1:14\" href=\"/Nahum.1.14\">Na 1:14</a>; 1 s. <span dir=\"rtl\">קַלֹּתִי</span> <a data-ref=\"Job 40:4\" href=\"/Job.40.4\">Jb 40:4</a>; 3 pl. <span dir=\"rtl\">קַלּוּ</span> <a data-ref=\"Genesis 8:11\" href=\"/Genesis.8.11\">Gn 8:11</a> +; Imperf. 3 fs. <span dir=\"rtl\">וַתֵּקַל</span> <a data-ref=\"Genesis 16:4\" href=\"/Genesis.16.4\">16:4</a>; 1 s. <span dir=\"rtl\">וָאֵקֵל</span> v <a data-ref=\"Genesis 16:5\" href=\"/Genesis.16.5\">5</a>; 3 mpl. <span dir=\"rtl\">יֵקָֽ֑לּוּ</span> <a data-ref=\"I Samuel 2:30\" href=\"/I_Samuel.2.30\">1 S 2:30</a>;— <strong>1.</strong>  <em>ser leve</em>, da água, <em>diminuir</em>, de sobre (<span dir=\"rtl\">מֵעַל</span>) a terra <a data-ref=\"Genesis 8:3\" href=\"/Genesis.8.3\">Gn 8:3</a>, <a data-ref=\"Genesis 8:11\" href=\"/Genesis.8.11\">11</a> (J). <strong>2.</strong>  <em>ser veloz</em>, com <span dir=\"rtl\">מִן</span> comparativo, de guerreiros <a data-ref=\"II Samuel 1:23\" href=\"/II_Samuel.1.23\">2 S 1:23</a>, cavalos <a data-ref=\"Jeremiah 4:13\" href=\"/Jeremiah.4.13\">Je 4:13</a>; <a data-ref=\"Habakkuk 1:8\" href=\"/Habakkuk.1.8\">Hb 1:8</a>; dos dias de alguém <a data-ref=\"Job 7:6\" href=\"/Job.7.6\">Jb 7:6</a>; <a data-ref=\"Job 9:25\" href=\"/Job.9.25\">9:25</a>. <strong>3.</strong>  <em>insignificante</em>, isto é, de pouca importância, de pessoa <a data-ref=\"Genesis 16:4\" href=\"/Genesis.16.4\">Gn 16:4</a>, <a data-ref=\"Genesis 16:5\" href=\"/Genesis.16.5\">5</a> (J; ambos com <span dir=\"rtl\">בְּעֵינֶיהָ</span>); <a data-ref=\"I Samuel 2:30\" href=\"/I_Samuel.2.30\">1 S 2:30</a>; <a data-ref=\"Nahum 1:4\" href=\"/Nahum.1.4\">Na 1:4</a>; <a data-ref=\"Job 40:4\" href=\"/Job.40.4\">Jb 40:4</a>.<br>†<strong>Niph.</strong>  Perf. 3 ms. <span dir=\"rtl\">נָקֵל</span> (Ges<sup>§ 67 t</sup>) <a data-ref=\"II Kings 20:10\" href=\"/II_Kings.20.10\">2 K 20:10</a> +, <span dir=\"rtl\">וְנָקַל</span> consec. <a data-ref=\"II Kings 3:18\" href=\"/II_Kings.3.18\">2 K 3:18</a>; <span dir=\"rtl\">נָקָ֑ל</span> <a data-ref=\"Proverbs 14:6\" href=\"/Proverbs.14.6\">Pr 14:6</a>; 1 s. consec. <span dir=\"rtl\">וּנְקַלֹּתִי</span> <a data-ref=\"II Samuel 6:22\" href=\"/II_Samuel.6.22\">2 S 6:22</a>; Imperf. 3 mpl. <span dir=\"rtl\">יִקַּ֫לּוּ</span> <a data-ref=\"Isaiah 30:16\" href=\"/Isaiah.30.16\">Is 30:16</a>; Part. f. (<span dir=\"rtl\">עַל־</span>)<span dir=\"rtl\">נְקַלָּה</span> <a data-ref=\"Jeremiah 6:14\" href=\"/Jeremiah.6.14\">Je 6:14</a> + 2 vezes;— <strong>1.</strong>  <em>mostrar-se veloz</em> <a data-ref=\"Isaiah 30:16\" href=\"/Isaiah.30.16\">Is 30:16</a> (‖ <span dir=\"rtl\">עַל־קַל נִרְכָּ֑ב</span>). <strong>2.</strong>  <em>parecer insignificante</em>, <a data-ref=\"I Samuel 18:23\" href=\"/I_Samuel.18.23\">1 S 18:23</a> (<span dir=\"rtl\">בְּעֵינֵיכֶם</span>; inf. como sujeito, cf. Dr), com <span dir=\"rtl\">מִן</span> comparativo <em>ser insignificante demais</em> <a data-ref=\"Isaiah 49:6\" href=\"/Isaiah.49.6\">Is 49:6</a>, especialmente do pecado <a data-ref=\"I Kings 16:31\" href=\"/I_Kings.16.31\">1 K 16:31</a> (inf. como sujeito), e (com <span dir=\"rtl\">מִן</span> comparativo) <a data-ref=\"Ezekiel 8:17\" href=\"/Ezekiel.8.17\">Ez 8:17</a>; <em>fácil</em> <a data-ref=\"II Kings 3:18\" href=\"/II_Kings.3.18\">2 K 3:18</a> (<span dir=\"rtl\">בְּעֵנַי</span>), <a data-ref=\"II Kings 20:10\" href=\"/II_Kings.20.10\">20:10</a> (com Inf.), <a data-ref=\"Proverbs 14:6\" href=\"/Proverbs.14.6\">Pr 14:6</a>; Part. (como subst.) com <span dir=\"rtl\">עַל</span> na expressão adverbial <span dir=\"rtl\">עַל־נְקַלָּה</span> <em>levemente</em>, isto é, superficialmente, <a data-ref=\"Jeremiah 6:14\" href=\"/Jeremiah.6.14\">Je 6:14</a>; <a data-ref=\"Jeremiah 8:11\" href=\"/Jeremiah.8.11\">8:11</a>. <strong>3.</strong>  <em>ser pouco estimado</em> <a data-ref=\"II Samuel 6:22\" href=\"/II_Samuel.6.22\">2 S 6:22</a> (‖ <span dir=\"rtl\">שָׁפָל</span>; op. <span dir=\"rtl\">אִכָּכֵ֑דָה</span>).<br><strong>Pi.</strong><sub>40</sub>  Perf. 3 ms. <span dir=\"rtl\">קִלֵּל</span> <a data-ref=\"II Samuel 19:22\" href=\"/II_Samuel.19.22\">2 S 19:22</a> +, etc.; Imperf. <span dir=\"rtl\">יְקַלֵּל</span> <a data-ref=\"Leviticus 20:9\" href=\"/Leviticus.20.9\">Lv 20:9</a> +, etc.; Imperat. ms. <span dir=\"rtl\">קַלֵּל</span> <a data-ref=\"II Samuel 16:10\" href=\"/II_Samuel.16.10\">2 S 16:10</a>; Inf. constr. <span dir=\"rtl\">קַלֵּל</span> <a data-ref=\"Genesis 8:21\" href=\"/Genesis.8.21\">Gn 8:21</a> <a data-ref=\"Joshua 24:9\" href=\"/Joshua.24.9\">Jos 24:9</a>, etc.; Part. <span dir=\"rtl\">מְקַלֵּל</span> <a data-ref=\"Exodus 21:17\" href=\"/Exodus.21.17\">Ex 21:17</a> +; suf. <span dir=\"rtl\">כֻּלֹּה מקללוני</span> <a data-ref=\"Jeremiah 15:10\" href=\"/Jeremiah.15.10\">Je 15:10</a>, leia-se <span dir=\"rtl\">מְקַלְלַוְנִי</span>! (Baer); erro por <span dir=\"rtl\">כֻּלְּהֶם קִלְלוּנִי</span> JDMich Gf Gie Du al., etc.;—<em>amaldiçoar</em> (propriamente <em>tornar desprezível</em>): <strong>1.</strong>  com acus. de pessoa humana <a data-ref=\"Exodus 21:17\" href=\"/Exodus.21.17\">Ex 21:17</a> (E), <a data-ref=\"Genesis 12:3\" href=\"/Genesis.12.3\">Gn 12:3</a> (J), <a data-ref=\"Leviticus 19:14\" href=\"/Leviticus.19.14\">Lv 19:14</a> (H), <a data-ref=\"Judges 9:27\" href=\"/Judges.9.27\">Ju 9:27</a>; <a data-ref=\"II Samuel 16:9\" href=\"/II_Samuel.16.9\">2 S 16:9</a> + 16 vezes; <span dir=\"rtl\">קִלְלַנִי קְלָלָה</span> <a data-ref=\"I Kings 2:8\" href=\"/I_Kings.2.8\">1 K 2:8</a>; obj. omitido <a data-ref=\"II Samuel 16:5\" href=\"/II_Samuel.16.5\">2 S 16:5</a>, <a data-ref=\"II Samuel 16:7\" href=\"/II_Samuel.16.7\">7</a>, <a data-ref=\"II Samuel 16:10\" href=\"/II_Samuel.16.10\">10</a>, <a data-ref=\"II Samuel 16:11\" href=\"/II_Samuel.16.11\">11</a>, <a data-ref=\"II Samuel 16:13\" href=\"/II_Samuel.16.13\">13</a> <a data-ref=\"Psalms 62:5\" href=\"/Psalms.62.5\">ψ 62:5</a>; <a data-ref=\"Psalms 109:28\" href=\"/Psalms.109.28\">109:28</a> (op. <span dir=\"rtl\">בֵּרַךְ</span>); acus. de pessoa + <span dir=\"rtl\">ב</span> de juramento <a data-ref=\"I Samuel 17:43\" href=\"/I_Samuel.17.43\">1 S 17:43</a>; <a data-ref=\"II Kings 2:24\" href=\"/II_Kings.2.24\">2 K 2:24</a>; com <span dir=\"rtl\">ב</span> de juramento isoladamente <a data-ref=\"Isaiah 8:21\" href=\"/Isaiah.8.21\">Is 8:21</a>. <strong>2.</strong>  com acus. de Deus <a data-ref=\"Exodus 22:27\" href=\"/Exodus.22.27\">Ex 22:27</a> (E), <a data-ref=\"Leviticus 24:15\" href=\"/Leviticus.24.15\">Lv 24:15</a> (H), <a data-ref=\"I Samuel 3:13\" href=\"/I_Samuel.3.13\">1 S 3:13</a> (lendo <span dir=\"rtl\">אֱלֹהִים</span> em lugar de <span dir=\"rtl\">לָהֶם</span>, 𝔊 Comm.), + (obj. omitido) <a data-ref=\"Leviticus 24:11\" href=\"/Leviticus.24.11\">Lv 24:11</a>, <a data-ref=\"Leviticus 24:14\" href=\"/Leviticus.24.14\">14</a>, <a data-ref=\"Leviticus 24:23\" href=\"/Leviticus.24.23\">23</a>. <strong>3.</strong>  com acus. de coisa <a data-ref=\"Genesis 8:21\" href=\"/Genesis.8.21\">Gn 8:21</a> (<span dir=\"rtl\">י׳</span> como sujeito), <a data-ref=\"Job 3:1\" href=\"/Job.3.1\">Jb 3:1</a>.<br>†<strong>Pu.</strong>  Imperf. 3 ms. <span dir=\"rtl\">יְקֻלָּ֑ל</span> <a data-ref=\"Isaiah 65:20\" href=\"/Isaiah.65.20\">Is 65:20</a> <em>ser amaldiçoado</em> pela morte; 3 fs. <span dir=\"rtl\">תְּקֻלַּל</span> <a data-ref=\"Job 24:18\" href=\"/Job.24.18\">Jb 24:18</a> a porção deles <em>é amaldiçoada;</em> Part. pl. suf. <span dir=\"rtl\">מְקֻלָּלָיו</span> <a data-ref=\"Psalms 37:22\" href=\"/Psalms.37.22\">ψ 37:22</a> <em>os amaldiçoados por ele</em> (op. <span dir=\"rtl\">מְבֹרָכָיו</span>).<br>†<strong>Hiph.</strong>  Perf. 3 ms. <span dir=\"rtl\">הֵקַל</span> <a data-ref=\"Isaiah 8:23\" href=\"/Isaiah.8.23\">Is 8:23</a>; 2 ms. suf. <span dir=\"rtl\">הֱקִלֹּתַנִי</span> <a data-ref=\"II Samuel 19:44\" href=\"/II_Samuel.19.44\">2 S 19:44</a> (van d. H. <span dir=\"rtl\">הֲ</span>-); 3 pl. <span dir=\"rtl\">הֵקַלּוּ</span> <a data-ref=\"Ezekiel 22:7\" href=\"/Ezekiel.22.7\">Ez 22:7</a>; Imperf. 3 ms. <span dir=\"rtl\">יָקֵל</span> <a data-ref=\"I Samuel 6:5\" href=\"/I_Samuel.6.5\">1 S 6:5</a>; Imperat. ms. <span dir=\"rtl\">הָקֵל</span> <a data-ref=\"Exodus 18:22\" href=\"/Exodus.18.22\">Ex 18:22</a> +; Inf. constr. id., <a data-ref=\"Isaiah 23:9\" href=\"/Isaiah.23.9\">Is 23:9</a> <a data-ref=\"Jonah 1:5\" href=\"/Jonah.1.5\">Jon 1:5</a>;— <strong>1.</strong>  <em>tornar leve, aliviar</em>, <span dir=\"rtl\">יָקֵל אֶת־יָדוֹ מֵעֲלֵיכֶם</span> <a data-ref=\"I Samuel 6:5\" href=\"/I_Samuel.6.5\">1 S 6:5</a> <em>ele aliviará sua mão de sobre vós;</em> com <span dir=\"rtl\">מֵעַל</span> de pessoa isoladamente, <em>aliviar de sobre</em> alguém, aliviar o fardo de alguém <a data-ref=\"Exodus 18:22\" href=\"/Exodus.18.22\">Ex 18:22</a> (E), <a data-ref=\"Jonah 1:5\" href=\"/Jonah.1.5\">Jon 1:5</a>; <a data-ref=\"I Kings 12:10\" href=\"/I_Kings.12.10\">1 K 12:10</a> = <a data-ref=\"II Chronicles 10:10\" href=\"/II_Chronicles.10.10\">2 Ch 10:10</a>; + <span dir=\"rtl\">מִן</span> partitivo <a data-ref=\"I Kings 12:4\" href=\"/I_Kings.12.4\">1 K 12:4</a>, <a data-ref=\"I Kings 12:9\" href=\"/I_Kings.12.9\">9</a> = <a data-ref=\"II Chronicles 10:4\" href=\"/II_Chronicles.10.4\">2 Ch 10:4</a>, <a data-ref=\"II Chronicles 10:9\" href=\"/II_Chronicles.10.9\">9</a>. <strong>2.</strong>  <em>tratar com desprezo</em>, acus. de pessoa <a data-ref=\"II Samuel 19:44\" href=\"/II_Samuel.19.44\">2 S 19:44</a>; <a data-ref=\"Isaiah 23:9\" href=\"/Isaiah.23.9\">Is 23:9</a>; <a data-ref=\"Ezekiel 22:7\" href=\"/Ezekiel.22.7\">Ez 22:7</a>; caus. direto <em>trazer desprezo, desonra</em> <a data-ref=\"Isaiah 8:23\" href=\"/Isaiah.8.23\">Is 8:23</a> (op. <span dir=\"rtl\">הִכְבִּיד</span>).<br>†<strong>Pilp.</strong>  Perf. 3 ms. <strong>1.</strong>  <em>sacudir</em> <span dir=\"rtl\">קִלְקַל בַּחִצִּים</span> <a data-ref=\"Ezekiel 21:26\" href=\"/Ezekiel.21.26\">Ez 21:26</a> (na adivinhação). <strong>2.</strong>  (peculiarmente) <em>afiar</em> <a data-ref=\"Ecclesiastes 10:10\" href=\"/Ecclesiastes.10.10\">Ec 10:10</a> (propriamente mover rapidamente de um lado para outro).<br>†<strong>Hithpalp.</strong>  reflex. de <strong>1:</strong> Perf. 3 pl. <span dir=\"rtl\">הִתְקַלְקָ֑לוּ</span> <a data-ref=\"Jeremiah 4:24\" href=\"/Jeremiah.4.24\">Je 4:24</a> colinas <em>se agitaram</em>, tremeram.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "[קָלַל82] v. ser leve, veloz, insignificante (prov. orig. ser leve; hebraico pós-bíblico [קָלַל], קַל, קִלֵּל = hebraico bíblico; assírio ḳalálu ii. desprezar, desonrar; assim Tel Am (apar. cananeísmo); árabe قَلَّ ser pequeno,",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08818-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8819,
@@ -257,7 +309,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08818-08820-fechamento-sublote1.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08818-08820-fechamento-sublote1.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8820,
@@ -272,7 +325,26 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08818-08820-fechamento-sublote1.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08818-08820-fechamento-sublote1.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8821,
+      "headword": "קָלָל",
+      "ref": "BDB, קָלָל",
+      "html": "† <big><span dir=\"rtl\">קָלָל</span></big>  <strong>adj. polido (</strong>de <em>leve, rápido</em> movimento de fricção?<strong>)</strong>;—<span dir=\"rtl\">נְחשֶׁת ק׳</span> <em>bronze polido</em> <a data-ref=\"Ezekiel 1:7\" href=\"/Ezekiel.1.7\">Ez 1:7</a>; <a data-ref=\"Daniel 10:6\" href=\"/Daniel.10.6\">Dn 10:6</a> (assim a maioria; Co, Ez, <span dir=\"rtl\">קַלּוֹת</span>, ao antepor <span dir=\"rtl\">כַּנְפֵיהֶם</span> do v. <a data-ref=\"Daniel 10:8\" href=\"/Daniel.10.8\">8</a>; Dn segue, então, o texto corrompido de Ez.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קָלָל adj. polido (de leve, rápido movimento de fricção?);—נְחשֶׁת ק׳ bronze polido Ez 1:7; Dn 10:6 (assim a maioria; Co, Ez, קַלּוֹת, ao antepor כַּנְפֵיהֶם do v. 8; Dn segue, então, o texto",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08821-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8822,
@@ -287,7 +359,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8823,
@@ -302,7 +375,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8824,
@@ -317,7 +391,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8825,
@@ -332,7 +407,26 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8826,
+      "headword": "קָלַס",
+      "ref": "BDB, קָלַס",
+      "html": "† <big><big>[<span dir=\"rtl\">קָלַס</span>]</big></big>  <strong>v. zombar, escarnecer (</strong><a data-ref=\"Ben Sira 11:4\" href=\"/Ben_Sira.11.4\">Ecclus 11:4</a> <span dir=\"rtl\">תקלס</span>, texto de Adler<sup>JQ xii (1900), 470</sup><strong>)</strong>;—<br><strong>Pi.</strong>  Inf. constr. <span dir=\"rtl\">לְקַלֵּס אֶתְנָן</span> <a data-ref=\"Ezekiel 16:31\" href=\"/Ezekiel.16.31\">Ez 16:31</a> <em>desdenhar o pagamento</em> (de Jerusalém sob a figura de prostituta), mas 𝔊 𝔖 Symm <em>recolher</em>, leia-se <span dir=\"rtl\">לִקְבֹּץ</span> Gr Toy Krae (ou <span dir=\"rtl\">לְלַקֵּט</span>, Co).<br><strong>Hithp.</strong>  <em>zombar, ridicularizar</em>, com <span dir=\"rtl\">ב</span> de pessoa, imperf. 3 ms. <span dir=\"rtl\">יִתְקַלָּ֑ס</span> <a data-ref=\"Habakkuk 1:10\" href=\"/Habakkuk.1.10\">Hb 1:10</a>; 3 mpl. <span dir=\"rtl\">יִתְקַלְּסוּ</span> <a data-ref=\"Ezekiel 22:5\" href=\"/Ezekiel.22.5\">Ez 22:5</a>, <span dir=\"rtl\">וַיִּת׳</span> <a data-ref=\"II Kings 2:23\" href=\"/II_Kings.2.23\">2 K 2:23</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [קָלַס] v. zombar, escarnecer (Ecclus 11:4 תקלס, texto de AdlerJQ xii (1900), 470);—Pi. Inf. constr. לְקַלֵּס אֶתְנָן Ez 16:31 desdenhar o pagamento (de Jerusalém sob a figura de prostituta), mas 𝔊",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08826-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8827,
@@ -347,7 +441,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8828,
@@ -362,22 +457,46 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8829,
+      "headword": "קָלַע",
+      "ref": "BDB, קָלַע",
+      "html": "† I. <big><big>[<span dir=\"rtl\">קָלַע</span>]</big></big>  <strong>v. lançar com funda, arremessar (</strong>Thes compara o árabe <span dir=\"rtl\">قَلِعَ</span> <em>estar sentado de modo instável</em> (veja-se também Frä <sup>224</sup>, Socin em Buhl<sup>Lex 13</sup>), <em>vacilar</em>, de onde <span dir=\"rtl\">قِلْعٌ</span> <em>vela</em> [de embarcação] (empréstimo Frä<sup>l.c.</sup>), aram. judaico <span dir=\"rtl\">קַלְעָא</span> id., hebraico bíblico e hebraico pós-bíblico <span dir=\"rtl\">קֶלַע</span> <em>cortina;</em> daí <em>arremessar, lançar com funda;</em> mas este talvez denom. (Socin<sup>l.c.</sup>) de <span dir=\"rtl\">قُلَّاعَةٌ</span> <em>torrão desprendido</em>, cf. siríaco <span dir=\"rtl\">ܩܽܘܠܳܥܳܐ</span> id. (Nö em Frä<sup>l.c.</sup>); árabe <span dir=\"rtl\">مِقْلَعٌ</span> <em>funda</em>, etíope መቅልዕ: id.<em>;</em> 𝔗 <span dir=\"rtl\">קְלַע</span> v. <em>lançar com funda</em>, siríaco s. <span dir=\"rtl\">ܩܶܠܥܳܐ</span> <em>funda</em><strong>)</strong>;—<br><strong>Qal</strong>  Pt. <span dir=\"rtl\">קֹלֵעַ בָּאֶבֶן אֶל־</span> <a data-ref=\"Judges 20:16\" href=\"/Judges.20.16\">Ju 20:16</a> <em>aquele que lança com funda</em> (<em>com</em>) <em>uma pedra contra</em> um cabelo; <span dir=\"rtl\">קוֹ׳</span> com ac. de pessoa <a data-ref=\"Jeremiah 10:18\" href=\"/Jeremiah.10.18\">Je 10:18</a> <em>lançarei fora com funda</em> os habitantes.<br><strong>Pi.</strong>  imperf. 3 ms. <span dir=\"rtl\">וַיִקַלַּע</span> <a data-ref=\"I Samuel 17:49\" href=\"/I_Samuel.17.49\">1 S 17:49</a> <em>e ele arremessou com a funda</em> (subentende-se a pedra); suf. <span dir=\"rtl\">יְקַלְּעֶנָּה <a data-bdbh-impresso=\"1\" data-ref=\"I Samuel 25:29\" href=\"/I.Samuel.25.29\">25:29</a></span> <em>ele lançará longe com funda</em> (vida do inimigo).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קָלַע I: verbo; Qal: lançar com funda, arremessar; Piel: arremessar com a funda, lançar longe",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08829-rascunho-retido.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 887: Depois de יְקַלְּעֶנָּה o livro traz 25:29 (1 S), antes de 'he shall sling away'.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8830,
       "headword": "קֶ֫לַע",
       "ref": "BDB, קֶ֫לַע",
-      "html": "† I. <big><span dir=\"rtl\">קֶ֫לַע</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>funda</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"I Samuel 17:50\" href=\"/I_Samuel.17.50\">1 S 17:50</a>, <span dir=\"rtl\">כַּף הַקָּ֑לַע</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">25:29</a> <em>cavidade da funda</em> (fig.); suf. <span dir=\"rtl\">קַלְעוֹ</span> <a data-ref=\"I Samuel 17:40\" href=\"/I_Samuel.17.40\">17:40</a>; <span dir=\"rtl\">אַבְנֵי־קָ֑לַע</span> <a data-ref=\"Job 41:20\" href=\"/Job.41.20\">Jb 41:20</a> 2, assim <span dir=\"rtl\">א׳ קְלָעִים</span> <a data-ref=\"II Chronicles 26:14\" href=\"/II_Chronicles.26.14\">2 Ch 26:14</a>; <span dir=\"rtl\">א׳־קֶלַע</span> <a data-ref=\"Zechariah 9:15\" href=\"/Zechariah.9.15\">Zc 9:15</a> é difícil: Marti<sup>Kau</sup> <span dir=\"rtl\">כְּא׳־ק׳</span>; We Now <span dir=\"rtl\">בְּנֵי ק׳</span> <em>filhos de</em>———?",
+      "html": "† I. <big><span dir=\"rtl\">קֶ֫לַע</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>funda</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"I Samuel 17:50\" href=\"/I_Samuel.17.50\">1 S 17:50</a>, <span dir=\"rtl\">כַּף הַקָּ֑לַע</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">25:29</a> <em>cavidade da funda</em> (fig.); suf. <span dir=\"rtl\">קַלְעוֹ</span> <a data-ref=\"I Samuel 17:40\" href=\"/I_Samuel.17.40\">17:40</a>; <span dir=\"rtl\">אַבְנֵי־קָ֑לַע</span> <a data-ref=\"Job 41:20\" href=\"/Job.41.20\">Jb 41:20</a> <em>pedras de funda</em>, assim <span dir=\"rtl\">א׳ קְלָעִים</span> <a data-ref=\"II Chronicles 26:14\" href=\"/II_Chronicles.26.14\">2 Ch 26:14</a>; <span dir=\"rtl\">א׳־קֶלַע</span> <a data-ref=\"Zechariah 9:15\" href=\"/Zechariah.9.15\">Zc 9:15</a> é difícil: Marti<sup>Kau</sup> <span dir=\"rtl\">כְּא׳־ק׳</span>; We Now <span dir=\"rtl\">בְּנֵי ק׳</span> <em>filhos de</em>———?",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. קֶ֫לַע s. [ m. ] funda ;—abs. ק׳ 1 S 17:50 , כַּף הַקָּ֑לַע 25:29 cavidade da funda (fig.); suf. קַלְעוֹ 17:40 ; אַבְנֵי־קָ֑לַע Jb 41:20 2, assim א׳ קְלָעִים 2 Ch 26:14 ; א׳־קֶלַע Zc 9:15 é difícil: Marti Kau כְּא׳־ק׳ ; We Now בְּנֵי ק׳ filhos de ———?",
+      "preview": "I. קֶ֫לַע: substantivo masculino; funda; cavidade da funda (fig.); pedras de funda; Zc 9:15 é difícil",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 887: Depois de Jb 41:20 o livro traz a glosa 'sling-stones', não um algarismo.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8831,
@@ -392,7 +511,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8832,
@@ -407,7 +527,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8833,
@@ -422,7 +543,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8834,
@@ -437,7 +559,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8835,
@@ -452,7 +575,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8836,
@@ -467,7 +591,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8837,
@@ -482,7 +607,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8838,
@@ -497,7 +623,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8839,
@@ -512,37 +639,58 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8840,
       "headword": "קמח",
       "ref": "BDB, קמח",
-      "html": "<big><big><span dir=\"rtl\">קמח</span></big></big>  <strong>(</strong>√ do seguinte; assírio <em>ḳamû</em>, talvez <em>esmagar, moer; ḳêmu farinha;</em> NH = BH, assim 𝔗 <span dir=\"rtl\">קִמְחָא</span>, siríaco <span dir=\"rtl\">ܩܰܡܚܳܐ</span>; árabe vulgar <span dir=\"rtl\">قَمْحٌ</span> <em>trigo;</em> etíope ቀምሕ: <em>produtos da terra, frutos, vegetais;</em> cf. egípcio <em>ḳamāḥ</em>, Bondi <sup>77</sup>, <em>ḳmḥ</em>, uma espécie de pão, Erman<sup>ZMG xivi (1892), 120</sup><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קמח</span></big></big>  <strong>(</strong>√ do seguinte; assírio <em>ḳamû</em>, talvez <em>esmagar, moer; ḳêmu farinha;</em> hebraico pós-bíblico = hebraico bíblico, assim 𝔗 <span dir=\"rtl\">קִמְחָא</span>, siríaco <span dir=\"rtl\">ܩܰܡܚܳܐ</span>; árabe vulgar <span dir=\"rtl\">قَمْحٌ</span> <em>trigo;</em> etíope ቀምሕ: <em>produtos da terra, frutos, vegetais;</em> cf. egípcio <em>ḳamāḥ</em>, Bondi <sup>77</sup>, <em>ḳmḥ</em>, uma espécie de pão, Erman<sup>ZMG xivi (1892), 120</sup><strong>)</strong>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "קמח ( √ do seguinte; assírio ḳamû , talvez esmagar, moer; ḳêmu farinha; NH = BH, assim 𝔗 קִמְחָא , siríaco ܩܰܡܚܳܐ ; árabe vulgar قَمْحٌ trigo; etíope ቀምሕ: produtos da terra, frutos, vegetais; cf. egípcio ḳamāḥ , Bondi 77 , ḳmḥ , uma espécie de pão, Erman ZMG xivi (1892), 120 ) .",
+      "preview": "קמח ( √ do seguinte; assírio ḳamû , talvez esmagar, moer; ḳêmu farinha; hebraico pós-bíblico = hebraico bíblico, assim 𝔗 קִמְחָא , siríaco ܩܰܡܚܳܐ ; árabe vulgar قَمْحٌ trigo; etíope ቀምሕ: produtos da terra, frutos, vegetais; cf. egípcio ḳamāḥ , Bondi 77 , ḳmḥ , uma espécie de pão, Erman ZMG xivi (1892), 120 ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8841,
+      "headword": "קֶ֫מַח",
+      "ref": "BDB, קֶ֫מַח",
+      "html": "† <big><span dir=\"rtl\">קֶ֫מַח</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>farinha, farinha moída</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"I Samuel 1:24\" href=\"/I_Samuel.1.24\">1 S 1:24</a> +, <span dir=\"rtl\">קָ֑מַח</span> <a data-ref=\"Isaiah 47:2\" href=\"/Isaiah.47.2\">Is 47:2</a>; constr. <span dir=\"rtl\">קֶמַח</span> <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">Nu 5:15</a>;—<a data-ref=\"Judges 6:19\" href=\"/Judges.6.19\">Ju 6:19</a> (ingrediente para bolos ázimos), <a data-ref=\"I Samuel 1:24\" href=\"/I_Samuel.1.24\">1 S 1:24</a>; <a data-ref=\"I Samuel 28:24\" href=\"/I_Samuel.28.24\">28:24</a>; <a data-ref=\"II Kings 4:41\" href=\"/II_Kings.4.41\">2 K 4:41</a>; definido por <span dir=\"rtl\">סֹלֶת</span> (veja-se) <a data-ref=\"Genesis 18:6\" href=\"/Genesis.18.6\">Gn 18:6</a>, distinto de <span dir=\"rtl\">סֹלֶת</span> <a data-ref=\"I Kings 5:2\" href=\"/I_Kings.5.2\">1 K 5:2</a>; de cevada (<span dir=\"rtl\">שְׂעֹרִים</span>) <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">Nu 5:15</a> (P), mas <a data-ref=\"II Samuel 17:28\" href=\"/II_Samuel.17.28\">2 S 17:28</a> + <span dir=\"rtl\">חִטִּם</span>, <span dir=\"rtl\">שְׂעֹרִים</span>, <span dir=\"rtl\">קָלִי</span>; + outros gêneros alimentícios <a data-ref=\"I Chronicles 12:41\" href=\"/I_Chronicles.12.41\">1 Ch 12:41</a> (van d. H. v <a data-ref=\"I Chronicles 12:40\" href=\"/I_Chronicles.12.40\">40</a>); guardado em um <span dir=\"rtl\">כַּד</span> <a data-ref=\"I Kings 17:12\" href=\"/I_Kings.17.12\">1 K 17:12</a>, <a data-ref=\"I Kings 17:14\" href=\"/I_Kings.17.14\">14</a>, <a data-ref=\"I Kings 17:16\" href=\"/I_Kings.17.16\">16</a>; obtido por moagem <a data-ref=\"Isaiah 47:2\" href=\"/Isaiah.47.2\">Is 47:2</a>; <span dir=\"rtl\">צֶמַח בְּלִי יַעֲשֶׂה ק׳</span> <a data-ref=\"Hosea 8:7\" href=\"/Hosea.8.7\">Ho 8:7</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קֶ֫מַח s.[m.] farinha, farinha moída;—abs. ק׳ 1 S 1:24 +, קָ֑מַח Is 47:2; constr. קֶמַח Nu 5:15;—Ju 6:19 (ingrediente para bolos ázimos), 1 S 1:24; 28:24; 2 K 4:41; definido por סֹלֶת (veja-se) Gn",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08841-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8842,
       "headword": "קָמַט",
       "ref": "BDB, קָמַט",
-      "html": "† <big><big>[<span dir=\"rtl\">קָמַט</span>]</big></big>  <strong>v. agarrar (</strong>NH id., <em>agarrar, prender, apertar;</em> árabe <span dir=\"rtl\">قَمَطَ</span> <em>atar conjuntamente;</em> aramaico <span dir=\"rtl\">קְמַט</span> = BH; <span dir=\"rtl\">ܩܡܰܛ</span> <em>agarrar, comprimir</em><strong>)</strong>;—<br><strong>Qal</strong>  imperf. 2 ms. suf. <span dir=\"rtl\">וַתִּקְמְטֵנִי</span> <a data-ref=\"Job 16:8\" href=\"/Job.16.8\">Jb 16:8</a> <em>e tu me agarraste</em>.<br><strong>Pu.</strong>  <em>ser arrebatado</em> (prematuramente) perf. 3 pl. <span dir=\"rtl\">קֻמְּטוּ</span> <a data-ref=\"Job 22:16\" href=\"/Job.22.16\">Jb 22:16</a>.",
+      "html": "† <big><big>[<span dir=\"rtl\">קָמַט</span>]</big></big>  <strong>v. agarrar (</strong>hebraico pós-bíblico id., <em>agarrar, prender, apertar;</em> árabe <span dir=\"rtl\">قَمَطَ</span> <em>atar conjuntamente;</em> aramaico <span dir=\"rtl\">קְמַט</span> = hebraico bíblico; <span dir=\"rtl\">ܩܡܰܛ</span> <em>agarrar, comprimir</em><strong>)</strong>;—<br><strong>Qal</strong>  imperf. 2 ms. suf. <span dir=\"rtl\">וַתִּקְמְטֵנִי</span> <a data-ref=\"Job 16:8\" href=\"/Job.16.8\">Jb 16:8</a> <em>e tu me agarraste</em>.<br><strong>Pu.</strong>  <em>ser arrebatado</em> (prematuramente) perf. 3 pl. <span dir=\"rtl\">קֻמְּטוּ</span> <a data-ref=\"Job 22:16\" href=\"/Job.22.16\">Jb 22:16</a>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† [ קָמַט ] v. agarrar ( NH id., agarrar, prender, apertar; árabe قَمَطَ atar conjuntamente; aramaico קְמַט = BH; ܩܡܰܛ agarrar, comprimir ) ;— Qal imperf. 2 ms. suf. וַתִּקְמְטֵנִי Jb 16:8 e tu me agarraste . Pu. ser arrebatado (prematuramente) perf. 3 pl. קֻמְּטוּ Jb 22:16 .",
+      "preview": "† [ קָמַט ] v. agarrar ( hebraico pós-bíblico id., agarrar, prender, apertar; árabe قَمَطَ atar conjuntamente; aramaico קְמַט = hebraico bíblico; ܩܡܰܛ agarrar, comprimir ) ;— Qal imperf. 2 ms. suf. וַתִּקְמְטֵנִי Jb 16:8 e tu me agarraste . Pu. ser arrebatado (prematuramente) perf. 3 pl. קֻמְּטוּ Jb 22:16 .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8843,
@@ -557,22 +705,24 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8844,
       "headword": "קָמַץ",
       "ref": "BDB, קָמַץ",
-      "html": "† <big><big><span dir=\"rtl\">קָמַץ</span></big></big>  <strong>v. encerrar na mão, agarrar (</strong>NH id. = BH; 𝔗 <span dir=\"rtl\">קְמַץ</span>; assírio <em>ḳimṣu, kinṣu</em>, é uma parte do corpo que ocorre aos pares, Meissn<sup>Suppl. 84</sup><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 ms. consec. <span dir=\"rtl\">וְקָמַץ</span> <a data-ref=\"Leviticus 2:2\" href=\"/Leviticus.2.2\">Lv 2:2</a>; <a data-ref=\"Leviticus 5:12\" href=\"/Leviticus.5.12\">5:12</a> (ambos com ac. <span dir=\"rtl\">מְלֹא קֻמְצוֹ</span> + <span dir=\"rtl\">מִן</span> de origem), <a data-ref=\"Numbers 5:26\" href=\"/Numbers.5.26\">Nu 5:26</a> (com ac. + <span dir=\"rtl\">מִן</span> de origem; todos P).",
+      "html": "† <big><big><span dir=\"rtl\">קָמַץ</span></big></big>  <strong>v. encerrar na mão, agarrar (</strong>hebraico pós-bíblico id. = hebraico bíblico; 𝔗 <span dir=\"rtl\">קְמַץ</span>; assírio <em>ḳimṣu, kinṣu</em>, é uma parte do corpo que ocorre aos pares, Meissn<sup>Suppl. 84</sup><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 ms. consec. <span dir=\"rtl\">וְקָמַץ</span> <a data-ref=\"Leviticus 2:2\" href=\"/Leviticus.2.2\">Lv 2:2</a>; <a data-ref=\"Leviticus 5:12\" href=\"/Leviticus.5.12\">5:12</a> (ambos com ac. <span dir=\"rtl\">מְלֹא קֻמְצוֹ</span> + <span dir=\"rtl\">מִן</span> de origem), <a data-ref=\"Numbers 5:26\" href=\"/Numbers.5.26\">Nu 5:26</a> (com ac. + <span dir=\"rtl\">מִן</span> de origem; todos P).",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† קָמַץ v. encerrar na mão, agarrar ( NH id. = BH; 𝔗 קְמַץ ; assírio ḳimṣu, kinṣu , é uma parte do corpo que ocorre aos pares, Meissn Suppl. 84 ) ;— Qal perf. 3 ms. consec. וְקָמַץ Lv 2:2 ; 5:12 (ambos com ac. מְלֹא קֻמְצוֹ + מִן de origem), Nu 5:26 (com ac. + מִן de origem; tod",
+      "preview": "† קָמַץ v. encerrar na mão, agarrar ( hebraico pós-bíblico id. = hebraico bíblico; 𝔗 קְמַץ ; assírio ḳimṣu, kinṣu , é uma parte do corpo que ocorre aos pares, Meissn Suppl. 84 ) ;— Qal perf. 3 ms. consec. וְקָמַץ Lv 2:2 ; 5:12 (ambos com ac. מְלֹא קֻמְצוֹ + מִן de origem), Nu 5:26 (com ac. + מִן de origem; tod",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8845,
@@ -587,7 +737,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8846,
@@ -602,7 +753,26 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8847,
+      "headword": "קִמּוֹשׂ",
+      "ref": "BDB, קִמּוֹשׂ",
+      "html": "† <big><span dir=\"rtl\">קִמּוֹשׂ</span></big>  <strong>s. m.</strong> <sup><a data-ref=\"Hosea 9:6\" href=\"/Hosea.9.6\">Ho 9:6</a></sup> <strong>col. cardos</strong> ou <strong>urtigas (</strong>𝔊 ἄκανθαι, cf. Ki; 𝔙 <em>urtica</em><strong>)</strong>;—abs. <span dir=\"rtl\">ק׳</span>, sinal de desolação, <a data-ref=\"Hosea 9:6\" href=\"/Hosea.9.6\">Ho 9:6</a> (> van d. H. <span dir=\"rtl\">קִימשׁ</span>; cf. Baer De<sup>Complut. Var. 28</sup>; ‖ <span dir=\"rtl\">חוֹחַ</span>), <a data-ref=\"Isaiah 34:13\" href=\"/Isaiah.34.13\">Is 34:13</a> (+ <span dir=\"rtl\">סִירִים</span>, <span dir=\"rtl\">חוֹחַ</span>); pl. (com <span dir=\"rtl\">נ</span> inserido, Thes Nö<sup>M 169, Anm. 3</sup> Löw <sup>194 Anm.</sup>) <span dir=\"rtl\">קִמְּשׂנִים</span> <a data-ref=\"Proverbs 24:31\" href=\"/Proverbs.24.31\">Pr 24:31</a> (> van d. H. <span dir=\"rtl\">קִמְּשׁוֹנִים</span>; ‖ <span dir=\"rtl\">חֲרֻלִּים</span>).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קִמּוֹשׂ s. m. Ho 9:6 col. cardos ou urtigas (𝔊 ἄκανθαι, cf. Ki; 𝔙 urtica);—abs. ק׳, sinal de desolação, Ho 9:6 (> van d. H. קִימשׁ; cf. Baer DeComplut. Var. 28; ‖ חוֹחַ), Is 34:13 (+ סִירִים,",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08847-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8848,
@@ -617,28 +787,30 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8849,
       "headword": "קנא",
       "ref": "BDB, קנא",
-      "html": "<big><big><span dir=\"rtl\">קנא</span></big></big>  <strong>(</strong>√ do seguinte; árabe <span dir=\"rtl\">قَنَاَ</span> <em>tornar-se intensamente vermelho</em> (ou <em>negro</em>), com tintura; NH <span dir=\"rtl\">קִנְאָה</span> <em>ciúme;</em> siríaco <span dir=\"rtl\">ܩܰܢܺܐܝ</span> <em>lividus fuit</em>, <span dir=\"rtl\">ܩܶܢܶܐܬܳܐ</span> <em>zelo, inveja</em> (raro); v. denom. NH <span dir=\"rtl\">קָנָא</span>, aramaico <span dir=\"rtl\">קְנָא</span>, etíope ቀንአ: todos <em>ter ciúme, ser zeloso</em><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קנא</span></big></big>  <strong>(</strong>√ do seguinte; árabe <span dir=\"rtl\">قَنَاَ</span> <em>tornar-se intensamente vermelho</em> (ou <em>negro</em>), com tintura; hebraico pós-bíblico <span dir=\"rtl\">קִנְאָה</span> <em>ciúme;</em> siríaco <span dir=\"rtl\">ܩܰܢܺܐܝ</span> <em>lividus fuit</em>, <span dir=\"rtl\">ܩܶܢܶܐܬܳܐ</span> <em>zelo, inveja</em> (raro); v. denom. hebraico pós-bíblico <span dir=\"rtl\">קָנָא</span>, aramaico <span dir=\"rtl\">קְנָא</span>, etíope ቀንአ: todos <em>ter ciúme, ser zeloso</em><strong>)</strong>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "קנא ( √ do seguinte; árabe قَنَاَ tornar-se intensamente vermelho (ou negro ), com tintura; NH קִנְאָה ciúme; siríaco ܩܰܢܺܐܝ lividus fuit , ܩܶܢܶܐܬܳܐ zelo, inveja (raro); v. denom. NH קָנָא , aramaico קְנָא , etíope ቀንአ: todos ter ciúme, ser zeloso ) .",
+      "preview": "קנא ( √ do seguinte; árabe قَنَاَ tornar-se intensamente vermelho (ou negro ), com tintura; hebraico pós-bíblico קִנְאָה ciúme; siríaco ܩܰܢܺܐܝ lividus fuit , ܩܶܢܶܐܬܳܐ zelo, inveja (raro); v. denom. hebraico pós-bíblico קָנָא , aramaico קְנָא , etíope ቀንአ: todos ter ciúme, ser zeloso ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8850,
       "headword": "קִנְאָה",
       "ref": "BDB, קִנְאָה",
-      "html": "† <big><span dir=\"rtl\">קִנְאָה</span></big>  <strong>s. f. ardor, zelo, ciúme (</strong>da cor produzida no rosto por emoção intensa<strong>)</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Numbers 5:14\" href=\"/Numbers.5.14\">Nu 5:14</a> +; constr. <span dir=\"rtl\">קִנְאַת</span> <a data-ref=\"Isaiah 9:6\" href=\"/Isaiah.9.6\">Is 9:6</a>; suf. <span dir=\"rtl\">קִנְאָתִי</span> <a data-ref=\"Numbers 25:11\" href=\"/Numbers.25.11\">Nu 25:11</a> +, etc.; pl. <span dir=\"rtl\">קְנָאֹת</span> <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">Nu 5:15</a>, <a data-ref=\"Numbers 5:18\" href=\"/Numbers.5.18\">18</a>, <a data-ref=\"Numbers 5:25\" href=\"/Numbers.5.25\">25</a>, <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">29</a>;—<br><strong>1.</strong>  <em>ardor</em> de <em>ciúme</em> do marido <a data-ref=\"Proverbs 6:34\" href=\"/Proverbs.6.34\">Pr 6:34</a>; <a data-ref=\"Proverbs 27:4\" href=\"/Proverbs.27.4\">27:4</a>; <span dir=\"rtl\">רוּחַ ק׳</span> <em>disposição ciumenta</em> <a data-ref=\"Numbers 5:14\" href=\"/Numbers.5.14\">Nu 5:14</a><sup>(×2)</sup>, <a data-ref=\"Numbers 5:30\" href=\"/Numbers.5.30\">30</a> (P); oferta por ciúme, <span dir=\"rtl\">מנחת ק׳</span> v <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">15</a>, <a data-ref=\"Numbers 5:18\" href=\"/Numbers.5.18\">18</a>, <a data-ref=\"Numbers 5:25\" href=\"/Numbers.5.25\">25</a> (P); <span dir=\"rtl\">תּוֹרַת הק׳</span> v <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">29</a> (P); de <em>rivalidade</em> <a data-ref=\"Ecclesiastes 4:4\" href=\"/Ecclesiastes.4.4\">Ec 4:4</a>; <a data-ref=\"Ecclesiastes 9:6\" href=\"/Ecclesiastes.9.6\">9:6</a>; Efraim contra Judá <a data-ref=\"Isaiah 11:13\" href=\"/Isaiah.11.13\">Is 11:13</a>; <em>amor ardente</em>, ‖ <span dir=\"rtl\">אהבה</span> <a data-ref=\"Song of Songs 8:6\" href=\"/Song_of_Songs.8.6\">Ct 8:6</a>.<br><strong>2.</strong>  ardor de <em>zelo:</em> <strong>a.</strong>  dos homens por Deus <a data-ref=\"Numbers 25:11\" href=\"/Numbers.25.11\">Nu 25:11</a><sup>(×2)</sup> (P) <a data-ref=\"II Kings 10:16\" href=\"/II_Kings.10.16\">2 K 10:16</a>; pela casa de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 69:10\" href=\"/Psalms.69.10\">ψ 69:10</a>. <strong>b.</strong>  de Deus por seu povo, especialmente em batalha <a data-ref=\"Isaiah 42:13\" href=\"/Isaiah.42.13\">Is 42:13</a>; <a data-ref=\"Isaiah 63:15\" href=\"/Isaiah.63.15\">63:15</a> <a data-ref=\"Zechariah 1:14\" href=\"/Zechariah.1.14\">Zc 1:14</a>; <a data-ref=\"Zechariah 8:2\" href=\"/Zechariah.8.2\">8:2</a>; <span dir=\"rtl\">מְעִיל ק׳</span> <a data-ref=\"Isaiah 59:17\" href=\"/Isaiah.59.17\">Is 59:17</a>; <span dir=\"rtl\">ק׳ י׳ תעשׂה זאת</span> <a data-ref=\"Isaiah 9:6\" href=\"/Isaiah.9.6\">9:6</a>; <a data-ref=\"Isaiah 37:32\" href=\"/Isaiah.37.32\">37:32</a> = <a data-ref=\"II Kings 19:31\" href=\"/II_Kings.19.31\">2 K 19:31</a>.<br><strong>3.</strong>  ardor de <em>ira:</em> <strong>a.</strong>  dos homens contra inimigos <a data-ref=\"Ezekiel 35:11\" href=\"/Ezekiel.35.11\">Ez 35:11</a> <a data-ref=\"Psalms 119:139\" href=\"/Psalms.119.139\">ψ 119:139</a>; <a data-ref=\"Job 5:2\" href=\"/Job.5.2\">Jb 5:2</a> (‖ <span dir=\"rtl\">כעשׂ</span>), <a data-ref=\"Proverbs 14:30\" href=\"/Proverbs.14.30\">Pr 14:30</a> (oposto a <span dir=\"rtl\">לֵב מַרְפֵּא</span>). <strong>b.</strong>  de Deus contra os homens, ‖ <span dir=\"rtl\">חֵמָה</span> <a data-ref=\"Ezekiel 5:13\" href=\"/Ezekiel.5.13\">Ez 5:13</a>; <a data-ref=\"Ezekiel 16:38\" href=\"/Ezekiel.16.38\">16:38</a>, <a data-ref=\"Ezekiel 16:42\" href=\"/Ezekiel.16.42\">42</a>; <a data-ref=\"Ezekiel 23:25\" href=\"/Ezekiel.23.25\">23:25</a>; <a data-ref=\"Ezekiel 36:6\" href=\"/Ezekiel.36.6\">36:6</a>; ‖ <span dir=\"rtl\">עֶבְרָה</span> <a data-ref=\"Ezekiel 38:19\" href=\"/Ezekiel.38.19\">38:19</a>; ‖ <span dir=\"rtl\">אַף</span> <a data-ref=\"Deuteronomy 29:19\" href=\"/Deuteronomy.29.19\">Dt 29:19</a>; + <span dir=\"rtl\">אֵשׁ</span> <a data-ref=\"Isaiah 26:11\" href=\"/Isaiah.26.11\">Is 26:11</a>; <a data-ref=\"Ezekiel 36:5\" href=\"/Ezekiel.36.5\">Ez 36:5</a>; <a data-ref=\"Zephaniah 1:18\" href=\"/Zephaniah.1.18\">Zp 1:18</a>; <a data-ref=\"Zephaniah 3:8\" href=\"/Zephaniah.3.8\">3:8</a> <a data-ref=\"Psalms 79:5\" href=\"/Psalms.79.5\">ψ 79:5</a>; <span dir=\"rtl\">סֵמֶל הַק׳ הַמַּקְנֶה</span> <a data-ref=\"Ezekiel 8:3\" href=\"/Ezekiel.8.3\">Ez 8:3</a> <em>a imagem da ira que provoca à ira;</em> <span dir=\"rtl\">ס׳ הק׳</span> somente, v. <a data-ref=\"Ezekiel 8:5\" href=\"/Ezekiel.8.5\">5</a>.",
+      "html": "† <big><span dir=\"rtl\">קִנְאָה</span></big>  <strong>s. f. ardor, zelo, ciúme (</strong>da cor produzida no rosto por emoção intensa<strong>)</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Numbers 5:14\" href=\"/Numbers.5.14\">Nu 5:14</a> +; constr. <span dir=\"rtl\">קִנְאַת</span> <a data-ref=\"Isaiah 9:6\" href=\"/Isaiah.9.6\">Is 9:6</a>; suf. <span dir=\"rtl\">קִנְאָתִי</span> <a data-ref=\"Numbers 25:11\" href=\"/Numbers.25.11\">Nu 25:11</a> +, etc.; pl. <span dir=\"rtl\">קְנָאֹת</span> <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">Nu 5:15</a>, <a data-ref=\"Numbers 5:18\" href=\"/Numbers.5.18\">18</a>, <a data-ref=\"Numbers 5:25\" href=\"/Numbers.5.25\">25</a>, <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">29</a>;—<br><strong>1.</strong>  <em>ardor</em> de <em>ciúme</em> do marido <a data-ref=\"Proverbs 6:34\" href=\"/Proverbs.6.34\">Pr 6:34</a>; <a data-ref=\"Proverbs 27:4\" href=\"/Proverbs.27.4\">27:4</a>; <span dir=\"rtl\">רוּחַ ק׳</span> <em>disposição ciumenta</em> <a data-ref=\"Numbers 5:14\" href=\"/Numbers.5.14\">Nu 5:14</a><sup>(×2)</sup>, <a data-ref=\"Numbers 5:30\" href=\"/Numbers.5.30\">30</a> (P); oferta por ciúme, <span dir=\"rtl\">מנחת ק׳</span> v <a data-ref=\"Numbers 5:15\" href=\"/Numbers.5.15\">15</a>, <a data-ref=\"Numbers 5:18\" href=\"/Numbers.5.18\">18</a>, <a data-ref=\"Numbers 5:25\" href=\"/Numbers.5.25\">25</a> (P); <span dir=\"rtl\">תּוֹרַת הק׳</span> v <a data-ref=\"Numbers 5:29\" href=\"/Numbers.5.29\">29</a> (P); de <em>rivalidade</em> <a data-ref=\"Ecclesiastes 4:4\" href=\"/Ecclesiastes.4.4\">Ec 4:4</a>; <a data-ref=\"Ecclesiastes 9:6\" href=\"/Ecclesiastes.9.6\">9:6</a>; Efraim contra Judá <a data-ref=\"Isaiah 11:13\" href=\"/Isaiah.11.13\">Is 11:13</a>; <em>amor ardente</em>, ‖ <span dir=\"rtl\">אהבה</span> <a data-ref=\"Song of Songs 8:6\" href=\"/Song_of_Songs.8.6\">Ct 8:6</a>.<br><strong>2.</strong>  ardor de <em>zelo:</em> <strong>a.</strong>  dos homens por Deus <a data-ref=\"Numbers 25:11\" href=\"/Numbers.25.11\">Nu 25:11</a><sup>(×2)</sup> (P) <a data-ref=\"II Kings 10:16\" href=\"/II_Kings.10.16\">2 K 10:16</a>; pela casa de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 69:10\" href=\"/Psalms.69.10\">ψ 69:10</a>. <strong>b.</strong>  de Deus por seu povo, especialmente em batalha <a data-ref=\"Isaiah 42:13\" href=\"/Isaiah.42.13\">Is 42:13</a>; <a data-ref=\"Isaiah 63:15\" href=\"/Isaiah.63.15\">63:15</a> <a data-ref=\"Zechariah 1:14\" href=\"/Zechariah.1.14\">Zc 1:14</a>; <a data-ref=\"Zechariah 8:2\" href=\"/Zechariah.8.2\">8:2</a>; <span dir=\"rtl\">מְעִיל ק׳</span> <a data-ref=\"Isaiah 59:17\" href=\"/Isaiah.59.17\">Is 59:17</a>; <span dir=\"rtl\">ק׳ י׳ תעשׂה זאת</span> <a data-ref=\"Isaiah 9:6\" href=\"/Isaiah.9.6\">9:6</a>; <a data-ref=\"Isaiah 37:32\" href=\"/Isaiah.37.32\">37:32</a> = <a data-ref=\"II Kings 19:31\" href=\"/II_Kings.19.31\">2 K 19:31</a>.<br><strong>3.</strong>  ardor de <em>ira:</em> <strong>a.</strong>  dos homens contra inimigos <a data-ref=\"Ezekiel 35:11\" href=\"/Ezekiel.35.11\">Ez 35:11</a> <a data-ref=\"Psalms 119:139\" href=\"/Psalms.119.139\">ψ 119:139</a>; <a data-ref=\"Job 5:2\" href=\"/Job.5.2\">Jb 5:2</a> (‖ <span dir=\"rtl\">כעשׂ</span>), <a data-ref=\"Proverbs 14:30\" href=\"/Proverbs.14.30\">Pr 14:30</a> (oposto a <span dir=\"rtl\">לֵב מַרְפֵּא</span>). <strong>b.</strong>  de Deus contra os homens, ‖ <span dir=\"rtl\">חֵמָה</span> <a data-ref=\"Ezekiel 5:13\" href=\"/Ezekiel.5.13\">Ez 5:13</a>; <a data-ref=\"Ezekiel 16:38\" href=\"/Ezekiel.16.38\">16:38</a>, <a data-ref=\"Ezekiel 16:42\" href=\"/Ezekiel.16.42\">42</a>; <a data-ref=\"Ezekiel 23:25\" href=\"/Ezekiel.23.25\">23:25</a>; <a data-ref=\"Ezekiel 36:6\" href=\"/Ezekiel.36.6\">36:6</a>; ‖ <span dir=\"rtl\">עֶבְרָה</span> <a data-ref=\"Ezekiel 38:19\" href=\"/Ezekiel.38.19\">38:19</a>; ‖ <span dir=\"rtl\">אַף</span> <a data-ref=\"Deuteronomy 29:19\" href=\"/Deuteronomy.29.19\">Dt 29:19</a>; + <span dir=\"rtl\">אֵשׁ</span> <a data-ref=\"Isaiah 26:11\" href=\"/Isaiah.26.11\">Is 26:11</a>; <a data-ref=\"Ezekiel 36:5\" href=\"/Ezekiel.36.5\">Ez 36:5</a>; <a data-ref=\"Zephaniah 1:18\" href=\"/Zephaniah.1.18\">Zp 1:18</a>; <a data-ref=\"Zephaniah 3:8\" href=\"/Zephaniah.3.8\">3:8</a> <a data-ref=\"Psalms 79:5\" href=\"/Psalms.79.5\">ψ 79:5</a>; <span dir=\"rtl\">סֵמֶל הַק׳ הַמַּקְנֶה</span> <a data-ref=\"Ezekiel 8:3\" href=\"/Ezekiel.8.3\">Ez 8:3</a> <em>a imagem da ira que provoca à ira;</em> <span dir=\"rtl\">ס׳ הק׳</span> sozinho v <a data-ref=\"Ezekiel 8:5\" href=\"/Ezekiel.8.5\">5</a>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -647,7 +819,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8851,
@@ -662,7 +835,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8852,
@@ -677,7 +851,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8853,
@@ -692,7 +867,26 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8854,
+      "headword": "קָנָה",
+      "ref": "BDB, קָנָה",
+      "html": "I. <big><big><span dir=\"rtl\">קָנָה</span></big></big><sub>84</sub><big></big>  <strong>v.</strong> obter, adquirir <strong>(</strong>hebraico pós-bíblico = hebraico bíblico; fenício (púnico) <span dir=\"rtl\">מקנא</span>, <em>propriedade</em> [em gado]; assírio <em>ḳanû, ganhar, adquirir</em>, Meissn<sup>Suppl. 85</sup>; árabe <span dir=\"rtl\">قَنَا</span> (<span dir=\"rtl\">و</span>, <span dir=\"rtl\">ى</span>) <em>adquirir, obter;</em> sabeu <span dir=\"rtl\">קני</span> <em>adquirir, possuir</em>, CIS <sup>iv, no. 89, 5, 6</sup>, <span dir=\"rtl\">קני</span> s. <em>propriedade</em> id. <sup>ib. no. 3, 8, 29, 3</sup>; etíope ቀነየ: <em>adquirir, subjugar;</em> aramaico <span dir=\"rtl\">קְנָא</span>, <span dir=\"rtl\">ܩܢܳܐ</span>, <em>adquirir</em><strong>)</strong>;—<br><strong>Qal</strong><sub>81</sub>  perf. 3 ms. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Genesis 25:10\" href=\"/Genesis.25.10\">Gn 25:10</a> +; suf. <span dir=\"rtl\">קָנֶ֑ךָ</span> <a data-ref=\"Deuteronomy 32:6\" href=\"/Deuteronomy.32.6\">Dt 32:6</a>, <span dir=\"rtl\">קָנָהוּ</span> <a data-ref=\"Leviticus 27:24\" href=\"/Leviticus.27.24\">Lv 27:24</a>; 3 fs. <span dir=\"rtl\">קָֽנְתָה</span> <a data-ref=\"Psalms 78:54\" href=\"/Psalms.78.54\">ψ 78:54</a>; 2 ms. <span dir=\"rtl\">קָנִיתָ</span> <a data-ref=\"Exodus 15:16\" href=\"/Exodus.15.16\">Ex 15:16</a> +, etc.; imperf. 3 ms. <span dir=\"rtl\">יִקְנֶה</span> <a data-ref=\"Leviticus 22:11\" href=\"/Leviticus.22.11\">Lv 22:11</a> +, <span dir=\"rtl\">וַיִּ֫קֶן</span> <a data-ref=\"Genesis 33:19\" href=\"/Genesis.33.19\">Gn 33:19</a> +, etc.; imperat. ms. <span dir=\"rtl\">קְנֵה</span> <a data-ref=\"Genesis 47:19\" href=\"/Genesis.47.19\">Gn 47:19</a> +; Inf. abs. <span dir=\"rtl\">קָנֹה</span> <a data-ref=\"Leviticus 25:14\" href=\"/Leviticus.25.14\">Lv 25:14</a> <a data-ref=\"I Chronicles 21:24\" href=\"/I_Chronicles.21.24\">1 Ch 21:24</a>, <span dir=\"rtl\">קָנוֹ</span> <a data-ref=\"II Samuel 24:24\" href=\"/II_Samuel.24.24\">2 S 24:24</a>; constr. <span dir=\"rtl\">קְנֹה</span> <a data-ref=\"Proverbs 16:16\" href=\"/Proverbs.16.16\">Pr 16:16</a>, <span dir=\"rtl\">קְנוֹת</span> <a data-ref=\"Proverbs 16:16\" href=\"/Proverbs.16.16\">Pr 16:16</a> +, etc.; Pt. <span dir=\"rtl\">קֹנֶה</span> <a data-ref=\"Deuteronomy 28:68\" href=\"/Deuteronomy.28.68\">Dt 28:68</a>, <span dir=\"rtl\">קוֹנֶה</span> <a data-ref=\"Proverbs 15:32\" href=\"/Proverbs.15.32\">Pr 15:32</a> +, etc.;— †<strong>1.</strong>  <em>obter, adquirir</em> (todos poét.): <strong>a.</strong>  de Deus como originador, criador, <span dir=\"rtl\">קֹנֵה שָׁמַיִם וָאָרֶץ</span> <a data-ref=\"Genesis 14:19\" href=\"/Genesis.14.19\">Gn 14:19</a>, <a data-ref=\"Genesis 14:22\" href=\"/Genesis.14.22\">22</a>, <a data-ref=\"Deuteronomy 32:6\" href=\"/Deuteronomy.32.6\">Dt 32:6</a> (Isr.), <a data-ref=\"Psalms 139:13\" href=\"/Psalms.139.13\">ψ 139:13</a> (<span dir=\"rtl\">כִּלְיֹתָ֑י</span>); <a data-ref=\"Proverbs 8:22\" href=\"/Proverbs.8.22\">Pr 8:22</a> (<span dir=\"rtl\">חכמה</span> veja-se). <strong>b.</strong>  de Deus como aquele que redime vitoriosamente seu povo <a data-ref=\"Exodus 15:16\" href=\"/Exodus.15.16\">Ex 15:16</a>; <a data-ref=\"Isaiah 11:11\" href=\"/Isaiah.11.11\">Is 11:11</a> <a data-ref=\"Psalms 74:2\" href=\"/Psalms.74.2\">ψ 74:2</a> (‖ <span dir=\"rtl\">גָּאַל</span>); obj. <span dir=\"rtl\">הַר־זֶה</span> <a data-ref=\"Psalms 78:54\" href=\"/Psalms.78.54\">78:54</a>. <strong>c.</strong>  de Eva, adquirindo, <span dir=\"rtl\">קַיִן</span>, <span dir=\"rtl\">אֶת־י׳</span> (isto é, <em>com o auxílio de</em>), <a data-ref=\"Genesis 4:1\" href=\"/Genesis.4.1\">Gn 4:1</a> (J). <strong>d.</strong>  de adquirir sabedoria, conhecimento (somente Pr): <a data-ref=\"Proverbs 1:5\" href=\"/Proverbs.1.5\">Pr 1:5</a>; <a data-ref=\"Proverbs 4:5\" href=\"/Proverbs.4.5\">4:5</a><sup>(×2)</sup>, <a data-ref=\"Proverbs 4:7\" href=\"/Proverbs.4.7\">7</a><sup>(×2)</sup>; <a data-ref=\"Proverbs 15:32\" href=\"/Proverbs.15.32\">15:32</a>; <a data-ref=\"Proverbs 16:16\" href=\"/Proverbs.16.16\">16:16</a><sup>(×2)</sup>; <a data-ref=\"Proverbs 17:16\" href=\"/Proverbs.17.16\">17:16</a>; <a data-ref=\"Proverbs 18:15\" href=\"/Proverbs.18.15\">18:15</a>; <a data-ref=\"Proverbs 19:8\" href=\"/Proverbs.19.8\">19:8</a>; <a data-ref=\"Proverbs 23:23\" href=\"/Proverbs.23.23\">23:23</a>. <strong>2.</strong>  em outros lugares <em>comprar</em> <a data-ref=\"Exodus 21:2\" href=\"/Exodus.21.2\">Ex 21:2</a> (E), <a data-ref=\"Genesis 47:20\" href=\"/Genesis.47.20\">Gn 47:20</a>, <a data-ref=\"Genesis 47:22\" href=\"/Genesis.47.22\">22</a> (J), <a data-ref=\"Genesis 50:13\" href=\"/Genesis.50.13\">50:13</a> (P), <a data-ref=\"Leviticus 27:24\" href=\"/Leviticus.27.24\">Lv 27:24</a> (P), <a data-ref=\"Deuteronomy 28:68\" href=\"/Deuteronomy.28.68\">Dt 28:68</a>; <a data-ref=\"Isaiah 24:2\" href=\"/Isaiah.24.2\">Is 24:2</a>; <a data-ref=\"Jeremiah 13:1\" href=\"/Jeremiah.13.1\">Je 13:1</a>; <a data-ref=\"Ezekiel 7:12\" href=\"/Ezekiel.7.12\">Ez 7:12</a> <a data-ref=\"Proverbs 20:14\" href=\"/Proverbs.20.14\">Pr 20:14</a> +; <span dir=\"rtl\">קֹנֶה</span> <em>proprietário</em>, como comprador <a data-ref=\"Leviticus 25:30\" href=\"/Leviticus.25.30\">Lv 25:30</a> (P); <a data-ref=\"Isaiah 1:3\" href=\"/Isaiah.1.3\">Is 1:3</a>; <a data-ref=\"Zechariah 11:5\" href=\"/Zechariah.11.5\">Zc 11:5</a> +.<br><strong>Niph.</strong>  <em>ser comprado:</em> perf. 3 ms. <span dir=\"rtl\">נִקְנָה</span> <a data-ref=\"Jeremiah 32:43\" href=\"/Jeremiah.32.43\">Je 32:43</a>; imperf. 3 mpl. <span dir=\"rtl\">יִקָּנוּ</span> v. <a data-ref=\"Jeremiah 32:15\" href=\"/Jeremiah.32.15\">15</a>.<br><strong>Hiph.</strong>  perf. 3 ms. suf. <span dir=\"rtl\">אָדָם הִקְנַנִי</span> <a data-ref=\"Zechariah 13:5\" href=\"/Zechariah.13.5\">Zc 13:5</a>; AV considera denom. de <span dir=\"rtl\">מִקְנֶה</span> <em>gado;</em> Thes RV Marti<sup>Kau</sup> Buhl <em>fez</em> (alguém) <em>comprar-me</em>, isto é, <em>tornou-me escravo;</em> &lt; We Now GASm leem <span dir=\"rtl\">אֲדָמָה קִנְיָנִי</span>.—Pt. <span dir=\"rtl\">מַקְנֶה</span> veja-se <a ,=\"\" data-ref=\"BDB, קנא\" dir=\"rtl\" href=\"/BDB,_קנא\">קנא</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I. קָנָה84 v. obter, adquirir (hebraico pós-bíblico = hebraico bíblico; Ph. (Pun.) מקנא, propriedade [em gado]; assírio ḳanû, ganhar, adquirir, MeissnSuppl. 85; árabe قَنَا (و, ى) adquirir, obter; Sab. קני adquirir, possuir, CIS",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08854-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8855,
@@ -707,7 +901,48 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8856,
+      "headword": "מִקְנֶה²",
+      "ref": "BDB, מִקְנֶה²",
+      "html": "<big><span dir=\"rtl\">מִקְנֶה</span></big><sub>76</sub>  <strong>s. m.</strong> <a data-ref=\"Exodus 10:26\" href=\"/Exodus.10.26\">Ex 10:26</a> <strong>gado</strong>;—abs. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Genesis 46:32\" href=\"/Genesis.46.32\">Gn 46:32</a> +; constr. <span dir=\"rtl\">מִקְנֵה</span> <a data-ref=\"Genesis 13:7\" href=\"/Genesis.13.7\">Gn 13:7</a> +; suf. <span dir=\"rtl\">מִקְנֵהוּ</span> <a data-ref=\"Genesis 3:18\" href=\"/Genesis.3.18\">Gn 3:18</a> +, <span dir=\"rtl\">מִקְנֶיךָ</span> <a data-ref=\"Isaiah 30:23\" href=\"/Isaiah.30.23\">Is 30:23</a> (Ges<sup>§ 93 ss</sup>), etc.; pl. suf. (mas veja-se Kö<sup>ii. 112 f.</sup>) <span dir=\"rtl\">מִקְנַי</span> <a data-ref=\"Exodus 17:3\" href=\"/Exodus.17.3\">Ex 17:3</a> +, <span dir=\"rtl\">מִקְנֵיכֶם</span> <a data-ref=\"Genesis 47:16\" href=\"/Genesis.47.16\">Gn 47:16</a> +, etc.;—<br><strong>1.</strong>  <em>gado</em> em geral, incluindo vacas, ovelhas, cavalos, jumentos, camelos (quaisquer ou todos eles), como animais domésticos passíveis de compra, <a data-ref=\"Genesis 47:16\" href=\"/Genesis.47.16\">Gn 47:16</a><sup>(×2)</sup>, <a data-ref=\"Genesis 47:17\" href=\"/Genesis.47.17\">17</a><sup>(×2)</sup>; <a data-ref=\"Exodus 9:3\" href=\"/Exodus.9.3\">Ex 9:3</a> + (J), <a data-ref=\"Exodus 10:26\" href=\"/Exodus.10.26\">10:26</a> (E), <a data-ref=\"Deuteronomy 3:19\" href=\"/Deuteronomy.3.19\">Dt 3:19</a> (não em P), <a data-ref=\"Job 1:3\" href=\"/Job.1.3\">Jb 1:3</a> <a data-ref=\"Psalms 78:48\" href=\"/Psalms.78.48\">ψ 78:48</a> <a data-ref=\"Jeremiah 9:9\" href=\"/Jeremiah.9.9\">Je 9:9</a>; <a data-ref=\"I Chronicles 5:12\" href=\"/I_Chronicles.5.12\">1 Ch 5:12</a> +; assim prov. <span dir=\"rtl\">ישֵׁב אֹהֶל וּמִקְנֶה</span> <a data-ref=\"Genesis 4:20\" href=\"/Genesis.4.20\">Gn 4:20</a> (J) dos nômades, <span dir=\"rtl\">מִקְנֵה הַבְּהֵמָה</span> <a data-ref=\"Genesis 47:18\" href=\"/Genesis.47.18\">Gn 47:18</a> (J).<br><strong>2.</strong>  especif. de vacas, ovelhas e cabras em rebanhos <a data-ref=\"Genesis 13:2\" href=\"/Genesis.13.2\">Gn 13:2</a> (J), <a data-ref=\"Genesis 31:9\" href=\"/Genesis.31.9\">31:9</a> (E), v <a data-ref=\"Genesis 31:18\" href=\"/Genesis.31.18\">18</a> <a data-ref=\"Genesis 36:7\" href=\"/Genesis.36.7\">36:7</a>; <a data-ref=\"Genesis 46:6\" href=\"/Genesis.46.6\">46:6</a> <a data-ref=\"Numbers 32:1\" href=\"/Numbers.32.1\">Nu 32:1</a> (todos P), <a data-ref=\"Isaiah 30:23\" href=\"/Isaiah.30.23\">Is 30:23</a> +; <span dir=\"rtl\">אַנְשֵׁי מ׳</span> <a data-ref=\"Genesis 46:32\" href=\"/Genesis.46.32\">Gn 46:32</a>, <a data-ref=\"Genesis 46:34\" href=\"/Genesis.46.34\">34</a> (J), <span dir=\"rtl\">שָׂרֵי מ׳</span> <a data-ref=\"Genesis 47:6\" href=\"/Genesis.47.6\">Gn 47:6</a> (P), cf. <a data-ref=\"I Chronicles 28:1\" href=\"/I_Chronicles.28.1\">1 Ch 28:1</a>; <span dir=\"rtl\">רֹעֵי מ׳</span> <a data-ref=\"Genesis 13:7\" href=\"/Genesis.13.7\">Gn 13:7</a><sup>(×2)</sup> (J); distinto de <span dir=\"rtl\">בְּהֵמָה</span> <a data-ref=\"Numbers 31:9\" href=\"/Numbers.31.9\">Nu 31:9</a> (P), <a data-ref=\"Numbers 32:26\" href=\"/Numbers.32.26\">32:26</a>; <a data-ref=\"II Kings 3:17\" href=\"/II_Kings.3.17\">2 K 3:17</a>; de <span dir=\"rtl\">קנין</span> <a data-ref=\"Joshua 14:4\" href=\"/Joshua.14.4\">Jos 14:4</a> (P); <a data-ref=\"Ezekiel 38:12\" href=\"/Ezekiel.38.12\">Ez 38:12</a>, <a data-ref=\"Ezekiel 38:13\" href=\"/Ezekiel.38.13\">13</a>; de ambos <a data-ref=\"Genesis 34:23\" href=\"/Genesis.34.23\">Gn 34:23</a>; <a data-ref=\"Genesis 36:6\" href=\"/Genesis.36.6\">36:6</a> (P); <span dir=\"rtl\">מ׳ צאן ובקר</span> <a data-ref=\"II Chronicles 32:29\" href=\"/II_Chronicles.32.29\">2 Ch 32:29</a> <span dir=\"rtl\">מ׳ בקר וצאן</span> <a data-ref=\"Ecclesiastes 2:7\" href=\"/Ecclesiastes.2.7\">Ec 2:7</a>; <span dir=\"rtl\">מ׳ צאן ומ׳ בקר</span> <a data-ref=\"Genesis 26:14\" href=\"/Genesis.26.14\">Gn 26:14</a>; <a data-ref=\"Genesis 47:17\" href=\"/Genesis.47.17\">47:17</a> (J); somente ovelhas <a data-ref=\"Genesis 29:7\" href=\"/Genesis.29.7\">Gn 29:7</a> (J); <a data-ref=\"Numbers 32:16\" href=\"/Numbers.32.16\">Nu 32:16</a> (E).—<span dir=\"rtl\">מִקְנֵה הַשָּׂדֶה</span> <a data-ref=\"Genesis 49:32\" href=\"/Genesis.49.32\">Gn 49:32</a> (P) leia-se <span dir=\"rtl\">מִקְנַת</span>; <span dir=\"rtl\">מִקְנֶה אַף עַל עוֹלֶה</span> <a data-ref=\"Job 36:33\" href=\"/Job.36.33\">Jb 36:33</a> leia-se <span dir=\"rtl\">מַקְנֶה</span> (<strong>Hiph.</strong> Pt.), ou <span dir=\"rtl\">מְקַנֶּה</span> (<strong>Pi.</strong> Pt.) metapl. de <span dir=\"rtl\">קנא</span>, Hi Bö Di Du; <a data-ref=\"I Samuel 30:20\" href=\"/I_Samuel.30.20\">1 S 30:20</a> suprimem <span dir=\"rtl\">הַמּ׳</span> 𝔊 We Dr al., veja-se especialmente HPS.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "מִקְנֶה76 s. m. Ex 10:26 gado;—abs. מ׳ Gn 46:32 +; constr. מִקְנֵה Gn 13:7 +; suf. מִקְנֵהוּ Gn 3:18 +, מִקְנֶיךָ Is 30:23 (Ges§ 93 ss), etc.; pl. suf. (mas veja-se Köii. 112 f.) מִקְנַי Ex 17:3 +,",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08856-rascunho-retido.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 889: Acepção 1: 'Je 9:9 1 Ch 5:21 +'; Jb 36:33 é citado como מִקְנֶה אַף עַל עוֹלֶה; o próprio livro traz Gn 3:18 no cabeçalho.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8857,
+      "headword": "מִקְנָה",
+      "ref": "BDB, מִקְנָה",
+      "html": "† <big><span dir=\"rtl\">מִקְנָה</span></big>  <strong>s. f. compra</strong>;—abs. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Genesis 23:18\" href=\"/Genesis.23.18\">Gn 23:18</a> +; constr. <span dir=\"rtl\">מִקְנַת</span> <a data-ref=\"Genesis 17:12\" href=\"/Genesis.17.12\">Gn 17:12</a> +; suf. <span dir=\"rtl\">מִקְנָתוֹ</span> <a data-ref=\"Leviticus 25:16\" href=\"/Leviticus.25.16\">Lv 25:16</a> +;—<br><strong>1.</strong>  <em>compra</em>, <span dir=\"rtl\">מִקְנַת כֶּסֶף</span> <a data-ref=\"Genesis 17:12\" href=\"/Genesis.17.12\">Gn 17:12</a>, <a data-ref=\"Genesis 17:13\" href=\"/Genesis.17.13\">13</a>, <a data-ref=\"Genesis 17:23\" href=\"/Genesis.17.23\">23</a>, <a data-ref=\"Genesis 17:27\" href=\"/Genesis.17.27\">27</a>; <a data-ref=\"Exodus 12:44\" href=\"/Exodus.12.44\">Ex 12:44</a> (todos P); <span dir=\"rtl\">סֵפֶר הַמּ׳</span> <em>documento de compra</em> <a data-ref=\"Jeremiah 32:11\" href=\"/Jeremiah.32.11\">Je 32:11</a>, <a data-ref=\"Jeremiah 32:12\" href=\"/Jeremiah.32.12\">12</a><sup>(×2)</sup>, <a data-ref=\"Jeremiah 32:14\" href=\"/Jeremiah.32.14\">14</a>, <a data-ref=\"Jeremiah 32:16\" href=\"/Jeremiah.32.16\">16</a>.<br><strong>2.</strong>  <em>preço de compra</em>, <a data-ref=\"Leviticus 25:16\" href=\"/Leviticus.25.16\">Lv 25:16</a><sup>(×2)</sup>, <a data-ref=\"Leviticus 25:51\" href=\"/Leviticus.25.51\">51</a>; <a data-ref=\"Leviticus 27:22\" href=\"/Leviticus.27.22\">27:22</a> (P).<br><strong>3.</strong>  <em>posse</em> (obtida por compra), <span dir=\"rtl\">לְמִקְנָה</span> <a data-ref=\"Genesis 23:18\" href=\"/Genesis.23.18\">Gn 23:18</a> (P).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "מִקְנָה: substantivo feminino; 1. compra, documento de compra; 2. preço de compra; 3. posse obtida por compra",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08857-rascunho-retido.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 889: Acepção 2: 'purchase-price, Lv 25:16.16.51 27:22 (P)'.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8858,
@@ -722,22 +957,42 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8859,
       "headword": "קנה",
       "ref": "BDB, קנה",
-      "html": "II. <big><big><span dir=\"rtl\">קנה</span></big></big>  <strong>(</strong>√ do seguinte; cf. assírio <em>ḳanû, cana;</em> árabe <span dir=\"rtl\">قَنَاةٌ</span> <em>haste de lança;</em> etíope ቀኖት: <em>aguilhão;</em> NH <span dir=\"rtl\">קָנֶה</span>, aramaico <span dir=\"rtl\">קַנְיָא</span>, <span dir=\"rtl\">ܩܰܢܝܳܐ</span>, todos = BH. Daí gr. κάννα, κάνης, também κάνεον <em>cesto</em> (Lewy<sup>Fremdw. 99</sup>), Lat. <em>canna</em>.<strong>)</strong>.",
+      "html": "II. <big><big><span dir=\"rtl\">קנה</span></big></big>  <strong>(</strong>√ do seguinte; cf. assírio <em>ḳanû, cana;</em> árabe <span dir=\"rtl\">قَنَاةٌ</span> <em>haste de lança;</em> etíope ቀኖት: <em>aguilhão;</em> hebraico pós-bíblico <span dir=\"rtl\">קָנֶה</span>, aramaico <span dir=\"rtl\">קַנְיָא</span>, <span dir=\"rtl\">ܩܰܢܝܳܐ</span>, todos = hebraico bíblico. Daí gr. κάννα, κάνης, também κάνεον <em>cesto</em> (Lewy<sup>Fremdw. 99</sup>), Lat. <em>canna</em>.<strong>)</strong>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "II. קנה ( √ do seguinte; cf. assírio ḳanû, cana; árabe قَنَاةٌ haste de lança; etíope ቀኖት: aguilhão; NH קָנֶה , aramaico קַנְיָא , ܩܰܢܝܳܐ , todos = BH. Daí gr. κάννα, κάνης, também κάνεον cesto (Lewy Fremdw. 99 ), Lat. canna . ) .",
+      "preview": "II. קנה ( √ do seguinte; cf. assírio ḳanû, cana; árabe قَنَاةٌ haste de lança; etíope ቀኖት: aguilhão; hebraico pós-bíblico קָנֶה , aramaico קַנְיָא , ܩܰܢܝܳܐ , todos = hebraico bíblico. Daí gr. κάννα, κάνης, também κάνεον cesto (Lewy Fremdw. 99 ), Lat. canna . ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08841-08860-fechamento-sublote3.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8860,
+      "headword": "קָנֶה",
+      "ref": "BDB, קָנֶה",
+      "html": "<big><span dir=\"rtl\">קָנֶה</span></big><sub>62</sub>  <strong>s. m.</strong> <a data-ref=\"Genesis 41:5\" href=\"/Genesis.41.5\">Gn 41:5</a> <strong>haste, cana</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"I Kings 14:15\" href=\"/I_Kings.14.15\">1 K 14:15</a> +; constr. <span dir=\"rtl\">קְנֵה</span> <a data-ref=\"Ezekiel 40:3\" href=\"/Ezekiel.40.3\">Ez 40:3</a> +; suf. <span dir=\"rtl\">קָנָהּ</span> <a data-ref=\"Exodus 25:31\" href=\"/Exodus.25.31\">Ex 25:31</a>; <a data-ref=\"Exodus 37:17\" href=\"/Exodus.37.17\">37:17</a> = <span dir=\"rtl\">קָנָהֿ</span> (Ges<sup>§ 91 e</sup>) <a data-ref=\"Job 31:22\" href=\"/Job.31.22\">Jb 31:22</a>; pl. <span dir=\"rtl\">קָנִים</span> <a data-ref=\"Exodus 25:32\" href=\"/Exodus.25.32\">Ex 25:32</a> +; constr. <span dir=\"rtl\">קְנֵי</span> <a data-ref=\"Exodus 37:18\" href=\"/Exodus.37.18\">37:18</a> +; suf. <span dir=\"rtl\">קְנֹתָם</span> <a data-ref=\"Exodus 25:36\" href=\"/Exodus.25.36\">25:36</a>; <a data-ref=\"Exodus 37:22\" href=\"/Exodus.37.22\">37:22</a>;—<br>†<strong>1.</strong>  <em>haste</em> de cereal <a data-ref=\"Genesis 41:5\" href=\"/Genesis.41.5\">Gn 41:5</a>, <a data-ref=\"Genesis 41:22\" href=\"/Genesis.41.22\">22</a> (E).<br>†<strong>2.</strong>  <strong> planta aquática, cana</strong>, <a data-ref=\"I Kings 14:15\" href=\"/I_Kings.14.15\">1 K 14:15</a>; <a data-ref=\"Isaiah 19:6\" href=\"/Isaiah.19.6\">Is 19:6</a> (+ <span dir=\"rtl\">סוּף</span>), <a data-ref=\"Isaiah 35:7\" href=\"/Isaiah.35.7\">35:7</a> (+ <span dir=\"rtl\">גֹּמֶא</span>); col., <span dir=\"rtl\">חַיַּת ק׳</span> <a data-ref=\"Psalms 68:31\" href=\"/Psalms.68.31\">ψ 68:31</a> <em>animais de</em> (<em>as</em>) <em>canas</em> (que habitam entre elas), cf. <span dir=\"rtl\">בְּסֵתֶר ק׳ וּבִצָּה</span> <a data-ref=\"Job 40:21\" href=\"/Job.40.21\">Jb 40:21</a>; <span dir=\"rtl\">מִשְׁעֶנֶת הַקּ׳ הָרָצוּץ</span> <a data-ref=\"II Kings 18:21\" href=\"/II_Kings.18.21\">2 K 18:21</a> = <a data-ref=\"Isaiah 36:6\" href=\"/Isaiah.36.6\">Is 36:6</a>, <span dir=\"rtl\">מִשׁ׳ ק׳</span> <a data-ref=\"Ezekiel 29:6\" href=\"/Ezekiel.29.6\">Ez 29:6</a>, todos fig. de apoio fraco; cf. <span dir=\"rtl\">ק׳ רָצוּץ</span> <a data-ref=\"Isaiah 42:3\" href=\"/Isaiah.42.3\">Is 42:3</a> (poupada por <span dir=\"rtl\">עבד י׳</span>)<br>†<strong>3.</strong>  <em>cálamo</em>, cana aromática, <span dir=\"rtl\">ק׳ הַטּוֹב</span> <a data-ref=\"Jeremiah 6:20\" href=\"/Jeremiah.6.20\">Je 6:20</a> (Ges<sup>§ 126 w</sup>), <span dir=\"rtl\">ק׳־בֹשֶׁם</span> <a data-ref=\"Exodus 30:23\" href=\"/Exodus.30.23\">Ex 30:23</a> (P); <span dir=\"rtl\">ק׳</span> isolado <a data-ref=\"Ezekiel 27:19\" href=\"/Ezekiel.27.19\">Ez 27:19</a>; <a data-ref=\"Isaiah 43:24\" href=\"/Isaiah.43.24\">Is 43:24</a>; <a data-ref=\"Song of Songs 4:14\" href=\"/Song_of_Songs.4.14\">Ct 4:14</a>.<br><strong>4.</strong>  sentidos derivados: †<strong>a.</strong>  <em>vara de medir</em>, <span dir=\"rtl\">קְנֵה הַמִּדָּה</span> <a data-ref=\"Ezekiel 40:3\" href=\"/Ezekiel.40.3\">Ez 40:3</a>, <a data-ref=\"Ezekiel 40:5\" href=\"/Ezekiel.40.5\">5</a> (<a data-ref=\"Ezekiel 40:6\" href=\"/Ezekiel.40.6\">6</a> côvados de comprimento, veja-se <a data-ref=\"BDB, אַמָּה\" href=\"/BDB,_אַמָּה\", dir=\"rtl\">אַמָּה</a>) <a data-ref=\"Ezekiel 42:16\" href=\"/Ezekiel.42.16\">42:16</a><sup>(×2)</sup>, <a data-ref=\"Ezekiel 42:17\" href=\"/Ezekiel.42.17\">17</a>, <a data-ref=\"Ezekiel 42:18\" href=\"/Ezekiel.42.18\">18</a>, <a data-ref=\"Ezekiel 42:19\" href=\"/Ezekiel.42.19\">19</a>. <strong>b.</strong>  unidade de medida, <em>cana</em> (de 6 côvados, como o assírio <em>ḳanû</em>) <a data-ref=\"Ezekiel 40:5\" href=\"/Ezekiel.40.5\">Ez 40:5</a><sup>(×2)</sup> + 10 vezes <a data-ref=\"Ezekiel 40:40\" href=\"/Ezekiel.40.40\">40</a>, <a data-ref=\"Ezekiel 40:42\" href=\"/Ezekiel.40.42\">42</a>, + <span dir=\"rtl\">מְלוֹ הַקּ׳</span> <a data-ref=\"Ezekiel 41:8\" href=\"/Ezekiel.41.8\">41:8</a> <em>cana inteira</em> (enfát.). †<strong>c.</strong>  <em>travessa</em> de balança, pela própria balança <a data-ref=\"Isaiah 46:6\" href=\"/Isaiah.46.6\">Is 46:6</a>. †<strong>d.</strong>  <em>haste</em> do candelabro <a data-ref=\"Exodus 25:31\" href=\"/Exodus.25.31\">Ex 25:31</a> = <a data-ref=\"Exodus 37:17\" href=\"/Exodus.37.17\">37:17</a> (P). <strong>e.</strong>  <em>braços</em> dele, <a data-ref=\"Exodus 25:32\" href=\"/Exodus.25.32\">Ex 25:32</a><sup>(×3)</sup> = <a data-ref=\"Exodus 37:18\" href=\"/Exodus.37.18\">37:18</a><sup>(×3)</sup> + 16 vezes <a data-ref=\"Exodus 25:25\" href=\"/Exodus.25.25\">25</a>, <a data-ref=\"Exodus 25:37\" href=\"/Exodus.25.37\">37</a> (todos P). †<strong>f.</strong>  <em>articulação do ombro</em>, <a data-ref=\"Job 31:22\" href=\"/Job.31.22\">Jb 31:22</a> (‖ <span dir=\"rtl\">שְׁכֶם</span>).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קָנֶה62 s. m. Gn 41:5 haste, cana;—abs. ק׳ 1 K 14:15 +; constr. קְנֵה Ez 40:3 +; suf. קָנָהּ Ex 25:31; 37:17 = קָנָהֿ (Ges§ 91 e) Jb 31:22; pl. קָנִים Ex 25:32 +; constr. קְנֵי 37:18 +; suf. קְנֹתָם",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08860-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8861,
@@ -752,7 +1007,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8862,
@@ -767,7 +1023,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8863,
@@ -782,7 +1039,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8864,
@@ -797,13 +1055,14 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8865,
       "headword": "קִנָּמוֹן",
       "ref": "BDB, קִנָּמוֹן",
-      "html": "† <big><span dir=\"rtl\">קִנָּמוֹן</span></big>  <strong>s. m. canela (</strong>prov. palavra estrangeira, vinda com a coisa de remoto Oriente, cf. MʾLean-ThDyer<sup>Ency. Bib. s.v.</sup>; compare-se com o malaio <em>kainamanis</em> por Röd<sup>ThesAdd. 111</sup>, <em>kāyü mānĭs</em> Lewy<sup>Fremdw. 37</sup>, mas somente <em>Kāyu, madeira</em>, dado por Scott<sup>Mal. Words in Eng. JAOS xvii, xviii (1896, 1897)</sup>; gr. κιννάμων do hebraico (contra Lag<sup>BN 199</sup>)<strong>)</strong>;—casca fragrante usada como especiaria: abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Proverbs 7:17\" href=\"/Proverbs.7.17\">Pr 7:17</a>; <a data-ref=\"Song of Songs 4:14\" href=\"/Song_of_Songs.4.14\">Ct 4:14</a>; constr. <span dir=\"rtl\">קִנְּמָן־בֶּשֶׂם</span> <a data-ref=\"Exodus 30:23\" href=\"/Exodus.30.23\">Ex 30:23</a> (P) <em>canela de odor agradável</em>.—Veja-se também Houghton-Tr<sup>Smith DB s.v.</sup> Post<sup>Hastings DB s.v.</sup>.",
+      "html": "† <big><span dir=\"rtl\">קִנָּמוֹן</span></big>  <strong>s. m. canela (</strong>prov. palavra estrangeira, vinda com a própria coisa do Oriente remoto, cf. MʾLean-ThDyer<sup>Ency. Bib. s.v.</sup>; comparada com o malaio <em>kainamanis</em> por Röd<sup>ThesAdd. 111</sup>, <em>kāyü mānĭs</em> Lewy<sup>Fremdw. 37</sup>, mas somente <em>Kāyu, madeira</em>, dado por Scott<sup>Mal. Words in Eng. JAOS xvii, xviii (1896, 1897)</sup>; gr. κιννάμων do hebraico (contra Lag<sup>BN 199</sup>)<strong>)</strong>;—casca fragrante usada como especiaria: abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Proverbs 7:17\" href=\"/Proverbs.7.17\">Pr 7:17</a>; <a data-ref=\"Song of Songs 4:14\" href=\"/Song_of_Songs.4.14\">Ct 4:14</a>; constr. <span dir=\"rtl\">קִנְּמָן־בֶּשֶׂם</span> <a data-ref=\"Exodus 30:23\" href=\"/Exodus.30.23\">Ex 30:23</a> (P) <em>canela de odor agradável</em>.—Veja-se também Houghton-Tr<sup>Smith DB s.v.</sup> Post<sup>Hastings DB s.v.</sup>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -812,22 +1071,44 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8866,
       "headword": "קנן",
       "ref": "BDB, קנן",
-      "html": "<big><big><span dir=\"rtl\">קנן</span></big></big>  <strong>(</strong>√ do seguinte; significado? NH <span dir=\"rtl\">קֵן</span> <em>ninho</em>, assírio <em>ḳinnu, ḳannu, ninho, família;</em> aramaico <span dir=\"rtl\">קִנָּא</span>, <span dir=\"rtl\">ܩܶܢܳܐ</span> <em>ninho</em><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קנן</span></big></big>  <strong>(</strong>√ do seguinte; significado? hebraico pós-bíblico <span dir=\"rtl\">קֵן</span> <em>ninho</em>, assírio <em>ḳinnu, ḳannu, ninho, família;</em> aramaico <span dir=\"rtl\">קִנָּא</span>, <span dir=\"rtl\">ܩܶܢܳܐ</span> <em>ninho</em><strong>)</strong>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "קנן ( √ do seguinte; significado? NH קֵן ninho , assírio ḳinnu, ḳannu, ninho, família; aramaico קִנָּא , ܩܶܢܳܐ ninho ) .",
+      "preview": "קנן ( √ do seguinte; significado? hebraico pós-bíblico קֵן ninho , assírio ḳinnu, ḳannu, ninho, família; aramaico קִנָּא , ܩܶܢܳܐ ninho ) .",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8867,
+      "headword": "קֵן²",
+      "ref": "BDB, קֵן²",
+      "html": "<big><span dir=\"rtl\">קֵן</span></big>  <strong>s. m.</strong> <a data-ref=\"Deuteronomy 22:6\" href=\"/Deuteronomy.22.6\">Dt 22:6</a> <strong>ninho</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Isaiah 10:14\" href=\"/Isaiah.10.14\">Is 10:14</a>; +; constr. <span dir=\"rtl\">קַן־</span> <a data-ref=\"Deuteronomy 22:6\" href=\"/Deuteronomy.22.6\">Dt 22:6</a>; suf. <span dir=\"rtl\">קִנּוֹ</span> <a data-ref=\"Deuteronomy 32:11\" href=\"/Deuteronomy.32.11\">32:11</a>; +, etc.; pl. <span dir=\"rtl\">קִנִּים</span> <a data-ref=\"Genesis 6:14\" href=\"/Genesis.6.14\">Gn 6:14</a>;—<br><strong>1.</strong>  <em>ninho</em>, de ave <a data-ref=\"Deuteronomy 22:6\" href=\"/Deuteronomy.22.6\">Dt 22:6</a> <a data-ref=\"Job 39:27\" href=\"/Job.39.27\">Jb 39:27</a>; em comparação <a data-ref=\"Isaiah 10:14\" href=\"/Isaiah.10.14\">Is 10:14</a> <a data-ref=\"Proverbs 27:8\" href=\"/Proverbs.27.8\">Pr 27:8</a>, de <em>filhotes de ave</em> <a data-ref=\"Deuteronomy 32:11\" href=\"/Deuteronomy.32.11\">Dt 32:11</a> <a data-ref=\"Isaiah 16:2\" href=\"/Isaiah.16.2\">Is 16:2</a> (<span dir=\"rtl\">קֵן מְשֻׁלָּח֑</span>), talvez também <span dir=\"rtl\">עִם־קִנִּי</span> <a data-ref=\"Job 29:18\" href=\"/Job.29.18\">Jb 29:18</a>, mas difícil, Che<sup>JQ July, 1897, 578</sup> propõe <span dir=\"rtl\">זָקֵן</span> ou <span dir=\"rtl\">בִּזִקֻנַי</span> (cf. 𝔊); <em>ninho</em> no alto, de habitações nas rochas <a data-ref=\"Numbers 24:21\" href=\"/Numbers.24.21\">Nu 24:21</a> (JE) <a data-ref=\"Jeremiah 49:16\" href=\"/Jeremiah.49.16\">Je 49:16</a>; <a data-ref=\"Obadiah 1:4\" href=\"/Obadiah.1.4\">Ob 4</a>; fig. da morada segura dos caldeus <a data-ref=\"Habakkuk 2:9\" href=\"/Habakkuk.2.9\">Hb 2:9</a>; templo como morada segura para Israel <a data-ref=\"Psalms 84:4\" href=\"/Psalms.84.4\">ψ 84:4</a> (fig. de andorinha).<br><strong>2.</strong>  <em>compartimentos</em>, como ninhos, na arca de Noé <a data-ref=\"Genesis 6:14\" href=\"/Genesis.6.14\">Gn 6:14</a> (P; leia-se prov. <span dir=\"rtl\">קִנִּים קִנִּים</span>, assim Lag Ol Bu<sup>Urg. 255</sup> Di Holz Gunk).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קֵן s. m. Dt 22:6 ninho;—abs. ק׳ Is 10:14; +; constr. קַן־ Dt 22:6; suf. קִנּוֹ 32:11; +, etc.; pl. קִנִּים Gn 6:14;—1. ninho, de ave Dt 22:6 Jb 39:27; em comparação Is 10:14 Pr 27:8, de filhotes de",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08867-rascunho-retido.json",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 890: O livro traz עִם־קִנִּי em Jb 29:18 e a conjetura de Che como בִּזִקֻנַי, igual ao texto atual.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8868,
@@ -842,7 +1123,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8869,
@@ -857,13 +1139,14 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8870,
       "headword": "קֵ֫נֶץ",
       "ref": "BDB, קֵ֫נֶץ",
-      "html": "† <big>[<span dir=\"rtl\">קֵ֫נֶץ</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>laço, rede</strong> (se a leitura é verdadeira);—pl. constr. (Ges<sup>§ 130 a</sup>) <span dir=\"rtl\">עַד־אָ֫נָה תְּשִׂימוּן קִנְצֵי לְמִלִּין</span> <a data-ref=\"Job 18:2\" href=\"/Job.18.2\">Jb 18:2</a> <em>até quando armareis laços para palavras</em> (agarrar-se a palavras, falar sem conhecimento)? assim Castle JDMich e a maioria, mas o sentido é estranho; Vrss traduzem <em>fim</em>, assim Thes al. (explicam <span dir=\"rtl\">קנצי</span> [muito duv.] como aramaico), leia-se então <span dir=\"rtl\">קֵץ</span> (com v. no sg., conforme 𝔊), Me Bi Siegf Du, e suprima-se <span dir=\"rtl\">עַד־אָנָה</span> Du.",
+      "html": "† <big>[<span dir=\"rtl\">קֵ֫נֶץ</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>laço, rede</strong> (se a leitura é verdadeira);—pl. constr. (Ges<sup>§ 130 a</sup>) <span dir=\"rtl\">עַד־אָ֫נָה תְּשִׂימוּן קִנְצֵי לְמִלִּין</span> <a data-ref=\"Job 18:2\" href=\"/Job.18.2\">Jb 18:2</a> <em>até quando armareis laços para palavras</em> (agarrar-se a palavras, falar sem conhecimento)? assim Castle JDMich e a maioria, mas o sentido é estranho; Vrss traduzem <em>fim</em>, assim Thes al. (explicam <span dir=\"rtl\">קנצי</span> [muito duv.] como aramaico), leia-se então <span dir=\"rtl\">קֵץ</span> (com v. no sg., conforme 𝔊), Me Bi Siegf Du, e Du suprime <span dir=\"rtl\">עַד־אָנָה</span>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -872,7 +1155,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8871,
@@ -887,13 +1171,14 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8872,
       "headword": "קסם",
       "ref": "BDB, קסם",
-      "html": "<big><big><span dir=\"rtl\">קסם</span></big></big>  <strong>(</strong>√ do seguinte; apar. orig. <em>dividir, atribuir</em> (divindade). árabe <span dir=\"rtl\">قَسَمَ</span> <em>dividir, distribuir</em>, x. <em>obter uma parte atribuída a si mesmo</em>, especialmente por sorteio [com flechas sem ponta] em um santuário (cf. especialmente <a data-ref=\"Ezekiel 21:26\" href=\"/Ezekiel.21.26\">Ez 21:26</a>, <a data-ref=\"Ezekiel 21:27\" href=\"/Ezekiel.21.27\">27</a>); iv. <span dir=\"rtl\">أَقْسَمَ</span> <em>jurar;</em> veja-se também o etíope ቀሰመ: iv. <em>praticar adivinhação</em>, assim 𝔗 <span dir=\"rtl\">קְסַם</span>, siríaco <span dir=\"rtl\">ܩܨܰܡ</span>; <span dir=\"rtl\">קִיסְמָא</span> <em>adivinhação;</em> veja-se especialmente RS<sup>JPhil. xiii (1885), 276 ff.</sup>, We<sup>Skizzen iii. 127 f.167; Heid. 2. 132ff.</sup> Dr <a data-ref=\"Deuteronomy 18:10\" href=\"/Deuteronomy.18.10\">Dt 18:10</a><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">קסם</span></big></big>  <strong>(</strong>√ do seguinte; apar. orig. <em>dividir, atribuir</em> (divindade). Árabe <span dir=\"rtl\">قَسَمَ</span> <em>dividir, distribuir</em>, x. <em>obter uma parte atribuída a si mesmo</em>, especialmente por sorteio [com flechas sem ponta] em um santuário (cf. especialmente <a data-ref=\"Ezekiel 21:26\" href=\"/Ezekiel.21.26\">Ez 21:26</a>, <a data-ref=\"Ezekiel 21:27\" href=\"/Ezekiel.21.27\">27</a>); iv. <span dir=\"rtl\">أَقْسَمَ</span> <em>jurar;</em> veja-se também o etíope ቀሰመ: iv. <em>praticar adivinhação</em>, assim 𝔗 <span dir=\"rtl\">קְסַם</span>, siríaco <span dir=\"rtl\">ܩܨܰܡ</span>; <span dir=\"rtl\">קִיסְמָא</span> <em>adivinhação;</em> veja-se especialmente RS<sup>JPhil. xiii (1885), 276 ff.</sup>, We<sup>Skizzen iii. 127 f.167; Heid. 2. 132ff.</sup> Dr <a data-ref=\"Deuteronomy 18:10\" href=\"/Deuteronomy.18.10\">Dt 18:10</a><strong>)</strong>.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -902,7 +1187,44 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 8873,
+      "headword": "קֶ֫סֶם",
+      "ref": "BDB, קֶ֫סֶם",
+      "html": "† <big><span dir=\"rtl\">קֶ֫סֶם</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>adivinhação</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Numbers 23:23\" href=\"/Numbers.23.23\">Nu 23:23</a> +, <span dir=\"rtl\">קָ֑סֶם</span> <a data-ref=\"Ezekiel 21:26\" href=\"/Ezekiel.21.26\">Ez 21:26</a>; constr. <span dir=\"rtl\">קֶסֶם</span> <a data-ref=\"Ezekiel 13:6\" href=\"/Ezekiel.13.6\">13:6</a>; pl. <span dir=\"rtl\">קְסָמִים</span> <a data-ref=\"Deuteronomy 18:10\" href=\"/Deuteronomy.18.10\">Dt 18:10</a> +;—<br><strong>1.</strong>  das nações: Balaão, <a data-ref=\"Numbers 23:23\" href=\"/Numbers.23.23\">Nu 23:23</a> (poema em JE; ‖ <span dir=\"rtl\">נַחַשׁ</span>; com <span dir=\"rtl\">ב</span> <em>contra;</em> como ac. cognato <span dir=\"rtl\">לִקְסָם־ק׳</span> <a data-ref=\"Ezekiel 21:26\" href=\"/Ezekiel.21.26\">Ez 21:26</a>; <span dir=\"rtl\">ק׳</span> como instr. de adivinhação <span dir=\"rtl\">בִּימִינוֹ</span> v <a data-ref=\"Ezekiel 21:27\" href=\"/Ezekiel.21.27\">27</a>; assim dos anciãos de Moabe e Midiã, <span dir=\"rtl\">קְסָמִים בְּיָדָם</span>, <a data-ref=\"Numbers 22:7\" href=\"/Numbers.22.7\">Nu 22:7</a> (E).—<a data-ref=\"Isaiah 2:6\" href=\"/Isaiah.2.6\">Is 2:6</a> veja-se [<a ,=\"\" data-ref=\"BDB, קָסַס\" dir=\"rtl\" href=\"/BDB,_קָסַס\">קָסַם</a>].<br><strong>2.</strong>  de falsos profetas <span dir=\"rtl\">ק׳ כָּזָב</span> <a data-ref=\"Ezekiel 13:6\" href=\"/Ezekiel.13.6\">Ez 13:6</a> (mas veja-se [<a data-ref=\"BDB, קָסַס\" href=\"/BDB,_קָסַס\", dir=\"rtl\">קָסַם</a>]); <span dir=\"rtl\">ק׳</span> como ac. cognato <a data-ref=\"Ezekiel 13:23\" href=\"/Ezekiel.13.23\">Ez 13:23</a> (&lt; Co Berthol Krae <span dir=\"rtl\">כָּזָב</span> como v. <a data-ref=\"Ezekiel 13:9\" href=\"/Ezekiel.13.9\">9</a> <a data-ref=\"Ezekiel 21:34\" href=\"/Ezekiel.21.34\">21:34</a>; <a data-ref=\"Ezekiel 22:28\" href=\"/Ezekiel.22.28\">22:28</a>); <span dir=\"rtl\">ק׳ אֱלִיל</span> (assim Gf em lugar do TM <span dir=\"rtl\">וֶאֱלִו֯ל</span>) <a data-ref=\"Jeremiah 14:14\" href=\"/Jeremiah.14.14\">Je 14:14</a> (todos ‖ <span dir=\"rtl\">חזה שׁוא</span> ou <span dir=\"rtl\">שׁקר</span>); <span dir=\"rtl\">קֹסֵם קְסָמִים</span> proibido <a data-ref=\"Deuteronomy 18:10\" href=\"/Deuteronomy.18.10\">Dt 18:10</a>; <a data-ref=\"II Kings 17:17\" href=\"/II_Kings.17.17\">2 K 17:17</a>; reprovado <a data-ref=\"I Samuel 15:23\" href=\"/I_Samuel.15.23\">1 S 15:23</a> (poema; ‖ <span dir=\"rtl\">תרפים</span>).<br><strong>3.</strong>  em bom sentido <span dir=\"rtl\">ק׳ עַל שִׂפְתֵי מֶלֶךְ</span> <a data-ref=\"Proverbs 16:10\" href=\"/Proverbs.16.10\">Pr 16:10</a> (lábios do rei como oráculo).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קֶ֫סֶם s.[m.] adivinhação;—abs. ק׳ Nu 23:23 +, קָ֑סֶם Ez 21:26; constr. קֶסֶם 13:6; pl. קְסָמִים Dt 18:10 +;—1. das nações: Balaão, Nu 23:23 (poema em JE; ‖ נַחַשׁ; com ב contra; como ac. cognato",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08873-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 8874,
+      "headword": "קָסַם",
+      "ref": "BDB, קָסַם",
+      "html": "† <big>[<span dir=\"rtl\">קָסַם</span>]</big>  <strong>v. denom. praticar adivinhação</strong>;—<br><strong>Qal</strong>  imperf. 3 mpl. <span dir=\"rtl\">יִקְסְמוּ</span> <a data-ref=\"II Kings 17:17\" href=\"/II_Kings.17.17\">2 K 17:17</a>, <span dir=\"rtl\">יִקְסֹ֑מוּ</span> <a data-ref=\"Micah 3:11\" href=\"/Micah.3.11\">Mi 3:11</a>; 2 fs. <span dir=\"rtl\">תִּקְסַמְנָה</span> <a data-ref=\"Ezekiel 13:23\" href=\"/Ezekiel.13.23\">Ez 13:23</a>; imperat. fs. <span dir=\"rtl\">קָסֳמִי</span> <a data-ref=\"I Samuel 28:8\" href=\"/I_Samuel.28.8\">1 S 28:8</a> Qr (Kt <span dir=\"rtl\">קסומי</span>); Inf. constr. <span dir=\"rtl\">קְסֹם</span> <a data-ref=\"Micah 3:8\" href=\"/Micah.3.8\">Mi 3:8</a> (Buhl <span dir=\"rtl\">קֶסֶם</span>), <span dir=\"rtl\">קֶסָם־</span> <a data-ref=\"Ezekiel 21:26\" href=\"/Ezekiel.21.26\">Ez 21:26</a>, <a data-ref=\"Ezekiel 21:34\" href=\"/Ezekiel.21.34\">34</a> <span dir=\"rtl\">קְסָ֯ום־</span> <a data-ref=\"Ezekiel 21:28\" href=\"/Ezekiel.21.28\">Ez 21:28</a> (leia-se <span dir=\"rtl\">קֶסֶם</span> Co Buhl), especialmente Pt. <span dir=\"rtl\">קֹסֵם</span> <a data-ref=\"Deuteronomy 18:10\" href=\"/Deuteronomy.18.10\">Dt 18:10</a>; <a data-ref=\"Isaiah 3:2\" href=\"/Isaiah.3.2\">Is 3:2</a>, etc.;— <strong>1.</strong>  de adivinhos das nações, Balaão, <a data-ref=\"Joshua 13:22\" href=\"/Joshua.13.22\">Jos 13:22</a> (D), filisteus <a data-ref=\"I Samuel 6:2\" href=\"/I_Samuel.6.2\">1 S 6:2</a> (‖ <span dir=\"rtl\">כהנים</span>), babilônios <a data-ref=\"Isaiah 44:25\" href=\"/Isaiah.44.25\">Is 44:25</a> (‖ <span dir=\"rtl\">חכמים</span>) <a data-ref=\"Ezekiel 21:26\" href=\"/Ezekiel.21.26\">Ez 21:26</a> cf. <a ,=\"\" data-ref=\"BDB, שׁוא\" dir=\"rtl\" href=\"/BDB,_שׁוא\">ק׳ שׁוא</a> <a data-ref=\"Ezekiel 21:28\" href=\"/Ezekiel.21.28\">Ez 21:28</a> (mas leia-se <span dir=\"rtl\">קֶסֶם</span>), + <a data-ref=\"Isaiah 2:6\" href=\"/Isaiah.2.6\">Is 2:6</a> (insira-se prov. <span dir=\"rtl\">קֹסְמִים</span>, > <span dir=\"rtl\">קֶסֶם</span>, ou <span dir=\"rtl\">מִקְסָם</span>; veja-se <a data-ref=\"BDB, קֶ֫דֶם\" href=\"/BDB,_קֶ֫דֶם\", dir=\"rtl\">קֶדֶם</a> <strong>1 b</strong>); de necromantes cananeus <span dir=\"rtl\">בָּאוֹב</span> <a data-ref=\"I Samuel 28:8\" href=\"/I_Samuel.28.8\">1 S 28:8</a>; ‖ <span dir=\"rtl\">מְעֹנְנִים</span> <a data-ref=\"Deuteronomy 18:14\" href=\"/Deuteronomy.18.14\">Dt 18:14</a>; de amonitas <span dir=\"rtl\">ק׳ כָּזָב</span> <a data-ref=\"Ezekiel 21:34\" href=\"/Ezekiel.21.34\">Ez 21:34</a> (+ <span dir=\"rtl\">ל</span> de pessoa). <strong>2.</strong>  falsos profetas de Israel ‖ <span dir=\"rtl\">חזה</span> <a data-ref=\"Micah 3:6\" href=\"/Micah.3.6\">Mi 3:6</a> (? <span dir=\"rtl\">קֶסֶם</span>; ‖ <span dir=\"rtl\">חזון</span>), v <a data-ref=\"Micah 3:7\" href=\"/Micah.3.7\">7</a>; <a data-ref=\"Isaiah 3:2\" href=\"/Isaiah.3.2\">Is 3:2</a> (+ <span dir=\"rtl\">נביא</span>; cf. v <a data-ref=\"Isaiah 3:3\" href=\"/Isaiah.3.3\">3</a>), ‖ <span dir=\"rtl\">נביאים</span> <a data-ref=\"Jeremiah 27:9\" href=\"/Jeremiah.27.9\">Je 27:9</a>; <a data-ref=\"Jeremiah 29:8\" href=\"/Jeremiah.29.8\">29:8</a>, <span dir=\"rtl\">בְּכֶסֶף</span> <a data-ref=\"Micah 3:11\" href=\"/Micah.3.11\">Mi 3:11</a>, ‖ <span dir=\"rtl\">חזה שׁקר</span> <a data-ref=\"Zechariah 10:2\" href=\"/Zechariah.10.2\">Zc 10:2</a>; ‖ <span dir=\"rtl\">חזה שׁוא</span>: <span dir=\"rtl\">ק׳ קֶסֶם</span> <a data-ref=\"Ezekiel 13:23\" href=\"/Ezekiel.13.23\">Ez 13:23</a> (mas veja-se <a data-ref=\"BDB, קֶ֫סֶם\" href=\"/BDB,_קֶ֫סֶם\", dir=\"rtl\">קֶסֶם</a>), <span dir=\"rtl\">ק׳ כָּזָב</span> <a data-ref=\"Ezekiel 13:9\" href=\"/Ezekiel.13.9\">Ez 13:9</a>; <a data-ref=\"Ezekiel 22:28\" href=\"/Ezekiel.22.28\">22:28</a>, + <a data-ref=\"Ezekiel 13:6\" href=\"/Ezekiel.13.6\">13:6</a> (leia-se <span dir=\"rtl\">וְקָֽסְמוּ</span>, ou [Co Berthol] inf. abs. <span dir=\"rtl\">וְקָסֹם</span>, versões, Toy). <strong>3.</strong>  <span dir=\"rtl\">ק׳ קְסָמִים</span> proibido <a data-ref=\"Deuteronomy 18:10\" href=\"/Deuteronomy.18.10\">Dt 18:10</a> <a data-ref=\"II Kings 17:17\" href=\"/II_Kings.17.17\">2 K 17:17</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [קָסַם] v. denom. praticar adivinhação;—Qal imperf. 3 mpl. יִקְסְמוּ 2 K 17:17, יִקְסֹ֑מוּ Mi 3:11; 2 fs. תִּקְסַמְנָה Ez 13:23; imperat. fs. קָסֳמִי 1 S 28:8 Qr (Kt קסומי); Inf. constr. קְסֹם Mi",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08874-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8875,
@@ -917,7 +1239,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8876,
@@ -932,7 +1255,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8877,
@@ -947,22 +1271,60 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8878,
+      "headword": "קְעִילָה",
+      "ref": "BDB, קְעִילָה",
+      "html": "<big><span dir=\"rtl\">קְעִילָה</span></big><sub>18</sub>  <strong>n. pr. loc.</strong> Κεειλα: em Judá, na direção dos filisteus, <span dir=\"rtl\">ק׳</span> <a data-ref=\"I Samuel 23:1\" href=\"/I_Samuel.23.1\">1 S 23:1</a> + 13 vezes <a data-ref=\"I Samuel 23:23\" href=\"/I_Samuel.23.23\">23</a> (<span dir=\"rtl\">קְעִלָה</span>, v <a data-ref=\"I Samuel 23:3\" href=\"/I_Samuel.23.3\">3</a>, <a data-ref=\"I Samuel 23:13\" href=\"/I_Samuel.23.13\">13</a>); <a data-ref=\"Joshua 15:44\" href=\"/Joshua.15.44\">Jos 15:44</a> (P), cf. <a data-ref=\"II Chronicles 4:19\" href=\"/II_Chronicles.4.19\">2 Ch 4:19</a> (esquema genealógico); pós-exílico <span dir=\"rtl\">פֶּלֶךְ קְעִילָה</span> <a data-ref=\"Nehemiah 3:17\" href=\"/Nehemiah.3.17\">Ne 3:17</a>, <a data-ref=\"Nehemiah 3:18\" href=\"/Nehemiah.3.18\">18</a>; moderno <em>Kîlā</em>, c. 8 milhas a NO. de Hebrom, GASm<sup>Geogr. 230</sup> Buhl<sup>Geogr. 193</sup>; cf. TelAm. <em>Ḳilti</em> Wkl<sup> No. 165, 11, 18, etc.</sup>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קְעִילָה18 n. pr. loc. Κεειλα: em Judá, na direção dos filisteus, ק׳ 1 S 23:1 + 13 vezes 23 (קְעִלָה, v 3, 13); Jos 15:44 (P), cf. 2 Ch 4:19 (esquema genealógico); pós-exílico פֶּלֶךְ קְעִילָה Ne",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08878-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 8879,
+      "headword": "קעקע",
+      "ref": "BDB, קעקע",
+      "html": "<big><big><span dir=\"rtl\">קעקע</span></big></big>  <strong>(</strong>√ do seguinte; hebraico pós-bíblico <span dir=\"rtl\">קִעְקַע</span> geralmente <em>puxar, arrancar</em> (ou <em>cortar</em>) <em>para baixo, fora</em>, Levy<sup>NHWB</sup> <a data-ref=\"Ben Sira 10:15\" href=\"/Ben_Sira.10.15\">Ecclus 10:15</a> (cf. Frä<sup>ZAW xxi (1901), 192</sup>); também, quanto a <a data-ref=\"Leviticus 19:28\" href=\"/Leviticus.19.28\">Lv 19:28</a>, <em>incisar</em>, apar. reduplicado de uma √ <span dir=\"rtl\">קוע</span> (Thes) ou <span dir=\"rtl\">קעע</span><strong>)</strong>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קעקע (√ do seguinte; hebraico pós-bíblico קִעְקַע geralmente puxar, arrancar (ou cortar) para baixo, fora, LevyNHWB Ecclus 10:15 (cf. FräZAW xxi (1901), 192); também, quanto a Lv 19:28, incisar, apar. reduplicado de",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08879-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8880,
       "headword": "קַעֲקַע",
       "ref": "BDB, קַעֲקַע",
-      "html": "† <big><span dir=\"rtl\">קַעֲקַע</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>incisão, impressão, tatuagem</strong>; <a data-ref=\"Leviticus 19:28\" href=\"/Leviticus.19.28\">Lv 19:28</a> (H), veja-se <a data-ref=\"BDB, כְּתֹ֫בֶת\" href=\"/BDB,_כְּתֹ֫בֶת\", dir=\"rtl\">כְּתֹבֶת</a> (RS<sup>Sem. i. 316; 2nd ed. 324</sup>).",
+      "html": "† <big><span dir=\"rtl\">קַעֲקַע</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>incisão, impressão, tatuagem</strong>; <a data-ref=\"Leviticus 19:28\" href=\"/Leviticus.19.28\">Lv 19:28</a> (H), veja-se <a data-ref=\"BDB, כְּתֹ֫בֶת\" href=\"/BDB,_כְּתֹ֫בֶת\", dir=\"rtl\">כְּתֹבֶת</a> (RS<sup>Sem. i. 316; 2.ª ed. 324</sup>).",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† קַעֲקַע s. [ m. ] incisão, impressão, tatuagem ; Lv 19:28 (H), veja-se כְּתֹבֶת (RS Sem. i. 316; 2nd ed. 324 ).",
+      "preview": "† קַעֲקַע s. [ m. ] incisão, impressão, tatuagem ; Lv 19:28 (H), veja-se כְּתֹבֶת (RS Sem. i. 316; 2.ª ed. 324 ).",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08861-08880-fechamento-sublote4.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8881,
@@ -977,7 +1339,26 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8882,
+      "headword": "קְעָרָה",
+      "ref": "BDB, קְעָרָה",
+      "html": "<big><span dir=\"rtl\">קְעָרָה</span></big><sub>17</sub>  <strong>s. f. prato, travessa</strong> (P) <strong>(</strong>hebraico pós-bíblico id.<strong>)</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Numbers 7:85\" href=\"/Numbers.7.85\">Nu 7:85</a>; constr. <span dir=\"rtl\">קַעֲרַת־כֶּסֶף</span> <a data-ref=\"Numbers 7:13\" href=\"/Numbers.7.13\">Nu 7:13</a> + 11 vezes <a data-ref=\"Numbers 7:7\" href=\"/Numbers.7.7\">7</a>; pl. constr. <span dir=\"rtl\">קַעֲרֹת כֶּסֶף</span> <a data-ref=\"Numbers 7:84\" href=\"/Numbers.7.84\">7:84</a>, todos relativos a dádivas de dedicação; como utensílios no tabernáculo pl. abs. <span dir=\"rtl\">קְעָרֹת</span> <a data-ref=\"Numbers 4:7\" href=\"/Numbers.4.7\">4:7</a>, suf. <span dir=\"rtl\">קְעָרֹתָיו</span> <a data-ref=\"Exodus 25:29\" href=\"/Exodus.25.29\">Ex 25:29</a>; <a data-ref=\"Exodus 37:16\" href=\"/Exodus.37.16\">37:16</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קְעָרָה17 s. f. prato, travessa (P) (hebraico pós-bíblico id.);—abs. ק׳ Nu 7:85; constr. קַעֲרַת־כֶּסֶף Nu 7:13 + 11 vezes 7; pl. constr. קַעֲרֹת כֶּסֶף 7:84, todos relativos a dádivas de dedicação; como utensílios no",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08882-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8883,
@@ -992,13 +1373,14 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8884,
       "headword": "קָפָא",
       "ref": "BDB, קָפָא",
-      "html": "† <big><big>[<span dir=\"rtl\">קָפָא</span>]</big></big>  <strong>v. engrossar, condensar, congelar (</strong>cf. siríaco <span dir=\"rtl\">ܩܦܳܐ</span> <em>amontoar, reunir</em><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 pl. <span dir=\"rtl\">קָֽפְאוּ תְהֹמֹת</span> <a data-ref=\"Exodus 15:8\" href=\"/Exodus.15.8\">Ex 15:8</a> (cântico) <em>os abismos se condensaram</em>, tornaram-se paredes firmes; imperf. <span dir=\"rtl\">יקפאון</span> <a data-ref=\"Zechariah 14:6\" href=\"/Zechariah.14.6\">Zc 14:6</a> Kt (isto é, <span dir=\"rtl\">יִקְפָּא֑וּן</span> [possível também é <span dir=\"rtl\">יִקָּפֵא֑וּן</span> <strong>Niph.</strong>]) Thes al. os luminosos(?) [astros] <em>se contrairão</em> (diminuirão), mas leia-se Qr <span dir=\"rtl\">וְקִפָּאוֹן</span> veja-se o seguinte. Pt. <span dir=\"rtl\">הַקֹּפְאִים עַל־שִׁמְרֵיהֶם</span> <a data-ref=\"Zephaniah 1:12\" href=\"/Zephaniah.1.12\">Zp 1:12</a> os homens <em>que se adensam sobre suas borras</em> (homens despreocupados, sob a figura de vinho não agitado).<br><strong>Hiph.</strong>  imperf. 2 ms. suf. <span dir=\"rtl\">תַּקְפִּיאֵנִי</span> <a data-ref=\"Job 10:10\" href=\"/Job.10.10\">Jb 10:10</a> <em>não me coalhaste</em> como queijo (da formação do feto)?",
+      "html": "† <big><big>[<span dir=\"rtl\">קָפָא</span>]</big></big>  <strong>v. engrossar, condensar, congelar (</strong>cf. siríaco <span dir=\"rtl\">ܩܦܳܐ</span> <em>amontoar, reunir</em><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 pl. <span dir=\"rtl\">קָֽפְאוּ תְהֹמֹת</span> <a data-ref=\"Exodus 15:8\" href=\"/Exodus.15.8\">Ex 15:8</a> (cântico) <em>os abismos se condensaram</em>, tornaram-se paredes firmes; imperf. <span dir=\"rtl\">יקפאון</span> <a data-ref=\"Zechariah 14:6\" href=\"/Zechariah.14.6\">Zc 14:6</a> Kt (isto é, <span dir=\"rtl\">יִקְפָּא֑וּן</span> [possível também é <span dir=\"rtl\">יִקָּפֵא֑וּן</span> <strong>Niph.</strong>]) Thes al. os gloriosos(?) [astros] <em>se contrairão</em> (diminuirão), mas leia-se Qr <span dir=\"rtl\">וְקִפָּאוֹן</span> veja-se o seguinte. Pt. <span dir=\"rtl\">הַקֹּפְאִים עַל־שִׁמְרֵיהֶם</span> <a data-ref=\"Zephaniah 1:12\" href=\"/Zephaniah.1.12\">Zp 1:12</a> os homens <em>que se adensam sobre suas borras</em> (homens despreocupados, sob a figura de vinho não agitado).<br><strong>Hiph.</strong>  imperf. 2 ms. suf. <span dir=\"rtl\">תַּקְפִּיאֵנִי</span> <a data-ref=\"Job 10:10\" href=\"/Job.10.10\">Jb 10:10</a> <em>não me coalhaste</em> como queijo (da formação do feto)?",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1007,7 +1389,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8885,
@@ -1022,7 +1405,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8886,
@@ -1037,7 +1421,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8887,
@@ -1052,7 +1437,26 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8888,
+      "headword": "קְפָדָה",
+      "ref": "BDB, קְפָדָה",
+      "html": "† <big>[<span dir=\"rtl\">קְפָדָה</span>]</big>  <strong>s.</strong>[<strong>f.</strong>, Albr<sup>ZAW xvi (1896), 116</sup> cf. Sta<sup>§ 308a</sup>] <strong>estremecimento (</strong>cf. <span dir=\"rtl\">ܩܦܰܕ</span>, da pele, = <span dir=\"rtl\">סָמַר</span> <a data-ref=\"Psalms 119:20\" href=\"/Psalms.119.20\">ψ 119:20</a>, veja-se Thes<strong>)</strong>;—abs. <span dir=\"rtl\">קְפָ֫דָה־בָא</span> <a data-ref=\"Ezekiel 7:25\" href=\"/Ezekiel.7.25\">Ez 7:25</a> (leia-se <span dir=\"rtl\">בָּאָה</span> Co Krae, e, sobre o acento, veja-se Ges<sup>§ 29 e</sup>).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [קְפָדָה] s.[f., AlbrZAW xvi (1896), 116 cf. Sta§ 308a] estremecimento (cf. ܩܦܰܕ, da pele, = סָמַר ψ 119:20, veja-se Thes);—abs. קְפָ֫דָה־בָא Ez 7:25 (leia-se בָּאָה Co Krae, e, sobre o acento,",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08888-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8889,
@@ -1067,7 +1471,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8890,
@@ -1082,22 +1487,24 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8891,
       "headword": "קָפַץ",
       "ref": "BDB, קָפַץ",
-      "html": "† <big><big><span dir=\"rtl\">קָפַץ</span></big></big>  <strong>v. juntar, fechar (</strong>NH = BH; árabe <span dir=\"rtl\">قَفَصَ</span> <em>reunir, unir, atar;</em> siríaco <span dir=\"rtl\">ܩܦܰܣ</span> <em>juntar, contrair, retrair</em> (cf. Nö<sup>M 47: ZMG xxxiii (1879), 516</sup>); 𝔗 <span dir=\"rtl\">קְפַץ</span> <em>apressar-se</em> (dobrar-se ao correr), Pi. <em>saltar, pular</em><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 ms. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Psalms 77:10\" href=\"/Psalms.77.10\">ψ 77:10</a>, etc.; imperf. 2 ms. <span dir=\"rtl\">תִּקְפֹּץ</span> <a data-ref=\"Deuteronomy 15:7\" href=\"/Deuteronomy.15.7\">Dt 15:7</a>; 3 mpl. <span dir=\"rtl\">יִקְפְּצוּ</span> <a data-ref=\"Isaiah 52:15\" href=\"/Isaiah.52.15\">Is 52:15</a>;—<em>fechar</em> a mão <a data-ref=\"Deuteronomy 15:7\" href=\"/Deuteronomy.15.7\">Dt 15:7</a> (com <span dir=\"rtl\">מִן</span> <em>longe de</em>, de modo a não emprestar; oposto a <span dir=\"rtl\">פתח</span> v <a data-ref=\"Deuteronomy 15:8\" href=\"/Deuteronomy.15.8\">8</a>); a boca, de espanto <a data-ref=\"Isaiah 52:15\" href=\"/Isaiah.52.15\">Is 52:15</a>, em silêncio humilhado <a data-ref=\"Job 5:16\" href=\"/Job.5.16\">Jb 5:16</a> <a data-ref=\"Psalms 107:42\" href=\"/Psalms.107.42\">ψ 107:42</a>; fig. <span dir=\"rtl\">ק׳ רַחֲמָיו</span> <a data-ref=\"Psalms 77:10\" href=\"/Psalms.77.10\">77:10</a> <em>reter sua compaixão.</em><br><strong>Niph.</strong>  imperf. 3 ms. <span dir=\"rtl\">יִקָּֽפְצוּן</span> <a data-ref=\"Job 24:24\" href=\"/Job.24.24\">Jb 24:24</a> se a leitura é verdadeira, <em>eles se contraem</em>, da contração na morte (cf. Di Bu; Ol <span dir=\"rtl\">יִקָּֽבְצוּן</span> <em>são recolhidos</em>).<br><strong>Pi.</strong>  Pt. <span dir=\"rtl\">מְקַפֵּץ עַל־הַגְּבָעוֹת</span> <a data-ref=\"Song of Songs 2:8\" href=\"/Song_of_Songs.2.8\">Ct 2:8</a> <em>saltando</em> (isto é, fazendo contrações repetidas do corpo, ao dar saltos) <em>sobre as colinas</em> (‖ <span dir=\"rtl\">מְדַלֵּג</span>).",
+      "html": "† <big><big><span dir=\"rtl\">קָפַץ</span></big></big>  <strong>v. juntar, fechar (</strong>hebraico pós-bíblico = hebraico bíblico; árabe <span dir=\"rtl\">قَفَصَ</span> <em>reunir, unir, atar;</em> siríaco <span dir=\"rtl\">ܩܦܰܣ</span> <em>juntar, contrair, retrair</em> (cf. Nö<sup>M 47: ZMG xxxiii (1879), 516</sup>); 𝔗 <span dir=\"rtl\">קְפַץ</span> <em>apressar-se</em> (dobrar-se ao correr), Pi. <em>saltar, pular</em><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 ms. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Psalms 77:10\" href=\"/Psalms.77.10\">ψ 77:10</a>, etc.; imperf. 2 ms. <span dir=\"rtl\">תִּקְפֹּץ</span> <a data-ref=\"Deuteronomy 15:7\" href=\"/Deuteronomy.15.7\">Dt 15:7</a>; 3 mpl. <span dir=\"rtl\">יִקְפְּצוּ</span> <a data-ref=\"Isaiah 52:15\" href=\"/Isaiah.52.15\">Is 52:15</a>;—<em>fechar</em> a mão <a data-ref=\"Deuteronomy 15:7\" href=\"/Deuteronomy.15.7\">Dt 15:7</a> (com <span dir=\"rtl\">מִן</span> <em>longe de</em>, de modo a não emprestar; oposto a <span dir=\"rtl\">פתח</span> v <a data-ref=\"Deuteronomy 15:8\" href=\"/Deuteronomy.15.8\">8</a>); a boca, de espanto <a data-ref=\"Isaiah 52:15\" href=\"/Isaiah.52.15\">Is 52:15</a>, em silêncio humilhado <a data-ref=\"Job 5:16\" href=\"/Job.5.16\">Jb 5:16</a> <a data-ref=\"Psalms 107:42\" href=\"/Psalms.107.42\">ψ 107:42</a>; fig. <span dir=\"rtl\">ק׳ רַחֲמָיו</span> <a data-ref=\"Psalms 77:10\" href=\"/Psalms.77.10\">77:10</a> <em>reter sua compaixão.</em><br><strong>Niph.</strong>  imperf. 3 ms. <span dir=\"rtl\">יִקָּֽפְצוּן</span> <a data-ref=\"Job 24:24\" href=\"/Job.24.24\">Jb 24:24</a> se a leitura é verdadeira, <em>eles se contraem</em>, da contração na morte (cf. Di Bu; Ol <span dir=\"rtl\">יִקָּֽבְצוּן</span> <em>são recolhidos</em>).<br><strong>Pi.</strong>  Pt. <span dir=\"rtl\">מְקַפֵּץ עַל־הַגְּבָעוֹת</span> <a data-ref=\"Song of Songs 2:8\" href=\"/Song_of_Songs.2.8\">Ct 2:8</a> <em>saltando</em> (isto é, fazendo contrações repetidas do corpo, ao dar saltos) <em>sobre as colinas</em> (‖ <span dir=\"rtl\">מְדַלֵּג</span>).",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† קָפַץ v. juntar, fechar ( NH = BH; árabe قَفَصَ reunir, unir, atar; siríaco ܩܦܰܣ juntar, contrair, retrair (cf. Nö M 47: ZMG xxxiii (1879), 516 ); 𝔗 קְפַץ apressar-se (dobrar-se ao correr), Pi. saltar, pular ) ;— Qal perf. 3 ms. ק׳ ψ 77:10 , etc.; imperf. 2 ms. תִּקְפֹּץ Dt 15",
+      "preview": "† קָפַץ v. juntar, fechar ( hebraico pós-bíblico = hebraico bíblico; árabe قَفَصَ reunir, unir, atar; siríaco ܩܦܰܣ juntar, contrair, retrair (cf. Nö M 47: ZMG xxxiii (1879), 516 ); 𝔗 קְפַץ apressar-se (dobrar-se ao correr), Pi. saltar, pular ) ;— Qal perf. 3 ms. ק׳ ψ 77:10 , etc.; imperf. 2 ms. תִּקְפֹּץ Dt 15",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8892,
@@ -1112,37 +1519,94 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8893,
       "headword": "קָצַב",
       "ref": "BDB, קָצַב",
-      "html": "<big><big>[<span dir=\"rtl\">קָצַב</span>]</big></big>  <strong>v. cortar, tosquiar</strong> (?) <strong>(</strong>NH <span dir=\"rtl\">קָצַב</span> <em>decidir, determinar</em>, <strong>Pi.</strong> <em>picar</em> carne; Palm. <span dir=\"rtl\">קצבא</span> <em>açougueiro</em>, assim o siríaco <span dir=\"rtl\">ܩܰܨܳܒܳܐ</span>, J.Aram. <span dir=\"rtl\">קַצָּבָא</span>, e o árabe <span dir=\"rtl\">قَصَّابٌ</span> como empréstimo Frä <sup>258</sup>; árabe <span dir=\"rtl\">قَضَبَ</span> é também <em>cortar</em> um ramo<strong>)</strong>;—<br><strong>Qal</strong>  imperf. 3 ms. <span dir=\"rtl\">וַיִּקְצָב־עֵץ</span> <a data-ref=\"II Kings 6:6\" href=\"/II_Kings.6.6\">2 K 6:6</a> <em>ele cortou um pau;</em> Pt. pass. fpl. <span dir=\"rtl\">עֵדֶר הַקְצוּבוֹת</span> <a data-ref=\"Song of Songs 4:2\" href=\"/Song_of_Songs.4.2\">Ct 4:2</a> <em>um rebanho de</em> (ovelhas) <em>que foram tosquiadas</em> (?).",
+      "html": "<big><big>[<span dir=\"rtl\">קָצַב</span>]</big></big>  <strong>v. cortar, tosquiar</strong> (?) <strong>(</strong>hebraico pós-bíblico <span dir=\"rtl\">קָצַב</span> <em>decidir, determinar</em>, <strong>Pi.</strong> <em>picar</em> carne; Palm. <span dir=\"rtl\">קצבא</span> <em>açougueiro</em>, assim o siríaco <span dir=\"rtl\">ܩܰܨܳܒܳܐ</span>, J.Aram. <span dir=\"rtl\">קַצָּבָא</span>, e o árabe <span dir=\"rtl\">قَصَّابٌ</span> como empréstimo Frä <sup>258</sup>; árabe <span dir=\"rtl\">قَضَبَ</span> é também <em>cortar</em> um ramo<strong>)</strong>;—<br><strong>Qal</strong>  imperf. 3 ms. <span dir=\"rtl\">וַיִּקְצָב־עֵץ</span> <a data-ref=\"II Kings 6:6\" href=\"/II_Kings.6.6\">2 K 6:6</a> <em>ele cortou um pau;</em> Pt. pass. fpl. <span dir=\"rtl\">עֵדֶר הַקְצוּבוֹת</span> <a data-ref=\"Song of Songs 4:2\" href=\"/Song_of_Songs.4.2\">Ct 4:2</a> <em>um rebanho de</em> (ovelhas) <em>que foram tosquiadas</em> (?).",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "[ קָצַב ] v. cortar, tosquiar (?) ( NH קָצַב decidir, determinar , Pi. picar carne; Palm. קצבא açougueiro , assim o siríaco ܩܰܨܳܒܳܐ , J.Aram. קַצָּבָא , e o árabe قَصَّابٌ como empréstimo Frä 258 ; árabe قَضَبَ é também cortar um ramo ) ;— Qal imperf. 3 ms. וַיִּקְצָב־עֵץ 2 K 6:6",
+      "preview": "[ קָצַב ] v. cortar, tosquiar (?) ( hebraico pós-bíblico קָצַב decidir, determinar , Pi. picar carne; Palm. קצבא açougueiro , assim o siríaco ܩܰܨܳܒܳܐ , J.Aram. קַצָּבָא , e o árabe قَصَّابٌ como empréstimo Frä 258 ; árabe قَضَبَ é também cortar um ramo ) ;— Qal imperf. 3 ms. וַיִּקְצָב־עֵץ 2 K 6:6",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8894,
+      "headword": "קֶ֫צֶב",
+      "ref": "BDB, קֶ֫צֶב",
+      "html": "† <big><span dir=\"rtl\">קֶ֫צֶב</span></big>  <strong>s. m.</strong> <sup><a data-ref=\"I Kings 6:25\" href=\"/I_Kings.6.25\">1 K 6:25</a></sup> <strong>1. corte, forma; 2. extremidade</strong>;—<br><strong>1.</strong>  <span dir=\"rtl\">ק׳</span> abs., <em>forma</em> de querubins <a data-ref=\"I Kings 6:25\" href=\"/I_Kings.6.25\">1 K 6:25</a> (+ <span dir=\"rtl\">מִדָּה</span>), de bases <a data-ref=\"I Kings 7:37\" href=\"/I_Kings.7.37\">7:37</a> (+ id.).<br><strong>2.</strong>  <em>extremidade</em>, pl. constr. <span dir=\"rtl\">קִצְבֵי הָרִים</span> <a data-ref=\"Jonah 2:7\" href=\"/Jonah.2.7\">Jon 2:7</a> <em>as extremidades</em> (bases) <em>de</em> (os) <em>montes</em> (= <span dir=\"rtl\">קצבי הרים</span> <a data-ref=\"Ben Sira 16:19\" href=\"/Ben_Sira.16.19\">Ecclus 16:19</a>).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קֶ֫צֶב s. m. 1 K 6:25 1. corte, forma; 2. extremidade;—1. ק׳ abs., forma de querubins 1 K 6:25 (+ מִדָּה), de bases 7:37 (+ id.).2. extremidade, pl. constr. קִצְבֵי הָרִים Jon 2:7 as extremidades",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08894-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8895,
       "headword": "קָצָה",
       "ref": "BDB, קָצָה",
-      "html": "† I. <big><big>[<span dir=\"rtl\">קָצָה</span>]</big></big>  <strong>v. cortar (</strong>NH id., <em>separar</em>, Ph. <span dir=\"rtl\">קצה</span> <em>cortar, exterminar;</em> aramaico <span dir=\"rtl\">קְצָא</span>, <span dir=\"rtl\">ܩܨܳܐ</span> <em>partir</em> (p. ex. pão); árabe <span dir=\"rtl\">قَصَا</span> <em>estar distante</em>, <span dir=\"rtl\">قُصْيَا</span> <em>extremidade distante</em><strong>)</strong>;—<br><strong>Qal</strong>  Inf. <span dir=\"rtl\">קְצוֹת עַמִּים</span> <a data-ref=\"Habakkuk 2:10\" href=\"/Habakkuk.2.10\">Hb 2:10</a> <em>exterminando</em> muitos <em>povos;</em> Vrss <span dir=\"rtl\">קַצּוֹתָ</span> (√ <span dir=\"rtl\">קצץ</span>); Gr Now conj. <span dir=\"rtl\">הֲצִיקוֹתָ</span>.<br><strong>Pi.</strong>  Inf. constr. <span dir=\"rtl\">לְקַצּוֹת בְּ</span> <a data-ref=\"II Kings 10:32\" href=\"/II_Kings.10.32\">2 K 10:32</a> <em>cortar em Israel;</em> leia-se prov. <span dir=\"rtl\">לִקְצוֹף</span> <em>irar-se contra</em>, 𝔗 Hi Che Crit. n. <a data-ref=\"Isaiah 14:6\" href=\"/Isaiah.14.6\">Is 14:6</a> (no comentário) Kmp<sup> Kau</sup> Benz, 𝔙 Gr <span dir=\"rtl\">לָקוּץ</span>; Pt. <span dir=\"rtl\">מְקַצֶּה רַגְלַיִם</span> <a data-ref=\"Proverbs 26:6\" href=\"/Proverbs.26.6\">Pr 26:6</a> (fig.).<br><strong>Hiph.</strong>  perf. 3 pl. <span dir=\"rtl\">הִקְצוּ</span> <a data-ref=\"Leviticus 14:41\" href=\"/Leviticus.14.41\">Lv 14:41</a>, ac. <em>pó;</em> Inf. constr. <span dir=\"rtl\">הִקְצוֹת</span> v <a data-ref=\"Leviticus 14:43\" href=\"/Leviticus.14.43\">43</a>, ac. <em>casa</em>, em ambos apar. = <span dir=\"rtl\">קָצַע</span> <em>raspar, raspar fora</em> (veja-se, v <a data-ref=\"Leviticus 14:41\" href=\"/Leviticus.14.41\">41a</a>), e assim provavelmente se deve ler, a saber <span dir=\"rtl\">הִקְצְעוּ</span>, <span dir=\"rtl\">הַקְצִיעַ</span>, RS<sup> JPhil. xvi (1888), 72</sup> Dr-Wh Di-Ry Baen.",
+      "html": "† I. <big><big>[<span dir=\"rtl\">קָצָה</span>]</big></big>  <strong>v. cortar (</strong>hebraico pós-bíblico id., <em>separar</em>, Ph. <span dir=\"rtl\">קצה</span> <em>cortar, exterminar;</em> aramaico <span dir=\"rtl\">קְצָא</span>, <span dir=\"rtl\">ܩܨܳܐ</span> <em>partir</em> (p. ex. pão); árabe <span dir=\"rtl\">قَصَا</span> <em>estar distante</em>, <span dir=\"rtl\">قُصْيَا</span> <em>extremidade distante</em><strong>)</strong>;—<br><strong>Qal</strong>  Inf. <span dir=\"rtl\">קְצוֹת עַמִּים</span> <a data-ref=\"Habakkuk 2:10\" href=\"/Habakkuk.2.10\">Hb 2:10</a> <em>exterminando</em> muitos <em>povos;</em> Vrss <span dir=\"rtl\">קַצּוֹתָ</span> (√ <span dir=\"rtl\">קצץ</span>); Gr Now conj. <span dir=\"rtl\">הֲצִיקוֹתָ</span>.<br><strong>Pi.</strong>  Inf. constr. <span dir=\"rtl\">לְקַצּוֹת בְּ</span> <a data-ref=\"II Kings 10:32\" href=\"/II_Kings.10.32\">2 K 10:32</a> <em>cortar em Israel;</em> leia-se prov. <span dir=\"rtl\">לִקְצוֹף</span> <em>irar-se contra</em>, 𝔗 Hi Che Crit. n. <a data-ref=\"Isaiah 14:6\" href=\"/Isaiah.14.6\">Is 14:6</a> (no comentário) Kmp<sup> Kau</sup> Benz, 𝔙 Gr <span dir=\"rtl\">לָקוּץ</span>; Pt. <span dir=\"rtl\">מְקַצֶּה רַגְלַיִם</span> <a data-ref=\"Proverbs 26:6\" href=\"/Proverbs.26.6\">Pr 26:6</a> (fig.).<br><strong>Hiph.</strong>  perf. 3 pl. <span dir=\"rtl\">הִקְצוּ</span> <a data-ref=\"Leviticus 14:41\" href=\"/Leviticus.14.41\">Lv 14:41</a>, ac. <em>pó;</em> Inf. constr. <span dir=\"rtl\">הִקְצוֹת</span> v <a data-ref=\"Leviticus 14:43\" href=\"/Leviticus.14.43\">43</a>, ac. <em>casa</em>, em ambos apar. = <span dir=\"rtl\">קָצַע</span> <em>raspar, raspar fora</em> (veja-se, v <a data-ref=\"Leviticus 14:41\" href=\"/Leviticus.14.41\">41a</a>), e assim provavelmente se deve ler, a saber <span dir=\"rtl\">הִקְצְעוּ</span>, <span dir=\"rtl\">הַקְצִיעַ</span>, RS<sup> JPhil. xvi (1888), 72</sup> Dr-Wh Di-Ry Baen.",
       "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "† I. [ קָצָה ] v. cortar ( NH id., separar , Ph. קצה cortar, exterminar; aramaico קְצָא , ܩܨܳܐ partir (p. ex. pão); árabe قَصَا estar distante , قُصْيَا extremidade distante ) ;— Qal Inf. קְצוֹת עַמִּים Hb 2:10 exterminando muitos povos; Vrss קַצּוֹתָ (√ קצץ ); Gr Now conj. הֲצִי",
+      "preview": "† I. [ קָצָה ] v. cortar ( hebraico pós-bíblico id., separar , Ph. קצה cortar, exterminar; aramaico קְצָא , ܩܨܳܐ partir (p. ex. pão); árabe قَصَا estar distante , قُصْيَا extremidade distante ) ;— Qal Inf. קְצוֹת עַמִּים Hb 2:10 exterminando muitos povos; Vrss קַצּוֹתָ (√ קצץ ); Gr Now conj. הֲצִי",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8896,
+      "headword": "קָצֶה",
+      "ref": "BDB, קָצֶה",
+      "html": "<big><span dir=\"rtl\">קָצֶה</span></big><sub>92</sub>  <strong>s.</strong>[<strong>m.</strong>] <strong>fim, extremidade</strong>, somente sg.: abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Genesis 19:4\" href=\"/Genesis.19.4\">Gn 19:4</a> + 3 vezes; constr. <span dir=\"rtl\">קְצֵה</span> <a data-ref=\"Judges 6:21\" href=\"/Judges.6.21\">Ju 6:21</a> +; suf. <span dir=\"rtl\">קָצֵ֫הוּ</span> <a data-ref=\"Genesis 47:21\" href=\"/Genesis.47.21\">Gn 47:21</a> + 4 vezes; (<span dir=\"rtl\">םִ</span>)<span dir=\"rtl\">קְצֵיהֶם</span> <a data-ref=\"Ezekiel 33:2\" href=\"/Ezekiel.33.2\">Ez 33:2</a> (sg.; Ges<sup>§ 93 ss</sup>); pl. (constr.) suprido por <span dir=\"rtl\">קְצוֹת</span>, veja-se o seguinte;—<br><strong>1.</strong>  <em>extremidade</em>, de bordão <a data-ref=\"Judges 6:21\" href=\"/Judges.6.21\">Ju 6:21</a>, vara <a data-ref=\"I Samuel 14:27\" href=\"/I_Samuel.14.27\">1 S 14:27</a>, <a data-ref=\"I Samuel 14:43\" href=\"/I_Samuel.14.43\">43</a>, cortinas <a data-ref=\"Exodus 26:5\" href=\"/Exodus.26.5\">Ex 26:5</a> = <a data-ref=\"Exodus 36:12\" href=\"/Exodus.36.12\">36:12</a> (P; cf. <a data-ref=\"BDB, קָצֶה\" href=\"/BDB,_קָצֶה\", dir=\"rtl\">קָצָה</a>); de conduto <a data-ref=\"Isaiah 7:3\" href=\"/Isaiah.7.3\">Is 7:3</a>, rio, = <em>foz</em> v <a data-ref=\"Isaiah 7:18\" href=\"/Isaiah.7.18\">18</a> (prob.), <a data-ref=\"Joshua 15:5\" href=\"/Joshua.15.5\">Jos 15:5</a><sup>(×2)</sup>; <a data-ref=\"Joshua 18:19\" href=\"/Joshua.18.19\">18:19</a>; de campo <a data-ref=\"Genesis 23:9\" href=\"/Genesis.23.9\">Gn 23:9</a>, vale <a data-ref=\"Joshua 15:8\" href=\"/Joshua.15.8\">Jos 15:8</a>, tribo v <a data-ref=\"Joshua 15:21\" href=\"/Joshua.15.21\">21</a>, mar v <a data-ref=\"Joshua 15:2\" href=\"/Joshua.15.2\">2</a> <a data-ref=\"Numbers 34:3\" href=\"/Numbers.34.3\">Nu 34:3</a> (todos P); de território (<span dir=\"rtl\">גְּבוּל</span>) <a data-ref=\"Numbers 20:16\" href=\"/Numbers.20.16\">Nu 20:16</a> (JE; imediatamente <em>fora</em>), <a data-ref=\"Numbers 22:36\" href=\"/Numbers.22.36\">22:36</a> (E; imediatamente <em>dentro</em>), cf. <a data-ref=\"Ezekiel 25:9\" href=\"/Ezekiel.25.9\">Ez 25:9</a> (al. sub <strong>3</strong>); <span dir=\"rtl\">מִק׳ גְּבוּל־מִצְרַיִם וְעַד־קָצֵהוּ</span> <a data-ref=\"Genesis 47:21\" href=\"/Genesis.47.21\">Gn 47:21</a> (J); cf. <span dir=\"rtl\">מִן־הַקּ׳ אֶל־הַקּ׳</span> <a data-ref=\"Exodus 26:28\" href=\"/Exodus.26.28\">Ex 26:28</a> = <a data-ref=\"Exodus 36:33\" href=\"/Exodus.36.33\">36:33</a> (do lado do tabernáculo); <span dir=\"rtl\">מִקְצֵה צָפ֫וֹנָה</span> <a data-ref=\"Ezekiel 48:1\" href=\"/Ezekiel.48.1\">Ez 48:1</a> <em>na extremidade setentrional</em>, cf. <span dir=\"rtl\">מִק׳ תֵימָן</span> <a data-ref=\"Joshua 15:1\" href=\"/Joshua.15.1\">Jos 15:1</a> (P); da terra, <span dir=\"rtl\">מִק׳</span> (<span dir=\"rtl\">הָ</span>)<span dir=\"rtl\">אָרֶץ</span> <a data-ref=\"Isaiah 5:26\" href=\"/Isaiah.5.26\">Is 5:26</a>; <a data-ref=\"Isaiah 43:6\" href=\"/Isaiah.43.6\">43:6</a>; <a data-ref=\"Deuteronomy 28:49\" href=\"/Deuteronomy.28.49\">Dt 28:49</a> (todos ‖ <span dir=\"rtl\">מֵרָחוֹק</span>), <a data-ref=\"Isaiah 42:10\" href=\"/Isaiah.42.10\">Is 42:10</a> + 4 vezes; + expr. <span dir=\"rtl\">מִק׳</span> (<span dir=\"rtl\">הָ</span>)<span dir=\"rtl\">אָרֶץ וְעַד־ק׳ הָאָרֶץ</span> <a data-ref=\"Deuteronomy 13:8\" href=\"/Deuteronomy.13.8\">Dt 13:8</a>; <a data-ref=\"Deuteronomy 28:64\" href=\"/Deuteronomy.28.64\">28:64</a>; <a data-ref=\"Jeremiah 25:33\" href=\"/Jeremiah.25.33\">Je 25:33</a>, do país <a data-ref=\"Jeremiah 12:12\" href=\"/Jeremiah.12.12\">12:12</a> (cf. <a data-ref=\"Isaiah 26:15\" href=\"/Isaiah.26.15\">Is 26:15</a>); da terra, abreviadamente <span dir=\"rtl\">עַד־ק׳ הָא׳</span> <a data-ref=\"Jeremiah 25:31\" href=\"/Jeremiah.25.31\">25:31</a>; <a data-ref=\"Isaiah 48:20\" href=\"/Isaiah.48.20\">Is 48:20</a>; <a data-ref=\"Isaiah 49:6\" href=\"/Isaiah.49.6\">49:6</a> <a data-ref=\"Psalms 46:10\" href=\"/Psalms.46.10\">ψ 46:10</a>, <span dir=\"rtl\">אֶל־ק׳ הָא׳</span> <a data-ref=\"Isaiah 62:11\" href=\"/Isaiah.62.11\">Is 62:11</a>; da terra, <span dir=\"rtl\">בִּק׳־אָ֑רֶץ</span> <a data-ref=\"Proverbs 17:24\" href=\"/Proverbs.17.24\">Pr 17:24</a>, <span dir=\"rtl\">בִּק׳ תֵּבֵל</span> <a data-ref=\"Psalms 19:5\" href=\"/Psalms.19.5\">ψ 19:5</a>; <span dir=\"rtl\">מִק׳ הַשָּׁמַיִם</span> <a data-ref=\"Isaiah 13:5\" href=\"/Isaiah.13.5\">Is 13:5</a> (‖ <span dir=\"rtl\">מֵאֶרֶץ מֶרְחָק</span>), <a data-ref=\"Psalms 19:7\" href=\"/Psalms.19.7\">ψ 19:7</a> (‖ <span dir=\"rtl\">עַל־קְצוֹתָם</span>), <span dir=\"rtl\">בִּק׳ הַשּׂ׳</span> <a data-ref=\"Deuteronomy 30:4\" href=\"/Deuteronomy.30.4\">Dt 30:4</a> = <a data-ref=\"Nehemiah 1:9\" href=\"/Nehemiah.1.9\">Ne 1:9</a>; <span dir=\"rtl\">לְמִק׳ הַשּׁ׳ וְעַד־ק׳ הַשּׁ׳</span> <a data-ref=\"Deuteronomy 4:32\" href=\"/Deuteronomy.4.32\">Dt 4:32</a>.<br><strong>2.</strong>  <em>limite, arredores</em>, de cidade <a data-ref=\"I Samuel 9:27\" href=\"/I_Samuel.9.27\">1 S 9:27</a>; <a data-ref=\"I Samuel 14:2\" href=\"/I_Samuel.14.2\">14:2</a> <a data-ref=\"Joshua 4:19\" href=\"/Joshua.4.19\">Jos 4:19</a>; <a data-ref=\"Joshua 18:15\" href=\"/Joshua.18.15\">18:15</a>, acampamento <a data-ref=\"Numbers 11:1\" href=\"/Numbers.11.1\">Nu 11:1</a> (JE); especialmente para quem se aproxima <a data-ref=\"Judges 7:17\" href=\"/Judges.7.17\">Ju 7:17</a>, <a data-ref=\"Judges 7:19\" href=\"/Judges.7.19\">19</a>; <a data-ref=\"II Kings 7:5\" href=\"/II_Kings.7.5\">2 K 7:5</a>, <a data-ref=\"II Kings 7:8\" href=\"/II_Kings.7.8\">8</a>, assim de força armada <a data-ref=\"Judges 7:11\" href=\"/Judges.7.11\">Ju 7:11</a>, povo <a data-ref=\"Numbers 22:41\" href=\"/Numbers.22.41\">Nu 22:41</a> (E), <a data-ref=\"Numbers 23:13\" href=\"/Numbers.23.13\">23:13</a> (JE; enfát. <span dir=\"rtl\">אֶפֶם ק׳</span>, oposto a <span dir=\"rtl\">כֻּלּוֹ</span>), monte <a data-ref=\"Exodus 19:12\" href=\"/Exodus.19.12\">Ex 19:12</a> (E), <a data-ref=\"Joshua 18:16\" href=\"/Joshua.18.16\">Jos 18:16</a> (JE); veja-se também <a data-ref=\"Joshua 3:8\" href=\"/Joshua.3.8\">3:8</a> (D), v <a data-ref=\"Joshua 3:15\" href=\"/Joshua.3.15\">15</a> (JE), <a data-ref=\"Exodus 13:20\" href=\"/Exodus.13.20\">Ex 13:20</a> = <a data-ref=\"Numbers 33:6\" href=\"/Numbers.33.6\">Nu 33:6</a>; <a data-ref=\"Exodus 16:35\" href=\"/Exodus.16.35\">Ex 16:35</a>; <a data-ref=\"Numbers 33:37\" href=\"/Numbers.33.37\">Nu 33:37</a>; <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a> (todos P), <a data-ref=\"Ruth 3:7\" href=\"/Ruth.3.7\">Ru 3:7</a>.<br>†<strong>3.</strong>  termo condensado para o que se inclui dentro das extremidades, = o todo: <span dir=\"rtl\">מִק׳ אֶחָיו</span> <a data-ref=\"Genesis 47:2\" href=\"/Genesis.47.2\">Gn 47:2</a> (J), cf. <a data-ref=\"Ezekiel 33:2\" href=\"/Ezekiel.33.2\">Ez 33:2</a>; abs. <span dir=\"rtl\">מִקָּצֶה</span> <a data-ref=\"Genesis 19:4\" href=\"/Genesis.19.4\">Gn 19:4</a> (J) = em (sua) totalidade; = de todos os lados, <a data-ref=\"Jeremiah 51:31\" href=\"/Jeremiah.51.31\">Je 51:31</a> + <a data-ref=\"Jeremiah 50:26\" href=\"/Jeremiah.50.26\">50:26</a> (<span dir=\"rtl\">מִקָּצֶה</span> por <span dir=\"rtl\">מִקֵּץ</span>, Gie); assim <span dir=\"rtl\">מִקָּצֵהוּ</span> <a data-ref=\"Isaiah 56:11\" href=\"/Isaiah.56.11\">Is 56:11</a> Di, mas omitem <span dir=\"rtl\">מִקּ׳</span> 𝔊 Du Che Marti.<br><strong>4.</strong>  <span dir=\"rtl\">מִקְצֵה</span> <em>ao fim de</em> um período determinado <a data-ref=\"Joshua 9:16\" href=\"/Joshua.9.16\">Jos 9:16</a> (JE), <a data-ref=\"II Samuel 24:8\" href=\"/II_Samuel.24.8\">2 S 24:8</a> + 8 vezes.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קָצֶה92 s.[m.] fim, extremidade, somente sg.: abs. ק׳ Gn 19:4 + 3 vezes; constr. קְצֵה Ju 6:21 +; suf. קָצֵ֫הוּ Gn 47:21 + 4 vezes; (םִ)קְצֵיהֶם Ez 33:2 (sg.; Ges§ 93 ss); pl. (constr.) suprido por",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08896-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
+    },
+    {
+      "ordinal": 8897,
+      "headword": "קָצָה²",
+      "ref": "BDB, קָצָה²",
+      "html": "† <big><span dir=\"rtl\">קָצָה</span></big>  <strong>s. f. e</strong> (pl.) <strong>m.</strong> <a data-ref=\"Exodus 25:18\" href=\"/Exodus.25.18\">Ex 25:18</a> <strong>extremidade</strong> (pl. 4 vezes <strong>f.</strong> [com num. masc.], Albr<sup>ZAW xvi (1896), 93</sup> muda o gênero do num. em todos, ou considera concordância irregular de gênero (Ges<sup>§ 97 c</sup>); de outra forma Kö<sup>ii. 1, 61, 176</sup>);—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Exodus 25:19\" href=\"/Exodus.25.19\">Ex 25:19</a> +; pl. constr. <span dir=\"rtl\">קְצוֹת</span> <a data-ref=\"I Kings 12:31\" href=\"/I_Kings.12.31\">1 K 12:31</a> +; suf. <span dir=\"rtl\">קְצוֹתָיו</span> <a data-ref=\"Exodus 27:4\" href=\"/Exodus.27.4\">Ex 27:4</a> + (assim também <a data-ref=\"Exodus 37:8\" href=\"/Exodus.37.8\">Ex 37:8</a>; <a data-ref=\"Exodus 39:4\" href=\"/Exodus.39.4\">39:4</a> Qr; Kt <span dir=\"rtl\">קצוותו</span>, cf. <a data-ref=\"BDB, קְצָת\" href=\"/BDB,_קְצָת\", dir=\"rtl\">קְצָת</a> abaixo), etc.;—<br><strong>1.</strong>  <em>extremidade</em>, sg. de <span dir=\"rtl\">כַּפֹּרֶת</span> no tabernáculo <a data-ref=\"Exodus 25:19\" href=\"/Exodus.25.19\">Ex 25:19</a><sup>(×2)</sup> = <a data-ref=\"Exodus 37:8\" href=\"/Exodus.37.8\">37:8</a><sup>(×2)</sup>; de cortina <a data-ref=\"Exodus 26:4\" href=\"/Exodus.26.4\">26:4</a> = <a data-ref=\"Exodus 36:11\" href=\"/Exodus.36.11\">36:11</a>; nos demais casos pl., <span dir=\"rtl\">ק׳ הַכַּפֹּרֶת</span> <a data-ref=\"Exodus 25:18\" href=\"/Exodus.25.18\">25:18</a> = <a data-ref=\"Exodus 37:7\" href=\"/Exodus.37.7\">37:7</a>, cf. <a data-ref=\"Exodus 25:19\" href=\"/Exodus.25.19\">25:19</a> = <a data-ref=\"Exodus 37:8\" href=\"/Exodus.37.8\">37:8</a>; de éfode <a data-ref=\"Exodus 28:7\" href=\"/Exodus.28.7\">28:7</a> = <a data-ref=\"Exodus 39:4\" href=\"/Exodus.39.4\">39:4</a>, peitoral <a data-ref=\"Exodus 28:23\" href=\"/Exodus.28.23\">28:23</a>, <a data-ref=\"Exodus 28:24\" href=\"/Exodus.28.24\">24</a>, <a data-ref=\"Exodus 28:26\" href=\"/Exodus.28.26\">26</a> = <a data-ref=\"Exodus 39:16\" href=\"/Exodus.39.16\">39:16</a>, <a data-ref=\"Exodus 39:17\" href=\"/Exodus.39.17\">17</a>, <a data-ref=\"Exodus 39:19\" href=\"/Exodus.39.19\">19</a>, correntes <a data-ref=\"Exodus 28:25\" href=\"/Exodus.28.25\">28:25</a> = <a data-ref=\"Exodus 39:18\" href=\"/Exodus.39.18\">39:18</a>, grade <a data-ref=\"Exodus 27:4\" href=\"/Exodus.27.4\">27:4</a> (apar. = <em>cantos</em>); <em>pontas</em> de asas <a data-ref=\"I Kings 6:24\" href=\"/I_Kings.6.24\">1 K 6:24</a><sup>(×2)</sup>; de videira <a data-ref=\"Ezekiel 15:4\" href=\"/Ezekiel.15.4\">Ez 15:4</a>; <span dir=\"rtl\">ק׳ הָאָרֶץ</span> <em>extremidades da terra</em> <a data-ref=\"Isaiah 40:28\" href=\"/Isaiah.40.28\">Is 40:28</a>; <a data-ref=\"Isaiah 41:5\" href=\"/Isaiah.41.5\">41:5</a>, <a data-ref=\"Isaiah 41:9\" href=\"/Isaiah.41.9\">9</a>; <a data-ref=\"Job 28:24\" href=\"/Job.28.24\">Jb 28:24</a>; <span dir=\"rtl\">אַרְבַּע ק׳ הַשָּׁמַיִם</span> <a data-ref=\"Jeremiah 49:36\" href=\"/Jeremiah.49.36\">Je 49:36</a>, cf. <a data-ref=\"Psalms 19:7\" href=\"/Psalms.19.7\">ψ 19:7</a>; <span dir=\"rtl\">ק׳ דְּרָכָיו</span> <a data-ref=\"Job 26:14\" href=\"/Job.26.14\">Jb 26:14</a>, isto é, a mera borda, a mínima parte de seus feitos.<br><strong>2.</strong>  <span dir=\"rtl\">מִקְצוֹת הָעָם</span> = <em>do conjunto de</em> (dentre) <em>o povo</em>, <a data-ref=\"I Kings 12:31\" href=\"/I_Kings.12.31\">1 K 12:31</a>; <a data-ref=\"I Kings 13:33\" href=\"/I_Kings.13.33\">13:33</a>, cf. <a data-ref=\"Judges 18:2\" href=\"/Judges.18.2\">Ju 18:2</a>; <a data-ref=\"II Kings 17:32\" href=\"/II_Kings.17.32\">2 K 17:32</a> (veja-se também <a data-ref=\"Ben Sira 16:17\" href=\"/Ben_Sira.16.17\">Ecclus 16:17</a>, e <span dir=\"rtl\">קָצֶה</span> <strong>3</strong>).",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קָצָה s. f. e (pl.) m. Ex 25:18 extremidade (pl. 4 vezes f. [com num. masc.], AlbrZAW xvi (1896), 93 muda o gênero do num. em todos, ou considera concordância irregular de gênero (Ges§ 97 c); de",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08897-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 8898,
@@ -1157,7 +1621,8 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 8899,
@@ -1172,7 +1637,26 @@ window.ScripturaBDBHpt.batch089={
       "audit_status": "BLOQUEADA",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08881-08900-fechamento-sublote5.json",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+    },
+    {
+      "ordinal": 8900,
+      "headword": "קְצָת",
+      "ref": "BDB, קְצָת",
+      "html": "† <big><span dir=\"rtl\">קְצָת</span></big>  <strong>s. f. fim (</strong>Lag<sup>BN 10</sup> Ges<sup>§ 95 n</sup><strong>)</strong>;—constr. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Nehemiah 7:68\" href=\"/Nehemiah.7.68\">Ne 7:69</a> (Gi Baer, v <a data-ref=\"Nehemiah 7:69\" href=\"/Nehemiah.7.69\">70</a> van d. H.) +; suf. <span dir=\"rtl\">קְצָתָם</span> <a data-ref=\"Daniel 1:5\" href=\"/Daniel.1.5\">Dn 1:5</a>; pl. abs. <span dir=\"rtl\">קְצָוֹת</span> <a data-ref=\"Exodus 38:5\" href=\"/Exodus.38.5\">Ex 38:5</a> <a data-ref=\"Psalms 65:9\" href=\"/Psalms.65.9\">ψ 65:9</a> (+ talvez <span dir=\"rtl\">קצוותו</span> <a data-ref=\"Exodus 37:8\" href=\"/Exodus.37.8\">Ex 37:8</a>; <a data-ref=\"Exodus 39:4\" href=\"/Exodus.39.4\">39:4</a> Kt. veja-se <a data-ref=\"BDB, קָצָה²\" href=\"/BDB,_קָצָה²\", dir=\"rtl\">קָצָה</a>; Kö<sup>ii. 1, 61</sup> deriva estas formas de plural de [<span dir=\"rtl\">קָ֫צוּ</span>]);—<br><strong>1.</strong>  <em>extremidade</em>, dos <em>cantos</em> da grade <a data-ref=\"Exodus 38:5\" href=\"/Exodus.38.5\">Ex 38:5</a> (‖ <span dir=\"rtl\">קְצוֹתָיו</span> <a data-ref=\"Exodus 27:4\" href=\"/Exodus.27.4\">27:4</a>), cf. <a data-ref=\"Exodus 37:8\" href=\"/Exodus.37.8\">Ex 37:8</a>; <a data-ref=\"Exodus 39:4\" href=\"/Exodus.39.4\">39:4</a> acima (todos P); <em>extremidades</em> da terra <a data-ref=\"Psalms 65:9\" href=\"/Psalms.65.9\">ψ 65:9</a>.<br><strong>2.</strong>  <span dir=\"rtl\">מִקְצָת</span> (alguns) <em>do fim de, alguns de</em> (<span dir=\"rtl\">מִן</span> <strong>3 b</strong>) <a data-ref=\"Nehemiah 7:68\" href=\"/Nehemiah.7.68\">Ne 7:69</a> (assim hebraico pós-bíblico), <a data-ref=\"Daniel 1:2\" href=\"/Daniel.1.2\">Dn 1:2</a>.<br><strong>3.</strong>  <span dir=\"rtl\">מִק׳</span> <em>ao fim de</em> um período determinado <a data-ref=\"Daniel 1:5\" href=\"/Daniel.1.5\">Dn 1:5</a>, <a data-ref=\"Daniel 1:15\" href=\"/Daniel.1.15\">15</a>, <a data-ref=\"Daniel 1:18\" href=\"/Daniel.1.18\">18</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קְצָת s. f. fim (LagBN 10 Ges§ 95 n);—constr. ק׳ Ne 7:69 (Gi Baer, v 70 van d. H.) +; suf. קְצָתָם Dn 1:5; pl. abs. קְצָוֹת Ex 38:5 ψ 65:9 (+ talvez קצוותו Ex 37:8; 39:4 Kt. veja-se קָצָה; Köii. 1,",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PREPARADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "auditoria/bdbh-pt/",
+      "translator": "R001",
+      "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08900-rascunho-retido.json",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     }
   ]
 };
@@ -1192,7 +1676,7 @@ function overlayBdbhPt089(mod,translations){
     if(sourceStart<0||sourceEnd<0||card.indexOf('<section class="entry-section" lang="en">',sourceStart+1)>=0)throw Error("BDB-H/PT: seção inglesa ambígua "+item.ordinal);
     const english=card.slice(sourceStart,sourceEnd+10);
     const status=item.collation_status==="COLACIONADO"?"COLACIONADO":"REVISAO";
-    const label=status==="COLACIONADO"?"Tradução portuguesa — colacionada (auditoria pendente)":"Tradução portuguesa — revisão editorial pendente";
+    const label=window.ScripturaBDBHptFormat.statusLabel(item);
     let portuguese=window.ScripturaBDBHptFormat.format(item.html,item);
     const section='<section class="entry-section bdbh-pt-section" lang="pt-BR" data-bdbh-ui="2026-11-15" data-bdbh-pt-state="'+status+'">'
       +'<div class="section-title">'+label+'</div><div class="entry-text">'+portuguese+'</div></section>';

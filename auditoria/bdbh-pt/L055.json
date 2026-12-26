@@ -1,0 +1,150 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L055",
+   "quando": "2026-12-24T19:11:18+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 1
+   },
+   "artigos": [
+    {
+     "o": 2394,
+     "r": "C",
+     "nota": "todas as 721 citações conferidas quanto ao verbo no UXLC; catorze destinos errados",
+     "edicoes": [
+      {
+       "de": "<i>e a fala de A. estivera com os anciãos de Israel.</i>",
+       "para": "<i>e a fala de A. estivera com os anciãos de Israel</i>",
+       "por": "ponto da abreviação \"Isr.\" mantido no meio da frase"
+      }
+     ],
+     "refs": [
+      {
+       "n": 81,
+       "alvo": "Genesis 41:13",
+       "tipo": "emenda",
+       "por": "כן היה está em 41:13; 41:3 não tem o verbo"
+      },
+      {
+       "n": 82,
+       "alvo": "II Samuel 13:35",
+       "tipo": "emenda",
+       "por": "\"כדבר עבדך כן היה\" está em 13:35; 13:25 não tem o verbo"
+      },
+      {
+       "n": 168,
+       "alvo": "I Samuel 11:11",
+       "tipo": "emenda",
+       "por": "ויהי + particípio (ויהי הנשארים ויפצו) está em 11:11; 11:1 não tem o verbo"
+      },
+      {
+       "n": 176,
+       "alvo": "I Samuel 18:30",
+       "tipo": "emenda",
+       "por": "ויהי מדי צאתם está em 18:30; 18:20 não tem מדי"
+      },
+      {
+       "n": 286,
+       "alvo": "Numbers 21:8",
+       "tipo": "emenda",
+       "por": "והיה כל הנשוך וראה, relativo indefinido + perfeito consecutivo, está em 21:8"
+      },
+      {
+       "n": 362,
+       "alvo": "II Kings 3:27",
+       "tipo": "emenda",
+       "por": "ויהי קצף גדול על ישראל está em 2 Reis 3:27; o assunto é a ira"
+      },
+      {
+       "n": 398,
+       "alvo": "Ezekiel 12:17",
+       "tipo": "contexto",
+       "por": "ויהי דבר יהוה אלי está em 12:17; 11:17 não tem a fórmula"
+      },
+      {
+       "n": 399,
+       "alvo": "Ezekiel 12:21",
+       "tipo": "contexto",
+       "por": "ויהי דבר יהוה אלי está em 12:21; 21:21 não tem a fórmula"
+      },
+      {
+       "n": 464,
+       "alvo": "Genesis 6:21",
+       "tipo": "contexto",
+       "por": "והיה לך ולהם לאכלה é Gn 6:21; o livro foi herdado de Nm 36:11"
+      },
+      {
+       "n": 469,
+       "alvo": "I Chronicles 17:13",
+       "tipo": "emenda",
+       "por": "אני אהיה לו לאב והוא יהיה לי לבן está em 17:13"
+      },
+      {
+       "n": 502,
+       "alvo": "II Kings 18:5",
+       "tipo": "emenda",
+       "por": "ואחריו לא היה כמהו está em 2 Reis 18:5; 1 Reis 18:5 não tem o verbo"
+      },
+      {
+       "n": 597,
+       "alvo": "Joshua 1:5",
+       "tipo": "emenda",
+       "por": "כאשר הייתי עם משה אהיה עמך está em 1:5; 1:3 não tem o verbo nem עם"
+      },
+      {
+       "n": 611,
+       "alvo": "I Chronicles 11:13",
+       "tipo": "emenda",
+       "por": "הוא היה עם דויד, dito de Eleazar, está em 11:13; 11:12 só traz o nome"
+      },
+      {
+       "n": 670,
+       "alvo": "II Chronicles 26:10",
+       "tipo": "emenda",
+       "por": "particípio + היה (אהב אדמה היה) está em 26:10; 26:1 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "números de versículo errados: Gn 41:3, 2 S 13:25, 1 S 11:1, 1 S 18:20, Nu 21:18, 1 K 3:27, 1 Ch 17:3, 1 K 18:5, Jos 1:3, 1 Ch 11:12, 2 Ch 26:1",
+      "\"11:14, 17, 21, 26; 12:1, 8\": 17, 21 e 26 pertencem a Ez 12",
+      "\"but out hand\" por \"our hand\"",
+      "parênteses sem fechamento em \"(‹Gn 37:27›\" e \"(c. מִדֵּי־בֹּא\"",
+      "\"RVm;? < om. as dittogr. Sta ZAW 1866\": sinal \"<\" e ano 1866 suspeitos"
+     ],
+     "impresso": "conferir o fim do Nifal (\"RVm;? < om. as dittogr. Sta ZAW 1866\") e a citação de Josué 1 em III.4.d (1:3 ou 1:5)",
+     "fonte_sha": "1c89a1793500d074",
+     "pt_antes": "3f4907e3e4a2310c",
+     "pt_depois": "fef420d06c12f1c7",
+     "links": 721
+    },
+    {
+     "o": 2395,
+     "r": "A",
+     "nota": "forma הַיָּתִי, Ketiv de Jó 6:2, e remissão a הַוָּה conferem",
+     "fonte_sha": "203d143fc8c187b2",
+     "pt_antes": "81d7c53875dfdb13",
+     "pt_depois": "81d7c53875dfdb13",
+     "links": 2
+    },
+    {
+     "o": 2396,
+     "r": "C",
+     "nota": "sentido comparativo de \"as\" distinguido do interrogativo \"how\"",
+     "edicoes": [
+      {
+       "de": "tenham a força de <i>como</i>)",
+       "para": "tenham a força de <i>assim como</i>)",
+       "por": "EN opõe \"as\" a \"how\"; \"como\" nos dois casos anulava a ressalva"
+      }
+     ],
+     "fonte_sha": "073a056499f111e0",
+     "pt_antes": "0fa198dc83d53bc2",
+     "pt_depois": "9f15ff48a9e179ee",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

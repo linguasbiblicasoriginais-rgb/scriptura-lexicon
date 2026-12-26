@@ -1,0 +1,385 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I24",
+   "quando": "2026-12-26T02:29:39+00:00",
+   "resultado": {
+    "A": 6,
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 8939,
+     "r": "A",
+     "nota": "Lv 3:6 é do próprio livro; conservado, embora Nu 3:6 convenha ao sentido",
+     "fonte": [
+      "\"Lv 3:6\" é erro provável do próprio BDB impresso (sentido: levitas; cf. Nu 3:6)"
+     ],
+     "escaner": {
+      "pagina": 898,
+      "leitura": "O livro traz \"Ex 29:4.8 40:12.14 Lv 3:6 7:35 8:6.13.24\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0727de6e9d0b7e0d",
+     "pt_antes": "631a909320eef456",
+     "pt_depois": "631a909320eef456",
+     "links": 202
+    },
+    {
+     "o": 8972,
+     "r": "C",
+     "nota": "forma contrastada em Lv 13:41 corrigida pelo livro",
+     "edicoes": [
+      {
+       "de": "distinto de גִּכֵּחַ versículo",
+       "para": "distinto de גִּבֵּחַ versículo",
+       "por": "o livro traz bet, não kaf"
+      }
+     ],
+     "fonte": [
+      "גִּכֵּחַ por גִּבֵּחַ"
+     ],
+     "escaner": {
+      "pagina": 901,
+      "leitura": "O livro traz \"(distinct fr. גִּבֵּחַ v 41)\", com bet.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "45f3c0e584035cd5",
+     "pt_antes": "af46a18ce75d6458",
+     "pt_depois": "5b07e143523d2ea2",
+     "links": 3
+    },
+    {
+     "o": 8983,
+     "r": "C",
+     "nota": "citação de Zc 2:4 (três vezes) restituída ao lado de 2:2",
+     "edicoes": [
+      {
+       "de": "assim de nações ‹30›^{(×3)};",
+       "para": "assim de nações ‹30›, ‹+Zechariah 2:4|4›^{(×3)};",
+       "por": "o livro traz Zc 2:2.4.4.4; a fonte digital perdeu o v. 4"
+      }
+     ],
+     "fonte": [
+      "\"Zc 2:2 (×3)\" por \"Zc 2:2.4.4.4\""
+     ],
+     "escaner": {
+      "pagina": 901,
+      "leitura": "O livro traz \"so of nations Zc 2:2.4.4.4\": uma vez o v. 2 e três vezes o v. 4.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "22743663c3746bdf",
+     "pt_antes": "771de7a84a91cfd3",
+     "pt_depois": "f81d1e8914723c36",
+     "links": 80
+    },
+    {
+     "o": 9008,
+     "r": "C",
+     "nota": "glosa árabe perdida restituída; o algarismo 2 não existe no livro",
+     "edicoes": [
+      {
+       "de": "árabe قَشْوَةٌ: etíope",
+       "para": "árabe قَشْوَةٌ <i>cesto de folhas de palmeira;</i> etíope",
+       "por": "glosa perdida na fonte digital"
+      }
+     ],
+     "fonte": [
+      "glosa \"basket of palm-leaves\" perdida; \": 2\" intruso"
+     ],
+     "escaner": {
+      "pagina": 903,
+      "leitura": "O livro traz \"cf. Ar. قَشْوَةٌ basket of palm-leaves; Eth. ቀሡት urn, jar\", sem algarismo 2.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d58cec2b8499d719",
+     "pt_antes": "5a54bc0794714b1c",
+     "pt_depois": "139cd1ec3428d099",
+     "links": 0
+    },
+    {
+     "o": 9009,
+     "r": "A",
+     "nota": "nenhuma forma sufixada impressa antes de Ex 25:29; tradução confere",
+     "fonte": [
+      "\"2\" intruso antes de \"sf.\""
+     ],
+     "escaner": {
+      "pagina": 903,
+      "leitura": "O livro traz \"sf. (of table) Ex 25:29\", sem forma hebraica e sem algarismo 2.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7d1fec1501c37a36",
+     "pt_antes": "35b6fe3959b3f56f",
+     "pt_depois": "35b6fe3959b3f56f",
+     "links": 4
+    },
+    {
+     "o": 9024,
+     "r": "C",
+     "nota": "paralelo de Ct 8:6 e citação de 2 S 3:39 corrigidos pelo livro",
+     "edicoes": [
+      {
+       "de": "(‖ עַוָּה; cf.",
+       "para": "(‖ עַזָּה; cf.",
+       "por": "o livro traz zayin, não vav"
+      }
+     ],
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "II Samuel 3:39",
+       "tipo": "emenda",
+       "por": "o livro traz 2 S 3:39, onde está קָשִׁים מִמֶּנִּי"
+      }
+     ],
+     "fonte": [
+      "עַוָּה por עַזָּה",
+      "\"2 S 3:29\" por \"2 S 3:39\""
+     ],
+     "escaner": {
+      "pagina": 904,
+      "leitura": "O livro traz \"Ct 8:6 (|| עַזָּה; cf. Gn 49:9)\" e, em 2a, \"cf. 2 S 3:39\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ed96d64d4ecfd5e8",
+     "pt_antes": "2ba05942bb976e70",
+     "pt_depois": "d414b400f0eecd7b",
+     "links": 46
+    },
+    {
+     "o": 9070,
+     "r": "A",
+     "nota": "ordem da linha e II. רמה sem vogais conferem",
+     "escaner": {
+      "pagina": 910,
+      "leitura": "O livro traz \"רָאֲמָה, II. רָאמוֹת, רָאמַת v. רום, II. רמה.\", a última sem vogais.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "abc1fe96fbfa65fb",
+     "pt_antes": "17a39eb5dcf1e0c7",
+     "pt_depois": "17a39eb5dcf1e0c7",
+     "links": 2
+    },
+    {
+     "o": 9075,
+     "r": "A",
+     "nota": "Jz 20:37 é do próprio livro; conservado, embora falte ali o lema",
+     "fonte": [
+      "\"Ju 20:37\" é erro do próprio BDB impresso: a palavra está em 20:32 e 20:39"
+     ],
+     "escaner": {
+      "pagina": 911,
+      "leitura": "O livro traz \"f. רִאשֹׁנָה Ju 20:37 +\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c314da7a43412670",
+     "pt_antes": "da30d71063137e62",
+     "pt_depois": "da30d71063137e62",
+     "links": 131
+    },
+    {
+     "o": 9080,
+     "r": "C",
+     "nota": "sigla da Septuaginta restituída em Je 13:18",
+     "edicoes": [
+      {
+       "de": "𝔅 𝔖 𝔙 Gie",
+       "para": "𝔊 𝔖 𝔙 Gie",
+       "por": "o livro traz 𝔊"
+      }
+     ],
+     "fonte": [
+      "𝔅 por 𝔊"
+     ],
+     "escaner": {
+      "pagina": 912,
+      "leitura": "O livro traz \"from your heads, 𝔊 𝔖 𝔙 Gie Buhl Co^{Hpt}\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ffe56e97a96f5fc4",
+     "pt_antes": "0e810396aafff6f7",
+     "pt_depois": "1cfda60cba94e212",
+     "links": 10
+    },
+    {
+     "o": 9091,
+     "r": "A",
+     "nota": "Lv 27:16 é do próprio livro; conservado",
+     "fonte": [
+      "\"Lv 27:16\" é erro provável do próprio BDB impresso (cf. Lv 25:16)"
+     ],
+     "escaner": {
+      "pagina": 914,
+      "leitura": "O livro traz \"of things Is 1:11 47:12 Ez 27:18 Lv 27:16 Pr 10:19\"; Lv 25:16 só no fim do artigo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "df89dfa8e347eecb",
+     "pt_antes": "14a068296463a3c7",
+     "pt_depois": "14a068296463a3c7",
+     "links": 78
+    },
+    {
+     "o": 9102,
+     "r": "C",
+     "nota": "sigla da Septuaginta restituída em 1 S 9:25",
+     "edicoes": [
+      {
+       "de": "𝔅 Th We Dr",
+       "para": "𝔊 Th We Dr",
+       "por": "o livro traz 𝔊"
+      }
+     ],
+     "fonte": [
+      "𝔅 por 𝔊"
+     ],
+     "escaner": {
+      "pagina": 914,
+      "leitura": "O livro traz \"1 S 9:25 𝔊 Th We Dr al.\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "854a57ae17cc9908",
+     "pt_antes": "a5403b31d9a687c0",
+     "pt_depois": "159d5e7e2798f469",
+     "links": 2
+    },
+    {
+     "o": 9106,
+     "r": "A",
+     "nota": "leitura de Du é idêntica à forma do texto também no livro",
+     "fonte": [
+      "o próprio BDB impresso repete לְמַרְבֵּה na leitura de Du, sem diferença visível"
+     ],
+     "escaner": {
+      "pagina": 916,
+      "leitura": "O livro traz לְמַרְבֵּה nas duas ocorrências, no texto e na leitura de Du.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "111892e644d679a4",
+     "pt_antes": "7efbef3f0d861ae9",
+     "pt_depois": "7efbef3f0d861ae9",
+     "links": 2
+    },
+    {
+     "o": 9154,
+     "r": "C",
+     "nota": "forma da 2.ª pessoa em Dt 1:27 corrigida",
+     "edicoes": [
+      {
+       "de": "masculina plural וַיֵרָֽגְנוּ ‹3›",
+       "para": "masculina plural וַתֵּרָֽגְנוּ ‹3›",
+       "por": "o livro traz a forma com tav"
+      }
+     ],
+     "fonte": [
+      "וַיֵרָֽגְנוּ por וַתֵּרָֽגְנוּ"
+     ],
+     "escaner": {
+      "pagina": 920,
+      "leitura": "O livro traz \"so 2 mpl. וַתֵּרָֽגְנוּ Dt 1:27\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "140db8fc4ce25e79",
+     "pt_antes": "b29ba1ce15fb3ef8",
+     "pt_depois": "2fb6539af7cd3329",
+     "links": 7
+    },
+    {
+     "o": 9156,
+     "r": "C",
+     "nota": "formas com kaf e het restituídas; רינעא é do próprio livro",
+     "edicoes": [
+      {
+       "de": "oposto a היים ברצונו",
+       "para": "oposto a חיים ברצונו",
+       "por": "o livro traz het"
+      },
+      {
+       "de": "ר׳ אֶהָד",
+       "para": "ר׳ אֶחָד",
+       "por": "o livro traz het"
+      },
+      {
+       "de": "(<i>c</i>) בִּר׳ ‹16› = ‹17› יַאֲכַלֶּה אֹתָם בְּרָ֑גַע",
+       "para": "(<i>c</i>) כְּר׳ ‹16› = ‹17› וַאֲכַלֶּה אֹתָם כְּרָ֑גַע",
+       "por": "o livro traz kaf e vav inicial"
+      },
+      {
+       "de": "(<i>d</i>) בְּמוֹ ר׳",
+       "para": "(<i>d</i>) כְּמוֹ ר׳",
+       "por": "o livro traz kaf"
+      },
+      {
+       "de": "וְהָֽרְדוּ ל׳",
+       "para": "וְחָֽרְדוּ ל׳",
+       "por": "o livro traz het"
+      }
+     ],
+     "fonte": [
+      "היים, אֶהָד, בִּר׳, יַאֲכַלֶּה, בְּרָגַע, בְּמוֹ, וְהָרְדוּ por חיים, אֶחָד, כְּר׳, וַאֲכַלֶּה, כְּרָגַע, כְּמוֹ, וְחָרְדוּ",
+      "רינעא (com nun) já está assim no livro"
+     ],
+     "escaner": {
+      "pagina": 921,
+      "leitura": "O livro traz 𝔗 רינעא (com nun), חיים, אֶחָד, (c) כְּר׳ e וַאֲכַלֶּה אֹתָם כְּרָגַע, (d) כְּמוֹ ר׳, (g) וְחָֽרְדוּ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e206d6cb5a505289",
+     "pt_antes": "0ff01fc627e50a90",
+     "pt_depois": "4d10ceb8245ac328",
+     "links": 26
+    },
+    {
+     "o": 9177,
+     "r": "C",
+     "nota": "segunda sigla corrigida para 𝔓; (Dat.) confirmado",
+     "edicoes": [
+      {
+       "de": "mas 𝔙 𝔙 מְרַדֵּף",
+       "para": "mas 𝔙 𝔓 מְרַדֵּף",
+       "por": "a segunda sigla do livro é 𝔓"
+      }
+     ],
+     "fonte": [
+      "𝔙 repetido por 𝔙 𝔓"
+     ],
+     "escaner": {
+      "pagina": 923,
+      "leitura": "O livro traz \"but 𝔙 𝔓 מְרַדֵּף (Dat.)\": a segunda sigla é um P gótico.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ab5ea3531e29932a",
+     "pt_antes": "7118514d0a96163d",
+     "pt_depois": "80836bbe1d7d8c19",
+     "links": 1
+    },
+    {
+     "o": 9194,
+     "r": "C",
+     "nota": "artigo truncado completado pelo livro; em עניים não se vê daguesh",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> [<b>masculino</b>",
+       "para": "<b>substantivo</b> [<b>masculino</b>] <b>inquietação, vida errante</b> (?);—com sufixo עָנְיִי וּמְרוּדִי ‹+Lamentations 3:19|Lm 3:19›; plural com sufixo יְמֵי עָנְיָהּ וּמְרוּדֶיהָ ‹+Lamentations 1:7|Lm 1:7› (leia-se provavelmente מְרוּדָהּ Nö^{ZMG xxxvii (1883), 539}); plural וַעֲנִיִים מְרוּדִים ‹+Isaiah 58:7|Is 58:7›, geralmente em sentido concreto <i>os pobres errantes</i> (sem lar) (Di considera-o antigo particípio passivo Qal; Che^{Comm.} lê Hofal מוּרָדִים; Buhl^{Lex} Hifil מְרִידִים; Kö^{ii. 1, 128} toma o TM como abstrato pelo concreto [aposto de וַע׳]; assim Du Che^{Hpt} [וַע׳ glosa], leia-se talvez o particípio רָדִים (מ por ditografia)).",
+       "por": "trecho perdido na fonte digital, traduzido do livro"
+      }
+     ],
+     "resumo": "מָרוּד: substantivo masculino; inquietação, vida errante (?); em Is 58.7, os pobres errantes, sem lar",
+     "fonte": [
+      "a fonte digital está truncada depois de \"n.[m.\""
+     ],
+     "escaner": {
+      "pagina": 924,
+      "leitura": "Verbete completo no alto da coluna esquerda, de \"restlessness, straying (?)\" até \"read perhaps pt. רָדִים (מ dittogr.))\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ab981ddd831555b9",
+     "pt_antes": "5c467db7091e6c60",
+     "pt_depois": "053a56b8d8be498e",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

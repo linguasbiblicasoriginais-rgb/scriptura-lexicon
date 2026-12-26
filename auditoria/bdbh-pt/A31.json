@@ -1,0 +1,151 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A31",
+   "quando": "2026-12-24T19:15:09+00:00",
+   "resultado": {
+    "C": 3,
+    "A": 4,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2313,
+     "r": "C",
+     "nota": "\"prn.\" de אֱלִיהוּ é nome próprio; verbo finito no item 4; remissões da tabela conferem",
+     "edicoes": [
+      {
+       "de": "e no pronome אֱלִיהוּ.]",
+       "para": "e no nome próprio אֱלִיהוּ.]",
+       "por": "\"prn.\" está por \"pr. n.\": אֱלִיהוּ (Eliú) é nome próprio, não pronome"
+      },
+      {
+       "de": "<i>Antecipando</i> (ao que parece) o sujeito",
+       "para": "<i>Antecipa</i> (ao que parece) o sujeito",
+       "por": "EN \"It anticipates\": verbo finito; o gerúndio deixava a frase truncada"
+      }
+     ],
+     "fonte": [
+      "\"in the prn. אֱלִיהוּ\": prn. por pr. n. (nome próprio)",
+      "\"l:11 ממלכת הא\": l por 1 (CIS i. 1:11)",
+      "\"wealther\" por \"wealth\"",
+      "parêntese aberto e não fechado em \"In usage הוּא (f. הִיא …\""
+     ],
+     "fonte_sha": "2d6bfecfe0a2b2a0",
+     "pt_antes": "4f99307c2bdcf35e",
+     "pt_depois": "5bafb31e3817a423",
+     "links": 274
+    },
+    {
+     "o": 2317,
+     "r": "A",
+     "nota": "glosas dos quatro sentidos, Hexateuco e emendas Sl 145.5 e 1Cr 16.27 conferem",
+     "fonte": [
+      "\"foretold of the צֶמַה\": צֶמַה por צֶמַח (Zc 6:12)"
+     ],
+     "fonte_sha": "780970053b5f824b",
+     "pt_antes": "4b25b262440dc499",
+     "pt_depois": "4b25b262440dc499",
+     "links": 36
+    },
+    {
+     "o": 2327,
+     "r": "C",
+     "nota": "glosas acrescentadas retiradas; remissão de Gn 3.20 é חַוָּה; listas de sufixos conferidas",
+     "edicoes": [
+      {
+       "de": "(nome inefável; veja-se Fílon,",
+       "para": "(veja-se Fílon,",
+       "por": "glosa acrescentada, ausente da fonte"
+      },
+      {
+       "de": "‘<i>Fäller</i>’ (aquele que derruba), destruindo",
+       "para": "‘<i>Fäller</i>’, destruindo",
+       "por": "glosa acrescentada, ausente da fonte"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, חַוָּה",
+       "tipo": "lexico",
+       "por": "a remissão acompanha Gn 3:20, onde está o nome חוה (Eva); הַוָּה é \"desejo, abismo\""
+      }
+     ],
+     "fonte": [
+      "\"cf. הַוָּה Gn 3:20\": הַוָּה por חַוָּה (Gn 3:20 traz חוה)",
+      "\"Qal of היה (= היה)\": uma das duas formas deve ser הוה, cf. antes \"הוה (= היה)\"",
+      "\"+ 4:8 times Ez\" por \"+ 48 times Ez\""
+     ],
+     "fonte_sha": "4a0bd69bf4597e7b",
+     "pt_antes": "9f85230625634971",
+     "pt_depois": "7018c4438cb7882c",
+     "links": 380
+    },
+    {
+     "o": 2328,
+     "r": "C",
+     "nota": "remissão de הלל 'louvar' levava ao homônimo 'brilhar'; texto e salmos conferem",
+     "refs": [
+      {
+       "n": 37,
+       "alvo": "BDB, הָלַל²",
+       "tipo": "lexico",
+       "por": "trata-se de הַלֲלוּ־יָהּ 'louvai'; BDB, הָלַל é I. 'brilhar' e o verbo 'louvar' é II. הָלַל"
+      }
+     ],
+     "fonte_sha": "e08982f1b24d320c",
+     "pt_antes": "dd37a0187088bc5a",
+     "pt_depois": "dd37a0187088bc5a",
+     "links": 51
+    },
+    {
+     "o": 2330,
+     "r": "A",
+     "nota": "quatro homônimos, Ἰωαχας/Ἰωαχαζ e emenda 2Cr 36.2 conferem",
+     "fonte_sha": "5441498a0c92855c",
+     "pt_antes": "71a5bb623d93e77a",
+     "pt_depois": "71a5bb623d93e77a",
+     "links": 25
+    },
+    {
+     "o": 2331,
+     "r": "A",
+     "nota": "seis homônimos, formas sabeias e grafias יהואש/יואש/יאש conferem com os versículos",
+     "fonte_sha": "72cadb3145e59a82",
+     "pt_antes": "f81c4fb12bb435d4",
+     "pt_depois": "f81c4fb12bb435d4",
+     "links": 64
+    },
+    {
+     "o": 2334,
+     "r": "P",
+     "nota": "2Sm 23.30 traz Benaia de Piratom, sem Joiada; 23.20, 23.22 ou outro, sem prova",
+     "impresso": "Na acepção 1, conferir o versículo de 2 S citado após \"A sometimes Ἰωιαδαε\" (digital: 23:30).",
+     "fonte": [
+      "\"A sometimes Ἰωιαδαε (2 S 23:30 +)\": o versículo não menciona Joiada",
+      "\"הַנָּגִיד לְאַחֲרֹן\": לְאַחֲרֹן por לְאַהֲרֹן (1 Ch 12:28)",
+      "\"1 Ch 1, 24\" por 1 Ch 11:22, 24"
+     ],
+     "fonte_sha": "966b0074c247024c",
+     "pt_antes": "cba99670395ada36",
+     "pt_depois": "cba99670395ada36",
+     "links": 57
+    },
+    {
+     "o": 2340,
+     "r": "A",
+     "nota": "dezesseis homônimos, contagens de 1–2Sm, temanita e sabeu conferem",
+     "fonte": [
+      "lema repetido no início do artigo"
+     ],
+     "fonte_sha": "ce7e7f9a00bd11fc",
+     "pt_antes": "9d7c1d5ca54ea860",
+     "pt_depois": "9d7c1d5ca54ea860",
+     "links": 42
+    }
+   ]
+  }
+ ]
+}

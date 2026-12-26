@@ -1,0 +1,731 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L109",
+   "quando": "2026-12-25T01:17:04+00:00",
+   "resultado": {
+    "A": 64,
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 4480,
+     "r": "A",
+     "nota": "formas metaplásticas, 1 S 6:10, 25:33 e Gn 23:6 conferem; v a = Ag 1:10a",
+     "fonte": [
+      "assírio «kâiû» por «kâlû»"
+     ],
+     "fonte_sha": "c9581e9074b935d3",
+     "pt_antes": "ff584ee8ed46de73",
+     "pt_depois": "ff584ee8ed46de73",
+     "links": 33
+    },
+    {
+     "o": 4481,
+     "r": "A",
+     "nota": "combinação בֵּית כ׳ e plural de Is 42:22 conferem",
+     "fonte_sha": "0f610933a814bb61",
+     "pt_antes": "8afe7546da37465e",
+     "pt_depois": "8afe7546da37465e",
+     "links": 15
+    },
+    {
+     "o": 4482,
+     "r": "A",
+     "nota": "Qr/Kt e Je 37:4; 52:31 conferem",
+     "fonte_sha": "db3e9536d10f9a36",
+     "pt_antes": "4c4b824f9c42dbc8",
+     "pt_depois": "4c4b824f9c42dbc8",
+     "links": 3
+    },
+    {
+     "o": 4483,
+     "r": "A",
+     "nota": "'incorreto por מכלא' e objetos Davi/bodes conferem",
+     "fonte_sha": "a300f12d2b2d77db",
+     "pt_antes": "1d0b2bd542575c8d",
+     "pt_depois": "1d0b2bd542575c8d",
+     "links": 4
+    },
+    {
+     "o": 4484,
+     "r": "A",
+     "nota": "dual, sugestões da Pedra Mesa e lei de H e D conferem",
+     "fonte_sha": "f9b35ccddba0ab9d",
+     "pt_antes": "1407725ead36313f",
+     "pt_depois": "1407725ead36313f",
+     "links": 5
+    },
+    {
+     "o": 4485,
+     "r": "A",
+     "nota": "Quileabe = Daniel em 1 Cr 3:1, paralelo legítimo",
+     "fonte_sha": "f35feff8ecf87218",
+     "pt_antes": "136c55ff07c7606f",
+     "pt_depois": "136c55ff07c7606f",
+     "links": 3
+    },
+    {
+     "o": 4486,
+     "r": "A",
+     "nota": "onomatopeia segundo Thes confere",
+     "fonte_sha": "4f9801ba4be9a48e",
+     "pt_antes": "57f77e3b783cda99",
+     "pt_depois": "57f77e3b783cda99",
+     "links": 0
+    },
+    {
+     "o": 4487,
+     "r": "C",
+     "nota": "cão morto está em 2 S 16:9, não 16:8",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "II Samuel 16:9",
+       "tipo": "emenda",
+       "por": "הַכֶּלֶב הַמֵּת está em 16:9; 16:8 não traz כלב"
+      }
+     ],
+     "fonte": [
+      "«2 S 16:8» por 16:9"
+     ],
+     "fonte_sha": "a2473556af97a0c1",
+     "pt_antes": "90cd3bbd14544dc4",
+     "pt_depois": "90cd3bbd14544dc4",
+     "links": 39
+    },
+    {
+     "o": 4488,
+     "r": "A",
+     "nota": "quenezeu em JE, judaíta em P e clã conferem",
+     "fonte_sha": "f3b2d8d857cd4e50",
+     "pt_antes": "7d2908b04bd120e5",
+     "pt_depois": "7d2908b04bd120e5",
+     "links": 38
+    },
+    {
+     "o": 4489,
+     "r": "A",
+     "nota": "gentílico, Qr/Kt de 1 S 25:3 confere",
+     "fonte_sha": "7215644dc7cfcb65",
+     "pt_antes": "e9167dc59df810e9",
+     "pt_depois": "e9167dc59df810e9",
+     "links": 1
+    },
+    {
+     "o": 4490,
+     "r": "A",
+     "nota": "כַּרְמִי em 1 Cr 4:1 é o lugar da emenda; siglas gregas conferem",
+     "fonte": [
+      "«בֶּן־חֶזְרוֹן» por «בֶּן־חֶצְרוֹן»"
+     ],
+     "fonte_sha": "0b5eafceb3acfec7",
+     "pt_antes": "63614b185881032b",
+     "pt_depois": "63614b185881032b",
+     "links": 3
+    },
+    {
+     "o": 4491,
+     "r": "A",
+     "nota": "filho de Hezrom; variantes gregas conferem",
+     "fonte_sha": "db99ccb9cd5ec49b",
+     "pt_antes": "2739c369a931c74f",
+     "pt_depois": "2739c369a931c74f",
+     "links": 3
+    },
+    {
+     "o": 4492,
+     "r": "A",
+     "nota": "gaiola/cesto conferem; forma siríaca da fonte é duvidosa",
+     "fonte": [
+      "«כִּכְלוּבמָלֵא» sem espaço, por «כִּכְלוּב מָלֵא»",
+      "siríaco «ܟܽܘܠܒܳܫܳܐ» duvidoso"
+     ],
+     "impresso": "Conferir a forma siríaca dada como «ܟܽܘܠܒܳܫܳܐ in Lexx.»",
+     "fonte_sha": "95991c04cbd09adc",
+     "pt_antes": "fd61413c6f10cd5a",
+     "pt_depois": "fd61413c6f10cd5a",
+     "links": 4
+    },
+    {
+     "o": 4494,
+     "r": "A",
+     "nota": "acepções 1, 2a, 2b e leituras אֹתְךָ/אִתְּךָ conferem",
+     "fonte_sha": "7778d7c3ac9a7e69",
+     "pt_antes": "d2c21e048f7de715",
+     "pt_depois": "d2c21e048f7de715",
+     "links": 26
+    },
+    {
+     "o": 4495,
+     "r": "A",
+     "nota": "f. pl. de Dt 28:32 e remissões conferem",
+     "fonte_sha": "2ceb8b518044e702",
+     "pt_antes": "528c1db839414d4b",
+     "pt_depois": "528c1db839414d4b",
+     "links": 3
+    },
+    {
+     "o": 4496,
+     "r": "A",
+     "nota": "Kt/Qr de Ed 10:35 e formas gregas conferem",
+     "fonte_sha": "8c71c002ca7ae78e",
+     "pt_antes": "ef71b9c9d7190c38",
+     "pt_depois": "ef71b9c9d7190c38",
+     "links": 1
+    },
+    {
+     "o": 4497,
+     "r": "A",
+     "nota": "dois sentidos e constr. de Dt 28:65 conferem",
+     "fonte_sha": "9206bdc9ab546fba",
+     "pt_antes": "8f6de48b477102d9",
+     "pt_depois": "8f6de48b477102d9",
+     "links": 2
+    },
+    {
+     "o": 4498,
+     "r": "A",
+     "nota": "filho de Noemi; quatro formas gregas conferem",
+     "fonte_sha": "f1312f9934b8475c",
+     "pt_antes": "178ad1dc5df7bcb3",
+     "pt_depois": "178ad1dc5df7bcb3",
+     "links": 3
+    },
+    {
+     "o": 4499,
+     "r": "A",
+     "nota": "pl. intensivo 'ouro puríssimo' confere",
+     "fonte": [
+      "«completenes» por «completeness»"
+     ],
+     "fonte_sha": "4bc2e8155fd8b8c5",
+     "pt_antes": "f8b4b7aac5311ede",
+     "pt_depois": "f8b4b7aac5311ede",
+     "links": 2
+    },
+    {
+     "o": 4500,
+     "r": "A",
+     "nota": "Sl 119:96 traduzido corretamente",
+     "fonte_sha": "255090d9e44f400f",
+     "pt_antes": "acf4dd5749ef94c1",
+     "pt_depois": "acf4dd5749ef94c1",
+     "links": 1
+    },
+    {
+     "o": 4501,
+     "r": "A",
+     "nota": "limite entre luz e trevas; acus. de modo conferem",
+     "fonte_sha": "4f06db7f9df4845b",
+     "pt_antes": "153fb04e27862e35",
+     "pt_depois": "153fb04e27862e35",
+     "links": 8
+    },
+    {
+     "o": 4503,
+     "r": "A",
+     "nota": "raiz II, significado desconhecido",
+     "fonte_sha": "688ec1b67370beae",
+     "pt_antes": "d5c43d1b93c1fb4a",
+     "pt_depois": "d5c43d1b93c1fb4a",
+     "links": 0
+    },
+    {
+     "o": 4504,
+     "r": "C",
+     "nota": "a forma כִּלְיוֹתַי está em Jó 16:13, não 16:3",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Job 16:13",
+       "tipo": "emenda",
+       "por": "כִּלְיוֹתַי está em 16:13, citado assim adiante no artigo"
+      }
+     ],
+     "fonte": [
+      "«Jb 16:3» por 16:13"
+     ],
+     "fonte_sha": "556c5316ae68193f",
+     "pt_antes": "8a89dec2d43cc6d6",
+     "pt_depois": "8a89dec2d43cc6d6",
+     "links": 42
+    },
+    {
+     "o": 4505,
+     "r": "A",
+     "nota": "remissão a II. כלל intacta",
+     "fonte_sha": "b7d5c2f9414be515",
+     "pt_antes": "4ea6f265a8d278ed",
+     "pt_depois": "4ea6f265a8d278ed",
+     "links": 1
+    },
+    {
+     "o": 4506,
+     "r": "A",
+     "nota": "sentidos árabes conferem",
+     "fonte_sha": "12d74a26626c0b22",
+     "pt_antes": "03473141da4e8087",
+     "pt_depois": "03473141da4e8087",
+     "links": 0
+    },
+    {
+     "o": 4507,
+     "r": "A",
+     "nota": "'possivelmente' e as duas glosas de Jó conferem",
+     "fonte_sha": "b04459de31382f34",
+     "pt_antes": "38c93402bf4e6404",
+     "pt_depois": "38c93402bf4e6404",
+     "links": 2
+    },
+    {
+     "o": 4508,
+     "r": "A",
+     "nota": "Zab Superior, Tigre e Nimrûd conferem",
+     "fonte_sha": "00df1b51442470a0",
+     "pt_antes": "1f3d1d9e1b3d5a37",
+     "pt_depois": "1f3d1d9e1b3d5a37",
+     "links": 2
+    },
+    {
+     "o": 4509,
+     "r": "A",
+     "nota": "dois homônimos e relação desconhecida conferem",
+     "fonte_sha": "304e4fd1b6269604",
+     "pt_antes": "51571eee5de70054",
+     "pt_depois": "51571eee5de70054",
+     "links": 2
+    },
+    {
+     "o": 4510,
+     "r": "A",
+     "nota": "remissão a I. כלה intacta",
+     "fonte_sha": "bb0b5118465fccb3",
+     "pt_antes": "a92495e41acf60f6",
+     "pt_depois": "a92495e41acf60f6",
+     "links": 1
+    },
+    {
+     "o": 4511,
+     "r": "A",
+     "nota": "remissão a II. כלה intacta",
+     "fonte_sha": "362d79fac6af7031",
+     "pt_antes": "439357fa07d852b2",
+     "pt_depois": "439357fa07d852b2",
+     "links": 1
+    },
+    {
+     "o": 4512,
+     "r": "A",
+     "nota": "verbo e nome próprio remetidos a כול",
+     "fonte_sha": "2148d9c9dc54fe90",
+     "pt_antes": "8ad064fa6b3cfab2",
+     "pt_depois": "8ad064fa6b3cfab2",
+     "links": 1
+    },
+    {
+     "o": 4513,
+     "r": "A",
+     "nota": "cognatos etiópicos, árabes e Ez 27:4 conferem",
+     "fonte_sha": "9ea1ea8ec57f5024",
+     "pt_antes": "ffbe734ad7cc323a",
+     "pt_depois": "ffbe734ad7cc323a",
+     "links": 2
+    },
+    {
+     "o": 4515,
+     "r": "C",
+     "nota": "quatro correções: fama, concordância, hífen solto e מִנְחָה",
+     "edicoes": [
+      {
+       "de": "(de Jerusalém) o relato ",
+       "para": "(de Jerusalém) a fama ",
+       "por": "report = שֵׁם de Ez 16:14, fama"
+      },
+      {
+       "de": " passará <i>em sua totalidade, inteiramente</i>",
+       "para": " passarão <i>em sua totalidade, inteiramente</i>",
+       "por": "sujeito plural: os ídolos"
+      },
+      {
+       "de": "<i>oferta-</i> ou",
+       "para": "<i>oferta</i> ou",
+       "por": "hífen inglês residual"
+      },
+      {
+       "de": "; dos מִנְחָה dos sacerdotes",
+       "para": "; da מִנְחָה dos sacerdotes",
+       "por": "singular feminino: a oferta dos sacerdotes"
+      }
+     ],
+     "fonte_sha": "57d48614746ce084",
+     "pt_antes": "d8da18e3a145cdd8",
+     "pt_depois": "e8edcd215224bdbb",
+     "links": 15
+    },
+    {
+     "o": 4516,
+     "r": "A",
+     "nota": "'provavelmente' e Ez 38:4 conferem",
+     "fonte_sha": "477793a705243846",
+     "pt_antes": "26bc355c72ea6849",
+     "pt_depois": "26bc355c72ea6849",
+     "links": 2
+    },
+    {
+     "o": 4517,
+     "r": "A",
+     "nota": "tecido/veste e Ez 27:24 conferem",
+     "fonte_sha": "1b3bec218b1ebfd7",
+     "pt_antes": "bf57e7d731b63cf4",
+     "pt_depois": "bf57e7d731b63cf4",
+     "links": 1
+    },
+    {
+     "o": 4518,
+     "r": "A",
+     "nota": "Sl 50:2 e remissão a כָּלִיל conferem",
+     "fonte_sha": "03323e7229574ea7",
+     "pt_antes": "c7f0353983eed70c",
+     "pt_depois": "c7f0353983eed70c",
+     "links": 2
+    },
+    {
+     "o": 4520,
+     "r": "A",
+     "nota": "nora e noiva; Os 4:13-14 e emenda de 2 S 17:3 conferem",
+     "fonte_sha": "bae71f13a76f9855",
+     "pt_antes": "eb7e1f2e3888d62c",
+     "pt_depois": "eb7e1f2e3888d62c",
+     "links": 42
+    },
+    {
+     "o": 4521,
+     "r": "A",
+     "nota": "'tempo de teu noivado' em Je 2:2 confere",
+     "fonte_sha": "ab4e26395b53348d",
+     "pt_antes": "1eca21c3eccdf1c1",
+     "pt_depois": "1eca21c3eccdf1c1",
+     "links": 1
+    },
+    {
+     "o": 4522,
+     "r": "A",
+     "nota": "três formas gregas de Ed 10:30 conferem",
+     "fonte_sha": "dfa24cafe19da9fb",
+     "pt_antes": "d936d82382903efd",
+     "pt_depois": "d936d82382903efd",
+     "links": 1
+    },
+    {
+     "o": 4523,
+     "r": "A",
+     "nota": "Niph., Hiph., Hoph. e conjecturas de Jz 18:7 conferem",
+     "fonte": [
+      "«גִכְלַמְתִּי» por «נִכְלַמְתִּי»",
+      "«חָכְלְמוּ» por «הָכְלְמוּ»"
+     ],
+     "fonte_sha": "9966ffca9275ee2a",
+     "pt_antes": "3ec261dc4b5760fd",
+     "pt_depois": "3ec261dc4b5760fd",
+     "links": 64
+    },
+    {
+     "o": 4524,
+     "r": "A",
+     "nota": "Sl 89:51 é emenda declarada; paralelos e Ez 39:26 conferem",
+     "fonte_sha": "7386f395e2a3c38d",
+     "pt_antes": "8aff9fd4ff90e2f0",
+     "pt_depois": "8aff9fd4ff90e2f0",
+     "links": 35
+    },
+    {
+     "o": 4525,
+     "r": "A",
+     "nota": "constr. único de Je 23:40 confere",
+     "fonte": [
+      "«הֶרְפַּת» por «חֶרְפַּת»"
+     ],
+     "fonte_sha": "b80d2e9858bbd47f",
+     "pt_antes": "7e874993f065183d",
+     "pt_depois": "7e874993f065183d",
+     "links": 1
+    },
+    {
+     "o": 4526,
+     "r": "A",
+     "nota": "'mencionado depois de' correto; parêntese aberto como na fonte",
+     "fonte": [
+      "parêntese de «(v. sub למד» não fechado"
+     ],
+     "fonte_sha": "8cb11b77291f2542",
+     "pt_antes": "c8c60f93c7853075",
+     "pt_depois": "c8c60f93c7853075",
+     "links": 2
+    },
+    {
+     "o": 4527,
+     "r": "A",
+     "nota": "Kul-unu = Zirlab e dúvida do sítio conferem",
+     "fonte_sha": "d373fcbe6fae3e75",
+     "pt_antes": "778ff3cd442d021b",
+     "pt_depois": "778ff3cd442d021b",
+     "links": 3
+    },
+    {
+     "o": 4528,
+     "r": "A",
+     "nota": "Ez 27:23 traz כַּנֵּה, contexto legítimo",
+     "fonte": [
+      "grego «Ξαλαννη» por «Χαλαννη»"
+     ],
+     "fonte_sha": "f894a26be0c25c50",
+     "pt_antes": "87def7af4144f4e6",
+     "pt_depois": "87def7af4144f4e6",
+     "links": 6
+    },
+    {
+     "o": 4529,
+     "r": "A",
+     "nota": "cognato árabe e Sl 63:2 conferem",
+     "fonte_sha": "e89e75ba59eefb24",
+     "pt_antes": "4f76cc87eb402bc3",
+     "pt_depois": "4f76cc87eb402bc3",
+     "links": 1
+    },
+    {
+     "o": 4530,
+     "r": "A",
+     "nota": "כִּמְהָן em 2 S 19:41 é variante legítima",
+     "fonte_sha": "6e09c9c886b8b297",
+     "pt_antes": "cf8828306127cae4",
+     "pt_depois": "cf8828306127cae4",
+     "links": 5
+    },
+    {
+     "o": 4531,
+     "r": "A",
+     "nota": "remissão ao precedente intacta",
+     "fonte_sha": "b12cc900a17f5616",
+     "pt_antes": "37451707452cda92",
+     "pt_depois": "37451707452cda92",
+     "links": 1
+    },
+    {
+     "o": 4532,
+     "r": "A",
+     "nota": "duas remissões intactas",
+     "fonte_sha": "3fae1f3825042145",
+     "pt_antes": "1370df6b188dfcfc",
+     "pt_depois": "1370df6b188dfcfc",
+     "links": 2
+    },
+    {
+     "o": 4533,
+     "r": "A",
+     "nota": "Ketiv de Je 41:17 confere",
+     "fonte_sha": "6f231eb362e918e7",
+     "pt_antes": "6f231eb362e918e7",
+     "pt_depois": "6f231eb362e918e7",
+     "links": 2
+    },
+    {
+     "o": 4534,
+     "r": "C",
+     "nota": "deus dos amonitas: Quemos está em Jz 11:24, não 11:25",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Judges 11:24",
+       "tipo": "emenda",
+       "por": "כמוש, deus do rei de Amom, está em 11:24"
+      }
+     ],
+     "fonte": [
+      "«Ju 11:25» por 11:24"
+     ],
+     "fonte_sha": "dc0148e76e7cba06",
+     "pt_antes": "6a9f409ffeb15ba8",
+     "pt_depois": "6a9f409ffeb15ba8",
+     "links": 8
+    },
+    {
+     "o": 4535,
+     "r": "A",
+     "nota": "árabe 'feixe, monte' confere",
+     "fonte_sha": "dc160d2144a8baca",
+     "pt_antes": "00f8ce728e060f17",
+     "pt_depois": "00f8ce728e060f17",
+     "links": 0
+    },
+    {
+     "o": 4536,
+     "r": "A",
+     "nota": "ornamento de ouro, ambos P, confere",
+     "fonte_sha": "065a6c5343509e02",
+     "pt_antes": "deda9494c55fa2ee",
+     "pt_depois": "deda9494c55fa2ee",
+     "links": 2
+    },
+    {
+     "o": 4537,
+     "r": "A",
+     "nota": "Ketiv de Je 48:7 confere",
+     "fonte_sha": "40ad56e0be8c167d",
+     "pt_antes": "40ad56e0be8c167d",
+     "pt_depois": "40ad56e0be8c167d",
+     "links": 2
+    },
+    {
+     "o": 4538,
+     "r": "A",
+     "nota": "empréstimo كمين segundo Frä confere",
+     "fonte_sha": "3a9b65437e9b6d98",
+     "pt_antes": "0e3a8ad065bbbf4c",
+     "pt_depois": "0e3a8ad065bbbf4c",
+     "links": 0
+    },
+    {
+     "o": 4539,
+     "r": "A",
+     "nota": "emenda מַטְמֹנֵי com interrogação confere",
+     "fonte_sha": "860e98821c621f17",
+     "pt_antes": "0a2a659f5ba91f31",
+     "pt_depois": "0a2a659f5ba91f31",
+     "links": 1
+    },
+    {
+     "o": 4540,
+     "r": "A",
+     "nota": "cognatos, Löw e duas ocorrências no v. 27 conferem",
+     "fonte_sha": "918c7369f0c9f1f6",
+     "pt_antes": "42d879c6911e04af",
+     "pt_depois": "42d879c6911e04af",
+     "links": 3
+    },
+    {
+     "o": 4541,
+     "r": "A",
+     "nota": "glosa de Dt 32:34 confere; emenda com letra trocada na fonte",
+     "fonte": [
+      "«כָּנֻם» por «כָּנֻס» (cf. a remissão a כנס)"
+     ],
+     "fonte_sha": "d8f4ddfd13dcfa71",
+     "pt_antes": "763fe2de5aad6a52",
+     "pt_depois": "763fe2de5aad6a52",
+     "links": 3
+    },
+    {
+     "o": 4543,
+     "r": "A",
+     "nota": "sentidos 1 e 2 e emenda רַחֲמָי em Os 11:8 conferem",
+     "fonte_sha": "aeb4b802ae67d391",
+     "pt_antes": "f006c93c81b60c6a",
+     "pt_depois": "f006c93c81b60c6a",
+     "links": 6
+    },
+    {
+     "o": 4544,
+     "r": "A",
+     "nota": "siríaco 'negro, escuro; estar triste' confere",
+     "fonte_sha": "03e92d0e1d688670",
+     "pt_antes": "9ba75386e7c4c4ce",
+     "pt_depois": "9ba75386e7c4c4ce",
+     "links": 0
+    },
+    {
+     "o": 4545,
+     "r": "A",
+     "nota": "interrogação e leitura כַּמ׳ conferem",
+     "fonte_sha": "256388cb9a5294e3",
+     "pt_antes": "ed5d1d692804ff05",
+     "pt_depois": "ed5d1d692804ff05",
+     "links": 1
+    },
+    {
+     "o": 4546,
+     "r": "A",
+     "nota": "assírio kamâru, mandaico e siríaco moderno conferem",
+     "fonte_sha": "99a2e5e7f6d6ca2a",
+     "pt_antes": "d6aee5a51e64b215",
+     "pt_depois": "d6aee5a51e64b215",
+     "links": 0
+    },
+    {
+     "o": 4547,
+     "r": "A",
+     "nota": "antílope na rede e remissões ii. conferem",
+     "fonte_sha": "365c7757e9194373",
+     "pt_antes": "ede52c2aa342ef6c",
+     "pt_depois": "ede52c2aa342ef6c",
+     "links": 3
+    },
+    {
+     "o": 4548,
+     "r": "A",
+     "nota": "Sl 140:11 é emenda de Gr Che, legítima",
+     "fonte_sha": "15c732f5a066d755",
+     "pt_antes": "cb16b9b5d1df5030",
+     "pt_depois": "cb16b9b5d1df5030",
+     "links": 2
+    },
+    {
+     "o": 4549,
+     "r": "A",
+     "nota": "figura dos caldeus em Hc 1:15-16 confere",
+     "fonte_sha": "0517d4e30ebf3fbc",
+     "pt_antes": "e9fd361f0f6e2f6f",
+     "pt_depois": "e9fd361f0f6e2f6f",
+     "links": 2
+    },
+    {
+     "o": 4550,
+     "r": "A",
+     "nota": "Is 19:8 e paralelo conferem",
+     "fonte_sha": "1dd1c79372a08832",
+     "pt_antes": "c31e6d5237750d54",
+     "pt_depois": "c31e6d5237750d54",
+     "links": 1
+    },
+    {
+     "o": 4551,
+     "r": "C",
+     "nota": "verbo no plural: os proponentes são Beck e We",
+     "edicoes": [
+      {
+       "de": " We propõe ",
+       "para": " We propõem ",
+       "por": "sujeito plural: Beck e We"
+      }
+     ],
+     "fonte": [
+      "«Beck … We proposes»: expansão errada de «prop.», sujeito plural"
+     ],
+     "fonte_sha": "888dd1d229e69a66",
+     "pt_antes": "cc1565bfd2d9caca",
+     "pt_depois": "09a756ad7ba28dc8",
+     "links": 4
+    },
+    {
+     "o": 4552,
+     "r": "A",
+     "nota": "raiz de significado desconhecido",
+     "fonte_sha": "d00b94f05dd52c54",
+     "pt_antes": "63339262036e3638",
+     "pt_depois": "63339262036e3638",
+     "links": 0
+    },
+    {
+     "o": 4553,
+     "r": "A",
+     "nota": "formas gregas, Siquém e Taanate-Siló conferem",
+     "fonte_sha": "ff6d3f5df323a83c",
+     "pt_antes": "dc4abaafd7d1431d",
+     "pt_depois": "dc4abaafd7d1431d",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

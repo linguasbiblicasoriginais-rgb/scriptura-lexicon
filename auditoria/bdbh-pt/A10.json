@@ -1,0 +1,438 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A10",
+   "quando": "2026-12-24T15:39:53+00:00",
+   "resultado": {
+    "A": 21,
+    "C": 9
+   },
+   "artigos": [
+    {
+     "o": 753,
+     "r": "A",
+     "nota": "quatro localidades, Aser/Beirute/Mispa e lista de duvidosos conferidas",
+     "fonte": [
+      "acepção 3: \"אֲכֵּ֑קָה\" por אֲפֵ֑קָה (Js 13:4, UXLC); erro evidente de leitura digital"
+     ],
+     "fonte_sha": "40ea6279768b195b",
+     "pt_antes": "491de07aa116487e",
+     "pt_depois": "491de07aa116487e",
+     "links": 22
+    },
+    {
+     "o": 761,
+     "r": "A",
+     "nota": "sete acepções, contagens 26/30/9 e remissão 1 Cr 12:30(31) conferidas",
+     "fonte_sha": "b5e78fba2f5c650e",
+     "pt_antes": "d8b6bec43afae1e7",
+     "pt_depois": "d8b6bec43afae1e7",
+     "links": 93
+    },
+    {
+     "o": 766,
+     "r": "A",
+     "nota": "verbos נתן/שׂים/עשׂה e agentes divino e humano conferidos",
+     "fonte_sha": "e618d2377da9d636",
+     "pt_antes": "c1341d9ee5de6f7b",
+     "pt_depois": "c1341d9ee5de6f7b",
+     "links": 54
+    },
+    {
+     "o": 771,
+     "r": "A",
+     "nota": "Qal, Nifal e Hifil com objetos מן־הרוח e מהם conferidos",
+     "fonte_sha": "c980e16afecae841",
+     "pt_antes": "3b97cdd5bee7eedc",
+     "pt_depois": "3b97cdd5bee7eedc",
+     "links": 9
+    },
+    {
+     "o": 775,
+     "r": "A",
+     "nota": "etimologia árabe e \"propriamente\" conferidos",
+     "fonte": [
+      "\"proposes a man having a (known) origin\" por prop. (= propriamente); sentido já certo no PT"
+     ],
+     "fonte_sha": "6067bc85770889bc",
+     "pt_antes": "e788293a0d0655b8",
+     "pt_depois": "e788293a0d0655b8",
+     "links": 5
+    },
+    {
+     "o": 783,
+     "r": "A",
+     "nota": "numeração dupla de Ne 7 e acepções 1-4 conferidas",
+     "fonte": [
+      "a lista de formas repete אוֹצְרֹתָֽי׃ e Dt 32:34 em dois itens seguidos"
+     ],
+     "fonte_sha": "e92c50354f21c641",
+     "pt_antes": "22f10cb7381239ac",
+     "pt_depois": "22f10cb7381239ac",
+     "links": 81
+    },
+    {
+     "o": 788,
+     "r": "A",
+     "nota": "remissão dupla a אריאל e I. ארה íntegra",
+     "fonte_sha": "3e004e5abcd87868",
+     "pt_antes": "417d19c38701a9c0",
+     "pt_depois": "417d19c38701a9c0",
+     "links": 3
+    },
+    {
+     "o": 789,
+     "r": "A",
+     "nota": "regências ל/עַל/acusativo e crítica de 1 Sm 15:5 conferidas",
+     "fonte": [
+      "Piel: \"<b>Qal</b> Pt.\" intercalado como cabeçalho e \"?\" solto após \"(c. עַל).\"; ordem do trecho corrompida"
+     ],
+     "impresso": "No Piel de אָרַב, ver a posição e o sentido de \"Qal Pt.\" e do \"?\" após 2 Cr 20:22.",
+     "fonte_sha": "092c306522fc14b4",
+     "pt_antes": "08f524b38b4e57ec",
+     "pt_depois": "08f524b38b4e57ec",
+     "links": 59
+    },
+    {
+     "o": 791,
+     "r": "A",
+     "nota": "formas gregas Ἐρεμ, Ἐρεβ, Ἐρεμινθα e edições de Lag conferidas",
+     "fonte_sha": "4da2d4648a2cc498",
+     "pt_antes": "9a17e1608af3cc14",
+     "pt_depois": "9a17e1608af3cc14",
+     "links": 1
+    },
+    {
+     "o": 796,
+     "r": "A",
+     "nota": "igualdade conjectural com אֲרָב e forma בָּאֲרֻבּוֹת conferidas",
+     "fonte_sha": "c7b855a68282e0e8",
+     "pt_antes": "df8f657e82dc36d0",
+     "pt_depois": "df8f657e82dc36d0",
+     "links": 1
+    },
+    {
+     "o": 797,
+     "r": "A",
+     "nota": "lugar, esconderijo e pessoas emboscadas distinguidos corretamente",
+     "fonte_sha": "6fff4d130b4e780b",
+     "pt_antes": "f4642bae33f727ef",
+     "pt_depois": "f4642bae33f727ef",
+     "links": 8
+    },
+    {
+     "o": 806,
+     "r": "A",
+     "nota": "cognatos, listas de Êxodo e omissão de שֵׁשׁ מ׳ conferidos",
+     "fonte_sha": "a5aa29610e298c75",
+     "pt_antes": "b394a91fa97b343e",
+     "pt_depois": "b394a91fa97b343e",
+     "links": 44
+    },
+    {
+     "o": 817,
+     "r": "A",
+     "nota": "qerê/quetive de 2 Sm 23:20 e leitura כארו de Sl 22:17 conferidos",
+     "fonte": [
+      "\"2 S 1:33\" por 2 Sm 1:23 (מֵאֲרָיוֹת, UXLC); destino já emendado"
+     ],
+     "fonte_sha": "454e53d25339e33b",
+     "pt_antes": "5d5609f4c7611ecc",
+     "pt_depois": "5d5609f4c7611ecc",
+     "links": 45
+    },
+    {
+     "o": 818,
+     "r": "A",
+     "nota": "formas plurais, árabe vulgar e leitura de 2 Cr 32:28b conferidos",
+     "fonte_sha": "3594a64071e8447a",
+     "pt_antes": "4e5c60cdaa698828",
+     "pt_depois": "4e5c60cdaa698828",
+     "links": 9
+    },
+    {
+     "o": 819,
+     "r": "A",
+     "nota": "qerê/quetive, nota de Klo sobre עמדים e listas conferidos",
+     "fonte_sha": "110fdadb6d3df7b0",
+     "pt_antes": "8fd26a388ea000a4",
+     "pt_depois": "8fd26a388ea000a4",
+     "links": 48
+    },
+    {
+     "o": 821,
+     "r": "C",
+     "nota": "restaurado o espaço após \"1.\"; hipóteses de lareira conferidas",
+     "edicoes": [
+      {
+       "de": "nome próprio feminino",
+       "para": "  nome próprio feminino",
+       "por": "faltava o espaço após \"1.\""
+      }
+     ],
+     "fonte": [
+      "\"<b>1.</b>  n.pr.f.</b>\": negrito fechado sem abertura",
+      "\"<i>hearth of †El).\" : itálico não fechado e † intruso"
+     ],
+     "fonte_sha": "ee83e1809b4634b8",
+     "pt_antes": "d6550227b9bce058",
+     "pt_depois": "1e495b4f7e7479db",
+     "links": 13
+    },
+    {
+     "o": 823,
+     "r": "A",
+     "nota": "leituras de Ges, Hi, De, Ew, Brd e versões conferidas",
+     "fonte_sha": "0bc8e049c28980bb",
+     "pt_antes": "f80b2771b597bad2",
+     "pt_depois": "f80b2771b597bad2",
+     "links": 1
+    },
+    {
+     "o": 824,
+     "r": "A",
+     "nota": "raiz II, glosa \"queimar\" e cognato árabe conferidos",
+     "fonte_sha": "3358c98fe0e9a0a7",
+     "pt_antes": "ff87859f30c4dcf3",
+     "pt_depois": "ff87859f30c4dcf3",
+     "links": 0
+    },
+    {
+     "o": 825,
+     "r": "A",
+     "nota": "duas etimologias, quetive/qerê e הַרְאֵל conferidos",
+     "fonte_sha": "27e1d5604d91d1ec",
+     "pt_antes": "150128b0017e9426",
+     "pt_depois": "150128b0017e9426",
+     "links": 6
+    },
+    {
+     "o": 826,
+     "r": "A",
+     "nota": "identificação com El ʿOrmah e ressalva conferidas",
+     "fonte_sha": "84099953e788842d",
+     "pt_antes": "5d1f4f0f73ffbae4",
+     "pt_depois": "5d1f4f0f73ffbae4",
+     "links": 3
+    },
+    {
+     "o": 829,
+     "r": "A",
+     "nota": "cedro como árvore, madeira e purificação; supressão de הרמה conferida",
+     "fonte_sha": "0011de575560840f",
+     "pt_antes": "6068b884f580f34c",
+     "pt_depois": "6068b884f580f34c",
+     "links": 84
+    },
+    {
+     "o": 833,
+     "r": "C",
+     "nota": "símile de Jr 14:8 corrigido; cognatos e particípios conferem",
+     "edicoes": [
+      {
+       "de": "(‖ גֵּר, em comparação com י׳)",
+       "para": "(‖ גֵּר, em símile acerca de י׳)",
+       "por": "\"in sim. of י׳\": YHWH é o comparado ao viajante, não o termo de comparação"
+      }
+     ],
+     "fonte_sha": "c6eb51b1fd913d2a",
+     "pt_antes": "bc0534e4710c7c1b",
+     "pt_depois": "691e3348b28b37db",
+     "links": 9
+    },
+    {
+     "o": 834,
+     "r": "C",
+     "nota": "assírio restaurado; quatro acepções e paralelos conferem",
+     "edicoes": [
+      {
+       "de": "acadiano <i>urḫu</i>",
+       "para": "assírio <i>urḫu</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      },
+      {
+       "de": "a designação acadiana do mundo inferior",
+       "para": "a designação assíria do mundo inferior",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      }
+     ],
+     "fonte": [
+      "marca \"<span dir=\"rtl\">\" aberta e não fechada antes de אֳרָחוֹת"
+     ],
+     "fonte_sha": "fa45a401b2a9512a",
+     "pt_antes": "8743f3fc72eb64af",
+     "pt_depois": "14b8fdb13608c160",
+     "links": 80
+    },
+    {
+     "o": 841,
+     "r": "C",
+     "nota": "assírio restaurado; Qal, Hifil transitivo e intransitivo conferem",
+     "edicoes": [
+      {
+       "de": "acadiano <i>arâku</i>",
+       "para": "assírio <i>arâku</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      },
+      {
+       "de": "cf. acadiano <i>urriku ûmî</i>",
+       "para": "cf. assírio <i>urriku ûmî</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      }
+     ],
+     "fonte": [
+      "\"(i.e. a long time passed\" sem fechar o parêntese"
+     ],
+     "fonte_sha": "835938c2c6e42dba",
+     "pt_antes": "b268a86f199b4eb0",
+     "pt_depois": "2bd16d98248f360d",
+     "links": 53
+    },
+    {
+     "o": 848,
+     "r": "C",
+     "nota": "assírio restaurado; povo, território e divisões conferem",
+     "edicoes": [
+      {
+       "de": "acadiano <i>Aramu</i>",
+       "para": "assírio <i>Aramu</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      }
+     ],
+     "fonte": [
+      "\"Aramaic\" por Aram. (= Aram/arameus) em \"divisions of Aramaic\" e \"clearly of land, Aramaic\"; sentido já certo no PT",
+      "\"Ju 2:10\" por Jz 3:10 (מלך ארם, UXLC); destino já emendado"
+     ],
+     "fonte_sha": "064c883e4d53f885",
+     "pt_antes": "1b778137de8be841",
+     "pt_depois": "9d1d2de217a41441",
+     "links": 63
+    },
+    {
+     "o": 852,
+     "r": "C",
+     "nota": "assírio restaurado; lista de cidades e Is 13:22 conferem",
+     "edicoes": [
+      {
+       "de": "acadiano <i>almattu</i>",
+       "para": "assírio <i>almattu</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      }
+     ],
+     "fonte": [
+      "\"belonging to Benhadad (i.e. Aramaic)\": Aram. (= Arã/arameu) mal expandido; sentido já certo no PT"
+     ],
+     "fonte_sha": "f45a7aa93a432721",
+     "pt_antes": "f733fa6a443a4bf1",
+     "pt_depois": "176d0b2f8639f836",
+     "links": 40
+    },
+    {
+     "o": 863,
+     "r": "C",
+     "nota": "assírio restaurado; três citações de gênero partidas foram reunidas",
+     "edicoes": [
+      {
+       "de": "acadiano <i>êrênu</i>",
+       "para": "assírio <i>êrênu</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Exodus 35:12",
+       "tipo": "partida",
+       "por": "versículo separado do capítulo; UXLC traz הָאָרֹן com בַּדָּיו, masculino"
+      },
+      {
+       "n": 2,
+       "alvo": "Exodus 35:12",
+       "tipo": "partida",
+       "por": "versículo separado do capítulo; UXLC traz הָאָרֹן com בַּדָּיו, masculino"
+      },
+      {
+       "n": 3,
+       "alvo": "I Samuel 4:17",
+       "tipo": "partida",
+       "por": "versículo separado do capítulo; UXLC traz אֲרוֹן הָאֱלֹהִים נִלְקָחָה, feminino"
+      },
+      {
+       "n": 4,
+       "alvo": "I Samuel 4:17",
+       "tipo": "partida",
+       "por": "versículo separado do capítulo; UXLC traz אֲרוֹן הָאֱלֹהִים נִלְקָחָה, feminino"
+      },
+      {
+       "n": 5,
+       "alvo": "II Chronicles 8:11",
+       "tipo": "partida",
+       "por": "versículo separado do capítulo; UXLC traz בָּאָה ... אֲרוֹן יְהוָה, feminino"
+      },
+      {
+       "n": 6,
+       "alvo": "II Chronicles 8:11",
+       "tipo": "partida",
+       "por": "versículo separado do capítulo; UXLC traz בָּאָה ... אֲרוֹן יְהוָה, feminino"
+      }
+     ],
+     "fonte": [
+      "\"Ex 35, 12\", \"1 S 4, 17\" e \"2 Ch 8, 11\" por Êx 35:12, 1 Sm 4:17 e 2 Cr 8:11",
+      "\"the especially seat\" por esp. (= especial); sentido já certo no PT"
+     ],
+     "fonte_sha": "30f4d150caa92318",
+     "pt_antes": "67d5d24fbb5d9f49",
+     "pt_depois": "7e3dabe205e9be15",
+     "links": 73
+    },
+    {
+     "o": 864,
+     "r": "A",
+     "nota": "remissão a אנב íntegra",
+     "fonte_sha": "49e33d5e9967961e",
+     "pt_antes": "847f934302c16230",
+     "pt_depois": "847f934302c16230",
+     "links": 1
+    },
+    {
+     "o": 866,
+     "r": "C",
+     "nota": "assírio restaurado; \"15 milhas\" e Ἀρφάθ conferem",
+     "edicoes": [
+      {
+       "de": "acadiano <i>Arpadda</i>",
+       "para": "assírio <i>Arpadda</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      }
+     ],
+     "fonte_sha": "19853e2eaffa6fae",
+     "pt_antes": "b1ec3161cb0c6ec4",
+     "pt_depois": "57130b817660a2f5",
+     "links": 8
+    },
+    {
+     "o": 867,
+     "r": "C",
+     "nota": "assírio restaurado; Babilônia e Arrapaquite conferem",
+     "edicoes": [
+      {
+       "de": "acadiano <i>Arbaḫa</i>",
+       "para": "assírio <i>Arbaḫa</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      },
+      {
+       "de": "a forma acadiana <i>Arbaḫa</i>",
+       "para": "a forma assíria <i>Arbaḫa</i>",
+       "por": "a fonte diz \"Assyrian\"; restaurada a língua nomeada (assírio), como no restante da obra"
+      }
+     ],
+     "fonte_sha": "255e8ba34a330f80",
+     "pt_antes": "9b1abdf01773d267",
+     "pt_depois": "8aec57034136fbc4",
+     "links": 14
+    }
+   ]
+  }
+ ]
+}

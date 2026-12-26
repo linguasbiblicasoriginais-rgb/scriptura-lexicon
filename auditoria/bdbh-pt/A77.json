@@ -1,0 +1,245 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A77",
+   "quando": "2026-12-25T01:29:21+00:00",
+   "resultado": {
+    "A": 23
+   },
+   "artigos": [
+    {
+     "o": 6003,
+     "r": "A",
+     "nota": "Tebas/Amom, variantes Co e 𝔊 de Ez 30.15-16 e distância de Mênfis conferem",
+     "fonte_sha": "3e8f7df95a3d0a63",
+     "pt_antes": "664343258e75a74a",
+     "pt_depois": "664343258e75a74a",
+     "links": 7
+    },
+    {
+     "o": 6029,
+     "r": "A",
+     "nota": "glosa de nabû, siglas do sobrescrito e nomes palmirenos conferem",
+     "fonte_sha": "6ee0d01b20556647",
+     "pt_antes": "14527cd4fc3d97dd",
+     "pt_depois": "14527cd4fc3d97dd",
+     "links": 3
+    },
+    {
+     "o": 6046,
+     "r": "A",
+     "nota": "glosas de Pr 17.7 e 2 Sm 3.33, opostos e paralelos conferem",
+     "fonte_sha": "9b7014ebd20bdc3a",
+     "pt_antes": "a15ae3843c0f4938",
+     "pt_depois": "a15ae3843c0f4938",
+     "links": 27
+    },
+    {
+     "o": 6048,
+     "r": "A",
+     "nota": "Jó 42.8 e padrão de Isr. conferem; נְכָלִים mantido como na fonte",
+     "fonte": [
+      "Jó 42:8: 'punish you as נְכָלִים' parece erro por נְבָלִים (o próprio artigo remete a נָבָל)"
+     ],
+     "impresso": "acepção 2, Jó 42:8: conferir se está נְבָלִים em vez de נְכָלִים",
+     "fonte_sha": "eec1997c7a192eb6",
+     "pt_antes": "86c7092de45b8e44",
+     "pt_depois": "86c7092de45b8e44",
+     "links": 19
+    },
+    {
+     "o": 6051,
+     "r": "A",
+     "nota": "exclusão de Ez P (H), contagens (×2)/(×3) e animal morto por si conferem",
+     "fonte_sha": "cc1dfe94520fcae2",
+     "pt_antes": "0de8fe769244cca8",
+     "pt_depois": "0de8fe769244cca8",
+     "links": 50
+    },
+    {
+     "o": 6057,
+     "r": "A",
+     "nota": "113 links em ordem; siglas J/D/P, Egito em Dn 11 e emenda נֶגֶד conferem",
+     "fonte_sha": "869fb184214e0561",
+     "pt_antes": "fc897a86e298f1a1",
+     "pt_depois": "fc897a86e298f1a1",
+     "links": 113
+    },
+    {
+     "o": 6058,
+     "r": "A",
+     "nota": "regências do Hifil, cinco sentidos e Hofal conferem; ψψ vertido por Sl",
+     "fonte": [
+      "'Gn 12:8' por 12:18 (הִגַּדְתָּ)",
+      "'Gn 21:6' por 21:26"
+     ],
+     "fonte_sha": "1d0fa39fb9033d52",
+     "pt_antes": "7749f22c9fbf8320",
+     "pt_depois": "7749f22c9fbf8320",
+     "links": 176
+    },
+    {
+     "o": 6074,
+     "r": "A",
+     "nota": "regências de Qal e Nifal, remissões a נָגַע e נֶגֶף 2 conferem",
+     "fonte_sha": "2468ada6f3da2f43",
+     "pt_antes": "62d63b074f93498e",
+     "pt_depois": "62d63b074f93498e",
+     "links": 67
+    },
+    {
+     "o": 6085,
+     "r": "A",
+     "nota": "glosas de Os 14.5 e Sl 110.3, tipos de oferta e verbos conferem",
+     "fonte": [
+      "'54:7' por Sl 54:8 (בנדבה)"
+     ],
+     "fonte_sha": "6c49ca1a97d34802",
+     "pt_antes": "24835aef9450f9cb",
+     "pt_depois": "24835aef9450f9cb",
+     "links": 40
+    },
+    {
+     "o": 6090,
+     "r": "A",
+     "nota": "Poal de Na 3.17, Hofal e leitura מִדְבָּר de 2 Sm 23.6 conferem",
+     "fonte_sha": "35c17ea96c32b3fd",
+     "pt_antes": "6dd37213ef0ca626",
+     "pt_depois": "6dd37213ef0ca626",
+     "links": 42
+    },
+    {
+     "o": 6103,
+     "r": "A",
+     "nota": "Jó 32.13 'derrotar, vencer' é o sentido certo; crítica a Che confere",
+     "fonte": [
+      "'(= defeat, anguish)' em Jó 32:13 parece corrupção de 'vanquish'; o PT traz 'vencer'"
+     ],
+     "fonte_sha": "bbe61dc60e56575e",
+     "pt_antes": "1ed80544733d5f2b",
+     "pt_depois": "1ed80544733d5f2b",
+     "links": 15
+    },
+    {
+     "o": 6104,
+     "r": "A",
+     "nota": "formas do Impf., omissão de נֶדֶר e regência com לְ conferem",
+     "fonte_sha": "edb7ff59fc13f6c0",
+     "pt_antes": "3c3f8e15d5199ca8",
+     "pt_depois": "3c3f8e15d5199ca8",
+     "links": 43
+    },
+    {
+     "o": 6105,
+     "r": "A",
+     "nota": "seis acepções, lista final de verbos e contagens conferem",
+     "fonte_sha": "26dd598796577e5e",
+     "pt_antes": "1e7c2934faad6b37",
+     "pt_depois": "1e7c2934faad6b37",
+     "links": 81
+    },
+    {
+     "o": 6135,
+     "r": "A",
+     "nota": "prótase/apódose de Jr 4.1, emendas de Is 17.11 e Sl 59.12 conferem",
+     "fonte_sha": "d275063a3942715b",
+     "pt_antes": "71f2d3559e2baa68",
+     "pt_depois": "71f2d3559e2baa68",
+     "links": 50
+    },
+    {
+     "o": 6145,
+     "r": "A",
+     "nota": "variantes Baer/van d. H., paralelos e fig. de Edom/Babilônia conferem",
+     "fonte": [
+      "'1 Ch 17:17' por 17:7"
+     ],
+     "fonte_sha": "6afec3ec49ee886c",
+     "pt_antes": "b92a9ea49624abb6",
+     "pt_depois": "b92a9ea49624abb6",
+     "links": 41
+    },
+    {
+     "o": 6161,
+     "r": "A",
+     "nota": "emenda de Gn 49.15, 2 Cr 6.41 e 'v. b' (versículo 1 Cr 22.9b) conferem",
+     "fonte": [
+      "'Ball^{Hpt Holz after 𝔖}': o sobrescrito abrange indevidamente 'Holz after 𝔖'"
+     ],
+     "fonte_sha": "491850df8ba4fcd7",
+     "pt_antes": "5e161c400dd11789",
+     "pt_depois": "5e161c400dd11789",
+     "links": 34
+    },
+    {
+     "o": 6182,
+     "r": "A",
+     "nota": "descrição do sistro, 𝔊 κύμβαλα (12 vezes) e bibliografia conferem",
+     "fonte_sha": "1c5676839e074ca6",
+     "pt_antes": "c89e1fee10692044",
+     "pt_depois": "c89e1fee10692044",
+     "links": 1
+    },
+    {
+     "o": 6189,
+     "r": "A",
+     "nota": "três formas construtas com Dor e remissões conferem",
+     "fonte_sha": "88889d7a48f538b1",
+     "pt_antes": "81a8dd3b42c96e4f",
+     "pt_depois": "81a8dd3b42c96e4f",
+     "links": 6
+    },
+    {
+     "o": 6208,
+     "r": "A",
+     "nota": "cognatos, regência com ל e מִן e emenda וְהִזְהַרְתֶּם conferem",
+     "fonte_sha": "ef47d00e44e7a050",
+     "pt_antes": "46b0939f5a2a08b9",
+     "pt_depois": "46b0939f5a2a08b9",
+     "links": 15
+    },
+    {
+     "o": 6249,
+     "r": "A",
+     "nota": "parentesco, tribo sabeia e citações de Nm 7 e 10 conferem",
+     "fonte": [
+      "'7:13' por Nm 7:12",
+      "'10; 14' é a citação partida de Nm 10:14"
+     ],
+     "fonte_sha": "45e300075de62fac",
+     "pt_antes": "51ba8b7795b8aa35",
+     "pt_depois": "51ba8b7795b8aa35",
+     "links": 10
+    },
+    {
+     "o": 6261,
+     "r": "A",
+     "nota": "braço de י׳ em Is 30.30 e remissão a נוח conferem",
+     "fonte_sha": "a28447557f349c56",
+     "pt_antes": "db509daf570c3ded",
+     "pt_depois": "db509daf570c3ded",
+     "links": 2
+    },
+    {
+     "o": 6262,
+     "r": "A",
+     "nota": "forma נְחִתִּים e emenda נֶחְבִּים 'ocultos' conferem",
+     "fonte_sha": "828eaa6206d06f43",
+     "pt_antes": "2bc51a94afcc9c82",
+     "pt_depois": "2bc51a94afcc9c82",
+     "links": 1
+    },
+    {
+     "o": 6263,
+     "r": "A",
+     "nota": "três homônimos, formas gregas e 'propõe' (We) conferem",
+     "fonte_sha": "d12eb793b6152d5b",
+     "pt_antes": "0eca2b22a9f76a32",
+     "pt_depois": "0eca2b22a9f76a32",
+     "links": 8
+    }
+   ]
+  }
+ ]
+}

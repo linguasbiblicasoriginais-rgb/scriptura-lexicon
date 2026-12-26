@@ -1,0 +1,598 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L071",
+   "quando": "2026-12-24T23:54:26+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 46
+   },
+   "artigos": [
+    {
+     "o": 2833,
+     "r": "C",
+     "nota": "link Ez 45 completado; demais 100 links conferem",
+     "refs": [
+      {
+       "n": 68,
+       "alvo": "Ezekiel 45:25",
+       "tipo": "emenda",
+       "por": "lista de הֶחָג absoluto = Tabernáculos; só Ez 45:25 (sétimo mês, dia 15) traz בֶּחָג"
+      }
+     ],
+     "fonte": [
+      "'Ez 45' sem versículo: deve ser 45:25",
+      "חפסח por הפסח"
+     ],
+     "fonte_sha": "999573a2f3f849de",
+     "pt_antes": "9ae0db996f4dbe4c",
+     "pt_depois": "9ae0db996f4dbe4c",
+     "links": 101
+    },
+    {
+     "o": 2834,
+     "r": "A",
+     "nota": "cambaleio; hipóteses de Ew e Di e paralelo conferem",
+     "fonte_sha": "8164d149c3b3722f",
+     "pt_antes": "2685b52469ba30b0",
+     "pt_depois": "2685b52469ba30b0",
+     "links": 1
+    },
+    {
+     "o": 2835,
+     "r": "A",
+     "nota": "onze citações de Ageu/Esdras e formas fenícias e palmirena conferem",
+     "fonte_sha": "61fa82ff34a512ef",
+     "pt_antes": "6e794c220a9483d7",
+     "pt_depois": "6e794c220a9483d7",
+     "links": 11
+    },
+    {
+     "o": 2836,
+     "r": "A",
+     "nota": "filho de Gade e gentílico coletivo com artigo conferem",
+     "fonte_sha": "a7b94115116f62e2",
+     "pt_antes": "78f5af15ccfb66ee",
+     "pt_depois": "78f5af15ccfb66ee",
+     "links": 3
+    },
+    {
+     "o": 2837,
+     "r": "A",
+     "nota": "levita filho de Simeia; 1 Cr 6:15 traz חגיה",
+     "fonte_sha": "7a4acae358352794",
+     "pt_antes": "05f646014b820010",
+     "pt_depois": "05f646014b820010",
+     "links": 1
+    },
+    {
+     "o": 2838,
+     "r": "A",
+     "nota": "mãe de Adonias; cinco citações e grego conferem",
+     "fonte_sha": "2e36b8ab17b7122f",
+     "pt_antes": "f79f3c0e30f97d2c",
+     "pt_depois": "f79f3c0e30f97d2c",
+     "links": 5
+    },
+    {
+     "o": 2839,
+     "r": "A",
+     "nota": "glosas árabes ocultar/refúgio nas formas certas",
+     "fonte_sha": "e487a07457c6db1b",
+     "pt_antes": "cc61e54eba2bde3c",
+     "pt_depois": "cc61e54eba2bde3c",
+     "links": 0
+    },
+    {
+     "o": 2840,
+     "r": "A",
+     "nota": "plene חגוי nos três versículos; citações legítimas",
+     "fonte_sha": "de055ce013361a6e",
+     "pt_antes": "40f19d126609cc16",
+     "pt_depois": "40f19d126609cc16",
+     "links": 3
+    },
+    {
+     "o": 2841,
+     "r": "A",
+     "nota": "coxear/perdiz; árabe e siríaco conferem",
+     "fonte": [
+      "'patridge' por 'partridge'"
+     ],
+     "fonte_sha": "399cad10ab3ba836",
+     "pt_antes": "1b115ce9decb2419",
+     "pt_depois": "1b115ce9decb2419",
+     "links": 0
+    },
+    {
+     "o": 2842,
+     "r": "A",
+     "nota": "filha de Zelofeade; remissão a בית חגלה p. 111 b",
+     "fonte_sha": "faa7d103d34bd539",
+     "pt_antes": "64cb83119b687e60",
+     "pt_depois": "64cb83119b687e60",
+     "links": 4
+    },
+    {
+     "o": 2843,
+     "r": "C",
+     "nota": "imperativo de Is 32:11 e pessoa de תחגרנה corrigidos",
+     "edicoes": [
+      {
+       "de": "‹15› feminino plural תַּחְגֹּרְנָה",
+       "para": "‹15›.ª pessoa feminina plural תַּחְגֹּרְנָה",
+       "por": "'3 fpl.' é 3.ª pessoa feminina plural; faltava a pessoa"
+      },
+      {
+       "de": "<i>cingir sobre os lombos</i>",
+       "para": "<i>cingi sobre os lombos</i>",
+       "por": "a forma é imperativo plural, como o próprio artigo diz"
+      }
+     ],
+     "fonte": [
+      "וְהָגַרְתָּ֫ por וְחָגַרְתָּ (Êx 29:9)",
+      "'3 fpl.' lido como citação '3'",
+      "חגרה בְּעוז מתניה está junto de Lv 8:7, mas são palavras de Pv 31:17"
+     ],
+     "fonte_sha": "4f63fa80d6d439cd",
+     "pt_antes": "136f9e5b138e024e",
+     "pt_depois": "bb12f7a71d23831f",
+     "links": 75
+    },
+    {
+     "o": 2844,
+     "r": "A",
+     "nota": "'and' é título inglês de obra de Cheyne; leitura חָגוּר mantida",
+     "fonte_sha": "a254c6dac8973186",
+     "pt_antes": "0015ed6a34a8863e",
+     "pt_depois": "0015ed6a34a8863e",
+     "links": 3
+    },
+    {
+     "o": 2845,
+     "r": "A",
+     "nota": "plural construto e Ez 23:15 conferem",
+     "fonte_sha": "ff322d160582f6b0",
+     "pt_antes": "2ca6f098af19461c",
+     "pt_depois": "2ca6f098af19461c",
+     "links": 1
+    },
+    {
+     "o": 2846,
+     "r": "A",
+     "nota": "cinco formas e remissão a חגר 1 conferem",
+     "fonte_sha": "1313d291be71af2a",
+     "pt_antes": "a58a79cbc3c8dac4",
+     "pt_depois": "a58a79cbc3c8dac4",
+     "links": 11
+    },
+    {
+     "o": 2847,
+     "r": "A",
+     "nota": "Is 3:24, frase hebraica e tradução conferem",
+     "fonte_sha": "d3908f5e5dde5052",
+     "pt_antes": "f614061cb7f6580d",
+     "pt_depois": "f614061cb7f6580d",
+     "links": 1
+    },
+    {
+     "o": 2848,
+     "r": "A",
+     "nota": "remissão a אחד confere",
+     "fonte_sha": "c3833268b6bb9f98",
+     "pt_antes": "3ab991bc275a8096",
+     "pt_depois": "3ab991bc275a8096",
+     "links": 2
+    },
+    {
+     "o": 2849,
+     "r": "A",
+     "nota": "remissão a חדד confere",
+     "fonte_sha": "dab5d51e614e76df",
+     "pt_antes": "3775e3e1b3cadc09",
+     "pt_depois": "3775e3e1b3cadc09",
+     "links": 1
+    },
+    {
+     "o": 2850,
+     "r": "A",
+     "nota": "inserção em Is 44:12 e Hoph. de Ez 21 legítimas",
+     "fonte_sha": "ae0603495e3e30e2",
+     "pt_antes": "49836c33c18ed76d",
+     "pt_depois": "49836c33c18ed76d",
+     "links": 7
+    },
+    {
+     "o": 2851,
+     "r": "A",
+     "nota": "figuras de língua, boca e fim conferem; remissão I. חַד",
+     "fonte_sha": "36dc443358872e9a",
+     "pt_antes": "2ac4b76aeb758065",
+     "pt_depois": "2ac4b76aeb758065",
+     "links": 5
+    },
+    {
+     "o": 2852,
+     "r": "A",
+     "nota": "remissão a עין חדה confere",
+     "fonte_sha": "dd3dee136cd38ae3",
+     "pt_antes": "760bb1d6d66da628",
+     "pt_depois": "760bb1d6d66da628",
+     "links": 1
+    },
+    {
+     "o": 2853,
+     "r": "A",
+     "nota": "sentido superlativo e Jó 41:22 conferem",
+     "fonte_sha": "39b1e6d879e16fbc",
+     "pt_antes": "bf2f6df4e16ed7bd",
+     "pt_depois": "bf2f6df4e16ed7bd",
+     "links": 1
+    },
+    {
+     "o": 2854,
+     "r": "A",
+     "nota": "variantes gregas B, A e 𝔊L na ordem da fonte",
+     "fonte_sha": "0032b7cecebe6b32",
+     "pt_antes": "99a14583c16028f4",
+     "pt_depois": "99a14583c16028f4",
+     "links": 2
+    },
+    {
+     "o": 2855,
+     "r": "A",
+     "nota": "Ne 7:37 traz חדיד; distância e direção de Lida corretas",
+     "fonte_sha": "9c242a9d0587b538",
+     "pt_antes": "5195c0ec522d7446",
+     "pt_depois": "5195c0ec522d7446",
+     "links": 5
+    },
+    {
+     "o": 2856,
+     "r": "A",
+     "nota": "Qal 27:17a e Hiph. 27:17b; ressalva de Str. mantida",
+     "fonte_sha": "0188a2fbd53f1e91",
+     "pt_antes": "6a5270842caad60a",
+     "pt_depois": "6a5270842caad60a",
+     "links": 2
+    },
+    {
+     "o": 2857,
+     "r": "A",
+     "nota": "emenda de Klo em 1 Sm 6:19 legítima; 'propõe' é verbo real",
+     "fonte_sha": "14778cdd5ac3bf9e",
+     "pt_antes": "624fd5ccd17c04bd",
+     "pt_depois": "624fd5ccd17c04bd",
+     "links": 4
+    },
+    {
+     "o": 2858,
+     "r": "A",
+     "nota": "tardio; 1 Cr 16:27 e Ne 8:10 conferem",
+     "fonte_sha": "3a7b8716f86a9488",
+     "pt_antes": "f1c4893d3c91f323",
+     "pt_depois": "f1c4893d3c91f323",
+     "links": 2
+    },
+    {
+     "o": 2859,
+     "r": "A",
+     "nota": "chefe de Manassés; Jadiel e formas gregas conferem",
+     "fonte_sha": "2fb844e7ea229b75",
+     "pt_antes": "d2ba65a23d50a36f",
+     "pt_depois": "d2ba65a23d50a36f",
+     "links": 1
+    },
+    {
+     "o": 2860,
+     "r": "A",
+     "nota": "י׳ no meio da glosa; levita e oficial distintos",
+     "fonte_sha": "e930f9f47e681918",
+     "pt_antes": "0f97093881a432fc",
+     "pt_depois": "0f97093881a432fc",
+     "links": 2
+    },
+    {
+     "o": 2861,
+     "r": "A",
+     "nota": "81 links; Ketib/Qere, Os 8:10 emendado e Jó 14:1 legítimos",
+     "fonte_sha": "6dde3728793ee9ac",
+     "pt_antes": "d6786ba4331fe7e5",
+     "pt_depois": "d6786ba4331fe7e5",
+     "links": 81
+    },
+    {
+     "o": 2862,
+     "r": "A",
+     "nota": "abstendo-se/destituído; preferência por חלד confere",
+     "fonte": [
+      "remissão 'cf. חָדֵל Qal' deve ser ao verbo חָדַל"
+     ],
+     "fonte_sha": "42ac3c376828d678",
+     "pt_antes": "90e9aa13025ede1f",
+     "pt_depois": "90e9aa13025ede1f",
+     "links": 3
+    },
+    {
+     "o": 2863,
+     "r": "A",
+     "nota": "leitura de Baer e preferência por חלד conferem",
+     "fonte_sha": "a5a3cafd29d7455b",
+     "pt_antes": "b0e7319f22e5875d",
+     "pt_depois": "b0e7319f22e5875d",
+     "links": 2
+    },
+    {
+     "o": 2864,
+     "r": "A",
+     "nota": "efraimita Hadlai; três formas gregas conferem",
+     "fonte_sha": "4c8c3fa98b0c9b4d",
+     "pt_antes": "69548b2c5ce2eeb4",
+     "pt_depois": "69548b2c5ce2eeb4",
+     "links": 1
+    },
+    {
+     "o": 2865,
+     "r": "A",
+     "nota": "pressionar/introduzir à força; denominativo com interrogação",
+     "fonte_sha": "e557dc1dfae8a6e4",
+     "pt_antes": "751680b26b941893",
+     "pt_depois": "751680b26b941893",
+     "links": 0
+    },
+    {
+     "o": 2866,
+     "r": "A",
+     "nota": "espinheiro; Mq 7:4 e Pv 15:19 conferem",
+     "fonte": [
+      "'nightshare' por 'nightshade'"
+     ],
+     "fonte_sha": "d62020dcfa7bd2a1",
+     "pt_antes": "138e031a45095009",
+     "pt_depois": "138e031a45095009",
+     "links": 2
+    },
+    {
+     "o": 2867,
+     "r": "A",
+     "nota": "formas suméria, assíria e persa conferem",
+     "fonte_sha": "254d8ee678a60cac",
+     "pt_antes": "57b796886e465a62",
+     "pt_depois": "57b796886e465a62",
+     "links": 2
+    },
+    {
+     "o": 2868,
+     "r": "A",
+     "nota": "duas derivações possíveis (circundar/ocultar) e línguas conferem",
+     "fonte_sha": "b2070b143198cb3e",
+     "pt_antes": "a57523c07066d82a",
+     "pt_depois": "a57523c07066d82a",
+     "links": 2
+    },
+    {
+     "o": 2869,
+     "r": "A",
+     "nota": "50 links; etíope e emenda de Jz 14:18 conferem",
+     "fonte": [
+      "etíope ማኅደር repetido; Pr 24:4 citado duas vezes seguidas"
+     ],
+     "fonte_sha": "337f2c83cfc1e241",
+     "pt_antes": "1df9e19e304136d7",
+     "pt_depois": "1df9e19e304136d7",
+     "links": 50
+    },
+    {
+     "o": 2870,
+     "r": "A",
+     "nota": "Hadraque; formas assírias e autores conferem",
+     "fonte_sha": "93643d79deb23159",
+     "pt_antes": "9a26b6feab1cdf97",
+     "pt_depois": "9a26b6feab1cdf97",
+     "links": 1
+    },
+    {
+     "o": 2871,
+     "r": "A",
+     "nota": "siríaco e árabe já repostos nas línguas certas",
+     "fonte": [
+      "fonte troca as escritas: 'Aramaic حَدَثَ ... Arabic ܚܰܕܶܬ'"
+     ],
+     "fonte_sha": "6d75381abf8aee9a",
+     "pt_antes": "c5331291a9d54573",
+     "pt_depois": "c5331291a9d54573",
+     "links": 19
+    },
+    {
+     "o": 2872,
+     "r": "A",
+     "nota": "57 links; v. b suprimido em 2 Sm 6:3; Gf em Jr 20:2 legítimo",
+     "fonte": [
+      "Is 65:17 repetido: 'cf. 65:17 cf. 66:22'"
+     ],
+     "fonte_sha": "65e05bddd91200ed",
+     "pt_antes": "621b3aa9be912b06",
+     "pt_depois": "621b3aa9be912b06",
+     "links": 57
+    },
+    {
+     "o": 2873,
+     "r": "C",
+     "nota": "seis citações emendadas; 'for MT' desambiguado",
+     "edicoes": [
+      {
+       "de": "כְּמֵחֹרֶשׁ pelo texto massorético כמחרישׁ",
+       "para": "כְּמֵחֹרֶשׁ em vez do texto massorético כמחרישׁ",
+       "por": "'for MT' é substituição; 'pelo' sugeria leitura segundo o massorético"
+      }
+     ],
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Ezra 3:5",
+       "tipo": "emenda",
+       "por": "Ed 3:5 traz וְלֶחֳדָשִׁים וּלְכָל־מוֹעֲדֵי יהוה; Ez 3:5 não trata do tema"
+      },
+      {
+       "n": 74,
+       "alvo": "Deuteronomy 21:13",
+       "tipo": "emenda",
+       "por": "Dt 21:13 traz יֶרַח יָמִים"
+      },
+      {
+       "n": 75,
+       "alvo": "II Kings 15:13",
+       "tipo": "emenda",
+       "por": "2 Rs 15:13 traz יֶרַח־יָמִים"
+      },
+      {
+       "n": 78,
+       "alvo": "Numbers 11:21",
+       "tipo": "emenda",
+       "por": "Nm 11:21 traz חֹדֶשׁ יָמִים; 11:26 não"
+      },
+      {
+       "n": 96,
+       "alvo": "Deuteronomy 16:1",
+       "tipo": "emenda",
+       "por": "Dt 16:1 traz חֹדֶשׁ הָאָבִיב; 16:11 não"
+      },
+      {
+       "n": 144,
+       "alvo": "I Chronicles 12:16",
+       "tipo": "versificacao",
+       "por": "o primeiro mês está em 12:16 no UXLC"
+      }
+     ],
+     "fonte": [
+      "'Ez 3:5' por Ezr 3:5",
+      "'Dt 21:1' por 21:13",
+      "'2 K 15:23' por 15:13",
+      "'Nu 11:26' por 11:21",
+      "'Dt 16:11' por 16:1",
+      "'combinatios' por 'combinations'"
+     ],
+     "fonte_sha": "07e674070a2f9e70",
+     "pt_antes": "f139807c51f3ae65",
+     "pt_depois": "7869881969b8a85c",
+     "links": 175
+    },
+    {
+     "o": 2874,
+     "r": "A",
+     "nota": "Saaraim; 1 Cr 8:8 traz בערא, legítimo",
+     "fonte_sha": "99095ebc3bf3d9ea",
+     "pt_antes": "b22c9c6aa2e00494",
+     "pt_depois": "b22c9c6aa2e00494",
+     "links": 2
+    },
+    {
+     "o": 2875,
+     "r": "A",
+     "nota": "Hadasa em Judá, localização desconhecida",
+     "fonte_sha": "9656797d15de7314",
+     "pt_antes": "2c3ba1beadf04a81",
+     "pt_depois": "2c3ba1beadf04a81",
+     "links": 1
+    },
+    {
+     "o": 2876,
+     "r": "A",
+     "nota": "leitura emendada e grego de Luciano conferem",
+     "fonte_sha": "51729e9b67af8a22",
+     "pt_antes": "7559dbc30b99bb90",
+     "pt_depois": "7559dbc30b99bb90",
+     "links": 2
+    },
+    {
+     "o": 2877,
+     "r": "C",
+     "nota": "pessoa verbal de Dn 1:10 corrigida; emenda de 1 Sm 22:22 legítima",
+     "edicoes": [
+      {
+       "de": "<i>e inculpar minha cabeça perante o rei</i>",
+       "para": "<i>e inculpareis minha cabeça perante o rei</i>",
+       "por": "וְחִיַּבְתֶּם é 2.ª pessoa plural consecutiva; o infinitivo perdia o sujeito"
+      }
+     ],
+     "fonte": [
+      "'quilty' por 'guilty'"
+     ],
+     "fonte_sha": "c0f91925e9ecef18",
+     "pt_antes": "b942059760a1422b",
+     "pt_depois": "5fc2a035b41ea6ee",
+     "links": 3
+    },
+    {
+     "o": 2878,
+     "r": "C",
+     "nota": "v. 12 e 16 são de Ezequiel 18, não de Daniel 1",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Ezekiel 18:12",
+       "tipo": "contexto",
+       "por": "Ez 18:12 traz חֲבֹל לֹא יָשִׁיב, paralelo de 18:7"
+      },
+      {
+       "n": 4,
+       "alvo": "Ezekiel 18:16",
+       "tipo": "contexto",
+       "por": "Ez 18:16 traz חֲבֹל לֹא חָבָל"
+      }
+     ],
+     "fonte_sha": "7949269e9eebde78",
+     "pt_antes": "4ac750c269d20428",
+     "pt_depois": "4ac750c269d20428",
+     "links": 4
+    },
+    {
+     "o": 2879,
+     "r": "A",
+     "nota": "Hobá ao norte de Damasco; distância confere",
+     "fonte_sha": "6262fde520e50b95",
+     "pt_antes": "699447ee7c64db0e",
+     "pt_depois": "699447ee7c64db0e",
+     "links": 1
+    },
+    {
+     "o": 2880,
+     "r": "A",
+     "nota": "glosa latina circumivit vertida; Jó 26:10 confere",
+     "fonte_sha": "d953a8e5a012aa4c",
+     "pt_antes": "9a724120f21f0bf0",
+     "pt_depois": "9a724120f21f0bf0",
+     "links": 2
+    },
+    {
+     "o": 2881,
+     "r": "A",
+     "nota": "três usos de חוג e remissão a חקק conferem",
+     "fonte_sha": "0501384cced1f9d5",
+     "pt_antes": "ea6b888163a4325d",
+     "pt_depois": "ea6b888163a4325d",
+     "links": 4
+    },
+    {
+     "o": 2882,
+     "r": "A",
+     "nota": "compasso dos escultores; Is 44:13 confere",
+     "fonte_sha": "929470644a15d9e9",
+     "pt_antes": "780e21f1cb4bae0c",
+     "pt_depois": "780e21f1cb4bae0c",
+     "links": 1
+    },
+    {
+     "o": 2883,
+     "r": "A",
+     "nota": "desviar-se > enigma, com 'talvez' mantido",
+     "fonte_sha": "42cff486ebd2f13b",
+     "pt_antes": "91fa71f55277762c",
+     "pt_depois": "91fa71f55277762c",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L233",
+   "quando": "2026-12-25T21:17:51+00:00",
+   "resultado": {
+    "A": 39,
+    "C": 7,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 10311,
+     "r": "A",
+     "nota": "163 links conferidos no UXLC; acepções 1–4 e crítica de Gn 49:24 íntegras",
+     "fonte": [
+      "\"עֲשָׂי לִי\" em 1 K 17:13: o TM traz עֲשִׂי"
+     ],
+     "fonte_sha": "fab903d0beadb4b4",
+     "pt_antes": "238b97ad16485568",
+     "pt_depois": "238b97ad16485568",
+     "links": 163
+    },
+    {
+     "o": 10312,
+     "r": "C",
+     "nota": "árabe وَسَمَ é verbo; seis links emendados; Is²/Is³ não são capítulos",
+     "edicoes": [
+      {
+       "de": "<i>ferrete, marca</i>",
+       "para": "<i>marcar a ferro, marcar</i>",
+       "por": "وَسَمَ é verbo; \"brand, mark\" foi lido como substantivo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Genesis 32:29",
+       "tipo": "emenda",
+       "por": "forma שִׁמְךָ está em Gn 32:29; 32:9 não a tem"
+      },
+      {
+       "n": 94,
+       "alvo": "I Chronicles 12:31",
+       "tipo": "versificacao",
+       "por": "numeração de van d. H. para o mesmo versículo, 12:31 no UXLC (אנשי שמות)"
+      },
+      {
+       "n": 110,
+       "alvo": "I Samuel 24:22",
+       "tipo": "versificacao",
+       "por": "numeração de Gi para o mesmo versículo, 24:22 no UXLC (את שמי)"
+      },
+      {
+       "n": 120,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías, não capítulo 2"
+      },
+      {
+       "n": 121,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is³ = Terceiro Isaías, não capítulo 3"
+      },
+      {
+       "n": 126,
+       "alvo": "Genesis 26:25",
+       "tipo": "emenda",
+       "por": "ויקרא בשם יהוה está em 26:25; 26:35 trata das mulheres de Esaú"
+      },
+      {
+       "n": 160,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías, não capítulo 2"
+      }
+     ],
+     "fonte": [
+      "etíope \"ስmም\" corrompido (letra latina no meio)",
+      "\"Lag ושּׁם\" com pontuação anômala",
+      "\"אַנְשֵׁי שַׁמוֹת\": o TM traz שֵׁמוֹת",
+      "\"Gn 32:9\" por 32:29; \"26:35\" por 26:25",
+      "na acepção 3, \"v. 1 b (1)\" parece remeter a 2 b (1)",
+      "\"קַנָּא שְׁמוּ\" por שְׁמוֹ (Ex 34:14)"
+     ],
+     "impresso": "Etimologia de I. שֵׁם: forma etíope (ስmም) e forma citada de Lag BN 160 (ושּׁם).",
+     "fonte_sha": "9eb58c0da006f811",
+     "pt_antes": "23b24c3966c7bf8c",
+     "pt_depois": "c2d1690f5f8aa0d2",
+     "links": 220
+    },
+    {
+     "o": 10313,
+     "r": "A",
+     "nota": "dezesseis citações trazem Sem; atribuições P e J conferem",
+     "fonte_sha": "10d29ff324f6771d",
+     "pt_antes": "a4c4d76595b3a167",
+     "pt_depois": "a4c4d76595b3a167",
+     "links": 16
+    },
+    {
+     "o": 10314,
+     "r": "C",
+     "nota": "nome do lugar passado à forma portuguesa; formas gregas intactas",
+     "edicoes": [
+      {
+       "de": "rei de Ṣ^{e}boîm",
+       "para": "rei de Zeboim",
+       "por": "nome próprio bíblico na forma portuguesa usual, como no resumo"
+      }
+     ],
+     "fonte_sha": "79742438b036b14f",
+     "pt_antes": "d6dc4816571c7720",
+     "pt_depois": "8749651d28a6f198",
+     "links": 1
+    },
+    {
+     "o": 10315,
+     "r": "C",
+     "nota": "1 S 1:18, 21, 26 não citam Samuel; os lugares são do capítulo 2",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Samuel 2:18",
+       "tipo": "emenda",
+       "por": "ושמואל משרת está em 2:18; 1:18 não traz o nome"
+      },
+      {
+       "n": 7,
+       "alvo": "I Samuel 2:21",
+       "tipo": "contexto",
+       "por": "הנער שמואל está em 2:21; capítulo 1 herdado"
+      },
+      {
+       "n": 8,
+       "alvo": "I Samuel 2:26",
+       "tipo": "contexto",
+       "por": "והנער שמואל está em 2:26; capítulo 1 herdado"
+      }
+     ],
+     "fonte": [
+      "\"1:18\" por 2:18, com \"21\" e \"26\" herdando o capítulo errado"
+     ],
+     "fonte_sha": "93c2630a13c9a7b5",
+     "pt_antes": "e9778b4b23efd1b3",
+     "pt_depois": "e9778b4b23efd1b3",
+     "links": 19
+    },
+    {
+     "o": 10316,
+     "r": "C",
+     "nota": "Semida ocorre em Nu 26:32, não em 26:22",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Numbers 26:32",
+       "tipo": "emenda",
+       "por": "ושמידע משפחת השמידעי está em 26:32; 26:22 é de Judá"
+      }
+     ],
+     "fonte": [
+      "\"Nu 26:22\" por 26:32"
+     ],
+     "fonte_sha": "726c5d20f02565c2",
+     "pt_antes": "fee57da9f582e361",
+     "pt_depois": "fee57da9f582e361",
+     "links": 3
+    },
+    {
+     "o": 10317,
+     "r": "A",
+     "nota": "Nu 26:32 traz השמידעי; nome coletivo conservado",
+     "fonte_sha": "c06429d74dcdf21f",
+     "pt_antes": "1f0b266c48c0e629",
+     "pt_depois": "1f0b266c48c0e629",
+     "links": 1
+    },
+    {
+     "o": 10318,
+     "r": "A",
+     "nota": "\"qu.\" entendido como dúvida de Thes; Qr/Kt de 2 Ch 17:8 conferem",
+     "fonte_sha": "26c3ba1c61102639",
+     "pt_antes": "758204ce11f30968",
+     "pt_depois": "758204ce11f30968",
+     "links": 4
+    },
+    {
+     "o": 10319,
+     "r": "A",
+     "nota": "verbete de raiz, sem glosa",
+     "fonte_sha": "94f2e8f5464ece33",
+     "pt_antes": "fd116c372c401928",
+     "pt_depois": "fd116c372c401928",
+     "links": 0
+    },
+    {
+     "o": 10320,
+     "r": "A",
+     "nota": "1 Ch 8:32 traz שמאה; formas gregas intactas",
+     "fonte_sha": "594ea15e3259b0de",
+     "pt_antes": "80fd6444c36facd1",
+     "pt_depois": "80fd6444c36facd1",
+     "links": 1
+    },
+    {
+     "o": 10321,
+     "r": "A",
+     "nota": "1 Ch 9:38 traz שמאם; remete ao precedente",
+     "fonte_sha": "b5792606f7c071ff",
+     "pt_antes": "b595b94c616f6bf5",
+     "pt_depois": "b595b94c616f6bf5",
+     "links": 1
+    },
+    {
+     "o": 10322,
+     "r": "A",
+     "nota": "remissão dupla conservada; a fonte não diz qual homônimo de שַׁמָּה",
+     "fonte_sha": "96685caececdaa37",
+     "pt_antes": "43158d28630cab4e",
+     "pt_depois": "43158d28630cab4e",
+     "links": 2
+    },
+    {
+     "o": 10323,
+     "r": "C",
+     "nota": "a remissão abria o advérbio שָׁם em vez do nome שֵׁם",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שֵׁם",
+       "tipo": "lexico",
+       "por": "a fonte pede שֵׁם (nome), sob o qual está שֶׁמְאֵבֶר, não o advérbio שָׁם"
+      }
+     ],
+     "fonte_sha": "4ee4b7319a4797b6",
+     "pt_antes": "3bed035b74c087cb",
+     "pt_depois": "3bed035b74c087cb",
+     "links": 1
+    },
+    {
+     "o": 10324,
+     "r": "A",
+     "nota": "Ju 3:31 e 5:6 trazem Sangar; conjectura שׁמגד de Nö conservada",
+     "fonte_sha": "097d8dab2eee85ec",
+     "pt_antes": "8712c5e5032c10f9",
+     "pt_depois": "8712c5e5032c10f9",
+     "links": 3
+    },
+    {
+     "o": 10325,
+     "r": "C",
+     "nota": "2 K 14:16 é na verdade 2 S 14:16; numeração de Gi em 1 S 24",
+     "refs": [
+      {
+       "n": 47,
+       "alvo": "II Samuel 14:16",
+       "tipo": "emenda",
+       "por": "להשמיד אתי ואת בני está em 2 S 14:16; 2 K 14:16 não tem o verbo"
+      },
+      {
+       "n": 57,
+       "alvo": "I Samuel 24:22",
+       "tipo": "versificacao",
+       "por": "numeração de Gi para o mesmo versículo, 24:22 no UXLC"
+      }
+     ],
+     "fonte": [
+      "\"2 K 14:16\" por 2 S 14:16",
+      "\"bur read\" por \"but read\""
+     ],
+     "fonte_sha": "68f0088749f4c800",
+     "pt_antes": "bf55b4a6975d056d",
+     "pt_depois": "bf55b4a6975d056d",
+     "links": 67
+    },
+    {
+     "o": 10326,
+     "r": "A",
+     "nota": "1 Ch 8:12 traz שמד; remissão abre I. שֶׁמֶר, nome próprio",
+     "fonte_sha": "c3e10ec2c4bcad83",
+     "pt_antes": "be3f88a8a28b8132",
+     "pt_depois": "be3f88a8a28b8132",
+     "links": 2
+    },
+    {
+     "o": 10327,
+     "r": "A",
+     "nota": "frase continua no verbete seguinte, como na fonte",
+     "fonte_sha": "7a07712d35f33a9c",
+     "pt_antes": "dc3f491db2870fbb",
+     "pt_depois": "dc3f491db2870fbb",
+     "links": 0
+    },
+    {
+     "o": 10328,
+     "r": "A",
+     "nota": "1 Ch 2:53 traz והשמתי; formas gregas intactas",
+     "fonte_sha": "e5e0d4920bbb8336",
+     "pt_antes": "109d3bf7c41c65fe",
+     "pt_depois": "109d3bf7c41c65fe",
+     "links": 1
+    },
+    {
+     "o": 10329,
+     "r": "A",
+     "nota": "\">\" vertido como preferência por šamû \"alto\"; \"Id.\" é Jensen",
+     "fonte_sha": "4c3102316b16796c",
+     "pt_antes": "417c67a6cab30588",
+     "pt_depois": "417c67a6cab30588",
+     "links": 0
+    },
+    {
+     "o": 10330,
+     "r": "P",
+     "nota": "Gn 1:19 não traz עוף השמים; 1:26, 28 e 30 trazem, sem prova de qual",
+     "refs": [
+      {
+       "n": 74,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías, não capítulo 2"
+      },
+      {
+       "n": 177,
+       "alvo": "BDB, מְלֶ֫כֶת",
+       "tipo": "lexico",
+       "por": "מ׳ abrevia מְלֶכֶת (p. 573), não מְעִיל"
+      }
+     ],
+     "fonte": [
+      "\"עוֹף הַשּׁ׳ Gn 2:19 (J), 1:19 (P)\": 1:19 não tem a expressão"
+     ],
+     "impresso": "Em 1 a, depois de עוֹף הַשּׁ׳ Gn 2:19 (J): qual é o versículo de Gn 1 atribuído a P (a edição digital traz 1:19).",
+     "fonte_sha": "07bf486772c64f95",
+     "pt_antes": "c9bb197f0b9bb8d6",
+     "pt_depois": "c9bb197f0b9bb8d6",
+     "links": 177
+    },
+    {
+     "o": 10331,
+     "r": "A",
+     "nota": "remissão à raiz שׁמם abre o verbo",
+     "fonte_sha": "5311dfccfac90d30",
+     "pt_antes": "925cba8ef87cc9f6",
+     "pt_depois": "925cba8ef87cc9f6",
+     "links": 1
+    },
+    {
+     "o": 10332,
+     "r": "A",
+     "nota": "remissão ao advérbio שָׁם confere",
+     "fonte_sha": "30accd523136febe",
+     "pt_antes": "fa82af9e01941873",
+     "pt_depois": "fa82af9e01941873",
+     "links": 1
+    },
+    {
+     "o": 10333,
+     "r": "A",
+     "nota": "1 Ch 27:8 traz שמהות; Σαλαωθ e Σαμαωθ intactos",
+     "fonte_sha": "0b8056c1b264fb5f",
+     "pt_antes": "cda7a4ae54985127",
+     "pt_depois": "cda7a4ae54985127",
+     "links": 1
+    },
+    {
+     "o": 10334,
+     "r": "A",
+     "nota": "remissão abre I. שֵׁם, nome",
+     "fonte_sha": "27ccc8380cf61e8f",
+     "pt_antes": "c742fcb3cdf8a9f5",
+     "pt_depois": "c742fcb3cdf8a9f5",
+     "links": 1
+    },
+    {
+     "o": 10335,
+     "r": "A",
+     "nota": "remissão abre II. שַׁמָּה, nome próprio",
+     "fonte_sha": "6962170e52ae1397",
+     "pt_antes": "65d828e09fffee75",
+     "pt_depois": "65d828e09fffee75",
+     "links": 2
+    },
+    {
+     "o": 10336,
+     "r": "A",
+     "nota": "remissão à raiz שׁמם confere",
+     "fonte_sha": "e994249053a8c1ce",
+     "pt_antes": "548e6c550ef0efe9",
+     "pt_depois": "548e6c550ef0efe9",
+     "links": 1
+    },
+    {
+     "o": 10337,
+     "r": "A",
+     "nota": "terminação -דָעִי e remissão a שֵׁם conservadas",
+     "fonte_sha": "654c7cc3eb47aafb",
+     "pt_antes": "2300dbf86dca5213",
+     "pt_depois": "2300dbf86dca5213",
+     "links": 1
+    },
+    {
+     "o": 10338,
+     "r": "A",
+     "nota": "Ezr 2:46: Kt שמלי, Qr שלמי; remissão a שַׂלְמַי confere",
+     "fonte_sha": "fefc2ef78274eeba",
+     "pt_antes": "60ba336a806afb5f",
+     "pt_depois": "60ba336a806afb5f",
+     "links": 2
+    },
+    {
+     "o": 10339,
+     "r": "A",
+     "nota": "glosas aramaicas, siríacas e árabes conferem; formas de 2 K 9:33 deslocadas na fonte",
+     "fonte": [
+      "\"Imv. mpl. sf. + Impf. 3 ms. sf. וַיִּשְׁמְטוּהָ (final ו dittogr.) שִׁמְטוּהָו\": ordem das formas trocada; o ו final é de שִׁמְטוּהָו e וַיִּשְׁמְטוּהָ é plural"
+     ],
+     "impresso": "Qal, 2 K 9:33: ordem e vocalização de שִׁמְטוּהָו e וַיִּשְׁמְטוּהָ, e se o imperfeito é 3 mpl.",
+     "fonte_sha": "e9634dc0b9588045",
+     "pt_antes": "d5ccd2cd3277a809",
+     "pt_depois": "d5ccd2cd3277a809",
+     "links": 9
+    },
+    {
+     "o": 10340,
+     "r": "A",
+     "nota": "remissão no sétimo ano: Dt 15:1, 2, 9 e 31:10 conferem",
+     "fonte_sha": "e1bad59e2adf8994",
+     "pt_antes": "822491d133d957de",
+     "pt_depois": "822491d133d957de",
+     "links": 4
+    },
+    {
+     "o": 10341,
+     "r": "A",
+     "nota": "remissão abre I. שֵׁם, nome",
+     "fonte_sha": "7ce7396791b67b87",
+     "pt_antes": "6dac8941379a9fcb",
+     "pt_depois": "6dac8941379a9fcb",
+     "links": 1
+    },
+    {
+     "o": 10342,
+     "r": "C",
+     "nota": "três versículos de Ezequiel herdaram o capítulo 33; são 35:15, 36:3 e 36:5",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "Ezekiel 35:15",
+       "tipo": "contexto",
+       "por": "segue Ez 35:12; על אשר שממה está em 35:15"
+      },
+      {
+       "n": 23,
+       "alvo": "Ezekiel 36:3",
+       "tipo": "contexto",
+       "por": "segue Ez 36:4; יען ביען שמות está em 36:3"
+      },
+      {
+       "n": 24,
+       "alvo": "Ezekiel 36:5",
+       "tipo": "contexto",
+       "por": "segue Ez 36:4; בשאט נפש está em 36:5"
+      }
+     ],
+     "fonte_sha": "e6f7c40a2949686b",
+     "pt_antes": "225b6171951cc411",
+     "pt_depois": "225b6171951cc411",
+     "links": 125
+    },
+    {
+     "o": 10343,
+     "r": "A",
+     "nota": "Dn 9:17 (santuário) e Je 12:11 (terra) conferem",
+     "fonte_sha": "4fe342b44601376f",
+     "pt_antes": "11ee16bd3cf06053",
+     "pt_depois": "11ee16bd3cf06053",
+     "links": 2
+    },
+    {
+     "o": 10344,
+     "r": "A",
+     "nota": "leitura proposta para Ez 35:7 e supressão em Is 1:7 conferem",
+     "fonte_sha": "b85a3d26574889d2",
+     "pt_antes": "b130c3a873426611",
+     "pt_depois": "b130c3a873426611",
+     "links": 15
+    },
+    {
+     "o": 10345,
+     "r": "A",
+     "nota": "Ez 35:7 e remissão ao precedente conferem",
+     "fonte_sha": "e45bb1ca39ab0248",
+     "pt_antes": "90b32e192d03febe",
+     "pt_depois": "90b32e192d03febe",
+     "links": 1
+    },
+    {
+     "o": 10346,
+     "r": "A",
+     "nota": "1 Ch 7:37 traz ושמא, em Aser",
+     "fonte_sha": "8efc953b06637939",
+     "pt_antes": "e0903d787c013ae7",
+     "pt_depois": "e0903d787c013ae7",
+     "links": 1
+    },
+    {
+     "o": 10347,
+     "r": "A",
+     "nota": "41 citações trazem שמה/שמות; divisão entre desolação e horror confere",
+     "fonte_sha": "97ff7467486a7068",
+     "pt_antes": "498ce72b3a5f187f",
+     "pt_depois": "498ce72b3a5f187f",
+     "links": 41
+    },
+    {
+     "o": 10348,
+     "r": "A",
+     "nota": "links de 2 S 23:33 e 23:25 já corrigidos; omissão em 1 Ch 11:13 confere",
+     "fonte_sha": "be2217dff2288c4a",
+     "pt_antes": "783a55c74840c2fa",
+     "pt_depois": "783a55c74840c2fa",
+     "links": 14
+    },
+    {
+     "o": 10349,
+     "r": "A",
+     "nota": "remissão ao precedente, II. שַׁמָּה",
+     "fonte_sha": "b38a177011421512",
+     "pt_antes": "921663a655dd18c4",
+     "pt_depois": "921663a655dd18c4",
+     "links": 0
+    },
+    {
+     "o": 10350,
+     "r": "A",
+     "nota": "três homens de Judá; cinco citações trazem שמי",
+     "fonte_sha": "4422791ea5ce5a0c",
+     "pt_antes": "fd2199ac9093ce00",
+     "pt_depois": "fd2199ac9093ce00",
+     "links": 5
+    },
+    {
+     "o": 10351,
+     "r": "A",
+     "nota": "Ez 4:16 e 12:19 trazem בשממון; gênero entre colchetes conservado",
+     "fonte_sha": "f79d7d61e1635335",
+     "pt_antes": "852a43e61de312db",
+     "pt_depois": "852a43e61de312db",
+     "links": 2
+    },
+    {
+     "o": 10352,
+     "r": "A",
+     "nota": "Ez 35:7 é leitura emendada, ver שְׁמָמָה; demais citações trazem o lema",
+     "fonte_sha": "4e7131cef190f675",
+     "pt_antes": "dffb68d4ebc793c2",
+     "pt_depois": "dffb68d4ebc793c2",
+     "links": 9
+    },
+    {
+     "o": 10353,
+     "r": "A",
+     "nota": "segunda remissão ao advérbio שָׁם confere",
+     "fonte_sha": "30accd523136febe",
+     "pt_antes": "fa82af9e01941873",
+     "pt_depois": "fa82af9e01941873",
+     "links": 1
+    },
+    {
+     "o": 10354,
+     "r": "A",
+     "nota": "remissão a שְׂמָמִית, com sin, confere",
+     "fonte_sha": "d637cfb1f1969f93",
+     "pt_antes": "555693820b422907",
+     "pt_depois": "555693820b422907",
+     "links": 1
+    },
+    {
+     "o": 10355,
+     "r": "A",
+     "nota": "árabe, siríaco, assírio e púnico conferem; causativo interno em Ne 9:25",
+     "fonte": [
+      "\"propserous\" por \"prosperous\""
+     ],
+     "fonte_sha": "83b2e82dd8b03185",
+     "pt_antes": "686c1935dd5711db",
+     "pt_depois": "686c1935dd5711db",
+     "links": 5
+    },
+    {
+     "o": 10356,
+     "r": "A",
+     "nota": "1 S 15:9 (המשנים) remete corretamente a מִשְׁנֶה 3",
+     "fonte_sha": "c3840f92bc915b2f",
+     "pt_antes": "d7601cc60e1e7480",
+     "pt_depois": "d7601cc60e1e7480",
+     "links": 13
+    },
+    {
+     "o": 10357,
+     "r": "A",
+     "nota": "מִן partitivo ou privativo e a preferência (\"<\") conferem",
+     "fonte_sha": "7f46418b0a9257b1",
+     "pt_antes": "2695af433236df02",
+     "pt_depois": "2695af433236df02",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

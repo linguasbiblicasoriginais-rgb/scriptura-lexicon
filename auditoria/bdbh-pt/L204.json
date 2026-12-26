@@ -1,0 +1,508 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L204",
+   "quando": "2026-12-25T11:26:31+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 21,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 9042,
+     "r": "C",
+     "nota": "Gn 21:21 emendado para 21:20; formas, siglas e demais citações conferem",
+     "refs": [
+      {
+       "n": 55,
+       "alvo": "Genesis 21:20",
+       "tipo": "emenda",
+       "por": "רֹבֶה קַשָּׁת está em 21:20; 21:21 não fala de arco; o próprio verbete קַשָּׁת cita 21:20"
+      }
+     ],
+     "fonte": [
+      "\"Gn 21:21 v. קַשַּׁת\": o versículo certo é 21:20",
+      "\"וַיֹּאמֶד\" em 2 S 1:18: erro tipográfico por וַיֹּאמֶר",
+      "\"רמֵה ק׳\" e \"נשְׁקֵי ק׳\" sem a vogal da primeira letra"
+     ],
+     "fonte_sha": "47fe43e8f362d4aa",
+     "pt_antes": "6760377d6dd6f749",
+     "pt_depois": "6760377d6dd6f749",
+     "links": 96
+    },
+    {
+     "o": 9043,
+     "r": "A",
+     "nota": "si vera l., רֹבֶה supérfluo, v. 20a e leitura de Ball conferem",
+     "fonte_sha": "d5e7633197276edb",
+     "pt_antes": "a72b04ccfd35e89a",
+     "pt_depois": "a72b04ccfd35e89a",
+     "links": 2
+    },
+    {
+     "o": 9044,
+     "r": "A",
+     "nota": "ordem alfabética 20 e valor 200 conferem",
+     "fonte_sha": "d51a2420b732aaa3",
+     "pt_antes": "9d4465cd271460f4",
+     "pt_depois": "9d4465cd271460f4",
+     "links": 0
+    },
+    {
+     "o": 9045,
+     "r": "A",
+     "nota": "remissão abre דָּאָה, a ave de Dt 14:13",
+     "fonte_sha": "f98c41ed2d6691d8",
+     "pt_antes": "b66d617fe9ba81e9",
+     "pt_depois": "b66d617fe9ba81e9",
+     "links": 2
+    },
+    {
+     "o": 9046,
+     "r": "C",
+     "nota": "oito letras de subdivisão, \"where\" residual e seis citações corrigidos",
+     "edicoes": [
+      {
+       "de": "<b>com</b>  sem acusativo",
+       "para": "<b>c.</b>  sem acusativo",
+       "por": "letra da subdivisão \"c.\" desenvolvida por engano como \"com\""
+      },
+      {
+       "de": "<b>feminino</b>  <i>contemplar</i>",
+       "para": "<b>f.</b>  <i>contemplar</i>",
+       "por": "letra da subdivisão \"f.\" desenvolvida por engano como \"feminino\""
+      },
+      {
+       "de": "<b>com</b>  <i>dar atenção a</i>",
+       "para": "<b>c.</b>  <i>dar atenção a</i>",
+       "por": "letra da subdivisão \"c.\" desenvolvida por engano como \"com\""
+      },
+      {
+       "de": "<b>feminino</b>  <i>considerar, refletir</i>",
+       "para": "<b>f.</b>  <i>considerar, refletir</i>",
+       "por": "letra da subdivisão \"f.\" desenvolvida por engano como \"feminino\""
+      },
+      {
+       "de": "<b>com</b>  com ל, הָאָדָם יִר׳ לַעֵינַיִם וְיהוה יִר׳ לַלֵּבָב ‹353›",
+       "para": "<b>c.</b>  com ל, הָאָדָם יִר׳ לַעֵינַיִם וְיהוה יִר׳ לַלֵּבָב ‹353›",
+       "por": "letra da subdivisão \"c.\" desenvolvida por engano como \"com\""
+      },
+      {
+       "de": "<b>com</b>  <i>aparecer</i>, de coisas",
+       "para": "<b>c.</b>  <i>aparecer</i>, de coisas",
+       "por": "letra da subdivisão \"c.\" desenvolvida por engano como \"com\""
+      },
+      {
+       "de": "(where כָּהֶם sujeito)",
+       "para": "(onde כָּהֶם é sujeito)",
+       "por": "inglês residual"
+      },
+      {
+       "de": "<b>com</b>  <i>ser visto</i> = ocorrer",
+       "para": "<b>c.</b>  <i>ser visto</i> = ocorrer",
+       "por": "letra da subdivisão \"c.\" desenvolvida por engano como \"com\""
+      },
+      {
+       "de": "<b>com</b>  em sentido enfraquecido",
+       "para": "<b>c.</b>  em sentido enfraquecido",
+       "por": "letra da subdivisão \"c.\" desenvolvida por engano como \"com\""
+      },
+      {
+       "de": "‹503›; 1 b (ambos JE)",
+       "para": "‹503› b (ambos JE)",
+       "por": "citação Dt 34:1b partida; o link passa a mostrar 34:1"
+      }
+     ],
+     "refs": [
+      {
+       "n": 52,
+       "alvo": "I Samuel 24:11",
+       "tipo": "versificacao",
+       "por": "v. 10 em Gi é o 24:11 do UXLC (רָאוּ עֵינֶיךָ)"
+      },
+      {
+       "n": 71,
+       "alvo": "Exodus 20:18",
+       "tipo": "versificacao",
+       "por": "v. 15 em Gi é o Ex 20:18 do UXLC (רֹאִים אֶת־הַקּוֹלֹת); o link herdou o capítulo 13"
+      },
+      {
+       "n": 95,
+       "alvo": "Exodus 34:35",
+       "tipo": "emenda",
+       "por": "34:35 traz וְרָאוּ … אֶת־פְּנֵי מֹשֶׁה כִּי קָרַן; 34:25 trata da Páscoa"
+      },
+      {
+       "n": 292,
+       "alvo": "I Samuel 24:16",
+       "tipo": "versificacao",
+       "por": "v. 15 em Gi é o 24:16 do UXLC (וְיֵרֶא וְיָרֵב אֶת־רִיבִי)"
+      },
+      {
+       "n": 366,
+       "alvo": "II Samuel 17:17",
+       "tipo": "emenda",
+       "por": "לְהֵרָאוֹת לָבוֹא está em 2 S 17:17; 1 S 17:17 não tem o verbo"
+      },
+      {
+       "n": 503,
+       "alvo": "Deuteronomy 34:1",
+       "tipo": "partida",
+       "por": "\"Dt 34; 1 b\" é Dt 34:1b (וַיַּרְאֵהוּ יהוה)"
+      }
+     ],
+     "fonte": [
+      "\"Ex 34:25\" por 34:35",
+      "\"1 S 17:17\" por 2 S 17:17",
+      "\"Dt 34; 1 b\" por Dt 34:1 b",
+      "\"רְלֹא יִרְאוּ\" em Ne 4:5: erro por וְלֹא",
+      "\"חִגָּלוֹת\" em Ez 21:29: erro por הִגָּלוֹת",
+      "\"v. 1. רֹאֶה\" por \"v. I. רֹאֶה\"",
+      "\"MI4)\" por MI⁴, com negrito deslocado",
+      "\"(Mass.) sq. אֶת־פְּנֵי)\": parêntese fechado cedo demais"
+     ],
+     "fonte_sha": "7215399be04d02ca",
+     "pt_antes": "395a5402888a13bc",
+     "pt_depois": "a5ab0bb7a6c89f33",
+     "links": 538
+    },
+    {
+     "o": 9047,
+     "r": "A",
+     "nota": "conjeturas de Ew e de Di Bu Du e glosa \"encharcado\" conferem",
+     "fonte_sha": "002ae3dd725bd051",
+     "pt_antes": "c1fc3c30c93afd43",
+     "pt_depois": "c1fc3c30c93afd43",
+     "links": 1
+    },
+    {
+     "o": 9048,
+     "r": "A",
+     "nota": "exceção de 2 S 15:27, Hanani e Zadoque conferem",
+     "fonte_sha": "029afe90ecd6ed35",
+     "pt_antes": "c6db9d9568c54f1b",
+     "pt_depois": "c6db9d9568c54f1b",
+     "links": 13
+    },
+    {
+     "o": 9049,
+     "r": "A",
+     "nota": "Is 28:7 e paralelo פָּקוּ פְּלִילִיָּה conferem",
+     "fonte_sha": "eb3d65d364d8f168",
+     "pt_antes": "a929aa18c3cbd208",
+     "pt_depois": "a929aa18c3cbd208",
+     "links": 1
+    },
+    {
+     "o": 9050,
+     "r": "A",
+     "nota": "remissão abre o nome próprio רְאָיָה",
+     "fonte_sha": "de637b89f25e6413",
+     "pt_antes": "8bd2693eed1152b5",
+     "pt_depois": "8bd2693eed1152b5",
+     "links": 2
+    },
+    {
+     "o": 9051,
+     "r": "A",
+     "nota": "remissão a Qal 8 a (6) confere",
+     "fonte_sha": "c116cb5f3a5f64f9",
+     "pt_antes": "5e59a3935b289cc8",
+     "pt_depois": "5e59a3935b289cc8",
+     "links": 1
+    },
+    {
+     "o": 9052,
+     "r": "A",
+     "nota": "Qr e Kt de Ec 5:10 conferem",
+     "fonte_sha": "8d89a6f02c43a9b0",
+     "pt_antes": "eb5e6e712010f584",
+     "pt_depois": "eb5e6e712010f584",
+     "links": 1
+    },
+    {
+     "o": 9053,
+     "r": "A",
+     "nota": "Jó 37:18 e כִּ׳ מוּצָק conferem",
+     "fonte_sha": "bfbc097cc958438a",
+     "pt_antes": "c5e29dff632e76fd",
+     "pt_depois": "c5e29dff632e76fd",
+     "links": 1
+    },
+    {
+     "o": 9054,
+     "r": "A",
+     "nota": "três sentidos e nota final do particípio Qal conferem",
+     "fonte_sha": "31bac57e21a6e62b",
+     "pt_antes": "f3cf86f09902272b",
+     "pt_depois": "f3cf86f09902272b",
+     "links": 6
+    },
+    {
+     "o": 9055,
+     "r": "A",
+     "nota": "remissão abre רְאוּת",
+     "fonte_sha": "4256824dccd006fb",
+     "pt_antes": "6dd7a63f0c87f1dd",
+     "pt_depois": "6dd7a63f0c87f1dd",
+     "links": 1
+    },
+    {
+     "o": 9056,
+     "r": "A",
+     "nota": "alternativa de Toy Krae e plurais construtos conferem",
+     "fonte_sha": "25ac2937b5520382",
+     "pt_antes": "4819b3c8bb21d4e2",
+     "pt_depois": "4819b3c8bb21d4e2",
+     "links": 10
+    },
+    {
+     "o": 9057,
+     "r": "A",
+     "nota": "glosa das versões e mulheres que serviam conferem",
+     "fonte_sha": "53441dcac19e827d",
+     "pt_antes": "3dadc97c65907140",
+     "pt_depois": "3dadc97c65907140",
+     "links": 1
+    },
+    {
+     "o": 9058,
+     "r": "C",
+     "nota": "glosa inglesa traduzida, letra c. restaurada, crocodilo e remissão corrigidos",
+     "edicoes": [
+      {
+       "de": "‹1› sight, appearance, vision;",
+       "para": "‹1› vista, aparência, visão;",
+       "por": "inglês não traduzido"
+      },
+      {
+       "de": "<b>com</b>  <i>aparência, vista, visão</i>",
+       "para": "<b>c.</b>  <i>aparência, vista, visão</i>",
+       "por": "letra da subdivisão \"c.\" desenvolvida por engano como \"com\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Job 41:1",
+       "tipo": "emenda",
+       "por": "מַרְאָיו, do crocodilo, está em 41:1; 41:2 não tem a palavra"
+      },
+      {
+       "n": 69,
+       "alvo": "BDB, מַרְאָה",
+       "tipo": "lexico",
+       "por": "\"I. מַרְאָה supr.\" é o verbete \"visão\", não a remissão geral מַרְאֶה"
+      }
+     ],
+     "fonte": [
+      "\"Jb 41:2\" por 41:1",
+      "\"מַרֶאֵה הָרֶכֶב\": vogal errada por מַרְאֵה"
+     ],
+     "fonte_sha": "83238eb4740bf285",
+     "pt_antes": "e6c5a8812771ab90",
+     "pt_depois": "f693a6d3ddfbfb71",
+     "links": 77
+    },
+    {
+     "o": 9059,
+     "r": "A",
+     "nota": "leitura יִרְאִיָּה, glosa e forma grega conferem",
+     "fonte_sha": "298632a2274b68a3",
+     "pt_antes": "7671b8dea0197342",
+     "pt_depois": "7671b8dea0197342",
+     "links": 2
+    },
+    {
+     "o": 9060,
+     "r": "A",
+     "nota": "três portadores do nome e formas gregas conferem",
+     "fonte_sha": "f83768dfef52b13e",
+     "pt_antes": "59cbd123a7aab9f4",
+     "pt_depois": "59cbd123a7aab9f4",
+     "links": 5
+    },
+    {
+     "o": 9061,
+     "r": "C",
+     "nota": "\"both\" residual traduzido; Nm 7:20 emendado para 7:30",
+     "edicoes": [
+      {
+       "de": "(+ גָּד; both D)",
+       "para": "(+ גָּד; ambos D)",
+       "por": "inglês residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "Numbers 7:30",
+       "tipo": "emenda",
+       "por": "7:30 traz נָשִׂיא לִבְנֵי רְאוּבֵן; 7:20 não cita Rúben"
+      }
+     ],
+     "fonte": [
+      "\"Nu 7:20\" por 7:30"
+     ],
+     "fonte_sha": "188d4758f49f2365",
+     "pt_antes": "934a241538af416d",
+     "pt_depois": "55c4ae0492f99af2",
+     "links": 48
+    },
+    {
+     "o": 9062,
+     "r": "C",
+     "nota": "v. 37 de van d. H. levado a 1 Cr 12:38; restante confere",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "I Chronicles 12:38",
+       "tipo": "versificacao",
+       "por": "v. 37 em van d. H. é o 12:38 do UXLC (מִן־הָראוּבֵנִי וְהַגָּדִי)"
+      }
+     ],
+     "fonte": [
+      "\"דַמְנַשִּׁי\" em 2 K 10:33: erro por הַמְנַשִּׁי",
+      "parêntese final sem abertura, omitido na tradução"
+     ],
+     "fonte_sha": "4a28ae92f94f9b9a",
+     "pt_antes": "39f92f01c3f53ff9",
+     "pt_depois": "39f92f01c3f53ff9",
+     "links": 18
+    },
+    {
+     "o": 9063,
+     "r": "A",
+     "nota": "cinco formas e remissão à raiz ראה conferem",
+     "fonte_sha": "5155cb500f45322a",
+     "pt_antes": "876f5d3eb67dae2f",
+     "pt_depois": "876f5d3eb67dae2f",
+     "links": 1
+    },
+    {
+     "o": 9064,
+     "r": "A",
+     "nota": "remissão abre רְאֵם",
+     "fonte_sha": "fc631bd4e03c988e",
+     "pt_antes": "3e5dd354390453c5",
+     "pt_depois": "3e5dd354390453c5",
+     "links": 1
+    },
+    {
+     "o": 9065,
+     "r": "A",
+     "nota": "remissão abre רִאשׁוֹן",
+     "fonte_sha": "fa41921b909ca7d0",
+     "pt_antes": "ac36d885d93178c9",
+     "pt_depois": "ac36d885d93178c9",
+     "links": 1
+    },
+    {
+     "o": 9066,
+     "r": "A",
+     "nota": "\"< read\" vertido como preferível; Zc 14:10 confere",
+     "fonte_sha": "8edd33ded0176dae",
+     "pt_antes": "35d052f74dba4458",
+     "pt_depois": "35d052f74dba4458",
+     "links": 1
+    },
+    {
+     "o": 9067,
+     "r": "C",
+     "nota": "\"v. Baer\" traduzido; assírio, árabe, grego e citações conferem",
+     "edicoes": [
+      {
+       "de": "(v. Baer)",
+       "para": "(ver Baer)",
+       "por": "\"v.\" aqui é \"veja\", e no PT \"v.\" indica versículo"
+      }
+     ],
+     "fonte": [
+      "\"כְּתוֹעֲפוֹה\" por כְּתוֹעֲפֹת",
+      "\"רַתָּרֶם\" em ψ 92:11: erro por וַתָּרֶם",
+      "\"קֵּרְנֵי\" em Dt 33:17: erro por וְקַרְנֵי"
+     ],
+     "fonte_sha": "a09093f7f0af5fd4",
+     "pt_antes": "a3435a66d70c9a40",
+     "pt_depois": "a8a4eaf5d1dcd933",
+     "links": 19
+    },
+    {
+     "o": 9068,
+     "r": "C",
+     "nota": "Gn 22:23 emendado para 22:24; nomes gregos conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 22:24",
+       "tipo": "emenda",
+       "por": "וּפִילַגְשׁוֹ וּשְׁמָהּ רְאוּמָה está em 22:24"
+      }
+     ],
+     "fonte": [
+      "\"Gn 22:23\" por 22:24"
+     ],
+     "fonte_sha": "b689575c87a35321",
+     "pt_antes": "41a4b643b6981628",
+     "pt_depois": "41a4b643b6981628",
+     "links": 1
+    },
+    {
+     "o": 9069,
+     "r": "A",
+     "nota": "corais negros e vermelhos, concha marinha e dúvida em Pv 24:7 conferem",
+     "fonte_sha": "fd717a5454354439",
+     "pt_antes": "7a2d5963b163879a",
+     "pt_depois": "7a2d5963b163879a",
+     "links": 3
+    },
+    {
+     "o": 9070,
+     "r": "P",
+     "nota": "remissões abriam homônimos errados; ordem e alvo de \"II. רמה\" pedem o impresso",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רוּם",
+       "tipo": "lexico",
+       "por": "רָאֲמָה de Zc 14:10 é tratado no verbo רוּם, não no substantivo רוּם"
+      },
+      {
+       "n": 2,
+       "alvo": "BDB, רָמָה²",
+       "tipo": "lexico",
+       "por": "o contexto são topônimos (רָאמוֹת, רָאמַת); II. רָמָה é o nome de lugar, não o verbo \"enganar\""
+      }
+     ],
+     "fonte": [
+      "\"ii. רָאמוֹת, רָאמַת v. רום, ii. רמה\": \"ii. רמה\" sem vogais, alvo ambíguo"
+     ],
+     "impresso": "conferir a ordem da linha e se \"II. רמה\" vem com vogais (רָמָה, nome de lugar)",
+     "fonte_sha": "abc1fe96fbfa65fb",
+     "pt_antes": "17a39eb5dcf1e0c7",
+     "pt_depois": "17a39eb5dcf1e0c7",
+     "links": 2
+    },
+    {
+     "o": 9071,
+     "r": "C",
+     "nota": "remissão levada ao verbo רוּשׁ, \"ser pobre\"",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רוּשׁ",
+       "tipo": "lexico",
+       "por": "pobre/pobreza é do verbo רוּשׁ; רוֹשׁ abre \"veneno\""
+      }
+     ],
+     "fonte_sha": "7a6a950cb47f9d40",
+     "pt_antes": "f20884955f2ce218",
+     "pt_depois": "f20884955f2ce218",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

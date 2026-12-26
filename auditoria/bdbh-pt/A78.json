@@ -1,0 +1,253 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A78",
+   "quando": "2026-12-25T01:29:21+00:00",
+   "resultado": {
+    "A": 19,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 6264,
+     "r": "A",
+     "nota": "239 links, sentidos de Qal, Nifal e Hifil e emendas de 26.27, 10.8 conferem",
+     "fonte": [
+      "\"Impf. Is אָט\" por \"1 s.\"; a tradução traz \"1 sg.\"",
+      "\"Gn 26:27\" por 26:25 e \"Is 10:8\" por 10:2",
+      "וַיֵּט בְּכחַ sem o holem de בְּכֹחַ"
+     ],
+     "fonte_sha": "e607431cf28ddf87",
+     "pt_antes": "9a25a4cfe8c109f9",
+     "pt_depois": "9a25a4cfe8c109f9",
+     "links": 239
+    },
+    {
+     "o": 6266,
+     "r": "C",
+     "nota": "tradução confere; Êx 38.27 não traz מלמטה, paralelo de 39.20 é 28.27",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Exodus 28:27",
+       "tipo": "emenda",
+       "por": "28:27 traz מִלְּמַטָּה e é o paralelo literal de 39:20; 38:27 trata dos talentos de prata e não tem a palavra"
+      }
+     ],
+     "fonte": [
+      "\"38:27 = 39:20\": deve ser 28:27"
+     ],
+     "fonte_sha": "5c5ac445a615fc91",
+     "pt_antes": "19d5643fceaa80ff",
+     "pt_depois": "19d5643fceaa80ff",
+     "links": 21
+    },
+    {
+     "o": 6271,
+     "r": "A",
+     "nota": "levantar/oferecer sobre ti, leitura נוֹטֶה e glosa siríaca sustulit conferem",
+     "fonte_sha": "1aac31dae659601e",
+     "pt_antes": "b9a143b9a379567d",
+     "pt_depois": "b9a143b9a379567d",
+     "links": 8
+    },
+    {
+     "o": 6279,
+     "r": "A",
+     "nota": "Mq 2.6 e a pergunta \"leia-se vós?\" conferem; 3 f. pl. é falso-link",
+     "fonte": [
+      "\"3 fpl.\" partido, com o 3 lido como citação",
+      "etíope ነጥበ: a forma esperada é ነጠበ"
+     ],
+     "impresso": "Conferir a segunda letra da forma etíope ነጥበ (ou ነጠበ).",
+     "fonte_sha": "5aa8dbad069223c5",
+     "pt_antes": "9e6fb6ea5a0b5252",
+     "pt_depois": "9e6fb6ea5a0b5252",
+     "links": 33
+    },
+    {
+     "o": 6285,
+     "r": "A",
+     "nota": "Am 1.11 lido וַיִּטֹּר em lugar de יִטְרֹף; regências לְ e את conferem",
+     "fonte_sha": "9e062afdc4f9443e",
+     "pt_antes": "c6bd4a36102a4661",
+     "pt_depois": "c6bd4a36102a4661",
+     "links": 20
+    },
+    {
+     "o": 6287,
+     "r": "A",
+     "nota": "propriamente por proposes no Nifal; Löhr propõe é verbo legítimo",
+     "fonte": [
+      "נָמַשְׁתָּ e נָמַשְׁתָּה com מ por ט: 1Sm 17.28 e Is 2.6 têm נָטַשְׁתָּ, נָטַשְׁתָּה",
+      "\"proposes be let alone\" por prop. (propriamente)"
+     ],
+     "impresso": "Conferir se as formas de 1Sm 17.28 e Is 2.6 estão impressas com ט (נָטַשְׁתָּ, נָטַשְׁתָּה).",
+     "fonte_sha": "b3255db66440052f",
+     "pt_antes": "97adb04e43e92e34",
+     "pt_depois": "97adb04e43e92e34",
+     "links": 58
+    },
+    {
+     "o": 6303,
+     "r": "A",
+     "nota": "remissão simples a נֵר, destino correto",
+     "fonte_sha": "ed56dc0369fa3cc7",
+     "pt_antes": "ed56dc0369fa3cc7",
+     "pt_depois": "ed56dc0369fa3cc7",
+     "links": 1
+    },
+    {
+     "o": 6317,
+     "r": "A",
+     "nota": "Jó 12.5, ressalva \"incerto\" e preferência pelo Nifal de כון conferem",
+     "fonte_sha": "0694e40d3c2f03da",
+     "pt_antes": "2227cc0186626615",
+     "pt_depois": "2227cc0186626615",
+     "links": 1
+    },
+    {
+     "o": 6320,
+     "r": "A",
+     "nota": "nome próprio masculino; remissões a כון e כִּידֹן conferem",
+     "fonte_sha": "9037231561d272fe",
+     "pt_antes": "11b38aa90726bd7c",
+     "pt_depois": "11b38aa90726bd7c",
+     "links": 2
+    },
+    {
+     "o": 6322,
+     "r": "C",
+     "nota": "Ez 14.4: \"v\" é versículo, não \"veja\"",
+     "edicoes": [
+      {
+       "de": "v. ‹18›, ‹19›",
+       "para": "v ‹18›, ‹19›",
+       "por": "\"v 4, 7\" são versículos de Ez 14; \"v.\" lê-se \"veja\""
+      }
+     ],
+     "fonte": [
+      "עַד־ני יְבוּס por עַד־נ׳ (abreviatura de נֹכַח, Jz 19.10)"
+     ],
+     "fonte_sha": "2e46987d32c581a8",
+     "pt_antes": "3cd1a5099f2fea8a",
+     "pt_depois": "009b3fde11c517f9",
+     "links": 26
+    },
+    {
+     "o": 6328,
+     "r": "A",
+     "nota": "cinco sentidos do Hifil, negação de Jó 7.10 e Hitpael conferem",
+     "fonte_sha": "c88eca07ce27cb82",
+     "pt_antes": "7bb96a59b2397121",
+     "pt_depois": "7bb96a59b2397121",
+     "links": 59
+    },
+    {
+     "o": 6334,
+     "r": "A",
+     "nota": "Kt/Qr de Pv 20.16 e 27.13 e sentidos 1 a 3 conferem",
+     "fonte_sha": "7ec20b6060150129",
+     "pt_antes": "427d5cc261c1dd8e",
+     "pt_depois": "427d5cc261c1dd8e",
+     "links": 54
+    },
+    {
+     "o": 6344,
+     "r": "A",
+     "nota": "assírio namâru, etíope e siríaco junto das línguas certas; glosas latinas em colchetes",
+     "fonte_sha": "aa144070f39a30c2",
+     "pt_antes": "cddd8089095074fe",
+     "pt_depois": "cddd8089095074fe",
+     "links": 0
+    },
+    {
+     "o": 6352,
+     "r": "A",
+     "nota": "Sl 4.7: remissão abre נָשָׂא, correto",
+     "fonte": [
+      "נשׁא com ponto de shin por נשׂא"
+     ],
+     "fonte_sha": "c842993c0206f0e2",
+     "pt_antes": "c842993c0206f0e2",
+     "pt_depois": "c842993c0206f0e2",
+     "links": 1
+    },
+    {
+     "o": 6353,
+     "r": "A",
+     "nota": "Ec 2.1 e Êx 20.20 conferem; sujeitos de 3a e 3b corretos",
+     "fonte": [
+      "אֲנְסֶּה por אֲנַסֶּה (Jz 6.39)",
+      "\"Ec 2:2\" por 2:1"
+     ],
+     "fonte_sha": "9ab095b0840a24b2",
+     "pt_antes": "f45213244a937841",
+     "pt_depois": "f45213244a937841",
+     "links": 48
+    },
+    {
+     "o": 6354,
+     "r": "A",
+     "nota": "\"v. I. מַסָּה\" sob מסס é o homônimo, não \"vide infra\"",
+     "fonte": [
+      "\"v. i.\" minúsculo por \"v. I.\""
+     ],
+     "fonte_sha": "feea217d11287015",
+     "pt_antes": "14585b7229742669",
+     "pt_depois": "14585b7229742669",
+     "links": 10
+    },
+    {
+     "o": 6356,
+     "r": "A",
+     "nota": "sujeito י׳ em Pv 15.25 e leitura Nifal de Pv 2.22 conferem",
+     "fonte_sha": "41f15f4658bbff90",
+     "pt_antes": "37e0fe59d190dcb9",
+     "pt_depois": "37e0fe59d190dcb9",
+     "links": 4
+    },
+    {
+     "o": 6365,
+     "r": "A",
+     "nota": "Sl 2.6 no Qal, Pv 8.23 no Nifal; assírio nasîku confere",
+     "fonte_sha": "9923f0f09c8d1803",
+     "pt_antes": "8935185e886fe0b6",
+     "pt_depois": "8935185e886fe0b6",
+     "links": 2
+    },
+    {
+     "o": 6368,
+     "r": "A",
+     "nota": "Is 10.18, si vera l., e cognatos siríaco, assírio e árabe conferem",
+     "fonte_sha": "cf7267fdb35750d8",
+     "pt_antes": "56baf61569867a27",
+     "pt_depois": "56baf61569867a27",
+     "links": 1
+    },
+    {
+     "o": 6388,
+     "r": "A",
+     "nota": "formas plurais e remissão a II. נָעִים sob II. נעם conferem",
+     "fonte_sha": "c2cd7e56db1fc313",
+     "pt_antes": "b5fd25b4f1e0cb02",
+     "pt_depois": "b5fd25b4f1e0cb02",
+     "links": 21
+    },
+    {
+     "o": 6393,
+     "r": "A",
+     "nota": "epíteto de Adônis, siglas e gregos conferem; parêntese solto após ἄπιστον como na fonte",
+     "fonte": [
+      "parêntese de fechamento sem abertura depois de φύτευμα ἄπιστον"
+     ],
+     "fonte_sha": "1a16ad470fa88d44",
+     "pt_antes": "b76a5d4ec3e8169c",
+     "pt_depois": "b76a5d4ec3e8169c",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L069",
+   "quando": "2026-12-24T19:15:14+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 30
+   },
+   "artigos": [
+    {
+     "o": 2751,
+     "r": "C",
+     "nota": "emenda de Gn 12:7; três ajustes de tradução; siglas e 246 links conferidos",
+     "edicoes": [
+      {
+       "de": "ver também abaixo. <b>c.</b>",
+       "para": "ver também abaixo <b>c.</b>",
+       "por": "ponto da abreviação infr. partia a remissão"
+      },
+      {
+       "de": "(𝔖 𝔊 códices, Co suprime בית)",
+       "para": "(𝔖, códices de 𝔊 e Co suprimem בית)",
+       "por": "del. tem por sujeito 𝔖, códices de 𝔊 e Co, não só Co"
+      },
+      {
+       "de": "<i>criança particular</i>",
+       "para": "<i>criança determinada</i>",
+       "por": "particular child = determinada, não privada"
+      }
+     ],
+     "refs": [
+      {
+       "n": 75,
+       "alvo": "Genesis 12:7",
+       "tipo": "emenda",
+       "por": "12:17 trata das pragas de Faraó; 12:7 traz לְזַרְעֲךָ אֶתֵּן, promessa a Abraão (J)"
+      }
+     ],
+     "fonte": [
+      "'12:17' por 12:7 em 4 b",
+      "'seed as 3, so' em 2 d: trecho corrompido, o algarismo não faz sentido",
+      "algarismos soltos: 'زَرْعٌ 2 Ethiopic', '(of Isr.),0 cf.', 'Is 1:4 2'",
+      "'וַרְעֲךָ' por זַרְעֲךָ (Is 59:21)",
+      "'supr. As zêru': As. = Assyrian"
+     ],
+     "impresso": "Acepção 2 d: o que está impresso em 'seed as 3, so (although not quite clearly)'.",
+     "fonte_sha": "7ec6eac89fb7c5d4",
+     "pt_antes": "6fc523df4c13357b",
+     "pt_depois": "e0370de32e82805b",
+     "links": 246
+    },
+    {
+     "o": 2752,
+     "r": "A",
+     "nota": "citações de Lv 11 e Is 61 e formação intensiva conferem",
+     "fonte_sha": "11d28ee8b8e7e400",
+     "pt_antes": "2a0a5ae730d262b1",
+     "pt_depois": "2a0a5ae730d262b1",
+     "links": 2
+    },
+    {
+     "o": 2753,
+     "r": "C",
+     "nota": "resíduo inglês 'and' na sigla de Bevan traduzido",
+     "edicoes": [
+      {
+       "de": "^{Dn 62, and n. 2}",
+       "para": "^{Dn 62, e n. 2}",
+       "por": "'and' não traduzido"
+      }
+     ],
+     "fonte_sha": "2efabb98f81fbb71",
+     "pt_antes": "8e8cbab5076179f6",
+     "pt_depois": "67aef3344520899f",
+     "links": 1
+    },
+    {
+     "o": 2754,
+     "r": "A",
+     "nota": "idem remete a vegetal; plural de Dn 1:16 confere",
+     "fonte_sha": "ff8a3c847a6bb66a",
+     "pt_antes": "5a46439240b904ab",
+     "pt_depois": "5a46439240b904ab",
+     "links": 1
+    },
+    {
+     "o": 2755,
+     "r": "A",
+     "nota": "cidades de Judá e Issacar, 1 S 31 e Os 2:25 legítimos; parêntese aberto como na fonte",
+     "fonte_sha": "39ba1cad8bf69934",
+     "pt_antes": "0dab159ec4bfbf5b",
+     "pt_depois": "0dab159ec4bfbf5b",
+     "links": 45
+    },
+    {
+     "o": 2756,
+     "r": "A",
+     "nota": "Nabote e Ainoã; terminações ִית e ִת nos versículos certos",
+     "fonte_sha": "ad5eaaefe3792d74",
+     "pt_antes": "a38a424634fce571",
+     "pt_depois": "a38a424634fce571",
+     "links": 14
+    },
+    {
+     "o": 2757,
+     "r": "A",
+     "nota": "> Du vertido como preferível a Du; paralelo עָרוֹת confere",
+     "fonte_sha": "9a3aa3a8f53abd7b",
+     "pt_antes": "52d2ea65970ee815",
+     "pt_depois": "52d2ea65970ee815",
+     "links": 2
+    },
+    {
+     "o": 2758,
+     "r": "A",
+     "nota": "três formas árabes junto das glosas certas",
+     "fonte_sha": "a55d5754c5652cfb",
+     "pt_antes": "8fec309d78577dac",
+     "pt_depois": "8fec309d78577dac",
+     "links": 0
+    },
+    {
+     "o": 2759,
+     "r": "C",
+     "nota": "Sl 89:2 emendado para 89:22; 'Is 2' é Is²; demais acepções conferem",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Psalms 89:22",
+       "tipo": "emenda",
+       "por": "זְרוֹעִי só ocorre em 89:22 (זְרוֹעִי תְאַמְּצֶנּוּ), citado adiante; 89:2 não tem a palavra"
+      },
+      {
+       "n": 56,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "lista de livros 'Dt Je Is² ψ': Is² é a segunda parte de Isaías"
+      }
+     ],
+     "fonte": [
+      "'ψ 89:2' por 89:22",
+      "'Is 2' por Is²",
+      "'בָּאָרָם' por בָּאָדָם (Je 17:5)",
+      "'עֻזָּךָ' por עֻזְּךָ (ψ 89:11)",
+      "'ז׳ לֹא עֹז Jb 26:2' repetido em 1 b"
+     ],
+     "fonte_sha": "057fe44e9a10541d",
+     "pt_antes": "f0e9178345434f49",
+     "pt_depois": "f0e9178345434f49",
+     "links": 114
+    },
+    {
+     "o": 2760,
+     "r": "C",
+     "nota": "braço de Yahweh: י׳ deslocado para depois da citação hebraica",
+     "edicoes": [
+      {
+       "de": "de וּבְיָד חֲזָקָה וּבְאֶזְרוֹעַ נְטוּיָה י׳ ‹2›",
+       "para": "de י׳ וּבְיָד חֲזָקָה וּבְאֶזְרוֹעַ נְטוּיָה ‹2›",
+       "por": "'of י׳' rege Yahweh; ordem trocada na fonte digital"
+      }
+     ],
+     "fonte": [
+      "'of וּבְיָד … נְטוּיָה י׳': י׳ deslocado; o sentido é 'of י׳'"
+     ],
+     "fonte_sha": "210080ee25d85536",
+     "pt_antes": "5a16c5d43b61e77b",
+     "pt_depois": "022f9053ccaedeaf",
+     "links": 3
+    },
+    {
+     "o": 2761,
+     "r": "A",
+     "nota": "emenda יַזְרִיף por זַרְזִיף em Sl 72:6; citação legítima",
+     "fonte_sha": "f12e597c7616154f",
+     "pt_antes": "14cc9232928ba462",
+     "pt_depois": "14cc9232928ba462",
+     "links": 1
+    },
+    {
+     "o": 2762,
+     "r": "A",
+     "nota": "Sl 72:6 e remissão ao precedente conferem",
+     "fonte_sha": "3cf6343bbb55d8ff",
+     "pt_antes": "08ac7e719bf69eb5",
+     "pt_depois": "08ac7e719bf69eb5",
+     "links": 1
+    },
+    {
+     "o": 2763,
+     "r": "A",
+     "nota": "ritual do sangue, Os 7:9 e variante זרחה de 2 Cr 26:19 conferem",
+     "fonte_sha": "77e6f86e2d65f03b",
+     "pt_antes": "e5c00ac500d43319",
+     "pt_depois": "e5c00ac500d43319",
+     "links": 44
+    },
+    {
+     "o": 2764,
+     "r": "C",
+     "nota": "'proposes' é prop.: propriamente; Ne 7:70 já aponta para UXLC 7:69",
+     "edicoes": [
+      {
+       "de": "(propõe recipiente para",
+       "para": "(propriamente, recipiente para",
+       "por": "prop. = propriamente"
+      }
+     ],
+     "fonte": [
+      "'proposes vessel' por 'prop. vessel'"
+     ],
+     "fonte_sha": "e6748d64c435eb9b",
+     "pt_antes": "84468ff54d2a56d5",
+     "pt_depois": "60428cdee18c60c8",
+     "links": 39
+    },
+    {
+     "o": 2765,
+     "r": "C",
+     "nota": "omissão em 𝔊 passada ao singular; Jó 41:10 legítimo pelo Targum",
+     "edicoes": [
+      {
+       "de": "omitidos por 𝔊",
+       "para": "omitido por 𝔊",
+       "por": "concordância: só a palavra וַיְזוֹרֵר é omitida"
+      }
+     ],
+     "fonte_sha": "d6139ec38998421e",
+     "pt_antes": "c1efd78aceb405da",
+     "pt_depois": "d2f725c7ef7620e9",
+     "links": 3
+    },
+    {
+     "o": 2766,
+     "r": "A",
+     "nota": "etimologias persa, zende e elamita e Ester conferem",
+     "fonte_sha": "58ce32d0ac05419e",
+     "pt_antes": "8be586e98a54138f",
+     "pt_depois": "8be586e98a54138f",
+     "links": 3
+    },
+    {
+     "o": 2767,
+     "r": "A",
+     "nota": "meio côvado, Êx 25:10 e 'propõe' (Ba, verbo real) legítimos",
+     "fonte_sha": "04071e09b20d9cfc",
+     "pt_antes": "dfb2e6c6c61ba908",
+     "pt_depois": "dfb2e6c6c61ba908",
+     "links": 7
+    },
+    {
+     "o": 2768,
+     "r": "A",
+     "nota": "quatro citações de Zatu conferem",
+     "fonte_sha": "1e98890b8607daa6",
+     "pt_antes": "49ea18cd03bb4cb0",
+     "pt_depois": "49ea18cd03bb4cb0",
+     "links": 4
+    },
+    {
+     "o": 2769,
+     "r": "A",
+     "nota": "levita Zetã; duas citações de 1 Crônicas",
+     "fonte_sha": "1eac64803d03646d",
+     "pt_antes": "7b3863f8b1b98635",
+     "pt_depois": "7b3863f8b1b98635",
+     "links": 2
+    },
+    {
+     "o": 2770,
+     "r": "A",
+     "nota": "eunuco de Assuero; persa zaitar confere",
+     "fonte_sha": "30ff2df4fd1acd53",
+     "pt_antes": "8fa70a5e21354e5a",
+     "pt_depois": "8fa70a5e21354e5a",
+     "links": 1
+    },
+    {
+     "o": 2771,
+     "r": "A",
+     "nota": "oitava letra e numeral 8",
+     "fonte_sha": "297da7869eb14212",
+     "pt_antes": "292c2f09c8a9d6ac",
+     "pt_depois": "292c2f09c8a9d6ac",
+     "links": 0
+    },
+    {
+     "o": 2772,
+     "r": "A",
+     "nota": "remissão a חבב",
+     "fonte_sha": "34e37f2eb2eed40a",
+     "pt_antes": "6cff9abb8af884be",
+     "pt_depois": "6cff9abb8af884be",
+     "links": 1
+    },
+    {
+     "o": 2773,
+     "r": "C",
+     "nota": "Gn 31:37 emendado para 31:27; troncos e formas conferem",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Genesis 31:27",
+       "tipo": "emenda",
+       "por": "נַחְבֵּאתָ está em 31:27, citado adiante no artigo; 31:37 não traz o verbo"
+      }
+     ],
+     "fonte": [
+      "'Gn 31:37' por 31:27",
+      "'נֻחְבָ֑אוּ' por נֶחְבָּאוּ (Jb 29:10)"
+     ],
+     "fonte_sha": "f9ef8254c8f3fb05",
+     "pt_antes": "f0a1222beaf37354",
+     "pt_depois": "f0a1222beaf37354",
+     "links": 60
+    },
+    {
+     "o": 2774,
+     "r": "A",
+     "nota": "construto de Is 32:2 confere",
+     "fonte_sha": "931daada1730f3ba",
+     "pt_antes": "027c6b360b3de9a7",
+     "pt_depois": "027c6b360b3de9a7",
+     "links": 1
+    },
+    {
+     "o": 2775,
+     "r": "A",
+     "nota": "plural de 1 Sm 23:23; idem = esconderijo",
+     "fonte_sha": "b258b999bf9c4c53",
+     "pt_antes": "791615b52b5c7a76",
+     "pt_depois": "791615b52b5c7a76",
+     "links": 1
+    },
+    {
+     "o": 2776,
+     "r": "A",
+     "nota": "glosa latina de Dillmann e formas siríacas conferem",
+     "fonte_sha": "0ea8aa59e698736c",
+     "pt_antes": "b9ee5c327f64ffd8",
+     "pt_depois": "b9ee5c327f64ffd8",
+     "links": 1
+    },
+    {
+     "o": 2777,
+     "r": "A",
+     "nota": "Jó 31:33 e remissão a חֵיק",
+     "fonte_sha": "04e30d7513742922",
+     "pt_antes": "b68ff0dba030811d",
+     "pt_depois": "b68ff0dba030811d",
+     "links": 2
+    },
+    {
+     "o": 2778,
+     "r": "A",
+     "nota": "Jz 1:16 legítimo: inserção proposta de Hobabe",
+     "fonte_sha": "1e18feb3d62d2249",
+     "pt_antes": "4957b1e8aeeaeeed",
+     "pt_depois": "4957b1e8aeeaeeed",
+     "links": 4
+    },
+    {
+     "o": 2779,
+     "r": "A",
+     "nota": "Qere preferido ao Ketib, direção de > correta",
+     "fonte_sha": "05e5c9ee434ba681",
+     "pt_antes": "8b707455893bec47",
+     "pt_depois": "8b707455893bec47",
+     "links": 1
+    },
+    {
+     "o": 2780,
+     "r": "A",
+     "nota": "Qal, Nifal e crítica de Jr 49:10 conferem",
+     "fonte_sha": "086079b8fc8095ad",
+     "pt_antes": "2243f6b20240e38c",
+     "pt_depois": "2243f6b20240e38c",
+     "links": 10
+    },
+    {
+     "o": 2781,
+     "r": "A",
+     "nota": "sinais < bem vertidos; Sl 18:12 é paralelo legítimo",
+     "fonte": [
+      "marcação HTML residual: '<span dir=\"rtl\">' e '<strong>' após '<'"
+     ],
+     "fonte_sha": "e930b366ba37c4e7",
+     "pt_antes": "2bbba0d194efdc39",
+     "pt_depois": "2bbba0d194efdc39",
+     "links": 2
+    },
+    {
+     "o": 2782,
+     "r": "A",
+     "nota": "variantes gregas e hebraicas de Esdras e Neemias conferem",
+     "fonte_sha": "73a735520f9e409a",
+     "pt_antes": "d4c66c0f846577b6",
+     "pt_depois": "d4c66c0f846577b6",
+     "links": 3
+    },
+    {
+     "o": 2783,
+     "r": "A",
+     "nota": "remissão dupla a חֻבָּה e חבב",
+     "fonte_sha": "5305993308ec0274",
+     "pt_antes": "bd9b9b696b3b1820",
+     "pt_depois": "bd9b9b696b3b1820",
+     "links": 2
+    },
+    {
+     "o": 2784,
+     "r": "C",
+     "nota": "Nm 13:4 emendado para 13:14",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Numbers 13:14",
+       "tipo": "emenda",
+       "por": "13:14: לְמַטֵּה נַפְתָּלִי נַחְבִּי; 13:4 trata de Rúben"
+      }
+     ],
+     "fonte": [
+      "'Nu 13:4' por 13:14"
+     ],
+     "fonte_sha": "f5815f80cf3f10f1",
+     "pt_antes": "3b964b69c1531e78",
+     "pt_depois": "3b964b69c1531e78",
+     "links": 1
+    },
+    {
+     "o": 2785,
+     "r": "A",
+     "nota": "azeitonas, cereal e funcho nos versículos certos; críticas conferem",
+     "fonte_sha": "cbe5be37c2f97977",
+     "pt_antes": "5c2ec8fa579d685d",
+     "pt_depois": "5c2ec8fa579d685d",
+     "links": 9
+    },
+    {
+     "o": 2786,
+     "r": "A",
+     "nota": "três grafias e remissão a חבה",
+     "fonte_sha": "3a87e9f08f0bf852",
+     "pt_antes": "5d95407bca1dda28",
+     "pt_depois": "5d95407bca1dda28",
+     "links": 1
+    },
+    {
+     "o": 2787,
+     "r": "A",
+     "nota": "remissão a חבה",
+     "fonte_sha": "61dae0e945e8f8d5",
+     "pt_antes": "fdc70578903cdb70",
+     "pt_depois": "fdc70578903cdb70",
+     "links": 1
+    },
+    {
+     "o": 2788,
+     "r": "A",
+     "nota": "penhor, Nifal e Piel conferem; forma etíope duvidosa",
+     "fonte": [
+      "'Ethiopic ጠበለ' começa por ጠ, não por ሐ/ኀ, o que não corresponde a חבל nem a naḫbalu"
+     ],
+     "impresso": "Forma etíope citada antes de Zim BP 93: ጠበለ ou outra inicial (ሐ/ኀ).",
+     "fonte_sha": "075b461b072ccb6f",
+     "pt_antes": "f829c10e2d0a585e",
+     "pt_depois": "f829c10e2d0a585e",
+     "links": 33
+    }
+   ]
+  }
+ ]
+}

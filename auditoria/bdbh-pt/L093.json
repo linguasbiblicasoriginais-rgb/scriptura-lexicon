@@ -1,0 +1,505 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L093",
+   "quando": "2026-12-25T00:01:24+00:00",
+   "resultado": {
+    "A": 22,
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 3829,
+     "r": "A",
+     "nota": "ψψ = nos salmos; rejeição de 'confissão' e paralelos conferem",
+     "fonte_sha": "23f32658e900d3b2",
+     "pt_antes": "d3c83fa3064702bf",
+     "pt_depois": "d3c83fa3064702bf",
+     "links": 37
+    },
+    {
+     "o": 3830,
+     "r": "C",
+     "nota": "2nd ed.; formas com Qere e títulos conferem",
+     "edicoes": [
+      {
+       "de": "442, 2nd ed. 143",
+       "para": "442, 2ª ed. 143",
+       "por": "resíduo de inglês"
+      }
+     ],
+     "fonte_sha": "7ea3e6fa6177cb27",
+     "pt_antes": "9797dd8aa8dac940",
+     "pt_depois": "6544109646d8e76e",
+     "links": 22
+    },
+    {
+     "o": 3831,
+     "r": "A",
+     "nota": "simeonita e construtor da muralha; quatro formas gregas intactas",
+     "fonte_sha": "19b13be44df3f8f0",
+     "pt_antes": "c6b6547d57385f5f",
+     "pt_depois": "c6b6547d57385f5f",
+     "links": 2
+    },
+    {
+     "o": 3832,
+     "r": "A",
+     "nota": "remissão a ידד acima",
+     "fonte_sha": "e923af8c5df84180",
+     "pt_antes": "d032d745571c48e0",
+     "pt_depois": "d032d745571c48e0",
+     "links": 1
+    },
+    {
+     "o": 3833,
+     "r": "A",
+     "nota": "remissão a ידה acima",
+     "fonte_sha": "bd774acabeaedd7b",
+     "pt_antes": "7ce40c68a4ce9101",
+     "pt_depois": "7ce40c68a4ce9101",
+     "links": 1
+    },
+    {
+     "o": 3834,
+     "r": "A",
+     "nota": "remissão a ידע abaixo; link lexical certo",
+     "fonte_sha": "57758c7c9c101376",
+     "pt_antes": "5897ede13ba11938",
+     "pt_depois": "5897ede13ba11938",
+     "links": 1
+    },
+    {
+     "o": 3835,
+     "r": "A",
+     "nota": "igualdade com ידותון e remissão a ידה",
+     "fonte_sha": "3fb6b650708b8f82",
+     "pt_antes": "6e7dc668c28811ed",
+     "pt_depois": "6e7dc668c28811ed",
+     "links": 1
+    },
+    {
+     "o": 3836,
+     "r": "A",
+     "nota": "Naor, raiz דלף com as duas interrogações",
+     "fonte_sha": "1d82c1fafce75c32",
+     "pt_antes": "4bc11f965844db11",
+     "pt_depois": "4bc11f965844db11",
+     "links": 1
+    },
+    {
+     "o": 3837,
+     "r": "C",
+     "nota": "Poel, ×2 em três citações, glosas incompletas, Ec 4:17 e 1 Cr 16:8",
+     "edicoes": [
+      {
+       "de": "<i>eu o conheço, que ele</i>, etc.",
+       "para": "<i>eu o conheço, que ele há de</i>, etc.",
+       "por": "'that he will': faltava o verbo auxiliar"
+      },
+      {
+       "de": "<i>reconhecer, admitir, confessar</i>",
+       "para": "<i>reconhecer, admitir, assumir, confessar</i>",
+       "por": "a fonte tem quatro glosas; faltava uma (acknowledge)"
+      },
+      {
+       "de": "<i>reconhecendo-os</i> e <i>admitindo-os</i>",
+       "para": "<i>identificando-os</i> e <i>reconhecendo-os</i>",
+       "por": "'acknowledging' pessoas não é 'admitir'"
+      },
+      {
+       "de": "‹202›^{(×11)}",
+       "para": "‹202›^{(×2)}",
+       "por": "artefato digital: a palavra ocorre duas vezes no versículo; (×2)"
+      },
+      {
+       "de": "‹211›^{(×12)}",
+       "para": "‹211›^{(×2)}",
+       "por": "artefato digital: a palavra ocorre duas vezes no versículo; (×2)"
+      },
+      {
+       "de": "<b>Polel.</b>",
+       "para": "<b>Poel.</b>",
+       "por": "Po. = Poel; יוֹדַעְתִּי não reduplica a 3.ª radical"
+      }
+     ],
+     "refs": [
+      {
+       "n": 206,
+       "alvo": "Ecclesiastes 4:17",
+       "tipo": "contexto",
+       "por": "v 17 segue Ec 4:13; 4:17 traz אינם יודעים לעשות רע"
+      },
+      {
+       "n": 398,
+       "alvo": "I Chronicles 16:8",
+       "tipo": "emenda",
+       "por": "18:8 não tem ידע; 16:8 הודיעו בעמים é o paralelo de ψ 105:1"
+      }
+     ],
+     "fonte": [
+      "«Is 56:11(×11)» e «Is 29:12(×12)» por (×2)",
+      "«1 Ch 18:8» por 1 Ch 16:8",
+      "«חוֹדִיעֵנִי» (Jó 10:2) por הוֹדִיעֵנִי, mantido"
+     ],
+     "fonte_sha": "dba671deaa485c38",
+     "pt_antes": "d9ea1dd4d870597f",
+     "pt_depois": "6afc52fbe418a9c8",
+     "links": 411
+    },
+    {
+     "o": 3838,
+     "r": "A",
+     "nota": "epíteto régio sabeu e as duas citações de 1 Cr 2",
+     "fonte_sha": "bbe229aceb625e97",
+     "pt_antes": "0cd1fd800dd01cf3",
+     "pt_depois": "0cd1fd800dd01cf3",
+     "links": 2
+    },
+    {
+     "o": 3839,
+     "r": "C",
+     "nota": "v 10 e v 17 são de Jó 32",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Job 32:10",
+       "tipo": "contexto",
+       "por": "segue 32:6; traz אחוה דעי"
+      },
+      {
+       "n": 7,
+       "alvo": "Job 32:17",
+       "tipo": "contexto",
+       "por": "segue 32:6; traz אחוה דעי"
+      }
+     ],
+     "fonte_sha": "859eee8fb1f3b8f2",
+     "pt_antes": "1f7c9db1c199209d",
+     "pt_depois": "1f7c9db1c199209d",
+     "links": 7
+    },
+    {
+     "o": 3840,
+     "r": "A",
+     "nota": "'Gr propõe' é verbo legítimo; pastores de Jr 3:15 conferem",
+     "fonte_sha": "0d305b9e69a16cd7",
+     "pt_antes": "f851989df3f75362",
+     "pt_depois": "f851989df3f75362",
+     "links": 9
+    },
+    {
+     "o": 3841,
+     "r": "C",
+     "nota": "prop. = propriamente; ×2 em Pr 18:15; Pr 21:12 por 22:12",
+     "edicoes": [
+      {
+       "de": "propõe infinitivo,",
+       "para": "propriamente infinitivo,",
+       "por": "prop. = propriamente"
+      },
+      {
+       "de": "‹51›^{(×15)}",
+       "para": "‹51›^{(×2)}",
+       "por": "artefato digital: a palavra ocorre duas vezes no versículo; (×2)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 39,
+       "alvo": "Proverbs 22:12",
+       "tipo": "emenda",
+       "por": "21:12 não tem דעת; 22:12 עיני יהוה נצרו דעת é o conhecimento ligado a Deus"
+      }
+     ],
+     "fonte": [
+      "«proposes Inf.» por prop. (= propriamente)",
+      "«Pr 18:15(×15)» por (×2)",
+      "«Pr 21:12» sem דעת, provável 22:12",
+      "«מֹצֵעוֹת» por מֹעֵצוֹת (Pr 22:20), mantido"
+     ],
+     "impresso": "em 1 e, se a citação depois de Pr 3:20 é 21:12 ou 22:12; em 2 a, a forma מֹצֵעוֹת em Pr 22:20",
+     "fonte_sha": "28cf658e79d12468",
+     "pt_antes": "30a2927c506a3d08",
+     "pt_depois": "37b61d62ddf227ca",
+     "links": 113
+    },
+    {
+     "o": 3842,
+     "r": "A",
+     "nota": "cinco grupos sacerdotais e formas gregas; Ne 7:39 confere",
+     "fonte_sha": "d83af81509eeafc7",
+     "pt_antes": "cb0315d1be5c921e",
+     "pt_depois": "cb0315d1be5c921e",
+     "links": 11
+    },
+    {
+     "o": 3843,
+     "r": "A",
+     "nota": "'um dos que selaram' é o sentido de Ne 10; יִדּוּעַ de Lag",
+     "fonte_sha": "44f325d7f9f47ec3",
+     "pt_antes": "c71a344b75fbaf03",
+     "pt_depois": "c71a344b75fbaf03",
+     "links": 3
+    },
+    {
+     "o": 3844,
+     "r": "C",
+     "nota": "v 20 de van d. H. é 12:21 no UXLC",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Chronicles 12:21",
+       "tipo": "versificacao",
+       "por": "v 20 de van d. H. = 12:21 no UXLC, onde está וידיעאל"
+      }
+     ],
+     "fonte": [
+      "palmireno «ידיבעל», possível inversão de ידיעבל; mantido"
+     ],
+     "impresso": "a forma palmirena no início: ידיבעל ou ידיעבל",
+     "fonte_sha": "9dfb6add692f87c3",
+     "pt_antes": "49914b9d6e849254",
+     "pt_depois": "49914b9d6e849254",
+     "links": 7
+    },
+    {
+     "o": 3845,
+     "r": "A",
+     "nota": "Nm 2:14 traz רעואל, como o artigo diz",
+     "fonte_sha": "15084c395e0bbe5d",
+     "pt_antes": "e3f20d603f2d42ce",
+     "pt_depois": "e3f20d603f2d42ce",
+     "links": 6
+    },
+    {
+     "o": 3846,
+     "r": "C",
+     "nota": "prop. = propriamente",
+     "edicoes": [
+      {
+       "de": "propõe ou como",
+       "para": "propriamente ou como",
+       "por": "prop. = propriamente"
+      }
+     ],
+     "fonte": [
+      "«proposes either as» por prop. (= propriamente)"
+     ],
+     "fonte_sha": "2b0a9c5021b458af",
+     "pt_antes": "6ee47ae31b77da30",
+     "pt_depois": "e9a75f970a183acf",
+     "links": 14
+    },
+    {
+     "o": 3847,
+     "r": "A",
+     "nota": "Ketiv/Qere de Rt 2:1 e glosa de Pr 7:4",
+     "fonte_sha": "48ebabd4ff56b9ba",
+     "pt_antes": "c7e21ab384869bb3",
+     "pt_depois": "c7e21ab384869bb3",
+     "links": 2
+    },
+    {
+     "o": 3848,
+     "r": "A",
+     "nota": "pergunta de Rt 3:2 sobre Boaz preservada",
+     "fonte_sha": "cc545551110ff4ff",
+     "pt_antes": "53952ef5c2e367a3",
+     "pt_depois": "53952ef5c2e367a3",
+     "links": 1
+    },
+    {
+     "o": 3849,
+     "r": "C",
+     "nota": "v 7 é Dn 1:17",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Daniel 1:17",
+       "tipo": "emenda",
+       "por": "1:7 não tem o lema; 1:17 traz מַדָּע וְהַשְׂכֵּל, o paralelo citado"
+      }
+     ],
+     "fonte": [
+      "«v 7» por v 17 (Dn 1:17)"
+     ],
+     "fonte_sha": "a258941a84f22bb1",
+     "pt_antes": "729babd76b71abda",
+     "pt_depois": "729babd76b71abda",
+     "links": 9
+    },
+    {
+     "o": 3850,
+     "r": "C",
+     "nota": "Ez 18:19 partido; ×2 em Jz 5:28",
+     "edicoes": [
+      {
+       "de": "‹12›^{(×28)}",
+       "para": "‹12›^{(×2)}",
+       "por": "artefato digital: a palavra ocorre duas vezes no versículo; (×2)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Ezekiel 18:19",
+       "tipo": "partida",
+       "por": "Ez 18:19 partido em «18» e «19»; traz מַדֻּעַ"
+      },
+      {
+       "n": 2,
+       "alvo": "Ezekiel 18:19",
+       "tipo": "partida",
+       "por": "Ez 18:19; traz מַדֻּעַ"
+      }
+     ],
+     "fonte": [
+      "«Ju 5:28(×28)» por (×2)"
+     ],
+     "fonte_sha": "5a4b1facf3b597de",
+     "pt_antes": "9e062f77b8c90dba",
+     "pt_depois": "9d6f89d3dca66310",
+     "links": 28
+    },
+    {
+     "o": 3851,
+     "r": "A",
+     "nota": "nome divino, remissão à p. 219b",
+     "fonte_sha": "4c7ad30128516bc9",
+     "pt_antes": "d1f887722563a12e",
+     "pt_depois": "d1f887722563a12e",
+     "links": 1
+    },
+    {
+     "o": 3852,
+     "r": "C",
+     "nota": "multiplicadores ×n corrompidos; Gn 28:2 é comentário de Di",
+     "edicoes": [
+      {
+       "de": "הַב ‹1›^{(}^{)}",
+       "para": "הַב ‹1›^{(×2)}",
+       "por": "multiplicador perdido; הב ocorre duas vezes em Pr 30:15"
+      },
+      {
+       "de": "‹12›^{(×41)}",
+       "para": "‹12›^{(×2)}",
+       "por": "artefato digital: repetição do número 41; duas vezes conforme 𝔊"
+      },
+      {
+       "de": "‹26›^{(×1)}",
+       "para": "‹26›^{(×2)}",
+       "por": "artefato digital: a palavra ocorre duas vezes no versículo; (×2)"
+      },
+      {
+       "de": "‹28›^{(×7)}",
+       "para": "‹28›^{(×2)}",
+       "por": "artefato digital: a palavra ocorre duas vezes no versículo; (×2)"
+      },
+      {
+       "de": "‹30›^{(×28)}",
+       "para": "‹30›^{(×2)}",
+       "por": "artefato digital: a palavra ocorre duas vezes no versículo; (×2)"
+      }
+     ],
+     "fonte": [
+      "(×n) repete o número do versículo por (×2) em Pr 30:15, 1 S 14:41, ψ 29:1, ψ 96:7, 1 Ch 16:28"
+     ],
+     "fonte_sha": "5062c6a246073521",
+     "pt_antes": "1a28c37da7ecd059",
+     "pt_depois": "1161e11dcf9c228b",
+     "links": 37
+    },
+    {
+     "o": 3853,
+     "r": "A",
+     "nota": "citações sem lema são do Targum ou do paralelo גול",
+     "fonte_sha": "395a3eade9ca140f",
+     "pt_antes": "a2a78dbc5f5eae18",
+     "pt_depois": "a2a78dbc5f5eae18",
+     "links": 4
+    },
+    {
+     "o": 3854,
+     "r": "A",
+     "nota": "Os 8:13 e a alternativa הִבְהֵב 'assar' conferem",
+     "fonte_sha": "6fd9bcfefc2be75b",
+     "pt_antes": "7e9550189f37893a",
+     "pt_depois": "7e9550189f37893a",
+     "links": 1
+    },
+    {
+     "o": 3855,
+     "r": "A",
+     "nota": "verbo com remissão a יהודה abaixo",
+     "fonte_sha": "37e49b633899f47f",
+     "pt_antes": "931631c6f5a0e3df",
+     "pt_depois": "931631c6f5a0e3df",
+     "links": 1
+    },
+    {
+     "o": 3856,
+     "r": "C",
+     "nota": "letra a duplicada em 213a",
+     "edicoes": [
+      {
+       "de": "p. 213^{a}a acima",
+       "para": "p. 213^{a} acima",
+       "por": "'a' duplicado"
+      }
+     ],
+     "fonte_sha": "863484e9577ef86c",
+     "pt_antes": "532c06ae056443f3",
+     "pt_depois": "ff670f26b437bf4f",
+     "links": 1
+    },
+    {
+     "o": 3857,
+     "r": "A",
+     "nota": "milhas, direções e parênteses desiguais como na fonte",
+     "fonte": [
+      "«A Ιουθ), 𝔊L [Ι]ουδ)»: parênteses sem abertura; pode faltar a forma de 𝔊"
+     ],
+     "impresso": "o trecho grego antes de «A Ιουθ»: se falta parêntese e a forma de 𝔊",
+     "fonte_sha": "42abf211690480ee",
+     "pt_antes": "8e62d5a0cdc15207",
+     "pt_depois": "8e62d5a0cdc15207",
+     "links": 1
+    },
+    {
+     "o": 3858,
+     "r": "A",
+     "nota": "composto com יהו; páginas 219 e seguintes",
+     "fonte_sha": "c4c3af36ca616e58",
+     "pt_antes": "542fd8ef914aeb1b",
+     "pt_depois": "542fd8ef914aeb1b",
+     "links": 1
+    },
+    {
+     "o": 3859,
+     "r": "A",
+     "nota": "remissão a יהוה p. 219",
+     "fonte_sha": "3ac9aa1e3997b6a5",
+     "pt_antes": "44bc042ab7511c75",
+     "pt_depois": "44bc042ab7511c75",
+     "links": 1
+    },
+    {
+     "o": 3860,
+     "r": "A",
+     "nota": "sete portadores, tribo, nação e território; Jl 4:20 confere",
+     "fonte": [
+      "«ארץ יְהוּדֶה» (1 S 22:5) por יְהוּדָה, mantido",
+      "«Jo 4:30» por 4:20",
+      "ponto em vez de vírgula depois de 1 S 27:10"
+     ],
+     "fonte_sha": "e9e9dab896840838",
+     "pt_antes": "62a1baa2866f277c",
+     "pt_depois": "62a1baa2866f277c",
+     "links": 107
+    }
+   ]
+  }
+ ]
+}

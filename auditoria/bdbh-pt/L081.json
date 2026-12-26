@@ -1,0 +1,524 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L081",
+   "quando": "2026-12-24T23:57:48+00:00",
+   "resultado": {
+    "A": 31,
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 3266,
+     "r": "A",
+     "nota": "troncos, listas ψψ e leitura נֶאֱנַחְתְּ em Jr 22:23 conferem",
+     "fonte_sha": "19dc01d66db7d5ad",
+     "pt_antes": "892a2f4a86154304",
+     "pt_depois": "892a2f4a86154304",
+     "links": 113
+    },
+    {
+     "o": 3267,
+     "r": "A",
+     "nota": "divisão homens/Deus e Pv 3:22 (ornamentos) conferem",
+     "fonte_sha": "0f52c873652b2820",
+     "pt_antes": "0aebfc72db016905",
+     "pt_depois": "0aebfc72db016905",
+     "links": 69
+    },
+    {
+     "o": 3268,
+     "r": "A",
+     "nota": "afixo ָם, ‖ 2Sm 24:24 / 1Cr 21:24 e acepções a-c conferem",
+     "fonte": [
+      "Nm 11:5: 'which we used to eat in Egyptian' por 'in Egypt'"
+     ],
+     "fonte_sha": "485bb9f0d5db4d29",
+     "pt_antes": "8d3ef0136cf8842a",
+     "pt_depois": "8d3ef0136cf8842a",
+     "links": 33
+    },
+    {
+     "o": 3269,
+     "r": "A",
+     "nota": "Zc 6:14: nome próprio (RV SS We) contra 'graça' confere",
+     "fonte_sha": "c733da53674c5672",
+     "pt_antes": "faf62a599a34f564",
+     "pt_depois": "faf62a599a34f564",
+     "links": 1
+    },
+    {
+     "o": 3270,
+     "r": "A",
+     "nota": "Jó 41:4, חִנָּא e ressalva sobre o contexto conferem",
+     "fonte_sha": "e559fec0f5354033",
+     "pt_antes": "48f66634ce500af5",
+     "pt_depois": "48f66634ce500af5",
+     "links": 1
+    },
+    {
+     "o": 3271,
+     "r": "A",
+     "nota": "nabateu חנה e onze citações de 1Sm conferem",
+     "fonte_sha": "50db2d28562c55d8",
+     "pt_antes": "a8faff5f0e1477ea",
+     "pt_depois": "a8faff5f0e1477ea",
+     "links": 11
+    },
+    {
+     "o": 3272,
+     "r": "C",
+     "nota": "levita Hanã está em Ne 13:13, não 13:3",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Nehemiah 13:13",
+       "tipo": "emenda",
+       "por": "Ne 13:13 traz חָנָן בֶּן־זַכּוּר, junto dos levitas; 13:3 não tem o nome"
+      }
+     ],
+     "fonte": [
+      "'Ne 13:3' por 13:13",
+      "'בְּנֵי הָנָן' por בְּנֵי חָנָן (Jr 35:4)"
+     ],
+     "fonte_sha": "a6dea08bc75d3999",
+     "pt_antes": "3e47d42743a19901",
+     "pt_depois": "3e47d42743a19901",
+     "links": 12
+    },
+    {
+     "o": 3273,
+     "r": "A",
+     "nota": "Ḫanunu de Gaza, rei amonita e dois chefes de Ne 3 conferem",
+     "fonte_sha": "5c89762cabc48c0c",
+     "pt_antes": "c7f01a997251256a",
+     "pt_depois": "c7f01a997251256a",
+     "links": 11
+    },
+    {
+     "o": 3274,
+     "r": "A",
+     "nota": "ordem antiga רַחוּם וְחַנּוּן e tardia חַנּוּן וְרַחוּם conferem",
+     "fonte_sha": "37df9de7251562dd",
+     "pt_antes": "ef3146e8ffa45f4c",
+     "pt_depois": "ef3146e8ffa45f4c",
+     "links": 13
+    },
+    {
+     "o": 3275,
+     "r": "A",
+     "nota": "Jr 16:13 com negação e Ba NB 136 conferem",
+     "fonte_sha": "70efc7f069f33067",
+     "pt_antes": "8e59612edb2f6229",
+     "pt_depois": "8e59612edb2f6229",
+     "links": 1
+    },
+    {
+     "o": 3276,
+     "r": "A",
+     "nota": "paralelos fenícios e nabateu; Manassés e Aser conferem",
+     "fonte_sha": "fd366918a057e589",
+     "pt_antes": "217e97613bcd475e",
+     "pt_depois": "217e97613bcd475e",
+     "links": 2
+    },
+    {
+     "o": 3277,
+     "r": "A",
+     "nota": "torre de Jerusalém e quatro citações conferem",
+     "fonte_sha": "ed1081b769ebd25d",
+     "pt_antes": "bf8ec978eeb2402c",
+     "pt_depois": "bf8ec978eeb2402c",
+     "links": 4
+    },
+    {
+     "o": 3278,
+     "r": "A",
+     "nota": "composição חֵן + הָדָד e chefe levita conferem",
+     "fonte_sha": "761440cd0444a1a8",
+     "pt_antes": "d540573a21ed5286",
+     "pt_depois": "d540573a21ed5286",
+     "links": 4
+    },
+    {
+     "o": 3279,
+     "r": "A",
+     "nota": "cinco homônimos e suas citações conferem",
+     "fonte_sha": "b44f7a83adbba970",
+     "pt_antes": "51ce0bd91bee7c30",
+     "pt_depois": "51ce0bd91bee7c30",
+     "links": 11
+    },
+    {
+     "o": 3280,
+     "r": "A",
+     "nota": "separação entre חֲנַנְיָהוּ (1-3) e חֲנַנְיָה (4-9) confere",
+     "fonte_sha": "6aeb21677917a058",
+     "pt_antes": "eea1a1d5cb069bd3",
+     "pt_depois": "eea1a1d5cb069bd3",
+     "links": 28
+    },
+    {
+     "o": 3281,
+     "r": "A",
+     "nota": "Zebulom, variantes gregas e identificação de Conder conferem",
+     "fonte_sha": "35d0484a9ca8fd3e",
+     "pt_antes": "c79a837a70d7652b",
+     "pt_depois": "c79a837a70d7652b",
+     "links": 1
+    },
+    {
+     "o": 3282,
+     "r": "C",
+     "nota": "תִּפֹּל é Qal: a súplica cai; distinguido de הִפִּיל",
+     "edicoes": [
+      {
+       "de": "<i>deixar cair a súplica diante de</i>",
+       "para": "<i>que a súplica caia diante de</i>",
+       "por": "'let the supplication fall' é jussivo de תִּפֹּל, com a súplica como sujeito; 'deixar cair' invertia a relação"
+      }
+     ],
+     "fonte": [
+      "'תְּהִנֹּתֵיהֶם' por תְּחִנֹּתֵיהֶם (2Cr 6:39)"
+     ],
+     "fonte_sha": "ae7f1953afc151b6",
+     "pt_antes": "a9e52ca32d961bf9",
+     "pt_depois": "ac77b8c5a44a9361",
+     "links": 30
+    },
+    {
+     "o": 3283,
+     "r": "A",
+     "nota": "1Cr 4:12, linhagem de Judá, confere",
+     "fonte_sha": "fb84f1e07249b432",
+     "pt_antes": "3ef366ae98675fd2",
+     "pt_depois": "3ef366ae98675fd2",
+     "links": 1
+    },
+    {
+     "o": 3284,
+     "r": "C",
+     "nota": "קוֹלִי תַּחֲנוּנָי está no Sl 116:1, não 116:2",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Psalms 116:1",
+       "tipo": "emenda",
+       "por": "Sl 116:1 traz אֶת־קוֹלִי תַּחֲנוּנָי, a forma discutida; 116:2 não a tem"
+      }
+     ],
+     "fonte": [
+      "'ψ 116:2' por 116:1",
+      "'ת׳ אֵל' por ת׳ אֶל 'supplication unto' (Jó 40:27 אֵלֶיךָ)"
+     ],
+     "fonte_sha": "5806f48629c3b7b4",
+     "pt_antes": "c5095177b61a566a",
+     "pt_depois": "c5095177b61a566a",
+     "links": 24
+    },
+    {
+     "o": 3285,
+     "r": "C",
+     "nota": "glosa acrescentada ao latim retirada; Jó 19:17 e árabe conferem",
+     "edicoes": [
+      {
+       "de": "(puteus; emitiu mau cheiro, de poço)",
+       "para": "(puteus)",
+       "por": "glosa acrescentada, ausente da fonte"
+      }
+     ],
+     "fonte_sha": "157eb6e1079b9a43",
+     "pt_antes": "d998b6056ae4ca0a",
+     "pt_depois": "9b2bbe8e2e6212bf",
+     "links": 2
+    },
+    {
+     "o": 3286,
+     "r": "A",
+     "nota": "ilha do Nilo ao sul de Mênfis e nomes antigos conferem",
+     "fonte_sha": "26ec818a6693e7c0",
+     "pt_antes": "606cbb4fb8c2cd74",
+     "pt_depois": "606cbb4fb8c2cd74",
+     "links": 1
+    },
+    {
+     "o": 3287,
+     "r": "C",
+     "nota": "حَنِيفٌ é adjetivo; Jr 3:9 e correção Hifil conferem",
+     "edicoes": [
+      {
+       "de": "حَنِيفٌ <i>inclinar-se para um estado correto</i>",
+       "para": "حَنِيفٌ <i>que se inclina para um estado correto</i>",
+       "por": "'inclining' é o sentido do adjetivo, não infinitivo"
+      }
+     ],
+     "fonte": [
+      "aramaico 'חֲנוּכָּה hypocrisy': provável erro por חֲנוּפָּה, da raiz חנף"
+     ],
+     "impresso": "Ver se a forma aramaica glosada 'hypocrisy' é חֲנוּפָּה, e não חֲנוּכָּה.",
+     "fonte_sha": "6ffc051ce8fbb6dc",
+     "pt_antes": "f9234d550c9dc87d",
+     "pt_depois": "68588d148f0a5934",
+     "links": 20
+    },
+    {
+     "o": 3288,
+     "r": "A",
+     "nota": "Is 32:6 com os três termos associados confere",
+     "fonte_sha": "7ae228af9762187b",
+     "pt_antes": "8244db6a76ddb76e",
+     "pt_depois": "8244db6a76ddb76e",
+     "links": 1
+    },
+    {
+     "o": 3289,
+     "r": "C",
+     "nota": "‖ é paralelo, não oposto; Jó 36:13 estava partido",
+     "edicoes": [
+      {
+       "de": "(oposto a מרע)",
+       "para": "(‖ מרע)",
+       "por": "a fonte marca paralelo; Is 9:16 traz חָנֵף וּמֵרַע"
+      },
+      {
+       "de": "حَنِيفٌ <i>inclinar-se para um estado correto</i>",
+       "para": "حَنِيفٌ <i>que se inclina para um estado correto</i>",
+       "por": "'inclining' é o sentido do adjetivo, não infinitivo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "Job 36:13",
+       "tipo": "partida",
+       "por": "'Jb 36:13' partido em dois links; o versículo traz חַנְפֵי־לֵב"
+      },
+      {
+       "n": 17,
+       "alvo": "Job 36:13",
+       "tipo": "partida",
+       "por": "'13' é o versículo de Jó 36, não o capítulo 13"
+      }
+     ],
+     "fonte_sha": "f34075d1bce44561",
+     "pt_antes": "4c393654386d19c4",
+     "pt_depois": "b2d90082b700a55f",
+     "links": 18
+    },
+    {
+     "o": 3290,
+     "r": "A",
+     "nota": "variante Baer / van d. H e Jr 23:15 conferem",
+     "fonte_sha": "6c772cee27c517af",
+     "pt_antes": "faeb5e79162f9f11",
+     "pt_depois": "faeb5e79162f9f11",
+     "links": 1
+    },
+    {
+     "o": 3291,
+     "r": "A",
+     "nota": "Nifal reflexivo de 2Sm 17:23 e leão de Na 2:13 conferem",
+     "fonte_sha": "d5fd5211241fccad",
+     "pt_antes": "e34434c504b609cd",
+     "pt_depois": "e34434c504b609cd",
+     "links": 2
+    },
+    {
+     "o": 3292,
+     "r": "A",
+     "nota": "Jó 7:15 e paralelo מָוֶת conferem",
+     "fonte_sha": "5f17067d5e1b3dab",
+     "pt_antes": "9cf465a5a4c6ca14",
+     "pt_depois": "9cf465a5a4c6ca14",
+     "links": 1
+    },
+    {
+     "o": 3293,
+     "r": "A",
+     "nota": "remissão a חנן confere",
+     "fonte_sha": "320046d2d5a9ff61",
+     "pt_antes": "94b025b0306ca67f",
+     "pt_depois": "94b025b0306ca67f",
+     "links": 1
+    },
+    {
+     "o": 3294,
+     "r": "A",
+     "nota": "crítica a Thes, árabes حَشَدَ/حَسَدَ e remissões a II חסד conferem",
+     "fonte": [
+      "'vb. 1. be good, kind': '1.' sem '2.' correspondente"
+     ],
+     "fonte_sha": "cdf77a39e9d09c1e",
+     "pt_antes": "afbcb35505eb8d9b",
+     "pt_depois": "afbcb35505eb8d9b",
+     "links": 5
+    },
+    {
+     "o": 3295,
+     "r": "C",
+     "nota": "concordância em II.4; 244 links e siglas conferidos",
+     "edicoes": [
+      {
+       "de": "mostrada a Jacó ‹229›",
+       "para": "mostradas a Jacó ‹229›",
+       "por": "concorda com 'misericórdias', como 'prometidas' adiante"
+      }
+     ],
+     "fonte": [
+      "'וְלאֹ' por וְלֹא (Os 6:6)"
+     ],
+     "fonte_sha": "ce25d9ca7426ed0e",
+     "pt_antes": "2146aaca079a3b68",
+     "pt_depois": "ca20cc0ce97af8e9",
+     "links": 244
+    },
+    {
+     "o": 3296,
+     "r": "C",
+     "nota": "recepção passiva da חֶסֶד divina; Sl 12:2 e 50:5 acertados",
+     "edicoes": [
+      {
+       "de": "<i>recepção</i> passiva de י׳ quanto à sua חֶסֶד",
+       "para": "<i>recepção</i> passiva da חֶסֶד de י׳",
+       "por": "o que se recebe é a חֶסֶד de Yahweh, não o próprio Yahweh"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Psalms 12:2",
+       "tipo": "versificacao",
+       "por": "חָסִיד está em 12:2 no hebraico; 12:1 é o título"
+      },
+      {
+       "n": 52,
+       "alvo": "Psalms 50:5",
+       "tipo": "partida",
+       "por": "'ψ 50:5' partido em dois links; o versículo traz חֲסִידָי"
+      },
+      {
+       "n": 53,
+       "alvo": "Psalms 50:5",
+       "tipo": "partida",
+       "por": "'5' é o versículo do Sl 50, não o Salmo 5"
+      }
+     ],
+     "fonte_sha": "15e02ed174e1f24e",
+     "pt_antes": "7132d6c2f67cfcf5",
+     "pt_depois": "9feb6590ddc570bb",
+     "links": 61
+    },
+    {
+     "o": 3297,
+     "r": "C",
+     "nota": "glosa acrescentada ao latim retirada; cinco citações conferem",
+     "edicoes": [
+      {
+       "de": "<i>pietaticultrix</i> (cultivadora da piedade)",
+       "para": "<i>pietaticultrix</i>",
+       "por": "glosa acrescentada, ausente da fonte"
+      }
+     ],
+     "fonte_sha": "81b8032df85283a7",
+     "pt_antes": "f2e37f0a92910017",
+     "pt_depois": "b9ccfd400eb4fb32",
+     "links": 5
+    },
+    {
+     "o": 3298,
+     "r": "A",
+     "nota": "sentido do nome e filho de Zorobabel conferem",
+     "fonte_sha": "d28d88ef0f54fad7",
+     "pt_antes": "e340080eeb37c65c",
+     "pt_depois": "e340080eeb37c65c",
+     "links": 1
+    },
+    {
+     "o": 3299,
+     "r": "A",
+     "nota": "aramaísmo, formas siríacas e Pv 25:10 conferem",
+     "fonte_sha": "ffb066583c335af7",
+     "pt_antes": "87a7c162eced8c12",
+     "pt_depois": "87a7c162eced8c12",
+     "links": 1
+    },
+    {
+     "o": 3300,
+     "r": "A",
+     "nota": "Lv 20:17 (H) e Pv 14:34 conferem",
+     "fonte_sha": "aff73bee07ddd9b9",
+     "pt_antes": "73311d97b867b27b",
+     "pt_depois": "73311d97b867b27b",
+     "links": 2
+    },
+    {
+     "o": 3301,
+     "r": "C",
+     "nota": "חָסָיוּ é Dt 32:37, não 32:17",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Deuteronomy 32:37",
+       "tipo": "emenda",
+       "por": "Dt 32:37 traz חָסָיוּ בוֹ; 32:17 não tem o verbo; o artigo cita 32:37 adiante"
+      }
+     ],
+     "fonte": [
+      "'Dt 32:17' por 32:37",
+      "'חֹסְים' por חֹסִים (Pv 30:5)"
+     ],
+     "fonte_sha": "75ab97ea055baed9",
+     "pt_antes": "34cdb5d0d8dd0059",
+     "pt_depois": "34cdb5d0d8dd0059",
+     "links": 61
+    },
+    {
+     "o": 3302,
+     "r": "A",
+     "nota": "porteiro levita, lugar em Aser e variantes gregas conferem",
+     "fonte_sha": "9977ae1e2780e47c",
+     "pt_antes": "3eca6adc277c0fa0",
+     "pt_depois": "3eca6adc277c0fa0",
+     "links": 5
+    },
+    {
+     "o": 3303,
+     "r": "A",
+     "nota": "Is 30:3 e paralelo מָעוֹז פַּרְעֹה conferem",
+     "fonte_sha": "f7df39e78e84f86a",
+     "pt_antes": "2ec540ac867d7d85",
+     "pt_depois": "2ec540ac867d7d85",
+     "links": 1
+    },
+    {
+     "o": 3304,
+     "r": "A",
+     "nota": "formas com sufixo, híraxes do Sl 104:18 e Is 28 conferem",
+     "fonte_sha": "79dff7fe9d1fca44",
+     "pt_antes": "0cc5084d5cbb17ff",
+     "pt_depois": "0cc5084d5cbb17ff",
+     "links": 28
+    },
+    {
+     "o": 3305,
+     "r": "A",
+     "nota": "antepassado de Baruque e Seraías; variante Baer confere",
+     "fonte_sha": "83d5ed6d00abc4e3",
+     "pt_antes": "4e5308b6948752db",
+     "pt_depois": "4e5308b6948752db",
+     "links": 2
+    },
+    {
+     "o": 3306,
+     "r": "A",
+     "nota": "Afel causativo e gafanhotos de Dt 28:38 conferem",
+     "fonte_sha": "c195dae11afd0827",
+     "pt_antes": "73d20c7f6f00fd5a",
+     "pt_depois": "73d20c7f6f00fd5a",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

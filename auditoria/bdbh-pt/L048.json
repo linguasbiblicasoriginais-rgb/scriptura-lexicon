@@ -1,0 +1,569 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L048",
+   "quando": "2026-12-24T19:01:45+00:00",
+   "resultado": {
+    "A": 43,
+    "C": 4,
+    "P": 3
+   },
+   "artigos": [
+    {
+     "o": 2189,
+     "r": "A",
+     "nota": "hápax de Am 3.12; cadeia árabe–siríaco–grego e siglas conferem",
+     "fonte_sha": "de758e6fa4d1d0fe",
+     "pt_antes": "7125edd27ecbc38a",
+     "pt_depois": "7125edd27ecbc38a",
+     "links": 1
+    },
+    {
+     "o": 2190,
+     "r": "A",
+     "nota": "remissão a דין com destino lexical correto",
+     "fonte_sha": "0cd3afdbb03e6a3d",
+     "pt_antes": "c151d796edcc1598",
+     "pt_depois": "c151d796edcc1598",
+     "links": 1
+    },
+    {
+     "o": 2191,
+     "r": "A",
+     "nota": "remissão a דין com destino lexical correto",
+     "fonte_sha": "0fbefb4ea2cbcd55",
+     "pt_antes": "36b97a01ca845f59",
+     "pt_depois": "36b97a01ca845f59",
+     "links": 1
+    },
+    {
+     "o": 2192,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido; sem acréscimos",
+     "fonte_sha": "041735dd52ea7a03",
+     "pt_antes": "5bb263346a32b8cc",
+     "pt_depois": "5bb263346a32b8cc",
+     "links": 0
+    },
+    {
+     "o": 2193,
+     "r": "A",
+     "nota": "símiles da cera e sete citações conferem; Sl 118.12 é remissão textual",
+     "fonte_sha": "e345005a34ff4437",
+     "pt_antes": "0c44baa5a92d252c",
+     "pt_depois": "0c44baa5a92d252c",
+     "links": 7
+    },
+    {
+     "o": 2194,
+     "r": "C",
+     "nota": "topônimos em transliteração inglesa passados à forma portuguesa",
+     "edicoes": [
+      {
+       "de": "<i>Ḳiryath Sanna</i> = <i>Debîr</i> (= <i>Ḳ. Sepher</i>)",
+       "para": "<i>Quiriate-Sana</i> = <i>Debir</i> (= <i>Q.-Sefer</i>)",
+       "por": "nomes bíblicos na forma portuguesa usual"
+      }
+     ],
+     "fonte_sha": "f13164174aee93ae",
+     "pt_antes": "481daf4c8122c63a",
+     "pt_depois": "13a2cdc0b02b5101",
+     "links": 1
+    },
+    {
+     "o": 2195,
+     "r": "A",
+     "nota": "Tennib/Thenib, rumo leste-nordeste e siglas de Neubauer e Tomkins conferem",
+     "fonte_sha": "87f4cbd188bb5cb8",
+     "pt_antes": "f5f5165a08022c3f",
+     "pt_depois": "f5f5165a08022c3f",
+     "links": 2
+    },
+    {
+     "o": 2196,
+     "r": "A",
+     "nota": "dupla remissão, a דָּנִאֵל e a דין, confere",
+     "fonte_sha": "8db2bc07b4ee56a0",
+     "pt_antes": "c1c2cb496a38a45f",
+     "pt_depois": "c1c2cb496a38a45f",
+     "links": 2
+    },
+    {
+     "o": 2197,
+     "r": "A",
+     "nota": "duas formas e remissão a ידע conferem",
+     "fonte_sha": "346834f1cc1dc58c",
+     "pt_antes": "2e8689d1bed837f2",
+     "pt_depois": "2e8689d1bed837f2",
+     "links": 1
+    },
+    {
+     "o": 2198,
+     "r": "A",
+     "nota": "variante רְעוּאֵל e remissões a ידע e רעה conferem",
+     "fonte_sha": "05e97e3215042928",
+     "pt_antes": "91cea846cc1cd8bc",
+     "pt_depois": "91cea846cc1cd8bc",
+     "links": 2
+    },
+    {
+     "o": 2199,
+     "r": "P",
+     "nota": "falta confirmar a emenda hebraica atribuída à Septuaginta em Sl 118.12",
+     "impresso": "No Pual, ver se a emenda a Sl 118.12 atribuída a 𝔊 é בערו (com resh) e não בעדו.",
+     "fonte": [
+      "'read perhaps בעדו with 𝔊': a Septuaginta (ἐξεκαύθησαν, 'arderam') supõe בערו; o dalet parece erro da edição digital"
+     ],
+     "fonte_sha": "8c7220546b825901",
+     "pt_antes": "fbcf18aef110f37b",
+     "pt_depois": "fbcf18aef110f37b",
+     "links": 12
+    },
+    {
+     "o": 2200,
+     "r": "A",
+     "nota": "remissão a ידע confere",
+     "fonte_sha": "21a0a912096edb6a",
+     "pt_antes": "582b8bd6030c59a5",
+     "pt_depois": "582b8bd6030c59a5",
+     "links": 1
+    },
+    {
+     "o": 2201,
+     "r": "A",
+     "nota": "raiz e cognato pós-bíblico דּוֹפִי conferem",
+     "fonte_sha": "dbe8de04663eb343",
+     "pt_antes": "6e0d58b100397d83",
+     "pt_depois": "6e0d58b100397d83",
+     "links": 0
+    },
+    {
+     "o": 2202,
+     "r": "A",
+     "nota": "citação e tradução de Sl 50.20 e paralelo conferem",
+     "fonte_sha": "2d41096bc72e1609",
+     "pt_antes": "2bee8da497edcf58",
+     "pt_depois": "2bee8da497edcf58",
+     "links": 1
+    },
+    {
+     "o": 2203,
+     "r": "A",
+     "nota": "Qal e Hitpael, emenda de Gn 33.13 e glosa árabe conferem",
+     "fonte_sha": "ef8c37ee16571962",
+     "pt_antes": "7c34fef69c6b13d0",
+     "pt_depois": "7c34fef69c6b13d0",
+     "links": 3
+    },
+    {
+     "o": 2204,
+     "r": "A",
+     "nota": "estação do êxodo; hipótese de Mafkat e siglas conferem",
+     "fonte_sha": "0f5bd6f3b64fae67",
+     "pt_antes": "095817d5e809dcd4",
+     "pt_depois": "095817d5e809dcd4",
+     "links": 2
+    },
+    {
+     "o": 2205,
+     "r": "A",
+     "nota": "duas formas e remissão a דקק conferem",
+     "fonte_sha": "b138551a5042af63",
+     "pt_antes": "adf83eaa9287782a",
+     "pt_depois": "adf83eaa9287782a",
+     "links": 1
+    },
+    {
+     "o": 2206,
+     "r": "A",
+     "nota": "cognatos da palmeira em árabe, hebraico e aramaico conferem",
+     "fonte_sha": "f818cffcda7e2665",
+     "pt_antes": "d8540d6d52d481ca",
+     "pt_depois": "d8540d6d52d481ca",
+     "links": 0
+    },
+    {
+     "o": 2207,
+     "r": "A",
+     "nota": "filho de Joctã; três citações e Di conferem",
+     "fonte_sha": "c45306f9b1f66774",
+     "pt_antes": "1b59b8a6ff1f8a3e",
+     "pt_depois": "1b59b8a6ff1f8a3e",
+     "links": 3
+    },
+    {
+     "o": 2208,
+     "r": "A",
+     "nota": "Qal, Hifil, Hofal, emenda אריקם e 29 links conferem; parênteses como na fonte",
+     "fonte_sha": "c61c5971b105ca4b",
+     "pt_antes": "67eb80aca56cec92",
+     "pt_depois": "67eb80aca56cec92",
+     "links": 29
+    },
+    {
+     "o": 2209,
+     "r": "P",
+     "nota": "número de ocorrências perdido em Êx 16.14 '+ times'; demais citações conferem",
+     "impresso": "Ler o número que falta em 'abs. m. דּ׳ Ex 16:14 + … times'.",
+     "fonte": [
+      "'Ex 16:14 + times': falta o número"
+     ],
+     "fonte_sha": "1f77096610b1fe35",
+     "pt_antes": "75f75baa5226291d",
+     "pt_depois": "75f75baa5226291d",
+     "links": 24
+    },
+    {
+     "o": 2210,
+     "r": "A",
+     "nota": "véu de Is 40.22; glosa e parêntese conferem",
+     "fonte_sha": "958585dece7d1cb5",
+     "pt_antes": "59c26db237f87902",
+     "pt_depois": "59c26db237f87902",
+     "links": 1
+    },
+    {
+     "o": 2211,
+     "r": "C",
+     "nota": "supressão de 1 Sm 31.4b por Be We estava com sentido trocado",
+     "edicoes": [
+      {
+       "de": "(mas suprima-se Be We depois de ‹12› e assim 𝔊L ‹13› b)",
+       "para": "(mas Be We suprimem, segundo ‹12›, e assim 𝔊L ‹13› b)",
+       "por": "'del. Be We after' = Be e We suprimem com base em 1 Cr 10.4, não 'depois de'"
+      }
+     ],
+     "fonte_sha": "ffc3f2fa70edd0c7",
+     "pt_antes": "a2ee40572a0ce780",
+     "pt_depois": "fc91c5574bcaa1d1",
+     "links": 18
+    },
+    {
+     "o": 2212,
+     "r": "A",
+     "nota": "glosa duvidosa, uso talmúdico e remissão a בן conferem",
+     "fonte_sha": "730e29fdea10ae30",
+     "pt_antes": "ebe5041c9bb67763",
+     "pt_depois": "ebe5041c9bb67763",
+     "links": 2
+    },
+    {
+     "o": 2213,
+     "r": "A",
+     "nota": "plural construto e símile de Pr 12.18 conferem",
+     "fonte_sha": "84946e9d4fac0d37",
+     "pt_antes": "d563ca91e259a5c0",
+     "pt_depois": "d563ca91e259a5c0",
+     "links": 1
+    },
+    {
+     "o": 2214,
+     "r": "A",
+     "nota": "remissão a דרר confere",
+     "fonte_sha": "4ba5c1c7468ae36c",
+     "pt_antes": "4ba5c1c7468ae36c",
+     "pt_depois": "4ba5c1c7468ae36c",
+     "links": 1
+    },
+    {
+     "o": 2215,
+     "r": "A",
+     "nota": "remissão a דור confere",
+     "fonte_sha": "60824aba976e1962",
+     "pt_antes": "60824aba976e1962",
+     "pt_depois": "60824aba976e1962",
+     "links": 1
+    },
+    {
+     "o": 2216,
+     "r": "A",
+     "nota": "cognato árabe e glosa conferem",
+     "fonte_sha": "5281af40731c94d3",
+     "pt_antes": "7a0c0d637f81930e",
+     "pt_depois": "7a0c0d637f81930e",
+     "links": 0
+    },
+    {
+     "o": 2217,
+     "r": "A",
+     "nota": "absoluto de Is 66.24 e construto de Dn 12.2 conferem",
+     "fonte_sha": "d7466fa53d9eb975",
+     "pt_antes": "65c35b9cc71fe268",
+     "pt_depois": "65c35b9cc71fe268",
+     "links": 2
+    },
+    {
+     "o": 2218,
+     "r": "A",
+     "nota": "duas hipóteses árabes, etíope quadrilítero e nota GFM conferem",
+     "fonte_sha": "1ca59fdf886a6158",
+     "pt_antes": "bb0eda9f503d83fc",
+     "pt_depois": "bb0eda9f503d83fc",
+     "links": 1
+    },
+    {
+     "o": 2219,
+     "r": "A",
+     "nota": "citação de 1 Sm 13.21 e siglas Ol, Dr conferem",
+     "fonte_sha": "8226a5d301641687",
+     "pt_antes": "8aac0fa047e4a74b",
+     "pt_depois": "8aac0fa047e4a74b",
+     "links": 1
+    },
+    {
+     "o": 2220,
+     "r": "A",
+     "nota": "plural absoluto em símile de Ec 12.11 confere",
+     "fonte_sha": "02d32800aa4a2164",
+     "pt_antes": "50edffc81c6f8ed6",
+     "pt_depois": "50edffc81c6f8ed6",
+     "links": 1
+    },
+    {
+     "o": 2221,
+     "r": "A",
+     "nota": "cognatos árabes, etíope, siríacos e assírios e glosas conferem",
+     "fonte": [
+      "'step bt step' por 'step by step'",
+      "'Eth; ደርገ is': ponto e vírgula intruso depois da língua"
+     ],
+     "fonte_sha": "7ac456c02ce2d848",
+     "pt_antes": "669874815092205a",
+     "pt_depois": "669874815092205a",
+     "links": 1
+    },
+    {
+     "o": 2222,
+     "r": "A",
+     "nota": "singular e plural, paralelos סלע, ההרים e חומה conferem",
+     "fonte_sha": "fb01a25c15dfa215",
+     "pt_antes": "fcf37bec9cfdb3a7",
+     "pt_depois": "fcf37bec9cfdb3a7",
+     "links": 2
+    },
+    {
+     "o": 2223,
+     "r": "A",
+     "nota": "etimologia, nomes de 1 Rs 5.11 e emenda de 1 Cr 2.6 conferem",
+     "fonte": [
+      "'Eathan' por 'Ethan'; 'solomon' com minúscula"
+     ],
+     "fonte_sha": "0b20744cd698361d",
+     "pt_antes": "d24ea4ef1bc896dc",
+     "pt_depois": "d24ea4ef1bc896dc",
+     "links": 2
+    },
+    {
+     "o": 2224,
+     "r": "A",
+     "nota": "remissão a דרר confere",
+     "fonte_sha": "68504369593b4516",
+     "pt_antes": "68504369593b4516",
+     "pt_depois": "68504369593b4516",
+     "links": 1
+    },
+    {
+     "o": 2225,
+     "r": "A",
+     "nota": "duas formas e remissão a דרר conferem",
+     "fonte_sha": "5acc6ec2429abb0e",
+     "pt_antes": "5acc6ec2429abb0e",
+     "pt_depois": "5acc6ec2429abb0e",
+     "links": 1
+    },
+    {
+     "o": 2226,
+     "r": "A",
+     "nota": "três Darios, datas e dez citações conferem",
+     "fonte_sha": "f50e02846b8551fd",
+     "pt_antes": "3ef6f45d1d3c27b6",
+     "pt_depois": "3ef6f45d1d3c27b6",
+     "links": 10
+    },
+    {
+     "o": 2227,
+     "r": "A",
+     "nota": "citação de Ed 10.16 e remissão a דרשׁ conferem",
+     "fonte_sha": "3af6d60bc6eaf47b",
+     "pt_antes": "3af6d60bc6eaf47b",
+     "pt_depois": "3af6d60bc6eaf47b",
+     "links": 2
+    },
+    {
+     "o": 2228,
+     "r": "C",
+     "nota": "arqueiros: 46.9 é de Jeremias; Qal e Hifil conferem",
+     "refs": [
+      {
+       "n": 62,
+       "alvo": "Jeremiah 46:9",
+       "tipo": "contexto",
+       "por": "Jr 46.9 traz דֹּרְכֵי קֶשֶׁת; Sl 46.9 não; o artigo já cita Je 46:9 para a forma"
+      }
+     ],
+     "fonte": [
+      "'46:9' sem livro antes de 'Je 50:14' herdou Salmos",
+      "'truimph' por 'triumph'"
+     ],
+     "fonte_sha": "5f510f163ed9c3a8",
+     "pt_antes": "e67ff8828582bca4",
+     "pt_depois": "e67ff8828582bca4",
+     "links": 95
+    },
+    {
+     "o": 2229,
+     "r": "P",
+     "nota": "Lm 1.5 não traz דרך; destino incerto entre Lm 1.4 e 1.12",
+     "impresso": "Na acepção 1, ler o versículo de Lamentações citado entre Je 6:25 e Ez 21:24 (1:5? 1:4? 1:12?); de passagem, confirmar דַּרְכָּם (1 K 2:4) e כְּרָמִים (Jb 24:18).",
+     "edicoes": [
+      {
+       "de": "‹56›;4 ‹57›",
+       "para": "‹56›; ‹57›",
+       "por": "resíduo de '24:4' partido na fonte; o destino passa a 1 Sm 24.4"
+      },
+      {
+       "de": "^{Jaulân 63 and PEF Apr. 1889, 78}",
+       "para": "^{Jaulân 63 e PEF Apr. 1889, 78}",
+       "por": "inglês residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 56,
+       "alvo": "I Samuel 24:4",
+       "tipo": "emenda",
+       "por": "a fonte traz '24;4', isto é, 24:4; o versículo tem עַל־הַדֶּרֶךְ"
+      },
+      {
+       "n": 104,
+       "alvo": "Exodus 13:17",
+       "tipo": "emenda",
+       "por": "דֶּרֶךְ אֶרֶץ פְּלִשְׁתִּים está em Êx 13.17"
+      },
+      {
+       "n": 174,
+       "alvo": "Jeremiah 2:23",
+       "tipo": "emenda",
+       "por": "o caminho da camela (בִּכְרָה) está em Jr 2.23"
+      },
+      {
+       "n": 308,
+       "alvo": "I Kings 8:39",
+       "tipo": "contexto",
+       "por": "paralelo de 2 Cr 6.30 é 1 Rs 8.39 (כְּכָל־דְּרָכָיו); 2 Cr 6.39 não traz o lema"
+      },
+      {
+       "n": 439,
+       "alvo": "Jeremiah 36:3",
+       "tipo": "emenda",
+       "por": "מִדַּרְכּוֹ הָרָעָה está em Jr 36.3, não em 36.2"
+      }
+     ],
+     "fonte": [
+      "'24;4' (1 Sm 24.4) partido em '24' e ';4'",
+      "'Ex 13:7' por 13:17",
+      "'Je 2:33' (camela) por 2:23",
+      "'Je 36:2' por 36:3",
+      "'La 1:5' não traz דרך",
+      "'דַּרְבָּם' em 1 K 2:4: o texto bíblico traz דַּרְכָּם",
+      "'בְּרָמִים' em Jb 24:18: o texto bíblico traz כְּרָמִים",
+      "parêntese de '(JE' não fechado em Nu 21:4"
+     ],
+     "fonte_sha": "9cb104ec0edb3f18",
+     "pt_antes": "4864dda623ab522d",
+     "pt_depois": "04022e02af3f10b0",
+     "links": 596
+    },
+    {
+     "o": 2230,
+     "r": "A",
+     "nota": "construto de Dt 2.5 e paralelos com o verbo דרך conferem",
+     "fonte_sha": "eac6ce4c6002a28d",
+     "pt_antes": "7b176ff7d796d7e9",
+     "pt_depois": "7b176ff7d796d7e9",
+     "links": 3
+    },
+    {
+     "o": 2232,
+     "r": "A",
+     "nota": "remissão a דמשק confere",
+     "fonte_sha": "7289d951215d9891",
+     "pt_antes": "7289d951215d9891",
+     "pt_depois": "7289d951215d9891",
+     "links": 1
+    },
+    {
+     "o": 2233,
+     "r": "A",
+     "nota": "ligação com 'braço' e ressalva de dúvida conferem",
+     "fonte_sha": "6572aca7bbda7bc7",
+     "pt_antes": "878a8dc60d77052b",
+     "pt_depois": "878a8dc60d77052b",
+     "links": 0
+    },
+    {
+     "o": 2234,
+     "r": "C",
+     "nota": "Edrei: citações conferem; resíduo inglês na sigla de Lagarde",
+     "edicoes": [
+      {
+       "de": "^{Onom. 213, 86, 2nd ed. 235}",
+       "para": "^{Onom. 213, 86, 2.ª ed. 235}",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "42438448014610bf",
+     "pt_antes": "6c2ce8b28965826a",
+     "pt_depois": "669aeeb4e0761a6b",
+     "links": 10
+    },
+    {
+     "o": 2235,
+     "r": "A",
+     "nota": "citação e remissão a דרדע conferem",
+     "fonte_sha": "0abc5fb671aceee4",
+     "pt_antes": "0abc5fb671aceee4",
+     "pt_depois": "0abc5fb671aceee4",
+     "links": 2
+    },
+    {
+     "o": 2236,
+     "r": "A",
+     "nota": "dois cognatos árabes e glosas conferem",
+     "fonte_sha": "08ea512f32a46a8b",
+     "pt_antes": "22e7e8f37f562d59",
+     "pt_depois": "22e7e8f37f562d59",
+     "links": 0
+    },
+    {
+     "o": 2237,
+     "r": "A",
+     "nota": "família de netineus; Ed 2.56 e Ne 7.58 conferem",
+     "fonte_sha": "e3b99b6477fd9004",
+     "pt_antes": "f244c92e1d828387",
+     "pt_depois": "f244c92e1d828387",
+     "links": 2
+    },
+    {
+     "o": 2238,
+     "r": "A",
+     "nota": "quatro sentidos árabes e derivados conferem",
+     "fonte_sha": "5270598bdf389746",
+     "pt_antes": "6db24a145775937c",
+     "pt_depois": "6db24a145775937c",
+     "links": 1
+    },
+    {
+     "o": 2239,
+     "r": "A",
+     "nota": "duas glosas interrogadas e cognato árabe conferem",
+     "fonte_sha": "6da7c33d2c78b3be",
+     "pt_antes": "783fda34e7c0d651",
+     "pt_depois": "783fda34e7c0d651",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

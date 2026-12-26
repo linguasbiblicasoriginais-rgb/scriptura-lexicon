@@ -1,0 +1,901 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L214",
+   "quando": "2026-12-25T16:21:16+00:00",
+   "resultado": {
+    "C": 18,
+    "A": 45
+   },
+   "artigos": [
+    {
+     "o": 9307,
+     "r": "C",
+     "nota": "\"find fault\" corrigido; 1 S 24:15 é 24:16 no UXLC; link espúrio em Mq 6:1",
+     "edicoes": [
+      {
+       "de": "<i>censurar, achar falta</i>",
+       "para": "<i>censurar, achar defeito</i>",
+       "por": "\"find fault\" é achar defeito; \"achar falta\" é decalque com outro sentido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 62,
+       "alvo": "I Samuel 24:16",
+       "tipo": "versificacao",
+       "por": "וירב את ריבי está em 24:16 no UXLC; 24:15 é a numeração de Gi"
+      },
+      {
+       "n": 76,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "אֶת־הֶהָרִים é citação de Mq 6:1, não remissão ao verbete אוֹת"
+      }
+     ],
+     "fonte": [
+      "\"HermannSK , 1879, 516\": o nome Hermann e a sigla SK vieram colados, com vírgula solta",
+      "\"עמרִיבִי\" é forma sem sentido na conjectura de Hermann para Os 4:4",
+      "\"sub.;\" por \"subj.;\" na acepção 3"
+     ],
+     "impresso": "Hif., Os 4:4: conferir a conjectura de Hermann (SK 1879, 516), impressa na fonte digital como וְעִמְּךָ עמרִיבִי הַכּ׳.",
+     "fonte_sha": "8836ba978d2e3894",
+     "pt_antes": "32623ed136666ec2",
+     "pt_depois": "d60185e1516fae4e",
+     "links": 93
+    },
+    {
+     "o": 9308,
+     "r": "C",
+     "nota": "\"case, cause\" estava reduzido a uma só glosa; link circular em Jz 12:2",
+     "edicoes": [
+      {
+       "de": "como acusativo cognato, <i>causa</i> ‹46›",
+       "para": "como acusativo cognato, <i>caso, causa</i> ‹46›",
+       "por": "faltava uma das duas glosas de \"case, cause\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 29,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "אִישׁ רִיב é a citação de Jz 12:2; o link abria o próprio artigo"
+      }
+     ],
+     "fonte": [
+      "\"זִבְהֵי־ר׳\" por זִבְחֵי־ר׳ (Pv 17:1)",
+      "\"חָמָם\" por חָמָס (Sl 55:10)"
+     ],
+     "fonte_sha": "31de5245340a4bfe",
+     "pt_antes": "d259151154d06308",
+     "pt_depois": "e6b2bf917cc64971",
+     "links": 54
+    },
+    {
+     "o": 9309,
+     "r": "A",
+     "nota": "Ribai em 2 S 23:29 e 1 Cr 11:31; formas gregas e remissão conferem",
+     "fonte_sha": "6ae0728a361520f8",
+     "pt_antes": "520e55fdf5a7708d",
+     "pt_depois": "520e55fdf5a7708d",
+     "links": 3
+    },
+    {
+     "o": 9310,
+     "r": "A",
+     "nota": "\"propriamente\" certo; conjecturas de WMM e Che com suas formas",
+     "fonte": [
+      "\"proposes\" é expansão errada de \"prop.\" (= propriamente); sentido certo no PT"
+     ],
+     "fonte_sha": "2040f10fd0884b05",
+     "pt_antes": "e8f5ec61a31217ad",
+     "pt_depois": "e8f5ec61a31217ad",
+     "links": 2
+    },
+    {
+     "o": 9311,
+     "r": "A",
+     "nota": "sufixos de Is 49:25, Sl 35:1 e Jr 18:19 e variantes gregas conferem",
+     "fonte_sha": "4f71f155e96ff0fa",
+     "pt_antes": "f8c3cbf9e1a7820d",
+     "pt_depois": "f8c3cbf9e1a7820d",
+     "links": 3
+    },
+    {
+     "o": 9312,
+     "r": "C",
+     "nota": "texto confere; remissão a כון abria a cidade homônima",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, כּוּן",
+       "tipo": "lexico",
+       "por": "Jaquim deriva do verbo I. כון, não de II. כּוּן, cidade de Hadadezer"
+      }
+     ],
+     "fonte_sha": "e125874f758f95fe",
+     "pt_antes": "173ff393fc085807",
+     "pt_depois": "173ff393fc085807",
+     "links": 4
+    },
+    {
+     "o": 9313,
+     "r": "A",
+     "nota": "Jeribai em 1 Cr 11:46; paralelos aramaico e assírio conferem",
+     "fonte_sha": "8d548a8eb1d89590",
+     "pt_antes": "8406b745e68a9123",
+     "pt_depois": "8406b745e68a9123",
+     "links": 1
+    },
+    {
+     "o": 9314,
+     "r": "A",
+     "nota": "Gn 13:8 e Nm 27:14; remissão ao homônimo II certa",
+     "fonte_sha": "d987ca5715e97c85",
+     "pt_antes": "c1e561d2d0f7bde9",
+     "pt_depois": "c1e561d2d0f7bde9",
+     "links": 3
+    },
+    {
+     "o": 9315,
+     "r": "A",
+     "nota": "as três leituras gregas das águas de Meribá junto das citações certas",
+     "fonte_sha": "edd9f9bdff00bbfc",
+     "pt_antes": "2a85ae647b142108",
+     "pt_depois": "2a85ae647b142108",
+     "links": 13
+    },
+    {
+     "o": 9316,
+     "r": "C",
+     "nota": "Kt רוב está em Jz 21:22; \"Dr 2 S 4\" aponta para 4:4",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "II Samuel 4:4",
+       "tipo": "emenda",
+       "por": "nota de Driver sobre nomes com Baal, em 2 S 4:4 (Mefibosete); a fonte perdeu o versículo"
+      },
+      {
+       "n": 4,
+       "alvo": "Judges 21:22",
+       "tipo": "emenda",
+       "por": "לָרִיב/רוב está em 21:22, como cita o verbo רִיב; 21:23 não tem a forma"
+      }
+     ],
+     "fonte": [
+      "\"Ju 21:23\" por 21:22",
+      "\"Dr 2 S 4 (×2)\": versículo sobrescrito provavelmente convertido em contagem"
+     ],
+     "impresso": "Parêntese inicial: conferir \"Dr 2 S 4 (×2)\" (provável 2 S 4:4) e o versículo do Kt רוב (Jz 21:22 ou 21:23).",
+     "fonte_sha": "1ac5fef8743cb8d2",
+     "pt_antes": "4a534d31548efab2",
+     "pt_depois": "4a534d31548efab2",
+     "links": 19
+    },
+    {
+     "o": 9317,
+     "r": "A",
+     "nota": "remissão curta ao artigo precedente, 2 S 11:21",
+     "fonte_sha": "86103df5b9888809",
+     "pt_antes": "5f26c4dd8c6fe6b6",
+     "pt_depois": "5f26c4dd8c6fe6b6",
+     "links": 1
+    },
+    {
+     "o": 9318,
+     "r": "C",
+     "nota": "Mefibosete nas citações de 2 Samuel confere; \"Dr 2 S 4\" aponta para 4:4",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "II Samuel 4:4",
+       "tipo": "emenda",
+       "por": "מְפִיבֹשֶׁת em 2 S 4 só ocorre no v. 4, objeto da nota de Driver"
+      }
+     ],
+     "fonte": [
+      "\"Dr 2 S 4 (×2)\": versículo sobrescrito provavelmente convertido em contagem",
+      "\"16:25\" por 19:25"
+     ],
+     "impresso": "Etimologia: conferir \"Dr 2 S 4 (×2)\", provavelmente 2 S 4:4.",
+     "fonte_sha": "75bb8c83a59e1eca",
+     "pt_antes": "db4d71ca6c637271",
+     "pt_depois": "db4d71ca6c637271",
+     "links": 22
+    },
+    {
+     "o": 9319,
+     "r": "A",
+     "nota": "remissão à raiz רוח, sob a qual está o verbete",
+     "fonte_sha": "14a9d67b0306aa0b",
+     "pt_antes": "7a2af4e9d4384ccb",
+     "pt_depois": "7a2af4e9d4384ccb",
+     "links": 1
+    },
+    {
+     "o": 9320,
+     "r": "A",
+     "nota": "remissão a רְאֵם confere",
+     "fonte_sha": "a277b6cea29cd7aa",
+     "pt_antes": "459e739565d7faf8",
+     "pt_depois": "459e739565d7faf8",
+     "links": 1
+    },
+    {
+     "o": 9321,
+     "r": "C",
+     "nota": "remissões a II. רֵעַ e II. רעה abriam artigo remissivo e raiz III",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רֵעַ³",
+       "tipo": "lexico",
+       "por": "o verbete II. רֵעַ [רֵיעַ], \"amigo\", é רֵעַ³; רֵעַ² é só remissão"
+      },
+      {
+       "n": 2,
+       "alvo": "BDB, רָעָה²",
+       "tipo": "lexico",
+       "por": "II. רֵעַ, \"amigo\", está sob II. רעה \"associar-se\", não sob III. רעה"
+      }
+     ],
+     "fonte_sha": "ce7069152352a419",
+     "pt_antes": "65b11cb06e55eb8d",
+     "pt_depois": "65b11cb06e55eb8d",
+     "links": 2
+    },
+    {
+     "o": 9322,
+     "r": "A",
+     "nota": "remissão ao verbo רוע confere",
+     "fonte_sha": "793d70c30d5383bc",
+     "pt_antes": "73a7341551bb93f8",
+     "pt_depois": "73a7341551bb93f8",
+     "links": 1
+    },
+    {
+     "o": 9323,
+     "r": "A",
+     "nota": "raiz de significado desconhecido, como na fonte",
+     "fonte_sha": "10beebacfd15eb48",
+     "pt_antes": "7cace32be49f020d",
+     "pt_depois": "7cace32be49f020d",
+     "links": 0
+    },
+    {
+     "o": 9324,
+     "r": "A",
+     "nota": "glosas da Vulgata e de 𝔊L e citações de 2 S 17:19 e Pv 27:22 conferem",
+     "fonte_sha": "4edf43e143f6c948",
+     "pt_antes": "46d4be98b59c2f85",
+     "pt_depois": "46d4be98b59c2f85",
+     "links": 2
+    },
+    {
+     "o": 9325,
+     "r": "A",
+     "nota": "דִּיפַת em 1 Cr 1:6; sentido de \">\" e nomes clássicos conferem",
+     "fonte_sha": "23eb3db54bf95e4e",
+     "pt_antes": "9b5b071c7dc5e7eb",
+     "pt_depois": "9b5b071c7dc5e7eb",
+     "links": 2
+    },
+    {
+     "o": 9326,
+     "r": "A",
+     "nota": "preferência pelo Sam. em Gn 14:14 e leituras de Sl 18:43 conferem",
+     "fonte_sha": "69b5ad63911ec65f",
+     "pt_antes": "8f2aee06807950ad",
+     "pt_depois": "8f2aee06807950ad",
+     "links": 32
+    },
+    {
+     "o": 9327,
+     "r": "A",
+     "nota": "espigas de Gn 41 e emendas de Jr 14:3; 51:34 conferem",
+     "fonte_sha": "2f5b5e67ac22f0ae",
+     "pt_antes": "d25b470737f1b02f",
+     "pt_depois": "d25b470737f1b02f",
+     "links": 27
+    },
+    {
+     "o": 9328,
+     "r": "A",
+     "nota": "locução לְרִיק e remissão final a רֵיק 1 conferem",
+     "fonte_sha": "22bfcb8020ae58dd",
+     "pt_antes": "a7587848d3042d0c",
+     "pt_depois": "a7587848d3042d0c",
+     "links": 13
+    },
+    {
+     "o": 9329,
+     "r": "C",
+     "nota": "texto confere; remissões a פָּנֶה II. 2 e ao verbo ראה abriam II. רֹאֶה",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "BDB, פָּנֶה",
+       "tipo": "lexico",
+       "por": "\"II. 2\" é a seção do próprio פָּנֶה citado antes"
+      },
+      {
+       "n": 13,
+       "alvo": "BDB, רָאָה²",
+       "tipo": "lexico",
+       "por": "ראה Niph. é o verbo \"ver\", não II. רֹאֶה \"visão\""
+      }
+     ],
+     "fonte_sha": "cff0984345a3ce90",
+     "pt_antes": "b0dea75e9606fe66",
+     "pt_depois": "b0dea75e9606fe66",
+     "links": 20
+    },
+    {
+     "o": 9330,
+     "r": "A",
+     "nota": "רָר בְּשָׂרוֹ em Lv 15:3 e cognatos conferem",
+     "fonte_sha": "adb5e7a0d3d99240",
+     "pt_antes": "a0d9da366f93805f",
+     "pt_depois": "a0d9da366f93805f",
+     "links": 1
+    },
+    {
+     "o": 9331,
+     "r": "A",
+     "nota": "Jó 6:6 e 1 S 21:14; glosa alternativa mantida",
+     "fonte_sha": "d3bec8179ee1f50d",
+     "pt_antes": "a422a8add368ee68",
+     "pt_depois": "a422a8add368ee68",
+     "links": 2
+    },
+    {
+     "o": 9332,
+     "r": "C",
+     "nota": "remissão deve abrir o verbo רוּשׁ, \"ser pobre\", não רוֹשׁ \"veneno\"",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רוּשׁ",
+       "tipo": "lexico",
+       "por": "רֵישׁ \"pobreza\" pertence ao verbo רוּשׁ"
+      }
+     ],
+     "fonte_sha": "a52c6a55009e10f6",
+     "pt_antes": "b7cdcba64c840770",
+     "pt_depois": "b7cdcba64c840770",
+     "links": 1
+    },
+    {
+     "o": 9333,
+     "r": "A",
+     "nota": "remissão a ראשׁון sem link, como na fonte",
+     "fonte_sha": "3166d8e8d337ce40",
+     "pt_antes": "cc7537a86b5cdd1a",
+     "pt_depois": "cc7537a86b5cdd1a",
+     "links": 0
+    },
+    {
+     "o": 9334,
+     "r": "A",
+     "nota": "remissão a רכך para os dois lemas",
+     "fonte_sha": "159a89a40d9d607d",
+     "pt_antes": "0e410b03ea9640d9",
+     "pt_depois": "0e410b03ea9640d9",
+     "links": 1
+    },
+    {
+     "o": 9335,
+     "r": "C",
+     "nota": "particípio feminino é 1 S 25:20; remissão \"v. מ׳\" é a מֶרְכָּב",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "I Samuel 25:20",
+       "tipo": "emenda",
+       "por": "רֹכֶבֶת עַל־הַחֲמוֹר está em 25:20; 25:30 não tem a forma"
+      },
+      {
+       "n": 28,
+       "alvo": "BDB, מֶרְכָּב²",
+       "tipo": "lexico",
+       "por": "מ׳ abrevia מֶרְכָּב, citado logo antes"
+      }
+     ],
+     "fonte": [
+      "\"1 S 25:30\" por 25:20",
+      "\"סוּם\" por סוּס, várias vezes",
+      "\"עֶל־רֶכֶב\" por עַל־רֶכֶב (2 Cr 35:24)",
+      "vírgula dupla depois de رَكِبَ"
+     ],
+     "fonte_sha": "bdfc81a5859f660f",
+     "pt_antes": "933ab1af5ea05632",
+     "pt_depois": "933ab1af5ea05632",
+     "links": 95
+    },
+    {
+     "o": 9336,
+     "r": "C",
+     "nota": "texto confere; citações partidas do gênero e de Jz 1:19 religadas",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "II Kings 13:7",
+       "tipo": "partida",
+       "por": "\"2 K 13:7\" partido em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "II Kings 13:7",
+       "tipo": "partida",
+       "por": "segunda metade de \"2 K 13:7\""
+      },
+      {
+       "n": 21,
+       "alvo": "Judges 1:19",
+       "tipo": "partida",
+       "por": "רֶכֶב בַּרְזֶל está em Jz 1:19"
+      },
+      {
+       "n": 22,
+       "alvo": "Judges 1:19",
+       "tipo": "partida",
+       "por": "segunda metade de \"Ju 1:19\""
+      },
+      {
+       "n": 80,
+       "alvo": "BDB, פָּרָשׁ²",
+       "tipo": "lexico",
+       "por": "פ׳ = פָּרָשׁ \"cavaleiro\", verbete II"
+      }
+     ],
+     "fonte": [
+      "\"Aramaic 8:4\" é expansão errada de \"Aram.\" (= arameus); sentido certo no PT"
+     ],
+     "fonte_sha": "655d893578c742bc",
+     "pt_antes": "0d56420cbcb1a033",
+     "pt_depois": "0d56420cbcb1a033",
+     "links": 81
+    },
+    {
+     "o": 9337,
+     "r": "A",
+     "nota": "ato de cavalgar, Ez 27:20",
+     "fonte_sha": "bc607087dc256f4b",
+     "pt_antes": "83c9f06e0ae73e69",
+     "pt_depois": "83c9f06e0ae73e69",
+     "links": 1
+    },
+    {
+     "o": 9338,
+     "r": "A",
+     "nota": "condutor em 1 R 22:34 e cavaleiro em 2 R 9:17 conferem",
+     "fonte_sha": "9b877691656f2f04",
+     "pt_antes": "a1513895b2106039",
+     "pt_depois": "a1513895b2106039",
+     "links": 5
+    },
+    {
+     "o": 9339,
+     "r": "A",
+     "nota": "רְכוּבוֹ em Sl 104:3, de YHWH",
+     "fonte_sha": "ee2fdf386561d7da",
+     "pt_antes": "b9bd27d5831471de",
+     "pt_depois": "b9bd27d5831471de",
+     "links": 1
+    },
+    {
+     "o": 9340,
+     "r": "A",
+     "nota": "recabitas de Jr 35 e benjamita de 2 S 4 conferem",
+     "fonte": [
+      "\"bond of riders\" parece erro por \"band of riders\"; o PT traz \"grupo de cavaleiros\""
+     ],
+     "impresso": "Etimologia do nome: conferir se o impresso traz \"band of riders\" ou \"bond of riders\".",
+     "fonte_sha": "21340cd0e415b2aa",
+     "pt_antes": "751af616f4132eca",
+     "pt_depois": "751af616f4132eca",
+     "links": 14
+    },
+    {
+     "o": 9341,
+     "r": "A",
+     "nota": "plural הָרֵכָבִים nas citações de Jr 35 confere",
+     "fonte_sha": "8c5a5528ac55b7a9",
+     "pt_antes": "47790b7c20fa23ea",
+     "pt_depois": "47790b7c20fa23ea",
+     "links": 4
+    },
+    {
+     "o": 9342,
+     "r": "C",
+     "nota": "texto confere; citação do gênero, Lv 15:9, estava partida",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Leviticus 15:9",
+       "tipo": "partida",
+       "por": "\"Lv 15:9\" partido em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "Leviticus 15:9",
+       "tipo": "partida",
+       "por": "segunda metade de \"Lv 15:9\""
+      }
+     ],
+     "fonte": [
+      "\"proposes\" é expansão errada de \"prop.\" (= propriamente); sentido certo no PT"
+     ],
+     "fonte_sha": "2149b37ac0f6ebe4",
+     "pt_antes": "bd02396dc6d2abdf",
+     "pt_depois": "bd02396dc6d2abdf",
+     "links": 5
+    },
+    {
+     "o": 9343,
+     "r": "C",
+     "nota": "texto confere; \"Mi 5:10\" corresponde a 5:9 no hebraico",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Micah 5:9",
+       "tipo": "versificacao",
+       "por": "מַרְכְּבֹתֶיךָ está em 5:9 no UXLC"
+      },
+      {
+       "n": 31,
+       "alvo": "Micah 5:9",
+       "tipo": "versificacao",
+       "por": "os carros de Israel estão em 5:9 no UXLC"
+      }
+     ],
+     "fonte": [
+      "\"in N. Syriac\" é expansão errada de \"N. Syr.\" (= norte da Síria); sentido certo no PT"
+     ],
+     "fonte_sha": "8faf6706c9bf1d9b",
+     "pt_antes": "bf8aca7f11611613",
+     "pt_depois": "bf8aca7f11611613",
+     "links": 51
+    },
+    {
+     "o": 9344,
+     "r": "A",
+     "nota": "lugar em Judá, 1 Cr 4:12, com a forma grega",
+     "fonte_sha": "e98caae17dac3251",
+     "pt_antes": "afd819db7277b1fc",
+     "pt_depois": "afd819db7277b1fc",
+     "links": 1
+    },
+    {
+     "o": 9345,
+     "r": "A",
+     "nota": "Qal, Pual e Hifil; formas de רכך presentes em todas as REF",
+     "fonte_sha": "73fbae97dda6cb2d",
+     "pt_antes": "1cc86b69db4e2957",
+     "pt_depois": "1cc86b69db4e2957",
+     "links": 12
+    },
+    {
+     "o": 9346,
+     "r": "A",
+     "nota": "três acepções, com paralelos e opostos nas citações certas",
+     "fonte_sha": "eb29e5e6534aba5b",
+     "pt_antes": "eaabe7fad345133a",
+     "pt_depois": "eaabe7fad345133a",
+     "links": 23
+    },
+    {
+     "o": 9347,
+     "r": "C",
+     "nota": "\"tenderness\" aqui é brandura física, não afeto",
+     "edicoes": [
+      {
+       "de": "<b>ternura, delicadeza</b>",
+       "para": "<b>brandura, delicadeza</b>",
+       "por": "\"ternura\" sugere afeto; trata-se da delicadeza de criação"
+      }
+     ],
+     "resumo": "רֹךְ: substantivo masculino; brandura, delicadeza",
+     "fonte_sha": "e73ef9c41825a35b",
+     "pt_antes": "9485a3c7b7a43b6b",
+     "pt_depois": "2cda85feb609231f",
+     "links": 1
+    },
+    {
+     "o": 9348,
+     "r": "A",
+     "nota": "Lv 26:36 e remissões a √ 1 a e רַךְ 2 conferem",
+     "fonte_sha": "d7541872a3899c51",
+     "pt_antes": "53b9e202d203f382",
+     "pt_depois": "53b9e202d203f382",
+     "links": 1
+    },
+    {
+     "o": 9349,
+     "r": "C",
+     "nota": "Ez 27:22, 23, 24 tinham herdado o capítulo 17",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Ezekiel 27:22",
+       "tipo": "contexto",
+       "por": "רֹכְלֵי שְׁבָא… רֹכְלָיִךְ, duas vezes em 27:22"
+      },
+      {
+       "n": 11,
+       "alvo": "Ezekiel 27:23",
+       "tipo": "contexto",
+       "por": "רֹכְלֵי שְׁבָא está em 27:23"
+      },
+      {
+       "n": 12,
+       "alvo": "Ezekiel 27:24",
+       "tipo": "contexto",
+       "por": "רֹכְלַיִךְ está em 27:24"
+      },
+      {
+       "n": 17,
+       "alvo": "BDB, מִסְחָר²",
+       "tipo": "lexico",
+       "por": "מ׳ (p. 695) abrevia מִסְחָר, citado logo antes"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" é expansão errada de \"prop.\" (= propriamente); sentido certo no PT",
+      "مَشَى \"calumniator\", de مَاشٍ \"go about\": as duas formas não correspondem às glosas (o verbo é مَشَى)"
+     ],
+     "impresso": "Etimologia: conferir as formas árabes dadas para \"calumniator\" e \"go about\" (Qor 2:19).",
+     "fonte_sha": "4e35e32feec5cd2a",
+     "pt_antes": "6e0d184939331bbe",
+     "pt_depois": "6e0d184939331bbe",
+     "links": 22
+    },
+    {
+     "o": 9350,
+     "r": "A",
+     "nota": "comércio em Ez 28 e mercadoria em Ez 26:12 conferem",
+     "fonte_sha": "129421ac9aed9679",
+     "pt_antes": "5f676da8f03a2055",
+     "pt_depois": "5f676da8f03a2055",
+     "links": 4
+    },
+    {
+     "o": 9351,
+     "r": "C",
+     "nota": "texto confere; remissão \"II. כ׳ 2\" é a II. כַּרְמֶל",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, כַּרְמֶל²",
+       "tipo": "lexico",
+       "por": "כ׳ abrevia כַּרְמֶל, a cidade de Judá, verbete II"
+      }
+     ],
+     "fonte_sha": "b82c916a51951153",
+     "pt_antes": "b2b7a7b1a282fc4c",
+     "pt_depois": "b2b7a7b1a282fc4c",
+     "links": 2
+    },
+    {
+     "o": 9352,
+     "r": "A",
+     "nota": "locuções com הלך e sentido de \">\" conferem",
+     "fonte_sha": "920e23f62874846e",
+     "pt_antes": "fac3f595ed13ff48",
+     "pt_depois": "fac3f595ed13ff48",
+     "links": 7
+    },
+    {
+     "o": 9353,
+     "r": "A",
+     "nota": "Ez 27:24 e preferência sobre a leitura de 𝔗 Co conferem",
+     "fonte_sha": "dfa140d79a3bda57",
+     "pt_antes": "9644653c53b45f60",
+     "pt_depois": "9644653c53b45f60",
+     "links": 1
+    },
+    {
+     "o": 9354,
+     "r": "A",
+     "nota": "preposições מִן e אֶל e glosas árabes conferem",
+     "fonte": [
+      "\"יִרְבְּסוּ\" por יִרְכְּסוּ (Êx 28:28)"
+     ],
+     "fonte_sha": "25408342caaf8bfb",
+     "pt_antes": "3aa2ddf07e73cfa4",
+     "pt_depois": "3aa2ddf07e73cfa4",
+     "links": 2
+    },
+    {
+     "o": 9355,
+     "r": "A",
+     "nota": "as três interpretações de Is 40:4 conferem",
+     "fonte_sha": "2df8b5b496434d7b",
+     "pt_antes": "fc6189c211ca8740",
+     "pt_depois": "fc6189c211ca8740",
+     "links": 1
+    },
+    {
+     "o": 9356,
+     "r": "A",
+     "nota": "laço, bando ou conspiração; Sl 31:21 confere",
+     "fonte_sha": "55167f5f6d6f10ca",
+     "pt_antes": "ab1e21cf81cfa8b0",
+     "pt_depois": "ab1e21cf81cfa8b0",
+     "links": 1
+    },
+    {
+     "o": 9357,
+     "r": "A",
+     "nota": "acusativo cognato e citações de Gn conferem",
+     "fonte": [
+      "\"אֲשֶׁר רָכָ֑שׁ ׃רְכוּשׁ\": ordem e sof passuq deslocados na citação de Gn 31:18"
+     ],
+     "fonte_sha": "c560d4a5c2e0ab4a",
+     "pt_antes": "8ca105f6c9b168c7",
+     "pt_depois": "8ca105f6c9b168c7",
+     "links": 5
+    },
+    {
+     "o": 9358,
+     "r": "C",
+     "nota": "texto confere; citação do gênero, Et 8:10, estava partida",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Esther 8:10",
+       "tipo": "partida",
+       "por": "\"Est 8:10\" partido em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "Esther 8:10",
+       "tipo": "partida",
+       "por": "segunda metade de \"Est 8:10\""
+      }
+     ],
+     "fonte_sha": "461a9d66f077d09c",
+     "pt_antes": "ddec08d701367a61",
+     "pt_depois": "ddec08d701367a61",
+     "links": 8
+    },
+    {
+     "o": 9359,
+     "r": "C",
+     "nota": "texto confere; citação do gênero, Gn 13:6, estava partida",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 13:6",
+       "tipo": "partida",
+       "por": "\"Gn 13:6\" partido em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "Genesis 13:6",
+       "tipo": "partida",
+       "por": "segunda metade de \"Gn 13:6\""
+      }
+     ],
+     "fonte_sha": "cf698d420bc4091b",
+     "pt_antes": "852f79d79939087b",
+     "pt_depois": "852f79d79939087b",
+     "links": 37
+    },
+    {
+     "o": 9360,
+     "r": "A",
+     "nota": "remissão dos homônimos I e II a רום",
+     "fonte_sha": "4538734b76c9a497",
+     "pt_antes": "f9d038a6c681fc4b",
+     "pt_depois": "f9d038a6c681fc4b",
+     "links": 1
+    },
+    {
+     "o": 9361,
+     "r": "A",
+     "nota": "remissão a רְאֵם confere",
+     "fonte_sha": "bd941a68dcc95e35",
+     "pt_antes": "0cd8e65daa25bc5a",
+     "pt_depois": "0cd8e65daa25bc5a",
+     "links": 1
+    },
+    {
+     "o": 9362,
+     "r": "A",
+     "nota": "arqueiros de Jr 4:29 e Sl 78:9; remissões aos homônimos II certas",
+     "fonte_sha": "5870d901853de393",
+     "pt_antes": "ac8bb65435545222",
+     "pt_depois": "ac8bb65435545222",
+     "links": 8
+    },
+    {
+     "o": 9363,
+     "r": "C",
+     "nota": "texto confere; 1 Cr 12:17 é 12:18 no UXLC",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "לְרַמּוֹתַנִי está em 12:18 no UXLC; 17 é a numeração de van d. H."
+      },
+      {
+       "n": 15,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "לְרַמּוֹתַנִי לְצָרַי está em 12:18 no UXLC"
+      }
+     ],
+     "fonte_sha": "8328b69b4fab12f6",
+     "pt_antes": "54ef910c1ce020d2",
+     "pt_depois": "54ef910c1ce020d2",
+     "links": 15
+    },
+    {
+     "o": 9364,
+     "r": "A",
+     "nota": "sujeitos, apostos e arco traiçoeiro de Os 7:16 e Sl 78:57 conferem",
+     "fonte_sha": "e1a6969112028d0f",
+     "pt_antes": "ea2553ded15185b9",
+     "pt_depois": "ea2553ded15185b9",
+     "links": 10
+    },
+    {
+     "o": 9365,
+     "r": "A",
+     "nota": "balanças, lábios e línguas; opostos de Pv 12 conferem",
+     "fonte": [
+      "\"חָמָם\" por חָמָס (Is 53:9; Sf 1:9)"
+     ],
+     "fonte_sha": "1aaede56b3e53889",
+     "pt_antes": "1b5531408adec9fe",
+     "pt_depois": "1b5531408adec9fe",
+     "links": 41
+    },
+    {
+     "o": 9366,
+     "r": "A",
+     "nota": "Jz 9:31; leitura Arumá apoiada em 9:41",
+     "fonte_sha": "ec9726ac3bf53fee",
+     "pt_antes": "f9917a6d406f06c9",
+     "pt_depois": "f9917a6d406f06c9",
+     "links": 2
+    },
+    {
+     "o": 9367,
+     "r": "A",
+     "nota": "Kt de Jr 14:14, remissão ao seguinte",
+     "fonte_sha": "77de6d7dff0489c6",
+     "pt_antes": "596f20817b63c82f",
+     "pt_depois": "596f20817b63c82f",
+     "links": 1
+    },
+    {
+     "o": 9368,
+     "r": "A",
+     "nota": "preferência do Qr em Jr 14:14 e Sl 119:118 conferem",
+     "fonte": [
+      "\"Kt תרבות\" por תרמות (Jr 14:14; cf. o artigo anterior)"
+     ],
+     "fonte_sha": "326a191dbc60c0b1",
+     "pt_antes": "fa6d6848beb1e4b9",
+     "pt_depois": "fa6d6848beb1e4b9",
+     "links": 5
+    },
+    {
+     "o": 9369,
+     "r": "A",
+     "nota": "raiz III e troncos assírios conferem",
+     "fonte_sha": "8917b8f7fd986ec1",
+     "pt_antes": "5f20fa72f48d76db",
+     "pt_depois": "5f20fa72f48d76db",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

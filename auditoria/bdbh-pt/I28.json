@@ -1,0 +1,424 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I28",
+   "quando": "2026-12-26T02:29:41+00:00",
+   "resultado": {
+    "A": 2,
+    "C": 14
+   },
+   "artigos": [
+    {
+     "o": 10152,
+     "r": "A",
+     "nota": "forma árabe de 'desejar' confirmada",
+     "escaner": {
+      "pagina": 1009,
+      "leitura": "traz شَيِىَٔ, com fatha no shin, kasra no ya e hamza com fatha sobre a letra final, e شَىْءٌ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "bf1922718b42645c",
+     "pt_antes": "ab2a67e1ced51ca8",
+     "pt_depois": "ab2a67e1ced51ca8",
+     "links": 4
+    },
+    {
+     "o": 10168,
+     "r": "C",
+     "nota": "artigo truncado completado: glosa, forma e duas citações",
+     "edicoes": [
+      {
+       "de": "<b>substantivo masculino</b>",
+       "para": "<b>substantivo</b> [<b>masculino</b>] <b>urina</b>;—plural com sufixo שֵׁינֵיהֶם ‹+II Kings 18:27|2 K 18:27› = ‹+Isaiah 36:12|Is 36:12› (ambos Kt; Qr מֵימֵי רַגְלֵיהֶם).",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "שַׁיִן, שֵׁין: substantivo masculino; urina (só plural com sufixo, no Kt de 2Rs 18.27 = Is 36.12)",
+     "fonte": [
+      "fonte digital truncada depois de 'n.m.' (livro: 'n.[m.] urine;—pl. sf. …')"
+     ],
+     "escaner": {
+      "pagina": 1010,
+      "leitura": "n.[m.] urine;—pl. sf. שֵׁינֵיהֶם 2 K 18:27 = Is 36:12 (both Kt; Qr מֵימֵי רַגְלֵיהֶם)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ffd2f8eda518e7fd",
+     "pt_antes": "38d084f837a53a5d",
+     "pt_depois": "4339da75c665bd88",
+     "links": 0
+    },
+    {
+     "o": 10178,
+     "r": "C",
+     "nota": "preposição comparativa é כ; também חֹק em Jó 14.13",
+     "edicoes": [
+      {
+       "de": "acusativo + ב comparativo",
+       "para": "acusativo + כ comparativo",
+       "por": "o livro traz כ"
+      },
+      {
+       "de": "תָּשִׁית לִי הֹק",
+       "para": "תָּשִׁית לִי חֹק",
+       "por": "o livro traz חֹק"
+      }
+     ],
+     "fonte": [
+      "'acc. + ב comp.' por 'acc. + כ comp.'",
+      "'תָּשִׁית לִי הֹק' por 'חֹק'"
+     ],
+     "escaner": {
+      "pagina": 1011,
+      "leitura": "acc. + כ comp. make one like Ho 2:5; na acepção 2c, תָּשִׁית לִי חֹק",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "579b0c09a6fb96ee",
+     "pt_antes": "7746deac0c877b76",
+     "pt_depois": "d2c8fe1d06986aa6",
+     "links": 112
+    },
+    {
+     "o": 10183,
+     "r": "C",
+     "nota": "Kt confirmado em Dt 28.30; corrigido אִשָּׁה",
+     "edicoes": [
+      {
+       "de": "מִשְׁכְּבֵי אִשָּׁח",
+       "para": "מִשְׁכְּבֵי אִשָּׁה",
+       "por": "o livro traz אִשָּׁה"
+      }
+     ],
+     "fonte": [
+      "'מִשְׁכְּבֵי אִשָּׁח' por 'אִשָּׁה'",
+      "o próprio livro traz Kt em Dt 28:30, embora a forma de שׁכב seja o Qr"
+     ],
+     "escaner": {
+      "pagina": 1012,
+      "leitura": "c. acc. (sf.) fem. Dt 28:30 Kt (v. [שָׁגֵל]); no acusativo cognato, מִשְׁכְּבֵי אִשָּׁה",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "61b1681793d1739c",
+     "pt_antes": "a804535fdbd34ae8",
+     "pt_depois": "40fdcc34ee987a19",
+     "links": 153
+    },
+    {
+     "o": 10186,
+     "r": "C",
+     "nota": "ordem do hebraico restabelecida na acepção 2b",
+     "edicoes": [
+      {
+       "de": "מִשְׁכַּב (אִישׁ לְ) יֹּדַעַת זָכָר",
+       "para": "יֹדַעַת (אִישׁ לְ)מִשְׁכַּב זָכָר",
+       "por": "ordem e pontuação do livro"
+      }
+     ],
+     "fonte": [
+      "'מִשְׁכַּב (אִישׁ לְ) יֹּדַעַת זָכָר': palavras fora de ordem e daguesh indevido"
+     ],
+     "escaner": {
+      "pagina": 1012,
+      "leitura": "of woman יֹדַעַת (אִישׁ לְ)מִשְׁכַּב זָכָר, lido da direita para a esquerda, com זָכָר na linha seguinte",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fb43a71f7b25c5a8",
+     "pt_antes": "67b3c711843f3c82",
+     "pt_depois": "2b10b991a0ac745a",
+     "links": 38
+    },
+    {
+     "o": 10198,
+     "r": "C",
+     "nota": "letra depois de 'before' é כ",
+     "edicoes": [
+      {
+       "de": "antes de ב, Ba",
+       "para": "antes de כ, Ba",
+       "por": "o livro traz כ"
+      }
+     ],
+     "fonte": [
+      "'before ב' por 'before כ'"
+     ],
+     "escaner": {
+      "pagina": 1014,
+      "leitura": "but —ֶ der. from —ִ before כ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ef592cafe7da5f30",
+     "pt_antes": "c47bcf0544d06d9b",
+     "pt_depois": "6e2028b0d162c9f8",
+     "links": 32
+    },
+    {
+     "o": 10208,
+     "r": "C",
+     "nota": "forma inicial é שְׁכַנְיָה; remissão '3' confirmada",
+     "edicoes": [
+      {
+       "de": ";—שְׁבַנְיָה, Σεχενια",
+       "para": ";—שְׁכַנְיָה, Σεχενια",
+       "por": "o livro traz כ"
+      }
+     ],
+     "fonte": [
+      "'שְׁבַנְיָה' por 'שְׁכַנְיָה' no início das formas"
+     ],
+     "escaner": {
+      "pagina": 1016,
+      "leitura": "abode);—שְׁכַנְיָה, Σεχενια(ς); e, em 5 a, cf. שְׁכַנְיָה 3 Ne 10:5",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1e39d52af1fcd6d4",
+     "pt_antes": "140a345db746e0fb",
+     "pt_depois": "7374d771f58007e9",
+     "links": 12
+    },
+    {
+     "o": 10216,
+     "r": "C",
+     "nota": "fragmento reordenado, com ח; 'err' é verbo",
+     "edicoes": [
+      {
+       "de": "שָׁלַ[ה יָדוֹ עַל] [אֲשֶׁר] עַל",
+       "para": "עַל [אֲשֶׁר] שָׁלַ[ח יָדוֹ עַל]",
+       "por": "ordem e letra ח do livro"
+      },
+      {
+       "de": "שְׁלָא <i>erro:</i>",
+       "para": "שְׁלָא <i>errar:</i>",
+       "por": "o livro traz o verbo 'err', não 'error'"
+      }
+     ],
+     "fonte": [
+      "fragmento hebraico invertido e com ה por ח; marca HTML exposta",
+      "'error:' por 'err:'"
+     ],
+     "escaner": {
+      "pagina": 1016,
+      "leitura": "fragm. of עַל [אֲשֶׁר] שָׁלַ[ח יָדוֹ עַל], ‖ 1 Ch 13:10; antes, Aram. שְׁלִי, שְׁלָא err:",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6ebadd9a16d21583",
+     "pt_antes": "4e8f6944a4cf18e0",
+     "pt_depois": "913c5a1e87dc9eec",
+     "links": 2
+    },
+    {
+     "o": 10222,
+     "r": "A",
+     "nota": "o livro repete Qr em Jó 9.30; conservado",
+     "fonte": [
+      "o próprio livro traz '< Qr בְּמוֹ', onde se esperaria Kt"
+     ],
+     "escaner": {
+      "pagina": 1017,
+      "leitura": "cf. 9:30 Qr (בְּמֵי, < Qr בְּמוֹ De Di Bu al.)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "20390290b4848f6a",
+     "pt_antes": "f93188b471bfadcd",
+     "pt_depois": "f93188b471bfadcd",
+     "links": 25
+    },
+    {
+     "o": 10224,
+     "r": "C",
+     "nota": "artigo truncado completado até o fim do Hifil",
+     "edicoes": [
+      {
+       "de": "[para o hebraico שָׁגָה, שָׁגַג",
+       "para": "[para o hebraico שָׁגָה, שָׁגַג], Afel <i>negligenciar</i> (Deus, etc.), aramaico bíblico 𝔗 שָׁלוּ <i>erro;</i> árabe سَلَا (و) <i>ser esquecido, negligente, contente, livre</i> (de ansiedade)<b>)</b>;—¶<b>Qal</b>  <b>1.</b>  <i>estar</i> (ter) <i>quieto</i>: perfeito 1.ª pessoa singular שָׁלַוְתִּי ‹+Job 3:26|Jb 3:26›. <b>2.</b>  <i>estar tranquilo, prosperar</i>, de ímpios, 3.ª pessoa plural שָׁלוּ ‹+Jeremiah 12:1|Je 12:1› ‹+Lamentations 1:5|La 1:5›, também imperfeito 3.ª pessoa masculina plural יִשְׁלָ֫יוּ (Ges^{§ 75 u}) ‹+Job 12:6|Jb 12:6›, e (de bons) ‹+Psalms 122:6|ψ 122:6› (יֵ֫שֶׁל ‹+Job 27:8|Jb 27:8› ver II. ‹+BDB, שָׁלָה²|שׁלה›).¶<b>Nifal</b>  Imperfeito 2.ª pessoa masculina plural תִּשָּׁלוּ jussivo ‹+II Chronicles 29:11|2 Ch 29:11› não <i>sejais negligentes</i> (acomodados; alemão ‘bequem’).¶<b>Hifil</b>  Imperfeito 2.ª pessoa masculina singular תַּשְׁלֶה jussivo ‹+II Kings 4:28|2 K 4:28› não me <i>enganes</i> (cf. תְּכַזֵּב versículo ‹+II Kings 4:16|16›), forte aramaísmo, donde Klo תַּשְׁגֶּה.",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "שָׁלָה, שָׁלֵו: verbo; Qal: estar quieto, tranquilo, prosperar; Nifal: ser negligente; Hifil: enganar",
+     "fonte": [
+      "fonte digital truncada depois de 'שָׁגָה, שָׁגַג'"
+     ],
+     "escaner": {
+      "pagina": 1017,
+      "leitura": "[for Heb. שָׁגָה, שָׁגַג], Aph. neglect … Qal, Niph., Hiph. … strong Aramaism, whence Klo תַּשְׁגֶּה",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f473ec4c84e7d755",
+     "pt_antes": "e1858e1598d9b984",
+     "pt_depois": "ee7ee84472c70af2",
+     "links": 1
+    },
+    {
+     "o": 10225,
+     "r": "C",
+     "nota": "artigo truncado completado: glosa, forma com sufixo e crítica",
+     "edicoes": [
+      {
+       "de": "[<b>masculino</b>",
+       "para": "[<b>masculino</b>] <b>tranquilidade, prosperidade</b> (Perles^{Anal. 80} <i>ilusão;</i> cf. aramaico שָׁלוּ <i>erro</i>, sob a raiz, p. ex. ‹+Genesis 43:12|Gn 43:12›);—com sufixo שַׁלְוִי ‹+Psalms 30:7|ψ 30:7› (cf. De Bae); melhor: leia-se שַׁלְוָתִי (ou שַׁלְוֹתַי Bi), Ol Hup-Now Du e outros (preferível a Sta Hup, que consideram שלוי abreviado de שלותי).",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "שָׁלוּ: substantivo masculino; tranquilidade, prosperidade (só com sufixo, Sl 30.7; leia-se talvez שַׁלְוָתִי)",
+     "fonte": [
+      "fonte digital truncada depois de 'n.[m.'"
+     ],
+     "escaner": {
+      "pagina": 1017,
+      "leitura": "n.[m.] ease, prosperity (Perles Anal. 80 delusion; …);—sf. שַׁלְוִי ψ 30:7 … abbreviated from שלותי)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0598e8f9b40ec03d",
+     "pt_antes": "c0c9d75d54c854f5",
+     "pt_depois": "06289ca2652a58b4",
+     "links": 0
+    },
+    {
+     "o": 10231,
+     "r": "C",
+     "nota": "forma siríaca lida: ܡܶܢ ܫܶܠܝ",
+     "edicoes": [
+      {
+       "de": "ܡܶܢ ܣܒܶܠܝ",
+       "para": "ܡܶܢ ܫܶܠܝ",
+       "por": "o livro traz ܫܶܠܝ"
+      }
+     ],
+     "fonte": [
+      "'ܡܶܢ ܣܒܶܠܝ' por 'ܡܶܢ ܫܶܠܝ'"
+     ],
+     "escaner": {
+      "pagina": 1017,
+      "leitura": "cf. ܡܶܢ ܫܶܠܝ lit. out of quiet",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "75a75caa41094922",
+     "pt_antes": "8b7e9d5c313dc3ab",
+     "pt_depois": "b7ac964e0848e5c0",
+     "links": 17
+    },
+    {
+     "o": 10257,
+     "r": "C",
+     "nota": "o sinal é †, sem citação perdida; corrigido אַחֲרֵי",
+     "edicoes": [
+      {
+       "de": "etc. ψ <b>b.</b>",
+       "para": "etc. †<b>b.</b>",
+       "por": "o livro traz †"
+      },
+      {
+       "de": "אַהֲרֵי",
+       "para": "אַחֲרֵי",
+       "por": "o livro traz ח"
+      }
+     ],
+     "fonte": [
+      "'ψ b.' por '†b.'",
+      "'אַהֲרֵי' por 'אַחֲרֵי' em 1 K 14:9"
+     ],
+     "escaner": {
+      "pagina": 1021,
+      "leitura": "Is 2:20, etc. †b. c. acc. pers.; adiante, אַחֲרֵי גַוֶּךָ 1 K 14:9",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "72b8fa75ab4ee799",
+     "pt_antes": "13068818808e3eaa",
+     "pt_depois": "05740f57060d3da5",
+     "links": 122
+    },
+    {
+     "o": 10312,
+     "r": "C",
+     "nota": "etimologia: ושׁם, ስም, volume xli e sigla Kö",
+     "edicoes": [
+      {
+       "de": "ZMG xii (1887)",
+       "para": "ZMG xli (1887)",
+       "por": "o livro traz xli"
+      },
+      {
+       "de": "ושּׁם",
+       "para": "ושׁם",
+       "por": "o livro não traz daguesh"
+      },
+      {
+       "de": "Köii^{. 1. 104}",
+       "para": "Kö^{ii. 1. 104}",
+       "por": "sobrescrito do livro"
+      },
+      {
+       "de": "ስmም",
+       "para": "ስም",
+       "por": "forma etíope do livro"
+      }
+     ],
+     "fonte": [
+      "'ZMG xii' por 'xli'",
+      "'ושּׁם' por 'ושׁם'",
+      "'Köii' por 'Kö ii'",
+      "letra latina 'm' intrusa na forma etíope 'ስmም'"
+     ],
+     "escaner": {
+      "pagina": 1027,
+      "leitura": "Ba ZMG xli (1887), 635; Lag BN 160 ושׁם, sem daguesh; Kö ii. 1. 104; Eth. ስም",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9eb58c0da006f811",
+     "pt_antes": "c2d1690f5f8aa0d2",
+     "pt_depois": "7c7756b2324d79d3",
+     "links": 220
+    },
+    {
+     "o": 10330,
+     "r": "C",
+     "nota": "o próprio livro traz Gn 1:19 (P), conservado; volume corrigido",
+     "edicoes": [
+      {
+       "de": "ZMG xiii (1888)",
+       "para": "ZMG xlii (1888)",
+       "por": "o livro traz xlii"
+      }
+     ],
+     "fonte": [
+      "o próprio livro traz Gn 1:19 (P), versículo sem עוֹף; o lema está em 1:20, 26, 28 e 30, sem prova de qual se pretendia",
+      "'ZMG xiii' por 'xlii'"
+     ],
+     "escaner": {
+      "pagina": 1029,
+      "leitura": "עוֹף הַשּׁ׳ Gn 2:19 (J), 1:19 (P) + (עוֹף 1); antes, Ba ZMG xlii (1888)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "07bf486772c64f95",
+     "pt_antes": "c9bb197f0b9bb8d6",
+     "pt_depois": "5860587a6a62e0da",
+     "links": 177
+    },
+    {
+     "o": 10339,
+     "r": "C",
+     "nota": "ordem imperativo–imperfeito restabelecida; '3 ms.' é do próprio livro",
+     "edicoes": [
+      {
+       "de": "וַיִּשְׁמְטוּהָ (ו final por ditografia) שִׁמְטוּהָו",
+       "para": "שִׁמְטוּהָו (ו final por ditografia) וַיִּשְׁמְטוּהָ",
+       "por": "ordem de leitura do livro, da direita para a esquerda"
+      }
+     ],
+     "fonte": [
+      "formas hebraicas de 2 K 9:33 em ordem invertida",
+      "o próprio livro traz 'Impf. 3 ms.', embora a forma seja 3 mpl."
+     ],
+     "escaner": {
+      "pagina": 1030,
+      "leitura": "Imv. mpl. sf. + Impf. 3 ms. sf. שִׁמְטוּהָו (final ו dittogr.) וַיִּשְׁמְטוּהָ, lido da direita para a esquerda",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e9634dc0b9588045",
+     "pt_antes": "d5ccd2cd3277a809",
+     "pt_depois": "c987a5809a460d11",
+     "links": 9
+    }
+   ]
+  }
+ ]
+}

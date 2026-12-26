@@ -1,0 +1,287 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L162",
+   "quando": "2026-12-25T06:25:13+00:00",
+   "resultado": {
+    "C": 8,
+    "P": 3,
+    "A": 1
+   },
+   "artigos": [
+    {
+     "o": 4223,
+     "r": "C",
+     "nota": "espaço árabe e 'protestations' corrigidos; Dt 29:18 não traz ישׁ",
+     "edicoes": [
+      {
+       "de": "[com سirregular]",
+       "para": "[com س irregular]",
+       "por": "faltava espaço entre a letra árabe e a palavra"
+      },
+      {
+       "de": "Em perguntas ou protestos, יֵשׁ",
+       "para": "Em perguntas ou asseverações, יֵשׁ",
+       "por": "protestations = declarações solenes, não protestos"
+      }
+     ],
+     "fonte": [
+      "'proposes as a subst.' por prop. (= propriamente)",
+      "Dt 29 'v 18': o segundo ישׁ (פֶּן־יֵשׁ בָּכֶם שֹׁרֶשׁ) está em 29:17 no texto hebraico; 29:18 não traz ישׁ"
+     ],
+     "impresso": "Em 2a, conferir o número depois de Dt 29:17 פן ישׁ בכם אישׁ (a fonte digital traz v 18).",
+     "fonte_sha": "834f07c796f83678",
+     "pt_antes": "a2c8acf7db5669f6",
+     "pt_depois": "b244e6485735a2b8",
+     "links": 107
+    },
+    {
+     "o": 4290,
+     "r": "P",
+     "nota": "glosas da acepção 1 perdidas: a fonte traz só o algarismo 3",
+     "fonte": [
+      "'1. 3 antith. הר(ים)': glosa perdida, substituída por 3",
+      "'elevated plateau or 3 between the Arnon and Heshbon': glosa perdida, substituída por 3"
+     ],
+     "impresso": "Acepção 1: ler as glosas em itálico no lugar dos dois algarismos 3 (antes de 'antith.' e depois de 'elevated plateau or').",
+     "fonte_sha": "b8f18e428c394697",
+     "pt_antes": "c637d4d9703b2f39",
+     "pt_depois": "c637d4d9703b2f39",
+     "links": 26
+    },
+    {
+     "o": 4298,
+     "r": "P",
+     "nota": "glosa da acepção a perdida (2); יְתַד הָאֹהֶל está em Jz 4:21, não 4:22",
+     "fonte": [
+      "'a. 2 Ju 5:26': glosa perdida, substituída por 2",
+      "יְתַד הָאֹהֶל v 22: a expressão está em Jz 4:21; 4:22 traz só הַיָּתֵד"
+     ],
+     "impresso": "Acepção a: ler a glosa no lugar do algarismo 2 e conferir a ordem de Ju 4:21, יְתַד הָאֹהֶל e v 22.",
+     "fonte_sha": "184bcf264ce173a4",
+     "pt_antes": "0dd1162e555e3e2f",
+     "pt_depois": "0dd1162e555e3e2f",
+     "links": 34
+    },
+    {
+     "o": 4306,
+     "r": "P",
+     "nota": "glosa do verbo árabe وَتَنَ perdida, restou o algarismo 2",
+     "fonte": [
+      "'Arabic وَتَنَ 2, especially of water': glosa do verbo perdida, substituída por 2"
+     ],
+     "impresso": "Ler a glosa inglesa do árabe وَتَنَ, no lugar do algarismo 2, antes de 'especially of water'.",
+     "fonte_sha": "c3a5a103f32cdce7",
+     "pt_antes": "e38b94efec5587de",
+     "pt_depois": "e38b94efec5587de",
+     "links": 0
+    },
+    {
+     "o": 4307,
+     "r": "C",
+     "nota": "Jr 5:15 partido em dois links; 'perene' supre glosa perdida (3)",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Jeremiah 5:15",
+       "tipo": "partida",
+       "por": "'Je 5' e '15' são uma só citação; Jr 5:15 traz גּוֹי אֵיתָן הוּא"
+      }
+     ],
+     "fonte": [
+      "'1. 3 (opp. אַכְזָב)' e 'an 3 wādy': glosa perdida, substituída por 3; a tradução traz 'perene', conforme o cabeçalho",
+      "parêntese aberto em '(in form, an elative' sem fechamento"
+     ],
+     "impresso": "Acepção 1: ler a glosa no lugar dos dois algarismos 3 (antes de 'opp. אַכְזָב' e em 'an … wādy').",
+     "fonte_sha": "4f364aad3dbc30b0",
+     "pt_antes": "66db526623412d7b",
+     "pt_depois": "66db526623412d7b",
+     "links": 21
+    },
+    {
+     "o": 4342,
+     "r": "C",
+     "nota": "1 Cr 27:32 emendado para 27:23; 11 irmãos não é citação",
+     "edicoes": [
+      {
+       "de": "(Dioscorides)",
+       "para": "(Dioscórides)",
+       "por": "nome na forma portuguesa"
+      },
+      {
+       "de": "We^{Skizzen iii.173 f.}",
+       "para": "We^{Skizzen iii.173 s.}",
+       "por": "abreviação inglesa f. não traduzida"
+      }
+     ],
+     "refs": [
+      {
+       "n": 15,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'= 11 brethren' é o número de irmãos, não versículo"
+      },
+      {
+       "n": 31,
+       "alvo": "I Chronicles 27:23",
+       "tipo": "emenda",
+       "por": "27:23 traz לְהַרְבּוֹת אֶת־יִשְׂרָאֵל כְּכוֹכְבֵי הַשָּׁמָיִם; 27:32 não trata de estrelas"
+      }
+     ],
+     "fonte": [
+      "1 Ch 27:32 por 27:23",
+      "כּוֹכְבֵּי נִשְׁכּוֹ por כּוֹכְבֵי נִשְׁפּוֹ (Jó 3:9)"
+     ],
+     "fonte_sha": "2307e1153c5ce4a9",
+     "pt_antes": "fe5652513658fceb",
+     "pt_depois": "08a8baed946bb283",
+     "links": 46
+    },
+    {
+     "o": 4344,
+     "r": "C",
+     "nota": "'Ex 9' e '18:24' são Êx 9:18 e 9:24, granizo",
+     "refs": [
+      {
+       "n": 37,
+       "alvo": "Exodus 9:18",
+       "tipo": "partida",
+       "por": "citação Ex 9:18, 24 partida; 9:18 traz בָּרָד כָּבֵד מְאֹד"
+      },
+      {
+       "n": 38,
+       "alvo": "Exodus 9:24",
+       "tipo": "partida",
+       "por": "9:24 traz o granizo כָּבֵד מְאֹד; 18:24 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "'Ex 9 18:24' por Ex 9:18, 24",
+      "כַּעַם por כַּעַס (Pv 27:3)"
+     ],
+     "fonte_sha": "55e1b97099cd7d05",
+     "pt_antes": "dac5ad8b5e7b1f1a",
+     "pt_depois": "dac5ad8b5e7b1f1a",
+     "links": 46
+    },
+    {
+     "o": 4348,
+     "r": "C",
+     "nota": "Nm 2:6 é 20:6 e Sl 26:1 é Pv 26:1",
+     "refs": [
+      {
+       "n": 72,
+       "alvo": "Numbers 20:6",
+       "tipo": "emenda",
+       "por": "20:6 traz וַיֵּרָא כְבוֹד־יְהוָה אֲלֵיהֶם; 2:6 é censo"
+      },
+      {
+       "n": 144,
+       "alvo": "Proverbs 26:1",
+       "tipo": "emenda",
+       "por": "Pv 26:1 traz לֹא־נָאוֶה לִכְסִיל כָּבוֹד, a ideia citada"
+      }
+     ],
+     "fonte": [
+      "Nu 2:6 por 20:6",
+      "Ps 26:1 por Pr 26:1",
+      "עֹשֶׁר וְכָכוֹד por וְכָבוֹד",
+      "כ׳ לאישׂ por לאישׁ (Pv 20:3)"
+     ],
+     "fonte_sha": "00a400b630c1959f",
+     "pt_antes": "4e10330bf8eecc92",
+     "pt_depois": "4e10330bf8eecc92",
+     "links": 204
+    },
+    {
+     "o": 4361,
+     "r": "C",
+     "nota": "'Is 1' é Is¹, parte de Isaías; 17:22 inexistente, é 17:12",
+     "edicoes": [
+      {
+       "de": "17.22 e ‹3›",
+       "para": "17.12 e ‹3›",
+       "por": "Is 17:22 não existe; מַיִם כַּבִּירִים está em Is 17:12"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is¹ = primeira parte de Isaías; Is 1 não traz o lema, que está em Is 10, 16, 17 e 28"
+      }
+     ],
+     "fonte": [
+      "Is 17:22 por 17:12",
+      "'Is 1' por Is¹"
+     ],
+     "fonte_sha": "fd2f9d3e8f234ec3",
+     "pt_antes": "fd3711ea7c77dad2",
+     "pt_depois": "df532c1cf2d946d5",
+     "links": 10
+    },
+    {
+     "o": 4382,
+     "r": "C",
+     "nota": "'Job 15' e '24' são Jó 15:24, onde está כידור",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Job 15:24",
+       "tipo": "partida",
+       "por": "citação Jó 15:24 partida em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "Job 15:24",
+       "tipo": "partida",
+       "por": "Jó 15:24 traz כִּידוֹר"
+      }
+     ],
+     "fonte": [
+      "'fish down' por rush/dash down; a tradução traz o sentido"
+     ],
+     "fonte_sha": "9e47781805095165",
+     "pt_antes": "b1028764e4bf685a",
+     "pt_depois": "b1028764e4bf685a",
+     "links": 2
+    },
+    {
+     "o": 4386,
+     "r": "A",
+     "nota": "1 Rs 5:25 e Êx 20:22 trazem כה; três acepções e fórmulas conferem",
+     "fonte_sha": "ea740768aafc9e15",
+     "pt_antes": "11a4a22addc33b89",
+     "pt_depois": "11a4a22addc33b89",
+     "links": 51
+    },
+    {
+     "o": 4393,
+     "r": "C",
+     "nota": "1 Rs 3:2 é 4:2, Zadoque הַכֹּהֵן; 442 links alinhados",
+     "refs": [
+      {
+       "n": 123,
+       "alvo": "I Kings 4:2",
+       "tipo": "emenda",
+       "por": "4:2 traz בֶן־צָדוֹק הַכֹּהֵן, única ocorrência restante em 1 Rs; 3:2 não fala de sacerdote"
+      }
+     ],
+     "fonte": [
+      "1 K 3:2 por 4:2",
+      "Abimelech por Ahimelech, sacerdote em Nobe (1 Sm 21:2)",
+      "הנהנים por הכהנים (2 Rs 12)",
+      "מֶאֶהָיו por מֵאֶחָיו (Lv 21:10)",
+      "הַמָּשִׁיהַ por הַמָּשִׁיחַ (Lv 4:3)"
+     ],
+     "fonte_sha": "c7e2dfc0208d0575",
+     "pt_antes": "928e3fb07480292c",
+     "pt_depois": "928e3fb07480292c",
+     "links": 442
+    }
+   ]
+  }
+ ]
+}

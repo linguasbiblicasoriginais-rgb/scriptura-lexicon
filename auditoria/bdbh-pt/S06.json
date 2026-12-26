@@ -1,0 +1,309 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-S06",
+   "quando": "2026-12-25T01:26:03+00:00",
+   "resultado": {
+    "C": 17
+   },
+   "artigos": [
+    {
+     "o": 2559,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: זוֹ",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, זוֹ",
+       "tipo": "lexico",
+       "por": "2570 é só remissão à p. 262; o pronome está em זוֹ"
+      }
+     ],
+     "fonte_sha": "35f4be5ac3b96ead",
+     "pt_antes": "2c4f7ed22154bb25",
+     "pt_depois": "2c4f7ed22154bb25",
+     "links": 10
+    },
+    {
+     "o": 2606,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: מזר²",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, מזר²",
+       "tipo": "lexico",
+       "por": "Ob 7 é tratado em II. מָזוֹר, sob II. מזר"
+      }
+     ],
+     "fonte_sha": "7fb350eafd85e850",
+     "pt_antes": "424906e22ac61b18",
+     "pt_depois": "424906e22ac61b18",
+     "links": 7
+    },
+    {
+     "o": 2625,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: זוּר²",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, זוּר²",
+       "tipo": "lexico",
+       "por": "só o II. traz a forma זִיר no lema: [זוּר, זִיר]"
+      }
+     ],
+     "fonte_sha": "6ad88b42647e7b25",
+     "pt_antes": "11006607396c9650",
+     "pt_depois": "11006607396c9650",
+     "links": 1
+    },
+    {
+     "o": 2873,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: יֶ֫רַח, אֱלוּל",
+     "refs": [
+      {
+       "n": 73,
+       "alvo": "BDB, יֶ֫רַח",
+       "tipo": "lexico",
+       "por": "יֶרַח ימים é o substantivo \"mês\", não a raiz"
+      },
+      {
+       "n": 118,
+       "alvo": "BDB, אֱלוּל",
+       "tipo": "lexico",
+       "por": "sexto mês, Ne 6:15: I. אֱלוּל"
+      }
+     ],
+     "fonte_sha": "07e674070a2f9e70",
+     "pt_antes": "7869881969b8a85c",
+     "pt_depois": "7869881969b8a85c",
+     "links": 175
+    },
+    {
+     "o": 2897,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חַח",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "BDB, חַח",
+       "tipo": "lexico",
+       "por": "2996 é só remissão; \"gancho, argola\" está em חַח"
+      }
+     ],
+     "fonte_sha": "e740e0ef0638aae4",
+     "pt_antes": "e7eb25bf2b00dd05",
+     "pt_depois": "e7eb25bf2b00dd05",
+     "links": 19
+    },
+    {
+     "o": 2937,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חוּר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חוּר",
+       "tipo": "lexico",
+       "por": "\"cf. i. חוּר\": substantivo \"white stuff\", não o verbo"
+      }
+     ],
+     "fonte_sha": "d300cb3757ceb97d",
+     "pt_antes": "f0ada499852cfb1b",
+     "pt_depois": "f0ada499852cfb1b",
+     "links": 2
+    },
+    {
+     "o": 2994,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: רִמּוֹן³",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רִמּוֹן³",
+       "tipo": "lexico",
+       "por": "בְּנֵי רִמּוֹן de 2 S 4:2 é o nome de pessoa III. רִמּוֹן"
+      }
+     ],
+     "fonte_sha": "835616affbe10195",
+     "pt_antes": "d8e2c52d03611784",
+     "pt_depois": "d8e2c52d03611784",
+     "links": 7
+    },
+    {
+     "o": 3019,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חָיָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חָיָה",
+       "tipo": "lexico",
+       "por": "\"v. sub חיה\" remete ao verbo/raiz, não ao substantivo"
+      }
+     ],
+     "fonte_sha": "75d7ae0ce64b0244",
+     "pt_antes": "8ff107a52cb7078b",
+     "pt_depois": "8ff107a52cb7078b",
+     "links": 1
+    },
+    {
+     "o": 3054,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חֵל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חֵל",
+       "tipo": "lexico",
+       "por": "a forma חֵיל está no lema חֵל, חֵיל; não é o topônimo חֵילָם"
+      }
+     ],
+     "fonte_sha": "aaecb1f754886b98",
+     "pt_antes": "6f8f708a77c92333",
+     "pt_depois": "6f8f708a77c92333",
+     "links": 2
+    },
+    {
+     "o": 3079,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חָלָה²",
+     "refs": [
+      {
+       "n": 87,
+       "alvo": "BDB, חָלָה²",
+       "tipo": "lexico",
+       "por": "texto diz II. חלה; as outras formas do Piel estão ali"
+      }
+     ],
+     "fonte_sha": "ecec240b7e97c31b",
+     "pt_antes": "e7d3d4b83c201a1c",
+     "pt_depois": "e7d3d4b83c201a1c",
+     "links": 106
+    },
+    {
+     "o": 3083,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חָלָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חָלָה",
+       "tipo": "lexico",
+       "por": "\"sickness\", 2 K 8:29: I. חָלָה, estar doente"
+      }
+     ],
+     "fonte_sha": "f8dfc0572d52c394",
+     "pt_antes": "680ea4a1d67a7a1b",
+     "pt_depois": "680ea4a1d67a7a1b",
+     "links": 3
+    },
+    {
+     "o": 3096,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חוּל",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, חוּל",
+       "tipo": "lexico",
+       "por": "Pr 26:10 מְחוֹלֵל é tratado em I. חוּל, Poʿlel"
+      }
+     ],
+     "fonte_sha": "d4dcf36091ef1ae9",
+     "pt_antes": "50b5ab772bc79b5a",
+     "pt_depois": "50b5ab772bc79b5a",
+     "links": 9
+    },
+    {
+     "o": 3103,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חֹל²",
+     "refs": [
+      {
+       "n": 101,
+       "alvo": "BDB, חֹל²",
+       "tipo": "lexico",
+       "por": "3055 é só remissão; \"commonness\" está no substantivo חֹל"
+      }
+     ],
+     "fonte_sha": "b08f45252685b245",
+     "pt_antes": "8d98704d1c12e0d8",
+     "pt_depois": "8d98704d1c12e0d8",
+     "links": 187
+    },
+    {
+     "o": 3152,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: כְּנַ֫עַן",
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "BDB, כְּנַ֫עַן",
+       "tipo": "lexico",
+       "por": "Canaã como terra e povo: I. כְּנַעַן, não \"mercador\""
+      }
+     ],
+     "fonte_sha": "84f96ddaae679dc4",
+     "pt_antes": "1b3f6782cdf8e543",
+     "pt_depois": "1b3f6782cdf8e543",
+     "links": 20
+    },
+    {
+     "o": 3159,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חֵמָה²",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חֵמָה²",
+       "tipo": "lexico",
+       "por": "\"sub יחם\": חֵמָה furor, que registra a forma חֵמָא"
+      }
+     ],
+     "fonte_sha": "e78436a652af5981",
+     "pt_antes": "b8494f8ca2ede3ff",
+     "pt_depois": "b8494f8ca2ede3ff",
+     "links": 2
+    },
+    {
+     "o": 3170,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: פָּרַץ",
+     "refs": [
+      {
+       "n": 95,
+       "alvo": "BDB, פָּרַץ",
+       "tipo": "lexico",
+       "por": "verbo \"abrir brecha\" com acusativo: I. פָּרַץ"
+      }
+     ],
+     "fonte_sha": "145d1dd24b2b1aa4",
+     "pt_antes": "594b74b9c2d38177",
+     "pt_depois": "594b74b9c2d38177",
+     "links": 126
+    },
+    {
+     "o": 3203,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo: חָמֵץ",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חָמֵץ",
+       "tipo": "lexico",
+       "por": "texto diz I. חמץ, infinitivo: verbo \"ser azedo\""
+      }
+     ],
+     "fonte_sha": "b14c42a844b341fe",
+     "pt_antes": "2f8a679a86c53316",
+     "pt_depois": "2f8a679a86c53316",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

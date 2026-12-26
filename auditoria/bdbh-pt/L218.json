@@ -1,0 +1,655 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L218",
+   "quando": "2026-12-25T16:21:19+00:00",
+   "resultado": {
+    "A": 62,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 9555,
+     "r": "A",
+     "nota": "usos 2a–f, críticas EV/Ges/Di e refs herdadas de Êx, Dt e 1 Rs conferem",
+     "fonte": [
+      "תִּשָּׁאַרְנָח por תִּשָּׁאַרְנָה (Êx 8.5)"
+     ],
+     "fonte_sha": "5513a03e5b027258",
+     "pt_antes": "cba539076655e718",
+     "pt_depois": "cba539076655e718",
+     "links": 85
+    },
+    {
+     "o": 9556,
+     "r": "A",
+     "nota": "RV, 𝔊 λάγανον e siglas P/iguais conferem",
+     "fonte_sha": "ce33fe4b6a29dcd2",
+     "pt_antes": "70a7b28e45e73049",
+     "pt_depois": "70a7b28e45e73049",
+     "links": 8
+    },
+    {
+     "o": 9557,
+     "r": "A",
+     "nota": "Juízes 4.22 e paralelos de Cantares conferem",
+     "fonte_sha": "e2ebdf8f1d00f36e",
+     "pt_antes": "1f74df76b6826f49",
+     "pt_depois": "1f74df76b6826f49",
+     "links": 5
+    },
+    {
+     "o": 9558,
+     "r": "A",
+     "nota": "remissão abre II. יָרַק, \"cuspir\"; Lv 15.8 confere",
+     "fonte_sha": "fdb91cc5593d1dab",
+     "pt_antes": "a9af82a22f0b26d6",
+     "pt_depois": "a9af82a22f0b26d6",
+     "links": 2
+    },
+    {
+     "o": 9559,
+     "r": "A",
+     "nota": "desprezo em Is/Jó e idioma de Jó 7.19 conferem",
+     "fonte_sha": "4fe47af1a9260f63",
+     "pt_antes": "f3d7bacd970858d0",
+     "pt_depois": "f3d7bacd970858d0",
+     "links": 3
+    },
+    {
+     "o": 9560,
+     "r": "A",
+     "nota": "duplicata de הַיַּרְקוֹן e omissão em 𝔊/Benn conferem",
+     "fonte_sha": "2d12600f716075db",
+     "pt_antes": "97dc6c926a52ab21",
+     "pt_depois": "97dc6c926a52ab21",
+     "links": 1
+    },
+    {
+     "o": 9561,
+     "r": "A",
+     "nota": "formas gregas e identificação com Tiberíades conferem",
+     "fonte_sha": "58a12b586ee9d4b9",
+     "pt_antes": "60edec32a848e1ad",
+     "pt_depois": "60edec32a848e1ad",
+     "links": 1
+    },
+    {
+     "o": 9562,
+     "r": "C",
+     "nota": "remissão abria רוֹשׁ \"veneno\"; corrigida para רוּשׁ \"ser pobre\"",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רוּשׁ",
+       "tipo": "lexico",
+       "por": "רָשׁ 'pobre' pertence ao verbo רוּשׁ; רוֹשׁ é 'veneno'"
+      }
+     ],
+     "fonte_sha": "e26955ce6e2be4fe",
+     "pt_antes": "f633933eeb478a2b",
+     "pt_depois": "f633933eeb478a2b",
+     "links": 1
+    },
+    {
+     "o": 9563,
+     "r": "C",
+     "nota": "רשי do aramaico antigo é verbo; demais línguas conferem",
+     "edicoes": [
+      {
+       "de": "רשי <i>causa, motivo</i>",
+       "para": "רשי <i>causar, ocasionar</i>",
+       "por": "cause, occasion são verbos, como as demais glosas da raiz"
+      }
+     ],
+     "fonte_sha": "9459d3fc4a343ee5",
+     "pt_antes": "1ac435cf854277bf",
+     "pt_depois": "9965e1c54036cd10",
+     "links": 1
+    },
+    {
+     "o": 9564,
+     "r": "A",
+     "nota": "estado construto e Ed 3.7 conferem",
+     "fonte_sha": "5873c3f6f848a905",
+     "pt_antes": "54ecbad795fb3cd5",
+     "pt_depois": "54ecbad795fb3cd5",
+     "links": 1
+    },
+    {
+     "o": 9565,
+     "r": "C",
+     "nota": "segunda remissão abria רָאשׁ \"pobre\"; corrigida para רֹאשׁ \"cabeça\"",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, רֹאשׁ",
+       "tipo": "lexico",
+       "por": "רֵאשִׁית deriva de I. רֹאשׁ 'cabeça'; רָאשׁ é 'pobre'"
+      }
+     ],
+     "fonte_sha": "d08945d0aa4c30de",
+     "pt_antes": "ba380d65e70b778d",
+     "pt_depois": "ba380d65e70b778d",
+     "links": 2
+    },
+    {
+     "o": 9566,
+     "r": "A",
+     "nota": "particípio substantivado e Dn 10.21 conferem",
+     "fonte_sha": "0fe3ae4bf0c1be7f",
+     "pt_antes": "7c1a2f5178859ffd",
+     "pt_depois": "7c1a2f5178859ffd",
+     "links": 1
+    },
+    {
+     "o": 9567,
+     "r": "A",
+     "nota": "glosas árabe, etíope e empréstimo siríaco conferem",
+     "fonte_sha": "69d1b2e8ca563c5f",
+     "pt_antes": "10630870799cdc62",
+     "pt_depois": "10630870799cdc62",
+     "links": 0
+    },
+    {
+     "o": 9568,
+     "r": "A",
+     "nota": "contagens nos Salmos, Co/𝔊 e três acepções conferem",
+     "fonte_sha": "96e12948b28740a2",
+     "pt_antes": "a41a8c30cf4e8533",
+     "pt_depois": "a41a8c30cf4e8533",
+     "links": 104
+    },
+    {
+     "o": 9569,
+     "r": "A",
+     "nota": "versículos curtos de Is 58 e Mq 6 e notas Co/Toy conferem",
+     "fonte_sha": "b39334cc8be64150",
+     "pt_antes": "247f1acb337df8cc",
+     "pt_depois": "247f1acb337df8cc",
+     "links": 35
+    },
+    {
+     "o": 9570,
+     "r": "A",
+     "nota": "divisão Qal/Hifil, acepções e emenda de 1 Sm 14.47 conferem",
+     "fonte": [
+      "falta '1 pl.' antes de רָשָׁ֑עְנוּ"
+     ],
+     "fonte_sha": "c442e8c3394999b9",
+     "pt_antes": "bd0b8b97b49989f9",
+     "pt_depois": "bd0b8b97b49989f9",
+     "links": 50
+    },
+    {
+     "o": 9571,
+     "r": "A",
+     "nota": "três acepções, Edom e supressão de Co conferem",
+     "fonte_sha": "6df75022610e696b",
+     "pt_antes": "f1f8d9b9b7e92fab",
+     "pt_depois": "f1f8d9b9b7e92fab",
+     "links": 18
+    },
+    {
+     "o": 9572,
+     "r": "A",
+     "nota": "glosa sobre Atalia em 2 Cr 24.7 confere",
+     "fonte_sha": "b92e0663d8d34326",
+     "pt_antes": "24dd2fd6b2bbef41",
+     "pt_depois": "24dd2fd6b2bbef41",
+     "links": 1
+    },
+    {
+     "o": 9573,
+     "r": "A",
+     "nota": "remissão a Cusã-Risataim confere",
+     "fonte_sha": "20f252ac12643d98",
+     "pt_antes": "75e1692167fc120d",
+     "pt_depois": "75e1692167fc120d",
+     "links": 1
+    },
+    {
+     "o": 9574,
+     "r": "A",
+     "nota": "samaritano, divindade רשף e bibliografia conferem",
+     "fonte_sha": "6b70aa9b539e5eae",
+     "pt_antes": "538013b41765323f",
+     "pt_depois": "538013b41765323f",
+     "links": 1
+    },
+    {
+     "o": 9575,
+     "r": "A",
+     "nota": "Ct 8.6, faíscas e flechas do arco conferem",
+     "fonte_sha": "50410fc4c49c3fe0",
+     "pt_antes": "1370886ba922cb67",
+     "pt_depois": "1370886ba922cb67",
+     "links": 12
+    },
+    {
+     "o": 9576,
+     "r": "A",
+     "nota": "nome em Efraim e três formas gregas conferem",
+     "fonte_sha": "72d3969540c29b8e",
+     "pt_antes": "3f564e6f8b3a403e",
+     "pt_depois": "3f564e6f8b3a403e",
+     "links": 1
+    },
+    {
+     "o": 9577,
+     "r": "A",
+     "nota": "Poel e Pual, com siríaco, conferem",
+     "fonte_sha": "2b936c77ea69073c",
+     "pt_antes": "884f46bd684f8ecc",
+     "pt_depois": "884f46bd684f8ecc",
+     "links": 2
+    },
+    {
+     "o": 9578,
+     "r": "A",
+     "nota": "remissão a ירשׁ confere",
+     "fonte_sha": "0659f12375d138ce",
+     "pt_antes": "6320abfd507a3bef",
+     "pt_depois": "6320abfd507a3bef",
+     "links": 1
+    },
+    {
+     "o": 9579,
+     "r": "A",
+     "nota": "Piel, Pual, Hifil e Eclo 43.3 conferem",
+     "fonte_sha": "cb959603acf86099",
+     "pt_antes": "aef25cd90b82da08",
+     "pt_depois": "aef25cd90b82da08",
+     "links": 4
+    },
+    {
+     "o": 9580,
+     "r": "A",
+     "nota": "acusativo cognato e emenda נְתָחֶיהָ conferem com Ez 24.4,6",
+     "fonte_sha": "61df434570d5763e",
+     "pt_antes": "a069f8d634449964",
+     "pt_depois": "a069f8d634449964",
+     "links": 3
+    },
+    {
+     "o": 9581,
+     "r": "A",
+     "nota": "imperativo de Mq 1.13 e glosa árabe conferem",
+     "fonte_sha": "4ff2de373fcdcb63",
+     "pt_antes": "5d8438698607c27c",
+     "pt_depois": "5d8438698607c27c",
+     "links": 1
+    },
+    {
+     "o": 9582,
+     "r": "A",
+     "nota": "Ketiv/Qere de 1 Rs 19.4 e bibliografia conferem",
+     "fonte_sha": "4b84ff3d80329014",
+     "pt_antes": "3b0f79dfaa741b0f",
+     "pt_depois": "3b0f79dfaa741b0f",
+     "links": 5
+    },
+    {
+     "o": 9583,
+     "r": "A",
+     "nota": "estação de Nm 33 e formas gregas conferem",
+     "fonte_sha": "3eb6afca57b34754",
+     "pt_antes": "246a93ffb139408c",
+     "pt_depois": "246a93ffb139408c",
+     "links": 2
+    },
+    {
+     "o": 9584,
+     "r": "A",
+     "nota": "Na 3.10 e emenda יִנָּתֵק em Ec 12.6 conferem",
+     "fonte_sha": "55e49ca6c43bd7bb",
+     "pt_antes": "3e6987e98122e0ea",
+     "pt_depois": "3e6987e98122e0ea",
+     "links": 2
+    },
+    {
+     "o": 9585,
+     "r": "A",
+     "nota": "interrogação e Is 40.19 conferem",
+     "fonte_sha": "70707947c1be1404",
+     "pt_antes": "0f58b180a4585afa",
+     "pt_depois": "0f58b180a4585afa",
+     "links": 1
+    },
+    {
+     "o": 9586,
+     "r": "A",
+     "nota": "conjeturas de Co e Krae e Qere de 1 Rs 6.21 conferem",
+     "fonte_sha": "7b21fe3aeb247322",
+     "pt_antes": "92b2b101fd8af769",
+     "pt_depois": "92b2b101fd8af769",
+     "links": 2
+    },
+    {
+     "o": 9587,
+     "r": "A",
+     "nota": "remissão ao verbete anterior confere",
+     "fonte_sha": "85e2653cad380ef0",
+     "pt_antes": "ba7d3b4a4624edfa",
+     "pt_depois": "ba7d3b4a4624edfa",
+     "links": 0
+    },
+    {
+     "o": 9588,
+     "r": "A",
+     "nota": "línguas e remissão a רטט conferem",
+     "fonte_sha": "f4ff200e63def4f8",
+     "pt_antes": "5af6d7bd43351111",
+     "pt_depois": "5af6d7bd43351111",
+     "links": 1
+    },
+    {
+     "o": 9589,
+     "r": "A",
+     "nota": "três interpretações de Os 13.1 conferem",
+     "fonte_sha": "596d838115d9a43c",
+     "pt_antes": "7ca90f57b0b41249",
+     "pt_depois": "7ca90f57b0b41249",
+     "links": 1
+    },
+    {
+     "o": 9590,
+     "r": "A",
+     "nota": "número da letra e remissão a שׁ conferem",
+     "fonte_sha": "c904538b4683b7ad",
+     "pt_antes": "7123b722b285811a",
+     "pt_depois": "7123b722b285811a",
+     "links": 0
+    },
+    {
+     "o": 9591,
+     "r": "A",
+     "nota": "formas pós-bíblicas e aramaica de fermento conferem",
+     "fonte_sha": "0bb503ab410dc0f3",
+     "pt_antes": "58df21b4c7c8edb5",
+     "pt_depois": "58df21b4c7c8edb5",
+     "links": 0
+    },
+    {
+     "o": 9592,
+     "r": "A",
+     "nota": "fontes J, D e P conferem",
+     "fonte_sha": "8bea7d2b9eb391df",
+     "pt_antes": "70bdc5d0029ff482",
+     "pt_depois": "70bdc5d0029ff482",
+     "links": 6
+    },
+    {
+     "o": 9593,
+     "r": "A",
+     "nota": "remissão a נָשָׂא confere",
+     "fonte_sha": "e60d05cdb1f36761",
+     "pt_antes": "4e916024d6c020ee",
+     "pt_depois": "4e916024d6c020ee",
+     "links": 1
+    },
+    {
+     "o": 9594,
+     "r": "A",
+     "nota": "remissão ao verbo שִׂיב confere",
+     "fonte_sha": "dc3162f60d81cddc",
+     "pt_antes": "2e2d05b09f754b6a",
+     "pt_depois": "2e2d05b09f754b6a",
+     "links": 1
+    },
+    {
+     "o": 9595,
+     "r": "A",
+     "nota": "glosas árabe, siríaca e assíria conferem",
+     "fonte_sha": "00a2d9f856d4100e",
+     "pt_antes": "2667512cc1457d90",
+     "pt_depois": "2667512cc1457d90",
+     "links": 0
+    },
+    {
+     "o": 9596,
+     "r": "A",
+     "nota": "glosa e 2 Sm 18.9 conferem",
+     "fonte_sha": "6b14c763ae80c1ae",
+     "pt_antes": "34d24edbb63a0d5b",
+     "pt_depois": "34d24edbb63a0d5b",
+     "links": 1
+    },
+    {
+     "o": 9597,
+     "r": "A",
+     "nota": "treliça, colunas e armadilha conferem; parêntese aberto como na fonte",
+     "fonte": [
+      "'abs. ר׳' por שׂ׳, abreviação do lema",
+      "'(crpt., (cf. Kit Benz)' com parêntese sem fechar"
+     ],
+     "fonte_sha": "7264b45e05f2f369",
+     "pt_antes": "5f8e03ada0ab9bd6",
+     "pt_depois": "5f8e03ada0ab9bd6",
+     "links": 15
+    },
+    {
+     "o": 9598,
+     "r": "A",
+     "nota": "remissão a שְׂבָכָה confere",
+     "fonte_sha": "d555c2e84999399a",
+     "pt_antes": "97daa569177c739b",
+     "pt_depois": "97daa569177c739b",
+     "links": 1
+    },
+    {
+     "o": 9599,
+     "r": "A",
+     "nota": "formas Sebã/Sibma e nota de Jerônimo conferem",
+     "fonte_sha": "4d26ea450ccff2a5",
+     "pt_antes": "20cf7d77924cfa44",
+     "pt_depois": "20cf7d77924cfa44",
+     "links": 7
+    },
+    {
+     "o": 9600,
+     "r": "A",
+     "nota": "troncos, regências e todas as citações herdadas conferem",
+     "fonte_sha": "5e5c0049b48c4cee",
+     "pt_antes": "1478a958f95d97de",
+     "pt_depois": "1478a958f95d97de",
+     "links": 102
+    },
+    {
+     "o": 9601,
+     "r": "A",
+     "nota": "formas, siglas P/H e Dt 23.25 conferem",
+     "fonte": [
+      "construto שׂבַע sem a vogal holem"
+     ],
+     "fonte_sha": "15b5c04198f117cb",
+     "pt_antes": "c0e3ec825a72af9f",
+     "pt_depois": "c0e3ec825a72af9f",
+     "links": 13
+    },
+    {
+     "o": 9602,
+     "r": "A",
+     "nota": "alimento, pecado de Sodoma e desejo carnal conferem",
+     "fonte_sha": "20d4b419db6ba7af",
+     "pt_antes": "94adc38b3950ea09",
+     "pt_depois": "94adc38b3950ea09",
+     "links": 9
+    },
+    {
+     "o": 9603,
+     "r": "A",
+     "nota": "versículos de Gn 41 e Ec 5.11 conferem",
+     "fonte_sha": "be6eebce1b2941df",
+     "pt_antes": "649ce0e54046dcc0",
+     "pt_depois": "649ce0e54046dcc0",
+     "links": 9
+    },
+    {
+     "o": 9604,
+     "r": "A",
+     "nota": "\"satisfeito de dias\" e mau sentido em Jó conferem",
+     "fonte_sha": "0f0a07f8aad23972",
+     "pt_antes": "6d227d3521168316",
+     "pt_depois": "6d227d3521168316",
+     "links": 15
+    },
+    {
+     "o": 9605,
+     "r": "A",
+     "nota": "variante שֹׁבֵר, Massorá e juízos de improbabilidade conferem",
+     "fonte_sha": "bffac3563908ba1e",
+     "pt_antes": "c0ee919365f5ad2e",
+     "pt_depois": "c0ee919365f5ad2e",
+     "links": 2
+    },
+    {
+     "o": 9606,
+     "r": "C",
+     "nota": "\"2 fpl.\" é segunda pessoa, não citação; pessoa restituída",
+     "edicoes": [
+      {
+       "de": "‹6› feminino plural תְּשַׂבֵּרְנָה",
+       "para": "‹6›.ª pessoa feminina plural תְּשַׂבֵּרְנָה",
+       "por": "2 fpl. = 2.ª pessoa feminina plural; o 2 é a pessoa"
+      }
+     ],
+     "fonte": [
+      "'2 fpl.' com o 2 marcado como citação (Sl 104.2)"
+     ],
+     "fonte_sha": "6b7d6bef3185c820",
+     "pt_antes": "adbf7a9ff26e5c92",
+     "pt_depois": "5449720f75ff60cf",
+     "links": 13
+    },
+    {
+     "o": 9607,
+     "r": "A",
+     "nota": "sufixos e dois salmos conferem",
+     "fonte_sha": "c82c4adcfe95527c",
+     "pt_antes": "dc58077a19efaef7",
+     "pt_depois": "dc58077a19efaef7",
+     "links": 2
+    },
+    {
+     "o": 9608,
+     "r": "A",
+     "nota": "crítica a van d. H. e metaplasmo em Jó 8.11 conferem",
+     "fonte_sha": "5fb03dabd5720c7a",
+     "pt_antes": "194ce44a33fc2494",
+     "pt_depois": "194ce44a33fc2494",
+     "links": 5
+    },
+    {
+     "o": 9609,
+     "r": "A",
+     "nota": "absoluto e construto em Jó conferem",
+     "fonte_sha": "db5166718fd73998",
+     "pt_antes": "da44a1aee4b13161",
+     "pt_depois": "da44a1aee4b13161",
+     "links": 2
+    },
+    {
+     "o": 9610,
+     "r": "A",
+     "nota": "cinco troncos e regências com מִן e עַל conferem",
+     "fonte_sha": "b0bbd36e4f83a8a6",
+     "pt_antes": "1cbbc436b6437d8a",
+     "pt_depois": "1cbbc436b6437d8a",
+     "links": 29
+    },
+    {
+     "o": 9611,
+     "r": "A",
+     "nota": "Ketiv/Qere, omissão de 𝔊L e dois homens conferem",
+     "fonte_sha": "430903e07e772c0c",
+     "pt_antes": "86a41312c5faab99",
+     "pt_depois": "86a41312c5faab99",
+     "links": 3
+    },
+    {
+     "o": 9612,
+     "r": "A",
+     "nota": "sentido literal e figurado, com salmos, conferem",
+     "fonte_sha": "09951cf7590014d8",
+     "pt_antes": "e8ed643941f96355",
+     "pt_depois": "e8ed643941f96355",
+     "links": 18
+    },
+    {
+     "o": 9613,
+     "r": "A",
+     "nota": "remissões a II. קִיר e I. מִשְׂגָּב conferem",
+     "fonte_sha": "5f94e1c729ec77a2",
+     "pt_antes": "82d8cd987383803d",
+     "pt_depois": "82d8cd987383803d",
+     "links": 3
+    },
+    {
+     "o": 9614,
+     "r": "A",
+     "nota": "paralelo com שׂגא e Hifil do Sl 73.12 conferem",
+     "fonte_sha": "27ab82da6ce14c58",
+     "pt_antes": "a80ff03740e395ac",
+     "pt_depois": "a80ff03740e395ac",
+     "links": 5
+    },
+    {
+     "o": 9615,
+     "r": "A",
+     "nota": "remissão a שְׂגוּב confere",
+     "fonte_sha": "b66a68b79d3a8423",
+     "pt_antes": "b7be8c802c838817",
+     "pt_depois": "b7be8c802c838817",
+     "links": 1
+    },
+    {
+     "o": 9616,
+     "r": "A",
+     "nota": "remissão a II. סוּג confere",
+     "fonte_sha": "28399bab3163cb4d",
+     "pt_antes": "ac40ca6b50fcf019",
+     "pt_depois": "ac40ca6b50fcf019",
+     "links": 1
+    },
+    {
+     "o": 9617,
+     "r": "A",
+     "nota": "Eclo marginal, assírio e três passagens conferem",
+     "fonte_sha": "2f35c534b49eb147",
+     "pt_antes": "c9ccb742f2b06375",
+     "pt_depois": "c9ccb742f2b06375",
+     "links": 3
+    },
+    {
+     "o": 9618,
+     "r": "A",
+     "nota": "\"propõe\" é verbo de We, correto; 𝔊 e Di conferem",
+     "fonte_sha": "ffc419df6579a15c",
+     "pt_antes": "48c24bc60996654e",
+     "pt_depois": "48c24bc60996654e",
+     "links": 3
+    },
+    {
+     "o": 9619,
+     "r": "A",
+     "nota": "assírio, bibliografia e Eclo 40.22 conferem",
+     "fonte_sha": "cfa4d2755d1788e5",
+     "pt_antes": "98cb096761046031",
+     "pt_depois": "98cb096761046031",
+     "links": 2
+    },
+    {
+     "o": 9620,
+     "r": "A",
+     "nota": "quatro acepções conferem; Sl 98.7 é paralelo de תֵּבֵל",
+     "fonte_sha": "730aed32e37c2e64",
+     "pt_antes": "8cf7d9c0eaa2b7d2",
+     "pt_depois": "8cf7d9c0eaa2b7d2",
+     "links": 17
+    }
+   ]
+  }
+ ]
+}

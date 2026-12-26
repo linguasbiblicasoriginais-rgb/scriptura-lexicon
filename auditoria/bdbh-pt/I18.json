@@ -1,0 +1,476 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I18",
+   "quando": "2026-12-26T02:29:35+00:00",
+   "resultado": {
+    "A": 3,
+    "C": 13
+   },
+   "artigos": [
+    {
+     "o": 6942,
+     "r": "A",
+     "nota": "o livro traz mesmo Jos 24:4; o erro é do próprio BDB",
+     "fonte": [
+      "Jos 24:4 (erro do próprio livro; עֵבֶר ocorre em 24:2-3)"
+     ],
+     "escaner": {
+      "pagina": 719,
+      "leitura": "O livro traz “cstr. Jos 24⁴ +”; o número é do próprio BDB, embora עֵבֶר esteja em Jos 24:2-3.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9b755e9af6ce5add",
+     "pt_antes": "f7c1f2c7a627d85a",
+     "pt_depois": "f7c1f2c7a627d85a",
+     "links": 105
+    },
+    {
+     "o": 6953,
+     "r": "C",
+     "nota": "Jr 14:4: leitura de Du restituída pelos Addenda",
+     "edicoes": [
+      {
+       "de": "הָאֲדָמָה חַתּוּ וְעֹבְדֵר Du",
+       "para": "וְעֹבְדֵי הָאֲדָמָה חַתּוּ Du",
+       "por": "o impresso traz וְעֹבְדֵי, no início da leitura"
+      }
+     ],
+     "fonte": [
+      "“הָאֲדָמָה חַתּוּ וְעֹבְדֵר” por “וְעֹבְדֵי הָאֲדָמָה חַתּוּ”"
+     ],
+     "escaner": {
+      "pagina": 721,
+      "leitura": "A leitura está nos Addenda (p. 1125, 721a): “Je 14⁴ < rd. וְעֹבְדֵי הָאֲדָמָה חַתּוּ Du, cf. 𝔊”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "442f2b4de032cb03",
+     "pt_antes": "339b0335de53c4de",
+     "pt_depois": "881be2a3493f129f",
+     "links": 47
+    },
+    {
+     "o": 7031,
+     "r": "C",
+     "nota": "variante dos códices é לַעֲזֹר, com zain",
+     "edicoes": [
+      {
+       "de": "לַעֲוֹר",
+       "para": "לַעֲזֹר",
+       "por": "o impresso traz zain"
+      },
+      {
+       "de": "‹5›. van d. H.",
+       "para": "‹5›, van d. H.",
+       "por": "vírgula no impresso"
+      }
+     ],
+     "fonte": [
+      "לַעֲוֹר por לַעֲזֹר"
+     ],
+     "escaner": {
+      "pagina": 727,
+      "leitura": "O livro traz “but < Codd. לַעֲזֹר (cf. v¹⁸·²²·²³, van d. H. v¹⁷·²¹·²²)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b60b81ec0131087f",
+     "pt_antes": "ac58e38654077b33",
+     "pt_depois": "b51963da61fae953",
+     "links": 12
+    },
+    {
+     "o": 7066,
+     "r": "C",
+     "nota": "2 c sem subitens d e e; paralelo de Ez 9:9 é חמס",
+     "edicoes": [
+      {
+       "de": "‖ חמם ‹154›",
+       "para": "‖ חמס ‹154›",
+       "por": "o impresso traz sâmeque"
+      },
+      {
+       "de": "<b>d.</b>  חוללתי",
+       "para": "c. חוללתי",
+       "por": "“c.” (com), não subitem d"
+      },
+      {
+       "de": "<b>e.</b>  גָּוַע",
+       "para": "c. גָּוַע",
+       "por": "“c.” (com), não subitem e"
+      }
+     ],
+     "fonte": [
+      "חמם por חמס",
+      "“c.” (com) lido como subitens d. e e."
+     ],
+     "escaner": {
+      "pagina": 731,
+      "leitura": "O livro traz “‖ חמס Ez 9⁹” e “c. as a condition, בע׳: c. חוללתי … ; c. גָּוַע expire … ; c. מות die”, em que “c.” é “com”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b92ee534d4961dc2",
+     "pt_antes": "3082dfa2a8057a78",
+     "pt_depois": "7603e126a9cd30a9",
+     "links": 248
+    },
+    {
+     "o": 7072,
+     "r": "C",
+     "nota": "“rd. prob.” antes de מְעוֹזִי; parêntese e forma de Is 27:5",
+     "edicoes": [
+      {
+       "de": "leia-se propriamente מְעוֹזִי",
+       "para": "leia-se provavelmente מְעוֹזִי",
+       "por": "o impresso traz “prob.”"
+      },
+      {
+       "de": "(no v. ‹17› (Che",
+       "para": "(no v. ‹17› Che",
+       "por": "parêntese inexistente no impresso"
+      },
+      {
+       "de": "בְּמָעֻוִּי",
+       "para": "בְּמָעֻזִּי",
+       "por": "o impresso traz zain"
+      }
+     ],
+     "fonte": [
+      "“proposes” por “prob.”",
+      "בְּמָעֻוִּי por בְּמָעֻזִּי",
+      "ψ 31:5 na forma מָעוּזִּי: o livro imprime 31³, mas a forma está em 31:5; link mantido"
+     ],
+     "escaner": {
+      "pagina": 731,
+      "leitura": "O livro traz “(rd. prob. מְעוֹזִי, etc.)”; na p. 732, “(in v¹⁴ Che prop. מְחוֹזְכֶם your city)” e “יַחֲזֵק בְּמָעֻזִּי”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "23181b6927f863da",
+     "pt_antes": "5f0ba1d98fe96dfe",
+     "pt_depois": "889ca1f221e25c40",
+     "links": 49
+    },
+    {
+     "o": 7144,
+     "r": "C",
+     "nota": "árabe com zāy na etimologia",
+     "edicoes": [
+      {
+       "de": "عَرَبَ",
+       "para": "عَزَبَ",
+       "por": "o impresso traz zāy"
+      }
+     ],
+     "fonte": [
+      "عَرَبَ por عَزَبَ"
+     ],
+     "escaner": {
+      "pagina": 736,
+      "leitura": "O livro traz “Ar. عَزَبَ be remote, absent, depart”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "585fe419af2b246e",
+     "pt_antes": "8c148cc4f74ec17a",
+     "pt_depois": "b2f7a0907692442c",
+     "links": 171
+    },
+    {
+     "o": 7153,
+     "r": "A",
+     "nota": "“was t. border” = “era a fronteira”",
+     "fonte": [
+      "“was times border” por “was t. (= the) border”"
+     ],
+     "escaner": {
+      "pagina": 738,
+      "leitura": "O livro traz “Yaʿzer was t. border”, em que “t.” é “the”; a tradução confere.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "029856a165098c52",
+     "pt_antes": "f6344bf5c08ae924",
+     "pt_depois": "f6344bf5c08ae924",
+     "links": 33
+    },
+    {
+     "o": 7175,
+     "r": "C",
+     "nota": "duas formas siríacas de “anel” com ܩ",
+     "edicoes": [
+      {
+       "de": "ܥܶܙܘܬܳܐ, ܥܶܙܰܘܬܳܐ",
+       "para": "ܥܶܙܩܬܳܐ, ܥܶܙܰܩܬܳܐ",
+       "por": "o impresso traz qof"
+      },
+      {
+       "de": "مِعْزَقَةٌ etíope",
+       "para": "مِعْزَقَةٌ; etíope",
+       "por": "ponto e vírgula no impresso"
+      }
+     ],
+     "fonte": [
+      "ܘ por ܩ nas duas formas siríacas"
+     ],
+     "escaner": {
+      "pagina": 740,
+      "leitura": "O livro traz “Aram. עִזְקְתָא, ܥܶܙܩܬܳܐ, ܥܶܙܰܩܬܳܐ ring” e “مِعْزَقَةٌ; Eth.”.",
+      "situacao": "CONFERIDO"
+     },
+     "resumo": "† [עָזַק] v. cavar ao redor; Piel: cavar cuidadosamente ao redor (da vinha), Is 5:2.",
+     "fonte_sha": "7fb34cb01c4e7c04",
+     "pt_antes": "32ae0d7e8fbbbe9b",
+     "pt_depois": "48d3551dd4e68874",
+     "links": 1
+    },
+    {
+     "o": 7200,
+     "r": "C",
+     "nota": "Jó 21:24 com מָֽלְאוּ",
+     "edicoes": [
+      {
+       "de": "טָֽלְאוּ",
+       "para": "מָֽלְאוּ",
+       "por": "o impresso traz mem"
+      }
+     ],
+     "fonte": [
+      "טָֽלְאוּ por מָֽלְאוּ"
+     ],
+     "escaner": {
+      "pagina": 742,
+      "leitura": "O livro traz “עֲטִינָיו מָֽלְאוּ חָלָב Jb 21²⁴”.",
+      "situacao": "CONFERIDO"
+     },
+     "resumo": "† [עֲטִין] s. [m.] provavelmente balde, vasilha; Jó 21:24, “seus baldes estão cheios de leite”.",
+     "fonte_sha": "2cd60b141a2e7401",
+     "pt_antes": "1ef3b4b8e687cd4e",
+     "pt_depois": "3386f65f59be0e5c",
+     "links": 1
+    },
+    {
+     "o": 7239,
+     "r": "A",
+     "nota": "grego τὴν antes de κρίσεως confirmado",
+     "escaner": {
+      "pagina": 745,
+      "leitura": "O livro traz “𝔊 τὴν πηγὴν τὴν κρίσεως”; o segundo τὴν é do próprio BDB.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "90d140cc8cd4e251",
+     "pt_antes": "b5798631f76366f2",
+     "pt_depois": "b5798631f76366f2",
+     "links": 1
+    },
+    {
+     "o": 7241,
+     "r": "C",
+     "nota": "Ne 11:29: parêntese de abertura antes de A",
+     "edicoes": [
+      {
+       "de": "‹1› A (εν)",
+       "para": "‹1› (A (εν)",
+       "por": "parêntese de abertura do impresso"
+      }
+     ],
+     "fonte": [
+      "falta o parêntese de abertura antes de A"
+     ],
+     "escaner": {
+      "pagina": 745,
+      "leitura": "O livro traz “Ne 11²⁹ (A (εν)Ρεμμιον), prob. = III. עַיִן 2”, sem 𝔊.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "82b60feefa22a4ae",
+     "pt_antes": "bae66bdd464dd0f1",
+     "pt_depois": "ad7028732db95701",
+     "links": 3
+    },
+    {
+     "o": 7293,
+     "r": "C",
+     "nota": "formas com parênteses e “leva” (מס) restituídas",
+     "edicoes": [
+      {
+       "de": "ם(ן־ה)מדבר",
+       "para": "מ(ן־ה)מדבר",
+       "por": "mem inicial no impresso"
+      },
+      {
+       "de": "הַפַּחַת (תּוֹךְ)םִ",
+       "para": "מִ(תּוֹךְ) הַפַּחַת",
+       "por": "ordem e letra do impresso"
+      },
+      {
+       "de": "(הַ)שָּׁיִם",
+       "para": "(הַ)שָּׁמַיִם",
+       "por": "falta o mem"
+      },
+      {
+       "de": "םִ(ן הַ)בּוֹר",
+       "para": "מִ(ן הַ)בּוֹר",
+       "por": "mem inicial no impresso"
+      },
+      {
+       "de": "הע׳מַם",
+       "para": "הע׳ מַס",
+       "por": "o impresso traz sâmeque"
+      },
+      {
+       "de": "למם",
+       "para": "למס",
+       "por": "o impresso traz sâmeque"
+      },
+      {
+       "de": "(cf; <b>Qal 10</b>",
+       "para": "(cf. <b>Qal 10</b>",
+       "por": "ponto no impresso"
+      }
+     ],
+     "fonte": [
+      "הַפַּחַת (תּוֹךְ)םִ por מִ(תּוֹךְ) הַפַּחַת",
+      "(הַ)שָּׁיִם por (הַ)שָּׁמַיִם",
+      "הע׳מַם e למם por הע׳ מַס e למס",
+      "“c. כן” é do próprio livro, por “c. מן”"
+     ],
+     "escaner": {
+      "pagina": 748,
+      "leitura": "O livro traz מ(ן־ה)מדבר, מִ(תּוֹךְ) הַפַּחַת e (הַ)שָּׁמַיִם; na p. 749, “c. כן: †מִ(ן הַ)בּוֹר”, “הע׳ מַס raise a levy” e “למס”. O “כן” é erro do próprio livro (por מן).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b343b9660c43e210",
+     "pt_antes": "4b7a0ef6bf59ec4d",
+     "pt_depois": "e47e2943b63d2468",
+     "links": 467
+    },
+    {
+     "o": 7305,
+     "r": "C",
+     "nota": "remissão “b a, b α”; sentidos de 2 c são (a) e (b)",
+     "edicoes": [
+      {
+       "de": "<b>b</b><i>a, ba</i>",
+       "para": "<b>b</b> <i>a, b</i> α",
+       "por": "o segundo sinal é alfa"
+      },
+      {
+       "de": "(<b>a</b>): (α) ‹59›",
+       "para": "(<b>a</b>): (<i>a</i>) ‹59›",
+       "por": "a itálico, par de (b)"
+      },
+      {
+       "de": "זעשׂה",
+       "para": "ועשׂה",
+       "por": "o impresso traz vav"
+      }
+     ],
+     "fonte": [
+      "“b a, ba” por “b a, b α”",
+      "“(α)” por “(a)” no início de 2 c",
+      "זעשׂה por ועשׂה"
+     ],
+     "escaner": {
+      "pagina": 752,
+      "leitura": "O livro traz “2 Ch 34⁴: v. b a, b α. (b) metaph.”; na p. 751, “(a) Ex 25²⁰” com a itálico, par de (b), e “ועשׂה פרי למ׳”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4def2c73cbd6ffd2",
+     "pt_antes": "799f09ce1938cbf0",
+     "pt_depois": "70c5b49ee76c6926",
+     "links": 110
+    },
+    {
+     "o": 7310,
+     "r": "C",
+     "nota": "“quase = עַד” e Sl 50:5 עֲלֵי זָבַח",
+     "edicoes": [
+      {
+       "de": "עֲלֵי זָ֑נַח",
+       "para": "עֲלֵי זָ֑בַח",
+       "por": "o impresso traz bet"
+      },
+      {
+       "de": "(quase = עַל) ‹937›",
+       "para": "(quase = עַד) ‹937›",
+       "por": "o impresso traz dálet"
+      }
+     ],
+     "fonte": [
+      "זָ֑נַח por זָ֑בַח",
+      "“nearly = עַל” por “nearly = עַד”"
+     ],
+     "escaner": {
+      "pagina": 757,
+      "leitura": "O livro traz “as far as, unto (nearly = עַד) Gn 49¹³”; na p. 754, “ψ 50⁵ עֲלֵי זָ֑בַח׃ upon, with sacrifice”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a4124c03d1ecb04e",
+     "pt_antes": "9f8c430b5a595375",
+     "pt_depois": "fd143963616b2a70",
+     "links": 1306
+    },
+    {
+     "o": 7314,
+     "r": "C",
+     "nota": "Sl 68:5 com לְפָנָיו",
+     "edicoes": [
+      {
+       "de": "לְכָּנָיו",
+       "para": "לְפָנָיו",
+       "por": "o impresso traz pe"
+      }
+     ],
+     "fonte": [
+      "לְכָּנָיו por לְפָנָיו"
+     ],
+     "escaner": {
+      "pagina": 759,
+      "leitura": "O livro traz “ע׳ לְפָנָיו 68⁵”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c4a00519af0ac19f",
+     "pt_antes": "96e2a486b8622c53",
+     "pt_depois": "ebc7e04dce97eaa7",
+     "links": 25
+    },
+    {
+     "o": 7376,
+     "r": "C",
+     "nota": "Saul: “+ 9 vezes 1 S 14, 28:18”",
+     "edicoes": [
+      {
+       "de": "+ vezes ‹16›",
+       "para": "+ 9 vezes ‹16›",
+       "por": "número perdido, restituído do impresso"
+      }
+     ],
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "I Samuel 14",
+       "tipo": "emenda",
+       "por": "o livro cita só o capítulo; “28” é o capítulo da citação seguinte"
+      },
+      {
+       "n": 17,
+       "alvo": "I Samuel 28:18",
+       "tipo": "contexto",
+       "por": "o livro traz 28:18; עמלק está nesse versículo"
+      }
+     ],
+     "fonte": [
+      "“+ times 1 S 14:28, 18” por “+ 9 t. 1 S 14, 28:18”",
+      "“1 S 14” é do próprio livro; as nove ocorrências estão em 1 S 15"
+     ],
+     "escaner": {
+      "pagina": 766,
+      "leitura": "O livro traz “defeated by Saul 1 S 14⁴⁸ 15² + 9 t. 1 S 14, 28¹⁸, and by David 30¹⁸”; o “14” é do próprio livro (as ocorrências estão no cap. 15).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c0c4897da9f321cb",
+     "pt_antes": "161af0537d4eb306",
+     "pt_depois": "1ba2921aad6cde49",
+     "links": 28
+    }
+   ]
+  }
+ ]
+}

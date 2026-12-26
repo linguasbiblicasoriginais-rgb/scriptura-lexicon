@@ -1,0 +1,342 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L059",
+   "quando": "2026-12-24T19:11:20+00:00",
+   "resultado": {
+    "A": 21,
+    "C": 4,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2440,
+     "r": "A",
+     "nota": "formas com prefixo do § 8 e versículos conferem; salto de 4 para 6 é da fonte",
+     "fonte": [
+      "«לַחֻמִי» no § 2c por לַחְמִי (Jó 6:7; o § 6a traz a forma certa)",
+      "«read perhaps וַהֲמָה … (or זָֽהֲמָה)», mas a raiz indicada é זהם: a primeira forma parece ter perdido o ז (זִהֲמָה)"
+     ],
+     "impresso": "§ 2c, emenda a Jó 6:7: ler a primeira forma proposta, antes de «(ou זָֽהֲמָה)»; a fonte digital traz וַהֲמָה",
+     "fonte_sha": "34bbac187b409c0a",
+     "pt_antes": "9678d7cec1a96142",
+     "pt_depois": "9678d7cec1a96142",
+     "links": 165
+    },
+    {
+     "o": 2441,
+     "r": "A",
+     "nota": "cinco sentidos do Qal, sujeitos (נפש, מעים, גלים) e paralelos conferem",
+     "fonte": [
+      "«פתתי שׁערים» por פתחי שׁערים (Pv 1:21)"
+     ],
+     "fonte_sha": "3df538e295b8145b",
+     "pt_antes": "aae4fd24b9dd06ff",
+     "pt_depois": "aae4fd24b9dd06ff",
+     "links": 55
+    },
+    {
+     "o": 2442,
+     "r": "C",
+     "nota": "Ez 32:30 não traz הֲמוֹנֶיהָ; a forma está em 32:20",
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "Ezekiel 32:20",
+       "tipo": "emenda",
+       "por": "32:20 traz וְכָל־הֲמוֹנֶיהָ, única ocorrência da forma em Ezequiel; 32:30 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "Ez 32:30 por 32:20 em הֲמוֹנֶיהָ",
+      "«הַמוֹנָהּ» por הֲמוֹנָהּ (Is 5:14)",
+      "«הֲמַוֹן» por הֲמוֹן na citação de 2 Cr 11:23"
+     ],
+     "fonte_sha": "985c1fc3b5e8beec",
+     "pt_antes": "eddc951fe5d013a9",
+     "pt_depois": "eddc951fe5d013a9",
+     "links": 109
+    },
+    {
+     "o": 2443,
+     "r": "A",
+     "nota": "classe, glosas e הֶמְיַת נְבָלֶיךָ em Is 14:11 conferem",
+     "fonte_sha": "1e94f60da349add1",
+     "pt_antes": "39ca63c2b16dc685",
+     "pt_depois": "39ca63c2b16dc685",
+     "links": 1
+    },
+    {
+     "o": 2444,
+     "r": "A",
+     "nota": "derrota de Gogue e emenda de Co (וגמר המונו) conferem",
+     "fonte_sha": "20c88b8b91cf6303",
+     "pt_antes": "9d7192b6206280cf",
+     "pt_depois": "9d7192b6206280cf",
+     "links": 2
+    },
+    {
+     "o": 2445,
+     "r": "A",
+     "nota": "glosas do árabe هَمَلَ, com olho e céu, conferem",
+     "fonte_sha": "4d25c9c618a675f9",
+     "pt_antes": "78e2af6bf614e331",
+     "pt_depois": "78e2af6bf614e331",
+     "links": 0
+    },
+    {
+     "o": 2446,
+     "r": "A",
+     "nota": "dúvidas (?) mantidas; vento em Jr 11:16 e asas em Ez 1:24 conferem",
+     "fonte_sha": "b8fb9f1af62bce32",
+     "pt_antes": "3b76b6c5697f2a8d",
+     "pt_depois": "3b76b6c5697f2a8d",
+     "links": 2
+    },
+    {
+     "o": 2447,
+     "r": "C",
+     "nota": "הֲמָמָם está em 2 Cr 15:6, não em 15:16",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "II Chronicles 15:6",
+       "tipo": "emenda",
+       "por": "15:6 traz הֲמָמָם בְּכָל־צָרָה, citado certo no sentido 2; 15:16 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "2 Ch 15:16 por 15:6 em הֲמָמָם"
+     ],
+     "fonte_sha": "5f61325fb9f377d7",
+     "pt_antes": "fdc13b549ceee31e",
+     "pt_depois": "fdc13b549ceee31e",
+     "links": 29
+    },
+    {
+     "o": 2448,
+     "r": "A",
+     "nota": "filho de Seir, formas gregas e variante הֵימָם de Gn 36:22 conferem",
+     "fonte_sha": "7adb724021874cf1",
+     "pt_antes": "e5127c64e8cd1e89",
+     "pt_depois": "e5127c64e8cd1e89",
+     "links": 2
+    },
+    {
+     "o": 2449,
+     "r": "A",
+     "nota": "leituras de Sm, Ew e Bö Co Da em Ez 5:7 conferem",
+     "fonte_sha": "0a1d7ed5b64e7ad5",
+     "pt_antes": "4a9a15d1dfcb7b76",
+     "pt_depois": "4a9a15d1dfcb7b76",
+     "links": 1
+    },
+    {
+     "o": 2450,
+     "r": "A",
+     "nota": "etimologia elamita de Jen e 53 ocorrências em Ester conferem",
+     "fonte_sha": "28425bb6dd33c5a6",
+     "pt_antes": "0b73add5b3e35563",
+     "pt_depois": "0b73add5b3e35563",
+     "links": 1
+    },
+    {
+     "o": 2451,
+     "r": "A",
+     "nota": "raiz do seguinte, com sentido duvidoso, confere",
+     "fonte_sha": "77d428b069fb7b14",
+     "pt_antes": "c2e8cd4a05cac139",
+     "pt_depois": "c2e8cd4a05cac139",
+     "links": 0
+    },
+    {
+     "o": 2452,
+     "r": "A",
+     "nota": "הֲמָסִים em Is 64:1 e siglas De Che Di RV conferem",
+     "fonte_sha": "109c199881c9fac9",
+     "pt_antes": "a7e842a1090e01f1",
+     "pt_depois": "a7e842a1090e01f1",
+     "links": 1
+    },
+    {
+     "o": 2453,
+     "r": "A",
+     "nota": "árabe هَمَرَ «derramar, verter» confere",
+     "fonte_sha": "ec2e68d2833ff0e7",
+     "pt_antes": "c584d0c5818440d5",
+     "pt_depois": "c584d0c5818440d5",
+     "links": 0
+    },
+    {
+     "o": 2454,
+     "r": "C",
+     "nota": "«proposes» é prop. = propriamente",
+     "edicoes": [
+      {
+       "de": "(propõe <i>lugar de águas correntes;</i>",
+       "para": "(propriamente <i>lugar de águas correntes;</i>",
+       "por": "prop. = propriamente: dá o sentido próprio do termo; não há autor que proponha"
+      }
+     ],
+     "fonte": [
+      "«proposes» por prop. («properly»)"
+     ],
+     "fonte_sha": "566ce1a386c656b6",
+     "pt_antes": "47d064ba1e0a9790",
+     "pt_depois": "37fcfa98d50be6eb",
+     "links": 3
+    },
+    {
+     "o": 2455,
+     "r": "A",
+     "nota": "pronome feminino e remissão a הֵמָּה 8 d conferem",
+     "fonte_sha": "834e4c6c8536b45e",
+     "pt_antes": "7fac7255df32a89c",
+     "pt_depois": "7fac7255df32a89c",
+     "links": 1
+    },
+    {
+     "o": 2456,
+     "r": "P",
+     "nota": "Lv 10:8 não traz הֵן; 10:18 e 10:19 trazem, sem prova de qual",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías; Isaías 2 não traz הֵן"
+      },
+      {
+       "n": 46,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías (23 vezes); seguem 40:15 a 50:11 e Isaías 2 não traz הֵן"
+      }
+     ],
+     "fonte": [
+      "Lv 10:8 no § b: o versículo não traz הֵן; candidatos 10:18 e 10:19",
+      "«Is 2» duas vezes por Is²"
+     ],
+     "impresso": "§ b, partícula hipotética, entre Êx 4:1 e Lv 25:20: ler o versículo de Levítico 10 (a fonte digital traz 10:8)",
+     "fonte_sha": "0a5be1bab804382d",
+     "pt_antes": "69c723a38b1fcb04",
+     "pt_depois": "69c723a38b1fcb04",
+     "links": 75
+    },
+    {
+     "o": 2457,
+     "r": "C",
+     "nota": "Is 6:8 ligado a 2 Samuel; imperativo plural em 1 Sm 12:3; siglas de livro duplicadas",
+     "edicoes": [
+      {
+       "de": "<i>eis-me aqui</i>, responde contra mim",
+       "para": "<i>eis-me aqui</i>, respondei contra mim",
+       "por": "עֲנוּ é imperativo plural: Samuel fala a todo o Israel"
+      },
+      {
+       "de": "‹67› Is, ‹68›",
+       "para": "‹67› ‹68›",
+       "por": "o link passa a gerar «Is 6.8»; a sigla solta ficaria repetida"
+      },
+      {
+       "de": "†ψ‹23›",
+       "para": "†‹23›",
+       "por": "o link já gera «Sl 139.8»; o ψ solto repetia o livro"
+      }
+     ],
+     "refs": [
+      {
+       "n": 68,
+       "alvo": "Isaiah 6:8",
+       "tipo": "contexto",
+       "por": "Is 6:8 traz הִנְנִי שְׁלָחֵנִי e a fonte escreve «Is, 6:8»; 2 Sm 6:8 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "«Is, 6:8» com o livro fora do link, ligado a 2 Samuel"
+     ],
+     "fonte_sha": "1c487797e6e8afa4",
+     "pt_antes": "b107ac153826e973",
+     "pt_depois": "503cfdfba7ef0c96",
+     "links": 178
+    },
+    {
+     "o": 2458,
+     "r": "A",
+     "nota": "«propriamente» já traduz prop.; usos de lugar e tempo e עֲדֶנָה conferem",
+     "fonte": [
+      "«proposes lo hitherwards!» por prop. («properly»)"
+     ],
+     "fonte_sha": "c827540c59b9d928",
+     "pt_antes": "b6ef9c039e43d6bf",
+     "pt_depois": "b6ef9c039e43d6bf",
+     "links": 37
+    },
+    {
+     "o": 2459,
+     "r": "A",
+     "nota": "pronome feminino plural e remissão a הֵמָּה conferem",
+     "fonte_sha": "8f8a5375b8611d12",
+     "pt_antes": "cbf0c6b019ab2b42",
+     "pt_depois": "cbf0c6b019ab2b42",
+     "links": 1
+    },
+    {
+     "o": 2460,
+     "r": "A",
+     "nota": "remissão a נוח confere",
+     "fonte_sha": "ce9de38e11bf369a",
+     "pt_antes": "0f0779e2811d0945",
+     "pt_depois": "0f0779e2811d0945",
+     "links": 1
+    },
+    {
+     "o": 2461,
+     "r": "A",
+     "nota": "formas gregas, limites de Js 15:8 e 18:16 e Gehinnom conferem",
+     "fonte_sha": "f840daf604924bac",
+     "pt_antes": "42fb9d39aadd2148",
+     "pt_depois": "42fb9d39aadd2148",
+     "links": 21
+    },
+    {
+     "o": 2462,
+     "r": "A",
+     "nota": "Hena entre Sefarvaim e Iva; três citações conferem",
+     "fonte_sha": "2892e90843b0704f",
+     "pt_antes": "6cb6345d20d767bb",
+     "pt_depois": "6cb6345d20d767bb",
+     "links": 3
+    },
+    {
+     "o": 2463,
+     "r": "A",
+     "nota": "remissão a נוף confere",
+     "fonte_sha": "e0d399095f8228e9",
+     "pt_antes": "8c9a42491d31be81",
+     "pt_depois": "8c9a42491d31be81",
+     "links": 1
+    },
+    {
+     "o": 2464,
+     "r": "A",
+     "nota": "interjeição, plural הַסּוּ e Hifil apocopado em Nm 13:30 conferem",
+     "fonte_sha": "e2a4750402c8f241",
+     "pt_antes": "0dd90c399b8ff8d9",
+     "pt_depois": "0dd90c399b8ff8d9",
+     "links": 8
+    },
+    {
+     "o": 2465,
+     "r": "A",
+     "nota": "remissão a פוג confere",
+     "fonte_sha": "4130860218f36f63",
+     "pt_antes": "2a25738100c25aad",
+     "pt_depois": "2a25738100c25aad",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L075",
+   "quando": "2026-12-24T23:54:28+00:00",
+   "resultado": {
+    "C": 4,
+    "A": 21
+   },
+   "artigos": [
+    {
+     "o": 3002,
+     "r": "C",
+     "nota": "três links corrigidos; acepções 1–5, siglas e rituais de P conferem",
+     "refs": [
+      {
+       "n": 199,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "12 é a quantidade de bodes (צפירי חטאת שנים עשר, Ed 8.35), não versículo"
+      },
+      {
+       "n": 282,
+       "alvo": "Numbers 8:8",
+       "tipo": "emenda",
+       "por": "Nm 8.3 trata das lâmpadas; o novilho para oferta pelo pecado dos levitas está em 8.8, com 8.12"
+      },
+      {
+       "n": 318,
+       "alvo": "Leviticus 16:8",
+       "tipo": "contexto",
+       "por": "'cf. v. 8' segue Lv 16.9; as sortes para Yahweh e Azazel estão em 16.8, não em 19.8"
+      }
+     ],
+     "fonte": [
+      "'as s 1:18' por 'as Is 1:18'",
+      "'Nu 8:3' por 'Nu 8:8'",
+      "'upt on' por 'put on'"
+     ],
+     "fonte_sha": "75da83fdf333bd46",
+     "pt_antes": "a4c1ec59f38aa743",
+     "pt_depois": "a4c1ec59f38aa743",
+     "links": 351
+    },
+    {
+     "o": 3003,
+     "r": "A",
+     "nota": "Qal, Pual e o sentido duvidoso de Sl 144.12 conferem",
+     "fonte_sha": "4c7c934ecaff2895",
+     "pt_antes": "f0afac833ad61c2d",
+     "pt_depois": "f0afac833ad61c2d",
+     "links": 18
+    },
+    {
+     "o": 3004,
+     "r": "A",
+     "nota": "árabe e particípio aramaico da Peshitta em 2 Sm 13.19 conferem",
+     "fonte_sha": "6c4e5daa80fccd69",
+     "pt_antes": "05b7c48f1a9879b5",
+     "pt_depois": "05b7c48f1a9879b5",
+     "links": 1
+    },
+    {
+     "o": 3005,
+     "r": "C",
+     "nota": "q.v. remete ao comentário de De, não a verbete",
+     "edicoes": [
+      {
+       "de": "(ver respectivo verbete, e nota de Wetzt.)",
+       "para": "(que se deve consultar, bem como a nota de Wetzt.)",
+       "por": "q.v. refere-se ao autor De (Delitzsch), não a um verbete"
+      }
+     ],
+     "fonte_sha": "4ad23fafdb3cdf34",
+     "pt_antes": "ab9a27acfd8a7b9e",
+     "pt_depois": "2fefebbf13aa8271",
+     "links": 3
+    },
+    {
+     "o": 3006,
+     "r": "A",
+     "nota": "remissão a חנט confere",
+     "fonte_sha": "610b1668fa72f0af",
+     "pt_antes": "dee8afd8aa1574f3",
+     "pt_depois": "dee8afd8aa1574f3",
+     "links": 1
+    },
+    {
+     "o": 3007,
+     "r": "A",
+     "nota": "glosas árabes e aramaicas de linha, cavar e vala conferem",
+     "fonte_sha": "4013f95b1a3c210f",
+     "pt_antes": "98b01ff153ad3855",
+     "pt_depois": "98b01ff153ad3855",
+     "links": 0
+    },
+    {
+     "o": 3008,
+     "r": "A",
+     "nota": "família levítica e variantes gregas conferem; Ne 7.45 traz חטיטא",
+     "fonte_sha": "99b01a861ac4ba3e",
+     "pt_antes": "1aae59eed8c57ecc",
+     "pt_depois": "1aae59eed8c57ecc",
+     "links": 2
+    },
+    {
+     "o": 3009,
+     "r": "A",
+     "nota": "glosas do árabe خَطِلَ conferem",
+     "fonte_sha": "d5989ee33777a17a",
+     "pt_antes": "68f298409421d0f2",
+     "pt_depois": "68f298409421d0f2",
+     "links": 0
+    },
+    {
+     "o": 3010,
+     "r": "A",
+     "nota": "servos de Salomão e variantes gregas conferem; Ne 7.59 traz חטיל",
+     "fonte_sha": "9dc59af7b9f07a75",
+     "pt_antes": "2e94d56e57cbfd09",
+     "pt_depois": "2e94d56e57cbfd09",
+     "links": 2
+    },
+    {
+     "o": 3011,
+     "r": "A",
+     "nota": "cabresto, focinho e tradução de Is 48.9 conferem",
+     "fonte_sha": "aac9cd2f0a28cfae",
+     "pt_antes": "88ca29bb1dd6a85b",
+     "pt_depois": "88ca29bb1dd6a85b",
+     "links": 2
+    },
+    {
+     "o": 3012,
+     "r": "A",
+     "nota": "assírio taḫṭîpu, Jz 21.21 e as duas formas de Sl 10.9 conferem",
+     "fonte_sha": "dce5f6c476726c20",
+     "pt_antes": "c9c72b464e9402bb",
+     "pt_depois": "c9c72b464e9402bb",
+     "links": 3
+    },
+    {
+     "o": 3013,
+     "r": "A",
+     "nota": "netineus e variantes gregas conferem; Ne 7.56 traz חטיפא",
+     "fonte_sha": "a96c405eab4f695d",
+     "pt_antes": "40dcf9293e94d426",
+     "pt_depois": "40dcf9293e94d426",
+     "links": 2
+    },
+    {
+     "o": 3014,
+     "r": "A",
+     "nota": "2 Rs 9.2 é o lugar comentado por Schrader; cognatos conferem",
+     "fonte_sha": "b0a2a8b7d86cf8f2",
+     "pt_antes": "17df8056a9b2c3e8",
+     "pt_depois": "17df8056a9b2c3e8",
+     "links": 1
+    },
+    {
+     "o": 3015,
+     "r": "A",
+     "nota": "absoluto em Is 11.1 e construto em Pv 14.3 conferem",
+     "fonte_sha": "bc48c519100c1093",
+     "pt_antes": "4bcee08eec397253",
+     "pt_depois": "4bcee08eec397253",
+     "links": 2
+    },
+    {
+     "o": 3016,
+     "r": "A",
+     "nota": "dupla remissão a חטאת e חטא confere",
+     "fonte_sha": "20f52edf0b176616",
+     "pt_antes": "fb26059a6ea3f27f",
+     "pt_depois": "fb26059a6ea3f27f",
+     "links": 2
+    },
+    {
+     "o": 3017,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido confere",
+     "fonte_sha": "64d22ea4a0c2ff62",
+     "pt_antes": "19f121733a762404",
+     "pt_depois": "19f121733a762404",
+     "links": 0
+    },
+    {
+     "o": 3018,
+     "r": "A",
+     "nota": "três homônimos, omissão de B e nabateu חטישו conferem",
+     "fonte_sha": "03c9a85ee61d8087",
+     "pt_antes": "add2be32492b9759",
+     "pt_depois": "add2be32492b9759",
+     "links": 5
+    },
+    {
+     "o": 3019,
+     "r": "A",
+     "nota": "remissão de חַי e חִיאֵל a חיה confere",
+     "fonte_sha": "75d7ae0ce64b0244",
+     "pt_antes": "8ff107a52cb7078b",
+     "pt_depois": "8ff107a52cb7078b",
+     "links": 1
+    },
+    {
+     "o": 3020,
+     "r": "A",
+     "nota": "remissão a חוד confere",
+     "fonte_sha": "42f60e33affc016e",
+     "pt_antes": "e99d9828565ce30e",
+     "pt_depois": "e99d9828565ce30e",
+     "links": 1
+    },
+    {
+     "o": 3021,
+     "r": "C",
+     "nota": "dois links de Êxodo são de Ezequiel; 'favor' desambiguado; três formas defeituosas na fonte",
+     "edicoes": [
+      {
+       "de": "com plenitude de vida em seu favor ‹174›",
+       "para": "com plenitude de vida no seu favor ‹174›",
+       "por": "'in his favour' é o favor divino em que se vive, não 'em benefício de'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 157,
+       "alvo": "Ezekiel 13:18",
+       "tipo": "emenda",
+       "por": "Êx 13.18 não tem חיה nem נפש; Ez 13.18 traz ונפשות לכנה תחיינה"
+      },
+      {
+       "n": 158,
+       "alvo": "Ezekiel 13:19",
+       "tipo": "emenda",
+       "por": "Êx 13.19 trata dos ossos de José; Ez 13.19 traz ולחיות נפשות"
+      }
+     ],
+     "fonte": [
+      "'תָיוּ' em Nu 14:38 por חָיוּ",
+      "'וְתִיּוּ' (emenda Piel em Zc 10:9) por וְחִיּוּ",
+      "'וִיתִי' em ψ 49:10 por וִיחִי",
+      "'Ex 13:18, 19' por 'Ez 13:18, 19'",
+      "'Ges § 761' provavelmente por '§ 76 i'"
+     ],
+     "impresso": "Confirmar no Qal as formas de Nm 14.38 (חָיוּ), Zc 10.9 (Piel וְחִיּוּ) e Sl 49.10 (וִיחִי), e Ges § 76 i.",
+     "fonte_sha": "00f597fee27eb4f1",
+     "pt_antes": "a649cc1176078d34",
+     "pt_depois": "850cdc7987f78274",
+     "links": 220
+    },
+    {
+     "o": 3022,
+     "r": "A",
+     "nota": "fórmulas de juramento חַי/חֵי, carne crua, água corrente e כעת חיה conferem",
+     "fonte_sha": "aebaa4eee365dee5",
+     "pt_antes": "1b307319c54d36ac",
+     "pt_depois": "1b307319c54d36ac",
+     "links": 231
+    },
+    {
+     "o": 3023,
+     "r": "C",
+     "nota": "colchetes do lema restituídos; vocalização e glosa de 1 Sm 18.18 conferem",
+     "edicoes": [
+      {
+       "de": "† II. חַי  <b>substantivo.</b>",
+       "para": "† II. [חַי]  <b>substantivo.</b>",
+       "por": "a fonte traz o lema entre colchetes (forma não atestada)"
+      }
+     ],
+     "fonte_sha": "d0e98537180e34b0",
+     "pt_antes": "d34e598b9d7cb5ab",
+     "pt_depois": "baedc905d75be2f2",
+     "links": 1
+    },
+    {
+     "o": 3024,
+     "r": "A",
+     "nota": "feras, seres querúbicos, vida, apetite e renovação (Is 57.10) conferem",
+     "fonte_sha": "0b5e30d2a6eead78",
+     "pt_antes": "7b5b015945f0692b",
+     "pt_depois": "7b5b015945f0692b",
+     "links": 112
+    },
+    {
+     "o": 3025,
+     "r": "A",
+     "nota": "leituras de 2 Sm 23.11, Sl 68.11 e 74.19 conferem; paralelos de 1 Cr legítimos",
+     "fonte_sha": "1fccfa16b8ed24b4",
+     "pt_antes": "c7f2025ffb5965aa",
+     "pt_depois": "c7f2025ffb5965aa",
+     "links": 8
+    },
+    {
+     "o": 3026,
+     "r": "A",
+     "nota": "feminino plural de Êx 1.19 e glosa do parto conferem",
+     "fonte_sha": "6e87d5193f927c86",
+     "pt_antes": "29348e066bf71123",
+     "pt_depois": "29348e066bf71123",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

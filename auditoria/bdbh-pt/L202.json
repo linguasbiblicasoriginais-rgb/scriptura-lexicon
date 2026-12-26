@@ -1,0 +1,684 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L202",
+   "quando": "2026-12-25T11:26:30+00:00",
+   "resultado": {
+    "C": 19,
+    "P": 3,
+    "A": 13
+   },
+   "artigos": [
+    {
+     "o": 8765,
+     "r": "C",
+     "nota": "\"8\" pertence a Ex 30; recomendação de leitura em 1 S 2:16",
+     "edicoes": [
+      {
+       "de": "(onde provavelmente se lê יְקַטְּרוּן",
+       "para": "(onde provavelmente se deve ler יְקַטְּרוּן",
+       "por": "\"prob. read\" é recomendação de leitura, não constatação"
+      }
+     ],
+     "refs": [
+      {
+       "n": 90,
+       "alvo": "Exodus 30:8",
+       "tipo": "contexto",
+       "por": "Segue Ex 30:7; יקטירנה está em Ex 30:8, não em 40:8"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" por \"properly\" (prop.)",
+      "מֻקְמָר por מֻקְטָר (Ml 1:11)"
+     ],
+     "fonte_sha": "89e1d658d318a7dc",
+     "pt_antes": "e36444fab76efc84",
+     "pt_depois": "ebb3e37d74952cea",
+     "links": 101
+    },
+    {
+     "o": 8774,
+     "r": "P",
+     "nota": "fonte truncada no etíope; falta todo o corpo do artigo (Qal, Hiph., citações)",
+     "resumo": "קִיא: verbo; vomitar, expelir, regurgitar (artigo incompleto na fonte digital)",
+     "fonte": [
+      "artigo truncado depois de \"Ethiopic [[ቀይአ\""
+     ],
+     "impresso": "Texto do artigo קִיא depois do etíope ቀይአ: fim da etimologia, Qal, Hiph. e citações.",
+     "fonte_sha": "862d2fff17003041",
+     "pt_antes": "1f4b7018fb013904",
+     "pt_depois": "1f4b7018fb013904",
+     "links": 0
+    },
+    {
+     "o": 8785,
+     "r": "C",
+     "nota": "\"Gn 50 f.\" é página do comentário de Holzinger",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Holz Gn 50 f. = página 50 s. do comentário de Holzinger; Gênesis 50 não trata de Caim"
+      }
+     ],
+     "fonte_sha": "e5de360d5e3e06fc",
+     "pt_antes": "0c593464d4c0bfb6",
+     "pt_depois": "0c593464d4c0bfb6",
+     "links": 15
+    },
+    {
+     "o": 8788,
+     "r": "C",
+     "nota": "inglês residual e nota editorial intrusa sobre Lamentações",
+     "edicoes": [
+      {
+       "de": "Co—not Berthol",
+       "para": "Co—não Berthol",
+       "por": "inglês residual"
+      },
+      {
+       "de": "mas [look La: leitura duvidosa] (hebr. קִינוֹת) é em todas as partes pentamétrico",
+       "para": "mas o livro de Lamentações (hebr. קִינוֹת) é em todas as partes pentamétrico",
+       "por": "nota editorial intrusa; \"look La\" é \"bk. La\" (book of Lamentations) mal lido"
+      }
+     ],
+     "resumo": "קִינָה²: substantivo feminino; elegia, canto fúnebre; ritmo da Kina (3 + 2 acentos)",
+     "fonte": [
+      "\"but look La (Heb. קִינוֹת) is\": \"look\" por \"bk.\" (book)"
+     ],
+     "fonte_sha": "24556863a14ade43",
+     "pt_antes": "7d3e06ec98c2fb20",
+     "pt_depois": "dc9aab6f130409ec",
+     "links": 29
+    },
+    {
+     "o": 8789,
+     "r": "C",
+     "nota": "\"עַל pers. only\": regência sem acusativo cognato",
+     "edicoes": [
+      {
+       "de": "(עַל somente pessoa)",
+       "para": "(somente com עַל de pessoa)",
+       "por": "\"only\" restringe a construção, não a pessoa"
+      }
+     ],
+     "fonte": [
+      "\"3 fpl.\" partido, com o 3 transformado em link"
+     ],
+     "fonte_sha": "75d09290c0eb8a1d",
+     "pt_antes": "5722c400bb8d8a3d",
+     "pt_depois": "212932956089ed77",
+     "links": 9
+    },
+    {
+     "o": 8797,
+     "r": "C",
+     "nota": "\"as enclosing\" em 2 R 4:10; demais acepções e referências conferem",
+     "edicoes": [
+      {
+       "de": "como recinto, ‹33›",
+       "para": "como elemento que cerca, ‹33›",
+       "por": "\"as enclosing\" qualifica a parede que cerca, não um recinto"
+      }
+     ],
+     "fonte": [
+      "חַחוֹמָה por הַחוֹמָה (Js 2:15)",
+      "\"Dr^{lb. koa}\": provável \"ib.\" (Hast DB)"
+     ],
+     "fonte_sha": "707541a75e23787f",
+     "pt_antes": "66145096c10d5251",
+     "pt_depois": "b18ff20d8f8b3a8d",
+     "links": 62
+    },
+    {
+     "o": 8798,
+     "r": "C",
+     "nota": "קר é palavra da inscrição de Mesa; \"l:29\" é linha 29",
+     "edicoes": [
+      {
+       "de": "pl. קרן l:29",
+       "para": "pl. קרן linha 29",
+       "por": "\"l. 29\" é linha da inscrição, não citação"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "קר é forma moabita da inscrição de Mesa, não remissão a verbete"
+      }
+     ],
+     "fonte": [
+      "\"l:29\" por \"l. 29\"",
+      "\"Palmar\" por \"Palmer\""
+     ],
+     "fonte_sha": "6568630c84c7893d",
+     "pt_antes": "0700469766be24ee",
+     "pt_depois": "43f91636c1b673c4",
+     "links": 7
+    },
+    {
+     "o": 8812,
+     "r": "A",
+     "nota": "listas de Nm 35, Js 21 e 1 Cr 6 e leitura עִיר הַמּ׳ conferem",
+     "fonte_sha": "2c47151fb85ddcd4",
+     "pt_antes": "4153908e39367569",
+     "pt_depois": "4153908e39367569",
+     "links": 23
+    },
+    {
+     "o": 8818,
+     "r": "C",
+     "nota": "Gn 8:8 e Na 1:14 provados; tronco V etíope; \"67 t\"",
+     "edicoes": [
+      {
+       "de": "ቀልቀለ: veja-se <i>ser sacudido;</i>",
+       "para": "ቀልቀለ: v. <i>ser sacudido;</i>",
+       "por": "\"v.\" é o tronco V do etíope, como \"ii.\" antes, não \"veja-se\""
+      },
+      {
+       "de": "(Ges^{§ 67 times})",
+       "para": "(Ges^{§ 67 t})",
+       "por": "\"times\" é expansão errada da letra t do parágrafo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Genesis 8:8",
+       "tipo": "emenda",
+       "por": "הקלו המים מעל פני האדמה está em Gn 8:8; 8:3 não tem o verbo"
+      },
+      {
+       "n": 18,
+       "alvo": "Nahum 1:14",
+       "tipo": "emenda",
+       "por": "קלות está em Na 1:14, já citado no início; 1:4 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"Gn 8:3\" por 8:8",
+      "\"Na 1:4\" por 1:14",
+      "\"Ges § 67 times\" por \"§ 67 t\"",
+      "בְּעֵנַי por בְּעֵינֵי (2 R 3:18)",
+      "\"proposes\" por \"properly\" (Ec 10:10)"
+     ],
+     "fonte_sha": "6eefddf12e02de48",
+     "pt_antes": "ccc2ffd6152fc7db",
+     "pt_depois": "708492879f36b00e",
+     "links": 93
+    },
+    {
+     "o": 8821,
+     "r": "C",
+     "nota": "\"v 8\" é Ez 1:8, onde está כנפיהם",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Ezekiel 1:8",
+       "tipo": "contexto",
+       "por": "Co, em Ez, antepõe כנפיהם tirado de Ez 1:8; Dn 10:8 não tem a palavra"
+      }
+     ],
+     "fonte": [
+      "parêntese aberto em \"(so most\" sem fechamento"
+     ],
+     "fonte_sha": "fef2e3254086acb8",
+     "pt_antes": "e008fa36b312f1c9",
+     "pt_depois": "e008fa36b312f1c9",
+     "links": 3
+    },
+    {
+     "o": 8826,
+     "r": "A",
+     "nota": "Ez 16:31, leituras לִקְבֹּץ e לְלַקֵּט e siglas conferem",
+     "fonte_sha": "61559693b27396cc",
+     "pt_antes": "98bcfa0bc6268f65",
+     "pt_depois": "98bcfa0bc6268f65",
+     "links": 5
+    },
+    {
+     "o": 8829,
+     "r": "C",
+     "nota": "BH e NH sem ligação; falta a citação de יְקַלְּעֶנָּה",
+     "edicoes": [
+      {
+       "de": "hebraico bíblico hebraico pós-bíblico קֶלַע",
+       "para": "hebraico bíblico e hebraico pós-bíblico קֶלַע",
+       "por": "duas línguas justapostas sem ligação"
+      }
+     ],
+     "fonte": [
+      "falta a citação depois de יְקַלְּעֶנָּה (a forma está em 1 S 25:29)",
+      "וַיִקַלַּע por וַיְקַלַּע (1 S 17:49)"
+     ],
+     "impresso": "Citação omitida depois de יְקַלְּעֶנָּה \"he shall sling away\" (esperado 1 S 25:29).",
+     "fonte_sha": "78ecf4ca16781c2f",
+     "pt_antes": "2ce65b6c308fec53",
+     "pt_depois": "36884176d0b3227e",
+     "links": 3
+    },
+    {
+     "o": 8841,
+     "r": "C",
+     "nota": "v. 40 de van d. H. corresponde a 12:41 no UXLC",
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "Numeração de van d. H.; קמח está em 12:41 no UXLC"
+      }
+     ],
+     "fonte_sha": "a5f690317ceae8c2",
+     "pt_antes": "429757ed9bea67e6",
+     "pt_depois": "429757ed9bea67e6",
+     "links": 18
+    },
+    {
+     "o": 8847,
+     "r": "A",
+     "nota": "leituras de van d. H., glosas grega e latina e paralelos conferem",
+     "fonte_sha": "11257a090f8b7ba9",
+     "pt_antes": "e1fd1521bcab0a5f",
+     "pt_depois": "e1fd1521bcab0a5f",
+     "links": 4
+    },
+    {
+     "o": 8854,
+     "r": "C",
+     "nota": "siglas de línguas, \"read\" de We Now GASm e remissão a קָנָא",
+     "edicoes": [
+      {
+       "de": "Ph. (Pun.) מקנא",
+       "para": "fenício (púnico) מקנא",
+       "por": "abreviação inglesa não traduzida"
+      },
+      {
+       "de": "Sab. קני <i>adquirir, possuir</i>",
+       "para": "sabeu קני <i>adquirir, possuir</i>",
+       "por": "abreviação inglesa não traduzida"
+      },
+      {
+       "de": "We Now GASm leia-se אֲדָמָה קִנְיָנִי",
+       "para": "We Now GASm leem אֲדָמָה קִנְיָנִי",
+       "por": "os autores são o sujeito de \"read\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 51,
+       "alvo": "BDB, קָנָא",
+       "tipo": "lexico",
+       "por": "מַקְנֶה (Ez 8:3) é tratado no verbo קָנָא, não na raiz קנא"
+      }
+     ],
+     "fonte_sha": "9f4c55b60c7a97c9",
+     "pt_antes": "780a42c474986fd8",
+     "pt_depois": "7fbb095d867e8186",
+     "links": 51
+    },
+    {
+     "o": 8856,
+     "r": "P",
+     "nota": "1 Cr 5:12 não traz מקנה; 5:9 e 5:21 são candidatos",
+     "edicoes": [
+      {
+       "de": "‹47› del. הַמּ׳ 𝔊 We Dr al.",
+       "para": "‹47› suprimem הַמּ׳ 𝔊 We Dr al.",
+       "por": "\"del.\" com sujeito expresso: os críticos suprimem"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Genesis 31:18",
+       "tipo": "emenda",
+       "por": "מקנהו está em Gn 31:18; Gn 3:18 não tem a palavra (algarismo perdido)"
+      }
+     ],
+     "fonte": [
+      "\"Gn 3:18\" por 31:18",
+      "\"1 Ch 5:12\" sem מקנה",
+      "מִקְנֶת por מִקְנֶה (Jó 36:33)"
+     ],
+     "impresso": "Citação de 1 Crônicas 5 na acepção 1 (5:9 ou 5:21 em vez de 5:12).",
+     "fonte_sha": "0a5d1d2b9ba2d7b6",
+     "pt_antes": "c1bac2b82ae569fd",
+     "pt_depois": "c089df0599034b0d",
+     "links": 47
+    },
+    {
+     "o": 8857,
+     "r": "P",
+     "nota": "a glosa da acepção 2 perdeu-se na fonte; ficou só \"2\"",
+     "fonte": [
+      "\"2. 2, Lv 25:16\": glosa inglesa da acepção 2 ausente"
+     ],
+     "impresso": "Glosa da acepção 2 de מִקְנָה, antes de Lv 25:16.",
+     "fonte_sha": "1c571e38639b0388",
+     "pt_antes": "d452a9fbdc6a405e",
+     "pt_depois": "d452a9fbdc6a405e",
+     "links": 16
+    },
+    {
+     "o": 8860,
+     "r": "C",
+     "nota": "capítulos em \"+ 10 vezes\" e \"+ 16 vezes\"; \"6 cubits\" não é versículo",
+     "refs": [
+      {
+       "n": 29,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"6 cubits long\": medida, não versículo"
+      },
+      {
+       "n": 36,
+       "alvo": "Ezekiel 40",
+       "tipo": "contexto",
+       "por": "\"+ 10 times 40, 42\": capítulos de Ezequiel"
+      },
+      {
+       "n": 37,
+       "alvo": "Ezekiel 42",
+       "tipo": "contexto",
+       "por": "\"+ 10 times 40, 42\": capítulos de Ezequiel"
+      },
+      {
+       "n": 44,
+       "alvo": "Exodus 25",
+       "tipo": "contexto",
+       "por": "\"+ 16 times 25, 37\": capítulos de Êxodo"
+      },
+      {
+       "n": 45,
+       "alvo": "Exodus 37",
+       "tipo": "contexto",
+       "por": "\"+ 16 times 25, 37\": capítulos de Êxodo"
+      }
+     ],
+     "fonte_sha": "f2dc60c86d4420c8",
+     "pt_antes": "dcc9a9d8472264d3",
+     "pt_depois": "dcc9a9d8472264d3",
+     "links": 46
+    },
+    {
+     "o": 8867,
+     "r": "A",
+     "nota": "\"proposes\" de Che é mesmo \"propõe\"; Jó 29:18 com letra perdida",
+     "fonte": [
+      "עִם־נִּי por עִם־קִנִּי (Jó 29:18)",
+      "בִּזִקֻנַי: vocalização suspeita na conjetura de Che"
+     ],
+     "impresso": "Jó 29:18: forma עִם־קִנִּי e vocalização da conjetura de Che (בִּזִקֻנַי).",
+     "fonte_sha": "7864bc0ffe8731e7",
+     "pt_antes": "b5308df59fd05a1c",
+     "pt_depois": "b5308df59fd05a1c",
+     "links": 18
+    },
+    {
+     "o": 8873,
+     "r": "C",
+     "nota": "\"for MT\" em Jr 14:14; remissões ao verbo קָסַם conferem",
+     "edicoes": [
+      {
+       "de": "(assim Gf pelo TM ",
+       "para": "(assim Gf em lugar do TM ",
+       "por": "\"for MT\" é \"em lugar do TM\"; \"pelo TM\" sugere o contrário"
+      }
+     ],
+     "fonte_sha": "2964071d89b06c41",
+     "pt_antes": "61987f96d88629bd",
+     "pt_depois": "7a7287b10d898ffc",
+     "links": 21
+    },
+    {
+     "o": 8874,
+     "r": "C",
+     "nota": "Mq 3:6 provado; ק׳ שׁוא é expressão citada",
+     "edicoes": [
+      {
+       "de": "Vrss. Toy",
+       "para": "versões, Toy",
+       "por": "abreviação inglesa de \"Versions\" não traduzida"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Micah 3:6",
+       "tipo": "emenda",
+       "por": "מקסם está em Mq 3:6, única forma assim em Miqueias; 3:8 não a tem"
+      },
+      {
+       "n": 15,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "ק׳ שׁוא é a expressão de Ez 21:28, não remissão ao verbete שׁוא"
+      }
+     ],
+     "fonte": [
+      "\"Mi 3:8\" por 3:6"
+     ],
+     "fonte_sha": "f8fd89c509cc43e1",
+     "pt_antes": "ea1628163263af3e",
+     "pt_depois": "38544b71b1437bab",
+     "links": 36
+    },
+    {
+     "o": 8878,
+     "r": "C",
+     "nota": "1 Cr 4:19 provado; \"23\" é capítulo",
+     "edicoes": [
+      {
+       "de": "cl. TelAm.",
+       "para": "cf. TelAm.",
+       "por": "\"cl.\" é erro evidente por \"cf.\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Samuel 23",
+       "tipo": "contexto",
+       "por": "\"+ 13 times 23\": capítulo 23"
+      },
+      {
+       "n": 6,
+       "alvo": "I Chronicles 4:19",
+       "tipo": "emenda",
+       "por": "אבי קעילה está em 1 Cr 4:19; 2 Cr 4:19 trata dos utensílios do templo"
+      }
+     ],
+     "fonte": [
+      "\"2 Ch 4:19\" por 1 Ch 4:19",
+      "\"cl. TelAm.\" por \"cf.\""
+     ],
+     "fonte_sha": "99569b4437fdc397",
+     "pt_antes": "739b8505f76c5f80",
+     "pt_depois": "76089bff9619a954",
+     "links": 8
+    },
+    {
+     "o": 8879,
+     "r": "A",
+     "nota": "hebraico pós-bíblico קִעְקַע, Lv 19:28 e raízes conferem",
+     "fonte_sha": "f826e18825bfb6c9",
+     "pt_antes": "153f33321e868091",
+     "pt_depois": "153f33321e868091",
+     "links": 2
+    },
+    {
+     "o": 8882,
+     "r": "C",
+     "nota": "\"+ 11 vezes 7\" é o capítulo 7 de Números",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Numbers 7",
+       "tipo": "contexto",
+       "por": "\"+ 11 times 7\": capítulo 7"
+      }
+     ],
+     "fonte_sha": "65c2641d356c43af",
+     "pt_antes": "c404f28bdd575884",
+     "pt_depois": "c404f28bdd575884",
+     "links": 7
+    },
+    {
+     "o": 8888,
+     "r": "C",
+     "nota": "סמר provado em Sl 119:120",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Psalms 119:120",
+       "tipo": "emenda",
+       "por": "סמר מפחדך בשרי está em Sl 119:120; 119:20 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"ψ 119:20\" por 119:120"
+     ],
+     "fonte_sha": "f3359985b5b01d6a",
+     "pt_antes": "f43650430df96262",
+     "pt_depois": "f43650430df96262",
+     "links": 2
+    },
+    {
+     "o": 8894,
+     "r": "A",
+     "nota": "querubins, bases e קִצְבֵי הָרִים conferem",
+     "fonte_sha": "172a487961124475",
+     "pt_antes": "3b71296d9db9b7cc",
+     "pt_depois": "3b71296d9db9b7cc",
+     "links": 5
+    },
+    {
+     "o": 8896,
+     "r": "C",
+     "nota": "terra/país distinguidos em Jr 12:12; plural de \"om.\"; remissão ao substantivo קָצָה",
+     "edicoes": [
+      {
+       "de": "‹34›, da terra ‹35›",
+       "para": "‹34›, do país ‹35›",
+       "por": "\"of land\" contrasta com \"of earth\""
+      },
+      {
+       "de": "mas omite מִקּ׳ 𝔊 Du Che Marti",
+       "para": "mas omitem מִקּ׳ 𝔊 Du Che Marti",
+       "por": "sujeito plural"
+      }
+     ],
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "BDB, קָצָה²",
+       "tipo": "lexico",
+       "por": "A remissão sobre cortinas (Ex 26:4) é ao substantivo קָצָה, não ao verbo \"cortar\""
+      }
+     ],
+     "fonte": [
+      "אֶפֶם por אֶפֶס (Nm 23:13)",
+      "(םִ)קְצֵיהֶם por (מִ)קְצֵיהֶם (Ez 33:2)"
+     ],
+     "fonte_sha": "6dfa8067255244c7",
+     "pt_antes": "255e6d9e472d993c",
+     "pt_depois": "c1a0302f21513691",
+     "links": 78
+    },
+    {
+     "o": 8897,
+     "r": "A",
+     "nota": "gênero do numeral, pares de Ex 25–39 e nota de Kö conferem",
+     "fonte_sha": "c91ca1c808f3ff24",
+     "pt_antes": "f775daa04c17fc1e",
+     "pt_depois": "f775daa04c17fc1e",
+     "links": 40
+    },
+    {
+     "o": 8900,
+     "r": "C",
+     "nota": "Kö deriva as formas de plural de קָצוּ",
+     "edicoes": [
+      {
+       "de": "deriva estas formas do pl. de [קָ֫צוּ]",
+       "para": "deriva estas formas de plural de [קָ֫צוּ]",
+       "por": "\"these pl. forms\" são as formas derivadas, não o plural da base"
+      },
+      {
+       "de": "‹12› supr. (todos P)",
+       "para": "‹12› acima (todos P)",
+       "por": "abreviação latina não desenvolvida"
+      }
+     ],
+     "fonte_sha": "5f0cf4c277532d88",
+     "pt_antes": "a262a5be91c4e660",
+     "pt_depois": "fc5e9538bf9031b8",
+     "links": 18
+    },
+    {
+     "o": 8902,
+     "r": "A",
+     "nota": "\"aquele que decide\", três acepções e קֶצֶף em Pv 25:15 conferem",
+     "fonte": [
+      "\"proposes\" por \"properly\" (prop.)"
+     ],
+     "fonte_sha": "5ccfe1807a6d0110",
+     "pt_antes": "e65d8d220a1f9fde",
+     "pt_depois": "e65d8d220a1f9fde",
+     "links": 18
+    },
+    {
+     "o": 8921,
+     "r": "A",
+     "nota": "Ex 26:4,10 e 36:11,17 trazem קיצנה; inserções conferem",
+     "fonte_sha": "3174d8f3167eb0e7",
+     "pt_antes": "ef0025bfbe799cc7",
+     "pt_depois": "ef0025bfbe799cc7",
+     "links": 6
+    },
+    {
+     "o": 8922,
+     "r": "A",
+     "nota": "sentidos com יד, נפש e רוח e formas árabes conferem",
+     "fonte_sha": "d33f01ef4c10565e",
+     "pt_antes": "478b14089d4a269e",
+     "pt_depois": "478b14089d4a269e",
+     "links": 22
+    },
+    {
+     "o": 8923,
+     "r": "A",
+     "nota": "as três expressões e o oposto אֶרֶךְ אַפַּיִם conferem",
+     "fonte_sha": "ac140b34b4ac2e16",
+     "pt_antes": "31f0fbee1c648da6",
+     "pt_depois": "31f0fbee1c648da6",
+     "links": 5
+    },
+    {
+     "o": 8924,
+     "r": "A",
+     "nota": "Ex 6:9 קֹצֶר רוּחַ, impaciência, confere",
+     "fonte_sha": "1d81a10c35e0f2b2",
+     "pt_antes": "f1d21147fe78320b",
+     "pt_depois": "f1d21147fe78320b",
+     "links": 1
+    },
+    {
+     "o": 8925,
+     "r": "A",
+     "nota": "Kt/Qr de Jó 24:6 e Pv 22:8 e negação do siríaco/etíope conferem",
+     "fonte_sha": "384ab2ff35a1c378",
+     "pt_antes": "339eb3f14c281bd5",
+     "pt_depois": "339eb3f14c281bd5",
+     "links": 47
+    }
+   ]
+  }
+ ]
+}

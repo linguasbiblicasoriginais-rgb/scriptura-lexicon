@@ -1,0 +1,402 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A126",
+   "quando": "2026-12-25T21:17:49+00:00",
+   "resultado": {
+    "A": 28,
+    "P": 3,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 8002,
+     "r": "A",
+     "nota": "77 links alinhados; Jz 16:28 e 1 Rs 7:34 servem ao contexto",
+     "fonte": [
+      "3c: 'הַזֹּאת (גַּם) כַּפַּעַם' está fora de ordem e com כ; Êx 8:28 traz גַּם בַּפַּעַם הַזֹּאת"
+     ],
+     "fonte_sha": "72f10e4151b79af5",
+     "pt_antes": "b9f0b9117b5c2e47",
+     "pt_depois": "b9f0b9117b5c2e47",
+     "links": 77
+    },
+    {
+     "o": 8007,
+     "r": "A",
+     "nota": "monte e divindade distintos; Φαγωρ com Belém é leitura da 𝔊 em Js 15:59a",
+     "fonte_sha": "1f7ba6bb4f47ce24",
+     "pt_antes": "384721352b06a780",
+     "pt_depois": "384721352b06a780",
+     "links": 10
+    },
+    {
+     "o": 8015,
+     "r": "P",
+     "nota": "Hithpōʿ. sem forma, citação nem glosa na fonte; o restante confere",
+     "fonte": [
+      "termina em 'Hithpōʿ.' sem forma, citação nem glosa"
+     ],
+     "impresso": "Ler o que segue 'Hithpōʿ.' no fim do artigo פָּצַץ: forma, citação e glosa.",
+     "fonte_sha": "2a7a14b237762787",
+     "pt_antes": "3df08c5c23c0daec",
+     "pt_depois": "3df08c5c23c0daec",
+     "links": 2
+    },
+    {
+     "o": 8021,
+     "r": "A",
+     "nota": "183 links, troncos e regências conferem; 1 Sm 20:25 tem ויפקד מקום דוד",
+     "fonte": [
+      "Niph. 3: 'יָלְין' por יָלִין (Pv 19:23)",
+      "Pu.: 'muleted of' por 'mulcted of'; traduzido 'multado com a perda de'"
+     ],
+     "fonte_sha": "ff8ad73b79ab278c",
+     "pt_antes": "6a554ed93225ef6f",
+     "pt_depois": "6a554ed93225ef6f",
+     "links": 183
+    },
+    {
+     "o": 8035,
+     "r": "A",
+     "nota": "formas hebraicas pós-bíblicas, árabe II e siríacas junto das glosas certas",
+     "fonte_sha": "f8d8990dd6ac2cb9",
+     "pt_antes": "9fc60d37d500c462",
+     "pt_depois": "9fc60d37d500c462",
+     "links": 1
+    },
+    {
+     "o": 8043,
+     "r": "A",
+     "nota": "remissão simples a פֹּארָה, destino certo",
+     "fonte_sha": "94266caed859bdf0",
+     "pt_antes": "9f111ab06b5438a6",
+     "pt_depois": "9f111ab06b5438a6",
+     "links": 1
+    },
+    {
+     "o": 8044,
+     "r": "A",
+     "nota": "remissão a פַּרְוָר, colchetes mantidos",
+     "fonte_sha": "35f3e610e7f7d503",
+     "pt_antes": "3ab1cdff1e303059",
+     "pt_depois": "3ab1cdff1e303059",
+     "links": 1
+    },
+    {
+     "o": 8045,
+     "r": "A",
+     "nota": "Gn 10:5 e 10:32 corretos em Niph. 1; constr. pregnante mantida",
+     "fonte": [
+      "Pi.: 'רְפָרֵ֑דוּ' por יְפָרֵדוּ (Os 4:14)"
+     ],
+     "fonte_sha": "6f41c77590fe26d1",
+     "pt_antes": "a671f228d50449df",
+     "pt_depois": "a671f228d50449df",
+     "links": 47
+    },
+    {
+     "o": 8047,
+     "r": "A",
+     "nota": "variantes gregas Φαδουρα e Φερειδα e nota da 𝔊L conferem",
+     "fonte_sha": "f9fc3e5594d8c6d7",
+     "pt_antes": "3663c2f44e90fe20",
+     "pt_depois": "3663c2f44e90fe20",
+     "links": 2
+    },
+    {
+     "o": 8049,
+     "r": "A",
+     "nota": "2 Sm 18:9 e 1 Cr 12:41 corretos; Ne 7:68 ausente do UXLC",
+     "fonte": [
+      "primeira citação '2 S 18:19' por 2 S 18:9"
+     ],
+     "fonte_sha": "cd5d257181b88eba",
+     "pt_antes": "f63562e39b3c5fa7",
+     "pt_depois": "f63562e39b3c5fa7",
+     "links": 19
+    },
+    {
+     "o": 8053,
+     "r": "A",
+     "nota": "Jr 12:2, Ez 19:14 e Ct 4:13 trazem פרי; 'Bae propõe' é verbo mesmo",
+     "fonte": [
+      "citações 'Je 12:12', 'Ez 17:14' e 'Ct 4:12' por Je 12:2, Ez 19:14 e Ct 4:13"
+     ],
+     "fonte_sha": "5169aa30ee8cfe48",
+     "pt_antes": "0cf83de0c0ab40d3",
+     "pt_depois": "0cf83de0c0ab40d3",
+     "links": 76
+    },
+    {
+     "o": 8055,
+     "r": "A",
+     "nota": "remissão simples a פֶּרֶא",
+     "fonte_sha": "7d27e0b6d0db9d58",
+     "pt_antes": "0617740d4b77713b",
+     "pt_depois": "0617740d4b77713b",
+     "links": 1
+    },
+    {
+     "o": 8056,
+     "r": "C",
+     "nota": "remissão levada ao verbete da toupeira, p. 344; resumo com a letra certa",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, הֲפַרְפָּרָה",
+       "tipo": "lexico",
+       "por": "o verbete 'mole' (Is 2:20, p. 344) está sob esse lema na edição digital; o destino atual é só remissão a I. חפר"
+      }
+     ],
+     "resumo": "פֵּרָה, פֵּרוֹת: Is 2.20; remissão a חֲפַרְפָּרָה",
+     "fonte": [
+      "'תֲפַרְפָּרָה' por חֲפַרְפָּרָה (p. 344)"
+     ],
+     "fonte_sha": "fd124b8b68f8e21b",
+     "pt_antes": "7d3681fe933540a8",
+     "pt_depois": "7d3681fe933540a8",
+     "links": 2
+    },
+    {
+     "o": 8061,
+     "r": "P",
+     "nota": "artigo interrompido em 'n.[m.'; faltam glosa, forma e citação",
+     "fonte": [
+      "o texto para em 'n.[m.'"
+     ],
+     "impresso": "Ler o artigo [פֶּרֶז ou פָּרָז] inteiro a partir de 'n.[m.', provavelmente com Hc 3:14.",
+     "fonte_sha": "a0a56702f5019b75",
+     "pt_antes": "dd312fa680273bfb",
+     "pt_depois": "dd312fa680273bfb",
+     "links": 0
+    },
+    {
+     "o": 8063,
+     "r": "A",
+     "nota": "Zc 2:8, Et 9:19 e proposta para Jz 5:7 conferem",
+     "fonte": [
+      "'(וָשַׁב 4)' por יָשַׁב 4"
+     ],
+     "fonte_sha": "b707b97852d1720d",
+     "pt_antes": "3688339de3e676c0",
+     "pt_depois": "3688339de3e676c0",
+     "links": 5
+    },
+    {
+     "o": 8065,
+     "r": "A",
+     "nota": "'o último' remete a Bu; crítica '>' da 𝔊 Thes Be preservada",
+     "fonte_sha": "53a870927b77b8d2",
+     "pt_antes": "e715153d3a859c66",
+     "pt_depois": "e715153d3a859c66",
+     "links": 5
+    },
+    {
+     "o": 8067,
+     "r": "A",
+     "nota": "Qal e Hiph. separados; nota final de Ba sobre Qal em ִ confere",
+     "fonte_sha": "f8a92f697463a536",
+     "pt_antes": "02b5cc361938d9f4",
+     "pt_depois": "02b5cc361938d9f4",
+     "links": 34
+    },
+    {
+     "o": 8068,
+     "r": "A",
+     "nota": "ornamento do templo e do tabernáculo distinguidos; 23 links alinhados",
+     "fonte": [
+      "'מְּרַחcstr.' por 'cstr. פֶּרַח' (Na 1:4)",
+      "'EX 25:33' por Ex 25:33"
+     ],
+     "fonte_sha": "a33a886d5124a50b",
+     "pt_antes": "a72a8a7fab831d91",
+     "pt_depois": "a72a8a7fab831d91",
+     "links": 23
+    },
+    {
+     "o": 8069,
+     "r": "A",
+     "nota": "coletivo e dúvida etimológica mantidos; Jó 30:12",
+     "fonte": [
+      "'the wretched crowed' por 'crowd'; traduzido 'multidão'"
+     ],
+     "fonte_sha": "049de9cc08934e6f",
+     "pt_antes": "5754b70dff0b1233",
+     "pt_depois": "5754b70dff0b1233",
+     "links": 1
+    },
+    {
+     "o": 8080,
+     "r": "A",
+     "nota": "parrâku e as três construções com הַמָּסָךְ, הַקֹּדֶשׁ, הָעֵדוּת conferem",
+     "fonte_sha": "8c35f7b47923e5b2",
+     "pt_antes": "5d18d8a0c0f547a6",
+     "pt_depois": "5d18d8a0c0f547a6",
+     "links": 8
+    },
+    {
+     "o": 8081,
+     "r": "A",
+     "nota": "siglas H e P junto das três citações de Levítico",
+     "fonte_sha": "c13335dc94ba7879",
+     "pt_antes": "fa0974f869a61928",
+     "pt_depois": "fa0974f869a61928",
+     "links": 3
+    },
+    {
+     "o": 8084,
+     "r": "A",
+     "nota": "formas gregas, persas e árabe certas; Toy contesta, Krae defende",
+     "fonte_sha": "3efc9e0cdb466340",
+     "pt_antes": "bc663905c3ff2ad0",
+     "pt_depois": "bc663905c3ff2ad0",
+     "links": 19
+    },
+    {
+     "o": 8086,
+     "r": "A",
+     "nota": "Mq 3:3 e Lm 4:4 com שׂ são legítimos; Hiph. e denominativo conferem",
+     "fonte": [
+      "'Nö^{ZA j, 417}' por ZA i, 417; colchete sem par no lema"
+     ],
+     "fonte_sha": "58c416c4655843fb",
+     "pt_antes": "535d32b9e8771e80",
+     "pt_depois": "535d32b9e8771e80",
+     "links": 21
+    },
+    {
+     "o": 8088,
+     "r": "A",
+     "nota": "Gn 8:9 citado pelo aramaico de Onqelos; ruminantes e cavalos separados",
+     "fonte_sha": "e398e9e8873aa0e4",
+     "pt_antes": "0805613a4f93d778",
+     "pt_depois": "0805613a4f93d778",
+     "links": 21
+    },
+    {
+     "o": 8096,
+     "r": "A",
+     "nota": "Jó 15:4 é a emenda תִּפְרָע de Che; Jz 5:2 remetido a I. פֶּרַע",
+     "fonte_sha": "14052279dfdfaad3",
+     "pt_antes": "c8601a035a5b9011",
+     "pt_depois": "c8601a035a5b9011",
+     "links": 28
+    },
+    {
+     "o": 8097,
+     "r": "A",
+     "nota": "contagens por livro, DP e nomes Hofra e Neco conferem",
+     "fonte_sha": "d86f7d9eb931f371",
+     "pt_antes": "754acb4ea827a2fa",
+     "pt_depois": "754acb4ea827a2fa",
+     "links": 41
+    },
+    {
+     "o": 8098,
+     "r": "P",
+     "nota": "faltam as letras transpostas; 1 Sm 26:20 é leitura da 𝔊",
+     "fonte": [
+      "'on transp. of, v. Hom' sem as letras transpostas",
+      "26:20 'נַפְשִׁי 𝔊' sem 'read', embora o TM tenha פַּרְעֹשׁ"
+     ],
+     "impresso": "Ler as letras depois de 'on transp. of' e a redação junto de 1 S 26:20 נַפְשִׁי.",
+     "fonte_sha": "79264609d8688039",
+     "pt_antes": "593e3918d6a8cc7e",
+     "pt_depois": "593e3918d6a8cc7e",
+     "links": 2
+    },
+    {
+     "o": 8103,
+     "r": "A",
+     "nota": "Perez e topônimos separados; 1 Cr 13:11 traz פרץ עזא",
+     "fonte": [
+      "'2 Ch 13:11' por 1 Ch 13:11"
+     ],
+     "fonte_sha": "8fec20da666f3d0d",
+     "pt_antes": "a490afd7d9328229",
+     "pt_depois": "a490afd7d9328229",
+     "links": 19
+    },
+    {
+     "o": 8108,
+     "r": "A",
+     "nota": "Gn 27:40 traz ופרקת עלו; alternativa de Hup Bae em Sl 7:3 mantida",
+     "fonte": [
+      "'𝔏 פְּרַק' é forma aramaica: a sigla provável é 𝔗",
+      "'הַוָּהָב' por הַזָּהָב (Êx 32:3)",
+      "'Gn 27:10' por Gn 27:40"
+     ],
+     "impresso": "Ver se a sigla antes de פְּרַק 'especially redeem, rescue' é 𝔗 e não 𝔏.",
+     "fonte_sha": "d882960a295d9b92",
+     "pt_antes": "e8b27b87d5c2ba23",
+     "pt_depois": "e8b27b87d5c2ba23",
+     "links": 14
+    },
+    {
+     "o": 8112,
+     "r": "C",
+     "nota": "título de Post e nome do tronco Pilpel corrigidos; Sl 85:5 confere",
+     "edicoes": [
+      {
+       "de": "Flora of Syriac 106 ff.",
+       "para": "Flora of Syria 106 ff.",
+       "por": "Syr. = Syria no título da obra de Post, mal expandido como Syriac"
+      },
+      {
+       "de": "<b>Phip.</b>",
+       "para": "<b>Pilp.</b>",
+       "por": "וַיְפַרְפְּרֵנִי é Pilpel; 'Phip.' não é tronco"
+      }
+     ],
+     "fonte": [
+      "'Flora of Syriac' por Flora of Syria",
+      "'Phip.' por Pilp.",
+      "'בַּעַסְךָ' por כַּעַסְךָ (Sl 85:5)",
+      "'Inf. abs>.' com sinal intruso"
+     ],
+     "fonte_sha": "6ae3ddd2e933a8d6",
+     "pt_antes": "cac16bb564cfeb5b",
+     "pt_depois": "79db2492c29c4ddc",
+     "links": 68
+    },
+    {
+     "o": 8115,
+     "r": "A",
+     "nota": "Sl 22:13 traz פרים; pacífico, holocausto e pecado separados",
+     "fonte": [
+      "'ψ 22:18' por ψ 22:13"
+     ],
+     "fonte_sha": "1286220f3a573246",
+     "pt_antes": "b0e1ca7766041896",
+     "pt_depois": "b0e1ca7766041896",
+     "links": 62
+    },
+    {
+     "o": 8116,
+     "r": "A",
+     "nota": "vacas do sonho, da carroça e novilha vermelha com links certos",
+     "fonte_sha": "78fc9359a7229111",
+     "pt_antes": "f3f655a5a4d6593f",
+     "pt_depois": "f3f655a5a4d6593f",
+     "links": 23
+    },
+    {
+     "o": 8118,
+     "r": "A",
+     "nota": "'proposes' vertido como 'propriamente'; objetos e preposições conferem",
+     "fonte": [
+      "'proposes spread' por prop. (= propriamente)",
+      "'יִכָרְ֑שׂזּ' por יִפָּרֵ֑שׂוּ (Ez 17:21)",
+      "Ez 34:12: 'for -שׂוֹת' por -שׁוֹת, como no TM נִפְרָשׁוֹת"
+     ],
+     "fonte_sha": "5df171f0650280eb",
+     "pt_antes": "4f5190379fc05016",
+     "pt_depois": "4f5190379fc05016",
+     "links": 83
+    }
+   ]
+  }
+ ]
+}

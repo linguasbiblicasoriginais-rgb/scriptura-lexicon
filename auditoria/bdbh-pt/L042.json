@@ -1,0 +1,526 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L042",
+   "quando": "2026-12-24T18:58:27+00:00",
+   "resultado": {
+    "A": 46,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 1921,
+     "r": "A",
+     "nota": "lista de povos, JED e nove citações conferem",
+     "fonte_sha": "cd2ac8a47d55d6e9",
+     "pt_antes": "0cc578c4d04d9864",
+     "pt_depois": "0cc578c4d04d9864",
+     "links": 9
+    },
+    {
+     "o": 1922,
+     "r": "A",
+     "nota": "cognatos, CIS e Hitpael de Jó 2:8 conferem",
+     "fonte_sha": "0a3febb0f9f4fdf1",
+     "pt_antes": "1c357d330683912d",
+     "pt_depois": "1c357d330683912d",
+     "links": 1
+    },
+    {
+     "o": 1923,
+     "r": "A",
+     "nota": "formas Piel/Hitpael, Daniel 11:10.25 e rótulos de versículo conferem",
+     "fonte_sha": "a85830b3758685ca",
+     "pt_antes": "f164e84a71f08187",
+     "pt_depois": "f164e84a71f08187",
+     "links": 30
+    },
+    {
+     "o": 1924,
+     "r": "C",
+     "nota": "uma referência corrigida; restante confere",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Ezekiel 16:11",
+       "tipo": "emenda",
+       "por": "41:19 não tem o texto; ורביד על גרונך está em 16:11, já citado no artigo"
+      }
+     ],
+     "fonte": [
+      "Ez 41:19 por Ez 16:11"
+     ],
+     "fonte_sha": "b2a0f73a7f0a64e3",
+     "pt_antes": "c518176fcbbf2a87",
+     "pt_depois": "c518176fcbbf2a87",
+     "links": 18
+    },
+    {
+     "o": 1925,
+     "r": "A",
+     "nota": "Sl 39:11, estado construto e siglas NHWB/ChWB conferem",
+     "fonte_sha": "d61a044a9a73e0cb",
+     "pt_antes": "ba84534cb0dc4e3e",
+     "pt_depois": "ba84534cb0dc4e3e",
+     "links": 1
+    },
+    {
+     "o": 1926,
+     "r": "A",
+     "nota": "remissão dos dois homônimos a גרר confere",
+     "fonte_sha": "d23905adf2bf8a32",
+     "pt_antes": "21c07e47ca7d360e",
+     "pt_depois": "21c07e47ca7d360e",
+     "links": 1
+    },
+    {
+     "o": 1927,
+     "r": "A",
+     "nota": "remissão a I. גור confere",
+     "fonte_sha": "0de04ce56220070f",
+     "pt_antes": "b427eb6659f44297",
+     "pt_depois": "b427eb6659f44297",
+     "links": 1
+    },
+    {
+     "o": 1928,
+     "r": "A",
+     "nota": "Nifal de Sl 31:23 e árabe conferem",
+     "fonte_sha": "fb66208bf4e848ba",
+     "pt_antes": "1e51bf3e127394a3",
+     "pt_depois": "1e51bf3e127394a3",
+     "links": 1
+    },
+    {
+     "o": 1929,
+     "r": "A",
+     "nota": "SI três vezes; Ez 31:11 é conjectura de Co, citação legítima",
+     "fonte_sha": "290617c88991c77f",
+     "pt_antes": "3ccb8b47355da0da",
+     "pt_depois": "3ccb8b47355da0da",
+     "links": 6
+    },
+    {
+     "o": 1930,
+     "r": "A",
+     "nota": "Ketiv/Qere não invertidos; 1Sm 27:8 traz o Qere",
+     "fonte_sha": "313c6fecf3abd224",
+     "pt_antes": "e6b6b8976b9bbdce",
+     "pt_depois": "e6b6b8976b9bbdce",
+     "links": 1
+    },
+    {
+     "o": 1931,
+     "r": "A",
+     "nota": "posição do monte, Ebal e quatro citações conferem",
+     "fonte_sha": "3fb7f76af38975d4",
+     "pt_antes": "ef79dd1eb1358cb4",
+     "pt_depois": "ef79dd1eb1358cb4",
+     "links": 4
+    },
+    {
+     "o": 1932,
+     "r": "A",
+     "nota": "raiz quadrilítera e א protético conferem",
+     "fonte_sha": "ba7974d313683e7f",
+     "pt_antes": "41fd6bf242b9896a",
+     "pt_depois": "41fd6bf242b9896a",
+     "links": 0
+    },
+    {
+     "o": 1933,
+     "r": "A",
+     "nota": "leituras de 𝔊, κάρταλλος e hipótese de empréstimo conferem; 2Rs 10:7 legítimo",
+     "fonte_sha": "066d2eecf4946ac2",
+     "pt_antes": "53924363cf543250",
+     "pt_depois": "53924363cf543250",
+     "links": 2
+    },
+    {
+     "o": 1934,
+     "r": "A",
+     "nota": "formas árabes e gregas junto das glosas certas",
+     "fonte_sha": "6021415503ca5e66",
+     "pt_antes": "e2f0dbb9eb8b445d",
+     "pt_depois": "e2f0dbb9eb8b445d",
+     "links": 0
+    },
+    {
+     "o": 1935,
+     "r": "C",
+     "nota": "glosa de לְ em 1Cr 26:13 e dois links corrigidos",
+     "edicoes": [
+      {
+       "de": "(seguido de לְ de função)",
+       "para": "(seguido de לְ de posição)",
+       "por": "'לְ of position': em 1Cr 26:13 indica o lugar (cada porta), não a função"
+      }
+     ],
+     "refs": [
+      {
+       "n": 63,
+       "alvo": "I Chronicles 25:9",
+       "tipo": "contexto",
+       "por": "segue 1Cr 25:9 (sorte dos cantores); o link herdou o capítulo 24"
+      },
+      {
+       "n": 86,
+       "alvo": "Joshua 17:17",
+       "tipo": "contexto",
+       "por": "v. 17 do cap. 17: גורל אחד, fala da casa de José (JE)"
+      }
+     ],
+     "fonte": [
+      "יֵהָלֵק por יֵחָלֵק (Nm 26:55)"
+     ],
+     "fonte_sha": "60fc47d3f34806bb",
+     "pt_antes": "baecd3b103c2dd01",
+     "pt_depois": "80dcf958dde9cde2",
+     "links": 99
+    },
+    {
+     "o": 1936,
+     "r": "A",
+     "nota": "Ketiv גרל e Qere גדל de Pv 19:19 conferem",
+     "fonte_sha": "cf945f31c5898377",
+     "pt_antes": "288e49af758ec942",
+     "pt_depois": "288e49af758ec942",
+     "links": 1
+    },
+    {
+     "o": 1937,
+     "r": "A",
+     "nota": "Sf 3:3, latim do siríaco e remissão a II conferem",
+     "fonte_sha": "c2775e492a8afc6e",
+     "pt_antes": "9ae7a32499737f5b",
+     "pt_depois": "9ae7a32499737f5b",
+     "links": 1
+    },
+    {
+     "o": 1938,
+     "r": "A",
+     "nota": "três acepções e 2Rs 9:13 duvidoso conferem",
+     "fonte_sha": "b4064d82d4ff60a0",
+     "pt_antes": "ae9bbe7dacf83294",
+     "pt_depois": "ae9bbe7dacf83294",
+     "links": 9
+    },
+    {
+     "o": 1939,
+     "r": "A",
+     "nota": "Piel de Nm 24:8 e Ez 23:34 conferem",
+     "fonte_sha": "f0b05011fd6de031",
+     "pt_antes": "b216189aa10903f1",
+     "pt_depois": "b216189aa10903f1",
+     "links": 2
+    },
+    {
+     "o": 1940,
+     "r": "A",
+     "nota": "gentílico com artigo em 1Cr 4:19 confere",
+     "fonte_sha": "b26f3a67c1624f94",
+     "pt_antes": "94ba540d62aab207",
+     "pt_depois": "94ba540d62aab207",
+     "links": 1
+    },
+    {
+     "o": 1941,
+     "r": "A",
+     "nota": "glosas de جَرَنَ e جَرِينٌ conferem; ponto e vírgula como na fonte",
+     "fonte_sha": "56f3b093ada65f82",
+     "pt_antes": "d3eda7a109aab3b9",
+     "pt_depois": "d3eda7a109aab3b9",
+     "links": 0
+    },
+    {
+     "o": 1942,
+     "r": "C",
+     "nota": "uma referência corrigida; listas de eiras conferem",
+     "refs": [
+      {
+       "n": 51,
+       "alvo": "Hosea 13:3",
+       "tipo": "emenda",
+       "por": "כמץ יסער מגרן está em Os 13:3; 13:8 não traz as palavras"
+      }
+     ],
+     "fonte": [
+      "Ho 13:8 por Ho 13:3"
+     ],
+     "fonte_sha": "f2966d410b84a3b3",
+     "pt_antes": "f5d0e523b8d396c0",
+     "pt_depois": "f5d0e523b8d396c0",
+     "links": 51
+    },
+    {
+     "o": 1943,
+     "r": "A",
+     "nota": "remissão a גרה confere",
+     "fonte_sha": "83e10dd67603ab93",
+     "pt_antes": "fe33d72d043e485c",
+     "pt_depois": "fe33d72d043e485c",
+     "links": 1
+    },
+    {
+     "o": 1944,
+     "r": "A",
+     "nota": "remissão a גרשׂ confere",
+     "fonte_sha": "85548f823292ca3c",
+     "pt_antes": "6866f02830c3cb10",
+     "pt_depois": "6866f02830c3cb10",
+     "links": 1
+    },
+    {
+     "o": 1945,
+     "r": "C",
+     "nota": "uma referência corrigida; Qal, Nifal e Piel conferem",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Ecclesiastes 3:14",
+       "tipo": "emenda",
+       "por": "לגרע está em Ec 3:14, citado adiante no artigo; Êx 3:14 não traz a forma"
+      }
+     ],
+     "fonte": [
+      "Ex 3:14 por Ec 3:14"
+     ],
+     "fonte_sha": "5c18ff274f02f8e2",
+     "pt_antes": "a979e7e7c4825079",
+     "pt_depois": "a979e7e7c4825079",
+     "links": 40
+    },
+    {
+     "o": 1946,
+     "r": "A",
+     "nota": "plural em 1Rs 6:6 e glosas arquitetônicas conferem",
+     "fonte_sha": "94b6445b8b47d3d1",
+     "pt_antes": "f0dfac9197e05f3c",
+     "pt_depois": "f0dfac9197e05f3c",
+     "links": 1
+    },
+    {
+     "o": 1947,
+     "r": "A",
+     "nota": "glosas de pá/concha e Jz 5:21 conferem",
+     "fonte_sha": "d9e68cd0262361b7",
+     "pt_antes": "25c8387deb0460c7",
+     "pt_depois": "25c8387deb0460c7",
+     "links": 1
+    },
+    {
+     "o": 1948,
+     "r": "A",
+     "nota": "sentido punho e versões conferem; dois erros tipográficos da fonte",
+     "fonte": [
+      "πνγμή por πυγμή (ν por υ)",
+      "וִהִכָּה por וְהִכָּה (Êx 21:18)"
+     ],
+     "fonte_sha": "54935c8ea50862e0",
+     "pt_antes": "294e355463ca83d8",
+     "pt_depois": "294e355463ca83d8",
+     "links": 3
+    },
+    {
+     "o": 1949,
+     "r": "A",
+     "nota": "Jl 1:17, torrões e emenda ארותיהם conferem",
+     "fonte_sha": "565d96ed272d2eb8",
+     "pt_antes": "2f2600782a13414f",
+     "pt_depois": "2f2600782a13414f",
+     "links": 1
+    },
+    {
+     "o": 1950,
+     "r": "A",
+     "nota": "Qal/Nifal/Poal/Hitpoel e grafias plenas de Hc 1:15, Pv 21:7 conferem",
+     "fonte_sha": "4edec461716e15d8",
+     "pt_antes": "dee8e83ed0453852",
+     "pt_depois": "dee8e83ed0453852",
+     "links": 12
+    },
+    {
+     "o": 1951,
+     "r": "A",
+     "nota": "terminações de מעלה e leitura proposta em Dt 14:8 conferem",
+     "fonte_sha": "7af888322c435484",
+     "pt_antes": "106d288f51a4b4aa",
+     "pt_depois": "106d288f51a4b4aa",
+     "links": 12
+    },
+    {
+     "o": 1952,
+     "r": "A",
+     "nota": "vigésima parte do siclo e cinco citações conferem",
+     "fonte_sha": "056e341450d8dcc7",
+     "pt_antes": "5de77d04a985d2f6",
+     "pt_depois": "5de77d04a985d2f6",
+     "links": 6
+    },
+    {
+     "o": 1953,
+     "r": "A",
+     "nota": "baga em Is 17:6 confere",
+     "fonte_sha": "0a89aade608b85cd",
+     "pt_antes": "deddfab8ee4a85f2",
+     "pt_depois": "deddfab8ee4a85f2",
+     "links": 1
+    },
+    {
+     "o": 1954,
+     "r": "A",
+     "nota": "quatro formas e citações de Provérbios conferem",
+     "fonte_sha": "629c40794f36c289",
+     "pt_antes": "72775da2db3fa72e",
+     "pt_depois": "72775da2db3fa72e",
+     "links": 8
+    },
+    {
+     "o": 1955,
+     "r": "A",
+     "nota": "formas de 2Sm 12:31 a/b e 1Cr 20:3 conferem",
+     "fonte_sha": "ca40e6cf801c6f55",
+     "pt_antes": "349eea6bd45f3a66",
+     "pt_depois": "349eea6bd45f3a66",
+     "links": 6
+    },
+    {
+     "o": 1956,
+     "r": "A",
+     "nota": "identificações, transliterações e Gerar conferem",
+     "fonte_sha": "7d7255573fd45b79",
+     "pt_antes": "ac61f09fb396c894",
+     "pt_depois": "ac61f09fb396c894",
+     "links": 10
+    },
+    {
+     "o": 1957,
+     "r": "A",
+     "nota": "árabe e aramaico/siríaco com glosas certas",
+     "fonte_sha": "893a293594877145",
+     "pt_antes": "4192946acf570792",
+     "pt_depois": "4192946acf570792",
+     "links": 0
+    },
+    {
+     "o": 1958,
+     "r": "A",
+     "nota": "Qal Sl 119:20 e Hifil Lm 3:16 conferem",
+     "fonte_sha": "c5e3dc26f4032fbe",
+     "pt_antes": "d44c624619e03bcf",
+     "pt_depois": "d44c624619e03bcf",
+     "links": 2
+    },
+    {
+     "o": 1959,
+     "r": "A",
+     "nota": "Lv 2:14.16 e cognatos conferem",
+     "fonte_sha": "07d1d36e32a8b6b0",
+     "pt_antes": "84329aae0d46f2e4",
+     "pt_depois": "84329aae0d46f2e4",
+     "links": 2
+    },
+    {
+     "o": 1960,
+     "r": "A",
+     "nota": "sujeitos e objetos do Piel conferidos; 2Sm 7:23 é emenda do próprio artigo",
+     "fonte_sha": "5cb0c90e95242883",
+     "pt_antes": "fcdc0ed53ad5ca90",
+     "pt_depois": "fcdc0ed53ad5ca90",
+     "links": 85
+    },
+    {
+     "o": 1961,
+     "r": "A",
+     "nota": "Dt 33:14 e paralelo תבואת conferem",
+     "fonte_sha": "0cbc7f0ea3a85fb0",
+     "pt_antes": "1278b0f0031e2406",
+     "pt_depois": "1278b0f0031e2406",
+     "links": 1
+    },
+    {
+     "o": 1962,
+     "r": "A",
+     "nota": "Ez 45:9 e glosa alemã conferem",
+     "fonte_sha": "d28a2cc791c5282e",
+     "pt_antes": "969403785e63f76c",
+     "pt_depois": "969403785e63f76c",
+     "links": 1
+    },
+    {
+     "o": 1963,
+     "r": "A",
+     "nota": "três homônimos e numeração hebraica de 1Cr 6 conferem",
+     "fonte_sha": "a07d3ca2cd3adb4c",
+     "pt_antes": "42f12d36f5739216",
+     "pt_depois": "42f12d36f5739216",
+     "links": 15
+    },
+    {
+     "o": 1964,
+     "r": "A",
+     "nota": "lista de Gérson/Gersom e variantes de 1Cr 6 conferem",
+     "fonte_sha": "76f9bf00146eab70",
+     "pt_antes": "bfc76670ea29ed39",
+     "pt_depois": "bfc76670ea29ed39",
+     "links": 35
+    },
+    {
+     "o": 1965,
+     "r": "A",
+     "nota": "usos coletivo e singular do gentílico conferem",
+     "fonte_sha": "afd078acb1dae39c",
+     "pt_antes": "dc73b2e586f3c8b8",
+     "pt_depois": "dc73b2e586f3c8b8",
+     "links": 13
+    },
+    {
+     "o": 1966,
+     "r": "A",
+     "nota": "nota sobre os dois versículos de Js 21 e destino 21:38 conferem",
+     "fonte_sha": "92031a8cb950b60b",
+     "pt_antes": "d78c823d76e0e1e7",
+     "pt_depois": "d78c823d76e0e1e7",
+     "links": 38
+    },
+    {
+     "o": 1967,
+     "r": "A",
+     "nota": "remissão a גור confere",
+     "fonte_sha": "3e783314f2c82998",
+     "pt_antes": "940003ab24fa9dcf",
+     "pt_depois": "940003ab24fa9dcf",
+     "links": 2
+    },
+    {
+     "o": 1968,
+     "r": "A",
+     "nota": "árabe e siríaco conferem",
+     "fonte_sha": "a9dfbcb9b8cfee6f",
+     "pt_antes": "e769e2350c796c51",
+     "pt_depois": "e769e2350c796c51",
+     "links": 0
+    },
+    {
+     "o": 1969,
+     "r": "A",
+     "nota": "Ne 2:19; 6:1.2.6 e nota nabateia conferem",
+     "fonte_sha": "734a746db996f83e",
+     "pt_antes": "12421c4f872f78bf",
+     "pt_depois": "12421c4f872f78bf",
+     "links": 4
+    },
+    {
+     "o": 1970,
+     "r": "A",
+     "nota": "estados, sufixos e citações de chuva conferem",
+     "fonte_sha": "2aaee9fc2a61b71b",
+     "pt_antes": "c93457a3970258d9",
+     "pt_depois": "c93457a3970258d9",
+     "links": 43
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A109",
+   "quando": "2026-12-25T11:20:17+00:00",
+   "resultado": {
+    "A": 12,
+    "C": 2,
+    "P": 3
+   },
+   "artigos": [
+    {
+     "o": 6626,
+     "r": "A",
+     "nota": "troncos, regências e remissões conferem; La 4:21, Ct 3:3 e 1 Cr 12:24 confirmados no UXLC",
+     "fonte": [
+      "Niph. 2: parêntese '(לְ, into the power of,' não fecha",
+      "'La 4:22' por 4:21; 'Ct 3:5' por 3:3"
+     ],
+     "fonte_sha": "ecdb06a2e7464ccc",
+     "pt_antes": "65be347e1ecd9e93",
+     "pt_depois": "65be347e1ecd9e93",
+     "links": 222
+    },
+    {
+     "o": 6628,
+     "r": "A",
+     "nota": "usos subst., adv. e prep. conferem; Js 21:44 e Sl 44:14 confirmados",
+     "fonte": [
+      "'Jos 21:42' é 21:44 no UXLC; 'ψ 44:19' por 44:14",
+      "'יֹבִילוּשַׁי' sem espaço entre as duas palavras"
+     ],
+     "fonte_sha": "f3a7ba424bf85298",
+     "pt_antes": "2217056534641f44",
+     "pt_depois": "2217056534641f44",
+     "links": 115
+    },
+    {
+     "o": 6632,
+     "r": "C",
+     "nota": "ponto intruso antes do parêntese; 'proposes' é verbo legítimo de Gunkel",
+     "edicoes": [
+      {
+       "de": "v. esse verbete.<b>)</b>",
+       "para": "v. esse verbete<b>)</b>",
+       "por": "ponto intruso antes do parêntese; no EN pertence à abreviação q.v."
+      }
+     ],
+     "fonte": [
+      "'סִירִים סְבֻבִים' (Na 1:10): erro evidente por סְבֻכִים, da raiz סבך"
+     ],
+     "fonte_sha": "55b045268fe6f4d4",
+     "pt_antes": "71ae93befc3959a3",
+     "pt_depois": "6f7c4967b31fd85e",
+     "links": 3
+    },
+    {
+     "o": 6636,
+     "r": "A",
+     "nota": "Is 46:4 com dupla ocorrência e Pual 'engordados' conferem; siglas repetidas na fonte",
+     "fonte": [
+      "'𝔊 Aq Symm 𝔙 𝔙': sigla duplicada, uma delas provavelmente 𝔖",
+      "'v 4, 4': provável 4 com sobrescrito de duas ocorrências"
+     ],
+     "impresso": "Pual, Sl 144:14: quais siglas de versões seguem 'Aq Symm' (𝔖 𝔙 em vez de 𝔙 𝔙?)",
+     "fonte_sha": "f25721f3af27476e",
+     "pt_antes": "a21fa76b9b0badf6",
+     "pt_depois": "a21fa76b9b0badf6",
+     "links": 16
+    },
+    {
+     "o": 6645,
+     "r": "A",
+     "nota": "cognatos aramaico, etíope, árabe, nabateu e siríaco no lugar; Kt/Qr de Is 44:17 confere",
+     "fonte": [
+      "'יסְגְּדוּ' (Is 46:6) sem a vogal do yod"
+     ],
+     "fonte_sha": "da6a22d0501317b0",
+     "pt_antes": "68b30fc1d8dd08c2",
+     "pt_depois": "68b30fc1d8dd08c2",
+     "links": 7
+    },
+    {
+     "o": 6650,
+     "r": "P",
+     "nota": "algarismo 4 antes de σάγαρις segue sem explicação; demais troncos e siglas conferem",
+     "fonte": [
+      "'usually 4 [Gk. σάγαρις]': algarismo intruso, provável sinal ou palavra perdida",
+      "'סָנָר֑וּ' e 'יִסָּנֵר֑וּ': nun por guímel (סָגָרוּ, יִסָּגֵרוּ)",
+      "parênteses sem par em Piel, Hiph. 1 e Hiph. 2 b"
+     ],
+     "impresso": "Qal 2 b, Sl 35:3: o que está entre 'usually' e 'of Massagetae' (o '4' e a forma grega)",
+     "fonte_sha": "06719c22f9e4384a",
+     "pt_antes": "5d3bb185393988d0",
+     "pt_depois": "5d3bb185393988d0",
+     "links": 136
+    },
+    {
+     "o": 6651,
+     "r": "A",
+     "nota": "pericárdio, ouro fino e remissões a Qal no fim e Qal 2 b conferem",
+     "fonte_sha": "19341422f4686c89",
+     "pt_antes": "d0db851ad4895981",
+     "pt_depois": "d0db851ad4895981",
+     "links": 4
+    },
+    {
+     "o": 6652,
+     "r": "P",
+     "nota": "três algarismos 6 sem explicação; glosa siríaca 'clog of' incompleta",
+     "fonte": [
+      "'סוּגָר 6 or chain', '(clog of) 6', 'سَاجُورٌ 6': algarismos no lugar de sinais ou palavras",
+      "'(clog of)': glosa truncada",
+      "'וַיִּתְּגֻהוּ' (Ez 19:9): guímel por nun, וַיִּתְּנֻהוּ"
+     ],
+     "impresso": "o que ocupa o lugar dos três '6' e como termina a glosa siríaca 'clog of'",
+     "fonte_sha": "7665d76392d7d137",
+     "pt_antes": "a94185161c60ff18",
+     "pt_depois": "a94185161c60ff18",
+     "links": 1
+    },
+    {
+     "o": 6653,
+     "r": "A",
+     "nota": "sentidos ferreiros e masmorra conferem; remissão ao Pual de סגר correta",
+     "fonte_sha": "fd7f4ac4a59efcec",
+     "pt_antes": "c4fb9a24cf82823f",
+     "pt_depois": "c4fb9a24cf82823f",
+     "links": 8
+    },
+    {
+     "o": 6660,
+     "r": "P",
+     "nota": "algarismo 2 entre sidirtu e NH sem explicação; restante confere",
+     "fonte": [
+      "'sidru, sidirtu, 2 NH': algarismo intruso, provável glosa ou sinal perdido"
+     ],
+     "impresso": "o que está entre 'sidirtu' e 'NH' (glosa ou sinal no lugar do '2')",
+     "fonte_sha": "8b77c7e15e4b0b53",
+     "pt_antes": "998956ee0981bfb9",
+     "pt_depois": "998956ee0981bfb9",
+     "links": 0
+    },
+    {
+     "o": 6670,
+     "r": "A",
+     "nota": "'propriamente' por prop. está certo; leituras de Ez 22:18 e siglas conferem",
+     "fonte": [
+      "'proposes of temporary withdrawal': má expansão de prop. (propriamente)",
+      "'סִינָ֑יִךָ' (Is 1:25): nun por guímel"
+     ],
+     "fonte_sha": "b53219cdc685d0de",
+     "pt_antes": "bd3980f538b680e4",
+     "pt_depois": "bd3980f538b680e4",
+     "links": 14
+    },
+    {
+     "o": 6672,
+     "r": "A",
+     "nota": "Eclo 42:12, siríaco com ὁμιλία, sabeu e árabe junto dos termos certos",
+     "fonte_sha": "2e969956d67b797f",
+     "pt_antes": "e49b096b778080f7",
+     "pt_depois": "e49b096b778080f7",
+     "links": 2
+    },
+    {
+     "o": 6681,
+     "r": "A",
+     "nota": "Ed 2:55 = Ne 7:57 e as três formas gregas conferem",
+     "fonte_sha": "d814291943ffa9a1",
+     "pt_antes": "228ad6bc96d02d85",
+     "pt_depois": "228ad6bc96d02d85",
+     "links": 2
+    },
+    {
+     "o": 6686,
+     "r": "A",
+     "nota": "'ou, melhor,' traduz bem '<'; formas copta, egípcia e árabe conferem",
+     "fonte": [
+      "lema '[סְרֵן': resh por vav (סְוֵן)",
+      "'Strabo xxxii. 817–820': as páginas 817–820 são do livro xvii"
+     ],
+     "fonte_sha": "758c15050eb9fa00",
+     "pt_antes": "303cc8522a3361d3",
+     "pt_depois": "303cc8522a3361d3",
+     "links": 3
+    },
+    {
+     "o": 6689,
+     "r": "C",
+     "nota": "sigla inglesa K (Reis) vertida; Dt 17:16, Os 14:4, Pv 26:3 e Jr 6:23 confirmados",
+     "edicoes": [
+      {
+       "de": "+ 11 vezes em K (‹36›",
+       "para": "+ 11 vezes em Rs (‹36›",
+       "por": "K = Kings, sigla de livro bíblico não traduzida; o mesmo artigo traz Cr, Is, Jr"
+      }
+     ],
+     "fonte": [
+      "'Je 8:23' por 6:23; 'Ho 1:4' por 14:4; 'Dt 17:6' por 17:16; 'Pr 27:3' por 26:3"
+     ],
+     "fonte_sha": "2e8954551afbb8b8",
+     "pt_antes": "1d3a11ac728b4157",
+     "pt_depois": "a49cf222e22b7ded",
+     "links": 99
+    },
+    {
+     "o": 6693,
+     "r": "A",
+     "nota": "סֹפוֹ confirmado em Jl 2:20; cinco usos de 'fim' conferem",
+     "fonte": [
+      "'Jo 2:26' por 2:20, citado certo logo adiante"
+     ],
+     "fonte_sha": "713d3dd6ecd72866",
+     "pt_antes": "968d73e8b44081cb",
+     "pt_depois": "968d73e8b44081cb",
+     "links": 9
+    },
+    {
+     "o": 6698,
+     "r": "A",
+     "nota": "Qal 1–4, Hiph. e Hoph. conferem; 1 Cr 17:13, 2 Cr 17:6 e Dt 5:32 confirmados",
+     "fonte": [
+      "'1 Ch 16:13' por 17:13; '2 Ch 17:5' por 17:6; 'Dt 5:29' é 5:32 no UXLC"
+     ],
+     "fonte_sha": "9e4b4cfb0cd0fbaf",
+     "pt_antes": "7cc87900455760a9",
+     "pt_depois": "7cc87900455760a9",
+     "links": 234
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L097",
+   "quando": "2026-12-25T00:05:14+00:00",
+   "resultado": {
+    "A": 29,
+    "C": 12
+   },
+   "artigos": [
+    {
+     "o": 3990,
+     "r": "A",
+     "nota": "dois homônimos, hebraico, árabe e gentílico \"imnitas\" conferem",
+     "fonte_sha": "6fff1a5edffa1cba",
+     "pt_antes": "67795adfe6f2408b",
+     "pt_depois": "67795adfe6f2408b",
+     "links": 5
+    },
+    {
+     "o": 3991,
+     "r": "A",
+     "nota": "acepções 1a, 1b e 2, paralelos e ה locativo conferem",
+     "fonte_sha": "b37898fda4d88377",
+     "pt_antes": "0a2f630a437efa10",
+     "pt_depois": "0a2f630a437efa10",
+     "links": 27
+    },
+    {
+     "o": 3992,
+     "r": "C",
+     "nota": "inglês residual \"all\" e capítulo de Gênesis corrigidos",
+     "edicoes": [
+      {
+       "de": "(all ‖ אֱדוֹם",
+       "para": "(todos ‖ אֱדוֹם",
+       "por": "inglês residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Genesis 36",
+       "tipo": "emenda",
+       "por": "Gn 36 traz Temã, filho de Elifaz; o v. 11 seguinte já é Gn 36:11"
+      },
+      {
+       "n": 13,
+       "alvo": "Genesis 36:42",
+       "tipo": "contexto",
+       "por": "Gn 36:42 traz אַלּוּף תֵּימָן, paralelo de 1Cr 1:53; 1Cr 1:42 não o traz"
+      }
+     ],
+     "fonte": [
+      "\"Gn 3:6\" por Gn 36",
+      "parêntese não fechado em \"(all ‖ אֱדוֹם\""
+     ],
+     "fonte_sha": "6f297bf72aacf326",
+     "pt_antes": "2a605fe372bb21e4",
+     "pt_depois": "faa2375cf3a85335",
+     "links": 16
+    },
+    {
+     "o": 3993,
+     "r": "A",
+     "nota": "formas plena e defectiva e coletivo \"temanitas\" conferem",
+     "fonte": [
+      "\"אֶרֶין הַתּ׳\" por אֶרֶץ הַתּ׳ (Gn 36:34)"
+     ],
+     "fonte_sha": "ce741b9bb412d28c",
+     "pt_antes": "3b100223c5aa2c16",
+     "pt_depois": "3b100223c5aa2c16",
+     "links": 8
+    },
+    {
+     "o": 3994,
+     "r": "A",
+     "nota": "\"appar.\" e Judá conferem",
+     "fonte_sha": "5263528d96844a16",
+     "pt_antes": "b03bf7ae7aabd5b8",
+     "pt_depois": "b03bf7ae7aabd5b8",
+     "links": 1
+    },
+    {
+     "o": 3995,
+     "r": "A",
+     "nota": "remissão a מנע confere",
+     "fonte_sha": "2b9a282cad9368d0",
+     "pt_antes": "0df06187df2452c7",
+     "pt_depois": "0df06187df2452c7",
+     "links": 0
+    },
+    {
+     "o": 3996,
+     "r": "C",
+     "nota": "inglês residual \"and\" corrigido",
+     "edicoes": [
+      {
+       "de": "), and תִּתְיַמָּ֑רוּ",
+       "para": "), e תִּתְיַמָּ֑רוּ",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "c1b322a1ca8c8927",
+     "pt_antes": "339f383538cd7746",
+     "pt_depois": "1f0148b6642acde7",
+     "links": 3
+    },
+    {
+     "o": 3997,
+     "r": "A",
+     "nota": "remissão a מרה confere",
+     "fonte_sha": "ff40374671eb8d4b",
+     "pt_antes": "b58d9cd8847637e0",
+     "pt_depois": "b58d9cd8847637e0",
+     "links": 1
+    },
+    {
+     "o": 3998,
+     "r": "C",
+     "nota": "glosa de si vera l. em colchetes; Ketiv e Qere conferem",
+     "edicoes": [
+      {
+       "de": "(si vera l., se a leitura for verdadeira)",
+       "para": "(si vera l. [se a leitura for verdadeira])",
+       "por": "glosa nossa do latim vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "6dc850aa86135849",
+     "pt_antes": "968ba79b9c9019bf",
+     "pt_depois": "1d50bb3e4eccea0d",
+     "links": 1
+    },
+    {
+     "o": 3999,
+     "r": "A",
+     "nota": "tronco Qal/Hifil, 𝔗, árabe e leitura חֶרֶב conferem; versículos citados contêm a raiz",
+     "fonte_sha": "a93d7729c6ae02b4",
+     "pt_antes": "3b15b72499638d20",
+     "pt_depois": "3b15b72499638d20",
+     "links": 35
+    },
+    {
+     "o": 4000,
+     "r": "A",
+     "nota": "duas remissões, נוח e נום, conferem",
+     "fonte_sha": "8726b9c4641b780c",
+     "pt_antes": "2d71c52ab378372e",
+     "pt_depois": "2d71c52ab378372e",
+     "links": 2
+    },
+    {
+     "o": 4001,
+     "r": "A",
+     "nota": "formas Qal/Hifil, assírio, siríaco e 60 links conferem",
+     "fonte_sha": "b450f36992913efb",
+     "pt_antes": "3e18f4ef58ab1257",
+     "pt_depois": "3e18f4ef58ab1257",
+     "links": 60
+    },
+    {
+     "o": 4002,
+     "r": "A",
+     "nota": "glosa, paralelo e símile do servo conferem",
+     "fonte": [
+      "\"‖ שׂרֶשׁ\" por שֹׁרֶשׁ (Is 53:2)"
+     ],
+     "fonte_sha": "0d21f0f79b90aa65",
+     "pt_antes": "a34676b80129c9d6",
+     "pt_depois": "a34676b80129c9d6",
+     "links": 1
+    },
+    {
+     "o": 4003,
+     "r": "A",
+     "nota": "formas sufixadas e figuras de oliveira, cedro e videira conferem",
+     "fonte_sha": "d27b22008ba7e80d",
+     "pt_antes": "f7f040fc5d0451d8",
+     "pt_depois": "f7f040fc5d0451d8",
+     "links": 10
+    },
+    {
+     "o": 4004,
+     "r": "A",
+     "nota": "forma plural sufixada e cedro conferem",
+     "fonte_sha": "ff6c688d7fed019c",
+     "pt_antes": "ae9213b1946a527a",
+     "pt_depois": "ae9213b1946a527a",
+     "links": 1
+    },
+    {
+     "o": 4005,
+     "r": "A",
+     "nota": "as duas grafias e remissão a נשׁף conferem",
+     "fonte_sha": "9ba3e3d3b5f8fcc0",
+     "pt_antes": "e086193420944c8f",
+     "pt_depois": "e086193420944c8f",
+     "links": 1
+    },
+    {
+     "o": 4006,
+     "r": "C",
+     "nota": "forma árabe V e glosa do Nifal corrigidas",
+     "edicoes": [
+      {
+       "de": "veja <i>apoiar-se, reclinar-se,</i>",
+       "para": "V. <i>apoiar-se, reclinar-se,</i>",
+       "por": "\"v.\" é a quinta forma verbal árabe, depois da II, não \"veja\""
+      },
+      {
+       "de": "<i>fixar</i> ou <i>sentar-se juntos, reunir-se em conselho</i>",
+       "para": "<i>fixar-se</i> ou <i>sentar-se bem juntos, reunir-se em conselho</i>",
+       "por": "reflexivo e \"close\" omitidos"
+      },
+      {
+       "de": "(si vera l., se a leitura for verdadeira)",
+       "para": "(si vera l. [se a leitura for verdadeira])",
+       "por": "glosa nossa do latim vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "906a7dcbd65c83df",
+     "pt_antes": "d915f99d94de9691",
+     "pt_depois": "a21332b2d2e8859c",
+     "links": 84
+    },
+    {
+     "o": 4007,
+     "r": "A",
+     "nota": "emenda יָסַד com 𝔊 e sujeito Esdras conferem",
+     "fonte_sha": "4c26f512def719f4",
+     "pt_antes": "c52a4ef01dc80df3",
+     "pt_depois": "c52a4ef01dc80df3",
+     "links": 1
+    },
+    {
+     "o": 4008,
+     "r": "C",
+     "nota": "citação do gênero feminino corrigida; demais conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Ezekiel 13:14",
+       "tipo": "emenda",
+       "por": "Ez 13:14 traz יְסֹדוֹ com verbo feminino וְנָפְלָה; 13:17 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "\"Ez 13:17\" por Ez 13:14"
+     ],
+     "fonte_sha": "1c8bd14e78e9503e",
+     "pt_antes": "060d406f9093c7b8",
+     "pt_depois": "060d406f9093c7b8",
+     "links": 30
+    },
+    {
+     "o": 4009,
+     "r": "A",
+     "nota": "glosa \"cidade fundada\" e paralelo conferem",
+     "fonte_sha": "032024cd3fee53ac",
+     "pt_antes": "519dce5312cd6ade",
+     "pt_depois": "519dce5312cd6ade",
+     "links": 1
+    },
+    {
+     "o": 4010,
+     "r": "C",
+     "nota": "citação do gênero masculino corrigida; demais conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Isaiah 28:16",
+       "tipo": "emenda",
+       "por": "Is 28:16 traz מוּסָד מוּסָּד, masculino; 23:16 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "\"Is 23:16\" por Is 28:16"
+     ],
+     "fonte_sha": "de90e3f0935d3842",
+     "pt_antes": "a80cfb799aef37ef",
+     "pt_depois": "a80cfb799aef37ef",
+     "links": 4
+    },
+    {
+     "o": 4011,
+     "r": "C",
+     "nota": "glosa de si vera l. em colchetes; Qere e Ketiv conferem",
+     "edicoes": [
+      {
+       "de": "(si vera l., se a leitura for verdadeira)",
+       "para": "(si vera l. [se a leitura for verdadeira])",
+       "por": "glosa nossa do latim vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "1e8824e11bbd6247",
+     "pt_antes": "1136c8540a508cfc",
+     "pt_depois": "d2158d5ce94175bb",
+     "links": 3
+    },
+    {
+     "o": 4012,
+     "r": "A",
+     "nota": "plurais em -ot e -ê e \"menos bem\" conferem",
+     "fonte_sha": "e035d922e189dc67",
+     "pt_antes": "86b69c0bc1cba701",
+     "pt_depois": "86b69c0bc1cba701",
+     "links": 19
+    },
+    {
+     "o": 4013,
+     "r": "C",
+     "nota": "sigla K³ restaurada",
+     "edicoes": [
+      {
+       "de": "(סָּ Rs^{3})",
+       "para": "(סָּ K^{3})",
+       "por": "K³ é sigla de edição, não o livro de Reis"
+      }
+     ],
+     "fonte_sha": "1ba5a235b807c6b8",
+     "pt_antes": "065c1f0a6daff28b",
+     "pt_depois": "7f906aa48dafa48e",
+     "links": 2
+    },
+    {
+     "o": 4014,
+     "r": "A",
+     "nota": "leitura יוּסָךְ e remissão a סוך conferem",
+     "fonte_sha": "e2a2abbff23c1829",
+     "pt_antes": "c3a513cbcad23f31",
+     "pt_depois": "c3a513cbcad23f31",
+     "links": 2
+    },
+    {
+     "o": 4015,
+     "r": "A",
+     "nota": "parentesco com Harã e Milca e grego conferem",
+     "fonte_sha": "568760a627647ab1",
+     "pt_antes": "bdf2745f45b7102a",
+     "pt_depois": "bdf2745f45b7102a",
+     "links": 1
+    },
+    {
+     "o": 4016,
+     "r": "A",
+     "nota": "remissão a סמך confere",
+     "fonte_sha": "763fb7f54ec2ccf5",
+     "pt_antes": "ceae04dbc82c5982",
+     "pt_depois": "ceae04dbc82c5982",
+     "links": 1
+    },
+    {
+     "o": 4018,
+     "r": "C",
+     "nota": "dois \"so\" ingleses corrigidos; divisões a-d conferem",
+     "edicoes": [
+      {
+       "de": "so יוֹסֵף sozinho",
+       "para": "assim יוֹסֵף sozinho",
+       "por": "inglês residual"
+      },
+      {
+       "de": "so יְהוֹסֵף ‹69›",
+       "para": "assim יְהוֹסֵף ‹69›",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "\"inividual\" por individual; \"depenent\" por dependent"
+     ],
+     "fonte_sha": "c047f57adf999817",
+     "pt_antes": "826ee5ed5c6cb9e6",
+     "pt_depois": "647451aa71da1559",
+     "links": 74
+    },
+    {
+     "o": 4019,
+     "r": "A",
+     "nota": "etimologia e pai de companheiro de Esdras conferem",
+     "fonte_sha": "d2c0f4ae00e25ec2",
+     "pt_antes": "e991d7718b7ca0d7",
+     "pt_depois": "e991d7718b7ca0d7",
+     "links": 1
+    },
+    {
+     "o": 4020,
+     "r": "C",
+     "nota": "falso-link \"3 f.\" retirado; troncos e glosas conferem",
+     "edicoes": [],
+     "refs": [
+      {
+       "n": 26,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"3 f.\" é terceira pessoa feminina, de יִסְּרַתּוּ em Pv 31:1"
+      }
+     ],
+     "fonte": [
+      "\"3 f.\" transformado em citação de Is 28:3",
+      "\"חִיָּסְרוּ\" por הִוָּסְרוּ (Sl 2:10)"
+     ],
+     "fonte_sha": "6743ad87b780f6dd",
+     "pt_antes": "f50770fb59869348",
+     "pt_depois": "f50770fb59869348",
+     "links": 69
+    },
+    {
+     "o": 4021,
+     "r": "A",
+     "nota": "glosa e tradução de Jó 40:2 conferem",
+     "fonte_sha": "7ffdbcf41e9d1185",
+     "pt_antes": "963c4b918f90a8b9",
+     "pt_depois": "963c4b918f90a8b9",
+     "links": 1
+    },
+    {
+     "o": 4022,
+     "r": "C",
+     "nota": "supressões de Co e 𝔊 e remissão de Jó 12:18 corrigidas",
+     "edicoes": [
+      {
+       "de": "(‹3› suprima-se segundo Co)",
+       "para": "(‹3› Co suprime)",
+       "por": "\"del. Co\" diz que Co suprime"
+      },
+      {
+       "de": "(em lugar de ‹5› veja ‹6›)",
+       "para": "(para ‹5› veja ‹6›)",
+       "por": "\"for\" indica a passagem a consultar, não substituição"
+      },
+      {
+       "de": "suprima-se 𝔊 Co)",
+       "para": "𝔊 Co suprimem)",
+       "por": "\"del. 𝔊 Co\" descreve o que fazem"
+      }
+     ],
+     "fonte_sha": "e350729cecf786fe",
+     "pt_antes": "adcb2860cd3031a1",
+     "pt_depois": "05c7e974cfca5afc",
+     "links": 62
+    },
+    {
+     "o": 4023,
+     "r": "A",
+     "nota": "remissão a מוּסָר confere",
+     "fonte_sha": "2fadf228581f5937",
+     "pt_antes": "4c08db2d26af0e16",
+     "pt_depois": "4c08db2d26af0e16",
+     "links": 1
+    },
+    {
+     "o": 4024,
+     "r": "A",
+     "nota": "remissões a יעה e עבץ conferem",
+     "fonte_sha": "738f53a76340c0b8",
+     "pt_antes": "7665a9762e8aeefd",
+     "pt_depois": "7665a9762e8aeefd",
+     "links": 2
+    },
+    {
+     "o": 4025,
+     "r": "A",
+     "nota": "Qal a Hofal, Poel conjectural e árabe conferem",
+     "fonte": [
+      "\"יְעָרָהּ\" por יְעָדָהּ (Ex 21:8)"
+     ],
+     "fonte_sha": "75bf18037d039b2c",
+     "pt_antes": "e71b233066261f90",
+     "pt_depois": "e71b233066261f90",
+     "links": 46
+    },
+    {
+     "o": 4026,
+     "r": "A",
+     "nota": "sentidos 1 a 3, contagens e 91 links conferem",
+     "fonte": [
+      "\"proposes\" por prop. (propriamente), já traduzido no sentido certo",
+      "\"שׁכט נחלתך\" por שׁבט (Sl 74:2)"
+     ],
+     "fonte_sha": "98cf3118801d3627",
+     "pt_antes": "2e05c8366ceb2340",
+     "pt_depois": "2e05c8366ceb2340",
+     "links": 91
+    },
+    {
+     "o": 4027,
+     "r": "C",
+     "nota": "abreviação, omissão de 𝔊 e falso-link da Mishná corrigidos",
+     "edicoes": [
+      {
+       "de": "+ 6 vezes sfs;—",
+       "para": "+ 6 vezes sufixos;—",
+       "por": "abreviação inglesa residual"
+      },
+      {
+       "de": "(omitido 𝔊)",
+       "para": "(𝔊 omite)",
+       "por": "\"om. 𝔊\" diz que 𝔊 omite"
+      }
+     ],
+     "refs": [
+      {
+       "n": 92,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "é Mishná, Sota 9:15, não Salmos"
+      }
+     ],
+     "fonte": [
+      "\"Sota 9:15\" ligado a Sl 9:15"
+     ],
+     "fonte_sha": "05162483c498e4b3",
+     "pt_antes": "33dcabef3fdc247c",
+     "pt_depois": "7f74b28d6ac14ca7",
+     "links": 114
+    },
+    {
+     "o": 4028,
+     "r": "A",
+     "nota": "glosas de Thes, Di e RV em Is 14:31 conferem",
+     "fonte_sha": "815252f6420c5f9a",
+     "pt_antes": "0eecef83fc3273dd",
+     "pt_depois": "0eecef83fc3273dd",
+     "links": 1
+    },
+    {
+     "o": 4029,
+     "r": "A",
+     "nota": "cidades de refúgio, artigo e P conferem",
+     "fonte_sha": "7daac1cc2079dd6c",
+     "pt_antes": "bc73752f05cf87b5",
+     "pt_depois": "bc73752f05cf87b5",
+     "links": 1
+    },
+    {
+     "o": 4030,
+     "r": "A",
+     "nota": "levita homem e profetisa mulher conferem",
+     "fonte": [
+      "\"cotemp.\" por \"contemp.\""
+     ],
+     "fonte_sha": "d4d74f5eaf6f0c98",
+     "pt_antes": "8182b86dad0f36e3",
+     "pt_depois": "8182b86dad0f36e3",
+     "links": 2
+    },
+    {
+     "o": 4031,
+     "r": "A",
+     "nota": "Qere, Ketiv e duas remissões conferem",
+     "fonte": [
+      "\"ירעי Kt\": provável troca de ד por ר; esperado יעדי (2Cr 9:29)"
+     ],
+     "fonte_sha": "eba48b53dee29c06",
+     "pt_antes": "22d04858b563c0e0",
+     "pt_depois": "22d04858b563c0e0",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 539,
-  "fully_collated": 8146,
+  "registered_translation_drafts": 540,
+  "fully_collated": 8165,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,23 +35,23 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 089: 100 decisões, 78 admissões e 22 retenções; revisão complementar textual e estrutural aprovada; integração pendente. Produção permanece no módulo 088.",
+  "publication_note": "Módulo 090: primeiro sublote concluído, 19 admitidos, 1 retido. Produção permanece módulo 089.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
-  "last_round_status": "MODULO_089_REVISAO_COMPLEMENTAR_CONCLUIDA_PENDENTE_INTEGRACAO",
-  "registered_translation_records": 8146,
-  "editorially_collated": 8146,
-  "validated_statically": 8146,
-  "last_round_source_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
-  "last_round_parent_head": "f3da3c322c48c5d65e50101fb27c1e3e47d68cd6",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-089-revisao-complementar-final.json",
-  "last_completed_ordinal": 8900,
-  "last_completed_ref": "BDB, קְצָת",
-  "last_round_translated_count": 78,
+  "last_round_status": "MODULO_090_SUBLOTE_1_CONCLUIDO",
+  "registered_translation_records": 8165,
+  "editorially_collated": 8165,
+  "validated_statically": 8165,
+  "last_round_source_sha": "8a4b4c0f23fa24dbdec0606902811cfcf67a23da",
+  "last_round_parent_head": "e0e7c7b927193cb9d05e158b6dae31ea564d7625",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-18-090-08901-08920-fechamento-sublote1.json",
+  "last_completed_ordinal": 8920,
+  "last_completed_ref": "BDB, קְצִיץ",
+  "last_round_translated_count": 19,
   "last_round_verified_scope": [
-    8801,
-    8900
+    8901,
+    8920
   ],
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
@@ -62,7 +62,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8901,
+  "next_actionable_ordinal": 8921,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -6086,17 +6086,26 @@
       "draft": "relatorios/bdbh-pt-2026-12-17-089-08900-rascunho-retido.json",
       "draft_blob": "9f8336461c06948fe955540a0e25876cafa7ccb6",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL"
+    },
+    {
+      "ordinal": 8902,
+      "ref": "BDB, קָצִין²",
+      "reason": "Trecho 'proposes decider' anômalo, sem sujeito; testemunho textual auxiliar https://biblehub.com/bdb/7101.htm apresenta 'properly decider' e Dr Daniel 11:8, enquanto a fonte liga Dr a Daniel 11:18. Sem fac-símile, não se pode emendar ou certificar o aparato; forma קצין atestada em 11:18. Mantido rascunho integral do texto digital.",
+      "evidence": "relatorios/bdbh-pt-2026-12-18-090-08901-08920-fechamento-sublote1.json",
+      "draft": "relatorios/bdbh-pt-2026-12-18-090-08902-rascunho-retido.json",
+      "draft_blob": "3fc053805a5fc02656b97313ed50b8798fe84850",
+      "status": "BLOQUEADO_FONTE_DIGITAL"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "67f15b0fd2426e964be5e1e10f8a42adf94b8724",
-    "integrated_sha": "b8edeeb007dc54a66e12cec645e4e59299e80967",
-    "pr": 656,
-    "deployment": "dpl_Hvfz6eRDkD21UvHLRQ5synT6M8Tx",
+    "editorial_sha": "6be3833b5a74944380e9bcf7581e00994c5afda3",
+    "integrated_sha": "6c60cc20aa7f067d62dbb74e4aac3e076f32465f",
+    "pr": 657,
+    "deployment": "dpl_Dby4Sy1zqfkWQuPVv2goXwT6N26y",
     "deployment_state": "READY",
-    "registered_translation_records": 8068
+    "registered_translation_records": 8146
   },
-  "next_actionable_ref": "BDB, קצה",
+  "next_actionable_ref": "BDB, קִיצוֹן²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -6208,7 +6217,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-17-088-certificacao-producao.json",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-18-089-certificacao-producao.json",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -32660,7 +32669,7 @@
     ],
     "source_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
     "parent_head": "3949ce3106ce982341a698ded3a07bd9d196d090",
-    "status": "MODULO_089_REVISAO_COMPLEMENTAR_CONCLUIDA_PENDENTE_INTEGRACAO",
+    "status": "MODULO_089_PUBLICADO_PRODUCAO_CONFIRMADO",
     "identified": 100,
     "admitted": 78,
     "held": 22,
@@ -36422,6 +36431,526 @@
         }
       ],
       "occurrences_with_variants": 54
+    },
+    "integration": {
+      "editorial_sha": "6be3833b5a74944380e9bcf7581e00994c5afda3",
+      "integrated_sha": "6c60cc20aa7f067d62dbb74e4aac3e076f32465f",
+      "pr": 657,
+      "merged": true,
+      "manifest_blob": "66743dbc3be81ef46a535f00a454dd6c969c6c12",
+      "manifest_count": 2418,
+      "deployment": "dpl_Dby4Sy1zqfkWQuPVv2goXwT6N26y",
+      "deployment_state": "READY",
+      "evidence": "relatorios/bdbh-pt-2026-12-18-integracao-089.md",
+      "evidence_blob": "6b39ec69febc77902f96b9e5c719e0ee8259012b",
+      "integrated_tree": "33e66b652ba8c39f54196e7e26592435a53be076",
+      "certification_report": "relatorios/bdbh-pt-2026-12-18-089-certificacao-producao.json",
+      "certification_report_blob": "c32a721b1f174471ad211135aa73ababc087c738",
+      "alias": "scriptura-lexicon.vercel.app",
+      "alias_deployment": "dpl_Dby4Sy1zqfkWQuPVv2goXwT6N26y"
     }
+  },
+  "partial_module_090": {
+    "module": "090",
+    "range": [
+      8901,
+      9000
+    ],
+    "source_sha": "8a4b4c0f23fa24dbdec0606902811cfcf67a23da",
+    "parent_head": "e0e7c7b927193cb9d05e158b6dae31ea564d7625",
+    "status": "SUBLOTE_1_CONCLUIDO",
+    "identified": 100,
+    "admitted": 19,
+    "held": 1,
+    "pending_decisions": 80,
+    "next_actionable_ordinal": 8921,
+    "next_actionable_ref": "BDB, קִיצוֹן²",
+    "inventory": "relatorios/bdbh-pt-2026-12-18-090-inventario.json",
+    "inventory_blob": "f3d9b3e738c34fc9701000d6b4701930d658766d",
+    "biblical": 1745,
+    "lexical": 36,
+    "extracanonical": 3,
+    "unclassified": 0,
+    "limits": "Auditoria atômica independente; fac-símile histórico não confirmado; não alterar formatador.",
+    "admitted_ordinals": [
+      8901,
+      8903,
+      8904,
+      8905,
+      8906,
+      8907,
+      8908,
+      8909,
+      8910,
+      8911,
+      8912,
+      8913,
+      8914,
+      8915,
+      8916,
+      8917,
+      8918,
+      8919,
+      8920
+    ],
+    "held_ordinals": [
+      8902
+    ],
+    "last_processed_ordinal": 8920,
+    "partial_overlay_blob": "425179503c008ed3632c44f83be67f845dad119d",
+    "latest_overlay_blob": "425179503c008ed3632c44f83be67f845dad119d",
+    "first_sublot": {
+      "range": [
+        8901,
+        8920
+      ],
+      "status": "CONCLUIDO",
+      "admitted": 19,
+      "held": 1,
+      "census_examined": 213,
+      "census_compatible": 212,
+      "census_divergent": 1,
+      "evidence": "relatorios/bdbh-pt-2026-12-18-090-08901-08920-fechamento-sublote1.json",
+      "evidence_blob": "4a3db7b09a327fd99754bdfa6ebbe9b5618e320b",
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "pairIds": true,
+        "sourceRecordsIdentical": true,
+        "changed": [
+          8901,
+          8903,
+          8904,
+          8905,
+          8906,
+          8907,
+          8908,
+          8909,
+          8910,
+          8911,
+          8912,
+          8913,
+          8914,
+          8915,
+          8916,
+          8917,
+          8918,
+          8919,
+          8920
+        ],
+        "changedRows": [
+          8901,
+          8903,
+          8904,
+          8905,
+          8906,
+          8907,
+          8908,
+          8909,
+          8910,
+          8911,
+          8912,
+          8913,
+          8914,
+          8915,
+          8916,
+          8917,
+          8918,
+          8919,
+          8920
+        ],
+        "portugueseSections": 19,
+        "internalLinks": 195,
+        "relativeLinks": 0,
+        "englishDuplications": 0,
+        "tags": 975,
+        "controls": [
+          {
+            "ordinal": 8901,
+            "tags": 22,
+            "anchors": 0,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8903,
+            "tags": 6,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8904,
+            "tags": 18,
+            "anchors": 0,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8905,
+            "tags": 32,
+            "anchors": 3,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8906,
+            "tags": 25,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8907,
+            "tags": 26,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8908,
+            "tags": 12,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8909,
+            "tags": 14,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8910,
+            "tags": 38,
+            "anchors": 0,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8911,
+            "tags": 102,
+            "anchors": 23,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8912,
+            "tags": 31,
+            "anchors": 4,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8913,
+            "tags": 153,
+            "anchors": 42,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8914,
+            "tags": 112,
+            "anchors": 38,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8915,
+            "tags": 14,
+            "anchors": 0,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8916,
+            "tags": 16,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8917,
+            "tags": 14,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8918,
+            "tags": 127,
+            "anchors": 21,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8919,
+            "tags": 201,
+            "anchors": 56,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8920,
+            "tags": 12,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          }
+        ],
+        "method": "Node.js V8 vm: execução real da fonte, formatador protegido e overlay; comparação 100 pares."
+      }
+    },
+    "historical_reinvestigation": {
+      "path": "relatorios/bdbh-pt-2026-12-18-090-reinvestigacao-03640-03826.json",
+      "sha": "321463365920e612eb33daf05deefe3a73143702"
+    },
+    "latest_regression": {
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "pairIds": true,
+      "sourceRecordsIdentical": true,
+      "changed": [
+        8901,
+        8903,
+        8904,
+        8905,
+        8906,
+        8907,
+        8908,
+        8909,
+        8910,
+        8911,
+        8912,
+        8913,
+        8914,
+        8915,
+        8916,
+        8917,
+        8918,
+        8919,
+        8920
+      ],
+      "changedRows": [
+        8901,
+        8903,
+        8904,
+        8905,
+        8906,
+        8907,
+        8908,
+        8909,
+        8910,
+        8911,
+        8912,
+        8913,
+        8914,
+        8915,
+        8916,
+        8917,
+        8918,
+        8919,
+        8920
+      ],
+      "portugueseSections": 19,
+      "internalLinks": 195,
+      "relativeLinks": 0,
+      "englishDuplications": 0,
+      "tags": 975,
+      "controls": [
+        {
+          "ordinal": 8901,
+          "tags": 22,
+          "anchors": 0,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8903,
+          "tags": 6,
+          "anchors": 1,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8904,
+          "tags": 18,
+          "anchors": 0,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8905,
+          "tags": 32,
+          "anchors": 3,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8906,
+          "tags": 25,
+          "anchors": 1,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8907,
+          "tags": 26,
+          "anchors": 1,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8908,
+          "tags": 12,
+          "anchors": 1,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8909,
+          "tags": 14,
+          "anchors": 1,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8910,
+          "tags": 38,
+          "anchors": 0,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8911,
+          "tags": 102,
+          "anchors": 23,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8912,
+          "tags": 31,
+          "anchors": 4,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8913,
+          "tags": 153,
+          "anchors": 42,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8914,
+          "tags": 112,
+          "anchors": 38,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8915,
+          "tags": 14,
+          "anchors": 0,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8916,
+          "tags": 16,
+          "anchors": 1,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8917,
+          "tags": 14,
+          "anchors": 1,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8918,
+          "tags": 127,
+          "anchors": 21,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8919,
+          "tags": 201,
+          "anchors": 56,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        },
+        {
+          "ordinal": 8920,
+          "tags": 12,
+          "anchors": 1,
+          "protected_spans_identical": true,
+          "anchors_identical": true,
+          "tags_identical": true
+        }
+      ],
+      "method": "Node.js V8 vm: execução real da fonte, formatador protegido e overlay; comparação 100 pares."
+    }
+  },
+  "retrospectiva": {
+    "atualizado": "2026-12-26T02:29:53+00:00",
+    "denominador": 11015,
+    "traduzidos": 11015,
+    "traduzidos_pct": 100.0,
+    "rascunhos_a_rever": 0,
+    "revisao_combinada": 11015,
+    "revisao_combinada_pct_dos_traduzidos": 100.0,
+    "revisao_combinada_pct_do_total": 100.0,
+    "auditoria_independente": 2553,
+    "pendencia_documentada": 8,
+    "conferir_no_impresso": 0,
+    "criterio_de_complexidade": "fonte com 1.500 caracteres ou mais, ou 40 links ou mais",
+    "proximo_ordinal": null,
+    "fichas": "auditoria/bdbh-pt/",
+    "retomada": "node scripts/bdbh-pt/extrair.js PASTA && python3 -I scripts/bdbh-pt/rodada.py preparar PASTA 10"
   }
 }

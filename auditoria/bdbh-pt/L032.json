@@ -1,0 +1,710 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L032",
+   "quando": "2026-12-24T15:39:59+00:00",
+   "resultado": {
+    "C": 7,
+    "A": 59,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 1361,
+     "r": "C",
+     "nota": "'v.' antes de Js 15.9 é 'ver', não 'versículo'",
+     "edicoes": [
+      {
+       "de": "‹9› versículo ‹10› ‹11›",
+       "para": "‹9› ver ‹10› ‹11›",
+       "por": "v. remete a capítulo e versículo completos: = vide"
+      }
+     ],
+     "fonte_sha": "12856e363d0a6581",
+     "pt_antes": "20bbb012bf483590",
+     "pt_depois": "51dc57d68883ff65",
+     "links": 11
+    },
+    {
+     "o": 1362,
+     "r": "A",
+     "nota": "cidade de Dã; Survey ii. 296 preservado",
+     "fonte_sha": "c90adbdc6c93f845",
+     "pt_antes": "bb3286007e3ce202",
+     "pt_depois": "bb3286007e3ce202",
+     "links": 3
+    },
+    {
+     "o": 1363,
+     "r": "A",
+     "nota": "plural e equivalência com II. בַּעַל conferem",
+     "fonte_sha": "5eaf684580b7d38c",
+     "pt_antes": "6d022d3c884c61b3",
+     "pt_depois": "6d022d3c884c61b3",
+     "links": 2
+    },
+    {
+     "o": 1364,
+     "r": "A",
+     "nota": "glosa 'senhora de um poço', Kurnub e 'duvidoso' conferem",
+     "fonte_sha": "0b46cb468fb1b9f8",
+     "pt_antes": "bd185d569eef3f64",
+     "pt_depois": "bd185d569eef3f64",
+     "links": 1
+    },
+    {
+     "o": 1365,
+     "r": "A",
+     "nota": "mudança para אלידע; variante legítima em 2Sm 5.16",
+     "fonte_sha": "c626d6741f06cd21",
+     "pt_antes": "b13db2ea06ac71de",
+     "pt_depois": "b13db2ea06ac71de",
+     "links": 2
+    },
+    {
+     "o": 1366,
+     "r": "C",
+     "nota": "referência na numeração inglesa; בעליה está em 12.6",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Chronicles 12:6",
+       "tipo": "versificacao",
+       "por": "UXLC 12:6 traz ובעליה; 12:5 não traz o nome"
+      }
+     ],
+     "fonte_sha": "ea0251989cfc8fcc",
+     "pt_antes": "b5dac023327d9768",
+     "pt_depois": "b5dac023327d9768",
+     "links": 1
+    },
+    {
+     "o": 1367,
+     "r": "A",
+     "nota": "Bel/Merodaque; links de COT são notas a Gn 11.4 e Jz 2.11",
+     "fonte_sha": "6cadc06aca615ef5",
+     "pt_antes": "b9c5ddd38936ffb0",
+     "pt_depois": "b9c5ddd38936ffb0",
+     "links": 5
+    },
+    {
+     "o": 1368,
+     "r": "A",
+     "nota": "glosa acadiana e parentesco com Nabonido conferem; aramaico em Dn 5",
+     "fonte_sha": "4fd166135f26edb7",
+     "pt_antes": "b6dc7550bccb51a3",
+     "pt_depois": "b6dc7550bccb51a3",
+     "links": 5
+    },
+    {
+     "o": 1369,
+     "r": "A",
+     "nota": "leituras בַּעְלִיס e בעלים nos termos certos",
+     "fonte_sha": "f447d90388d571b7",
+     "pt_antes": "0b6a9047f175fd72",
+     "pt_depois": "0b6a9047f175fd72",
+     "links": 2
+    },
+    {
+     "o": 1370,
+     "r": "A",
+     "nota": "remissão dupla confere",
+     "fonte_sha": "8975d859ee671d51",
+     "pt_antes": "9f9cc29bae695c95",
+     "pt_depois": "9f9cc29bae695c95",
+     "links": 2
+    },
+    {
+     "o": 1371,
+     "r": "A",
+     "nota": "dois oficiais; 'versículo' correto em 1Rs 4.16",
+     "fonte_sha": "5d8880e88b69252f",
+     "pt_antes": "b1ad7fd5e5bbf622",
+     "pt_depois": "b1ad7fd5e5bbf622",
+     "links": 3
+    },
+    {
+     "o": 1372,
+     "r": "A",
+     "nota": "quatro identificações e igualdades de links conferem",
+     "fonte_sha": "d3214b02b55f158a",
+     "pt_antes": "bccabec7403afa83",
+     "pt_depois": "bccabec7403afa83",
+     "links": 10
+    },
+    {
+     "o": 1373,
+     "r": "A",
+     "nota": "119 links, troncos, sujeitos e objetos conferem; Dt 5.23 tem ההר בער",
+     "fonte_sha": "6269f1c0df6380b8",
+     "pt_antes": "9feb2be992babd3b",
+     "pt_depois": "9feb2be992babd3b",
+     "links": 119
+    },
+    {
+     "o": 1374,
+     "r": "A",
+     "nota": "acusativo cognato com הִבְעִיר confere",
+     "fonte_sha": "c89c55ca58bd0459",
+     "pt_antes": "dd761bceeb1ba52f",
+     "pt_depois": "dd761bceeb1ba52f",
+     "links": 1
+    },
+    {
+     "o": 1375,
+     "r": "A",
+     "nota": "Taberá; três links conferem",
+     "fonte_sha": "6936d8da89059159",
+     "pt_antes": "bbf32095f2d94ebc",
+     "pt_depois": "bbf32095f2d94ebc",
+     "links": 3
+    },
+    {
+     "o": 1376,
+     "r": "A",
+     "nota": "cognatos e jumentos (חמר) de Gn 44 conferem",
+     "fonte_sha": "535b60156ad729af",
+     "pt_antes": "b0e5fd9d60368cac",
+     "pt_depois": "b0e5fd9d60368cac",
+     "links": 13
+    },
+    {
+     "o": 1377,
+     "r": "A",
+     "nota": "Jr 10.13 e 51.16 são o espetáculo que estupefaz; legítimos",
+     "fonte_sha": "b789bdeec9ceae38",
+     "pt_antes": "7a769dd6593761be",
+     "pt_depois": "7a769dd6593761be",
+     "links": 17
+    },
+    {
+     "o": 1378,
+     "r": "A",
+     "nota": "concreto e predicativo=adjetivo conferem",
+     "fonte_sha": "f5c4e784fd8f70f0",
+     "pt_antes": "fefd4d7295c2d4ef",
+     "pt_depois": "fefd4d7295c2d4ef",
+     "links": 7
+    },
+    {
+     "o": 1379,
+     "r": "A",
+     "nota": "esposa de benjamita confere",
+     "fonte_sha": "0a91db490ef27030",
+     "pt_antes": "089574233baefa1a",
+     "pt_depois": "089574233baefa1a",
+     "links": 1
+    },
+    {
+     "o": 1380,
+     "r": "A",
+     "nota": "Balaão e Edom; grafia בְּעֹר nos links 7-8",
+     "fonte_sha": "9000196638d87a45",
+     "pt_antes": "85989a1af20939f2",
+     "pt_depois": "85989a1af20939f2",
+     "links": 10
+    },
+    {
+     "o": 1381,
+     "r": "A",
+     "nota": "equivalência com מַעֲשֵׂיָה e remissões conferem",
+     "fonte_sha": "017af3e03c743f0e",
+     "pt_antes": "2af04b6a1963ad12",
+     "pt_depois": "2af04b6a1963ad12",
+     "links": 3
+    },
+    {
+     "o": 1382,
+     "r": "A",
+     "nota": "contagem '+ 18 vezes' e onze links conferem",
+     "fonte_sha": "b6b8362a09ac5280",
+     "pt_antes": "e0163aca9959e5d7",
+     "pt_depois": "e0163aca9959e5d7",
+     "links": 11
+    },
+    {
+     "o": 1383,
+     "r": "A",
+     "nota": "casa de Astarote; עַשְׁתָּרוֹת em 1Cr 6.56 confere",
+     "fonte_sha": "8439b35bba3f9060",
+     "pt_antes": "e4e87ef434c2a84a",
+     "pt_depois": "e4e87ef434c2a84a",
+     "links": 3
+    },
+    {
+     "o": 1384,
+     "r": "A",
+     "nota": "formas do Piel e paralelos ‖ nos links certos",
+     "fonte_sha": "266ddd8e291b4621",
+     "pt_antes": "3e0bc1de15067316",
+     "pt_depois": "3e0bc1de15067316",
+     "links": 33
+    },
+    {
+     "o": 1385,
+     "r": "A",
+     "nota": "igualdade Jr 8.15 = 14.19 confere",
+     "fonte_sha": "6dab499ef151e5b8",
+     "pt_antes": "27366a0c2baa6da7",
+     "pt_depois": "27366a0c2baa6da7",
+     "links": 2
+    },
+    {
+     "o": 1386,
+     "r": "A",
+     "nota": "formas construta e sufixada com paralelos conferem",
+     "fonte_sha": "1a5fa1a591771f2d",
+     "pt_antes": "97bd55c1bed9d9a7",
+     "pt_depois": "97bd55c1bed9d9a7",
+     "links": 2
+    },
+    {
+     "o": 1387,
+     "r": "A",
+     "nota": "remissão a בצץ confere",
+     "fonte_sha": "a761338154c43079",
+     "pt_antes": "5e6bc0958bd8b31a",
+     "pt_depois": "5e6bc0958bd8b31a",
+     "links": 1
+    },
+    {
+     "o": 1388,
+     "r": "A",
+     "nota": "chefe e família; Ne 7.23 tem בני בצי",
+     "fonte_sha": "c7fe9770161953be",
+     "pt_antes": "e6763bebc17e115b",
+     "pt_depois": "e6763bebc17e115b",
+     "links": 3
+    },
+    {
+     "o": 1389,
+     "r": "A",
+     "nota": "glosas conferem; árabe com vocalização impossível na fonte",
+     "fonte": [
+      "árabe بَصٌلَ: tanwin no meio da palavra, vocalização impossível"
+     ],
+     "impresso": "vocalização do árabe بصل (denominativo) logo após o etiópico",
+     "fonte_sha": "64b5c2c43fd1310f",
+     "pt_antes": "031b37cb99f7ef29",
+     "pt_depois": "031b37cb99f7ef29",
+     "links": 0
+    },
+    {
+     "o": 1390,
+     "r": "A",
+     "nota": "cognatos e lista de Nm 11.5 conferem",
+     "fonte_sha": "26fd354c24924ad3",
+     "pt_antes": "b0516ce8629c94b9",
+     "pt_depois": "b0516ce8629c94b9",
+     "links": 1
+    },
+    {
+     "o": 1391,
+     "r": "A",
+     "nota": "Sil-Bêl e nota COT a Js 11.22 (Gaza) legítimos",
+     "fonte_sha": "20deda95d75d0c99",
+     "pt_antes": "7d79438075e27c30",
+     "pt_depois": "7d79438075e27c30",
+     "links": 10
+    },
+    {
+     "o": 1392,
+     "r": "A",
+     "nota": "Ketiv/Qere de Ne 7.54 nos links certos",
+     "fonte_sha": "8e2d8efa236189c0",
+     "pt_antes": "b17cab99c0760653",
+     "pt_depois": "b17cab99c0760653",
+     "links": 3
+    },
+    {
+     "o": 1393,
+     "r": "C",
+     "nota": "3 fpl. mal desenvolvido; demais formas conferem",
+     "edicoes": [
+      {
+       "de": "‹24› feminino plural תְּבַצָּ֑עְנָה",
+       "para": "‹24›.ª pessoa feminina plural תְּבַצָּ֑עְנָה",
+       "por": "3 fpl. = 3.ª pessoa feminina plural"
+      }
+     ],
+     "fonte": [
+      "'3 fpl' lido pela edição digital como referência (link 24)"
+     ],
+     "fonte_sha": "621dc0b68d0ca39d",
+     "pt_antes": "68fdb696a1730458",
+     "pt_depois": "6cc3f45608999a80",
+     "links": 31
+    },
+    {
+     "o": 1394,
+     "r": "A",
+     "nota": "formas com sufixo e três sentidos conferem",
+     "fonte_sha": "985f6eeeb540ef43",
+     "pt_antes": "6944ed6eee279ef0",
+     "pt_depois": "6944ed6eee279ef0",
+     "links": 33
+    },
+    {
+     "o": 1395,
+     "r": "A",
+     "nota": "'talvez' e remissão a צענים preservados",
+     "fonte_sha": "444e290e4f255dd3",
+     "pt_antes": "f915d4cdb64629a9",
+     "pt_depois": "f915d4cdb64629a9",
+     "links": 2
+    },
+    {
+     "o": 1396,
+     "r": "A",
+     "nota": "árabe بَضَّ/بَضٌّ junto das glosas certas",
+     "fonte_sha": "666ee58783f301e9",
+     "pt_antes": "c14435b67d9c3b1e",
+     "pt_depois": "c14435b67d9c3b1e",
+     "links": 0
+    },
+    {
+     "o": 1397,
+     "r": "A",
+     "nota": "[m.] entre colchetes preservado",
+     "fonte_sha": "1df9c4690f544c82",
+     "pt_antes": "1716244068900b5f",
+     "pt_depois": "1716244068900b5f",
+     "links": 1
+    },
+    {
+     "o": 1398,
+     "r": "A",
+     "nota": "leitura de Co e paralelo וּגְבָאָיו conferem",
+     "fonte_sha": "67d8faf36e26bbf5",
+     "pt_antes": "6e02addce9c84aca",
+     "pt_depois": "6e02addce9c84aca",
+     "links": 3
+    },
+    {
+     "o": 1399,
+     "r": "A",
+     "nota": "Micmás e grego Βωσης conferem",
+     "fonte_sha": "be560ac5618ff681",
+     "pt_antes": "8b801462f5cbdad0",
+     "pt_depois": "8b801462f5cbdad0",
+     "links": 1
+    },
+    {
+     "o": 1400,
+     "r": "A",
+     "nota": "Di e Ry junto dos links certos",
+     "fonte_sha": "ec1b44f4c5b1429c",
+     "pt_antes": "3341901a6672f396",
+     "pt_depois": "3341901a6672f396",
+     "links": 4
+    },
+    {
+     "o": 1401,
+     "r": "A",
+     "nota": "não fermentada (E) nos links 3-4 confere",
+     "fonte_sha": "7414991aa11f255f",
+     "pt_antes": "cc0cd4f71f0a3aa0",
+     "pt_depois": "cc0cd4f71f0a3aa0",
+     "links": 7
+    },
+    {
+     "o": 1402,
+     "r": "A",
+     "nota": "etimologia árabe e mãe de Josias conferem",
+     "fonte_sha": "15edde50d52e7824",
+     "pt_antes": "0d69eccaeb67be87",
+     "pt_depois": "0d69eccaeb67be87",
+     "links": 2
+    },
+    {
+     "o": 1403,
+     "r": "A",
+     "nota": "56 links, Ketiv/Qere e particípio passivo conferem",
+     "fonte": [
+      "לְבַּצֵר (Is 22.10) com daguexe na letra errada; esperado לְבַצֵּר"
+     ],
+     "fonte_sha": "7779e90ffe10aa67",
+     "pt_antes": "ecd15ed6f95e1228",
+     "pt_depois": "ecd15ed6f95e1228",
+     "links": 56
+    },
+    {
+     "o": 1404,
+     "r": "A",
+     "nota": "sinal > e emenda conjectural em Sl 68.31 conferem",
+     "fonte_sha": "b2f2b278f754dd72",
+     "pt_antes": "e39b4abfbc00463b",
+     "pt_depois": "e39b4abfbc00463b",
+     "links": 3
+    },
+    {
+     "o": 1405,
+     "r": "A",
+     "nota": "cidade de Rúben e descendente de Aser conferem",
+     "fonte_sha": "4a95b7a1584193f4",
+     "pt_antes": "9729c17b9a041104",
+     "pt_depois": "9729c17b9a041104",
+     "links": 4
+    },
+    {
+     "o": 1406,
+     "r": "A",
+     "nota": "recinto/aprisco e צאן ב׳ conferem",
+     "fonte_sha": "d534a1f23ab79683",
+     "pt_antes": "96a4afd82521dbef",
+     "pt_depois": "96a4afd82521dbef",
+     "links": 1
+    },
+    {
+     "o": 1407,
+     "r": "A",
+     "nota": "Edom e Moabe; formas gregas conferem",
+     "fonte_sha": "a812ff491db51ae2",
+     "pt_antes": "d3a45fbe482d4c94",
+     "pt_depois": "d3a45fbe482d4c94",
+     "links": 9
+    },
+    {
+     "o": 1408,
+     "r": "A",
+     "nota": "forma לְב׳ de Zc 9.12 confere",
+     "fonte_sha": "74bf42632ce7e68e",
+     "pt_antes": "b1d01bdaa1e9955a",
+     "pt_depois": "b1d01bdaa1e9955a",
+     "links": 1
+    },
+    {
+     "o": 1409,
+     "r": "A",
+     "nota": "שְׁנַת בּ׳ confere",
+     "fonte_sha": "7e8efdabd477a6e1",
+     "pt_antes": "a0514d02524c7ad7",
+     "pt_depois": "a0514d02524c7ad7",
+     "links": 1
+    },
+    {
+     "o": 1410,
+     "r": "A",
+     "nota": "Pv 14.28 é citação do Targum; legítima",
+     "fonte_sha": "f30066703dccd821",
+     "pt_antes": "07c93f253a05e108",
+     "pt_depois": "07c93f253a05e108",
+     "links": 5
+    },
+    {
+     "o": 1411,
+     "r": "A",
+     "nota": "Qere/Ketiv de Zc 11.2 conferem",
+     "fonte_sha": "c5414505d32a883f",
+     "pt_antes": "ec15af573b1dbe12",
+     "pt_depois": "ec15af573b1dbe12",
+     "links": 14
+    },
+    {
+     "o": 1412,
+     "r": "A",
+     "nota": "57 links e exceções do singular conferem",
+     "fonte_sha": "5d6f860a58705d1b",
+     "pt_antes": "79a7c236df467945",
+     "pt_depois": "79a7c236df467945",
+     "links": 57
+    },
+    {
+     "o": 1413,
+     "r": "A",
+     "nota": "duas grafias e remissão conferem",
+     "fonte_sha": "aa1951b0623a89f7",
+     "pt_antes": "869f5e9b25c2b393",
+     "pt_depois": "869f5e9b25c2b393",
+     "links": 1
+    },
+    {
+     "o": 1414,
+     "r": "C",
+     "nota": "'from' é erro por 'form': forma estranha",
+     "edicoes": [
+      {
+       "de": "de origem estranha, sentido duvidoso",
+       "para": "forma estranha, sentido duvidoso",
+       "por": "a fonte 'from strange, meaning dub.' é erro por 'form strange'"
+      }
+     ],
+     "resumo": "בַּקְבַּקַּר: nome próprio masculino: um levita; forma estranha, sentido duvidoso.",
+     "fonte": [
+      "'from strange, meaning dub.' por 'form strange, meaning dub.'"
+     ],
+     "fonte_sha": "68f45d7c6ae06dc0",
+     "pt_antes": "8e23c439788b792d",
+     "pt_depois": "0cb056aedd03a508",
+     "links": 1
+    },
+    {
+     "o": 1415,
+     "r": "A",
+     "nota": "remissão a בקק confere",
+     "fonte_sha": "faa84eaf2c04a4dd",
+     "pt_antes": "b84b0168e5b617c4",
+     "pt_depois": "b84b0168e5b617c4",
+     "links": 1
+    },
+    {
+     "o": 1416,
+     "r": "A",
+     "nota": "glosa e aramaico conferem",
+     "fonte_sha": "05f22229308247a6",
+     "pt_antes": "8c852cde724bb778",
+     "pt_depois": "8c852cde724bb778",
+     "links": 0
+    },
+    {
+     "o": 1417,
+     "r": "A",
+     "nota": "Hemã e Asafe com '(?)' conferem",
+     "fonte_sha": "64947da348689e36",
+     "pt_antes": "ef727c6736ba0b79",
+     "pt_depois": "ef727c6736ba0b79",
+     "links": 2
+    },
+    {
+     "o": 1418,
+     "r": "C",
+     "nota": "1Cr 6.31 emendado: בקי está em 6.36",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "I Chronicles 6:36",
+       "tipo": "emenda",
+       "por": "UXLC 6:36 traz בקי בנו na linhagem de Arão (6:35); 6:31 é a linhagem de Merari, sem o nome"
+      }
+     ],
+     "fonte": [
+      "1 Ch 6:31 por 6:36"
+     ],
+     "fonte_sha": "317444984445baae",
+     "pt_antes": "bc07d2fb65c78079",
+     "pt_depois": "bc07d2fb65c78079",
+     "links": 4
+    },
+    {
+     "o": 1419,
+     "r": "C",
+     "nota": "2 fpl. corrigido; 2Cr 25.11 emendado para 25.12",
+     "edicoes": [
+      {
+       "de": "‹71› pessoa feminina plural",
+       "para": "‹71›.ª pessoa feminina plural",
+       "por": "faltava o ordinal"
+      }
+     ],
+     "refs": [
+      {
+       "n": 39,
+       "alvo": "II Chronicles 25:12",
+       "tipo": "emenda",
+       "por": "נבקעו está em 25:12 (UXLC), citado certo no link 49; 25:11 não tem a forma"
+      }
+     ],
+     "fonte": [
+      "נִבְקָ֑עוּ atribuído a 2 Ch 25:11; está em 25:12",
+      "'2 fpl.' lido pela edição digital como referência (link 71)"
+     ],
+     "fonte_sha": "daf80a8bfc405043",
+     "pt_antes": "86ec461d2d2541a3",
+     "pt_depois": "a69eb7dca7bb385e",
+     "links": 100
+    },
+    {
+     "o": 1420,
+     "r": "A",
+     "nota": "grego de Hesíquio e leitura de Lag conferem",
+     "fonte_sha": "77791e2f01d9fcba",
+     "pt_antes": "016d9d81d99f941f",
+     "pt_depois": "016d9d81d99f941f",
+     "links": 3
+    },
+    {
+     "o": 1421,
+     "r": "A",
+     "nota": "construtos com nomes próprios nos links certos",
+     "fonte_sha": "8c711093b2650c1e",
+     "pt_antes": "36f00eb24e4ed5d3",
+     "pt_depois": "36f00eb24e4ed5d3",
+     "links": 25
+    },
+    {
+     "o": 1423,
+     "r": "A",
+     "nota": "conjugações I e IV e Israel como videira conferem",
+     "fonte_sha": "c7c4706600406258",
+     "pt_antes": "88619c8d8b71c1b6",
+     "pt_depois": "88619c8d8b71c1b6",
+     "links": 1
+    },
+    {
+     "o": 1424,
+     "r": "A",
+     "nota": "Is 24.3 e Na 2.3 conferem; Poel sem vogal na fonte",
+     "fonte": [
+      "יְבקֲקוּ (Jr 51.2) sem vogal sob o primeiro ב"
+     ],
+     "fonte_sha": "4d342d9e99dd755f",
+     "pt_antes": "070b13fd824125e1",
+     "pt_depois": "070b13fd824125e1",
+     "links": 14
+    },
+    {
+     "o": 1425,
+     "r": "C",
+     "nota": "removido acréscimo '(cântaro)' ausente da fonte",
+     "edicoes": [
+      {
+       "de": "<i>cantharus</i> (cântaro) etc.",
+       "para": "<i>cantharus</i> etc.",
+       "por": "glosa acrescentada, sem base na fonte"
+      }
+     ],
+     "fonte": [
+      "lema בַּקְבֻק sem daguexe final; o artigo traz בַּקְבֻּק"
+     ],
+     "fonte_sha": "a90a822b6d347a9f",
+     "pt_antes": "b7d36c527493cea1",
+     "pt_depois": "372c8bc90e5f95fa",
+     "links": 3
+    },
+    {
+     "o": 1426,
+     "r": "A",
+     "nota": "netineus; Ne 7.53 tem בני בקבוק",
+     "fonte_sha": "0be2e74595cebf2b",
+     "pt_antes": "680af471a71037b5",
+     "pt_depois": "680af471a71037b5",
+     "links": 2
+    },
+    {
+     "o": 1427,
+     "r": "A",
+     "nota": "levita; três links conferem",
+     "fonte_sha": "77c6b2a730ea3bf4",
+     "pt_antes": "75ae2e1e0b71d82d",
+     "pt_depois": "75ae2e1e0b71d82d",
+     "links": 3
+    },
+    {
+     "o": 1428,
+     "r": "P",
+     "nota": "'Shiloh' após o limite de Amom não faz sentido; trecho corrompido",
+     "fonte": [
+      "'called (southern) boundary of Ammon Shiloh; N. border of Amorites': 'Shiloh' sem sentido",
+      "Nu 11:13, 22 por Ju 11:13, 22 (já tratado na tabela)"
+     ],
+     "impresso": "texto entre 'boundary of Ammon' e 'N. border of Amorites', onde a fonte digital traz 'Shiloh'",
+     "fonte_sha": "a5f71424c84e0df5",
+     "pt_antes": "c81eded2b09630ee",
+     "pt_depois": "c81eded2b09630ee",
+     "links": 14
+    }
+   ]
+  }
+ ]
+}

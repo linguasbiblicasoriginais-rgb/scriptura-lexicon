@@ -1,0 +1,667 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L036",
+   "quando": "2026-12-24T18:58:24+00:00",
+   "resultado": {
+    "C": 9,
+    "A": 51
+   },
+   "artigos": [
+    {
+     "o": 1578,
+     "r": "C",
+     "nota": "v. 34 corrigido para 31, único com גבך ‖ רמתך",
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "Ezekiel 16:31",
+       "tipo": "emenda",
+       "por": "16:34 não tem גב; 16:31 traz גבך ‖ רמתך, como 24 e 39"
+      }
+     ],
+     "fonte": [
+      "'Ez 16:34' por 16:31"
+     ],
+     "fonte_sha": "00c995cfc071aa36",
+     "pt_antes": "981312ec1432dcc8",
+     "pt_depois": "981312ec1432dcc8",
+     "links": 27
+    },
+    {
+     "o": 1579,
+     "r": "A",
+     "nota": "cognatos, variantes de Samuel/Crônicas e emenda בגב por בנב conferem",
+     "fonte_sha": "f313dce5d0b48545",
+     "pt_antes": "a1b955b63b5499fc",
+     "pt_depois": "a1b955b63b5499fc",
+     "links": 10
+    },
+    {
+     "o": 1580,
+     "r": "A",
+     "nota": "cobrador de impostos e dúvida textual de Ne 11.8 conferem",
+     "fonte_sha": "49383684fb840d96",
+     "pt_antes": "8fc30f4032c36915",
+     "pt_depois": "8fc30f4032c36915",
+     "links": 2
+    },
+    {
+     "o": 1581,
+     "r": "C",
+     "nota": "resíduo inglês '2nd ed.' em Lag traduzido",
+     "edicoes": [
+      {
+       "de": "Lag^{Onom. 246, 2nd ed. 255}",
+       "para": "Lag^{Onom. 246, 2ª ed. 255}",
+       "por": "resíduo inglês"
+      }
+     ],
+     "fonte_sha": "4acbd946a5581a86",
+     "pt_antes": "d8dc6d5cdfa1323c",
+     "pt_depois": "116b4980f5c4cac5",
+     "links": 5
+    },
+    {
+     "o": 1582,
+     "r": "A",
+     "nota": "interrogação de جَبَأَ e paralelo גבא preservados",
+     "fonte_sha": "f0bd6bb33bdfb0ba",
+     "pt_antes": "d504bb0129799c96",
+     "pt_depois": "d504bb0129799c96",
+     "links": 1
+    },
+    {
+     "o": 1583,
+     "r": "A",
+     "nota": "cognatos etíopes, glosa latina e remissão de גֵּב II, III conferem",
+     "fonte": [
+      "'n.[p.]' parece erro por 'n.[m.]'"
+     ],
+     "fonte_sha": "b576775cb35b4a0f",
+     "pt_antes": "48666fff1e8949a7",
+     "pt_depois": "48666fff1e8949a7",
+     "links": 2
+    },
+    {
+     "o": 1584,
+     "r": "A",
+     "nota": "plural 'gafanhotos' e remissão a גֹּבַי conferem",
+     "fonte_sha": "f76439f32c06e46e",
+     "pt_antes": "a769b9f776d4243b",
+     "pt_depois": "a769b9f776d4243b",
+     "links": 2
+    },
+    {
+     "o": 1585,
+     "r": "A",
+     "nota": "ditografia de גּוֹב segundo We e Am 7.1-2 conferem",
+     "fonte_sha": "82f2fab1f591bd7a",
+     "pt_antes": "f4b4d456d6a7a9f0",
+     "pt_depois": "f4b4d456d6a7a9f0",
+     "links": 4
+    },
+    {
+     "o": 1586,
+     "r": "A",
+     "nota": "três sentidos do Qal e objetos do Hifil conferem",
+     "fonte": [
+      "'sf.' antes de יִגְבְּהוּ, יִגְבָּ֑הוּ etc., que são plurais sem sufixo"
+     ],
+     "fonte_sha": "001705df4811ad96",
+     "pt_antes": "48ea55ba54d5ce6e",
+     "pt_depois": "48ea55ba54d5ce6e",
+     "links": 55
+    },
+    {
+     "o": 1587,
+     "r": "A",
+     "nota": "interpretações divergentes de Ec 5.7 e frases com גבעה conferem",
+     "fonte_sha": "06bbf0ea9fe3c38d",
+     "pt_antes": "2576b666de1356ca",
+     "pt_depois": "2576b666de1356ca",
+     "links": 45
+    },
+    {
+     "o": 1588,
+     "r": "A",
+     "nota": "emenda de Ez 43.13 e forma da inscrição de Siloé conferem",
+     "fonte_sha": "788a003b7dce1af6",
+     "pt_antes": "d2333fc976797f1d",
+     "pt_depois": "d2333fc976797f1d",
+     "links": 20
+    },
+    {
+     "o": 1589,
+     "r": "A",
+     "nota": "Is 2.11 e 2.17 trazem o lema",
+     "fonte_sha": "71af2bf610d21d2f",
+     "pt_antes": "3f26bf7ace54e821",
+     "pt_depois": "3f26bf7ace54e821",
+     "links": 2
+    },
+    {
+     "o": 1590,
+     "r": "A",
+     "nota": "interrogação da etimologia, Gade e direção noroeste conferem",
+     "fonte_sha": "aa667b693ba4def4",
+     "pt_antes": "40109a31ff552aa8",
+     "pt_depois": "40109a31ff552aa8",
+     "links": 2
+    },
+    {
+     "o": 1591,
+     "r": "A",
+     "nota": "Ketiv e leitura הגדול; Js 15.12 é o paralelo pretendido",
+     "fonte_sha": "defd67699dbda87e",
+     "pt_antes": "04272c461ac32bfb",
+     "pt_depois": "04272c461ac32bfb",
+     "links": 2
+    },
+    {
+     "o": 1592,
+     "r": "A",
+     "nota": "derivados em P e glosa 'gigante' conferem",
+     "fonte_sha": "1ce1a49df5c6ea70",
+     "pt_antes": "9563b3ad85f06f59",
+     "pt_depois": "9563b3ad85f06f59",
+     "links": 1
+    },
+    {
+     "o": 1593,
+     "r": "A",
+     "nota": "paralelo קרח no v. 40 legítimo",
+     "fonte_sha": "e7071aef6fa34d5f",
+     "pt_antes": "f489d93ea0fd002d",
+     "pt_depois": "f489d93ea0fd002d",
+     "links": 2
+    },
+    {
+     "o": 1594,
+     "r": "A",
+     "nota": "assonância, paralelos e sentido 'frente da veste' conferem",
+     "fonte_sha": "e050cdf7bac598a2",
+     "pt_antes": "b8b18c5af50cb667",
+     "pt_depois": "b8b18c5af50cb667",
+     "links": 5
+    },
+    {
+     "o": 1595,
+     "r": "A",
+     "nota": "remissão a גבה confere",
+     "fonte_sha": "a890ce189e68c7d7",
+     "pt_antes": "48de5e45208741f7",
+     "pt_depois": "48de5e45208741f7",
+     "links": 1
+    },
+    {
+     "o": 1596,
+     "r": "A",
+     "nota": "formas repetidas como na fonte; remissão a גבב",
+     "fonte_sha": "15f5295a492dbb50",
+     "pt_antes": "c463e1b9ba602d96",
+     "pt_depois": "c463e1b9ba602d96",
+     "links": 1
+    },
+    {
+     "o": 1597,
+     "r": "A",
+     "nota": "remissão a גוב confere",
+     "fonte_sha": "8fdc2ef82b937b3e",
+     "pt_antes": "4c1b1259af6a4907",
+     "pt_depois": "4c1b1259af6a4907",
+     "links": 1
+    },
+    {
+     "o": 1598,
+     "r": "A",
+     "nota": "hipóteses de Thes e MV e cognatos com glosas certas",
+     "fonte_sha": "5a9484fc6d0b75b9",
+     "pt_antes": "62d5f18a5a05a7a1",
+     "pt_depois": "62d5f18a5a05a7a1",
+     "links": 0
+    },
+    {
+     "o": 1599,
+     "r": "C",
+     "nota": "paralelo de Sl 105.31 é Êxodo 8, não Ezequiel 8",
+     "refs": [
+      {
+       "n": 120,
+       "alvo": "Exodus 8:12",
+       "tipo": "emenda",
+       "por": "paralelo dos piolhos de Sl 105:31 com ארץ; 8:16 na numeração inglesa, livro trocado (Ez por Ex)"
+      },
+      {
+       "n": 121,
+       "alvo": "Exodus 8:13",
+       "tipo": "emenda",
+       "por": "mesmo paralelo: כנים בכל ארץ מצרים; 8:17 na numeração inglesa"
+      }
+     ],
+     "fonte": [
+      "'Ez 8:16, 17' por 'Ex 8:16, 17' (numeração inglesa)"
+     ],
+     "fonte_sha": "4e33236f5493441b",
+     "pt_antes": "ed56f9f90c9a5331",
+     "pt_depois": "ed56f9f90c9a5331",
+     "links": 148
+    },
+    {
+     "o": 1600,
+     "r": "A",
+     "nota": "formas do plural e regiões de cada citação conferem",
+     "fonte_sha": "0fc51b5fe3b45d0c",
+     "pt_antes": "8ecbc5314105c1df",
+     "pt_depois": "8ecbc5314105c1df",
+     "links": 20
+    },
+    {
+     "o": 1601,
+     "r": "A",
+     "nota": "cordões de torção em Êx 28.22 e 39.15 conferem",
+     "fonte_sha": "34d0a94f8f7b6a3d",
+     "pt_antes": "763da5c6268fc128",
+     "pt_depois": "763da5c6268fc128",
+     "links": 2
+    },
+    {
+     "o": 1602,
+     "r": "A",
+     "nota": "aposto e paralelo de Êx 28.14 conferem",
+     "fonte_sha": "9e9df2accdf0572e",
+     "pt_antes": "f59910e71f6f684e",
+     "pt_depois": "f59910e71f6f684e",
+     "links": 1
+    },
+    {
+     "o": 1603,
+     "r": "A",
+     "nota": "pessoas verbais, regências e acusativo cognato conferem",
+     "fonte_sha": "806a492784619d89",
+     "pt_antes": "99fe4019791568db",
+     "pt_depois": "99fe4019791568db",
+     "links": 9
+    },
+    {
+     "o": 1604,
+     "r": "A",
+     "nota": "Biblos, assírio Gubli e siglas conferem",
+     "fonte": [
+      "'Pheuician' por 'Phoenician'"
+     ],
+     "fonte_sha": "4604e59a9ca01a90",
+     "pt_antes": "e59aa38f37e4f6b4",
+     "pt_depois": "e59aa38f37e4f6b4",
+     "links": 2
+    },
+    {
+     "o": 1605,
+     "r": "A",
+     "nota": "leitura de Th em 1Rs 5.32 e grego conferem",
+     "fonte": [
+      "'offoregoing' por 'of foregoing'"
+     ],
+     "fonte_sha": "3b8d4504e9054f13",
+     "pt_antes": "04b01a96971f0ce4",
+     "pt_depois": "04b01a96971f0ce4",
+     "links": 2
+    },
+    {
+     "o": 1606,
+     "r": "A",
+     "nota": "mar Morto, Seir e obras citadas conferem",
+     "fonte_sha": "2da14ba96ed994bc",
+     "pt_antes": "d2487c7707c99049",
+     "pt_depois": "d2487c7707c99049",
+     "links": 1
+    },
+    {
+     "o": 1607,
+     "r": "A",
+     "nota": "Pael siríaco e sentido árabe conferem",
+     "fonte_sha": "81aaf596a06dbb6f",
+     "pt_antes": "051fe64f18142146",
+     "pt_depois": "051fe64f18142146",
+     "links": 0
+    },
+    {
+     "o": 1608,
+     "r": "A",
+     "nota": "glosas aramaicas, pós-bíblicas e árabe conferem",
+     "fonte_sha": "af1a65401d39e27a",
+     "pt_antes": "10c04d64c87b4210",
+     "pt_depois": "10c04d64c87b4210",
+     "links": 1
+    },
+    {
+     "o": 1609,
+     "r": "A",
+     "nota": "cognatos junto da língua certa; Ketiv conferido",
+     "fonte_sha": "2e44e066373ae235",
+     "pt_antes": "b764b3a3f24d28fd",
+     "pt_depois": "b764b3a3f24d28fd",
+     "links": 1
+    },
+    {
+     "o": 1610,
+     "r": "A",
+     "nota": "aposto contra adjetivo 'de muitos cumes' confere",
+     "fonte_sha": "c621250951a6e719",
+     "pt_antes": "fdd22ac4a9e6107b",
+     "pt_depois": "fdd22ac4a9e6107b",
+     "links": 2
+    },
+    {
+     "o": 1611,
+     "r": "A",
+     "nota": "glosas do Pael, גְּבִיעַ e גִּבְעֲתָא conferem",
+     "fonte_sha": "a41e3b116c4522eb",
+     "pt_antes": "06aad0f5c5ab7b2e",
+     "pt_depois": "06aad0f5c5ab7b2e",
+     "links": 1
+    },
+    {
+     "o": 1612,
+     "r": "A",
+     "nota": "três leituras גבעה, 1Sm 13.18 e 2Sm 5.25 conferem",
+     "fonte_sha": "719b48a64d6dbfea",
+     "pt_antes": "dcbc9b310ae8b9d7",
+     "pt_depois": "dcbc9b310ae8b9d7",
+     "links": 24
+    },
+    {
+     "o": 1613,
+     "r": "A",
+     "nota": "filho de Calebe em 1Cr 2.49 confere",
+     "fonte_sha": "77d87266553ca83c",
+     "pt_antes": "8bb8dc7145760c34",
+     "pt_depois": "8bb8dc7145760c34",
+     "links": 1
+    },
+    {
+     "o": 1614,
+     "r": "C",
+     "nota": "Jr 50.7 corrigido para 50.6, onde está גבעה",
+     "refs": [
+      {
+       "n": 57,
+       "alvo": "Jeremiah 50:6",
+       "tipo": "emenda",
+       "por": "50:6 traz מהר אל גבעה (‖ הר); 50:7 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "'Je 50:7' por 50:6"
+     ],
+     "fonte_sha": "d7ec153b7d2e7c0e",
+     "pt_antes": "934bf2c9b5ba9f89",
+     "pt_depois": "934bf2c9b5ba9f89",
+     "links": 91
+    },
+    {
+     "o": 1615,
+     "r": "C",
+     "nota": "resíduo inglês '2nd ed.' em Lag traduzido",
+     "edicoes": [
+      {
+       "de": "2nd ed. 255, 160",
+       "para": "2ª ed. 255, 160",
+       "por": "resíduo inglês"
+      }
+     ],
+     "fonte_sha": "90e88a51d7f2f75d",
+     "pt_antes": "dbac65f4f3756867",
+     "pt_depois": "3bde9a71d364b568",
+     "links": 40
+    },
+    {
+     "o": 1616,
+     "r": "A",
+     "nota": "remissão ao sentido 2 do precedente confere",
+     "fonte_sha": "1469763ebfc731ef",
+     "pt_antes": "9e33a4bf54bc8a68",
+     "pt_depois": "9e33a4bf54bc8a68",
+     "links": 0
+    },
+    {
+     "o": 1617,
+     "r": "A",
+     "nota": "interrogação sobre Benjamim preservada",
+     "fonte_sha": "d475fd098f145421",
+     "pt_antes": "8ddec87f1ce30499",
+     "pt_depois": "8ddec87f1ce30499",
+     "links": 1
+    },
+    {
+     "o": 1618,
+     "r": "C",
+     "nota": "Êx 34.17 corrigido para 37.17, onde está גביעיה",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Exodus 37:17",
+       "tipo": "emenda",
+       "por": "a forma citada גביעיה está em 37:17, não em 34:17"
+      }
+     ],
+     "fonte": [
+      "'Ex 34:17' por 37:17"
+     ],
+     "fonte_sha": "b66c5142e838065e",
+     "pt_antes": "460394eb9b11fdbf",
+     "pt_depois": "460394eb9b11fdbf",
+     "links": 19
+    },
+    {
+     "o": 1619,
+     "r": "A",
+     "nota": "forma cônica ou convexa e quatro citações conferem",
+     "fonte_sha": "6008d5f9b2fe906c",
+     "pt_antes": "e001f2fa2ca52eed",
+     "pt_depois": "e001f2fa2ca52eed",
+     "links": 4
+    },
+    {
+     "o": 1620,
+     "r": "A",
+     "nota": "heveus em Js 9.7, paralelos de Ne/Ed e Bamah conferem",
+     "fonte_sha": "cb5468a3b49346aa",
+     "pt_antes": "ee54f88b9132b1b5",
+     "pt_depois": "ee54f88b9132b1b5",
+     "links": 42
+    },
+    {
+     "o": 1621,
+     "r": "A",
+     "nota": "formas com artigo e repetição de 2Sm 21.2 conferem",
+     "fonte_sha": "4cacb84d203e4c26",
+     "pt_antes": "4450aac2906668e4",
+     "pt_depois": "4450aac2906668e4",
+     "links": 7
+    },
+    {
+     "o": 1622,
+     "r": "A",
+     "nota": "predicado 'o linho era botão' e Dr conferem",
+     "fonte_sha": "2ac28bbddf04625c",
+     "pt_antes": "b9fa3783b9f21bba",
+     "pt_depois": "b9fa3783b9f21bba",
+     "links": 1
+    },
+    {
+     "o": 1623,
+     "r": "C",
+     "nota": "glosas acrescentadas ao latim retiradas; demais troncos conferem",
+     "edicoes": [
+      {
+       "de": "<i>subigere</i> (subjugar)",
+       "para": "<i>subigere</i>",
+       "por": "glosa ausente da fonte"
+      },
+      {
+       "de": "<i>cogere</i> (compelir)",
+       "para": "<i>cogere</i>",
+       "por": "glosa ausente da fonte"
+      }
+     ],
+     "fonte_sha": "678994d0910c2f13",
+     "pt_antes": "e30cdf82c7cd3fd2",
+     "pt_depois": "80a533e3596469bc",
+     "links": 33
+    },
+    {
+     "o": 1624,
+     "r": "A",
+     "nota": "remissão ao seguinte confere",
+     "fonte_sha": "eb839a335b2e900f",
+     "pt_antes": "b78737f17b49de79",
+     "pt_depois": "b78737f17b49de79",
+     "links": 0
+    },
+    {
+     "o": 1625,
+     "r": "A",
+     "nota": "'acadiano' é da fonte (Akkadian loanword); contagens conferem",
+     "fonte": [
+      "construto 'גְּבֶּר' em Sl 18.26; o UXLC traz גְּבַר"
+     ],
+     "fonte_sha": "686095d98c60fa7d",
+     "pt_antes": "5d9f57ac62a7231b",
+     "pt_depois": "5d9f57ac62a7231b",
+     "links": 34
+    },
+    {
+     "o": 1626,
+     "r": "A",
+     "nota": "oficial de Salomão e remissão a 1Rs 4.13 conferem",
+     "fonte_sha": "366d84a88ecac86c",
+     "pt_antes": "358ac63274d31ad1",
+     "pt_depois": "358ac63274d31ad1",
+     "links": 3
+    },
+    {
+     "o": 1627,
+     "r": "C",
+     "nota": "identificação com Gibeão confere; resumo com nome português",
+     "resumo": "גִּבָּר: nome próprio: Gibar; provável identificação com Gibeão.",
+     "fonte_sha": "54f9863b8d3751df",
+     "pt_antes": "94dba79e0e514abd",
+     "pt_depois": "94dba79e0e514abd",
+     "links": 2
+    },
+    {
+     "o": 1628,
+     "r": "C",
+     "nota": "1Cr 11.27 e 12.28 levados a 11.26 e 12.29",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Chronicles 11:26",
+       "tipo": "emenda",
+       "por": "construto גבורי está em 11:26; 11:27 não tem o lema"
+      },
+      {
+       "n": 73,
+       "alvo": "I Chronicles 12:29",
+       "tipo": "versificacao",
+       "por": "גבור חיל (Zadoque) está em 12:29 no UXLC"
+      }
+     ],
+     "fonte": [
+      "'1 Ch 11:27' por 11:26"
+     ],
+     "fonte_sha": "5c0e233eab2d1d4c",
+     "pt_antes": "c817d0a68cc4fa20",
+     "pt_depois": "c817d0a68cc4fa20",
+     "links": 101
+    },
+    {
+     "o": 1629,
+     "r": "A",
+     "nota": "fórmulas de Reis e feitos poderosos de Deus conferem",
+     "fonte": [
+      "'cf. horse' parece erro por 'of horse'"
+     ],
+     "fonte_sha": "88e8c24e7eb7e73c",
+     "pt_antes": "3e6fe9a2b091cee7",
+     "pt_depois": "3e6fe9a2b091cee7",
+     "links": 67
+    },
+    {
+     "o": 1630,
+     "r": "A",
+     "nota": "Gn 27.29 e 27.37 conferem",
+     "fonte_sha": "455bf48fa7c97b72",
+     "pt_antes": "34787317bd808ccd",
+     "pt_depois": "34787317bd808ccd",
+     "links": 2
+    },
+    {
+     "o": 1631,
+     "r": "A",
+     "nota": "rainha-mãe e destituição em 1Rs 15.13 conferem",
+     "fonte_sha": "c4789a5b3f25bae9",
+     "pt_antes": "7b2ef849646c1e14",
+     "pt_depois": "7b2ef849646c1e14",
+     "links": 6
+    },
+    {
+     "o": 1632,
+     "r": "A",
+     "nota": "senhora de servos, sufixos e plural de Mesa conferem",
+     "fonte_sha": "21d991ee8083bb8a",
+     "pt_antes": "186e5438d249a32e",
+     "pt_depois": "186e5438d249a32e",
+     "links": 9
+    },
+    {
+     "o": 1633,
+     "r": "A",
+     "nota": "etimologia, arcanjo e Lc 1.19 conferem",
+     "fonte_sha": "ea2fdea8c40b1a24",
+     "pt_antes": "d455be844145622a",
+     "pt_depois": "d455be844145622a",
+     "links": 2
+    },
+    {
+     "o": 1634,
+     "r": "A",
+     "nota": "assírio, Pael aramaico e hebraico conferem",
+     "fonte_sha": "7be8baf4a6737342",
+     "pt_antes": "5421755db162aaf9",
+     "pt_depois": "5421755db162aaf9",
+     "links": 0
+    },
+    {
+     "o": 1635,
+     "r": "A",
+     "nota": "saraiva, gipsita e cognatos conferem",
+     "fonte_sha": "c96f89f25b11eb82",
+     "pt_antes": "80fd06d1eba5dddb",
+     "pt_depois": "80fd06d1eba5dddb",
+     "links": 1
+    },
+    {
+     "o": 1636,
+     "r": "A",
+     "nota": "omissão em Ne 7.33 e grego conferem",
+     "fonte_sha": "d8e2b044806e459c",
+     "pt_antes": "3bde239b7bbcabca",
+     "pt_depois": "3bde239b7bbcabca",
+     "links": 2
+    },
+    {
+     "o": 1637,
+     "r": "A",
+     "nota": "remissão a גבב confere",
+     "fonte_sha": "96b07a5a732132a8",
+     "pt_antes": "ece233a6cc55692e",
+     "pt_depois": "ece233a6cc55692e",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

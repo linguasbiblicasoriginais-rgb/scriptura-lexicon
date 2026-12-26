@@ -1,0 +1,111 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A40",
+   "quando": "2026-12-24T23:54:24+00:00",
+   "resultado": {
+    "C": 3,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2547,
+     "r": "C",
+     "nota": "artigo antes de דְּבִיר; remissão de קטר Hifil ao verbo; 231 links conferidos",
+     "edicoes": [
+      {
+       "de": "no templo diante de דְּבִיר ‹97›",
+       "para": "no templo diante do דְּבִיר ‹97›",
+       "por": "\"before the דְּבִיר\": faltava o artigo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 186,
+       "alvo": "BDB, קָטַר",
+       "tipo": "lexico",
+       "por": "\"v. קטר Hiph.\" remete ao verbo [קָטַר] (Pi. Hiph.), não à raiz I. קטר, que não traz Hifil"
+      }
+     ],
+     "fonte": [
+      "\"Dt 25:6\" por Dt 27:6 (אבנים שלמות)",
+      "\"by a man of God at Bethel Ju 21:4\": o versículo diz que o povo (העם) construiu o altar; traduzido como está na fonte",
+      "\"$\" por \"&\" em \"Pisgah, $ Peor\" e outros dois lugares"
+     ],
+     "fonte_sha": "3fa52a8f631054d7",
+     "pt_antes": "e46f6fce1639c07e",
+     "pt_depois": "9c359cbe7178aefb",
+     "links": 231
+    },
+    {
+     "o": 2553,
+     "r": "C",
+     "nota": "remissão זבד ao verbo de Gn 30:20; texto e demais links conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, זָבַד",
+       "tipo": "lexico",
+       "por": "a explicação do nome (Gn 30:20 זְבָדַנִי) está no verbo [זָבַד], não no nome próprio זָבָד"
+      }
+     ],
+     "fonte_sha": "9840cebd7665bb31",
+     "pt_antes": "4f8cf9657c985d3c",
+     "pt_depois": "4f8cf9657c985d3c",
+     "links": 48
+    },
+    {
+     "o": 2558,
+     "r": "P",
+     "nota": "\"Jb 1:13\" deve ser Jl 1:2 (ההיתה זאת); falta confirmar no impresso",
+     "refs": [
+      {
+       "n": 42,
+       "alvo": "Joel 1:2",
+       "tipo": "emenda",
+       "por": "o contexto é היתה זאת: Jl 1:2 traz הֶהָיְתָה זֹּאת; Jó nunca tem a expressão; citado antes de ψ, como Jl (\"Jo\") na ordem do BDB, enquanto Jó viria depois"
+      }
+     ],
+     "impresso": "§1a, depois de Ju 21:3 לָמָה … הָֽיְתָה זֹאת: ler a citação \"cf. … ψ 118:23\"; se é \"Jo 1:2\" em vez de \"Jb 1:13\".",
+     "fonte": [
+      "\"Jb 1:13\" não traz היתה זאת; provável \"Jo 1:2\"",
+      "\"Lv 13:50\" por 13:59 e \"Nu 5:21\" por 5:29 (זאת תורת)",
+      "\"athe hill of Zion\" por \"the hill\"; \"a foll. a clause\""
+     ],
+     "fonte_sha": "8f5038db5f0d9209",
+     "pt_antes": "75f8820999649f48",
+     "pt_depois": "75f8820999649f48",
+     "links": 389
+    },
+    {
+     "o": 2563,
+     "r": "C",
+     "nota": "remissões מָנֶה (mina) e I. פָּזַז (refinar) levavam a homógrafos; glosas conferem",
+     "refs": [
+      {
+       "n": 180,
+       "alvo": "BDB, מָנֶה",
+       "tipo": "lexico",
+       "por": "\"três minas de ouro (v. מָנֶה)\": o alvo era מֹנֶה, \"número contado, vez\""
+      },
+      {
+       "n": 165,
+       "alvo": "BDB, פָּזַז",
+       "tipo": "lexico",
+       "por": "זהב מוּפָז está em I. [פָּזַז] Hof. (1 K 10:18), não em II. פָּזַז \"ser ágil\""
+      }
+     ],
+     "fonte": [
+      "\"Gn 24:34\" por 24:35; \"2 Ch 9:21\" por 9:20; \"Nu 31:32\" por 31:22; \"1 K 10:6\" por 10:16",
+      "\"1 K 6:7\" e \"2 Ch 3:4\" depois de \"+ n times\" são os capítulos 6. 7 e 3. 4"
+     ],
+     "fonte_sha": "4a2e4769b73a98fb",
+     "pt_antes": "c943e4ea3439bd71",
+     "pt_depois": "c943e4ea3439bd71",
+     "links": 314
+    }
+   ]
+  }
+ ]
+}

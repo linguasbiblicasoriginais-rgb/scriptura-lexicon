@@ -1,0 +1,749 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L181",
+   "quando": "2026-12-25T11:20:18+00:00",
+   "resultado": {
+    "C": 20,
+    "A": 23,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 6705,
+     "r": "C",
+     "nota": "Jr 22:7–9 corrigido para 22:19 (סָחוֹב, cadáver)",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Jeremiah 22:19",
+       "tipo": "emenda",
+       "por": "UXLC Jr 22:19 traz סָחוֹב, de cadáver, já citado no artigo; 22:7-9 não tem a raiz"
+      }
+     ],
+     "fonte": [
+      "22:7–9 em lugar de 22:19"
+     ],
+     "fonte_sha": "d24e33310ac02302",
+     "pt_antes": "7f5e92d7555a21eb",
+     "pt_depois": "7f5e92d7555a21eb",
+     "links": 10
+    },
+    {
+     "o": 6707,
+     "r": "A",
+     "nota": "Ez 26:4, glosas talmúdicas e do Targum conferem",
+     "fonte_sha": "6d55ceefc45ef3a2",
+     "pt_antes": "dc6d408c7043ff95",
+     "pt_depois": "dc6d408c7043ff95",
+     "links": 1
+    },
+    {
+     "o": 6713,
+     "r": "A",
+     "nota": "forma construta com vav na fonte; remissão a סחר confere",
+     "fonte": [
+      "סְחֹוַת em lugar de סְחֹרַת (UXLC Ez 27:15)"
+     ],
+     "fonte_sha": "d1ccb53e4b737196",
+     "pt_antes": "e57d062bce14adb6",
+     "pt_depois": "e57d062bce14adb6",
+     "links": 2
+    },
+    {
+     "o": 6715,
+     "r": "A",
+     "nota": "'propõe' de Klo é legítimo; paralelo 2 Cr 9:14 confere",
+     "fonte": [
+      "מִסְהַר em lugar de מִסְחַר (UXLC 1 Rs 10:15)"
+     ],
+     "fonte_sha": "627fa4ae8edde512",
+     "pt_antes": "9abc781599ab70a6",
+     "pt_depois": "9abc781599ab70a6",
+     "links": 2
+    },
+    {
+     "o": 6720,
+     "r": "C",
+     "nota": "Jz 2:10 é Js 2:10; série de Josué até 13:27",
+     "edicoes": [
+      {
+       "de": "+ 4 vezes em Jz (D)",
+       "para": "+ 4 vezes em Js (D)",
+       "por": "fonte digital trocou Jos por Ju: Js 2:10; 9:10; 12:2, 5; 13:10 têm Seom; Jz só 11:19-21"
+      }
+     ],
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Joshua 2:10",
+       "tipo": "emenda",
+       "por": "UXLC Js 2:10 traz סִיחֹן; Jz 2:10 não"
+      }
+     ],
+     "fonte": [
+      "Ju 2:10 + 4 times Ju (D) em lugar de Jos 2:10 + 4 times Jos (D)"
+     ],
+     "fonte_sha": "5f5bf9a68164e843",
+     "pt_antes": "8a00e379a861f731",
+     "pt_depois": "e3a58db1ce132bfd",
+     "links": 17
+    },
+    {
+     "o": 6721,
+     "r": "A",
+     "nota": "Pelúsio/Siene: etimologia, versões e remissão a Siene conferem",
+     "fonte": [
+      "Bd.^{Egyptian 4} por Aegypten 4.ª ed."
+     ],
+     "fonte_sha": "5359e0c01d990df0",
+     "pt_antes": "49989ca681a0fbd5",
+     "pt_depois": "49989ca681a0fbd5",
+     "links": 4
+    },
+    {
+     "o": 6724,
+     "r": "A",
+     "nota": "Siânu, Σιννᾶν e Gn 10:17 = 1 Cr 1:15 conferem",
+     "fonte_sha": "fe5fa00d75e72f68",
+     "pt_antes": "c57c93cf391e04b7",
+     "pt_depois": "c57c93cf391e04b7",
+     "links": 2
+    },
+    {
+     "o": 6727,
+     "r": "A",
+     "nota": "Ne 7:55 já mapeado; formas gregas e hititas conferem",
+     "fonte_sha": "b1d70b66e0f1d2d0",
+     "pt_antes": "b4dcbc3371fa23fb",
+     "pt_depois": "b4dcbc3371fa23fb",
+     "links": 11
+    },
+    {
+     "o": 6728,
+     "r": "A",
+     "nota": "Ne 7:47 e Ed 2:44, com variantes gregas, conferem",
+     "fonte_sha": "a74c2f75c8ff4a01",
+     "pt_antes": "16d2127df4a5c0af",
+     "pt_depois": "16d2127df4a5c0af",
+     "links": 2
+    },
+    {
+     "o": 6730,
+     "r": "A",
+     "nota": "dois sentidos e remissões a דּוּגָה, חוֹחַ e צֵן conferem",
+     "fonte": [
+      "סִירִיס em lugar de סִירִים (UXLC Is 34:13)",
+      "בּוּגָה em lugar de דּוּגָה (Am 4:2)",
+      "ZMG xivi em lugar de xlvi",
+      "realtion em lugar de relation"
+     ],
+     "fonte_sha": "647a22b06921d284",
+     "pt_antes": "6f18e935a493fc96",
+     "pt_depois": "6f18e935a493fc96",
+     "links": 10
+    },
+    {
+     "o": 6735,
+     "r": "C",
+     "nota": "Jr 3:24 é Jz 3:24; סוך aponta para o verbo cercar",
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Judges 3:24",
+       "tipo": "emenda",
+       "por": "UXLC Jz 3:24 traz מֵסִיךְ; Jr 3:24 não tem a forma"
+      },
+      {
+       "n": 33,
+       "alvo": "BDB, סוּךְ²",
+       "tipo": "lexico",
+       "por": "homônimo errado: Jó 3:23 e 38:8 são de II. סוּךְ, cercar; I. é ungir"
+      }
+     ],
+     "fonte": [
+      "Je 3:24 em lugar de Ju 3:24",
+      "סִכְסֵהּ em lugar de סִכְסֵךְ",
+      "grafias de La 3:44 e ψ 140:8 trocadas: o UXLC tem סַכּוֹתָה em La 3:44 e סַכֹּתָה em ψ 140:8"
+     ],
+     "fonte_sha": "d358e94f746b1acf",
+     "pt_antes": "b00f32c793103bba",
+     "pt_depois": "b00f32c793103bba",
+     "links": 35
+    },
+    {
+     "o": 6736,
+     "r": "C",
+     "nota": "remissão פ׳ aponta para פָּרֹכֶת, não פָּסַח",
+     "refs": [
+      {
+       "n": 24,
+       "alvo": "BDB, פָּרֹ֫כֶת",
+       "tipo": "lexico",
+       "por": "פ׳ abrevia פָּרֹכֶת, palavra que antecede; o link abria פָּסַח"
+      }
+     ],
+     "fonte_sha": "8fe1f07b5adf1399",
+     "pt_antes": "5ab61a6bf7577646",
+     "pt_depois": "5ab61a6bf7577646",
+     "links": 28
+    },
+    {
+     "o": 6740,
+     "r": "C",
+     "nota": "ponto final duplicado; 'propriamente' correto",
+     "edicoes": [
+      {
+       "de": "mas palavra duvidosa..",
+       "para": "mas palavra duvidosa.",
+       "por": "ponto duplicado"
+      }
+     ],
+     "fonte": [
+      "proposes por prop. (propriamente)"
+     ],
+     "resumo": "† [סַךְ] s. m. multidão (propriamente massa entretecida); só em ψ 42:5; palavra duvidosa.",
+     "fonte_sha": "58bf21c4ab96b997",
+     "pt_antes": "964e227a98a52757",
+     "pt_depois": "e06e79e5f68fb278",
+     "links": 1
+    },
+    {
+     "o": 6741,
+     "r": "A",
+     "nota": "Kt/Qr de ψ 27:5 e emendas סֻבְּכוֹ conferem",
+     "fonte_sha": "e64a501d943f352c",
+     "pt_antes": "16b944ed3f9a3bea",
+     "pt_depois": "16b944ed3f9a3bea",
+     "links": 6
+    },
+    {
+     "o": 6742,
+     "r": "C",
+     "nota": "ordem das palavras em 'ramos entretecidos'",
+     "edicoes": [
+      {
+       "de": "propriamente de <i>entretecidos</i> ramos",
+       "para": "propriamente de ramos <i>entretecidos</i>",
+       "por": "ordem inglesa conservada"
+      }
+     ],
+     "fonte": [
+      "proposes por prop. (propriamente)"
+     ],
+     "resumo": "† סֻכָּה s. f. moita, cabana: 1. esconderijo de leões; 2. abrigo temporário (gado, guerreiros, vigias); 3. cabanas da festa da colheita (חַג הַסֻּכּוֹת).",
+     "fonte_sha": "db0b5c952bcf6b9d",
+     "pt_antes": "90acf287e87bcab5",
+     "pt_depois": "2da4687feb886175",
+     "links": 40
+    },
+    {
+     "o": 6746,
+     "r": "C",
+     "nota": "'der. species' são os troncos derivados",
+     "edicoes": [
+      {
+       "de": "𝔗 סְכַל formas derivadas,",
+       "para": "𝔗 סְכַל nos troncos derivados,",
+       "por": "der. spec. = troncos derivados"
+      },
+      {
+       "de": "etc. (formas derivadas), cf.",
+       "para": "etc. (nos troncos derivados), cf.",
+       "por": "der. spec. = troncos derivados"
+      }
+     ],
+     "fonte": [
+      "der. species por der. spec.",
+      "vírgula duplicada depois de ܣܟܰܠ",
+      "falta pontuação antes de Gerber"
+     ],
+     "resumo": "† [סָכַל] v. ser insensato, em geral no sentido moral ou espiritual; Piel tornar insensato; Niph. e Hiph. agir insensatamente.",
+     "fonte_sha": "85fd6d11f315d169",
+     "pt_antes": "17a5fe70a404ea73",
+     "pt_depois": "5621d00462d8d9a9",
+     "links": 9
+    },
+    {
+     "o": 6750,
+     "r": "C",
+     "nota": "'or' residual, 'Ph.' e Nm 22:30",
+     "edicoes": [
+      {
+       "de": "(or abs. <i>obter benefício</i>",
+       "para": "(ou abs. <i>obter benefício</i>",
+       "por": "inglês residual"
+      },
+      {
+       "de": "Ph. סכן <i>prefeito</i>",
+       "para": "fenício סכן <i>prefeito</i>",
+       "por": "abreviação inglesa de Phoenician"
+      }
+     ],
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "Numbers 22:30",
+       "tipo": "emenda",
+       "por": "UXLC Nm 22:30 traz הִסְכַּנְתִּי; 22:20 não"
+      }
+     ],
+     "fonte": [
+      "Nu 22:20 em lugar de 22:30"
+     ],
+     "resumo": "† I. [סָכַן] v. ser útil, prestar serviço, beneficiar; Part. servidor, mordomo; Hiph. estar habituado, familiarizado com.",
+     "fonte_sha": "51a468e4c4f89e31",
+     "pt_antes": "f496ee4709a7a201",
+     "pt_depois": "fe7efee24da52111",
+     "links": 21
+    },
+    {
+     "o": 6751,
+     "r": "C",
+     "nota": "remissão a עִיר, cidade; '7.' final é resíduo da fonte",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, עִיר³",
+       "tipo": "lexico",
+       "por": "homônimo errado: trata-se de cidade, não de agitação"
+      }
+     ],
+     "fonte": [
+      "'7.' solto no fim do artigo"
+     ],
+     "fonte_sha": "9c772f412233418c",
+     "pt_antes": "8cc0237a9613cab3",
+     "pt_depois": "8cc0237a9613cab3",
+     "links": 8
+    },
+    {
+     "o": 6755,
+     "r": "C",
+     "nota": "remissões aos verbos סָגַר e מָגַן",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, סָגַר",
+       "tipo": "lexico",
+       "por": "homônimo errado: compara-se o verbo fechar/entregar, não II. סגר"
+      },
+      {
+       "n": 5,
+       "alvo": "BDB, מָגַן",
+       "tipo": "lexico",
+       "por": "homônimo errado: compara-se o verbo entregar, não o substantivo escudo"
+      }
+     ],
+     "fonte": [
+      "sikệru por sikêru"
+     ],
+     "fonte_sha": "2fc6ac23d2cb97b1",
+     "pt_antes": "85aaac5555f5b458",
+     "pt_depois": "85aaac5555f5b458",
+     "links": 5
+    },
+    {
+     "o": 6757,
+     "r": "A",
+     "nota": "samaritano, siríaco e Eclo 13:23 conferem",
+     "fonte": [
+      "תַסְכֵּת em lugar de הַסְכֵּת (UXLC Dt 27:9)"
+     ],
+     "fonte_sha": "ad52993f1151633e",
+     "pt_antes": "0b77664ec5fe2bf0",
+     "pt_depois": "0b77664ec5fe2bf0",
+     "links": 2
+    },
+    {
+     "o": 6765,
+     "r": "C",
+     "nota": "remissão ao verbo I. סָלַל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, סָלַל",
+       "tipo": "lexico",
+       "por": "homônimo errado: selá deriva do verbo levantar, não de II. סלל, trançar"
+      }
+     ],
+     "fonte_sha": "bb7ac26fb0730e8f",
+     "pt_antes": "3364682fffa6bbc9",
+     "pt_depois": "3364682fffa6bbc9",
+     "links": 1
+    },
+    {
+     "o": 6775,
+     "r": "A",
+     "nota": "Qal, Pilpel, Hitpoel e Jó 19:12; 30:12 conferem",
+     "fonte": [
+      "ארה em lugar de ארח (UXLC Jó 30:12 ארחות)"
+     ],
+     "fonte_sha": "c6c691e5475b475d",
+     "pt_antes": "d38348578d7ac228",
+     "pt_depois": "d38348578d7ac228",
+     "links": 20
+    },
+    {
+     "o": 6776,
+     "r": "C",
+     "nota": "listas de salmos completas; remissões e nomes de autores corrigidos",
+     "edicoes": [
+      {
+       "de": "Theodoret Hippolytus",
+       "para": "Teodoreto Hipólito",
+       "por": "nomes próprios deixados em inglês"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, הַר²",
+       "tipo": "lexico",
+       "por": "homônimo errado: הֶרָה é a forma direcional de monte, não o verbo conceber"
+      },
+      {
+       "n": 18,
+       "alvo": "BDB, נָצַח",
+       "tipo": "lexico",
+       "por": "homônimo errado: לַמְנַצֵּחַ é de I. נָצַח, não de II. aspergir"
+      },
+      {
+       "n": 23,
+       "alvo": "Psalms 9",
+       "tipo": "rotulo",
+       "por": "a Septuaginta combina os Salmos 9 e 10 inteiros"
+      },
+      {
+       "n": 24,
+       "alvo": "Psalms 10",
+       "tipo": "rotulo",
+       "por": "Salmo 10, não versículo 9:10"
+      }
+     ],
+     "fonte_sha": "3c01874b3d476cf1",
+     "pt_antes": "473a2582241df4bf",
+     "pt_depois": "ff0e7ae3036a2d55",
+     "links": 97
+    },
+    {
+     "o": 6777,
+     "r": "A",
+     "nota": "aterro de cerco: 2 Rs 19:32 = Is 37:33 e formas conferem",
+     "fonte_sha": "bfc8f9d3a614d570",
+     "pt_antes": "2c2a85b3ed81e8d1",
+     "pt_depois": "2c2a85b3ed81e8d1",
+     "links": 15
+    },
+    {
+     "o": 6784,
+     "r": "C",
+     "nota": "marcação quebrada e inglês residual na citação de Wetzstein",
+     "edicoes": [
+      {
+       "de": "Wetzst^{De Is 3:696-707\">Is 3:696–707; and especially ZAW iii (1883), 273}",
+       "para": "Wetzst^{De Is³ 696–707; e especialmente ZAW iii (1883), 273}",
+       "por": "marcação corrompida e inglês residual; Is 3 é a 3.ª ed. de De, Isaías"
+      },
+      {
+       "de": "frequentemente uma <i>isolada</i> (desprendida) <i>rocha</i>",
+       "para": "frequentemente <i>rocha isolada</i> (desprendida)",
+       "por": "ordem inglesa conservada"
+      }
+     ],
+     "fonte": [
+      "De Is³ 696–707 lido como Isaías 3:696–707, com resto de marcação HTML"
+     ],
+     "resumo": "סלע (√ do seguinte; árabe fender, partir): daí סֶלַע penhasco fendido, escarpado, rocha isolada; também escama, peso, moeda.",
+     "fonte_sha": "48377fedaf9e1564",
+     "pt_antes": "348499cbed16745a",
+     "pt_depois": "a446c8d00e44850c",
+     "links": 0
+    },
+    {
+     "o": 6785,
+     "r": "C",
+     "nota": "1 Sm 23:28, Jó 39:1 e remissão a צוּר, rocha",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Samuel 23:28",
+       "tipo": "emenda",
+       "por": "UXLC 1 Sm 23:28 traz o construto סֶלַע הַמַּחְלְקוֹת; 23:23 não tem a palavra"
+      },
+      {
+       "n": 24,
+       "alvo": "Job 39:1",
+       "tipo": "contexto",
+       "por": "UXLC Jó 39:1 traz יַעֲלֵי־סָלַע; o capítulo vem de Jó 39:28"
+      },
+      {
+       "n": 49,
+       "alvo": "BDB, צוּר⁴",
+       "tipo": "lexico",
+       "por": "homônimo errado: Dt 32:31, 37 têm o substantivo rocha, não o verbo sitiar"
+      }
+     ],
+     "fonte": [
+      "1 S 23:23 em lugar de 23:28"
+     ],
+     "fonte_sha": "6e6167f00bcf57f5",
+     "pt_antes": "220703f04457e638",
+     "pt_depois": "220703f04457e638",
+     "links": 60
+    },
+    {
+     "o": 6789,
+     "r": "A",
+     "nota": "Pv 11:3 (Qr) e 15:4 conferem",
+     "fonte_sha": "5b940fbe66504418",
+     "pt_antes": "8afef64ea30a424e",
+     "pt_depois": "8afef64ea30a424e",
+     "links": 3
+    },
+    {
+     "o": 6793,
+     "r": "A",
+     "nota": "ditografia de רב מג e Jr 39:13 conferem",
+     "fonte_sha": "ac6ac2fd76d3acce",
+     "pt_antes": "5d2091730d1dae57",
+     "pt_depois": "5d2091730d1dae57",
+     "links": 2
+    },
+    {
+     "o": 6794,
+     "r": "A",
+     "nota": "três lugares de Cantares e Duval conferem",
+     "fonte": [
+      "סמדד em lugar de סמדר no aramaico"
+     ],
+     "fonte_sha": "fcc3949cc2089e3c",
+     "pt_antes": "d342fcdfda35c7cd",
+     "pt_depois": "d342fcdfda35c7cd",
+     "links": 4
+    },
+    {
+     "o": 6795,
+     "r": "C",
+     "nota": "'2 acc.' residual; Qal, Nifal e Piel completos",
+     "edicoes": [
+      {
+       "de": "c. 2 acc. ‹31›",
+       "para": "c. 2 ac. ‹31›",
+       "por": "abreviação inglesa residual"
+      }
+     ],
+     "fonte_sha": "3f36fa611734695b",
+     "pt_antes": "d383005ab6330b20",
+     "pt_depois": "1a5da4d4e5986f03",
+     "links": 58
+    },
+    {
+     "o": 6798,
+     "r": "C",
+     "nota": "citação do gênero partida: Ez 8:5",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Ezekiel 8:5",
+       "tipo": "partida",
+       "por": "Ez 8:5 partido em '8' e '5'; UXLC Ez 8:5 traz סֵמֶל"
+      },
+      {
+       "n": 2,
+       "alvo": "Ezekiel 8:5",
+       "tipo": "partida",
+       "por": "segunda metade de Ez 8:5; Ez 5 não tem a palavra"
+      }
+     ],
+     "fonte": [
+      "Ez 8, 5 em lugar de Ez 8:5",
+      "הַקִּנְאָת em lugar de הַקִּנְאָה (UXLC Ez 8:3)",
+      "פֶּסֶלּ com daguesh indevido"
+     ],
+     "fonte_sha": "10984f97aba614fe",
+     "pt_antes": "a9cf6f9175a21e71",
+     "pt_depois": "a9cf6f9175a21e71",
+     "links": 12
+    },
+    {
+     "o": 6799,
+     "r": "A",
+     "nota": "hipótese de ס por שׂ e empréstimo árabe conferem",
+     "fonte_sha": "77116d87634a7b90",
+     "pt_antes": "9482af8389bcf2a5",
+     "pt_depois": "9482af8389bcf2a5",
+     "links": 1
+    },
+    {
+     "o": 6805,
+     "r": "C",
+     "nota": "glosa '(rejeitada)' recolocada depois de 'odiada'",
+     "edicoes": [
+      {
+       "de": "<i>filhos da</i> (rejeitada) <i>mulher odiada</i>",
+       "para": "<i>filhos da mulher odiada</i> (rejeitada)",
+       "por": "o parêntese explica 'odiada'"
+      }
+     ],
+     "fonte": [
+      "Jeruslem por Jerusalem"
+     ],
+     "resumo": "† סְנָאָה aparentemente n. pr. m.: בְּנֵי ס׳ Ed 2:35 = Ne 7:38; 3:3; Mey lê סְנֻאָה, filhos da mulher odiada (rejeitada).",
+     "fonte_sha": "eb3ef42f1ea9ed55",
+     "pt_antes": "692db9de7420a7ad",
+     "pt_depois": "242402834b78f1ac",
+     "links": 4
+    },
+    {
+     "o": 6812,
+     "r": "A",
+     "nota": "remissão a קִרְיַת־סַנָּה confere",
+     "fonte_sha": "64bc4078bbaeafea",
+     "pt_antes": "a654a4ef4aaccf07",
+     "pt_depois": "a654a4ef4aaccf07",
+     "links": 1
+    },
+    {
+     "o": 6816,
+     "r": "A",
+     "nota": "cognatos assírio, árabe, etiópico e armênio conferem",
+     "fonte": [
+      "יֹאכְלֵס em lugar de יֹאכְלֵם (UXLC Is 51:8)"
+     ],
+     "fonte_sha": "e301c7d7e7a44b54",
+     "pt_antes": "793a47bc8d521492",
+     "pt_depois": "793a47bc8d521492",
+     "links": 1
+    },
+    {
+     "o": 6818,
+     "r": "C",
+     "nota": "remissão a לֵב hebraico, não aramaico",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "BDB, לֵב²",
+       "tipo": "lexico",
+       "por": "o artigo é hebraico e cita a acepção 8 de לֵב; o link abria a seção aramaica"
+      }
+     ],
+     "fonte": [
+      "falta a citação depois de יִסְעָ֑ד"
+     ],
+     "fonte_sha": "47c615f2e13aea8e",
+     "pt_antes": "727f5da3fd07a045",
+     "pt_depois": "727f5da3fd07a045",
+     "links": 23
+    },
+    {
+     "o": 6822,
+     "r": "C",
+     "nota": "v. 11 de קְצִירָהּ é Is 27:11",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Isaiah 27:11",
+       "tipo": "contexto",
+       "por": "UXLC Is 27:11 traz קְצִירָהּ; capítulo herdado de 17:6"
+      }
+     ],
+     "fonte_sha": "85e612ce303b7773",
+     "pt_antes": "cb9890aeca88b3a5",
+     "pt_depois": "cb9890aeca88b3a5",
+     "links": 7
+    },
+    {
+     "o": 6825,
+     "r": "A",
+     "nota": "ר infixado e Ez 31:5 conferem",
+     "fonte": [
+      "סַרְעַפֹּתֶיּו em lugar de סַרְעַפֹּתָיו (UXLC Ez 31:5)",
+      "asterisco solto antes de pl."
+     ],
+     "fonte_sha": "4cc1f5e6b467ef9b",
+     "pt_antes": "d5ebc247dec04f32",
+     "pt_depois": "d5ebc247dec04f32",
+     "links": 1
+    },
+    {
+     "o": 6828,
+     "r": "C",
+     "nota": "'tempestuadamente' não existe em português",
+     "edicoes": [
+      {
+       "de": "mover-se tempestuadamente",
+       "para": "mover-se tempestuosamente",
+       "por": "palavra inexistente"
+      }
+     ],
+     "fonte_sha": "7f0090d91361ad43",
+     "pt_antes": "535cefb365c01061",
+     "pt_depois": "74303fad1a58d49b",
+     "links": 10
+    },
+    {
+     "o": 6829,
+     "r": "A",
+     "nota": "ψ 55:9, 83:16 e citações de Jeremias conferem",
+     "fonte_sha": "24dd11d2d8cfbf88",
+     "pt_antes": "6b9d31d8a74c8c97",
+     "pt_depois": "6b9d31d8a74c8c97",
+     "links": 12
+    },
+    {
+     "o": 6830,
+     "r": "A",
+     "nota": "citações conferem; '4,' antes de 'como instrumento' é resíduo da fonte",
+     "fonte": [
+      "'—4, as instr.': algarismo sem sentido",
+      "רִוּחַ em lugar de רוּחַ (UXLC Ez 1:4)"
+     ],
+     "impresso": "Que palavra ou sinal está no lugar de '4,' em '—4, as instr. of י׳’s wrath'.",
+     "fonte_sha": "c4626f1939d03237",
+     "pt_antes": "4075b5745f383e72",
+     "pt_depois": "4075b5745f383e72",
+     "links": 24
+    },
+    {
+     "o": 6834,
+     "r": "A",
+     "nota": "Is 32:12 duvidoso e Jr 16:6 já mapeado conferem",
+     "fonte": [
+      "Je 6:16 em lugar de 16:6"
+     ],
+     "fonte_sha": "b027ed4f824ec969",
+     "pt_antes": "458ede450fa361a3",
+     "pt_depois": "458ede450fa361a3",
+     "links": 50
+    },
+    {
+     "o": 6837,
+     "r": "A",
+     "nota": "cinco troncos e 1 Sm 26:19 conferem",
+     "fonte": [
+      "אֶל־וגק׳ em lugar de וגו׳ (1 Sm 2:36)"
+     ],
+     "fonte_sha": "5e679bcfc800f49c",
+     "pt_antes": "912c0773bfbb90c8",
+     "pt_depois": "912c0773bfbb90c8",
+     "links": 5
+    },
+    {
+     "o": 6850,
+     "r": "P",
+     "nota": "fonte truncada em '[read this?'; o restante confere",
+     "fonte": [
+      "artigo termina truncado: 'both in sense of צָפוּן [read this?'"
+     ],
+     "impresso": "Fim do artigo depois de 'both in sense of צָפוּן [read this?': texto que falta.",
+     "fonte_sha": "fc7da579076a8014",
+     "pt_antes": "d2d25606cb10f2aa",
+     "pt_depois": "d2d25606cb10f2aa",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

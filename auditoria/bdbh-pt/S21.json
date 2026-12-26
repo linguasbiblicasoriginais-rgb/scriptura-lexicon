@@ -1,0 +1,31 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S21",
+   "quando": "2026-12-25T21:22:26+00:00",
+   "resultado": {
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 10956,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, תָּוָה",
+       "tipo": "lexico",
+       "por": "verbo denominativo que discute 1 S 21:14, não a raiz"
+      }
+     ],
+     "fonte_sha": "4b905b994ca0cafc",
+     "pt_antes": "762d4d7ebf060b8f",
+     "pt_depois": "762d4d7ebf060b8f",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

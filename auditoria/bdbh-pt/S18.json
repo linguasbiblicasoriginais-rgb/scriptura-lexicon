@@ -1,0 +1,197 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S18",
+   "quando": "2026-12-25T21:22:24+00:00",
+   "resultado": {
+    "C": 9
+   },
+   "artigos": [
+    {
+     "o": 9608,
+     "r": "C",
+     "nota": "ל 3 b aponta à preposição",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, לְ",
+       "tipo": "lexico",
+       "por": "“ל 3 b” cita Jó 12:23: é a preposição, não a letra"
+      }
+     ],
+     "fonte_sha": "5fb03dabd5720c7a",
+     "pt_antes": "194ce44a33fc2494",
+     "pt_depois": "194ce44a33fc2494",
+     "links": 5
+    },
+    {
+     "o": 9650,
+     "r": "C",
+     "nota": "remissão passa do substantivo à raiz I. שׂיח",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שׂיח",
+       "tipo": "lexico",
+       "por": "שֵׂחַ remete à raiz I. שׂיח, sob a qual está o verbete"
+      }
+     ],
+     "fonte_sha": "e03105e20706eb62",
+     "pt_antes": "8cfe72733877f433",
+     "pt_depois": "8cfe72733877f433",
+     "links": 1
+    },
+    {
+     "o": 9679,
+     "r": "C",
+     "nota": "cf. שִׂיחַ 1 aponta ao substantivo “queixa”",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, שִׂיחַ",
+       "tipo": "lexico",
+       "por": "“queixa”, sentido 1 do substantivo (שִׂיחָה é “id.” dele)"
+      }
+     ],
+     "fonte_sha": "3a023dee016a4e69",
+     "pt_antes": "44ed8833c8d94a87",
+     "pt_depois": "44ed8833c8d94a87",
+     "links": 8
+    },
+    {
+     "o": 9696,
+     "r": "C",
+     "nota": "II. aponta a II. סכך, não a סָכַן",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, סָכַךְ²",
+       "tipo": "lexico",
+       "por": "“II.” é numeral de סכך; abria סָכַן por engano"
+      }
+     ],
+     "fonte_sha": "aa5275af89c7cd87",
+     "pt_antes": "10b442b1cd81b213",
+     "pt_depois": "10b442b1cd81b213",
+     "links": 5
+    },
+    {
+     "o": 9735,
+     "r": "C",
+     "nota": "מַסְמֵר aponta ao verbete pleno",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, מַסְמֵר²",
+       "tipo": "lexico",
+       "por": "p. 702: verbete pleno “prego”, que cita Ec 12:11"
+      }
+     ],
+     "fonte_sha": "be19fa47ae1ee896",
+     "pt_antes": "42a7c6196471fe99",
+     "pt_depois": "42a7c6196471fe99",
+     "links": 2
+    },
+    {
+     "o": 9749,
+     "r": "C",
+     "nota": "עֵז aponta ao verbete pleno “cabra”",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "BDB, עֵז²",
+       "tipo": "lexico",
+       "por": "p. 777: verbete pleno “cabra”; o atual só remete"
+      }
+     ],
+     "fonte_sha": "35235a97b8582ccf",
+     "pt_antes": "8c3f16e4747ded22",
+     "pt_depois": "8c3f16e4747ded22",
+     "links": 22
+    },
+    {
+     "o": 9755,
+     "r": "C",
+     "nota": "הַרֲרָם aponta a הַר “monte”",
+     "refs": [
+      {
+       "n": 35,
+       "alvo": "BDB, הַר²",
+       "tipo": "lexico",
+       "por": "forma הַרֲרָם de Gn 14:6 está registrada em הַר “monte”"
+      }
+     ],
+     "fonte_sha": "d50c473ce1521aad",
+     "pt_antes": "a1cf67e887d61ae4",
+     "pt_depois": "a1cf67e887d61ae4",
+     "links": 45
+    },
+    {
+     "o": 9764,
+     "r": "C",
+     "nota": "פָּתָה aponta ao denominativo; מִרְמָה ao substantivo “engano”",
+     "refs": [
+      {
+       "n": 36,
+       "alvo": "BDB, פָּתָה²",
+       "tipo": "lexico",
+       "por": "Pr 20:19 é tratado no denominativo; o outro verbo remete a ele"
+      },
+      {
+       "n": 52,
+       "alvo": "BDB, מִרְמָה³",
+       "tipo": "lexico",
+       "por": "“lábios enganosos”, Sl 17:1 citado neste verbete"
+      }
+     ],
+     "fonte_sha": "907a65a43a79a085",
+     "pt_antes": "33903425483fee12",
+     "pt_depois": "33903425483fee12",
+     "links": 120
+    },
+    {
+     "o": 9791,
+     "r": "C",
+     "nota": "בֵּן, הַר, מַטֶּה, עֵדָה e צור apontam aos verbetes certos",
+     "refs": [
+      {
+       "n": 28,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "בְּנֵי יִשׂ׳, p. 120b: substantivo “filho”, não o levita"
+      },
+      {
+       "n": 130,
+       "alvo": "BDB, הַר²",
+       "tipo": "lexico",
+       "por": "verbete pleno “monte”; o atual só remete"
+      },
+      {
+       "n": 133,
+       "alvo": "BDB, מַטֶּה²",
+       "tipo": "lexico",
+       "por": "“tribo”, sob נטה: verbete pleno; o atual só remete"
+      },
+      {
+       "n": 134,
+       "alvo": "BDB, עֵדָה",
+       "tipo": "lexico",
+       "por": "sob יעד: “congregação”, não “testemunhos”"
+      },
+      {
+       "n": 137,
+       "alvo": "BDB, צור²",
+       "tipo": "lexico",
+       "por": "numeral V. é a raiz צור; o atual é o substantivo I."
+      }
+     ],
+     "fonte_sha": "a3fc6187a63beb75",
+     "pt_antes": "90f77310b0c16592",
+     "pt_depois": "90f77310b0c16592",
+     "links": 146
+    }
+   ]
+  }
+ ]
+}

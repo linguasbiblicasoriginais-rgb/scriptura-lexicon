@@ -1,0 +1,190 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S12",
+   "quando": "2026-12-25T21:22:20+00:00",
+   "resultado": {
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 5882,
+     "r": "C",
+     "nota": "Remissão levada à raiz II. ספח, derramar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, ספח",
+       "tipo": "lexico",
+       "por": "מִשְׂפָּח (derramamento) vem de II. ספח; o aberto leva a III. ספח"
+      }
+     ],
+     "fonte_sha": "b3f1dc6d935653ae",
+     "pt_antes": "d99e0d708a7f4982",
+     "pt_depois": "d99e0d708a7f4982",
+     "links": 1
+    },
+    {
+     "o": 5896,
+     "r": "C",
+     "nota": "Remissão levada ao verbete pleno de מְשׁוּבָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מְשׁוּבָה²",
+       "tipo": "lexico",
+       "por": "verbete pleno que traz a grafia מְשֻׁבָה; o aberto é só remissão"
+      }
+     ],
+     "fonte_sha": "6311a334a7a9d8ff",
+     "pt_antes": "6311a334a7a9d8ff",
+     "pt_depois": "6311a334a7a9d8ff",
+     "links": 1
+    },
+    {
+     "o": 5968,
+     "r": "C",
+     "nota": "Remissão levada ao substantivo מֵישָׁר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מֵישָׁר",
+       "tipo": "lexico",
+       "por": "substantivo sob ישׁר que registra מֵשָׁרִים Pr 1:3; o aberto é só remissão"
+      }
+     ],
+     "fonte_sha": "49a361f72907e632",
+     "pt_antes": "49a361f72907e632",
+     "pt_depois": "49a361f72907e632",
+     "links": 2
+    },
+    {
+     "o": 6014,
+     "r": "C",
+     "nota": "Remissão levada ao verbo florescer",
+     "refs": [
+      {
+       "n": 37,
+       "alvo": "BDB, נָצַץ²",
+       "tipo": "lexico",
+       "por": "esse verbo traz a forma יָנֵאץ de Ec 12:5, florescer"
+      }
+     ],
+     "fonte_sha": "caee02249b35c7f2",
+     "pt_antes": "8763c7f145fc7dd8",
+     "pt_depois": "8763c7f145fc7dd8",
+     "links": 38
+    },
+    {
+     "o": 6124,
+     "r": "C",
+     "nota": "Remissão levada ao nome próprio Arã",
+     "refs": [
+      {
+       "n": 66,
+       "alvo": "BDB, אֲרָם",
+       "tipo": "lexico",
+       "por": "trata-se de Arã (Naaraim), não da raiz ארם"
+      }
+     ],
+     "fonte_sha": "551da0fd133a6470",
+     "pt_antes": "8fb28b477269c8c2",
+     "pt_depois": "8fb28b477269c8c2",
+     "links": 67
+    },
+    {
+     "o": 6148,
+     "r": "C",
+     "nota": "Remissões levadas a cisterna e a I. נָוֶה, habitação",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, כָּרָה²",
+       "tipo": "lexico",
+       "por": "substantivo cisterna, só em Sf 2:6, versículo citado"
+      },
+      {
+       "n": 21,
+       "alvo": "BDB, נָוֶה",
+       "tipo": "lexico",
+       "por": "i. נָוֶה é o que trata נְוַת de Jó 8:6"
+      }
+     ],
+     "fonte_sha": "190fc229e04587ef",
+     "pt_antes": "e35b3b8c16ab60ac",
+     "pt_depois": "e35b3b8c16ab60ac",
+     "links": 21
+    },
+    {
+     "o": 6167,
+     "r": "C",
+     "nota": "Remissão levada a I. נָוֶה, habitação",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, נָוֶה",
+       "tipo": "lexico",
+       "por": "i. נוה é o grupo de habitação (Naiote), não o verbo embelezar"
+      }
+     ],
+     "fonte_sha": "89716d7798750091",
+     "pt_antes": "60a64ede6bff41d5",
+     "pt_depois": "60a64ede6bff41d5",
+     "links": 1
+    },
+    {
+     "o": 6176,
+     "r": "C",
+     "nota": "Remissão levada a I. בּוֹר, cova",
+     "refs": [
+      {
+       "n": 41,
+       "alvo": "BDB, בּוֹר",
+       "tipo": "lexico",
+       "por": "Pr 28:17 fala da cova; I. בּוֹר cita o versículo"
+      }
+     ],
+     "fonte_sha": "3b1473af3d76627f",
+     "pt_antes": "d1736349ab1fc780",
+     "pt_depois": "d1736349ab1fc780",
+     "links": 83
+    },
+    {
+     "o": 6191,
+     "r": "C",
+     "nota": "Numeral I. levado à raiz I. נצה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, נָצַה",
+       "tipo": "lexico",
+       "por": "o numeral I. pertence à raiz I. נצה"
+      }
+     ],
+     "fonte_sha": "d16297eea9cd3980",
+     "pt_antes": "d16297eea9cd3980",
+     "pt_depois": "d16297eea9cd3980",
+     "links": 2
+    },
+    {
+     "o": 6238,
+     "r": "C",
+     "nota": "Remissão levada ao verbete pleno do pronome",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אֲנַ֫חְנוּ",
+       "tipo": "lexico",
+       "por": "verbete pleno do pronome (p. 59); o aberto é só remissão"
+      }
+     ],
+     "fonte_sha": "3325d07bf01c8876",
+     "pt_antes": "daffdea6f43a914e",
+     "pt_depois": "daffdea6f43a914e",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

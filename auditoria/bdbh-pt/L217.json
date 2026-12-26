@@ -1,0 +1,773 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L217",
+   "quando": "2026-12-25T16:21:18+00:00",
+   "resultado": {
+    "A": 59,
+    "C": 6,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 9488,
+     "r": "A",
+     "nota": "68 links, Jz 19.9, Ez 1.24-25 e Êx 4.26 conferem",
+     "fonte": [
+      "'Dr 18 15, 16' por 'Dr 1 S 15, 16' (1Sm 15.16); sentido já dado na tradução",
+      "'Impf. 3 fpl.;' com ponto e vírgula intruso"
+     ],
+     "fonte_sha": "cb235d35b3ff2086",
+     "pt_antes": "be6db7c35d177bfb",
+     "pt_depois": "be6db7c35d177bfb",
+     "links": 68
+    },
+    {
+     "o": 9489,
+     "r": "A",
+     "nota": "Nm 13.18, 2Sm 17.2 e remissão a Qal 2 conferem",
+     "fonte_sha": "785b55499014d0dc",
+     "pt_antes": "c80bf58a2e6d1066",
+     "pt_depois": "c80bf58a2e6d1066",
+     "links": 4
+    },
+    {
+     "o": 9490,
+     "r": "A",
+     "nota": "colchete aberto faltante mantido; Jr 47.3 confere",
+     "fonte_sha": "cee8f31e0bc44cd1",
+     "pt_antes": "2d1b82c121370bf4",
+     "pt_depois": "2d1b82c121370bf4",
+     "links": 1
+    },
+    {
+     "o": 9491,
+     "r": "C",
+     "nota": "'v 20, 22' virou um só link 20:22, com capítulo errado",
+     "edicoes": [
+      {
+       "de": "v. ‹3› = לְהָרָפָא",
+       "para": "v. ‹3›, 22 = לְהָרָפָא",
+       "por": "a fonte cita os versículos 20 e 22; o link só cobre o 20"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "II Samuel 21:20",
+       "tipo": "contexto",
+       "por": "'v 20, 22' de 2Sm 21: לְהָרָפָה está em 21:20 e 21:22; 20:22 trata de Seba"
+      }
+     ],
+     "fonte": [
+      "'v 20:22' por 'v 20, 22' (2Sm 21)",
+      "'1. רָפָה' por 'I. רָפָה'"
+     ],
+     "fonte_sha": "2d452f1efc79f9b0",
+     "pt_antes": "c8560b3b9f305258",
+     "pt_depois": "6a356a39c1497295",
+     "links": 13
+    },
+    {
+     "o": 9492,
+     "r": "A",
+     "nota": "Is 14.9; 26.14, 19 e Pr 21.16 conferem",
+     "fonte": [
+      "'קְחַל רְפָאִים' por 'קְהַל רְפָאִים' (Pr 21.16: בִּקְהַל)"
+     ],
+     "fonte_sha": "6f8ff92d3549932e",
+     "pt_antes": "7ea76b16d7238815",
+     "pt_depois": "7ea76b16d7238815",
+     "links": 9
+    },
+    {
+     "o": 9493,
+     "r": "A",
+     "nota": "26 links, paralelos de Dt 2 e vale dos Refains conferem",
+     "fonte_sha": "e403afe6e7cb2139",
+     "pt_antes": "7b9b6e10b52849ef",
+     "pt_depois": "7b9b6e10b52849ef",
+     "links": 26
+    },
+    {
+     "o": 9494,
+     "r": "A",
+     "nota": "remissão a רִיפָה sob ריף confere",
+     "fonte_sha": "d680a9759d6a6f4b",
+     "pt_antes": "026415d77707c8c0",
+     "pt_depois": "026415d77707c8c0",
+     "links": 2
+    },
+    {
+     "o": 9495,
+     "r": "A",
+     "nota": "efraimita em 1Cr 7.25; grego intacto",
+     "fonte_sha": "ff013ac8504a7ab6",
+     "pt_antes": "3e4908582272ae2d",
+     "pt_depois": "3e4908582272ae2d",
+     "links": 1
+    },
+    {
+     "o": 9496,
+     "r": "A",
+     "nota": "três remissões na ordem da fonte",
+     "fonte_sha": "5be726993ce3f2b0",
+     "pt_antes": "80df808ee216e1fc",
+     "pt_depois": "80df808ee216e1fc",
+     "links": 3
+    },
+    {
+     "o": 9497,
+     "r": "A",
+     "nota": "Ez 34.18, Pr 25.26, Pr 6.3 e Sl 68.31 conferem",
+     "fonte": [
+      "'תִּרְפּשׁ֑וּן' com shin e sem holem por 'תִּרְפֹּשׂוּן' (Ez 34.18)"
+     ],
+     "fonte_sha": "aee573551cde5114",
+     "pt_antes": "ecca54cef75281b6",
+     "pt_depois": "ecca54cef75281b6",
+     "links": 5
+    },
+    {
+     "o": 9498,
+     "r": "P",
+     "nota": "artigo truncado na fonte: faltam sentido, citação e remissão",
+     "resumo": "מַרְפֵּשׂ (?): substantivo masculino; forma incerta",
+     "fonte": [
+      "o artigo termina em 'n.[m.', sem glosa nem citações"
+     ],
+     "impresso": "texto completo do artigo [מַרְפֵּשׂ ?] depois de 'n.[m.': glosa, forma e citação",
+     "fonte_sha": "eaf8d26183cea6b0",
+     "pt_antes": "4945a59126db24d2",
+     "pt_depois": "4945a59126db24d2",
+     "links": 0
+    },
+    {
+     "o": 9499,
+     "r": "C",
+     "nota": "jangada em 2Cr 2.15 no texto hebraico",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "II Chronicles 2:15",
+       "tipo": "versificacao",
+       "por": "רַפְסֹדוֹת está em 2:15 no UXLC; 2:16 é a numeração inglesa"
+      }
+     ],
+     "fonte_sha": "32c98a9858b2be00",
+     "pt_antes": "096daff0ecfc700c",
+     "pt_depois": "096daff0ecfc700c",
+     "links": 2
+    },
+    {
+     "o": 9500,
+     "r": "A",
+     "nota": "Jó 26.11, Poel e cognatos árabes conferem",
+     "fonte_sha": "3e798ab4b07f4168",
+     "pt_antes": "d838f5e94704fee4",
+     "pt_depois": "d838f5e94704fee4",
+     "links": 1
+    },
+    {
+     "o": 9501,
+     "r": "A",
+     "nota": "latim mantido; árabe, NH e aramaico judaico junto de cotovelo",
+     "fonte_sha": "6df35e14ff1ce1b3",
+     "pt_antes": "07e9d9395708460b",
+     "pt_depois": "07e9d9395708460b",
+     "links": 1
+    },
+    {
+     "o": 9502,
+     "r": "A",
+     "nota": "remissão a רפס confere",
+     "fonte_sha": "b7f8a361d3f45f3f",
+     "pt_antes": "2efd487845906b83",
+     "pt_depois": "2efd487845906b83",
+     "links": 1
+    },
+    {
+     "o": 9503,
+     "r": "P",
+     "nota": "glosa siríaca 'slay, refuse' é incoerente; talvez 'slag, refuse'",
+     "fonte": [
+      "'slay, refuse' como glosa de ܪܶܦܬܶܐ: provável erro por 'slag, refuse' (escória, refugo)"
+     ],
+     "impresso": "glosa inglesa do siríaco ܪܶܦܬܶܐ: 'slay' ou 'slag, refuse', e a grafia siríaca",
+     "fonte_sha": "26c9a15824829819",
+     "pt_antes": "c948c467344d346b",
+     "pt_depois": "c948c467344d346b",
+     "links": 0
+    },
+    {
+     "o": 9504,
+     "r": "A",
+     "nota": "Is 57.20 com טִיט confere",
+     "fonte": [
+      "lema 'ר֫פֶשׁ' sem o segol da primeira sílaba, por 'רֶ֫פֶשׁ'"
+     ],
+     "fonte_sha": "45c592543143172f",
+     "pt_antes": "f2a8f9019fa5b194",
+     "pt_depois": "f2a8f9019fa5b194",
+     "links": 1
+    },
+    {
+     "o": 9505,
+     "r": "A",
+     "nota": "Hc 3.17, árabe رَفٌّ e ressalva sobre רפף conferem",
+     "fonte_sha": "e61f2685e61cb608",
+     "pt_antes": "242d960b4df45ef2",
+     "pt_depois": "242d960b4df45ef2",
+     "links": 1
+    },
+    {
+     "o": 9506,
+     "r": "A",
+     "nota": "remissão a רוץ confere",
+     "fonte_sha": "5bc2b083d1319a8c",
+     "pt_antes": "43beb97e1e6d1312",
+     "pt_depois": "43beb97e1e6d1312",
+     "links": 1
+    },
+    {
+     "o": 9507,
+     "r": "A",
+     "nota": "remissão a רצץ confere",
+     "fonte_sha": "f885c011a50556b3",
+     "pt_antes": "535acd887afa7c7a",
+     "pt_depois": "535acd887afa7c7a",
+     "links": 1
+    },
+    {
+     "o": 9508,
+     "r": "A",
+     "nota": "Ez 1.14: leitura יָצוֹא e omissão em 𝔊 conferem",
+     "fonte_sha": "049738b6dda589e7",
+     "pt_antes": "0ec891a22d8c294a",
+     "pt_depois": "0ec891a22d8c294a",
+     "links": 2
+    },
+    {
+     "o": 9509,
+     "r": "A",
+     "nota": "Eclo 14.22 e Sl 68.17 conferem; parêntese como na fonte",
+     "fonte_sha": "9101626b2c6c1389",
+     "pt_antes": "d5ee6573d4dbffdd",
+     "pt_depois": "d5ee6573d4dbffdd",
+     "links": 2
+    },
+    {
+     "o": 9510,
+     "r": "C",
+     "nota": "80 links conferidos; dois falsos links duplicavam o número da pessoa",
+     "edicoes": [
+      {
+       "de": "‹4› 1.ª pessoa singular וְרָצִאתִי",
+       "para": "‹4›.ª pessoa singular וְרָצִאתִי",
+       "por": "o número do falso link é a 1.ª pessoa; saía duplicado"
+      },
+      {
+       "de": "‹9› 3.ª pessoa feminina plural תִּרְצֶנָה",
+       "para": "‹9›.ª pessoa feminina plural תִּרְצֶנָה",
+       "por": "o número do falso link é a 3.ª pessoa; saía duplicado"
+      }
+     ],
+     "fonte": [
+      "'1 s.' e '3 fpl.' partidos por falsos links",
+      "'ܪܥܳܐ רְעָא, ܪܥܳܐ': forma siríaca repetida antes da aramaica"
+     ],
+     "fonte_sha": "7f79d48042e87d6e",
+     "pt_antes": "ad3c9779ec84756a",
+     "pt_depois": "f1916f1e8b1edd63",
+     "links": 80
+    },
+    {
+     "o": 9511,
+     "r": "A",
+     "nota": "61 links, acepções e distribuição Deus/homens conferem",
+     "fonte": [
+      "'תּוֹעֵכָה' por 'תּוֹעֵבָה' (Pr 11.1)"
+     ],
+     "fonte_sha": "b324ab33e6839aeb",
+     "pt_antes": "f1b37173b424cfb7",
+     "pt_depois": "f1b37173b424cfb7",
+     "links": 61
+    },
+    {
+     "o": 9512,
+     "r": "C",
+     "nota": "1Rs 15.23 não traz Tirza; latim 'et' residual",
+     "edicoes": [
+      {
+       "de": "<b>nome próprio feminino</b> et <b>de lugar (</b>",
+       "para": "<b>nome próprio feminino</b> e <b>de lugar (</b>",
+       "por": "conjunção latina não traduzida"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "I Kings 15:33",
+       "tipo": "emenda",
+       "por": "no cap. 15 só 15:21 e 15:33 têm תִּרְצָה; 15:23 fala de Asa"
+      }
+     ],
+     "fonte": [
+      "'1 K 15:21, 23' por '15:21, 33'",
+      "parêntese fechado cedo demais em '(Θαρσ(ε)ιλα) v 14'"
+     ],
+     "fonte_sha": "075d9e7aa08744ba",
+     "pt_antes": "4d29a568555489f2",
+     "pt_depois": "453cf231e269a3f9",
+     "links": 18
+    },
+    {
+     "o": 9513,
+     "r": "C",
+     "nota": "citações de Js 21 erradas no fim; Vrss separado das siglas",
+     "edicoes": [
+      {
+       "de": "assim as versões Hup-Now",
+       "para": "assim as versões, Hup-Now",
+       "por": "Vrss são as versões antigas; Hup-Now etc. são autores à parte"
+      }
+     ],
+     "refs": [
+      {
+       "n": 41,
+       "alvo": "Joshua 21:38",
+       "tipo": "emenda",
+       "por": "após 21:13, 21, 27, 32, הָרֹצֵחַ só resta em 21:38 (= 21:36 nas edições sem os dois versículos de Rúben); 21:26 não o traz"
+      },
+      {
+       "n": 42,
+       "alvo": "Joshua 21:38",
+       "tipo": "emenda",
+       "por": "o versículo de Ramote em Gileade é o 38 em Gi; 21:33 não traz רצח"
+      }
+     ],
+     "fonte": [
+      "'26 (van d. H., Baer, v 33 Gi)' por provável '36 (…, v 38 Gi)' em Js 21",
+      "'זְר׳' por 'וְר׳' (Nm 35.27: וְרָצַח)"
+     ],
+     "impresso": "números de Js 21 após 13, 21, 27, 32: '36 (van d. H., Baer, v 38 Gi)'?",
+     "fonte_sha": "f2182df4bd84b3b1",
+     "pt_antes": "cf1332fea4a9cdcf",
+     "pt_depois": "a41b686e905559c7",
+     "links": 58
+    },
+    {
+     "o": 9514,
+     "r": "A",
+     "nota": "Sl 42.11 e Ez 21.27 com emendas e siglas conferem",
+     "fonte_sha": "ac10e2fb5d0d80b9",
+     "pt_antes": "461cdb1138f3c9fb",
+     "pt_depois": "461cdb1138f3c9fb",
+     "links": 2
+    },
+    {
+     "o": 9515,
+     "r": "A",
+     "nota": "aserita em 1Cr 7.39; grego intacto",
+     "fonte_sha": "3105f7dfda01c974",
+     "pt_antes": "9ed9f3446c3545db",
+     "pt_depois": "9ed9f3446c3545db",
+     "links": 1
+    },
+    {
+     "o": 9516,
+     "r": "A",
+     "nota": "Rezim em Reis e Isaías; Ne 7.50 confere",
+     "fonte_sha": "0b5448f1145f4f95",
+     "pt_antes": "e92e76e1ddaba69e",
+     "pt_depois": "e92e76e1ddaba69e",
+     "links": 11
+    },
+    {
+     "o": 9517,
+     "r": "A",
+     "nota": "Êx 21.6, acusativo e ב instrumental conferem",
+     "fonte_sha": "54d58b240dd95e1b",
+     "pt_antes": "d74712fb530a614d",
+     "pt_depois": "d74712fb530a614d",
+     "links": 1
+    },
+    {
+     "o": 9518,
+     "r": "A",
+     "nota": "Êx 21.6 e Dt 15.17 conferem",
+     "fonte_sha": "08b759ebb6d94c2c",
+     "pt_antes": "1b7d12ab0d7448c7",
+     "pt_depois": "1b7d12ab0d7448c7",
+     "links": 2
+    },
+    {
+     "o": 9519,
+     "r": "A",
+     "nota": "Eclo 43.8 d, sabeu e emenda הָבְנִי conferem",
+     "fonte_sha": "00f4263dbbd11986",
+     "pt_antes": "b76c79f1e61718e2",
+     "pt_depois": "b76c79f1e61718e2",
+     "links": 2
+    },
+    {
+     "o": 9520,
+     "r": "A",
+     "nota": "pavimento em Ez, 2Cr 7.3 e Et 1.6; variantes van d. H. conferem",
+     "fonte_sha": "265883bd9d0280a1",
+     "pt_antes": "4a9927408df00a69",
+     "pt_depois": "4a9927408df00a69",
+     "links": 7
+    },
+    {
+     "o": 9521,
+     "r": "A",
+     "nota": "2Rs 16.17, idem de רִצְפָה",
+     "fonte_sha": "bc0959bbed733a39",
+     "pt_antes": "e080a281c559f8de",
+     "pt_depois": "e080a281c559f8de",
+     "links": 1
+    },
+    {
+     "o": 9522,
+     "r": "A",
+     "nota": "árabe e siríaco com ʿayin conferem; brasas",
+     "fonte_sha": "ba38bd0d3b70073a",
+     "pt_antes": "55d188c9713bc3c6",
+     "pt_depois": "55d188c9713bc3c6",
+     "links": 0
+    },
+    {
+     "o": 9523,
+     "r": "A",
+     "nota": "Is 6.6 e plural em 1Rs 19.6 conferem",
+     "fonte_sha": "98400515ca699103",
+     "pt_antes": "1301e2e2202ff746",
+     "pt_depois": "1301e2e2202ff746",
+     "links": 2
+    },
+    {
+     "o": 9524,
+     "r": "A",
+     "nota": "Rezefe, 2Rs 19.12 = Is 37.12; COT confere",
+     "fonte_sha": "b9edee10f72c2f26",
+     "pt_antes": "3a6c6bb7699cc006",
+     "pt_depois": "3a6c6bb7699cc006",
+     "links": 3
+    },
+    {
+     "o": 9525,
+     "r": "A",
+     "nota": "Rispa, quatro versículos de 2Sm conferem",
+     "fonte_sha": "d62b7656e0593d90",
+     "pt_antes": "9a9344ff54e91145",
+     "pt_depois": "9a9344ff54e91145",
+     "links": 4
+    },
+    {
+     "o": 9526,
+     "r": "A",
+     "nota": "remissão a I. רִצְפָּה confere",
+     "fonte_sha": "1008103ce4c1c69e",
+     "pt_antes": "58aa82a551811d8c",
+     "pt_depois": "58aa82a551811d8c",
+     "links": 1
+    },
+    {
+     "o": 9527,
+     "r": "C",
+     "nota": "falso link da pessoa, citação partida de Ec 12.6 e verbo de Is 42.4",
+     "edicoes": [
+      {
+       "de": "‹2› 1.ª pessoa singular רַצּוֹתִי",
+       "para": "‹2›.ª pessoa singular רַצּוֹתִי",
+       "por": "o número do falso link é a 1.ª pessoa; saía duplicado"
+      },
+      {
+       "de": "‹6›.6 a, 1.ª pessoa singular",
+       "para": "‹6› a, 1.ª pessoa singular",
+       "por": "o link passa a cobrir Ec 12.6 inteiro"
+      },
+      {
+       "de": "ele não se apagará nem",
+       "para": "ele não perderá o brilho nem",
+       "por": "'grow dim' é perder o brilho, não apagar-se"
+      }
+     ],
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Ecclesiastes 12:6",
+       "tipo": "partida",
+       "por": "'Ec 12: 6 a' partido; תָרֻץ está em 12:6"
+      }
+     ],
+     "fonte": [
+      "'Ec 12›: 6 a' com o versículo fora do link",
+      "'1 s.' partido por falso link",
+      "'Qal. Pi.' fundidos no mesmo negrito, sem quebra antes do Piel"
+     ],
+     "fonte_sha": "04ef62678ad72f17",
+     "pt_antes": "9266a625f0587bcb",
+     "pt_depois": "6842ff7399734d32",
+     "links": 36
+    },
+    {
+     "o": 9528,
+     "r": "A",
+     "nota": "conjecturas de Che, Pott, We e Du intactas",
+     "fonte_sha": "39273ca545cf58ab",
+     "pt_antes": "37fa92cfa048a62d",
+     "pt_depois": "37fa92cfa048a62d",
+     "links": 1
+    },
+    {
+     "o": 9529,
+     "r": "A",
+     "nota": "Jr 22.17 com הָעשֶׁק confere",
+     "fonte_sha": "b501b7a878133b2e",
+     "pt_antes": "cfe8f20419c368ae",
+     "pt_depois": "cfe8f20419c368ae",
+     "links": 1
+    },
+    {
+     "o": 9530,
+     "r": "A",
+     "nota": "remissão a I. רקק confere",
+     "fonte_sha": "21e4c5f45d81cf00",
+     "pt_antes": "7cd40a3de2b67e17",
+     "pt_depois": "7cd40a3de2b67e17",
+     "links": 1
+    },
+    {
+     "o": 9531,
+     "r": "A",
+     "nota": "remissão a רֵיק confere",
+     "fonte_sha": "e4e2345ea8efb61c",
+     "pt_antes": "6922701fcb7d1249",
+     "pt_depois": "6922701fcb7d1249",
+     "links": 1
+    },
+    {
+     "o": 9532,
+     "r": "A",
+     "nota": "remissão a II. רקק confere",
+     "fonte_sha": "fb43ac0f8d443804",
+     "pt_antes": "6f76b8dd8a8aa58b",
+     "pt_depois": "6f76b8dd8a8aa58b",
+     "links": 1
+    },
+    {
+     "o": 9533,
+     "r": "A",
+     "nota": "Is 40.20, Pr 10.7 e leitura יוּקָב conferem",
+     "fonte_sha": "d4ca94c0741f268a",
+     "pt_antes": "fccaeacf7b500789",
+     "pt_depois": "fccaeacf7b500789",
+     "links": 2
+    },
+    {
+     "o": 9534,
+     "r": "A",
+     "nota": "Os 5.12, Jó 13.28 e cárie dos ossos conferem",
+     "fonte_sha": "2da3dafece64f6c1",
+     "pt_antes": "76eb4efd190e9670",
+     "pt_depois": "76eb4efd190e9670",
+     "links": 5
+    },
+    {
+     "o": 9535,
+     "r": "A",
+     "nota": "Jó 41.19, idem de podridão",
+     "fonte_sha": "7bd57b11f23b2ca4",
+     "pt_antes": "24de9fc64cba364c",
+     "pt_depois": "24de9fc64cba364c",
+     "links": 1
+    },
+    {
+     "o": 9536,
+     "r": "A",
+     "nota": "tronco árabe IX, Qal/Piel/Hifil e inserção em 2Sm 6.21 conferem",
+     "fonte_sha": "cc77ab9ab511d918",
+     "pt_antes": "7f95c57e615b81ff",
+     "pt_depois": "7f95c57e615b81ff",
+     "links": 12
+    },
+    {
+     "o": 9537,
+     "r": "A",
+     "nota": "remissão a I. רקק confere",
+     "fonte_sha": "67b965ea5cc72a36",
+     "pt_antes": "0c6b368364b618f0",
+     "pt_depois": "0c6b368364b618f0",
+     "links": 1
+    },
+    {
+     "o": 9538,
+     "r": "A",
+     "nota": "remissão a II. רקק confere",
+     "fonte_sha": "0dd01bd20ac5b820",
+     "pt_antes": "ff9dd3a147596687",
+     "pt_depois": "ff9dd3a147596687",
+     "links": 1
+    },
+    {
+     "o": 9539,
+     "r": "A",
+     "nota": "proposes de Krae é verbo legítimo; Ez 24.10 confere",
+     "fonte_sha": "c0c1f7491c05cdcb",
+     "pt_antes": "7052d5c49ff08858",
+     "pt_depois": "7052d5c49ff08858",
+     "links": 14
+    },
+    {
+     "o": 9540,
+     "r": "A",
+     "nota": "Ct 8.2, vinho em aposição a especiaria",
+     "fonte_sha": "708907635196bff3",
+     "pt_antes": "5ad4078a40d7eb60",
+     "pt_depois": "5ad4078a40d7eb60",
+     "links": 1
+    },
+    {
+     "o": 9541,
+     "r": "A",
+     "nota": "Êx 30.25 e 30.35 conferem",
+     "fonte_sha": "0fae87df39784dfc",
+     "pt_antes": "96afd6594d06dbd8",
+     "pt_depois": "96afd6594d06dbd8",
+     "links": 2
+    },
+    {
+     "o": 9542,
+     "r": "A",
+     "nota": "Ne 3.8, membro da corporação",
+     "fonte_sha": "b397ffd2e034f5c4",
+     "pt_antes": "c6ce1c0c4f2e9a36",
+     "pt_depois": "c6ce1c0c4f2e9a36",
+     "links": 1
+    },
+    {
+     "o": 9543,
+     "r": "A",
+     "nota": "1Sm 8.13, feminino e paralelos conferem",
+     "fonte_sha": "0d767221a6756bf8",
+     "pt_antes": "6027cd9309d833d2",
+     "pt_depois": "6027cd9309d833d2",
+     "links": 1
+    },
+    {
+     "o": 9544,
+     "r": "A",
+     "nota": "Is 57.9, plural com sufixo confere",
+     "fonte_sha": "e81a216df45f8109",
+     "pt_antes": "3c94bea59a440e7f",
+     "pt_depois": "3c94bea59a440e7f",
+     "links": 1
+    },
+    {
+     "o": 9545,
+     "r": "A",
+     "nota": "Ct 5.13 e remissão a מִגְדָּל 3 conferem",
+     "fonte_sha": "4f264a0328d6e2ae",
+     "pt_antes": "e4eef446a3d60760",
+     "pt_depois": "e4eef446a3d60760",
+     "links": 2
+    },
+    {
+     "o": 9546,
+     "r": "A",
+     "nota": "Jó 41.23 e acusativo cognato do Hifil conferem",
+     "fonte_sha": "ddd5d66b788b3149",
+     "pt_antes": "6bf078b685003ad9",
+     "pt_depois": "6bf078b685003ad9",
+     "links": 1
+    },
+    {
+     "o": 9547,
+     "r": "A",
+     "nota": "2Cr 16.14 com as duas interpretações confere",
+     "fonte_sha": "690bc9ffebf79837",
+     "pt_antes": "848389054a11bd13",
+     "pt_depois": "848389054a11bd13",
+     "links": 3
+    },
+    {
+     "o": 9548,
+     "r": "A",
+     "nota": "Êx 26-39, Sl 139.13, 15 e exceção de 28.39 conferem",
+     "fonte": [
+      "'זְר׳' por 'וְר׳' (Êx 35.35: וְרֹקֵם)"
+     ],
+     "fonte_sha": "ee397996d5837c05",
+     "pt_antes": "59f87b4e651dca9b",
+     "pt_depois": "59f87b4e651dca9b",
+     "links": 11
+    },
+    {
+     "o": 9549,
+     "r": "A",
+     "nota": "dual em Jz 5.30; Ez 16, 17, 26, 27 conferem",
+     "fonte_sha": "14be6d65a75bbe4c",
+     "pt_antes": "910e7aea5df1dddd",
+     "pt_depois": "910e7aea5df1dddd",
+     "links": 16
+    },
+    {
+     "o": 9550,
+     "r": "A",
+     "nota": "reis, filho de Hebrom, Gileade e Benjamim conferem",
+     "fonte": [
+      "'𝔊 Οροκομ' após já se dar Ροβοκ para 𝔊: provável '𝔊L'"
+     ],
+     "impresso": "em Js 13.21, a sigla antes de Οροκομ: 𝔊 ou 𝔊L",
+     "fonte_sha": "efdd0aa98c8f3312",
+     "pt_antes": "527fbb68ba1fda04",
+     "pt_depois": "527fbb68ba1fda04",
+     "links": 6
+    },
+    {
+     "o": 9551,
+     "r": "A",
+     "nota": "siríaco, palestinense e fenício no lugar; doze citações conferem",
+     "fonte_sha": "5a42121d7eb984e1",
+     "pt_antes": "63640b4807292bc6",
+     "pt_depois": "63640b4807292bc6",
+     "links": 12
+    },
+    {
+     "o": 9552,
+     "r": "A",
+     "nota": "Ez 1.22-26; 10.1 e Gn 1 conferem",
+     "fonte": [
+      "'הַשָּׁמַיִם ר׳' em ordem invertida, por 'ר׳ הַשָּׁמַיִם' (Gn 1.14)",
+      "'throne' colado em 'י׳’sthrone'"
+     ],
+     "fonte_sha": "e0de1e5142c35e10",
+     "pt_antes": "bbc4cecf8c0fcde3",
+     "pt_depois": "bbc4cecf8c0fcde3",
+     "links": 19
+    },
+    {
+     "o": 9553,
+     "r": "A",
+     "nota": "Nm 17.3 pela numeração hebraica confere",
+     "fonte_sha": "c868670b1fdedf30",
+     "pt_antes": "7d8ea4b4df17b98e",
+     "pt_depois": "7d8ea4b4df17b98e",
+     "links": 1
+    },
+    {
+     "o": 9554,
+     "r": "A",
+     "nota": "etíope, árabe e siríaco conferem",
+     "fonte_sha": "11a5760ea1fa2ff5",
+     "pt_antes": "f708afeee87f4672",
+     "pt_depois": "f708afeee87f4672",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

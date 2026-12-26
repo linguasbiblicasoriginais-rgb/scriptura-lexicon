@@ -1,0 +1,663 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L079",
+   "quando": "2026-12-24T23:57:47+00:00",
+   "resultado": {
+    "A": 55,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 3165,
+     "r": "A",
+     "nota": "formas, sufixos e plural intensivo de Ct 5.16 conferem",
+     "fonte": [
+      "מַחֲמַדַּים (Ct 5:16) com patah; adiante e no UXLC מַחֲמַדִּים"
+     ],
+     "fonte_sha": "45bee55d6cb23712",
+     "pt_antes": "f25383f514650b4d",
+     "pt_depois": "f25383f514650b4d",
+     "links": 24
+    },
+    {
+     "o": 3166,
+     "r": "A",
+     "nota": "Kt/Qr de La 1.11 e proposta de Stade conferem",
+     "fonte_sha": "db5ff4e2e9c916e9",
+     "pt_antes": "5eb0b36d1f40a0ec",
+     "pt_depois": "5eb0b36d1f40a0ec",
+     "links": 2
+    },
+    {
+     "o": 3167,
+     "r": "A",
+     "nota": "cognatos árabe, assírio, siríaco e etiópico conferem",
+     "fonte_sha": "a20e4cc5cb7ee396",
+     "pt_antes": "4fe4ec83a1236197",
+     "pt_depois": "4fe4ec83a1236197",
+     "links": 0
+    },
+    {
+     "o": 3168,
+     "r": "A",
+     "nota": "sogro de Tamar e da esposa de Fineias; cognatos conferem",
+     "fonte_sha": "2a02b05a7bfb483c",
+     "pt_antes": "3fa6e4641d54d50e",
+     "pt_depois": "3fa6e4641d54d50e",
+     "links": 4
+    },
+    {
+     "o": 3169,
+     "r": "A",
+     "nota": "sufixos e lista de Rute conferem",
+     "fonte_sha": "5bf29e77d2230926",
+     "pt_antes": "92ece50c37d8991b",
+     "pt_depois": "92ece50c37d8991b",
+     "links": 14
+    },
+    {
+     "o": 3170,
+     "r": "C",
+     "nota": "Je 34.4 emendado para 39.4, texto das duas muralhas",
+     "refs": [
+      {
+       "n": 55,
+       "alvo": "Jeremiah 39:4",
+       "tipo": "emenda",
+       "por": "34:4 não tem 'entre as duas muralhas'; 39:4 traz בין החמתים, paralelo de 2 K 25:4 e Je 52:7"
+      }
+     ],
+     "fonte": [
+      "אֶת־בל־הח׳ por אֶת־כל־הח׳ (2 Ch 32:5)",
+      "הַשֶּׁלַה por הַשֶּׁלַח (Ne 3:15)",
+      "Je 34:4 por Je 39:4"
+     ],
+     "fonte_sha": "145d1dd24b2b1aa4",
+     "pt_antes": "594b74b9c2d38177",
+     "pt_depois": "594b74b9c2d38177",
+     "links": 126
+    },
+    {
+     "o": 3171,
+     "r": "A",
+     "nota": "etimologia jussiva e variantes de 𝔊 conferem",
+     "fonte_sha": "00bb510a9fafd03b",
+     "pt_antes": "46b2e23d3465fcee",
+     "pt_depois": "46b2e23d3465fcee",
+     "links": 1
+    },
+    {
+     "o": 3172,
+     "r": "A",
+     "nota": "Qr/Kt e hipótese 'pai de meu marido é o orvalho' conferem",
+     "fonte_sha": "48ab6c527fb23d96",
+     "pt_antes": "33994b8297e1c33d",
+     "pt_depois": "33994b8297e1c33d",
+     "links": 4
+    },
+    {
+     "o": 3173,
+     "r": "A",
+     "nota": "quatro remissões preservadas",
+     "fonte_sha": "63e0c8a312b712fe",
+     "pt_antes": "00f9d655c588859c",
+     "pt_depois": "00f9d655c588859c",
+     "links": 4
+    },
+    {
+     "o": 3174,
+     "r": "A",
+     "nota": "remissão a חמם confere",
+     "fonte_sha": "55c8481431750a05",
+     "pt_antes": "9778f5cddffae138",
+     "pt_depois": "9778f5cddffae138",
+     "links": 1
+    },
+    {
+     "o": 3175,
+     "r": "A",
+     "nota": "remissão 'acima' confere",
+     "fonte_sha": "031e3a6fc578203f",
+     "pt_antes": "584d95227795a50c",
+     "pt_depois": "584d95227795a50c",
+     "links": 1
+    },
+    {
+     "o": 3176,
+     "r": "A",
+     "nota": "assírio 'apressar-se' e aramaico 'afundar' conferem",
+     "fonte_sha": "6e7a46058216a2e9",
+     "pt_antes": "b27cbbf53a534972",
+     "pt_depois": "b27cbbf53a534972",
+     "links": 0
+    },
+    {
+     "o": 3177,
+     "r": "A",
+     "nota": "lista de Lv 11.30 e siríaco 'camaleão' conferem",
+     "fonte_sha": "a4cf6852a980e4c1",
+     "pt_antes": "2ce1998d11e2367e",
+     "pt_depois": "2ce1998d11e2367e",
+     "links": 1
+    },
+    {
+     "o": 3178,
+     "r": "A",
+     "nota": "cidade de Judá; formas de 𝔊 conferem",
+     "fonte_sha": "b66fbc31c137e032",
+     "pt_antes": "3765629737786423",
+     "pt_depois": "3765629737786423",
+     "links": 1
+    },
+    {
+     "o": 3179,
+     "r": "A",
+     "nota": "remissão a חמוטל confere",
+     "fonte_sha": "9afd7fb1f44fc4c8",
+     "pt_antes": "4cf1003b2772511e",
+     "pt_depois": "4cf1003b2772511e",
+     "links": 1
+    },
+    {
+     "o": 3180,
+     "r": "A",
+     "nota": "regências com על, אל e infinitivo conferem; Co suprime Ez 7.4",
+     "fonte": [
+      "רתם por רחם (Je 21:7)"
+     ],
+     "fonte_sha": "b792ac0e530068d4",
+     "pt_antes": "9e8035cff2bb8bf6",
+     "pt_depois": "9e8035cff2bb8bf6",
+     "links": 62
+    },
+    {
+     "o": 3181,
+     "r": "C",
+     "nota": "Nu 26.1 emendado para 26.21",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Numbers 26:21",
+       "tipo": "emenda",
+       "por": "26:1 não cita Hamul; 26:21 traz לחמול משפחת החמולי"
+      }
+     ],
+     "fonte": [
+      "Nu 26:1 por Nu 26:21"
+     ],
+     "fonte_sha": "c5728d06f0c12e51",
+     "pt_antes": "061d589b10a873d3",
+     "pt_depois": "061d589b10a873d3",
+     "links": 3
+    },
+    {
+     "o": 3182,
+     "r": "A",
+     "nota": "gentílico com artigo, uso coletivo confere",
+     "fonte_sha": "e7bb9bc5cb329b90",
+     "pt_antes": "05abac5aef49dc8e",
+     "pt_depois": "05abac5aef49dc8e",
+     "links": 1
+    },
+    {
+     "o": 3183,
+     "r": "A",
+     "nota": "forma de infinitivo e as duas citações conferem",
+     "fonte_sha": "bfc509acd7637a08",
+     "pt_antes": "4f5a2989f54ecebc",
+     "pt_depois": "4f5a2989f54ecebc",
+     "links": 2
+    },
+    {
+     "o": 3184,
+     "r": "A",
+     "nota": "remissão ao infinitivo confere",
+     "fonte_sha": "2caa45dcb3c4728e",
+     "pt_antes": "1c1799e60212e262",
+     "pt_depois": "1c1799e60212e262",
+     "links": 1
+    },
+    {
+     "o": 3185,
+     "r": "A",
+     "nota": "Ez 24.21 e tradução da frase conferem",
+     "fonte_sha": "e285f59227f52867",
+     "pt_antes": "e6b11cbd38e1b41c",
+     "pt_depois": "e6b11cbd38e1b41c",
+     "links": 1
+    },
+    {
+     "o": 3186,
+     "r": "A",
+     "nota": "discussão חמם/יחם e posição de Kö conferem",
+     "fonte": [
+      "'unles' por 'unless'"
+     ],
+     "fonte_sha": "6e5465bdc0c38dca",
+     "pt_antes": "cb7cc51c5d88017e",
+     "pt_depois": "cb7cc51c5d88017e",
+     "links": 47
+    },
+    {
+     "o": 3187,
+     "r": "A",
+     "nota": "proposta חָם em 1 S 21.7 confere",
+     "fonte": [
+      "'v. infrom' por 'v. infr.'; traduzido 'ver abaixo'"
+     ],
+     "fonte_sha": "e95890eddbdd030e",
+     "pt_antes": "03d7650f8cf3a8ef",
+     "pt_depois": "03d7650f8cf3a8ef",
+     "links": 13
+    },
+    {
+     "o": 3188,
+     "r": "A",
+     "nota": "pão quente, vestes aquecidas e homônimos conferem",
+     "fonte_sha": "ca5654435f572edf",
+     "pt_antes": "b23c4f6ad9f724aa",
+     "pt_depois": "b23c4f6ad9f724aa",
+     "links": 3
+    },
+    {
+     "o": 3189,
+     "r": "A",
+     "nota": "calor, sol e paralelo com lua conferem",
+     "fonte_sha": "419e17e2e663ef39",
+     "pt_antes": "b51b5affa536710d",
+     "pt_depois": "b51b5affa536710d",
+     "links": 7
+    },
+    {
+     "o": 3190,
+     "r": "A",
+     "nota": "paralelos e epigrafia palmirena e fenícia conferem",
+     "fonte_sha": "1be167456f93bd9f",
+     "pt_antes": "10fe0f16a830281c",
+     "pt_depois": "10fe0f16a830281c",
+     "links": 10
+    },
+    {
+     "o": 3191,
+     "r": "A",
+     "nota": "Aser e Naftali; identificação com חמת confere",
+     "fonte_sha": "a36d6fd207cefe15",
+     "pt_antes": "a77c377bd23a9b1e",
+     "pt_depois": "a77c377bd23a9b1e",
+     "links": 3
+    },
+    {
+     "o": 3192,
+     "r": "A",
+     "nota": "localização ao sul/norte de Tiberíades e siglas conferem",
+     "fonte_sha": "9053410e982131e4",
+     "pt_antes": "392c69f4e25c958e",
+     "pt_depois": "392c69f4e25c958e",
+     "links": 3
+    },
+    {
+     "o": 3193,
+     "r": "A",
+     "nota": "pai da casa de Recabe confere",
+     "fonte_sha": "dbfc537681d98123",
+     "pt_antes": "e7dbece8c8f757e8",
+     "pt_depois": "e7dbece8c8f757e8",
+     "links": 1
+    },
+    {
+     "o": 3194,
+     "r": "A",
+     "nota": "cidade levítica e formas de 𝔊 conferem",
+     "fonte_sha": "eb0f049fcf61b352",
+     "pt_antes": "6894491d4e5023d2",
+     "pt_depois": "6894491d4e5023d2",
+     "links": 1
+    },
+    {
+     "o": 3195,
+     "r": "A",
+     "nota": "simeonita; comparação sabeia confere",
+     "fonte_sha": "fc3c55ab9af08a23",
+     "pt_antes": "6707e31d30b11036",
+     "pt_depois": "6707e31d30b11036",
+     "links": 1
+    },
+    {
+     "o": 3196,
+     "r": "A",
+     "nota": "dano físico, ético e Niph. conferem",
+     "fonte": [
+      "'violenty' por 'violently'",
+      "וַיַּחְמֹם por וַיַּחְמֹס (La 2:6)"
+     ],
+     "fonte_sha": "024eb8822187cf45",
+     "pt_antes": "bc1225c153e8c481",
+     "pt_depois": "bc1225c153e8c481",
+     "links": 15
+    },
+    {
+     "o": 3197,
+     "r": "C",
+     "nota": "1 Cr 12.17 ajustado à numeração do UXLC, 12.18",
+     "refs": [
+      {
+       "n": 50,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "no UXLC, בלא חמס בכפי está em 12:18"
+      }
+     ],
+     "fonte_sha": "aa365a55b3547863",
+     "pt_antes": "0deb1216aa66d118",
+     "pt_depois": "0deb1216aa66d118",
+     "links": 67
+    },
+    {
+     "o": 3198,
+     "r": "A",
+     "nota": "conjecturas avestruz, coruja e andorinha conferem",
+     "fonte_sha": "2f5da8125d514ad4",
+     "pt_antes": "bd303fd907fa8d2e",
+     "pt_depois": "bd303fd907fa8d2e",
+     "links": 2
+    },
+    {
+     "o": 3199,
+     "r": "A",
+     "nota": "Qal da massa e Hithp. figurado conferem",
+     "fonte_sha": "1bd18cfac07e40b3",
+     "pt_antes": "c275889df6e01239",
+     "pt_depois": "c275889df6e01239",
+     "links": 7
+    },
+    {
+     "o": 3200,
+     "r": "A",
+     "nota": "proibições e exceções de Lv 7 e 23 conferem",
+     "fonte_sha": "230f93912ba35b64",
+     "pt_antes": "7b060b127e149920",
+     "pt_depois": "7b060b127e149920",
+     "links": 13
+    },
+    {
+     "o": 3201,
+     "r": "A",
+     "nota": "nazireu, natrão e símiles conferem",
+     "fonte_sha": "0d1076e6b1e534a2",
+     "pt_antes": "59798782b29c7531",
+     "pt_depois": "59798782b29c7531",
+     "links": 7
+    },
+    {
+     "o": 3202,
+     "r": "A",
+     "nota": "sal, púnico Ἀμουτ e forragem conferem",
+     "fonte_sha": "ffbf20a4e60dd8bf",
+     "pt_antes": "f240fedc90e5d306",
+     "pt_depois": "f240fedc90e5d306",
+     "links": 1
+    },
+    {
+     "o": 3203,
+     "r": "A",
+     "nota": "remissão ao infinitivo confere",
+     "fonte_sha": "b14c42a844b341fe",
+     "pt_antes": "2f8a679a86c53316",
+     "pt_depois": "2f8a679a86c53316",
+     "links": 1
+    },
+    {
+     "o": 3204,
+     "r": "A",
+     "nota": "Ex 12.19, 20 (P) confere",
+     "fonte_sha": "8b781376c908d4eb",
+     "pt_antes": "93b7eb5692d46efa",
+     "pt_depois": "93b7eb5692d46efa",
+     "links": 2
+    },
+    {
+     "o": 3205,
+     "r": "A",
+     "nota": "emenda תחמץ contra תמחץ em Sl 68.24 confere",
+     "fonte_sha": "833607366f7adfa3",
+     "pt_antes": "e3098d9c4c892c4d",
+     "pt_depois": "e3098d9c4c892c4d",
+     "links": 3
+    },
+    {
+     "o": 3206,
+     "r": "A",
+     "nota": "raiz duvidosa e ligação improvável conferem",
+     "fonte_sha": "256c6424c5b7be2b",
+     "pt_antes": "70fba42259f60b92",
+     "pt_depois": "70fba42259f60b92",
+     "links": 1
+    },
+    {
+     "o": 3207,
+     "r": "A",
+     "nota": "leitura ativa contra passiva das versões confere",
+     "fonte_sha": "a4478399dfafd3ff",
+     "pt_antes": "753f02cc650113e3",
+     "pt_depois": "753f02cc650113e3",
+     "links": 1
+    },
+    {
+     "o": 3208,
+     "r": "A",
+     "nota": "Qal e Hithp. com pessoas corretas",
+     "fonte_sha": "9d11f390bf6973ef",
+     "pt_antes": "903ead1691ca8e90",
+     "pt_depois": "903ead1691ca8e90",
+     "links": 2
+    },
+    {
+     "o": 3209,
+     "r": "A",
+     "nota": "curvas das coxas, Ct 7.2 confere",
+     "fonte_sha": "38323aba6b3d557d",
+     "pt_antes": "792b9cc2adb2cf44",
+     "pt_depois": "792b9cc2adb2cf44",
+     "links": 1
+    },
+    {
+     "o": 3210,
+     "r": "A",
+     "nota": "conjectura de We em Hc 3.15 e Peʿalʿal conferem",
+     "fonte_sha": "21ec29d05270afc4",
+     "pt_antes": "9abebd38bc921d1a",
+     "pt_depois": "9abebd38bc921d1a",
+     "links": 7
+    },
+    {
+     "o": 3211,
+     "r": "A",
+     "nota": "emenda כרם חמד em Is 27.2 confere com UXLC",
+     "fonte": [
+      "'v. הֶמֶד' por 'v. חֶמֶד'"
+     ],
+     "fonte_sha": "b4162fbed3a0b428",
+     "pt_antes": "7dcfac0a0a7b4212",
+     "pt_depois": "7dcfac0a0a7b4212",
+     "links": 2
+    },
+    {
+     "o": 3212,
+     "r": "A",
+     "nota": "Babel, Sidim e arca de Moisés conferem",
+     "fonte_sha": "76efbaae0e3cfec7",
+     "pt_antes": "2982f2fd1941bc4c",
+     "pt_depois": "2982f2fd1941bc4c",
+     "links": 4
+    },
+    {
+     "o": 3213,
+     "r": "A",
+     "nota": "acepções argamassa, argila e lama conferem",
+     "fonte": [
+      "ח׳ חותם 'seal-clay' sem citação; a expressão ocorre em Jb 38:14"
+     ],
+     "impresso": "Se há citação (Jb 38:14) depois de חמר חותם 'seal-clay', na acepção 2a.",
+     "fonte_sha": "272124974b460927",
+     "pt_antes": "ae79069dee73c9cb",
+     "pt_depois": "ae79069dee73c9cb",
+     "links": 18
+    },
+    {
+     "o": 3214,
+     "r": "A",
+     "nota": "denominativo e sufixo de Ex 2.3 conferem",
+     "fonte_sha": "b15f3fe956d7b00e",
+     "pt_antes": "5949e8cf14bc587d",
+     "pt_depois": "5949e8cf14bc587d",
+     "links": 1
+    },
+    {
+     "o": 3215,
+     "r": "A",
+     "nota": "raiz com cognatos aramaico e árabe confere",
+     "fonte_sha": "294569208851f4b3",
+     "pt_antes": "48c3b5d723328dec",
+     "pt_depois": "48c3b5d723328dec",
+     "links": 0
+    },
+    {
+     "o": 3216,
+     "r": "A",
+     "nota": "Hc 3.15 duvidoso e rãs de Ex 8.10 conferem",
+     "fonte_sha": "081da4cdb79532a3",
+     "pt_antes": "8cf2a6145544f98f",
+     "pt_depois": "8cf2a6145544f98f",
+     "links": 4
+    },
+    {
+     "o": 3217,
+     "r": "C",
+     "nota": "36:19 é II Rawlinson, não Êxodo; medidas conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'ii. R 36:19 a. b' é Rawlinson, vol. II, prancha 36, linha 19"
+      }
+     ],
+     "fonte": [
+      "הֳמָרִים por חֳמָרִים (Nu 11:32)"
+     ],
+     "fonte_sha": "890f038093afcc1b",
+     "pt_antes": "a26f6e8147d28d07",
+     "pt_depois": "a26f6e8147d28d07",
+     "links": 15
+    },
+    {
+     "o": 3218,
+     "r": "A",
+     "nota": "dual e trocadilho de Jz 15.16 conferem",
+     "fonte_sha": "2af1180ce8b6754c",
+     "pt_antes": "a2193deb895ea480",
+     "pt_depois": "a2193deb895ea480",
+     "links": 1
+    },
+    {
+     "o": 3219,
+     "r": "A",
+     "nota": "remissão a I. חמור confere",
+     "fonte_sha": "7059514e4b73a94f",
+     "pt_antes": "6746d2f85b5189df",
+     "pt_depois": "6746d2f85b5189df",
+     "links": 1
+    },
+    {
+     "o": 3220,
+     "r": "A",
+     "nota": "rosto avermelhado em Jó 16.16 e remissões conferem",
+     "fonte_sha": "b1b9ea6b9f2d6040",
+     "pt_antes": "f77c295f5cd1d4fc",
+     "pt_depois": "f77c295f5cd1d4fc",
+     "links": 4
+    },
+    {
+     "o": 3221,
+     "r": "C",
+     "nota": "três destinos corrigidos: Ex 21.33, Gn 32.6, Jó 24.3",
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Exodus 21:33",
+       "tipo": "emenda",
+       "por": "21:23 não cita jumento; 21:33 traz שור או חמור"
+      },
+      {
+       "n": 59,
+       "alvo": "Genesis 32:6",
+       "tipo": "emenda",
+       "por": "שור וחמור צאן ועבד ושפחה está em 32:6"
+      },
+      {
+       "n": 62,
+       "alvo": "Job 24:3",
+       "tipo": "contexto",
+       "por": "חמור יתומים e שור אלמנה estão em Jó 24:3"
+      }
+     ],
+     "fonte": [
+      "סוּם por סוּס (Pr 26:3)",
+      "Ex 21:23 por 21:33",
+      "Gn 32:5 por 32:6",
+      "24:3 sem o livro (Jó)"
+     ],
+     "fonte_sha": "c1efedf4fc471460",
+     "pt_antes": "17b4b0ab61b4eaa0",
+     "pt_depois": "17b4b0ab61b4eaa0",
+     "links": 116
+    },
+    {
+     "o": 3222,
+     "r": "A",
+     "nota": "lista de Gn 34 e Js/Jz confere",
+     "fonte_sha": "e39d06184af86178",
+     "pt_antes": "af95984077919d8a",
+     "pt_depois": "af95984077919d8a",
+     "links": 12
+    },
+    {
+     "o": 3223,
+     "r": "A",
+     "nota": "equivalência com חמדן de Gn 36.26 confere",
+     "fonte_sha": "0e555ab89794b302",
+     "pt_antes": "d077feff74b1debf",
+     "pt_depois": "d077feff74b1debf",
+     "links": 2
+    },
+    {
+     "o": 3224,
+     "r": "C",
+     "nota": "'and' residual traduzido na sigla de Hom",
+     "edicoes": [
+      {
+       "de": "Hom^{NS 392 (and 333)}",
+       "para": "Hom^{NS 392 (e 333)}",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "f42285df41ad37fe",
+     "pt_antes": "228428837319c431",
+     "pt_depois": "fcbb7802b14e28f3",
+     "links": 2
+    },
+    {
+     "o": 3225,
+     "r": "A",
+     "nota": "raiz de significado desconhecido confere",
+     "fonte_sha": "60754f06bbe340d7",
+     "pt_antes": "9fde4015ae78b8b9",
+     "pt_depois": "9fde4015ae78b8b9",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

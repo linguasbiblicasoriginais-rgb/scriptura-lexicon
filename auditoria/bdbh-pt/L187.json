@@ -1,0 +1,244 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L187",
+   "quando": "2026-12-25T11:20:21+00:00",
+   "resultado": {
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 7310,
+     "r": "C",
+     "nota": "doze citações emendadas, 1 Ch 12:17 e remissões a homônimos corrigidas; tradução conferida por inteiro",
+     "edicoes": [
+      {
+       "de": "(RV. <i>set</i> to)",
+       "para": "(RV. <i>set</i> to [posto sobre a melodia de])",
+       "por": "inglês da RV sem tradução; glosa nossa entre colchetes"
+      }
+     ],
+     "refs": [
+      {
+       "n": 24,
+       "alvo": "Deuteronomy 32:23",
+       "tipo": "emenda",
+       "por": "Dt 22:23 não tem עָלֵימוֹ; Dt 32:23 traz אַסְפֶּה עָלֵימוֹ רָעוֹת"
+      },
+      {
+       "n": 29,
+       "alvo": "Leviticus 3:15",
+       "tipo": "emenda",
+       "por": "Lv 3:16 não tem עֲלֵהֶן; a série 3:4, 10, 15 tem a grafia defectiva"
+      },
+      {
+       "n": 36,
+       "alvo": "Amos 7:17",
+       "tipo": "emenda",
+       "por": "עַל אֲדָמָה טְמֵאָה está em Am 7:17"
+      },
+      {
+       "n": 61,
+       "alvo": "I Kings 6:10",
+       "tipo": "emenda",
+       "por": "1 Rs 6:18 não tem עַל; 6:10 traz וַיִּבֶן אֶת־הַיָּצִיעַ עַל־כָּל־הַבַּיִת"
+      },
+      {
+       "n": 607,
+       "alvo": "I Kings 9:8",
+       "tipo": "emenda",
+       "por": "כָּל־עֹבֵר עָלָיו está em 1 Rs 9:8; 9:18 é lista de cidades"
+      },
+      {
+       "n": 698,
+       "alvo": "II Samuel 21:1",
+       "tipo": "emenda",
+       "por": "o paralelo de sangue com אֶל (אֶל־שָׁאוּל וְאֶל־בֵּית הַדָּמִים) está em 2 Sm 21:1"
+      },
+      {
+       "n": 796,
+       "alvo": "I Kings 20:33",
+       "tipo": "emenda",
+       "por": "וַיַּעֲלֵהוּ עַל־הַמֶּרְכָּבָה está em 1 Rs 20:33"
+      },
+      {
+       "n": 1006,
+       "alvo": "Psalms 66:5",
+       "tipo": "emenda",
+       "por": "נוֹרָא עֲלִילָה עַל está no Sl 66:5"
+      },
+      {
+       "n": 1013,
+       "alvo": "Job 24:23",
+       "tipo": "emenda",
+       "por": "os olhos עַל־דַּרְכֵיהֶם estão em Jó 24:23, como em 34:21"
+      },
+      {
+       "n": 1015,
+       "alvo": "Psalms 14:2",
+       "tipo": "emenda",
+       "por": "הִשְׁקִיף עַל־בְּנֵי־אָדָם está no Sl 14:2"
+      },
+      {
+       "n": 1179,
+       "alvo": "I Samuel 1:14",
+       "tipo": "emenda",
+       "por": "הָסִירִי אֶת־יֵינֵךְ מֵעָלָיִךְ está em 1 Sm 1:14"
+      },
+      {
+       "n": 1204,
+       "alvo": "Numbers 17:20",
+       "tipo": "emenda",
+       "por": "remoção das murmurações מֵעָלַי está em Nm 17:20, par de 17:25"
+      },
+      {
+       "n": 748,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"1 f b\" remete à seção II 1 f b deste artigo, não a Êxodo 18:1"
+      },
+      {
+       "n": 997,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "יִהְיֶה־לִּי עֲלֵיכֶם לֵבָב está em 12:18 no UXLC"
+      },
+      {
+       "n": 115,
+       "alvo": "BDB, כָּבֵד",
+       "tipo": "lexico",
+       "por": "כָּבַד עַל \"ser pesado sobre\" é o verbo, não o substantivo כָּבוֹד"
+      },
+      {
+       "n": 242,
+       "alvo": "BDB, פֶּה",
+       "tipo": "lexico",
+       "por": "עַל פִּי pertence a פֶּה, não à raiz פים"
+      },
+      {
+       "n": 424,
+       "alvo": "BDB, בַּד³",
+       "tipo": "lexico",
+       "por": "לְבַד é de II. בַּד \"separação\", não de III. בַּד \"conversa vã\""
+      },
+      {
+       "n": 657,
+       "alvo": "BDB, אֵ֫צֶל",
+       "tipo": "lexico",
+       "por": "a preposição \"junto a\" é I. אֵצֶל, não o nome de lugar"
+      },
+      {
+       "n": 685,
+       "alvo": "BDB, פַּ֫חַד",
+       "tipo": "lexico",
+       "por": "trata-se do substantivo \"medo\", não do verbo"
+      },
+      {
+       "n": 794,
+       "alvo": "BDB, לֵב²",
+       "tipo": "lexico",
+       "por": "artigo principal do substantivo; o alvo anterior é só remissão"
+      },
+      {
+       "n": 795,
+       "alvo": "BDB, לֵבָב",
+       "tipo": "lexico",
+       "por": "a acepção 3 d é do substantivo לֵבָב, não da raiz"
+      },
+      {
+       "n": 930,
+       "alvo": "BDB, חוּשׁ",
+       "tipo": "lexico",
+       "por": "remete ao verbo חוּשׁ (Jó 31:5 וַתַּחַשׁ עַל)"
+      },
+      {
+       "n": 1064,
+       "alvo": "BDB, בָּאַשׁ",
+       "tipo": "lexico",
+       "por": "aramaico בְּאֵשׁ é citado no artigo do verbo בָּאַשׁ; não é עַל"
+      },
+      {
+       "n": 1077,
+       "alvo": "BDB, אֵל",
+       "tipo": "lexico",
+       "por": "preposição אֶל, não אַל"
+      },
+      {
+       "n": 1084,
+       "alvo": "BDB, אֵל",
+       "tipo": "lexico",
+       "por": "preposição אֶל, não אַל"
+      },
+      {
+       "n": 1090,
+       "alvo": "BDB, פָּנֶה",
+       "tipo": "lexico",
+       "por": "artigo principal de פָּנִים; o alvo anterior é só remissão"
+      },
+      {
+       "n": 1211,
+       "alvo": "BDB, פָּנֶה",
+       "tipo": "lexico",
+       "por": "artigo principal de פָּנִים; o alvo anterior é só remissão"
+      },
+      {
+       "n": 1174,
+       "alvo": "BDB, כָּתַב",
+       "tipo": "lexico",
+       "por": "כתב על ספר é uso do verbo כָּתַב, não de סָפַר"
+      },
+      {
+       "n": 1164,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "trata da própria preposição עַל; \"BDB, עַל\" é só remissão a עלה"
+      },
+      {
+       "n": 1184,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "trata da própria preposição עַל; \"BDB, עַל\" é só remissão a עלה"
+      },
+      {
+       "n": 1233,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "trata da própria preposição עַל; \"BDB, עַל\" é só remissão a עלה"
+      },
+      {
+       "n": 1241,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "trata da própria preposição עַל; \"BDB, עַל\" é só remissão a עלה"
+      },
+      {
+       "n": 1267,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "trata da própria preposição עַל; \"BDB, עַל\" é só remissão a עלה"
+      }
+     ],
+     "fonte": [
+      "Citações erradas: Dt 22:23, Lv 3:16, Am 7:12, 1 K 6:18, 1 K 9:18, 2 S 21:2, 1 K 20:23, ψ 65:5, Jb 24:3, ψ 14:3, 1 S 1:11 (em הָסִירִי יֵינֵךְ), Nu 17:21",
+      "\"nearly = עַל\" em 7 c a, fim: o sentido \"até\" pede עַד",
+      "ψ 50:5 עֲלֵי זָ֑נַח por זָ֑בַח (sacrifício)",
+      "1 Ch 13:2 עֲלֵיבֶם e בְּעֵינֵיבֶם por עֲלֵיכֶם e בְּעֵינֵיכֶם",
+      "Ez 41:15 עַל אַהֲרֵי por אַחֲרֵי; 2 Ch 34:4 מֵעֲלֵיחֶם por מֵעֲלֵיהֶם",
+      "Jb 16:14 עַלאפְּנֵי por עַל־פְּנֵי; אּשֶׁר por אֲשֶׁר; עַלֵינוּ, עַלָיו e עַלַי por עָ־ em 1 S 25:16, Jb 36:30, Is 1:14",
+      "siríaco ܕܚܺܝܡ ܥܰܠ \"agradável a\": parece ܪܚܺܝܡ",
+      "\"proposes leaning over\" é prop. = propriamente; já traduzido assim",
+      "\"in out idiom\", \"giref\", \"prophecy over\", \"ortree\": erros tipográficos evidentes",
+      "\"cf. in Aramaic 3:19\" sem livro nem link: é Dn 3:19; \"v ^{31}\" é Nu 28:31",
+      "\"v b\" depois de Nu 6:21 é a segunda metade do versículo (6:21b)"
+     ],
+     "impresso": "Conferir: \"nearly = עַל\" (עַד?) antes de Gn 49:13; siríaco ܕܚܺܝܡ (ܪܚܺܝܡ?) no fim de II 8; זָ֑נַח em ψ 50:5; עֲלֵיבֶם/בְּעֵינֵיבֶם em 1 Ch 13:2; e se \"1 K 6:5, 18\" é 6:5, 10.",
+     "fonte_sha": "a4124c03d1ecb04e",
+     "pt_antes": "5dd0f0b6caca87a5",
+     "pt_depois": "3446ad8fcfc79d90",
+     "links": 1306
+    }
+   ]
+  }
+ ]
+}

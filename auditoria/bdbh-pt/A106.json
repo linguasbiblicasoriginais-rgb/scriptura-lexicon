@@ -1,0 +1,234 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A106",
+   "quando": "2026-12-25T11:20:16+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 10
+   },
+   "artigos": [
+    {
+     "o": 5625,
+     "r": "C",
+     "nota": "duas remissões abriam homônimo errado; genealogias e nomes conferem",
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "BDB, בֵּית מַעֲכָה",
+       "tipo": "lexico",
+       "por": "a remissão é a אָבֵל בֵּית מַעֲכָה, p. 112; o link abria o topônimo הַבַּיִת de Is 15:2"
+      },
+      {
+       "n": 28,
+       "alvo": "BDB, אָבֵל²",
+       "tipo": "lexico",
+       "por": "a cidade está em II. אָבֵל; o link abria I. אָבֵל, 'enlutado'"
+      }
+     ],
+     "fonte": [
+      "Gn 22:22 por Gn 22:24 (já tratado na tabela)"
+     ],
+     "fonte_sha": "3bff77d9e23ee476",
+     "pt_antes": "f30e967d4b9ba80c",
+     "pt_depois": "f30e967d4b9ba80c",
+     "links": 28
+    },
+    {
+     "o": 5687,
+     "r": "A",
+     "nota": "475 links em ordem; Kt/Qr, emendas de Os 6:3 e tabela conferem",
+     "fonte": [
+      "'מ׳ הֵן בְּעֵינֵי' e 'מָצָא הֵן' por חֵן",
+      "'חַיַּת יָרֵךְ' por יָדֵךְ (Is 57:10)",
+      "'(בתוב)' por כתוב",
+      "números errados: Gn 4:8 por 44:8; Nu 15:22 por 15:32; 2 Ch 4:16 por 2:16; 2 S 7:12 por 17:12",
+      "'arrivig', 'befal'"
+     ],
+     "fonte_sha": "45000f4e3c50e2ac",
+     "pt_antes": "e87c078cbbb4020a",
+     "pt_depois": "e87c078cbbb4020a",
+     "links": 475
+    },
+    {
+     "o": 5752,
+     "r": "A",
+     "nota": "remissão abre o substantivo קְצָת, 'fim', não o aramaico",
+     "fonte_sha": "f698b975baf16a05",
+     "pt_antes": "59f3df9205fb6740",
+     "pt_depois": "59f3df9205fb6740",
+     "links": 1
+    },
+    {
+     "o": 5836,
+     "r": "A",
+     "nota": "remissão abre I. מְרוּצָה, 'corrida', de רוץ, não a de רצץ",
+     "fonte_sha": "a8a28ce8fe4dc6ca",
+     "pt_antes": "ec1e2d117d0e07c0",
+     "pt_depois": "ec1e2d117d0e07c0",
+     "links": 2
+    },
+    {
+     "o": 5845,
+     "r": "A",
+     "nota": "Is 38:17 com as cinco leituras, troncos árabes II e IV e Hitpalpel conferem",
+     "fonte": [
+      "'the arches shewed bitterness' por 'archers' (Gn 49:23); traduzido 'arqueiros'"
+     ],
+     "fonte_sha": "8d1b90bd518d2523",
+     "pt_antes": "408e7bc3f170c62a",
+     "pt_depois": "408e7bc3f170c62a",
+     "links": 25
+    },
+    {
+     "o": 5846,
+     "r": "A",
+     "nota": "Nu 5, supressões de Co e remissão a I. מרר conferem",
+     "fonte": [
+      "'wickdness' por 'wickedness'"
+     ],
+     "fonte_sha": "e593ba3bb085eaee",
+     "pt_antes": "681dff7a5eb62186",
+     "pt_depois": "681dff7a5eb62186",
+     "links": 50
+    },
+    {
+     "o": 5867,
+     "r": "A",
+     "nota": "dual, Marrâtim babilônico e rio amargo conferem",
+     "fonte": [
+      "'Double rebellian' por 'rebellion'"
+     ],
+     "fonte_sha": "9d47ffb2fa1ac00c",
+     "pt_antes": "e6e34406f5aea35e",
+     "pt_depois": "e6e34406f5aea35e",
+     "links": 1
+    },
+    {
+     "o": 5882,
+     "r": "A",
+     "nota": "remissão abre שׂפח, 'ver III. ספח', como na sequência da fonte",
+     "fonte": [
+      "a cadeia שׂפח → III. ספח não leva ao artigo pleno מִשְׂפָּח² (Is 5:7), que outra remissão da fonte põe sob II. ספח"
+     ],
+     "fonte_sha": "b3f1dc6d935653ae",
+     "pt_antes": "d99e0d708a7f4982",
+     "pt_depois": "d99e0d708a7f4982",
+     "links": 1
+    },
+    {
+     "o": 5891,
+     "r": "C",
+     "nota": "remissão levada ao artigo pleno 'desolação'",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מְשׁוֹאָה²",
+       "tipo": "lexico",
+       "por": "מְשׁוֹאָה sem número é só outra remissão; o artigo com o sentido é מְשׁוֹאָה²"
+      }
+     ],
+     "fonte_sha": "47c0808fea4d526a",
+     "pt_antes": "ec2dcc26800b53cc",
+     "pt_depois": "ec2dcc26800b53cc",
+     "links": 1
+    },
+    {
+     "o": 5923,
+     "r": "A",
+     "nota": "sete acepções, Is 66:19 da LXX, Sl 36:11 e remissão a I. מֶשֶׁךְ conferem",
+     "fonte": [
+      "'מִשְׁבוּ' por מִשְׁכוּ (Ex 12:21)",
+      "'וּמְשַׁךְ' por וּמָשַׁךְ (Jb 24:22)",
+      "'לֹצֲצִים' por לֹצְצִים (Ho 7:5)",
+      "'ψ 36:10' por 36:11",
+      "'forth with' por 'forthwith'"
+     ],
+     "fonte_sha": "00116f87e8eb93c2",
+     "pt_antes": "8093ce20b7520570",
+     "pt_depois": "8093ce20b7520570",
+     "links": 59
+    },
+    {
+     "o": 5936,
+     "r": "A",
+     "nota": "preposições ל, עַל, אֶל, acusativo cognato e infinitivo do Hifil conferem",
+     "fonte": [
+      "Dt 15:16 por 15:6; Is 3:5 por 3:12; Pr 19:20 por 19:10 (já na tabela)"
+     ],
+     "fonte_sha": "351312b56fa3801e",
+     "pt_antes": "091278088d8ad844",
+     "pt_depois": "091278088d8ad844",
+     "links": 95
+    },
+    {
+     "o": 5970,
+     "r": "A",
+     "nota": "Dt 28:29a/b, Jz 16:26 e remissões a ימשׁ e II. מושׁ conferem",
+     "fonte": [
+      "árabe مَسَّ glosado 'fell' por 'feel'; traduzido 'apalpar'"
+     ],
+     "fonte_sha": "951f16c95536d3c7",
+     "pt_antes": "01891446d67dace5",
+     "pt_depois": "01891446d67dace5",
+     "links": 18
+    },
+    {
+     "o": 5973,
+     "r": "C",
+     "nota": "alcance de 'ao menos' em Sl 17:14 corrigido",
+     "edicoes": [
+      {
+       "de": "ao menos Ol Bi Che omitem ממתים ידך",
+       "para": "Ol Bi Che omitem ao menos ממתים ידך",
+       "por": "'at least' limita o que se omite, não os autores"
+      }
+     ],
+     "fonte": [
+      "'גְּכוּרָתֵךְ' por גְּבוּרָתֵךְ (Is 3:25)"
+     ],
+     "fonte_sha": "c7e547443b6ee0f6",
+     "pt_antes": "47efd2e9698c1c8e",
+     "pt_depois": "afc62b3ec17a08a0",
+     "links": 31
+    },
+    {
+     "o": 6023,
+     "r": "C",
+     "nota": "resumo truncado refeito; preposições עַל, אֶל, לְ e Hitpael conferem",
+     "resumo": "[נָבָא]: verbo denominativo; Nifal e Hitpael: profetizar, em êxtase ou pela palavra de YHWH; também de falsos profetas e de profetas de Baal",
+     "fonte": [
+      "'נִבָּ֑נוּ' em Je 23:21, onde o UXLC traz נִבָּֽאוּ"
+     ],
+     "fonte_sha": "4c8545e04e92db47",
+     "pt_antes": "5faf4c079cbf6ae8",
+     "pt_depois": "5faf4c079cbf6ae8",
+     "links": 134
+    },
+    {
+     "o": 6028,
+     "r": "C",
+     "nota": "Ne 7:34 levado a 7:33; resumo truncado refeito",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Nehemiah 7:33",
+       "tipo": "emenda",
+       "por": "אַנְשֵׁי נְבוֹ אַחֵר está em Ne 7:33; 7:34 trata de Elão"
+      }
+     ],
+     "resumo": "I. נְבוֹ: nome próprio de lugar; Nebo: cidade em Moabe, cidade em Judá e monte em Moabe onde Moisés morreu",
+     "fonte": [
+      "Ne 7:34 por 7:33",
+      "'ZMG xiii. 1888' deve ser xlii"
+     ],
+     "fonte_sha": "99f98fa935f3b9e8",
+     "pt_antes": "32ba5f5e0ad78506",
+     "pt_depois": "32ba5f5e0ad78506",
+     "links": 14
+    }
+   ]
+  }
+ ]
+}

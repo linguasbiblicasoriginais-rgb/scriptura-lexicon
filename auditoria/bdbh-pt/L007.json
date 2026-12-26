@@ -1,0 +1,731 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L007",
+   "quando": "2026-12-24T15:31:23+00:00",
+   "resultado": {
+    "C": 14,
+    "A": 43,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 314,
+     "r": "C",
+     "nota": "igualdade da acepção 4, 'so' residual e citação de Josué corrigidos",
+     "edicoes": [
+      {
+       "de": "<b>4.</b>artigo indefinido",
+       "para": "<b>4.</b>  = artigo indefinido",
+       "por": "sinal '=' da fonte omitido"
+      },
+      {
+       "de": "; so אַחַת־עֶשְׂרֵה",
+       "para": "; assim também אַחַת־עֶשְׂרֵה",
+       "por": "'so' inglês não traduzido"
+      },
+      {
+       "de": "Jose 12:24 (D)",
+       "para": "Js 12.24 (D)",
+       "por": "citação de Josué deixada na forma inglesa da fonte; Js 12.24 traz שלשים ואחד"
+      }
+     ],
+     "fonte": [
+      "'Jose 12:24' por 'Jos 12:24', sem link"
+     ],
+     "fonte_sha": "b8d7ba4edd207a94",
+     "pt_antes": "d5dfdedbc34713da",
+     "pt_depois": "0e5e3d12711bc76a",
+     "links": 172
+    },
+    {
+     "o": 315,
+     "r": "A",
+     "nota": "união; benjamita de 1Cr 8.6 igualado a אֵחִי",
+     "fonte_sha": "bfd3297d1d72e76b",
+     "pt_antes": "c37c9a98a5dd20e8",
+     "pt_depois": "c37c9a98a5dd20e8",
+     "links": 2
+    },
+    {
+     "o": 316,
+     "r": "A",
+     "nota": "Ez 33.30, supressão por Co e cf. 𝔊",
+     "fonte_sha": "48b1902191a29b5f",
+     "pt_antes": "d4b83e0523dfb2e9",
+     "pt_depois": "d4b83e0523dfb2e9",
+     "links": 1
+    },
+    {
+     "o": 317,
+     "r": "C",
+     "nota": "restituído o termo árabe ḥayy na proposta de De Goeje",
+     "edicoes": [
+      {
+       "de": "sugere relação com <i>família, clã</i>",
+       "para": "sugere relação com <i>ḥayy, família, clã</i>",
+       "por": "omitido o termo ḥayy, objeto da comparação"
+      }
+     ],
+     "fonte_sha": "3b5b0f55d2a7f40a",
+     "pt_antes": "969c17316f54154f",
+     "pt_depois": "69874f1a5fbbc495",
+     "links": 0
+    },
+    {
+     "o": 318,
+     "r": "C",
+     "nota": "autoria da defesa de Ez 18.10 corrigida; 25 ocorrências e siglas conferem",
+     "edicoes": [
+      {
+       "de": "Dl, Ba, Ez x, defendem como equivalente a",
+       "para": "Dl Ba Ez x defende como equivalente a",
+       "por": "sujeito único: Dl, em Ba Ez p. x; a fonte traz 'defends'"
+      }
+     ],
+     "fonte_sha": "a6694154877a940f",
+     "pt_antes": "b464f3911fb57d09",
+     "pt_depois": "38d144391832614f",
+     "links": 85
+    },
+    {
+     "o": 319,
+     "r": "A",
+     "nota": "Acabe rei e falso profeta; contagens 41, 27 e 14",
+     "fonte_sha": "61cde8660c15e6c0",
+     "pt_antes": "abf0db220b32c0da",
+     "pt_depois": "abf0db220b32c0da",
+     "links": 13
+    },
+    {
+     "o": 320,
+     "r": "A",
+     "nota": "remissão simples a אַחְאָב",
+     "fonte_sha": "fd135cc1cf4f3f92",
+     "pt_antes": "da7ed26fe097cb4d",
+     "pt_depois": "da7ed26fe097cb4d",
+     "links": 1
+    },
+    {
+     "o": 321,
+     "r": "A",
+     "nota": "irmão de um inteligente; filho de Abisur",
+     "fonte_sha": "6e54efe993c53fbf",
+     "pt_antes": "a88561c4a3fdecd6",
+     "pt_depois": "a88561c4a3fdecd6",
+     "links": 1
+    },
+    {
+     "o": 322,
+     "r": "A",
+     "nota": "descendente de Judá, 1Cr 4.2",
+     "fonte_sha": "b532cb943ef61c01",
+     "pt_antes": "89317f7748d4e3da",
+     "pt_depois": "89317f7748d4e3da",
+     "links": 1
+    },
+    {
+     "o": 323,
+     "r": "A",
+     "nota": "valente de Davi, 2Sm 23.33 e 1Cr 11.35",
+     "fonte_sha": "558080f4632e94ef",
+     "pt_antes": "ddc0e53659e3fece",
+     "pt_depois": "ddc0e53659e3fece",
+     "links": 2
+    },
+    {
+     "o": 324,
+     "r": "C",
+     "nota": "onze portadores conferidos; 'v 4' é versículo",
+     "edicoes": [
+      {
+       "de": "= אֲחוֹחַ; ver versículo ‹22›",
+       "para": "= אֲחוֹחַ, versículo ‹22›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver versículo\""
+      }
+     ],
+     "fonte_sha": "e880a10b232b0101",
+     "pt_antes": "98e99a2cea4a5173",
+     "pt_depois": "e1f39fc5f4afa9fb",
+     "links": 27
+    },
+    {
+     "o": 325,
+     "r": "A",
+     "nota": "príncipe de Aser; irmão da majestade; três remissões",
+     "fonte_sha": "ef6bf6beccc9215f",
+     "pt_antes": "a0bd6ee35def5117",
+     "pt_depois": "a0bd6ee35def5117",
+     "links": 4
+    },
+    {
+     "o": 326,
+     "r": "A",
+     "nota": "três portadores; variantes אֶחָיו e אָחִיו de 𝔊 e We",
+     "fonte_sha": "1ad5aad865262987",
+     "pt_antes": "96223fa88753723c",
+     "pt_depois": "96223fa88753723c",
+     "links": 6
+    },
+    {
+     "o": 327,
+     "r": "A",
+     "nota": "provável igualdade com אחיהוד; filho de Eúde",
+     "fonte_sha": "14168c6c840b1967",
+     "pt_antes": "83462fa1ef766473",
+     "pt_depois": "83462fa1ef766473",
+     "links": 1
+    },
+    {
+     "o": 328,
+     "r": "C",
+     "nota": "genealogias de Eli e Zadoque; 'v 11, 12' são versículos",
+     "edicoes": [
+      {
+       "de": "(אֲחִטוּב); ver versículos ‹8›",
+       "para": "(אֲחִטוּב), versículos ‹8›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver versículo\""
+      }
+     ],
+     "fonte_sha": "9b261a53c7b8f6a8",
+     "pt_antes": "892e3db0b7ba2dae",
+     "pt_depois": "04d7c97b6342f873",
+     "links": 16
+    },
+    {
+     "o": 329,
+     "r": "A",
+     "nota": "Thes com interrogação; pais de Josafá e de Baaná",
+     "fonte_sha": "8d41fca7d0fce755",
+     "pt_antes": "14276a0cca85b70b",
+     "pt_depois": "14276a0cca85b70b",
+     "links": 5
+    },
+    {
+     "o": 330,
+     "r": "A",
+     "nota": "meu irmão é morte; paralelos com מַחַת",
+     "fonte_sha": "ef39c5dd43db5369",
+     "pt_antes": "950cee2842732dd9",
+     "pt_depois": "950cee2842732dd9",
+     "links": 4
+    },
+    {
+     "o": 331,
+     "r": "C",
+     "nota": "Aimeleque filho de Itamar está em 1Cr 24.3, não 24.4",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "I Chronicles 24:3",
+       "tipo": "emenda",
+       "por": "24:3 traz וַאֲחִימֶלֶךְ מִן־בְּנֵי אִיתָמָר, a frase citada; 24:4 não traz o nome"
+      }
+     ],
+     "fonte": [
+      "'1 Ch 24:6, cf. v 4 (אֲח׳ מִבְּנֵי אִיתָמָר)': o nome está no v. 3; o UXLC traz מִן־בְּנֵי"
+     ],
+     "fonte_sha": "3a3ca9d19934d769",
+     "pt_antes": "7407551e5a6cc2f8",
+     "pt_depois": "7407551e5a6cc2f8",
+     "links": 19
+    },
+    {
+     "o": 332,
+     "r": "A",
+     "nota": "filho de Anaque e levita; sinal < antes de אֲחִימָן mantido",
+     "fonte": [
+      "resíduo de marcação '<span dir=\"rtl\">' antes de אֲחִימָן, v. Norzi"
+     ],
+     "fonte_sha": "455a781480b9681f",
+     "pt_antes": "2e8bb336036b8125",
+     "pt_depois": "2e8bb336036b8125",
+     "links": 4
+    },
+    {
+     "o": 333,
+     "r": "C",
+     "nota": "'v 35' é versículo; dois Aimaás conferidos",
+     "edicoes": [
+      {
+       "de": "(אֲחִימָ֑עַץ); ver versículo ‹12›",
+       "para": "(אֲחִימָ֑עַץ), versículo ‹12›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver versículo\""
+      }
+     ],
+     "fonte_sha": "4634c01245b661d9",
+     "pt_antes": "b6b9dec271e1d2bb",
+     "pt_depois": "d07e8a973612c56a",
+     "links": 15
+    },
+    {
+     "o": 334,
+     "r": "A",
+     "nota": "fraterno; siríaco intacto; manassita",
+     "fonte_sha": "ae88844d9b009670",
+     "pt_antes": "2d98277796a95bfe",
+     "pt_depois": "2d98277796a95bfe",
+     "links": 1
+    },
+    {
+     "o": 335,
+     "r": "A",
+     "nota": "meu irmão é nobre; oficial de Salomão",
+     "fonte_sha": "1d89ae7ab0ed0d69",
+     "pt_antes": "b925b5c3dc1dc45c",
+     "pt_depois": "b925b5c3dc1dc45c",
+     "links": 1
+    },
+    {
+     "o": 336,
+     "r": "A",
+     "nota": "esposa de Saul, filha de Aimaás; jezreelita esposa de Davi",
+     "fonte_sha": "d963a3bfecd2f601",
+     "pt_antes": "4d146f1a9cd7185f",
+     "pt_depois": "4d146f1a9cd7185f",
+     "links": 7
+    },
+    {
+     "o": 337,
+     "r": "A",
+     "nota": "pai de Aoliabe; três citações de Êxodo",
+     "fonte_sha": "921c23e57f3ada13",
+     "pt_antes": "6af7f5f5d4c7c449",
+     "pt_depois": "6af7f5f5d4c7c449",
+     "links": 3
+    },
+    {
+     "o": 338,
+     "r": "A",
+     "nota": "assírio Aḫulêʾte, meu irmão é força; chefe de Dã",
+     "fonte_sha": "dd9022ffe26bab5e",
+     "pt_antes": "7bbf5c6e9109ebb5",
+     "pt_depois": "7bbf5c6e9109ebb5",
+     "links": 6
+    },
+    {
+     "o": 339,
+     "r": "A",
+     "nota": "filho de Safã, pai de Gedalias; vinte links na ordem",
+     "fonte_sha": "00993c2657832976",
+     "pt_antes": "85fc3ab6d9a51161",
+     "pt_depois": "85fc3ab6d9a51161",
+     "links": 20
+    },
+    {
+     "o": 340,
+     "r": "C",
+     "nota": "etimologia 'brother of (the) lofty' ajustada; remissões a חִירָם e אֵחִי",
+     "edicoes": [
+      {
+       "de": "<i>irmão do</i> (<i>ser</i>) <i>elevado</i>",
+       "para": "<i>irmão de</i> (<i>o</i>) <i>elevado</i>",
+       "por": "os parênteses da fonte cobrem o artigo; 'ser' foi acrescentado"
+      }
+     ],
+     "fonte_sha": "22080c855763832f",
+     "pt_antes": "66367ba19966c9e8",
+     "pt_depois": "7e899662325d9173",
+     "links": 6
+    },
+    {
+     "o": 341,
+     "r": "A",
+     "nota": "ketiv/qerê חוּרָם; rei, artífice e benjamita",
+     "fonte_sha": "7e6db22c2d97af9a",
+     "pt_antes": "6367e62655ce5c74",
+     "pt_depois": "6367e62655ce5c74",
+     "links": 38
+    },
+    {
+     "o": 342,
+     "r": "A",
+     "nota": "gentílico com artigo, coletivo, Nm 26.38",
+     "fonte_sha": "d3e42c48a42b60e3",
+     "pt_antes": "5dfeb72a7fd50b83",
+     "pt_depois": "5dfeb72a7fd50b83",
+     "links": 1
+    },
+    {
+     "o": 343,
+     "r": "A",
+     "nota": "meu irmão é mal; chefe de Naftali",
+     "fonte_sha": "32ff0eda2d2503ae",
+     "pt_antes": "ee081d12e1d205ce",
+     "pt_depois": "ee081d12e1d205ce",
+     "links": 5
+    },
+    {
+     "o": 344,
+     "r": "A",
+     "nota": "irmão da aurora; paralelo assírio Aḫšêri",
+     "fonte_sha": "a61db20135596b75",
+     "pt_antes": "2c59e971ad2d29e9",
+     "pt_depois": "2c59e971ad2d29e9",
+     "links": 1
+    },
+    {
+     "o": 345,
+     "r": "A",
+     "nota": "meu irmão cantou; sobre a casa de Salomão",
+     "fonte_sha": "1e020bf01e961cef",
+     "pt_antes": "5433db6b638ee948",
+     "pt_depois": "5433db6b638ee948",
+     "links": 1
+    },
+    {
+     "o": 346,
+     "r": "A",
+     "nota": "insensatez com interrogação; conselheiro confiável e traidor",
+     "fonte_sha": "8a28d3790cced304",
+     "pt_antes": "261a753dc0330d96",
+     "pt_depois": "261a753dc0330d96",
+     "links": 17
+    },
+    {
+     "o": 347,
+     "r": "A",
+     "nota": "fraternidade entre Judá e Israel, Zc 11.14",
+     "fonte_sha": "08856e0a29fa3d26",
+     "pt_antes": "d2e670ee9052e523",
+     "pt_depois": "d2e670ee9052e523",
+     "links": 1
+    },
+    {
+     "o": 348,
+     "r": "A",
+     "nota": "irmão de Ēl; 𝔊 Ἀχειηλ; reconstrutor de Jericó",
+     "fonte_sha": "727f0d82c4083878",
+     "pt_antes": "d21c300ee6ed5716",
+     "pt_depois": "d21c300ee6ed5716",
+     "links": 1
+    },
+    {
+     "o": 349,
+     "r": "A",
+     "nota": "formas plurais ketiv/qerê, propostas de Co e cinco acepções",
+     "fonte_sha": "c05d643a71272a58",
+     "pt_antes": "c01f35c07e5e359a",
+     "pt_depois": "c01f35c07e5e359a",
+     "links": 57
+    },
+    {
+     "o": 350,
+     "r": "C",
+     "nota": "Jb 8,11 partido em dois capítulos; Os 13.15 lido אָחִים",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Job 8:11",
+       "tipo": "partida",
+       "por": "'Jb 8, 11' é Jb 8:11, que traz ישגה אחו e reaparece adiante no artigo"
+      },
+      {
+       "n": 2,
+       "alvo": "Job 8:11",
+       "tipo": "partida",
+       "por": "11 é o versículo de Jb 8:11, não o capítulo 11, que não traz אחו"
+      }
+     ],
+     "fonte": [
+      "'Jb 8, 11' com o versículo separado como se fosse outro capítulo"
+     ],
+     "fonte_sha": "37daa921e82b2307",
+     "pt_antes": "2c24caa8263c7ebe",
+     "pt_depois": "2c24caa8263c7ebe",
+     "links": 6
+    },
+    {
+     "o": 351,
+     "r": "A",
+     "nota": "remissão ao radical III. הוה",
+     "fonte_sha": "4c0f600337082bf2",
+     "pt_antes": "3dad20567613c650",
+     "pt_depois": "3dad20567613c650",
+     "links": 1
+    },
+    {
+     "o": 352,
+     "r": "C",
+     "nota": "parêntese de 1Rs 6.6 e glosa do Piel corrigidos; paradigma conferido",
+     "edicoes": [
+      {
+       "de": "numa parede; cf.",
+       "para": "numa parede; (cf.",
+       "por": "parêntese de abertura da fonte omitido, embora o fechamento conste"
+      },
+      {
+       "de": "<i>cobrir, revestir</i>",
+       "para": "<i>encerrar, revestir</i>",
+       "por": "'enclose' é encerrar; a comparação aramaica é com 'fechar'"
+      }
+     ],
+     "fonte": [
+      "'אֶהֱזוּ' (Ct 2:15) por אֶחֱזוּ; UXLC: אֶֽחֱזוּ",
+      "'הַשַּׁהַר' (Jb 38:13) por הַשַּׁחַר; UXLC Jó 38:12: הַשַּׁחַר"
+     ],
+     "fonte_sha": "120c7798b2967ad5",
+     "pt_antes": "05800f2c1f5b1e53",
+     "pt_depois": "834a61db718ac229",
+     "links": 105
+    },
+    {
+     "o": 353,
+     "r": "A",
+     "nota": "abreviação de יהואחז; rei de Judá e bisneto de Jônatas",
+     "fonte_sha": "43ef770949322a88",
+     "pt_antes": "9466e80b0b49d1d4",
+     "pt_depois": "9466e80b0b49d1d4",
+     "links": 22
+    },
+    {
+     "o": 354,
+     "r": "A",
+     "nota": "construções com אֶרֶץ, שָׂדֶה, קֶבֶר e נַחֲלָה conferidas",
+     "fonte": [
+      "'c. עִור, ע׳ אֲחֻזָּה' por עִיר (Lv 25:32, 33)"
+     ],
+     "fonte_sha": "5e0f7b79647666da",
+     "pt_antes": "01910e7f3c15d3a7",
+     "pt_depois": "01910e7f3c15d3a7",
+     "links": 66
+    },
+    {
+     "o": 355,
+     "r": "P",
+     "nota": "'+ 2 K 1 Ch': contagem ou citação corrompida; exige o impresso",
+     "edicoes": [
+      {
+       "de": "‹19› [a abreviatura «Ch» segue esta referência no original digital; indicação bibliográfica não resolvida] (todas",
+       "para": "‹19› Cr (todas",
+       "por": "comentário editorial intruso; a fonte traz só 'Ch'"
+      }
+     ],
+     "fonte": [
+      "'2 Ch 22:1 + 2 K 1 Ch (all אֲחַזְיָהוּ)': trecho corrompido, provável '+ n t. 2 K, Ch'; 2 Reis 1 trata do rei de Israel, não do de Judá"
+     ],
+     "fonte_sha": "0df8dadbd726bb43",
+     "pt_antes": "18fddfa3faed7f72",
+     "pt_depois": "1c90fc74250c5b49",
+     "links": 26
+    },
+    {
+     "o": 356,
+     "r": "A",
+     "nota": "possuidor; homem de Judá, 1Cr 4.6",
+     "fonte_sha": "80b4bc73021ad068",
+     "pt_antes": "bf8e85c5ece2eb37",
+     "pt_depois": "bf8e85c5ece2eb37",
+     "links": 1
+    },
+    {
+     "o": 357,
+     "r": "A",
+     "nota": "posse; amigo de Abimeleque, Gn 26.26",
+     "fonte_sha": "acd2622f5018fd06",
+     "pt_antes": "c3bf2d7e96b2b29a",
+     "pt_depois": "c3bf2d7e96b2b29a",
+     "links": 1
+    },
+    {
+     "o": 358,
+     "r": "A",
+     "nota": "gritar, uivar; onomatopeia; árabe como na fonte",
+     "fonte": [
+      "Árabe 'اخذ' (tomar, cf. אָחַז) não corresponde a 'cry, howl'; provável أَخَّ, conferir no impresso"
+     ],
+     "fonte_sha": "7b4689c6908f3e75",
+     "pt_antes": "6de110fd1e807522",
+     "pt_depois": "6de110fd1e807522",
+     "links": 0
+    },
+    {
+     "o": 359,
+     "r": "A",
+     "nota": "chacal; plural em Is 13.21, paralelo a צִיִּים",
+     "fonte_sha": "a0dfc3ab881da2f7",
+     "pt_antes": "cd8c9d08c980741e",
+     "pt_depois": "cd8c9d08c980741e",
+     "links": 1
+    },
+    {
+     "o": 360,
+     "r": "A",
+     "nota": "radical II com interrogação apenas",
+     "fonte_sha": "e38a28f9de8010ae",
+     "pt_antes": "e38a28f9de8010ae",
+     "pt_depois": "e38a28f9de8010ae",
+     "links": 0
+    },
+    {
+     "o": 361,
+     "r": "A",
+     "nota": "braseiro com artigo; Jr 36.22 e 36.23 duas vezes; etimologia egípcia",
+     "fonte": [
+      "Árabe 'وَلَدًا' (menino) não corresponde a 'fire-pot'; e falta o lema antes de 'is loan-word'; conferir no impresso"
+     ],
+     "fonte_sha": "06618d56f4c857e2",
+     "pt_antes": "f77f543c80a10102",
+     "pt_depois": "f77f543c80a10102",
+     "links": 5
+    },
+    {
+     "o": 362,
+     "r": "A",
+     "nota": "talvez corrupção de אחיה do v. 7; q.v. mantido",
+     "fonte_sha": "6c31fe55ab779e89",
+     "pt_antes": "b4cbaba5d243f6b9",
+     "pt_depois": "b4cbaba5d243f6b9",
+     "links": 2
+    },
+    {
+     "o": 363,
+     "r": "C",
+     "nota": "'v 28' é versículo; conjectura de Klo conferida",
+     "edicoes": [
+      {
+       "de": "); ver versículo ‹3›",
+       "para": "); versículo ‹3›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver versículo\""
+      }
+     ],
+     "fonte_sha": "6ecac35b1feb528a",
+     "pt_antes": "d624596e127073d1",
+     "pt_depois": "27600ac95fd33334",
+     "links": 6
+    },
+    {
+     "o": 364,
+     "r": "C",
+     "nota": "sigla P de Nm 26.38 restituída",
+     "edicoes": [
+      {
+       "de": "אֲהִירָם ‹2›; assim",
+       "para": "אֲהִירָם ‹2› (P); assim",
+       "por": "sigla (P) da fonte omitida"
+      }
+     ],
+     "fonte": [
+      "'אֲהִירָם' por אֲחִירָם; UXLC Nm 26:38: לַאֲחִירָם"
+     ],
+     "fonte_sha": "000b574312a2132b",
+     "pt_antes": "05402f75799e8de5",
+     "pt_depois": "0072854e61a2c303",
+     "links": 5
+    },
+    {
+     "o": 365,
+     "r": "A",
+     "nota": "existência e significado duvidosos",
+     "fonte_sha": "b2cc3b28c7b03139",
+     "pt_antes": "e8ed835bae13d167",
+     "pt_depois": "e8ed835bae13d167",
+     "links": 0
+    },
+    {
+     "o": 366,
+     "r": "A",
+     "nota": "Ah, quem dera; filha de Sesã e pai de valente",
+     "fonte_sha": "5ee02fc9ba06c511",
+     "pt_antes": "f496bff0aa0904bf",
+     "pt_depois": "f496bff0aa0904bf",
+     "links": 6
+    },
+    {
+     "o": 367,
+     "r": "A",
+     "nota": "remissão ao radical חלב",
+     "fonte_sha": "6a4974170068bdcb",
+     "pt_antes": "e4d888d54c0d55a5",
+     "pt_depois": "e4d888d54c0d55a5",
+     "links": 1
+    },
+    {
+     "o": 368,
+     "r": "A",
+     "nota": "talvez ametista; hipóteses de Hal, Di, Kn e Dl",
+     "fonte_sha": "9b6d232fe0396345",
+     "pt_antes": "99dfa2f8804e5246",
+     "pt_depois": "99dfa2f8804e5246",
+     "links": 2
+    },
+    {
+     "o": 369,
+     "r": "A",
+     "nota": "pai de Elifelete; 1Cr 11.35 com אוּר e texto corrompido",
+     "fonte_sha": "3a949835d20ea6d6",
+     "pt_antes": "c9f4c135bede0862",
+     "pt_depois": "c9f4c135bede0862",
+     "links": 2
+    },
+    {
+     "o": 370,
+     "r": "C",
+     "nota": "'v 9' é versículo; Qal, Piel e debate sobre 2Sm 20.5 conferidos",
+     "edicoes": [
+      {
+       "de": "(cf. וַתּ֫חֶז ; ver versículo ‹22› de אָחַז)",
+       "para": "(cf. וַתּ֫חֶז, versículo ‹22›, de אָחַז)",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver versículo\""
+      }
+     ],
+     "fonte": [
+      "Siríaco Afel 'ܐܰܘܚܰܕ' com dalet; esperado ܐܰܘܚܰܪ, com resh, como no Shafel ܫܰܘܚܰܪ"
+     ],
+     "fonte_sha": "c940f748877d20ca",
+     "pt_antes": "1d5c16de0a5d018c",
+     "pt_depois": "a5bcbbe613b6a9dd",
+     "links": 22
+    },
+    {
+     "o": 371,
+     "r": "C",
+     "nota": "'prop.' mal expandido; Esd 2.7 no lugar de Ne 7.7; pontuação restaurada",
+     "edicoes": [
+      {
+       "de": "(interpretação proposta: <i>aquele que vem atrás</i>)",
+       "para": "(propriamente, <i>aquele que vem atrás</i>)",
+       "por": "'proposes' é expansão errada de 'prop.' (propriamente)"
+      },
+      {
+       "de": "ver ‹12› Acrescentado",
+       "para": "ver ‹12›. Acrescentado",
+       "por": "ponto final omitido entre frases"
+      },
+      {
+       "de": "לֵב v ‹26›",
+       "para": "לֵב versículo ‹26›",
+       "por": "'v' residual: versículo"
+      },
+      {
+       "de": "(‖ בְּלַעֲגֵי שָׂפָה; especialmente",
+       "para": "(‖ בְּלַעֲגֵי שָׂפָה); especialmente",
+       "por": "parêntese de fechamento omitido"
+      },
+      {
+       "de": "‹60›† Com referência",
+       "para": "‹60›. †Com referência",
+       "por": "ponto final omitido e † deslocado"
+      }
+     ],
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "Ezra 2:7",
+       "tipo": "contexto",
+       "por": "'v 7' continua Ed 2:31: Ed 2:7 traz בני עילם אלף מאתים, paralelo de Ne 7:12; Ne 7:7 não cita Elão"
+      }
+     ],
+     "fonte": [
+      "'proposes' por 'prop.' (propriamente)"
+     ],
+     "fonte_sha": "a8f87e7e59bf9627",
+     "pt_antes": "de994add30294261",
+     "pt_depois": "496c84cc4ee92971",
+     "links": 65
+    }
+   ]
+  }
+ ]
+}

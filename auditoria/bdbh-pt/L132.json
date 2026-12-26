@@ -1,0 +1,689 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L132",
+   "quando": "2026-12-25T01:26:11+00:00",
+   "resultado": {
+    "A": 52,
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 6327,
+     "r": "A",
+     "nota": "empréstimo assírio/aramaico, siríaco ܢܶܟܵܣܶܐ e cinco citações conferem",
+     "fonte_sha": "54df4013bfe0e547",
+     "pt_antes": "76dff40764fe03f0",
+     "pt_depois": "76dff40764fe03f0",
+     "links": 5
+    },
+    {
+     "o": 6328,
+     "r": "C",
+     "nota": "ponto que quebrava a frase de Je 24:5",
+     "edicoes": [
+      {
+       "de": "sujeito. כֵּן אַכִּיר",
+       "para": "sujeito, כֵּן אַכִּיר",
+       "por": "ponto indevido separa o sujeito da citação"
+      }
+     ],
+     "fonte_sha": "c88eca07ce27cb82",
+     "pt_antes": "489da6692dcdd950",
+     "pt_depois": "7bb96a59b2397121",
+     "links": 59
+    },
+    {
+     "o": 6329,
+     "r": "A",
+     "nota": "três interpretações de Is 3:9 e a raiz הכר conferem",
+     "fonte_sha": "bcb97186afada88f",
+     "pt_antes": "8b007ab2aa8ff90b",
+     "pt_depois": "8b007ab2aa8ff90b",
+     "links": 1
+    },
+    {
+     "o": 6330,
+     "r": "A",
+     "nota": "2 K 12:6 e 12:8, sufixos e 'duv.' conferem",
+     "fonte_sha": "d2fadf7068126a02",
+     "pt_antes": "a8ddb77304634725",
+     "pt_depois": "a8ddb77304634725",
+     "links": 2
+    },
+    {
+     "o": 6332,
+     "r": "A",
+     "nota": "variante [נֹכֶר], paralelo אֵיד e Ob 12 conferem",
+     "fonte_sha": "d2d8b6999d7fcb09",
+     "pt_antes": "71e4b25fc38bde64",
+     "pt_depois": "71e4b25fc38bde64",
+     "links": 2
+    },
+    {
+     "o": 6333,
+     "r": "A",
+     "nota": "três usos (deuses, בן־נכר, outras combinações) e link I. אַחֵר conferem",
+     "fonte_sha": "122205632502dce5",
+     "pt_antes": "b2009e0609bf95ea",
+     "pt_depois": "b2009e0609bf95ea",
+     "links": 38
+    },
+    {
+     "o": 6334,
+     "r": "A",
+     "nota": "Kt/Qr de Pr 20:16, correção de 27:13 e siglas conferem",
+     "fonte_sha": "7ec20b6060150129",
+     "pt_antes": "427d5cc261c1dd8e",
+     "pt_depois": "427d5cc261c1dd8e",
+     "links": 54
+    },
+    {
+     "o": 6335,
+     "r": "A",
+     "nota": "críticas de 1 S 23:7 (מכר, סכר, סגר) e sinais </> conferem",
+     "fonte_sha": "3c2fb6c4a5f60009",
+     "pt_antes": "e5a22a92b251a181",
+     "pt_depois": "e5a22a92b251a181",
+     "links": 10
+    },
+    {
+     "o": 6336,
+     "r": "A",
+     "nota": "assírio bit nakamti, leituras de Hpt e τῆς ὑπάρξεως conferem",
+     "fonte_sha": "ef42bbb3109489ff",
+     "pt_antes": "886484a9e8879eb5",
+     "pt_depois": "886484a9e8879eb5",
+     "links": 3
+    },
+    {
+     "o": 6337,
+     "r": "A",
+     "nota": "árabe نيل, emenda כְּכַלֹּתְךָ e autores conferem",
+     "fonte_sha": "68ab089585d89d6d",
+     "pt_antes": "4df5af72a24074ef",
+     "pt_depois": "4df5af72a24074ef",
+     "links": 1
+    },
+    {
+     "o": 6338,
+     "r": "A",
+     "nota": "conjecturas de Jb 15:29, 𝔊 σκιάν e 𝔖 conferem",
+     "fonte_sha": "1889c5ed9b343708",
+     "pt_antes": "8a5096183b9bce9f",
+     "pt_depois": "8a5096183b9bce9f",
+     "links": 1
+    },
+    {
+     "o": 6339,
+     "r": "A",
+     "nota": "remissão a בזה Niph. abre o verbo certo",
+     "fonte_sha": "5bfb725dba91ebcf",
+     "pt_antes": "5bfb725dba91ebcf",
+     "pt_depois": "5bfb725dba91ebcf",
+     "links": 2
+    },
+    {
+     "o": 6340,
+     "r": "A",
+     "nota": "dois homônimos e variante יְמוּאֵל em Gn 46:10 e Ex 6:15 conferem",
+     "fonte_sha": "821e0ca3935c4f0c",
+     "pt_antes": "ffb2baeffc23aefc",
+     "pt_depois": "ffb2baeffc23aefc",
+     "links": 5
+    },
+    {
+     "o": 6341,
+     "r": "A",
+     "nota": "gentílico coletivo e grego Ναμουηλει conferem",
+     "fonte_sha": "6f71a9b72fc35322",
+     "pt_antes": "dbb7242182020a76",
+     "pt_depois": "dbb7242182020a76",
+     "links": 1
+    },
+    {
+     "o": 6342,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido; frase única confere",
+     "fonte_sha": "57db6fbe0e485997",
+     "pt_antes": "fd357f9790fa08c9",
+     "pt_depois": "fd357f9790fa08c9",
+     "links": 0
+    },
+    {
+     "o": 6343,
+     "r": "A",
+     "nota": "nome de unidade árabe نَمْلَةٌ e plural de Pr 30:25 conferem",
+     "fonte_sha": "8a80bfb8bc6767b8",
+     "pt_antes": "da16147c19d8970f",
+     "pt_depois": "da16147c19d8970f",
+     "links": 2
+    },
+    {
+     "o": 6344,
+     "r": "C",
+     "nota": "glosas nossas em colchetes; cognatos conferem",
+     "edicoes": [
+      {
+       "de": "<i>pardus</i> (leopardo)",
+       "para": "<i>pardus</i> [leopardo]",
+       "por": "tradução acrescentada vai entre colchetes"
+      },
+      {
+       "de": "<i>limpidus, purus</i> (límpido, puro)",
+       "para": "<i>limpidus, purus</i> [límpido, puro]",
+       "por": "tradução acrescentada vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "aa144070f39a30c2",
+     "pt_antes": "b453e164594a402a",
+     "pt_depois": "cddd8089095074fe",
+     "links": 0
+    },
+    {
+     "o": 6345,
+     "r": "A",
+     "nota": "qualidades do leopardo ligadas às citações certas",
+     "fonte_sha": "2780bc99f1d94c11",
+     "pt_antes": "ddbf6b4b53fd8919",
+     "pt_depois": "ddbf6b4b53fd8919",
+     "links": 9
+    },
+    {
+     "o": 6346,
+     "r": "A",
+     "nota": "variantes gregas, Tel Nimrîn e explicações de Nö e We conferem",
+     "fonte_sha": "fe5ead9999168589",
+     "pt_antes": "069be48be1caa98c",
+     "pt_depois": "069be48be1caa98c",
+     "links": 3
+    },
+    {
+     "o": 6347,
+     "r": "A",
+     "nota": "sabeu נמרן, árabe نَمِيرٌ e Βηνναμαρειμ conferem",
+     "fonte_sha": "0fa6cf1e92a8274b",
+     "pt_antes": "6771711b0b48a78c",
+     "pt_depois": "6771711b0b48a78c",
+     "links": 2
+    },
+    {
+     "o": 6348,
+     "r": "A",
+     "nota": "duas hipóteses babilônicas, datas e 'propõe' de Hom conferem; Gn 10:10 serve",
+     "fonte_sha": "4e0a17521062d307",
+     "pt_antes": "9cd8c3ea3debce0e",
+     "pt_depois": "9cd8c3ea3debce0e",
+     "links": 6
+    },
+    {
+     "o": 6349,
+     "r": "A",
+     "nota": "avô de Jeú; cinco citações e formas gregas conferem",
+     "fonte_sha": "4f28f9942ef04e7e",
+     "pt_antes": "8e3934a13e03c316",
+     "pt_depois": "8e3934a13e03c316",
+     "links": 5
+    },
+    {
+     "o": 6350,
+     "r": "A",
+     "nota": "remissão a II. נסס abre o homônimo certo",
+     "fonte_sha": "5a2f205fe557324a",
+     "pt_antes": "5a2f205fe557324a",
+     "pt_depois": "5a2f205fe557324a",
+     "links": 1
+    },
+    {
+     "o": 6351,
+     "r": "A",
+     "nota": "remissão a סבב abre o verbo certo",
+     "fonte_sha": "cbeb31d661300eb8",
+     "pt_antes": "cbeb31d661300eb8",
+     "pt_depois": "cbeb31d661300eb8",
+     "links": 1
+    },
+    {
+     "o": 6352,
+     "r": "C",
+     "nota": "remissão abria o homônimo errado",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, נָשָׂא",
+       "tipo": "lexico",
+       "por": "נְסָה (ψ 4:7) é imperativo de נָשָׂא, e só esse artigo registra a forma"
+      }
+     ],
+     "fonte": [
+      "remissão impressa como נשׁא (shin); o artigo נָשָׂא (sin) é que traz נְסָה, ψ 4:7"
+     ],
+     "fonte_sha": "c842993c0206f0e2",
+     "pt_antes": "c842993c0206f0e2",
+     "pt_depois": "c842993c0206f0e2",
+     "links": 1
+    },
+    {
+     "o": 6353,
+     "r": "C",
+     "nota": "destino de אֲנַסְּכָה corrigido; demais formas conferem",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Ecclesiastes 2:1",
+       "tipo": "emenda",
+       "por": "UXLC: אֲנַסְּכָה está em Ec 2:1, não em 2:2"
+      }
+     ],
+     "fonte": [
+      "Ec 2:2 citado para אֲנַסְּכָה, que está em Ec 2:1"
+     ],
+     "fonte_sha": "9ab095b0840a24b2",
+     "pt_antes": "f45213244a937841",
+     "pt_depois": "f45213244a937841",
+     "links": 48
+    },
+    {
+     "o": 6354,
+     "r": "C",
+     "nota": "algarismo do homônimo I. מַסָּה lido como 'infra'",
+     "edicoes": [
+      {
+       "de": "mas v. i. ‹9›",
+       "para": "mas v. I. ‹9›",
+       "por": "é o número do homônimo I. מַסָּה, sob מסס"
+      }
+     ],
+     "fonte": [
+      "'v. i. מַסָּה' por 'v. I. מַסָּה' (homônimo I, sob מסס)"
+     ],
+     "fonte_sha": "feea217d11287015",
+     "pt_antes": "11317667cc75bef2",
+     "pt_depois": "14585b7229742669",
+     "links": 10
+    },
+    {
+     "o": 6355,
+     "r": "A",
+     "nota": "'v. Gall' é o autor von Gall, mantido; Cades e מְרִיבָה conferem",
+     "fonte_sha": "23609d059ffa8b71",
+     "pt_antes": "5e8d922081af5ce7",
+     "pt_depois": "5e8d922081af5ce7",
+     "links": 5
+    },
+    {
+     "o": 6356,
+     "r": "C",
+     "nota": "ponto indevido antes da forma Nifal; cognatos conferem",
+     "edicoes": [
+      {
+       "de": "perf. 2.ª m. pl. consecutivo. ",
+       "para": "perf. 2.ª m. pl. consecutivo ",
+       "por": "ponto indevido"
+      }
+     ],
+     "fonte_sha": "41f15f4658bbff90",
+     "pt_antes": "715fdc869be700fe",
+     "pt_depois": "37e0fe59d190dcb9",
+     "links": 4
+    },
+    {
+     "o": 6357,
+     "r": "A",
+     "nota": "2 K 11:6 traz מסח; remissão à p. 587 a confere",
+     "fonte_sha": "b303cce306b9a8cb",
+     "pt_antes": "1fd1f45c518acb89",
+     "pt_depois": "1fd1f45c518acb89",
+     "links": 1
+    },
+    {
+     "o": 6360,
+     "r": "A",
+     "nota": "libação em Dt 32:38 e imagem fundida em Dn 11:8 conferem",
+     "fonte_sha": "d18bf74c58b37e90",
+     "pt_antes": "076a83f8903453ef",
+     "pt_depois": "076a83f8903453ef",
+     "links": 2
+    },
+    {
+     "o": 6361,
+     "r": "A",
+     "nota": "libação e metal fundido; remissão a II. נָסַךְ abre o homônimo certo",
+     "fonte_sha": "c84f6c6554880cdc",
+     "pt_antes": "aa1ae325d69f487b",
+     "pt_depois": "aa1ae325d69f487b",
+     "links": 32
+    },
+    {
+     "o": 6362,
+     "r": "A",
+     "nota": "árabe نَسَجَ e os dois versículos de Isaías conferem",
+     "fonte_sha": "2194ec31ef5bb794",
+     "pt_antes": "1fbcf390b7af3c80",
+     "pt_depois": "1fbcf390b7af3c80",
+     "links": 2
+    },
+    {
+     "o": 6363,
+     "r": "A",
+     "nota": "véu, coberta e trama; divergência 𝔙/𝔊 em Is 30:1 confere",
+     "fonte": [
+      "parêntese de '(‖ לַעֲשׂוֹת עֵצָה' não se fecha"
+     ],
+     "fonte_sha": "87ee64bfa037be02",
+     "pt_antes": "0e67cc96e7d1c2fd",
+     "pt_depois": "0e67cc96e7d1c2fd",
+     "links": 3
+    },
+    {
+     "o": 6364,
+     "r": "A",
+     "nota": "trama no tear, Ju 16:13-14 e remissão a סכך conferem",
+     "fonte_sha": "1bd7ec20e0ac2fa4",
+     "pt_antes": "4373ba5a6bfa9bad",
+     "pt_depois": "4373ba5a6bfa9bad",
+     "links": 3
+    },
+    {
+     "o": 6365,
+     "r": "C",
+     "nota": "gênero da Sabedoria em Pr 8:23",
+     "edicoes": [
+      {
+       "de": "<i>fui instalado</i> (da Sabedoria)",
+       "para": "<i>fui instalada</i> (da Sabedoria)",
+       "por": "quem fala é a Sabedoria, feminino"
+      },
+      {
+       "de": "e referências.<b>)</b>",
+       "para": "e referências<b>)</b>",
+       "por": "ponto de abreviação residual"
+      }
+     ],
+     "fonte_sha": "9923f0f09c8d1803",
+     "pt_antes": "8262fe62f58444f4",
+     "pt_depois": "8935185e886fe0b6",
+     "links": 2
+    },
+    {
+     "o": 6366,
+     "r": "A",
+     "nota": "quatro citações de 'príncipe' e formas com sufixo conferem",
+     "fonte_sha": "2edac5ca5430fb03",
+     "pt_antes": "b54b910ee330ad0d",
+     "pt_depois": "b54b910ee330ad0d",
+     "links": 4
+    },
+    {
+     "o": 6367,
+     "r": "A",
+     "nota": "remissão a סמן confere",
+     "fonte_sha": "a73b5e4f9ab6b7cc",
+     "pt_antes": "a73b5e4f9ab6b7cc",
+     "pt_depois": "a73b5e4f9ab6b7cc",
+     "links": 1
+    },
+    {
+     "o": 6368,
+     "r": "C",
+     "nota": "glosa nossa separada do latim de PS",
+     "edicoes": [
+      {
+       "de": "<i>debilis, infirmus, aegrotans (débil, enfermo, doente)</i>",
+       "para": "<i>debilis, infirmus, aegrotans</i> [débil, enfermo, doente]",
+       "por": "tradução acrescentada vai entre colchetes, fora do latim"
+      }
+     ],
+     "fonte_sha": "cf7267fdb35750d8",
+     "pt_antes": "bbcad0608fe57873",
+     "pt_depois": "56baf61569867a27",
+     "links": 1
+    },
+    {
+     "o": 6369,
+     "r": "A",
+     "nota": "formas Hitpoel, supressão de We Now e emenda de Gr conferem",
+     "fonte_sha": "383d33735fa520e0",
+     "pt_antes": "fe02e982328dc8f6",
+     "pt_depois": "fe02e982328dc8f6",
+     "links": 3
+    },
+    {
+     "o": 6370,
+     "r": "A",
+     "nota": "quatro acepções, versículos de Is/Jr e críticas de Ez 27:7 conferem",
+     "fonte_sha": "5404aae8402d5137",
+     "pt_antes": "b49ddcee647da679",
+     "pt_depois": "b49ddcee647da679",
+     "links": 25
+    },
+    {
+     "o": 6372,
+     "r": "A",
+     "nota": "levantar acampamento, etapas e remissão a הלך conferem",
+     "fonte": [
+      "parêntese de '(‖ מוֹצָאֵיהֶם' não se fecha"
+     ],
+     "fonte_sha": "893c64ca29b30b67",
+     "pt_antes": "440b8b448007e523",
+     "pt_depois": "440b8b448007e523",
+     "links": 19
+    },
+    {
+     "o": 6373,
+     "r": "A",
+     "nota": "acusativo adverbial de 1 K 6:7 e 'texto duvidoso' conferem",
+     "fonte_sha": "0b976e3a52651b2c",
+     "pt_antes": "b67f0a9315569651",
+     "pt_depois": "b67f0a9315569651",
+     "links": 1
+    },
+    {
+     "o": 6374,
+     "r": "A",
+     "nota": "árabe نَسَغَ e siglas Kam. Frey Buhl conferem",
+     "fonte_sha": "b58a0d43a0cc7a54",
+     "pt_antes": "5da64c34a5d5b4b6",
+     "pt_depois": "5da64c34a5d5b4b6",
+     "links": 0
+    },
+    {
+     "o": 6375,
+     "r": "A",
+     "nota": "Jb 41:18 e termos associados חֲנִית, שִׁרְיָה conferem",
+     "fonte_sha": "cab6ac0b98100069",
+     "pt_antes": "094f7ab404d8a339",
+     "pt_depois": "094f7ab404d8a339",
+     "links": 1
+    },
+    {
+     "o": 6376,
+     "r": "A",
+     "nota": "אֶסַּק de ψ 139:8 e remissão a סלק conferem",
+     "fonte_sha": "d90f9828ed5d5dfa",
+     "pt_antes": "816e9163abed77ba",
+     "pt_depois": "816e9163abed77ba",
+     "links": 2
+    },
+    {
+     "o": 6377,
+     "r": "A",
+     "nota": "variantes gregas por livro e hipótese Nusku conferem",
+     "fonte_sha": "1aec0492c9880bfb",
+     "pt_antes": "76e47108c87f1fc7",
+     "pt_depois": "76e47108c87f1fc7",
+     "links": 2
+    },
+    {
+     "o": 6378,
+     "r": "A",
+     "nota": "remissão a נוע confere",
+     "fonte_sha": "f606de3001da12de",
+     "pt_antes": "f606de3001da12de",
+     "pt_depois": "f606de3001da12de",
+     "links": 1
+    },
+    {
+     "o": 6379,
+     "r": "A",
+     "nota": "fronteira de Aser e três formas gregas conferem",
+     "fonte_sha": "dcac1eb8e71f3a55",
+     "pt_antes": "6a090c4bba5ac743",
+     "pt_depois": "6a090c4bba5ac743",
+     "links": 1
+    },
+    {
+     "o": 6380,
+     "r": "A",
+     "nota": "formas verbais, אַחֲרֵי e leitura גַּן em Ct 4:12b conferem",
+     "fonte_sha": "3c0d192469c47576",
+     "pt_antes": "ca6c72d5899db41d",
+     "pt_depois": "ca6c72d5899db41d",
+     "links": 11
+    },
+    {
+     "o": 6382,
+     "r": "A",
+     "nota": "calçar/ferrar em árabe e siríaco; Hiphil de 2 Ch 28:15 confere",
+     "fonte": [
+      "תָּ֑הַשׁ por תָּ֑חַשׁ (UXLC, Ez 16:10)"
+     ],
+     "fonte_sha": "8383b7e108f12bdf",
+     "pt_antes": "e2154777f8b1d95d",
+     "pt_depois": "e2154777f8b1d95d",
+     "links": 2
+    },
+    {
+     "o": 6383,
+     "r": "A",
+     "nota": "ferrolho em Ct 5:5 e cinco versículos de Ne 3 conferem",
+     "fonte_sha": "dcb7e8a35c0674e6",
+     "pt_antes": "8823f5ddd73bfff7",
+     "pt_depois": "8823f5ddd73bfff7",
+     "links": 6
+    },
+    {
+     "o": 6384,
+     "r": "A",
+     "nota": "idem do anterior; Dt 33:25 confere",
+     "fonte_sha": "24a377f00b274e9f",
+     "pt_antes": "1dbcfe75d4bad790",
+     "pt_depois": "1dbcfe75d4bad790",
+     "links": 1
+    },
+    {
+     "o": 6385,
+     "r": "A",
+     "nota": "cognatos fenício, árabe, sabeu, etíope e sujeitos de cada forma conferem",
+     "fonte_sha": "6d00f371deff8753",
+     "pt_antes": "f027c72d1b5b6031",
+     "pt_depois": "f027c72d1b5b6031",
+     "links": 9
+    },
+    {
+     "o": 6387,
+     "r": "A",
+     "nota": "filho de Calebe e formas gregas conferem",
+     "fonte_sha": "68c7762bf0067735",
+     "pt_antes": "d25066e5cf623efa",
+     "pt_depois": "d25066e5cf623efa",
+     "links": 1
+    },
+    {
+     "o": 6388,
+     "r": "C",
+     "nota": "algarismo do homônimo II. נָעִים; citações conferem",
+     "edicoes": [
+      {
+       "de": "v. ii. ‹20›",
+       "para": "v. II. ‹20›",
+       "por": "é o número do homônimo II. נָעִים"
+      }
+     ],
+     "fonte": [
+      "'v. ii. נָעִים' por 'v. II. נָעִים'"
+     ],
+     "fonte_sha": "c2cd7e56db1fc313",
+     "pt_antes": "4d875325628a7771",
+     "pt_depois": "b5fd25b4f1e0cb02",
+     "links": 21
+    },
+    {
+     "o": 6389,
+     "r": "A",
+     "nota": "duas mulheres, formas gregas e glosa de 1 K 14:31 conferem",
+     "fonte_sha": "f72d8baa808b6aef",
+     "pt_antes": "5c1c3815f31b1436",
+     "pt_depois": "5c1c3815f31b1436",
+     "links": 4
+    },
+    {
+     "o": 6390,
+     "r": "A",
+     "nota": "cidade de Judá na planície filisteia e grego conferem",
+     "fonte_sha": "bbfa6b4682038b94",
+     "pt_antes": "36d397fe3c0deec2",
+     "pt_depois": "36d397fe3c0deec2",
+     "links": 1
+    },
+    {
+     "o": 6391,
+     "r": "A",
+     "nota": "remissão interna 'v. abaixo' confere",
+     "fonte_sha": "ed1a8297fa005354",
+     "pt_antes": "c36836a48872c976",
+     "pt_depois": "c36836a48872c976",
+     "links": 0
+    },
+    {
+     "o": 6392,
+     "r": "A",
+     "nota": "sogra de Rute, contagem de 18 vezes e formas gregas conferem",
+     "fonte_sha": "7dd9b0dc07a5edfe",
+     "pt_antes": "509783e77a85c56e",
+     "pt_depois": "509783e77a85c56e",
+     "links": 5
+    },
+    {
+     "o": 6393,
+     "r": "C",
+     "nota": "resíduos ingleses e glosa nossa",
+     "edicoes": [
+      {
+       "de": "<i>amoenitas</i>, amenidade)",
+       "para": "<i>amoenitas</i> [amenidade])",
+       "por": "tradução acrescentada vai entre colchetes"
+      },
+      {
+       "de": "^{Dict. des Antiquités (1877), i. 73, and reff.}",
+       "para": "^{Dict. des Antiquités (1877), i. 73, e referências}",
+       "por": "inglês residual"
+      },
+      {
+       "de": "Fl in Levy",
+       "para": "Fl em Levy",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "parêntese fechado sem abertura depois de φύτευμα ἄπιστον"
+     ],
+     "fonte_sha": "1a16ad470fa88d44",
+     "pt_antes": "1beb2de8634c7f03",
+     "pt_depois": "b76a5d4ec3e8169c",
+     "links": 1
+    },
+    {
+     "o": 6394,
+     "r": "A",
+     "nota": "filho/neto de Benjamim e general arameu; formas gregas conferem",
+     "fonte_sha": "98843f37ab7eb41a",
+     "pt_antes": "ea025e6b1529bb4a",
+     "pt_depois": "ea025e6b1529bb4a",
+     "links": 9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A84",
+   "quando": "2026-12-25T06:25:10+00:00",
+   "resultado": {
+    "A": 9,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 3640,
+     "r": "A",
+     "nota": "Qal/Nifal, glosa latina de طمل e מִן = umedecer com conferem",
+     "fonte": [
+      "Nifal deslocado para o início do artigo; \"Ni.\" fica vazio no fim"
+     ],
+     "fonte_sha": "68ff1ee33dceb921",
+     "pt_antes": "5283991f4c347d84",
+     "pt_depois": "5283991f4c347d84",
+     "links": 24
+    },
+    {
+     "o": 3936,
+     "r": "A",
+     "nota": "Hitpael denominativo; transposição para 2 Cr 11:16 e Ed 2:62 = Ne 7:64 conferem",
+     "fonte_sha": "d9bdd1af1d885de4",
+     "pt_antes": "982ebebb26529784",
+     "pt_depois": "982ebebb26529784",
+     "links": 27
+    },
+    {
+     "o": 3938,
+     "r": "A",
+     "nota": "Qal/Hifil, auxiliares com infinitivo e nota final a 1 S 20:13 conferem",
+     "fonte_sha": "954c59ecc69afaec",
+     "pt_antes": "34492512a8a739f8",
+     "pt_depois": "34492512a8a739f8",
+     "links": 144
+    },
+    {
+     "o": 3983,
+     "r": "A",
+     "nota": "\"no except.\" = nenhuma exceção; c. = com; Js 17:7 e Dt 5:32 conferem",
+     "fonte_sha": "6a3e983855b90283",
+     "pt_antes": "e58f64a653f5e575",
+     "pt_depois": "e58f64a653f5e575",
+     "links": 110
+    },
+    {
+     "o": 4052,
+     "r": "A",
+     "nota": "יַעֲלָא Ne 7:58 = יַעֲלָה Ed 2:56 confere",
+     "fonte_sha": "87fa995c0daa05b7",
+     "pt_antes": "b3e1ec798def2cf2",
+     "pt_depois": "b3e1ec798def2cf2",
+     "links": 2
+    },
+    {
+     "o": 4152,
+     "r": "A",
+     "nota": "troncos, contagens, regências מִן/מִפְּנֵי/פֶּן e \"𝔊 Co suprimem\" em Ez 1:22 conferem",
+     "fonte_sha": "8a7917e7db03ec8f",
+     "pt_antes": "02c3cedf7d0bf1d4",
+     "pt_depois": "02c3cedf7d0bf1d4",
+     "links": 401
+    },
+    {
+     "o": 4154,
+     "r": "A",
+     "nota": "sufixos objetivos/subjetivos, Jó 15:4 e Ex 20:20 conferem",
+     "fonte_sha": "e5ccbee4499122c7",
+     "pt_antes": "7e8dccd5f2c324d1",
+     "pt_depois": "7e8dccd5f2c324d1",
+     "links": 50
+    },
+    {
+     "o": 4167,
+     "r": "C",
+     "nota": "remissão ראה abria o aramaico; Buhl, chuva temporã e amigos de Jó conferem",
+     "fonte": [
+      "\"the friends of ‹Job 12:7›\": o nome Job foi absorvido pelo link; é \"the friends of Job, 12:7\""
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, רָאָה²",
+       "tipo": "lexico",
+       "por": "raiz hebraica ראה, ver (= árabe رأى); o verbete aramaico só diz \"not Aramaic; BH רָאָה\""
+      }
+     ],
+     "fonte_sha": "b7a600f605f3f532",
+     "pt_antes": "ba9e11890508918c",
+     "pt_depois": "ba9e11890508918c",
+     "links": 129
+    },
+    {
+     "o": 4188,
+     "r": "C",
+     "nota": "sigla inglesa Ch para Crônicas; demais grafias e contagens conferem",
+     "edicoes": [
+      {
+       "de": "+ 3 vezes Ch;",
+       "para": "+ 3 vezes Cr;",
+       "por": "Ch = Chronicles; em português, Cr, como nos demais artigos"
+      }
+     ],
+     "fonte_sha": "2b802d0299fc2047",
+     "pt_antes": "780236b30eca908b",
+     "pt_depois": "be7b5d032948d3c7",
+     "links": 41
+    },
+    {
+     "o": 4408,
+     "r": "A",
+     "nota": "prop. = propriamente; לֹא־כֵן constructo composto e Sl 65:10 conferem",
+     "fonte": [
+      "\"proposes firm, upright\": expansão errada de prop. (= properly)"
+     ],
+     "fonte_sha": "5c1f9c9f9c7cd3cc",
+     "pt_antes": "48a29740d67409f7",
+     "pt_depois": "48a29740d67409f7",
+     "links": 33
+    },
+    {
+     "o": 4415,
+     "r": "A",
+     "nota": "bases da pia, altar e efa; formas e contagens conferem",
+     "fonte_sha": "389e08d5b7c432b6",
+     "pt_antes": "e4dd64461ca4f4b1",
+     "pt_depois": "e4dd64461ca4f4b1",
+     "links": 18
+    }
+   ]
+  }
+ ]
+}

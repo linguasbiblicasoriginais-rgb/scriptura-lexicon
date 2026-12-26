@@ -1,0 +1,332 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L161",
+   "quando": "2026-12-25T06:25:13+00:00",
+   "resultado": {
+    "P": 9,
+    "C": 3
+   },
+   "artigos": [
+    {
+     "o": 1422,
+     "r": "P",
+     "nota": "só lema e classe; falta todo o corpo do artigo",
+     "fonte": [
+      "fonte digital truncada logo após a classe gramatical"
+     ],
+     "impresso": "texto integral do artigo depois de \"n.[m.\": sentido, formas e citações",
+     "fonte_sha": "ffe3ab65ebea1639",
+     "pt_antes": "de80041cced25cd4",
+     "pt_depois": "de80041cced25cd4",
+     "links": 0
+    },
+    {
+     "o": 1642,
+     "r": "P",
+     "nota": "\"or\" traduzido no lema; falta todo o corpo do artigo",
+     "edicoes": [
+      {
+       "de": "or",
+       "para": "ou",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada logo após a classe gramatical"
+     ],
+     "impresso": "texto integral de II. [גְּדוּד, גְּדוּדָה] depois da classe: sentido, formas e citações",
+     "fonte_sha": "65c7be9e9398ebbd",
+     "pt_antes": "cea3a131607e886d",
+     "pt_depois": "cc941db0e5eaa52e",
+     "links": 0
+    },
+    {
+     "o": 1981,
+     "r": "P",
+     "nota": "só lema e \"nome próprio\"; falta identificação e citações",
+     "fonte": [
+      "fonte digital truncada logo após a classe gramatical"
+     ],
+     "impresso": "texto integral de גַּת nome próprio: tipo de nome, identificação e citações",
+     "fonte_sha": "9b9e5a4e27fef0f8",
+     "pt_antes": "947527a43bdaac28",
+     "pt_depois": "947527a43bdaac28",
+     "links": 0
+    },
+    {
+     "o": 1982,
+     "r": "P",
+     "nota": "só lema e \"adjetivo gentílico\"; falta o restante",
+     "fonte": [
+      "fonte digital truncada logo após a classe gramatical"
+     ],
+     "impresso": "texto integral de גִּתִּי: formas, sentido e citações",
+     "fonte_sha": "6a5c7a331c497423",
+     "pt_antes": "8e0913c4cdf866a2",
+     "pt_depois": "8e0913c4cdf866a2",
+     "links": 0
+    },
+    {
+     "o": 1983,
+     "r": "P",
+     "nota": "só lema e \"nome próprio de lugar\"; falta o restante",
+     "fonte": [
+      "fonte digital truncada logo após a classe gramatical"
+     ],
+     "impresso": "texto integral de גִּתַּיִם: localização, formas e citações",
+     "fonte_sha": "3b67886bd10ed7fc",
+     "pt_antes": "5faa6167533e5f0b",
+     "pt_depois": "5faa6167533e5f0b",
+     "links": 0
+    },
+    {
+     "o": 2231,
+     "r": "P",
+     "nota": "\"prosthet.\" traduzido no lema; falta todo o corpo do artigo",
+     "edicoes": [
+      {
+       "de": "prosthet.",
+       "para": "protético",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada logo após a classe gramatical"
+     ],
+     "impresso": "texto integral de דַּרְכְּמוֹן, אֲדַרְכּוֹן depois da classe: sentido, etimologia e citações",
+     "fonte_sha": "732ed056ad7c272e",
+     "pt_antes": "0fa43195adffa2f8",
+     "pt_depois": "39ab2283a1ee4bc7",
+     "links": 0
+    },
+    {
+     "o": 2724,
+     "r": "P",
+     "nota": "Qal confere; cabeçalho e forma do Pual corrompidos, Piel de Ml 3:3 ausente",
+     "fonte": [
+      "\"perhaps proposes 4, of gold\": trecho corrompido onde se espera o Pual particípio מְזֻקָּק (1 Cr 28:18; 29:4; Sl 12:7; Is 25:6)",
+      "não há Piel, embora Ml 3:3 tenha וְזִקַּק"
+     ],
+     "impresso": "trecho entre \"(v. Di)\" e \"of gold 1 Ch 28:18\": Piel (Ml 3:3?) e forma do Pual particípio",
+     "fonte_sha": "326f46b0023d85f9",
+     "pt_antes": "3e3054217ef1c606",
+     "pt_depois": "3e3054217ef1c606",
+     "links": 6
+    },
+    {
+     "o": 3420,
+     "r": "P",
+     "nota": "\"or\" traduzido no lema; falta todo o corpo do artigo",
+     "edicoes": [
+      {
+       "de": "or",
+       "para": "ou",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada logo após a classe gramatical"
+     ],
+     "impresso": "texto integral de [חֶרֶא, חֲרִי] depois da classe: sentido, formas e citações",
+     "fonte_sha": "088b987be4ba2baf",
+     "pt_antes": "989393bd272518bd",
+     "pt_depois": "71c3622eee567a73",
+     "links": 0
+    },
+    {
+     "o": 3826,
+     "r": "P",
+     "nota": "texto confere; início do Qal (Jr 50:14) corrompido; Sl 142 emendado",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "Psalms 142:8",
+       "tipo": "emenda",
+       "por": "להודות את שמך está em 142:8; 142:7 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"Palm. ידתא 4 (arrows) at Je 50:14\": repetição espúria do palmireno onde se espera o Qal imperativo יְדוּ, com a glosa (Jr 50:14 tem יְדוּ אֵלֶיהָ)",
+      "ψ 142:7 por 142:8"
+     ],
+     "impresso": "trecho entre o fim da etimologia \"pious Vog No. 29)\" e \"(arrows) at Je 50:14\": tronco, forma e glosa do Qal",
+     "fonte_sha": "b5612ab9adc15014",
+     "pt_antes": "6a1b93634c61ea2b",
+     "pt_depois": "6a1b93634c61ea2b",
+     "links": 141
+    },
+    {
+     "o": 4017,
+     "r": "C",
+     "nota": "três remissões provadas no UXLC; nome Eliú normalizado",
+     "edicoes": [
+      {
+       "de": "‹96› (Elihu)",
+       "para": "‹96› (Eliú)",
+       "por": "forma portuguesa do nome"
+      },
+      {
+       "de": "‹244› (Elihu)",
+       "para": "‹244› (Eliú)",
+       "por": "forma portuguesa do nome"
+      },
+      {
+       "de": "‹253› (Elihu)",
+       "para": "‹253› (Eliú)",
+       "por": "forma portuguesa do nome"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "linha 21 da inscrição de Mesa (MI), não versículo"
+      },
+      {
+       "n": 126,
+       "alvo": "Psalms 120:3",
+       "tipo": "emenda",
+       "por": "מה־יתן לך ומה־יסיף לך está em 120:3"
+      },
+      {
+       "n": 158,
+       "alvo": "Numbers 22:15",
+       "tipo": "emenda",
+       "por": "ויסף עוד בלק שלח: יסף + עוד + infinitivo; 25:13 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "MI 1:21 ligado a Gênesis 1:21",
+      "ψ 120:4 por 120:3",
+      "Nu 25:13 por 22:15"
+     ],
+     "fonte_sha": "3c3ef9614ed5c0ce",
+     "pt_antes": "f2ab06b9e8d49d68",
+     "pt_depois": "4fda84256d043838",
+     "links": 262
+    },
+    {
+     "o": 4163,
+     "r": "C",
+     "nota": "dez remissões provadas; glosa de Is 15:3 corrigida",
+     "edicoes": [
+      {
+       "de": "<i>desfazendo-se</i> (dissolvendo-se)",
+       "para": "<i>descendo</i> (dissolvendo-se)",
+       "por": "\"going down\" é o sentido literal; a paráfrase vem entre parênteses"
+      }
+     ],
+     "refs": [
+      {
+       "n": 42,
+       "alvo": "I Samuel 25:20",
+       "tipo": "emenda",
+       "por": "וְיֹרֶדֶת está em 25:20; 25:30 não tem o verbo"
+      },
+      {
+       "n": 57,
+       "alvo": "Judges 7:10",
+       "tipo": "contexto",
+       "por": "רד ... אל־המחנה, seguido de אל; Jz 5:10 não tem o verbo"
+      },
+      {
+       "n": 58,
+       "alvo": "Judges 7:11",
+       "tipo": "contexto",
+       "por": "וירד ... אל־קצה, seguido de אל; Jz 5:11 tem לשערים, já citado antes"
+      },
+      {
+       "n": 69,
+       "alvo": "Ruth 3:6",
+       "tipo": "emenda",
+       "por": "ותרד הגרן está em 3:6"
+      },
+      {
+       "n": 97,
+       "alvo": "II Kings 8:29",
+       "tipo": "emenda",
+       "por": "ירד לראות את־יורם ... ביזרעאל está em 8:29"
+      },
+      {
+       "n": 98,
+       "alvo": "II Kings 9:16",
+       "tipo": "emenda",
+       "por": "descida de Acazias a Jezreel está em 9:16"
+      },
+      {
+       "n": 120,
+       "alvo": "II Samuel 23:20",
+       "tipo": "emenda",
+       "por": "ירד ... בתוך הבאר, paralelo de 1 Cr 11:22"
+      },
+      {
+       "n": 135,
+       "alvo": "Job 7:9",
+       "tipo": "emenda",
+       "por": "יורד שאול לא יעלה está em 7:9"
+      },
+      {
+       "n": 207,
+       "alvo": "Psalms 119:136",
+       "tipo": "emenda",
+       "por": "פלגי־מים ירדו עיני está em 119:136"
+      },
+      {
+       "n": 337,
+       "alvo": "Numbers 10:17",
+       "tipo": "emenda",
+       "por": "והורד המשכן está em 10:17"
+      }
+     ],
+     "fonte": [
+      "números errados: 1 S 25:30, Ru 3:5, 2 K 8:21, 2 K 9:26, 2 S 23:30, Jb 7:6, ψ 119:36, Nu 10:7",
+      "\"sq. אֶל v 10, 11\" herda Jz 5, mas trata de Jz 7",
+      "יְהוּדָח por יְהוּדָה (Jr 22:1)",
+      "חֲיֹרדת por הֲיֹרדת (Ec 3:21)"
+     ],
+     "fonte_sha": "412cd16e174ac7e7",
+     "pt_antes": "1b5a949859e561ee",
+     "pt_depois": "fb06720fce9e53dd",
+     "links": 337
+    },
+    {
+     "o": 4209,
+     "r": "C",
+     "nota": "glosas e troncos conferem; três remissões corrigidas",
+     "refs": [
+      {
+       "n": 66,
+       "alvo": "Ezra 9:11",
+       "tipo": "emenda",
+       "por": "באים לרשתה está em 9:11"
+      },
+      {
+       "n": 125,
+       "alvo": "Deuteronomy 12:29",
+       "tipo": "contexto",
+       "por": "continua Dt 12:2; לרשת אותם ... וירשת אתם, duas vezes"
+      },
+      {
+       "n": 141,
+       "alvo": "Genesis 21:10",
+       "tipo": "contexto",
+       "por": "לא יירש ... עם־בני (E); não Provérbios"
+      }
+     ],
+     "fonte": [
+      "Ezr 9:10 por 9:11",
+      "parêntese de \"(cf. 2:\" não fechado",
+      "\"21:10\" (E) sem o livro Gn, após Pr 30:23"
+     ],
+     "fonte_sha": "d8d2bc72654fa9fb",
+     "pt_antes": "4b56d0878aeecb14",
+     "pt_depois": "4b56d0878aeecb14",
+     "links": 237
+    }
+   ]
+  }
+ ]
+}
