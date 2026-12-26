@@ -744,8 +744,8 @@ window.ScripturaBDBHpt.batch056={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05546.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "na acepção 2 (rei), se a segunda citação de 2 Reis é 20:21 ou 21:1",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 586: O livro traz \"2 K 20^{21} 21^1 + 9 t. Kings, 12 t. Chr\".",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

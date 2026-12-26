@@ -441,7 +441,7 @@ window.ScripturaBDBHpt.batch042={
       "headword": "מוֹקְדָה",
       "ref": "BDB, מוֹקְדָה",
       "preview": "מוֹקְדָה: lareira.",
-      "html": "† <big><span dir=\"rtl\">מוֹקְדָה</span></big>  <strong>subst. f.</strong> lareira <strong>(</strong>= <em>lugar de combustão</em><strong>)</strong>, somente de 3, a placa ou parte superior do altar, sobre a qual o holocausto era posto e consumido, <span dir=\"rtl\">הִוא הָעוֹלָה עַל מ׳ עַל הַמִּזְבֵּחַ</span> <a data-ref=\"Leviticus 6:2\" href=\"/Leviticus.6.2\">Lv 6:2</a> (seguido de <span dir=\"rtl\">וְאֵשׁ הַמִּזְבֵּחַ תּוּקַד בּוֹ</span>).",
+      "html": "† <big><span dir=\"rtl\">מוֹקְדָה</span></big>  <strong>subst. f.</strong> lareira <strong>(</strong>= <em>lugar de combustão</em><strong>)</strong>, somente da <em>lareira do altar</em>, a placa ou parte superior do altar, sobre a qual o holocausto era posto e consumido, <span dir=\"rtl\">הִוא הָעוֹלָה עַל מ׳ עַל הַמִּזְבֵּחַ</span> <a data-ref=\"Leviticus 6:2\" href=\"/Leviticus.6.2\">Lv 6:2</a> (seguido de <span dir=\"rtl\">וְאֵשׁ הַמִּזְבֵּחַ תּוּקַד בּוֹ</span>).",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -450,9 +450,9 @@ window.ScripturaBDBHpt.batch042={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "o que está impresso entre 'only of' e 'the plate or top of altar'",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 429: traz “only of altar-hearth, the plate or top of altar”",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4129,
@@ -715,7 +715,7 @@ window.ScripturaBDBHpt.batch042={
       "headword": "יַקִּיר",
       "ref": "BDB, יַקִּיר",
       "preview": "יַקִּיר: muito precioso, querido.",
-      "html": "† <big><span dir=\"rtl\">יַקִּיר</span></big>  <strong>adj.</strong> intens. <strong>muito precioso, querido</strong>; somente <span dir=\"rtl\">הֲבֵן יַקִּיר לִי אֶפְרַיִם</span> <a data-ref=\"Jeremiah 31:20\" href=\"/Jeremiah.31.20\">Je 31:20</a> <em>é Efraim para mim um filho muito precioso?</em> (‖ <span dir=\"rtl\">יֶלֶד שַׁעֲשׁוּעִים</span>).",
+      "html": "† <big><span dir=\"rtl\">יַקִּיר</span></big>  <strong>adj.</strong> intrans. <strong>muito precioso, querido</strong>; somente <span dir=\"rtl\">הֲבֵן יַקִּיר לִי אֶפְרַיִם</span> <a data-ref=\"Jeremiah 31:20\" href=\"/Jeremiah.31.20\">Je 31:20</a> <em>é Efraim para mim um filho muito precioso?</em> (‖ <span dir=\"rtl\">יֶלֶד שַׁעֲשׁוּעִים</span>).",
       "source_blob_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -724,8 +724,8 @@ window.ScripturaBDBHpt.batch042={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver se a abreviação após adj. é 'intens.'",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 430: traz “adj. intrans. very precious, dear”, e não “intens.”",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1166,8 +1166,8 @@ window.ScripturaBDBHpt.batch042={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 3, no fim, ver se Dr remete a Dt 1:5 ou 1:10; em 1d, se está Mi 4:2.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 436: traz “Dr on Dt 1:10 24:8 33:10” e “Is 2:3 = Mi 4:4”; os números são do próprio livro, e os destinos já emendados (Dt 1:5; Mi 4:2) ficam",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1522,8 +1522,8 @@ window.ScripturaBDBHpt.batch042={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 2, ver a quais citações se ligam os sinais = entre 1 Cr 23:23, 25:22, 24:30 e 25:4.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 438: traz “b. id. 1 Ch 25:22 = c. יְרִימוֹת 24:30”; 23:23 e 25:4 não têm sinal de igualdade",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

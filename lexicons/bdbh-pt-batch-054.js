@@ -1403,7 +1403,7 @@ window.ScripturaBDBHpt.batch054={
       "headword": "מֶ֫כֶס²",
       "ref": "BDB, מֶ֫כֶס²",
       "preview": "מֶ֫כֶס²: remissão.",
-      "html": "<big><span dir=\"rtl\">מֶ֫כֶס</span></big>  <span dir=\"rtl\">[מִנְסָה]</span> v. <a data-ref=\"BDB, כָּסַס\" href=\"/BDB,_כָּסַס\", dir=\"rtl\">כסס</a>.",
+      "html": "<span dir=\"rtl\">מֶ֫כֶס</span>, [<span dir=\"rtl\">מִכְסָה</span>] v. <a data-ref=\"BDB, כָּסַס\" href=\"/BDB,_כָּסַס\", dir=\"rtl\">כסס</a>.",
       "source_blob_sha": "5fb52ea828715c438fa9c1624f5c2f8b13a5038e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1412,8 +1412,8 @@ window.ScripturaBDBHpt.batch054={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05381-05400.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "conferir a segunda forma do lema: מִנְסָה ou מִכְסָה",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 569: O livro traz \"מֶ֫כֶס, [מִכְסָה] v. כסס\".",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

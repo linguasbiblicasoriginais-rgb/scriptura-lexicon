@@ -1,0 +1,415 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I07",
+   "quando": "2026-12-26T02:21:46+00:00",
+   "resultado": {
+    "C": 14,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 2456,
+     "r": "C",
+     "nota": "Lv 10.18 no sentido b",
+     "refs": [
+      {
+       "n": 61,
+       "alvo": "Leviticus 10:18",
+       "tipo": "emenda",
+       "por": "o impresso traz Lv 10,18, versículo que começa com הֵן"
+      }
+     ],
+     "fonte": [
+      "\"Lv 10:8\" por Lv 10:18"
+     ],
+     "escaner": {
+      "pagina": 243,
+      "leitura": "No sentido b, depois de Ex 4,1, traz Lv 10^{18} 25^{20}.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0a5be1bab804382d",
+     "pt_antes": "a6003aed8afac7b5",
+     "pt_depois": "a6003aed8afac7b5",
+     "links": 75
+    },
+    {
+     "o": 2481,
+     "r": "C",
+     "nota": "Jz 9.26 é do próprio livro; formas de Ez 26.15 e Sl 44.23 corrigidas",
+     "edicoes": [
+      {
+       "de": "בֶּחָהרֵגּ הֶרֶג",
+       "para": "בֶּהָרֵג הֶרֶג",
+       "por": "forma do impresso"
+      },
+      {
+       "de": "כְּעֹאן",
+       "para": "כְּצֹאן",
+       "por": "o impresso traz tsade"
+      }
+     ],
+     "fonte": [
+      "\"בֶּחָהרֵגּ\" por בֶּהָרֵג",
+      "\"כְּעֹאן\" por כְּצֹאן",
+      "Jz 9:26 não contém הרג, mas é o que o livro impresso traz"
+     ],
+     "escaner": {
+      "pagina": 247,
+      "leitura": "Traz “Ez 26^{8.11}, cf. Ju 9^{26}” (o próprio livro), יַהֲרֹ֑גוּ em Sl 94,6 e, em Ez 26,15, בֶּהָרֵג הֶרֶג, com o gímel final da primeira palavra borrado.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "dc7b48a8d9f1965f",
+     "pt_antes": "c64385bc9d104d8e",
+     "pt_depois": "91a8a6f131f4b789",
+     "links": 220
+    },
+    {
+     "o": 2515,
+     "r": "A",
+     "nota": "as três citações conferem com o livro",
+     "escaner": {
+      "pagina": 253,
+      "leitura": "P. 252: “Je 48^{3}, cf. 32^{29}” e, em 1 e, “17^{21} 31^{10} etc.”; p. 253, em 1 j: “ψ 19^{5} 125^{2}”. Tudo igual ao texto atual.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2d637864fe633c85",
+     "pt_antes": "1e6d30959a7ce167",
+     "pt_depois": "1e6d30959a7ce167",
+     "links": 490
+    },
+    {
+     "o": 2535,
+     "r": "C",
+     "nota": "nome palmireno זבדבל; também זֶבֶד em Gn 30.20",
+     "edicoes": [
+      {
+       "de": "זברבל",
+       "para": "זבדבל",
+       "por": "o impresso traz dálete"
+      },
+      {
+       "de": "זֶבֶר טוֹב",
+       "para": "זֶבֶד טוֹב",
+       "por": "o impresso traz dálete"
+      }
+     ],
+     "fonte": [
+      "\"זברבל\" por זבדבל",
+      "\"זֶבֶר\" por זֶבֶד"
+     ],
+     "escaner": {
+      "pagina": 256,
+      "leitura": "Traz זבדבל = Ζαβδιβηλος, com dálete, e זֶבֶד טוֹב em Gn 30,20.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ec4f0f504a52888d",
+     "pt_antes": "466c90d96554641d",
+     "pt_depois": "2574aecb8692cd73",
+     "links": 4
+    },
+    {
+     "o": 2558,
+     "r": "A",
+     "nota": "o próprio livro traz Jó 1.13; destino Jl 1.2 já na tabela",
+     "fonte": [
+      "\"Jb 1:13\" está assim no livro impresso; o contexto pede Jl 1:2, destino já registrado"
+     ],
+     "escaner": {
+      "pagina": 260,
+      "leitura": "Depois de Ju 21,3 traz “(cf. Jb 1^{13} ψ 118^{23})”: o erro é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8f5038db5f0d9209",
+     "pt_antes": "75f8820999649f48",
+     "pt_depois": "75f8820999649f48",
+     "links": 389
+    },
+    {
+     "o": 2586,
+     "r": "C",
+     "nota": "proposta de Lagarde é מִבִּיז",
+     "edicoes": [
+      {
+       "de": "מִבִּיו",
+       "para": "מִבִּיז",
+       "por": "o impresso traz záin"
+      }
+     ],
+     "fonte": [
+      "\"מִבִּיו\" por מִבִּיז"
+     ],
+     "escaner": {
+      "pagina": 265,
+      "leitura": "Traz מִבִּיז, com záin final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "85300a318bb00b53",
+     "pt_antes": "469164e1ab9301d3",
+     "pt_depois": "e59225c6303250cd",
+     "links": 1
+    },
+    {
+     "o": 2644,
+     "r": "C",
+     "nota": "asterisco remete aos Addenda; adendo de Jó 13.12 traduzido",
+     "edicoes": [
+      {
+       "de": "<i>sentença memorável, apotegma</i> ‹29›. ^{*}",
+       "para": "<i>sentença memorável, apotegma</i> ‹29›; citar também זִכְרֹנֵיכֶם מִשְׁלֵי־אֵפֶר ‹+Job 13:12|Jb 13:12› <i>vossas palavras memoráveis são ditos de cinza</i> (isto é, sem valor), cf. Bu Du; Margolis (em comunicação particular) sugere que 𝔊 parece ter lido רָנְיְכֶם [ou, preferivelmente, רָנְּכֶם?] יִמָּשֵׁל לְאֵפֶר <i>vossa exultação será semelhante a cinza</i>.",
+       "por": "adendo impresso na p. 1122, omitido pela fonte digital"
+      }
+     ],
+     "fonte": [
+      "fonte digital omite o adendo à p. 272a e deixa só o asterisco"
+     ],
+     "escaner": {
+      "pagina": 1122,
+      "leitura": "O asterisco da p. 272a remete aos Addenda, que mandam citar, na acepção 1, Jó 13,12 com tradução e a sugestão de Margolis sobre 𝔊.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "99e7eee098a9079a",
+     "pt_antes": "862c8a6e126fee9f",
+     "pt_depois": "e1b39f9d825f10f0",
+     "links": 32
+    },
+    {
+     "o": 2679,
+     "r": "C",
+     "nota": "adendo árabe e forma sabeia omitidos, restituídos",
+     "edicoes": [
+      {
+       "de": "árabe ذمر = aramaico ܕܰܡܶܪ",
+       "para": "árabe ذمر é <i>incitar com repreensão, censura</i>, ذِمَارٌ <i>coisa que envolve censura</i> (se não for protegida, defendida); isto dificilmente apoia o sentido de <i>produtos seletos</i> para II. זִמְרָה; sabeu דֿמר <i>proteger;</i> aramaico ܕܰܡܶܪ",
+       "por": "texto do livro (p. 275) e do adendo (p. 1123), truncado na fonte digital"
+      }
+     ],
+     "fonte": [
+      "\"is 4\": adendo à p. 275a truncado e palavra sabeia omitida"
+     ],
+     "escaner": {
+      "pagina": 275,
+      "leitura": "Traz “Lane^{978},* Sab. דֿמר protect; Aram. …”; o adendo (p. 1123) diz “Ar. ذمر is urge with chiding, reproof, ذِمَارٌ thing involving blame …”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7a656b83c0a6a40b",
+     "pt_antes": "3a705f82b60ec733",
+     "pt_depois": "a9e888ffd8a6d997",
+     "links": 1
+    },
+    {
+     "o": 2724,
+     "r": "C",
+     "nota": "Piel, forma do Pual e adendo restituídos",
+     "edicoes": [
+      {
+       "de": "talvez propriamente 4, do ouro ‹3›",
+       "para": "Talvez propriamente <i>coar</i> ou <i>filtrar</i>, cf. ‹+Job 36:27|Jb 36:27› ‹+Isaiah 25:6|Is 25:6›.¶<b>Piel</b>  Perfeito וְזִקַּק consecutivo ‹+Malachi 3:3|Mal 3:3› (‖ וְטִהַר) figurado, de purificar os filhos de Levi, como ouro e prata כַּזָּהָב etc.¶<b>Pual</b>  Particípio מְזֻקָּק <i>refinado</i>, do ouro ‹3›",
+       "por": "trecho do livro (p. 279) e do adendo (p. 1123) perdido na fonte digital"
+      }
+     ],
+     "fonte": [
+      "\"perhaps proposes 4\": adendo truncado; Piel inteiro e cabeçalho do Pual omitidos"
+     ],
+     "resumo": "זָקַק: verbo; refinar, purificar (ouro, prata, vinhos; também da chuva); talvez propriamente coar, filtrar; Piel: purificar os filhos de Levi.",
+     "escaner": {
+      "pagina": 279,
+      "leitura": "Traz “(v. Di).* Pi. Pf. וְזִקַּק consec. Mal 3^{3} … Pu. Pt. מְזֻקָּק refined, of gold”; o adendo (p. 1123) diz “perh. prop. strain or filter through, cf. Jb 36^{27} Is 25^{6}”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "326f46b0023d85f9",
+     "pt_antes": "3e3054217ef1c606",
+     "pt_depois": "73a01288375ed0d5",
+     "links": 6
+    },
+    {
+     "o": 2751,
+     "r": "C",
+     "nota": "acepção 2 d: produto ou colheita de cereais",
+     "edicoes": [
+      {
+       "de": "<i>semente</i> como 3, assim",
+       "para": "<i>semente</i> como <i>produto de cereais, colheita de cereais</i>, assim",
+       "por": "o impresso traz “corn-product, corn-crop”"
+      }
+     ],
+     "fonte": [
+      "\"seed as 3\" por \"seed as corn-product, corn-crop\""
+     ],
+     "escaner": {
+      "pagina": 282,
+      "leitura": "Traz “d. seed as corn-product, corn-crop, so (although not quite clearly) Dt 22^{9}”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7ec6eac89fb7c5d4",
+     "pt_antes": "5ed8f6a3ab89ec74",
+     "pt_depois": "35ab1ec82cd4b3d8",
+     "links": 246
+    },
+    {
+     "o": 2788,
+     "r": "C",
+     "nota": "forma etíope é ሐበለ",
+     "edicoes": [
+      {
+       "de": "ጠበለ",
+       "para": "ሐበለ",
+       "por": "o impresso traz ሐ inicial"
+      },
+      {
+       "de": "Sab, Denkm",
+       "para": "Sab. Denkm",
+       "por": "título da obra no impresso"
+      }
+     ],
+     "fonte": [
+      "\"ጠበለ\" por ሐበለ",
+      "\"Sab, Denkm\" por Sab. Denkm."
+     ],
+     "escaner": {
+      "pagina": 286,
+      "leitura": "Traz a forma etíope ሐበለ e a obra “Sab. Denkm.^{48.49}”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "075b461b072ccb6f",
+     "pt_antes": "f829c10e2d0a585e",
+     "pt_depois": "8b6a7459c08a5ba0",
+     "links": 33
+    },
+    {
+     "o": 2789,
+     "r": "C",
+     "nota": "Js 2.14 confirmado; הים na acepção 3",
+     "edicoes": [
+      {
+       "de": "sem היס",
+       "para": "sem הים",
+       "por": "o impresso traz mem final"
+      }
+     ],
+     "fonte": [
+      "\"היס\" por הים",
+      "Js 2:14 não contém חבל, mas é o que o livro impresso traz"
+     ],
+     "escaner": {
+      "pagina": 286,
+      "leitura": "Traz “n.m.^{Jos 2, 14} f.^{†Zp 2, 6}”; na acepção 3, “without הים, v^{7}”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "436f8a3f52cb49b3",
+     "pt_antes": "ee4be64bebcff834",
+     "pt_depois": "fd642e6854dfd49c",
+     "links": 66
+    },
+    {
+     "o": 2873,
+     "r": "C",
+     "nota": "emenda com dálete em 1 Sm 10.27",
+     "edicoes": [
+      {
+       "de": "כְּמֵחֹרֶשׁ",
+       "para": "כְּמֵחֹדֶשׁ",
+       "por": "o impresso traz dálete"
+      }
+     ],
+     "fonte": [
+      "\"כְּמֵחֹרֶשׁ\" por כְּמֵחֹדֶשׁ"
+     ],
+     "escaner": {
+      "pagina": 294,
+      "leitura": "Em 1 S 10,27b traz כְּמֵחֹדֶשׁ, com dálete.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "07e674070a2f9e70",
+     "pt_antes": "7869881969b8a85c",
+     "pt_depois": "0bb828b3aae2bbb8",
+     "links": 175
+    },
+    {
+     "o": 2909,
+     "r": "C",
+     "nota": "sigla do Targum 𝔗",
+     "edicoes": [
+      {
+       "de": "𝔊 𝔖 I Ew",
+       "para": "𝔊 𝔖 𝔗 Ew",
+       "por": "o impresso traz 𝔗"
+      }
+     ],
+     "fonte": [
+      "\"I\" por 𝔗"
+     ],
+     "escaner": {
+      "pagina": 298,
+      "leitura": "Traz “but 𝔊 𝔖 𝔗 Ew”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0c34773f25c01989",
+     "pt_antes": "241e3ccadec335dc",
+     "pt_depois": "eb48849a3315d641",
+     "links": 3
+    },
+    {
+     "o": 2916,
+     "r": "C",
+     "nota": "formas etíopes; trecho de Jäger e palavra árabe restituídos",
+     "edicoes": [
+      {
+       "de": "ኀyየለ",
+       "para": "ኀየለ",
+       "por": "forma do impresso"
+      },
+      {
+       "de": "ኀyያl",
+       "para": "ኀያል",
+       "por": "forma do impresso"
+      },
+      {
+       "de": "^{iii.22} <i>cavalos</i>",
+       "para": "^{iii.22} (<i>ḫaiialtu</i> Jäger^{BAS i. 461}); possivelmente comparar árabe خَيْلٌ <i>cavalos</i>",
+       "por": "trecho omitido na fonte digital"
+      }
+     ],
+     "fonte": [
+      "\"ኀyየለ\" e \"ኀyያl\" com letras latinas",
+      "omite \"(ḫaiialtu Jäger BAS i. 461); poss. comp. Ar. خَيْلٌ\""
+     ],
+     "escaner": {
+      "pagina": 298,
+      "leitura": "Traz ኄለ ኀየለ be strong, ኀይል strength, army, ኀያል strong; e “(ḫaiialtu Jäger^{BAS i. 461}); poss. comp. Ar. خَيْلٌ horses”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f541eeb4e16d5bab",
+     "pt_antes": "f76e6fb8d934864a",
+     "pt_depois": "75a4ffea5b7b6724",
+     "links": 3
+    },
+    {
+     "o": 2928,
+     "r": "C",
+     "nota": "lista do átrio confere; corrigido הַמְּלָאכָה",
+     "edicoes": [
+      {
+       "de": "הַמְּלָאבָה",
+       "para": "הַמְּלָאכָה",
+       "por": "o impresso traz caf"
+      }
+     ],
+     "fonte": [
+      "\"הַמְּלָאבָה\" por הַמְּלָאכָה"
+     ],
+     "escaner": {
+      "pagina": 300,
+      "leitura": "Traz “42^{1.3.7.8.9.14} 44^{19.1} 46^{9.20.21}”, igual ao texto atual; na acepção 2, הַמְּלָאכָה.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fd650b873151bad8",
+     "pt_antes": "2baa9d987baa5a07",
+     "pt_depois": "d68ae96a02f13a50",
+     "links": 28
+    }
+   ]
+  }
+ ]
+}

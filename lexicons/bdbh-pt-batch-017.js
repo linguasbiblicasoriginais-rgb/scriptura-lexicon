@@ -665,11 +665,11 @@ window.ScripturaBDBHpt.batch017={
       "ordinal": 1642,
       "headword": "גְּדוּד²",
       "ref": "BDB, גְּדוּד²",
-      "html": "† II. <big>[<span dir=\"rtl\">גְּדוּד</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">גְּדוּדָה</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong> ou <strong>feminino</strong>",
+      "html": "† II. <big>[<span dir=\"rtl\">גְּדוּד</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">גְּדוּדָה</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong> ou <strong>feminino</strong>] <strong>sulco, incisão</strong>—<strong>1.</strong> <em>sulco</em>, plural em grafia defectiva <span dir=\"rtl\">גְּדוּדֶ֑הָ</span> <a data-bdbh-impresso=\"1\" data-ref=\"Psalms 65:11\" href=\"/Psalms.65.11\">ψ 65:11</a> (‖ <span dir=\"rtl\">תְּלָמֶיהָ</span>). <strong>2.</strong> plural <span dir=\"rtl\">גְּדֻדֹת</span>, <em>incisões</em> nas mãos, cf. <a data-bdbh-impresso=\"1\" data-ref=\"BDB, גָּדַד\" href=\"/BDB,_גָּדַד\">גדד</a> Hitpoel <strong>1.</strong> sinal de luto <a data-bdbh-impresso=\"1\" data-ref=\"Jeremiah 48:37\" href=\"/Jeremiah.48.37\">Je 48:37</a> (‖ <span dir=\"rtl\">שַׂק</span>).",
       "source_blob_sha": "16c33295c32e23102380801a2febeaf5f5a9123c",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "גְּדוּד² ou גְּדוּדָה: substantivo masculino ou feminino; o sentido falta na fonte digital",
+      "preview": "גְּדוּד² ou גְּדוּדָה: substantivo masculino ou feminino: sulco; incisão nas mãos, em sinal de luto.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -677,9 +677,9 @@ window.ScripturaBDBHpt.batch017={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T001",
       "translation_note": "fonte truncada",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Copiar o corpo inteiro do artigo II. גְּדוּד / גְּדוּדָה: glosas, formas e citações.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 151: O livro traz “furrow, cutting—1. furrow, pl. defect. גְּדוּדֶ֑הָ ψ 65:11 (‖ תְּלָמֶיהָ). 2. pl. גְּדֻדֹת, cuttings upon hands, cf. גדד Hithpo. 1. sign of mourning Je 48:37 (‖ שַׂק).”",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1643,

@@ -243,9 +243,9 @@ window.ScripturaBDBHpt.batch026={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02501-02535.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir as citações «cf. 32:29» (após Je 48:3), «Gn 31:10» (1 e) e «ψ 19:5» (1 j).",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 253: P. 252: “Je 48^{3}, cf. 32^{29}” e, em 1 e, “17^{21} 31^{10} etc.”; p. 253, em 1 j: “ψ 19^{5} 125^{2}”. Tudo igual ao texto atual.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2516,
@@ -556,7 +556,7 @@ window.ScripturaBDBHpt.batch026={
       "headword": "זָבַד",
       "ref": "BDB, זָבַד",
       "preview": "זָבַד: conceder a, dotar de.",
-      "html": "† <big><big>[<span dir=\"rtl\">זָבַד</span>]</big></big>  <strong>verbo: conceder a, dotar de (</strong>árabe <span dir=\"rtl\">زَبَدَ</span>; aramaico <span dir=\"rtl\">זְבַד</span>, <span dir=\"rtl\">ܙܒܰܕ</span> †<a data-ref=\"Genesis 30:20\" href=\"/Genesis.30.20\">Gn 30:20</a>, <span dir=\"rtl\">ܙܶܒܕܳܐ</span> <em>dote;</em> em nome próprio sabeu, ver sob <a data-ref=\"BDB, זָבָד\" href=\"/BDB,_זָבָד\", dir=\"rtl\">זָבָד</a> abaixo; também em nome próprio palmireno <span dir=\"rtl\">נבוזבד</span> Vog <sup>73</sup> e muitos outros (<span dir=\"rtl\">זבד</span>, <span dir=\"rtl\">זבדא</span>, <span dir=\"rtl\">זבידא</span>, <span dir=\"rtl\">זבדעתא</span>, <span dir=\"rtl\">זברבל</span> = Ζαβδιβηλος, etc.): ver Euting<sup>Sechs Inschr. aus Idalien p. 15</sup><strong>)</strong>, <span dir=\"rtl\">זְבָדַנִי אלהים אֹתִי זֶבֶר טוֹב</span> <a data-ref=\"Genesis 30:20\" href=\"/Genesis.30.20\">Gn 30:20a</a> (E), aparentemente em explicação do nome Zebulom, cf. Thes Di; outra explicação no versículo b, ver sob <a data-ref=\"BDB, זָבַל\" href=\"/BDB,_זָבַל\", dir=\"rtl\">זבל</a>.",
+      "html": "† <big><big>[<span dir=\"rtl\">זָבַד</span>]</big></big>  <strong>verbo: conceder a, dotar de (</strong>árabe <span dir=\"rtl\">زَبَدَ</span>; aramaico <span dir=\"rtl\">זְבַד</span>, <span dir=\"rtl\">ܙܒܰܕ</span> †<a data-ref=\"Genesis 30:20\" href=\"/Genesis.30.20\">Gn 30:20</a>, <span dir=\"rtl\">ܙܶܒܕܳܐ</span> <em>dote;</em> em nome próprio sabeu, ver sob <a data-ref=\"BDB, זָבָד\" href=\"/BDB,_זָבָד\", dir=\"rtl\">זָבָד</a> abaixo; também em nome próprio palmireno <span dir=\"rtl\">נבוזבד</span> Vog <sup>73</sup> e muitos outros (<span dir=\"rtl\">זבד</span>, <span dir=\"rtl\">זבדא</span>, <span dir=\"rtl\">זבידא</span>, <span dir=\"rtl\">זבדעתא</span>, <span dir=\"rtl\">זבדבל</span> = Ζαβδιβηλος, etc.): ver Euting<sup>Sechs Inschr. aus Idalien p. 15</sup><strong>)</strong>, <span dir=\"rtl\">זְבָדַנִי אלהים אֹתִי זֶבֶד טוֹב</span> <a data-ref=\"Genesis 30:20\" href=\"/Genesis.30.20\">Gn 30:20a</a> (E), aparentemente em explicação do nome Zebulom, cf. Thes Di; outra explicação no versículo b, ver sob <a data-ref=\"BDB, זָבַל\" href=\"/BDB,_זָבַל\", dir=\"rtl\">זבל</a>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -565,8 +565,8 @@ window.ScripturaBDBHpt.batch026={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02501-02535.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir o nome palmireno equivalente a Ζαβδιβηλος: זברבל ou זבדבל.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 256: Traz זבדבל = Ζαβδιβηλος, com dálete, e זֶבֶד טוֹב em Gn 30,20.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -935,9 +935,9 @@ window.ScripturaBDBHpt.batch026={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02558-02562.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "§1a, depois de Ju 21:3 לָמָה … הָֽיְתָה זֹאת: ler a citação \"cf. … ψ 118:23\"; se é \"Jo 1:2\" em vez de \"Jb 1:13\".",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 260: Depois de Ju 21,3 traz “(cf. Jb 1^{13} ψ 118^{23})”: o erro é do próprio livro.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 2559,
@@ -1376,7 +1376,7 @@ window.ScripturaBDBHpt.batch026={
       "headword": "זִיז²",
       "ref": "BDB, זִיז²",
       "preview": "זִיז²: abundância, plenitude.",
-      "html": "II. <big><span dir=\"rtl\">זִיז</span></big>  <strong>substantivo.</strong>[<strong>masculino.</strong>] <strong>abundância, plenitude</strong>: somente <span dir=\"rtl\">מִזִּיז כְּבוֹדָהּ</span> <a data-ref=\"Isaiah 66:11\" href=\"/Isaiah.66.11\">Is 66:11</a> para que sugueis e vos deleiteis, <em>da abundância de sua glória</em> (isto é, de Jerusalém) <strong>(</strong>assim Di e outros; menos preferível Che <sup>crit. n., e OP 472 f.</sup> Brd (cf. Ew ‘<em>Euter</em>’), que comparam o árabe vulgar <em>zîza, úbere</em> (seio, teta); isto convém ao verbo <span dir=\"rtl\">תָּמֹצּוּ</span> e ao paralelo <span dir=\"rtl\">תִּינְקוּ וּשְׂבַעְתֶּם מִשֹּׁד</span>, mas é duvidoso em hebraico, talvez não semítico, ver Dozy <sup>i. 619 a</sup> e referências; também Lag<sup>Proph. Chald.</sup> que propõe, plausivelmente, <span dir=\"rtl\">מִבִּיו</span>, cf. aramaico <span dir=\"rtl\">ܒܶܙܳܐ</span> PS <sup>502</sup>, <span dir=\"rtl\">ביזא</span>; árabe <span dir=\"rtl\">بزّ</span> <em>teta</em><strong>)</strong>.",
+      "html": "II. <big><span dir=\"rtl\">זִיז</span></big>  <strong>substantivo.</strong>[<strong>masculino.</strong>] <strong>abundância, plenitude</strong>: somente <span dir=\"rtl\">מִזִּיז כְּבוֹדָהּ</span> <a data-ref=\"Isaiah 66:11\" href=\"/Isaiah.66.11\">Is 66:11</a> para que sugueis e vos deleiteis, <em>da abundância de sua glória</em> (isto é, de Jerusalém) <strong>(</strong>assim Di e outros; menos preferível Che <sup>crit. n., e OP 472 f.</sup> Brd (cf. Ew ‘<em>Euter</em>’), que comparam o árabe vulgar <em>zîza, úbere</em> (seio, teta); isto convém ao verbo <span dir=\"rtl\">תָּמֹצּוּ</span> e ao paralelo <span dir=\"rtl\">תִּינְקוּ וּשְׂבַעְתֶּם מִשֹּׁד</span>, mas é duvidoso em hebraico, talvez não semítico, ver Dozy <sup>i. 619 a</sup> e referências; também Lag<sup>Proph. Chald.</sup> que propõe, plausivelmente, <span dir=\"rtl\">מִבִּיז</span>, cf. aramaico <span dir=\"rtl\">ܒܶܙܳܐ</span> PS <sup>502</sup>, <span dir=\"rtl\">ביזא</span>; árabe <span dir=\"rtl\">بزّ</span> <em>teta</em><strong>)</strong>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1385,8 +1385,8 @@ window.ScripturaBDBHpt.batch026={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02563-02587.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ler a forma proposta por Lagarde: מִבִּיו ou מִבִּיז?",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 265: Traz מִבִּיז, com záin final.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

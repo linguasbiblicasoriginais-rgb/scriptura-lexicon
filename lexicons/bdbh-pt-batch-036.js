@@ -18,8 +18,8 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03501-03520-PARCIAL.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "numeral da remissão de Dn 9.25 no fim do artigo: iii. ou iv. חרוץ",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 358: imprime ‘Dn 9:25 v. IV. חרוץ’, mas na mesma página Dn 9:25 é tratado em III. חָרוּץ (fosso); IV é o nome próprio",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -619,7 +619,7 @@ window.ScripturaBDBHpt.batch036={
       "headword": "חֶ֫רֶשׁ²",
       "ref": "BDB, חֶ֫רֶשׁ²",
       "preview": "חֶ֫רֶשׁ²: arte mágica, talvez poção mágica.",
-      "html": "† II. <big>[<span dir=\"rtl\">חֶ֫רֶשׁ</span>]</big>  <strong>substantivo</strong>[<strong>masculino</strong>] <strong>arte mágica</strong> ou talvez <strong>poção mágica (</strong>aramaico <span dir=\"rtl\">ܚܰܪܶܫ</span> <em>praticar magia</em>, <span dir=\"rtl\">חָרָשׁ</span>, <span dir=\"rtl\">ܚܰܪܳܫܳܐ</span> <em>mago</em>, <span dir=\"rtl\">ܚܶܪܫܳܐ</span> <em>encantamento, arte mágica, preparação de poção mágica</em>, assim etiópico ሐራሲ <em>aquele que emprega encantamentos;</em> ሐረስ, ሐርስ, ሐራs <em>encantamento, magia;</em> comparar talvez árabe <span dir=\"rtl\">خُرْسٌ</span>, <span dir=\"rtl\">خُرْسَةٌ</span> caldo medicinal dado a mulheres no puerpério; <span dir=\"rtl\">חֶרֶשׁ</span> talvez poção mágica, ver RS<sup>JPh. xiv. 1885, 125</sup><strong>)</strong>—somente <span dir=\"rtl\">חֲכַם חֲרָשִׁים</span> <a data-ref=\"Isaiah 3:3\" href=\"/Isaiah.3.3\">Is 3:3</a> <em>hábil em artes mágicas</em>, ou <em>poções</em> (‖ <span dir=\"rtl\">נְבוֹן לָ֑חַשׁ</span>), (> outros geralmente = <em>artesanato</em>).",
+      "html": "† II. <big>[<span dir=\"rtl\">חֶ֫רֶשׁ</span>]</big>  <strong>substantivo</strong>[<strong>masculino</strong>] <strong>arte mágica</strong> ou talvez <strong>poção mágica (</strong>aramaico <span dir=\"rtl\">ܚܰܪܶܫ</span> <em>praticar magia</em>, <span dir=\"rtl\">חָרָשׁ</span>, <span dir=\"rtl\">ܚܰܪܳܫܳܐ</span> <em>mago</em>, <span dir=\"rtl\">ܚܶܪܫܳܐ</span> <em>encantamento, arte mágica, preparação de poção mágica</em>, assim etiópico ሐራሲ <em>aquele que emprega encantamentos;</em> ሐረስ, ሐርስ, ሐራስ <em>encantamento, magia;</em> comparar talvez árabe <span dir=\"rtl\">خُرْسٌ</span>, <span dir=\"rtl\">خُرْسَةٌ</span> caldo medicinal dado a mulheres no puerpério; <span dir=\"rtl\">חֶרֶשׁ</span> talvez poção mágica, ver RS<sup>JPh. xiv. 1885, 125</sup><strong>)</strong>—somente <span dir=\"rtl\">חֲכַם חֲרָשִׁים</span> <a data-ref=\"Isaiah 3:3\" href=\"/Isaiah.3.3\">Is 3:3</a> <em>hábil em artes mágicas</em>, ou <em>poções</em> (‖ <span dir=\"rtl\">נְבוֹן לָ֑חַשׁ</span>), (> outros geralmente = <em>artesanato</em>).",
       "source_blob_sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -628,8 +628,8 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03540.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a terceira forma etiópica, 'ሐራs', com letra latina intrusa.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 361: traz ሐረስ, ሐርስ, ሐራስ",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -758,8 +758,8 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03541-03560.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Na etimologia, ver se a forma sabeia é משחכן ou מחשכן.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 362: traz Sab. משחכן, igual ao texto atual",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1103,7 +1103,7 @@ window.ScripturaBDBHpt.batch036={
       "headword": "חָשֹׁךְ",
       "ref": "BDB, חָשֹׁךְ",
       "preview": "חָשֹׁךְ: obscuro, de baixa condição.",
-      "html": "† <big><span dir=\"rtl\">חָשֹׁךְ</span></big>  <span dir=\"rtl\">()</span> <strong>adjetivo: obscuro, de baixa condição</strong>, somente masc. pl. como substantivo; <span dir=\"rtl\">בַּל־יִתְיַצֵּב לִפְנֵי חֲשֻׁכִּים</span> <a data-ref=\"Proverbs 22:29\" href=\"/Proverbs.22.29\">Pr 22:29</a> <em>não estará diante de homens obscuros</em> (oposto a <span dir=\"rtl\">לפני־מלכים</span>).",
+      "html": "† [<span dir=\"rtl\">חָשֹׁךְ</span>]  <strong>adjetivo: obscuro, de baixa condição</strong>, somente masc. pl. como substantivo; <span dir=\"rtl\">בַּל־יִתְיַצֵּב לִפְנֵי חֲשֻׁכִּים</span> <a data-ref=\"Proverbs 22:29\" href=\"/Proverbs.22.29\">Pr 22:29</a> <em>não estará diante de homens obscuros</em> (oposto a <span dir=\"rtl\">לפני־מלכים</span>).",
       "source_blob_sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1112,8 +1112,8 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03561-03580.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "O que está no parêntese depois do lema חשך, vazio na fonte digital.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 365: traz o lema entre colchetes, [חָשֹׁךְ], sem nenhum parêntese",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1498,8 +1498,8 @@ window.ScripturaBDBHpt.batch036={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03581-03600.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "ver se \"COT on Gn\" traz 10:15 em vez de 10:19",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 366: traz ‘COT on Gn 10:19’, igual ao texto atual",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

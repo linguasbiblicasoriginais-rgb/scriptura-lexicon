@@ -306,8 +306,8 @@ window.ScripturaBDBHpt.batch052={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05101-05120-PARCIAL.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir se a remissão de [מְדֻשָׁה] é a דושׁ, e não a דרשׁ.",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 552: [מְדֻשָׁה] v. דושׁ",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -326,9 +326,9 @@ window.ScripturaBDBHpt.batch052={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05120.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Em 2 a, na lista '1 K 12:16 [cf. 2 S 20:1] Jb 6:5; 31:1; Ct 5:8; 8:4', ler o capítulo e versículo de Jó (16:6 ou 6:25?).",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 553: 2 a traz Jb 6:6; na mesma página, 1 d (a) traz 1 K 12:16 (2 S 20:1), Jb 16:6",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 5121,
@@ -1448,9 +1448,9 @@ window.ScripturaBDBHpt.batch052={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05181-05200.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "vogais da segunda forma árabe, depois de نَوْرَجٌ (fonte: نَيرٌجْ)",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 558: segunda forma: letras نيرج, fatha no ن, sinal ilegível sobre o ي e sukun no ج",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 5191,

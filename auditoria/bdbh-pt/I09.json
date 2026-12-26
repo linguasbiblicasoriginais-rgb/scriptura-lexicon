@@ -1,0 +1,349 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I09",
+   "quando": "2026-12-26T02:21:47+00:00",
+   "resultado": {
+    "C": 10,
+    "A": 6
+   },
+   "artigos": [
+    {
+     "o": 3491,
+     "r": "C",
+     "nota": "imperfeito Piel de Sl 74.10 restaurado",
+     "escaner": {
+      "pagina": 357,
+      "leitura": "traz Impf. יְחָ֫רֶף ψ 74:10, com yod e shevá",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "וְחָ֫רֶף ‹9›",
+       "para": "יְחָ֫רֶף ‹9›",
+       "por": "o impresso traz yod, não vav"
+      }
+     ],
+     "fonte": [
+      "וְחָ֫רֶף por יְחָ֫רֶף"
+     ],
+     "fonte_sha": "a96d9731db9bcf9d",
+     "pt_antes": "0fbc5dc2623c0c25",
+     "pt_depois": "15bf73686bfee8ab",
+     "links": 47
+    },
+    {
+     "o": 3498,
+     "r": "C",
+     "nota": "lema e ketiv com het",
+     "escaner": {
+      "pagina": 358,
+      "leitura": "lema חֲרִיפִי Qr e חרופי Kt, ambos com het",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "הֲרִיפִי  Qr, הרופי Kt",
+       "para": "חֲרִיפִי  Qr, חרופי Kt",
+       "por": "o impresso traz het nas duas formas"
+      }
+     ],
+     "resumo": "חֲרִיפִי: adjetivo gentílico.",
+     "fonte": [
+      "lema e ketiv com he (הֲרִיפִי, הרופי) por het"
+     ],
+     "fonte_sha": "f8d2514614a23d60",
+     "pt_antes": "d63e2de46299fcc7",
+     "pt_depois": "f5dca309545cf305",
+     "links": 3
+    },
+    {
+     "o": 3501,
+     "r": "A",
+     "nota": "livro traz iv.; Dn 9.25 está no verbete III",
+     "escaner": {
+      "pagina": 358,
+      "leitura": "imprime ‘Dn 9:25 v. IV. חרוץ’, mas na mesma página Dn 9:25 é tratado em III. חָרוּץ (fosso); IV é o nome próprio",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro remete a IV em vez de III; rótulo conservado, link já dirigido a III"
+     ],
+     "fonte_sha": "6685c15ebfc46519",
+     "pt_antes": "d23c64520e10f3fd",
+     "pt_depois": "d23c64520e10f3fd",
+     "links": 16
+    },
+    {
+     "o": 3539,
+     "r": "C",
+     "nota": "terceira forma etiópica restaurada",
+     "escaner": {
+      "pagina": 361,
+      "leitura": "traz ሐረስ, ሐርስ, ሐራስ",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "ሐራs",
+       "para": "ሐራስ",
+       "por": "letra latina intrusa; o impresso traz ስ"
+      }
+     ],
+     "fonte": [
+      "ሐራs com s latino por ሐራስ"
+     ],
+     "fonte_sha": "b465890f6eb80fd8",
+     "pt_antes": "a9fd5d331cae419d",
+     "pt_depois": "e8961ac5d202f21c",
+     "links": 1
+    },
+    {
+     "o": 3547,
+     "r": "A",
+     "nota": "forma sabeia confere com o livro",
+     "escaner": {
+      "pagina": 362,
+      "leitura": "traz Sab. משחכן, igual ao texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9d71d3f6fd90a453",
+     "pt_antes": "8a8df231e258462d",
+     "pt_depois": "8a8df231e258462d",
+     "links": 48
+    },
+    {
+     "o": 3569,
+     "r": "C",
+     "nota": "lema entre colchetes; parêntese vazio eliminado",
+     "escaner": {
+      "pagina": 365,
+      "leitura": "traz o lema entre colchetes, [חָשֹׁךְ], sem nenhum parêntese",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "חָשֹׁךְ  () ",
+       "para": "[חָשֹׁךְ]  ",
+       "por": "o impresso traz o lema entre colchetes; o parêntese é defeito digital"
+      }
+     ],
+     "fonte": [
+      "colchetes do lema perdidos e parêntese vazio ‘()’"
+     ],
+     "fonte_sha": "da47551d40da88d9",
+     "pt_antes": "84c57a65b7d5dca1",
+     "pt_depois": "9dcb7a548035dd87",
+     "links": 1
+    },
+    {
+     "o": 3593,
+     "r": "A",
+     "nota": "COT sobre Gn 10.19 confere com o livro",
+     "escaner": {
+      "pagina": 366,
+      "leitura": "traz ‘COT on Gn 10:19’, igual ao texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8d28fba74a93809f",
+     "pt_antes": "5ae8efc22f84abd9",
+     "pt_depois": "5ae8efc22f84abd9",
+     "links": 64
+    },
+    {
+     "o": 3604,
+     "r": "C",
+     "nota": "Piel de Jó 24.16 com het",
+     "escaner": {
+      "pagina": 368,
+      "leitura": "traz יוֹמָם חִתְּמוּ־לָמוֹ, com het",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "יוֹמָם הִתְּמוּ־לָמוֹ",
+       "para": "יוֹמָם חִתְּמוּ־לָמוֹ",
+       "por": "o impresso traz het"
+      }
+     ],
+     "fonte": [
+      "הִתְּמוּ por חִתְּמוּ"
+     ],
+     "fonte_sha": "3a31ceb515752cb8",
+     "pt_antes": "d45efdc7b819b088",
+     "pt_depois": "35033715a1eac518",
+     "links": 41
+    },
+    {
+     "o": 3616,
+     "r": "A",
+     "nota": "classe n.m. é a do livro",
+     "escaner": {
+      "pagina": 369,
+      "leitura": "traz ‘n.m.’, igual ao texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "38908aeb3368c988",
+     "pt_antes": "a096722f57e19b6e",
+     "pt_depois": "a096722f57e19b6e",
+     "links": 2
+    },
+    {
+     "o": 3617,
+     "r": "C",
+     "nota": "Nifal de Ml 2.5 com tav final",
+     "escaner": {
+      "pagina": 369,
+      "leitura": "traz וּמִפְּנֵי שְׁמִי נִחַת, com tav final de pé alargado",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "שְׁמִי נִחַח",
+       "para": "שְׁמִי נִחַת",
+       "por": "o impresso traz tav final"
+      }
+     ],
+     "fonte": [
+      "נִחַח por נִחַת"
+     ],
+     "fonte_sha": "8c478fe8c590a070",
+     "pt_antes": "e2f621be0c463e30",
+     "pt_depois": "77a71c2af485d7f5",
+     "links": 73
+    },
+    {
+     "o": 3631,
+     "r": "C",
+     "nota": "Is 7.6 com tet",
+     "escaner": {
+      "pagina": 370,
+      "leitura": "traz בֶּן־טָֽבְאַ֑ל Is 7:6, com tet",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "בֶּן־מָֽבְאַ֑ל",
+       "para": "בֶּן־טָֽבְאַ֑ל",
+       "por": "o impresso traz tet"
+      }
+     ],
+     "fonte": [
+      "מָֽבְאַ֑ל por טָֽבְאַ֑ל"
+     ],
+     "fonte_sha": "c2dbb37bf5565f0f",
+     "pt_antes": "282b81cf73810c5b",
+     "pt_depois": "74152ab0dcb12d5d",
+     "links": 1
+    },
+    {
+     "o": 3652,
+     "r": "A",
+     "nota": "particípio Piel com het é erro do próprio livro",
+     "escaner": {
+      "pagina": 372,
+      "leitura": "imprime מְטַחֵר, com het: erro tipográfico do próprio livro por מְטַהֵר, conservado",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz מְטַחֵר por מְטַהֵר"
+     ],
+     "fonte_sha": "912d82aef2634c95",
+     "pt_antes": "0777ea9893e691ff",
+     "pt_depois": "0777ea9893e691ff",
+     "links": 120
+    },
+    {
+     "o": 3679,
+     "r": "C",
+     "nota": "forma aramaica טוּס com samekh",
+     "escaner": {
+      "pagina": 377,
+      "leitura": "traz Aram. ܛܳܣ, טוּס",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "טוּם ",
+       "para": "טוּס ",
+       "por": "o impresso traz samekh"
+      }
+     ],
+     "fonte": [
+      "טוּם por טוּס"
+     ],
+     "fonte_sha": "0c358ee5ab1bd409",
+     "pt_antes": "e9bbe4dfc0929341",
+     "pt_depois": "d66c695c7a62e4c8",
+     "links": 1
+    },
+    {
+     "o": 3700,
+     "r": "A",
+     "nota": "Ju 6.13 é erro do próprio livro",
+     "escaner": {
+      "pagina": 378,
+      "leitura": "imprime ‘טָ֑ל Ju 6:13 + 9 t.’ (e ‘1 S 1:21’): erro do próprio livro, conservado",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz Ju 6:13, versículo sem טל, e 1 S 1:21 por 2 S 1:21"
+     ],
+     "fonte_sha": "ab6be8f123723b05",
+     "pt_antes": "654ad73c52f1a56f",
+     "pt_depois": "654ad73c52f1a56f",
+     "links": 40
+    },
+    {
+     "o": 3752,
+     "r": "C",
+     "nota": "glosa da acepção 2.a restaurada",
+     "escaner": {
+      "pagina": 384,
+      "leitura": "traz ‘2. pl.: a. Nile-arms, Nile-canals, יְאֹרֵי מִצְרַיִם’",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "3, ",
+       "para": "<i>braços do Nilo, canais do Nilo</i>, ",
+       "por": "a fonte digital trocou a glosa por ‘3,’"
+      }
+     ],
+     "fonte": [
+      "‘3,’ em lugar da glosa ‘Nile-arms, Nile-canals,’"
+     ],
+     "fonte_sha": "fc56baf85e49a1ae",
+     "pt_antes": "ab45073cd88524a8",
+     "pt_depois": "3e64fab92898812d",
+     "links": 72
+    },
+    {
+     "o": 3782,
+     "r": "C",
+     "nota": "formas duvidosas conferem; pessoa do perfeito corrigida",
+     "escaner": {
+      "pagina": 386,
+      "leitura": "traz siríaco com nun inicial (ܢ), חֹבִישׁ Ez 19:12 com het e תְּיַבֶּשׁ־נָּ֑רֶם com nun, como o texto atual (os dois últimos, erros do próprio livro); e ‘Pf. 3 ms. יָבֵשׁ’",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "perfeito, 2.ª masc. sing. יָבֵשׁ",
+       "para": "perfeito, 3.ª masc. sing. יָבֵשׁ",
+       "por": "o impresso traz 3 ms."
+      }
+     ],
+     "fonte": [
+      "‘2 ms.’ por ‘3 ms.’; o próprio livro traz חֹבִישׁ por הֹבִישׁ e נָּ֑רֶם por גָּ֑רֶם"
+     ],
+     "fonte_sha": "5e6bbc3f937b7942",
+     "pt_antes": "1c2b709652c90638",
+     "pt_depois": "ee99fffb3107f69f",
+     "links": 85
+    }
+   ]
+  }
+ ]
+}

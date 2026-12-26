@@ -347,11 +347,11 @@ window.ScripturaBDBHpt.batch015={
       "ordinal": 1422,
       "headword": "בְּקִיעַ",
       "ref": "BDB, בְּקִיעַ",
-      "html": "† <big>[<span dir=\"rtl\">בְּקִיעַ</span>, <span dir=\"rtl\">בָּקִיעַ</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "html": "† <big>[<span dir=\"rtl\">בְּקִיעַ</span>, <span dir=\"rtl\">בָּקִיעַ</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>fenda, brecha</strong>, <a data-bdbh-impresso=\"1\" data-ref=\"Amos 6:11\" href=\"/Amos.6.11\">Am 6:11</a> <span dir=\"rtl\">בְּקִעִים</span>, em que a casa pequena há de ser despedaçada (‖ <span dir=\"rtl\">רְסִיסִים</span>); <span dir=\"rtl\">בְּקִיעֵי עִיר־דָּוִד</span> <a data-bdbh-impresso=\"1\" data-ref=\"Isaiah 22:9\" href=\"/Isaiah.22.9\">Is 22:9</a>.",
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "בְּקִיעַ, בָּקִיעַ: substantivo masculino; o sentido falta na fonte digital",
+      "preview": "בְּקִיעַ, בָּקִיעַ: substantivo masculino: fenda, brecha.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -359,9 +359,9 @@ window.ScripturaBDBHpt.batch015={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T001",
       "translation_note": "fonte truncada",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Copiar o corpo inteiro do artigo בְּקִיעַ: colchete final, glosas, formas e citações.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 132: O livro traz “n.[m.] fissure, breach, Am 6:11 בְּקִעִים, into which the small house is to be smitten (‖ רְסִיסִים); בְּקִיעֵי עִיר־דָּוִד Is 22:9.”",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 1423,

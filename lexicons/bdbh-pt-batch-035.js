@@ -162,9 +162,9 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
-      "review_status": "PENDENCIA_DOCUMENTADA",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Acepção 5 (limite prescrito, do mar): qual citação vem depois de Pr 8:29, onde o digital traz 30:8 (Jb 38:10?)."
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 349: of sea Je 5:22 Pr 8:29 38:10; waters Jb 26:10 (o livro omite Jb antes de 38:10)"
     },
     {
       "ordinal": 3411,
@@ -314,11 +314,11 @@ window.ScripturaBDBHpt.batch035={
       "ordinal": 3420,
       "headword": "חֶרֶא",
       "ref": "BDB, חֶרֶא",
-      "html": "† <big>[<span dir=\"rtl\">חֶרֶא</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">חֲרִי</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "html": "† <big>[<span dir=\"rtl\">חֶרֶא</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">חֲרִי</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>esterco, excremento</strong> <strong>(</strong>hebraico pós-bíblico <span dir=\"rtl\">חרא</span> (<span dir=\"rtl\">־ַי</span>), <em>idem;</em> aramaico <span dir=\"rtl\">ܚܶܪܝܳܐ</span> <em>idem;</em> mandeu <span dir=\"rtl\">חרא</span> (sobre esta palavra e as línguas cognatas em geral, ver Nö<sup>M 56</sup>); árabe <span dir=\"rtl\">خُرْءٌ</span> <em>idem</em>, de onde o verbo <span dir=\"rtl\">خَرِئَ</span>, da ação, e o substantivo <span dir=\"rtl\">مَخْرَأَةٌ</span>, do lugar; amárico ሐራ: (Di<sup>Lex. Aeth. 88</sup>)<strong>)</strong>—plural com sufixo <span dir=\"rtl\">חַרְאֵיהֶם</span> <a data-bdbh-impresso=\"1\" data-ref=\"Isaiah 36:12\" href=\"/Isaiah.36.12\">Is 36:12</a> Kt (Qr <span dir=\"rtl\">צוֹאָתָם</span>); ‖ <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 18:27\" href=\"/II.Kings.18.27\">2 K 18:27</a> tem <span dir=\"rtl\">חֲרִיהֶם</span> (ver o singular <span dir=\"rtl\">חרי</span> <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 6:25\" href=\"/II.Kings.6.25\">6:25</a>; Qr como acima); <span dir=\"rtl\">חֲרִי יוֹנִים</span> <em>esterco de pomba</em> <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 6:25\" href=\"/II.Kings.6.25\">2 K 6:25</a> Kt (Qr <span dir=\"rtl\">דִּבְיוֹנִים</span>); ver, ainda, Gei<sup>Urschrift, 409</sup>.",
       "source_blob_sha": "2474c913375764373d2e245b771b94daea04da26",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "חֶרֶא ou חֲרִי: substantivo masculino; o sentido falta na fonte digital",
+      "preview": "חֶרֶא ou חֲרִי: substantivo masculino; esterco, excremento; חֲרִי יוֹנִים, esterco de pomba",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -326,9 +326,9 @@ window.ScripturaBDBHpt.batch035={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T001",
       "translation_note": "fonte truncada",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Copiar o corpo inteiro do artigo חֶרֶא / חֲרִי: glosa, formas e citações.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 351: artigo inteiro lido: dung, cognatos, formas de Is 36:12, 2 K 18:27, 6:25 e remissão a Gei Urschrift 409",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 3421,
@@ -681,8 +681,8 @@ window.ScripturaBDBHpt.batch035={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03460.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Forma hebraica depois de 'read' em 1 Ch 11:27: הַהֲרוֹדִי ou הַחֲרוֹדִי?"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 353: = הַהֲרוֹרִי 1 Ch 11:27 (rd. הַהֲרוֹדִי); a segunda letra é ה nas duas formas"
     },
     {
       "ordinal": 3443,
@@ -1114,8 +1114,8 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03461-03480.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "forma do perfeito Hiph. citada em Js 8.26: הֶחֱרִים em vez de הֶהֱרִים",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 355: Pf. הֶהֱרִים Jos 8:26 + 5 t., com ה; a forma seguinte é הֶחֱרִם",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1331,7 +1331,7 @@ window.ScripturaBDBHpt.batch035={
       "headword": "חֹרוֹנַיִם",
       "ref": "BDB, חֹרוֹנַיִם",
       "preview": "חֹרוֹנַיִם: nome próprio de lugar; talvez duas cavidades.",
-      "html": "† <big><span dir=\"rtl\">חֹרוֹנַיִם</span>, <span dir=\"rtl\">חֹרֹנַיִם</span></big>  <strong>nome próprio de lugar (</strong>possivelmente <em>duas cavidades, cavernas, ravinas</em>, ver <a data-ref=\"BDB, בֵּית חוֹרֹן\" href=\"/BDB,_בֵּית חוֹרֹן\", dir=\"rtl\">בֵּית חוֹרֹן</a><strong>)</strong>—<span dir=\"rtl\">דֶּרֶךְ חרונים</span> <a data-ref=\"Isaiah 15:5\" href=\"/Isaiah.15.5\">Is 15:5</a> <a data-ref=\"Jeremiah 48:3\" href=\"/Jeremiah.48.3\">Je 48:3</a>, <span dir=\"rtl\">מוֹרַד חֹרוֹנָ֑יִם</span> <a data-ref=\"Jeremiah 48:5\" href=\"/Jeremiah.48.5\">Je 48:5</a>, <span dir=\"rtl\">חֹרֹנַיִם</span> <a data-ref=\"Jeremiah 48:34\" href=\"/Jeremiah.48.34\">48:34</a>, cidade de Moabe; = MI<sup>31.32</sup> <span dir=\"rtl\">חורנן</span> (isto é, provavelmente <span dir=\"rtl\">הוֹרֹנֵן</span>); 𝔊 Αρωνιειμ, Ωρωναιμ.—Sobre <span dir=\"rtl\">חֹרֹנַיִם</span> 𝔊 <a data-ref=\"Joshua 13:10\" href=\"/Joshua.13.10\">Jos 13:10</a>, <a data-ref=\"Joshua 13:11\" href=\"/Joshua.13.11\">11</a> <a data-ref=\"II Samuel 13:34\" href=\"/II_Samuel.13.34\">2 S 13:34</a> ver We Dr e <a data-ref=\"BDB, בֵּית חוֹרֹן\" href=\"/BDB,_בֵּית חוֹרֹן\", dir=\"rtl\">בֵּית חוֹרֹן</a>.",
+      "html": "† <big><span dir=\"rtl\">חֹרוֹנַיִם</span>, <span dir=\"rtl\">חֹרֹנַיִם</span></big>  <strong>nome próprio de lugar (</strong>possivelmente <em>duas cavidades, cavernas, ravinas</em>, ver <a data-ref=\"BDB, בֵּית חוֹרֹן\" href=\"/BDB,_בֵּית חוֹרֹן\", dir=\"rtl\">בֵּית חוֹרֹן</a><strong>)</strong>—<span dir=\"rtl\">דֶּרֶךְ חרונים</span> <a data-ref=\"Isaiah 15:5\" href=\"/Isaiah.15.5\">Is 15:5</a> <a data-ref=\"Jeremiah 48:3\" href=\"/Jeremiah.48.3\">Je 48:3</a>, <span dir=\"rtl\">מוֹרַד חֹרוֹנָ֑יִם</span> <a data-ref=\"Jeremiah 48:5\" href=\"/Jeremiah.48.5\">Je 48:5</a>, <span dir=\"rtl\">חֹרֹנַיִם</span> <a data-ref=\"Jeremiah 48:34\" href=\"/Jeremiah.48.34\">48:34</a>, cidade de Moabe; = MI<sup>31.32</sup> <span dir=\"rtl\">חורנן</span> (isto é, provavelmente <span dir=\"rtl\">חוֹרֹנֵן</span>); 𝔊 Αρωνιειμ, Ωρωναιμ.—Sobre <span dir=\"rtl\">חֹרֹנַיִם</span> 𝔊 <a data-ref=\"Joshua 13:10\" href=\"/Joshua.13.10\">Jos 13:10</a>, <a data-ref=\"Joshua 13:11\" href=\"/Joshua.13.11\">11</a> <a data-ref=\"II Samuel 13:34\" href=\"/II_Samuel.13.34\">2 S 13:34</a> ver We Dr e <a data-ref=\"BDB, בֵּית חוֹרֹן\" href=\"/BDB,_בֵּית חוֹרֹן\", dir=\"rtl\">בֵּית חוֹרֹן</a>.",
       "source_blob_sha": "2474c913375764373d2e245b771b94daea04da26",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1340,8 +1340,8 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03481-03500.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "forma vocalizada após 'i.e. prob.' (חוֹרֹנֵן ou הוֹרֹנֵן) e capítulo de Josué (10 ou 13)",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 357: (i.e. prob. חוֹרֹנֵן); On חֹרֹנַיִם 𝔊 Jos 13:10.11 2 S 13:34",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1461,7 +1461,7 @@ window.ScripturaBDBHpt.batch035={
       "headword": "חָרַף",
       "ref": "BDB, חָרַף",
       "preview": "חָרַף: vituperar, afrontar; poético, desprezar, desdenhar.",
-      "html": "† I. <big><big>[<span dir=\"rtl\">חָרַף</span>]</big></big>  <strong>verbo: vituperar (</strong>hebraico pós-bíblico Pi. <em>idem;</em> aramaico <span dir=\"rtl\">חֲרַף</span> <em>idem</em>, <span dir=\"rtl\">ܚܰܪܶܦ</span> <em>afiar</em>, <span dir=\"rtl\">ܚܰܪܺܝܦ</span> <em>afiado, aguçado, agudo</em><strong>)</strong>;—<br><strong>Qal</strong>  imperfeito <span dir=\"rtl\">לֹא־יֶחֱרַף לְבָבִי מִיָּמָ֑י</span> <a data-ref=\"Job 27:6\" href=\"/Job.27.6\">Jb 27:6</a>; particípio com sufixo <span dir=\"rtl\">חֹרְפִי</span> <a data-ref=\"Psalms 119:42\" href=\"/Psalms.119.42\">ψ 119:42</a> <a data-ref=\"Proverbs 27:11\" href=\"/Proverbs.27.11\">Pr 27:11</a>; <span dir=\"rtl\">חוֹרְפֶיךָ</span> <a data-ref=\"Psalms 69:10\" href=\"/Psalms.69.10\">ψ 69:10</a>.<br><strong>Piel.</strong>  perfeito <span dir=\"rtl\">חֵרֵף</span> <a data-ref=\"Judges 5:18\" href=\"/Judges.5.18\">Ju 5:18</a> + 6 vezes; <span dir=\"rtl\">חֵרַפְתָּ</span> <a data-ref=\"Isaiah 37:23\" href=\"/Isaiah.37.23\">Is 37:23</a> + 4 vezes etc. + 10 vezes no perfeito; imperfeito <span dir=\"rtl\">יְחָרֵף</span> <a data-ref=\"II Samuel 21:21\" href=\"/II_Samuel.21.21\">2 S 21:21</a> <a data-ref=\"I Chronicles 20:7\" href=\"/I_Chronicles.20.7\">1 Ch 20:7</a>; <span dir=\"rtl\">וְחָ֫רֶף</span> <a data-ref=\"Psalms 74:10\" href=\"/Psalms.74.10\">ψ 74:10</a> + 2 vezes com sufixo; infinitivo <span dir=\"rtl\">לְחָרֵף</span> <a data-ref=\"Isaiah 37:4\" href=\"/Isaiah.37.4\">Is 37:4</a> + 5 vezes; <span dir=\"rtl\">בְּחָֽרְפָם</span> <a data-ref=\"II Samuel 23:9\" href=\"/II_Samuel.23.9\">2 S 23:9</a> (mas ver abaixo); particípio <span dir=\"rtl\">מְחָרֵף</span> <a data-ref=\"Psalms 44:17\" href=\"/Psalms.44.17\">ψ 44:17</a>;—<em>vituperar</em>,—propriamente <em>dizer palavras acerbas contra</em>,—<em>afrontar</em>, com acusativo <a data-ref=\"Judges 8:15\" href=\"/Judges.8.15\">Ju 8:15</a> <a data-ref=\"I Samuel 17:10\" href=\"/I_Samuel.17.10\">1 S 17:10</a>, <a data-ref=\"I Samuel 17:25\" href=\"/I_Samuel.17.25\">25</a>, <a data-ref=\"I Samuel 17:26\" href=\"/I_Samuel.17.26\">26</a>, <a data-ref=\"I Samuel 17:36\" href=\"/I_Samuel.17.36\">36</a>, <a data-ref=\"I Samuel 17:45\" href=\"/I_Samuel.17.45\">45</a> <a data-ref=\"II Samuel 21:21\" href=\"/II_Samuel.21.21\">2 S 21:21</a> + <a data-ref=\"I Chronicles 20:7\" href=\"/I_Chronicles.20.7\">1 Ch 20:7</a>; a Deus, por injustiça contra os pobres <a data-ref=\"Proverbs 14:31\" href=\"/Proverbs.14.31\">Pr 14:31</a>; <a data-ref=\"Proverbs 17:5\" href=\"/Proverbs.17.5\">17:5</a>; a Yahweh, por idolatria <a data-ref=\"Isaiah 65:7\" href=\"/Isaiah.65.7\">Is 65:7</a>; a Yahweh como Deus de Israel <a data-ref=\"II Kings 19:4\" href=\"/II_Kings.19.4\">2 K 19:4</a>, <a data-ref=\"II Kings 19:16\" href=\"/II_Kings.19.16\">16</a>, <a data-ref=\"II Kings 19:22\" href=\"/II_Kings.19.22\">22</a>, <a data-ref=\"II Kings 19:23\" href=\"/II_Kings.19.23\">23</a> = <a data-ref=\"Isaiah 37:4\" href=\"/Isaiah.37.4\">Is 37:4</a>, <a data-ref=\"Isaiah 37:17\" href=\"/Isaiah.37.17\">17</a>, <a data-ref=\"Isaiah 37:23\" href=\"/Isaiah.37.23\">23</a>, <a data-ref=\"Isaiah 37:24\" href=\"/Isaiah.37.24\">24</a> = <a data-ref=\"II Chronicles 32:17\" href=\"/II_Chronicles.32.17\">2 Ch 32:17</a> (com <span dir=\"rtl\">לְ</span>); com <span dir=\"rtl\">בְּ</span>, filisteus <a data-ref=\"II Samuel 23:9\" href=\"/II_Samuel.23.9\">2 S 23:9</a> TM (mas ler <span dir=\"rtl\">בְּפַס דַּמִּים</span> <em>em Pas-Damim</em>, nome próprio de lugar, como <a data-ref=\"I Chronicles 11:13\" href=\"/I_Chronicles.11.13\">1 Ch 11:13</a> We Dr); <em>vituperar</em>, <a data-ref=\"Nehemiah 6:13\" href=\"/Nehemiah.6.13\">Ne 6:13</a> <a data-ref=\"Psalms 42:11\" href=\"/Psalms.42.11\">ψ 42:11</a>; <a data-ref=\"Psalms 44:17\" href=\"/Psalms.44.17\">44:17</a>; <a data-ref=\"Psalms 55:13\" href=\"/Psalms.55.13\">55:13</a>; <a data-ref=\"Psalms 57:4\" href=\"/Psalms.57.4\">57:4</a>; <a data-ref=\"Psalms 74:10\" href=\"/Psalms.74.10\">74:10</a>, <a data-ref=\"Psalms 74:18\" href=\"/Psalms.74.18\">18</a>; <a data-ref=\"Psalms 79:12\" href=\"/Psalms.79.12\">79:12</a>; <a data-ref=\"Psalms 89:52\" href=\"/Psalms.89.52\">89:52</a><sup>(×2)</sup>; <a data-ref=\"Psalms 102:9\" href=\"/Psalms.102.9\">102:9</a> <a data-ref=\"Zephaniah 2:8\" href=\"/Zephaniah.2.8\">Zp 2:8</a>, <a data-ref=\"Zephaniah 2:10\" href=\"/Zephaniah.2.10\">10</a>; poético e figurado, <em>desprezar, desdenhar</em>, <span dir=\"rtl\">ח׳ נפשׁ למוּת</span> <a data-ref=\"Judges 5:18\" href=\"/Judges.5.18\">Ju 5:18</a>.",
+      "html": "† I. <big><big>[<span dir=\"rtl\">חָרַף</span>]</big></big>  <strong>verbo: vituperar (</strong>hebraico pós-bíblico Pi. <em>idem;</em> aramaico <span dir=\"rtl\">חֲרַף</span> <em>idem</em>, <span dir=\"rtl\">ܚܰܪܶܦ</span> <em>afiar</em>, <span dir=\"rtl\">ܚܰܪܺܝܦ</span> <em>afiado, aguçado, agudo</em><strong>)</strong>;—<br><strong>Qal</strong>  imperfeito <span dir=\"rtl\">לֹא־יֶחֱרַף לְבָבִי מִיָּמָ֑י</span> <a data-ref=\"Job 27:6\" href=\"/Job.27.6\">Jb 27:6</a>; particípio com sufixo <span dir=\"rtl\">חֹרְפִי</span> <a data-ref=\"Psalms 119:42\" href=\"/Psalms.119.42\">ψ 119:42</a> <a data-ref=\"Proverbs 27:11\" href=\"/Proverbs.27.11\">Pr 27:11</a>; <span dir=\"rtl\">חוֹרְפֶיךָ</span> <a data-ref=\"Psalms 69:10\" href=\"/Psalms.69.10\">ψ 69:10</a>.<br><strong>Piel.</strong>  perfeito <span dir=\"rtl\">חֵרֵף</span> <a data-ref=\"Judges 5:18\" href=\"/Judges.5.18\">Ju 5:18</a> + 6 vezes; <span dir=\"rtl\">חֵרַפְתָּ</span> <a data-ref=\"Isaiah 37:23\" href=\"/Isaiah.37.23\">Is 37:23</a> + 4 vezes etc. + 10 vezes no perfeito; imperfeito <span dir=\"rtl\">יְחָרֵף</span> <a data-ref=\"II Samuel 21:21\" href=\"/II_Samuel.21.21\">2 S 21:21</a> <a data-ref=\"I Chronicles 20:7\" href=\"/I_Chronicles.20.7\">1 Ch 20:7</a>; <span dir=\"rtl\">יְחָ֫רֶף</span> <a data-ref=\"Psalms 74:10\" href=\"/Psalms.74.10\">ψ 74:10</a> + 2 vezes com sufixo; infinitivo <span dir=\"rtl\">לְחָרֵף</span> <a data-ref=\"Isaiah 37:4\" href=\"/Isaiah.37.4\">Is 37:4</a> + 5 vezes; <span dir=\"rtl\">בְּחָֽרְפָם</span> <a data-ref=\"II Samuel 23:9\" href=\"/II_Samuel.23.9\">2 S 23:9</a> (mas ver abaixo); particípio <span dir=\"rtl\">מְחָרֵף</span> <a data-ref=\"Psalms 44:17\" href=\"/Psalms.44.17\">ψ 44:17</a>;—<em>vituperar</em>,—propriamente <em>dizer palavras acerbas contra</em>,—<em>afrontar</em>, com acusativo <a data-ref=\"Judges 8:15\" href=\"/Judges.8.15\">Ju 8:15</a> <a data-ref=\"I Samuel 17:10\" href=\"/I_Samuel.17.10\">1 S 17:10</a>, <a data-ref=\"I Samuel 17:25\" href=\"/I_Samuel.17.25\">25</a>, <a data-ref=\"I Samuel 17:26\" href=\"/I_Samuel.17.26\">26</a>, <a data-ref=\"I Samuel 17:36\" href=\"/I_Samuel.17.36\">36</a>, <a data-ref=\"I Samuel 17:45\" href=\"/I_Samuel.17.45\">45</a> <a data-ref=\"II Samuel 21:21\" href=\"/II_Samuel.21.21\">2 S 21:21</a> + <a data-ref=\"I Chronicles 20:7\" href=\"/I_Chronicles.20.7\">1 Ch 20:7</a>; a Deus, por injustiça contra os pobres <a data-ref=\"Proverbs 14:31\" href=\"/Proverbs.14.31\">Pr 14:31</a>; <a data-ref=\"Proverbs 17:5\" href=\"/Proverbs.17.5\">17:5</a>; a Yahweh, por idolatria <a data-ref=\"Isaiah 65:7\" href=\"/Isaiah.65.7\">Is 65:7</a>; a Yahweh como Deus de Israel <a data-ref=\"II Kings 19:4\" href=\"/II_Kings.19.4\">2 K 19:4</a>, <a data-ref=\"II Kings 19:16\" href=\"/II_Kings.19.16\">16</a>, <a data-ref=\"II Kings 19:22\" href=\"/II_Kings.19.22\">22</a>, <a data-ref=\"II Kings 19:23\" href=\"/II_Kings.19.23\">23</a> = <a data-ref=\"Isaiah 37:4\" href=\"/Isaiah.37.4\">Is 37:4</a>, <a data-ref=\"Isaiah 37:17\" href=\"/Isaiah.37.17\">17</a>, <a data-ref=\"Isaiah 37:23\" href=\"/Isaiah.37.23\">23</a>, <a data-ref=\"Isaiah 37:24\" href=\"/Isaiah.37.24\">24</a> = <a data-ref=\"II Chronicles 32:17\" href=\"/II_Chronicles.32.17\">2 Ch 32:17</a> (com <span dir=\"rtl\">לְ</span>); com <span dir=\"rtl\">בְּ</span>, filisteus <a data-ref=\"II Samuel 23:9\" href=\"/II_Samuel.23.9\">2 S 23:9</a> TM (mas ler <span dir=\"rtl\">בְּפַס דַּמִּים</span> <em>em Pas-Damim</em>, nome próprio de lugar, como <a data-ref=\"I Chronicles 11:13\" href=\"/I_Chronicles.11.13\">1 Ch 11:13</a> We Dr); <em>vituperar</em>, <a data-ref=\"Nehemiah 6:13\" href=\"/Nehemiah.6.13\">Ne 6:13</a> <a data-ref=\"Psalms 42:11\" href=\"/Psalms.42.11\">ψ 42:11</a>; <a data-ref=\"Psalms 44:17\" href=\"/Psalms.44.17\">44:17</a>; <a data-ref=\"Psalms 55:13\" href=\"/Psalms.55.13\">55:13</a>; <a data-ref=\"Psalms 57:4\" href=\"/Psalms.57.4\">57:4</a>; <a data-ref=\"Psalms 74:10\" href=\"/Psalms.74.10\">74:10</a>, <a data-ref=\"Psalms 74:18\" href=\"/Psalms.74.18\">18</a>; <a data-ref=\"Psalms 79:12\" href=\"/Psalms.79.12\">79:12</a>; <a data-ref=\"Psalms 89:52\" href=\"/Psalms.89.52\">89:52</a><sup>(×2)</sup>; <a data-ref=\"Psalms 102:9\" href=\"/Psalms.102.9\">102:9</a> <a data-ref=\"Zephaniah 2:8\" href=\"/Zephaniah.2.8\">Zp 2:8</a>, <a data-ref=\"Zephaniah 2:10\" href=\"/Zephaniah.2.10\">10</a>; poético e figurado, <em>desprezar, desdenhar</em>, <span dir=\"rtl\">ח׳ נפשׁ למוּת</span> <a data-ref=\"Judges 5:18\" href=\"/Judges.5.18\">Ju 5:18</a>.",
       "source_blob_sha": "2474c913375764373d2e245b771b94daea04da26",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1470,8 +1470,8 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03481-03500.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "forma do imperfeito Piel citada em Sl 74.10: יְחָרֶף em vez de וחרף",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 357: traz Impf. יְחָ֫רֶף ψ 74:10, com yod e shevá",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1574,8 +1574,8 @@ window.ScripturaBDBHpt.batch035={
       "ordinal": 3498,
       "headword": "הֲרִיפִי",
       "ref": "BDB, הֲרִיפִי",
-      "preview": "הֲרִיפִי: adjetivo gentílico.",
-      "html": "† <big><span dir=\"rtl\">הֲרִיפִי</span></big>  Qr, <span dir=\"rtl\">הרופי</span> Kt, <strong>adjetivo gentílico</strong> com artigo; <span dir=\"rtl\">שְׁפַטְיָהוּ הַח׳</span> <a data-ref=\"I Chronicles 12:6\" href=\"/I_Chronicles.12.6\">1 Ch 12:6</a> (Baer, v. <a data-ref=\"I Chronicles 12:5\" href=\"/I_Chronicles.12.5\">5</a> van d. H), 𝔊 Χαρα(ι)φ(ε)ι, A Αρουφι; talvez, se o Qr for correto, relacionado com <span dir=\"rtl\">חָרִף</span> <a data-ref=\"Nehemiah 7:23\" href=\"/Nehemiah.7.23\">Ne 7:24</a>.",
+      "preview": "חֲרִיפִי: adjetivo gentílico.",
+      "html": "† <span dir=\"rtl\">חֲרִיפִי</span>  Qr, <span dir=\"rtl\">חרופי</span> Kt, <strong>adjetivo gentílico</strong> com artigo; <span dir=\"rtl\">שְׁפַטְיָהוּ הַח׳</span> <a data-ref=\"I Chronicles 12:6\" href=\"/I_Chronicles.12.6\">1 Ch 12:6</a> (Baer, v. <a data-ref=\"I Chronicles 12:5\" href=\"/I_Chronicles.12.5\">5</a> van d. H), 𝔊 Χαρα(ι)φ(ε)ι, A Αρουφι; talvez, se o Qr for correto, relacionado com <span dir=\"rtl\">חָרִף</span> <a data-ref=\"Nehemiah 7:23\" href=\"/Nehemiah.7.23\">Ne 7:24</a>.",
       "source_blob_sha": "2474c913375764373d2e245b771b94daea04da26",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1584,8 +1584,8 @@ window.ScripturaBDBHpt.batch035={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "lema e ketiv: חֲרִיפִי e חרופי, em vez de הֲרִיפִי e הרופי",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 358: lema חֲרִיפִי Qr e חרופי Kt, ambos com het",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

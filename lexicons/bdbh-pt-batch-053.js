@@ -52,9 +52,9 @@ window.ScripturaBDBHpt.batch053={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05203.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "No Qal 2 b, sob מוֹת יָמוּת, ler a citação de Juízes entre Gn 20:7 e 2 S 12:14 (13:21, 22 ou só 13:22?).",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 560: O livro traz \"Ju 13^{21.22}\" entre Gn 20:7 (E) e 2 S 12:14; a citação dupla é do próprio BDB.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 5204,
@@ -557,7 +557,7 @@ window.ScripturaBDBHpt.batch053={
       "headword": "מָזוֹר⁴",
       "ref": "BDB, מָזוֹר⁴",
       "preview": "מָזוֹר⁴: rede (muito duvidoso).",
-      "html": "† II. <big><span dir=\"rtl\">מָזוֹר</span></big>  <strong>n.m.</strong> <a data-ref=\"Obadiah 1:7\" href=\"/Obadiah.1.7\">Ob 7</a> <span dir=\"rtl\">יָשִׂימוּ מ׳ תַּחְתֶּיךָ</span>, muito duvidoso, talvez <strong>rede</strong> (como algo <em>estendido</em>): 𝔊 (ἔνεδρα), 𝔊 𝔙 <em>emboscada</em> (? <span dir=\"rtl\">מָצוֹד</span> ou <span dir=\"rtl\">מְצוֹדָה</span> <em>rede</em>, Vollers<sup>ZAW 1884, 16</sup>; <span dir=\"rtl\">מָצוֹר</span> <em>cerco</em> Prince<sup>JBL xvi. 1897, 177</sup>), Aq Theod <em>grilhão, vínculo</em>, 𝔗 <span dir=\"rtl\">(תקלא)</span> <em>pedra de tropeço;</em> Gr <span dir=\"rtl\">מַכְמֹר</span>, <span dir=\"rtl\">מִכְמָר</span>; We Now deixam sem tradução; Dl<sup>Prol. 67</sup>, <sup>HWB 396</sup> compara o assírio <em>mazûru</em>, aparent. <em>uma haste com gancho de ferro</em>, mas improv.—i. <span dir=\"rtl\">מָזוֹר</span> v. sob III. <a data-ref=\"BDB, זוּר³\" href=\"/BDB,_זוּר³\", dir=\"rtl\">זוּר</a>, p. 267.",
+      "html": "† II. <big><span dir=\"rtl\">מָזוֹר</span></big>  <strong>n.m.</strong> <a data-ref=\"Obadiah 1:7\" href=\"/Obadiah.1.7\">Ob 7</a> <span dir=\"rtl\">יָשִׂימוּ מ׳ תַּחְתֶּיךָ</span>, muito duvidoso, talvez <strong>rede</strong> (como algo <em>estendido</em>): 𝔊 (ἔνεδρα), 𝔖 𝔙 <em>emboscada</em> (? <span dir=\"rtl\">מָצוֹד</span> ou <span dir=\"rtl\">מְצוֹדָה</span> <em>rede</em>, Vollers<sup>ZAW 1884, 16</sup>; <span dir=\"rtl\">מָצוֹר</span> <em>cerco</em> Prince<sup>JBL xvi. 1897, 177</sup>), Aq Theod <em>grilhão, vínculo</em>, 𝔗 <span dir=\"rtl\">(תקלא)</span> <em>pedra de tropeço;</em> Gr <span dir=\"rtl\">מַכְמֹר</span>, <span dir=\"rtl\">מִכְמָר</span>; We Now deixam sem tradução; Dl<sup>Prol. 67</sup>, <sup>HWB 396</sup> compara o assírio <em>mazûru</em>, aparent. <em>uma haste com gancho de ferro</em>, mas improv.—i. <span dir=\"rtl\">מָזוֹר</span> v. sob III. <a data-ref=\"BDB, זוּר³\" href=\"/BDB,_זוּר³\", dir=\"rtl\">זוּר</a>, p. 267.",
       "source_blob_sha": "c878444117c892dc660aa5889dd3db9d7f926f2d",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -566,8 +566,8 @@ window.ScripturaBDBHpt.batch053={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05221-05240.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "qual sigla está antes de 𝔙 em '𝔊 (ἔνεδρα), 𝔊 𝔙 ambush' (𝔖?)",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 561: O livro traz \"𝔊 (ἔνεδρα), 𝔖 𝔙 ambush\".",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -590,11 +590,11 @@ window.ScripturaBDBHpt.batch053={
       "ordinal": 5237,
       "headword": "מַזָּלוֹת²",
       "ref": "BDB, מַזָּלוֹת²",
-      "html": "† <big><span dir=\"rtl\">מַזָּלוֹת</span></big>  <strong>n.</strong>[<strong>f.</strong>]<strong>pl.</strong> prob. = <span dir=\"rtl\">מַזָּלוֹת</span> v. o mesmo acima (sobre <span dir=\"rtl\">ר</span> = <span dir=\"rtl\">ל</span> v. W<sup>SG 67</sup>, contudo também Nö<sup>ZMG xl. 1886, 185</sup>) somente <span dir=\"rtl\">הֲתֹצִיא מ׳ בְּעִתּוֹ</span> <a data-ref=\"Job 38:32\" href=\"/Job.38.32\">Jb 38:32</a>, onde é tratado como m.s., e talvez entendido de alguma estrela ou constelação específica. 𝔊 μαζουρωθ.",
+      "html": "† <span dir=\"rtl\">מַזָּרוֹת</span>  <strong>n.</strong>[<strong>f.</strong>]<strong>pl.</strong> prob. = <span dir=\"rtl\">מַזָּלוֹת</span> v. o mesmo acima (sobre <span dir=\"rtl\">ר</span> = <span dir=\"rtl\">ל</span> v. W<sup>SG 67</sup>, contudo também Nö<sup>ZMG xl. 1886, 185</sup>) somente <span dir=\"rtl\">הֲתֹצִיא מ׳ בְּעִתּוֹ</span> <a data-ref=\"Job 38:32\" href=\"/Job.38.32\">Jb 38:32</a>, onde é tratado como m.s., e talvez entendido de alguma estrela ou constelação específica. 𝔊 μαζουρωθ.",
       "source_blob_sha": "c878444117c892dc660aa5889dd3db9d7f926f2d",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "מַזָּלוֹת (em Jó 38:32, מַזָּרוֹת), subst. fem. pl.; prov. = מַזָּלוֹת, constelações; talvez uma estrela ou constelação específica",
+      "preview": "מַזָּרוֹת (Jó 38:32), subst. fem. pl.; prov. = מַזָּלוֹת, constelações; talvez uma estrela ou constelação específica",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -602,8 +602,8 @@ window.ScripturaBDBHpt.batch053={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05237.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ler o lema do verbete de Jb 38:32: מַזָּרוֹת (com ר) em vez de מַזָּלוֹת?",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 561: O lema impresso é מַזָּרוֹת, com ר: \"prob. = מַזָּלוֹת q.v. supr. (on ר = ל ...)\".",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

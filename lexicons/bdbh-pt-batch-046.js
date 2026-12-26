@@ -69,8 +69,8 @@ window.ScripturaBDBHpt.batch046={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04501-04520-PARCIAL.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Verbete כִּלְיָה: conferir a forma siríaca impressa (ܟܽܘܠܢܳܐ ou ܟܽܘܠܝܳܐ)."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 480: ܟܽܘܠܢܳܐ: o dente antes do alaf tem a altura do nun do mesmo tipo (cf. p. 509), não do yod"
     },
     {
       "ordinal": 4505,
@@ -379,8 +379,8 @@ window.ScripturaBDBHpt.batch046={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04521-04540.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Verbete כָּלַם, Hiph. Pf.: ler a análise antes de הֶכְלַמְנוּם (1 S 25:7), «3 mpl. sf.» ou «1 pl. sf.»."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 483: '3 mpl. sf. הֶכְלַמְנוּם (Ges § 53, 3 R. 6) 1 S 25:7'"
     },
     {
       "ordinal": 4524,
@@ -878,9 +878,9 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-04554-traducao.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Acepção 1a: qual citação vem entre Pr 6:29 e 2 S 16:23, onde a fonte digital traz 8:13.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 485: 1 a: 'Pr 6:29 8:13 2 S 16:23'",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4555,
@@ -1127,7 +1127,7 @@ window.ScripturaBDBHpt.batch046={
       "headword": "כֵּן⁷",
       "ref": "BDB, כֵּן⁷",
       "preview": "כֵּן⁷: significado duvidoso: mosquito, enxame de mosquitos ou piolhos.",
-      "html": "† IV. <big><span dir=\"rtl\">כֵּן</span></big>  (?), <span dir=\"rtl\">כִּנִּם</span>, <span dir=\"rtl\">כִּנָּם</span> <strong>subst.</strong>[<strong>m.</strong>], significado duvidoso; ou <strong>mosquito, mosquitos, enxame de mosquitos (</strong>assim 𝔊 𝔙 Fílon<sup>Vita Mos. i</sup>, p. 97, Orígenes<sup>Hom 4, 6 in Ex.</sup>, e a maioria dos modernos<strong>)</strong>, ou [<strong>piolho</strong>,] <strong>piolhos (</strong>assim 𝔖 𝔗 Jos<sup>Ant. ii, 14, 13</sup> Boch<sup>Hieroz. II, ii, 572 f.</sup>, como hebraico pós-bíblico <span dir=\"rtl\">כִּנָּה</span>, pl. <span dir=\"rtl\">כִּנִּים</span> = <em>larvas</em>, e especialmente <em>piolhos</em><strong>)</strong>—abs. talvez <span dir=\"rtl\">כֵּן</span> <a data-ref=\"Isaiah 51:6\" href=\"/Isaiah.51.6\">Is 51:6</a> (v. abaixo); pl. <span dir=\"rtl\">כִּנִּים</span> <a data-ref=\"Exodus 8:13\" href=\"/Exodus.8.13\">Ex 8:13</a>, <a data-ref=\"Exodus 8:14\" href=\"/Exodus.8.14\">14</a> <a data-ref=\"Psalms 105:31\" href=\"/Psalms.105.31\">ψ 105:31</a>, <span dir=\"rtl\">כִּנִּם</span> <a data-ref=\"Exodus 8:12\" href=\"/Exodus.8.12\">Ex 8:12</a>; <a data-ref=\"Exodus 8:13\" href=\"/Exodus.8.13\">Ex 8:13</a>, <a data-ref=\"Exodus 8:14\" href=\"/Exodus.8.14\">14</a> tem, também, <span dir=\"rtl\">כִּנָּם</span> provavelmente mero expediente massorético por <span dir=\"rtl\">כִּנִּם</span> (cf. Di), por causa do precedente <span dir=\"rtl\">וַתְּהִי</span> (sobre o qual v. Ges<sup>§ 145. 4</sup> Da<sup>Synt. § 116</sup>); Sam. tem <span dir=\"rtl\">כנים</span> em todo o texto:—da praga egípcia <a data-ref=\"Exodus 8:12\" href=\"/Exodus.8.12\">Ex 8:12</a>, <a data-ref=\"Exodus 8:13\" href=\"/Exodus.8.13\">13</a><sup>(×2)</sup>, <a data-ref=\"Exodus 8:14\" href=\"/Exodus.8.14\">14</a><sup>(×2)</sup> (todos P), daí <a data-ref=\"Psalms 105:31\" href=\"/Psalms.105.31\">ψ 105:31</a>; <span dir=\"rtl\">כְּמוֹ־כֵן יְמוּתוּן</span> <a data-ref=\"Isaiah 51:6\" href=\"/Isaiah.51.6\">Is 51:6</a> <em>como um enxame de mosquitos</em> (?) <em>morrerão</em> (cf. Di Du; Weir Che leem <span dir=\"rtl\">כנים</span>, cf. Buhl<sup>p. 355</sup>; > Brd De <em>assim). Nota</em>.—Nö<sup>M 54</sup> Ba<sup>NB § 15, ES 53</sup> Buhl<sup>Ges HWB ed. 12</sup> relacionam etimologicamente esta palavra com aramaico <span dir=\"rtl\">כלמתא</span> <em>bichos parasitas</em>, Ba e Buhl também com assírio <em>kalmatu</em>, <em>id.</em> [Dl<sup>HWB 333</sup>], e mesmo com aramaico <span dir=\"rtl\">קלמתא</span>, <span dir=\"rtl\">ܩܰܠܡܬܳܐ</span>, árabe <span dir=\"rtl\">قَمْلٌ</span>, etc., etiópico ቍማl <em>piolho;</em> mas essas relações, assim como a com o hebraico pós-bíblico <span dir=\"rtl\">כְּנִימָה</span>, todas envolvendo a radical מ, são muito improváveis.",
+      "html": "† IV. <big><span dir=\"rtl\">כֵּן</span></big>  (?), <span dir=\"rtl\">כִּנִּם</span>, <span dir=\"rtl\">כִּנָּם</span> <strong>subst.</strong>[<strong>m.</strong>], significado duvidoso; ou <strong>mosquito, mosquitos, enxame de mosquitos (</strong>assim 𝔊 𝔙 Fílon<sup>Vita Mos. i</sup>, p. 97, Orígenes<sup>Hom 4, 6 in Ex.</sup>, e a maioria dos modernos<strong>)</strong>, ou [<strong>piolho</strong>,] <strong>piolhos (</strong>assim 𝔖 𝔗 Jos<sup>Ant. ii, 14, 13</sup> Boch<sup>Hieroz. II, ii, 572 f.</sup>, como hebraico pós-bíblico <span dir=\"rtl\">כִּנָּה</span>, pl. <span dir=\"rtl\">כִּנִּים</span> = <em>larvas</em>, e especialmente <em>piolhos</em><strong>)</strong>—abs. talvez <span dir=\"rtl\">כֵּן</span> <a data-ref=\"Isaiah 51:6\" href=\"/Isaiah.51.6\">Is 51:6</a> (v. abaixo); pl. <span dir=\"rtl\">כִּנִּים</span> <a data-ref=\"Exodus 8:13\" href=\"/Exodus.8.13\">Ex 8:13</a>, <a data-ref=\"Exodus 8:14\" href=\"/Exodus.8.14\">14</a> <a data-ref=\"Psalms 105:31\" href=\"/Psalms.105.31\">ψ 105:31</a>, <span dir=\"rtl\">כִּנִּם</span> <a data-ref=\"Exodus 8:12\" href=\"/Exodus.8.12\">Ex 8:12</a>; <a data-ref=\"Exodus 8:13\" href=\"/Exodus.8.13\">Ex 8:13</a>, <a data-ref=\"Exodus 8:14\" href=\"/Exodus.8.14\">14</a> tem, também, <span dir=\"rtl\">כִּנָּם</span> provavelmente mero expediente massorético por <span dir=\"rtl\">כִּנִּם</span> (cf. Di), por causa do precedente <span dir=\"rtl\">וַתְּהִי</span> (sobre o qual v. Ges<sup>§ 145. 4</sup> Da<sup>Synt. § 116</sup>); Sam. tem <span dir=\"rtl\">כנים</span> em todo o texto:—da praga egípcia <a data-ref=\"Exodus 8:12\" href=\"/Exodus.8.12\">Ex 8:12</a>, <a data-ref=\"Exodus 8:13\" href=\"/Exodus.8.13\">13</a><sup>(×2)</sup>, <a data-ref=\"Exodus 8:14\" href=\"/Exodus.8.14\">14</a><sup>(×2)</sup> (todos P), daí <a data-ref=\"Psalms 105:31\" href=\"/Psalms.105.31\">ψ 105:31</a>; <span dir=\"rtl\">כְּמוֹ־כֵן יְמוּתוּן</span> <a data-ref=\"Isaiah 51:6\" href=\"/Isaiah.51.6\">Is 51:6</a> <em>como um enxame de mosquitos</em> (?) <em>morrerão</em> (cf. Di Du; Weir Che leem <span dir=\"rtl\">כנים</span>, cf. Buhl<sup>p. 355</sup>; > Brd De <em>assim). Nota</em>.—Nö<sup>M 54</sup> Ba<sup>NB § 15, ES 53</sup> Buhl<sup>Ges HWB ed. 12</sup> relacionam etimologicamente esta palavra com aramaico <span dir=\"rtl\">כלמתא</span> <em>bichos parasitas</em>, Ba e Buhl também com assírio <em>kalmatu</em>, <em>id.</em> [Dl<sup>HWB 333</sup>], e mesmo com aramaico <span dir=\"rtl\">קלמתא</span>, <span dir=\"rtl\">ܩܰܠܡܬܳܐ</span>, árabe <span dir=\"rtl\">قَمْلٌ</span>, etc., etiópico ቍማል <em>piolho;</em> mas essas relações, assim como a com o hebraico pós-bíblico <span dir=\"rtl\">כְּנִימָה</span>, todas envolvendo a radical מ, são muito improváveis.",
       "source_blob_sha": "06881b5ae79122e2f7e097608fef2c32cf009675",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1136,8 +1136,8 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04561-04580.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "A última letra da palavra etíope para \"piolho\" (ቍማl na fonte digital).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 488: 'Eth. ቍማል louse'",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1385,7 +1385,7 @@ window.ScripturaBDBHpt.batch046={
       "headword": "כִּנֶּ֫רֶת",
       "ref": "BDB, כִּנֶּ֫רֶת",
       "preview": "כִּנֶּ֫רֶת: Quinerete; cidade e lago na Galileia.",
-      "html": "† <big><span dir=\"rtl\">כִּנֶּ֫רֶת</span>, <span dir=\"rtl\">כִּֽנֲֿרוֹת</span></big>  <strong>n. pr. loc.</strong> na Galileia (Naftali), <span dir=\"rtl\">כִּנֶּרֶת</span> <a data-ref=\"Deuteronomy 3:17\" href=\"/Deuteronomy.3.17\">Dt 3:17</a> <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a> <a data-ref=\"Numbers 34:11\" href=\"/Numbers.34.11\">Nu 34:11</a>; <span dir=\"rtl\">כִּנָּ֑רֶת</span> <a data-ref=\"Joshua 19:35\" href=\"/Joshua.19.35\">Jos 19:35</a>; <span dir=\"rtl\">כִּֽנֲֿרוֹת</span> (assim Baer; <span dir=\"rtl\">כִּֽנֲֿרוֹת</span> Norzi) <a data-ref=\"Joshua 11:2\" href=\"/Joshua.11.2\">Jos 11:2</a>; <a data-ref=\"Joshua 12:3\" href=\"/Joshua.12.3\">12:3</a> <a data-ref=\"I Kings 15:20\" href=\"/I_Kings.15.20\">1 K 15:20</a>;—<br><strong>1.</strong>  uma cidade <a data-ref=\"Joshua 19:35\" href=\"/Joshua.19.35\">Jos 19:35</a> (P; 𝔊 B Κενερεθ, A Χενεροθ, 𝔊L Χενερεθ, como sempre exceto <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a>), assim provavelmente <a data-ref=\"Joshua 11:2\" href=\"/Joshua.11.2\">11:2</a> (D?; B Κενερωθ, A Χενερεθθι), <a data-ref=\"Deuteronomy 3:17\" href=\"/Deuteronomy.3.17\">Dt 3:17</a> (B Μαχαναρεθ;—Μαχ- = <span dir=\"rtl\">מִכּ׳</span>).<br><strong>2.</strong>  <span dir=\"rtl\">יָם־כִּנֶּרֶת</span>, lago perto da cidade, <a data-ref=\"Numbers 34:11\" href=\"/Numbers.34.11\">Nu 34:11</a> (P; 𝔊B Χεναρα, A Χενερεθ), <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a> (P; 𝔊B Χενερεθ; A 𝔊L Χενερωθ), <span dir=\"rtl\">יָם כִּֽנֲֿרוֹת</span> <a data-ref=\"Joshua 12:3\" href=\"/Joshua.12.3\">Jos 12:3</a> (D; 𝔊B Χενερεθ; A Χεννερεθ); <span dir=\"rtl\">כָּל־כִּֽנֲֿרוֹת</span> <a data-ref=\"I Kings 15:20\" href=\"/I_Kings.15.20\">1 K 15:20</a> = todo o território em torno da cidade e do lago, cf. πᾶσαν τὴν γῆν Χενερεθ 𝔊L,—𝔗 tem <span dir=\"rtl\">גִּינֵסַר</span>, <span dir=\"rtl\">גְּנֵיסַר</span>, <span dir=\"rtl\">גִּנֹּסַר</span>, cf. τὸ ὕδωρ τοῦ Γεννησαρ 1 Makk. 11:67; Γεννησαρετ Mk 6:53 Mt 14:34 Lu 5:1; relação etimológica com <span dir=\"rtl\">כִּנֶּרֶת</span> contestada por GASm<sup>Geogr. 443 n.</sup> Buhl<sup>Geogr. 113 n.</sup>—Sobre o lago e região circundante v. GASm<sup>Geogr. ch. xxi.</sup> Bd<sup>Pal. 254</sup> Buhl<sup>Geogr. 113 f. 225</sup> Furrer<sup>ZPV. 1879 (ii.), 52–74</sup> Frei <sup>ib. 1886 (ix.), 81–145</sup> van Kasteren<sup>ib. 1888 (xi.), 212–248</sup>.",
+      "html": "† <big><span dir=\"rtl\">כִּנֶּ֫רֶת</span>, <span dir=\"rtl\">כִּֽנֲֿרוֹת</span></big>  <strong>n. pr. loc.</strong> na Galileia (Naftali), <span dir=\"rtl\">כִּנֶּרֶת</span> <a data-ref=\"Deuteronomy 3:17\" href=\"/Deuteronomy.3.17\">Dt 3:17</a> <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a> <a data-ref=\"Numbers 34:11\" href=\"/Numbers.34.11\">Nu 34:11</a>; <span dir=\"rtl\">כִּנָּ֑רֶת</span> <a data-ref=\"Joshua 19:35\" href=\"/Joshua.19.35\">Jos 19:35</a>; <span dir=\"rtl\">כִּֽנֲֿרוֹת</span> (assim Baer; <span dir=\"rtl\">כִּֽנְרוֹת</span> Norzi) <a data-ref=\"Joshua 11:2\" href=\"/Joshua.11.2\">Jos 11:2</a>; <a data-ref=\"Joshua 12:3\" href=\"/Joshua.12.3\">12:3</a> <a data-ref=\"I Kings 15:20\" href=\"/I_Kings.15.20\">1 K 15:20</a>;—<br><strong>1.</strong>  uma cidade <a data-ref=\"Joshua 19:35\" href=\"/Joshua.19.35\">Jos 19:35</a> (P; 𝔊 B Κενερεθ, A Χενεροθ, 𝔊L Χενερεθ, como sempre exceto <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a>), assim provavelmente <a data-ref=\"Joshua 11:2\" href=\"/Joshua.11.2\">11:2</a> (D?; B Κενερωθ, A Χενερεθθι), <a data-ref=\"Deuteronomy 3:17\" href=\"/Deuteronomy.3.17\">Dt 3:17</a> (B Μαχαναρεθ;—Μαχ- = <span dir=\"rtl\">מִכּ׳</span>).<br><strong>2.</strong>  <span dir=\"rtl\">יָם־כִּנֶּרֶת</span>, lago perto da cidade, <a data-ref=\"Numbers 34:11\" href=\"/Numbers.34.11\">Nu 34:11</a> (P; 𝔊B Χεναρα, A Χενερεθ), <a data-ref=\"Joshua 13:27\" href=\"/Joshua.13.27\">Jos 13:27</a> (P; 𝔊B Χενερεθ; A 𝔊L Χενερωθ), <span dir=\"rtl\">יָם כִּֽנֲֿרוֹת</span> <a data-ref=\"Joshua 12:3\" href=\"/Joshua.12.3\">Jos 12:3</a> (D; 𝔊B Χενερεθ; A Χεννερεθ); <span dir=\"rtl\">כָּל־כִּֽנֲֿרוֹת</span> <a data-ref=\"I Kings 15:20\" href=\"/I_Kings.15.20\">1 K 15:20</a> = todo o território em torno da cidade e do lago, cf. πᾶσαν τὴν γῆν Χενερεθ 𝔊L,—𝔗 tem <span dir=\"rtl\">גִּינֵסַר</span>, <span dir=\"rtl\">גְּנֵיסַר</span>, <span dir=\"rtl\">גִּנֹּסַר</span>, cf. τὸ ὕδωρ τοῦ Γεννησαρ 1 Makk. 11:67; Γεννησαρετ Mk 6:53 Mt 14:34 Lu 5:1; relação etimológica com <span dir=\"rtl\">כִּנֶּרֶת</span> contestada por GASm<sup>Geogr. 443 n.</sup> Buhl<sup>Geogr. 113 n.</sup>—Sobre o lago e região circundante v. GASm<sup>Geogr. ch. xxi.</sup> Bd<sup>Pal. 254</sup> Buhl<sup>Geogr. 113 f. 225</sup> Furrer<sup>ZPV. 1879 (ii.), 52–74</sup> Frei <sup>ib. 1886 (ix.), 81–145</sup> van Kasteren<sup>ib. 1888 (xi.), 212–248</sup>.",
       "source_blob_sha": "06881b5ae79122e2f7e097608fef2c32cf009675",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1394,8 +1394,8 @@ window.ScripturaBDBHpt.batch046={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04581-04600-PARCIAL.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "vocalização exata de כנרות em Baer e em Norzi, idênticas na fonte digital",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 490: Baer: nun com hatef-patah e rafe; Norzi: כִּֽנְרוֹת, com xevá e sem rafe",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

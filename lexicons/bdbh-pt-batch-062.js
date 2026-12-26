@@ -8,11 +8,11 @@ window.ScripturaBDBHpt.batch062={
       "ordinal": 6101,
       "headword": "נָדָן",
       "ref": "BDB, נָדָן",
-      "html": "† I. <big>[<span dir=\"rtl\">נָדָן</span>, <span dir=\"rtl\">נֶ֫דֶן</span>, <span dir=\"rtl\">נֹ֫דֶן</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "html": "† I. <big>[<span dir=\"rtl\">נָדָן</span>, <span dir=\"rtl\">נֶ֫דֶן</span>, <span dir=\"rtl\">נֹ֫דֶן</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>presente, dádiva</strong> <strong>(</strong>provavelmente empréstimo do assírio, cf. assírio <em>nudnu</em>, <em>dote</em> Dl<sup>HWB 4[5]1</sup>, √ <em>nadânu</em> = <span dir=\"rtl\">נתן</span>, Dl<sup>Baer Ezech. xiv</sup><strong>)</strong>;—<span dir=\"rtl\">נְדָנַיִךְ</span> <a data-bdbh-impresso=\"1\" data-ref=\"Ezekiel 16:33\" href=\"/Ezekiel.16.33\">Ez 16:33</a>, de suborno dado por prostituta (‖ <span dir=\"rtl\">נֶ֑דֶה</span>), metáf. de Jerusalém.",
       "source_blob_sha": "d339138799d1a6689472ed35574011c917502809",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "I. [נָדָן, נֶ֫דֶן, נֹ֫דֶן]: substantivo [masculino]; fonte digital truncada, sem as acepções",
+      "preview": "I. [נָדָן, נֶ֫דֶן, נֹ֫דֶן], subst. [masc.]: presente, dádiva; em Ez 16:33, suborno dado por prostituta, metáfora de Jerusalém",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -20,9 +20,9 @@ window.ScripturaBDBHpt.batch062={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
       "translation_note": "fonte truncada",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "copiar o artigo I. נָדָן inteiro: fecho da classe, glosa, formas e citações",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 623: Artigo completo na p. 623, col. direita: gift; sf. נְדָנַיִךְ Ez 16:33. O algarismo do meio de \"HWB 451\" está gasto na imagem.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6102,
@@ -574,19 +574,19 @@ window.ScripturaBDBHpt.batch062={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06121-06140.md",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "no Hiph., ver se o TM substituído em Sl 59:12 é הניעמו ou הורידמו",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 626: O livro traz \"so rd. for MT הורידמו 𝔖 Lag Dr\" em Sl 59:12.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 6136,
       "headword": "נוֹד",
       "ref": "BDB, נוֹד",
-      "html": "† I. <big>[<span dir=\"rtl\">נוֹד</span>, <span dir=\"rtl\">נֹד</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>",
+      "html": "† I. <big>[<span dir=\"rtl\">נוֹד</span>, <span dir=\"rtl\">נֹד</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>vagueação</strong> de fugitivo sem rumo;—somente suf. <span dir=\"rtl\">נֹדִי</span> <a data-bdbh-impresso=\"1\" data-ref=\"Psalms 56:9\" href=\"/Psalms.56.9\">ψ 56:9</a> <em>minha vagueação</em> (jogo de palavras com <span dir=\"rtl\">נֹאדֶ֑ךָ</span> v.<sup>b</sup>).",
       "source_blob_sha": "d339138799d1a6689472ed35574011c917502809",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "I. [נוֹד, נֹד]: substantivo [masculino]; fonte digital truncada, sem as acepções",
+      "preview": "I. [נוֹד, נֹד], subst. [masc.]: vagueação de fugitivo sem rumo; somente נֹדִי, \"minha vagueação\" (Sl 56:9)",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "BLOQUEADA",
       "publication_status": "PREPARADO",
@@ -594,9 +594,9 @@ window.ScripturaBDBHpt.batch062={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T007",
       "translation_note": "fonte truncada",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "copiar o artigo I. נוֹד, נֹד inteiro: fecho da classe, glosa, formas e citações",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 627: Artigo completo na p. 627, col. esquerda: wandering of aimless fugitive; only sf. נֹדִי ψ 56:9.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6137,
@@ -912,7 +912,7 @@ window.ScripturaBDBHpt.batch062={
       "ordinal": 6156,
       "headword": "הֲנָחָה²",
       "ref": "BDB, הֲנָחָה²",
-      "html": "† <big><span dir=\"rtl\">הֲנָחָה</span></big>  <strong>n.f. concessão de repouso</strong>, i.e. talvez <strong>celebração de feriado (</strong>cf. <span dir=\"rtl\">נוח</span> <strong>Hiph. A;)</strong> propriamente Inf., Sta<sup>§ 621 c</sup> Ba<sup>NB 90</sup>, cf. Kö<sup>ii. 1, 402</sup>;—<span dir=\"rtl\">וַה׳ לַמְּדִינוֹת עָשָׂה</span> <a data-ref=\"Esther 2:18\" href=\"/Esther.2.18\">Est 2:18</a> <em>e ele instituiu um feriado para as províncias</em>, 𝔙 <em>requies;</em> mas 𝔊 ἄφεσις, donde outros <em>isenção</em> de tributos, ou <em>anistia</em>.",
+      "html": "† <big><span dir=\"rtl\">הֲנָחָה</span></big>  <strong>n.f. concessão de repouso</strong>, i.e. talvez <strong>celebração de feriado (</strong>cf. <span dir=\"rtl\">נוח</span> <strong>Hiph. A;</strong> propriamente Inf., Sta<sup>§ 621 c</sup> Ba<sup>NB 90</sup>, cf. Kö<sup>ii. 1, 402</sup><strong>)</strong>;—<span dir=\"rtl\">וַה׳ לַמְּדִינוֹת עָשָׂה</span> <a data-ref=\"Esther 2:18\" href=\"/Esther.2.18\">Est 2:18</a> <em>e ele instituiu um feriado para as províncias</em>, 𝔙 <em>requies;</em> mas 𝔊 ἄφεσις, donde outros <em>isenção</em> de tributos, ou <em>anistia</em>.",
       "source_blob_sha": "d339138799d1a6689472ed35574011c917502809",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -924,8 +924,8 @@ window.ScripturaBDBHpt.batch062={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a palavra hebraica impressa em lugar de «jwn» antes de Hiph. A (provavelmente נוח).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 629: O livro traz \"(cf. נוח Hiph. A; prop. Inf., Sta Ba, cf. Kö ii. 1, 402);—\".",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1300,9 +1300,9 @@ window.ScripturaBDBHpt.batch062={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06161-06180.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "em נוּעַ, Qal, Pt.: forma e citação impressas entre נָע Gn 4:12, 14 e נָעוֹת 1 S 1:13",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 631: O livro traz \"Pt. נָע Gn 4:12.14; נָעִים Pr 22:19; נָעוֹת 1 S 1:13\".",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 6180,

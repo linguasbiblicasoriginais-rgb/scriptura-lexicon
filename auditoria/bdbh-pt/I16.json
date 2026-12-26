@@ -1,0 +1,382 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I16",
+   "quando": "2026-12-26T02:21:52+00:00",
+   "resultado": {
+    "C": 12,
+    "A": 4
+   },
+   "artigos": [
+    {
+     "o": 6427,
+     "r": "C",
+     "nota": "lema corrigido para תַּפּוּחַ",
+     "escaner": {
+      "pagina": 656,
+      "leitura": "o lema III é תַּפּוּחַ, com ḥet final",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "† III. תַּפּוּדַן",
+       "para": "† III. תַּפּוּחַ",
+       "por": "forma do livro impresso"
+      }
+     ],
+     "fonte": [
+      "lema תַּפּוּדַן na fonte digital; o livro traz תַּפּוּחַ"
+     ],
+     "resumo": "תַּפּוּחַ (III): nome próprio de lugar; 1. na planície de Judá; 2. na fronteira entre Efraim e Manassés",
+     "fonte_sha": "5c86f517816f47a8",
+     "pt_antes": "8d3fb5212e5b3d66",
+     "pt_depois": "1d724839ac759969",
+     "links": 7
+    },
+    {
+     "o": 6443,
+     "r": "C",
+     "nota": "primeiro substantivo árabe com sukun",
+     "escaner": {
+      "pagina": 659,
+      "leitura": "o primeiro substantivo (alma) é نَفْسٌ, com sukun; o segundo (sopro) é نَفَسٌ",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "cf. árabe نَفَسٌ <i>alma, vida, pessoa, ser vivente, sangue, desejo</i>",
+       "para": "cf. árabe نَفْسٌ <i>alma, vida, pessoa, ser vivente, sangue, desejo</i>",
+       "por": "vocalização do livro impresso"
+      }
+     ],
+     "fonte": [
+      "نَفَسٌ 'soul' na fonte digital; o livro traz نَفْسٌ"
+     ],
+     "resumo": "נפשׁ: raiz de נֶפֶשׁ; cf. árabe نَفْسٌ alma, vida, pessoa; assírio napištu, vida; nos cognatos, também lápide sepulcral",
+     "fonte_sha": "a2c6d82a40bbc261",
+     "pt_antes": "333e5913b8a62685",
+     "pt_depois": "6dcbda644b49e4df",
+     "links": 2
+    },
+    {
+     "o": 6444,
+     "r": "A",
+     "nota": "Sl 25.13 com negação e Jó 27.3 confirmados no livro",
+     "escaner": {
+      "pagina": 660,
+      "leitura": "4 a (3) traz 'he will not dwell in good circumstances' (Sl 25:13); 3 b, na p. 659, traz Jb 27:3",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz 'not' na glosa de Sl 25:13, sem negação no hebraico citado"
+     ],
+     "fonte_sha": "41eb5511f30b2326",
+     "pt_antes": "504a519da0c0d96d",
+     "pt_depois": "504a519da0c0d96d",
+     "links": 515
+    },
+    {
+     "o": 6477,
+     "r": "A",
+     "nota": "remissão a Driver sobre 1 S 26:2 confirmada",
+     "escaner": {
+      "pagina": 664,
+      "leitura": "depois de 'irretrievably' vem 'v. Dr' com '1 S 26, 2' sobrescrito, isto é, a nota de Driver a esse versículo",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "258554e55db7d1c0",
+     "pt_antes": "33b3cb91bb81521b",
+     "pt_depois": "33b3cb91bb81521b",
+     "links": 104
+    },
+    {
+     "o": 6515,
+     "r": "A",
+     "nota": "חשׁיב está no próprio livro",
+     "escaner": {
+      "pagina": 668,
+      "leitura": "o livro traz חשׁיב נ׳, com ḥet, em Dt 32:41.43",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz חשׁיב, provável erro por השׁיב"
+     ],
+     "fonte_sha": "4c2df8b2ee7769c7",
+     "pt_antes": "6e8bdacbdad3ccf7",
+     "pt_depois": "6e8bdacbdad3ccf7",
+     "links": 20
+    },
+    {
+     "o": 6526,
+     "r": "C",
+     "nota": "glosa árabe: strike in, carve",
+     "escaner": {
+      "pagina": 669,
+      "leitura": "a glosa de نَقَشَ é 'strike in, carve, etc.', com vírgula",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "نَقَشَ <i>gravar, entalhar</i>",
+       "para": "نَقَشَ <i>cravar, entalhar</i>",
+       "por": "o livro traz 'strike in, carve'"
+      }
+     ],
+     "fonte": [
+      "'strike in carve' na fonte digital; o livro traz 'strike in, carve'"
+     ],
+     "fonte_sha": "cee49dd84aadc382",
+     "pt_antes": "1fee5f451b34bc80",
+     "pt_depois": "46a014c0ee716b7b",
+     "links": 7
+    },
+    {
+     "o": 6533,
+     "r": "C",
+     "nota": "TM com shin; קִינָה corrigido",
+     "escaner": {
+      "pagina": 670,
+      "leitura": "em 1 b (6) o TM é וְנָשָׁא, com ponto do shin, e a leitura proposta é וְנָשָׂא; adiante, נ׳ קִינָה",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "(TM וְנָשָׂא v. Baer Ginsb",
+       "para": "(TM וְנָשָׁא v. Baer Ginsb",
+       "por": "ponto do shin no livro impresso"
+      },
+      {
+       "de": "נ׳ קִונָה, + עַל־",
+       "para": "נ׳ קִינָה, + עַל־",
+       "por": "forma do livro impresso"
+      }
+     ],
+     "fonte": [
+      "'MT וְנָשָׂא' na fonte digital; o livro traz וְנָשָׁא",
+      "קִונָה na fonte digital; o livro traz קִינָה"
+     ],
+     "fonte_sha": "a07647c9029e2fa1",
+     "pt_antes": "5b8f916e5b820480",
+     "pt_depois": "0ca57fe8a1bcea68",
+     "links": 479
+    },
+    {
+     "o": 6536,
+     "r": "A",
+     "nota": "'Hittites' antes de Gn 34:2 está no livro",
+     "escaner": {
+      "pagina": 672,
+      "leitura": "a acepção 3 traz 'of Hittites Gn 34:2'; a primeira citação do artigo é Ex 22:27, como no destino já emendado",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz 'Hittites' em Gn 34:2, onde o texto bíblico tem heveu",
+      "'Ez 22:27' na fonte digital; o livro traz Ex 22:27"
+     ],
+     "fonte_sha": "6e13d91428d114aa",
+     "pt_antes": "6b998bcda52c216b",
+     "pt_depois": "6b998bcda52c216b",
+     "links": 70
+    },
+    {
+     "o": 6538,
+     "r": "C",
+     "nota": "Os 8.10: מְשֹׁחַ com ḥet",
+     "escaner": {
+      "pagina": 672,
+      "leitura": "em Ho 8:10 o livro manda ler מְשֹׁחַ, com ḥet e pataḥ",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "leia-se מְשֹׁהַ",
+       "para": "leia-se מְשֹׁחַ",
+       "por": "forma do livro impresso"
+      }
+     ],
+     "fonte": [
+      "מְשֹׁהַ na fonte digital; o livro traz מְשֹׁחַ"
+     ],
+     "resumo": "מַשָּׂא (II): substantivo masculino; carga, fardo; elevação; transporte, ato de carregar; talvez tributo",
+     "fonte_sha": "aa4a64175f94639c",
+     "pt_antes": "d1883311f9cab4c4",
+     "pt_depois": "b7bf48cccad0ad6c",
+     "links": 41
+    },
+    {
+     "o": 6540,
+     "r": "C",
+     "nota": "lema com ponto do sin",
+     "escaner": {
+      "pagina": 673,
+      "leitura": "o lema é מַשֹּׂא, com ponto do sin",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "† מַשֹּא",
+       "para": "† מַשֹּׂא",
+       "por": "ponto do sin no livro impresso"
+      }
+     ],
+     "fonte": [
+      "lema מַשֹּא sem ponto do sin na fonte digital"
+     ],
+     "resumo": "מַשֹּׂא: substantivo masculino; elevação; só em 2 Cr 19.7, מ׳ פָנִים, acepção de pessoas, parcialidade",
+     "fonte_sha": "c671546955d9550d",
+     "pt_antes": "7b868b780a83e25e",
+     "pt_depois": "e7c9db28d0c16926",
+     "links": 1
+    },
+    {
+     "o": 6618,
+     "r": "C",
+     "nota": "verbete truncado completado pelo livro",
+     "escaner": {
+      "pagina": 684,
+      "leitura": "o verbete segue com glosa, cognatos assírio, aramaico, siríaco e etíope, e a citação de Is 9:4",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "[<b>masculino</b>",
+       "para": "[<b>masculino</b>] <b>sandália, bota de soldado (</b>provavelmente empréstimo do assírio <i>šênu</i>, <i>sapato, sandália</i> (de couro), Dl^{HWB 634} Wkl^{Tel Amarna, Gloss.}, donde (denominativo) <i>šênu</i>, <i>calçar sandálias</i> Dl^{l. c.}; cf. aramaico סֵינָא, siríaco ܣܐܽܘܢܳܐ, ܣܽܘܢܳܐ, <i>sandália</i> (verbo denominativo ܣܶܐܢ); etiópico ሣእን: <i>sandália</i><b>)</b>;—provavelmente construto כָּל־סְאוֹן סֹאֵן ‹+Isaiah 9:4|Is 9:4› <i>toda bota de quem marcha pisando forte</i> (absoluto, Du e outros).",
+       "por": "trecho perdido na fonte digital, traduzido do livro impresso"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada depois de 'n.[m.'"
+     ],
+     "resumo": "סְאוֹן: substantivo masculino (forma incerta); sandália, bota de soldado; só em Is 9.4",
+     "fonte_sha": "adfc12d4c0cd35c0",
+     "pt_antes": "11397d9f27866b66",
+     "pt_depois": "377dfc43a179ecef",
+     "links": 0
+    },
+    {
+     "o": 6620,
+     "r": "C",
+     "nota": "parêntese fechado depois de 𝔊",
+     "escaner": {
+      "pagina": 684,
+      "leitura": "'Vrss (not 𝔊), Ges De cf. AV RV'; as formas são בְּסַאסְאָהּ e, no TM, בְּסַאסְּאָה, como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "versões (não 𝔊, Ges De",
+       "para": "versões (não 𝔊), Ges De",
+       "por": "parêntese do livro impresso"
+      }
+     ],
+     "fonte": [
+      "'(not 𝔊' sem fechamento na fonte digital; o livro traz '(not 𝔊), Ges De'"
+     ],
+     "fonte_sha": "8105f43e976844e5",
+     "pt_antes": "15b89f5e0cba88a8",
+     "pt_depois": "b5353fd9e9aa48cb",
+     "links": 1
+    },
+    {
+     "o": 6621,
+     "r": "C",
+     "nota": "glosa assíria perdida: vinho de gergelim",
+     "escaner": {
+      "pagina": 684,
+      "leitura": "depois de sabû vem a glosa 'sesame-wine', e em seguida Dl HWB",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "<i>sabû</i>, 3 Dl^{HWB}",
+       "para": "<i>sabû</i>, <i>vinho de gergelim</i> Dl^{HWB}",
+       "por": "o livro traz 'sesame-wine'"
+      }
+     ],
+     "fonte": [
+      "'3' na fonte digital no lugar de 'sesame-wine'"
+     ],
+     "resumo": "סָבָא: verbo; beber, beber em abundância; particípio ativo como substantivo, bebedor de vinho, ébrio",
+     "fonte_sha": "0fc2c2c05222951d",
+     "pt_antes": "31bfc48460dff565",
+     "pt_depois": "d1daeae01a3569da",
+     "links": 14
+    },
+    {
+     "o": 6634,
+     "r": "C",
+     "nota": "sinal de qibbuts restituído",
+     "escaner": {
+      "pagina": 687,
+      "leitura": "entre 'on' e 'Kö' há um traço com o sinal de qibbuts embaixo",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "sobre—Kö^{ii. 1, 512}",
+       "para": "sobre ◌ֻ Kö^{ii. 1, 512}",
+       "por": "sinal vocálico do livro impresso"
+      }
+     ],
+     "fonte": [
+      "o sinal de qibbuts depois de 'on' perdeu-se na fonte digital"
+     ],
+     "resumo": "סְבֹךְ: substantivo masculino; matagal, moita; Sl 74.5 (de árvores) e Jr 4.7 (morada de leão)",
+     "fonte_sha": "b12606418f9e2b54",
+     "pt_antes": "bf4187b777fe1c4d",
+     "pt_depois": "27e86251f0e4af81",
+     "links": 2
+    },
+    {
+     "o": 6636,
+     "r": "C",
+     "nota": "siglas 𝔙 𝔓 em Sl 144.14",
+     "escaner": {
+      "pagina": 687,
+      "leitura": "depois de 'Aq Symm' vêm as siglas góticas 𝔙 𝔓",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "Aq Symm 𝔙 𝔙)",
+       "para": "Aq Symm 𝔙 𝔓)",
+       "por": "segunda sigla do livro impresso é 𝔓"
+      }
+     ],
+     "fonte": [
+      "'𝔙 𝔙' na fonte digital; o livro traz 𝔙 𝔓"
+     ],
+     "fonte_sha": "f25721f3af27476e",
+     "pt_antes": "a21fa76b9b0badf6",
+     "pt_depois": "5a2780f2367a409e",
+     "links": 16
+    },
+    {
+     "o": 6650,
+     "r": "C",
+     "nota": "arma: machado de guerra",
+     "escaner": {
+      "pagina": 689,
+      "leitura": "o livro traz 'usu. battle-axe [Gk. σάγαρις] of Massagetae'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "geralmente 4 [grego σάγαρις]",
+       "para": "geralmente <i>machado de guerra</i> [grego σάγαρις]",
+       "por": "o livro traz 'battle-axe'"
+      }
+     ],
+     "fonte": [
+      "'4' na fonte digital no lugar de 'battle-axe'"
+     ],
+     "fonte_sha": "06719c22f9e4384a",
+     "pt_antes": "5d3bb185393988d0",
+     "pt_depois": "2b25ae38b4c5f278",
+     "links": 136
+    }
+   ]
+  }
+ ]
+}

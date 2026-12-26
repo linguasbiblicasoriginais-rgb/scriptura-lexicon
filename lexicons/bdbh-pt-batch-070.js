@@ -434,8 +434,8 @@ window.ScripturaBDBHpt.batch070={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06921-06940-rascunhos.json",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Vocalização da forma árabe glosada \"dense foliage\" (أَغُبَى).",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 716: O livro traz أَغُبَى com hamza e fatha no álef, damma no ghayn e fatha no ba, “dense foliage”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

@@ -1,0 +1,356 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I13",
+   "quando": "2026-12-26T02:21:50+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 7,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4760,
+     "r": "C",
+     "nota": "citações impressas iguais à fonte; siríaco separado; Jb 10:19 e Êx 32:26 confirmados pelo contexto",
+     "escaner": {
+      "pagina": 511,
+      "leitura": "1 g (p. 511) traz 1 S 20:25, Jb 4:5 e Jb 10:19; 5 a d (p. 513), Pr 10:1; 5 h b γ (p. 515), siríaco ܒܨܪ ܠ; 5 h c (p. 515), Gn 31:42 e Ex 32:36",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "ܒܨܪܠ",
+       "para": "ܒܨܪ ܠ",
+       "por": "o impresso traz o verbo e a preposição separados (p. 515)"
+      }
+     ],
+     "fonte": [
+      "'Jb 10:9': o livro traz Jb 10:19, destino já adotado",
+      "'Ex 32:33': o livro traz Ex 32:36, versículo inexistente; a frase citada está em Ex 32:26, destino já adotado",
+      "'ܒܨܪܠ': a fonte digital uniu as duas palavras",
+      "1 S 20:25, Pr 10:1 e Gn 31:42 são assim também no livro, embora não sirvam ao contexto"
+     ],
+     "fonte_sha": "fe5e518e61a2b7bb",
+     "pt_antes": "cd8709ea1d504151",
+     "pt_depois": "2cd5a3a06606277c",
+     "links": 1605
+    },
+    {
+     "o": 4792,
+     "r": "A",
+     "nota": "Ex 28:3 está no próprio livro; conservado",
+     "escaner": {
+      "pagina": 524,
+      "leitura": "II.1 traz על לב Ex 28:3, 29, 30, 30 (P), como a fonte digital",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "Ex 28:3 é erro do próprio livro: o versículo não traz על לב"
+     ],
+     "fonte_sha": "1ba370951ff027cd",
+     "pt_antes": "982cb64e4fdf84d1",
+     "pt_depois": "982cb64e4fdf84d1",
+     "links": 446
+    },
+    {
+     "o": 4882,
+     "r": "C",
+     "nota": "forma do Hifil e numeral da remissão corrigidos",
+     "escaner": {
+      "pagina": 534,
+      "leitura": "Hiph. Pf. 2 mpl. הֲלִינֹתֶם Nu 14:29; remissão (v. I. לון 1 a)",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "חֲלִינֹתֶם",
+       "para": "הֲלִינֹתֶם",
+       "por": "o impresso traz ה inicial"
+      },
+      {
+       "de": "(v. i. לון",
+       "para": "(v. I. לון",
+       "por": "o impresso traz o numeral I do homônimo, não i. (infra)"
+      }
+     ],
+     "fonte": [
+      "'חֲלִינֹתֶם' por הֲלִינֹתֶם",
+      "'v. ׃לון' por v. I. לון"
+     ],
+     "fonte_sha": "abce6da69073723c",
+     "pt_antes": "07ded02a2351133b",
+     "pt_depois": "03976d7ad6d18bbe",
+     "links": 34
+    },
+    {
+     "o": 4894,
+     "r": "A",
+     "nota": "parêntese da acepção 1 igual no livro",
+     "escaner": {
+      "pagina": 534,
+      "leitura": "após Ju 15:15, 16, 16, 17 lê-se (under jaw of ass)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eddd926b1a27ab1e",
+     "pt_antes": "9e071f8543e4b265",
+     "pt_depois": "9e071f8543e4b265",
+     "links": 33
+    },
+    {
+     "o": 4897,
+     "r": "C",
+     "nota": "לַח com ח na acepção 1",
+     "escaner": {
+      "pagina": 535,
+      "leitura": "acepção 1: לִבְנֶה לַח Gn 30:37 (J)",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "לִבְנֶה לַה",
+       "para": "לִבְנֶה לַח",
+       "por": "o impresso traz ח final"
+      }
+     ],
+     "fonte": [
+      "'לַה' por לַח"
+     ],
+     "fonte_sha": "392f1178f8f90d43",
+     "pt_antes": "56e5aca26766d68e",
+     "pt_depois": "b466c49aba9b17da",
+     "links": 10
+    },
+    {
+     "o": 4921,
+     "r": "A",
+     "nota": "livro traz 119:5, 5; destino 119:55 já adotado",
+     "escaner": {
+      "pagina": 538,
+      "leitura": "lê-se ψ 119:5.5, isto é, dois números 5 separados por ponto",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "119:5.5 é erro do próprio livro, provavelmente por 119:55"
+     ],
+     "fonte_sha": "11a326ffe9bf3123",
+     "pt_antes": "f5ce14d992208bf6",
+     "pt_depois": "f5ce14d992208bf6",
+     "links": 146
+    },
+    {
+     "o": 4943,
+     "r": "C",
+     "nota": "artigo completado: glosa, forma construta e única citação",
+     "escaner": {
+      "pagina": 541,
+      "leitura": "† [מַלְמָד, מַלְמֵד] n.[m.] ox-goad;—cstr. מַלְמַד Ju 3:31.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "[<b>masculino</b>",
+       "para": "[<b>masculino</b>] <b>aguilhão de bois</b>;—constr. מַלְמַד ‹+Judges 3:31|Ju 3:31›.",
+       "por": "trecho perdido na fonte digital, copiado do impresso"
+      }
+     ],
+     "resumo": "מַלְמָד: substantivo masculino; aguilhão de bois (Jz 3:31).",
+     "fonte": [
+      "fonte digital truncada depois de 'n.[m.'"
+     ],
+     "fonte_sha": "12e548c655faed10",
+     "pt_antes": "ce127a4366081d92",
+     "pt_depois": "cd58bd8c673edbbf",
+     "links": 0
+    },
+    {
+     "o": 4972,
+     "r": "A",
+     "nota": "números do livro iguais aos da fonte; destinos já emendados",
+     "escaner": {
+      "pagina": 543,
+      "leitura": "4 c traz 2 Ch 16:5; 8, cidades, traz Nu 21:25 (JE), Dt 3:14",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "2 Ch 16:5 (por 16:6) e Dt 3:14 (por 3:4) são erros do próprio livro"
+     ],
+     "fonte_sha": "b16a222b3e167bf8",
+     "pt_antes": "3856688807e2e61d",
+     "pt_depois": "3856688807e2e61d",
+     "links": 279
+    },
+    {
+     "o": 4980,
+     "r": "C",
+     "nota": "forma da 2 m. pl. com sufixo em Êx 16:26",
+     "escaner": {
+      "pagina": 544,
+      "leitura": "2 mpl. sf. תִּלְקְטֻהוּ Ex 16:26",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "סְחָרוּהָ",
+       "para": "תִּלְקְטֻהוּ",
+       "por": "o impresso traz a forma de לקט"
+      }
+     ],
+     "fonte": [
+      "'סְחָרוּהָ' por תִּלְקְטֻהוּ"
+     ],
+     "fonte_sha": "b5f22af37cb9df11",
+     "pt_antes": "0b8f836fdea7f8e3",
+     "pt_depois": "2eb4cf35bf0fc6c8",
+     "links": 63
+    },
+    {
+     "o": 4995,
+     "r": "C",
+     "nota": "etíope corrigido; חֵק e מַרְפֵּה são do livro",
+     "escaner": {
+      "pagina": 546,
+      "leitura": "palato (חֵק); etíope ልሳን; מַרְפֵּה לָ׳ v 4",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "ልሳn",
+       "para": "ልሳን",
+       "por": "terceira letra etíope, trocada por n latino na fonte"
+      }
+     ],
+     "fonte": [
+      "'ልሳn' por ልሳን",
+      "חֵק (por חֵךְ) e מַרְפֵּה (TM מַרְפֵּא) são grafias do próprio livro"
+     ],
+     "fonte_sha": "cc8054b87232dac6",
+     "pt_antes": "b55ecf6fa9f4d3b2",
+     "pt_depois": "ca15e73323df09e1",
+     "links": 134
+    },
+    {
+     "o": 5010,
+     "r": "C",
+     "nota": "sigla 𝔊 única e forma אֲתוֹנוֹת",
+     "escaner": {
+      "pagina": 547,
+      "leitura": "1 S 18:27 rd. מֵאָה (מְאַת) 𝔊 We Dr Kit Bu HPS; na p. 548, חֲמֵשׁ מ׳ אֲתוֹנוֹת Jb 1:3",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "𝔊𝔊",
+       "para": "𝔊",
+       "por": "o impresso traz uma só sigla"
+      },
+      {
+       "de": "מֲתוֹנוֹת",
+       "para": "אֲתוֹנוֹת",
+       "por": "o impresso traz א inicial"
+      }
+     ],
+     "fonte": [
+      "'𝔊𝔊' por 𝔊",
+      "'מֲתוֹנוֹת' por אֲתוֹנוֹת"
+     ],
+     "fonte_sha": "fb3fea21b25c4fd7",
+     "pt_antes": "e4ce6e59563c8376",
+     "pt_depois": "e28a77e36df99c2e",
+     "links": 124
+    },
+    {
+     "o": 5014,
+     "r": "A",
+     "nota": "nada falta: o livro termina em 'usually' e continua no verbete מוּם",
+     "escaner": {
+      "pagina": 548,
+      "leitura": "o artigo acaba em 'of moral stain; usually', sem ponto, e segue-se o verbete מוּם; lema מאוּם sem vogal no מ; 'for מְאוּם'",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3aa5b83002aad5d8",
+     "pt_antes": "b593c5f548b42f66",
+     "pt_depois": "b593c5f548b42f66",
+     "links": 3
+    },
+    {
+     "o": 5016,
+     "r": "A",
+     "nota": "variante מוּמָח confirmada",
+     "escaner": {
+      "pagina": 549,
+      "leitura": "2 K 5:20 (var. מוּמָח)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "מוּמָח é grafia do próprio livro"
+     ],
+     "fonte_sha": "64ef00fbb10dbfcc",
+     "pt_antes": "4e520656e2e477c9",
+     "pt_depois": "4e520656e2e477c9",
+     "links": 25
+    },
+    {
+     "o": 5119,
+     "r": "A",
+     "nota": "remissão a דושׁ confirmada; destino já adotado",
+     "escaner": {
+      "pagina": 552,
+      "leitura": "[מְדֻשָׁה] v. דושׁ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "'דרשׁ' por דושׁ"
+     ],
+     "fonte_sha": "423be3f442b1b004",
+     "pt_antes": "423be3f442b1b004",
+     "pt_depois": "423be3f442b1b004",
+     "links": 1
+    },
+    {
+     "o": 5120,
+     "r": "C",
+     "nota": "Jó 16:6 traz מה e acompanha 1Rs 12:16 também em 1 d",
+     "escaner": {
+      "pagina": 553,
+      "leitura": "2 a traz Jb 6:6; na mesma página, 1 d (a) traz 1 K 12:16 (2 S 20:1), Jb 16:6",
+      "situacao": "CONFERIDO"
+     },
+     "refs": [
+      {
+       "n": 217,
+       "alvo": "Job 16:6",
+       "tipo": "emenda",
+       "por": "o livro traz 6:6, sem מה; 1 d (a) cita a mesma série com Jb 16:6, מה מני יהלך"
+      }
+     ],
+     "fonte": [
+      "'Jb 6:5': o livro traz Jb 6:6, por 16:6"
+     ],
+     "fonte_sha": "4e0cdd02edbde4c5",
+     "pt_antes": "7353fee582a18df8",
+     "pt_depois": "7353fee582a18df8",
+     "links": 370
+    },
+    {
+     "o": 5190,
+     "r": "P",
+     "nota": "letras e fatha confirmados; o sinal sobre o ي não se distingue",
+     "escaner": {
+      "pagina": 558,
+      "leitura": "segunda forma: letras نيرج, fatha no ن, sinal ilegível sobre o ي e sukun no ج",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte": [
+      "'نَيرٌجْ' tem vogais improváveis; o livro também traz sukun no ج"
+     ],
+     "fonte_sha": "29fad9d83e110d70",
+     "pt_antes": "45546d82695a904c",
+     "pt_depois": "45546d82695a904c",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

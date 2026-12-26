@@ -486,8 +486,8 @@ window.ScripturaBDBHpt.batch047={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
       "translation_note": "A forma assíria “kaæpu” parece corrompida na edição digital; mantida letra por letra.",
-      "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "ler a forma assíria antes de Dl HWB 346 (provavelmente kâpu)",
+      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 495: 'As. kapu Dl HWB 346', com acento sobre o a, agudo ou circunflexo, sem definição na imagem",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
