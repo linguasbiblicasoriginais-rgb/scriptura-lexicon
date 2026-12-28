@@ -198,6 +198,7 @@
     if(record.collation_status!=="COLACIONADO")return "Tradução portuguesa — revisão editorial pendente";
     if(record.review_status==="AUDITORIA_INDEPENDENTE")return "Tradução portuguesa — revista, com auditoria independente";
     if(record.review_status==="REVISAO_E_AUDITORIA_COMBINADAS")return "Tradução portuguesa — revisão e auditoria combinadas";
+    if(record.review_status==="PENDENCIA_DOCUMENTADA")return "Tradução portuguesa — revista, com um ponto ilegível no livro impresso";
     return "Tradução portuguesa — colacionada (auditoria pendente)";
   }
   window.ScripturaBDBHptFormat=Object.freeze({format,statusLabel,bookEntries});

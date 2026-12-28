@@ -75,7 +75,14 @@ elif cmd == 'estado':
     rev, aud = situacao(); tot = TOTAL; pct = lambda n, d: round(100 * n / d, 2)
     marc = pend = trad = 0; vistos = 0
     for arq in glob.glob(os.path.join(RAIZ, 'lexicons', SIG + '-pt-batch-*.js')):
-        for r in carregar(int(arq[-6:-3]))[3]['records']:
+        n = int(arq[-6:-3]); ob = carregar(n)[3]; antes = json.dumps(ob)
+        for r in ob['records']:  # os campos herdados acompanham as fichas; integração em produção só muda com o PR
+            if r['translation_status'] == 'RASCUNHO': continue
+            if r.get('review_status') == 'REVISAO_E_AUDITORIA_COMBINADAS' and r['ordinal'] in aud: r['review_status'] = 'AUDITORIA_INDEPENDENTE'
+            r['audit_status'] = {'AUDITORIA_INDEPENDENTE': 'CONCLUIDA_INDEPENDENTE', 'REVISAO_E_AUDITORIA_COMBINADAS': 'CONCLUIDA_COMBINADA'}.get(r.get('review_status'), 'CONCLUIDA_COM_PENDENCIA' if r.get('review_status') else 'BLOQUEADA')
+            r['publication_status'] = 'PUBLICADO_ORIGEM'
+        if json.dumps(ob) != antes: salvar(n, ob)
+        for r in ob['records']:
             if r['translation_status'] == 'RASCUNHO': continue
             trad += 1; marc += r.get('printed_check_status') == 'CONFERIR_NO_IMPRESSO'; pend += r.get('review_status') == 'PENDENCIA_DOCUMENTADA'
     ras = sum(len(json.load(open(a, encoding='utf-8'))) for a in glob.glob(os.path.join(FICHAS, 'rascunhos', '*.json')))
