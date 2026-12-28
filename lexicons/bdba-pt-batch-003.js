@@ -69,7 +69,7 @@ window.ScripturaBDBApt.batch003={
       "source_blob_sha": "44aeb066e77ae0e30c1a05ece04a7ea881f312cf",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "דִּי: partícula de relação; quem, que, o qual; marca de genitivo: de; conjunção: que, porque, para que; com preposições: conforme, quando, até que",
+      "preview": "דִּי: partícula de relação; quem, que, o qual; marca de genitivo: de; conjunção: que, porque, para que.",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "CONCLUIDA_INDEPENDENTE",
       "publication_status": "PUBLICADO_ORIGEM",

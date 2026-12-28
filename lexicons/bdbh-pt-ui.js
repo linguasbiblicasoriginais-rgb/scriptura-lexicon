@@ -47,6 +47,9 @@
     +' data-tooltip-type="abbr" data-tooltip-label="'+encode(visible)+'" data-tooltip-text="'+encode(text)+'">'+encode(visible)+'</span>';
   /* Indicações "f", "ff", "s.", "ss.", "a"–"d" que acompanham o número no rótulo. */
   function verseSuffix(label,next){
+    const both=/\d([a-d])\s*(ff|ss|f|s)\.?$/i.exec(label),part=/\d([a-d]\s*[–-]\s*[a-d])$/i.exec(label);
+    if(part)return {text:part[1],spoken:" (partes "+part[1]+")"};
+    if(both){const s=/^(?:ff|ss)$/i.test(both[2]);return {text:both[1]+(s?" ss":" s")+(next==="."?"":"."),spoken:" (parte "+both[1]+(s?") e seguintes":") e seguinte")};}
     const m=/\d\s*(?:([a-d])|(ff|ss|e seguintes)\.?|(f|s|e seguinte)\.?)$/i.exec(label);
     if(!m)return {text:"",spoken:""};
     if(m[1])return {text:m[1],spoken:" (parte "+m[1]+")"};
@@ -71,7 +74,7 @@
       const refMatch=attrs.match(/\bdata-ref="([^"]*)"/),urlMatch=attrs.match(/\bhref="([^"]*)"/);
       if(!refMatch||!urlMatch) return original;
       const sourceRef=refMatch[1],sourceHref=urlMatch[1],originalLabel=plainText(label);
-      /* Citação ausente da fonte digital e transcrita do livro impresso: fora da contagem e da tabela da fonte. */
+      /* Citação sem link na fonte digital, ou ausente dela e transcrita do livro impresso: fora da contagem e da tabela da fonte. */
       const fromPrint=/\bdata-bdbh-impresso=/.test(attrs);
       let nth=0,rule;
       if(fromPrint){
@@ -108,13 +111,13 @@
         ||(verse!==null&&(!Number.isSafeInteger(verse)||verse<1))||(verseEnd!==null&&(!Number.isSafeInteger(verseEnd)||verseEnd<1||(crossChapterVerseRange?chapterEnd===chapter&&verseEnd<verse:verseEnd<verse)))){
         throw Error("BDB-H/PT: capítulo/versículo inválido: "+ref);
       }
-      const suffix=verse===null||crossChapterVerseRange||verseEnd!==null?{text:"",spoken:""}:verseSuffix(originalLabel,html[offset+original.length]);
-      const certified=book.abbr+" "+chapter+(crossChapterVerseRange?"."+verse+"–"+chapterEnd+"."+verseEnd:chapterEnd!==null?"–"+chapterEnd:verse===null?"":"."+verse+suffix.text+(verseEnd===null?"":"–"+verseEnd));
+      const suffix=chapterEnd!==null||crossChapterVerseRange||verseEnd!==null?{text:"",spoken:""}:verseSuffix(originalLabel,html[offset+original.length]);
+      const certified=book.abbr+" "+chapter+(crossChapterVerseRange?"."+verse+"–"+chapterEnd+"."+verseEnd:chapterEnd!==null?"–"+chapterEnd:verse===null?suffix.text:"."+verse+suffix.text+(verseEnd===null?"":"–"+verseEnd));
       let readable=certified,explanation="";
       if(kind==="versificacao"){
         /* Conserva o número impresso pelo BDB e declara o equivalente do UXLC. */
         const printed=/(?:(\d+)\s*[:.]\s*)?(\d+)\D*$/.exec(rule[2]),source=bibleRef.exec(sourceRef);
-        readable=book.abbr+" "+(source[3]?(printed[1]||source[2])+"."+printed[2]+suffix.text:printed[2]);
+        readable=book.abbr+" "+(source[3]?(printed[1]||source[2])+"."+printed[2]+suffix.text:printed[2]+suffix.text);
         if(readable!==certified)explanation=uxlcNumbering+chapter+"."+verse+".";
       }else if(kind==="partida"){
         const printed=/(\d+)\D*$/.exec(rule[2])[1];
@@ -124,7 +127,7 @@
       }
       const full=book.full+(crossChapterVerseRange?", do capítulo "+chapter+", versículo "+verse+", ao capítulo "+chapterEnd+", versículo "+verseEnd
         :chapterEnd!==null?", capítulos "+chapter+" a "+chapterEnd
-        :", capítulo "+chapter+(verse===null?"":verseEnd!==null?", versículos "+verse+" a "+verseEnd:", versículo "+verse+suffix.spoken));
+        :", capítulo "+chapter+(verse===null?suffix.spoken:verseEnd!==null?", versículos "+verse+" a "+verseEnd:", versículo "+verse+suffix.spoken));
       const open=book.apocryphal
         ? (book.id==="1MA"?". A passagem é aberta no leitor da Septuaginta, não na tradução de Kahana citada na fonte BDB.":". A passagem é aberta no texto grego da Septuaginta (Brenton) do Scriptura Lexicon.")
         : chapterEnd!==null

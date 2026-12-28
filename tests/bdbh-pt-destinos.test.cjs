@@ -45,7 +45,7 @@ const verses=new Set();
 })();
 assert.ok(verses.size>23000,"corpus UXLC incompleto: "+verses.size);
 const ids=new Map(c.ScripturaBDBHptFormat.bookEntries.map(r=>[r[0],r[1]]));
-const printed=/<a data-bdbh-impresso="1"[^>]*>/g; // citações que só o livro impresso traz
+const printed=/<a data-bdbh-impresso="1"[^>]*>/g; // citações sem link na fonte digital, ou que só o livro impresso traz
 const anchors=html=>Array.from(html.replace(printed,"").matchAll(/<a\b[^>]*?\bdata-ref="([^"]*)"[^>]*>/g),m=>m[1]);
 for(const [name,src,destinos,translated,total] of SECTIONS){
 // 3. Tabela: cada linha corresponde a uma ocorrência da fonte e a um destino existente.
@@ -60,6 +60,14 @@ for(const [ordinal,list] of Object.entries(destinos)){
     assert.equal(target===null,kind==="falso-link"||kind==="ausente-uxlc","destino/tipo: "+where);
     if(target===null)continue;
     if(kind==="lexico"){assert.ok(headwords.has(target),"verbete inexistente: "+where+" → "+target);continue;}
+    /* Intervalo: as duas pontas têm de existir (A:b-c, A-B ou A:b-C:d). */
+    const range=/^(.+?) (\d+)(?::(\d+))?-(?:(\d+):)?(\d+)$/.exec(target);
+    if(range){
+      const end=range[3]?(range[4]||range[2])+"."+range[5]:range[5];
+      for(const point of [range[2]+(range[3]?"."+range[3]:""),end])
+        assert.ok(verses.has(ids.get(range[1])+"."+point),"intervalo inexistente: "+where+" → "+target);
+      continue;
+    }
     const m=/^(.+?) (\d+)(?::(\d+))?$/.exec(target);
     assert.ok(verses.has(ids.get(m[1])+"."+m[2]+(m[3]?"."+m[3]:"")),"versículo inexistente: "+where+" → "+target);
   }

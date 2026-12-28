@@ -55,7 +55,7 @@ const cases=[
   if(shots)await page.screenshot({path:shots+"/biblia.png"});
   // segunda referência: remissão ao próprio BDB, no mesmo painel
   const xref=card.locator("a.bdbh-pt-xref").first();
-  const target=await xref.getAttribute("data-ref");
+  const target=await xref.evaluate(n=>"BDB"+(n.dataset.bdbhDictionary==="aramaico"?" Aramaic":"")+", "+n.dataset.bdbhLemma); // destino verificado, que pode diferir do data-ref da fonte
   await reach(xref);const at=await top(xref);
   await xref.click();await settled(page);
   assert.ok(Math.abs(await top(xref)-at)<3);

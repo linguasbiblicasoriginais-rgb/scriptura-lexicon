@@ -1391,7 +1391,7 @@ window.ScripturaBDBApt.batch001={
       "source_blob_sha": "e5c1b8aafbb40f347feab2e5c8aa7b5cac19b3c9",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
-      "preview": "אֲפָֽרְסְכָיֵא: plural, em Ed 5:6; 6:6; segundo a maioria, o mesmo que אֲפָֽרְסַתְּכָיֵא (nome gentílico ou título oficial).",
+      "preview": "אֲפָֽרְסְכָיֵא: plural, em Ed 5.6; 6.6; segundo a maioria, o mesmo que אֲפָֽרְסַתְּכָיֵא (nome gentílico ou título oficial).",
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "audit_status": "CONCLUIDA_INDEPENDENTE",
       "publication_status": "PUBLICADO_ORIGEM",
