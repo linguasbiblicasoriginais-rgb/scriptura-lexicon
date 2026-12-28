@@ -1,0 +1,1234 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L001",
+   "quando": "2026-12-28T22:05:23+00:00",
+   "resultado": {
+    "A": 93,
+    "P": 3,
+    "C": 15
+   },
+   "artigos": [
+    {
+     "o": 1,
+     "r": "A",
+     "nota": "remissão a אבה aramaico confere",
+     "fonte_sha": "07e832b05f9f1325",
+     "pt_antes": "40c18a0464f3e902",
+     "pt_depois": "40c18a0464f3e902",
+     "links": 1
+    },
+    {
+     "o": 2,
+     "r": "A",
+     "nota": "três citações de אנבה em Dn 4 conferem",
+     "fonte_sha": "fd5fcc88a15b333c",
+     "pt_antes": "5a9c2cd8f740cb52",
+     "pt_depois": "5a9c2cd8f740cb52",
+     "links": 3
+    },
+    {
+     "o": 3,
+     "r": "A",
+     "nota": "troncos Peal, Hafel e Hofal e citações de Dn 2 e 7 conferem",
+     "fonte_sha": "a0077c130c84c77b",
+     "pt_antes": "6cae35c99490e30f",
+     "pt_depois": "6cae35c99490e30f",
+     "links": 7
+    },
+    {
+     "o": 4,
+     "r": "A",
+     "nota": "raiz presumida e página 3 conferem",
+     "fonte_sha": "9f093254bda9cc10",
+     "pt_antes": "b2f1e90152200fec",
+     "pt_depois": "b2f1e90152200fec",
+     "links": 0
+    },
+    {
+     "o": 5,
+     "r": "P",
+     "nota": "acepção 1 confere; acepção 2 truncada, sem formas nem citações",
+     "impresso": "Fim da acepção 2 de אַב: formas do plural e citações depois de \"[אֲבָהָן D l.c.\".",
+     "fonte": [
+      "artigo truncado em \"[אֲבָהָן D l.c.\""
+     ],
+     "fonte_sha": "e633255d12c4a660",
+     "pt_antes": "3cf2e2057cba7e58",
+     "pt_depois": "3cf2e2057cba7e58",
+     "links": 4
+    },
+    {
+     "o": 6,
+     "r": "C",
+     "nota": "Dn 6:23 herdado errado; pedra dos ídolos está em 5:23",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Daniel 5:23",
+       "tipo": "contexto",
+       "por": "segue 5:4; אַבְנָא como material de ídolos está em Dn 5:23"
+      }
+     ],
+     "fonte_sha": "cc071ae963c8e687",
+     "pt_antes": "96a0b55e07e73c89",
+     "pt_depois": "96a0b55e07e73c89",
+     "links": 11
+    },
+    {
+     "o": 7,
+     "r": "A",
+     "nota": "van d. H. e citações de Ed conferem; אדרגזר final é da fonte",
+     "fonte": [
+      "\"אדרגזר\" solto no fim do artigo"
+     ],
+     "fonte_sha": "8f7ec5e40cab02f3",
+     "pt_antes": "9642994bec2fd7f9",
+     "pt_depois": "9642994bec2fd7f9",
+     "links": 3
+    },
+    {
+     "o": 8,
+     "r": "C",
+     "nota": "remissão a אָז apontava para a raiz aramaica אזן",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אָז",
+       "tipo": "lexico",
+       "por": "comparação com o advérbio hebraico אָז"
+      }
+     ],
+     "fonte": [
+      "\"usually Aramaic forms\" por \"usual Aram. forms\""
+     ],
+     "fonte_sha": "a5de1aaad8bf5a36",
+     "pt_antes": "af45d3134f53d639",
+     "pt_depois": "af45d3134f53d639",
+     "links": 24
+    },
+    {
+     "o": 9,
+     "r": "A",
+     "nota": "12.º mês e Ed 6:15 conferem",
+     "fonte_sha": "00678466bf8f78ce",
+     "pt_antes": "9f602e51617103c5",
+     "pt_depois": "9f602e51617103c5",
+     "links": 1
+    },
+    {
+     "o": 10,
+     "r": "A",
+     "nota": "cognatos siríaco e árabe e Dn 2:35 conferem",
+     "fonte_sha": "6a52c60004ba4f5c",
+     "pt_antes": "1e1e61d67c8dd95b",
+     "pt_depois": "1e1e61d67c8dd95b",
+     "links": 1
+    },
+    {
+     "o": 11,
+     "r": "A",
+     "nota": "empréstimo persa e dúvida de Mey conferem",
+     "fonte_sha": "cab6abcd0ccb4c68",
+     "pt_antes": "41a2bfc33e2a113d",
+     "pt_depois": "41a2bfc33e2a113d",
+     "links": 3
+    },
+    {
+     "o": 12,
+     "r": "A",
+     "nota": "sinal \">\" e etimologia zende conferem",
+     "fonte_sha": "2036982a8f6a902c",
+     "pt_antes": "21b8947ce894d531",
+     "pt_depois": "21b8947ce894d531",
+     "links": 1
+    },
+    {
+     "o": 13,
+     "r": "A",
+     "nota": "remissão a דרע aramaico confere",
+     "fonte_sha": "ca10f0fee2e7eedf",
+     "pt_antes": "aeb05f50560132f8",
+     "pt_depois": "aeb05f50560132f8",
+     "links": 1
+    },
+    {
+     "o": 14,
+     "r": "A",
+     "nota": "II. אוה abre אָוָה² \"marcar\", correto; אוֹת \"sinal\" confere",
+     "fonte_sha": "9322dba38d7a6cbe",
+     "pt_antes": "a0b32d1766dbebc2",
+     "pt_depois": "a0b32d1766dbebc2",
+     "links": 2
+    },
+    {
+     "o": 15,
+     "r": "A",
+     "nota": "Dn 3:32, 33 e 6:28 conferem",
+     "fonte_sha": "fc1ed8b8325fcd5e",
+     "pt_antes": "ce9416f76d0ab8f5",
+     "pt_depois": "ce9416f76d0ab8f5",
+     "links": 4
+    },
+    {
+     "o": 16,
+     "r": "A",
+     "nota": "raízes hebraicas II. אול, איל conferem",
+     "fonte_sha": "d95ceb6e8d6658bf",
+     "pt_antes": "d25d3853e46c82bb",
+     "pt_depois": "d25d3853e46c82bb",
+     "links": 0
+    },
+    {
+     "o": 17,
+     "r": "C",
+     "nota": "אֵלָה² é nome de pessoa; árvore é אֵלָה",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, אֵלָה",
+       "tipo": "lexico",
+       "por": "I. אֵלָה, terebinto; אֵלָה² é nome próprio de pessoa"
+      }
+     ],
+     "fonte_sha": "f17e1ef831b5c954",
+     "pt_antes": "2e693791fb41579b",
+     "pt_depois": "2e693791fb41579b",
+     "links": 9
+    },
+    {
+     "o": 18,
+     "r": "A",
+     "nota": "infinitivos em Dn 3:19 e particípio em 3:22 conferem",
+     "fonte_sha": "47c0a68c46d011de",
+     "pt_antes": "b463f027c1212252",
+     "pt_depois": "b463f027c1212252",
+     "links": 3
+    },
+    {
+     "o": 19,
+     "r": "A",
+     "nota": "sinal \">\" contra 𝔊, Ki, AV e remissão a צְדָא conferem",
+     "fonte": [
+      "\"אַוְדָּא\" por אַזְדָּא em Dn 2:5"
+     ],
+     "fonte_sha": "5775283d009a62d3",
+     "pt_antes": "307f5b103b10450a",
+     "pt_depois": "307f5b103b10450a",
+     "links": 4
+    },
+    {
+     "o": 20,
+     "r": "A",
+     "nota": "citações alternadas de Dn e Ed conferem",
+     "fonte": [
+      "\"אֲוַלְנָא\" por אֲזַלְנָא e \"אֱוַל\" por אֱזַל"
+     ],
+     "fonte_sha": "380120e0ecb20d8f",
+     "pt_antes": "13ad99319206387b",
+     "pt_depois": "13ad99319206387b",
+     "links": 13
+    },
+    {
+     "o": 21,
+     "r": "A",
+     "nota": "II. אזן, \"pesar\", é אָזַן²; confere",
+     "fonte_sha": "20721dc5429551ab",
+     "pt_antes": "e57801f24650d522",
+     "pt_depois": "e57801f24650d522",
+     "links": 1
+    },
+    {
+     "o": 22,
+     "r": "A",
+     "nota": "formas mandeia e palestinense e dual de van d. H. conferem",
+     "fonte_sha": "3da753fda30c213d",
+     "pt_antes": "5d79fcfbb50f407b",
+     "pt_depois": "5d79fcfbb50f407b",
+     "links": 1
+    },
+    {
+     "o": 23,
+     "r": "A",
+     "nota": "remissão ao numeral hebraico אֶחָד confere",
+     "fonte_sha": "2c99d69b0994f1bd",
+     "pt_antes": "f555c298a52ba589",
+     "pt_depois": "f555c298a52ba589",
+     "links": 1
+    },
+    {
+     "o": 24,
+     "r": "C",
+     "nota": "\"primeiro ano\" é Dn 7:1, não Ed 7:1",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Daniel 7:1",
+       "tipo": "contexto",
+       "por": "שְׁנַת חֲדָה está em Dn 7:1; o livro herdado era Ed por causa do parêntese"
+      }
+     ],
+     "fonte_sha": "378fc8a80e62024e",
+     "pt_antes": "1a45dd28ca3af825",
+     "pt_depois": "1a45dd28ca3af825",
+     "links": 19
+    },
+    {
+     "o": 25,
+     "r": "A",
+     "nota": "אָח⁴ é \"irmão\"; remissão confere",
+     "fonte_sha": "7c5c14fa589c573c",
+     "pt_antes": "0a64669c5ca3df34",
+     "pt_depois": "0a64669c5ca3df34",
+     "links": 1
+    },
+    {
+     "o": 26,
+     "r": "A",
+     "nota": "Kt/Qr e Ed 7:18 conferem",
+     "fonte_sha": "48e26bbe0d19cb0f",
+     "pt_antes": "2974ffcfc5f7cfae",
+     "pt_depois": "2974ffcfc5f7cfae",
+     "links": 1
+    },
+    {
+     "o": 27,
+     "r": "A",
+     "nota": "remissão a חֲוָה aramaico confere",
+     "fonte_sha": "7d6b21874d0e04cd",
+     "pt_antes": "14b69cf431580bd0",
+     "pt_depois": "14b69cf431580bd0",
+     "links": 1
+    },
+    {
+     "o": 28,
+     "r": "A",
+     "nota": "remissão à raiz aramaica חוד confere",
+     "fonte_sha": "fea953d2aa1e7dde",
+     "pt_antes": "c8d61a1c87199374",
+     "pt_depois": "c8d61a1c87199374",
+     "links": 1
+    },
+    {
+     "o": 29,
+     "r": "A",
+     "nota": "formas persa, meda e babilônica e datas conferem",
+     "fonte_sha": "6334e8a970aac654",
+     "pt_antes": "38703b5561c92679",
+     "pt_depois": "38703b5561c92679",
+     "links": 2
+    },
+    {
+     "o": 30,
+     "r": "A",
+     "nota": "formas capadócia, nabateia e egípcia e sinônimo בָּאתַר conferem",
+     "fonte": [
+      "\"Usually Aramaic syn.\" por \"Usual Aram. syn.\""
+     ],
+     "fonte_sha": "769ef767539d746d",
+     "pt_antes": "b670237075c90b12",
+     "pt_depois": "b670237075c90b12",
+     "links": 3
+    },
+    {
+     "o": 31,
+     "r": "A",
+     "nota": "remissão a אָחֳרָן confere",
+     "fonte_sha": "b3d1eb0c96f2eddd",
+     "pt_antes": "6cf3b8af316643f5",
+     "pt_depois": "6cf3b8af316643f5",
+     "links": 1
+    },
+    {
+     "o": 32,
+     "r": "A",
+     "nota": "Kt/Qr de Dn 4:5 e conjectura de Bev conferem",
+     "fonte_sha": "fd5ae65a0d968ade",
+     "pt_antes": "8c58503ad6655e12",
+     "pt_depois": "8c58503ad6655e12",
+     "links": 1
+    },
+    {
+     "o": 33,
+     "r": "A",
+     "nota": "hebraísmo e Dn 2:28 conferem",
+     "fonte_sha": "0cee44f478efc217",
+     "pt_antes": "ce85e89b5a160341",
+     "pt_depois": "ce85e89b5a160341",
+     "links": 1
+    },
+    {
+     "o": 34,
+     "r": "C",
+     "nota": "𝔗 e Talmude são duas fontes; citações femininas conferem",
+     "edicoes": [
+      {
+       "de": "𝔗 talmúdico אוֹחְרִי",
+       "para": "𝔗 e talmúdico אוֹחְרִי",
+       "por": "𝔗 e Talmude são duas fontes distintas"
+      }
+     ],
+     "fonte_sha": "abd174c715c61ff1",
+     "pt_antes": "948d9f00b6c6e0cc",
+     "pt_depois": "9363546da3154cdc",
+     "links": 12
+    },
+    {
+     "o": 35,
+     "r": "A",
+     "nota": "nove citações de Dn 3 e 6 conferem",
+     "fonte_sha": "6d1966d9f9ed4feb",
+     "pt_antes": "f28790db1fbc9ac9",
+     "pt_depois": "f28790db1fbc9ac9",
+     "links": 9
+    },
+    {
+     "o": 36,
+     "r": "A",
+     "nota": "Hafel de נְחֵת em Ed 5:15 confere",
+     "fonte_sha": "0e42aaf293928ce8",
+     "pt_antes": "be5a405a960dc81d",
+     "pt_depois": "be5a405a960dc81d",
+     "links": 2
+    },
+    {
+     "o": 37,
+     "r": "A",
+     "nota": "remissão à raiz aramaica אול confere",
+     "fonte_sha": "f5cfaf846fbe8a2d",
+     "pt_antes": "5ae0c5a7988c8d3d",
+     "pt_depois": "5ae0c5a7988c8d3d",
+     "links": 1
+    },
+    {
+     "o": 38,
+     "r": "A",
+     "nota": "forma feminina de Dn 7:7 confere",
+     "fonte_sha": "20314a5d1d582691",
+     "pt_antes": "19af6b9b34faf6d8",
+     "pt_depois": "19af6b9b34faf6d8",
+     "links": 1
+    },
+    {
+     "o": 39,
+     "r": "C",
+     "nota": "Dn 2:18 e 2:14 herdados errados; línguas separadas",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Daniel 3:18",
+       "tipo": "rotulo",
+       "por": "rótulo 3:18; אִיתַנָא está em Dn 3:18"
+      },
+      {
+       "n": 8,
+       "alvo": "Daniel 3:14",
+       "tipo": "contexto",
+       "por": "versículo do capítulo 3; אִיתֵיכוֹן está em Dn 3:14"
+      }
+     ],
+     "edicoes": [
+      {
+       "de": "𝔗 talmúdico אִית",
+       "para": "𝔗 e talmúdico אִית",
+       "por": "𝔗 e Talmude são duas fontes distintas"
+      },
+      {
+       "de": "𝔗 siríaco mandeu לַיִת",
+       "para": "𝔗, siríaco e mandeu לַיִת",
+       "por": "três línguas ou fontes coordenadas"
+      }
+     ],
+     "fonte": [
+      "\"proposes a subst.\" por \"prop. a subst.\""
+     ],
+     "fonte_sha": "0bd438b66f0f90bf",
+     "pt_antes": "46cdaf8a7a301128",
+     "pt_depois": "3dbf7e97ed373a05",
+     "links": 27
+    },
+    {
+     "o": 40,
+     "r": "A",
+     "nota": "três acepções e קְרַץ conferem",
+     "fonte_sha": "7d4391d4f11a036b",
+     "pt_antes": "63bd68200be7a3bd",
+     "pt_depois": "63bd68200be7a3bd",
+     "links": 15
+    },
+    {
+     "o": 41,
+     "r": "A",
+     "nota": "ausência em 𝔗 e siríaco e jussivos citados conferem",
+     "fonte_sha": "c0d6f0eb048a5f36",
+     "pt_antes": "e8023b66b2416784",
+     "pt_depois": "e8023b66b2416784",
+     "links": 3
+    },
+    {
+     "o": 42,
+     "r": "A",
+     "nota": "remissão ao אֵלֶּה aramaico abaixo e Qr de Ed 5:15 conferem",
+     "fonte_sha": "d08d4974a2445e7e",
+     "pt_antes": "dd3ef41ace0b3675",
+     "pt_depois": "dd3ef41ace0b3675",
+     "links": 2
+    },
+    {
+     "o": 43,
+     "r": "C",
+     "nota": "remissão a I. אלה hebraico e Ed 7:14 corrigidos",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אלה",
+       "tipo": "lexico",
+       "por": "I. אלה hebraico, p. 41, raiz de אֵל e אֱלֹהִים"
+      },
+      {
+       "n": 6,
+       "alvo": "Ezra 7:14",
+       "tipo": "emenda",
+       "por": "Ed 9:14 é hebraico e não tem a forma; אֱלָהָךְ está em Ed 7:14"
+      }
+     ],
+     "impresso": "Citação de לֵאלָהָיךְ, impressa na fonte como Dn 3:14 (que tem לֵאלָהַי): ver se é 3:12 ou 3:18.",
+     "fonte": [
+      "\"Ezr 9:14\" por Ezr 7:14",
+      "\"לֵאלָהָ֯יךְ 3:14\": a forma não está em Dn 3:14, e sim em 3:12 e 3:18",
+      "\"א׳ הַיָּא\" por א׳ חַיָּא"
+     ],
+     "fonte_sha": "0bf9a93c229fd53b",
+     "pt_antes": "2276f027a85a67b2",
+     "pt_depois": "2276f027a85a67b2",
+     "links": 54
+    },
+    {
+     "o": 44,
+     "r": "A",
+     "nota": "dialeto de Jr 10:11 e Ed e Kt de 5:15 conferem",
+     "fonte": [
+      "\"the usually Aramaic form\" por \"usual\""
+     ],
+     "fonte_sha": "1cce2a01795ee762",
+     "pt_antes": "5fa7ea30e1de5024",
+     "pt_depois": "5fa7ea30e1de5024",
+     "links": 4
+    },
+    {
+     "o": 45,
+     "r": "A",
+     "nota": "citações de visões em Dn 2, 4 e 7 conferem",
+     "fonte_sha": "36c86204423b8ade",
+     "pt_antes": "24c74f2cc6d8549c",
+     "pt_depois": "24c74f2cc6d8549c",
+     "links": 4
+    },
+    {
+     "o": 46,
+     "r": "C",
+     "nota": "remissão pedia o אֵלֶּה hebraico, não o aramaico",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, אֵ֫לֶּה",
+       "tipo": "lexico",
+       "por": "\"sub BH\": verbete hebraico"
+      }
+     ],
+     "fonte_sha": "bba84bc2a8d1d17b",
+     "pt_antes": "25e5484ea11e3aed",
+     "pt_depois": "25e5484ea11e3aed",
+     "links": 8
+    },
+    {
+     "o": 47,
+     "r": "A",
+     "nota": "afixo demonstrativo ך e citações de Dn 3, 6 e Ed conferem",
+     "fonte_sha": "de5a7b37e59e47b4",
+     "pt_antes": "97f886dcf901231a",
+     "pt_depois": "97f886dcf901231a",
+     "links": 14
+    },
+    {
+     "o": 48,
+     "r": "A",
+     "nota": "sinal \"<\" favorece o Qr אַלְפִין; confere",
+     "fonte_sha": "6f340e8c92b453f7",
+     "pt_antes": "728c8e28c2f8eef6",
+     "pt_depois": "728c8e28c2f8eef6",
+     "links": 3
+    },
+    {
+     "o": 49,
+     "r": "A",
+     "nota": "Dn 3:1 e Ed 6:3, duas vezes cada, conferem",
+     "fonte_sha": "f7e4bc6d43b0dfa9",
+     "pt_antes": "a7136986924ea44b",
+     "pt_depois": "a7136986924ea44b",
+     "links": 3
+    },
+    {
+     "o": 50,
+     "r": "A",
+     "nota": "singular em Dn 3:29 e plurais enfáticos conferem",
+     "fonte_sha": "cc94183ec6ef5c87",
+     "pt_antes": "3631ffe18318b191",
+     "pt_depois": "3631ffe18318b191",
+     "links": 8
+    },
+    {
+     "o": 51,
+     "r": "A",
+     "nota": "Hafel e particípio passivo em Dn 6:5 e 2:45 conferem",
+     "fonte_sha": "a83db8bc1175cc0d",
+     "pt_antes": "9f55a79cb561d4d3",
+     "pt_depois": "9f55a79cb561d4d3",
+     "links": 3
+    },
+    {
+     "o": 52,
+     "r": "C",
+     "nota": "אָמְרִין é Dn 3:4, não Ed 3:4",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "Daniel 3:4",
+       "tipo": "contexto",
+       "por": "אָמְרִין está em Dn 3:4; Ed 3:4 é hebraico"
+      }
+     ],
+     "fonte": [
+      "\"i s.\" por \"1 s.\""
+     ],
+     "fonte_sha": "1e7f78eb4acf4b79",
+     "pt_antes": "e84c4fae72dd2a0b",
+     "pt_depois": "e84c4fae72dd2a0b",
+     "links": 54
+    },
+    {
+     "o": 53,
+     "r": "A",
+     "nota": "Dn 4:14 e Ed 6:9 conferem",
+     "fonte_sha": "74fb69361f444d95",
+     "pt_antes": "8920377c6be1ef6c",
+     "pt_depois": "8920377c6be1ef6c",
+     "links": 2
+    },
+    {
+     "o": 54,
+     "r": "A",
+     "nota": "assírio immeru e vítimas em Ed 6 e 7 conferem",
+     "fonte_sha": "d5748e28575d2a52",
+     "pt_antes": "f960435ec301effb",
+     "pt_depois": "f960435ec301effb",
+     "links": 3
+    },
+    {
+     "o": 55,
+     "r": "A",
+     "nota": "remissão a אֵימְתָן confere",
+     "fonte_sha": "9128d0e3b2859028",
+     "pt_antes": "44fc376ef359fe77",
+     "pt_depois": "44fc376ef359fe77",
+     "links": 1
+    },
+    {
+     "o": 56,
+     "r": "A",
+     "nota": "grafia das edições correntes e remissão a אֲנָה conferem",
+     "fonte_sha": "3ed9cbccb152e97c",
+     "pt_antes": "0feb5272a44ff0be",
+     "pt_depois": "0feb5272a44ff0be",
+     "links": 4
+    },
+    {
+     "o": 57,
+     "r": "A",
+     "nota": "remissão a אֵב \"fruto\" confere",
+     "fonte_sha": "fd72bbdda6d8567a",
+     "pt_antes": "f8cc212a90bbf6f1",
+     "pt_depois": "f8cc212a90bbf6f1",
+     "links": 1
+    },
+    {
+     "o": 58,
+     "r": "A",
+     "nota": "remissão a יְדַע confere",
+     "fonte_sha": "8ab9b3fc7cb32e11",
+     "pt_antes": "c71f19417a2edab6",
+     "pt_depois": "c71f19417a2edab6",
+     "links": 1
+    },
+    {
+     "o": 59,
+     "r": "A",
+     "nota": "usos com particípio, nome próprio e nominativo pendente conferem",
+     "impresso": "Forma nabateia \"… נה\" (Lzb 221): ver se falta letra inicial, isto é, se está אנה.",
+     "fonte_sha": "de89ee59838ecf58",
+     "pt_antes": "aa75e88b1ce59210",
+     "pt_depois": "aa75e88b1ce59210",
+     "links": 19
+    },
+    {
+     "o": 60,
+     "r": "A",
+     "nota": "formas femininas do 𝔗 em Gn 3:7 e 6:2 conferem",
+     "fonte_sha": "502d7dbc63f10331",
+     "pt_antes": "6b69db9521bc94f4",
+     "pt_depois": "6b69db9521bc94f4",
+     "links": 8
+    },
+    {
+     "o": 61,
+     "r": "A",
+     "nota": "citações de Dn 3 e Ed 4–5 conferem",
+     "fonte_sha": "36dc2bb5e148e115",
+     "pt_antes": "2014bab4cf9005c4",
+     "pt_depois": "2014bab4cf9005c4",
+     "links": 5
+    },
+    {
+     "o": 62,
+     "r": "A",
+     "nota": "Qr de Dn 7:17 confere",
+     "fonte_sha": "6f5246b0b1a29ef9",
+     "pt_antes": "8e4bd64fdf47cb7e",
+     "pt_depois": "8e4bd64fdf47cb7e",
+     "links": 1
+    },
+    {
+     "o": 63,
+     "r": "A",
+     "nota": "sentido hebraico tardio e Dn 4:6 conferem",
+     "fonte_sha": "f452a9a3c3f4ff14",
+     "pt_antes": "63d2a33a51f5d2b7",
+     "pt_depois": "63d2a33a51f5d2b7",
+     "links": 1
+    },
+    {
+     "o": 64,
+     "r": "A",
+     "nota": "atribuição de אנפי, אפין e אפי às línguas confere",
+     "fonte_sha": "459a322f9b96b107",
+     "pt_antes": "89d78c3386acadbc",
+     "pt_depois": "89d78c3386acadbc",
+     "links": 2
+    },
+    {
+     "o": 65,
+     "r": "A",
+     "nota": "II. אנשׁ e אֱנוֹשׁ \"homem\" conferem",
+     "fonte_sha": "0744f3fab648387a",
+     "pt_antes": "476e3c595cc66f15",
+     "pt_depois": "476e3c595cc66f15",
+     "links": 2
+    },
+    {
+     "o": 66,
+     "r": "A",
+     "nota": "M \"propõe\" אֲנָשָׁא está certo; acepções conferem",
+     "fonte": [
+      "parêntese fechado sem abertura depois de \"SAC 22\""
+     ],
+     "fonte_sha": "e4c629e8f6d8c106",
+     "pt_antes": "9276c2570cfa2ace",
+     "pt_depois": "9276c2570cfa2ace",
+     "links": 25
+    },
+    {
+     "o": 67,
+     "r": "A",
+     "nota": "III. אנשׁ e אִשָּׁה conferem",
+     "fonte_sha": "dbeefa3393fba1ec",
+     "pt_antes": "8e071ddaa4de0b2b",
+     "pt_depois": "8e071ddaa4de0b2b",
+     "links": 0
+    },
+    {
+     "o": 68,
+     "r": "C",
+     "nota": "אִשָּׁה² é só remissão; verbete \"mulher\" é אִשָּׁה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אִשָּׁה",
+       "tipo": "lexico",
+       "por": "verbete \"mulher\"; אִשָּׁה² é apenas remissão"
+      }
+     ],
+     "fonte_sha": "f19045a171f30126",
+     "pt_antes": "cb5185bd512d336f",
+     "pt_depois": "cb5185bd512d336f",
+     "links": 2
+    },
+    {
+     "o": 69,
+     "r": "A",
+     "nota": "Kt/Qr e formas capadócia, de Nerab e palmirena conferem",
+     "fonte_sha": "77283568f12f21ce",
+     "pt_antes": "d58341a208522cfc",
+     "pt_depois": "d58341a208522cfc",
+     "links": 5
+    },
+    {
+     "o": 70,
+     "r": "A",
+     "nota": "segunda pessoa plural em Dn 2:8 confere",
+     "fonte_sha": "8bba2b74f8b57b95",
+     "pt_antes": "4f9ebf61f60a8f40",
+     "pt_depois": "4f9ebf61f60a8f40",
+     "links": 1
+    },
+    {
+     "o": 71,
+     "r": "A",
+     "nota": "identificação com Assurbanípal e datas conferem",
+     "fonte_sha": "b61422d0d5e43fac",
+     "pt_antes": "4ca4fcde8b801921",
+     "pt_depois": "4ca4fcde8b801921",
+     "links": 1
+    },
+    {
+     "o": 72,
+     "r": "A",
+     "nota": "formas zendes e persas e sete citações de Ed conferem",
+     "fonte_sha": "767f51c4f4d72d65",
+     "pt_antes": "d25c6b6802f3c9c2",
+     "pt_depois": "d25c6b6802f3c9c2",
+     "links": 7
+    },
+    {
+     "o": 73,
+     "r": "A",
+     "nota": "glosas hebraicas de אסר conferem",
+     "fonte_sha": "0243733116b41b24",
+     "pt_antes": "c1f11c776f7a4f64",
+     "pt_depois": "c1f11c776f7a4f64",
+     "links": 0
+    },
+    {
+     "o": 74,
+     "r": "A",
+     "nota": "toco da visão em Dn 4 e prisão em Ed 7:26 conferem",
+     "fonte_sha": "63adba434bd4a29b",
+     "pt_antes": "027e534b6907b20a",
+     "pt_depois": "027e534b6907b20a",
+     "links": 3
+    },
+    {
+     "o": 75,
+     "r": "A",
+     "nota": "estados absoluto, construto e enfático em Dn 6 conferem",
+     "fonte_sha": "62b6325b162df206",
+     "pt_antes": "1e169fe28533e949",
+     "pt_depois": "1e169fe28533e949",
+     "links": 7
+    },
+    {
+     "o": 76,
+     "r": "A",
+     "nota": "madeira de construção e de ídolos em Dn 5 conferem",
+     "fonte_sha": "2a56257cdefbc0b9",
+     "pt_antes": "231f3ee3c0b5c4c1",
+     "pt_depois": "231f3ee3c0b5c4c1",
+     "links": 6
+    },
+    {
+     "o": 77,
+     "r": "A",
+     "nota": "quatro citações de וְאַף em Dn e Ed conferem",
+     "fonte_sha": "8e6c9597a690a79b",
+     "pt_antes": "cb545ac3e489fade",
+     "pt_depois": "cb545ac3e489fade",
+     "links": 4
+    },
+    {
+     "o": 78,
+     "r": "A",
+     "nota": "variantes gregas e conjectura de Marquart conferem",
+     "fonte": [
+      "parêntese fechado sem abertura depois de \"COT ad loc.\""
+     ],
+     "fonte_sha": "7ae9577ffe75fdb5",
+     "pt_antes": "587db167b6d14d54",
+     "pt_depois": "587db167b6d14d54",
+     "links": 1
+    },
+    {
+     "o": 79,
+     "r": "P",
+     "nota": "falta o termo da equivalência depois de \"segundo a maioria\"",
+     "impresso": "O que vem depois de \"= (according to most)\" em אֲפָֽרְסְכָיֵא.",
+     "fonte": [
+      "artigo truncado em \"= (according to most)\""
+     ],
+     "fonte_sha": "6a402e50416fb6b5",
+     "pt_antes": "7740cd420f18189f",
+     "pt_depois": "7740cd420f18189f",
+     "links": 2
+    },
+    {
+     "o": 80,
+     "r": "A",
+     "nota": "explicações de Andr e Scheft conferem",
+     "fonte_sha": "b271b5a70c2c4dee",
+     "pt_antes": "3c8240cc94269c70",
+     "pt_depois": "3c8240cc94269c70",
+     "links": 1
+    },
+    {
+     "o": 81,
+     "r": "A",
+     "nota": "sinal \">\" favorece as edições contra Gi Baer; confere",
+     "fonte_sha": "a187a32da4b07347",
+     "pt_antes": "3acc936e979a9c99",
+     "pt_depois": "3acc936e979a9c99",
+     "links": 1
+    },
+    {
+     "o": 82,
+     "r": "C",
+     "nota": "צבע apontava para עֲצַב; o certo é a raiz צבע",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB Aramaic, צבע",
+       "tipo": "lexico",
+       "por": "raiz II. צבע, de אֶצְבַּע; עֲצַב é outro verbo"
+      }
+     ],
+     "fonte_sha": "28517c4cb03415bf",
+     "pt_antes": "8e2e3b3343dd33ca",
+     "pt_depois": "8e2e3b3343dd33ca",
+     "links": 1
+    },
+    {
+     "o": 83,
+     "r": "A",
+     "nota": "remissão à raiz רבע confere",
+     "fonte_sha": "f5dbbb9bb2bf7ac3",
+     "pt_antes": "1d30f7ad6b03daf6",
+     "pt_depois": "1d30f7ad6b03daf6",
+     "links": 1
+    },
+    {
+     "o": 84,
+     "r": "A",
+     "nota": "três citações enfáticas em Dn 5 conferem",
+     "fonte_sha": "5f6cf7a950b7bd6d",
+     "pt_antes": "a604149edb69c39d",
+     "pt_depois": "a604149edb69c39d",
+     "links": 3
+    },
+    {
+     "o": 85,
+     "r": "A",
+     "nota": "raiz hebraica I. ארה confere",
+     "fonte_sha": "de56202001633bf1",
+     "pt_antes": "b212d97285684a24",
+     "pt_depois": "b212d97285684a24",
+     "links": 0
+    },
+    {
+     "o": 86,
+     "r": "C",
+     "nota": "Dn 7:28 herdado errado; leões estão em 6:28",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Daniel 6:28",
+       "tipo": "contexto",
+       "por": "sequência de Dn 6; אַרְיָוָתָא está em 6:28"
+      }
+     ],
+     "fonte_sha": "0068e48eb22b6b91",
+     "pt_antes": "551fda99a0597cb4",
+     "pt_depois": "551fda99a0597cb4",
+     "links": 10
+    },
+    {
+     "o": 87,
+     "r": "C",
+     "nota": "visões são de Dn 7; Ab 3:4 é Pirqê Abot",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Ab 3:4 é o tratado Abot da Mishná, não Daniel"
+      },
+      {
+       "n": 3,
+       "alvo": "Daniel 7:5",
+       "tipo": "contexto",
+       "por": "segue Dn 7:2; וַאֲרוּ está em Dn 7:5"
+      },
+      {
+       "n": 4,
+       "alvo": "Daniel 7:6",
+       "tipo": "contexto",
+       "por": "segue Dn 7:2; וַאֲרוּ está em Dn 7:6"
+      },
+      {
+       "n": 5,
+       "alvo": "Daniel 7:7",
+       "tipo": "contexto",
+       "por": "segue Dn 7:2; וַאֲרוּ está em Dn 7:7"
+      },
+      {
+       "n": 6,
+       "alvo": "Daniel 7:13",
+       "tipo": "contexto",
+       "por": "segue Dn 7:2; וַאֲרוּ está em Dn 7:13"
+      }
+     ],
+     "fonte": [
+      "\"הָזֵי הֲרֵית\" por חָזֵה הֲוֵית em Dn 7:2"
+     ],
+     "fonte_sha": "87ce0e1b86eb04b6",
+     "pt_antes": "c61cbd056c81e36c",
+     "pt_depois": "c61cbd056c81e36c",
+     "links": 7
+    },
+    {
+     "o": 88,
+     "r": "P",
+     "nota": "só restam lema e classe; faltam acepção e citações",
+     "impresso": "Artigo אֹרַח inteiro depois de \"n.[m.?\": acepção, formas e citações.",
+     "fonte": [
+      "artigo truncado em \"n.[m.?\""
+     ],
+     "fonte_sha": "7eb515819db45471",
+     "pt_antes": "e2b1e0b3788841e9",
+     "pt_depois": "e2b1e0b3788841e9",
+     "links": 0
+    },
+    {
+     "o": 89,
+     "r": "A",
+     "nota": "remissão à raiz ארה aramaica confere",
+     "fonte_sha": "95b9e128dc8ff059",
+     "pt_antes": "6a4b199b9bd36a1d",
+     "pt_depois": "6a4b199b9bd36a1d",
+     "links": 1
+    },
+    {
+     "o": 90,
+     "r": "A",
+     "nota": "citações de Dn 2 e forma grega conferem",
+     "fonte_sha": "2dfdfff0ee1e0020",
+     "pt_antes": "931388cba38869a8",
+     "pt_depois": "931388cba38869a8",
+     "links": 4
+    },
+    {
+     "o": 91,
+     "r": "A",
+     "nota": "formas hebraicas [אָרַךְ, אָרֵךְ] conferem",
+     "fonte_sha": "90e9d3418a46d5c7",
+     "pt_antes": "9e94598cd88cee72",
+     "pt_depois": "9e94598cd88cee72",
+     "links": 0
+    },
+    {
+     "o": 92,
+     "r": "A",
+     "nota": "duração em Dn 4:24 e 7:12 confere",
+     "fonte_sha": "bb78d97fa8a922d4",
+     "pt_antes": "1c81b17054bca505",
+     "pt_depois": "1c81b17054bca505",
+     "links": 3
+    },
+    {
+     "o": 93,
+     "r": "A",
+     "nota": "hipótese de ערך e empréstimo iraniano conferem",
+     "fonte_sha": "ea11cf0be4558173",
+     "pt_antes": "70c59018bec0658e",
+     "pt_depois": "70c59018bec0658e",
+     "links": 1
+    },
+    {
+     "o": 94,
+     "r": "A",
+     "nota": "vocalizações de Baer e van d. H. conferem",
+     "fonte_sha": "e8aae23a9ebe92f4",
+     "pt_antes": "50c50f3137f097a1",
+     "pt_depois": "50c50f3137f097a1",
+     "links": 1
+    },
+    {
+     "o": 95,
+     "r": "C",
+     "nota": "remissão abria \"ajoelhar\"; a forma é do verbete \"joelho\"",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB Aramaic, אַרְכֻבָּה",
+       "tipo": "lexico",
+       "por": "a forma pertence a אַרְכֻבָּה, \"joelho\"; בִּרַךְ é o verbo \"ajoelhar\""
+      }
+     ],
+     "fonte_sha": "273ec9aca70ee587",
+     "pt_antes": "28acbf33b9fce9c8",
+     "pt_depois": "28acbf33b9fce9c8",
+     "links": 2
+    },
+    {
+     "o": 96,
+     "r": "A",
+     "nota": "Qr e gentílico de Ereque em Ed 4:9 conferem",
+     "fonte_sha": "e21dbd9fffd5d4c9",
+     "pt_antes": "b887629a65e1f7f9",
+     "pt_depois": "b887629a65e1f7f9",
+     "links": 1
+    },
+    {
+     "o": 97,
+     "r": "A",
+     "nota": "Kt/Qr de Dn 2:39 e Jr 10:11a/b conferem",
+     "fonte_sha": "59dfdf168071e9d4",
+     "pt_antes": "64ac34e3708b6b85",
+     "pt_depois": "64ac34e3708b6b85",
+     "links": 8
+    },
+    {
+     "o": 98,
+     "r": "A",
+     "nota": "אַרְעָאָה \"inferior\" e Dn 6:25 conferem",
+     "fonte_sha": "d5a24baa1088a60d",
+     "pt_antes": "116ef684b5f5e003",
+     "pt_depois": "116ef684b5f5e003",
+     "links": 1
+    },
+    {
+     "o": 99,
+     "r": "A",
+     "nota": "correspondência ק = ע e exemplos de Zenjirli conferem",
+     "fonte_sha": "695abe1ebe6a1027",
+     "pt_antes": "62cc12faaf71c55e",
+     "pt_depois": "62cc12faaf71c55e",
+     "links": 1
+    },
+    {
+     "o": 100,
+     "r": "A",
+     "nota": "grafias de Ed 4, 6 e 7 e formas gregas conferem",
+     "fonte_sha": "550f349f85abb7e2",
+     "pt_antes": "8506bb9d8dc38bcb",
+     "pt_depois": "8506bb9d8dc38bcb",
+     "links": 6
+    },
+    {
+     "o": 101,
+     "r": "A",
+     "nota": "assírio uššû e formas de Ed 4–6 conferem",
+     "fonte_sha": "f83536cd589b6e7d",
+     "pt_antes": "f5a3f987a7d08097",
+     "pt_depois": "f5a3f987a7d08097",
+     "links": 4
+    },
+    {
+     "o": 102,
+     "r": "A",
+     "nota": "raízes propostas por K, D e Buhl conferem",
+     "fonte_sha": "59cee15c73a6ad57",
+     "pt_antes": "a85aeec51d15a585",
+     "pt_depois": "a85aeec51d15a585",
+     "links": 1
+    },
+    {
+     "o": 103,
+     "r": "A",
+     "nota": "remissão a אֹשׁ confere",
+     "fonte_sha": "9b36cd7d3d7a4d8f",
+     "pt_antes": "118c0aa6d19ea95b",
+     "pt_depois": "118c0aa6d19ea95b",
+     "links": 1
+    },
+    {
+     "o": 104,
+     "r": "A",
+     "nota": "empréstimo babilônico e citações de Dn 2, 4 e 5 conferem",
+     "fonte_sha": "ad235df2d4b84d98",
+     "pt_antes": "b7ba84551077ab8c",
+     "pt_depois": "b7ba84551077ab8c",
+     "links": 6
+    },
+    {
+     "o": 105,
+     "r": "A",
+     "nota": "conjecturas de M e Hpt e paralelos de Ed conferem",
+     "fonte_sha": "5511f4a576fe532c",
+     "pt_antes": "c2f70ebdb84523fa",
+     "pt_depois": "c2f70ebdb84523fa",
+     "links": 4
+    },
+    {
+     "o": 106,
+     "r": "A",
+     "nota": "remissão a שְׁדַר confere",
+     "fonte_sha": "9069460fee71ed1b",
+     "pt_antes": "29d7b4ace8d3edb3",
+     "pt_depois": "29d7b4ace8d3edb3",
+     "links": 1
+    },
+    {
+     "o": 107,
+     "r": "A",
+     "nota": "remissão a שְׁתָה confere",
+     "fonte_sha": "3a78ba25a584aac6",
+     "pt_antes": "d76cb6ab5a050fd2",
+     "pt_depois": "d76cb6ab5a050fd2",
+     "links": 1
+    },
+    {
+     "o": 108,
+     "r": "C",
+     "nota": "\"vir\" com עַל é Ed 5:3, não Dn 5:3",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Ezra 5:3",
+       "tipo": "contexto",
+       "por": "אֲתָה עֲלֵיהוֹן está em Ed 5:3; Dn 5:3 tem o Hafel"
+      }
+     ],
+     "fonte_sha": "6a113e44150a3e7b",
+     "pt_antes": "8694264b9c3e085c",
+     "pt_depois": "8694264b9c3e085c",
+     "links": 23
+    },
+    {
+     "o": 109,
+     "r": "A",
+     "nota": "remissão à raiz אוה aramaica confere",
+     "fonte_sha": "78c55cba37cfcff0",
+     "pt_antes": "07abddd0826bc326",
+     "pt_depois": "07abddd0826bc326",
+     "links": 1
+    },
+    {
+     "o": 110,
+     "r": "A",
+     "nota": "fornalha, gênero duvidoso no v. 26 e Dn 3 conferem",
+     "fonte_sha": "aa2574136c1a485b",
+     "pt_antes": "bb18946aeb57ecf4",
+     "pt_depois": "bb18946aeb57ecf4",
+     "links": 12
+    },
+    {
+     "o": 111,
+     "r": "A",
+     "nota": "remissão a אִיתַי confere",
+     "fonte_sha": "c9c725035d9e0a10",
+     "pt_antes": "a5e6149065495d7a",
+     "pt_depois": "a5e6149065495d7a",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

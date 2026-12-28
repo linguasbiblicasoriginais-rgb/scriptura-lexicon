@@ -5,16 +5,16 @@ Uso: python3 -I scripts/bdbh-pt/escaner.py <pasta> onde <ordinal> [...]     esti
 import sys, os, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import *
-pasta, cmd, resto = sys.argv[1], sys.argv[2], sys.argv[3:]; E = os.path.join(pasta, 'esc'); FIM = 1077
+pasta, cmd, resto = sys.argv[1], sys.argv[2], sys.argv[3:]; E = os.path.join(pasta, 'esc'); INI, FIM = (1078, 1118) if ARAM else (1, 1077)
 if cmd == 'onde':
     import glob
     F = json.load(open(os.path.join(pasta, 'dados.json')))['fonte']; ac, s = [], 0
     for f in F: ac.append(s); s += len(re.sub('<[^>]*>', '', f['html'])) + 40
-    pontos = {0: 1, s: FIM}  # páginas já localizadas em conferências anteriores
-    for arq in glob.glob(os.path.join(RAIZ, 'auditoria', 'bdbh-pt', 'I*.json')):
+    pontos = {0: INI, s: FIM}  # páginas já localizadas em conferências anteriores
+    for arq in glob.glob(os.path.join(RAIZ, 'auditoria', f'{SIG}-pt', 'I*.json')):
         for fase in json.load(open(arq))['fases']:
             for x in fase['artigos']:
-                if x['escaner']['pagina'] <= FIM: pontos[ac[x['o'] - 1] + 1] = x['escaner']['pagina']
+                if INI <= x['escaner']['pagina'] <= FIM: pontos[ac[x['o'] - 1] + 1] = x['escaner']['pagina']
     xs = sorted(pontos)
     for o in map(int, resto):
         c = ac[o - 1] + 1; a = max(x for x in xs if x <= c); b = min(x for x in xs if x >= c)

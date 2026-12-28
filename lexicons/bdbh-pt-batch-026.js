@@ -878,7 +878,7 @@ window.ScripturaBDBHpt.batch026={
       "headword": "זוג",
       "ref": "BDB, זוג",
       "preview": "זוג: raiz aparentemente do artigo seguinte.",
-      "html": "<big><big><span dir=\"rtl\">זוג</span>, <span dir=\"rtl\">זיג</span></big></big>  <strong>(</strong>aparentemente raiz do seguinte; 𝔗 hebraico pós-bíblico <span dir=\"rtl\">זוג</span>, <span dir=\"rtl\">זִיג</span> é <em>ser claro, brilhante, transparente</em> (ChWB Jastr<sup>391 a</sup>); outros (assim Thes) derivam o seguinte da raiz <span dir=\"rtl\">זגג</span> com o mesmo sentido, ver abaixo e Fl NHWB<sup>i. 560 b</sup><strong>)</strong>.",
+      "html": "<big><big><span dir=\"rtl\">זוג</span>, <span dir=\"rtl\">זיג</span></big></big>  <strong>(</strong>aparentemente raiz do seguinte; 𝔗, hebraico pós-bíblico <span dir=\"rtl\">זוג</span>, <span dir=\"rtl\">זִיג</span> é <em>ser claro, brilhante, transparente</em> (ChWB Jastr<sup>391 a</sup>); outros (assim Thes) derivam o seguinte da raiz <span dir=\"rtl\">זגג</span> com o mesmo sentido, ver abaixo e Fl NHWB<sup>i. 560 b</sup><strong>)</strong>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",

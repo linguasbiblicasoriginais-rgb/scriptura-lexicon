@@ -1,0 +1,274 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I01",
+   "quando": "2026-12-28T22:15:53+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 4
+   },
+   "artigos": [
+    {
+     "o": 5,
+     "r": "C",
+     "nota": "fim da acepção 2 completado pelo livro",
+     "edicoes": [
+      {
+       "de": "[אֲבָהָן D^{l.c.}",
+       "para": "[אֲבָהָן D^{l.c.}], com sufixo אֲבָהָתִי ‹+Daniel 2:23|2:23› (Baer -תַי, mas ver K^{§ 53, 1}), אֲבָהָתָךְ ‹+Ezra 4:15|Ed 4:15›, -תָ֫נָא (Str. -תַ֫נָא) ‹+Ezra 5:12|5:12›.",
+       "por": "trecho perdido na fonte digital, transcrito do livro"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada: falta tudo depois de '[אֲבָהָן D l.c.'"
+     ],
+     "escaner": {
+      "pagina": 1078,
+      "leitura": "[אֲבָהָן D l.c.], sf. אֲבָהָתִי 2:23 (Baer -תַי, but v. K § 53, 1), אֲבָהָתָךְ Ezr 4:15, -תָ֫נָא (Str. -תַ֫נָא) 5:12.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e633255d12c4a660",
+     "pt_antes": "3cf2e2057cba7e58",
+     "pt_depois": "7a2aadcb1471ae0c",
+     "links": 4
+    },
+    {
+     "o": 43,
+     "r": "A",
+     "nota": "לֵאלָהָיךְ traz 3:14 no próprio livro; erro impresso conservado",
+     "fonte": [
+      "o próprio livro cita לֵאלָהָיךְ como Dn 3:14, que tem לֵאלָהַי; o sufixo ךְ está em Dn 3:12 e 3:18"
+     ],
+     "escaner": {
+      "pagina": 1080,
+      "leitura": "O livro imprime לֵאלָהָיךְ (com circelo) 3:14, igual à fonte digital; o erro é do livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0bf9a93c229fd53b",
+     "pt_antes": "2276f027a85a67b2",
+     "pt_depois": "2276f027a85a67b2",
+     "links": 54
+    },
+    {
+     "o": 59,
+     "r": "A",
+     "nota": "nabateu: o livro também traz só נה precedido de reticências",
+     "escaner": {
+      "pagina": 1081,
+      "leitura": "Nab. … נה (Lzb 221): três pontos no lugar do início da palavra, sem alef impresso.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "de89ee59838ecf58",
+     "pt_antes": "aa75e88b1ce59210",
+     "pt_depois": "aa75e88b1ce59210",
+     "links": 19
+    },
+    {
+     "o": 79,
+     "r": "C",
+     "nota": "o sinal = liga ao verbete seguinte, impresso logo depois",
+     "edicoes": [
+      {
+       "de": "= (segundo a maioria)",
+       "para": "= (segundo a maioria) ‹+BDB Aramaic, אֲפָֽרְסַתְּכָיֵא|אֲפָֽרְסַתְּכָיֵא›",
+       "por": "no livro a igualdade continua no lema seguinte, no alto da coluna direita"
+      }
+     ],
+     "resumo": "אֲפָֽרְסְכָיֵא: plural, em Ed 5:6; 6:6; segundo a maioria, o mesmo que אֲפָֽרְסַתְּכָיֵא (nome gentílico ou título oficial).",
+     "fonte": [
+      "a fonte digital separou em dois artigos a frase '= (acc. to most) אֲפַרְסַתְכָיֵא 4:9, n.pr.pl.gent.'"
+     ],
+     "escaner": {
+      "pagina": 1082,
+      "leitura": "Termina a coluna em '= (acc. to most)' e segue, no alto da outra, com ‡† אֲפַרְסַתְכָיֵא 4:9, n.pr.pl.gent.; nada mais está impresso.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6a402e50416fb6b5",
+     "pt_antes": "7740cd420f18189f",
+     "pt_depois": "ee5cf2bc5b7601ce",
+     "links": 2
+    },
+    {
+     "o": 88,
+     "r": "C",
+     "nota": "acepção, formas e citações completadas pelo livro",
+     "edicoes": [
+      {
+       "de": "<b>substantivo </b>[<b>masculino</b>?",
+       "para": "<b>substantivo </b>[<b>masculino</b>?] <b>caminho</b> (figurado) (hebraico bíblico);—plural com sufixo אָרְחָתָךְ (cf. K^{§ 51, 2. Anm. 3}) ‹+Daniel 5:23|Dn 5:23› <i>teus caminhos</i> (o andamento e o desfecho dos teus assuntos); -תֵהּ ‹+Daniel 4:34|4:34› <i>seus caminhos</i> (isto é, o curso do agir de Deus, ‖ מַעֲבָדוֹהִי).",
+       "por": "trecho perdido na fonte digital, transcrito do livro"
+      }
+     ],
+     "resumo": "אֹ֫רַח: substantivo [masculino?]; caminho (figurado): teus caminhos, seus caminhos.",
+     "fonte": [
+      "fonte digital truncada: falta tudo depois de 'n.[m.?'"
+     ],
+     "escaner": {
+      "pagina": 1082,
+      "leitura": "n.[m.?] way (fig.) (BH);—pl. sf. אָרְחָתָךְ (cf. K § 51, 2. Anm. 3) Dn 5:23 thy ways (the progress and outcome of thine affairs); -תֵהּ 4:34 his ways (i.e. the course of God's dealings, ‖ מַעֲבָדוֹהִי).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7eb515819db45471",
+     "pt_antes": "e2b1e0b3788841e9",
+     "pt_depois": "2d8500b7d31d9d24",
+     "links": 0
+    },
+    {
+     "o": 124,
+     "r": "C",
+     "nota": "segunda palavra siríaca começa por bet, não kaph",
+     "edicoes": [
+      {
+       "de": "ܝܗܒ ܟܠܐ",
+       "para": "ܝܗܒ ܒܠܐ",
+       "por": "o livro traz bet, letra igual à de ܒܳܠܴܐ na mesma entrada"
+      }
+     ],
+     "fonte": [
+      "ܟܠܐ por ܒܠܐ na fonte digital"
+     ],
+     "escaner": {
+      "pagina": 1084,
+      "leitura": "cf. Syr. ܝܗܒ ܒܠܐ PS l.c.: a primeira letra da segunda palavra é bet, idêntica à de ܒܳܠܴܐ na linha de cima.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b8c4352eb2b54db2",
+     "pt_antes": "00d1a88007b7f3ae",
+     "pt_depois": "8abaa3f6a1c8ed07",
+     "links": 1
+    },
+    {
+     "o": 138,
+     "r": "A",
+     "nota": "primeira letra samaritana é pe, aberta à esquerda, como na fonte",
+     "escaner": {
+      "pagina": 1084,
+      "leitura": "Sam. ࠐࠍࠎ: a primeira letra é aberta à esquerda (pe); o bet samaritano tem a cabeça fechada.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ec5ff7fcbddeeb03",
+     "pt_antes": "1e01bb863a424452",
+     "pt_depois": "1e01bb863a424452",
+     "links": 1
+    },
+    {
+     "o": 203,
+     "r": "C",
+     "nota": "זָחַל restituído entre colchetes; colchete do lema no lugar",
+     "edicoes": [
+      {
+       "de": "[דְּחַל <b>verbo: temer (</b>assim 𝔗, siríaco; hebraico bíblico II. ]  <b>)</b>",
+       "para": "[דְּחַל] <b>verbo: temer (</b>assim 𝔗, siríaco; hebraico bíblico II. [זָחַל]<b>)</b>",
+       "por": "forma hebraica perdida e colchete deslocado na fonte digital"
+      }
+     ],
+     "fonte": [
+      "a fonte digital perdeu [זָחַל] e deslocou o colchete que fecha o lema"
+     ],
+     "escaner": {
+      "pagina": 1087,
+      "leitura": "† [דְּחַל] vb. fear (so 𝔗 Syr.; BH II. [זָחַל]);—Pe.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2e3acaad784e3275",
+     "pt_antes": "53f3274fed23198f",
+     "pt_depois": "8be958f0b594ec6e",
+     "links": 6
+    },
+    {
+     "o": 241,
+     "r": "A",
+     "nota": "Ketiv המינכָא e [Gi] המוניכא conferem com o livro",
+     "escaner": {
+      "pagina": 1090,
+      "leitura": "Qr (Kt המינכָא, also [Gi] המוניכא, etc.): iode depois do mem no Ketiv, como na fonte digital.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4cb80241f8aa2a37",
+     "pt_antes": "6e6f8a3722f3d1c8",
+     "pt_depois": "6e6f8a3722f3d1c8",
+     "links": 4
+    },
+    {
+     "o": 254,
+     "r": "C",
+     "nota": "forma siríaca trocada com a do artigo seguinte",
+     "edicoes": [
+      {
+       "de": "siríaco ܕܟܺܝ",
+       "para": "siríaco ܙܺܝܘܳܐ",
+       "por": "o livro traz ܙܺܝܘܳܐ"
+      }
+     ],
+     "fonte": [
+      "ܕܟܺܝ na fonte digital pertence ao artigo זָכוּ; aqui o livro traz ܙܺܝܘܳܐ"
+     ],
+     "escaner": {
+      "pagina": 1091,
+      "leitura": "𝔗 id., Syr. ܙܺܝܘܳܐ, perhaps loan-word from As. zîmu.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f7d6bf84b42f22df",
+     "pt_antes": "d4c0c751c333730d",
+     "pt_depois": "febbf6a9a3b8cfb1",
+     "links": 6
+    },
+    {
+     "o": 255,
+     "r": "C",
+     "nota": "formas siríacas e árabes da etimologia repostas em ordem",
+     "edicoes": [
+      {
+       "de": "siríaco ܙܟܳܐ <i>ser limpo</i> (árabe ܙܺܝܘܳܐ é",
+       "para": "siríaco ܕܟܺܝ <i>ser limpo</i> (árabe ذَكَا é",
+       "por": "formas deslocadas na fonte digital"
+      },
+      {
+       "de": "árabe ذَكَا <i>ser puro, bom</i>",
+       "para": "árabe زَكَا <i>ser puro, bom</i>",
+       "por": "o livro traz zay"
+      }
+     ],
+     "fonte": [
+      "formas deslocadas: ܙܟܳܐ por ܕܟܺܝ, ܙܺܝܘܳܐ (do artigo זִיו) por ذَكَا, ذَكَا por زَكَا"
+     ],
+     "escaner": {
+      "pagina": 1091,
+      "leitura": "Syr. ܕܟܺܝ be clean (Ar. ذَكَا is be bright … acute), or Ar. زَكَا be pure, good, 𝔗 זְכָא, Syr. ܙܟܳܐ be pure, innocent.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f42669e9790afbf6",
+     "pt_antes": "ece6835e02543cf8",
+     "pt_depois": "50e5b49a3bdac560",
+     "links": 2
+    },
+    {
+     "o": 282,
+     "r": "C",
+     "nota": "etimologia e conjecturas finais completadas pelo livro",
+     "edicoes": [
+      {
+       "de": "Str^{§ 13 b}",
+       "para": "Str^{§ 13 b}]), forma rara por יְחִיטוּן K^{§§ 16, 5. 26, 1} M^{§ 63 g. Anm.}, mas talvez se deva ler esta última e considerá-la <b>Peal</b> (sentido original duvidoso; árabe خَاطَ é <i>costurar</i>, = 𝔗 חוּט, siríaco ܚܳܛ, cf. hebraico bíblico חוּט <i>fio</i>; siríaco Pael também <i>unir</i> (assim aqui Schulth^{ZAW xxii (1902), 162 Anm.}), cf. árabe خيّط <i>conjunxit</i> trabes [uniu vigas] (de Goeje^{Bibl. Geogr. Arab., Pt. iv (1879), Gloss. 231; cf. Pt. viii (1894), Gloss. p. xx}); Frä^{ZAW xix (1899), 180} conjectura <i>demolir</i> e remover (para reconstruir), cf. <i>ḫaiaṭu</i> Dl^{WB 274}; Jen^{KB vi. 344} compara o assírio <i>ḫâṭu</i>, <i>observar, aprender</i> (Dl^{WB} I. חיט), isto é, <i>examinar, pôr à prova</i>; Hpt^{Gu. Ezr-Ne 62} conjectura a raiz חטט <i>escavar</i>, cf. árabe اختطّ <i>garantir</i> um terreno <i>com uma marca</i>, <i>fundar</i> uma cidade; Str^{Gr (1905) 40} יְהִיבוּ (segundo Seybold), cf. ‹+Ezra 5:16|Ed 5:16›; outros conjecturam <i>construir muro</i>, denominativo, cf. árabe حَائِطٌ <i>muro</i> (raiz حوط <i>guardar, cercar</i>)).",
+       "por": "trecho perdido na fonte digital, transcrito do livro"
+      }
+     ],
+     "resumo": "חוּט ou חִיט: verbo; Hafel (ou talvez Peal): reparar (fundamentos); sentido original duvidoso.",
+     "fonte": [
+      "fonte digital truncada: falta tudo depois de 'Str § 13 b'"
+     ],
+     "escaner": {
+      "pagina": 1092,
+      "leitura": "O artigo continua: rare form for יְחִיטוּן … perh. read this, and regard as Pe. (orig. meaning dub.; Ar. خَاطَ … √ حوط guard, surround)), até o alto da coluna direita.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "351f30570047cf8a",
+     "pt_antes": "be7ea731465b50b0",
+     "pt_depois": "35df8a9bb84d6f42",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

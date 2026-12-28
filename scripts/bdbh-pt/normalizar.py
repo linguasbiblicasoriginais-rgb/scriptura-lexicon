@@ -1,5 +1,5 @@
 """BDB-H/PT: normalizações de texto uniformes em toda a tradução (publicada e rascunhos).
-Uso: python3 -I scripts/bdbh-pt/normalizar.py [--gravar]
+Uso: python3 -I scripts/bdbh-pt/normalizar.py [bdba] [--gravar]
 Só toca o texto fora de etiquetas HTML e, nas siglas de línguas, fora de sobrescritos (títulos de obras).
 Regista ordinais alterados em auditoria/bdbh-pt/normalizacoes.json."""
 import sys, os
@@ -11,7 +11,8 @@ LINGUA = [  # fora de sobrescritos
     (r'\b(?:hebr\. pós-bíblico|heb\. pós-bíblico|neo-hebraico|hebr?\. novo|novo hebraico|hebraico novo|NH|HN)\b', 'hebraico pós-bíblico'),
     (r'\b(?:BH|HB)\b(?!\^)', 'hebraico bíblico'),
 ]
-GERAL = [(r'\b2nd ed\.', '2.ª ed.'), (r'\b3rd ed\.', '3.ª ed.')]
+SIGLAS = [(r'𝔗 (?=(?:siríaco|hebraico|aramaico|árabe)\b)', '𝔗, ')]  # duas fontes em lista, não "Targum siríaco"
+GERAL = SIGLAS + [(r'\b2nd ed\.', '2.ª ed.'), (r'\b3rd ed\.', '3.ª ed.')]
 # "proposes" da fonte digital é má expansão de prop. = "propriamente"
 PROP = {6594: 'propõe-se', 6740: 'propõe', 6742: 'propõe', 6883: 'propõe-se', 6949: 'propõe', 6976: 'propõe', 6986: 'propõe',
         6992: 'propõe', 7403: 'propõe', 7438: 'propõe', 7441: 'propõe-se', 7493: 'propõe-se', 7904: 'propõe', 7954: 'propõe',
@@ -28,13 +29,14 @@ def aplicar(o, html, resumo=False):
             for a, b in GERAL + ([] if sup else LINGUA): p = re.sub(a, b, p)
         novo.append(p)
     s = ''.join(novo)
+    if ARAM: return s
     if o in PROP: s = re.sub(r'\b' + PROP[o] + r'\b(?! \()', 'propriamente', s, count=1)
     for a, b in PONTUAL.get(o, []): s = s.replace(a, b)
     return s
 
 if __name__ == '__main__':
-    lotes = {int(os.path.basename(a)[14:17]) for a in glob.glob(os.path.join(RAIZ, 'lexicons', 'bdbh-pt-batch-*.js'))}
-    lotes |= {int(os.path.basename(a)[:3]) for a in glob.glob(os.path.join(RAIZ, 'auditoria', 'bdbh-pt', 'rascunhos', '*.json'))}
+    lotes = {int(os.path.basename(a)[14:17]) for a in glob.glob(os.path.join(RAIZ, 'lexicons', f'{SIG}-pt-batch-*.js'))}
+    lotes |= {int(os.path.basename(a)[:3]) for a in glob.glob(os.path.join(RAIZ, 'auditoria', f'{SIG}-pt', 'rascunhos', '*.json'))}
     mudados = []
     for n in sorted(lotes):
         ob = carregar(n)[3]; antes = len(mudados)
@@ -46,7 +48,7 @@ if __name__ == '__main__':
                 r['html'], r['preview'] = h, v
         if '--gravar' in sys.argv and len(mudados) > antes: salvar(n, ob)
     if '--gravar' in sys.argv and mudados:
-        arq = os.path.join(RAIZ, 'auditoria', 'bdbh-pt', 'normalizacoes.json')
+        arq = os.path.join(RAIZ, 'auditoria', f'{SIG}-pt', 'normalizacoes.json')
         ja = json.load(open(arq)) if os.path.exists(arq) else {'nota': 'Alterações uniformes, sem mudança de sentido; não contam como revisão.', 'ordinais': []}
         ja['ordinais'] = sorted(set(ja['ordinais']) | set(mudados))
         json.dump(ja, open(arq, 'w'), ensure_ascii=False, indent=0)

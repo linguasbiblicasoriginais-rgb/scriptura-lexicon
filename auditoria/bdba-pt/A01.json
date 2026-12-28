@@ -1,0 +1,613 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A01",
+   "quando": "2026-12-28T22:09:27+00:00",
+   "resultado": {
+    "P": 5,
+    "A": 56,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 5,
+     "r": "P",
+     "nota": "acepção 1 confere; acepção 2 truncada na fonte",
+     "impresso": "Fim da acepção 2 de אַב: formas do plural e citações depois de \"[אֲבָהָן D l.c.\".",
+     "fonte": [
+      "texto da fonte truncado ou lacunoso"
+     ],
+     "fonte_sha": "e633255d12c4a660",
+     "pt_antes": "3cf2e2057cba7e58",
+     "pt_depois": "3cf2e2057cba7e58",
+     "links": 4
+    },
+    {
+     "o": 6,
+     "r": "A",
+     "nota": "Dn 5:23 e Ed 6:4 (materiais) conferem; numeração sem falhas",
+     "fonte_sha": "cc071ae963c8e687",
+     "pt_antes": "96a0b55e07e73c89",
+     "pt_depois": "96a0b55e07e73c89",
+     "links": 11
+    },
+    {
+     "o": 8,
+     "r": "A",
+     "nota": "אָז hebraico certo; Ed 5:2, 6:1 e exceção 5:5 conferem",
+     "fonte_sha": "a5de1aaad8bf5a36",
+     "pt_antes": "af45d3134f53d639",
+     "pt_depois": "af45d3134f53d639",
+     "links": 24
+    },
+    {
+     "o": 17,
+     "r": "A",
+     "nota": "remissões a אֵלָה I e אֵלוֹן I (árvores) conferem; seis citações",
+     "fonte_sha": "f17e1ef831b5c954",
+     "pt_antes": "2e693791fb41579b",
+     "pt_depois": "2e693791fb41579b",
+     "links": 9
+    },
+    {
+     "o": 24,
+     "r": "A",
+     "nota": "Dn 7:1, Ed 6:3 e 6:2 no livro certo; כַּחֲדָה conferido",
+     "fonte_sha": "378fc8a80e62024e",
+     "pt_antes": "1a45dd28ca3af825",
+     "pt_depois": "1a45dd28ca3af825",
+     "links": 19
+    },
+    {
+     "o": 34,
+     "r": "A",
+     "nota": "feminino אָחֳרִי repetido em Dn 2:39 é da própria fonte",
+     "fonte_sha": "abd174c715c61ff1",
+     "pt_antes": "9363546da3154cdc",
+     "pt_depois": "9363546da3154cdc",
+     "links": 12
+    },
+    {
+     "o": 39,
+     "r": "A",
+     "nota": "propriamente por prop.; Dn 3:18 e 3:14 com אִיתָנָא e אִיתֵיכוֹן conferem",
+     "fonte_sha": "0bd438b66f0f90bf",
+     "pt_antes": "3dbf7e97ed373a05",
+     "pt_depois": "3dbf7e97ed373a05",
+     "links": 27
+    },
+    {
+     "o": 43,
+     "r": "A",
+     "nota": "raiz I אלה certa; Ed 7:14 confere; אֱלָהָא עִלָּיָא em Dn conferido",
+     "fonte_sha": "0bf9a93c229fd53b",
+     "pt_antes": "2276f027a85a67b2",
+     "pt_depois": "2276f027a85a67b2",
+     "links": 54
+    },
+    {
+     "o": 46,
+     "r": "A",
+     "nota": "אֵלֶּה hebraico certo; as cinco passagens de Daniel conferem",
+     "fonte_sha": "bba84bc2a8d1d17b",
+     "pt_antes": "25e5484ea11e3aed",
+     "pt_depois": "25e5484ea11e3aed",
+     "links": 8
+    },
+    {
+     "o": 52,
+     "r": "A",
+     "nota": "54 citações, regências ל, קֳדָם, עַל e plural indefinido conferem",
+     "fonte_sha": "1e7f78eb4acf4b79",
+     "pt_antes": "e84c4fae72dd2a0b",
+     "pt_depois": "e84c4fae72dd2a0b",
+     "links": 54
+    },
+    {
+     "o": 68,
+     "r": "A",
+     "nota": "אִשָּׁה mulher, não 'oferta'; nínivita e egípcio junto das formas",
+     "fonte_sha": "f19045a171f30126",
+     "pt_antes": "cb5185bd512d336f",
+     "pt_depois": "cb5185bd512d336f",
+     "links": 2
+    },
+    {
+     "o": 79,
+     "r": "P",
+     "nota": "falta o termo da equivalência depois de 'segundo a maioria'",
+     "impresso": "O que vem depois de \"= (according to most)\" em אֲפָֽרְסְכָיֵא.",
+     "fonte": [
+      "texto da fonte truncado ou lacunoso"
+     ],
+     "fonte_sha": "6a402e50416fb6b5",
+     "pt_antes": "7740cd420f18189f",
+     "pt_depois": "7740cd420f18189f",
+     "links": 2
+    },
+    {
+     "o": 82,
+     "r": "A",
+     "nota": "remissão a II צבע aramaico, raiz de dedo, certa",
+     "fonte_sha": "28517c4cb03415bf",
+     "pt_antes": "8e2e3b3343dd33ca",
+     "pt_depois": "8e2e3b3343dd33ca",
+     "links": 1
+    },
+    {
+     "o": 86,
+     "r": "A",
+     "nota": "Dn 6:28 é o contexto certo; ×2 em 6:25 mantido",
+     "fonte_sha": "0068e48eb22b6b91",
+     "pt_antes": "551fda99a0597cb4",
+     "pt_depois": "551fda99a0597cb4",
+     "links": 10
+    },
+    {
+     "o": 87,
+     "r": "A",
+     "nota": "Dn 7:5-13 conferem; Ab 3:4 é Mishná, sem destino",
+     "fonte_sha": "87ce0e1b86eb04b6",
+     "pt_antes": "c61cbd056c81e36c",
+     "pt_depois": "c61cbd056c81e36c",
+     "links": 7
+    },
+    {
+     "o": 88,
+     "r": "P",
+     "nota": "só restam lema e classe; faltam acepção e citações",
+     "impresso": "Artigo אֹרַח inteiro depois de \"n.[m.?\": acepção, formas e citações.",
+     "fonte": [
+      "texto da fonte truncado ou lacunoso"
+     ],
+     "fonte_sha": "7eb515819db45471",
+     "pt_antes": "e2b1e0b3788841e9",
+     "pt_depois": "e2b1e0b3788841e9",
+     "links": 0
+    },
+    {
+     "o": 95,
+     "r": "A",
+     "nota": "remissão abre אַרְכֻבָּה, forma tratada sob ברך",
+     "fonte_sha": "273ec9aca70ee587",
+     "pt_antes": "28acbf33b9fce9c8",
+     "pt_depois": "28acbf33b9fce9c8",
+     "links": 2
+    },
+    {
+     "o": 108,
+     "r": "A",
+     "nota": "Ed 5:3 e Dn 5:3 distintos conferem; Hefal passivo certo",
+     "fonte_sha": "6a113e44150a3e7b",
+     "pt_antes": "8694264b9c3e085c",
+     "pt_depois": "8694264b9c3e085c",
+     "links": 23
+    },
+    {
+     "o": 115,
+     "r": "A",
+     "nota": "רָעַע 'ser mau' certo; impessoal com עֲלוֹהִי confere",
+     "fonte_sha": "df037bd36aa1f288",
+     "pt_antes": "f67c94ede5263388",
+     "pt_depois": "f67c94ede5263388",
+     "links": 2
+    },
+    {
+     "o": 120,
+     "r": "A",
+     "nota": "imperativo plural de Dn 4:11 e בָּזַר conferem",
+     "fonte_sha": "bac0fa0f02a13d4b",
+     "pt_antes": "d742dae224e959a3",
+     "pt_depois": "d742dae224e959a3",
+     "links": 1
+    },
+    {
+     "o": 129,
+     "r": "A",
+     "nota": "Dn 2:17 e 4:1 conferem; residência real de 4:27 certa",
+     "fonte_sha": "18ec34d83bdc8eb4",
+     "pt_antes": "6b9493545c9e094f",
+     "pt_depois": "6b9493545c9e094f",
+     "links": 24
+    },
+    {
+     "o": 136,
+     "r": "A",
+     "nota": "'<' vertido corretamente a favor de לְמִבְנֵה; citações de Esdras conferem",
+     "fonte_sha": "012aa9ac63d05d48",
+     "pt_antes": "373aeef1e25bb581",
+     "pt_depois": "373aeef1e25bb581",
+     "links": 29
+    },
+    {
+     "o": 137,
+     "r": "A",
+     "nota": "gênero entre colchetes e Ed 5:4 conferem",
+     "fonte_sha": "ed84b65ea1dbfc2e",
+     "pt_antes": "445195ab9b5e1814",
+     "pt_depois": "445195ab9b5e1814",
+     "links": 1
+    },
+    {
+     "o": 139,
+     "r": "A",
+     "nota": "Dn 6:12-14 conferem; conjectura יִבְעוֹן e מִן־קֳדָם corretas",
+     "fonte_sha": "ed0d72f3b01d3e92",
+     "pt_antes": "02863aff70451f03",
+     "pt_depois": "02863aff70451f03",
+     "links": 23
+    },
+    {
+     "o": 140,
+     "r": "A",
+     "nota": "acusativo cognato em Dn 6:8 e 6:14 confere",
+     "fonte_sha": "b8611d52b3be73dd",
+     "pt_antes": "9bbebd42eb88810f",
+     "pt_depois": "9bbebd42eb88810f",
+     "links": 2
+    },
+    {
+     "o": 141,
+     "r": "A",
+     "nota": "I בַּעַל 'dono' e verbo certos; persa framātār conferido",
+     "fonte_sha": "025de2bd756c2e98",
+     "pt_antes": "4414815217fbc2c4",
+     "pt_depois": "4414815217fbc2c4",
+     "links": 5
+    },
+    {
+     "o": 143,
+     "r": "A",
+     "nota": "todas as citações em Esdras conferem; sujeito indefinido certo",
+     "fonte_sha": "6556d18056765667",
+     "pt_antes": "342c3783d93930d5",
+     "pt_depois": "342c3783d93930d5",
+     "links": 9
+    },
+    {
+     "o": 166,
+     "r": "A",
+     "nota": "II גֵּו da p. 156 certo; divisão a, b, c confere",
+     "fonte_sha": "f2f0d644862d9f81",
+     "pt_antes": "32a5931d5efee23f",
+     "pt_depois": "32a5931d5efee23f",
+     "links": 20
+    },
+    {
+     "o": 169,
+     "r": "A",
+     "nota": "babilônico ganzabaru e remissão a גְּדָֽבְרַיָּא conferem",
+     "fonte_sha": "97fc6cfb3cb14a55",
+     "pt_antes": "54239392157d5c5c",
+     "pt_depois": "54239392157d5c5c",
+     "links": 2
+    },
+    {
+     "o": 170,
+     "r": "A",
+     "nota": "particípio 'determinadores' e Hitpeel de 2:34, 2:45 conferem",
+     "fonte_sha": "a97d278f6217f7c3",
+     "pt_antes": "0f9d257d2af3f563",
+     "pt_depois": "0f9d257d2af3f563",
+     "links": 6
+    },
+    {
+     "o": 175,
+     "r": "A",
+     "nota": "Peil recuperado de P^eʿîl; Dn 2:19 e 2:30 conferem",
+     "fonte_sha": "460df29b10828932",
+     "pt_antes": "0edd41c073c3d3f1",
+     "pt_depois": "0edd41c073c3d3f1",
+     "links": 9
+    },
+    {
+     "o": 179,
+     "r": "A",
+     "nota": "carro-trono de Dn 7:9 e forma siríaca conferem",
+     "fonte_sha": "93671c428509ce65",
+     "pt_antes": "eabb81bdc4917d55",
+     "pt_depois": "eabb81bdc4917d55",
+     "links": 1
+    },
+    {
+     "o": 180,
+     "r": "A",
+     "nota": "parêntese de '(book-)' reposicionado sem perda; Ed 6:2 confere",
+     "fonte_sha": "7233a8b4c9d3c568",
+     "pt_antes": "b2dadff527cd8116",
+     "pt_depois": "b2dadff527cd8116",
+     "links": 1
+    },
+    {
+     "o": 181,
+     "r": "A",
+     "nota": "leitura proposta שְׁלָם גמיר e Ed 5:7 conferem",
+     "fonte_sha": "cb8e7914bd5ed737",
+     "pt_antes": "ceea3704a80cca5d",
+     "pt_depois": "ceea3704a80cca5d",
+     "links": 2
+    },
+    {
+     "o": 183,
+     "r": "A",
+     "nota": "Dn 7:4 confere; árabe e empréstimo segundo Fränkel mantidos",
+     "fonte_sha": "2eef1c837fc92838",
+     "pt_antes": "2bcd6fe087ca353c",
+     "pt_depois": "2bcd6fe087ca353c",
+     "links": 4
+    },
+    {
+     "o": 187,
+     "r": "A",
+     "nota": "gênero entre colchetes, raiz דבב e Dn 7:5 conferem",
+     "fonte_sha": "6cc4d30491ea7656",
+     "pt_antes": "1c9bc327f9e6dbab",
+     "pt_depois": "1c9bc327f9e6dbab",
+     "links": 1
+    },
+    {
+     "o": 192,
+     "r": "A",
+     "nota": "על דבר abre דָּבָר, certo; Dn 2:30 e 4:14 conferem",
+     "fonte": [
+      "עֶל em 'read עֶל for עַד' deve ser עַל"
+     ],
+     "fonte_sha": "665ea5cf0975500f",
+     "pt_antes": "f1bbf8f53331c025",
+     "pt_depois": "f1bbf8f53331c025",
+     "links": 3
+    },
+    {
+     "o": 193,
+     "r": "A",
+     "nota": "Ed 5:14, 6:5, 7:18 com דַּהֲבָה conferem",
+     "fonte": [
+      "זָהֶב, vocalização errada de זָהָב"
+     ],
+     "fonte_sha": "71b5a685ad3c0933",
+     "pt_antes": "e42c12a987a287e3",
+     "pt_depois": "e42c12a987a287e3",
+     "links": 7
+    },
+    {
+     "o": 203,
+     "r": "P",
+     "nota": "falta forma hebraica depois de II.; seis citações conferem",
+     "impresso": "palavra hebraica depois de 'BH II.' (talvez זחל) e posição do colchete",
+     "fonte": [
+      "texto da fonte truncado ou lacunoso"
+     ],
+     "fonte_sha": "2e3acaad784e3275",
+     "pt_antes": "53f3274fed23198f",
+     "pt_depois": "53f3274fed23198f",
+     "links": 6
+    },
+    {
+     "o": 204,
+     "r": "C",
+     "nota": "140 links conferem; corrigido 'circumscribe', que é exprimir por perífrase",
+     "edicoes": [
+      {
+       "de": "Para circunscrever um adjetivo, especialmente",
+       "para": "Para exprimir por perífrase um adjetivo, especialmente",
+       "por": "'to circumscribe an adj.' = substituir o adjetivo por perífrase com דִּי; 'circunscrever' em português significa limitar"
+      }
+     ],
+     "fonte_sha": "96fa629dfbca913e",
+     "pt_antes": "c03b89fc36b8ae94",
+     "pt_depois": "16bf5bac1ce538ba",
+     "links": 140
+    },
+    {
+     "o": 208,
+     "r": "A",
+     "nota": "'judicial' ligado a distrito; Ed 4:15 e 7:16 conferem",
+     "fonte_sha": "5a81e780a22d6aa1",
+     "pt_antes": "5ccf236e6ee5e9f9",
+     "pt_depois": "5ccf236e6ee5e9f9",
+     "links": 11
+    },
+    {
+     "o": 209,
+     "r": "A",
+     "nota": "nome e contagem de 50 vezes conferem",
+     "fonte_sha": "612bebc5932b5d0a",
+     "pt_antes": "21d32f99f846fd6e",
+     "pt_depois": "21d32f99f846fd6e",
+     "links": 2
+    },
+    {
+     "o": 210,
+     "r": "A",
+     "nota": "juízes e iraniano antigo *denya atribuídos aos autores certos",
+     "fonte_sha": "ab8210227839f104",
+     "pt_antes": "d7f164c48e3de397",
+     "pt_depois": "d7f164c48e3de397",
+     "links": 1
+    },
+    {
+     "o": 211,
+     "r": "A",
+     "nota": "masculinos e femininos em Esdras conferem; alemão conservado",
+     "fonte_sha": "5397a5c89529f54a",
+     "pt_antes": "f1c57376fcf77ad0",
+     "pt_depois": "f1c57376fcf77ad0",
+     "links": 11
+    },
+    {
+     "o": 212,
+     "r": "A",
+     "nota": "gênero comum e contraste com דֵּךְ conferem",
+     "fonte_sha": "1246b4ff7d30cdd9",
+     "pt_antes": "a35f1e47ce7bed19",
+     "pt_depois": "a35f1e47ce7bed19",
+     "links": 3
+    },
+    {
+     "o": 213,
+     "r": "A",
+     "nota": "זָכָר 'macho' certo; três citações de Esdras conferem",
+     "fonte_sha": "6c4c969c33047ea5",
+     "pt_antes": "184753b9bee7338f",
+     "pt_depois": "184753b9bee7338f",
+     "links": 4
+    },
+    {
+     "o": 214,
+     "r": "A",
+     "nota": "formas nabateia e palmirena e Ed 6:2 conferem",
+     "fonte_sha": "68028120e0432dee",
+     "pt_antes": "c803a015b38c9286",
+     "pt_depois": "c803a015b38c9286",
+     "links": 1
+    },
+    {
+     "o": 215,
+     "r": "A",
+     "nota": "idem remete a memorando; ×2 em Ed 4:15 confere",
+     "fonte_sha": "1505d85f6a6a0096",
+     "pt_antes": "2cc261b56979f8aa",
+     "pt_depois": "2cc261b56979f8aa",
+     "links": 1
+    },
+    {
+     "o": 216,
+     "r": "A",
+     "nota": "particípio com pausa e Dn 7:9 conferem",
+     "fonte_sha": "bef84c64124e8f08",
+     "pt_antes": "02d31632702d962a",
+     "pt_depois": "02d31632702d962a",
+     "links": 1
+    },
+    {
+     "o": 217,
+     "r": "A",
+     "nota": "I דָּמָה e regências ל, לְדֹב conferem",
+     "fonte_sha": "334f06d3fe95f8ee",
+     "pt_antes": "6e172fb99cddeeec",
+     "pt_depois": "6e172fb99cddeeec",
+     "links": 2
+    },
+    {
+     "o": 218,
+     "r": "A",
+     "nota": "קַדְמָה aramaico certo; Ed 6:11 e 5:5 conferem",
+     "fonte_sha": "3af2f73139b9e076",
+     "pt_antes": "79e46d13599cd2d7",
+     "pt_depois": "79e46d13599cd2d7",
+     "links": 28
+    },
+    {
+     "o": 219,
+     "r": "A",
+     "nota": "Dn 7:19 confere; uso absoluto e acusativo bem distribuídos",
+     "fonte_sha": "29c0efbb64d82c23",
+     "pt_antes": "fe537007f88b97c0",
+     "pt_depois": "fe537007f88b97c0",
+     "links": 10
+    },
+    {
+     "o": 235,
+     "r": "A",
+     "nota": "Ed 5:5, 7:26 e Dn 2:35a/b conferem; perífrases certas",
+     "fonte_sha": "482fbb3736dac5ec",
+     "pt_antes": "557027babf119129",
+     "pt_depois": "557027babf119129",
+     "links": 44
+    },
+    {
+     "o": 246,
+     "r": "A",
+     "nota": "51 citações e leitura de Nö עֲנָה וְאָמַר conferem",
+     "fonte": [
+      "וְקִרְנָא em Dn 7:20; o TM traz וְקַרְנָא"
+     ],
+     "fonte_sha": "be664c1ceabc173b",
+     "pt_antes": "73eafb4e04084cd4",
+     "pt_depois": "73eafb4e04084cd4",
+     "links": 51
+    },
+    {
+     "o": 282,
+     "r": "P",
+     "nota": "fonte truncada depois de Str § 13 b; o restante confere",
+     "impresso": "Transcrever o fim do artigo depois de \"Str § 13 b\" (Ezr 4:12).",
+     "fonte": [
+      "texto da fonte truncado ou lacunoso"
+     ],
+     "fonte_sha": "351f30570047cf8a",
+     "pt_antes": "be7ea731465b50b0",
+     "pt_depois": "be7ea731465b50b0",
+     "links": 1
+    },
+    {
+     "o": 284,
+     "r": "A",
+     "nota": "quatro acepções; ל de Dn 3:27 e 4:20 conferem",
+     "fonte_sha": "a24c9f35cbbef4b0",
+     "pt_antes": "aa6b6f6404ef481b",
+     "pt_depois": "aa6b6f6404ef481b",
+     "links": 41
+    },
+    {
+     "o": 308,
+     "r": "A",
+     "nota": "adjetivo חָסֵר, não o verbo; Dn 5:27 confere",
+     "fonte_sha": "62661f1659e13813",
+     "pt_antes": "04c4b23dd1a50f58",
+     "pt_depois": "04c4b23dd1a50f58",
+     "links": 2
+    },
+    {
+     "o": 318,
+     "r": "A",
+     "nota": "substantivo e verbo חָשַׁךְ distinguidos corretamente",
+     "fonte_sha": "72a78875f6810c86",
+     "pt_antes": "4733724cfa026858",
+     "pt_depois": "4733724cfa026858",
+     "links": 2
+    },
+    {
+     "o": 322,
+     "r": "A",
+     "nota": "I טוֹב verbo certo; Dn 6:24 e 6:15 conferem",
+     "fonte_sha": "73bbeec79ef86b6d",
+     "pt_antes": "65c8b6ec5e66a3f4",
+     "pt_depois": "65c8b6ec5e66a3f4",
+     "links": 4
+    },
+    {
+     "o": 323,
+     "r": "A",
+     "nota": "II טוֹב adjetivo certo; Ed 7:18 com ייטב combina",
+     "fonte_sha": "5cc471d3d34161c7",
+     "pt_antes": "de9d529672c3454c",
+     "pt_depois": "de9d529672c3454c",
+     "links": 4
+    },
+    {
+     "o": 326,
+     "r": "A",
+     "nota": "Sl 123:4 contém רַבַּת; terminação feminina adverbial confere",
+     "fonte_sha": "9f0c4dfbeb0291cc",
+     "pt_antes": "abc1e23810fe77d0",
+     "pt_depois": "abc1e23810fe77d0",
+     "links": 2
+    },
+    {
+     "o": 332,
+     "r": "A",
+     "nota": "IV צפר abre a raiz de unha; homem e animal conferem",
+     "fonte": [
+      "siríaco ܝܰܓܪܳܐ não significa unha; o BDB hebraico traz ܛܶܦܪܳܐ em IV צפר"
+     ],
+     "fonte_sha": "e1dae080a4fe5f6b",
+     "pt_antes": "7562197dfc6371c3",
+     "pt_depois": "7562197dfc6371c3",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

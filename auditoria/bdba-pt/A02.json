@@ -1,0 +1,595 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A02",
+   "quando": "2026-12-28T22:09:27+00:00",
+   "resultado": {
+    "A": 55,
+    "P": 3,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 338,
+     "r": "A",
+     "nota": "Ed 5.8 e Dn 7.25 trazem a mão; Dn 5.2 emendado para 5.5",
+     "fonte_sha": "1653854443fcca63",
+     "pt_antes": "047c13a0ee80849c",
+     "pt_depois": "047c13a0ee80849c",
+     "links": 26
+    },
+    {
+     "o": 340,
+     "r": "A",
+     "nota": "67 citações conferidas; Ed 7.25 no particípio e no Hafel",
+     "fonte_sha": "dfdb9209669c826d",
+     "pt_antes": "4fdca81541b76622",
+     "pt_depois": "4fdca81541b76622",
+     "links": 67
+    },
+    {
+     "o": 342,
+     "r": "A",
+     "nota": "Peal, Peil e Hitpeel; \"מִן of source\" e pagamentos de Ed 6 conferem",
+     "fonte_sha": "a8ff585d80698388",
+     "pt_antes": "eca9967926b09f59",
+     "pt_depois": "eca9967926b09f59",
+     "links": 41
+    },
+    {
+     "o": 344,
+     "r": "A",
+     "nota": "plural enfático em Dn 3.8 e Ed; remissão a הֲלַךְ correta",
+     "fonte": [
+      "חֲלַךְ por הֲלַךְ no rótulo da remissão"
+     ],
+     "fonte_sha": "0740dffb651f45ca",
+     "pt_antes": "270747ae8fc63989",
+     "pt_depois": "270747ae8fc63989",
+     "links": 11
+    },
+    {
+     "o": 363,
+     "r": "A",
+     "nota": "remissão ao adjetivo כָּבֵד², acepção 1 d, correta",
+     "fonte_sha": "6f737d61201e9f61",
+     "pt_antes": "fe6f071aea7f5e0c",
+     "pt_depois": "fe6f071aea7f5e0c",
+     "links": 3
+    },
+    {
+     "o": 372,
+     "r": "A",
+     "nota": "juízo por juiz em Dn 7.10; Hafel de Ed 4.10 confere",
+     "fonte_sha": "5097e4631fb5458b",
+     "pt_antes": "b8dbdd3adaffea35",
+     "pt_depois": "b8dbdd3adaffea35",
+     "links": 7
+    },
+    {
+     "o": 373,
+     "r": "A",
+     "nota": "advérbio em Dn 3.22; 7.7, 19; leitura de Lzb preservada",
+     "fonte_sha": "5aeb33c2f4c8227f",
+     "pt_antes": "c2897188578c0506",
+     "pt_depois": "c2897188578c0506",
+     "links": 9
+    },
+    {
+     "o": 374,
+     "r": "A",
+     "nota": "acepções como, conforme, cerca de; Dn 6.1 e 6.21 conferem",
+     "fonte_sha": "f78c6c676c8a1cdd",
+     "pt_antes": "28c8b802ca181bb6",
+     "pt_depois": "28c8b802ca181bb6",
+     "links": 14
+    },
+    {
+     "o": 375,
+     "r": "A",
+     "nota": "sinal > traduzido na direção certa; remissão a כָּזַב, verbo",
+     "fonte_sha": "49a2ef6c91c57b26",
+     "pt_antes": "90db548767b22762",
+     "pt_depois": "90db548767b22762",
+     "links": 2
+    },
+    {
+     "o": 376,
+     "r": "A",
+     "nota": "remissão a דִּי aramaico correta",
+     "fonte_sha": "dfccd4529795c5a2",
+     "pt_antes": "24633ef7aa6f6ab5",
+     "pt_depois": "24633ef7aa6f6ab5",
+     "links": 1
+    },
+    {
+     "o": 379,
+     "r": "A",
+     "nota": "Ed 6.16 traz כהניא; remissão à raiz כהן correta",
+     "fonte_sha": "4c1a534adf132a6d",
+     "pt_antes": "d795cf33610b660e",
+     "pt_depois": "d795cf33610b660e",
+     "links": 9
+    },
+    {
+     "o": 381,
+     "r": "A",
+     "nota": "medida de trigo, p. 499 e Ed 7.22 conferem",
+     "fonte_sha": "c24abcd3d164ec63",
+     "pt_antes": "22ff8355a550be40",
+     "pt_depois": "22ff8355a550be40",
+     "links": 1
+    },
+    {
+     "o": 382,
+     "r": "A",
+     "nota": "Dn 6.29 pela numeração do UXLC; 6 vezes em Ed",
+     "fonte_sha": "e0ff69c4b5e8b263",
+     "pt_antes": "a75edeac5ee67a98",
+     "pt_depois": "a75edeac5ee67a98",
+     "links": 2
+    },
+    {
+     "o": 386,
+     "r": "A",
+     "nota": "sentidos 1 a 3; Js 21.45 traz הכל בא",
+     "fonte": [
+      "כָּל־אְשֶׁר por כָּל־אֲשֶׁר"
+     ],
+     "fonte_sha": "06a12e11b89260cc",
+     "pt_antes": "2b993b99ee222dcf",
+     "pt_depois": "2b993b99ee222dcf",
+     "links": 38
+    },
+    {
+     "o": 390,
+     "r": "A",
+     "nota": "Ed 4.17 e demais plurais com sufixo conferem",
+     "fonte": [
+      "בְנָוָתֵהּ por כְנָוָתֵהּ (Ed 5.6)"
+     ],
+     "fonte_sha": "5eef8c1bb18754e5",
+     "pt_antes": "f466ef7ac9540f82",
+     "pt_depois": "f466ef7ac9540f82",
+     "links": 8
+    },
+    {
+     "o": 395,
+     "r": "A",
+     "nota": "remissão a עֲנָה aramaico, sob a qual está כְּעַן",
+     "fonte_sha": "802c18f6abb6540a",
+     "pt_antes": "d402ba2c388d15f1",
+     "pt_depois": "d402ba2c388d15f1",
+     "links": 1
+    },
+    {
+     "o": 404,
+     "r": "A",
+     "nota": "distinção raça/classe douta; Dn 3.8 e 5.11 conferem",
+     "fonte_sha": "05f73525d804b77a",
+     "pt_antes": "e5b84195b74bf628",
+     "pt_depois": "e5b84195b74bf628",
+     "links": 18
+    },
+    {
+     "o": 407,
+     "r": "A",
+     "nota": "Dn 5.5 e Ed 5.8; aberturas gramaticais de K preservadas",
+     "fonte": [
+      "√ כחל por √ כתל"
+     ],
+     "fonte_sha": "28587639f645af54",
+     "pt_antes": "a6359d8df5d6656e",
+     "pt_depois": "a6359d8df5d6656e",
+     "links": 2
+    },
+    {
+     "o": 408,
+     "r": "P",
+     "nota": "115 links conferidos; Dn 4.18 (1) e Ed 5.8 (4 c) não servem, sem prova",
+     "fonte": [
+      "\"BA לְ\" por \"BH לְ\"",
+      "Dn 4:18 no sentido 1: o versículo não traz \"cair/chegar a\"",
+      "Ezr 5:8 em 4 c: o versículo não traz לְ de genitivo"
+     ],
+     "impresso": "Em לְ, conferir a citação após Dn 4:16 (sentido 1, \"4:18\") e a citação \"5:8\" após Ezr 6:15 (sentido 4 c).",
+     "fonte_sha": "b009fdecb6199f0d",
+     "pt_antes": "3a67226d04ab6d09",
+     "pt_depois": "3a67226d04ab6d09",
+     "links": 115
+    },
+    {
+     "o": 419,
+     "r": "A",
+     "nota": "sentidos após negação e sem ela; Gn 32.29 conferido",
+     "fonte_sha": "9cef449ecda35c65",
+     "pt_antes": "773bd556bc6fae5c",
+     "pt_depois": "773bd556bc6fae5c",
+     "links": 11
+    },
+    {
+     "o": 422,
+     "r": "A",
+     "nota": "banquete em Dn 5.1; pão em 𝔗 e siríaco",
+     "fonte": [
+      "לְתֵם por לְחֵם no lema"
+     ],
+     "fonte_sha": "54f43176efae5618",
+     "pt_antes": "e50d714b81f74d42",
+     "pt_depois": "e50d714b81f74d42",
+     "links": 1
+    },
+    {
+     "o": 425,
+     "r": "A",
+     "nota": "fórmula povo, nação e língua; Is 66.18 conferido",
+     "fonte_sha": "e6050b005e769e1e",
+     "pt_antes": "bf5c0405ebbb456b",
+     "pt_depois": "bf5c0405ebbb456b",
+     "links": 11
+    },
+    {
+     "o": 437,
+     "r": "A",
+     "nota": "Ketiv e Qerê; מְדִינָה remetido a דִּין verbo",
+     "fonte_sha": "ef1a7443d4484616",
+     "pt_antes": "df6b035d7f4939fa",
+     "pt_depois": "df6b035d7f4939fa",
+     "links": 2
+    },
+    {
+     "o": 456,
+     "r": "A",
+     "nota": "contagens, títulos de Nabucodonosor e Artaxerxes; Dn 7.23 confere",
+     "fonte_sha": "14a4d31a1a666ebb",
+     "pt_antes": "fa632026a435fe25",
+     "pt_depois": "fa632026a435fe25",
+     "links": 16
+    },
+    {
+     "o": 458,
+     "r": "A",
+     "nota": "quatro sentidos e 60 citações de Daniel e Esdras conferem",
+     "fonte_sha": "4f1688177d1084c5",
+     "pt_antes": "6ad7cd828539ac87",
+     "pt_depois": "6ad7cd828539ac87",
+     "links": 60
+    },
+    {
+     "o": 461,
+     "r": "A",
+     "nota": "remissão a I. מָלַל, falar; quatro lugares de Daniel conferem",
+     "fonte_sha": "ec45a85263e53e70",
+     "pt_antes": "2a3bc754ba7e38c4",
+     "pt_depois": "2a3bc754ba7e38c4",
+     "links": 6
+    },
+    {
+     "o": 462,
+     "r": "A",
+     "nota": "Dn 7.8, 20 traz רברבן; ordem e coisa bem separadas",
+     "fonte_sha": "75e67a4ab335fda6",
+     "pt_antes": "82d3cb38e5e04457",
+     "pt_depois": "82d3cb38e5e04457",
+     "links": 34
+    },
+    {
+     "o": 464,
+     "r": "A",
+     "nota": "76 links; causa imediata e remota, norma e comparação conferem",
+     "fonte_sha": "8890b17121b50bb4",
+     "pt_antes": "ade743db2b9dff40",
+     "pt_depois": "ade743db2b9dff40",
+     "links": 76
+    },
+    {
+     "o": 469,
+     "r": "A",
+     "nota": "mina, jogo com מְנָה; remissões a פְּרֵס e תְּקֵל corretas",
+     "fonte_sha": "ebe4e9d95a41f094",
+     "pt_antes": "f8cb89db1d85a32d",
+     "pt_depois": "f8cb89db1d85a32d",
+     "links": 4
+    },
+    {
+     "o": 476,
+     "r": "A",
+     "nota": "remissão a I. עֲלַל aramaico correta",
+     "fonte_sha": "af47a80a6b31f1f2",
+     "pt_antes": "f261fe8ceeaa0dad",
+     "pt_depois": "f261fe8ceeaa0dad",
+     "links": 2
+    },
+    {
+     "o": 504,
+     "r": "A",
+     "nota": "remissão a I. נָהַר, fluir; rio de fogo em Dn 7.10",
+     "fonte_sha": "e32f82cfc4e668bf",
+     "pt_antes": "aaf3f58e5e578bc1",
+     "pt_depois": "aaf3f58e5e578bc1",
+     "links": 9
+    },
+    {
+     "o": 522,
+     "r": "A",
+     "nota": "Ketiv/Qerê de Dn 7.20 e Ed 7.20 conferem",
+     "fonte_sha": "06936bad74fca882",
+     "pt_antes": "f235db94f1f5eb6c",
+     "pt_depois": "f235db94f1f5eb6c",
+     "links": 19
+    },
+    {
+     "o": 533,
+     "r": "A",
+     "nota": "Dn 7.4 e 4.30 trazem a ave; glosas conferem",
+     "fonte_sha": "0a11a46b9ff78b8e",
+     "pt_antes": "5c6cf8fdf1535f92",
+     "pt_depois": "5c6cf8fdf1535f92",
+     "links": 2
+    },
+    {
+     "o": 536,
+     "r": "A",
+     "nota": "línguas comparadas na ordem; Dn 2.16 concede tempo",
+     "fonte_sha": "91e8e6f7de1a4516",
+     "pt_antes": "32cb333cf94c1f17",
+     "pt_depois": "32cb333cf94c1f17",
+     "links": 12
+    },
+    {
+     "o": 550,
+     "r": "C",
+     "nota": "separadas as duas fontes comparadas; Ed 5.2 confere",
+     "edicoes": [
+      {
+       "de": "𝔗 zinjirli; ver",
+       "para": "𝔗, zinjirli; ver",
+       "por": "são duas fontes distintas (Targum e inscrições de Zinjirli); sem vírgula lê-se \"Targum zinjirli\""
+      }
+     ],
+     "fonte_sha": "2e45279a151a1742",
+     "pt_antes": "ad517afabdc1490c",
+     "pt_depois": "6536442ddf9078d9",
+     "links": 1
+    },
+    {
+     "o": 551,
+     "r": "A",
+     "nota": "Dn 7.10, Ed 4.15, 6.1 e 6.18 conferem",
+     "fonte": [
+      "סֵ֫פֶד e סִפְדַיָּא por סֵ֫פֶר e סִפְרַיָּא"
+     ],
+     "fonte_sha": "2e27a69be4b2e3ab",
+     "pt_antes": "6008ba181f0336ab",
+     "pt_depois": "6008ba181f0336ab",
+     "links": 5
+    },
+    {
+     "o": 557,
+     "r": "A",
+     "nota": "Ed 7.18, 6.8, 7.26 e 5.8 conferem no contexto",
+     "fonte_sha": "422c4632bc6b8bd9",
+     "pt_antes": "ec7be972723cfba2",
+     "pt_depois": "ec7be972723cfba2",
+     "links": 48
+    },
+    {
+     "o": 559,
+     "r": "A",
+     "nota": "Dn 2.17 traz Azarias; Dn 3 como capítulo",
+     "fonte_sha": "ce0a892df5c5c4e4",
+     "pt_antes": "a91407303909671b",
+     "pt_depois": "a91407303909671b",
+     "links": 5
+    },
+    {
+     "o": 561,
+     "r": "P",
+     "nota": "tradução fiel ao que resta; faltam glosa e citação",
+     "fonte": [
+      "texto interrompido depois de \"n.[m.\""
+     ],
+     "impresso": "Ler o artigo aramaico מַעֲבַד por inteiro: glosa, formas e citação depois de \"n.[m.]\".",
+     "fonte_sha": "a258a6ebefca70d5",
+     "pt_antes": "ff7ed83e0becf5f1",
+     "pt_depois": "ff7ed83e0becf5f1",
+     "links": 0
+    },
+    {
+     "o": 565,
+     "r": "A",
+     "nota": "\"our against\" como prazo em Ed 6.15; perfeito e imperfeito separados",
+     "fonte_sha": "308e9fc23cd0fb93",
+     "pt_antes": "6dfd53667ac798b6",
+     "pt_depois": "6dfd53667ac798b6",
+     "links": 33
+    },
+    {
+     "o": 574,
+     "r": "A",
+     "nota": "Dn 1.6, 2.17 e 2.49 conferem",
+     "fonte_sha": "27971ca752105411",
+     "pt_antes": "d24092779503f84f",
+     "pt_depois": "d24092779503f84f",
+     "links": 3
+    },
+    {
+     "o": 584,
+     "r": "A",
+     "nota": "Dn 6.11 e remissão a עֲלִיָּה corretos",
+     "fonte_sha": "a372f18773404ddb",
+     "pt_antes": "1e9af3a43c08d739",
+     "pt_depois": "1e9af3a43c08d739",
+     "links": 2
+    },
+    {
+     "o": 585,
+     "r": "A",
+     "nota": "86 links; Ketiv/Qere, sentidos 1 a 5 e hebraico comparado",
+     "fonte_sha": "773a54599df50a08",
+     "pt_antes": "04f9d2b25dd487f4",
+     "pt_depois": "04f9d2b25dd487f4",
+     "links": 86
+    },
+    {
+     "o": 595,
+     "r": "A",
+     "nota": "Dn 3.32 traz עבד עמי; Sl 86.17 é paralelo",
+     "fonte_sha": "2fdeb2c089238bd8",
+     "pt_antes": "d6179f9799530bb0",
+     "pt_depois": "d6179f9799530bb0",
+     "links": 21
+    },
+    {
+     "o": 596,
+     "r": "A",
+     "nota": "remissão à raiz עָמֹק; Dn 2.22 confere",
+     "fonte_sha": "cf103ef6a9b04ec2",
+     "pt_antes": "2416e2f350f75d4b",
+     "pt_depois": "2416e2f350f75d4b",
+     "links": 2
+    },
+    {
+     "o": 601,
+     "r": "A",
+     "nota": "remissão a III. עָנָה, ser humilhado, correta",
+     "fonte_sha": "1efc99652b9ea56a",
+     "pt_antes": "a990e4ece729a6aa",
+     "pt_depois": "a990e4ece729a6aa",
+     "links": 3
+    },
+    {
+     "o": 603,
+     "r": "A",
+     "nota": "remissões a ענז e עֵז², cabra, corretas",
+     "fonte": [
+      "ענן por ענז no lema da raiz"
+     ],
+     "fonte_sha": "a0aa0855268b744a",
+     "pt_antes": "3bd54ae6a6b2032d",
+     "pt_depois": "3bd54ae6a6b2032d",
+     "links": 2
+    },
+    {
+     "o": 605,
+     "r": "P",
+     "nota": "tradução fiel ao que resta; faltam glosa e citação",
+     "fonte": [
+      "texto interrompido depois de \"n.[m.\""
+     ],
+     "impresso": "Ler o artigo aramaico עֲנָן por inteiro: glosa, formas e citação depois de \"n.[m.]\".",
+     "fonte_sha": "939c0906b18408fa",
+     "pt_antes": "ecad1f58b2b244fa",
+     "pt_depois": "ecad1f58b2b244fa",
+     "links": 0
+    },
+    {
+     "o": 607,
+     "r": "A",
+     "nota": "negativa abrange 𝔗 e siríaco; Ed 7.26 confere",
+     "fonte_sha": "e63051dcbf324cc9",
+     "pt_antes": "072cf7956a478fc6",
+     "pt_depois": "072cf7956a478fc6",
+     "links": 1
+    },
+    {
+     "o": 608,
+     "r": "A",
+     "nota": "remissões a כְּעֶנֶת e I. עֲנָה corretas",
+     "fonte_sha": "4ea9d039b5a57fae",
+     "pt_antes": "4a5077fc4b341281",
+     "pt_depois": "4a5077fc4b341281",
+     "links": 3
+    },
+    {
+     "o": 618,
+     "r": "A",
+     "nota": "remissões a צָרַר³, hostilizar, e צַר⁴, inimigo",
+     "fonte": [
+      "\"BH II. צָרַר\": o sentido pedido é o de III. צָרַר, já no destino"
+     ],
+     "fonte_sha": "d2877c30470f92f4",
+     "pt_antes": "7f13d460925e0596",
+     "pt_depois": "7f13d460925e0596",
+     "links": 2
+    },
+    {
+     "o": 624,
+     "r": "A",
+     "nota": "remissão a כְּעֶת correta",
+     "fonte_sha": "7be85b99b89c3dd9",
+     "pt_antes": "47c2ac5fd71a2ea8",
+     "pt_depois": "47c2ac5fd71a2ea8",
+     "links": 1
+    },
+    {
+     "o": 639,
+     "r": "A",
+     "nota": "remissões a I. פסס e פַּס², palma, corretas",
+     "fonte_sha": "83aafecaf9cbd18a",
+     "pt_antes": "7021e55615c87f83",
+     "pt_depois": "7021e55615c87f83",
+     "links": 2
+    },
+    {
+     "o": 641,
+     "r": "A",
+     "nota": "Dn 2 como capítulo; 4.12, 20 e 7.7, 19 conferem",
+     "fonte_sha": "d18e98d2f08abfd3",
+     "pt_antes": "7e7f657341f87af6",
+     "pt_depois": "7e7f657341f87af6",
+     "links": 14
+    },
+    {
+     "o": 643,
+     "r": "A",
+     "nota": "leituras propostas com interrogação; remissão a מְנֵא² correta",
+     "fonte_sha": "3adfba5305d9278a",
+     "pt_antes": "21e51ab578a2ccb0",
+     "pt_depois": "21e51ab578a2ccb0",
+     "links": 3
+    },
+    {
+     "o": 657,
+     "r": "A",
+     "nota": "ordem dos troncos; orvalho em Dn 4 e 5.21",
+     "fonte_sha": "dd58d8a392c4f14f",
+     "pt_antes": "c9c77739363936dd",
+     "pt_depois": "c9c77739363936dd",
+     "links": 6
+    },
+    {
+     "o": 658,
+     "r": "A",
+     "nota": "remissão a II. צבע, raiz de dedo, correta",
+     "fonte_sha": "eeafcfcce27e8fa7",
+     "pt_antes": "fdcc741207d08db1",
+     "pt_depois": "fdcc741207d08db1",
+     "links": 1
+    },
+    {
+     "o": 666,
+     "r": "A",
+     "nota": "Dn 3.5 e 3.19; expressão do rosto confere",
+     "fonte_sha": "0d39f5c5a091b1ad",
+     "pt_antes": "38330e0498830ad6",
+     "pt_depois": "38330e0498830ad6",
+     "links": 14
+    },
+    {
+     "o": 671,
+     "r": "A",
+     "nota": "uso prepositivo e conjuntivo; posição de 𝔊 e dissidentes correta",
+     "fonte": [
+      "\"c. בֹּל\" por \"c. כֹּל\""
+     ],
+     "fonte_sha": "270d0dc6c910e7f4",
+     "pt_antes": "b58dd5e451e8925a",
+     "pt_depois": "b58dd5e451e8925a",
+     "links": 31
+    }
+   ]
+  }
+ ]
+}

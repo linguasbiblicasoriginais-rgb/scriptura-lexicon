@@ -1,0 +1,1156 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L003",
+   "quando": "2026-12-28T22:05:24+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 102,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 218,
+     "r": "C",
+     "nota": "remissão final a קַדְמָה é ao verbete aramaico",
+     "refs": [
+      {
+       "n": 28,
+       "alvo": "BDB Aramaic, קַדְמָה",
+       "tipo": "lexico",
+       "por": "remissão interna à seção aramaica: מִן־קַדְמַת דְּנָה, com o próprio דְּנָה"
+      }
+     ],
+     "fonte_sha": "3af2f73139b9e076",
+     "pt_antes": "79e46d13599cd2d7",
+     "pt_depois": "79e46d13599cd2d7",
+     "links": 28
+    },
+    {
+     "o": 219,
+     "r": "C",
+     "nota": "7:19 herdava Dn 2; uso absoluto do verbo esclarecido",
+     "edicoes": [
+      {
+       "de": "תַּדִּק ‹5› (absoluto)",
+       "para": "תַּדִּק ‹5› (uso absoluto)",
+       "por": "abs. de verbo = sem objeto; \"absoluto\" sozinho sugere estado nominal"
+      },
+      {
+       "de": "(K^{§ 46, 3b)}) absoluto ‹9›",
+       "para": "(K^{§ 46, 3b)}) em uso absoluto ‹9›",
+       "por": "abs. de verbo = sem objeto; \"absoluto\" sozinho sugere estado nominal"
+      }
+     ],
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Daniel 7:19",
+       "tipo": "contexto",
+       "por": "segue 7:7; מדקה está em Dn 7:19 e não em 2:19"
+      }
+     ],
+     "fonte_sha": "29c0efbb64d82c23",
+     "pt_antes": "cf0424efaa6aa898",
+     "pt_depois": "fe537007f88b97c0",
+     "links": 10
+    },
+    {
+     "o": 220,
+     "r": "A",
+     "nota": "remissão a דּוּר aramaico (habitar) confere",
+     "fonte_sha": "8b7d65ffb5d12e1f",
+     "pt_antes": "1358b48f1fffb960",
+     "pt_depois": "1358b48f1fffb960",
+     "links": 1
+    },
+    {
+     "o": 221,
+     "r": "A",
+     "nota": "Dario Histaspes e Dario, o Medo; versículos de Dn 6 conferem",
+     "fonte_sha": "457e1f81fe6a364a",
+     "pt_antes": "048b177a813cadeb",
+     "pt_depois": "048b177a813cadeb",
+     "links": 7
+    },
+    {
+     "o": 222,
+     "r": "A",
+     "nota": "raiz de דְּרָע; hebraico II. זרע mantido",
+     "fonte_sha": "dab12109c1285460",
+     "pt_antes": "c262031b0bc9bedf",
+     "pt_depois": "c262031b0bc9bedf",
+     "links": 0
+    },
+    {
+     "o": 223,
+     "r": "A",
+     "nota": "gênero entre colchetes e Dn 2:32 conferem",
+     "fonte_sha": "076652bd781201bd",
+     "pt_antes": "d5668df921f10b02",
+     "pt_depois": "d5668df921f10b02",
+     "links": 1
+    },
+    {
+     "o": 224,
+     "r": "A",
+     "nota": "\"proposes\" vertido propriamente; Ezr 4:23 confere",
+     "fonte": [
+      "אֶוְרוֹעַ por אֶזְרוֹעַ; \"proposes\" por prop."
+     ],
+     "fonte_sha": "ab75fba4572382ae",
+     "pt_antes": "615f23c542617d92",
+     "pt_depois": "615f23c542617d92",
+     "links": 1
+    },
+    {
+     "o": 225,
+     "r": "A",
+     "nota": "três acepções e sufixo de Dn 2:9 conferem",
+     "fonte_sha": "7efdca220c38e5cb",
+     "pt_antes": "f715e2c47ce41ce3",
+     "pt_depois": "f715e2c47ce41ce3",
+     "links": 20
+    },
+    {
+     "o": 226,
+     "r": "A",
+     "nota": "enfático דִּתְאָא em Dn 4:12, 20 confere",
+     "fonte_sha": "a588435530d0afc8",
+     "pt_antes": "ceefdd60de41c9e5",
+     "pt_depois": "ceefdd60de41c9e5",
+     "links": 2
+    },
+    {
+     "o": 227,
+     "r": "A",
+     "nota": "remissão a דִּינָיֵא procede: lá se discute dâtabara",
+     "fonte_sha": "c2d7dc44481cfaf5",
+     "pt_antes": "26bd8f6a4b033261",
+     "pt_depois": "26bd8f6a4b033261",
+     "links": 3
+    },
+    {
+     "o": 228,
+     "r": "A",
+     "nota": "formas interrogativas e nonne conferem nos seis versículos",
+     "fonte_sha": "2e4b0362b23959dd",
+     "pt_antes": "eef80a3c0585312b",
+     "pt_depois": "eef80a3c0585312b",
+     "links": 6
+    },
+    {
+     "o": 229,
+     "r": "A",
+     "nota": "partícula demonstrativa; cognatos e prefixação ao pronome conferem",
+     "fonte_sha": "9c3fd46c5f3cd7f2",
+     "pt_antes": "3432ec78e1ba964c",
+     "pt_depois": "3432ec78e1ba964c",
+     "links": 1
+    },
+    {
+     "o": 230,
+     "r": "A",
+     "nota": "alternativas a/b e citações do Targum conferem com כ do hebraico",
+     "fonte_sha": "18cc45b1b8b8bec1",
+     "pt_antes": "f11fb64ad892e299",
+     "pt_depois": "f11fb64ad892e299",
+     "links": 16
+    },
+    {
+     "o": 231,
+     "r": "A",
+     "nota": "construto e sufixos distinguidos; remissão a גְּדָֽבְרַיָּא confere",
+     "fonte": [
+      "\"sf. הַדָּֽבְרֵי 4:33\": o texto tem הַדָּֽבְרַי"
+     ],
+     "fonte_sha": "af67cbb92712a8a8",
+     "pt_antes": "b48ca809abece5aa",
+     "pt_depois": "b48ca809abece5aa",
+     "links": 6
+    },
+    {
+     "o": 232,
+     "r": "A",
+     "nota": "sereis feitos em membros: Dn 2:5 e 3:29 conferem",
+     "fonte_sha": "12a2fb4690e219d0",
+     "pt_antes": "64e416fda53bf711",
+     "pt_depois": "64e416fda53bf711",
+     "links": 2
+    },
+    {
+     "o": 233,
+     "r": "A",
+     "nota": "Pael com ל; Dn 5:23, 4:31, 34 conferem",
+     "fonte_sha": "901c12412e73b14d",
+     "pt_antes": "f1dfb9d4c9420ec9",
+     "pt_depois": "f1dfb9d4c9420ec9",
+     "links": 3
+    },
+    {
+     "o": 234,
+     "r": "A",
+     "nota": "leitura de Behrm segundo Teodocião corretamente vertida",
+     "fonte_sha": "c37b5bd6d5ecff96",
+     "pt_antes": "a9cdbafaf630f3f9",
+     "pt_depois": "a9cdbafaf630f3f9",
+     "links": 3
+    },
+    {
+     "o": 235,
+     "r": "A",
+     "nota": "formas do Peal e três acepções conferem com os versículos",
+     "fonte_sha": "482fbb3736dac5ec",
+     "pt_antes": "557027babf119129",
+     "pt_depois": "557027babf119129",
+     "links": 44
+    },
+    {
+     "o": 236,
+     "r": "A",
+     "nota": "\"good\" por \"god\" resolvido; subseções do hebraico conservadas",
+     "fonte": [
+      "\"who is the good\" por \"god\"; \"הֲדָא הִיא\" (Dn 2:9) por חֲדָא הִיא"
+     ],
+     "fonte_sha": "4d7bb60dae46e6cb",
+     "pt_antes": "c153fb94b6c5cffd",
+     "pt_depois": "c153fb94b6c5cffd",
+     "links": 31
+    },
+    {
+     "o": 237,
+     "r": "A",
+     "nota": "palácio/templo e 5:14a/b separados; מְלַח² trata Ed 4:14",
+     "fonte_sha": "14d198579bef0953",
+     "pt_antes": "fb385133a97e1047",
+     "pt_depois": "fb385133a97e1047",
+     "links": 17
+    },
+    {
+     "o": 238,
+     "r": "A",
+     "nota": "homens, coisas inanimadas e pessoas ligados aos versículos certos",
+     "fonte_sha": "dca7e1cb09cbc3ca",
+     "pt_antes": "148e0de1014cbf49",
+     "pt_depois": "148e0de1014cbf49",
+     "links": 7
+    },
+    {
+     "o": 239,
+     "r": "A",
+     "nota": "pedágio: הלך em Ed 4:13, 20 e 7:24",
+     "fonte_sha": "cd09c3695ed83d1c",
+     "pt_antes": "e816f351d852bddc",
+     "pt_depois": "e816f351d852bddc",
+     "links": 3
+    },
+    {
+     "o": 240,
+     "r": "A",
+     "nota": "nominativo e acusativo; המו confere nos versículos de Esdras",
+     "fonte_sha": "c99d824cc766db9b",
+     "pt_antes": "06b17b9fb1329c0e",
+     "pt_depois": "06b17b9fb1329c0e",
+     "links": 11
+    },
+    {
+     "o": 241,
+     "r": "A",
+     "nota": "sinal < vertido \"ou melhor\"; Dn 5:7, 16, 29 conferem",
+     "fonte": [
+      "Ketiv dado como המינכָא; suspeito"
+     ],
+     "impresso": "Ler a forma do Ketiv dada como המינכָא (talvez המונכא) no início do artigo.",
+     "fonte_sha": "4cb80241f8aa2a37",
+     "pt_antes": "6e6f8a3722f3d1c8",
+     "pt_depois": "6e6f8a3722f3d1c8",
+     "links": 4
+    },
+    {
+     "o": 242,
+     "r": "A",
+     "nota": "três usos de הֵן; remissões a אִם hebraico conferem",
+     "fonte_sha": "6f9ab8bba9f6c268",
+     "pt_antes": "838aa30cd1ad80e9",
+     "pt_depois": "838aa30cd1ad80e9",
+     "links": 17
+    },
+    {
+     "o": 243,
+     "r": "A",
+     "nota": "duas remissões: סְלֵק Hafel e עֲלַל",
+     "fonte_sha": "7a0d8081a99459ac",
+     "pt_antes": "3221c351e9a60983",
+     "pt_depois": "3221c351e9a60983",
+     "links": 2
+    },
+    {
+     "o": 244,
+     "r": "A",
+     "nota": "refletir, ruminar pensamentos impuros; glosa siríaca confere",
+     "fonte_sha": "972e84e3eb6be258",
+     "pt_antes": "3ea5220b5e386f45",
+     "pt_depois": "3ea5220b5e386f45",
+     "links": 0
+    },
+    {
+     "o": 245,
+     "r": "A",
+     "nota": "plural הַרְהֹרִין em Dn 4:2 confere",
+     "fonte_sha": "26b33862c5cb4fc8",
+     "pt_antes": "df6cb93bcd038267",
+     "pt_depois": "df6cb93bcd038267",
+     "links": 1
+    },
+    {
+     "o": 246,
+     "r": "A",
+     "nota": "usos a–e e séries de palavras ligadas conferem",
+     "fonte_sha": "be664c1ceabc173b",
+     "pt_antes": "73eafb4e04084cd4",
+     "pt_depois": "73eafb4e04084cd4",
+     "links": 51
+    },
+    {
+     "o": 247,
+     "r": "A",
+     "nota": "remissão a זוּעַ aramaico confere",
+     "fonte_sha": "25a8737d99e1df59",
+     "pt_antes": "0670ece441930799",
+     "pt_depois": "0670ece441930799",
+     "links": 1
+    },
+    {
+     "o": 248,
+     "r": "A",
+     "nota": "ganhar tempo em Dn 2:8; assírio \"balança\" confere",
+     "fonte_sha": "7722e54deff9fee1",
+     "pt_antes": "5fa36abeb5747f04",
+     "pt_depois": "5fa36abeb5747f04",
+     "links": 1
+    },
+    {
+     "o": 249,
+     "r": "A",
+     "nota": "II. זָהַר, advertir, é o homônimo certo",
+     "fonte_sha": "ad068b1d561e8213",
+     "pt_antes": "3d3b982b0542acc7",
+     "pt_depois": "3d3b982b0542acc7",
+     "links": 3
+    },
+    {
+     "o": 250,
+     "r": "A",
+     "nota": "זִיד/זוּד abrem o mesmo verbo hebraico; Dn 5:20 confere",
+     "fonte_sha": "a675198d04047325",
+     "pt_antes": "c9ad9ff8840bcdff",
+     "pt_depois": "c9ad9ff8840bcdff",
+     "links": 3
+    },
+    {
+     "o": 251,
+     "r": "A",
+     "nota": "Hitpeel יִתְּזִין e מִן de origem em Dn 4:9",
+     "fonte_sha": "2a83c5c9ae6597e6",
+     "pt_antes": "8c2653c60e57fe56",
+     "pt_depois": "8c2653c60e57fe56",
+     "links": 1
+    },
+    {
+     "o": 252,
+     "r": "A",
+     "nota": "מָזוֹן em Dn 4:9, 18 confere",
+     "fonte_sha": "ef1210cf0e04e5a5",
+     "pt_antes": "e20d3ab6e2280955",
+     "pt_depois": "e20d3ab6e2280955",
+     "links": 2
+    },
+    {
+     "o": 253,
+     "r": "A",
+     "nota": "Ketiv/Qerê e מִן־קֳדָם de pessoa conferem",
+     "fonte_sha": "79b06154c09267b4",
+     "pt_antes": "317f000b431df207",
+     "pt_depois": "317f000b431df207",
+     "links": 2
+    },
+    {
+     "o": 254,
+     "r": "A",
+     "nota": "esplendor no singular, brilho do semblante no plural; siríaco suspeito",
+     "fonte": [
+      "siríaco ܕܟܺܝ não corresponde a זִיו; esperava-se ܙܺܝܘܳܐ"
+     ],
+     "impresso": "Ler a forma siríaca depois de \"𝔗 id., Syriac\" (a fonte dá ܕܟܺܝ).",
+     "fonte_sha": "f7d6bf84b42f22df",
+     "pt_antes": "d4c0c751c333730d",
+     "pt_depois": "d4c0c751c333730d",
+     "links": 6
+    },
+    {
+     "o": 255,
+     "r": "A",
+     "nota": "glosas certas; escritas árabe e siríaca trocadas na fonte",
+     "fonte": [
+      "\"Arabic ܙܺܝܘܳܐ\" é forma siríaca de outro artigo; \"Syriac ܙܟܳܐ be clean\" parece estar por ܕܟܳܐ"
+     ],
+     "impresso": "Ler as formas siríacas e árabes da etimologia: \"Syriac … be clean (Arabic … is be bright\" e \"or Arabic … be pure\".",
+     "fonte_sha": "f42669e9790afbf6",
+     "pt_antes": "ece6835e02543cf8",
+     "pt_depois": "ece6835e02543cf8",
+     "links": 2
+    },
+    {
+     "o": 256,
+     "r": "A",
+     "nota": "Zacarias, profeta: Ed 5:1 e 6:14 conferem",
+     "fonte_sha": "b6ff42fb49b3dac5",
+     "pt_antes": "a3ddab14cf4b8acb",
+     "pt_depois": "a3ddab14cf4b8acb",
+     "links": 2
+    },
+    {
+     "o": 257,
+     "r": "A",
+     "nota": "tempo designado, épocas festivas e \"vez\" nos versículos certos",
+     "fonte_sha": "7486e2db27f0c1e9",
+     "pt_antes": "be99655570d01477",
+     "pt_depois": "be99655570d01477",
+     "links": 17
+    },
+    {
+     "o": 258,
+     "r": "A",
+     "nota": "Qerê Hitpaal e Ketiv Hafel distinguidos; Dn 2:9 confere",
+     "fonte_sha": "4bf9a5aada882d21",
+     "pt_antes": "ae847be502dccb9e",
+     "pt_depois": "ae847be502dccb9e",
+     "links": 2
+    },
+    {
+     "o": 259,
+     "r": "A",
+     "nota": "I. זמר, fazer música, é o homônimo certo",
+     "fonte_sha": "1de034740359d1f8",
+     "pt_antes": "ab41202750958fab",
+     "pt_depois": "ab41202750958fab",
+     "links": 6
+    },
+    {
+     "o": 260,
+     "r": "A",
+     "nota": "cantores em Ed 7:24 confere",
+     "fonte_sha": "7f969ddc3c7e9f21",
+     "pt_antes": "f61fd4aa76a85a6c",
+     "pt_depois": "f61fd4aa76a85a6c",
+     "links": 1
+    },
+    {
+     "o": 261,
+     "r": "A",
+     "nota": "זְנֵי זְמָרָא nos quatro versículos de Dn 3",
+     "fonte_sha": "1908647ed0104e77",
+     "pt_antes": "1aa2d9469568a014",
+     "pt_depois": "1aa2d9469568a014",
+     "links": 4
+    },
+    {
+     "o": 262,
+     "r": "A",
+     "nota": "Perfeito e ב da voz em Dn 6:21",
+     "fonte_sha": "16ffa949dba34842",
+     "pt_antes": "2ecfab19e977261d",
+     "pt_depois": "2ecfab19e977261d",
+     "links": 1
+    },
+    {
+     "o": 263,
+     "r": "A",
+     "nota": "raiz \"ser pequeno\"; cognatos nabateu e palmireno conferem",
+     "fonte_sha": "1c7154ae60cdd386",
+     "pt_antes": "96ab25aee3334939",
+     "pt_depois": "96ab25aee3334939",
+     "links": 0
+    },
+    {
+     "o": 264,
+     "r": "A",
+     "nota": "chifre pequeno, Dn 7:8, feminino singular",
+     "fonte_sha": "2ccec2d323226ba4",
+     "pt_antes": "e19d4033297a0945",
+     "pt_depois": "e19d4033297a0945",
+     "links": 1
+    },
+    {
+     "o": 265,
+     "r": "A",
+     "nota": "sujeito erguido e viga distinguidos em Ed 6:11",
+     "fonte_sha": "e2ffdff451e1bf2a",
+     "pt_antes": "fba1fdde0bfbbf01",
+     "pt_depois": "fba1fdde0bfbbf01",
+     "links": 1
+    },
+    {
+     "o": 266,
+     "r": "A",
+     "nota": "Zorobabel, Ed 5:2 confere",
+     "fonte_sha": "490d754c577f2c68",
+     "pt_antes": "1844f51851c28e90",
+     "pt_depois": "1844f51851c28e90",
+     "links": 1
+    },
+    {
+     "o": 267,
+     "r": "A",
+     "nota": "I. זרע, semear, e construto de Dn 2:43 conferem",
+     "fonte_sha": "6b107fdb1cc7b189",
+     "pt_antes": "a3f89e1bfbbc3f69",
+     "pt_depois": "a3f89e1bfbbc3f69",
+     "links": 2
+    },
+    {
+     "o": 268,
+     "r": "A",
+     "nota": "II. חבל, corromper, confere; leões, árvore e templo corretos",
+     "fonte_sha": "f230a7cb0ced6686",
+     "pt_antes": "536a9ad8c0c38ce2",
+     "pt_depois": "536a9ad8c0c38ce2",
+     "links": 7
+    },
+    {
+     "o": 269,
+     "r": "A",
+     "nota": "dano em Dn 3:25, 6:24 e Ed 4:22 confere",
+     "fonte_sha": "651c08c9730fd6ca",
+     "pt_antes": "0317e16c6c8952e1",
+     "pt_depois": "0317e16c6c8952e1",
+     "links": 4
+    },
+    {
+     "o": 270,
+     "r": "A",
+     "nota": "חבולה em Dn 6:23, variante gráfica do lema",
+     "fonte_sha": "962b23d87a016a59",
+     "pt_antes": "92435c304bc3180f",
+     "pt_depois": "92435c304bc3180f",
+     "links": 1
+    },
+    {
+     "o": 271,
+     "r": "A",
+     "nota": "companheiros em Dn 2:13, 17, 18 confere",
+     "fonte_sha": "bd3f7c7e2bb4bac7",
+     "pt_antes": "09456e212df569f3",
+     "pt_depois": "09456e212df569f3",
+     "links": 3
+    },
+    {
+     "o": 272,
+     "r": "A",
+     "nota": "feminino por concordar com chifre, Dn 7:20",
+     "fonte_sha": "ab2bf3d5f91deec1",
+     "pt_antes": "a248701caed0c802",
+     "pt_depois": "a248701caed0c802",
+     "links": 1
+    },
+    {
+     "o": 273,
+     "r": "A",
+     "nota": "Ageu, profeta: Ed 5:1 e 6:14 conferem",
+     "fonte_sha": "ba4af9a6eff5b843",
+     "pt_antes": "692f1735b18dd777",
+     "pt_depois": "692f1735b18dd777",
+     "links": 2
+    },
+    {
+     "o": 274,
+     "r": "A",
+     "nota": "remissão à raiz aramaica אחד confere",
+     "fonte_sha": "e31c23ac45579d24",
+     "pt_antes": "6fd9f844ff4f176d",
+     "pt_depois": "6fd9f844ff4f176d",
+     "links": 1
+    },
+    {
+     "o": 275,
+     "r": "A",
+     "nota": "II. חדה, alegrar-se, é o homônimo certo",
+     "fonte_sha": "200034ddee9cc6a9",
+     "pt_antes": "d27df053eea141f9",
+     "pt_depois": "d27df053eea141f9",
+     "links": 2
+    },
+    {
+     "o": 276,
+     "r": "A",
+     "nota": "II. חזה, raiz de peito, confere; dual em Dn 2:32",
+     "fonte": [
+      "חֲדוֹ֫חִי por חֲדוֹ֫הִי"
+     ],
+     "fonte_sha": "37d079acca385bf1",
+     "pt_antes": "93fe9432ce5f1a94",
+     "pt_depois": "93fe9432ce5f1a94",
+     "links": 2
+    },
+    {
+     "o": 277,
+     "r": "A",
+     "nota": "adjetivo novo em Ed 6:4 confere",
+     "fonte_sha": "7e4f9922d8f1df3d",
+     "pt_antes": "76df0276df4efcb2",
+     "pt_depois": "76df0276df4efcb2",
+     "links": 1
+    },
+    {
+     "o": 278,
+     "r": "A",
+     "nota": "raiz de enigma; glosa do Targum confere",
+     "fonte_sha": "f1b9d451eb62cddb",
+     "pt_antes": "e9558e80fcfc7263",
+     "pt_depois": "e9558e80fcfc7263",
+     "links": 0
+    },
+    {
+     "o": 279,
+     "r": "A",
+     "nota": "plural אֲחִידָן em Dn 5:12 confere",
+     "fonte_sha": "997ba483471ec93c",
+     "pt_antes": "acb52b4340abb993",
+     "pt_depois": "acb52b4340abb993",
+     "links": 1
+    },
+    {
+     "o": 280,
+     "r": "A",
+     "nota": "Pael/Hafel, sufixos e objetos indiretos conferem versículo a versículo",
+     "fonte_sha": "e08119f41dad9602",
+     "pt_antes": "f0d691963e9cc85b",
+     "pt_depois": "f0d691963e9cc85b",
+     "links": 14
+    },
+    {
+     "o": 281,
+     "r": "A",
+     "nota": "\"proposes\" vertido propriamente; Jz 14:14 confere",
+     "fonte": [
+      "\"proposes\" por prop."
+     ],
+     "fonte_sha": "c13d80dfa51095c3",
+     "pt_antes": "fd92bb9230100798",
+     "pt_depois": "fd92bb9230100798",
+     "links": 2
+    },
+    {
+     "o": 282,
+     "r": "P",
+     "nota": "fonte truncada depois de Str § 13 b; falta o fim",
+     "fonte": [
+      "texto truncado depois de \"Str § 13 b\""
+     ],
+     "impresso": "Transcrever o fim do artigo depois de \"Str § 13 b\" (Ezr 4:12).",
+     "fonte_sha": "351f30570047cf8a",
+     "pt_antes": "be7ea731465b50b0",
+     "pt_depois": "be7ea731465b50b0",
+     "links": 1
+    },
+    {
+     "o": 283,
+     "r": "A",
+     "nota": "veste branca, Dn 7:9 confere",
+     "fonte_sha": "4b220db234a10db3",
+     "pt_antes": "6d15eaa129288a56",
+     "pt_depois": "6d15eaa129288a56",
+     "links": 1
+    },
+    {
+     "o": 284,
+     "r": "C",
+     "nota": "\"abs.\" do verbo é uso absoluto, não estado",
+     "edicoes": [
+      {
+       "de": "absoluto ‹21›",
+       "para": "em uso absoluto ‹21›",
+       "por": "abs. de verbo = sem objeto; \"absoluto\" sozinho sugere estado nominal"
+      }
+     ],
+     "fonte_sha": "a24c9f35cbbef4b0",
+     "pt_antes": "76b9cc38e73ac0eb",
+     "pt_depois": "aa6b6f6404ef481b",
+     "links": 41
+    },
+    {
+     "o": 285,
+     "r": "A",
+     "nota": "visão, aparência e leitura de Gie conferem",
+     "fonte_sha": "33d69cdad54b1a05",
+     "pt_antes": "7d3454859e2ca42c",
+     "pt_depois": "7d3454859e2ca42c",
+     "links": 16
+    },
+    {
+     "o": 286,
+     "r": "A",
+     "nota": "leitura alternativa -וּת e Dn 4:8, 17 conferem",
+     "fonte_sha": "81b6591009b2b5d2",
+     "pt_antes": "5e1c4cf50010095c",
+     "pt_depois": "5e1c4cf50010095c",
+     "links": 2
+    },
+    {
+     "o": 287,
+     "r": "A",
+     "nota": "sinal < vertido \"melhor, plural\"; Dn 4:24 confere",
+     "fonte": [
+      "חֲטָיָךָ: vocalização final suspeita (Ketiv חטיך)"
+     ],
+     "fonte_sha": "0ff06c7bf6a00a48",
+     "pt_antes": "edfa8c28e5920b05",
+     "pt_depois": "edfa8c28e5920b05",
+     "links": 1
+    },
+    {
+     "o": 288,
+     "r": "A",
+     "nota": "Ketiv/Qerê e \"penalidade\" nabateia conferem",
+     "fonte_sha": "5c5b3053b8084003",
+     "pt_antes": "13fbecf8318c21bd",
+     "pt_depois": "13fbecf8318c21bd",
+     "links": 1
+    },
+    {
+     "o": 289,
+     "r": "A",
+     "nota": "saudação \"vive para sempre\" nos cinco versículos confere",
+     "fonte_sha": "1ab87a6d2af03534",
+     "pt_antes": "e471fb7e43a85152",
+     "pt_depois": "e471fb7e43a85152",
+     "links": 6
+    },
+    {
+     "o": 290,
+     "r": "A",
+     "nota": "Deus, homens e plural abstrato \"vida\" conferem",
+     "fonte": [
+      "\"(חַי עָֽלְמָא)\" depois de 4:14 pertence a Dn 4:31"
+     ],
+     "fonte_sha": "14259e61898f02e0",
+     "pt_antes": "046fa73e51112626",
+     "pt_depois": "046fa73e51112626",
+     "links": 7
+    },
+    {
+     "o": 291,
+     "r": "A",
+     "nota": "coletivo, construto e plural conferem em Dn 4 e 7",
+     "fonte_sha": "67641d4d7aebbe88",
+     "pt_antes": "8fb3da8e98d49f39",
+     "pt_depois": "8fb3da8e98d49f39",
+     "links": 20
+    },
+    {
+     "o": 292,
+     "r": "A",
+     "nota": "poder e exército; remissões a II. חול conferem",
+     "fonte_sha": "b4dd357631321732",
+     "pt_antes": "177a0772ddcb499c",
+     "pt_depois": "177a0772ddcb499c",
+     "links": 9
+    },
+    {
+     "o": 293,
+     "r": "A",
+     "nota": "classe de sábios da Babilônia; formas em Dn 2 conferem",
+     "fonte_sha": "31ebb0bc5ae85e39",
+     "pt_antes": "cffecb4dcaf759ab",
+     "pt_depois": "cffecb4dcaf759ab",
+     "links": 7
+    },
+    {
+     "o": 294,
+     "r": "A",
+     "nota": "sabedoria de Deus, deuses e homem ligada aos versículos certos",
+     "fonte_sha": "1509bb219f59a4ad",
+     "pt_antes": "7369ace671287f2b",
+     "pt_depois": "7369ace671287f2b",
+     "links": 12
+    },
+    {
+     "o": 295,
+     "r": "A",
+     "nota": "II. חלם, sonhar, confere; \"vehicle of revelation\" entendido",
+     "fonte": [
+      "\"vehicle or revelation\" por \"of\"; הֶלְמִי por חֶלְמִי"
+     ],
+     "fonte_sha": "6bb033065450705a",
+     "pt_antes": "ba801192eecbb012",
+     "pt_depois": "ba801192eecbb012",
+     "links": 13
+    },
+    {
+     "o": 296,
+     "r": "A",
+     "nota": "tempos passando sobre alguém: quatro versículos de Dn 4",
+     "fonte_sha": "8f455c3356c7db14",
+     "pt_antes": "87cd1a59a1cfb02d",
+     "pt_depois": "87cd1a59a1cfb02d",
+     "links": 4
+    },
+    {
+     "o": 297,
+     "r": "A",
+     "nota": "posse em Ed 4:16 e sorte em Dn 4 conferem",
+     "fonte_sha": "40b877f94068a57e",
+     "pt_antes": "e2d509913bd42e8e",
+     "pt_depois": "e2d509913bd42e8e",
+     "links": 3
+    },
+    {
+     "o": 298,
+     "r": "A",
+     "nota": "classes de sacerdotes e levitas, Ed 6:18",
+     "fonte_sha": "208bdf5c85d8872a",
+     "pt_antes": "3fc064f7a87cbf33",
+     "pt_depois": "3fc064f7a87cbf33",
+     "links": 1
+    },
+    {
+     "o": 299,
+     "r": "A",
+     "nota": "remissão à raiz aramaica יחם confere",
+     "fonte_sha": "7812eb1327f79a47",
+     "pt_antes": "4c6bbf628015d0bc",
+     "pt_depois": "4c6bbf628015d0bc",
+     "links": 1
+    },
+    {
+     "o": 300,
+     "r": "A",
+     "nota": "vinho em Esdras e Dn 5; qualificador poético e tardio",
+     "fonte_sha": "fd3f096a2cded493",
+     "pt_antes": "bdb0d306f998063c",
+     "pt_depois": "bdb0d306f998063c",
+     "links": 6
+    },
+    {
+     "o": 301,
+     "r": "A",
+     "nota": "trigo e raiz חנט conferem; \"Plam.\" é palmireno",
+     "fonte": [
+      "\"Plam.\" por \"Palm.\""
+     ],
+     "fonte_sha": "5d318eddddbef919",
+     "pt_antes": "65f3da2cebcf0bad",
+     "pt_depois": "65f3da2cebcf0bad",
+     "links": 4
+    },
+    {
+     "o": 302,
+     "r": "A",
+     "nota": "dedicação da imagem e do templo nos versículos certos",
+     "fonte_sha": "66cbedd4198c6c18",
+     "pt_antes": "4a7a28d7aeef6acd",
+     "pt_depois": "4a7a28d7aeef6acd",
+     "links": 4
+    },
+    {
+     "o": 303,
+     "r": "A",
+     "nota": "Poel hebraico de Pv 14:21 confere",
+     "fonte_sha": "e39cd39d8a93122d",
+     "pt_antes": "4c016b1a24b940b1",
+     "pt_depois": "4c016b1a24b940b1",
+     "links": 3
+    },
+    {
+     "o": 304,
+     "r": "A",
+     "nota": "Hananias, sentido 5 do hebraico; Dn 2:17",
+     "fonte_sha": "79bab326c3c0674d",
+     "pt_antes": "e9ab81926cd6d376",
+     "pt_depois": "e9ab81926cd6d376",
+     "links": 1
+    },
+    {
+     "o": 305,
+     "r": "A",
+     "nota": "raiz חסן, vocalização sugerida e Dn 7:18, 22 conferem",
+     "fonte_sha": "6ecb35591bcbdfd5",
+     "pt_antes": "8ab47f829da2fbdd",
+     "pt_depois": "8ab47f829da2fbdd",
+     "links": 3
+    },
+    {
+     "o": 306,
+     "r": "A",
+     "nota": "poder real em Dn 2:37 e 4:27 confere",
+     "fonte_sha": "ea985e60a2ca6fde",
+     "pt_antes": "e44659809e02783e",
+     "pt_depois": "e44659809e02783e",
+     "links": 2
+    },
+    {
+     "o": 307,
+     "r": "A",
+     "nota": "cognatos por língua conferem; forma etíope em escrita siríaca",
+     "fonte": [
+      "\"Ethiopic ܚܶܙܒܳܐ\" em escrita siríaca; חַסְפַּם por חספס"
+     ],
+     "impresso": "Ler a forma etiópica antes de \"jar (transp.; Di 1265)\" e a remissão hebraica final [חספס].",
+     "fonte_sha": "f4a1c7a4717f2075",
+     "pt_antes": "07c13efb61a8a7bc",
+     "pt_depois": "07c13efb61a8a7bc",
+     "links": 10
+    },
+    {
+     "o": 308,
+     "r": "C",
+     "nota": "lema é adjetivo: remissão ao adjetivo hebraico homônimo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חָסֵר²",
+       "tipo": "lexico",
+       "por": "o lema aramaico é adjetivo; corresponde ao adjetivo hebraico, não ao verbo"
+      }
+     ],
+     "fonte_sha": "62661f1659e13813",
+     "pt_antes": "04c4b23dd1a50f58",
+     "pt_depois": "04c4b23dd1a50f58",
+     "links": 2
+    },
+    {
+     "o": 309,
+     "r": "A",
+     "nota": "ordem imperiosa e dura conferem; siríaco suspeito",
+     "fonte": [
+      "siríaco ܚܳܫܰܚ não corresponde a חצף"
+     ],
+     "impresso": "Ler a forma siríaca antes de \"be audacious\".",
+     "fonte_sha": "b54f44d04f997239",
+     "pt_antes": "7770a34baded7c69",
+     "pt_depois": "7770a34baded7c69",
+     "links": 2
+    },
+    {
+     "o": 310,
+     "r": "A",
+     "nota": "II. חרב, estar devastado, é o homônimo certo",
+     "fonte_sha": "8cecf6f981040f78",
+     "pt_antes": "b5a8947f118bb77e",
+     "pt_depois": "b5a8947f118bb77e",
+     "links": 2
+    },
+    {
+     "o": 311,
+     "r": "A",
+     "nota": "mago: singular e plurais de Dn 2, 4 e 5 conferem",
+     "fonte_sha": "f792271569748b10",
+     "pt_antes": "548ec947c487a291",
+     "pt_depois": "548ec947c487a291",
+     "links": 5
+    },
+    {
+     "o": 312,
+     "r": "A",
+     "nota": "cabelo não chamuscado, Dn 3:27, Hitpaal",
+     "fonte_sha": "94b498ca5d02aab0",
+     "pt_antes": "a18179b1553f0847",
+     "pt_depois": "a18179b1553f0847",
+     "links": 1
+    },
+    {
+     "o": 313,
+     "r": "A",
+     "nota": "II. חלץ e חָלָץ, lombos, conferem; juntas em קְטַר",
+     "fonte_sha": "9dad16111907ac73",
+     "pt_antes": "1d90a0424fcdf5cc",
+     "pt_depois": "1d90a0424fcdf5cc",
+     "links": 5
+    },
+    {
+     "o": 314,
+     "r": "A",
+     "nota": "Particípio passivo negado em Dn 4:32 confere",
+     "fonte_sha": "08d60504e298dd4d",
+     "pt_antes": "b60287b834383885",
+     "pt_depois": "b60287b834383885",
+     "links": 1
+    },
+    {
+     "o": 315,
+     "r": "A",
+     "nota": "Particípio com infinitivo e nota van d. H. conferem",
+     "fonte": [
+      "siríaco ܚܫܰܚܬܳܐ, substantivo do artigo 316, não serve à glosa \"in need of\""
+     ],
+     "impresso": "Ler a forma siríaca antes de \"in need of\".",
+     "fonte_sha": "b96a229a96dafdf0",
+     "pt_antes": "4c458feee64f7ee3",
+     "pt_depois": "4c458feee64f7ee3",
+     "links": 1
+    },
+    {
+     "o": 316,
+     "r": "A",
+     "nota": "plural חַשְׁחָן em Ed 6:9 confere",
+     "fonte_sha": "2ecc62094161c750",
+     "pt_antes": "000f713c2c099e18",
+     "pt_depois": "000f713c2c099e18",
+     "links": 1
+    },
+    {
+     "o": 317,
+     "r": "A",
+     "nota": "construto coletivo em Ed 7:20 confere",
+     "fonte_sha": "626602503ff5982f",
+     "pt_antes": "03332af025fb6b0e",
+     "pt_depois": "03332af025fb6b0e",
+     "links": 1
+    },
+    {
+     "o": 318,
+     "r": "C",
+     "nota": "remissão apontava para o próprio artigo; raiz é hebraica",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, חָשַׁךְ",
+       "tipo": "lexico",
+       "por": "\"v. BH … √ חשׁך\" remete à raiz hebraica; o alvo era o próprio artigo"
+      }
+     ],
+     "fonte_sha": "72a78875f6810c86",
+     "pt_antes": "4733724cfa026858",
+     "pt_depois": "4733724cfa026858",
+     "links": 2
+    },
+    {
+     "o": 319,
+     "r": "A",
+     "nota": "enfático חֲשׁוֹכָא em Dn 2:22 confere",
+     "fonte_sha": "2e671b73dc310c61",
+     "pt_antes": "578e5589f4496736",
+     "pt_depois": "578e5589f4496736",
+     "links": 1
+    },
+    {
+     "o": 320,
+     "r": "A",
+     "nota": "cognatos e glosas partidas da tempestade conferem",
+     "fonte_sha": "3e17f6570e3c617d",
+     "pt_antes": "a125a53726366783",
+     "pt_depois": "a125a53726366783",
+     "links": 1
+    },
+    {
+     "o": 321,
+     "r": "A",
+     "nota": "sufixo refere-se à pedra; Dn 6:18 confere",
+     "fonte_sha": "ae6050be5064ff69",
+     "pt_antes": "58e7403da0c72629",
+     "pt_depois": "58e7403da0c72629",
+     "links": 1
+    },
+    {
+     "o": 322,
+     "r": "C",
+     "nota": "lema é verbo: remissão ao verbo hebraico I. טוֹב",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, טוֹב",
+       "tipo": "lexico",
+       "por": "o lema aramaico é verbo (ser bom); corresponde a I. טוֹב, verbo, não ao adjetivo"
+      }
+     ],
+     "fonte_sha": "73bbeec79ef86b6d",
+     "pt_antes": "65c8b6ec5e66a3f4",
+     "pt_depois": "65c8b6ec5e66a3f4",
+     "links": 4
+    },
+    {
+     "o": 323,
+     "r": "C",
+     "nota": "6:18 não traz o paralelo; Ed 7:18 traz ייטב על",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Ezra 7:18",
+       "tipo": "emenda",
+       "por": "Ed 6:18 não tem טב nem יטב; Ed 7:18 traz עליך … ייטב, agradar a"
+      }
+     ],
+     "fonte": [
+      "\"cf. 6:18\" sem paralelo em Ed 6:18"
+     ],
+     "impresso": "Ler a citação depois de Ezr 5:17: \"cf. 6:18\" ou 7:18 (ou Dn 6:24).",
+     "fonte_sha": "5cc471d3d34161c7",
+     "pt_antes": "de9d529672c3454c",
+     "pt_depois": "de9d529672c3454c",
+     "links": 4
+    },
+    {
+     "o": 324,
+     "r": "A",
+     "nota": "homem da guarda, Dn 2:14; raiz טבח confere",
+     "fonte_sha": "6bb02b3fb1ba1d6c",
+     "pt_antes": "e34205e7896f264f",
+     "pt_depois": "e34205e7896f264f",
+     "links": 2
+    },
+    {
+     "o": 325,
+     "r": "A",
+     "nota": "V. צור, raiz de rocha, é o homônimo certo",
+     "fonte_sha": "95a38735f910e0e8",
+     "pt_antes": "6a420bff183468a5",
+     "pt_depois": "6a420bff183468a5",
+     "links": 3
+    },
+    {
+     "o": 326,
+     "r": "C",
+     "nota": "רַבַּת falta em Sl 124:3 e está em 123:4",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Psalms 123:4",
+       "tipo": "emenda",
+       "por": "Sl 124:3 não tem רבת; Sl 123:4 começa com רַבַּת (algarismos trocados)"
+      }
+     ],
+     "fonte": [
+      "\"ψ 124:3\" por 123:4"
+     ],
+     "impresso": "Ler a citação do salmo junto de רַבַּת: 124:3 ou 123:4.",
+     "fonte_sha": "9f0c4dfbeb0291cc",
+     "pt_antes": "abc1e23810fe77d0",
+     "pt_depois": "abc1e23810fe77d0",
+     "links": 2
+    },
+    {
+     "o": 327,
+     "r": "A",
+     "nota": "barro em Dn 2:41, 43: UXLC tem טינא",
+     "fonte": [
+      "חֲסַף מִינָא por טִינָא; טִינָֹה por טִינָה"
+     ],
+     "fonte_sha": "1cd59f6ddd9b102f",
+     "pt_antes": "3edd8e5fd162c82f",
+     "pt_depois": "3edd8e5fd162c82f",
+     "links": 2
+    },
+    {
+     "o": 328,
+     "r": "A",
+     "nota": "I. טלל, raiz de orvalho, e cinco versículos conferem",
+     "fonte_sha": "6d09d022892cf4f7",
+     "pt_antes": "297eb78db0d717dd",
+     "pt_depois": "297eb78db0d717dd",
+     "links": 6
+    }
+   ]
+  }
+ ]
+}

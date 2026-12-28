@@ -1,0 +1,248 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A03",
+   "quando": "2026-12-28T22:09:27+00:00",
+   "resultado": {
+    "A": 17,
+    "C": 2,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 673,
+     "r": "A",
+     "nota": "Propriamente substantivo, מִן־קֳדָם, 42 citações e remissão à raiz קדם conferem",
+     "fonte_sha": "30eab4b88977d733",
+     "pt_antes": "c8c2dffc902c3c7d",
+     "pt_depois": "c8c2dffc902c3c7d",
+     "links": 42
+    },
+    {
+     "o": 680,
+     "r": "A",
+     "nota": "Os cinco sentidos do Peal, Pael, Hafel e Hofal conferem; '2 acusativos' é falso-link correto",
+     "fonte": [
+      "§4 do Peal traz קֱדָם por קֳדָם (Dn 7:10; lema 673); mantido como na fonte"
+     ],
+     "fonte_sha": "37ac9b2e5e6a988b",
+     "pt_antes": "a8fea1ccfaae7b06",
+     "pt_depois": "a8fea1ccfaae7b06",
+     "links": 62
+    },
+    {
+     "o": 692,
+     "r": "C",
+     "nota": "מִן־קְצָת מַלְכוּתָא e o paralelo מִנַּהּ estão em Dn 2:42, não 2:43",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Daniel 2:42",
+       "tipo": "emenda",
+       "por": "UXLC Dn 2:42 traz מִן־קְצָת מַלְכוּתָא ... וּמִנַּהּ; Dn 2:43 não traz nenhum dos dois"
+      }
+     ],
+     "fonte": [
+      "‹4 2:43›: a frase citada está em Dn 2:42"
+     ],
+     "fonte_sha": "767c73db18a6f0d1",
+     "pt_antes": "178a6cb2e5703359",
+     "pt_depois": "178a6cb2e5703359",
+     "links": 5
+    },
+    {
+     "o": 714,
+     "r": "A",
+     "nota": "Remete a I. אַרְבַּע quatro, ao ordinal e à raiz I. רבע: homônimos certos",
+     "fonte_sha": "19bc21ee6c3ad71a",
+     "pt_antes": "85a6c77b67d0fe6d",
+     "pt_depois": "85a6c77b67d0fe6d",
+     "links": 3
+    },
+    {
+     "o": 762,
+     "r": "A",
+     "nota": "I. שֶׁבַע sete é o homônimo certo; Dn 3:19 confere",
+     "fonte_sha": "8ee9619592cf7c08",
+     "pt_antes": "1d36afd9cef00b95",
+     "pt_depois": "1d36afd9cef00b95",
+     "links": 9
+    },
+    {
+     "o": 768,
+     "r": "A",
+     "nota": "Onze versículos de Dn 3 depois de 3:12 conferem no UXLC",
+     "fonte_sha": "bc9e07b3c741553c",
+     "pt_antes": "e5276f4368f4986e",
+     "pt_depois": "e5276f4368f4986e",
+     "links": 3
+    },
+    {
+     "o": 772,
+     "r": "P",
+     "nota": "Qere preferível ao Peil confere; falta decidir se 'v. וְ' é 'w. ו foll.'",
+     "fonte": [
+      "'v. וְ foll.': em Dn 5:21 שׁויו é seguido de וְעִם; provável 'w. ו foll.' (com ו seguinte)"
+     ],
+     "impresso": "Ver se depois de שַׁוִּיו Qr está 'w. ו foll.' ou 'v. וְ foll.'",
+     "fonte_sha": "c5d1e04d502a240c",
+     "pt_antes": "41d6c89de97a9aba",
+     "pt_depois": "41d6c89de97a9aba",
+     "links": 2
+    },
+    {
+     "o": 779,
+     "r": "A",
+     "nota": "Shafel do assírio, formas com sufixo e particípio de Dn 6:28 conferem",
+     "fonte_sha": "d9e02660b06a298d",
+     "pt_antes": "e8f8e940e5ca4846",
+     "pt_depois": "e8f8e940e5ca4846",
+     "links": 18
+    },
+    {
+     "o": 780,
+     "r": "P",
+     "nota": "Tradução confere; o artigo termina truncado depois de 'Pf. pass. Be-Ry'",
+     "fonte": [
+      "fim truncado: '> Pf. pass. Be-Ry', sem forma nem ponto final"
+     ],
+     "impresso": "Ler o fim do artigo depois de '> Pf. pass. Be-Ry'",
+     "fonte_sha": "24eb99b7177c9f74",
+     "pt_antes": "640f92576a7bd942",
+     "pt_depois": "640f92576a7bd942",
+     "links": 1
+    },
+    {
+     "o": 792,
+     "r": "A",
+     "nota": "Peal com ב de coisa e de pessoa, Hafel com עַל de província conferem",
+     "fonte_sha": "1d1dc73a5e33e52e",
+     "pt_antes": "84d2ab7e07df8cd3",
+     "pt_depois": "84d2ab7e07df8cd3",
+     "links": 12
+    },
+    {
+     "o": 795,
+     "r": "A",
+     "nota": "Particípio passivo Ed 5:16, Hafel Dn 5:26 e imperativo Ed 7:19 conferem",
+     "fonte_sha": "1cb3c059cf830078",
+     "pt_antes": "c1815404851f5a84",
+     "pt_depois": "c1815404851f5a84",
+     "links": 3
+    },
+    {
+     "o": 797,
+     "r": "A",
+     "nota": "Divisão entre nome de Deus e de homem confere; Dn 4:5 serve às duas",
+     "fonte_sha": "50a1033e4da1dc1c",
+     "pt_antes": "aa799a5ff8a652cd",
+     "pt_depois": "aa799a5ff8a652cd",
+     "links": 15
+    },
+    {
+     "o": 799,
+     "r": "C",
+     "nota": "Entre os versículos com שְׁמַיָּא em Daniel, só 7:27 ficava sem citação; é o destino",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Daniel 7:27",
+       "tipo": "contexto",
+       "por": "Dn 4:27 não traz שְׁמַיָּא; Dn 7:27 traz תְּחוֹת כָּל־שְׁמַיָּא (céu visível) e é o único dos 27 versículos de Daniel com a palavra não citado neste artigo marcado † (exaustivo)"
+      }
+     ],
+     "fonte": [
+      "'v 27' herda Dn 4, mas Dn 4:27 não traz a palavra; o único versículo ausente da lista é Dn 7:27"
+     ],
+     "impresso": "Ver, na lista de 'visible sky', como está impressa a citação 27 entre Dn 4:20 e 4:28 (7:27?)",
+     "fonte_sha": "3b5acc0dd1ebf5e5",
+     "pt_antes": "fb374faf9dba8b26",
+     "pt_depois": "fb374faf9dba8b26",
+     "links": 37
+    },
+    {
+     "o": 800,
+     "r": "A",
+     "nota": "Etpoal de Dn 4:16 e fontes 𝔗 e cristão-palestinense conferem",
+     "fonte_sha": "4aa1dfceed99e603",
+     "pt_antes": "601cf994d81dfa38",
+     "pt_depois": "601cf994d81dfa38",
+     "links": 1
+    },
+    {
+     "o": 802,
+     "r": "A",
+     "nota": "Ed 4:7 corrigido para 4:17, onde está בְּשָׁמְרָיִן; 4:10 confere",
+     "fonte_sha": "efa52dd747106072",
+     "pt_antes": "d76d83ad34df6be9",
+     "pt_depois": "d76d83ad34df6be9",
+     "links": 2
+    },
+    {
+     "o": 808,
+     "r": "A",
+     "nota": "Troncos, Ketiv preferível ao Qere em Dn 3:19 e 41 citações conferem",
+     "fonte": [
+      "Hafel imperfeito 3 ms. 'וְהַשְׁנֵא' Ed 6:11: o UXLC traz יְהַשְׁנֵא; ו por י",
+      "parêntese a mais em '(K^{§ 47 e}), and Beisp. 3)'"
+     ],
+     "impresso": "Ver se o Hafel imperfeito 3 ms. de Ed 6:11 está impresso יְהַשְׁנֵא e não וְהַשְׁנֵא",
+     "fonte_sha": "e0b799cbee3cd66a",
+     "pt_antes": "a0e2d9f38e37333c",
+     "pt_depois": "a0e2d9f38e37333c",
+     "links": 41
+    },
+    {
+     "o": 809,
+     "r": "A",
+     "nota": "שָׁנָה² é 'ano' e I. שָׁנָה o verbo 'mudar', como a fonte remete",
+     "fonte_sha": "7c9d05ad08c480ee",
+     "pt_antes": "f1cba989dfe3e317",
+     "pt_depois": "f1cba989dfe3e317",
+     "links": 11
+    },
+    {
+     "o": 834,
+     "r": "A",
+     "nota": "Peal em Dn 4:31, 33 e Hafel em Ed 5–6 conferem com os destinos",
+     "fonte_sha": "d17308f092217c93",
+     "pt_antes": "08c443cf78af54d7",
+     "pt_depois": "08c443cf78af54d7",
+     "links": 13
+    },
+    {
+     "o": 837,
+     "r": "A",
+     "nota": "Preposição com sufixo, מִן־תְּחוֹת e remissão a נְחֵת conferem",
+     "fonte": [
+      "Dn 4:9 'תְּחֹתֹהִי': o UXLC traz תְּחֹתוֹהִי"
+     ],
+     "impresso": "Ver se a forma de Dn 4:9 está impressa תְּחֹתֹהִי ou תְּחֹתוֹהִי",
+     "fonte_sha": "4e6e366eb603ffcd",
+     "pt_antes": "316d029193daa987",
+     "pt_depois": "316d029193daa987",
+     "links": 7
+    },
+    {
+     "o": 847,
+     "r": "A",
+     "nota": "Remissão a יְדַע, que cita a forma em Ed 4:15",
+     "fonte_sha": "66995d4997a3559c",
+     "pt_antes": "054a19456f5a477c",
+     "pt_depois": "054a19456f5a477c",
+     "links": 2
+    },
+    {
+     "o": 852,
+     "r": "A",
+     "nota": "Remissão a תְּקֵף, verbo aramaico, confere",
+     "fonte_sha": "7dcf91d9aca63ec1",
+     "pt_antes": "054fe5dffc1a7668",
+     "pt_depois": "054fe5dffc1a7668",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}
