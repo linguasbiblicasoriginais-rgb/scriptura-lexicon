@@ -36,7 +36,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1111: árabe أَكَلَ لَحْمَهُ id. e etíope በሊዐ: ሥጋ: iguais; o hamza e a vogal do primeiro alif estão borrados, consoantes conferem"
     },
     {
       "ordinal": 703,
@@ -110,7 +112,7 @@ window.ScripturaBDBApt.batch008={
       "ordinal": 707,
       "headword": "רֵאשׁ",
       "ref": "BDB Aramaic, רֵאשׁ",
-      "html": "† <big>[<span dir=\"rtl\">רֵאשׁ</span>]</big>  <strong>substantivo masculino</strong> <sup><a data-ref=\"Daniel 7:6\" href=\"/Daniel.7.6\">Dn 7:6</a></sup><strong>: cabeça (</strong>aramaico egípcio, S-C<sup>Pap.</sup>; palmireno <span dir=\"rtl\">רש</span>; 𝔗 <span dir=\"rtl\">רֵישׁ</span>, siríaco <span dir=\"rtl\">ܪܺܝܫ</span>; hebraico bíblico <span dir=\"rtl\">רֹאשׁ</span><strong>)</strong>;—construto <span dir=\"rtl\">ר׳</span> <a data-ref=\"Daniel 7:1\" href=\"/Daniel.7.1\">Dn 7:1</a>; enfático <span dir=\"rtl\">ה</span>—<span dir=\"rtl\">ָ</span> <a data-ref=\"Daniel 2:38\" href=\"/Daniel.2.38\">2:38</a>; com sufixo <span dir=\"rtl\">רֵאשִׁי</span> <a data-ref=\"Daniel 4:2\" href=\"/Daniel.4.2\">4:2</a> +, <span dir=\"rtl\">ךְ</span>—<span dir=\"rtl\">ָ</span> <a data-ref=\"Daniel 2:28\" href=\"/Daniel.2.28\">2:28</a>, <span dir=\"rtl\">הּ</span>—<span dir=\"rtl\">ֵ</span> v. <a data-ref=\"Daniel 2:32\" href=\"/Daniel.2.32\">32</a> +, <span dir=\"rtl\">הּ</span>—<span dir=\"rtl\">ַ</span> <a data-ref=\"Daniel 7:20\" href=\"/Daniel.7.20\">7:20</a>, <span dir=\"rtl\">הוֹן</span>—<span dir=\"rtl\">ֵ</span> <a data-ref=\"Daniel 3:27\" href=\"/Daniel.3.27\">3:27</a>; plural absoluto <span dir=\"rtl\">רֵאשִׁין</span> <a data-ref=\"Daniel 7:6\" href=\"/Daniel.7.6\">7:6</a>, com sufixo <span dir=\"rtl\">רָאשֵׁיהֹם</span> (K<sup>§§ 53, Anm. b</sup>); 63 Gu<sup> Hpt ad loc.</sup>) <a data-ref=\"Ezra 5:10\" href=\"/Ezra.5.10\">Ezr 5:10</a>;—<br><strong>1.</strong>  <em>cabeça</em> de homem <a data-ref=\"Daniel 3:27\" href=\"/Daniel.3.27\">Dn 3:27</a>, cf. <a data-ref=\"Daniel 7:9\" href=\"/Daniel.7.9\">7:9</a>; em visão: de imagem <a data-ref=\"Daniel 2:32\" href=\"/Daniel.2.32\">2:32</a>, <a data-ref=\"Daniel 2:38\" href=\"/Daniel.2.38\">38</a>, de animal <a data-ref=\"Daniel 7:6\" href=\"/Daniel.7.6\">7:6</a>, <a data-ref=\"Daniel 7:20\" href=\"/Daniel.7.20\">20</a>.<br><strong>2.</strong>  <em>cabeça</em> como sede de visões, <span dir=\"rtl\">הֶזְוֵי רֵאשָׁךְ</span>, etc., <a data-ref=\"Daniel 2:28\" href=\"/Daniel.2.28\">2:28</a>; <a data-ref=\"Daniel 4:2\" href=\"/Daniel.4.2\">4:2</a>, <a data-ref=\"Daniel 4:7\" href=\"/Daniel.4.7\">7</a>, <a data-ref=\"Daniel 4:10\" href=\"/Daniel.4.10\">10</a>; <a data-ref=\"Daniel 7:1\" href=\"/Daniel.7.1\">7:1</a>, <a data-ref=\"Daniel 7:15\" href=\"/Daniel.7.15\">15</a>.<br><strong>3.</strong>  = <em>chefe</em>, <span dir=\"rtl\">בְּר׳</span> <a data-ref=\"Ezra 5:10\" href=\"/Ezra.5.10\">Ezr 5:10</a> <em>na qualidade de chefes deles</em>.<br><strong>4.</strong>  <em>soma</em>, conteúdo essencial, de assuntos <a data-ref=\"Daniel 7:1\" href=\"/Daniel.7.1\">Dn 7:1</a> (Nes<sup>MM 40</sup> <em>princípio</em>).",
+      "html": "† <big>[<span dir=\"rtl\">רֵאשׁ</span>]</big>  <strong>substantivo masculino</strong> <sup><a data-ref=\"Daniel 7:6\" href=\"/Daniel.7.6\">Dn 7:6</a></sup><strong>: cabeça (</strong>aramaico egípcio, S-C<sup>Pap.</sup>; palmireno <span dir=\"rtl\">רש</span>; 𝔗 <span dir=\"rtl\">רֵישׁ</span>, siríaco <span dir=\"rtl\">ܪܺܝܫ</span>; hebraico bíblico <span dir=\"rtl\">רֹאשׁ</span><strong>)</strong>;—construto <span dir=\"rtl\">ר׳</span> <a data-ref=\"Daniel 7:1\" href=\"/Daniel.7.1\">Dn 7:1</a>; enfático <span dir=\"rtl\">ה</span>—<span dir=\"rtl\">ָ</span> <a data-ref=\"Daniel 2:38\" href=\"/Daniel.2.38\">2:38</a>; com sufixo <span dir=\"rtl\">רֵאשִׁי</span> <a data-ref=\"Daniel 4:2\" href=\"/Daniel.4.2\">4:2</a> +, <span dir=\"rtl\">ךְ</span>—<span dir=\"rtl\">ָ</span> <a data-ref=\"Daniel 2:28\" href=\"/Daniel.2.28\">2:28</a>, <span dir=\"rtl\">הּ</span>—<span dir=\"rtl\">ֵ</span> v. <a data-ref=\"Daniel 2:32\" href=\"/Daniel.2.32\">32</a> +, <span dir=\"rtl\">הּ</span>—<span dir=\"rtl\">ַ</span> <a data-ref=\"Daniel 7:20\" href=\"/Daniel.7.20\">7:20</a>, <span dir=\"rtl\">הוֹן</span>—<span dir=\"rtl\">ֵ</span> <a data-ref=\"Daniel 3:27\" href=\"/Daniel.3.27\">3:27</a>; plural absoluto <span dir=\"rtl\">רֵאשִׁין</span> <a data-ref=\"Daniel 7:6\" href=\"/Daniel.7.6\">7:6</a>, com sufixo <span dir=\"rtl\">רָאשֵׁיהֹם</span> (K<sup>§§ 53, Anm. b); 63</sup> Gu<sup>Hpt ad loc.</sup>) <a data-ref=\"Ezra 5:10\" href=\"/Ezra.5.10\">Ezr 5:10</a>;—<br><strong>1.</strong>  <em>cabeça</em> de homem <a data-ref=\"Daniel 3:27\" href=\"/Daniel.3.27\">Dn 3:27</a>, cf. <a data-ref=\"Daniel 7:9\" href=\"/Daniel.7.9\">7:9</a>; em visão: de imagem <a data-ref=\"Daniel 2:32\" href=\"/Daniel.2.32\">2:32</a>, <a data-ref=\"Daniel 2:38\" href=\"/Daniel.2.38\">38</a>, de animal <a data-ref=\"Daniel 7:6\" href=\"/Daniel.7.6\">7:6</a>, <a data-ref=\"Daniel 7:20\" href=\"/Daniel.7.20\">20</a>.<br><strong>2.</strong>  <em>cabeça</em> como sede de visões, <span dir=\"rtl\">חֶזְוֵי רֵאשָׁךְ</span>, etc., <a data-ref=\"Daniel 2:28\" href=\"/Daniel.2.28\">2:28</a>; <a data-ref=\"Daniel 4:2\" href=\"/Daniel.4.2\">4:2</a>, <a data-ref=\"Daniel 4:7\" href=\"/Daniel.4.7\">7</a>, <a data-ref=\"Daniel 4:10\" href=\"/Daniel.4.10\">10</a>; <a data-ref=\"Daniel 7:1\" href=\"/Daniel.7.1\">7:1</a>, <a data-ref=\"Daniel 7:15\" href=\"/Daniel.7.15\">15</a>.<br><strong>3.</strong>  = <em>chefe</em>, <span dir=\"rtl\">בְּר׳</span> <a data-ref=\"Ezra 5:10\" href=\"/Ezra.5.10\">Ezr 5:10</a> <em>na qualidade de chefes deles</em>.<br><strong>4.</strong>  <em>soma</em>, conteúdo essencial, de assuntos <a data-ref=\"Daniel 7:1\" href=\"/Daniel.7.1\">Dn 7:1</a> (Nes<sup>MM 40</sup> <em>princípio</em>).",
       "source_blob_sha": "7d705d5eaeb2d03da376aa808656265c84826c42",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -122,7 +124,9 @@ window.ScripturaBDBApt.batch008={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
       "translation_note": "הֶזְוֵי na fonte digital parece erro por חֶזְוֵי; grafia conservada.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1112: siríaco ܪܺܝܫ igual; o livro traz חֶזְוֵי רֵאשָׁךְ com ḥet e K com sobrescrito §§ 53, Anm. b); 63 seguido de Gu Hpt ad loc."
     },
     {
       "ordinal": 708,
@@ -497,7 +501,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1112: três formas siríacas ܪܳܙ, ܐܪܳܙ, ܪܳܐܙܳܐ, iguais e nessa ordem"
     },
     {
       "ordinal": 730,
@@ -548,7 +554,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1113: cristão-palestinense ܪܚܨ sem vogais e árabe رَخُصَ II have indulgence, permission, iguais"
     },
     {
       "ordinal": 733,
@@ -753,7 +761,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1113: siríaco ܣܒܰܟ junto da raiz שׂבך, sem glosa, igual"
     },
     {
       "ordinal": 745,
@@ -807,7 +817,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1113: siríaco ܣܗܶܕ e árabe شَهِدَ testify, iguais"
     },
     {
       "ordinal": 748,
@@ -841,7 +853,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1113: siríaco ܣܶܛܪܳܐ, cristão-palestinense ܣܛܪ e árabe شَطْرٌ half, iguais"
     },
     {
       "ordinal": 750,
@@ -909,7 +923,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1114: siríaco ܣܢܳܐ igual"
     },
     {
       "ordinal": 754,
@@ -980,7 +996,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1114: cristão-palestinense ܫܐܪ sem vogais, igual"
     },
     {
       "ordinal": 758,
@@ -1083,13 +1101,15 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1114: siríaco ܫܒܰܩ igual"
     },
     {
       "ordinal": 764,
       "headword": "שְׁבַשׁ",
       "ref": "BDB Aramaic, שְׁבַשׁ",
-      "html": "† <big><big>[<span dir=\"rtl\">שְׁבַשׁ</span>]</big></big>  <strong>verbo: </strong><br><strong>Hitpaal</strong>  <strong> ficar perplexo (</strong>𝔗 idem, <em>enredar, iludir</em>, hebraico pós-bíblico <span dir=\"rtl\">שָׁבַשׁ</span> <em>confundir, desarranjar;</em> cf. assírio <em>šabâšu</em>, <em>dar a volta;</em> siríaco <span dir=\"rtl\">ܫܰܒܶܫ</span> <em>lisonjear, seduzir</em>, Schulth<sup>Hom. Wurz. 90</sup>; assim mandeu Pael <span dir=\"rtl\">שב֘ש</span> Nö<sup>M 49</sup>; cf. árabe <span dir=\"rtl\">شَوَّشَ</span> (como empréstimo Nö<sup>l.c.</sup>) <em>confundir</em><strong>)</strong>;—particípio plural <span dir=\"rtl\">מִשְׁתַּבְּשִׁין</span> <a data-ref=\"Daniel 5:9\" href=\"/Daniel.5.9\">Dn 5:9</a>.",
+      "html": "† <big><big>[<span dir=\"rtl\">שְׁבַשׁ</span>]</big></big>  <strong>verbo: </strong><br><strong>Hitpaal</strong>  <strong> ficar perplexo (</strong>𝔗 idem, <em>enredar, iludir</em>, hebraico pós-bíblico <span dir=\"rtl\">שָׁבַשׁ</span> <em>confundir, desarranjar;</em> cf. assírio <em>šabâšu</em> (<em>šabasu</em>), <em>dar a volta;</em> siríaco <span dir=\"rtl\">ܫܰܒܶܫ</span> <em>lisonjear, seduzir</em>, Schulth<sup>Hom. Wurz. 90</sup>; assim mandeu Pael <span dir=\"rtl\">שב֘ש</span> Nö<sup>M 49</sup>; cf. árabe <span dir=\"rtl\">شَوَّشَ</span> (como empréstimo Nö<sup>l.c.</sup>) <em>confundir</em><strong>)</strong>;—particípio plural <span dir=\"rtl\">מִשְׁתַּבְּשִׁין</span> <a data-ref=\"Daniel 5:9\" href=\"/Daniel.5.9\">Dn 5:9</a>.",
       "source_blob_sha": "7d705d5eaeb2d03da376aa808656265c84826c42",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1101,7 +1121,9 @@ window.ScripturaBDBApt.batch008={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
       "translation_note": "\"Hithp.\" na fonte, sem distinguir o tronco; a forma citada (מִשְׁתַּבְּשִׁין) é Hitpaal.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1114: siríaco ܫܰܒܶܫ flatter, allure e árabe شَوَّشَ confuse iguais; assírio šabâšu (šabasu), turn about"
     },
     {
       "ordinal": 765,
@@ -1135,7 +1157,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1114: siríaco ܫܕܰܠ beguile, especialmente Pa., igual"
     },
     {
       "ordinal": 767,
@@ -1342,7 +1366,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1115: siríaco ܫܰܚܶܛ igual (tet final, não tau)"
     },
     {
       "ordinal": 779,
@@ -1359,7 +1385,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1115: siríaco ܫܰܘܙܶܒ e cristão-palestinense ܫܘܙܒ iguais"
     },
     {
       "ordinal": 780,
@@ -1430,7 +1458,9 @@ window.ScripturaBDBApt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1115: siríaco ܐܶܫܟܰܚ e cristão-palestinense ܫܟܚ iguais"
     },
     {
       "ordinal": 784,

@@ -163,7 +163,9 @@ window.ScripturaBDBApt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1107: O livro traz siríaco ܥܦܳܐ Pa. \"enwrap\" e ܥܽܘܦܝܳܐ \"flower\"."
     },
     {
       "ordinal": 610,
@@ -283,7 +285,9 @@ window.ScripturaBDBApt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1107: O livro traz árabe غرد \"give a cry\", sem vogais."
     },
     {
       "ordinal": 617,
@@ -455,7 +459,9 @@ window.ScripturaBDBApt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1108: O livro traz ܥܬܝܩ ܝܘܡܬܐ com as mesmas consoantes e as vogais a e ā; há traços horizontais sobre o ܬ e o ܘ, e a vogal i de ܥܰܬܻܝܩ não se distingue."
     },
     {
       "ordinal": 627,
@@ -498,7 +504,7 @@ window.ScripturaBDBApt.batch007={
       "ordinal": 629,
       "headword": "פֶּחָר",
       "ref": "BDB Aramaic, פֶּחָר",
-      "html": "† <big><span dir=\"rtl\">פֶּחָר</span></big>  <strong>substantivo masculino oleiro (</strong>= <em>paḫḫâr</em>, 𝔗 <span dir=\"rtl\">פַּחָר</span> (também <em>barro</em>), siríaco <span dir=\"rtl\">ܦܰܚܳܪܳܐ</span>; provavelmente empréstimo do assírio <em>paḫâru</em>, <em>oleiro</em>, cf. Brock Zim<sup>Buhl</sup><strong>)</strong>;—absoluto <span dir=\"rtl\">פ׳</span> <a data-ref=\"Daniel 2:41\" href=\"/Daniel.2.41\">Dn 2:41</a>.",
+      "html": "† <big><span dir=\"rtl\">פֶּחָר</span></big>  <strong>substantivo masculino oleiro (</strong>= <em>paḫḫâr</em>, 𝔗 <span dir=\"rtl\">פַּחָר</span> (também <em>barro</em>), siríaco <span dir=\"rtl\">ܦܰܚܳܪܳܐ</span>; provavelmente empréstimo do assírio <em>paḫ(ḫ)âru</em>, <em>oleiro</em>, cf. Brock Zim<sup>Buhl</sup><strong>)</strong>;—absoluto <span dir=\"rtl\">פ׳</span> <a data-ref=\"Daniel 2:41\" href=\"/Daniel.2.41\">Dn 2:41</a>.",
       "source_blob_sha": "b87ee84062e002965a13c48723c60043865422b1",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -509,7 +515,9 @@ window.ScripturaBDBApt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1108: O livro traz siríaco ܦܰܚܳܪܳܐ e assírio paḫ(ḫ)âru."
     },
     {
       "ordinal": 630,
@@ -597,7 +605,9 @@ window.ScripturaBDBApt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1108: O livro traz siríaco ܦܠܰܚ, logo após 𝔗 \"serve\"."
     },
     {
       "ordinal": 635,
@@ -847,7 +857,7 @@ window.ScripturaBDBApt.batch007={
       "ordinal": 649,
       "headword": "פְּשַׁר",
       "ref": "BDB Aramaic, פְּשַׁר",
-      "html": "† <big><big><span dir=\"rtl\">פְּשַׁר</span></big></big>  <strong>verbo interpretar</strong> (um sonho) <strong>(</strong>𝔗 idem, siríaco <span dir=\"rtl\">ܦܫܰܪ</span>, talvez aramaico egípcio <span dir=\"rtl\">פשר</span> Lzb<sup>355</sup> SAC<sup>100</sup> (árabe <span dir=\"rtl\">فسّر</span> empréstimo, ver Frä<sup>263</sup>); assírio <em>pašâru</em><strong>)</strong>;—<br><strong>Peal.</strong>  Infinitivo <span dir=\"rtl\">לְמִפְשַׁר</span> <a data-ref=\"Daniel 5:16\" href=\"/Daniel.5.16\">Dn 5:16</a>, acusativo cognato <span dir=\"rtl\">פִּשְׁרִין</span>.<br><strong>Pael.</strong>  Particípio ativo <span dir=\"rtl\">מְפַשַּׁר</span> <a data-ref=\"Daniel 5:12\" href=\"/Daniel.5.12\">Dn 5:12</a>, acusativo <span dir=\"rtl\">חֶלְמִין</span>.",
+      "html": "† [<span dir=\"rtl\">פְּשַׁר</span>]  <strong>verbo interpretar</strong> (um sonho) <strong>(</strong>𝔗 idem, siríaco <span dir=\"rtl\">ܦܫܰܪ</span>, talvez aramaico egípcio <span dir=\"rtl\">פשר</span> Lzb<sup>355</sup> SAC<sup>100</sup> (árabe <span dir=\"rtl\">فسّر</span> empréstimo, ver Frä<sup>263</sup>); assírio <em>pašâru</em><strong>)</strong>;—<br><strong>Peal.</strong>  Infinitivo <span dir=\"rtl\">לְמִפְשַׁר</span> <a data-ref=\"Daniel 5:16\" href=\"/Daniel.5.16\">Dn 5:16</a>, acusativo cognato <span dir=\"rtl\">פִּשְׁרִין</span>.<br><strong>Pael.</strong>  Particípio ativo <span dir=\"rtl\">מְפַשַּׁר</span> <a data-ref=\"Daniel 5:12\" href=\"/Daniel.5.12\">Dn 5:12</a>, acusativo <span dir=\"rtl\">חֶלְמִין</span>.",
       "source_blob_sha": "b87ee84062e002965a13c48723c60043865422b1",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -858,7 +868,9 @@ window.ScripturaBDBApt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1109: O livro traz siríaco ܦܫܰܪ, árabe فسّر (empréstimo) e o lema entre colchetes, [פְּשַׁר]."
     },
     {
       "ordinal": 650,
@@ -1120,7 +1132,9 @@ window.ScripturaBDBApt.batch007={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
       "translation_note": "Marcação defeituosa na fonte digital (sobrescrito de K § 47 a sem fechamento); regularizada.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1109: O livro traz ܨܠܴܐ, صَلًا \"middle of the back\", صلا ii. \"pray\", ጸለወ \"bow\" e ጸለየ \"pray\"."
     },
     {
       "ordinal": 665,
@@ -1230,7 +1244,7 @@ window.ScripturaBDBApt.batch007={
       "ordinal": 671,
       "headword": "קֳבֵל",
       "ref": "BDB Aramaic, קֳבֵל",
-      "html": "<big><span dir=\"rtl\">קֳבֵל</span></big><sub>29</sub>  <strong>substantivo:</strong> frente; como <strong>preposição:</strong> em frente de, diante de, por causa de; seguido de <span dir=\"rtl\">דִּי</span>, como <strong>conjunção:</strong> porque <strong>(</strong>talvez, na forma, um diminutivo, Bev <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">Dn 2:8</a>; 𝔗 <span dir=\"rtl\">קְבֵיל</span>, com <span dir=\"rtl\">לְ</span>, <span dir=\"rtl\">לִקְבֵיל</span>, com sufixo <span dir=\"rtl\">לְקִבְלִי</span>, etc., <em>em frente de</em> (Dalm<sup>§ 47:7</sup>); siríaco <span dir=\"rtl\">ܩܒܽܘܠ</span>, <span dir=\"rtl\">ܩܽܘܒܠܴܐ</span> <em>aspecto</em>, <span dir=\"rtl\">ܡܶܢ ܩܒܽܘܠ</span> <em>em frente</em>, <span dir=\"rtl\">ܠܽܘܩܒܰܠ</span>, com sufixo <span dir=\"rtl\">ܠܩܽܘܒܠܶܗ</span> <em>em frente</em> (<em>de</em>), <em>defronte</em> (<em>de</em>), cf. <a data-ref=\"Genesis 15:10\" href=\"/Genesis.15.10\">Gn 15:10</a> 𝔗 𝔖; palmireno <span dir=\"rtl\">לקבל</span> <em>diante de</em> (Cooke<sup>321, cf. 193</sup>)<strong>)</strong>;—construto <span dir=\"rtl\">לָקֳבֵל</span> <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">Dn 2:8</a> + com sufixo <span dir=\"rtl\">לְקָבְלָךְ</span> †<a data-ref=\"Daniel 2:31\" href=\"/Daniel.2.31\">2:31</a>;—<br>†<strong>1.</strong>  com <span dir=\"rtl\">לְ</span>: <strong>a.</strong>  <a data-ref=\"Daniel 3:3\" href=\"/Daniel.3.3\">Dn 3:3</a> <span dir=\"rtl\">לק׳ צַלְמָא</span> <em>diante da</em> imagem, <a data-ref=\"Daniel 2:31\" href=\"/Daniel.2.31\">2:31</a>; <a data-ref=\"Daniel 5:1\" href=\"/Daniel.5.1\">5:1</a>, <a data-ref=\"Daniel 5:5\" href=\"/Daniel.5.5\">5</a>; <em>em vista de, em razão de</em>, <a data-ref=\"Daniel 5:10\" href=\"/Daniel.5.10\">5:10</a> <span dir=\"rtl\">לק׳ מִלֵּי מַלְכָּא</span> <em>em razão das</em> palavras, etc., <a data-ref=\"Ezra 4:16\" href=\"/Ezra.4.16\">Ezr 4:16</a> <span dir=\"rtl\">לָקֳבֵל דְּנָה</span> (cf. aramaico egípcio <span dir=\"rtl\">לקבל זנה זי</span>, RÉS<sup>361 B 5</sup>). <strong>b.</strong>  seguido de <span dir=\"rtl\">דִּי</span>, como <strong>conjunção</strong>, <em>porque</em> <a data-ref=\"Ezra 6:13\" href=\"/Ezra.6.13\">Ezr 6:13</a> (assim palmireno CIS<sup>ii. 164</sup>).<br><strong>2.</strong>  com <span dir=\"rtl\">בֹּל</span>, <span dir=\"rtl\">כָּל־קֳבֵל</span> <em>em vista de, por causa de</em> (mas leia-se provavelmente <span dir=\"rtl\">כְּלָקֳבֵל</span> <em>conforme a frente de</em>, isto é, <em>tendo em consideração, por causa de:</em> Luzz<sup>Chald. Gr. § 123</sup> Lambert<sup>RÉJ, 1895, 47 f.</sup> Marti<sup>§ 95 d</sup> Nö<sup>LCB, 1896, 703</sup> Nes<sup>OLZ, 1902, 487</sup> Strack<sup>56</sup> e outros; cf. hebraico bíblico <a data-ref=\"BDB, עֻמָּה\" href=\"/BDB,_עֻמָּה\", dir=\"rtl\">I.</a> <span dir=\"rtl\">עֻמָּה</span> <strong>d</strong>): <strong>a.</strong>  como <strong>preposição</strong>, <span dir=\"rtl\">כָּל־קֳבֵל דְּנָה</span> <em>por causa disto, portanto</em>, †<a data-ref=\"Daniel 2:12\" href=\"/Daniel.2.12\">Dn 2:12</a>, <a data-ref=\"Daniel 2:24\" href=\"/Daniel.2.24\">24</a>; <a data-ref=\"Daniel 3:7\" href=\"/Daniel.3.7\">3:7</a>, <a data-ref=\"Daniel 3:8\" href=\"/Daniel.3.8\">8</a>; <a data-ref=\"Daniel 6:10\" href=\"/Daniel.6.10\">6:10</a> <a data-ref=\"Ezra 7:17\" href=\"/Ezra.7.17\">Ezr 7:17</a>; <a data-ref=\"Daniel 3:22\" href=\"/Daniel.3.22\">Dn 3:22</a> apontando para o que segue, <span dir=\"rtl\">כָּל־קֳבֵל דִּנָה מִן־דִּי וג׳</span> <em>por esta razão</em>, (a saber) porque, etc. <strong>b.</strong>  seguido de <span dir=\"rtl\">דִּי</span>, como <strong>conjunção</strong>, <em>porque, visto que</em>, <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">Dn 2:8</a> <span dir=\"rtl\">כָּל־קֳבֵל</span> (<span dir=\"rtl\">כְּלָקֳבֵל</span>) <span dir=\"rtl\">דִּי חֲזֵיתוּן</span> <em>porque</em> vedes, v. <a data-ref=\"Daniel 2:10\" href=\"/Daniel.2.10\">10</a>, <a data-ref=\"Daniel 2:41\" href=\"/Daniel.2.41\">41</a>, <a data-ref=\"Daniel 2:45\" href=\"/Daniel.2.45\">45</a> +, <a data-ref=\"Ezra 4:14\" href=\"/Ezra.4.14\">Ezr 4:14</a>; <a data-ref=\"Ezra 7:14\" href=\"/Ezra.7.14\">7:14</a>; <a data-ref=\"Daniel 5:22\" href=\"/Daniel.5.22\">Dn 5:22</a> = <em>embora</em>. Em <a data-ref=\"Daniel 2:40\" href=\"/Daniel.2.40\">Dn 2:40</a>; <a data-ref=\"Daniel 6:11\" href=\"/Daniel.6.11\">6:11</a> é tomado por 𝔊 (ὃν τρόπον, καθώς), Ges (Thes, não Lex), Ew Hi como = <em>conforme</em> (como <a data-ref=\"Ecclesiastes 5:15\" href=\"/Ecclesiastes.5.15\">Ec 5:15</a> 𝔗 <span dir=\"rtl\">כל קבל דאתא</span> <em>conforme</em> veio), mas não por Bev Behrm Marti. [Ocasionalmente em 𝔗, em geral = <em>diante de;</em> cf. em 𝔗<sup>J</sup> <a data-ref=\"Genesis 28:17\" href=\"/Genesis.28.17\">Gn 28:17</a>; <a data-ref=\"Genesis 31:32\" href=\"/Genesis.31.32\">31:32</a>, D<sup>§§ 47. 7; 50</sup>].",
+      "html": "<big><span dir=\"rtl\">קֳבֵל</span></big><sub>29</sub>  <strong>substantivo:</strong> frente; como <strong>preposição:</strong> em frente de, diante de, por causa de; seguido de <span dir=\"rtl\">דִּי</span>, como <strong>conjunção:</strong> porque <strong>(</strong>talvez, na forma, um diminutivo, Bev <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">Dn 2:8</a>; 𝔗 <span dir=\"rtl\">קְבֵיל</span>, com <span dir=\"rtl\">לְ</span>, <span dir=\"rtl\">לִקְבֵיל</span>, com sufixo <span dir=\"rtl\">לְקִבְלִי</span>, etc., <em>em frente de</em> (Dalm<sup>§ 47:7</sup>); siríaco <span dir=\"rtl\">ܩܒܽܘܠ</span>, <span dir=\"rtl\">ܩܽܘܒܠܴܐ</span> <em>aspecto</em>, <span dir=\"rtl\">ܡܶܢ ܩܒܽܘܠ</span> <em>em frente</em>, <span dir=\"rtl\">ܠܽܘܩܒܰܠ</span>, com sufixo <span dir=\"rtl\">ܠܩܽܘܒܠܶܗ</span> <em>em frente</em> (<em>de</em>), <em>defronte</em> (<em>de</em>), cf. <a data-ref=\"Genesis 15:10\" href=\"/Genesis.15.10\">Gn 15:10</a> 𝔗 𝔖; palmireno <span dir=\"rtl\">לקבל</span> <em>diante de</em> (Cooke<sup>321, cf. 193</sup>)<strong>)</strong>;—construto <span dir=\"rtl\">לָקֳבֵל</span> <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">Dn 2:8</a> + com sufixo <span dir=\"rtl\">לְקָבְלָךְ</span> †<a data-ref=\"Daniel 2:31\" href=\"/Daniel.2.31\">2:31</a>;—<br>†<strong>1.</strong>  com <span dir=\"rtl\">לְ</span>: <strong>a.</strong>  <a data-ref=\"Daniel 3:3\" href=\"/Daniel.3.3\">Dn 3:3</a> <span dir=\"rtl\">לק׳ צַלְמָא</span> <em>diante da</em> imagem, <a data-ref=\"Daniel 2:31\" href=\"/Daniel.2.31\">2:31</a>; <a data-ref=\"Daniel 5:1\" href=\"/Daniel.5.1\">5:1</a>, <a data-ref=\"Daniel 5:5\" href=\"/Daniel.5.5\">5</a>; <em>em vista de, em razão de</em>, <a data-ref=\"Daniel 5:10\" href=\"/Daniel.5.10\">5:10</a> <span dir=\"rtl\">לק׳ מִלֵּי מַלְכָּא</span> <em>em razão das</em> palavras, etc., <a data-ref=\"Ezra 4:16\" href=\"/Ezra.4.16\">Ezr 4:16</a> <span dir=\"rtl\">לָקֳבֵל דְּנָה</span> (cf. aramaico egípcio <span dir=\"rtl\">לקבל זנה זי</span>, RÉS<sup>361 B 5</sup>). <strong>b.</strong>  seguido de <span dir=\"rtl\">דִּי</span>, como <strong>conjunção</strong>, <em>porque</em> <a data-ref=\"Ezra 6:13\" href=\"/Ezra.6.13\">Ezr 6:13</a> (assim palmireno CIS<sup>ii. 164</sup>).<br><strong>2.</strong>  com <span dir=\"rtl\">כֹּל</span>, <span dir=\"rtl\">כָּל־קֳבֵל</span> <em>em vista de, por causa de</em> (mas leia-se provavelmente <span dir=\"rtl\">כְּלָקֳבֵל</span> <em>conforme a frente de</em>, isto é, <em>tendo em consideração, por causa de:</em> Luzz<sup>Chald. Gr. § 123</sup> Lambert<sup>RÉJ, 1895, 47 f.</sup> Marti<sup>§ 95 d</sup> Nö<sup>LCB, 1896, 703</sup> Nes<sup>OLZ, 1902, 487</sup> Strack<sup>56</sup> e outros; cf. hebraico bíblico <a data-ref=\"BDB, עֻמָּה\" href=\"/BDB,_עֻמָּה\", dir=\"rtl\">I.</a> <span dir=\"rtl\">עֻמָּה</span> <strong>d</strong>): <strong>a.</strong>  como <strong>preposição</strong>, <span dir=\"rtl\">כָּל־קֳבֵל דְּנָה</span> <em>por causa disto, portanto</em>, †<a data-ref=\"Daniel 2:12\" href=\"/Daniel.2.12\">Dn 2:12</a>, <a data-ref=\"Daniel 2:24\" href=\"/Daniel.2.24\">24</a>; <a data-ref=\"Daniel 3:7\" href=\"/Daniel.3.7\">3:7</a>, <a data-ref=\"Daniel 3:8\" href=\"/Daniel.3.8\">8</a>; <a data-ref=\"Daniel 6:10\" href=\"/Daniel.6.10\">6:10</a> <a data-ref=\"Ezra 7:17\" href=\"/Ezra.7.17\">Ezr 7:17</a>; <a data-ref=\"Daniel 3:22\" href=\"/Daniel.3.22\">Dn 3:22</a> apontando para o que segue, <span dir=\"rtl\">כָּל־קֳבֵל דִּנָה מִן־דִּי וג׳</span> <em>por esta razão</em>, (a saber) porque, etc. <strong>b.</strong>  seguido de <span dir=\"rtl\">דִּי</span>, como <strong>conjunção</strong>, <em>porque, visto que</em>, <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">Dn 2:8</a> <span dir=\"rtl\">כָּל־קֳבֵל</span> (<span dir=\"rtl\">כְּלָקֳבֵל</span>) <span dir=\"rtl\">דִּי חֲזֵיתוּן</span> <em>porque</em> vedes, v. <a data-ref=\"Daniel 2:10\" href=\"/Daniel.2.10\">10</a>, <a data-ref=\"Daniel 2:41\" href=\"/Daniel.2.41\">41</a>, <a data-ref=\"Daniel 2:45\" href=\"/Daniel.2.45\">45</a> +, <a data-ref=\"Ezra 4:14\" href=\"/Ezra.4.14\">Ezr 4:14</a>; <a data-ref=\"Ezra 7:14\" href=\"/Ezra.7.14\">7:14</a>; <a data-ref=\"Daniel 5:22\" href=\"/Daniel.5.22\">Dn 5:22</a> = <em>embora</em>. Em <a data-ref=\"Daniel 2:40\" href=\"/Daniel.2.40\">Dn 2:40</a>; <a data-ref=\"Daniel 6:11\" href=\"/Daniel.6.11\">6:11</a> é tomado por 𝔊 (ὃν τρόπον, καθώς), Ges (Thes, não Lex), Ew Hi como = <em>conforme</em> (como <a data-ref=\"Ecclesiastes 5:15\" href=\"/Ecclesiastes.5.15\">Ec 5:15</a> 𝔗 <span dir=\"rtl\">כל קבל דאתא</span> <em>conforme</em> veio), mas não por Bev Behrm Marti. [Ocasionalmente em 𝔗, em geral = <em>diante de;</em> cf. em 𝔗<sup>J</sup> <a data-ref=\"Genesis 28:17\" href=\"/Genesis.28.17\">Gn 28:17</a>; <a data-ref=\"Genesis 31:32\" href=\"/Genesis.31.32\">31:32</a>, D<sup>§§ 47. 7; 50</sup>].",
       "source_blob_sha": "b87ee84062e002965a13c48723c60043865422b1",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1242,7 +1256,9 @@ window.ScripturaBDBApt.batch007={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
       "translation_note": "\"c. בֹּל\" na fonte digital é erro evidente por כֹּל; grafia conservada.",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1110: O livro traz ܩܒܽܘܠ, ܩܽܘܒܠܴܐ \"aspect\", ܡܶܢ ܩܒܽܘܠ \"in front\", ܠܽܘܩܒܰܠ e com sufixo ܠܩܽܘܒܠܶܗ; na acepção 2, \"c. כֹּל\"."
     },
     {
       "ordinal": 672,
@@ -1468,7 +1484,9 @@ window.ScripturaBDBApt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1111: siríaco ܩܛܰܪ bind e ܩܶܛܪܳܐ knot, letras, vogais e glosas iguais"
     },
     {
       "ordinal": 685,
@@ -1638,7 +1656,9 @@ window.ScripturaBDBApt.batch007={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T007",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1111: siríaco ܩܨܳܦܳܐ sadness, anxiety, igual"
     },
     {
       "ordinal": 695,

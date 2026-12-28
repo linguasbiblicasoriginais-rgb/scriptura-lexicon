@@ -161,7 +161,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1098: “Syr. ܠܴܐ”, com a vogal embaixo; “דִּי לָא לִהַשְׁנָיָה”"
     },
     {
       "ordinal": 410,
@@ -365,7 +367,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1099: “ܠܘܺܝ join; Syr. ܠܘܳܬ to; cf. ܡܶܢ ܠܘܳܬ, מִלְּוַת”, como no texto atual"
     },
     {
       "ordinal": 422,
@@ -400,7 +404,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1099: “Ar. لَخْنَا, indelicate epithet; Batten cp. Ar. لَحْنٌ note, tune, song”"
     },
     {
       "ordinal": 424,
@@ -519,7 +525,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1099: “Syr. ܡܳܐܢ, so Chr-Pal.”; 𝔗 מָ(א)ן com qamats, igual em desenho ao do texto atual"
     },
     {
       "ordinal": 431,
@@ -689,7 +697,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1099: “Syr. ܡܳܐ; Ar. مَا”; “Syr. ܕܰܠܡܳܐ lest”"
     },
     {
       "ordinal": 441,
@@ -809,7 +819,9 @@ window.ScripturaBDBApt.batch005={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
       "translation_note": "\"ZMG xi (1886)\" na fonte parece erro por xl (1886); conservado",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1100: “Syr. ܡܛܳܐ; Eth. መጠወ: Ar. أَنْطَى (for أَمْطَى)”; “عَطَى IV give”; o próprio livro traz hiriq sob o mem em יִמִטֵא"
     },
     {
       "ordinal": 448,
@@ -930,7 +942,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1100: “Syr. ܐܶܬܡܰܠܰܚ be intimate with PS 2134”"
     },
     {
       "ordinal": 455,
@@ -1015,7 +1029,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1100: “Syr. ܡܠܰܟ, Chr-Pal. ܡܠܟ Schulth 112”, o segundo sem vogais"
     },
     {
       "ordinal": 460,
@@ -1083,7 +1099,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1100: O livro traz ܡܰܢ, منْ (o kasra de مِنْ não se vê na imagem), መኑ, مَنْ, ܡܰܢܽܘ de ܡܰܢ ܗܽܘ e ܡܰܢ ܕ."
     },
     {
       "ordinal": 464,
@@ -1322,7 +1340,9 @@ window.ScripturaBDBApt.batch005={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
       "translation_note": "\"c. מָרֵי\" e \"e. ܡܳܪܳܐ\" entendidos como construto e enfático",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1101: O livro traz ܡܳܪܶܐ, enfático ܡܳܪܳܐ, ܡܳܪܝܳܐ, cristão-palestinense ܡܐܪ e árabe مَرْءٌ \"man\"."
     },
     {
       "ordinal": 478,
@@ -1645,7 +1665,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1102: O livro traz siríaco ܢܰܒܪܶܫܬܳܐ e árabe نِبْرَاس, empréstimo do aramaico."
     },
     {
       "ordinal": 497,
@@ -1662,7 +1684,9 @@ window.ScripturaBDBApt.batch005={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1102: O livro traz siríaco ܢܓܰܕ \"draw along, lead\"."
     },
     {
       "ordinal": 498,

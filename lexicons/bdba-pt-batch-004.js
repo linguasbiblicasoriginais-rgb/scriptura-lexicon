@@ -284,7 +284,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1093: “thing needed (Syr. ܚܫܰܚܬܳܐ; Nö in K p. 175)”"
     },
     {
       "ordinal": 317,
@@ -353,7 +355,9 @@ window.ScripturaBDBApt.batch004={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
       "translation_note": "\"storm(y sea\" aparece na fonte com o itálico partido; entendido como \"storm(y sea)\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1094: ܚܫܰܠ forge, furbish; Ar. حَسَلَ thrust, drive away; Syr. ܡܰܚܫܽܘܠ id., como no texto atual"
     },
     {
       "ordinal": 321,
@@ -465,7 +469,7 @@ window.ScripturaBDBApt.batch004={
       "ordinal": 327,
       "headword": "טִין",
       "ref": "BDB Aramaic, טִין",
-      "html": "† <big>[<span dir=\"rtl\">טִין</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>], <strong>barro (</strong>𝔗 id.<em>;</em> hebraico pós-bíblico <span dir=\"rtl\">טִינָֹה</span>, siríaco <span dir=\"rtl\">ܛܺܝܢܳܐ</span>, árabe <span dir=\"rtl\">طِينٌ</span> (contudo, ver Frä<sup>8</sup>)<strong>)</strong>;—enfático <span dir=\"rtl\">חֲסַף מִינָא</span> <a data-ref=\"Daniel 2:41\" href=\"/Daniel.2.41\">Dn 2:41</a>, <a data-ref=\"Daniel 2:43\" href=\"/Daniel.2.43\">43</a>.",
+      "html": "† <big>[<span dir=\"rtl\">טִין</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>], <strong>barro (</strong>𝔗 id.<em>;</em> hebraico pós-bíblico <span dir=\"rtl\">טִינָה</span>, siríaco <span dir=\"rtl\">ܛܺܝܢܳܐ</span>, árabe <span dir=\"rtl\">طِينٌ</span> (contudo, ver Frä<sup>8</sup>)<strong>)</strong>;—enfático <span dir=\"rtl\">חֲסַף טִינָא</span> <a data-ref=\"Daniel 2:41\" href=\"/Daniel.2.41\">Dn 2:41</a>, <a data-ref=\"Daniel 2:43\" href=\"/Daniel.2.43\">43</a>.",
       "source_blob_sha": "31f8f8065c7657671d257a2544a855fb46afae02",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -477,7 +481,9 @@ window.ScripturaBDBApt.batch004={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
       "translation_note": "a fonte digital traz מִינָא, provável erro por טִינָא; e טִינָֹה, provável erro por טִינָה. Letras conservadas.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1094: “NH טִינָה, Syr. ܛܺܝܢܳܐ, Ar. طِينٌ; emph. חֲסַף טִינָא”; siríaco e árabe conferem nas letras, mas o sinal sobre o ܛ sai borrado"
     },
     {
       "ordinal": 328,
@@ -653,7 +659,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1094: “Syr. ܝܰܓܪܳܐ; cf. Eth. ወገረ: throw together, ወግር: mound”"
     },
     {
       "ordinal": 338,
@@ -723,7 +731,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1095: “Syr. ܡܰܕܥܳܐ, ܡܽܘܕܥܳܐ”: ponto do dálat visível sob a letra em ambas"
     },
     {
       "ordinal": 342,
@@ -740,7 +750,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1095: “v. ܝܗܒ 2 Schulth”, sem vogais, como no texto atual"
     },
     {
       "ordinal": 343,
@@ -1236,7 +1248,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1096: “Syr. ܝܳܬ (rare)”: vogal o sobre o yod"
     },
     {
       "ordinal": 372,
@@ -1339,7 +1353,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1096: “Chr-Pal. ܟܐ; Syr. ܠܟܳܐ hither, ܐܰܝܟܳܐ where?”"
     },
     {
       "ordinal": 378,
@@ -1356,7 +1372,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1096: “Eth. ክህለ: cf. syn. יְכִל”; o livro traz só o separador etíope a mais"
     },
     {
       "ordinal": 379,
@@ -1379,7 +1397,7 @@ window.ScripturaBDBApt.batch004={
       "ordinal": 380,
       "headword": "כַּוָּה",
       "ref": "BDB Aramaic, כַּוָּה",
-      "html": "<big>[<span dir=\"rtl\">כַּוָּה</span> Nö<sup>GGA <span dir=\"rtl\"></span>1884, <span dir=\"rtl\"></span>1019</sup>]</big>  <strong>substantivo feminino, janela (</strong>𝔗 <span dir=\"rtl\">כַּוְּתָא</span>, siríaco <span dir=\"rtl\">ܟܰܘܬܳܐ</span> cf. Schulth<sup>Lex. 91</sup> (sob <span dir=\"rtl\">ܟܘ</span>), donde árabe <span dir=\"rtl\">كُوَّة</span>, <span dir=\"rtl\">كَوَّة</span> id., como empréstimo, Frä <sup>13</sup><strong>)</strong>;—plural absoluto <span dir=\"rtl\">כַּוִּין פְּתִיחָן</span> <a data-ref=\"Daniel 6:11\" href=\"/Daniel.6.11\">Dn 6:11</a> (cf. S-C<sup>J 6</sup>).",
+      "html": "<big>[<span dir=\"rtl\">כַּוָּה</span> Nö<sup>GGA <span dir=\"rtl\"></span>1884, <span dir=\"rtl\"></span>1019</sup>]</big>  <strong>substantivo feminino, janela (</strong>𝔗 <span dir=\"rtl\">כַּוְּתָא</span>, siríaco <span dir=\"rtl\">ܟܰܘܬܳܐ</span> cf. Schulth<sup>Lex. 91</sup> (sob *<span dir=\"rtl\">ܟܘ</span>), donde árabe <span dir=\"rtl\">كُوَّة</span>, <span dir=\"rtl\">كَوَّة</span> id., como empréstimo, Frä <sup>13</sup><strong>)</strong>;—plural absoluto <span dir=\"rtl\">כַּוִּין פְּתִיחָן</span> <a data-ref=\"Daniel 6:11\" href=\"/Daniel.6.11\">Dn 6:11</a> (cf. S-C<sup>J 6</sup>).",
       "source_blob_sha": "31f8f8065c7657671d257a2544a855fb46afae02",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1390,7 +1408,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1096: “Syr. ܟܰܘܬܳܐ, cf. Schulth Lex. 91 (sub *ܟܘ), hence Ar. كُوَّة, كَوَّة id.”; as formas conferem, só faltava o asterisco"
     },
     {
       "ordinal": 381,
@@ -1510,7 +1530,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1097: “𝔗 כֵּן, Syr. ܟܶܢ”: vogal e sobre o kaf"
     },
     {
       "ordinal": 388,
@@ -1544,13 +1566,15 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1097: “Syr. ܟܢܰܫ; v. also BH [כָּנַס]”"
     },
     {
       "ordinal": 390,
       "headword": "כְּנָת",
       "ref": "BDB Aramaic, כְּנָת",
-      "html": "† <big>[<span dir=\"rtl\">כְּנָת</span>]</big>  <strong>substantivo masculino</strong> <a data-ref=\"Ezekiel 4:17\" href=\"/Ezekiel.4.17\">Ez 4:17</a> <strong>companheiro (</strong>aramaico antigo id., Lzb <sup>298</sup> SAC<sup>65</sup>; S-C<sup>B 6</sup>; siríaco <span dir=\"rtl\">ܟܢܳܬ</span>; aramaico cristão-palestinense [<span dir=\"rtl\">ܟܢܐ</span>, <span dir=\"rtl\">ܟܢܬ</span>] Schwally<sup>Idiot. 46</sup> Schulth<sup>Lex. 95</sup>; √ aparentemente <span dir=\"rtl\">כנה</span> K<sup>§ 56, α) β2</sup> M-A<sup>§ 74 c</sup>; Buhl o considera empréstimo do assírio <em>kinâtu</em>, “Genosse”, mas ver Dl<sup>WB 338</sup> Zim<sup>M p. 66</sup><strong>)</strong>;—<em>companheiro</em>, plural com sufixo <span dir=\"rtl\">בְנָוָתֵהּ</span> <a data-ref=\"Ezra 5:6\" href=\"/Ezra.5.6\">Ezr 5:6</a>, -<span dir=\"rtl\">תְהוֹן</span> <a data-ref=\"Ezra 4:9\" href=\"/Ezra.4.9\">4:9</a>, <a data-ref=\"Ezra 4:17\" href=\"/Ezra.4.17\">17</a>, <a data-ref=\"Ezra 4:23\" href=\"/Ezra.4.23\">23</a>; <a data-ref=\"Ezra 5:3\" href=\"/Ezra.5.3\">5:3</a>; <a data-ref=\"Ezra 6:6\" href=\"/Ezra.6.6\">6:6</a>, <a data-ref=\"Ezra 6:13\" href=\"/Ezra.6.13\">13</a>.",
+      "html": "† <big>[<span dir=\"rtl\">כְּנָת</span>]</big>  <strong>substantivo masculino</strong> <a data-ref=\"Ezekiel 4:17\" href=\"/Ezekiel.4.17\">Ez 4:17</a> <strong>companheiro (</strong>aramaico antigo id., Lzb <sup>298</sup> SAC<sup>65</sup>; S-C<sup>B 6</sup>; siríaco <span dir=\"rtl\">ܟܢܳܬ</span>; aramaico cristão-palestinense [<span dir=\"rtl\">ܟܢܐ</span>, <span dir=\"rtl\">ܟܢܬ</span>] Schwally<sup>Idiot. 46</sup> Schulth<sup>Lex. 95</sup>; √ aparentemente <span dir=\"rtl\">כנה</span> K<sup>§ 56, α) β2</sup> M<sup>§ 74 c</sup>; Buhl o considera empréstimo do assírio <em>kinâtu</em>, “Genosse”, mas ver Dl<sup>WB 338</sup> Zim<sup>M p. 66*</sup><strong>)</strong>;—<em>companheiro</em>, plural com sufixo <span dir=\"rtl\">כְּנָוָתֵהּ</span> <a data-ref=\"Ezra 5:6\" href=\"/Ezra.5.6\">Ezr 5:6</a>, -<span dir=\"rtl\">תְהוֹן</span> <a data-ref=\"Ezra 4:9\" href=\"/Ezra.4.9\">4:9</a>, <a data-ref=\"Ezra 4:17\" href=\"/Ezra.4.17\">17</a>, <a data-ref=\"Ezra 4:23\" href=\"/Ezra.4.23\">23</a>; <a data-ref=\"Ezra 5:3\" href=\"/Ezra.5.3\">5:3</a>; <a data-ref=\"Ezra 6:6\" href=\"/Ezra.6.6\">6:6</a>, <a data-ref=\"Ezra 6:13\" href=\"/Ezra.6.13\">13</a>.",
       "source_blob_sha": "31f8f8065c7657671d257a2544a855fb46afae02",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1562,7 +1586,9 @@ window.ScripturaBDBApt.batch004={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
       "translation_note": "a fonte digital traz בְנָוָתֵהּ, provável erro por כְנָוָתֵהּ; o rótulo do link 1 traz Ez 4:17, provável erro por Ed 4.17.",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1097: “Syr. ܟܢܳܬ; Chr-Pal. [ܟܢܐ, ܟܢܬ]”; “M § 74 c”; “Zim M. p. 66*”; “pl. sf. כְּנָוָתֵהּ”"
     },
     {
       "ordinal": 391,
@@ -1732,7 +1758,7 @@ window.ScripturaBDBApt.batch004={
       "ordinal": 400,
       "headword": "כְּרַז",
       "ref": "BDB Aramaic, כְּרַז",
-      "html": "† <big>[<span dir=\"rtl\">כְּרַז</span>]</big>  <strong>verbo denominativo </strong><br><strong>Hafel</strong>  <strong> fazer proclamação (</strong>possivelmente dependente de modo direto de κῆρυξ (D<sup>§ 37, p. 146 (2.ª ed. 183)</sup> K<sup> l.c.</sup> M <sup>67</sup>), mas mesmo então formado como denominativo; cf. 𝔗 <a data-ref=\"BDB Aramaic, כְּרַז\" href=\"/BDB Aramaic,_כְּרַז\", dir=\"rtl\">כְּרַז</a>, hebraico pós-bíblico <a data-ref=\"BDB Aramaic, כְּרַז\" href=\"/BDB Aramaic,_כְּרַז\", dir=\"rtl\">כָּרַז</a>, siríaco <span dir=\"rtl\">ܟܪܙ</span> Afel e Etpeel, assim aramaico cristão-palestinense Schwally<sup>Idiot. 46</sup> Schulth<sup>Lex. 97</sup><strong>)</strong>;—perfeito, 3.ª pessoa masculina plural <span dir=\"rtl\">הַכְרִ֫זוּ</span> <a data-ref=\"Daniel 5:29\" href=\"/Daniel.5.29\">Dn 5:29</a>, com <span dir=\"rtl\">עַל</span> de pessoa <em>a respeito de</em>.",
+      "html": "† <big>[<span dir=\"rtl\">כְּרַז</span>]</big>  <strong>verbo denominativo </strong><br><strong>Hafel</strong>  <strong> fazer proclamação (</strong>possivelmente dependente de modo direto de κῆρυξ (D<sup>§ 37, p. 146 (2.ª ed. 183)</sup> K<sup> l.c.</sup> M <sup>67*</sup>), mas mesmo então formado como denominativo; cf. 𝔗 <a data-ref=\"BDB Aramaic, כְּרַז\" href=\"/BDB Aramaic,_כְּרַז\", dir=\"rtl\">כְּרַז</a>, hebraico pós-bíblico <a data-ref=\"BDB Aramaic, כְּרַז\" href=\"/BDB Aramaic,_כְּרַז\", dir=\"rtl\">כָּרַז</a>, siríaco <span dir=\"rtl\">ܟܪܙ</span> Afel e Etpeel, assim aramaico cristão-palestinense Schwally<sup>Idiot. 46</sup> Schulth<sup>Lex. 97</sup><strong>)</strong>;—perfeito, 3.ª pessoa masculina plural <span dir=\"rtl\">הַכְרִ֫זוּ</span> <a data-ref=\"Daniel 5:29\" href=\"/Daniel.5.29\">Dn 5:29</a>, com <span dir=\"rtl\">עַל</span> de pessoa <em>a respeito de</em>.",
       "source_blob_sha": "31f8f8065c7657671d257a2544a855fb46afae02",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1743,7 +1769,9 @@ window.ScripturaBDBApt.batch004={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1097: “Syr. ܟܪܙ Af. Ethpe.”, sem vogais; “M 67*”"
     }
   ]
 };

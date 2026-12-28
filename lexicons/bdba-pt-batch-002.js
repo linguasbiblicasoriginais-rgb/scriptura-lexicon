@@ -19,7 +19,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T001",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1083: Chr-Pal. duas formas, ܐܘܫ e ܐܘܫܐ, sem vogais; Ar. أُسٌّ: letras conferem."
     },
     {
       "ordinal": 102,
@@ -36,7 +38,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T001",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1083: Syr. ܐܶܫܳܬܳܐ."
     },
     {
       "ordinal": 103,
@@ -127,7 +131,7 @@ window.ScripturaBDBApt.batch002={
       "ordinal": 108,
       "headword": "אֲתָה",
       "ref": "BDB Aramaic, אֲתָה",
-      "html": "† <big><big><span dir=\"rtl\">אֲתָה</span>, <span dir=\"rtl\">אֲתָא</span></big></big>  <strong>verbo: vir (</strong>hebraico bíblico poético <span dir=\"rtl\">אָתָה</span>; palmireno <span dir=\"rtl\">אתי</span> Hafel Lzb<sup>230</sup>, aramaico palestinense cristão <span dir=\"rtl\">ܐܬܐ</span> Schulth <sup>Lex.</sup><strong>)</strong>;—<br><strong>Peal.</strong>  Perfeito 3.ª pessoa masculina singular <span dir=\"rtl\">אֲתָה</span> <a data-ref=\"Ezra 5:3\" href=\"/Ezra.5.3\">Ezr 5:3</a>; <a data-ref=\"Daniel 7:22\" href=\"/Daniel.7.22\">Dn 7:22</a>; <span dir=\"rtl\">א</span>—<span dir=\"rtl\">ָ</span> <a data-ref=\"Ezra 5:16\" href=\"/Ezra.5.16\">Ezr 5:16</a>; 3.ª pessoa masculina plural <span dir=\"rtl\">אֲתוֹ</span> <a data-ref=\"Ezra 4:12\" href=\"/Ezra.4.12\">4:12</a>; imperativo masculino plural (<span dir=\"rtl\">וֶ</span>)<span dir=\"rtl\">אֱתוֹ</span> <a data-ref=\"Daniel 3:26\" href=\"/Daniel.3.26\">Dn 3:26</a>; infinitivo <span dir=\"rtl\">לְמֵתֵה</span> (K <sup>§ 41 c)</sup>) v. <a data-ref=\"Daniel 3:2\" href=\"/Daniel.3.2\">2</a>; particípio <span dir=\"rtl\">אָתֵה</span> <a data-ref=\"Daniel 7:13\" href=\"/Daniel.7.13\">7:13</a>;—<em>vir</em>, com <span dir=\"rtl\">עַל</span> de pessoa <a data-ref=\"Ezra 4:12\" href=\"/Ezra.4.12\">Ezr 4:12</a> (+ <span dir=\"rtl\">ל</span> de lugar), <a data-ref=\"Daniel 5:3\" href=\"/Daniel.5.3\">5:3</a>; com <span dir=\"rtl\">ל</span> de coisa <a data-ref=\"Daniel 3:2\" href=\"/Daniel.3.2\">Dn 3:2</a>; absoluto v. <a data-ref=\"Daniel 3:26\" href=\"/Daniel.3.26\">26</a>; <a data-ref=\"Daniel 7:13\" href=\"/Daniel.7.13\">7:13</a>, <a data-ref=\"Daniel 7:22\" href=\"/Daniel.7.22\">22</a>; seguido de verbo finito ativo <a data-ref=\"Ezra 5:16\" href=\"/Ezra.5.16\">Ezr 5:16</a>.<br><strong>Hafel.</strong>  <em>trazer:</em> perfeito 3.ª pessoa masculina singular <span dir=\"rtl\">הַיְתִי</span> (K<sup> l.c.</sup>), <a data-ref=\"Daniel 5:13\" href=\"/Daniel.5.13\">Dn 5:13</a> (acusativo de pessoa + <span dir=\"rtl\">מִן</span> de lugar); 3.ª pessoa masculina plural <span dir=\"rtl\">הַיְתִיו</span>, com acusativo de coisa <a data-ref=\"Daniel 5:3\" href=\"/Daniel.5.3\">5:3</a>, assim (<span dir=\"rtl\">ל</span> de acusativo) v. <a data-ref=\"Daniel 5:23\" href=\"/Daniel.5.23\">23</a> (+ <span dir=\"rtl\">קֳדָם</span> de pessoa), <a data-ref=\"Daniel 6:17\" href=\"/Daniel.6.17\">6:17</a> (<span dir=\"rtl\">ל</span> de acusativo de pessoa), v. <a data-ref=\"Daniel 6:25\" href=\"/Daniel.6.25\">25</a> (acusativo de pessoa); infinitivo <span dir=\"rtl\">לְהַיְתָיָה</span> <strong>(</strong>assim o aramaico egípcio RÉS <sup>361 C</sup><strong>)</strong> <a data-ref=\"Daniel 3:13\" href=\"/Daniel.3.13\">3:13</a> (<span dir=\"rtl\">ל</span> de acusativo de pessoa), <a data-ref=\"Daniel 5:2\" href=\"/Daniel.5.2\">5:2</a> (<span dir=\"rtl\">ל</span> de acusativo de coisa).<br><strong>Hefal</strong>  (passivo, K<sup> l.c.</sup>) <em>ser trazido:</em> perfeito 3.ª pessoa feminina singular <span dir=\"rtl\">הֵיתַ֫יִת</span> (K <sup>§ 47, Beisp. 6</sup>, W <sup>CG 225</sup>), sujeito de coisa <a data-ref=\"Daniel 6:18\" href=\"/Daniel.6.18\">Dn 6:18</a>; 3.ª pessoa masculina plural <span dir=\"rtl\">הֵיתַ֫יוּ</span>, sujeito de pessoa <a data-ref=\"Daniel 3:13\" href=\"/Daniel.3.13\">3:13</a> (+ <span dir=\"rtl\">קֳדָם</span> de pessoa).",
+      "html": "† <big><big><span dir=\"rtl\">אֲתָה</span>, <span dir=\"rtl\">אֲתָא</span></big></big>  <strong>verbo: vir (</strong>hebraico bíblico poético <span dir=\"rtl\">אָתָה</span>; palmireno <span dir=\"rtl\">אתי</span> Hafel Lzb<sup>230</sup>, aramaico palestinense cristão <span dir=\"rtl\">ܐܬܐ</span> Schulth <sup>Lex.</sup><strong>)</strong>;—<br><strong>Peal.</strong>  Perfeito 3.ª pessoa masculina singular <span dir=\"rtl\">אֲתָה</span> <a data-ref=\"Ezra 5:3\" href=\"/Ezra.5.3\">Ezr 5:3</a>; <a data-ref=\"Daniel 7:22\" href=\"/Daniel.7.22\">Dn 7:22</a>; <span dir=\"rtl\">א</span>—<span dir=\"rtl\">ָ</span> <a data-ref=\"Ezra 5:16\" href=\"/Ezra.5.16\">Ezr 5:16</a>; 3.ª pessoa masculina plural <span dir=\"rtl\">אֲתוֹ</span> <a data-ref=\"Ezra 4:12\" href=\"/Ezra.4.12\">4:12</a>; imperativo masculino plural (<span dir=\"rtl\">וֶ</span>)<span dir=\"rtl\">אֱתוֹ</span> <a data-ref=\"Daniel 3:26\" href=\"/Daniel.3.26\">Dn 3:26</a>; infinitivo <span dir=\"rtl\">לְמֵתֵא</span> (K <sup>§ 41 c)</sup>) v. <a data-ref=\"Daniel 3:2\" href=\"/Daniel.3.2\">2</a>; particípio <span dir=\"rtl\">אָתֵה</span> <a data-ref=\"Daniel 7:13\" href=\"/Daniel.7.13\">7:13</a>;—<em>vir</em>, com <span dir=\"rtl\">עַל</span> de pessoa <a data-ref=\"Ezra 4:12\" href=\"/Ezra.4.12\">Ezr 4:12</a> (+ <span dir=\"rtl\">ל</span> de lugar), <a data-ref=\"Daniel 5:3\" href=\"/Daniel.5.3\">5:3</a>; com <span dir=\"rtl\">ל</span> de coisa <a data-ref=\"Daniel 3:2\" href=\"/Daniel.3.2\">Dn 3:2</a>; absoluto v. <a data-ref=\"Daniel 3:26\" href=\"/Daniel.3.26\">26</a>; <a data-ref=\"Daniel 7:13\" href=\"/Daniel.7.13\">7:13</a>, <a data-ref=\"Daniel 7:22\" href=\"/Daniel.7.22\">22</a>; seguido de verbo finito ativo <a data-ref=\"Ezra 5:16\" href=\"/Ezra.5.16\">Ezr 5:16</a>.<br><strong>Hafel.</strong>  <em>trazer:</em> perfeito 3.ª pessoa masculina singular <span dir=\"rtl\">הַיְתִי</span> (K<sup> l.c.</sup>), <a data-ref=\"Daniel 5:13\" href=\"/Daniel.5.13\">Dn 5:13</a> (acusativo de pessoa + <span dir=\"rtl\">מִן</span> de lugar); 3.ª pessoa masculina plural <span dir=\"rtl\">הַיְתִיו</span>, com acusativo de coisa <a data-ref=\"Daniel 5:3\" href=\"/Daniel.5.3\">5:3</a>, assim (<span dir=\"rtl\">ל</span> de acusativo) v. <a data-ref=\"Daniel 5:23\" href=\"/Daniel.5.23\">23</a> (+ <span dir=\"rtl\">קֳדָם</span> de pessoa), <a data-ref=\"Daniel 6:17\" href=\"/Daniel.6.17\">6:17</a> (<span dir=\"rtl\">ל</span> de acusativo de pessoa), v. <a data-ref=\"Daniel 6:25\" href=\"/Daniel.6.25\">25</a> (acusativo de pessoa); infinitivo <span dir=\"rtl\">לְהַיְתָיָה</span> <strong>(</strong>assim o aramaico egípcio RÉS <sup>361 C</sup><strong>)</strong> <a data-ref=\"Daniel 3:13\" href=\"/Daniel.3.13\">3:13</a> (<span dir=\"rtl\">ל</span> de acusativo de pessoa), <a data-ref=\"Daniel 5:2\" href=\"/Daniel.5.2\">5:2</a> (<span dir=\"rtl\">ל</span> de acusativo de coisa).<br><strong>Hefal</strong>  (passivo, K<sup> l.c.</sup>) <em>ser trazido:</em> perfeito 3.ª pessoa feminina singular <span dir=\"rtl\">הֵיתַ֫יִת</span> (K <sup>§ 47, Beisp. 6</sup>, W <sup>CG 225</sup>), sujeito de coisa <a data-ref=\"Daniel 6:18\" href=\"/Daniel.6.18\">Dn 6:18</a>; 3.ª pessoa masculina plural <span dir=\"rtl\">הֵיתַ֫יוּ</span>, sujeito de pessoa <a data-ref=\"Daniel 3:13\" href=\"/Daniel.3.13\">3:13</a> (+ <span dir=\"rtl\">קֳדָם</span> de pessoa).",
       "source_blob_sha": "050629d8976136ed31c454590b603aff53c11d8e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -138,7 +142,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1083: Chr-Pal. ܐܬܐ, sem vogais, confere; Inf. לְמֵתֵא (K § 41 c) v 2, com álef final nítido."
     },
     {
       "ordinal": 109,
@@ -172,7 +178,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1083: Syr. ܐܰܬܘܿܢܳܐ, com ponto sobre o waw; Ar. أَتُّونٌ as loan-word; Eth. እቶን."
     },
     {
       "ordinal": 111,
@@ -206,7 +214,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1083: Syr. ܐܰܬܰܪ place; Ar. إِثْرٌ footstep; Syr. ܒܳܬܰܪ em after."
     },
     {
       "ordinal": 113,
@@ -240,7 +250,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1083: No pé da p. 1083: ܫܢܳܐ ܒܰܫܢܳܐ, PS^{4240} no alto da p. 1084."
     },
     {
       "ordinal": 115,
@@ -257,7 +269,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1084: Syr. ܒܶܐܫ."
     },
     {
       "ordinal": 116,
@@ -274,7 +288,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1084: Syr. ܒܺܝܫ."
     },
     {
       "ordinal": 117,
@@ -447,7 +463,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1084: o livro traz siríaco ܒܰܝܢܰܝ, ܒܰܝܢܳܬ, como no texto"
     },
     {
       "ordinal": 127,
@@ -464,7 +482,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1084: o livro traz siríaco ܒܽܘܝܳܢܳܐ, como no texto; na forma do Targum o daguesh do yod não se distingue"
     },
     {
       "ordinal": 128,
@@ -707,7 +727,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1085: o livro traz siríaco ܒܥܶܠ, usado de modo semelhante"
     },
     {
       "ordinal": 142,
@@ -724,7 +746,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1085: o livro traz siríaco ܦܩܰܥܬܳܐ, √ ܦܩܰܥ"
     },
     {
       "ordinal": 143,
@@ -758,7 +782,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1085: o livro traz siríaco ܒܰܪ"
     },
     {
       "ordinal": 145,
@@ -827,7 +853,9 @@ window.ScripturaBDBApt.batch002={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
       "translation_note": "\"who > expl. from √ רכב\" entendido como: Schwally prefere a transposição à explicação por essa raiz.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1085: o livro traz aramaico palestinense cristão ܐܪܟܘܒܬܐ; árabe رُكْبَةٌ, idem"
     },
     {
       "ordinal": 149,
@@ -844,7 +872,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1085: o livro traz siríaco ܒܪܰܡ; aramaico palestinense cristão ܒܪܢ, ܒܪܝܢ"
     },
     {
       "ordinal": 150,
@@ -895,7 +925,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1085: o livro traz siríaco ܒܣܰܪ"
     },
     {
       "ordinal": 153,
@@ -997,7 +1029,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1085: o livro traz árabe جَنْبٌ side; siríaco ܓܰܒܴ݁ܐ side (ponto acima e zqapha abaixo do beth), √ ܓܢܒ"
     },
     {
       "ordinal": 159,
@@ -1014,7 +1048,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1085: o livro traz siríaco ܓܽܘܒ pit"
     },
     {
       "ordinal": 160,
@@ -1134,7 +1170,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1086: o livro traz siríaco ܓܰܘ"
     },
     {
       "ordinal": 167,
@@ -1192,7 +1230,7 @@ window.ScripturaBDBApt.batch002={
       "ordinal": 170,
       "headword": "גְּזַר",
       "ref": "BDB Aramaic, גְּזַר",
-      "html": "† <big><big>[<span dir=\"rtl\">גְּזַר</span>]</big></big>  <strong>verbo: cortar, (dividir,) determinar (</strong>assim 𝔗, siríaco, em ambos os sentidos; hebraico bíblico habitualmente <em>dividir</em>, †Jó Et <em>decretar</em><strong>)</strong>;—<br><strong>Peal.</strong>  Particípio ativo como substantivo, plural absoluto <span dir=\"rtl\">גָּֽזְרִין</span> <em>determinadores</em> (do destino; astrólogos ou adivinhos) <a data-ref=\"Daniel 2:27\" href=\"/Daniel.2.27\">Dn 2:27</a>; <a data-ref=\"Daniel 5:11\" href=\"/Daniel.5.11\">5:11</a>; enfático <span dir=\"rtl\">גָּֽזְרַיָּא</span> <a data-ref=\"Daniel 4:4\" href=\"/Daniel.4.4\">4:4</a>; <a data-ref=\"Daniel 5:7\" href=\"/Daniel.5.7\">5:7</a> (cf. Dr; árabe <span dir=\"rtl\">جزّار</span> RS<sup> JPhil. xlii (1885), 781</sup>).<br><strong>Hitpeel.</strong>  Perfeito 3.ª pessoa feminina singular <span dir=\"rtl\">הִתְגְּזֶ֫רֶת</span> <a data-ref=\"Daniel 2:34\" href=\"/Daniel.2.34\">2:34</a> uma pedra <em>foi cortada</em>, assim <span dir=\"rtl\">אִתְג׳</span> (K<sup>§§ 23. 1; 30, 2</sup>) v. <a data-ref=\"Daniel 2:45\" href=\"/Daniel.2.45\">45</a> (com <span dir=\"rtl\">מִן</span> de origem).",
+      "html": "† <big><big>[<span dir=\"rtl\">גְּזַר</span>]</big></big>  <strong>verbo: cortar, (dividir,) determinar (</strong>assim 𝔗, siríaco, em ambos os sentidos; hebraico bíblico habitualmente <em>dividir</em>, †Jó Et <em>decretar</em><strong>)</strong>;—<br><strong>Peal.</strong>  Particípio ativo como substantivo, plural absoluto <span dir=\"rtl\">גָּֽזְרִין</span> <em>determinadores</em> (do destino; astrólogos ou adivinhos) <a data-ref=\"Daniel 2:27\" href=\"/Daniel.2.27\">Dn 2:27</a>; <a data-ref=\"Daniel 5:11\" href=\"/Daniel.5.11\">5:11</a>; enfático <span dir=\"rtl\">גָּֽזְרַיָּא</span> <a data-ref=\"Daniel 4:4\" href=\"/Daniel.4.4\">4:4</a>; <a data-ref=\"Daniel 5:7\" href=\"/Daniel.5.7\">5:7</a> (cf. Dr; árabe <span dir=\"rtl\">جزّار</span> RS<sup> JPhil. xiii (1885), 781</sup>).<br><strong>Hitpeel.</strong>  Perfeito 3.ª pessoa feminina singular <span dir=\"rtl\">הִתְגְּזֶ֫רֶת</span> <a data-ref=\"Daniel 2:34\" href=\"/Daniel.2.34\">2:34</a> uma pedra <em>foi cortada</em>, assim <span dir=\"rtl\">אִתְג׳</span> (K<sup>§§ 23. 1; 30, 2</sup>) v. <a data-ref=\"Daniel 2:45\" href=\"/Daniel.2.45\">45</a> (com <span dir=\"rtl\">מִן</span> de origem).",
       "source_blob_sha": "050629d8976136ed31c454590b603aff53c11d8e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1203,7 +1241,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1086: o livro traz árabe جزّار, com shadda; RS JPhil. xiii (1885), 781, e não xlii"
     },
     {
       "ordinal": 171,
@@ -1220,7 +1260,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1086: o livro traz siríaco ܓܙܺܝܪܳܐ"
     },
     {
       "ordinal": 172,
@@ -1356,7 +1398,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1086: o livro traz siríaco ܓܺܝܓܰܠ"
     },
     {
       "ordinal": 180,
@@ -1424,7 +1468,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1086: o livro traz siríaco ܓܶܦܳܐ; árabe جَذَفَ, جَدَفَ, nessa ordem, fly, row"
     },
     {
       "ordinal": 184,
@@ -1441,13 +1487,15 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1086: o livro traz aramaico palestinense cristão ܓܪܡ"
     },
     {
       "ordinal": 185,
       "headword": "גְּשֵׁם",
       "ref": "BDB Aramaic, גְּשֵׁם",
-      "html": "† <big>[<span dir=\"rtl\">גְּשֵׁם</span>]</big>  <strong>substantivo masculino</strong> <a data-ref=\"Daniel 4:30\" href=\"/Daniel.4.30\">Dn 4:30</a> <strong>corpo (</strong>ver √ <span dir=\"rtl\">גשׁם</span> no hebraico bíblico; 𝔗<sup>J</sup> <span dir=\"rtl\">גּוּשְׁמָא</span>, <span dir=\"rtl\">גִּשְׁמָא</span> (D<sup>WB 83</sup>), siríaco <span dir=\"rtl\">ܓܽܘܫܡܳܐ</span>, <em>corpo, si mesmo</em><strong>)</strong>;—<em>corpo</em> de homem, com sufixo <span dir=\"rtl\">גִּשְׁמֵהּ</span> <a data-ref=\"Daniel 4:30\" href=\"/Daniel.4.30\">Dn 4:30</a>; <a data-ref=\"Daniel 5:21\" href=\"/Daniel.5.21\">5:21</a>; <a data-ref=\"Daniel 7:11\" href=\"/Daniel.7.11\">7:11</a>, plural com sufixo <span dir=\"rtl\">גֶּשְׁמֵיהוּן</span> (K<sup>§ 15 a</sup>) <a data-ref=\"Daniel 3:27\" href=\"/Daniel.3.27\">3:27</a>, <a data-ref=\"Daniel 3:28\" href=\"/Daniel.3.28\">28</a>, ambos Kt, Qr singular <span dir=\"rtl\">גֶּשְׁמְהוֹן</span> (K<sup>§ 54, 3b)</sup>).",
+      "html": "† <big>[<span dir=\"rtl\">גְּשֵׁם</span>]</big>  <strong>substantivo masculino</strong> <a data-ref=\"Daniel 4:30\" href=\"/Daniel.4.30\">Dn 4:30</a> <strong>corpo (</strong>ver √ <span dir=\"rtl\">גשׁם</span> no hebraico bíblico; 𝔗<sup>J</sup> <span dir=\"rtl\">גּוּשְׁמָא</span>, <span dir=\"rtl\">גִּשְׁמָא</span> (D<sup>WB 83</sup>), siríaco <span dir=\"rtl\">ܓܽܘܫܡܳܐ</span>, <em>corpo, si mesmo</em><strong>)</strong>;—<em>corpo</em> de homem, com sufixo <span dir=\"rtl\">גִּשְׁמֵהּ</span> <a data-ref=\"Daniel 4:30\" href=\"/Daniel.4.30\">Dn 4:30</a>; <a data-ref=\"Daniel 5:21\" href=\"/Daniel.5.21\">5:21</a>; <a data-ref=\"Daniel 7:11\" href=\"/Daniel.7.11\">7:11</a>, plural com sufixo <span dir=\"rtl\">גֶּשְׁמֵיהוֹן</span> (K<sup>§ 15 a</sup>) <a data-ref=\"Daniel 3:27\" href=\"/Daniel.3.27\">3:27</a>, <a data-ref=\"Daniel 3:28\" href=\"/Daniel.3.28\">28</a>, ambos Kt, Qr singular <span dir=\"rtl\">גֶּשְׁמְהוֹן</span> (K<sup>§ 54, 3b)</sup>).",
       "source_blob_sha": "050629d8976136ed31c454590b603aff53c11d8e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1458,7 +1506,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1086: o livro traz siríaco ܓܽܘܫܡܳܐ body, self; Kt גֶּשְׁמֵיהוֹן, com holem"
     },
     {
       "ordinal": 186,
@@ -1492,7 +1542,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1087: o livro traz siríaco ܕܶܒܳܐ"
     },
     {
       "ordinal": 188,
@@ -1703,7 +1755,7 @@ window.ScripturaBDBApt.batch002={
       "ordinal": 200,
       "headword": "דּוּרָא",
       "ref": "BDB Aramaic, דּוּרָא",
-      "html": "† <big><span dir=\"rtl\">דּוּרָא</span></big>  <strong>nome próprio de lugar</strong> perto da Babilônia, somente <span dir=\"rtl\">בִּקְעֶת ד׳</span> <a data-ref=\"Daniel 3:1\" href=\"/Daniel.3.1\">Dn 3:1</a>, 𝔊 τοῦ περιβόλου (Siro-Hex. περίβολον), Θ Δεειρα; <em>Dûru</em> é nome de vários lugares na Babilônia Dl<sup>Par. 216; Baer Dn. p. x</sup>, cf. Andr<sup>M 58*</sup>; Hoffm<sup> Pers. Märtyrer 164 f.</sup>; nome de um pequeno rio e de montículos Opp <sup>Expéd. i. 238 f.</sup> (ver Dr); improvável a explicação como = <span dir=\"rtl\">زور</span> <em>zôr</em>, <em>depressão</em> (nome efetivamente usado para os vales do baixo Eufrates e do Tigre) por Wetzst<sup> De Jes3 701 f.</sup>; babilônico <em>dûru</em> = <em>muro</em>.",
+      "html": "† <big><span dir=\"rtl\">דּוּרָא</span></big>  <strong>nome próprio de lugar</strong> perto da Babilônia, somente <span dir=\"rtl\">בִּקְעַת ד׳</span> <a data-ref=\"Daniel 3:1\" href=\"/Daniel.3.1\">Dn 3:1</a>, 𝔊 τοῦ περιβόλου (Siro-Hex. περίβολον), Θ Δεειρα; <em>Dûru</em> é nome de vários lugares na Babilônia Dl<sup>Par. 216; Baer Dn. p. x</sup>, cf. Andr<sup>M 58*</sup>; Hoffm<sup> Pers. Märtyrer 164 f.</sup>; nome de um pequeno rio e de montículos Opp <sup>Expéd. i. 238 f.</sup> (ver Dr); improvável a explicação como = <span dir=\"rtl\">زور</span> <em>zôr</em>, <em>depressão</em> (nome efetivamente usado para os vales do baixo Eufrates e do Tigre) por Wetzst<sup> De Jes3 701 f.</sup>; babilônico <em>dûru</em> = <em>muro</em>.",
       "source_blob_sha": "050629d8976136ed31c454590b603aff53c11d8e",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1714,7 +1766,9 @@ window.ScripturaBDBApt.batch002={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1087: o livro traz árabe زور zôr, depression; hebraico בִּקְעַת ד׳, com patah"
     }
   ]
 };

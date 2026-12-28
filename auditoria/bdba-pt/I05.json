@@ -1,0 +1,458 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I05",
+   "quando": "2026-12-28T22:21:27+00:00",
+   "resultado": {
+    "A": 21,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 8,
+     "r": "A",
+     "nota": "ܗܝܕܝܢ, ܕܝܢ, إذ, إذا, إذًا, ማእዜ e ይእዜ conferem",
+     "escaner": {
+      "pagina": 1078,
+      "leitura": "ܗܳܝܕܶܝܢ depois de הֵידֵין; إِذْ, إِذَا lo; إِذًا well then, in that case; Eth. ማእዜ when? ይእዜ now; Syr. ܕܶܝܢ (enclitic): formas e glosas como no PT.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a5de1aaad8bf5a36",
+     "pt_antes": "af45d3134f53d639",
+     "pt_depois": "af45d3134f53d639",
+     "links": 24
+    },
+    {
+     "o": 10,
+     "r": "C",
+     "nota": "ܐܕܪܐ e أندر conferem; ZA vii 216, não 210",
+     "edicoes": [
+      {
+       "de": "ZA vii (1892), 210",
+       "para": "ZA vii (1892), 216",
+       "por": "o livro traz a página 216"
+      }
+     ],
+     "fonte": [
+      "a fonte digital traz ZA vii (1892), 210 onde o livro traz 216"
+     ],
+     "escaner": {
+      "pagina": 1078,
+      "leitura": "Syr. ܐܶܕܪܳܐ; Ar. أَنْدَرٌ as loan-word; Jen^{ZA vii (1892), 216}: o 6 final é nítido.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6a52c60004ba4f5c",
+     "pt_antes": "1e1e61d67c8dd95b",
+     "pt_depois": "3d6a454ba33431cc",
+     "links": 1
+    },
+    {
+     "o": 17,
+     "r": "A",
+     "nota": "ܐܝܠܢ confere, com traço sob o alaph",
+     "escaner": {
+      "pagina": 1079,
+      "leitura": "Syr. ܐܝܠܳܢ com traço sob o alaph; consoantes e zqapha como no PT.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f17e1ef831b5c954",
+     "pt_antes": "2e693791fb41579b",
+     "pt_depois": "2e693791fb41579b",
+     "links": 9
+    },
+    {
+     "o": 18,
+     "r": "A",
+     "nota": "أَزَّ, acender, queimar, confere",
+     "escaner": {
+      "pagina": 1079,
+      "leitura": "cf. Ar. أَزَّ kindle, burn.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "47c0a68c46d011de",
+     "pt_antes": "b463f027c1212252",
+     "pt_depois": "b463f027c1212252",
+     "links": 3
+    },
+    {
+     "o": 19,
+     "r": "C",
+     "nota": "ܫܪܝܪܐ confere; אַזְדָּא com zayin em Dn 2:5",
+     "edicoes": [
+      {
+       "de": "מִנִּי אַוְדָּא",
+       "para": "מִנִּי אַזְדָּא",
+       "por": "o livro traz zayin, não vav"
+      }
+     ],
+     "fonte": [
+      "a fonte digital traz אַוְדָּא por אַזְדָּא"
+     ],
+     "escaner": {
+      "pagina": 1079,
+      "leitura": "𝔖 ܫܰܪܺܝܪܳܐ confere; em Dn 2:5 מִלְּתָה מִנִּי אַזְדָּא, com a mesma letra (zayin) do lema e do v. 8.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5775283d009a62d3",
+     "pt_antes": "307f5b103b10450a",
+     "pt_depois": "eee057f141d4d30e",
+     "links": 4
+    },
+    {
+     "o": 22,
+     "r": "A",
+     "nota": "ܡܘܙܢܝܐ confere",
+     "escaner": {
+      "pagina": 1079,
+      "leitura": "Chr-Pal. ܡܘܙܢܝܐ Schulth, sem vogais.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3da753fda30c213d",
+     "pt_antes": "5d79fcfbb50f407b",
+     "pt_depois": "5d79fcfbb50f407b",
+     "links": 1
+    },
+    {
+     "o": 29,
+     "r": "A",
+     "nota": "همذان confere",
+     "escaner": {
+      "pagina": 1079,
+      "leitura": "mod. همذان Hamaḏân, com ponto sobre o dhal.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6334e8a970aac654",
+     "pt_antes": "38703b5561c92679",
+     "pt_depois": "38703b5561c92679",
+     "links": 2
+    },
+    {
+     "o": 32,
+     "r": "A",
+     "nota": "ܐܚܪܝܢ confere, com traço sob o alaph",
+     "escaner": {
+      "pagina": 1079,
+      "leitura": "cf. ܐ݈ܚܪܺܝܢ, com traço sob o alaph e hbasa em barra sobre a palavra.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fd5ae65a0d968ade",
+     "pt_antes": "8c58503ad6655e12",
+     "pt_depois": "8c58503ad6655e12",
+     "links": 1
+    },
+    {
+     "o": 34,
+     "r": "A",
+     "nota": "ܐܚܪܝܢ confere, no alto da p. 1080",
+     "escaner": {
+      "pagina": 1080,
+      "leitura": "O artigo começa no pé da p. 1079 e segue na 1080: Syr. ܐ݈ܚܪܺܝܢ, com traço sob o alaph.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "abd174c715c61ff1",
+     "pt_antes": "9363546da3154cdc",
+     "pt_depois": "9363546da3154cdc",
+     "links": 12
+    },
+    {
+     "o": 39,
+     "r": "A",
+     "nota": "ܐܝܬ, ܠܝܬ e a forma samaritana conferem",
+     "escaner": {
+      "pagina": 1080,
+      "leitura": "Syr. ܐܝܬ com traço sob o alaph; Sam. ࠀࠉࠕ; com negação לַיִת, ܠܰܝܬ: conferem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0bd438b66f0f90bf",
+     "pt_antes": "3dbf7e97ed373a05",
+     "pt_depois": "3dbf7e97ed373a05",
+     "links": 27
+    },
+    {
+     "o": 47,
+     "r": "A",
+     "nota": "ܗܠܘܟ, ܗܠܝܟ, أولاك, እልኩ e ذاك conferem",
+     "escaner": {
+      "pagina": 1080,
+      "leitura": "OSyr. ܗܠܘܟ, f. ܗܠܝܟ; Chr-Pal. ܗܠܝܟ (m. and f.); Ar. أُولَاكَ; Eth. እልኩ; ذَاك: conferem. O número do parágrafo em Nö^{M §} parece 62 ou 82, sem certeza; não editado.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "de5a7b37e59e47b4",
+     "pt_antes": "97f886dcf901231a",
+     "pt_depois": "97f886dcf901231a",
+     "links": 14
+    },
+    {
+     "o": 54,
+     "r": "A",
+     "nota": "ܐܡܪܐ e أَمَّرٌ conferem",
+     "escaner": {
+      "pagina": 1081,
+      "leitura": "Syr. ܐܶܡܪܳܐ; Ar. أَمَّرٌ (loan-word?).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d5748e28575d2a52",
+     "pt_antes": "f960435ec301effb",
+     "pt_depois": "f960435ec301effb",
+     "links": 3
+    },
+    {
+     "o": 60,
+     "r": "A",
+     "nota": "quatro formas siríacas conferem; vogal u borrada",
+     "escaner": {
+      "pagina": 1081,
+      "leitura": "Syr. ܗܢܘܢ, ܐܢܘܢ, f. ܗܶܢܶܝܢ, ܐܶܢܶܝܢ: consoantes e rbasa conferem; o sinal sobre o waw das duas primeiras está borrado e não se distingue.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "502d7dbc63f10331",
+     "pt_antes": "6b69db9521bc94f4",
+     "pt_depois": "6b69db9521bc94f4",
+     "links": 8
+    },
+    {
+     "o": 64,
+     "r": "C",
+     "nota": "seyame em ܐܦ̈ܝܢ e ܠܦܝ̈",
+     "edicoes": [
+      {
+       "de": "ܐܰܦܺܝܢ",
+       "para": "ܐܰܦ̈ܺܝܢ",
+       "por": "o livro traz seyame sobre o pe"
+      },
+      {
+       "de": "ܠܦܝ",
+       "para": "ܠܦܝ̈",
+       "por": "o livro traz seyame sobre o yod"
+      }
+     ],
+     "fonte": [
+      "a fonte digital omite o seyame de ܐܰܦ̈ܺܝܢ e ܠܦܝ̈"
+     ],
+     "escaner": {
+      "pagina": 1081,
+      "leitura": "ܐܰܦ̈ܺܝܢ Syr. Chr-Pal. e, com preposição, ܠܦܝ̈: letras e vogais conferem; os dois pontos do seyame são nítidos em ambas.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "459a322f9b96b107",
+     "pt_antes": "89d78c3386acadbc",
+     "pt_depois": "fd2b386a0b1f08fa",
+     "links": 2
+    },
+    {
+     "o": 68,
+     "r": "C",
+     "nota": "seyame em ܢܫ̈ܐ; نِسَآءٌ confere",
+     "edicoes": [
+      {
+       "de": "ܢܶܫܶܐ",
+       "para": "ܢܶܫ̈ܶܐ",
+       "por": "o livro traz seyame sobre o shin"
+      }
+     ],
+     "fonte": [
+      "a fonte digital omite o seyame de ܢܶܫ̈ܶܐ"
+     ],
+     "escaner": {
+      "pagina": 1081,
+      "leitura": "Syr. ܢܶܫ̈ܶܐ, com seyame nítido sobre o shin e rbasa sob ele; Ar. نِسَآءٌ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f19045a171f30126",
+     "pt_antes": "cb5185bd512d336f",
+     "pt_depois": "af5854819e917a64",
+     "links": 2
+    },
+    {
+     "o": 69,
+     "r": "C",
+     "nota": "ܐܰܢ݈ܬ com nun, não yod",
+     "edicoes": [
+      {
+       "de": "ܐܰܝ݈ܬ",
+       "para": "ܐܰܢ݈ܬ",
+       "por": "o livro traz nun, não yod"
+      }
+     ],
+     "fonte": [
+      "a fonte digital traz ܐܰܝ݈ܬ por ܐܰܢ݈ܬ"
+     ],
+     "escaner": {
+      "pagina": 1082,
+      "leitura": "Syr. ܐܰܢ݈ܬ: a segunda letra é nun, alta, com o traço de letra muda embaixo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "77283568f12f21ce",
+     "pt_antes": "d58341a208522cfc",
+     "pt_depois": "4c825af682a89e46",
+     "links": 5
+    },
+    {
+     "o": 74,
+     "r": "A",
+     "nota": "ܐܣܪ e ܐܣܘܪ conferem, nesta ordem",
+     "escaner": {
+      "pagina": 1082,
+      "leitura": "Syr. ܐܶܣܳܪ, ܐܰܣܽܘܪ: consoantes, vogais e ordem conferem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "63adba434bd4a29b",
+     "pt_antes": "027e534b6907b20a",
+     "pt_depois": "027e534b6907b20a",
+     "links": 3
+    },
+    {
+     "o": 77,
+     "r": "A",
+     "nota": "ܐܦ confere; vogal encostada no parêntese",
+     "escaner": {
+      "pagina": 1082,
+      "leitura": "Syr. ܐܦ: consoantes conferem; a vogal sobre o alaph funde-se com o parêntese e não se distingue entre zqapha e ptaha; não editada.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8e6c9597a690a79b",
+     "pt_antes": "cb545ac3e489fade",
+     "pt_depois": "cb545ac3e489fade",
+     "links": 4
+    },
+    {
+     "o": 81,
+     "r": "A",
+     "nota": "persa فدام, fim, confere",
+     "escaner": {
+      "pagina": 1082,
+      "leitura": "Pers. فدام end.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a187a32da4b07347",
+     "pt_antes": "3acc936e979a9c99",
+     "pt_depois": "3acc936e979a9c99",
+     "links": 1
+    },
+    {
+     "o": 101,
+     "r": "A",
+     "nota": "ܐܘܫ, ܐܘܫܐ e أُسٌّ conferem",
+     "escaner": {
+      "pagina": 1083,
+      "leitura": "Chr-Pal. duas formas, ܐܘܫ e ܐܘܫܐ, sem vogais; Ar. أُسٌّ: letras conferem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f83536cd589b6e7d",
+     "pt_antes": "f5a3f987a7d08097",
+     "pt_depois": "f5a3f987a7d08097",
+     "links": 4
+    },
+    {
+     "o": 102,
+     "r": "A",
+     "nota": "ܐܫܬܐ confere com as três vogais",
+     "escaner": {
+      "pagina": 1083,
+      "leitura": "Syr. ܐܶܫܳܬܳܐ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "59cee15c73a6ad57",
+     "pt_antes": "a85aeec51d15a585",
+     "pt_depois": "a85aeec51d15a585",
+     "links": 1
+    },
+    {
+     "o": 108,
+     "r": "C",
+     "nota": "ܐܬܐ confere; infinitivo לְמֵתֵא com álef",
+     "edicoes": [
+      {
+       "de": "לְמֵתֵה",
+       "para": "לְמֵתֵא",
+       "por": "o livro traz álef final, não he"
+      }
+     ],
+     "fonte": [
+      "a fonte digital traz לְמֵתֵה por לְמֵתֵא"
+     ],
+     "escaner": {
+      "pagina": 1083,
+      "leitura": "Chr-Pal. ܐܬܐ, sem vogais, confere; Inf. לְמֵתֵא (K § 41 c) v 2, com álef final nítido.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6a113e44150a3e7b",
+     "pt_antes": "8694264b9c3e085c",
+     "pt_depois": "0fc43c1a743aa942",
+     "links": 23
+    },
+    {
+     "o": 110,
+     "r": "A",
+     "nota": "ܐܬܘܢܐ, أَتُّونٌ e እቶን conferem",
+     "escaner": {
+      "pagina": 1083,
+      "leitura": "Syr. ܐܰܬܘܿܢܳܐ, com ponto sobre o waw; Ar. أَتُّونٌ as loan-word; Eth. እቶን.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "aa2574136c1a485b",
+     "pt_antes": "bb18946aeb57ecf4",
+     "pt_depois": "bb18946aeb57ecf4",
+     "links": 12
+    },
+    {
+     "o": 112,
+     "r": "A",
+     "nota": "ܐܬܪ, إِثْرٌ e ܒܬܪ conferem com as glosas",
+     "escaner": {
+      "pagina": 1083,
+      "leitura": "Syr. ܐܰܬܰܪ place; Ar. إِثْرٌ footstep; Syr. ܒܳܬܰܪ em after.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "67394cb091163b81",
+     "pt_antes": "b49e1e9e55907109",
+     "pt_depois": "b49e1e9e55907109",
+     "links": 11
+    },
+    {
+     "o": 114,
+     "r": "A",
+     "nota": "ܫܢܐ ܒܫܢܐ confere em forma e ordem",
+     "escaner": {
+      "pagina": 1083,
+      "leitura": "No pé da p. 1083: ܫܢܳܐ ܒܰܫܢܳܐ, PS^{4240} no alto da p. 1084.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6b63d464ccf028af",
+     "pt_antes": "133df7ef1f1a5e18",
+     "pt_depois": "133df7ef1f1a5e18",
+     "links": 37
+    },
+    {
+     "o": 115,
+     "r": "A",
+     "nota": "ܒܶܐܫ confere",
+     "escaner": {
+      "pagina": 1084,
+      "leitura": "Syr. ܒܶܐܫ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "df037bd36aa1f288",
+     "pt_antes": "f67c94ede5263388",
+     "pt_depois": "f67c94ede5263388",
+     "links": 2
+    },
+    {
+     "o": 116,
+     "r": "A",
+     "nota": "ܒܝܫ confere, com barra sobre o beth",
+     "escaner": {
+      "pagina": 1084,
+      "leitura": "Syr. ܒܺܝܫ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e0fe47b5292178c7",
+     "pt_antes": "975967c8772da197",
+     "pt_depois": "975967c8772da197",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

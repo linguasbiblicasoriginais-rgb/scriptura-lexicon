@@ -19,7 +19,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1102: O livro traz مِدْمَاكٌ como empréstimo (Frä 12)."
     },
     {
       "ordinal": 502,
@@ -87,7 +89,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1102: O livro traz siríaco ܢܽܘܗܪܳܐ."
     },
     {
       "ordinal": 506,
@@ -173,7 +177,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1102: O livro traz árabe نقص \"impair\", sem vogais."
     },
     {
       "ordinal": 511,
@@ -394,7 +400,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1103: O livro traz ܢܦܰܩ, نَافِقَاءُ \"hole\", ܢܦܰܩܬܳܐ \"outlay\" e نَفَقَةٌ \"household outlay\"."
     },
     {
       "ordinal": 524,
@@ -651,7 +659,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1103: O livro traz siríaco ܢܬܰܪ e árabe نَثَرَ \"scatter\"."
     },
     {
       "ordinal": 539,
@@ -773,7 +783,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T005",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1104: O livro traz siríaco ܨܦܽܘܢܝܳܐ id., junto do Qerê סוּפֹּנְיָה."
     },
     {
       "ordinal": 546,
@@ -911,7 +923,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1104: O livro traz árabe سِرْبَالٌ \"mantle\" e árabe egípcio زربول \"shoe\"."
     },
     {
       "ordinal": 554,
@@ -962,7 +976,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1104: O livro traz siríaco ܣܬܰܪ."
     },
     {
       "ordinal": 557,
@@ -1126,7 +1142,7 @@ window.ScripturaBDBApt.batch006={
       "ordinal": 566,
       "headword": "עִדָּן",
       "ref": "BDB Aramaic, עִדָּן",
-      "html": "† <big><span dir=\"rtl\">עִדָּן</span></big>  <strong>substantivo masculino</strong> <sup><a data-ref=\"Daniel 2:9\" href=\"/Daniel.2.9\">Dn 2:9</a></sup> <strong>tempo (</strong>𝔗 idem, siríaco <span dir=\"rtl\">ܥܶܕܳܢܳܐ</span>, talvez empréstimo do assírio <em>(ḫ)adon(n)u, edanu</em>, <em>tempo fixado</em> ou <em>definido;</em> [árabe <span dir=\"rtl\">عدّان</span> provavelmente empréstimo aramaico, Schwally<sup>ZMG liii (1889), 197</sup>]<strong>)</strong>;—absoluto <span dir=\"rtl\">ע׳</span> <a data-ref=\"Daniel 7:12\" href=\"/Daniel.7.12\">Dn 7:12</a> +; enfático <span dir=\"rtl\">עִדָּנָא</span> <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">2:8</a> +; plural absoluto <span dir=\"rtl\">עִדָּנִין</span> <a data-ref=\"Daniel 4:13\" href=\"/Daniel.4.13\">4:13</a> +, enfático <span dir=\"rtl\">עִדָּנַיָּא</span> <a data-ref=\"Daniel 2:21\" href=\"/Daniel.2.21\">2:21</a>;—<br><strong>1.</strong>  em geral, <em>tempo</em>, como duração <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">Dn 2:8</a>; <a data-ref=\"Daniel 7:12\" href=\"/Daniel.7.12\">7:12</a>; implicando condições específicas <a data-ref=\"Daniel 2:9\" href=\"/Daniel.2.9\">2:9</a>, <a data-ref=\"Daniel 2:21\" href=\"/Daniel.2.21\">21</a>; (ponto no) <em>tempo</em> <a data-ref=\"Daniel 3:5\" href=\"/Daniel.3.5\">3:5</a>, <a data-ref=\"Daniel 3:15\" href=\"/Daniel.3.15\">15</a>.<br><strong>2.</strong>  tempo definido, = <em>ano</em> (como o grego moderno χρόνος, ver EASophocles<sup>1173</sup>): <span dir=\"rtl\">שִׁבְעָה ע׳</span> = <em>sete anos</em>, <a data-ref=\"Daniel 4:13\" href=\"/Daniel.4.13\">4:13</a>, <a data-ref=\"Daniel 4:20\" href=\"/Daniel.4.20\">20</a>, <a data-ref=\"Daniel 4:22\" href=\"/Daniel.4.22\">22</a>, <a data-ref=\"Daniel 4:29\" href=\"/Daniel.4.29\">29</a>; <span dir=\"rtl\">עִדָּן וְעִדָּנִין וּפְלַג עִדָּן</span> <a data-ref=\"Daniel 7:25\" href=\"/Daniel.7.25\">7:25</a> (isto é, 3 ½ anos, ver Dr; talvez leia-se dual em lugar do plural, cf. Bev Gunk<sup>Schöpf. 201</sup>).",
+      "html": "† <big><span dir=\"rtl\">עִדָּן</span></big>  <strong>substantivo masculino</strong> <sup><a data-ref=\"Daniel 2:9\" href=\"/Daniel.2.9\">Dn 2:9</a></sup> <strong>tempo (</strong>𝔗 idem, siríaco <span dir=\"rtl\">ܥܶܕܳܢܳܐ</span>, talvez empréstimo do assírio <em>(ḫ)adan(n)u, edanu</em>, <em>tempo fixado</em> ou <em>definido;</em> [árabe <span dir=\"rtl\">عدّان</span> provavelmente empréstimo aramaico, Schwally<sup>ZMG liii (1899), 197</sup>]<strong>)</strong>;—absoluto <span dir=\"rtl\">ע׳</span> <a data-ref=\"Daniel 7:12\" href=\"/Daniel.7.12\">Dn 7:12</a> +; enfático <span dir=\"rtl\">עִדָּנָא</span> <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">2:8</a> +; plural absoluto <span dir=\"rtl\">עִדָּנִין</span> <a data-ref=\"Daniel 4:13\" href=\"/Daniel.4.13\">4:13</a> +, enfático <span dir=\"rtl\">עִדָּנַיָּא</span> <a data-ref=\"Daniel 2:21\" href=\"/Daniel.2.21\">2:21</a>;—<br><strong>1.</strong>  em geral, <em>tempo</em>, como duração <a data-ref=\"Daniel 2:8\" href=\"/Daniel.2.8\">Dn 2:8</a>; <a data-ref=\"Daniel 7:12\" href=\"/Daniel.7.12\">7:12</a>; implicando condições específicas <a data-ref=\"Daniel 2:9\" href=\"/Daniel.2.9\">2:9</a>, <a data-ref=\"Daniel 2:21\" href=\"/Daniel.2.21\">21</a>; (ponto no) <em>tempo</em> <a data-ref=\"Daniel 3:5\" href=\"/Daniel.3.5\">3:5</a>, <a data-ref=\"Daniel 3:15\" href=\"/Daniel.3.15\">15</a>.<br><strong>2.</strong>  tempo definido, = <em>ano</em> (como o grego moderno χρόνος, ver EASophocles<sup>1173</sup>): <span dir=\"rtl\">שִׁבְעָה ע׳</span> = <em>sete anos</em>, <a data-ref=\"Daniel 4:13\" href=\"/Daniel.4.13\">4:13</a>, <a data-ref=\"Daniel 4:20\" href=\"/Daniel.4.20\">20</a>, <a data-ref=\"Daniel 4:22\" href=\"/Daniel.4.22\">22</a>, <a data-ref=\"Daniel 4:29\" href=\"/Daniel.4.29\">29</a>; <span dir=\"rtl\">עִדָּן וְעִדָּנִין וּפְלַג עִדָּן</span> <a data-ref=\"Daniel 7:25\" href=\"/Daniel.7.25\">7:25</a> (isto é, 3 ½ anos, ver Dr; talvez leia-se dual em lugar do plural, cf. Bev Gunk<sup>Schöpf. 201</sup>).",
       "source_blob_sha": "565cc0d9f62fc603fcc9b79201c525a9ea56e295",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1137,7 +1153,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1105: O livro traz siríaco ܥܶܕܳܢܳܐ, árabe عدّان, assírio (ḫ)adan(n)u, edanu e ZMG liii (1899); se há fatha sobre o shadda árabe, não se distingue."
     },
     {
       "ordinal": 567,
@@ -1194,7 +1212,7 @@ window.ScripturaBDBApt.batch006={
       "ordinal": 570,
       "headword": "עוּר",
       "ref": "BDB Aramaic, עוּר",
-      "html": "† <big><span dir=\"rtl\">עוּר</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>palha, moinha (</strong>aramaico judaico (Talmude, raro), siríaco <span dir=\"rtl\">ܥܽܘܪܳܐ</span>; árabe <span dir=\"rtl\">عُوَّارٌ</span>, <span dir=\"rtl\">عَاىِٔرٌ</span> <em>cisco</em> (no olho, tendente a causar <em>cegueira</em> [<span dir=\"rtl\">עִוֵּר</span>]) segundo os lexicógrafos árabes, Lane <sup>2195</sup><strong>)</strong>;—absoluto <span dir=\"rtl\">ע׳</span> <a data-ref=\"Daniel 2:35\" href=\"/Daniel.2.35\">Dn 2:35</a> (em símile).",
+      "html": "† <big><span dir=\"rtl\">עוּר</span></big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>palha, moinha (</strong>aramaico judaico (Talmude, raro), siríaco <span dir=\"rtl\">ܥܽܘܪܳܐ</span>; árabe <span dir=\"rtl\">عُوَّارٌ</span>, <span dir=\"rtl\">عَائِرٌ</span> <em>cisco</em> (no olho, tendente a causar <em>cegueira</em> [<span dir=\"rtl\">עִוֵּר</span>]) segundo os lexicógrafos árabes, Lane <sup>2195</sup><strong>)</strong>;—absoluto <span dir=\"rtl\">ע׳</span> <a data-ref=\"Daniel 2:35\" href=\"/Daniel.2.35\">Dn 2:35</a> (em símile).",
       "source_blob_sha": "565cc0d9f62fc603fcc9b79201c525a9ea56e295",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1205,7 +1223,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1105: O livro traz siríaco ܥܽܘܪܳܐ e árabe عُوَّارٌ, عَائِرٌ \"mote\"."
     },
     {
       "ordinal": 571,
@@ -1325,7 +1345,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1105: O livro traz siríaco ܥܳܪ \"wake\" e ܥܺܝܪ \"waking\"."
     },
     {
       "ordinal": 578,
@@ -1478,7 +1500,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1106: O livro traz siríaco ܥܶܠ em ܠܥܶܠ \"above\"."
     },
     {
       "ordinal": 587,
@@ -1495,7 +1519,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1106: O livro traz siríaco ܥܶܠܬܳܐ."
     },
     {
       "ordinal": 588,
@@ -1518,7 +1544,7 @@ window.ScripturaBDBApt.batch006={
       "ordinal": 589,
       "headword": "מֶעָל",
       "ref": "BDB Aramaic, מֶעָל",
-      "html": "† <big>[<span dir=\"rtl\">מֶעָל</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>entrada (</strong>siríaco, 𝔗<sup>J</sup>; 𝔗<sup>Onk</sup>, etc., <span dir=\"rtl\">מַעֲלָנָא</span><strong>)</strong>;—plural construto <span dir=\"rtl\">מֶעָלֵי שִׁמְשָׁא</span> <a data-ref=\"Daniel 6:15\" href=\"/Daniel.6.15\">Dn 6:15</a> isto é, <em>pôr do sol</em> (assim leem Nö<sup>GGA, 1884, 1020</sup> Str M Bev, cf. siríaco <span dir=\"rtl\">ܡܰܥܰܠ</span>, <span dir=\"rtl\">ܡܰܥܳܠܰܝ</span>; preferível a van d. H. Gi <span dir=\"rtl\">מֵעָלֵי</span>, Baer <span dir=\"rtl\">מַעֲלֵי</span>; cf. K<sup>§ 60, Beisp. b)</sup>).",
+      "html": "† <big>[<span dir=\"rtl\">מֶעָל</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>entrada (</strong>siríaco, 𝔗<sup>J</sup>; 𝔗<sup>Onk</sup>, etc., <span dir=\"rtl\">מַעֲלָנָא</span><strong>)</strong>;—plural construto <span dir=\"rtl\">מֶעָלֵי שִׁמְשָׁא</span> <a data-ref=\"Daniel 6:15\" href=\"/Daniel.6.15\">Dn 6:15</a> isto é, <em>pôr do sol</em> (assim leem Nö<sup>GGA, 1884, 1020</sup> Str M Bev, cf. siríaco <span dir=\"rtl\">ܡܰܥܰܠ</span>, <span dir=\"rtl\">ܡܰܥܳܠܰܝ̈</span>; preferível a van d. H. Gi <span dir=\"rtl\">מֵעָלֵי</span>, Baer <span dir=\"rtl\">מַעֲלֵי</span>; cf. K<sup>§ 60, Beisp. b)</sup>).",
       "source_blob_sha": "565cc0d9f62fc603fcc9b79201c525a9ea56e295",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -1529,7 +1555,9 @@ window.ScripturaBDBApt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1106: O livro traz siríaco ܡܰܥܰܠ e o plural ܡܰܥܳܠܰܝ̈, com os dois pontos do plural (seyame)."
     },
     {
       "ordinal": 590,
@@ -1632,7 +1660,9 @@ window.ScripturaBDBApt.batch006={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
       "translation_note": "O rótulo do link 15 traz Dn 3:22; o texto citado (דִּי עֲבַד עִמִּי) está em Dn 3:32.",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1107: O livro traz siríaco (ܥܰܡ)."
     },
     {
       "ordinal": 596,

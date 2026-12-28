@@ -37,7 +37,9 @@ window.ScripturaBDBApt.batch003={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
       "translation_note": "Parênteses desequilibrados já na fonte.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1087: o livro traz árabe دَحَى, no sentido obsceno"
     },
     {
       "ordinal": 203,
@@ -75,7 +77,9 @@ window.ScripturaBDBApt.batch003={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T002",
       "translation_note": "\"proposes\" (acepção 2) lido como prop. = \"propriamente\".",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1087: o livro traz samaritano ࠃ; siríaco ܕ (duas vezes) e ܟܕ; etíope ዘ za; árabe ذُو possessor of"
     },
     {
       "ordinal": 205,
@@ -194,7 +198,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1088: o livro traz árabe ذَاكَ e ذَا; etíope ዝኩ"
     },
     {
       "ordinal": 212,
@@ -228,7 +234,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1088: o livro traz siríaco ܕܶܟܪܳܐ idem, também male"
     },
     {
       "ordinal": 214,
@@ -313,7 +321,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "AUDITORIA_INDEPENDENTE"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1088: o livro traz siríaco ܗܳܐ ecce, ܗܳܢܳܐ, ܗܳܕܶܐ; sabeu ذن; etíope ዝንቱ e ዛቲ"
     },
     {
       "ordinal": 219,
@@ -501,13 +511,15 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1089: o livro traz siríaco ܗܳܐ e ܗܰܘ (por hā-hū); árabe هَا"
     },
     {
       "ordinal": 230,
       "headword": "הֵא",
       "ref": "BDB Aramaic, הֵא",
-      "html": "† <big><big><span dir=\"rtl\">הֵא</span></big></big>  <strong>partícula demonstrativa</strong>, prefixada idiomaticamente a <span dir=\"rtl\">כְּ</span> para maior definição, literalmente <em>eis como</em> <strong>(</strong>hebraico bíblico <span dir=\"rtl\">הֵא</span>, ver <a data-ref=\"BDB Aramaic, הָא\" href=\"/BDB Aramaic,_הָא\", dir=\"rtl\">הָא</a> acima<strong>)</strong>, somente em <span dir=\"rtl\">הֵא־כְדִי</span> <a data-ref=\"Daniel 2:43\" href=\"/Daniel.2.43\">Dn 2:43</a> <span dir=\"rtl\">הֵא־כְדִי פַרְזְלָא לָא מִתְעָרַב</span> <em>assim como</em> o ferro não se mistura com o barro <strong>(</strong>cf. <strong>a.</strong> 𝔗<sup>O</sup> <span dir=\"rtl\">הָא כְמַוָּא</span> <a data-ref=\"Genesis 49:4\" href=\"/Genesis.49.4\">Gn 49:4</a>, assim também 𝔗<sup>jor</sup> <span dir=\"rtl\">הא כ׳</span> <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a>; <a data-ref=\"Isaiah 9:4\" href=\"/Isaiah.9.4\">9:4</a> + frequentemente; 𝔗<sup>Jer</sup> <span dir=\"rtl\">הֵי כ׳</span> <a data-ref=\"Genesis 26:4\" href=\"/Genesis.26.4\">Gn 26:4</a>, <a data-ref=\"Genesis 26:18\" href=\"/Genesis.26.18\">18</a>, <a data-ref=\"Genesis 26:22\" href=\"/Genesis.26.22\">22</a> + frequentemente; <span dir=\"rtl\">הֵיךְ</span> <a data-ref=\"Psalms 2:9\" href=\"/Psalms.2.9\">ψ 2:9</a>; <a data-ref=\"Psalms 5:10\" href=\"/Psalms.5.10\">5:10</a>, <a data-ref=\"Psalms 5:13\" href=\"/Psalms.5.13\">13</a> +, também pleonasticamente <span dir=\"rtl\">הֵיךְ כְּ׳</span> <a data-ref=\"Psalms 22:14\" href=\"/Psalms.22.14\">ψ 22:14</a>, <a data-ref=\"Psalms 22:15\" href=\"/Psalms.22.15\">15</a>, <a data-ref=\"Psalms 22:17\" href=\"/Psalms.22.17\">17</a> + frequentemente <strong>b.</strong> palmireno <span dir=\"rtl\">הֵיךְ</span> <em>como</em> (Lzb<sup>259</sup>), como em <span dir=\"rtl\">היך בנמוסא</span> <em>como</em> (está) na lei (Cooke<sup>321</sup>; assim 𝔗<sup>Jer</sup> <a data-ref=\"Psalms 2:9\" href=\"/Psalms.2.9\">ψ 2:9</a>, etc.), <span dir=\"rtl\">הֵיךְ דִּי</span> conjunção (como em Dn <span dir=\"rtl\">הֵא כְדִי</span>: = hebraico <span dir=\"rtl\">כַּאֲשֶׁר</span>), como em <span dir=\"rtl\">היך די גבא</span> <em>assim como</em> ele arrecadou, Cooke<sup> Tariff ii. b 12. 18, c 14. 17. 21. 26</sup> [𝔗<sup>O Jon</sup> para <span dir=\"rtl\">כַּאֲשֶׁר</span> têm <span dir=\"rtl\">כְּמָא דְ׳</span>, 𝔗<sup>Jer</sup> <span dir=\"rtl\">הֵיכְמָא דְ׳</span>, 𝔖 <span dir=\"rtl\">ܐܰܝܟ ܕ</span>]. É duvidoso se <span dir=\"rtl\">הֵא כְדִי</span> pertence a <strong>a</strong> (note-se especialmente 𝔗<sup>Jon</sup>) ou a <strong>b:</strong> Schulth<sup> ZAW 1902, 164 f.</sup> a <strong>b</strong>, lendo <span dir=\"rtl\">הֵאךְ דִּי</span> (mas <span dir=\"rtl\">א</span> é raro e tardio: D<sup>§ 45. 1</sup>); Nes<sup>OLtz. 1892, 488</sup> a partir de <span dir=\"rtl\">הֵיךְ</span> (ver hebraico bíblico) <em>como?</em><strong>)</strong>. <span dir=\"rtl\">הַב</span> ver <a data-ref=\"BDB Aramaic, יְהַב\" href=\"/BDB Aramaic,_יְהַב\", dir=\"rtl\">יְהַב</a>.",
+      "html": "† <big><big><span dir=\"rtl\">הֵא</span></big></big>  <strong>partícula demonstrativa</strong>, prefixada idiomaticamente a <span dir=\"rtl\">כְּ</span> para maior definição, literalmente <em>eis como</em> <strong>(</strong>hebraico bíblico <span dir=\"rtl\">הֵא</span>, ver <a data-ref=\"BDB Aramaic, הָא\" href=\"/BDB Aramaic,_הָא\", dir=\"rtl\">הָא</a> acima<strong>)</strong>, somente em <span dir=\"rtl\">הֵא־כְדִי</span> <a data-ref=\"Daniel 2:43\" href=\"/Daniel.2.43\">Dn 2:43</a> <span dir=\"rtl\">הֵא־כְדִי פַרְזְלָא לָא מִתְעָרַב</span> <em>assim como</em> o ferro não se mistura com o barro <strong>(</strong>cf. <strong>a.</strong> 𝔗<sup>O</sup> <span dir=\"rtl\">הָא כְמַיָּא</span> <a data-ref=\"Genesis 49:4\" href=\"/Genesis.49.4\">Gn 49:4</a>, assim também 𝔗<sup>Jon</sup> <span dir=\"rtl\">הא כ׳</span> <a data-ref=\"Isaiah 5:28\" href=\"/Isaiah.5.28\">Is 5:28</a>; <a data-ref=\"Isaiah 9:4\" href=\"/Isaiah.9.4\">9:4</a> + frequentemente; 𝔗<sup>Jer</sup> <span dir=\"rtl\">הֵי כ׳</span> <a data-ref=\"Genesis 26:4\" href=\"/Genesis.26.4\">Gn 26:4</a>, <a data-ref=\"Genesis 26:18\" href=\"/Genesis.26.18\">18</a>, <a data-ref=\"Genesis 26:22\" href=\"/Genesis.26.22\">22</a> + frequentemente; <span dir=\"rtl\">הֵיךְ</span> <a data-ref=\"Psalms 2:9\" href=\"/Psalms.2.9\">ψ 2:9</a>; <a data-ref=\"Psalms 5:10\" href=\"/Psalms.5.10\">5:10</a>, <a data-ref=\"Psalms 5:13\" href=\"/Psalms.5.13\">13</a> +, também pleonasticamente <span dir=\"rtl\">הֵיךְ כְּ׳</span> <a data-ref=\"Psalms 22:14\" href=\"/Psalms.22.14\">ψ 22:14</a>, <a data-ref=\"Psalms 22:15\" href=\"/Psalms.22.15\">15</a>, <a data-ref=\"Psalms 22:17\" href=\"/Psalms.22.17\">17</a> + frequentemente <strong>b.</strong> palmireno <span dir=\"rtl\">הֵיךְ</span> <em>como</em> (Lzb<sup>259</sup>), como em <span dir=\"rtl\">היך בנמוסא</span> <em>como</em> (está) na lei (Cooke<sup>321</sup>; assim 𝔗<sup>Jer</sup> <a data-ref=\"Psalms 2:9\" href=\"/Psalms.2.9\">ψ 2:9</a>, etc.), <span dir=\"rtl\">הֵיךְ דִּי</span> conjunção (como em Dn <span dir=\"rtl\">הֵא כְדִי</span>: = hebraico <span dir=\"rtl\">כַּאֲשֶׁר</span>), como em <span dir=\"rtl\">היך די גבא</span> <em>assim como</em> ele arrecadou, Cooke<sup> Tariff ii. b 12. 18, c 14. 17. 21. 26</sup> [𝔗<sup>O Jon</sup> para <span dir=\"rtl\">כַּאֲשֶׁר</span> têm <span dir=\"rtl\">כְּמָא דְ׳</span>, 𝔗<sup>Jer</sup> <span dir=\"rtl\">הֵיכְמָא דְ׳</span>, 𝔖 <span dir=\"rtl\">ܐܰܝܟ ܕ</span>]. É duvidoso se <span dir=\"rtl\">הֵא כְדִי</span> pertence a <strong>a</strong> (note-se especialmente 𝔗<sup>Jon</sup>) ou a <strong>b:</strong> Schulth<sup> ZAW 1902, 164 f.</sup> a <strong>b</strong>, lendo <span dir=\"rtl\">הֵאךְ דִּי</span> (mas <span dir=\"rtl\">א</span> é raro e tardio: D<sup>(2) § 45. 1</sup>); Nes<sup>OLtz. 1892, 488</sup> a partir de <span dir=\"rtl\">הֵיךְ</span> (ver hebraico bíblico) <em>como?</em><strong>)</strong>. <span dir=\"rtl\">הַב</span> ver <a data-ref=\"BDB Aramaic, יְהַב\" href=\"/BDB Aramaic,_יְהַב\", dir=\"rtl\">יְהַב</a>.",
       "source_blob_sha": "44aeb066e77ae0e30c1a05ece04a7ea881f312cf",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -519,7 +531,9 @@ window.ScripturaBDBApt.batch003={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
       "translation_note": "A remissão final \"הַב v. ‹16›\" é verbete remissivo próprio, colado a este artigo na fonte. O \"a.\" em negrito logo após \"cf.\" abre a primeira das duas alternativas (a, b).",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1089: o livro traz 𝔖 ܐܰܝܟ ܕ; 𝔗^O הָא כְמַיָּא, com yod; 𝔗^Jon; D^(2) § 45. 1"
     },
     {
       "ordinal": 231,
@@ -553,7 +567,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1089: o livro traz persa هَنْدَام, أَنْدَام idem"
     },
     {
       "ordinal": 233,
@@ -690,7 +706,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1090: ܐܶܢܽܘܢ, ܗܶܢܽܘܢ; árabe هُمُ, هُمْ (este já no alto da coluna direita) e أُولَآءِ, como no texto atual"
     },
     {
       "ordinal": 241,
@@ -727,7 +745,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1090: “𝔗 Jer אין, Syr. ܐܶܢ”: álef com e, nun final"
     },
     {
       "ordinal": 243,
@@ -762,7 +782,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1090: “Syr. ܗܰܪܗܰܪ is injure, irritate, quarrel PS”"
     },
     {
       "ordinal": 245,
@@ -830,7 +852,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1091: “𝔗 id., buy, Syr. ܙܒܰܢ”: vogal a sobre o bet"
     },
     {
       "ordinal": 249,
@@ -881,7 +905,9 @@ window.ScripturaBDBApt.batch003={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T003",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1091: “𝔗 זוּן; Syr. ܙܳܢ; cf. BH”"
     },
     {
       "ordinal": 252,

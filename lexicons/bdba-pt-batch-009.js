@@ -87,7 +87,9 @@ window.ScripturaBDBApt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1116: siríaco ܫܰܡܶܫ, ܬܶܫܡܶܫܬܳܐ e cristão-palestinense ܫܡܫ Pa, ܬܫܡܫ, iguais"
     },
     {
       "ordinal": 806,
@@ -197,7 +199,7 @@ window.ScripturaBDBApt.batch009={
       "ordinal": 812,
       "headword": "שָׁעָה",
       "ref": "BDB Aramaic, שָׁעָה",
-      "html": "† <big><span dir=\"rtl\">שָׁעָה</span></big>  <strong>substantivo feminino breve tempo, momento (</strong>𝔗 idem, <span dir=\"rtl\">שָֽׁעֲתָא</span>, hebraico pós-bíblico <span dir=\"rtl\">שָׁעָה</span> <em>tempo, hora;</em> siríaco <span dir=\"rtl\">ܫܳܥܬܳܐ</span> <em>momento</em>, depois <em>hora</em> Brock <sup>369</sup>, mas cristão-palestinense <span dir=\"rtl\">ܫܥܳܐ</span> <em>momento, hora</em> Schwally<sup>Idiot. 97</sup> Schulth<sup>Lex. 211</sup>; talvez = assírio <em>šattu</em>, <em>duração;</em> TelAm.<sup>91, 77</sup> <em>še-ti</em>, <em>tempo, hora</em> (como cananeísmo) Wkl<sup>KAT3. 335</sup>; árabe <span dir=\"rtl\">سِعْوٌ</span>, <span dir=\"rtl\">سَاعَةٌ</span> <em>porção</em> de tempo, etíope ሳዕ <em>tempo</em>, ሰዓት <em>hora, tempo</em> (Buhl chama as formas árabes de empréstimos do etíope, mas ver Wkl<sup>l.c.</sup>); raiz desconhecida: possivelmente empréstimo do assírio (ver Wkl<sup>l.c.</sup>); Dl<sup>Pr 39 f.</sup> conjectura <span dir=\"rtl\">שׁיע</span> = <span dir=\"rtl\">שָׁעָה</span> <em>olhar</em>, daí <em>momento</em> = ‘<em>Augenblick</em>,’ mas o verbo <span dir=\"rtl\">שׁ׳</span> se diz antes do olhar fixo<strong>)</strong>;—<em>momento:</em> geralmente enfático <span dir=\"rtl\">בַּהּ־שַׁעֲתָא</span> (leia-se possivelmente <span dir=\"rtl\">שָֽׁ׳</span> como 𝔗, siríaco, M<sup>86* s.</sup> Buhl<sup>14</sup> cf. variante em Str) <em>no mesmo momento, imediatamente</em> <a data-ref=\"Daniel 3:6\" href=\"/Daniel.3.6\">Dn 3:6</a>, <a data-ref=\"Daniel 3:15\" href=\"/Daniel.3.15\">15</a>; <a data-ref=\"Daniel 4:30\" href=\"/Daniel.4.30\">4:30</a>; <a data-ref=\"Daniel 5:5\" href=\"/Daniel.5.5\">5:5</a>; absoluto <span dir=\"rtl\">שָׁעָה חֲדָה</span> <a data-ref=\"Daniel 4:16\" href=\"/Daniel.4.16\">4:16</a> <em>por um momento</em>.",
+      "html": "† <big><span dir=\"rtl\">שָׁעָה</span></big>  <strong>substantivo feminino breve tempo, momento (</strong>𝔗 idem, <span dir=\"rtl\">שָֽׁעֲתָא</span>, hebraico pós-bíblico <span dir=\"rtl\">שָׁעָה</span> <em>tempo, hora;</em> siríaco <span dir=\"rtl\">ܫܳܥܬܳܐ</span> <em>momento</em>, depois <em>hora</em> Brock <sup>369</sup>, mas cristão-palestinense <span dir=\"rtl\">ܫܥܳܐ</span> <em>momento, hora</em> Schwally<sup>Idiot. 97</sup> Schulth<sup>Lex. 211</sup>; talvez = assírio <em>šattu</em>, <em>duração;</em> TelAm.<sup>91, 77</sup> <em>še-ti</em>, <em>tempo, hora</em> (como cananeísmo) Wkl<sup>KAT3. 335</sup>; árabe <span dir=\"rtl\">سِعْوٌ</span>, <span dir=\"rtl\">سَاعَةٌ</span> <em>porção</em> de tempo, etíope ሳዕ <em>tempo</em>, ሰዓት <em>hora, tempo</em> (Buhl chama as formas árabes de empréstimos do etíope, mas ver Wkl<sup>l.c.</sup>); raiz desconhecida: possivelmente empréstimo do assírio (ver Wkl<sup>l.c.</sup>); Dl<sup>Pr 39 f.</sup> conjectura *<span dir=\"rtl\">שׁיע</span> = <span dir=\"rtl\">שָׁעָה</span> <em>olhar</em>, daí <em>momento</em> = ‘<em>Augenblick</em>,’ mas o verbo <span dir=\"rtl\">שׁ׳</span> se diz antes do olhar fixo<strong>)</strong>;—<em>momento:</em> geralmente enfático <span dir=\"rtl\">בַּהּ־שַׁעֲתָא</span> (leia-se possivelmente <span dir=\"rtl\">שָֽׁ׳</span> como 𝔗, siríaco, M<sup>86* s.</sup> Buhl<sup>14</sup> cf. variante em Str) <em>no mesmo momento, imediatamente</em> <a data-ref=\"Daniel 3:6\" href=\"/Daniel.3.6\">Dn 3:6</a>, <a data-ref=\"Daniel 3:15\" href=\"/Daniel.3.15\">15</a>; <a data-ref=\"Daniel 4:30\" href=\"/Daniel.4.30\">4:30</a>; <a data-ref=\"Daniel 5:5\" href=\"/Daniel.5.5\">5:5</a>; absoluto <span dir=\"rtl\">שָׁעָה חֲדָה</span> <a data-ref=\"Daniel 4:16\" href=\"/Daniel.4.16\">4:16</a> <em>por um momento</em>.",
       "source_blob_sha": "5801105ed9d28cfcee9c5b3a4844c1f9291d0b2b",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -208,7 +210,9 @@ window.ScripturaBDBApt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1116: siríaco ܫܳܥܬܳܐ moment, hour, cristão-palestinense ܫܥܳܐ, árabe سِعْوٌ, سَاعَةٌ e etíope ሳዕ time, ሰዓት hour, time conferem em letras e ordem; a vogal do ʿayn de ሰዓት não se distingue bem; conj. *שׁיע com asterisco"
     },
     {
       "ordinal": 813,
@@ -379,7 +383,9 @@ window.ScripturaBDBApt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1117: siríaco ܫܪܰܩ igual; hiss, whistle"
     },
     {
       "ordinal": 823,
@@ -481,7 +487,9 @@ window.ScripturaBDBApt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1117: siríaco ܐܶܫܬܻܝ igual, traço de i sob o tau"
     },
     {
       "ordinal": 829,
@@ -600,7 +608,9 @@ window.ScripturaBDBApt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1117: siríaco ܬܘܰܗ igual"
     },
     {
       "ordinal": 836,
@@ -677,7 +687,7 @@ window.ScripturaBDBApt.batch009={
       "ordinal": 840,
       "headword": "תְּלַת",
       "ref": "BDB Aramaic, תְּלַת",
-      "html": "† <big>[<span dir=\"rtl\">תְּלַת</span>]</big>  <strong>substantivo </strong>[<strong>masculino</strong>] <strong>terça parte (</strong>assim 𝔗 <span dir=\"rtl\">תֻּלְתָּא</span>, <span dir=\"rtl\">תַּלְתָּא</span>, siríaco <span dir=\"rtl\">ܬܽܘܠܬܳܐ</span>, nabateu <span dir=\"rtl\">תלת</span> SAC <sup>121</sup>, árabe <span dir=\"rtl\">ثُلُثٌ</span>, <span dir=\"rtl\">ثُلْثٌ</span>, assírio <em>šulultu</em> (= <em>šuluštu</em>) Meissn<sup>Suppl. 95</sup>, cf. Dl<sup>WB</sup>; ver também M<sup>88</sup> Dr <a data-ref=\"Daniel 5:7\" href=\"/Daniel.5.7\">Dn 5:7</a><strong>)</strong>;—enfático <span dir=\"rtl\">תַּלְתָּא</span> advérbio <em>como um de três</em> <a data-ref=\"Daniel 5:16\" href=\"/Daniel.5.16\">Dn 5:16</a>, <a data-ref=\"Daniel 5:29\" href=\"/Daniel.5.29\">29</a> (Bev <em>o terceiro dia</em>, a cada três dias, ver So em M <sup>88</sup>).",
+      "html": "† <big>[<span dir=\"rtl\">תְּלַת</span>]</big>  <strong>substantivo </strong>[<strong>masculino</strong>] <strong>terça parte (</strong>assim 𝔗 <span dir=\"rtl\">תֻּלְתָּא</span>, <span dir=\"rtl\">תַּלְתָּא</span>, siríaco <span dir=\"rtl\">ܬܽܘܠܬܳܐ</span>, nabateu <span dir=\"rtl\">תלת</span> SAC <sup>121</sup>, árabe <span dir=\"rtl\">ثُلُثٌ</span>, <span dir=\"rtl\">ثُلْثٌ</span>, assírio <em>šulultu</em> (= <em>šuluštu</em>) Meissn<sup>Suppl. 95</sup>, cf. Dl<sup>WB</sup>; ver também M<sup>88 *</sup> Dr <a data-ref=\"Daniel 5:7\" href=\"/Daniel.5.7\">Dn 5:7</a><strong>)</strong>;—enfático <span dir=\"rtl\">תַּלְתָּא</span> advérbio <em>como um de três</em> <a data-ref=\"Daniel 5:16\" href=\"/Daniel.5.16\">Dn 5:16</a>, <a data-ref=\"Daniel 5:29\" href=\"/Daniel.5.29\">29</a> (Bev <em>o terceiro dia</em>, a cada três dias, ver So em M <sup>88 *</sup>).",
       "source_blob_sha": "5801105ed9d28cfcee9c5b3a4844c1f9291d0b2b",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -689,7 +699,9 @@ window.ScripturaBDBApt.batch009={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
       "translation_note": "\"So in M\" entendido como sigla de autor (So) citado em M.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1118: siríaco ܬܽܘܠܬܳܐ e árabe ثُلُثٌ, ثُلْثٌ iguais; M 88* com asterisco nas duas vezes"
     },
     {
       "ordinal": 841,
@@ -723,7 +735,9 @@ window.ScripturaBDBApt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1118: siríaco ܬܠܻܝܬܳܝ igual; o traço de i está impresso acima do lamed"
     },
     {
       "ordinal": 843,
@@ -757,7 +771,9 @@ window.ScripturaBDBApt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1118: siríaco ܬܢܳܢ dentro dos colchetes e ܬܰܡܳܢ depois do Targum, iguais"
     },
     {
       "ordinal": 845,
@@ -1046,7 +1062,9 @@ window.ScripturaBDBApt.batch009={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1118: árabe بَابٌ gate, الباب the court, الابواب Sublime Porte, iguais"
     },
     {
       "ordinal": 862,
