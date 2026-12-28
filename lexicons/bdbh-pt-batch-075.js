@@ -37,7 +37,7 @@ window.ScripturaBDBHpt.batch075={
       "translator": "T010",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 770: verbete inteiro legível, de 'As. [emêḳu] III. 2 implore' até 'opp. הַגְבֵּהַּ)'",
+      "printed_check_note": "BDB impresso, p. 770: Artigo lido inteiro, de “[emêḳu] III. 2 implore” a “opp. הַגְבֵּהַּ)”: nada falta; “as 13¹³” é do próprio livro (o versículo é 13:18).",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -395,7 +395,7 @@ window.ScripturaBDBHpt.batch075={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao-PARCIAL.json",
       "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 772: 𝔗 עִנְּבָא, com bet, nítido; o volume de ZMG, em corpo mínimo, não permite distinguir xii de xli",
+      "printed_check_note": "BDB impresso, p. 772: 𝔗 עִנְּבָא com bet, nítido; no volume de ZMG, “i” e “l” são indistinguíveis no escâner (o “xii” certo da p. 731 e o “xli” da p. 748 têm o mesmo desenho).",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -467,7 +467,7 @@ window.ScripturaBDBHpt.batch075={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7428-7434.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 772: '(all c. עַל־י׳ [שַׁדַּי]); 3 fs. Is 55:2 (ב rei); Imv. ms. ψ 37:4. 3. c. עַל, in bad sense ... Is 57:4'; árabe: 'affect languor'",
+      "printed_check_note": "BDB impresso, p. 772: “affect languor”; “(all c. עַל־י׳ [שַׁדַּי]); 3 fs. תִּתְעַנַּג Is 55² (ב rei); Imv. ms. הִתְעַנַּג עַל־י׳ ψ 37⁴. 3. c. עַל, in bad sense … עַל־מִי תִּתְעַנָּ֑גוּ Is 57⁴.”",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -567,7 +567,7 @@ window.ScripturaBDBHpt.batch075={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7428-7434.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 773: 'de Jong Wild occupies him (II. עָנָה) with the joy, etc.': o artigo termina aí",
+      "printed_check_note": "BDB impresso, p. 773: “de Jong Wild occupies him (II. עָנָה) with the joy, etc.”, fim do artigo.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1041,7 +1041,7 @@ window.ScripturaBDBHpt.batch075={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 777: lema עֲנָיָה, com nun",
+      "printed_check_note": "BDB impresso, p. 777: “†עֲנָיָה n.pr.m. Ne 8⁴ 10²³, Ανανια(ς).”, com nun.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

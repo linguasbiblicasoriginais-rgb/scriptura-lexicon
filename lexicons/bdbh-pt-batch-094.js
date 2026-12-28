@@ -123,7 +123,7 @@ window.ScripturaBDBHpt.batch094={
       "translator": "T019",
       "translation_note": "\"י׳ sub.\" na acepção 3 lido como \"subj.\" (sujeito); na acepção 4, a fonte traz \"מְּרִיבָיו\" e \"עמרִיבִי\" assim, conservados",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 936: O livro traz Hermann^{SK, 1879, 516} וְעִמְּךָ מְרִיבִי הַכּ׳, com hireq sob o ayin; o Qr de 1 S 2:10 é מְרִיבָיו, sem dagesh no mem.",
+      "printed_check_note": "BDB impresso, p. 936: Hermann^{SK, 1879, 516} וְעִמְּךָ מְרִיבִי הַכּ׳, com ḥireq sob o ע; Qr מְרִיבָיו",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -281,7 +281,7 @@ window.ScripturaBDBHpt.batch094={
       "translator": "T019",
       "translation_note": "\"+ 8 times 9\" na fonte = 8 vezes em Jz 9 (sigla do livro perdida)",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 937: O livro traz Dr^{2 S 4, 4}, uma só citação, e “Inf. cstr. רוב Ju 21:23 Kt”. O Kt está em 21:22, como o próprio livro diz na p. 936; o link já abre 21:22.",
+      "printed_check_note": "BDB impresso, p. 937: cf. Dr^{2 S 4, 4}, uma só citação; Inf. cstr. רוב Ju 21:23 Kt é do próprio livro, e o texto está em 21:22",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -317,7 +317,7 @@ window.ScripturaBDBHpt.batch094={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T019",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 937: O livro traz Dr^{2 S 4, 4}, uma só citação.",
+      "printed_check_note": "BDB impresso, p. 937: O livro traz Dr^{2 S 4, 4}, citação única, sem repetição.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -855,7 +855,7 @@ window.ScripturaBDBHpt.batch094={
       "translator": "T019",
       "translation_note": "na fonte, as formas árabes مَشَى e مَاشٍ parecem trocadas em relação às glosas (caluniador / andar); ordem conservada. \"proposes\" = prop. (propriamente)",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 940: O livro traz “[cf. مَاشٍ calumniator, fr. مَشَى go about, Qor 2:19 al.]”.",
+      "printed_check_note": "BDB impresso, p. 940: O livro traz مَاشٍ calumniator, fr. مَشَى go about, Qor 2:19 al.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

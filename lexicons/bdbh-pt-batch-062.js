@@ -21,7 +21,7 @@ window.ScripturaBDBHpt.batch062={
       "translator": "T007",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 623: Artigo completo na p. 623, col. direita: gift; sf. נְדָנַיִךְ Ez 16:33. O algarismo do meio de \"HWB 451\" está gasto na imagem.",
+      "printed_check_note": "BDB impresso, p. 623: O trecho reposto está completo; em “HWB 4?1” o algarismo do meio está apagado, com restos compatíveis com 5: os colchetes ficam.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -595,7 +595,7 @@ window.ScripturaBDBHpt.batch062={
       "translator": "T007",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 627: Artigo completo na p. 627, col. esquerda: wandering of aimless fugitive; only sf. נֹדִי ψ 56:9.",
+      "printed_check_note": "BDB impresso, p. 627: Lê-se “wandering of aimless fugitive;—only sf. נֹדִי ψ 56^9 my wandering (word-play with נֹאדֶ֑ךָ v^b)”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -925,7 +925,7 @@ window.ScripturaBDBHpt.batch062={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 629: O livro traz \"(cf. נוח Hiph. A; prop. Inf., Sta Ba, cf. Kö ii. 1, 402);—\".",
+      "printed_check_note": "BDB impresso, p. 629: Lê-se “(cf. נוח Hiph. A; prop. Inf., Sta^{§ 621 c} Ba^{NB 90}, cf. Kö^{ii. 1, 402});—”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

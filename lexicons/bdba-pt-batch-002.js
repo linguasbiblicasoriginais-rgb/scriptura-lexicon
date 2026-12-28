@@ -144,7 +144,7 @@ window.ScripturaBDBApt.batch002={
       "translator": "T002",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1083: Chr-Pal. ܐܬܐ, sem vogais, confere; Inf. לְמֵתֵא (K § 41 c) v 2, com álef final nítido."
+      "printed_check_note": "BDB impresso, p. 1083: O livro traz Inf. לְמֵתֵא (K § 41 c) v 2, com álef final; ܐܬܐ sem vogais."
     },
     {
       "ordinal": 109,
@@ -428,7 +428,7 @@ window.ScripturaBDBApt.batch002={
       "translator": "T002",
       "translation_note": "Na expressão siríaca, ܟܠܐ é provável erro da fonte digital por ܒܠܐ; mantido como está.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1084: cf. Syr. ܝܗܒ ܒܠܐ PS l.c.: a primeira letra da segunda palavra é bet, idêntica à de ܒܳܠܴܐ na linha de cima.",
+      "printed_check_note": "BDB impresso, p. 1084: O livro traz ܝܗܒ ܒܠܐ; a primeira letra da segunda palavra é igual ao bet de ܒܳܠܴܐ, duas linhas acima.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1243,7 +1243,7 @@ window.ScripturaBDBApt.batch002={
       "translator": "T002",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1086: o livro traz árabe جزّار, com shadda; RS JPhil. xiii (1885), 781, e não xlii"
+      "printed_check_note": "BDB impresso, p. 1086: O livro traz JPhil. xiii (1885), 781, e جزّار, com ponto do zay e shadda visíveis."
     },
     {
       "ordinal": 171,
@@ -1508,7 +1508,7 @@ window.ScripturaBDBApt.batch002={
       "translator": "T002",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1086: o livro traz siríaco ܓܽܘܫܡܳܐ body, self; Kt גֶּשְׁמֵיהוֹן, com holem"
+      "printed_check_note": "BDB impresso, p. 1086: O livro traz גֶּשְׁמֵיהוֹן, com holem; em 'K § 15 a' o segundo algarismo está borrado (5, 6 ou 8), e a imagem não decide."
     },
     {
       "ordinal": 186,
@@ -1768,7 +1768,7 @@ window.ScripturaBDBApt.batch002={
       "translator": "T002",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1087: o livro traz árabe زور zôr, depression; hebraico בִּקְעַת ד׳, com patah"
+      "printed_check_note": "BDB impresso, p. 1087: O livro traz בִּקְעַת ד׳, com patah sob o ayin, e زور zôr."
     }
   ]
 };

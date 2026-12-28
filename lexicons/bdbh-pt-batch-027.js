@@ -708,7 +708,7 @@ window.ScripturaBDBHpt.batch027={
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02629-02645.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1122: O asterisco da p. 272a remete aos Addenda, que mandam citar, na acepção 1, Jó 13,12 com tradução e a sugestão de Margolis sobre 𝔊.",
+      "printed_check_note": "BDB impresso, p. 1122: cite also (sub 1) זִכְרֹנֵיכֶם מִשְׁלֵי־אֵפֶר Jb 13:12 ...; 𝔊 seems to have read רָנְיְכֶם [< רָנְּכֶם ?] יִמָּשֵׁל לְאֵפֶר your exultation shall be like ashes",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1270,7 +1270,7 @@ window.ScripturaBDBHpt.batch027={
       "source_blob_sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02677-02700.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 275: Traz “Lane^{978},* Sab. דֿמר protect; Aram. …”; o adendo (p. 1123) diz “Ar. ذمر is urge with chiding, reproof, ذِمَارٌ thing involving blame …”.",
+      "printed_check_note": "BDB impresso, p. 275: P. 275: “Lane 978,* Sab. דֿמר protect; Aram. … wonder at, admire”; p. 1123, 275a: “Ar. ذمر is urge with chiding, reproof, ذِمَارٌ thing involving blame (if not protected, defended); this hardly supports meaning choice products for II. זִמְרָה”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

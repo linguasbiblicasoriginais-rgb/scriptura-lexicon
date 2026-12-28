@@ -116,7 +116,7 @@ window.ScripturaBDBHpt.batch018={
       "source_blob_sha": "c1b0fa7ad2820f8115f17d6f5c0705580243c717",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01701-01717.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 155: A forma armênia está impressa em letras gregas, γμβεθ; a leitura de Lag está impressa גֻּבְּרִים, com resh.",
+      "printed_check_note": "BDB impresso, p. 155: Lê-se גֻּבְּרִים (Pers. گنبد, Armen. γμβεθ); a quarta letra tem o canto arredondado de resh.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -844,7 +844,7 @@ window.ScripturaBDBHpt.batch018={
       "headword": "גָּזָה",
       "ref": "BDB, גָּזָה",
       "preview": "גָּזָה: verbo: cortar, separar; Qal.",
-      "html": "† <big><big>[<span dir=\"rtl\">גָּזָה</span>]</big></big>  <strong>verbo. cortar</strong>, (cortar fora, separar), raiz de <span dir=\"rtl\">גָּזִית</span> <strong>(</strong>cf. Talmude <span dir=\"rtl\">גְּזָא</span> <em>cortar fora</em><strong>)</strong>; daí talvez<br><strong>Qal</strong>  particípio ativo com sufixo <span dir=\"rtl\">גּוֹזִי</span> <a data-ref=\"Psalms 71:6\" href=\"/Psalms.71.6\">Sl 71.6</a> tu és <em>aquele que me separou</em> do ventre de minha mãe (De Che; 𝔊 σκεπαστής, De propõe ἐκσπαστής, veja-se 𝔊 <a data-ref=\"Psalms 22:10\" href=\"/Psalms.22.10\">Sl 22.10</a>; 𝔙 <em>protetor</em> cf. 𝔊, Thes Ew Hup Pe <em>benfeitor</em>, cf. árabe <span dir=\"rtl\">جَزَا</span> <em>retribuir</em>, siríaco de Jerusalém <span dir=\"rtl\">ܓܙܐ</span>, Talmude <span dir=\"rtl\">גְּזָא</span> <em>idem</em>;—texto e significado duvidosos; o paralelo <a data-ref=\"Psalms 22:10\" href=\"/Psalms.22.10\">Sl 22.10</a> tem <span dir=\"rtl\">גֹּחִי</span>; veja-se Che<sup>crit. n. e OP 476</sup>; Du <span dir=\"rtl\">עֻזִּי</span>.",
+      "html": "† <big><big>[<span dir=\"rtl\">גָּזָה</span>]</big></big>  <strong>verbo. cortar</strong>, (cortar fora, separar), raiz de <span dir=\"rtl\">גָּזִית</span> <strong>(</strong>cf. Talmude <span dir=\"rtl\">גְּזָא</span> <em>cortar fora</em><strong>)</strong>; daí talvez<br><strong>Qal</strong>  particípio ativo com sufixo <span dir=\"rtl\">גּוֹזִי</span> <a data-ref=\"Psalms 71:6\" href=\"/Psalms.71.6\">Sl 71.6</a> tu és <em>aquele que me separou</em> do ventre de minha mãe (De Che; 𝔊 σκεπαστής, De propõe ἐκσπαστής, veja-se 𝔊 <a data-ref=\"Psalms 22:10\" href=\"/Psalms.22.10\">Sl 22.10</a>; 𝔙 <em>protetor</em> cf. 𝔊, Thes Ew Hup Pe <em>benfeitor</em>, cf. árabe <span dir=\"rtl\">جَزَا</span> <em>retribuir</em>, siríaco de Jerusalém <span dir=\"rtl\">ܓܙܐ</span>, Talmude <span dir=\"rtl\">גְּזָא</span> <em>idem</em>);—texto e significado duvidosos; o paralelo <a data-ref=\"Psalms 22:10\" href=\"/Psalms.22.10\">Sl 22.10</a> tem <span dir=\"rtl\">גֹּחִי</span>; veja-se Che<sup>crit. n. e OP 476</sup>; Du <span dir=\"rtl\">עֻזִּי</span>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -855,7 +855,7 @@ window.ScripturaBDBHpt.batch018={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01743-01761.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 159: Está impresso 'Du עֻזִּי', com zayin."
+      "printed_check_note": "BDB impresso, p. 159: Lê-se “Du עֻזִּי”: a letra média tem cabeça dos dois lados da haste (zayin), com dagesh. Antes, “Talm. גְּזָא id.);—txt. and mng. dub.”, com parêntese de fechamento."
     },
     {
       "ordinal": 1754,

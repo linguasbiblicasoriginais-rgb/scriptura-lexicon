@@ -390,7 +390,7 @@ window.ScripturaBDBHpt.batch028={
       "translator": "T001",
       "translation_note": "\"perhaps proposes 4\" lido como \"prop.\" (propriamente); algarismo solto parece ocupar o lugar de glosa perdida na digitalização; conservado como está. A fonte parece ter perdido também os títulos dos troncos Piel e Pual",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 279: Traz “(v. Di).* Pi. Pf. וְזִקַּק consec. Mal 3^{3} … Pu. Pt. מְזֻקָּק refined, of gold”; o adendo (p. 1123) diz “perh. prop. strain or filter through, cf. Jb 36^{27} Is 25^{6}”.",
+      "printed_check_note": "BDB impresso, p. 279: P. 279: “36:27 obj. מָטָר (v. Di).* Pi. Pf. וְזִקַּק consec. Mal 3:3 (‖ וְטִהַר) … כַּזָּהָב etc. Pu. Pt. מְזֻקָּק refined, of gold 1 Ch 28:18”; p. 1123, 279a: “perh. prop. strain or filter through, cf. Jb 36:27 Is 25:6”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -824,7 +824,7 @@ window.ScripturaBDBHpt.batch028={
       "source_blob_sha": "fea9d6c4f7616865cff3fd0d4f17d2e54246353b",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02746-02800.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 282: Traz “d. seed as corn-product, corn-crop, so (although not quite clearly) Dt 22^{9}”.",
+      "printed_check_note": "BDB impresso, p. 282: Traz “Esp. d. seed as corn-product, corn-crop, so (although not quite clearly) Dt 22:9”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1418,7 +1418,7 @@ window.ScripturaBDBHpt.batch028={
       "source_blob_sha": "fea9d6c4f7616865cff3fd0d4f17d2e54246353b",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02746-02800.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 286: Traz a forma etíope ሐበለ e a obra “Sab. Denkm.^{48.49}”.",
+      "printed_check_note": "BDB impresso, p. 286: Traz “Sab.Denkm. 48.49; Eth. ሐበለ: Zim”, com ሐ inicial.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1436,7 +1436,7 @@ window.ScripturaBDBHpt.batch028={
       "source_blob_sha": "fea9d6c4f7616865cff3fd0d4f17d2e54246353b",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02746-02800.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 286: Traz “n.m.^{Jos 2, 14} f.^{†Zp 2, 6}”; na acepção 3, “without הים, v^{7}”.",
+      "printed_check_note": "BDB impresso, p. 286: Traz “and del. ח׳ הים; without הים, v 7”; no título, Jos 2,14 e Zp 2,6.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

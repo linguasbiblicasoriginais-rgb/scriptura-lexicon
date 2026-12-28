@@ -285,7 +285,7 @@ window.ScripturaBDBHpt.batch076={
       "translator": "T010",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 780: [עָצֵב, >עַצָּב] n.[m.] toiler ... Is 58:3 ... money lent on pledge ye exact",
+      "printed_check_note": "BDB impresso, p. 780: Artigo lido inteiro: “[עָצֵב, >עַצָּב] n.[m.] toiler (prop. sufferer; less well עֶצֶב toil Thes Kö al.) … Is 58³ … money lent on pledge ye exact.”",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -481,7 +481,7 @@ window.ScripturaBDBHpt.batch076={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07521-07540-rascunhos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 782: 'Co מֹאֲסֵי כָל־עֹז, Berthol וּמְאַסֵּף כָּל־עַז'",
+      "printed_check_note": "BDB impresso, p. 782: “Co מֹאֲסֵי כָל־עֹז, Berthol וּמְאַסֵּף כָּל־עַז”, com zayin.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -841,7 +841,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 783: (ה)עצנו, com vav final, igual ao de ענו e עניו na p. 777",
+      "printed_check_note": "BDB impresso, p. 783: “(ה)עצנו 2 S 23⁸, v. I. עָדִין sub I. עדן”: letra final estreita como o vav de עניו e ענו (p. 777), não como o resh de עור (p. 736).",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -989,7 +989,7 @@ window.ScripturaBDBHpt.batch076={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 784: '(denom. from עָקֵב; cf. Ar.'",
+      "printed_check_note": "BDB impresso, p. 784: O livro traz “(denom. from עָקֵב; cf. Ar.”, com bet final.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1106,7 +1106,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T010",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 785: 'Ho 12:13 (+ 10:11 12:3 prob., v. Now), Mi 1:5.5'",
+      "printed_check_note": "BDB impresso, p. 785: O livro traz “Ho 12:13 (+ 10:11 12:3 prob., v. Now), Mi 1:5.5”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1413,7 +1413,7 @@ window.ScripturaBDBHpt.batch076={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-10-07581-07600-admissao.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 785: 'Ar. عَقْرَبٌ; 𝔗 עַקְרַבָּא)'"
+      "printed_check_note": "BDB impresso, p. 785: O livro traz “Ar. عَقْرَبٌ; 𝔗 עַקְרַבָּא);—abs.”."
     },
     {
       "ordinal": 7587,

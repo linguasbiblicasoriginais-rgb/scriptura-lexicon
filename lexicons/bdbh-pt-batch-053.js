@@ -557,7 +557,7 @@ window.ScripturaBDBHpt.batch053={
       "headword": "מָזוֹר⁴",
       "ref": "BDB, מָזוֹר⁴",
       "preview": "מָזוֹר⁴: rede (muito duvidoso).",
-      "html": "† II. <big><span dir=\"rtl\">מָזוֹר</span></big>  <strong>n.m.</strong> <a data-ref=\"Obadiah 1:7\" href=\"/Obadiah.1.7\">Ob 7</a> <span dir=\"rtl\">יָשִׂימוּ מ׳ תַּחְתֶּיךָ</span>, muito duvidoso, talvez <strong>rede</strong> (como algo <em>estendido</em>): 𝔊 (ἔνεδρα), 𝔖 𝔙 <em>emboscada</em> (? <span dir=\"rtl\">מָצוֹד</span> ou <span dir=\"rtl\">מְצוֹדָה</span> <em>rede</em>, Vollers<sup>ZAW 1884, 16</sup>; <span dir=\"rtl\">מָצוֹר</span> <em>cerco</em> Prince<sup>JBL xvi. 1897, 177</sup>), Aq Theod <em>grilhão, vínculo</em>, 𝔗 <span dir=\"rtl\">(תקלא)</span> <em>pedra de tropeço;</em> Gr <span dir=\"rtl\">מַכְמֹר</span>, <span dir=\"rtl\">מִכְמָר</span>; We Now deixam sem tradução; Dl<sup>Prol. 67</sup>, <sup>HWB 396</sup> compara o assírio <em>mazûru</em>, aparent. <em>uma haste com gancho de ferro</em>, mas improv.—i. <span dir=\"rtl\">מָזוֹר</span> v. sob III. <a data-ref=\"BDB, זוּר³\" href=\"/BDB,_זוּר³\", dir=\"rtl\">זוּר</a>, p. 267.",
+      "html": "† II. <big><span dir=\"rtl\">מָזוֹר</span></big>  <strong>n.m.</strong> <a data-ref=\"Obadiah 1:7\" href=\"/Obadiah.1.7\">Ob 7</a> <span dir=\"rtl\">יָשִׂימוּ מ׳ תַּחְתֶּיךָ</span>, muito duvidoso, talvez <strong>rede</strong> (como algo <em>estendido</em>): 𝔊 (ἔνεδρα), 𝔖 𝔙 <em>emboscada</em> (? <span dir=\"rtl\">מָצוֹד</span> ou <span dir=\"rtl\">מְצוֹדָה</span> <em>rede</em>, Vollers<sup>ZAW 1884, 16</sup>; <span dir=\"rtl\">מָצוֹר</span> <em>cerco</em> Prince<sup>JBL xvi. 1897, 177</sup>), Aq Theod <em>grilhão, vínculo</em>, 𝔗 <span dir=\"rtl\">(תקלא)</span> <em>pedra de tropeço;</em> Gr <span dir=\"rtl\">מַכְמֹר</span>, <span dir=\"rtl\">מִכְמָר</span>; We Now deixam sem tradução; Dl<sup>Prol. 67</sup>, <sup>HWB 396</sup> compara o assírio <em>mazûru</em>, aparent. <em>uma haste com gancho de ferro</em>, mas improv.—I. <span dir=\"rtl\">מָזוֹר</span> v. sob III. <a data-ref=\"BDB, זוּר³\" href=\"/BDB,_זוּר³\", dir=\"rtl\">זוּר</a>, p. 267.",
       "source_blob_sha": "c878444117c892dc660aa5889dd3db9d7f926f2d",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -567,7 +567,7 @@ window.ScripturaBDBHpt.batch053={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05221-05240.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 561: O livro traz \"𝔊 (ἔνεδρα), 𝔖 𝔙 ambush\".",
+      "printed_check_note": "BDB impresso, p. 561: O livro traz “𝔊 (ἔνεδρα), 𝔖 𝔙 ambush” e, no fim, “—I. מָזוֹר v. sub III. זור, p. 267”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -603,7 +603,7 @@ window.ScripturaBDBHpt.batch053={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05237.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 561: O lema impresso é מַזָּרוֹת, com ר: \"prob. = מַזָּלוֹת q.v. supr. (on ר = ל ...)\".",
+      "printed_check_note": "BDB impresso, p. 561: O livro traz “† מַזָּרוֹת n.[f.]pl. prob. = מַזָּלוֹת q.v. supr.”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

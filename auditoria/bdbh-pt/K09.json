@@ -1,0 +1,457 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K09",
+   "quando": "2026-12-28T22:32:21+00:00",
+   "resultado": {
+    "A": 28,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 8629,
+     "r": "A",
+     "nota": "árabe com ة, tashdīd e tanwīn confere",
+     "escaner": {
+      "pagina": 866,
+      "leitura": "Ar. قبّةٌ echinus, com tāʾ marbūṭa e tanwīn; nenhuma vogal visível no qāf",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "932b61e7823bd245",
+     "pt_antes": "1097eb6cae2a021c",
+     "pt_depois": "1097eb6cae2a021c",
+     "links": 0
+    },
+    {
+     "o": 8635,
+     "r": "A",
+     "nota": "conjetura תִּקָּבֵר confere",
+     "escaner": {
+      "pagina": 867,
+      "leitura": "Ez 29:5 (|| אסף) rd. תִּקָּבֵר Hi (not Sm) Co Berthol Toy Krae, com ב",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ad6dcaa0832ede96",
+     "pt_antes": "2bde27c6d80eede3",
+     "pt_depois": "2bde27c6d80eede3",
+     "links": 152
+    },
+    {
+     "o": 8655,
+     "r": "A",
+     "nota": "algarismo I., קֵ֫דְמָה e פְּאַת conferem",
+     "escaner": {
+      "pagina": 870,
+      "leitura": "[קֵ֫דֶם], c. ה loc. I. קֵ֫דְמָה adv., com ṣere; also as n. after פְּאַת = E. side",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "86ff94368132b220",
+     "pt_antes": "c1967cbe16cc0e15",
+     "pt_depois": "c1967cbe16cc0e15",
+     "links": 25
+    },
+    {
+     "o": 8660,
+     "r": "A",
+     "nota": "lema com ד confere",
+     "escaner": {
+      "pagina": 870,
+      "leitura": "קְדוּמִים n.[m.] pl. only ק׳ (נַחַל) Ju 5:21, com ד",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "44cfd041a2db4d4d",
+     "pt_antes": "5d19b642a2359616",
+     "pt_depois": "5d19b642a2359616",
+     "links": 1
+    },
+    {
+     "o": 8673,
+     "r": "A",
+     "nota": "abreviatura ק׳ em Ez 28:14 confere",
+     "escaner": {
+      "pagina": 871,
+      "leitura": "הַר ק׳ אלהים Ez 28:14; em 2 e, Is 11:9 + 6 t. Is^{2.3}, Je 31:23",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0db97f4237874907",
+     "pt_antes": "7f829556a23fe4ea",
+     "pt_depois": "7f829556a23fe4ea",
+     "links": 249
+    },
+    {
+     "o": 8679,
+     "r": "A",
+     "nota": "§ 93 oo, daguesh e מְכוֹן conferem",
+     "escaner": {
+      "pagina": 874,
+      "leitura": "מִקְּדָשׁ 15:17, com daguesh no ק; cstr. מִקְדַּשׁ Lv 16:33, sem ele; Ges^{§ 93 oo Anm.}; מְכוֹן מ׳ Dn 8:11",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4812c9d05b8a9063",
+     "pt_antes": "6cfb5eb55bda28b0",
+     "pt_depois": "6cfb5eb55bda28b0",
+     "links": 35
+    },
+    {
+     "o": 8697,
+     "r": "C",
+     "nota": "קִוּוּ confere; imperfeito de Mq 5:6 corrigido",
+     "edicoes": [
+      {
+       "de": "יְקֵוֶּה",
+       "para": "יְקַוֶּה",
+       "por": "o livro traz pataḥ sob o ק, não ṣere"
+      }
+     ],
+     "fonte": [
+      "fonte digital traz יְקֵוֶּה por יְקַוֶּה (Mi 5:6)"
+     ],
+     "escaner": {
+      "pagina": 875,
+      "leitura": "3 pl. קִוּוּ ψ 56:7; na mesma linha, Impf. יְקַוֶּה Mi 5:6, com pataḥ sob o ק",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6a85735ceca60484",
+     "pt_antes": "00b4945e17ea7aa7",
+     "pt_depois": "b1410bf30c8618ef",
+     "links": 60
+    },
+    {
+     "o": 8774,
+     "r": "C",
+     "nota": "trecho reposto completo; vogais de Jn 2:11 e Pr 25:16 corrigidas",
+     "edicoes": [
+      {
+       "de": "וַיָּקִא ‹+Jonah 2:11|Jn 2:11›",
+       "para": "וַיָּקֵא ‹+Jonah 2:11|Jn 2:11›",
+       "por": "o livro traz ṣere sob o ק"
+      },
+      {
+       "de": "וַהֲקִאֹתוֹ",
+       "para": "וַהֲקֵאֹתוֹ",
+       "por": "na ampliação o segundo ponto do ṣere aparece colado ao pataḥ do ה"
+      }
+     ],
+     "escaner": {
+      "pagina": 883,
+      "leitura": "trecho completo até Jb 20:15; Jon 2:11 é וַיָּקֵא, com dois pontos sob o ק, o segundo colado ao qameṣ; em Pr 25:16 o traço sob הק é largo demais para um só pataḥ: ṣere colado, וַהֲקֵאֹתוֹ (leitura menos nítida)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "862d2fff17003041",
+     "pt_antes": "92e1417384efc8f3",
+     "pt_depois": "0079ac6230088c8a",
+     "links": 0
+    },
+    {
+     "o": 8829,
+     "r": "A",
+     "nota": "citação 25:29 confere",
+     "escaner": {
+      "pagina": 887,
+      "leitura": "יְקַלְּעֶנָּה 25:29 he shall sling away. Ressalva: em 1 S 17:49, sob o י de ויקלע vê-se um ponto e o resto é encoberto pelo ל da linha de baixo; não se decide entre ḥireq e shewa",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "78ecf4ca16781c2f",
+     "pt_antes": "879b35f12312466e",
+     "pt_depois": "879b35f12312466e",
+     "links": 3
+    },
+    {
+     "o": 8830,
+     "r": "A",
+     "nota": "glosa sling-stones confere",
+     "escaner": {
+      "pagina": 887,
+      "leitura": "אַבְנֵי־קָ֑לַע Jb 41:20 sling-stones, so א׳ קְלָעִים 2 Ch 26:14; nenhum algarismo 2",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "970c7ed0ec5fb181",
+     "pt_antes": "4cc8cded72848364",
+     "pt_depois": "4cc8cded72848364",
+     "links": 6
+    },
+    {
+     "o": 8856,
+     "r": "A",
+     "nota": "1 Cr 5:21 e מִקְנֶה אַף עַל עוֹלֶה conferem",
+     "escaner": {
+      "pagina": 889,
+      "leitura": "Je 9:9 1 Ch 5:21 +; מִקְנֶה אַף עַל עוֹלֶה Jb 36:33 rd. מַקְנֶה",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0a5d1d2b9ba2d7b6",
+     "pt_antes": "1bf94521ea8a3067",
+     "pt_depois": "1bf94521ea8a3067",
+     "links": 47
+    },
+    {
+     "o": 8857,
+     "r": "A",
+     "nota": "glosa preço de compra confere",
+     "escaner": {
+      "pagina": 889,
+      "leitura": "2. purchase-price, Lv 25:16.16.51 27:22 (P)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1c571e38639b0388",
+     "pt_antes": "b4170cc395f7bd9c",
+     "pt_depois": "b4170cc395f7bd9c",
+     "links": 16
+    },
+    {
+     "o": 8867,
+     "r": "A",
+     "nota": "עִם־קִנִּי confere",
+     "escaner": {
+      "pagina": 890,
+      "leitura": "perhaps also עִם־קִנִּי Jb 29:18. Ressalva: na conjetura de Che vê-se um só ponto sob o ז (בִּזִקֻנַי), como no texto atual; pode ser shewa falho",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7864bc0ffe8731e7",
+     "pt_antes": "680132ffa9e0b5c0",
+     "pt_depois": "680132ffa9e0b5c0",
+     "links": 18
+    },
+    {
+     "o": 8972,
+     "r": "A",
+     "nota": "גִּבֵּחַ com bet confere",
+     "escaner": {
+      "pagina": 901,
+      "leitura": "Lv 13:40 (distinct fr. גִּבֵּחַ v 41), com ב",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "45f3c0e584035cd5",
+     "pt_antes": "5b07e143523d2ea2",
+     "pt_depois": "5b07e143523d2ea2",
+     "links": 3
+    },
+    {
+     "o": 8983,
+     "r": "A",
+     "nota": "Zc 2:2.4.4.4 confere; destino 2:4 serve",
+     "escaner": {
+      "pagina": 901,
+      "leitura": "so of nations Zc 2:2.4.4.4",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "22743663c3746bdf",
+     "pt_antes": "f81d1e8914723c36",
+     "pt_depois": "f81d1e8914723c36",
+     "links": 80
+    },
+    {
+     "o": 9008,
+     "r": "A",
+     "nota": "glosa do árabe confere",
+     "escaner": {
+      "pagina": 903,
+      "leitura": "cf. Ar. قَشْوَةٌ basket of palm-leaves; Eth. ቀሡት urn, jar; nenhum algarismo 2",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d58cec2b8499d719",
+     "pt_antes": "139cd1ec3428d099",
+     "pt_depois": "139cd1ec3428d099",
+     "links": 0
+    },
+    {
+     "o": 9024,
+     "r": "A",
+     "nota": "עַזָּה e 2 S 3:39 conferem",
+     "escaner": {
+      "pagina": 904,
+      "leitura": "Ct 8:6 (|| עַזָּה; cf. Gn 49:9), com ז; of lord Is 19:4, cf. 2 S 3:39",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ed96d64d4ecfd5e8",
+     "pt_antes": "d414b400f0eecd7b",
+     "pt_depois": "d414b400f0eecd7b",
+     "links": 46
+    },
+    {
+     "o": 9080,
+     "r": "A",
+     "nota": "sigla 𝔊 confere",
+     "escaner": {
+      "pagina": 912,
+      "leitura": "from your heads, 𝔊 𝔖 𝔙 Gie Buhl Co^{Hpt}",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ffe56e97a96f5fc4",
+     "pt_antes": "1cfda60cba94e212",
+     "pt_depois": "1cfda60cba94e212",
+     "links": 10
+    },
+    {
+     "o": 9102,
+     "r": "A",
+     "nota": "sigla 𝔊 confere",
+     "escaner": {
+      "pagina": 914,
+      "leitura": "וַיִּרְבְּדוּ לְשָׁאוּל 1 S 9:25 𝔊 Th We Dr al.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "854a57ae17cc9908",
+     "pt_antes": "159d5e7e2798f469",
+     "pt_depois": "159d5e7e2798f469",
+     "links": 2
+    },
+    {
+     "o": 9154,
+     "r": "A",
+     "nota": "וַתֵּרָֽגְנוּ confere",
+     "escaner": {
+      "pagina": 920,
+      "leitura": "so 2 mpl. וַתֵּרָֽגְנוּ Dt 1:27, com ת",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "140db8fc4ce25e79",
+     "pt_antes": "2fb6539af7cd3329",
+     "pt_depois": "2fb6539af7cd3329",
+     "links": 7
+    },
+    {
+     "o": 9156,
+     "r": "A",
+     "nota": "cinco formas corrigidas conferem",
+     "escaner": {
+      "pagina": 921,
+      "leitura": "חיים ברצונו; ר׳ אֶחָד; (c) כְּר׳ Nu 16:21 = 17:10 וַאֲכַלֶּה אֹתָם כְּרָ֑גַע; (d) כְּמוֹ ר׳; (g) וְחָֽרְדוּ ל׳; 𝔗 רינעא com נ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e206d6cb5a505289",
+     "pt_antes": "4d10ceb8245ac328",
+     "pt_depois": "4d10ceb8245ac328",
+     "links": 26
+    },
+    {
+     "o": 9177,
+     "r": "A",
+     "nota": "siglas 𝔙 𝔓 conferem",
+     "escaner": {
+      "pagina": 923,
+      "leitura": "Is 14:6, but 𝔙 𝔓 מְרַדֵּף (Dat.); a segunda sigla tem haste descendente, P gótico",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ab5ea3531e29932a",
+     "pt_antes": "80836bbe1d7d8c19",
+     "pt_depois": "80836bbe1d7d8c19",
+     "links": 1
+    },
+    {
+     "o": 9194,
+     "r": "A",
+     "nota": "trecho reposto completo; formas e citações conferem",
+     "escaner": {
+      "pagina": 924,
+      "leitura": "texto igual ao reposto, de restlessness, straying (?) até רָדִים (מ dittogr.)); em וַעֲנִיִים não se vê daguesh",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ab981ddd831555b9",
+     "pt_antes": "053a56b8d8be498e",
+     "pt_depois": "053a56b8d8be498e",
+     "links": 0
+    },
+    {
+     "o": 9225,
+     "r": "A",
+     "nota": "רַבִּים, מְצָדוֹת e לַמּ׳ conferem",
+     "escaner": {
+      "pagina": 928,
+      "leitura": "בַּמְּרוֹמִים רַבִּים Ec 10:6; 33:16 (|| מְצָדוֹת סְלָעִים); na p. 929, לַמּ׳ towards heaven",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c87962a3d8e78095",
+     "pt_antes": "2a0e87501e76ceeb",
+     "pt_depois": "2a0e87501e76ceeb",
+     "links": 63
+    },
+    {
+     "o": 9226,
+     "r": "A",
+     "nota": "+ 4 vezes, formas e ordem da conjetura conferem",
+     "escaner": {
+      "pagina": 929,
+      "leitura": "לָקַח Ex 25:2.2 + 4 t., הִקְרִיב; ת׳ הַקֹּדֶשׁ; ת׳ הָאָרֶץ; prop. שׂ׳ (הָרֵי) מָוֶת, ה׳ as gloss",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4fb93ac12be57735",
+     "pt_antes": "03b9bacaebb39710",
+     "pt_depois": "03b9bacaebb39710",
+     "links": 83
+    },
+    {
+     "o": 9234,
+     "r": "A",
+     "nota": "out-runners nas duas acepções confere",
+     "escaner": {
+      "pagina": 930,
+      "leitura": "(both of royal escort, out-runners); the runners (prop. out-runners, as royal escort, cf. vb.); עַל pers. sem ḥireq",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0b3776de457c63a8",
+     "pt_antes": "7ca9fa2f362e02a8",
+     "pt_depois": "7ca9fa2f362e02a8",
+     "links": 117
+    },
+    {
+     "o": 9238,
+     "r": "A",
+     "nota": "trecho reposto completo; formas, contagens e citações conferem",
+     "escaner": {
+      "pagina": 930,
+      "leitura": "texto igual ao reposto, de ]? so Thes) até Je 5:17 Mal 1:4 v. רשׁשׁ; o livro abrevia Pôʿl. antes de רושש",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ef33d7a6908c60e2",
+     "pt_antes": "7642009df9d97eea",
+     "pt_depois": "7642009df9d97eea",
+     "links": 0
+    },
+    {
+     "o": 9264,
+     "r": "A",
+     "nota": "glosa duas mós confere",
+     "escaner": {
+      "pagina": 932,
+      "leitura": "(hand-)mill (prob. = two mill-stones)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "01e40c2749560178",
+     "pt_antes": "72be44b9d6d13a75",
+     "pt_depois": "72be44b9d6d13a75",
+     "links": 6
+    },
+    {
+     "o": 9307,
+     "r": "A",
+     "nota": "conjetura de Hermann e Qr de 1 S 2:10 conferem",
+     "escaner": {
+      "pagina": 936,
+      "leitura": "Hermann^{SK, 1879, 516} וְעִמְּךָ מְרִיבִי הַכּ׳, com ḥireq sob o ע; Qr מְרִיבָיו",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8836ba978d2e3894",
+     "pt_antes": "6f8411cab8cc59c9",
+     "pt_depois": "6f8411cab8cc59c9",
+     "links": 93
+    },
+    {
+     "o": 9316,
+     "r": "A",
+     "nota": "Dr com uma só citação confere",
+     "escaner": {
+      "pagina": 937,
+      "leitura": "cf. Dr^{2 S 4, 4}, uma só citação; Inf. cstr. רוב Ju 21:23 Kt é do próprio livro, e o texto está em 21:22",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1ac5fef8743cb8d2",
+     "pt_antes": "1b66f68acf91e655",
+     "pt_depois": "1b66f68acf91e655",
+     "links": 19
+    }
+   ]
+  }
+ ]
+}

@@ -1029,7 +1029,7 @@ window.ScripturaBDBHpt.batch003={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00261-00280.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 21: Traz Ar. انوار = lights & flowers, com nun e sem vogais."
+      "printed_check_note": "BDB impresso, p. 21: Ar. انوار = lights & flowers, com um só ponto acima da segunda letra (nun)"
     },
     {
       "ordinal": 265,

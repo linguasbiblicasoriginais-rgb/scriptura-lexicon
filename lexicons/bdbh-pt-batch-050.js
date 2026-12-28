@@ -703,7 +703,7 @@ window.ScripturaBDBHpt.batch050={
       "translator": "T005",
       "translation_note": "fonte truncada: o artigo termina em \"n.[m.\"",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 541: † [מַלְמָד, מַלְמֵד] n.[m.] ox-goad;—cstr. מַלְמַד Ju 3:31.",
+      "printed_check_note": "BDB impresso, p. 541: O livro traz “n.[m.] ox-goad;—cstr. מַלְמַד Ju 3:31.”, e nada mais.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1307,7 +1307,7 @@ window.ScripturaBDBHpt.batch050={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunhos-04965-04980.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 544: 2 mpl. sf. תִּלְקְטֻהוּ Ex 16:26",
+      "printed_check_note": "BDB impresso, p. 544: O livro traz “2 mpl. sf. תִּלְקְטֻהוּ Ex 16:26”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1554,7 +1554,7 @@ window.ScripturaBDBHpt.batch050={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunhos-04982-04995.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 546: palato (חֵק); etíope ልሳን; מַרְפֵּה לָ׳ v 4"
+      "printed_check_note": "BDB impresso, p. 546: O livro traz “Eth. ልሳን” e “cleaving to the palate (חֵק)”."
     },
     {
       "ordinal": 4996,

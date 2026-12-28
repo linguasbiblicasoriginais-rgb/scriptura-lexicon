@@ -677,7 +677,7 @@ window.ScripturaBDBHpt.batch079={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07841-07860-rascunhos-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 808: «(opp. כנס = כנשׁ)», com sâmeque; e Pu. Pt. מְפֻזָּר, com zayin",
+      "printed_check_note": "BDB impresso, p. 808: O livro traz “(opp. כנס = כנשׁ)” e “Pu. Pt. מְפֻזָּר Est 3:8”; na digitalização, sâmeque e mem final quase não se distinguem, mas nada desmente כנס.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -864,7 +864,7 @@ window.ScripturaBDBHpt.batch079={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07841-07860-rascunhos-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 809: o corpo traz «);* פ׳ abs. Ho 5:1»; Addenda, p. 1126 (809a): «cf. also Baldensperger PEF 1905, 38 (paḥ used now of a trap with a net)»",
+      "printed_check_note": "BDB impresso, p. 1126: A p. 1126 (809a) traz “cf. also Baldensperger PEF 1905, 38 (paḥ used now of a trap with a net)”; na p. 809, “);* פ׳ abs. Ho 5:1”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1047,7 +1047,7 @@ window.ScripturaBDBHpt.batch079={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07861-07880-rascunhos-revisados.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 809: o corpo termina em «(insultingly).*»; Addenda, p. 1126 (809b): «פָּטַר Hiph.: cf. in Syr. PS 3098» (terceiro algarismo borrado, lido 9)"
+      "printed_check_note": "BDB impresso, p. 1126: A p. 1126 (809b) traz “פָּטַר Hiph.: cf. in Syr. PS 3098”; a terceira cifra está borrada, compatível com 9."
     },
     {
       "ordinal": 7864,

@@ -1113,7 +1113,7 @@ window.ScripturaBDBHpt.batch036={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03561-03580.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 365: traz o lema entre colchetes, [חָשֹׁךְ], sem nenhum parêntese",
+      "printed_check_note": "BDB impresso, p. 365: traz [חָשֹׁךְ] adj. obscure, low, sem parêntese vazio",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -516,7 +516,7 @@ window.ScripturaBDBHpt.batch009={
       "source_blob_sha": "19ae5e1ae8cf4975f2d5c507bd2ce504a99293b1",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-22-ordinais-00829-00833.md",
       "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 72: a forma tem מֶאֱ, uma letra estreita e danificada, um vão e וֹז; a letra danificada não se identifica com segurança.",
+      "printed_check_note": "BDB impresso, p. 72: expl. as = מֶאֱ, uma letra estreita em forma de vav, um vão e וֹז; não se decide se é vav ou resto de outra letra",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

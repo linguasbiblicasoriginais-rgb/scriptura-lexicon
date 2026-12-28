@@ -1,5 +1,5 @@
 """BDB-H/PT: condução das rodadas de revisão (L) e auditoria separada (A).
-Uso: python3 -I scripts/bdbh-pt/rodada.py gravar <pasta> <NOME> [...]        aplica <pasta>/r/NOME.json (L revisão, A auditoria, I impresso)
+Uso: python3 -I scripts/bdbh-pt/rodada.py gravar <pasta> <NOME> [...]        aplica <pasta>/r/NOME.json (L revisão, A auditoria, I impresso, K segunda leitura)
      python3 -I scripts/bdbh-pt/rodada.py preparar <pasta> <n>               gera os n próximos pacotes L e todos os A pendentes
      python3 -I scripts/bdbh-pt/rodada.py estado <pasta>                     atualiza os indicadores do progresso
 <pasta> contém dados.json (extrair.js); a rodada usa a subpasta r/."""
@@ -18,14 +18,14 @@ def fases():
 def situacao():
     rev, aud = {}, {}
     for nome, f in fases():
-        if f['fase'] == 'impresso' or nome[0] == 'S': continue  # S: só remissões a homônimos
+        if f['fase'] in ('impresso', 'segunda-leitura') or nome[0] == 'S': continue  # S: só remissões a homônimos
         for x in f['artigos']: (aud if f['fase'] == 'auditoria' else rev).setdefault(x['o'], []).append(x['r'])
     return rev, aud
 if cmd == 'gravar':
     for nome in resto:
         p = os.path.join(FICHAS, nome + '.json')
         if os.path.exists(p): print(nome, 'já gravado'); continue
-        fase, papel = {'A': ('auditoria', 'auditor-'), 'I': ('impresso', 'conferente-'), 'S': ('remissao', 'revisor-')}.get(nome[0], ('revisao', 'revisor-'))
+        fase, papel = {'A': ('auditoria', 'auditor-'), 'I': ('impresso', 'conferente-'), 'K': ('segunda-leitura', 'auditor-'), 'S': ('remissao', 'revisor-')}.get(nome[0], ('revisao', 'revisor-'))
         s = rodar('aplicar.py', pasta, os.path.join(R, nome + '.json'), '--gravar', p, '--fase', fase, '--agente', papel + nome)
         print(nome, (s.stdout + s.stderr).strip()[-300:])
 elif cmd == 'preparar':

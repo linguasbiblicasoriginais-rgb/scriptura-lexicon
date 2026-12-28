@@ -55,7 +55,7 @@ window.ScripturaBDBHpt.batch096={
       "translator": "T021",
       "translation_note": "\"slay, refuse\" como sentido do siríaco é suspeito (talvez \"clay, refuse\", barro, refugo); traduzido conforme a fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 952: o livro traz ܪ̈ܶܦܬܶܐ slag, refuse, com os dois pontos do plural sobre o rish",
+      "printed_check_note": "BDB impresso, p. 952: O livro traz slag, refuse; há dois pontos (seyame) sobre o rish; as vogais siríacas são pequenas demais para distinguir com segurança.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -126,7 +126,7 @@ window.ScripturaBDBApt.batch008={
       "translation_note": "הֶזְוֵי na fonte digital parece erro por חֶזְוֵי; grafia conservada.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1112: siríaco ܪܺܝܫ igual; o livro traz חֶזְוֵי רֵאשָׁךְ com ḥet e K com sobrescrito §§ 53, Anm. b); 63 seguido de Gu Hpt ad loc."
+      "printed_check_note": "BDB impresso, p. 1112: O livro traz חֶזְוֵי רֵאשָׁךְ com het e K com sobrescrito §§ 53, Anm. b); 63, seguido de Gu Hpt ad loc."
     },
     {
       "ordinal": 708,
@@ -782,7 +782,7 @@ window.ScripturaBDBApt.batch008={
       "translator": "T007",
       "translation_note": "Siríaco ܣܐ na fonte digital parece incompleto; o rótulo do link ‹1› (שׂנא) parece erro por שׂגא.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1113: \"𝔗 ס׳, Syr. ܣ׳; v. BH שׂגא\": semkath seguido do sinal de abreviação, sem alaph; a remissão hebraica tem gimel.",
+      "printed_check_note": "BDB impresso, p. 1113: O livro traz Syr. ܣ׳, semkath com sinal de abreviação, sem alaph.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -944,7 +944,7 @@ window.ScripturaBDBApt.batch008={
       "translator": "T007",
       "translation_note": "Siríaco ܣܐ na fonte digital parece incompleto; grafia conservada.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1114: \"𝔗 ס׳, Syr. ܣ׳; v. BH I. שׂער\": semkath seguido do sinal de abreviação, sem alaph; a forma com sufixo está impressa שַׁעְרֵהּ, com shin.",
+      "printed_check_note": "BDB impresso, p. 1114: O livro traz Syr. ܣ׳, semkath com sinal de abreviação, sem alaph; שַׁעְרֵהּ com shin confere.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1123,7 +1123,7 @@ window.ScripturaBDBApt.batch008={
       "translation_note": "\"Hithp.\" na fonte, sem distinguir o tronco; a forma citada (מִשְׁתַּבְּשִׁין) é Hitpaal.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1114: siríaco ܫܰܒܶܫ flatter, allure e árabe شَوَّشَ confuse iguais; assírio šabâšu (šabasu), turn about"
+      "printed_check_note": "BDB impresso, p. 1114: O livro traz šabâšu (šabasu), turn about; ܫܰܒܶܫ e شَوَّشَ conferem; no mandeu שבש há um sinal de duplicação sobre o bet."
     },
     {
       "ordinal": 765,
@@ -1406,7 +1406,7 @@ window.ScripturaBDBApt.batch008={
       "translator": "T008",
       "translation_note": "Fonte possivelmente truncada: termina em \"Pf. pass. Be-Ry\", sem pontuação final.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1115: O artigo termina em \"(so 𝔊 𝔙); > Pf. pass. Be-Ry.\", com ponto final; nada falta.",
+      "printed_check_note": "BDB impresso, p. 1115: O artigo termina em > Pf. pass. Be-Ry., com ponto final; cristão-palestinense ܫܝܨܝ confere.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

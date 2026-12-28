@@ -1315,7 +1315,7 @@ window.ScripturaBDBHpt.batch034={
       "source_blob_sha": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03381-03400.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 346: etiópico ሐጹር: enclosure",
+      "printed_check_note": "BDB impresso, p. 346: Traz “ሐጸረ: surround, enclose by wall, etc.; ሐጹር: enclosure”, com ር final.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1333,7 +1333,7 @@ window.ScripturaBDBHpt.batch034={
       "source_blob_sha": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03381-03400.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 346: sf. חֲצֵרֹתָיו ψ 100:4; na acepção 3b (p. 347): 2 Ch 23:5 Ne 8:1.6 13:7",
+      "printed_check_note": "BDB impresso, p. 346: Traz חֲצֵרֹתָיו ψ 100:4, com tav; na p. 347, 3 b, “2 Ch 23:5 Ne 8:1.6 13:7”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

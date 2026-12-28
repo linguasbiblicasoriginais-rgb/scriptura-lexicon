@@ -56,7 +56,7 @@ window.ScripturaBDBApt.batch007={
       "translator": "T006",
       "translation_note": "O lema da fonte digital, ענן, parece erro por ענז: as remissões e o verbete seguinte tratam de עֵז. Mantido como na fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1107: “ענז (√ of following; v. BH ענז, עֵז)”: záin final no lema",
+      "printed_check_note": "BDB impresso, p. 1107: O lema impresso é ענז, com záin final, seguido de v. BH ענז, עֵז.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -94,7 +94,7 @@ window.ScripturaBDBApt.batch007={
       "translator": "T006",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1107: “n.[m.] cloud (v. BH I. ענן);—pl. cstr. עֲנָנֵי שְׁמַיָּא Dn 7:13”",
+      "printed_check_note": "BDB impresso, p. 1107: O livro traz n.[m.] cloud (v. BH I. ענן);—pl. cstr. עֲנָנֵי שְׁמַיָּא Dn 7:13; o trecho reposto está completo.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -497,7 +497,7 @@ window.ScripturaBDBApt.batch007={
       "translator": "T006",
       "translation_note": "A fonte digital traz o plural פַּתֲוָתָא, com tav, em lugar provável de פַּחֲוָתָא; grafia da fonte mantida.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1108: “pl. emph. פַּחֲוָתָא Dn 3:2.3.27 6:8”: het com hatef-patah",
+      "printed_check_note": "BDB impresso, p. 1108: O livro traz פַּחֲוָתָא, com het e hatef-patah.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -517,7 +517,7 @@ window.ScripturaBDBApt.batch007={
       "translator": "T006",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1108: O livro traz siríaco ܦܰܚܳܪܳܐ e assírio paḫ(ḫ)âru."
+      "printed_check_note": "BDB impresso, p. 1108: O livro traz paḫ(ḫ)âru, dividido entre linhas, e siríaco ܦܰܚܳܪܳܐ."
     },
     {
       "ordinal": 630,
@@ -586,9 +586,9 @@ window.ScripturaBDBApt.batch007={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T006",
       "translation_note": "A fonte digital traz פְּלֻנָּֽתִהוֹן, com nun, em lugar evidente de guímel (פְּלֻגָּֽתְהוֹן); grafia da fonte mantida.",
-      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1108: a letra antes do tav tem daguesh e base reta, mais parecida com nun, mas o escâner não permite excluir guímel; sob o tav há dois pontos (shevá)",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1108: O livro traz פְּלֻנָּֽתְהוֹן: shevá completo sob o tav e, antes dele, letra de base reta e contínua, isto é nun, diferente do guímel do lema e do de הַרְגִּ֫שׁוּ (p. 1112); lapso do próprio livro por פְּלֻגָּֽתְהוֹן, conservado.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 634,
@@ -870,7 +870,7 @@ window.ScripturaBDBApt.batch007={
       "translator": "T006",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1109: O livro traz siríaco ܦܫܰܪ, árabe فسّر (empréstimo) e o lema entre colchetes, [פְּשַׁר]."
+      "printed_check_note": "BDB impresso, p. 1109: O lema está entre colchetes, [פְּשַׁר]; ܦܫܰܪ e فسّر conferem."
     },
     {
       "ordinal": 650,
@@ -1258,7 +1258,7 @@ window.ScripturaBDBApt.batch007={
       "translation_note": "\"c. בֹּל\" na fonte digital é erro evidente por כֹּל; grafia conservada.",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1110: O livro traz ܩܒܽܘܠ, ܩܽܘܒܠܴܐ \"aspect\", ܡܶܢ ܩܒܽܘܠ \"in front\", ܠܽܘܩܒܰܠ e com sufixo ܠܩܽܘܒܠܶܗ; na acepção 2, \"c. כֹּל\"."
+      "printed_check_note": "BDB impresso, p. 1110: Na acepção 2 o livro traz c. כֹּל, com kaf; as formas siríacas conferem, e em Dn 3:22 o próprio livro imprime דִּנָה com hiriq."
     },
     {
       "ordinal": 672,

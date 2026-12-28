@@ -180,7 +180,7 @@ window.ScripturaBDBHpt.batch012={
       "source_blob_sha": "d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01111-01120.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 103: see also Stu. Ju 1:4; 17th (mile-)stone fr. Neapolis; a tiragem consultada não traz 'error in Ju 1:4, 5 (v. GFM)' nem a nota de Nestle",
+      "printed_check_note": "BDB impresso, p. 103: see also Stu. Ju 1:4; 17th (mile-)stone fr. Neapolis; o acréscimo 'error in Ju 1:4, 5 (v. GFM)' não está nesta página",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

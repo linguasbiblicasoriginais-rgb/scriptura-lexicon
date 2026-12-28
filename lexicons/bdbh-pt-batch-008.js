@@ -196,7 +196,7 @@ window.ScripturaBDBHpt.batch008={
       "source_blob_sha": "39d09d21a0e6212b9c058b6b2192bc0150eddda3",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00701-00712.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 64: o aramaico bíblico é אֱסָר, com samekh.",
+      "printed_check_note": "BDB impresso, p. 64: cf. BAram. אֱסָר, com hatef-segol e samekh",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -230,7 +230,7 @@ window.ScripturaBDBHpt.batch008={
       "source_blob_sha": "39d09d21a0e6212b9c058b6b2192bc0150eddda3",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-21-ordinais-00713-00719.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 64: construto מוֹסַר em Jó 12.18, em lugar de מוּסַר; etíope ማእሰር.",
+      "printed_check_note": "BDB impresso, p. 64: Eth. ማእሰር፡; cstr. מוֹסַר Jb 12:18 (so Di Hoffm al. for מוּסַר)",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -826,7 +826,7 @@ window.ScripturaBDBHpt.batch008={
       "source_blob_sha": "39d09d21a0e6212b9c058b6b2192bc0150eddda3",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-21-ordinais-00745-00751.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 67: a forma de Gn 43.31 é וַיִּתְאַפַּק, com patah no vav.",
+      "printed_check_note": "BDB impresso, p. 67: Impf. וַיִּתְאַפַּק Gn 43:31, com patah sob o vav",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -860,7 +860,7 @@ window.ScripturaBDBHpt.batch008={
       "source_blob_sha": "39d09d21a0e6212b9c058b6b2192bc0150eddda3",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-21-ordinais-00752-00760.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 68: a forma de Js 13.4 é אֲפֵ֑קָה, com pê.",
+      "printed_check_note": "BDB impresso, p. 68: mod. Afqa Jos 13:4 אֲפֵ֑קָה v. Di., com pê",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -926,7 +926,7 @@ window.ScripturaBDBHpt.batch008={
       "source_blob_sha": "39d09d21a0e6212b9c058b6b2192bc0150eddda3",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-21-ordinais-00752-00760.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 68: depois do sinal de raiz vêm, da esquerda para a direita, (غ), ע e פּ׳, isto é, a raiz abreviada ע(غ)פ׳.",
+      "printed_check_note": "BDB impresso, p. 68: da esquerda para a direita, na página: √, (غ), ע, פּ׳ (o sinal de abreviação à esquerda do pê); as letras são as do texto. A ordem de leitura ע–פ é interpretação da raiz, não algo que a disposição tipográfica decida",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -976,7 +976,7 @@ window.ScripturaBDBHpt.batch008={
       "source_blob_sha": "39d09d21a0e6212b9c058b6b2192bc0150eddda3",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-21-ordinais-00752-00760.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1120: os Addenda (nota à p. 68a) trazem duas formas siríacas distintas: ܦܽܘܪܝܳܐ e, entre parênteses, ܦܘܪܝܘܢ sem vogais.",
+      "printed_check_note": "BDB impresso, p. 1120: Syr. ܦܽܘܪܝܳܐ (and ܦܘܪܝܘܢ) PS 3073",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1057,9 +1057,9 @@ window.ScripturaBDBHpt.batch008={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "39d09d21a0e6212b9c058b6b2192bc0150eddda3",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-21-ordinais-00761-00766.md",
-      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 68: a palavra árabe tem kasra sob o alef e damma sobre o fa, como na fonte digital; o sinal sobre o ta está borrado.",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 68: Ar. إِفُتٌ: kasra sob o alef, damma sobre o fa e, sobre o ta, sinal borrado com a mesma silhueta do tanwin de damma de إِثْرٌ (p. 81) e بَبَّةٌ (p. 93)",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 766,
@@ -1445,7 +1445,7 @@ window.ScripturaBDBHpt.batch008={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-22-ordinais-00783-00800.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 70: \"Qal Pt. Ju 9:25 (c. ל), 2 Ch 20:22 (c. עַל).\" segue o Piel, como no texto; o \"?\" precede \"Hiph.\" e marca o Hifil como duvidoso."
+      "printed_check_note": "BDB impresso, p. 70: Qal Pt. Ju 9:25 (c. ל), 2 Ch 20:22 (c. עַל). ?Hiph. Impf."
     },
     {
       "ordinal": 790,

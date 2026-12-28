@@ -1224,7 +1224,7 @@ window.ScripturaBDBHpt.batch063={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunho-retencao-06274.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 642: O livro traz \"Niph. Pf. 3 pl. נִטָּ֑עוּ Is 40:24\"."
+      "printed_check_note": "BDB impresso, p. 642: Lê-se “Niph. Pf. 3 pl. נִטָּ֑עוּ Is 40^24”."
     },
     {
       "ordinal": 6275,
@@ -1438,7 +1438,7 @@ window.ScripturaBDBHpt.batch063={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06281-06300.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 643: O livro traz \"2 ms. נָטַשְׁתָּ 1 S 17:28, נָטַשְׁתָּה Is 2:6\"."
+      "printed_check_note": "BDB impresso, p. 643: Lê-se “2 ms. נָטַשְׁתָּ 1 S 17^28, נָטַשְׁתָּה Is 2^6”."
     },
     {
       "ordinal": 6288,

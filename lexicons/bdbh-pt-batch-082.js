@@ -136,7 +136,7 @@ window.ScripturaBDBHpt.batch082={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-14-08108-08111-rascunhos.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 830: 𝔗 פְּרַק esp. redeem, rescue; tear away yoke from off neck Gn 27:40 (J)"
+      "printed_check_note": "BDB impresso, p. 830: O livro traz “𝔗 פְּרַק esp. redeem, rescue”, “neck Gn 27:40 (J)” e “אֶת־נִזְמֵי הַזָּהָב”."
     },
     {
       "ordinal": 8109,
@@ -337,7 +337,7 @@ window.ScripturaBDBHpt.batch082={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08118-08120-admissao-sublote-01.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 831: read פֹּרֵשׂ, פָּרַשׂ, or פָרֹשׂ (pontos de holem e de sin sobre a última letra)",
+      "printed_check_note": "BDB impresso, p. 831: O livro traz “read פֹּרֵשׂ, פָּרַשׂ, or פָרֹשׂ)”, com holem e ponto de sin distintos na última forma.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -600,7 +600,7 @@ window.ScripturaBDBHpt.batch082={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08130-08140-admissao-sublote-02.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 832: פַּרְתְּמִים n.m.pl. nobles",
+      "printed_check_note": "BDB impresso, p. 832: O livro traz “פַּרְתְּמִים n.m.pl. nobles (loan-word from OPers.”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1102,7 +1102,7 @@ window.ScripturaBDBHpt.batch082={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08166-rascunho.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 835: window, חַלּוֹן, 2 K 13:17.17, אֲרֻבּוֹת הַשָּׁמַיִם (by י׳ sending rain) Gn 8:6 (J), Mal 3:10; e דַּלְתֵי שָׁמַיִם ψ 78:23",
+      "printed_check_note": "BDB impresso, p. 835: O livro traz “דַּלְתֵי שָׁמַיִם ψ 78:23 (of י׳, sending rain)” e “אֲרֻבּוֹת הַשָּׁמַיִם (by י׳ sending rain) Gn 8:6 (J), Mal 3:10”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1532,7 +1532,7 @@ window.ScripturaBDBHpt.batch082={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-15-08192-rascunho.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 837: a última forma é פּוֹ׳ (abreviada, com sinal de abreviação) 41:8.",
+      "printed_check_note": "BDB impresso, p. 837: O livro traz “Pt. act. פֹּתֵר 40:8 41:15, פּוֹ׳ 41:8.”, com sinal de abreviação.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

@@ -38,7 +38,7 @@ window.ScripturaBDBHpt.batch092={
       "translator": "T014",
       "translation_note": "a fonte classifica וַיִּרְבְּדוּ como 3 ms., embora a forma seja plural",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 914: O livro traz \"1 S 9:25 𝔊 Th We Dr al.\".",
+      "printed_check_note": "BDB impresso, p. 914: וַיִּרְבְּדוּ לְשָׁאוּל 1 S 9:25 𝔊 Th We Dr al.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -936,7 +936,7 @@ window.ScripturaBDBHpt.batch092={
       "translator": "T016",
       "translation_note": "a forma dada como 2.ª pessoa plural de Dt 1.27 aparece na fonte com וַיֵ (esperava-se וַתֵּ); mantida",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 920: O livro traz \"so 2 mpl. וַתֵּרָֽגְנוּ Dt 1:27\".",
+      "printed_check_note": "BDB impresso, p. 920: so 2 mpl. וַתֵּרָֽגְנוּ Dt 1:27, com ת",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -973,7 +973,7 @@ window.ScripturaBDBHpt.batch092={
       "translator": "T016",
       "translation_note": "a fonte traz רינעא por ריגעא, היים por חיים, אֶהָד por אֶחָד e וְהָֽרְדוּ por וְחָֽרְדוּ; mantidos",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 921: O livro traz 𝔗 רינעא (com nun), חיים, אֶחָד, (c) כְּר׳ e וַאֲכַלֶּה אֹתָם כְּרָגַע, (d) כְּמוֹ ר׳, (g) וְחָֽרְדוּ.",
+      "printed_check_note": "BDB impresso, p. 921: חיים ברצונו; ר׳ אֶחָד; (c) כְּר׳ Nu 16:21 = 17:10 וַאֲכַלֶּה אֹתָם כְּרָ֑גַע; (d) כְּמוֹ ר׳; (g) וְחָֽרְדוּ ל׳; 𝔗 רינעא com נ",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1339,7 +1339,7 @@ window.ScripturaBDBHpt.batch092={
       "translator": "T016",
       "translation_note": "a fonte repete a sigla 𝔙; a primeira é provavelmente outra versão; mantido",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 923: O livro traz \"but 𝔙 𝔓 מְרַדֵּף (Dat.)\": a segunda sigla é um P gótico.",
+      "printed_check_note": "BDB impresso, p. 923: Is 14:6, but 𝔙 𝔓 מְרַדֵּף (Dat.); a segunda sigla tem haste descendente, P gótico",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1634,7 +1634,7 @@ window.ScripturaBDBHpt.batch092={
       "translator": "T016",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 924: Verbete completo no alto da coluna esquerda, de \"restlessness, straying (?)\" até \"read perhaps pt. רָדִים (מ dittogr.))\".",
+      "printed_check_note": "BDB impresso, p. 924: texto igual ao reposto, de restlessness, straying (?) até רָדִים (מ dittogr.)); em וַעֲנִיִים não se vê daguesh",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

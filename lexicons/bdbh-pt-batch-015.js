@@ -360,7 +360,7 @@ window.ScripturaBDBHpt.batch015={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 132: O livro traz “n.[m.] fissure, breach, Am 6:11 בְּקִעִים, into which the small house is to be smitten (‖ רְסִיסִים); בְּקִיעֵי עִיר־דָּוִד Is 22:9.”",
+      "printed_check_note": "BDB impresso, p. 132: Lê-se “n.[m.] fissure, breach, Am 6:11 בְּקִעִים, into which the small house is to be smitten (‖ רְסִיסִים); בְּקִיעֵי עִיר־דָּוִד Is 22:9.”; o trecho reposto está completo.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -458,7 +458,7 @@ window.ScripturaBDBHpt.batch015={
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01424-01429.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1121: Os Corrigenda (132b) mandam ler: 'in lat. of Shiloh; N. border of Amorites, Nu 21:24 (v. Di), Ju 11:22; in its upper course it runs S. to N., hence (W.) border of Ammon, Dt 3:16 (cf. 2:37), Jos 12:2; mod. Wady Zerqa Bd Pal 181'; o corpo do livro (p. 132-133) trazia 'in latitude of Shechem; called (southern) boundary of Ammon'.",
+      "printed_check_note": "BDB impresso, p. 1121: in lat. of Shiloh; N. border of Amorites, Nu 21:24 (v. Di), Ju 11:22; in its upper course it runs S. to N., hence (W.) border of Ammon, Dt 3:16 (cf. 2:37), Jos 12:2; mod. Wady Zerqa Bd Pal 181",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -573,7 +573,7 @@ window.ScripturaBDBHpt.batch015={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01435-01439.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 135: Está impresso שׁמך antes de ψ 83:17."
+      "printed_check_note": "BDB impresso, p. 135: Lê-se שׁמך ψ 83:17; a haste longa da última letra é de kaf final."
     },
     {
       "ordinal": 1436,
@@ -1074,7 +1074,7 @@ window.ScripturaBDBHpt.batch015={
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01462-01469.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 138: O lema II está impresso בָּרִיחַ, com qamets.",
+      "printed_check_note": "BDB impresso, p. 138: O lema II traz qamets sob o bet: בָּרִיחַ, son of Shemaiah 1 Ch 3:22.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1236,7 +1236,7 @@ window.ScripturaBDBHpt.batch015={
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01470-01476.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 138: Estão impressos תְּבָרֲכַנִּי em Gn 27:19.31 e יְבָרֲכוּכָה em ψ 145:10, ambos com bet.",
+      "printed_check_note": "BDB impresso, p. 138: Lê-se תְּבָרֲכַנִּי Gn 27:19.31 e יְבָרֲכוּכָה ψ 145:10, ambas com bet.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1254,7 +1254,7 @@ window.ScripturaBDBHpt.batch015={
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01477-01487.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 139: O árabe está impresso رُكْبَةٌ, com bā'; o siríaco ܒܪܽܘܟ está como no texto atual.",
+      "printed_check_note": "BDB impresso, p. 139: O árabe tem um ponto abaixo (bā’) e sukun no kāf; no siríaco leem-se ܒ ܪ ܘ ܟ, com sinal vocálico acima do rish.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1612,7 +1612,7 @@ window.ScripturaBDBHpt.batch015={
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01488-01500.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 141: Está impresso תִּתְבָּרַר ψ 18:27, com bet.",
+      "printed_check_note": "BDB impresso, p. 141: Lê-se תִּתְבָּרַר ψ 18:27 = תִּתָּבָר 2 S 22:27, com bet.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

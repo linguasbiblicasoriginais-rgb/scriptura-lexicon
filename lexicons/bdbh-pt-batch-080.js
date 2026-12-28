@@ -411,7 +411,7 @@ window.ScripturaBDBHpt.batch080={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07921-07928-admissao.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 812: «si vera l.; 𝔊 Che מְפַלֵּט deliverer»",
+      "printed_check_note": "BDB impresso, p. 812: O livro traz “ψ 55:9 si vera l.; 𝔊 Che מְפַלֵּט deliverer”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1221,7 +1221,7 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 819: o livro traz [NH פָּסַע] Aram. פְּסַע step",
+      "printed_check_note": "BDB impresso, p. 819: O livro traz “cp. [NH פָּסַע] Aram. פְּסַע step, cf. [פָּשַׂע]”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

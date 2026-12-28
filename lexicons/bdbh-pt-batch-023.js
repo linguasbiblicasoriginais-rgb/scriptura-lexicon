@@ -148,7 +148,7 @@ window.ScripturaBDBHpt.batch023={
       "source_blob_sha": "08ec052a437640b6d5208bf0379b657961dc8be0",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02201-02222.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 201: O livro traz “abs. m. דּ׳ Ex 16:14 + 4 t.”.",
+      "printed_check_note": "BDB impresso, p. 201: Lê-se “abs. m. דּ׳ Ex 16:14 + 4 t.; דָּ֑ק Lv 13:30”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -470,7 +470,7 @@ window.ScripturaBDBHpt.batch023={
       "source_blob_sha": "08ec052a437640b6d5208bf0379b657961dc8be0",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02223-02243.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 202: O livro traz “Je 6:25 La 1:5 Ez 21:24.25”; traz também דַּרְכָּם (1 K 2:4) e, na p. 203, דֶּרֶךְ כְּרָמִים (Jb 24:18).",
+      "printed_check_note": "BDB impresso, p. 202: Lê-se דַּרְכָּם 1 K 2:4 e “Je 6:25 La 1:5 Ez 21:24.25”; na p. 203, לֹא־יִפְנֶה דֶּרֶךְ כְּרָמִים Jb 24:18, com kaf.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -506,7 +506,7 @@ window.ScripturaBDBHpt.batch023={
       "translator": "T001",
       "translation_note": "fonte truncada; \"prosthet.\" (protético) fica no original por integrar o lema em destaque",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 204: O livro traz o artigo inteiro, de “unit (appar. of weight, certainly) of value” até “cf. Ryle Ezr 2:69.)”. No siríaco leem-se as consoantes ܕܪܝܟܘܢܐ; há sinais vocálicos e um traço superior, pouco nítidos no escâner e não transcritos.",
+      "printed_check_note": "BDB impresso, p. 204: Li o artigo todo ampliado, de “unit (appar. of weight …” a “cf. Ryle Ezr 2:69.)”: texto, números, siglas e citações conferem com a tradução. Siríaco: consoantes ܕܪܝܟܘܢܐ; os sinais superiores não se distinguem com segurança.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -909,7 +909,7 @@ window.ScripturaBDBHpt.batch023={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02255-02266.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 209: O cabeçalho traz quatro formas, “הֲ, הַ, הַ·, הֶ”: a terceira tem um ponto depois do he, que indica dagesh na letra seguinte."
+      "printed_check_note": "BDB impresso, p. 209: Traz “הֲ, הַ, הַ·, הֶ”; o ponto à esquerda do terceiro he é nítido."
     },
     {
       "ordinal": 2257,

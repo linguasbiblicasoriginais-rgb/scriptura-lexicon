@@ -1137,7 +1137,7 @@ window.ScripturaBDBHpt.batch046={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04561-04580.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 488: 'Eth. ቍማል louse'",
+      "printed_check_note": "BDB impresso, p. 488: O livro traz “Eth. ቍማል louse”; a terceira letra é etíope.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1395,7 +1395,7 @@ window.ScripturaBDBHpt.batch046={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04581-04600-PARCIAL.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 490: Baer: nun com hatef-patah e rafe; Norzi: כִּֽנְרוֹת, com xevá e sem rafe",
+      "printed_check_note": "BDB impresso, p. 490: O livro traz “(so Baer; כִּֽנְרוֹת Norzi)”: meteg e xevá simples, sem traço de rafe.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

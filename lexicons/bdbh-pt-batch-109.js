@@ -1571,7 +1571,7 @@ window.ScripturaBDBHpt.batch109={
       "translator": "T040",
       "translation_note": "O \"5\" depois das formas etiópica e siríaca parece erro de digitalização (talvez por \"id.\"); mantido.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1071: Eth. ተምር: id., ተመርት: date-palm, Aram. תַּמְרָא, ܬܡܰܪܬܳܐ date-palm, NH תָּמָר date(-palm)",
+      "printed_check_note": "BDB impresso, p. 1071: Eth. ተምር: id., ተመርት: date-palm, Aram. תַּמְרָא e forma siríaca, date-palm, NH תָּמָר date(-palm); as vogais siríacas não se leem com nitidez",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

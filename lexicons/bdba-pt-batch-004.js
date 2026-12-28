@@ -124,7 +124,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T003",
       "translation_note": "A forma dada como etiópica (ܚܶܙܒܳܐ) está em escrita siríaca na fonte digital, provavelmente trocada; mantida.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1093: O livro traz siríaco ܚܶܙܒܳܐ \"jar\" (PS 1238), etíope ጻሕብ \"jar\" (Di 1265), plural cristão-palestinense ܚܨܒ̈ܢܐ com seyame e a remissão [חַסְפַּס].",
+      "printed_check_note": "BDB impresso, p. 1093: O livro traz ܚܨܒ̈ܢܐ com seyame, ܚܶܙܒܳܐ jar (PS 1238), ጻሕብ jar (Di 1265) e a remissão [חַסְפַּס], com samekh final.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -161,7 +161,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T003",
       "translation_note": "A forma siríaca ܚܳܫܰܚ não corresponde à raiz חצף (esperava-se ܚܨܦ); provável troca da fonte digital, mantida.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1093: O livro traz siríaco ܚܨܰܦ \"be audacious\".",
+      "printed_check_note": "BDB impresso, p. 1093: O livro traz ܚܨܰܦ be audacious, com vogal sobre o sade.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -266,7 +266,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T004",
       "translation_note": "a forma siríaca impressa coincide com a do verbete seguinte (substantivo) e não parece corresponder à glosa \"in need of\"; conservada como na fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1093: O livro traz siríaco ܚܳܫܰܚ \"in need of\".",
+      "printed_check_note": "BDB impresso, p. 1093: O livro traz ܚܳܫܰܚ in need of; a forma ܚܫܰܚܬܳܐ é do artigo seguinte.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -483,7 +483,7 @@ window.ScripturaBDBApt.batch004={
       "translation_note": "a fonte digital traz מִינָא, provável erro por טִינָא; e טִינָֹה, provável erro por טִינָה. Letras conservadas.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1094: “NH טִינָה, Syr. ܛܺܝܢܳܐ, Ar. طِينٌ; emph. חֲסַף טִינָא”; siríaco e árabe conferem nas letras, mas o sinal sobre o ܛ sai borrado"
+      "printed_check_note": "BDB impresso, p. 1094: O livro traz NH טִינָה, sem holem, e emph. חֲסַף טִינָא, com tet; ܛܺܝܢܳܐ confere, com o sinal do tet um pouco borrado."
     },
     {
       "ordinal": 328,
@@ -572,7 +572,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T004",
       "translation_note": "a forma siríaca da fonte digital (ܝܰܓܪܳܐ, \"montão\") pertence ao verbete יְגַר; erro da digitalização. Letras conservadas.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1094: O livro traz siríaco ܛܶܦܪܳܐ depois do targúmico טוּפְרָא.",
+      "printed_check_note": "BDB impresso, p. 1094: O livro traz ܛܶܦܪܳܐ depois de 𝔗 טוּפְרָא.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -679,7 +679,7 @@ window.ScripturaBDBApt.batch004={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
       "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1094: O gênero traz \"Dn 5, 5\", o que confirma a emenda; na acepção 2, lê-se \"7:2\" e o último algarismo está borrado (5 ou 8), sem leitura segura.",
+      "printed_check_note": "BDB impresso, p. 1094: O gênero traz Dn 5, 5, nítido; na acepção 2, em 'Dn 2:38 3:15.17 7:2?', o último algarismo é um borrão (3, 5 ou 8), também na ampliação máxima e comparado com outros números da página.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1410,7 +1410,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T004",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1096: “Syr. ܟܰܘܬܳܐ, cf. Schulth Lex. 91 (sub *ܟܘ), hence Ar. كُوَّة, كَوَّة id.”; as formas conferem, só faltava o asterisco"
+      "printed_check_note": "BDB impresso, p. 1096: O livro traz (sub *ܟܘ), com asterisco; ܟܰܘܬܳܐ, كُوَّة e كَوَّة conferem."
     },
     {
       "ordinal": 381,
@@ -1588,7 +1588,7 @@ window.ScripturaBDBApt.batch004={
       "translation_note": "a fonte digital traz בְנָוָתֵהּ, provável erro por כְנָוָתֵהּ; o rótulo do link 1 traz Ez 4:17, provável erro por Ed 4.17.",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1097: “Syr. ܟܢܳܬ; Chr-Pal. [ܟܢܐ, ܟܢܬ]”; “M § 74 c”; “Zim M. p. 66*”; “pl. sf. כְּנָוָתֵהּ”"
+      "printed_check_note": "BDB impresso, p. 1097: O livro traz כְּנָוָתֵהּ Ezr 5:6, M § 74 c e Zim M. p. 66*, com asterisco."
     },
     {
       "ordinal": 391,
@@ -1692,7 +1692,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T004",
       "translation_note": "a forma siríaca ܟܪܳܐ parece deslocada na digitalização (pertenceria ao verbete seguinte, כְּרָא); conservada.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1097: O livro traz siríaco ܟܦܰܬ \"form knots\" e ܟܦܶܬ \"twist into a knot\"; no Pael, לְכַפָּתָה e מְכַפְּתִין.",
+      "printed_check_note": "BDB impresso, p. 1097: O livro traz ܟܦܰܬ form knots, ܟܦܶܬ twist into a knot, לְכַפָּתָה e מְכַפְּתִין, ambas com daguexe no פ; o shevá da segunda sai fundido num só traço.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1712,7 +1712,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T004",
       "translation_note": "as formas siríacas estão deslocadas de uma posição na digitalização: \"ser curto\" caberia a ܟܪܳܐ (impresso em כְּפַת), \"afligiu-me\" a ܟܶܪܝܰܬ ܠܝ, \"dor, pesar\" a ܟܰܪܝܽܘܬܳܐ, \"estar doente\" a ܟܪܰܗ. Mantida a ordem da fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1097: O livro traz ܟܪܳܐ \"be short, abridged\", ܟܶܪܝܰܬ ܠܝ \"it grieved me\", ܟܰܪܝܽܘܬܳܐ \"pain, grief\" e ܟܪܰܗ (der. spec.) \"be ill\".",
+      "printed_check_note": "BDB impresso, p. 1097: O livro traz ܟܪܳܐ be short, ܟܶܪܝܰܬ ܠܝ it grieved me, ܟܰܪܝܽܘܬܳܐ pain, grief e ܟܪܰܗ be ill.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1732,7 +1732,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T004",
       "translation_note": "a forma siríaca ܟܳܪܘܿܙ está deslocada na digitalização (caberia ܟܰܪܒܳܠܬܳܐ, impresso em כְּרָא); כדבל é provável erro por כרבל. Letras conservadas.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1097: O livro traz siríaco ܟܰܪܒܳܠܬܳܐ, \"BH [כרבל]\" e \"Andr M 67*\".",
+      "printed_check_note": "BDB impresso, p. 1097: O livro traz ܟܰܪܒܳܠܬܳܐ, BH [כרבל] e Andr M 67*, com asterisco.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1751,7 +1751,7 @@ window.ScripturaBDBApt.batch004={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T004",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1097: O livro traz siríaco ܟܳܪܘܿܙ (com zeqafa e ponto sobre o waw), cristão-palestinense [ܟܪܘܙ] e \"Bev Dn 5, 29 M § 88\".",
+      "printed_check_note": "BDB impresso, p. 1097: O livro traz ܟܳܪܘܿܙ, com ponto sobre o waw, Chr-Pal. [ܟܪܘܙ] e Bev Dn 5, 29 M § 88.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1771,7 +1771,7 @@ window.ScripturaBDBApt.batch004={
       "translator": "T004",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1097: “Syr. ܟܪܙ Af. Ethpe.”, sem vogais; “M 67*”"
+      "printed_check_note": "BDB impresso, p. 1097: O livro traz M 67* com asterisco e siríaco ܟܪܙ sem vogais, seguido de Af. Ethpe."
     }
   ]
 };

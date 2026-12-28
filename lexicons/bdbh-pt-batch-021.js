@@ -804,7 +804,7 @@ window.ScripturaBDBHpt.batch021={
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02043-02065.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 187: Acepção 1: “שְׁבָא וּד׳; also Je 25:23; south-Arabian tribe … cf. Di Gn 10:7”; 2: “Gn 25:3.3 … = 1 Ch 1:32; Je 49:8 יֹשְׁבֵי ד׳”; os Addenda (p. 1122) transferem Je 25:23 para 2.",
+      "printed_check_note": "BDB impresso, p. 187: Na p. 187: “also Je 25:23;* south-Arabian tribe”, “cf. Di Gn 10:7”, “Gn 25:3.3 … = 1 Ch 1:32; Je 49:8 יֹשְׁבֵי ד׳”; na p. 1122: “187a. דְּדָן 1: Je 25:23, transfer to 2.”",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1496,7 +1496,7 @@ window.ScripturaBDBHpt.batch021={
       "source_blob_sha": "cd015bfa58790e01434ab4192285ae1953ecd24d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02066-02100.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 189: O livro traz “circle וְחָנִיתִי כַּדּוּר עליך Is 29:3 (> 𝔊 Brd כְּדָוִד)”; a frase de Du e Marti vem dos Addenda (p. 1122), com כַּדּוּר (ou כִּדּוֹר) = כִּידוֹר.",
+      "printed_check_note": "BDB impresso, p. 189: Na p. 189: “circle וְחָנִיתִי כַּדּוּר עליך Is 29:3 (> 𝔊 Brd כְּדָוִד)”; na p. 1122: “Du Is 29:3 thinks noun here also is כַּדּוּר (or כִּדּוֹר)=כִּידוֹר onset of combatants; Marti כְּדָוִד as 𝔊 Lo Brd al.”",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

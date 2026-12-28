@@ -101,7 +101,7 @@ window.ScripturaBDBHpt.batch044={
       "translator": "T001",
       "translation_note": "algarismo solto parece ocupar o lugar de glosa perdida na digitalização; conservado como está",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 450: traz “Ar. وَتَنَ be perpetual, never-failing, esp. of water”",
+      "printed_check_note": "BDB impresso, p. 450: traz وَتَنَ be perpetual, never-failing, esp. of water",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -121,7 +121,7 @@ window.ScripturaBDBHpt.batch044={
       "translator": "T002",
       "translation_note": "A fonte digital traz \"3\" por \"perennial/ever-flowing\" no início da acepção 1 e em \"an 3 wādy\"; traduzido \"perene\". Os links ‹12› e ‹13› (Je 5 / 15) correspondem a uma só citação, Jr 5.15. Parêntese \"(na forma\" não se fecha na fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 450: acepção 1: 'ever-flowing (opp. אַכְזָב)', 'an ever-flowing wādy'; 'compar. and superl.);—'; 'Je 5:15'",
+      "printed_check_note": "BDB impresso, p. 450: traz compar. and superl.);— 1. ever-flowing (opp. אַכְזָב), an ever-flowing wādy, e a citação única Je 5:15",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -507,7 +507,7 @@ window.ScripturaBDBHpt.batch044={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04321-04340.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 453: 'before tone-syll. כָּ, as כָּזֶה'; em 1 a, 'Jos 4:13 7:3'",
+      "printed_check_note": "BDB impresso, p. 453: O livro traz “before tone-syll. כָּ, as כָּזֶה”; em 1 a, “Jos 4:13 7:3 1 S 9:22”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -541,7 +541,7 @@ window.ScripturaBDBHpt.batch044={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04321-04340.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 455: O livro traz “usu. sq. ܕ like as”, só o dalet siríaco, sem interrogação.",
+      "printed_check_note": "BDB impresso, p. 455: O livro traz “usu. sq. ܕ like as;”, sem interrogação.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -967,7 +967,7 @@ window.ScripturaBDBHpt.batch044={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04341-04360-PARCIAL.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 460: 'subjugate, kibšu, step, path, Dl HWB'",
+      "printed_check_note": "BDB impresso, p. 460: O livro traz “kibšu, step, path, Dl HWB”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

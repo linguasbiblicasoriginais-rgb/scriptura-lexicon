@@ -115,7 +115,7 @@ window.ScripturaBDBHpt.batch045={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-04407-04415-revisao.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 466: inf. abs.: 'so הָכִין 4:3 (rd. הָכֵין, v. Di)'; Hiph. 2 b: 'Nu 23:1.29 29:7 Jos 4:4 (all JE)'",
+      "printed_check_note": "BDB impresso, p. 466: O livro traz “so הָכִין 4:3 (rd. הָכֵין, v. Di)” e, em Hiph. 2 b, “Nu 23:1.29 29:7 Jos 4:4 (all JE)”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -183,7 +183,7 @@ window.ScripturaBDBHpt.batch045={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04401-04420-PARCIAL.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 467: '𝔊 Ιαχειμ(ν)'",
+      "printed_check_note": "BDB impresso, p. 467: O livro traz “𝔊 Ιαχειμ(ν)”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -955,7 +955,7 @@ window.ScripturaBDBHpt.batch045={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-04459-traducao.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 473: 2 b: 'Gn 38:16 Nu 5:20 10:32'; 3 c (p. 474): 'ψ 44:24 (he cannot do this, v 23) for for thy sake are we killed'",
+      "printed_check_note": "BDB impresso, p. 473: Em 2 b o livro traz “Gn 38:16 Nu 5:20 10:32”; na p. 474, “ψ 44:24 (he cannot do this, v 23) for for thy sake”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

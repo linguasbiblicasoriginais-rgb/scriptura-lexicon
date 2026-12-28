@@ -27,5 +27,21 @@ try{
     await card.waitFor({state:"visible",timeout:30000});
     console.log("OK",target);
   }
+  /* Verbetes aramaicos em português: texto traduzido, link bíblico para o leitor e citação que só o livro traz. */
+  for(const [target,text] of [["BDB Aramaic, מְלָא","encher"],["BDB Aramaic, אֹ֫רַח","caminho"],["BDB Aramaic, עֲנָן","nuvem"]]){
+    await page.goto(base+"#aramaico",{waitUntil:"domcontentloaded"});
+    await page.waitForFunction(()=>window.ScripturaRunSearch&&document.querySelector("#source-filter option[value=BDBA]"),null,{timeout:30000});
+    await page.evaluate(lemma=>{
+      const box=document.createElement("div");box.className="bdbh-pt-section";
+      const a=document.createElement("a");a.className="bdbh-pt-xref";a.href="#";a.dataset.bdbhLemma=lemma;a.dataset.bdbhDictionary="aramaico";
+      box.append(a);document.body.append(box);a.click();
+    },target.slice(13));
+    const card=page.locator("#"+id(target));
+    await card.waitFor({state:"visible",timeout:30000});
+    const section=card.locator('.bdbh-pt-section[lang="pt-BR"]').first();
+    assert.ok((await section.textContent()).toLowerCase().includes(text),target+": sem \""+text+"\"");
+    assert.ok(await section.locator('a[href^="#escrituras/UXLC/"]').count()>0,target+": sem link bíblico");
+    console.log("OK em português",target);
+  }
   assert.deepEqual(errors,[]);
 }finally{await browser.close();}

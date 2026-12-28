@@ -421,7 +421,7 @@ window.ScripturaBDBHpt.batch033={
       "source_blob_sha": "5fd2f33724487ca7cdaaa27f68cd8d989254e173",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03221-03235.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 331: 1.d: + 5 t.; ח׳ הָאֲנָשִׁים Ju 18:7.14.17; o plural é חֲמִשִּׁים, com shin",
+      "printed_check_note": "BDB impresso, p. 331: Traz “ח׳ הָאֲנָשִׁים Ju 18:7.14.17” e חֲמִשִּׁים fifty, com shin. Antes de Jos 10:5 o próprio livro traz חַמְּלָכִים, com ח (erro tipográfico por he), conservado.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -743,7 +743,7 @@ window.ScripturaBDBHpt.batch033={
       "source_blob_sha": "5fd2f33724487ca7cdaaa27f68cd8d989254e173",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03236-03250.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 334: is put here by Ew Hi Öt al.",
+      "printed_check_note": "BDB impresso, p. 334: Traz “Ct 7:1 is put here by Ew Hi Öt al.”, com w nítido.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -835,7 +835,7 @@ window.ScripturaBDBHpt.batch038={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03741-03760.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 384: traz ‘2. pl.: a. Nile-arms, Nile-canals, יְאֹרֵי מִצְרַיִם’",
+      "printed_check_note": "BDB impresso, p. 384: traz 2. pl.: a. Nile-arms, Nile-canals, יְאֹרֵי מִצְרַיִם Is 7:18",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1317,7 +1317,7 @@ window.ScripturaBDBHpt.batch038={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03781-03800.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 386: traz siríaco com nun inicial (ܢ), חֹבִישׁ Ez 19:12 com het e תְּיַבֶּשׁ־נָּ֑רֶם com nun, como o texto atual (os dois últimos, erros do próprio livro); e ‘Pf. 3 ms. יָבֵשׁ’",
+      "printed_check_note": "BDB impresso, p. 386: traz Pf. 3 ms. יָבֵשׁ; siríaco com nun inicial; חֹבִישׁ Ez 19:12 com het e נָּ֑רֶם com nun, erros do próprio livro",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

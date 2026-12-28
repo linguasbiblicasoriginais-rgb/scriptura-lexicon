@@ -1221,7 +1221,7 @@ window.ScripturaBDBHpt.batch090={
       "translator": "T012",
       "translation_note": "a fonte traz גִּכֵּחַ, provável erro por גִּבֵּחַ (Lv 13.41); conservado",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 901: O livro traz \"(distinct fr. גִּבֵּחַ v 41)\", com bet.",
+      "printed_check_note": "BDB impresso, p. 901: Lv 13:40 (distinct fr. גִּבֵּחַ v 41), com ב",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1410,7 +1410,7 @@ window.ScripturaBDBHpt.batch090={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T012",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 901: O livro traz \"so of nations Zc 2:2.4.4.4\": uma vez o v. 2 e três vezes o v. 4.",
+      "printed_check_note": "BDB impresso, p. 901: so of nations Zc 2:2.4.4.4",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

@@ -215,7 +215,7 @@ window.ScripturaBDBHpt.batch001={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-15-ordinais-00011-00018.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 2: Traz a forma siríaca ܐܰܒܕܳܢܳܐ seguida de 𝔖 Jb 28^{22}."
+      "printed_check_note": "BDB impresso, p. 2: depois da forma siríaca vem o S gótico (𝔖), seguido de Jb 28:22"
     },
     {
       "ordinal": 14,
@@ -1049,7 +1049,7 @@ window.ScripturaBDBHpt.batch001={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-15-ordinais-00061-00070.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1119: Adendo à p. 5b: “Syr. ܝܺܒܶܠ, ܝܰܒܠܴܐ, Talm. יַבְלָא”, com uma só forma em -ܐ; e “Löw^{No. 141}”."
+      "printed_check_note": "BDB impresso, p. 1119: Syr. ܝܺܒܶܠ, ܝܰܒܠܴܐ, Talm. יַבְלָא; Löw No. 141"
     },
     {
       "ordinal": 66,

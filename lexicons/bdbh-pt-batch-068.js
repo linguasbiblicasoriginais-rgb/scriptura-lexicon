@@ -183,7 +183,7 @@ window.ScripturaBDBHpt.batch068={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 695: O livro traz “(Jastr); Syr. ܣܚܰܪ go about as beggar, be beggar PS 2593 (rare)”; a p. 1125 (695a) manda acrescentar “𝔗 סְחַר, אַסְחַר go about, סְחוֹר = Heb. סָבִיב”.",
+      "printed_check_note": "BDB impresso, p. 695: P. 695: “Syr. ܣܚܰܪ go about as beggar, be beggar PS^2593 (rare)”; p. 1125: “add 𝔗 סְחַר, אַסְחַר go about, סְחוֹר = Heb. סָבִיב”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1567,7 +1567,7 @@ window.ScripturaBDBHpt.batch068={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-revisados.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 701: O livro traz “Aram. סמדר”, com resh final."
+      "printed_check_note": "BDB impresso, p. 701: “Aram. סמדר”, com dálet e resh final distintos."
     },
     {
       "ordinal": 6795,

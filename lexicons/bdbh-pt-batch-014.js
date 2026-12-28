@@ -310,7 +310,7 @@ window.ScripturaBDBHpt.batch014={
       "source_blob_sha": "34a15e997d3ef90f3444bf39c90be60c1441e1cc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01316-01330.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 125: taking בני as n.pr., as 3 Ezr 5:26 Καδμιηλου καὶ Βαννου; Ne 9:5 não aparece ali",
+      "printed_check_note": "BDB impresso, p. 125: Lê-se “as 3 Ezr 5:26 Καδμιηλου καὶ Βαννου”; nenhuma citação de Ne 9:5 nesse ponto.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1432,7 +1432,7 @@ window.ScripturaBDBHpt.batch014={
       "source_blob_sha": "34a15e997d3ef90f3444bf39c90be60c1441e1cc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01376-01390.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 130: Ar. بَصَّلَ, com o sinal combinado de xadá e fatha sobre o ṣād, como em أَسَّسَ (p. 84), e fatha final",
+      "printed_check_note": "BDB impresso, p. 130: Fatha no bā’ e no lām; sobre o ṣād há um sinal compacto e borrado, compatível com xadá e fatha, sem forma de tanwin. A imagem não separa os dois traços.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

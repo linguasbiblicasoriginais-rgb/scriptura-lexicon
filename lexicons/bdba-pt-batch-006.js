@@ -1066,7 +1066,7 @@ window.ScripturaBDBApt.batch006={
       "translator": "T006",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1105: “n.[m.] work (BH [מַעְבָּד] †Jb 34:25; †𝔗 Ib.; Syr. ܡܰܥܒܳܕ of magic works);—pl. sf. מַעֲבָדוֹ֫הִי Dn 4:34 (sf. of God)”",
+      "printed_check_note": "BDB impresso, p. 1105: O livro traz n.[m.] work, BH [מַעְבָּד] †Jb 34:25, †𝔗 Ib., siríaco ܡܰܥܒܳܕ of magic works, pl. sf. מַעֲבָדוֹ֫הִי Dn 4:34 (sf. of God); o trecho reposto está completo.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1155,7 +1155,7 @@ window.ScripturaBDBApt.batch006={
       "translator": "T006",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1105: O livro traz siríaco ܥܶܕܳܢܳܐ, árabe عدّان, assírio (ḫ)adan(n)u, edanu e ZMG liii (1899); se há fatha sobre o shadda árabe, não se distingue."
+      "printed_check_note": "BDB impresso, p. 1105: O livro traz (ḫ)adan(n)u, edanu e ZMG liii (1899), 197; ܥܶܕܳܢܳܐ confere; sobre o dal árabe vê-se o shadda, e uma fatha não se distingue."
     },
     {
       "ordinal": 567,
@@ -1225,7 +1225,7 @@ window.ScripturaBDBApt.batch006={
       "translator": "T006",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1105: O livro traz siríaco ܥܽܘܪܳܐ e árabe عُوَّارٌ, عَائِرٌ \"mote\"."
+      "printed_check_note": "BDB impresso, p. 1105: O livro traz ܥܽܘܪܳܐ, عُوَّارٌ e عَائِرٌ, com hamza sobre a base do ya."
     },
     {
       "ordinal": 571,
@@ -1557,7 +1557,7 @@ window.ScripturaBDBApt.batch006={
       "translator": "T006",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1106: O livro traz siríaco ܡܰܥܰܠ e o plural ܡܰܥܳܠܰܝ̈, com os dois pontos do plural (seyame)."
+      "printed_check_note": "BDB impresso, p. 1106: O livro traz ܡܰܥܰܠ e ܡܰܥܳܠܰܝ̈, com os dois pontos do seyame visíveis no fim da palavra."
     },
     {
       "ordinal": 590,

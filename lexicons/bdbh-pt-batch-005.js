@@ -485,7 +485,7 @@ window.ScripturaBDBHpt.batch005={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00430-00434.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 34: Traz “As. iânu”."
+      "printed_check_note": "BDB impresso, p. 34: Moab. אן, As. iânu"
     },
     {
       "ordinal": 431,
@@ -791,7 +791,7 @@ window.ScripturaBDBHpt.batch005={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00449-00458.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 37: Traz “Lv 10^{2} 16^{3–} Ju 9^{15 f}”, sem sigla de livro antes de 16; a dezena é 3 e a unidade, borrada, é 5 ou 6. Levítico 16 só tem 34 versículos; Nm 16.35 traz o fogo que sai de Yahweh e consome."
+      "printed_check_note": "BDB impresso, p. 37: Lv 10:2 16:3?, Ju 9:15 f: sem sigla de livro antes de 16; a dezena do versículo é 3 e a unidade, borrada, parece 5 ou 6"
     },
     {
       "ordinal": 450,
@@ -1145,7 +1145,7 @@ window.ScripturaBDBHpt.batch005={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00459-00471.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 39: Traz “Capp 𝔊 𝔙 𝔗 𝔓”; a última sigla é um P gótico com haste descendente, distinto do 𝔙 da mesma linha."
+      "printed_check_note": "BDB impresso, p. 39: Capp 𝔊 𝔙 𝔗 𝔓: a última sigla tem haste central que desce abaixo da linha, ausente no 𝔙"
     },
     {
       "ordinal": 472,
@@ -1595,7 +1595,7 @@ window.ScripturaBDBHpt.batch005={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-17-ordinais-00482-00500.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1120: Adendo à p. 45b: “< = Ēl is kinsman (v. Gray…)”; o sinal “<” está no livro."
+      "printed_check_note": "BDB impresso, p. 1120: < = Ēl is kinsman (v. Gray Ency. Bib. Ammi, Names with; Nö ib. Names, § 46)"
     },
     {
       "ordinal": 500,

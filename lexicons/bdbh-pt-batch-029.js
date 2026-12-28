@@ -1139,7 +1139,7 @@ window.ScripturaBDBHpt.batch029={
       "source_blob_sha": "619d7f53c1f26ed9006a058c5143e813e5a8e9a2",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 294: O livro traz “Aram. ܚܰܕܶܬ and חַדֵּשׁ; Ar. حَدَثَ be new”.",
+      "printed_check_note": "BDB impresso, p. 294: Traz “Aram. ܚܰܕܶܬ and חַדֵּשׁ; Ar. حَدَثَ be new”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1174,7 +1174,7 @@ window.ScripturaBDBHpt.batch029={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02837-02900.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 294: Em 1 S 10,27b traz כְּמֵחֹדֶשׁ, com dálete."
+      "printed_check_note": "BDB impresso, p. 294: Traz “In 1 S 10:27b rd. prob. כְּמֵחֹדֶשׁ for MT כמחריש”, com dálete."
     },
     {
       "ordinal": 2874,

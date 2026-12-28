@@ -1302,7 +1302,7 @@ window.ScripturaBDBHpt.batch020={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 178: O livro reúne numa só entrada remissiva “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”; não há corpo nesta página.",
+      "printed_check_note": "BDB impresso, p. 178: A entrada coletiva traz “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1322,7 +1322,7 @@ window.ScripturaBDBHpt.batch020={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 178: O livro reúne numa só entrada remissiva “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”; não há corpo nesta página.",
+      "printed_check_note": "BDB impresso, p. 178: A entrada coletiva traz “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1342,7 +1342,7 @@ window.ScripturaBDBHpt.batch020={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 178: O livro reúne numa só entrada remissiva “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”; não há corpo nesta página.",
+      "printed_check_note": "BDB impresso, p. 178: A entrada coletiva traz “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

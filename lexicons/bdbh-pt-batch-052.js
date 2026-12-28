@@ -327,7 +327,7 @@ window.ScripturaBDBHpt.batch052={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunho-05120.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 553: 2 a traz Jb 6:6; na mesma página, 1 d (a) traz 1 K 12:16 (2 S 20:1), Jb 16:6",
+      "printed_check_note": "BDB impresso, p. 553: Em 2 a o livro traz “1 K 12:16 [cf. 2 S 20:1] Jb 6:6 31:1”; Jó 6:6 não tem מה, e em 1 d (a) o livro junta 1 K 12:16 a “Jb 16:6” (מַה־מִנִּי יַהֲלֹךְ).",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1449,7 +1449,7 @@ window.ScripturaBDBHpt.batch052={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05181-05200.md",
       "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 558: segunda forma: letras نيرج, fatha no ن, sinal ilegível sobre o ي e sukun no ج",
+      "printed_check_note": "BDB impresso, p. 558: Segunda forma: letras نيرج, fatha sobre ن e sukun sobre ج; o sinal do meio, entre ي e ر, parece o tanwin (ٌ) de نَوْرَجٌ mais abaixo, como na fonte digital, mas a imagem não permite certeza.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {

@@ -212,7 +212,7 @@ window.ScripturaBDBHpt.batch025={
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02413-02429.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 234: O livro traz “Ez 3:4.11” (não Ex), “ψ 34:5 +”, “v. also 13:15 +” e “Ex 16:4.14 (J)”; na p. 231, “Is 46:2 48:11 ה׳ בַּגּוֹלָה Je 48:11”. Fora Ez, tudo igual à fonte digital.",
+      "printed_check_note": "BDB impresso, p. 234: Traz “cf. Is 22:15 26:20 Ez 3:4.11”; os dois versículos têm לך־בא, o que combina com o contexto.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -342,7 +342,7 @@ window.ScripturaBDBHpt.batch025={
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02413-02429.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 237: O livro traz “Syr. Pa. ܗܰܠܶܠ cecinit, laudavit”, com dois lamades.",
+      "printed_check_note": "BDB impresso, p. 237: Traz “Syr. Pa. ܗܰܠܶܠ”, com dois traços oblíquos paralelos de lamade.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -488,7 +488,7 @@ window.ScripturaBDBHpt.batch025={
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02430-02465.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 239: O livro traz “Ar. تَهْلِيلٌ”, com dois pontos sobre a letra inicial.",
+      "printed_check_note": "BDB impresso, p. 239: Traz تَهْلِيلٌ, com dois pontos sobre a primeira letra.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -650,7 +650,7 @@ window.ScripturaBDBHpt.batch025={
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02430-02465.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1122: Nos Addenda (241b) o livro traz “Jb 6:7 rd. perh. זַהֲמָה וגו׳ (or זָֽהֲמָה) it is loathesome (√ זהם)”.",
+      "printed_check_note": "BDB impresso, p. 1122: Jb 6:7 rd. perh. זַהֲמָה וגו׳ (or segunda forma com qamats) it is loathesome (√ זהם); os sinais sob o zayin da segunda forma estão borrados, sem desmentir o texto",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -908,7 +908,7 @@ window.ScripturaBDBHpt.batch025={
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02430-02465.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 243: No sentido b, depois de Ex 4,1, traz Lv 10^{18} 25^{20}.",
+      "printed_check_note": "BDB impresso, p. 243: Traz “will not believe me?, Lv 10:18 25:20”; Lv 10:18 começa com הֵן.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1310,7 +1310,7 @@ window.ScripturaBDBHpt.batch025={
       "source_blob_sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02466-02500.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 247: Traz “Ez 26^{8.11}, cf. Ju 9^{26}” (o próprio livro), יַהֲרֹ֑גוּ em Sl 94,6 e, em Ez 26,15, בֶּהָרֵג הֶרֶג, com o gímel final da primeira palavra borrado.",
+      "printed_check_note": "BDB impresso, p. 247: Em Ez 26:15 a primeira palavra está muito borrada: o fim (רג) parece tav e a vogal do bet parece segol, sem certeza absoluta; tsere sob o resh e הֶרֶג são claros. Também “(= בְּהֵהָרֵג)” e כְּצֹאן conferem.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

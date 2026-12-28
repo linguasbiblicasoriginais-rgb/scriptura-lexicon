@@ -1,0 +1,473 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K01",
+   "quando": "2026-12-28T22:32:15+00:00",
+   "resultado": {
+    "A": 25,
+    "C": 4,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 13,
+     "r": "A",
+     "nota": "sigla 𝔖 confere",
+     "escaner": {
+      "pagina": 2,
+      "leitura": "depois da forma siríaca vem o S gótico (𝔖), seguido de Jb 28:22",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eb7730436646a0c4",
+     "pt_antes": "1cab26dc76574fb8",
+     "pt_depois": "1cab26dc76574fb8",
+     "links": 11
+    },
+    {
+     "o": 112,
+     "r": "A",
+     "nota": "árabe com nun confere",
+     "escaner": {
+      "pagina": 8,
+      "leitura": "Ar. إِجَّانَةٌ, com nun entre o alef e o ta final",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7f8a8225fce0a87d",
+     "pt_antes": "48963a1c6df4b75f",
+     "pt_depois": "48963a1c6df4b75f",
+     "links": 3
+    },
+    {
+     "o": 198,
+     "r": "A",
+     "nota": "árabe أَوَى confere",
+     "escaner": {
+      "pagina": 15,
+      "leitura": "1. Ar. أَوَى betake oneself to a place for dwelling, etc.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ed686ab4d4d6bfbb",
+     "pt_antes": "3116d8dbf2f112cb",
+     "pt_depois": "3116d8dbf2f112cb",
+     "links": 0
+    },
+    {
+     "o": 264,
+     "r": "A",
+     "nota": "árabe انوار confere",
+     "escaner": {
+      "pagina": 21,
+      "leitura": "Ar. انوار = lights & flowers, com um só ponto acima da segunda letra (nun)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0a22b0b0e726df98",
+     "pt_antes": "72a775ea741c83cd",
+     "pt_depois": "72a775ea741c83cd",
+     "links": 6
+    },
+    {
+     "o": 358,
+     "r": "A",
+     "nota": "árabe احّ confere",
+     "escaner": {
+      "pagina": 28,
+      "leitura": "onomat., cf. Ar. احّ, com ḥa sem ponto e shadda",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7b4689c6908f3e75",
+     "pt_antes": "92a40fcfc2fb4682",
+     "pt_depois": "92a40fcfc2fb4682",
+     "links": 0
+    },
+    {
+     "o": 370,
+     "r": "C",
+     "nota": "Afel confere; Pael אְחַר corrigido para אֵחַר",
+     "escaner": {
+      "pagina": 29,
+      "leitura": "Aram. Pa. אֵחַר, com tsere (dois pontos lado a lado) sob o alef; Aph. ܐܰܘܚܰܪ, com o ponto do rish acima",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "aramaico Pael אְחַר",
+       "para": "aramaico Pael אֵחַר",
+       "por": "o livro traz tsere, não sheva, sob o alef"
+      }
+     ],
+     "fonte": [
+      "Pa. אְחַר, com sheva; o livro traz אֵחַר, com tsere"
+     ],
+     "fonte_sha": "c940f748877d20ca",
+     "pt_antes": "529b36706c50e30b",
+     "pt_depois": "39e2e1eb61a65a02",
+     "links": 22
+    },
+    {
+     "o": 430,
+     "r": "A",
+     "nota": "assírio iânu confere",
+     "escaner": {
+      "pagina": 34,
+      "leitura": "Moab. אן, As. iânu",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e1d45b327dab30b4",
+     "pt_antes": "f94de014c20cb33c",
+     "pt_depois": "f94de014c20cb33c",
+     "links": 170
+    },
+    {
+     "o": 449,
+     "r": "A",
+     "nota": "Nm 16.35 compatível com o impresso; unidade do versículo borrada",
+     "escaner": {
+      "pagina": 37,
+      "leitura": "Lv 10:2 16:3?, Ju 9:15 f: sem sigla de livro antes de 16; a dezena do versículo é 3 e a unidade, borrada, parece 5 ou 6",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3c8a38fef18f195a",
+     "pt_antes": "9763440b52d4f20e",
+     "pt_depois": "9763440b52d4f20e",
+     "links": 244
+    },
+    {
+     "o": 471,
+     "r": "A",
+     "nota": "sigla 𝔓 confere",
+     "escaner": {
+      "pagina": 39,
+      "leitura": "Capp 𝔊 𝔙 𝔗 𝔓: a última sigla tem haste central que desce abaixo da linha, ausente no 𝔙",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ef1c4de9f69be450",
+     "pt_antes": "142ec53d3148ce8c",
+     "pt_depois": "142ec53d3148ce8c",
+     "links": 45
+    },
+    {
+     "o": 569,
+     "r": "C",
+     "nota": "traço e ponto sob o lamed: restos de hatef-patah, sem o ponto superior",
+     "escaner": {
+      "pagina": 49,
+      "leitura": "ותאלצהו: patah sob o alef; sob o lamed, um traço e, à direita e abaixo, um ponto na posição do ponto inferior do hatef-patah de אֲלָפִים na mesma página; o ponto superior não aparece. Há, pois, mais que um patah; as letras samaritanas são como na fonte",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "וַתְּאַלַצֵהוּ",
+       "para": "וַתְּאַלֲצֵהוּ",
+       "por": "o livro traz traço e ponto baixo sob o lamed, sinal de hatef-patah com o ponto superior perdido na impressão"
+      }
+     ],
+     "fonte": [
+      "וַתְּאַלַצֵהוּ, com patah simples sob o lamed; no livro há também um ponto abaixo e à direita"
+     ],
+     "fonte_sha": "162c27c87cce48a4",
+     "pt_antes": "3bb25f9b54619b67",
+     "pt_depois": "ec8a3a23d1de498b",
+     "links": 1
+    },
+    {
+     "o": 623,
+     "r": "A",
+     "nota": "27.30 e Sm i. 24, 5 conferem",
+     "escaner": {
+      "pagina": 56,
+      "leitura": "2 Ch 1:18 29:27.30; v. Dr Sm i. 24, 5",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8d6515bc274d9758",
+     "pt_antes": "a8785983b996c126",
+     "pt_depois": "a8785983b996c126",
+     "links": 279
+    },
+    {
+     "o": 656,
+     "r": "A",
+     "nota": "אֲנַח, Ethp. e נֶאְנָ֑ח conferem",
+     "escaner": {
+      "pagina": 58,
+      "leitura": "Aram. אֲנַח; depois da forma siríaca, Ethp. cf. As.; Pt. נֶאְנָ֑ח Ez 21:12, com sheva simples sob o alef",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cf8e8f71bb2a847d",
+     "pt_antes": "3fa3973c788dc90f",
+     "pt_depois": "3fa3973c788dc90f",
+     "links": 18
+    },
+    {
+     "o": 679,
+     "r": "A",
+     "nota": "remissão a אִישׁ confere",
+     "escaner": {
+      "pagina": 60,
+      "leitura": "אֲנָשִׁים v. אִישׁ (p. 35), com yod",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e9f43a63e4954084",
+     "pt_antes": "a547f0e01ce3374a",
+     "pt_depois": "a547f0e01ce3374a",
+     "links": 49
+    },
+    {
+     "o": 683,
+     "r": "A",
+     "nota": "etíope አንትን confere",
+     "escaner": {
+      "pagina": 61,
+      "leitura": "f. أَنْتُنَّ, አንትን፡, com quatro letras etíopes e separador",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e2089e79cd967b44",
+     "pt_antes": "6f9a8647dee12c40",
+     "pt_depois": "6f9a8647dee12c40",
+     "links": 0
+    },
+    {
+     "o": 712,
+     "r": "A",
+     "nota": "אֱסָר confere",
+     "escaner": {
+      "pagina": 64,
+      "leitura": "cf. BAram. אֱסָר, com hatef-segol e samekh",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ce0bd8b65d768043",
+     "pt_antes": "7da3c42381e08ca0",
+     "pt_depois": "7da3c42381e08ca0",
+     "links": 17
+    },
+    {
+     "o": 714,
+     "r": "A",
+     "nota": "etíope e construto מוֹסַר conferem",
+     "escaner": {
+      "pagina": 64,
+      "leitura": "Eth. ማእሰር፡; cstr. מוֹסַר Jb 12:18 (so Di Hoffm al. for מוּסַר)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d67a800c8242b445",
+     "pt_antes": "4bd0b934e8c7b760",
+     "pt_depois": "4bd0b934e8c7b760",
+     "links": 22
+    },
+    {
+     "o": 751,
+     "r": "A",
+     "nota": "forma de Gn 43.31 confere",
+     "escaner": {
+      "pagina": 67,
+      "leitura": "Impf. וַיִּתְאַפַּק Gn 43:31, com patah sob o vav",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "abfdabb173fa9ae7",
+     "pt_antes": "c2fe09b350910adf",
+     "pt_depois": "c2fe09b350910adf",
+     "links": 13
+    },
+    {
+     "o": 753,
+     "r": "A",
+     "nota": "אֲפֵ֑קָה confere",
+     "escaner": {
+      "pagina": 68,
+      "leitura": "mod. Afqa Jos 13:4 אֲפֵ֑קָה v. Di., com pê",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "40ea6279768b195b",
+     "pt_antes": "10e26aa5bf366655",
+     "pt_depois": "10e26aa5bf366655",
+     "links": 22
+    },
+    {
+     "o": 757,
+     "r": "A",
+     "nota": "letras conferem; ordem ע–פ não decidida pela imagem",
+     "escaner": {
+      "pagina": 68,
+      "leitura": "da esquerda para a direita, na página: √, (غ), ע, פּ׳ (o sinal de abreviação à esquerda do pê); as letras são as do texto. A ordem de leitura ע–פ é interpretação da raiz, não algo que a disposição tipográfica decida",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "36b94bcccf6cb6e5",
+     "pt_antes": "955b91b900915c4c",
+     "pt_depois": "955b91b900915c4c",
+     "links": 0
+    },
+    {
+     "o": 765,
+     "r": "A",
+     "nota": "sinal sobre o ta coincide com tanwin de damma; texto atual confirmado",
+     "escaner": {
+      "pagina": 68,
+      "leitura": "Ar. إِفُتٌ: kasra sob o alef, damma sobre o fa e, sobre o ta, sinal borrado com a mesma silhueta do tanwin de damma de إِثْرٌ (p. 81) e بَبَّةٌ (p. 93)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4b22a8f80872ac58",
+     "pt_antes": "8762a82fd6683739",
+     "pt_depois": "8762a82fd6683739",
+     "links": 0
+    },
+    {
+     "o": 789,
+     "r": "A",
+     "nota": "interrogação antes de Hiph. confere",
+     "escaner": {
+      "pagina": 70,
+      "leitura": "Qal Pt. Ju 9:25 (c. ל), 2 Ch 20:22 (c. עַל). ?Hiph. Impf.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "092c306522fc14b4",
+     "pt_antes": "6bd07e53de374b79",
+     "pt_depois": "6bd07e53de374b79",
+     "links": 59
+    },
+    {
+     "o": 832,
+     "r": "P",
+     "nota": "letra depois de מֶאֱ continua sem identificação segura",
+     "escaner": {
+      "pagina": 72,
+      "leitura": "expl. as = מֶאֱ, uma letra estreita em forma de vav, um vão e וֹז; não se decide se é vav ou resto de outra letra",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "673c08d713d84626",
+     "pt_antes": "1ce743c6fa3a21a2",
+     "pt_depois": "1ce743c6fa3a21a2",
+     "links": 1
+    },
+    {
+     "o": 934,
+     "r": "C",
+     "nota": "trecho reposto confere; citação acrescentada ganha link",
+     "escaner": {
+      "pagina": 81,
+      "leitura": "†[אֶ֫שֶׁר] n.[m.] happiness, only sf. בְּאָשְׁרִי in my happiness Gn 30:13 (J).",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "Gn 30.13 (J)",
+       "para": "‹+Genesis 30:13|Gn 30:13› (J)",
+       "por": "citação reposta estava sem link"
+      }
+     ],
+     "fonte_sha": "30cd826111e17fef",
+     "pt_antes": "7ab1d6f8c0fea510",
+     "pt_depois": "16152390ec984329",
+     "links": 0
+    },
+    {
+     "o": 936,
+     "r": "A",
+     "nota": "segunda forma أَثَرٌ confere",
+     "escaner": {
+      "pagina": 81,
+      "leitura": "Ar. إِثْرٌ, أَثَرٌ, Eth. አሠር፡ footstep",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d70051a2f1fcb37a",
+     "pt_antes": "6c82a4949de2691f",
+     "pt_depois": "6c82a4949de2691f",
+     "links": 8
+    },
+    {
+     "o": 943,
+     "r": "A",
+     "nota": "etíope አሠር፡ confere",
+     "escaner": {
+      "pagina": 81,
+      "leitura": "= أَثَرٌ footstep, mark, አሠር፡ (do.)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fdfcffdff22b7ebb",
+     "pt_antes": "25e98c36feb4ba74",
+     "pt_depois": "25e98c36feb4ba74",
+     "links": 339
+    },
+    {
+     "o": 981,
+     "r": "A",
+     "nota": "três formas hebraicas e citações conferem",
+     "escaner": {
+      "pagina": 90,
+      "leitura": "p. 89: Dt 33:26 1 S 17:11 Na 3:9; p. 90: חֹדֶשׁ בְּחֹדֶשׁ 1 Ch 27:1; הֵנִיעַ בְּרֹאשׁ ψ 109:25 Jb 16:4 (הֵנִיעַ רֹאשׁ ψ 22:8)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6e8bb37a81aabd53",
+     "pt_antes": "fbbf34a2e93d6ae1",
+     "pt_depois": "fbbf34a2e93d6ae1",
+     "links": 431
+    },
+    {
+     "o": 1009,
+     "r": "A",
+     "nota": "بَبَّةٌ confere",
+     "escaner": {
+      "pagina": 93,
+      "leitura": "perh. = بَبَّةٌ Dozy 49, com um ponto abaixo de cada bāʾ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "beb009722e773dcb",
+     "pt_antes": "7ea7ef13907c399d",
+     "pt_depois": "7ea7ef13907c399d",
+     "links": 3
+    },
+    {
+     "o": 1065,
+     "r": "A",
+     "nota": "contagem + 2 confere",
+     "escaner": {
+      "pagina": 100,
+      "leitura": "Inf. abs. בּוֹז Ct 8:7; Pt. Pr 11:12 + 2 t.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8a0e0a0f96574d6a",
+     "pt_antes": "ec47979c963f390a",
+     "pt_depois": "ec47979c963f390a",
+     "links": 21
+    },
+    {
+     "o": 1094,
+     "r": "C",
+     "nota": "as duas palavras sabeias terminam em samekh; revertido מהבאם",
+     "escaner": {
+      "pagina": 101,
+      "leitura": "Sab. בוס; מהבאס = evil-doer: nas duas palavras a última letra tem o canto inferior direito chanfrado, como o samekh de יְבוּס e מוּבָס na mesma página; o mem final de נכלם e יְרוּשָׁלִַם tem esse canto reto",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "בום; מהבאם",
+       "para": "בוס; מהבאס",
+       "por": "o livro traz samekh final nas duas palavras, comparado com samekh e mem final da mesma página"
+      }
+     ],
+     "fonte": [
+      "Sab. בום, com mem final; o livro traz בוס"
+     ],
+     "fonte_sha": "77e4c9b5099d4907",
+     "pt_antes": "71883e89e8ad9b16",
+     "pt_depois": "d47d9fda91df4df8",
+     "links": 104
+    },
+    {
+     "o": 1111,
+     "r": "A",
+     "nota": "ligação de Stu. com Jz 1.4 confere",
+     "escaner": {
+      "pagina": 103,
+      "leitura": "see also Stu. Ju 1:4; 17th (mile-)stone fr. Neapolis; o acréscimo 'error in Ju 1:4, 5 (v. GFM)' não está nesta página",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5bf3c099adec4bfe",
+     "pt_antes": "df875f54db829926",
+     "pt_depois": "df875f54db829926",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

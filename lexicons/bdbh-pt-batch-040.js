@@ -1289,7 +1289,7 @@ window.ScripturaBDBHpt.batch040={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03961-03980.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 411: 8 a: «shore of sea, sea-shore שְׂפַת הַיָּם»; 9: «=west, westward (orig. sea-ward, fr. position of Mediterr.…)»; etimologia (p. 410): «iâmu, (āmu), sea».",
+      "printed_check_note": "BDB impresso, p. 411: traz shore of sea, sea-shore; =west, westward (orig. sea-ward…); e, na p. 410, iâmu, (āmu), sea",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

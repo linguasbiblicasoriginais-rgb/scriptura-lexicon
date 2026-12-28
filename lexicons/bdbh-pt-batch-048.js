@@ -780,7 +780,7 @@ window.ScripturaBDBHpt.batch048={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 509: 'פִּי כ׳ Jb 30:18 mouth of any tunic (i.e. its collar)'",
+      "printed_check_note": "BDB impresso, p. 509: O livro traz “פִּי כ׳ Jb 30:18 mouth of any tunic (i.e. its collar)”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -976,7 +976,7 @@ window.ScripturaBDBHpt.batch048={
       "translator": "T004",
       "translation_note": "Defeitos da fonte digital: em 7 b (f), \"K 4:13\" perdeu o número do livro, traduzido 2Rs 4.13; em 7 b (a) e 5 b (a), י׳ estava deslocado na sequência hebraica e foi recolocado junto do termo regente. Grafias hebraicas suspeitas (נככף, קִיָּה, חִתֵּן, בִּלָּה, אִישׂ etc.) e remissões internas (5 e (b) por 5 f (b); 5 g c por 5 h c; h a por i a) conservadas.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 511: 1 g (p. 511) traz 1 S 20:25, Jb 4:5 e Jb 10:19; 5 a d (p. 513), Pr 10:1; 5 h b γ (p. 515), siríaco ܒܨܪ ܠ; 5 h c (p. 515), Gn 31:42 e Ex 32:36",
+      "printed_check_note": "BDB impresso, p. 515: Na p. 515, 5 h b γ, o livro traz ܒܨܪ ܠ, em duas palavras; na mesma página “Gn 31:42 Ex 32:36”, erro do livro por 32:26 (מִי ל׳ אֵלַי); na p. 511, “Jb 10:19 20:6”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

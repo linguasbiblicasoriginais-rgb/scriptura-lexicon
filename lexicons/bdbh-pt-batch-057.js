@@ -35,7 +35,7 @@ window.ScripturaBDBHpt.batch057={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05601-05620.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 588: O livro traz uma só palavra árabe, com fatha e kasra no mīm e tanwin fatha no ʿayn: مَعًى / مِعًى, sem shadda.",
+      "printed_check_note": "BDB impresso, p. 588: O livro traz uma só palavra árabe, معى, com fatha acima e kasra abaixo do mīm e tanwin fatha no ʿayn; não se vê shadda.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

@@ -139,7 +139,7 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T030",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1006: “lit. 28:8 Pr 26:13.”: o artigo termina aí, com ponto final",
+      "printed_check_note": "BDB impresso, p. 1006: O livro traz lit. 28:8 Pr 26:13. e o artigo termina aí.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1169,7 +1169,7 @@ window.ScripturaBDBHpt.batch102={
       "translator": "T031",
       "translation_note": "Fonte truncada: o artigo termina na classe gramatical, sem glosa nem referências.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1010: n.[m.] urine;—pl. sf. שֵׁינֵיהֶם 2 K 18:27 = Is 36:12 (both Kt; Qr מֵימֵי רַגְלֵיהֶם)",
+      "printed_check_note": "BDB impresso, p. 1010: O livro traz n.[m.] urine;—pl. sf. שֵׁינֵיהֶם 2 K 18:27=Is 36:12 (both Kt; Qr מֵימֵי רַגְלֵיהֶם).",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1343,7 +1343,7 @@ window.ScripturaBDBHpt.batch102={
       "translation_note": "A grafia הֹק na citação de Jó 14.13 é erro da fonte digital por חֹק; conservada.",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1011: acc. + כ comp. make one like Ho 2:5; na acepção 2c, תָּשִׁית לִי חֹק"
+      "printed_check_note": "BDB impresso, p. 1011: acc. + כ comp. make one like; em 2c, תָּשִׁית לִי חֹק Jb 14:13"
     },
     {
       "ordinal": 10179,
@@ -1432,7 +1432,7 @@ window.ScripturaBDBHpt.batch102={
       "translation_note": "Grafia defeituosa אִשָּׁח (por אִשָּׁה) conservada; parêntese sem abertura depois de וַיִּשְׁכַּב regularizado.",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1012: c. acc. (sf.) fem. Dt 28:30 Kt (v. [שָׁגֵל]); no acusativo cognato, מִשְׁכְּבֵי אִשָּׁה"
+      "printed_check_note": "BDB impresso, p. 1012: c. acc. (sf.) fem. Dt 28:30 Kt (v. [שָׁגֵל]); c. acc. cogn. מִשְׁכְּבֵי אִשָּׁה"
     },
     {
       "ordinal": 10184,
@@ -1484,7 +1484,7 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T031",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1012: of woman יֹדַעַת (אִישׁ לְ)מִשְׁכַּב זָכָר, lido da direita para a esquerda, com זָכָר na linha seguinte",
+      "printed_check_note": "BDB impresso, p. 1012: of woman יֹדַעַת (אִישׁ לְ)מִשְׁכַּב, com זָכָר no início da linha seguinte",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1693,7 +1693,7 @@ window.ScripturaBDBHpt.batch102={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1014: but —ֶ der. from —ִ before כ",
+      "printed_check_note": "BDB impresso, p. 1014: but ֶ der. from ִ (hireq) before כ, Ba NB 104 Kö ii. 1. 67, 506",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

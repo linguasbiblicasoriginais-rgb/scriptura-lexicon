@@ -147,7 +147,7 @@ window.ScripturaBDBHpt.batch030={
       "source_blob_sha": "0ac915b30f8e44b7ee9bed5fa967655cba104914",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02901-02980.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 298: Traz “but 𝔊 𝔖 𝔗 Ew”.",
+      "printed_check_note": "BDB impresso, p. 298: Traz “but 𝔊 𝔖 𝔗 Ew Gesch. iii. 211 Anm. 1=H iii. 155 n. 2”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -261,7 +261,7 @@ window.ScripturaBDBHpt.batch030={
       "source_blob_sha": "0ac915b30f8e44b7ee9bed5fa967655cba104914",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02901-02980.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 298: Traz ኄለ ኀየለ be strong, ኀይል strength, army, ኀያል strong; e “(ḫaiialtu Jäger^{BAS i. 461}); poss. comp. Ar. خَيْلٌ horses”.",
+      "printed_check_note": "BDB impresso, p. 298: Traz ኄለ ኀየለ be strong, ኀይል strength, army, ኀያል strong; “(ḫaiialtu Jäger BAS i. 461); poss. comp. Ar. خَيْلٌ horses”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -455,7 +455,7 @@ window.ScripturaBDBHpt.batch030={
       "source_blob_sha": "0ac915b30f8e44b7ee9bed5fa967655cba104914",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02901-02980.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 300: Traz “42^{1.3.7.8.9.14} 44^{19.1} 46^{9.20.21}”, igual ao texto atual; na acepção 2, הַמְּלָאכָה.",
+      "printed_check_note": "BDB impresso, p. 300: Traz הַמְּלָאכָה הַחִיצוֹנָה Ne 11:16; na acepção 1, 42:1.3.7.8.9.14 44:19.1 46:9.20.21.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

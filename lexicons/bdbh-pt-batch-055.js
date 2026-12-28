@@ -115,7 +115,7 @@ window.ScripturaBDBHpt.batch055={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05401-05420.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 570: O livro traz \"Gie prop. מִרְטוּ הַשּׁ׳ polish\", com ר.",
+      "printed_check_note": "BDB impresso, p. 570: O livro traz “Gie prop. מִרְטוּ הַשּׁ׳ polish.”",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -407,7 +407,7 @@ window.ScripturaBDBHpt.batch055={
       "translator": "T005",
       "translation_note": "fonte truncada: o artigo termina em \"n.[m.\"; o \"or\" do lema fica como na fonte",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 571: \"† I. [מֶ֫לַח or מָלָח] n.[m.] rag; only pl. מְלָחִים Je 38^{11.12} (‖ סְחָבוֹת).\"",
+      "printed_check_note": "BDB impresso, p. 571: O livro traz “n.[m.] rag; only pl. מְלָחִים Je 38:11.12 (‖ סְחָבוֹת).”",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -619,7 +619,7 @@ window.ScripturaBDBHpt.batch055={
       "translator": "T005",
       "translation_note": "Em 5 c, \"following a very\" é expansão errada de \"following a vb.\" (após um verbo). Em 1, \"Assyrian\" na lista de países é \"Assyr.\" = Assíria.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 573: O livro traz \"ins. also 2 S 13^{17} 𝔊 Th We Dr Kit Bu\" e \"cf. also Ju 9^6\".",
+      "printed_check_note": "BDB impresso, p. 573: O livro traz “ins. also 2 S 13:17 𝔊 Th We Dr Kit Bu” e “cf. also Ju 9:6”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1601,7 +1601,7 @@ window.ScripturaBDBHpt.batch055={
       "translator": "T006",
       "translation_note": "Defeitos da fonte mantidos: «רַב טִן» (6 d) é erro evidente por רַב מִן; em 9 a falta separação após «Wild.» e o parêntese está deslocado. «Hietc.» foi lido como «Hi etc.»; «al.» como «outros» ou «de outro modo». Links duvidosos, conservados: ‹94› e ‹311› (o texto remete a uma subdivisão), ‹516› (é Qor 19, não livro bíblico). Em 6, «in Engl. than» foi adaptado para «em português do que».",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 580: Em 2 f, \"Ez 7^{27} (...), 16^{61} 7^{27} 35^{11}\". Em 3 a, \"Nu 25^6 1 S 24^{28}+\", versículo inexistente.",
+      "printed_check_note": "BDB impresso, p. 580: Em 3 a o livro traz “(so Nu 25:6 1 S 24:28+”, versículo inexistente; 1 S 14:28 traz אִישׁ מֵהָעָם, a construção citada. Em 2 f, Ez 7:27 aparece duas vezes.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

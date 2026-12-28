@@ -1,0 +1,456 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K05",
+   "quando": "2026-12-28T22:32:18+00:00",
+   "resultado": {
+    "A": 27,
+    "C": 2,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4331,
+     "r": "A",
+     "nota": "כָּ antes da tônica; Js 7:3 confere",
+     "escaner": {
+      "pagina": 453,
+      "leitura": "O livro traz “before tone-syll. כָּ, as כָּזֶה”; em 1 a, “Jos 4:13 7:3 1 S 9:22”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8389ae836abdf67f",
+     "pt_antes": "96f040ba65aceaca",
+     "pt_depois": "96f040ba65aceaca",
+     "links": 231
+    },
+    {
+     "o": 4333,
+     "r": "A",
+     "nota": "dalet siríaco sem interrogação",
+     "escaner": {
+      "pagina": 455,
+      "leitura": "O livro traz “usu. sq. ܕ like as;”, sem interrogação.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "bde743142d476798",
+     "pt_antes": "8542e257a088a6d5",
+     "pt_depois": "8542e257a088a6d5",
+     "links": 56
+    },
+    {
+     "o": 4359,
+     "r": "A",
+     "nota": "assírio kibšu confere",
+     "escaner": {
+      "pagina": 460,
+      "leitura": "O livro traz “kibšu, step, path, Dl HWB”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "872c986c910e7209",
+     "pt_antes": "3a576d086ac335a2",
+     "pt_depois": "3a576d086ac335a2",
+     "links": 39
+    },
+    {
+     "o": 4407,
+     "r": "A",
+     "nota": "הָכֵין em Js 4:3 confere; Nm 29:7 é do livro",
+     "escaner": {
+      "pagina": 466,
+      "leitura": "O livro traz “so הָכִין 4:3 (rd. הָכֵין, v. Di)” e, em Hiph. 2 b, “Nu 23:1.29 29:7 Jos 4:4 (all JE)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8f8877e3d14ba59b",
+     "pt_antes": "6da872cdc969ca45",
+     "pt_depois": "6da872cdc969ca45",
+     "links": 274
+    },
+    {
+     "o": 4411,
+     "r": "A",
+     "nota": "grego Ιαχειμ(ν) confere",
+     "escaner": {
+      "pagina": 467,
+      "leitura": "O livro traz “𝔊 Ιαχειμ(ν)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5403bd0f02885313",
+     "pt_antes": "633c1abfb0e692c1",
+     "pt_depois": "633c1abfb0e692c1",
+     "links": 5
+    },
+    {
+     "o": 4459,
+     "r": "A",
+     "nota": "Nm 5:20 confere; Sl 44:24 com v. 23 também",
+     "escaner": {
+      "pagina": 473,
+      "leitura": "Em 2 b o livro traz “Gn 38:16 Nu 5:20 10:32”; na p. 474, “ψ 44:24 (he cannot do this, v 23) for for thy sake”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f488f417f84b38eb",
+     "pt_antes": "ef17cf804fdbe5d8",
+     "pt_depois": "ef17cf804fdbe5d8",
+     "links": 538
+    },
+    {
+     "o": 4570,
+     "r": "A",
+     "nota": "última letra etíope é ል",
+     "escaner": {
+      "pagina": 488,
+      "leitura": "O livro traz “Eth. ቍማል louse”; a terceira letra é etíope.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f44d0297bd78a639",
+     "pt_antes": "8eadcf30b32ba41e",
+     "pt_depois": "8eadcf30b32ba41e",
+     "links": 12
+    },
+    {
+     "o": 4586,
+     "r": "A",
+     "nota": "forma de Norzi com xevá simples, sem rafe",
+     "escaner": {
+      "pagina": 490,
+      "leitura": "O livro traz “(so Baer; כִּֽנְרוֹת Norzi)”: meteg e xevá simples, sem traço de rafe.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6bf60ba124af4e72",
+     "pt_antes": "820ad0ffbf5455de",
+     "pt_depois": "820ad0ffbf5455de",
+     "links": 15
+    },
+    {
+     "o": 4630,
+     "r": "C",
+     "nota": "assírio kápu, com acento agudo",
+     "edicoes": [
+      {
+       "de": "<i>kaæpu</i>",
+       "para": "<i>kápu</i>",
+       "por": "o livro traz k-a-p-u com um só acento sobre o a; “aæ” é erro da fonte digital"
+      }
+     ],
+     "fonte": [
+      "“kaæpu” por “kápu”"
+     ],
+     "escaner": {
+      "pagina": 495,
+      "leitura": "O livro traz “As. kápu Dl HWB 346”; na ampliação vê-se sobre o a um só traço ascendente (agudo), diferente do circunflexo em ponta de kabâsu, p. 460; impressão grossa nesta página.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1a9f97b9cd861ac2",
+     "pt_antes": "e732417a3d890b79",
+     "pt_depois": "6a0b784c77cbd663",
+     "links": 2
+    },
+    {
+     "o": 4748,
+     "r": "A",
+     "nota": "“any tunic” em Jó 30:18",
+     "escaner": {
+      "pagina": 509,
+      "leitura": "O livro traz “פִּי כ׳ Jb 30:18 mouth of any tunic (i.e. its collar)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9809f48b8c247ea8",
+     "pt_antes": "42d404ddf9d00cc5",
+     "pt_depois": "42d404ddf9d00cc5",
+     "links": 47
+    },
+    {
+     "o": 4760,
+     "r": "A",
+     "nota": "siríaco em duas palavras; Jó 10:19 e Êx 32:26 pelo sentido",
+     "escaner": {
+      "pagina": 515,
+      "leitura": "Na p. 515, 5 h b γ, o livro traz ܒܨܪ ܠ, em duas palavras; na mesma página “Gn 31:42 Ex 32:36”, erro do livro por 32:26 (מִי ל׳ אֵלַי); na p. 511, “Jb 10:19 20:6”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fe5e518e61a2b7bb",
+     "pt_antes": "2cd5a3a06606277c",
+     "pt_depois": "2cd5a3a06606277c",
+     "links": 1605
+    },
+    {
+     "o": 4882,
+     "r": "A",
+     "nota": "הֲלִינֹתֶם e “v. I. לון” conferem",
+     "escaner": {
+      "pagina": 534,
+      "leitura": "O livro traz “(v. I. לון 1 a). Hiph. Pf. 2 mpl. הֲלִינֹתֶם Nu 14:29”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "abce6da69073723c",
+     "pt_antes": "03976d7ad6d18bbe",
+     "pt_depois": "03976d7ad6d18bbe",
+     "links": 34
+    },
+    {
+     "o": 4897,
+     "r": "A",
+     "nota": "לִבְנֶה לַח confere",
+     "escaner": {
+      "pagina": 535,
+      "leitura": "O livro traz “לִבְנֶה לַח Gn 30:37 (J)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "392f1178f8f90d43",
+     "pt_antes": "b466c49aba9b17da",
+     "pt_depois": "b466c49aba9b17da",
+     "links": 10
+    },
+    {
+     "o": 4943,
+     "r": "A",
+     "nota": "trecho reposto completo; Jz 3:31 confere",
+     "escaner": {
+      "pagina": 541,
+      "leitura": "O livro traz “n.[m.] ox-goad;—cstr. מַלְמַד Ju 3:31.”, e nada mais.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "12e548c655faed10",
+     "pt_antes": "cd58bd8c673edbbf",
+     "pt_depois": "cd58bd8c673edbbf",
+     "links": 0
+    },
+    {
+     "o": 4980,
+     "r": "A",
+     "nota": "תִּלְקְטֻהוּ em Êx 16:26 confere",
+     "escaner": {
+      "pagina": 544,
+      "leitura": "O livro traz “2 mpl. sf. תִּלְקְטֻהוּ Ex 16:26”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b5f22af37cb9df11",
+     "pt_antes": "2eb4cf35bf0fc6c8",
+     "pt_depois": "2eb4cf35bf0fc6c8",
+     "links": 63
+    },
+    {
+     "o": 4995,
+     "r": "A",
+     "nota": "etíope ልሳን; חֵק é do livro",
+     "escaner": {
+      "pagina": 546,
+      "leitura": "O livro traz “Eth. ልሳን” e “cleaving to the palate (חֵק)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cc8054b87232dac6",
+     "pt_antes": "ca15e73323df09e1",
+     "pt_depois": "ca15e73323df09e1",
+     "links": 134
+    },
+    {
+     "o": 5010,
+     "r": "A",
+     "nota": "uma só sigla 𝔊; אֲתוֹנוֹת confere",
+     "escaner": {
+      "pagina": 547,
+      "leitura": "O livro traz “rd. מֵאָה (מְאַת) 𝔊 We Dr Kit Bu HPS”; na p. 548, “חֲמֵשׁ מ׳ אֲתוֹנוֹת Jb 1:3”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fb3fea21b25c4fd7",
+     "pt_antes": "e28a77e36df99c2e",
+     "pt_depois": "e28a77e36df99c2e",
+     "links": 124
+    },
+    {
+     "o": 5120,
+     "r": "A",
+     "nota": "Jó 16:6 provado por 1 d e pelo versículo",
+     "escaner": {
+      "pagina": 553,
+      "leitura": "Em 2 a o livro traz “1 K 12:16 [cf. 2 S 20:1] Jb 6:6 31:1”; Jó 6:6 não tem מה, e em 1 d (a) o livro junta 1 K 12:16 a “Jb 16:6” (מַה־מִנִּי יַהֲלֹךְ).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4e0cdd02edbde4c5",
+     "pt_antes": "7353fee582a18df8",
+     "pt_depois": "7353fee582a18df8",
+     "links": 370
+    },
+    {
+     "o": 5190,
+     "r": "P",
+     "nota": "sinal intermediário da segunda forma árabe continua indeciso",
+     "escaner": {
+      "pagina": 558,
+      "leitura": "Segunda forma: letras نيرج, fatha sobre ن e sukun sobre ج; o sinal do meio, entre ي e ر, parece o tanwin (ٌ) de نَوْرَجٌ mais abaixo, como na fonte digital, mas a imagem não permite certeza.",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "29fad9d83e110d70",
+     "pt_antes": "45546d82695a904c",
+     "pt_depois": "45546d82695a904c",
+     "links": 7
+    },
+    {
+     "o": 5235,
+     "r": "C",
+     "nota": "𝔖 𝔙 confere; numeral do homônimo é I.",
+     "edicoes": [
+      {
+       "de": "—i. מָזוֹר v. sob",
+       "para": "—I. מָזוֹר v. sob",
+       "por": "o livro traz o numeral I (versalete) do homônimo, não a letra i"
+      }
+     ],
+     "fonte": [
+      "“i. מָזוֹר” por “I. מָזוֹר”"
+     ],
+     "escaner": {
+      "pagina": 561,
+      "leitura": "O livro traz “𝔊 (ἔνεδρα), 𝔖 𝔙 ambush” e, no fim, “—I. מָזוֹר v. sub III. זור, p. 267”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "16384f2b1b447f04",
+     "pt_antes": "d577e5755e07c189",
+     "pt_depois": "19d4a4d29e7daee7",
+     "links": 2
+    },
+    {
+     "o": 5237,
+     "r": "A",
+     "nota": "lema מַזָּרוֹת com ר confere",
+     "escaner": {
+      "pagina": 561,
+      "leitura": "O livro traz “† מַזָּרוֹת n.[f.]pl. prob. = מַזָּלוֹת q.v. supr.”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d60d72bca316e2a8",
+     "pt_antes": "064b81daaba9a90d",
+     "pt_depois": "064b81daaba9a90d",
+     "links": 1
+    },
+    {
+     "o": 5388,
+     "r": "A",
+     "nota": "מִכְסָה e vírgula conferem",
+     "escaner": {
+      "pagina": 569,
+      "leitura": "O livro traz “מֶ֫כֶס, [מִכְסָה] v. כסס.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d408c4c1c07db55f",
+     "pt_antes": "1ce27ad3236715e8",
+     "pt_depois": "1ce27ad3236715e8",
+     "links": 1
+    },
+    {
+     "o": 5407,
+     "r": "A",
+     "nota": "מִרְטוּ com ר confere",
+     "escaner": {
+      "pagina": 570,
+      "leitura": "O livro traz “Gie prop. מִרְטוּ הַשּׁ׳ polish.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b5259bcc84a1475c",
+     "pt_antes": "317896b33d2e1f08",
+     "pt_depois": "317896b33d2e1f08",
+     "links": 257
+    },
+    {
+     "o": 5425,
+     "r": "A",
+     "nota": "trecho reposto completo; Jr 38:11.12 confere",
+     "escaner": {
+      "pagina": 571,
+      "leitura": "O livro traz “n.[m.] rag; only pl. מְלָחִים Je 38:11.12 (‖ סְחָבוֹת).”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5e65148b57e74b80",
+     "pt_antes": "73dfffa19fd32c02",
+     "pt_depois": "73dfffa19fd32c02",
+     "links": 0
+    },
+    {
+     "o": 5438,
+     "r": "A",
+     "nota": "Jz 9:6 confere; 2 S 13:17 também",
+     "escaner": {
+      "pagina": 573,
+      "leitura": "O livro traz “ins. also 2 S 13:17 𝔊 Th We Dr Kit Bu” e “cf. also Ju 9:6”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4aa270d712f9cf82",
+     "pt_antes": "e7dc82e760b5cb28",
+     "pt_depois": "e7dc82e760b5cb28",
+     "links": 209
+    },
+    {
+     "o": 5499,
+     "r": "A",
+     "nota": "1 S 24:28 é erro do livro; 14:28 tem אִישׁ מֵהָעָם",
+     "escaner": {
+      "pagina": 580,
+      "leitura": "Em 3 a o livro traz “(so Nu 25:6 1 S 24:28+”, versículo inexistente; 1 S 14:28 traz אִישׁ מֵהָעָם, a construção citada. Em 2 f, Ez 7:27 aparece duas vezes.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7d6bfa1462e0b9c5",
+     "pt_antes": "d00e76be84547081",
+     "pt_depois": "d00e76be84547081",
+     "links": 955
+    },
+    {
+     "o": 5546,
+     "r": "A",
+     "nota": "2 Rs 21:1 confere",
+     "escaner": {
+      "pagina": 586,
+      "leitura": "O livro traz “2 K 20:21 21:1 + 9 t. Kings, 12 t. Chr, Je 15:4”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0bf39b902d19d5c6",
+     "pt_antes": "b4b37b7124605922",
+     "pt_depois": "b4b37b7124605922",
+     "links": 124
+    },
+    {
+     "o": 5602,
+     "r": "A",
+     "nota": "árabe com duas vocalizações, sem shadda",
+     "escaner": {
+      "pagina": 588,
+      "leitura": "O livro traz uma só palavra árabe, معى, com fatha acima e kasra abaixo do mīm e tanwin fatha no ʿayn; não se vê shadda.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f4768eb02a9cff82",
+     "pt_antes": "4ae72ffd8a6e1539",
+     "pt_depois": "4ae72ffd8a6e1539",
+     "links": 41
+    },
+    {
+     "o": 6019,
+     "r": "A",
+     "nota": "מָאַס com samekh confere",
+     "escaner": {
+      "pagina": 611,
+      "leitura": "O livro traz “and זָנַח, מָאַס v 39”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "dfa4bc629f573bc9",
+     "pt_antes": "aaa2752f1a687df5",
+     "pt_depois": "aaa2752f1a687df5",
+     "links": 4
+    },
+    {
+     "o": 6036,
+     "r": "A",
+     "nota": "“Mand. denom.” confere",
+     "escaner": {
+      "pagina": 613,
+      "leitura": "O livro traz “Thes comp. Mand. denom. ܢܒܰܙ = נבאז (Cod. Nasar. Norberg.)”; a abreviação é “denom.”, não “demon”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5729760bae35eeab",
+     "pt_antes": "f1b30c5157db43c8",
+     "pt_depois": "f1b30c5157db43c8",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

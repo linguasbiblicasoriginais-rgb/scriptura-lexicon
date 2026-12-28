@@ -339,7 +339,7 @@ window.ScripturaBDBHpt.batch031={
       "source_blob_sha": "336719180440e6f72b6d98739d988371de648acc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-03001-03055.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 311: Qal: חָיוּ Nu 14:38; Pi. וְחִיּוּ em Zc 10:9; וִיחִי ψ 49:10; תִּחְיֶה Jos 6:17; a remissão (p. 310) está impressa como Ges § 761",
+      "printed_check_note": "BDB impresso, p. 311: Impressão falhada, mas legível: חָיוּ Nu 14:38, Pi. וְחִיּוּ Sta, וִיחִי ψ 49:10, תִּחְיֶה Jos 6:17; nas duas primeiras a haste de ח está gasta.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1111,7 +1111,7 @@ window.ScripturaBDBHpt.batch031={
       "source_blob_sha": "336719180440e6f72b6d98739d988371de648acc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-03056-03100.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 317: assírio Ḫilbunim (H com sinal inferior) ou Hilbunu (H simples)",
+      "printed_check_note": "BDB impresso, p. 317: Traz “Ḫilbunim or Hilbunu”: sinal sob o primeiro H, nenhum sob o segundo.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1593,7 +1593,7 @@ window.ScripturaBDBHpt.batch031={
       "source_blob_sha": "336719180440e6f72b6d98739d988371de648acc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-03056-03100.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 319: but rd. ־ָיו סָפוֹן: traço com qamets sob ele antes de יו",
+      "printed_check_note": "BDB impresso, p. 319: Traz “but rd. ־ָיו סָפוֹן Mich Hi Gf Or Gie”, com qamets sob o traço.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

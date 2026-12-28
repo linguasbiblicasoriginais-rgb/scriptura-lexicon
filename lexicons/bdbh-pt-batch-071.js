@@ -512,7 +512,7 @@ window.ScripturaBDBHpt.batch071={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 727: O livro traz “but < Codd. לַעֲזֹר (cf. v¹⁸·²²·²³, van d. H. v¹⁷·²¹·²²)”.",
+      "printed_check_note": "BDB impresso, p. 727: “but < Codd. לַעֲזֹר (cf. v¹⁸·²²·²³, van d. H. v¹⁷·²¹·²²)”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1089,7 +1089,7 @@ window.ScripturaBDBHpt.batch071={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 731: O livro traz “‖ חמס Ez 9⁹” e “c. as a condition, בע׳: c. חוללתי … ; c. גָּוַע expire … ; c. מות die”, em que “c.” é “com”.",
+      "printed_check_note": "BDB impresso, p. 731: “‖ חמס Ez 9⁹”; “c. as a condition, בע׳: c. חוללתי … c. גָּוַע expire … c. מות die”, só o primeiro “c.” em negrito.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1191,7 +1191,7 @@ window.ScripturaBDBHpt.batch071={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 731: O livro traz “(rd. prob. מְעוֹזִי, etc.)”; na p. 732, “(in v¹⁴ Che prop. מְחוֹזְכֶם your city)” e “יַחֲזֵק בְּמָעֻזִּי”.",
+      "printed_check_note": "BDB impresso, p. 732: P. 731: “(rd. prob. מְעוֹזִי, etc.)”; p. 732: “(in v¹⁴ Che prop. מְחוֹזְכֶם your city)” e “יַחֲזֵק בְּמָעֻזִּי Is 27⁵”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

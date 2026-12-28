@@ -227,7 +227,7 @@ window.ScripturaBDBHpt.batch039={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03801-03820.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 389: 1 b: «אַצִּילוֹת יָדֶיךָ arm-joints Je 38:12 Ez 13:18»; 1 e (1): «רְפֵי יָדַיִם 17:2 weak-handed, weak», sem número.",
+      "printed_check_note": "BDB impresso, p. 389: traz אַצִּילוֹת יָדֶיךָ arm-joints Je 38:12 Ez 13:18 e רְפֵי יָדַיִם 17:2 weak-handed, weak, sem número",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -423,7 +423,7 @@ window.ScripturaBDBHpt.batch039={
       "translator": "T001",
       "translation_note": "antes de Jr 50.14 a fonte traz \"Palm. ידתא 4 (arrows)\", aparentemente em lugar de Qal imperativo com glosa perdida; traduzido como está",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 392: «ידתא pious Vog No. 29)*—Qal Imv. יְדוּ אֶל־ shoot (arrows) at Je 50:14»; Addenda p. 1124 (392a): «Palm. ידתא pious, read (נה)ירתא SAC 80, also Id. JQ 1904, 59[?]» (último algarismo borrado).",
+      "printed_check_note": "BDB impresso, p. 392: traz Qal Imv. יְדוּ אֶל־ shoot (arrows) at Je 50:14; na p. 1124, read (נה)ירתא SAC 80, also Id. JQ 1904, 59?; o último algarismo está borrado, talvez 3 ou 8",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -927,7 +927,7 @@ window.ScripturaBDBHpt.batch039={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03841-03860.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 397: «Guérin Judée i. 322; A Ιουθ, 𝔊L [Ι]ουδ (on form of name Jastr …)», sem parênteses de fechamento soltos e sem outra forma de 𝔊.",
+      "printed_check_note": "BDB impresso, p. 397: traz A Ιουθ, 𝔊L [Ι]ουδ (on form of name Jastr…), sem os dois parênteses",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1315,7 +1315,7 @@ window.ScripturaBDBHpt.batch039={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03881-03900.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 401: «once (late) בְּיוֹמָם (cf. 𝔗 בְּיֵמָם 1 S 25:16 Jb 5:14)».",
+      "printed_check_note": "BDB impresso, p. 401: traz once (late) בְּיוֹמָם (cf. 𝔗 בְּיֵמָם 1 S 25:16 Jb 5:14)",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1430,7 +1430,7 @@ window.ScripturaBDBHpt.batch039={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-03881-03900.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 402: «in these 𝔊 Ιωυναν, v. Lag BN 84 Anm. **»."
+      "printed_check_note": "BDB impresso, p. 402: traz in these 𝔊 Ιωυναν, v. Lag BN 84 Anm. **"
     },
     {
       "ordinal": 3889,

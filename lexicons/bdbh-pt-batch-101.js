@@ -462,7 +462,7 @@ window.ScripturaBDBHpt.batch101={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T029",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1001: “cf. 𝔗 שַׁוִּי כְּ Gn 48:20 Je 29:22”, com vav",
+      "printed_check_note": "BDB impresso, p. 1001: O livro traz cf. 𝔗 שַׁוִּי כְּ Gn 48:20 Je 29:22, com vav; o árabe é سَوَى, sem shadda visível.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -481,7 +481,7 @@ window.ScripturaBDBHpt.batch101={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T029",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1001: “Ar. سَاخَ (و) sink down”, com sin; Qal Impf.: “La 3:20 Qr”",
+      "printed_check_note": "BDB impresso, p. 1001: O livro traz Ar. سَاخَ (و) sink down e Impf. תָּשׁוּחַ עָלַי נַפְשִׁי La 3:20 Qr.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

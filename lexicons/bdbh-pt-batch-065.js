@@ -149,7 +149,7 @@ window.ScripturaBDBHpt.batch065={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-02-ordinais-06401-06420-rascunhos-retidos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 655: O livro traz \"(Qr נַעֲרָ, com círculo sobre o ע) is prob. not original\".",
+      "printed_check_note": "BDB impresso, p. 655: Lê-se “(Qr נַעֲרָ) is prob. not original”, com círculo sobre o ע e sem he final.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -447,7 +447,7 @@ window.ScripturaBDBHpt.batch065={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-02-ordinais-06421-06440-rascunhos-retidos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 656: o lema III é תַּפּוּחַ, com ḥet final",
+      "printed_check_note": "BDB impresso, p. 656: O lema III é תַּפּוּחַ, com hete; o fim do artigo traz “Vid. also בֵּית תַּפּוּחַ”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -713,7 +713,7 @@ window.ScripturaBDBHpt.batch065={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-02-ordinais-06441-06460-rascunhos-retidos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 659: o primeiro substantivo (alma) é نَفْسٌ, com sukun; o segundo (sopro) é نَفَسٌ",
+      "printed_check_note": "BDB impresso, p. 659: Leem-se نَفْسٌ soul, life; نَفَسٌ breath; نَفُسَ be high in estimation.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

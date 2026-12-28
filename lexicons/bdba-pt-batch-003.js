@@ -58,7 +58,7 @@ window.ScripturaBDBApt.batch003={
       "translator": "T002",
       "translation_note": "Fonte com lacuna: falta a palavra hebraica depois de \"BH II.\" e o colchete está deslocado.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1087: † [דְּחַל] vb. fear (so 𝔗 Syr.; BH II. [זָחַל]);—Pe.",
+      "printed_check_note": "BDB impresso, p. 1087: O livro traz [דְּחַל] vb. fear (so 𝔗 Syr.; BH II. [זָחַל]).",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -533,7 +533,7 @@ window.ScripturaBDBApt.batch003={
       "translation_note": "A remissão final \"הַב v. ‹16›\" é verbete remissivo próprio, colado a este artigo na fonte. O \"a.\" em negrito logo após \"cf.\" abre a primeira das duas alternativas (a, b).",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1089: o livro traz 𝔖 ܐܰܝܟ ܕ; 𝔗^O הָא כְמַיָּא, com yod; 𝔗^Jon; D^(2) § 45. 1"
+      "printed_check_note": "BDB impresso, p. 1089: O livro traz 𝔗^O הָא כְמַיָּא Gn 49:4, so 𝔗^Jon הא כ׳, e D^(2) § 45. 1."
     },
     {
       "ordinal": 231,
@@ -960,7 +960,7 @@ window.ScripturaBDBApt.batch003={
       "translator": "T003",
       "translation_note": "A forma siríaca ܕܟܺܝ não corresponde ao lema; ao que parece foi trocada na fonte digital com a forma ܙܺܝܘܳܐ, que aparece no artigo seguinte (255). Mantida.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1091: 𝔗 id., Syr. ܙܺܝܘܳܐ, perhaps loan-word from As. zîmu.",
+      "printed_check_note": "BDB impresso, p. 1091: O livro traz ܙܺܝܘܳܐ, com zay, yod, waw e álef e as duas vogais visíveis.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -980,7 +980,7 @@ window.ScripturaBDBApt.batch003={
       "translator": "T003",
       "translation_note": "A fonte dá como árabe uma forma em escrita siríaca (ܙܺܝܘܳܐ), ao que parece trocada com a do artigo 254; o primeiro ܙܟܳܐ siríaco também parece estar por ܕܟܐ. Formas mantidas.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1091: Syr. ܕܟܺܝ be clean (Ar. ذَكَا is be bright … acute), or Ar. زَكَا be pure, good, 𝔗 זְכָא, Syr. ܙܟܳܐ be pure, innocent.",
+      "printed_check_note": "BDB impresso, p. 1091: O livro traz ܕܟܺܝ be clean, ذَكَا be bright, زَكَا be pure, good, 𝔗 זְכָא, ܙܟܳܐ be pure, innocent.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1444,7 +1444,7 @@ window.ScripturaBDBApt.batch003={
       "translator": "T003",
       "translation_note": "fonte truncada (termina depois de \"Str § 13 b\", com colchete e parêntese abertos).",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1092: O artigo continua: rare form for יְחִיטוּן … perh. read this, and regard as Pe. (orig. meaning dub.; Ar. خَاطَ … √ حوط guard, surround)), até o alto da coluna direita.",
+      "printed_check_note": "BDB impresso, p. 1092: O livro traz o trecho de 'rare form for יְחִיטוּן' até 'حوط guard, surround))'; siglas, números, árabe, siríaco ܚܳܛ e a citação Ezr 5:16 conferem, sem lacuna.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

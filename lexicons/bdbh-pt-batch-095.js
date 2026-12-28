@@ -316,7 +316,7 @@ window.ScripturaBDBHpt.batch095={
       "translator": "T020",
       "translation_note": "erros de digitalização da fonte conservados: זַעלעֲפוֹת (por זַלְעֲפוֹת), דֶּבֶ (por דֶּבֶר), צָסָא (por צָמָא)",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 944: O livro traz “2 S 21:1 24:13 = 2 K 4:38 6:25”, La 5:9 e Ez 5:2 (os links já abrem La 4:9 e Ez 5:12); traz também שֶׁבַע [שָׁלוֹשׁ] שָׁנִים ר׳, כָּבֵד, זַלְעֲפוֹת, דֶּבֶר e צָמָא.",
+      "printed_check_note": "BDB impresso, p. 944: O livro traz שֶׁבַע [שָׁלוֹשׁ] שָׁנִים ר׳, כָּבֵד, זַלְעֲפוֹת, דֶּבֶר, צָמָא; La 5:9 e Ez 5:2 são do próprio livro.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -424,7 +424,7 @@ window.ScripturaBDBHpt.batch095={
       "translation_note": "\"poss. ‹141›\" lido como \"possivelmente\"; o sinal \"<\" antes de \"president\" indica preferência pelo que segue. Erros de digitalização da fonte conservados, entre eles رَدَى (por رَعَى), יִעֶנָּה (por יִרְעֶנָּה), צפּאן (por צֹאן), חִרְבִּיץ (por הִרְבִּיץ), בְּשִׁבְטֶ֑ן (por בְּשִׁבְטֶ֑ךָ), רֹעֶח (por רֹעֶה), דֹעִי (por רֹעִי)",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 944: O livro traz “Ar. رَعَى” e as formas יִרְעֶנָּה, צֹאן, הִרְבִּיץ, בְּשִׁבְטֶ֑ךָ; na p. 945, רֹעֶה, כְּלִי, אֹבִיל, רֹעִי e בְּכָרִי(—ַי)."
+      "printed_check_note": "BDB impresso, p. 944: O livro traz رَعَى, יִרְעֶנָּה, צֹאן, הִרְבִּיץ e בְּשִׁבְטֶ֑ךָ; na p. 945, רֹעֶה, כְּלִי, אֹבִיל, רֹעִי e בְּכָרִי(—ַי)."
     },
     {
       "ordinal": 9425,
@@ -527,7 +527,7 @@ window.ScripturaBDBHpt.batch095={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T020",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 945: O livro traz “so Bed. رَاعِى, راعيها master, owner” e “Ar. أُرْعُوَّةٌ, Eth. አርዑት: yoke”.",
+      "printed_check_note": "BDB impresso, p. 945: O livro traz Bed. رَاعِى, راعيها master, owner; Ar. أُرْعُوَّةٌ, Eth. አርዑት: yoke.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1703,7 +1703,7 @@ window.ScripturaBDBHpt.batch095={
       "translator": "T021",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 952: Artigo completo na p. 952, col. direita: “[?מַרְפֵּשׂ] n.[m.] (water) befouled (by trampling);—cstr. מִרְפַּשׂ רַגְלֵיכֶם Ez 34:19”.",
+      "printed_check_note": "BDB impresso, p. 952: O livro traz (water) befouled (by trampling);—cstr. מִרְפַּשׂ רַגְלֵיכֶם Ez 34:19, e o artigo termina aí.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -38,7 +38,7 @@ window.ScripturaBDBHpt.batch099={
       "translator": "T025",
       "translation_note": "A variante final atribuída a van d. H. aparece na fonte com שׂ, igual ao lema; o contexto sugere שׁ׳. Conservado como na fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 976: “van d. H. al. שׁ׳”, com o ponto à direita (shin)",
+      "printed_check_note": "BDB impresso, p. 976: O livro traz van d. H. al. שׁ׳, com ponto à direita.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -216,7 +216,7 @@ window.ScripturaBDBHpt.batch099={
       "ordinal": 9813,
       "headword": "מַשְׂרֵפָה",
       "ref": "BDB, מַשְׂרֵפָה",
-      "html": "† <big>[<span dir=\"rtl\">מַשְׂרֵפָה</span>, <span dir=\"rtl\">מִשְׂרָפָה</span>?]</big>  <strong>substantivo</strong> [<strong>feminino</strong>] <strong>queima</strong>;—somente plural construto <span dir=\"rtl\">מִשְׂרְפוֹת</span>: <span dir=\"rtl\">בְּמ׳ אֲבוֹתֶיךָ</span> <a data-bdbh-impresso=\"1\" data-ref=\"Jeremiah 34:5\" href=\"/Jeremiah.34.5\">Je 34:5</a> (leia-se <span dir=\"rtl\">כְּמ׳</span> 𝔊 𝔖 𝔙 Gie Du e outros), <em>como as queimas</em> (de especiarias; cf. raiz <strong>2 a</strong>) <em>em honra de teus pais</em>; <span dir=\"rtl\">מ׳ שִׂיד</span> <a data-bdbh-impresso=\"1\" data-ref=\"Isaiah 33:12\" href=\"/Isaiah.33.12\">Is 33:12</a> (figurado, de destruição ignominiosa, cf. <a data-bdbh-impresso=\"1\" data-ref=\"Amos 2:1\" href=\"/Amos.2.1\">Am 2:1</a>).",
+      "html": "† <big>[<span dir=\"rtl\">מַשְׂרֵפָה</span>, <span dir=\"rtl\">מִשְׂרָפָה</span>?]</big>  <strong>substantivo</strong> [<strong>feminino</strong>] <strong>queima</strong>;—somente plural construto <span dir=\"rtl\">מִשְׂרְפוֹת</span>: <span dir=\"rtl\">בְּמ׳ אֲבוֹתֶיךָ</span> <a data-bdbh-impresso=\"1\" data-ref=\"Jeremiah 34:5\" href=\"/Jeremiah.34.5\">Je 34:5</a> (leia-se <span dir=\"rtl\">כְּמ׳</span> 𝔊 𝔖 𝔙 Gie Du e outros), <em>como as queimas</em> (de especiarias; cf. raiz <strong>2 a</strong>) <em>para teus pais</em>; <span dir=\"rtl\">מ׳ שִׂיד</span> <a data-bdbh-impresso=\"1\" data-ref=\"Isaiah 33:12\" href=\"/Isaiah.33.12\">Is 33:12</a> (figurado, de destruição ignominiosa, cf. <a data-bdbh-impresso=\"1\" data-ref=\"Amos 2:1\" href=\"/Amos.2.1\">Am 2:1</a>).",
       "source_blob_sha": "c1a9681e1ecb0ffe51db9862833bfc83a6abef2a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -229,7 +229,7 @@ window.ScripturaBDBHpt.batch099={
       "translator": "T025",
       "translation_note": "fonte truncada: termina em \"n.[f.\", sem glosa nem citações.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 977: artigo completo: glosa “a burning”, plural construto מִשְׂרְפוֹת, Jr 34:5 e Is 33:12, cf. Am 2:1",
+      "printed_check_note": "BDB impresso, p. 977: O livro traz like the burnings (of spices; cf. √ 2 a) for thy fathers; formas, Je 34:5, Is 33:12 e Am 2:1 conferem.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -611,7 +611,7 @@ window.ScripturaBDBHpt.batch099={
       "translator": "T025",
       "translation_note": "Na fonte, \"4 b a\" (seção 2) é provavelmente \"4 b α\". A grafia שֶׁם em Ec 12.3 (בַּיּוֹם שֶׁ·) foi conservada.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 979: seção 2: “Ec 12:3 בַּיּוֹם שֶׁ·”; p. 980, 4 d: “הֲוֵי מתפלל” e “Lk 6:42”",
+      "printed_check_note": "BDB impresso, p. 979: O livro traz Ec 12:3 בַּיּוֹם שֶׁ·; na p. 980, Aboth 3:2 הֲוֵי מתפלל, com vav, e Lk 6:42.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1410,7 +1410,7 @@ window.ScripturaBDBHpt.batch099={
       "translator": "T026",
       "translation_note": "Fonte: \"their captives\" para o particípio ativo com sufixo (שֹׁבֵיהֶם, 1Rs 8.47 etc.) é erro por \"their captors\"; traduzido \"os que os levam cativos\".",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 985: “pt. c. sf. = their captives, etc.”: o próprio livro traz captives",
+      "printed_check_note": "BDB impresso, p. 985: O livro traz pt. c. sf. = their captives, etc.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1430,7 +1430,7 @@ window.ScripturaBDBHpt.batch099={
       "translator": "T026",
       "translation_note": "\"46:27\" está fora de link na fonte (Jr 46.27); conservado como citação solta.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 985: “אֶרֶץ שׁ׳ Je 30:10 46:27 2 Ch 6:37.38”; não há “16”",
+      "printed_check_note": "BDB impresso, p. 985: O livro traz אֶרֶץ שׁ׳ Je 30:10 46:27 2 Ch 6:37.38, sem 16.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

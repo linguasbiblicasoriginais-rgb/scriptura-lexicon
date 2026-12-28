@@ -483,7 +483,7 @@ window.ScripturaBDBHpt.batch086={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-16-086-08529-rascunho.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 860: traz נִצְפְּנוּ Jb 24:1 + מִשַּׁדַּי; e, em ψ 27:5, יִצְפְּנֵנִי, sem daguesh no yod.",
+      "printed_check_note": "BDB impresso, p. 860: O livro traz “נִצְפְּנוּ Jb 24:1 + מִשַּׁדַּי” e “sf. יִצְפְּנֵנִי ψ 27:5”, sem daguesh no yod.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -901,7 +901,7 @@ window.ScripturaBDBHpt.batch086={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 862: traz Aram. טְפַר, טוּפְרָא, seguidas da forma siríaca.",
+      "printed_check_note": "BDB impresso, p. 862: O livro traz “Aram. טְפַר, טוּפְרָא”, seguido da forma siríaca e de “all nail”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1197,7 +1197,7 @@ window.ScripturaBDBHpt.batch086={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08569-08575-admissao-parcial.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 863: traz (= *צַרָּב Thes al.), com resh pontuado.",
+      "printed_check_note": "BDB impresso, p. 863: O livro traz “(= *צַרָּב Thes al.)”, com ponto no resh.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1359,7 +1359,7 @@ window.ScripturaBDBHpt.batch086={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 863: traz \"cf. Ar. ضَرَحَ dig a ضَرِيح, also cleave the ground\", com dig em itálico.",
+      "printed_check_note": "BDB impresso, p. 863: O livro traz “cf. Ar. ضَرَحَ dig a ضَرِيح, also cleave the ground, rend open”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

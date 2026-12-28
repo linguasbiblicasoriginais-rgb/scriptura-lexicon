@@ -571,7 +571,7 @@ window.ScripturaBDBHpt.batch077={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
       "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 789: 'Ges^{§ 48 i}', com i destacado do 48; em Jo 2:5 lê-se '22. 4.' e uma cifra final borrada (2 ou 3)",
+      "printed_check_note": "BDB impresso, p. 789: Em Je 50:14 lê-se “Ges § 48 i”, com a letra separada do 48. Em Jo 2:5 lê-se “§ 22. 4.” e uma cifra final borrada, 2 ou 3; mantido o 2 da fonte digital.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -641,7 +641,7 @@ window.ScripturaBDBHpt.batch077={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 790: o corpo termina em «Ju 6:26.*»; os Addenda, p. 1126 (790a), acrescentam: 3. order, arrangement: בַּמּ׳ Ju 6:26 in the (proper or usual) arrangement of an altar, cf. עָרַךְ 1 a Nu 23:4 of altar",
+      "printed_check_note": "BDB impresso, p. 1126: A p. 790 termina em “Ju 6:26.*”; a p. 1126 (790a) traz “3. order, arrangement: בַּמּ׳ Ju 6:26 in the (proper or usual) arrangement of an altar, cf. עָרַךְ 1 a Nu 23:4 of altar”, como no texto reposto.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

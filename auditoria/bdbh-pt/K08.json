@@ -1,0 +1,456 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K08",
+   "quando": "2026-12-28T22:32:20+00:00",
+   "resultado": {
+    "A": 27,
+    "P": 1,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 7560,
+     "r": "A",
+     "nota": "עָקֵב com bet confirmado",
+     "escaner": {
+      "pagina": 784,
+      "leitura": "O livro traz “(denom. from עָקֵב; cf. Ar.”, com bet final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3d90b44c98f4a8e7",
+     "pt_antes": "11d731cde698aac8",
+     "pt_depois": "11d731cde698aac8",
+     "links": 6
+    },
+    {
+     "o": 7567,
+     "r": "A",
+     "nota": "Os 12:3 no parêntese confirmado",
+     "escaner": {
+      "pagina": 785,
+      "leitura": "O livro traz “Ho 12:13 (+ 10:11 12:3 prob., v. Now), Mi 1:5.5”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "92d9954f2076efbf",
+     "pt_antes": "e4208a8bdf886aaf",
+     "pt_depois": "e4208a8bdf886aaf",
+     "links": 43
+    },
+    {
+     "o": 7586,
+     "r": "A",
+     "nota": "sigla 𝔗 confirmada",
+     "escaner": {
+      "pagina": 785,
+      "leitura": "O livro traz “Ar. عَقْرَبٌ; 𝔗 עַקְרַבָּא);—abs.”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "966c7e3afa414d8f",
+     "pt_antes": "89c0f0c6e480e4ad",
+     "pt_depois": "89c0f0c6e480e4ad",
+     "links": 6
+    },
+    {
+     "o": 7634,
+     "r": "P",
+     "nota": "§ 48 i confirmado; última cifra de § 22.4.2 segue indecisa",
+     "escaner": {
+      "pagina": 789,
+      "leitura": "Em Je 50:14 lê-se “Ges § 48 i”, com a letra separada do 48. Em Jo 2:5 lê-se “§ 22. 4.” e uma cifra final borrada, 2 ou 3; mantido o 2 da fonte digital.",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "75d02b5290cae45e",
+     "pt_antes": "a98d432a6a9e1e77",
+     "pt_depois": "a98d432a6a9e1e77",
+     "links": 89
+    },
+    {
+     "o": 7638,
+     "r": "A",
+     "nota": "acepção 3 dos Addenda completa",
+     "escaner": {
+      "pagina": 1126,
+      "leitura": "A p. 790 termina em “Ju 6:26.*”; a p. 1126 (790a) traz “3. order, arrangement: בַּמּ׳ Ju 6:26 in the (proper or usual) arrangement of an altar, cf. עָרַךְ 1 a Nu 23:4 of altar”, como no texto reposto.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4fa6e55783b89331",
+     "pt_antes": "97d7ebb5d7da0b81",
+     "pt_depois": "97d7ebb5d7da0b81",
+     "links": 18
+    },
+    {
+     "o": 7765,
+     "r": "A",
+     "nota": "“in plur.” e lacuna de Ne 9:22 confirmados",
+     "escaner": {
+      "pagina": 802,
+      "leitura": "O livro traz “in plur. פְּאַת קָדִים(ה)” e “וַתַּ לְקֵם לְפֵאָה Ne 9:22”, com espaço no lugar do hete; erros do próprio livro, conservados.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "150fb8e6d2ebbdeb",
+     "pt_antes": "6e7673ed747b6560",
+     "pt_depois": "6e7673ed747b6560",
+     "links": 34
+    },
+    {
+     "o": 7841,
+     "r": "A",
+     "nota": "כנס com sâmeque; מְפֻזָּר com zayin",
+     "escaner": {
+      "pagina": 808,
+      "leitura": "O livro traz “(opp. כנס = כנשׁ)” e “Pu. Pt. מְפֻזָּר Est 3:8”; na digitalização, sâmeque e mem final quase não se distinguem, mas nada desmente כנס.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "98243f2045ce41ca",
+     "pt_antes": "42783b4605fd0466",
+     "pt_depois": "42783b4605fd0466",
+     "links": 15
+    },
+    {
+     "o": 7852,
+     "r": "A",
+     "nota": "nota de Baldensperger completa",
+     "escaner": {
+      "pagina": 1126,
+      "leitura": "A p. 1126 (809a) traz “cf. also Baldensperger PEF 1905, 38 (paḥ used now of a trap with a net)”; na p. 809, “);* פ׳ abs. Ho 5:1”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "266a4690e885a1e7",
+     "pt_antes": "7f86c33fce9517a9",
+     "pt_depois": "7f86c33fce9517a9",
+     "links": 31
+    },
+    {
+     "o": 7863,
+     "r": "A",
+     "nota": "nota PS 3098, com terceira cifra borrada",
+     "escaner": {
+      "pagina": 1126,
+      "leitura": "A p. 1126 (809b) traz “פָּטַר Hiph.: cf. in Syr. PS 3098”; a terceira cifra está borrada, compatível com 9.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "820211e66103e47f",
+     "pt_antes": "8ff6633ced0f2545",
+     "pt_depois": "8ff6633ced0f2545",
+     "links": 17
+    },
+    {
+     "o": 7925,
+     "r": "A",
+     "nota": "sigla 𝔊 confirmada",
+     "escaner": {
+      "pagina": 812,
+      "leitura": "O livro traz “ψ 55:9 si vera l.; 𝔊 Che מְפַלֵּט deliverer”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "901c524f66c168b3",
+     "pt_antes": "9ef05e5462ac1b8a",
+     "pt_depois": "9ef05e5462ac1b8a",
+     "links": 1
+    },
+    {
+     "o": 7974,
+     "r": "A",
+     "nota": "פָּסַע confirmado",
+     "escaner": {
+      "pagina": 819,
+      "leitura": "O livro traz “cp. [NH פָּסַע] Aram. פְּסַע step, cf. [פָּשַׂע]”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3b063247c27570d8",
+     "pt_antes": "b8bff7c4c4f7d5eb",
+     "pt_depois": "b8bff7c4c4f7d5eb",
+     "links": 2
+    },
+    {
+     "o": 8021,
+     "r": "C",
+     "nota": "יָלִין confirmado; § 54 l em vez de § 541",
+     "edicoes": [
+      {
+       "de": "Ges^{§ 541}",
+       "para": "Ges^{§ 54 l}",
+       "por": "o livro traz a letra l, separada do número, não o algarismo 1"
+      }
+     ],
+     "fonte": [
+      "“Ges § 541” por “Ges § 54 l”"
+     ],
+     "escaner": {
+      "pagina": 823,
+      "leitura": "O livro traz “rd. perh. שׂבֵר עָלָיו for שָׂבֵעַ יָלִין v. Toy”; no Hithp., “on form v. Ges § 54 l”, com a letra l separada do 54.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ff8ad73b79ab278c",
+     "pt_antes": "dcc6f3f9cf036712",
+     "pt_depois": "db8984702e6e963f",
+     "links": 183
+    },
+    {
+     "o": 8059,
+     "r": "A",
+     "nota": "פַּרְוָור confirmado",
+     "escaner": {
+      "pagina": 826,
+      "leitura": "O livro traz “cf. Mishn. פַּרְוָור, פַּרְוָאר, 𝔗 פַּרְוָורָא suburb (Thes)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c577a807c772afc9",
+     "pt_antes": "e35abced4673f819",
+     "pt_depois": "e35abced4673f819",
+     "links": 3
+    },
+    {
+     "o": 8061,
+     "r": "A",
+     "nota": "artigo reposto completo e fiel",
+     "escaner": {
+      "pagina": 826,
+      "leitura": "O livro traz “n.[m.] פְרָזָו Hb 3:14, text and meaning dub.; warriors (𝔙 𝔗) or leaders (𝔊 δυναστῶν, cf. 𝔖 Thes We) would suit context.”; não se distingue ponto de daguesh separado no pê.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a0a56702f5019b75",
+     "pt_antes": "5eeceb2b031b36a6",
+     "pt_depois": "5eeceb2b031b36a6",
+     "links": 0
+    },
+    {
+     "o": 8071,
+     "r": "A",
+     "nota": "בֹּהַק e pontuação confirmados",
+     "escaner": {
+      "pagina": 827,
+      "leitura": "O livro traz “(usu. taken as = I. פ׳, but dub.;” e “Lv 13:39 (of בֹּהַק)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "bdccc3377366b110",
+     "pt_antes": "e91d27642cf82260",
+     "pt_depois": "e91d27642cf82260",
+     "links": 9
+    },
+    {
+     "o": 8089,
+     "r": "A",
+     "nota": "פרע sabeu nas duas vezes",
+     "escaner": {
+      "pagina": 828,
+      "leitura": "O livro traz “Sab. פרע be lofty Os…, פרע highest part SabDenkm 90”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3183ad89503a6fcc",
+     "pt_antes": "bbcd2dac749d69e6",
+     "pt_depois": "bbcd2dac749d69e6",
+     "links": 0
+    },
+    {
+     "o": 8108,
+     "r": "A",
+     "nota": "𝔗, הַזָּהָב e Gn 27:40 confirmados",
+     "escaner": {
+      "pagina": 830,
+      "leitura": "O livro traz “𝔗 פְּרַק esp. redeem, rescue”, “neck Gn 27:40 (J)” e “אֶת־נִזְמֵי הַזָּהָב”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d882960a295d9b92",
+     "pt_antes": "3fc4a1eb5e9398e7",
+     "pt_depois": "3fc4a1eb5e9398e7",
+     "links": 14
+    },
+    {
+     "o": 8120,
+     "r": "A",
+     "nota": "פָרֹשׂ confirmado",
+     "escaner": {
+      "pagina": 831,
+      "leitura": "O livro traz “read פֹּרֵשׂ, פָּרַשׂ, or פָרֹשׂ)”, com holem e ponto de sin distintos na última forma.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a2111dc3b66b4f90",
+     "pt_antes": "a51e0774e7f5d315",
+     "pt_depois": "a51e0774e7f5d315",
+     "links": 1
+    },
+    {
+     "o": 8136,
+     "r": "A",
+     "nota": "n.m.pl. confirmado",
+     "escaner": {
+      "pagina": 832,
+      "leitura": "O livro traz “פַּרְתְּמִים n.m.pl. nobles (loan-word from OPers.”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "95c8ea64acca5dbf",
+     "pt_antes": "94341054587578d6",
+     "pt_depois": "94341054587578d6",
+     "links": 3
+    },
+    {
+     "o": 8166,
+     "r": "A",
+     "nota": "Sl 78:23 e ordem de Gn 8:6 confirmados",
+     "escaner": {
+      "pagina": 835,
+      "leitura": "O livro traz “דַּלְתֵי שָׁמַיִם ψ 78:23 (of י׳, sending rain)” e “אֲרֻבּוֹת הַשָּׁמַיִם (by י׳ sending rain) Gn 8:6 (J), Mal 3:10”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f29e82237594a8db",
+     "pt_antes": "7d45f5e682efc4ce",
+     "pt_depois": "7d45f5e682efc4ce",
+     "links": 151
+    },
+    {
+     "o": 8192,
+     "r": "A",
+     "nota": "פּוֹ׳ abreviado confirmado",
+     "escaner": {
+      "pagina": 837,
+      "leitura": "O livro traz “Pt. act. פֹּתֵר 40:8 41:15, פּוֹ׳ 41:8.”, com sinal de abreviação.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4fda1a2ea8c7c245",
+     "pt_antes": "1694a3cc3a3325ba",
+     "pt_depois": "1694a3cc3a3325ba",
+     "links": 12
+    },
+    {
+     "o": 8408,
+     "r": "A",
+     "nota": "adendo da p. 1126 completo",
+     "escaner": {
+      "pagina": 1126,
+      "leitura": "A p. 1126 (853b) traz “cf. ظُلْمَةٌ darkness; We Kl.Proph. ed. 3, 81 would read fpl. צְלָמוֹת, like ظُلُمَاتٌ Qor 2:16.18, and frequently.”, como no texto reposto.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4ac739a032e55969",
+     "pt_antes": "4ae4d25d5928cff5",
+     "pt_depois": "4ae4d25d5928cff5",
+     "links": 18
+    },
+    {
+     "o": 8455,
+     "r": "C",
+     "nota": "Piel de Sl 119:139 com tav, não hete",
+     "edicoes": [
+      {
+       "de": "צִמְּחַתְנִי",
+       "para": "צִמְּתַתְנִי",
+       "por": "o livro traz tav; o desenho é igual ao do tav seguinte"
+      }
+     ],
+     "fonte": [
+      "“צִמְּחַתְנִי” por “צִמְּתַתְנִי”"
+     ],
+     "escaner": {
+      "pagina": 856,
+      "leitura": "O livro traz צִמְּתַתְנִי ψ 119:139: ampliada, a terceira letra tem o mesmo pé à esquerda e o mesmo desenho do tav seguinte e difere dos hetes da página.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "06ba520681b69e1f",
+     "pt_antes": "7a32595822d7d3a1",
+     "pt_depois": "be46cca82cc46e5a",
+     "links": 19
+    },
+    {
+     "o": 8478,
+     "r": "A",
+     "nota": "“straighten” é do próprio livro",
+     "escaner": {
+      "pagina": 857,
+      "leitura": "O livro traz “Ar. زَنَقَ bind, restrain, straighten, Syr.”; o erro (por straiten) é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "58a564e05e4b3f4e",
+     "pt_antes": "a06cba5ae3b11310",
+     "pt_depois": "a06cba5ae3b11310",
+     "links": 0
+    },
+    {
+     "o": 8529,
+     "r": "A",
+     "nota": "מִשַּׁדַּי e יִצְפְּנֵנִי confirmados",
+     "escaner": {
+      "pagina": 860,
+      "leitura": "O livro traz “נִצְפְּנוּ Jb 24:1 + מִשַּׁדַּי” e “sf. יִצְפְּנֵנִי ψ 27:5”, sem daguesh no yod.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "899bdffd9a10d90c",
+     "pt_antes": "ec7dfbd2fbd02e88",
+     "pt_depois": "ec7dfbd2fbd02e88",
+     "links": 43
+    },
+    {
+     "o": 8554,
+     "r": "A",
+     "nota": "טוּפְרָא com tet confirmado",
+     "escaner": {
+      "pagina": 862,
+      "leitura": "O livro traz “Aram. טְפַר, טוּפְרָא”, seguido da forma siríaca e de “all nail”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0de49ec9a364d656",
+     "pt_antes": "c944037e98ce6495",
+     "pt_depois": "c944037e98ce6495",
+     "links": 0
+    },
+    {
+     "o": 8572,
+     "r": "A",
+     "nota": "*צַרָּב com resh confirmado",
+     "escaner": {
+      "pagina": 863,
+      "leitura": "O livro traz “(= *צַרָּב Thes al.)”, com ponto no resh.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8d384206b7464f89",
+     "pt_antes": "8ed46af50643b7ee",
+     "pt_depois": "8ed46af50643b7ee",
+     "links": 1
+    },
+    {
+     "o": 8582,
+     "r": "A",
+     "nota": "verbo “dig” confirmado",
+     "escaner": {
+      "pagina": 863,
+      "leitura": "O livro traz “cf. Ar. ضَرَحَ dig a ضَرِيح, also cleave the ground, rend open”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "483b6fd29a592af5",
+     "pt_antes": "b7c66b1bbc5e1833",
+     "pt_depois": "b7c66b1bbc5e1833",
+     "links": 0
+    },
+    {
+     "o": 8601,
+     "r": "A",
+     "nota": "צֹר com resh confirmado",
+     "escaner": {
+      "pagina": 865,
+      "leitura": "O livro traz “Bu Du חוֹתַם צֹר with seal of flint”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5d556711a5cd1dae",
+     "pt_antes": "2a0060cfacdc0349",
+     "pt_depois": "2a0060cfacdc0349",
+     "links": 10
+    },
+    {
+     "o": 8602,
+     "r": "A",
+     "nota": "רוּחִי e remissão final confirmados",
+     "escaner": {
+      "pagina": 865,
+      "leitura": "O livro traz “צ׳־רוּחִי Jb 7:11 distress of my spirit” e, no fim, “III. צַר v. II. צָרַר.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "34c3dd503f9de154",
+     "pt_antes": "456a2065450ae067",
+     "pt_depois": "456a2065450ae067",
+     "links": 33
+    }
+   ]
+  }
+ ]
+}

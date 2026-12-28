@@ -1077,7 +1077,7 @@ window.ScripturaBDBHpt.batch078={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-11-07761-07780-rascunhos-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 802: «land (prob.) וַתַּ לְקֵם לְפֵאָה Ne 9:22», com lacuna no lugar do ח; e «in plur. פְּאַת קָדִים(ה)»",
+      "printed_check_note": "BDB impresso, p. 802: O livro traz “in plur. פְּאַת קָדִים(ה)” e “וַתַּ לְקֵם לְפֵאָה Ne 9:22”, com espaço no lugar do hete; erros do próprio livro, conservados.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

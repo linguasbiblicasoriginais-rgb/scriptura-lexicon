@@ -123,7 +123,7 @@ window.ScripturaBDBHpt.batch098={
       "translator": "T024",
       "translation_note": "Em Pv 26.10 a fonte traz שׂבֵר e, na remissão de Ed 4.5, סבר; pelo contexto, o livro deve ter שׂכֵר e סכר (כ lido como ב). Mantida a grafia da fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 969: o livro traz Pt. act. שֹׂכֵר Pr 26:10.10, pl. שֹׂכְרִים, e Ezr 4:5 v. II. סכר",
+      "printed_check_note": "BDB impresso, p. 969: O livro traz Pt. act. שֹׂכֵר, pl. שֹׂכְרִים e Ezr 4:5 v. II. סכר, com kaf.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -349,7 +349,7 @@ window.ScripturaBDBHpt.batch098={
       "translator": "T024",
       "translation_note": "Na remissão da acepção 3 a fonte traz אָתוֹר; o verbete visado parece ser אָחוֹר. Mantida a grafia da fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 969: o livro traz cf. אָחוֹר d",
+      "printed_check_note": "BDB impresso, p. 969: O livro traz cf. אָחוֹר d, com het.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -954,7 +954,7 @@ window.ScripturaBDBHpt.batch098={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T024",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 973: o livro traz hill-ruin Sârîs c. 9 miles W. of Jerus.",
+      "printed_check_note": "BDB impresso, p. 973: O livro traz hill-ruin Sârîs c. 9 miles W. of Jerus.; em 1 c, van d. H. שׁ׳.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1365,7 +1365,7 @@ window.ScripturaBDBHpt.batch098={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T024",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 974: o livro traz van d. H. שׁ׳ e Ašur, Bêl, or Nergal",
+      "printed_check_note": "BDB impresso, p. 974: O livro traz van d. H. שׁ׳, com ponto à direita, e [Ašur, Bêl, or Nergal].",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1661,7 +1661,7 @@ window.ScripturaBDBHpt.batch098={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T025",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 976: o livro traz אלשרח DHM",
+      "printed_check_note": "BDB impresso, p. 976: O livro traz אלשרח DHM, com het final.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -141,7 +141,7 @@ window.ScripturaBDBApt.batch009={
       "editorial_evidence": "auditoria/bdba-pt/",
       "translator": "T008",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1116: \"Haph. Impf. 3 ms. יְהַשְׁנֵא Ezr 6^{11}\": yod com sheva; e \"(K^{§ 47 e), and Beisp. 3})\", tudo sobrescrito.",
+      "printed_check_note": "BDB impresso, p. 1116: O livro traz יְהַשְׁנֵא Ezr 6:11, com yod, e K com sobrescrito § 47 e), and Beisp. 3.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -199,7 +199,7 @@ window.ScripturaBDBApt.batch009={
       "ordinal": 812,
       "headword": "שָׁעָה",
       "ref": "BDB Aramaic, שָׁעָה",
-      "html": "† <big><span dir=\"rtl\">שָׁעָה</span></big>  <strong>substantivo feminino breve tempo, momento (</strong>𝔗 idem, <span dir=\"rtl\">שָֽׁעֲתָא</span>, hebraico pós-bíblico <span dir=\"rtl\">שָׁעָה</span> <em>tempo, hora;</em> siríaco <span dir=\"rtl\">ܫܳܥܬܳܐ</span> <em>momento</em>, depois <em>hora</em> Brock <sup>369</sup>, mas cristão-palestinense <span dir=\"rtl\">ܫܥܳܐ</span> <em>momento, hora</em> Schwally<sup>Idiot. 97</sup> Schulth<sup>Lex. 211</sup>; talvez = assírio <em>šattu</em>, <em>duração;</em> TelAm.<sup>91, 77</sup> <em>še-ti</em>, <em>tempo, hora</em> (como cananeísmo) Wkl<sup>KAT3. 335</sup>; árabe <span dir=\"rtl\">سِعْوٌ</span>, <span dir=\"rtl\">سَاعَةٌ</span> <em>porção</em> de tempo, etíope ሳዕ <em>tempo</em>, ሰዓት <em>hora, tempo</em> (Buhl chama as formas árabes de empréstimos do etíope, mas ver Wkl<sup>l.c.</sup>); raiz desconhecida: possivelmente empréstimo do assírio (ver Wkl<sup>l.c.</sup>); Dl<sup>Pr 39 f.</sup> conjectura *<span dir=\"rtl\">שׁיע</span> = <span dir=\"rtl\">שָׁעָה</span> <em>olhar</em>, daí <em>momento</em> = ‘<em>Augenblick</em>,’ mas o verbo <span dir=\"rtl\">שׁ׳</span> se diz antes do olhar fixo<strong>)</strong>;—<em>momento:</em> geralmente enfático <span dir=\"rtl\">בַּהּ־שַׁעֲתָא</span> (leia-se possivelmente <span dir=\"rtl\">שָֽׁ׳</span> como 𝔗, siríaco, M<sup>86* s.</sup> Buhl<sup>14</sup> cf. variante em Str) <em>no mesmo momento, imediatamente</em> <a data-ref=\"Daniel 3:6\" href=\"/Daniel.3.6\">Dn 3:6</a>, <a data-ref=\"Daniel 3:15\" href=\"/Daniel.3.15\">15</a>; <a data-ref=\"Daniel 4:30\" href=\"/Daniel.4.30\">4:30</a>; <a data-ref=\"Daniel 5:5\" href=\"/Daniel.5.5\">5:5</a>; absoluto <span dir=\"rtl\">שָׁעָה חֲדָה</span> <a data-ref=\"Daniel 4:16\" href=\"/Daniel.4.16\">4:16</a> <em>por um momento</em>.",
+      "html": "† <big><span dir=\"rtl\">שָׁעָה</span></big>  <strong>substantivo feminino breve tempo, momento (</strong>𝔗 idem, <span dir=\"rtl\">שָֽׁעֲתָא</span>, hebraico pós-bíblico <span dir=\"rtl\">שָׁעָה</span> <em>tempo, hora;</em> siríaco <span dir=\"rtl\">ܫܳܥܬܳܐ</span> <em>momento</em>, depois <em>hora</em> Brock <sup>369</sup>, mas cristão-palestinense <span dir=\"rtl\">ܫܥܳܐ</span> <em>momento, hora</em> Schwally<sup>Idiot. 97</sup> Schulth<sup>Lex. 211</sup>; talvez = assírio <em>šattu</em>, <em>duração;</em> TelAm.<sup>91, 77</sup> <em>še-ti</em>, <em>tempo, hora</em> (como cananeísmo) Wkl<sup>KAT3. 335</sup>; árabe <span dir=\"rtl\">سِعْوٌ</span>, <span dir=\"rtl\">سَاعَةٌ</span> <em>porção</em> de tempo, etíope ሳዕ <em>tempo</em>, ሰዓት <em>hora, tempo</em> (Buhl chama as formas árabes e etíopes de empréstimos, mas ver Wkl<sup>l.c.</sup>); raiz desconhecida: possivelmente empréstimo do assírio (ver Wkl<sup>l.c.</sup>); Dl<sup>Pr 39 f.</sup> conjectura *<span dir=\"rtl\">שׁיע</span> = <span dir=\"rtl\">שָׁעָה</span> <em>olhar</em>, daí <em>momento</em> = ‘<em>Augenblick</em>,’ mas o verbo <span dir=\"rtl\">שׁ׳</span> se diz antes do olhar fixo<strong>)</strong>;—<em>momento:</em> geralmente enfático <span dir=\"rtl\">בַּהּ־שַׁעֲתָא</span> (leia-se possivelmente <span dir=\"rtl\">שָֽׁ׳</span> como 𝔗, siríaco, M<sup>86* s.</sup> Buhl<sup>14</sup> cf. variante em Str) <em>no mesmo momento, imediatamente</em> <a data-ref=\"Daniel 3:6\" href=\"/Daniel.3.6\">Dn 3:6</a>, <a data-ref=\"Daniel 3:15\" href=\"/Daniel.3.15\">15</a>; <a data-ref=\"Daniel 4:30\" href=\"/Daniel.4.30\">4:30</a>; <a data-ref=\"Daniel 5:5\" href=\"/Daniel.5.5\">5:5</a>; absoluto <span dir=\"rtl\">שָׁעָה חֲדָה</span> <a data-ref=\"Daniel 4:16\" href=\"/Daniel.4.16\">4:16</a> <em>por um momento</em>.",
       "source_blob_sha": "5801105ed9d28cfcee9c5b3a4844c1f9291d0b2b",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -212,7 +212,7 @@ window.ScripturaBDBApt.batch009={
       "translator": "T008",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1116: siríaco ܫܳܥܬܳܐ moment, hour, cristão-palestinense ܫܥܳܐ, árabe سِعْوٌ, سَاعَةٌ e etíope ሳዕ time, ሰዓት hour, time conferem em letras e ordem; a vogal do ʿayn de ሰዓት não se distingue bem; conj. *שׁיע com asterisco"
+      "printed_check_note": "BDB impresso, p. 1116: O livro traz conj. *שׁיע com asterisco e “Buhl calls Ar. Eth. loan-words”, lista de duas línguas sem “and”; árabe e siríaco conferem; a vogal do ʿayn etíope em ሰዓት não se distingue."
     },
     {
       "ordinal": 813,
@@ -701,7 +701,7 @@ window.ScripturaBDBApt.batch009={
       "translation_note": "\"So in M\" entendido como sigla de autor (So) citado em M.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1118: siríaco ܬܽܘܠܬܳܐ e árabe ثُلُثٌ, ثُلْثٌ iguais; M 88* com asterisco nas duas vezes"
+      "printed_check_note": "BDB impresso, p. 1118: O livro traz M 88* nas duas ocorrências, com asterisco; siríaco e árabe conferem."
     },
     {
       "ordinal": 841,

@@ -141,7 +141,7 @@ window.ScripturaBDBHpt.batch103={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T032",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1016: abode);—שְׁכַנְיָה, Σεχενια(ς); e, em 5 a, cf. שְׁכַנְיָה 3 Ne 10:5",
+      "printed_check_note": "BDB impresso, p. 1016: abode);—שְׁכַנְיָה, Σεχενια(ς), etc.; em 5 a, cf. שְׁכַנְיָה 3 Ne 10:5 12:14",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -280,7 +280,7 @@ window.ScripturaBDBHpt.batch103={
       "translator": "T032",
       "translation_note": "O \"<\" antes de \"Th We Dr Bu Now\" foi vertido por \"melhor\". A fonte tem שָׁלַ[ה; o contexto (1Cr 13.10) pede שָׁלַ[ח. Letras conservadas como na fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1016: fragm. of עַל [אֲשֶׁר] שָׁלַ[ח יָדוֹ עַל], ‖ 1 Ch 13:10; antes, Aram. שְׁלִי, שְׁלָא err:",
+      "printed_check_note": "BDB impresso, p. 1016: Aram. שְׁלִי, שְׁלָא err; fragm. of עַל [אֲשֶׁר] שָׁלַ[ח יָדוֹ עַל], ‖ 1 Ch 13:10",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -422,7 +422,7 @@ window.ScripturaBDBHpt.batch103={
       "translator": "T032",
       "translation_note": "Fonte truncada: o artigo termina dentro do parêntese etimológico. \"41:lc\" lido como 41.1c.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1017: [for Heb. שָׁגָה, שָׁגַג], Aph. neglect … Qal, Niph., Hiph. … strong Aramaism, whence Klo תַּשְׁגֶּה",
+      "printed_check_note": "BDB impresso, p. 1017: De 'Aph. neglect' a 'whence Klo תַּשְׁגֶּה': formas, citações e glosas iguais às do texto reposto",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -442,7 +442,7 @@ window.ScripturaBDBHpt.batch103={
       "translator": "T032",
       "translation_note": "Fonte truncada logo depois da classe gramatical.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1017: n.[m.] ease, prosperity (Perles Anal. 80 delusion; …);—sf. שַׁלְוִי ψ 30:7 … abbreviated from שלותי)",
+      "printed_check_note": "BDB impresso, p. 1017: ease, prosperity (Perles Anal. 80 delusion ...);—sf. שַׁלְוִי ψ 30:7 ... < read שַׁלְוָתִי (or שַׁלְוֹתַי Bi) ... abbreviated from שלותי)",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -997,7 +997,7 @@ window.ScripturaBDBHpt.batch103={
       "translation_note": "O ‹3› (rótulo \"2\") é, na origem, o \"2\" de \"2 fpl.\" (2.ª pessoa feminina plural), tomado por link na edição digital. \"ψ\" solto antes da acepção 1 b (talvez † no impresso) mantido. אַהֲרֵי por אַחֲרֵי: corrupção da fonte, mantida. \"blossom (like flower)\" (Jó 15.33): provável omissão do sujeito (oliveira), mantido.",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1021: Is 2:20, etc. †b. c. acc. pers.; adiante, אַחֲרֵי גַוֶּךָ 1 K 14:9"
+      "printed_check_note": "BDB impresso, p. 1021: Is 2:20, etc. †b. c. acc. pers.; acc. י׳, fig., c. אַחֲרֵי גַוֶּךָ 1 K 14:9"
     },
     {
       "ordinal": 10258,

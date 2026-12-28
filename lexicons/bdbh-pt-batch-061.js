@@ -319,7 +319,7 @@ window.ScripturaBDBHpt.batch061={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 611: O livro traz \"and זָנַח, מָאַס v^{39}\", com samekh.",
+      "printed_check_note": "BDB impresso, p. 611: O livro traz “and זָנַח, מָאַס v 39”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -607,7 +607,7 @@ window.ScripturaBDBHpt.batch061={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 613: O livro traz \"Thes comp. Mand. denom. ܢܒܰܙ = נבאז (Cod. Nasar. Norberg.)\".",
+      "printed_check_note": "BDB impresso, p. 613: O livro traz “Thes comp. Mand. denom. ܢܒܰܙ = נבאז (Cod. Nasar. Norberg.)”; a abreviação é “denom.”, não “demon”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -627,7 +627,7 @@ window.ScripturaBDBHpt.batch061={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 613: O livro traz \"sq. ה—ָ loc., Gn 15^5 (שָׁמַ֫יְמָה)\", sem 119:6; Sl 119:6 só aparece na acepção 2.",
+      "printed_check_note": "BDB impresso, p. 613: Lê-se “sq. ה—ָ loc., Gn 15^5 (שָׁמַ֫יְמָה), cf. Jb 35^5”, sem 119:6.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -695,7 +695,7 @@ window.ScripturaBDBHpt.batch061={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 614: O livro traz \"Bu suggests נבעי = מַבֻּעֵי as poss.\", com ב.",
+      "printed_check_note": "BDB impresso, p. 614: Lê-se “Bu suggests נבעי = מַבֻּעֵי as poss.”, com bet.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -815,7 +815,7 @@ window.ScripturaBDBHpt.batch061={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 615: O livro traz \"expose you and punish you as נְבָלִים (cf. 2 S 3:33, sub נָבָל)\".",
+      "printed_check_note": "BDB impresso, p. 615: Lê-se “punish you as נְבָלִים (cf. 2 S 3^33, sub נָבָל)”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -917,7 +917,7 @@ window.ScripturaBDBHpt.batch061={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 616: O livro traz \"pl. cstr. מַבּוּעֵי מַיִם Is 35:7 49:10\".",
+      "printed_check_note": "BDB impresso, p. 616: Lê-se “pl. cstr. מַבּוּעֵי מַיִם Is 35^7 49^10 (for returning exiles)”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

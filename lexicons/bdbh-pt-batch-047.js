@@ -474,7 +474,7 @@ window.ScripturaBDBHpt.batch047={
       "ordinal": 4630,
       "headword": "כֵּף",
       "ref": "BDB, כֵּף",
-      "html": "† <big>[<span dir=\"rtl\">כֵּף</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>rocha (</strong>assírio <em>kaæpu</em> Dl<sup>HWB 346</sup>; aramaico <span dir=\"rtl\">כֵּיפָא</span>, <span dir=\"rtl\">ܟܻܐܦܳܐ</span>; talvez empréstimo do aramaico em hebraico; √ duvidosa<strong>)</strong>;—somente plural <span dir=\"rtl\">כֵּפִים</span> <a data-ref=\"Jeremiah 4:29\" href=\"/Jeremiah.4.29\">Je 4:29</a> como lugar de refúgio; <a data-ref=\"Job 30:6\" href=\"/Job.30.6\">Jb 30:6</a> como lugar de habitação.",
+      "html": "† <big>[<span dir=\"rtl\">כֵּף</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>rocha (</strong>assírio <em>kápu</em> Dl<sup>HWB 346</sup>; aramaico <span dir=\"rtl\">כֵּיפָא</span>, <span dir=\"rtl\">ܟܻܐܦܳܐ</span>; talvez empréstimo do aramaico em hebraico; √ duvidosa<strong>)</strong>;—somente plural <span dir=\"rtl\">כֵּפִים</span> <a data-ref=\"Jeremiah 4:29\" href=\"/Jeremiah.4.29\">Je 4:29</a> como lugar de refúgio; <a data-ref=\"Job 30:6\" href=\"/Job.30.6\">Jb 30:6</a> como lugar de habitação.",
       "source_blob_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -486,9 +486,9 @@ window.ScripturaBDBHpt.batch047={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T003",
       "translation_note": "A forma assíria “kaæpu” parece corrompida na edição digital; mantida letra por letra.",
-      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 495: 'As. kapu Dl HWB 346', com acento sobre o a, agudo ou circunflexo, sem definição na imagem",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 495: O livro traz “As. kápu Dl HWB 346”; na ampliação vê-se sobre o a um só traço ascendente (agudo), diferente do circunflexo em ponta de kabâsu, p. 460; impressão grossa nesta página.",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 4631,

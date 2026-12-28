@@ -566,7 +566,7 @@ window.ScripturaBDBHpt.batch026={
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02501-02535.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 256: Traz זבדבל = Ζαβδιβηλος, com dálete, e זֶבֶד טוֹב em Gn 30,20.",
+      "printed_check_note": "BDB impresso, p. 256: Traz זבדבל = Ζαβδιβηλος e זֶבֶד טוֹב; a barra superior ultrapassa a haste, como em dálete.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1386,7 +1386,7 @@ window.ScripturaBDBHpt.batch026={
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02563-02587.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 265: Traz מִבִּיז, com záin final.",
+      "printed_check_note": "BDB impresso, p. 265: Traz “who proposes, plausibly, מִבִּיז”, com záin final.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1500,7 +1500,7 @@ window.ScripturaBDBHpt.batch026={
       "source_blob_sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02588-02600.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 266: O livro traz “Syr. ܙܳܢ; Sam. ࠆࠅࠍ, ࠆࠄࠍ”.",
+      "printed_check_note": "BDB impresso, p. 266: Traz “Syr. ܙܳܢ; Sam.” e duas formas: a letra média da primeira tem dois traços (vav), a da segunda, três (he): ࠆࠅࠍ, ࠆࠄࠍ.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

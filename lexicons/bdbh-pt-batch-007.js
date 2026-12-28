@@ -373,7 +373,7 @@ window.ScripturaBDBHpt.batch007={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinal-00623.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 56: 2 Cr 29, com os versículos 27.30 (não 36); também Nm 15.38 e Sl 106.34, já corrigidos na tabela; a obra citada é Dr Sm i. 24, 5."
+      "printed_check_note": "BDB impresso, p. 56: 2 Ch 1:18 29:27.30; v. Dr Sm i. 24, 5"
     },
     {
       "ordinal": 624,
@@ -487,7 +487,7 @@ window.ScripturaBDBHpt.batch007={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00630-00640.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1120: nos Addenda (nota à p. 57a), a citação é GFM com \"Ju 4, 5\" sobrescrito: capítulo 4, versículo 5, completa."
+      "printed_check_note": "BDB impresso, p. 1120: cf. also GFM Ju 4, 5 Dr Dt 1, 7 Gray Nu 13, 29"
     },
     {
       "ordinal": 631,
@@ -905,7 +905,7 @@ window.ScripturaBDBHpt.batch007={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00656-00670.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 58: aramaico אֲנַח; depois da forma siríaca vem \"Ethp.\", não etíope; particípio de Ez 21.12 נֶאְנָ֑ח, com sheva simples sob o alef."
+      "printed_check_note": "BDB impresso, p. 58: Aram. אֲנַח; depois da forma siríaca, Ethp. cf. As.; Pt. נֶאְנָ֑ח Ez 21:12, com sheva simples sob o alef"
     },
     {
       "ordinal": 657,
@@ -1274,7 +1274,7 @@ window.ScripturaBDBHpt.batch007={
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00677-00681.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 60: a remissão final é אֲנָשִׁים v. אִישׁ (p. 35), com yod.",
+      "printed_check_note": "BDB impresso, p. 60: אֲנָשִׁים v. אִישׁ (p. 35), com yod",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1340,7 +1340,7 @@ window.ScripturaBDBHpt.batch007={
       "source_blob_sha": "f7990b939a68f16e3c60cb0e2daf3a2e1b7593b5",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-20-ordinais-00683-00692.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 61: o plural feminino etíope é አንትን, com a sílaba final etíope.",
+      "printed_check_note": "BDB impresso, p. 61: f. أَنْتُنَّ, አንትን፡, com quatro letras etíopes e separador",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

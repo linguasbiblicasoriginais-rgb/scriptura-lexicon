@@ -324,7 +324,7 @@ window.ScripturaBDBHpt.batch022={
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02101-02122.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 192: O livro traz “Gn 6:3 is difficult. (1) …” e termina em “is not justified.”; os Addenda (p. 1122) acrescentam “on יָדוֹן Gn 6:3 cp. perh. دان …”.",
+      "printed_check_note": "BDB impresso, p. 192: A nota termina em “is not justified.*”; na p. 1122: “192b, l. 6: on יָדוֹן Gn 6:3 cp. perh. دان continue, do something continually, in mod. Eg. Ar.”",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -454,7 +454,7 @@ window.ScripturaBDBHpt.batch022={
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02123-02147.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 193: O livro traz “𝔊 Μαρρων, Μαδων, Λαμορων; = Madîn, close to Hattîn”.",
+      "printed_check_note": "BDB impresso, p. 193: Lê-se “𝔊 Μαρρων, Μαδων, Λαμορων;= Madîn, close to Hattîn”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1097,7 +1097,7 @@ window.ScripturaBDBHpt.batch022={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02168-02177.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 196: Em Ez 9:9 o livro traz “וַתִּמָּלֵא הָאָרֶץ חָמָס (Baer) rd. דָּמִים for חָמָס v. d. H”: samekh nas duas vezes. Em Os 4:2, נָגָ֑עוּ (guímel com falha de impressão); em Dt 32:14 (p. 197), תִּשְׁתֶּה־חָ֑מֶר, com ponto antes do travessão."
+      "printed_check_note": "BDB impresso, p. 196: Em Ez 9:9 há samekh nas duas ocorrências; em Os 4:2 a segunda letra está falhada, mas o que resta é compatível com guímel; na p. 197, תִּשְׁתֶּה־חָ֑מֶר com hete e “.—” antes de בְּדָמְךָ."
     },
     {
       "ordinal": 2169,
@@ -1584,7 +1584,7 @@ window.ScripturaBDBHpt.batch022={
       "headword": "דָּעַךְ",
       "ref": "BDB, דָּעַךְ",
       "preview": "דָּעַךְ: verbo: apagar-se, extinguir-se.",
-      "html": "† <big><big>[<span dir=\"rtl\">דָּעַךְ</span>]</big></big>  <strong>verbo. apagar-se, extinguir-se</strong> (poético e especialmente na literatura sapiencial <strong>(</strong>aramaico <span dir=\"rtl\">דְּעִיךְ</span>, <span dir=\"rtl\">ܕܥܶܟ</span> <strong>)</strong>—<br><strong>Qal</strong>  Perfeito 3.ª pessoa masculina plural <span dir=\"rtl\">דָּֽעֲכוּ</span> <a data-ref=\"Isaiah 43:17\" href=\"/Isaiah.43.17\">Is 43.17</a>; imperfeito <span dir=\"rtl\">יִדְעַךְ</span> <a data-ref=\"Proverbs 20:20\" href=\"/Proverbs.20.20\">Pv 20.20</a>, <span dir=\"rtl\">יִדְעָ֑ךְ</span> <a data-ref=\"Job 18:5\" href=\"/Job.18.5\">Jó 18.5</a> + 4 vezes;—<em>apagar-se, extinguir-se</em>, de lâmpada, sempre figuradamente, lâmpada dos ímpios (isto é, prosperidade) <span dir=\"rtl\">אוֹר רְשָׁעִים</span> <a data-ref=\"Job 18:5\" href=\"/Job.18.5\">Jó 18.5</a>, <span dir=\"rtl\">נֵר ר׳</span> <a data-ref=\"Job 18:6\" href=\"/Job.18.6\">Jó 18.6</a>; <a data-ref=\"Job 21:17\" href=\"/Job.21.17\">Jó 21.17</a> <a data-ref=\"Proverbs 13:9\" href=\"/Proverbs.13.9\">Pv 13.9</a>; <a data-ref=\"Proverbs 20:20\" href=\"/Proverbs.20.20\">Pv 20.20</a>; <a data-ref=\"Proverbs 24:20\" href=\"/Proverbs.24.20\">Pv 24.20</a>; de exércitos hostis <a data-ref=\"Isaiah 43:17\" href=\"/Isaiah.43.17\">Is 43.17</a> (‖ <span dir=\"rtl\">כָּב֫וּ</span>).<br><strong>Nifal.</strong>  Perfeito 3.ª pessoa plural <span dir=\"rtl\">נִדְעֲכוּ</span> <em>ser extinto, secar-se</em>, <a data-ref=\"Job 6:17\" href=\"/Job.6.17\">Jó 6.17</a> (de riachos).<br><strong>Pual.</strong>  Perfeito 3.ª pessoa plural <span dir=\"rtl\">דֹּעֲכוּ</span> de assaltantes, <em>ser extinto, apagado</em> <span dir=\"rtl\">כְּאֵשׁ קוֹצִים</span> <a data-ref=\"Psalms 118:12\" href=\"/Psalms.118.12\">Sl 118.12</a>; mas leia-se talvez <span dir=\"rtl\">בערו</span> com 𝔊 Bae e Che, ver Che<sup>crit. n.</sup>",
+      "html": "† <big><big>[<span dir=\"rtl\">דָּעַךְ</span>]</big></big>  <strong>verbo. apagar-se, extinguir-se</strong> (poético e especialmente na literatura sapiencial) <strong>(</strong>aramaico <span dir=\"rtl\">דְּעִיךְ</span>, <span dir=\"rtl\">ܕܥܶܟ</span> <strong>)</strong>—<br><strong>Qal</strong>  Perfeito 3.ª pessoa masculina plural <span dir=\"rtl\">דָּֽעֲכוּ</span> <a data-ref=\"Isaiah 43:17\" href=\"/Isaiah.43.17\">Is 43.17</a>; imperfeito <span dir=\"rtl\">יִדְעַךְ</span> <a data-ref=\"Proverbs 20:20\" href=\"/Proverbs.20.20\">Pv 20.20</a>, <span dir=\"rtl\">יִדְעָ֑ךְ</span> <a data-ref=\"Job 18:5\" href=\"/Job.18.5\">Jó 18.5</a> + 4 vezes;—<em>apagar-se, extinguir-se</em>, de lâmpada, sempre figuradamente, lâmpada dos ímpios (isto é, prosperidade) <span dir=\"rtl\">אוֹר רְשָׁעִים</span> <a data-ref=\"Job 18:5\" href=\"/Job.18.5\">Jó 18.5</a>, <span dir=\"rtl\">נֵר ר׳</span> <a data-ref=\"Job 18:6\" href=\"/Job.18.6\">Jó 18.6</a>; <a data-ref=\"Job 21:17\" href=\"/Job.21.17\">Jó 21.17</a> <a data-ref=\"Proverbs 13:9\" href=\"/Proverbs.13.9\">Pv 13.9</a>; <a data-ref=\"Proverbs 20:20\" href=\"/Proverbs.20.20\">Pv 20.20</a>; <a data-ref=\"Proverbs 24:20\" href=\"/Proverbs.24.20\">Pv 24.20</a>; de exércitos hostis <a data-ref=\"Isaiah 43:17\" href=\"/Isaiah.43.17\">Is 43.17</a> (‖ <span dir=\"rtl\">כָּב֫וּ</span>).<br><strong>Nifal.</strong>  Perfeito 3.ª pessoa plural <span dir=\"rtl\">נִדְעֲכוּ</span> <em>ser extinto, secar-se</em>, <a data-ref=\"Job 6:17\" href=\"/Job.6.17\">Jó 6.17</a> (de riachos).<br><strong>Pual.</strong>  Perfeito 3.ª pessoa plural <span dir=\"rtl\">דֹּעֲכוּ</span> de assaltantes, <em>ser extinto, apagado</em> <span dir=\"rtl\">כְּאֵשׁ קוֹצִים</span> <a data-ref=\"Psalms 118:12\" href=\"/Psalms.118.12\">Sl 118.12</a>; mas leia-se talvez <span dir=\"rtl\">בערו</span> com 𝔊 Bae e Che, ver Che<sup>crit. n.</sup>",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1594,7 +1594,7 @@ window.ScripturaBDBHpt.batch022={
       "source_blob_sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02178-02200.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 200: O livro traz “but rd. perh. בערו with 𝔊 Bae & Che”, com resh.",
+      "printed_check_note": "BDB impresso, p. 200: Lê-se “but rd. perh. בערו with 𝔊 Bae & Che”; no início, “(poet. & esp. Wisd. lit.) (Aram.”, com o primeiro parêntese fechado.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

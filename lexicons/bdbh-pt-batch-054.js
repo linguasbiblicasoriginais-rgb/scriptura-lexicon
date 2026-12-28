@@ -1413,7 +1413,7 @@ window.ScripturaBDBHpt.batch054={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05381-05400.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 569: O livro traz \"מֶ֫כֶס, [מִכְסָה] v. כסס\".",
+      "printed_check_note": "BDB impresso, p. 569: O livro traz “מֶ֫כֶס, [מִכְסָה] v. כסס.”",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -552,7 +552,7 @@ window.ScripturaBDBHpt.batch097={
       "translator": "T023",
       "translation_note": "fonte truncada logo após \"n.[m.\"",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 962: o livro traz o artigo inteiro: swerver, revolter (?), deeds that swerve, com Ho 5:2 e ψ 101:3",
+      "printed_check_note": "BDB impresso, p. 962: O livro traz o artigo como reposto: swerver, revolter (?), deeds that swerve (fr. the right?), Ho 5:2 e ψ 101:3, até I hate.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -694,7 +694,7 @@ window.ScripturaBDBHpt.batch097={
       "translator": "T023",
       "translation_note": "\"Akkadian\" em \"SB Wiener Akkadian 1894\" é má expansão de \"Ak.\" (Akademie); restituído \"Ak.\"; o último parêntese (Hofal) não fecha na fonte; \"<\" vertido por \"preferível\"; o link 326 (Gn 18:18) deve ser Gn 28:18",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 963: o livro traz 'without modifier 1 K 18:23.25 Jb 14:15; Ez 30:21' e 'לְמוֹ 40:4.40'",
+      "printed_check_note": "BDB impresso, p. 963: O livro traz לְמוֹ 40^{4.40} e without modifier 1 K 18:23.25 Jb 14:15; Ez 30:21; o 40:40 é erro do próprio livro.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1553,7 +1553,7 @@ window.ScripturaBDBHpt.batch097={
       "translator": "T023",
       "translation_note": "אֶכֶן mantido como na fonte (deve ser אֶבֶן, Lv 26:1)",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 967: o livro traz אֶבֶן מ׳ Lv 26:1",
+      "printed_check_note": "BDB impresso, p. 967: O livro traz אֶבֶן מ׳ Lv 26:1.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

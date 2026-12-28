@@ -477,7 +477,7 @@ window.ScripturaBDBHpt.batch089={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08829-rascunho-retido.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 887: Depois de יְקַלְּעֶנָּה o livro traz 25:29 (1 S), antes de 'he shall sling away'.",
+      "printed_check_note": "BDB impresso, p. 887: יְקַלְּעֶנָּה 25:29 he shall sling away. Ressalva: em 1 S 17:49, sob o י de ויקלע vê-se um ponto e o resto é encoberto pelo ל da linha de baixo; não se decide entre ḥireq e shewa",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -495,7 +495,7 @@ window.ScripturaBDBHpt.batch089={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08821-08840-fechamento-sublote2.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 887: Depois de Jb 41:20 o livro traz a glosa 'sling-stones', não um algarismo.",
+      "printed_check_note": "BDB impresso, p. 887: אַבְנֵי־קָ֑לַע Jb 41:20 sling-stones, so א׳ קְלָעִים 2 Ch 26:14; nenhum algarismo 2",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -921,7 +921,7 @@ window.ScripturaBDBHpt.batch089={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08856-rascunho-retido.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 889: Acepção 1: 'Je 9:9 1 Ch 5:21 +'; Jb 36:33 é citado como מִקְנֶה אַף עַל עוֹלֶה; o próprio livro traz Gn 3:18 no cabeçalho.",
+      "printed_check_note": "BDB impresso, p. 889: Je 9:9 1 Ch 5:21 +; מִקְנֶה אַף עַל עוֹלֶה Jb 36:33 rd. מַקְנֶה",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -941,7 +941,7 @@ window.ScripturaBDBHpt.batch089={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08857-rascunho-retido.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 889: Acepção 2: 'purchase-price, Lv 25:16.16.51 27:22 (P)'.",
+      "printed_check_note": "BDB impresso, p. 889: 2. purchase-price, Lv 25:16.16.51 27:22 (P)",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1107,7 +1107,7 @@ window.ScripturaBDBHpt.batch089={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-17-089-08867-rascunho-retido.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 890: O livro traz עִם־קִנִּי em Jb 29:18 e a conjetura de Che como בִּזִקֻנַי, igual ao texto atual.",
+      "printed_check_note": "BDB impresso, p. 890: perhaps also עִם־קִנִּי Jb 29:18. Ressalva: na conjetura de Che vê-se um só ponto sob o ז (בִּזִקֻנַי), como no texto atual; pode ser shewa falho",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

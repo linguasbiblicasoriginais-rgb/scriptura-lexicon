@@ -436,7 +436,7 @@ window.ScripturaBDBHpt.batch024={
       "source_blob_sha": "7ee53a2645645e7ee8482e81b496985d32911fdc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02326-02337.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 218: O livro traz “as Qal of הוה (= היה)” e, na p. 219, “Ez 6:7 + 48 t. Ez”.",
+      "printed_check_note": "BDB impresso, p. 218: Traz “as Qal of הוה (= היה)”; na p. 219, “Ez 6:7 + 48 t. Ez”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -808,7 +808,7 @@ window.ScripturaBDBHpt.batch024={
       "source_blob_sha": "7ee53a2645645e7ee8482e81b496985d32911fdc",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-26-ordinais-02338-02393.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 221: O livro traz “𝔊 Ἰωσαφαθ, Ἰωσαφατ”.",
+      "printed_check_note": "BDB impresso, p. 221: Traz “𝔊 Ἰωσαφαθ, Ἰωσα-φατ”, a segunda partida no fim da linha.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

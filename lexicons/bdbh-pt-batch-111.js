@@ -225,7 +225,7 @@ window.ScripturaBDBHpt.batch111={
       "translator": "T041",
       "translation_note": "\"תְּשַׁע־עֶשְׂרִים\" (2Rs 25.8, onde se espera עֶשְׂרֵה) e \"אִישׂ\" conservados como estão na fonte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1077: as ordinal שְׁנַת תְּשַׁע־עֶשְׂרִים שָׁנָה לְ 2 K 25:8; תִּשְׁעָה עָשָׂר אִישׁ 2 S 2:30",
+      "printed_check_note": "BDB impresso, p. 1077: שְׁנַת תְּשַׁע־עֶשְׂרִים שָׁנָה לְ 2 K 25:8; תִּשְׁעָה עָשָׂר אִישׁ 2 S 2:30",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

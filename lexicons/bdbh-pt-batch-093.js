@@ -441,7 +441,7 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T017",
       "translation_note": "מיכִּרַ (Ec 10.6) é provável corrupção digital de הַסֶּכֶל; mantido.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 928: O livro traz בַּמְּרוֹמִים רַבִּים Ec 10:6; no paralelo de Is 33:16, מְצָדוֹת סְלָעִים; na p. 929, לַמּ׳ towards heaven.",
+      "printed_check_note": "BDB impresso, p. 928: בַּמְּרוֹמִים רַבִּים Ec 10:6; 33:16 (|| מְצָדוֹת סְלָעִים); na p. 929, לַמּ׳ towards heaven",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -461,7 +461,7 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T017",
       "translation_note": "Em \"לָקַח + times\" falta o número na fonte. Prováveis erros da fonte mantidos: הַקֹּדֶשׂ, הָאָרְץ, חִקְרִיב (por הִקְרִיב), תְּרוּמַת יֶדְכֶם. \"proposes\" inicial = \"propriamente\"; no caso de JPPet, \"propõe\".",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 929: O livro traz “לָקַח Ex 25:2.2 + 4 t., הִקְרִיב Lv 7:14 Nu 5:9”; na acepção 3, ת׳ הַקֹּדֶשׁ e ת׳ הָאָרֶץ; em 4 a, שׂ׳ (הָרֵי) מָוֶת, ה׳ as gloss.",
+      "printed_check_note": "BDB impresso, p. 929: לָקַח Ex 25:2.2 + 4 t., הִקְרִיב; ת׳ הַקֹּדֶשׁ; ת׳ הָאָרֶץ; prop. שׂ׳ (הָרֵי) מָוֶת, ה׳ as gloss",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -601,7 +601,7 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T018",
       "translation_note": "\"proposes 3, as royal escort\" lido como prop. = propriamente; o \"3\" (como o \"2\" depois de \"both of royal escort\") parece resíduo de digitalização, e só o \"3\" foi retirado; \"cf.> Hiph.\" lido como \"cf. Hiph.\".",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 930: Acepção 1: “(both of royal escort, out-runners)”; acepção 2 a: “the runners (prop. out-runners, as royal escort, cf. vb.”; עַל pers. sem hireq.",
+      "printed_check_note": "BDB impresso, p. 930: (both of royal escort, out-runners); the runners (prop. out-runners, as royal escort, cf. vb.); עַל pers. sem ḥireq",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -672,7 +672,7 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T018",
       "translation_note": "fonte truncada: o artigo termina no meio do parêntese etimológico.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 930: Artigo completo na p. 930, col. direita: etimologia (Thes), Qal perfeito e particípio, Hithpōʿlēl e remissão a רשׁשׁ.",
+      "printed_check_note": "BDB impresso, p. 930: texto igual ao reposto, de ]? so Thes) até Je 5:17 Mal 1:4 v. רשׁשׁ; o livro abrevia Pôʿl. antes de רושש",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1121,7 +1121,7 @@ window.ScripturaBDBHpt.batch093={
       "translator": "T018",
       "translation_note": "\"(prob. = 8)\" da fonte é ininteligível, provável corrupção digital; conservado.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 932: O livro traz “(hand-)mill (prob. = two mill-stones)”.",
+      "printed_check_note": "BDB impresso, p. 932: (hand-)mill (prob. = two mill-stones)",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -1320,7 +1320,7 @@ window.ScripturaBDBHpt.batch049={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04881-04900.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 534: Hiph. Pf. 2 mpl. הֲלִינֹתֶם Nu 14:29; remissão (v. I. לון 1 a)",
+      "printed_check_note": "BDB impresso, p. 534: O livro traz “(v. I. לון 1 a). Hiph. Pf. 2 mpl. הֲלִינֹתֶם Nu 14:29”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1564,7 +1564,7 @@ window.ScripturaBDBHpt.batch049={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04881-04900.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 535: acepção 1: לִבְנֶה לַח Gn 30:37 (J)",
+      "printed_check_note": "BDB impresso, p. 535: O livro traz “לִבְנֶה לַח Gn 30:37 (J)”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

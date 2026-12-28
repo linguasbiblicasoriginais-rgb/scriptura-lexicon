@@ -87,7 +87,7 @@ window.ScripturaBDBHpt.batch074={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 752: O livro traz “2 Ch 34⁴: v. b a, b α. (b) metaph.”; na p. 751, “(a) Ex 25²⁰” com a itálico, par de (b), e “ועשׂה פרי למ׳”.",
+      "printed_check_note": "BDB impresso, p. 752: “v. b a, b α. (b) metaph.”: o último sinal parece alfa, mas a imagem mal o distingue de a itálico; p. 751: “(a) Ex 25²⁰” e “ועשׂה פרי למ׳” nítidos.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -173,7 +173,7 @@ window.ScripturaBDBHpt.batch074={
       "translator": "T009",
       "translation_note": "Defeitos da fonte resolvidos na tradução: \"giref\"=grief; \"ortree\"=or tree; \"in out idiom\"=in our idiom; \"(proposes leaning over)\"=prop., traduzido \"propriamente\"; vírgula dupla depois de عَلَى no fim de 8. Mantidos como na fonte: עַלאפְּנֵי, עֲלֵיבֶם, בְּעֵינֵיבֶם, מֵעֲלֵיחֶם, אַהֲרֵי, אּשֶׁר, אָמְרֵךֶ (corrupções prováveis); \"Aramaic 3:19\" sem livro (provavelmente Dn 3.19); \"prepares not slander\" (Sl 15.3) pode ser prop. mal expandido; \"standing by him\" (Gn 18.8), embora o texto bíblico tenha עליהם; o subscrito 304 depois de מֵעַל.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 757: O livro traz “as far as, unto (nearly = עַד) Gn 49¹³”; na p. 754, “ψ 50⁵ עֲלֵי זָ֑בַח׃ upon, with sacrifice”.",
+      "printed_check_note": "BDB impresso, p. 757: “as far as, unto (nearly = עַד) Gn 49¹³”; p. 754: “ψ 50⁵ עֲלֵי זָ֑בַח׃ upon, with sacrifice”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -241,7 +241,7 @@ window.ScripturaBDBHpt.batch074={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07301-07320-admissao-PARCIAL.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 759: O livro traz “ע׳ לְפָנָיו 68⁵”.",
+      "printed_check_note": "BDB impresso, p. 759: “ע׳ לְפָנָיו 68⁵”, com pe.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1261,7 +1261,7 @@ window.ScripturaBDBHpt.batch074={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 766: O livro traz “defeated by Saul 1 S 14⁴⁸ 15² + 9 t. 1 S 14, 28¹⁸, and by David 30¹⁸”; o “14” é do próprio livro (as ocorrências estão no cap. 15).",
+      "printed_check_note": "BDB impresso, p. 766: “defeated by Saul 1 S 14⁴⁸ 15² + 9 t. 1 S 14, 28¹⁸, and by David 30¹⁸”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

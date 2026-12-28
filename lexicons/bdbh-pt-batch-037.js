@@ -68,7 +68,7 @@ window.ScripturaBDBHpt.batch037={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03601-03620.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 368: traz יוֹמָם חִתְּמוּ־לָמוֹ, com het"
+      "printed_check_note": "BDB impresso, p. 368: traz יוֹמָם חִתְּמוּ־לָמוֹ Jb 24:16, com het"
     },
     {
       "ordinal": 3605,
@@ -279,7 +279,7 @@ window.ScripturaBDBHpt.batch037={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03601-03620.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 369: traz וּמִפְּנֵי שְׁמִי נִחַת, com tav final de pé alargado",
+      "printed_check_note": "BDB impresso, p. 369: traz שְׁמִי נִחַת Mal 2:5; a última letra tem o pé do tav",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1279,7 +1279,7 @@ window.ScripturaBDBHpt.batch037={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-PARCIAL.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 377: traz Aram. ܛܳܣ, טוּס",
+      "printed_check_note": "BDB impresso, p. 377: traz Aram. ܛܳܣ, טוּס fly, com samekh",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

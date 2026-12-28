@@ -404,7 +404,7 @@ window.ScripturaBDBHpt.batch013={
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01216-01230.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 114: 𝔊 2:1 τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθηλ",
+      "printed_check_note": "BDB impresso, p. 114: Lê-se τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθηλ, com pi.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1014,7 +1014,7 @@ window.ScripturaBDBHpt.batch013={
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01261-01275.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 117: lê-se, da direita para a esquerda, בלט שׁ[ר] אצר, antes de Balaṭ",
+      "printed_check_note": "BDB impresso, p. 117: Da direita para a esquerda: בלט שׁ[ר] אצר, seguido de Balaṭ (= god Saturn?).",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

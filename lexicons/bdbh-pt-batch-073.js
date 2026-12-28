@@ -689,7 +689,7 @@ window.ScripturaBDBHpt.batch073={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07241-07260-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 745: O livro traz “Ne 11²⁹ (A (εν)Ρεμμιον), prob. = III. עַיִן 2”, sem 𝔊.",
+      "printed_check_note": "BDB impresso, p. 745: “Ne 11²⁹ (A (εν)Ρεμμιον), prob. = III. עַיִן 2 q.v.”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1541,7 +1541,7 @@ window.ScripturaBDBHpt.batch073={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07281-07300-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 748: O livro traz מ(ן־ה)מדבר, מִ(תּוֹךְ) הַפַּחַת e (הַ)שָּׁמַיִם; na p. 749, “c. כן: †מִ(ן הַ)בּוֹר”, “הע׳ מַס raise a levy” e “למס”. O “כן” é erro do próprio livro (por מן).",
+      "printed_check_note": "BDB impresso, p. 749: P. 748: מ(ן־ה)מדבר, מִ(תּוֹךְ) הַפַּחַת, (הַ)שָּׁמַיִם; p. 749: “c. כן: †מִ(ן הַ)בּוֹר”, “הע׳ מַס raise a levy”, “למס”, “(cf. Qal 10;”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

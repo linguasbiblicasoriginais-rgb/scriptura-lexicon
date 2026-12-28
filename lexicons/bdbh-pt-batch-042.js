@@ -451,7 +451,7 @@ window.ScripturaBDBHpt.batch042={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04121-04140.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 429: traz “only of altar-hearth, the plate or top of altar”",
+      "printed_check_note": "BDB impresso, p. 429: traz only of altar-hearth, the plate or top of altar",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -725,7 +725,7 @@ window.ScripturaBDBHpt.batch042={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 430: traz “adj. intrans. very precious, dear”, e não “intens.”",
+      "printed_check_note": "BDB impresso, p. 430: traz adj. intrans. very precious, dear",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

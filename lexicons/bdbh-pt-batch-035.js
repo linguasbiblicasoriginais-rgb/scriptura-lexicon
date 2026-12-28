@@ -164,7 +164,7 @@ window.ScripturaBDBHpt.batch035={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 349: of sea Je 5:22 Pr 8:29 38:10; waters Jb 26:10 (o livro omite Jb antes de 38:10)"
+      "printed_check_note": "BDB impresso, p. 349: Traz “of sea Je 5:22 Pr 8:29 38:10; waters Jb 26:10”: falta “Jb” antes de 38:10; Pr não tem cap. 38, e Jó 38:10 trata do limite (חֻקִּי) do mar."
     },
     {
       "ordinal": 3411,
@@ -314,7 +314,7 @@ window.ScripturaBDBHpt.batch035={
       "ordinal": 3420,
       "headword": "חֶרֶא",
       "ref": "BDB, חֶרֶא",
-      "html": "† <big>[<span dir=\"rtl\">חֶרֶא</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">חֲרִי</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>esterco, excremento</strong> <strong>(</strong>hebraico pós-bíblico <span dir=\"rtl\">חרא</span> (<span dir=\"rtl\">־ַי</span>), <em>idem;</em> aramaico <span dir=\"rtl\">ܚܶܪܝܳܐ</span> <em>idem;</em> mandeu <span dir=\"rtl\">חרא</span> (sobre esta palavra e as línguas cognatas em geral, ver Nö<sup>M 56</sup>); árabe <span dir=\"rtl\">خُرْءٌ</span> <em>idem</em>, de onde o verbo <span dir=\"rtl\">خَرِئَ</span>, da ação, e o substantivo <span dir=\"rtl\">مَخْرَأَةٌ</span>, do lugar; amárico ሐራ: (Di<sup>Lex. Aeth. 88</sup>)<strong>)</strong>—plural com sufixo <span dir=\"rtl\">חַרְאֵיהֶם</span> <a data-bdbh-impresso=\"1\" data-ref=\"Isaiah 36:12\" href=\"/Isaiah.36.12\">Is 36:12</a> Kt (Qr <span dir=\"rtl\">צוֹאָתָם</span>); ‖ <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 18:27\" href=\"/II.Kings.18.27\">2 K 18:27</a> tem <span dir=\"rtl\">חֲרִיהֶם</span> (ver o singular <span dir=\"rtl\">חרי</span> <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 6:25\" href=\"/II.Kings.6.25\">6:25</a>; Qr como acima); <span dir=\"rtl\">חֲרִי יוֹנִים</span> <em>esterco de pomba</em> <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 6:25\" href=\"/II.Kings.6.25\">2 K 6:25</a> Kt (Qr <span dir=\"rtl\">דִּבְיוֹנִים</span>); ver, ainda, Gei<sup>Urschrift, 409</sup>.",
+      "html": "† <big>[<span dir=\"rtl\">חֶרֶא</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">חֲרִי</span>]</big>  <strong>substantivo</strong> [<strong>masculino</strong>] <strong>esterco, excremento</strong> <strong>(</strong>hebraico pós-bíblico <span dir=\"rtl\">חרא</span> (<span dir=\"rtl\">־ַי</span>), <em>idem;</em> aramaico <span dir=\"rtl\">ܚܰܪܝܳܐ</span> <em>idem;</em> mandeu <span dir=\"rtl\">חרא</span> (sobre esta palavra e as línguas cognatas em geral, ver Nö<sup>M 56</sup>); árabe <span dir=\"rtl\">خُرْءٌ</span> <em>idem</em>, de onde o verbo <span dir=\"rtl\">خَرِئَ</span>, da ação, e o substantivo <span dir=\"rtl\">مَخْرَأَةٌ</span>, do lugar; amárico ሐራ: (Di<sup>Lex. Aeth. 88</sup>)<strong>)</strong>—plural com sufixo <span dir=\"rtl\">חַרְאֵיהֶם</span> <a data-bdbh-impresso=\"1\" data-ref=\"Isaiah 36:12\" href=\"/Isaiah.36.12\">Is 36:12</a> Kt (Qr <span dir=\"rtl\">צוֹאָתָם</span>); ‖ <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 18:27\" href=\"/II.Kings.18.27\">2 K 18:27</a> tem <span dir=\"rtl\">חֲרִיהֶם</span> (ver o singular <span dir=\"rtl\">חרי</span> <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 6:25\" href=\"/II.Kings.6.25\">6:25</a>; Qr como acima); <span dir=\"rtl\">חֲרִי יוֹנִים</span> <em>esterco de pomba</em> <a data-bdbh-impresso=\"1\" data-ref=\"II Kings 6:25\" href=\"/II.Kings.6.25\">2 K 6:25</a> Kt (Qr <span dir=\"rtl\">דִּבְיוֹנִים</span>); ver, ainda, Gei<sup>Urschrift, 409</sup>.",
       "source_blob_sha": "2474c913375764373d2e245b771b94daea04da26",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -327,7 +327,7 @@ window.ScripturaBDBHpt.batch035={
       "translator": "T001",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 351: artigo inteiro lido: dung, cognatos, formas de Is 36:12, 2 K 18:27, 6:25 e remissão a Gei Urschrift 409",
+      "printed_check_note": "BDB impresso, p. 351: texto reposto confere por inteiro; no siríaco, o sinal sobre o hete é ptaha, igual ao de ܚܰܪܶܫ na p. 361: ܚܰܪܝܳܐ",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1341,7 +1341,7 @@ window.ScripturaBDBHpt.batch035={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03481-03500.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 357: (i.e. prob. חוֹרֹנֵן); On חֹרֹנַיִם 𝔊 Jos 13:10.11 2 S 13:34",
+      "printed_check_note": "BDB impresso, p. 357: traz (i.e. prob. חוֹרֹנֵן), com het",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1471,7 +1471,7 @@ window.ScripturaBDBHpt.batch035={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03481-03500.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 357: traz Impf. יְחָ֫רֶף ψ 74:10, com yod e shevá",
+      "printed_check_note": "BDB impresso, p. 357: traz יְחָ֫רֶף ψ 74:10, com iode e shevá",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1585,7 +1585,7 @@ window.ScripturaBDBHpt.batch035={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 358: lema חֲרִיפִי Qr e חרופי Kt, ambos com het",
+      "printed_check_note": "BDB impresso, p. 358: traz חֲרִיפִי Qr, חרופי Kt, ambos com het",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

@@ -885,7 +885,7 @@ window.ScripturaBDBHpt.batch070={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-07-ordinais-06953-06960-rascunhos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 721: A leitura está nos Addenda (p. 1125, 721a): “Je 14⁴ < rd. וְעֹבְדֵי הָאֲדָמָה חַתּוּ Du, cf. 𝔊”.",
+      "printed_check_note": "BDB impresso, p. 1125: Addenda, 721a: “Je 14⁴ < rd. וְעֹבְדֵי הָאֲדָמָה חַתּוּ Du, cf. 𝔊.”; na p. 721 a leitura não consta.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

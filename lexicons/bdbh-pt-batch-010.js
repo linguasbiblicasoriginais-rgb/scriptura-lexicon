@@ -538,7 +538,7 @@ window.ScripturaBDBHpt.batch010={
       "headword": "אֶ֫שֶׁר",
       "ref": "BDB, אֶ֫שֶׁר",
       "preview": "אֶ֫שֶׁר: substantivo masculino, felicidade; só em בְּאָשְׁרִי, «em minha felicidade» (Gn 30.13).",
-      "html": "† <big>[<span dir=\"rtl\">אֶ֫שֶׁר</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">אָשָׁר</span>, <span dir=\"rtl\"></span>cf. <span dir=\"rtl\"></span>Lag<sup>BN <span dir=\"rtl\"></span>143</sup>]</big> <strong>s.</strong>[<strong>m.</strong>] <strong>felicidade</strong>, somente com sufixo: <span dir=\"rtl\">בְּאָשְׁרִי</span>, <em>em minha felicidade</em>, Gn 30.13 (J).",
+      "html": "† <big>[<span dir=\"rtl\">אֶ֫שֶׁר</span>, <span dir=\"rtl\"></span>ou <span dir=\"rtl\">אָשָׁר</span>, <span dir=\"rtl\"></span>cf. <span dir=\"rtl\"></span>Lag<sup>BN <span dir=\"rtl\"></span>143</sup>]</big> <strong>s.</strong>[<strong>m.</strong>] <strong>felicidade</strong>, somente com sufixo: <span dir=\"rtl\">בְּאָשְׁרִי</span>, <em>em minha felicidade</em>, <a data-bdbh-impresso=\"1\" data-ref=\"Genesis 30:13\" href=\"/Genesis.30.13\">Gn 30:13</a> (J).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -582,7 +582,7 @@ window.ScripturaBDBHpt.batch010={
       "source_blob_sha": "2b94193730743a2b26696bc764c8a5c02fdf6156",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-22-ordinais-00933-00942.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 81: as formas árabes são إِثْرٌ e أَثَرٌ, esta com rāʾ final",
+      "printed_check_note": "BDB impresso, p. 81: Ar. إِثْرٌ, أَثَرٌ, Eth. አሠር፡ footstep",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -696,7 +696,7 @@ window.ScripturaBDBHpt.batch010={
       "source_blob_sha": "2b94193730743a2b26696bc764c8a5c02fdf6156",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-22-ordinal-00943.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 81: a palavra etíope é አሠር፡, com ር final",
+      "printed_check_note": "BDB impresso, p. 81: = أَثَرٌ footstep, mark, አሠር፡ (do.)",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1306,7 +1306,7 @@ window.ScripturaBDBHpt.batch010={
       "source_blob_sha": "2b94193730743a2b26696bc764c8a5c02fdf6156",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-23-ordinal-00981.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 90: p. 89 traz 1 S 17:11 entre Dt 33:26 e Na 3:9; p. 90 traz ψ 109:25 depois de הֵנִיעַ בְּרֹאשׁ e, pouco antes, חֹדֶשׁ בְּחֹדֶשׁ",
+      "printed_check_note": "BDB impresso, p. 90: p. 89: Dt 33:26 1 S 17:11 Na 3:9; p. 90: חֹדֶשׁ בְּחֹדֶשׁ 1 Ch 27:1; הֵנִיעַ בְּרֹאשׁ ψ 109:25 Jb 16:4 (הֵנִיעַ רֹאשׁ ψ 22:8)",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

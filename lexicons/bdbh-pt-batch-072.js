@@ -720,7 +720,7 @@ window.ScripturaBDBHpt.batch072={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-08-ordinais-07141-07160-rascunhos-provisorios.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 736: O livro traz “Ar. عَزَبَ be remote, absent, depart”.",
+      "printed_check_note": "BDB impresso, p. 736: “Ar. عَزَبَ be remote, absent, depart”, com ponto do zāy.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1236,7 +1236,7 @@ window.ScripturaBDBHpt.batch072={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07161-07180-colacao.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 740: O livro traz “Aram. עִזְקְתָא, ܥܶܙܩܬܳܐ, ܥܶܙܰܩܬܳܐ ring” e “مِعْزَقَةٌ; Eth.”.",
+      "printed_check_note": "BDB impresso, p. 740: “Aram. עִזְקְתָא, ܥܶܙܩܬܳܐ, ܥܶܙܰܩܬܳܐ ring” com qof nas duas; “مِعْزَقَةٌ; Eth.”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1654,7 +1654,7 @@ window.ScripturaBDBHpt.batch072={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-colacao.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 742: O livro traz “עֲטִינָיו מָֽלְאוּ חָלָב Jb 21²⁴”.",
+      "printed_check_note": "BDB impresso, p. 742: “עֲטִינָיו מָֽלְאוּ חָלָב Jb 21²⁴”, com mem.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]

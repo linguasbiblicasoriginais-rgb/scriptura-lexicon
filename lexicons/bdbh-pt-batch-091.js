@@ -141,7 +141,7 @@ window.ScripturaBDBHpt.batch091={
       "translator": "T012",
       "translation_note": "a fonte traz um \"2\" solto antes de \"Ethiopic\", sem sentido no contexto; retirado",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 903: O livro traz \"cf. Ar. قَشْوَةٌ basket of palm-leaves; Eth. ቀሡት urn, jar\", sem algarismo 2.",
+      "printed_check_note": "BDB impresso, p. 903: cf. Ar. قَشْوَةٌ basket of palm-leaves; Eth. ቀሡት urn, jar; nenhum algarismo 2",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -421,7 +421,7 @@ window.ScripturaBDBHpt.batch091={
       "translator": "T012",
       "translation_note": "a fonte traz ‖ עַוָּה em Ct 8.6, provável erro por עַזָּה; conservado",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 904: O livro traz \"Ct 8:6 (|| עַזָּה; cf. Gn 49:9)\" e, em 2a, \"cf. 2 S 3:39\".",
+      "printed_check_note": "BDB impresso, p. 904: Ct 8:6 (|| עַזָּה; cf. Gn 49:9), com ז; of lord Is 19:4, cf. 2 S 3:39",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1389,7 +1389,7 @@ window.ScripturaBDBHpt.batch091={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T013",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 912: O livro traz \"from your heads, 𝔊 𝔖 𝔙 Gie Buhl Co^{Hpt}\".",
+      "printed_check_note": "BDB impresso, p. 912: from your heads, 𝔊 𝔖 𝔙 Gie Buhl Co^{Hpt}",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

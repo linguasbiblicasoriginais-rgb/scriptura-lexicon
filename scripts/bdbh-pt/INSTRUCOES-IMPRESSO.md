@@ -13,3 +13,12 @@ Rotina única, só para os artigos marcados com `CONFERIR_NO_IMPRESSO`. O livro 
 8. Só edite onde a forma atual do PT difere do livro. Erro tipográfico da fonte digital em hebraico, árabe ou siríaco, que o livro traz certo, corrige-se no PT.
 
 Cada artigo recebe, além dos campos normais, `"escaner":{"pagina":3,"leitura":"o que o livro traz, em uma frase","situacao":"CONFERIDO"}`. `r`: `A`, `C` ou `P` (`P` se a dúvida continua; nesse caso não use o campo `impresso`). As imagens nunca entram no repositório.
+
+## Segunda leitura (pacotes K)
+
+Outro agente confere na imagem o que a primeira conferência corrigiu (`DE`/`PARA`) ou deixou pendente. Para cada artigo:
+
+1. Leia você mesmo o ponto na página indicada (o texto do pacote é afirmação a testar, não prova) e compare com o `PARA`: letras, sinais, números, completude do trecho reposto, tradução e destino das citações `‹+…|…›`.
+2. Se confere, `r` é `A`. Se há erro, corrija em `edicoes` sobre o texto atual (`k/ORDINAL.txt`) e use `C`. Só reverta uma correção se o livro nitidamente a desmente; se a imagem não decide, `A` com a ressalva na leitura.
+3. Numa pendência (`P`), tente de novo com outra ampliação. Se resolver, `A` ou `C`; se continuar ilegível, `P` com `situacao` `ILEGIVEL`.
+4. O campo `escaner` é obrigatório, com a sua leitura.

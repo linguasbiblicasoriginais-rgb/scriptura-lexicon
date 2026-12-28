@@ -569,7 +569,7 @@ window.ScripturaBDBHpt.batch106={
       "translator": "T037",
       "translation_note": "Parêntese sem fecho na fonte antes de הַשְׁפִּילֵ הוּ (Hifil, imperativo); mantido.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1050: Imv. mpl. (sf.) הַשְׁפִּילֵ(הוּ) Jb 40:11 Je 13:18",
+      "printed_check_note": "BDB impresso, p. 1050: Imv. mpl. (sf.) הַשְׁפִּילֵ(הוּ)",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1170,7 +1170,7 @@ window.ScripturaBDBHpt.batch106={
       "translator": "T037",
       "translation_note": "fonte truncada",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1051: n.[m.] doubtful, Thes splendour (√ שפר; Dl Prol. 126 cp. As. vb. šuparruru, spread out (Id HWB 684)); appar. of (brightly-coloured?) royal pavilion, canopy, or poss. carpet, sf. נָטָה שׁפרורו Je 43:10 (Qr שַׁפְרִי־וֹ)",
+      "printed_check_note": "BDB impresso, p. 1051: doubtful, Thes splendour (√ שפר; Dl Prol. 126 ... Id HWB 684)); appar. of (brightly-coloured?) royal pavilion, canopy, or poss. carpet, sf. נָטָה שׁפרורו Je 43:10 (Qr שַׁפְרִי־וֹ)",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

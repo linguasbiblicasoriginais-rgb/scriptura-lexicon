@@ -72,7 +72,7 @@ window.ScripturaBDBHpt.batch100={
       "translator": "T027",
       "translation_note": "Fonte truncada: o artigo termina em \"n.[m.\"; fechou-se apenas o colchete.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 987: artigo completo: “way, path”, etimologia, Sl 77:20 e Jr 18:15 com Kt e Qr",
+      "printed_check_note": "BDB impresso, p. 987: O livro traz o artigo como reposto; o círculo está sobre o kaf final de וּשְׁבִילְיךָ֯; ψ 77:20 e Je 18:15 conferem.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -298,7 +298,7 @@ window.ScripturaBDBHpt.batch100={
       "translator": "T027",
       "translation_note": "Na acepção 1 a fonte traz um \"2,\" solto antes do primeiro link, talvez resto de \"<i>sevenfold</i>\"; conservado. \"v. i.\" (ver abaixo) remete a um verbete que, na ordem atual, fica acima.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 988: “1. seven-fold, seven times as much, Is 30:26”",
+      "printed_check_note": "BDB impresso, p. 988: O livro traz 1. seven-fold, seven times as much, Is 30:26 Pr 6:31.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -403,7 +403,7 @@ window.ScripturaBDBHpt.batch100={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T028",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 989: “Jos 2:17 read הַזֹּה”: patah no he, dagesh e holem no zayin",
+      "printed_check_note": "BDB impresso, p. 989: O livro traz Jos 2:17 read הַזֹּה: patah no he, dagesh e holem no zayin.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1388,7 +1388,7 @@ window.ScripturaBDBHpt.batch100={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T029",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 995: “We (and most since) וּשְׁדֵפָֽה׃ לְפָנַי קֻמְךָ וגו׳”, com pe",
+      "printed_check_note": "BDB impresso, p. 995: O livro traz We (and most since) וּשְׁדֵפָֽה׃ לְפָנַי קֻמְךָ וגו׳, com pe.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1459,7 +1459,7 @@ window.ScripturaBDBHpt.batch100={
       "editorial_evidence": "auditoria/bdbh-pt/",
       "translator": "T029",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 995: “after n. (late) †Ex 28:2”, assim no livro; “Nu 31:40 + (P)”, sem número depois do +",
+      "printed_check_note": "BDB impresso, p. 995: O livro traz after n. (late) †Ex 28:2 e Nu 31:40 + (P); o 28:2 é erro do próprio livro.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1719,7 +1719,7 @@ window.ScripturaBDBHpt.batch100={
       "translator": "T029",
       "translation_note": "Na fonte há נְתִיבוֹח (edição digital, por נְתִיבוֹת), conservado; faltavam o fecho do parêntese no Qal 3 a (após אֶל־י׳, ‹94›) e a abertura no Hifil 4 a, pontuação restituída.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 998: “Hiph. Pf. 3 ms. Gn 41:13 +”, sem forma hebraica; no Pōʿl. 3, “Je 50:6 v. I. שׁוֹבָב”",
+      "printed_check_note": "BDB impresso, p. 998: O livro traz Je 50:6 v. I. שׁוֹבָב e Hiph. Pf. 3 ms. Gn 41:13 +, sem forma; em Is 58:12 o próprio livro imprime נְתִיבוֹח, com het, por נְתִיבוֹת.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

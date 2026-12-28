@@ -1100,7 +1100,7 @@ window.ScripturaBDBHpt.batch006={
       "headword": "אָלַץ",
       "ref": "BDB, אָלַץ",
       "preview": "אָלַץ: instar, pressionar, no Piel.",
-      "html": "† <big><big>[<span dir=\"rtl\">אָלַץ</span>]</big></big>  <strong>verbo. </strong><br><strong>Piel</strong>  <strong>instar, pressionar (</strong>aramaico <span dir=\"rtl\">ܐܶܠܰܨ</span>, samaritano <span dir=\"rtl\">ࠀࠓࠑ</span> <strong>)</strong> terceira pessoa do feminino singular <span dir=\"rtl\">וַתְּאַלַצֵהוּ</span> <a data-ref=\"Judges 16:16\" href=\"/Judges.16.16\">Ju 16:16</a> (‖ <span dir=\"rtl\">הֵצִיקָה לוֹ בִדְבָרֶיהָ</span>).",
+      "html": "† <big><big>[<span dir=\"rtl\">אָלַץ</span>]</big></big>  <strong>verbo. </strong><br><strong>Piel</strong>  <strong>instar, pressionar (</strong>aramaico <span dir=\"rtl\">ܐܶܠܰܨ</span>, samaritano <span dir=\"rtl\">ࠀࠓࠑ</span> <strong>)</strong> terceira pessoa do feminino singular <span dir=\"rtl\">וַתְּאַלֲצֵהוּ</span> <a data-ref=\"Judges 16:16\" href=\"/Judges.16.16\">Ju 16:16</a> (‖ <span dir=\"rtl\">הֵצִיקָה לוֹ בִדְבָרֶיהָ</span>).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1109,9 +1109,9 @@ window.ScripturaBDBHpt.batch006={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c19bfb26696892108cdb6ba2345bb9a7770d1f0e",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-18-ordinais-00557-00574.md",
-      "review_status": "PENDENCIA_DOCUMENTADA",
-      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 49: a segunda letra samaritana tem a forma de resh, como na fonte digital; sob o lamed de ותאלצהו vê-se um traço e só um ponto isolado, sem definir patah ou hatef-patah."
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 49: ותאלצהו: patah sob o alef; sob o lamed, um traço e, à direita e abaixo, um ponto na posição do ponto inferior do hatef-patah de אֲלָפִים na mesma página; o ponto superior não aparece. Há, pois, mais que um patah; as letras samaritanas são como na fonte"
     },
     {
       "ordinal": 570,

@@ -1453,7 +1453,7 @@ window.ScripturaBDBHpt.batch043={
       "translator": "T001",
       "translation_note": "algarismo solto parece ocupar o lugar de glosa perdida na digitalização; conservado como está",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 449: traz “1. level country, table-land, plain: antith. הר(ים)” e “elevated plateau or table-land between the Arnon and Heshbon”",
+      "printed_check_note": "BDB impresso, p. 449: traz level country, table-land, plain: e elevated plateau or table-land between the Arnon and Heshbon",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1585,7 +1585,7 @@ window.ScripturaBDBHpt.batch043={
       "translator": "T001",
       "translation_note": "em a, algarismo solto parece ocupar o lugar de glosa perdida na digitalização; conservado como está",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 450: traz “a. tent-pin Ju 5:26 4:21; יְתַד הָאֹהֶל v 22”, na mesma ordem da tradução",
+      "printed_check_note": "BDB impresso, p. 450: traz a. tent-pin Ju 5:26 4:21; יְתַד הָאֹהֶל v 22",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

@@ -431,7 +431,7 @@ window.ScripturaBDBHpt.batch066={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 669: a glosa de نَقَشَ é 'strike in, carve, etc.', com vírgula",
+      "printed_check_note": "BDB impresso, p. 669: Lê-se “(Ar. نَقَشَ strike in, carve, etc., is loan-wd.”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -548,7 +548,7 @@ window.ScripturaBDBHpt.batch066={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 670: em 1 b (6) o TM é וְנָשָׁא, com ponto do shin, e a leitura proposta é וְנָשָׂא; adiante, נ׳ קִינָה",
+      "printed_check_note": "BDB impresso, p. 670: Lê-se “2 Ch 6^22 (MT וְנָשָׁא v. Baer Ginsb, but sense difficult; read rather וְנָשָׂא)” e “נ׳ קִינָה, + עַל־ Je 7^29”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -634,7 +634,7 @@ window.ScripturaBDBHpt.batch066={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 672: em Ho 8:10 o livro manda ler מְשֹׁחַ, com ḥet e pataḥ",
+      "printed_check_note": "BDB impresso, p. 672: Lê-se “Ho 8^10 rd. מְשֹׁחַ, so 𝔊 We Now GASm”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -670,7 +670,7 @@ window.ScripturaBDBHpt.batch066={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 673: o lema é מַשֹּׂא, com ponto do sin",
+      "printed_check_note": "BDB impresso, p. 673: O lema é מַשֹּׂא: ponto à esquerda, no sin, com dagesh; impressão um pouco falhada.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

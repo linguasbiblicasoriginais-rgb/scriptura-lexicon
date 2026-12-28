@@ -521,7 +521,7 @@ window.ScripturaBDBHpt.batch104={
       "translator": "T034",
       "translation_note": "\"Is 2\" em ‹74› é provavelmente Is² (Dêutero-Isaías).",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1029: עוֹף הַשּׁ׳ Gn 2:19 (J), 1:19 (P) + (עוֹף 1); antes, Ba ZMG xlii (1888)",
+      "printed_check_note": "BDB impresso, p. 1029: Ba ZMG xlii (1888), 341 f.; עוֹף הַשּׁ׳ Gn 2:19 (J), 1:19 (P) + (עוֹף 1): o 1:19 é do próprio livro",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -677,7 +677,7 @@ window.ScripturaBDBHpt.batch104={
       "translator": "T034",
       "translation_note": "\"< read\" entendido como \"preferível: leia-se\".",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1030: Imv. mpl. sf. + Impf. 3 ms. sf. שִׁמְטוּהָו (final ו dittogr.) וַיִּשְׁמְטוּהָ, lido da direita para a esquerda",
+      "printed_check_note": "BDB impresso, p. 1030: Imv. mpl. sf. + Impf. 3 ms. sf. שִׁמְטוּהָו (final ו dittogr.) וַיִּשְׁמְטוּהָ 2 K 9:33; '3 ms.' é do livro",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

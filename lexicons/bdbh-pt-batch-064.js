@@ -233,7 +233,7 @@ window.ScripturaBDBHpt.batch064={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-rascunho-06314.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 646: O livro traz Jos 8:12 e 12:1.6.12 como na fonte; Hoph. pl. מֻכִּים, וְהֻכָּה, וַיֻּכּוּ; Hiph. עַד־כַּלֵּה e בָּהֶם.",
+      "printed_check_note": "BDB impresso, p. 646: Leem-se מֻכִּים Ex 5^16, וְהֻכָּה Ex 22^1, וַיֻּכּוּ Ex 5^14, עַד־כַּלֵּה 2 K 13^17, בָּהֶם 2 Ch 13^17; Jos 8^12 e 12^{1.6.12} estão no livro.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -301,7 +301,7 @@ window.ScripturaBDBHpt.batch064={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320-rascunhos-retidos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 647: O livro traz Je 15:18 \"(מ׳ אֲנוּשָׁה)\", \"נַחֲלָה severe\" e \"מַכֹּלֶת (v. אכל)\"; início do artigo na p. 646, com correção dos Addenda na p. 1125.",
+      "printed_check_note": "BDB impresso, p. 647: Lê-se em Je 15^18 “(מ׳ אֲנוּשָׁה)”, “נַחֲלָה severe” e “מַכֹּלֶת (v. אכל)”; os Addenda (646b) trazem “pl. מַכִּים 2 K 8^29 = 9^15 = 2 Ch 22^6; מַכּוֹת abs. Zc 13^6 +, cstr.”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -517,7 +517,7 @@ window.ScripturaBDBHpt.batch064={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340-revisao-parcial.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 648: P. 648: Ar. نَكِرَ be bad, evil; II change, alter a thing; Syr. ܢܰܟܰܪ reject, ܢܘܽܟܪܳܝܳܐ alienus. P. 1125 (648b): rd. نَكُرَ be ignorant of; II; IV=I; PS prop. ܢܟܪܝ alienavit each time.",
+      "printed_check_note": "BDB impresso, p. 648: P. 648: نَكِرَ be bad, evil; ܢܰܟܰܪ reject; ܢܘܽܟܪܳܝܳܐ alienus. P. 1125: نَكُرَ, com ḍamma, be ignorant of; PS prop. ܢܰܟܪܝ alienavit each time, com traço sobre o ܪ.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -953,7 +953,7 @@ window.ScripturaBDBHpt.batch064={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360-rascunhos-retidos.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 650: O livro traz \"Je 7:18 19:13 32:29 44:17.18.19.19.25 Ez 20:28 ψ 16:4\"; nada entre 25 e Ez.",
+      "printed_check_note": "BDB impresso, p. 650: Lê-se “Je 7^18 19^13 32^29 44^{17.18.19.19.25} Ez 20^28 ψ 16^4”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

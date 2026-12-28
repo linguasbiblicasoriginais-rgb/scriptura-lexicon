@@ -326,7 +326,7 @@ window.ScripturaBDBHpt.batch041={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 416: Imv. mpl. de Sl 2:10 começa por he; a segunda letra aparece como iode curto, sem daguesh: הִיָסְרוּ."
+      "printed_check_note": "BDB impresso, p. 416: traz he inicial com hireq; da segunda letra só se vê a cabeça, como iode, sem daguesh; pode ser vav danificado na impressão (הִוָּסְרוּ), mas a imagem não o decide"
     },
     {
       "ordinal": 4021,
@@ -408,7 +408,7 @@ window.ScripturaBDBHpt.batch041={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 416: «Pf. sf. יְעָדוֹ 2 S 20:5; יְעָדָהּ Ex 21:8 + 2 t.», com dálete."
+      "printed_check_note": "BDB impresso, p. 416: traz יְעָדָהּ Ex 21:8 + 2 t., com dálete"
     },
     {
       "ordinal": 4026,
@@ -426,7 +426,7 @@ window.ScripturaBDBHpt.batch041={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 417: «עֲדָֽתְךָ ψ 74:2 (‖ שׁבט נחלתך)», com bete."
+      "printed_check_note": "BDB impresso, p. 417: traz (‖ שׁבט נחלתך) ψ 74:2, com bete"
     },
     {
       "ordinal": 4027,
@@ -625,7 +625,7 @@ window.ScripturaBDBHpt.batch041={
       "headword": "יָעַז",
       "ref": "BDB, יָעַז",
       "preview": "יָעַז: significado duvidoso: bárbaro, arrogante.",
-      "html": "† <big><big>[<span dir=\"rtl\">יָעַז</span>]</big></big>  <strong>verbo</strong> somente<br><strong>Niph.</strong>  particípio como adj. <strong>(</strong>significado preciso duvidoso; árabe <span dir=\"rtl\">وَعَزَ</span> é <em>fazer um aceno</em> ou <em>sinal</em>, depois <em>ordenar</em>, donde o hebraico poderia ter o significado <em>acenando, fazendo sinais</em> (não falando inteligivelmente), assim Hi—Che <em>bárbaro</em>, De ‘<em>ungeberdig</em>’—que o contexto favorece, ou <em>arrogante;</em> Thes propõe <em>durus, saevus</em>, e compara <span dir=\"rtl\">עזז</span><strong>)</strong>—na expressão <span dir=\"rtl\">עַם נוֹעָז</span> <a data-ref=\"Isaiah 33:19\" href=\"/Isaiah.33.19\">Is 33:19</a> <em>um bárbaro</em> (?) <em>povo</em>, de invasor estrangeiro.",
+      "html": "† <big><big>[<span dir=\"rtl\">יָעַז</span>]</big></big>  <strong>verbo</strong> somente<br><strong>Niph.</strong>  particípio como adj. <strong>(</strong>significado preciso duvidoso; árabe <span dir=\"rtl\">وَعَزَ</span> é <em>fazer um aceno</em> ou <em>sinal</em>, depois <em>ordenar</em>, donde o hebraico poderia ter o significado <em>acenando, fazendo sinais</em> (não falando inteligivelmente), assim Hi—Che <em>bárbaro</em>, De ‘<em>ungeberdig</em>’—que o contexto favorece, ou <em>arrogante;</em> Thes propriamente <em>durus, saevus</em>, e compara <span dir=\"rtl\">עזז</span><strong>)</strong>—na expressão <span dir=\"rtl\">עַם נוֹעָז</span> <a data-ref=\"Isaiah 33:19\" href=\"/Isaiah.33.19\">Is 33:19</a> <em>um bárbaro</em> (?) <em>povo</em>, de invasor estrangeiro.",
       "source_blob_sha": "618635d0de041842d1683ab0eba6bd6ca6dc980a",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -635,7 +635,7 @@ window.ScripturaBDBHpt.batch041={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 418: traz “De ‘ungeberdig’” e “Thes prop. durus, saevus, and comp. עזז”, com a abreviação “prop.”",
+      "printed_check_note": "BDB impresso, p. 418: traz De ‘ungeberdig’ e Thes prop. durus, saevus, and comp. עזז; prop. é a abreviatura de properly",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1076,7 +1076,7 @@ window.ScripturaBDBHpt.batch041={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04061-04080.md",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 419: traz נוֹעַץ, com patah e sem tsere sob o nun, para Is 40:14"
+      "printed_check_note": "BDB impresso, p. 419: traz Pf. נוֹעַץ Is 40:14, só com holem e patah"
     },
     {
       "ordinal": 4067,
@@ -1593,7 +1593,7 @@ window.ScripturaBDBHpt.batch041={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04081-04100.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 423: em Qal 1 e traz Ez 24:16 (erro do próprio livro, conservado: a ferrugem está em 24:6 e 24:12); em Hiph. 4 k, p. 425, traz שָׂם לָהּ",
+      "printed_check_note": "BDB impresso, p. 423: traz, na p. 425, שָׂם לָהּ עֲלִילֹת דְּבָרִים; na p. 423, rust… Ez 24:16, número do próprio livro",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

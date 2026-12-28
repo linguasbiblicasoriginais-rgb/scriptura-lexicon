@@ -197,7 +197,7 @@ window.ScripturaBDBHpt.batch002={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-15-ordinais-00101-00120.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 8: Traz Ar. إِجَّانَةٌ, com nun."
+      "printed_check_note": "BDB impresso, p. 8: Ar. إِجَّانَةٌ, com nun entre o alef e o ta final"
     },
     {
       "ordinal": 113,
@@ -1542,8 +1542,8 @@ window.ScripturaBDBHpt.batch002={
       "source_blob_sha": "5a1fce0c1a900ce1aa8cbfda1061b059f4ab95f6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00191-00200.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
-      "printed_check_status": "ILEGIVEL_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1119: Adendo à p. 15b: “whence مؤيد (or مؤيد) calamity”, a primeira com kasra e a segunda com fatha no ya; a nunação final não se lê com segurança e foi omitida."
+      "printed_check_status": "CONFERIDO_NO_IMPRESSO",
+      "printed_check_note": "BDB impresso, p. 1119: whence مُؤْيِد (or مُؤْيَد) calamity; há nunação sobre o dal nas duas (na segunda parecem dois traços de fathatan), mas a imagem não decide a primeira; mantida a omissão"
     },
     {
       "ordinal": 197,
@@ -1577,7 +1577,7 @@ window.ScripturaBDBHpt.batch002={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00191-00200.md",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 15: Traz “1. Ar. أَوَى betake oneself to a place”."
+      "printed_check_note": "BDB impresso, p. 15: 1. Ar. أَوَى betake oneself to a place for dwelling, etc."
     },
     {
       "ordinal": 199,

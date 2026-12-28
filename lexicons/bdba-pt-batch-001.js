@@ -89,7 +89,7 @@ window.ScripturaBDBApt.batch001={
       "translator": "T001",
       "translation_note": "Fonte truncada: o artigo termina em \"[אֲבָהָן D^{l.c.}\", sem as formas e citações da acepção 2.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1078: [אֲבָהָן D l.c.], sf. אֲבָהָתִי 2:23 (Baer -תַי, but v. K § 53, 1), אֲבָהָתָךְ Ezr 4:15, -תָ֫נָא (Str. -תַ֫נָא) 5:12.",
+      "printed_check_note": "BDB impresso, p. 1078: O livro traz [אֲבָהָן D l.c.], sf. אֲבָהָתִי 2:23 (Baer -תַי, but v. K § 53, 1), אֲבָהָתָךְ Ezr 4:15, -תָ֫נָא (Str. -תַ֫נָא) 5:12; o trecho reposto está completo.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -181,7 +181,7 @@ window.ScripturaBDBApt.batch001={
       "translator": "T001",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1078: Syr. ܐܶܕܪܳܐ; Ar. أَنْدَرٌ as loan-word; Jen^{ZA vii (1892), 216}: o 6 final é nítido."
+      "printed_check_note": "BDB impresso, p. 1078: O livro traz ZA vii (1892), 216: o final é 16, só o primeiro algarismo está gasto; ܐܶܕܪܳܐ e أَنْدَرٌ conferem."
     },
     {
       "ordinal": 11,
@@ -341,7 +341,7 @@ window.ScripturaBDBApt.batch001={
       "translation_note": "אַוְדָּא na primeira citação é erro da fonte digital por אַזְדָּא; conservado.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1079: 𝔖 ܫܰܪܺܝܪܳܐ confere; em Dn 2:5 מִלְּתָה מִנִּי אַזְדָּא, com a mesma letra (zayin) do lema e do v. 8."
+      "printed_check_note": "BDB impresso, p. 1079: O livro traz em Dn 2:5 מִלְּתָה מִנִּי אַזְדָּא, com a mesma letra do v. 8 e do lema."
     },
     {
       "ordinal": 20,
@@ -1134,7 +1134,7 @@ window.ScripturaBDBApt.batch001={
       "translator": "T001",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1081: ܐܰܦ̈ܺܝܢ Syr. Chr-Pal. e, com preposição, ܠܦܝ̈: letras e vogais conferem; os dois pontos do seyame são nítidos em ambas."
+      "printed_check_note": "BDB impresso, p. 1081: O livro traz ܐܰܦ̈ܺܝܢ e ܠܦܝ̈, ambas com os dois pontos do seyame."
     },
     {
       "ordinal": 65,
@@ -1204,7 +1204,7 @@ window.ScripturaBDBApt.batch001={
       "translator": "T001",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1081: Syr. ܢܶܫ̈ܶܐ, com seyame nítido sobre o shin e rbasa sob ele; Ar. نِسَآءٌ."
+      "printed_check_note": "BDB impresso, p. 1081: O livro traz ܢܶܫ̈ܶܐ, com seyame sobre o shin e vogal sob ele; نِسَآءٌ confere."
     },
     {
       "ordinal": 69,
@@ -1223,7 +1223,7 @@ window.ScripturaBDBApt.batch001={
       "translator": "T001",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1082: Syr. ܐܰܢ݈ܬ: a segunda letra é nun, alta, com o traço de letra muda embaixo."
+      "printed_check_note": "BDB impresso, p. 1082: O livro traz ܐܰܢ݈ܬ: a segunda letra é nun, com o traço de letra muda por baixo."
     },
     {
       "ordinal": 70,
@@ -1400,7 +1400,7 @@ window.ScripturaBDBApt.batch001={
       "translator": "T001",
       "translation_note": "Fonte truncada depois de \"= (according to most)\"; falta o termo da equivalência, provavelmente אֲפָֽרְסַתְּכָיֵא, o artigo seguinte.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1082: Termina a coluna em '= (acc. to most)' e segue, no alto da outra, com ‡† אֲפַרְסַתְכָיֵא 4:9, n.pr.pl.gent.; nada mais está impresso.",
+      "printed_check_note": "BDB impresso, p. 1082: A coluna esquerda termina em '= (acc. to most)' e a direita abre com אֲפָֽרְסַתְּכָיֵא 4:9; a remissão acrescentada corresponde.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1559,7 +1559,7 @@ window.ScripturaBDBApt.batch001={
       "translator": "T001",
       "translation_note": "Fonte truncada depois de \"n.[m.?\"; faltam a acepção e as citações. \"as 𝔗 Syriac\", dentro do destaque do lema, foi traduzido.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1082: n.[m.?] way (fig.) (BH);—pl. sf. אָרְחָתָךְ (cf. K § 51, 2. Anm. 3) Dn 5:23 thy ways (the progress and outcome of thine affairs); -תֵהּ 4:34 his ways (i.e. the course of God's dealings, ‖ מַעֲבָדוֹהִי).",
+      "printed_check_note": "BDB impresso, p. 1082: O livro traz n.[m.?] way (fig.) (BH);—pl. sf. אָרְחָתָךְ (cf. K § 51, 2. Anm. 3) Dn 5:23 … -תֵהּ 4:34 his ways … ‖ מַעֲבָדוֹהִי; nada falta.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {

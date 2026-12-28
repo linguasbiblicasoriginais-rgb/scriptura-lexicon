@@ -166,7 +166,7 @@ window.ScripturaBDBHpt.batch051={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-11-30-rascunhos-05010-05016.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 547: 1 S 18:27 rd. מֵאָה (מְאַת) 𝔊 We Dr Kit Bu HPS; na p. 548, חֲמֵשׁ מ׳ אֲתוֹנוֹת Jb 1:3"
+      "printed_check_note": "BDB impresso, p. 547: O livro traz “rd. מֵאָה (מְאַת) 𝔊 We Dr Kit Bu HPS”; na p. 548, “חֲמֵשׁ מ׳ אֲתוֹנוֹת Jb 1:3”."
     },
     {
       "ordinal": 5011,

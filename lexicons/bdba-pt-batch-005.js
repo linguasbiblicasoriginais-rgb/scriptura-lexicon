@@ -143,7 +143,7 @@ window.ScripturaBDBApt.batch005={
       "translator": "T004",
       "translation_note": "\"BA לְ\" tomado por erro de \"BH לְ\" (hebraico bíblico), pois as remissões seguintes são ao verbete hebraico.",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1098: O próprio livro traz \"Dn 4:16.18\" (acepção 1), \"5:8.11\" (acepção 4 c) e \"BA לְ\" (por BH); a citação de papiro é \"S-C Pap. H 12, 14+\".",
+      "printed_check_note": "BDB impresso, p. 1098: O livro traz S-C Pap. H 12, 14+; também Dn 4:16.18 e, por erro do próprio livro, BA (por BH) antes de לְ.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -1739,7 +1739,7 @@ window.ScripturaBDBApt.batch005={
       "translator": "T005",
       "translation_note": "\"proposes\" na fonte entendido como prop. = propriamente",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 1102: “Inf. הִתְנַדָּבוּת v 16”: patah sob o nun, qamats sob o dálet",
+      "printed_check_note": "BDB impresso, p. 1102: O livro traz הִתְנַדָּבוּת v 16, com patah sob o nun e qamats sob o dálet.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     }
   ]

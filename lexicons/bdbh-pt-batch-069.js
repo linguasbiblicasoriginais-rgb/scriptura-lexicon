@@ -500,7 +500,7 @@ window.ScripturaBDBHpt.batch069={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 704: O livro traz “—tempest, storm-wind, as instr. of י׳’s wrath” e, em Ez 1:4, “רוּחַ סְעָרָה”.",
+      "printed_check_note": "BDB impresso, p. 704: “—tempest, storm-wind, as instr. of י׳’s wrath” e “(רוּחַ סְעָרָה)” em Ez 1:4.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -600,7 +600,7 @@ window.ScripturaBDBHpt.batch069={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 705: O livro traz “𝔗 סְפִי (rare)”: Targum, não Septuaginta.",
+      "printed_check_note": "BDB impresso, p. 705: “collect (rare), 𝔗 סְפִי (rare), Syr.”: sigla do Targum.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -830,7 +830,7 @@ window.ScripturaBDBHpt.batch069={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860-rascunhos-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 706: O livro termina “both in sense of צָפוּן [rd. this?], cf. Dr).”",
+      "printed_check_note": "BDB impresso, p. 706: “both in sense of צָפוּן [rd. this?], cf. Dr).”, fim do artigo.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -855,7 +855,7 @@ window.ScripturaBDBHpt.batch069={
       "ref": "BDB, סְפִינָה",
       "html": "† <big><span dir=\"rtl\">סְפִינָה</span></big>  <strong>s. f. embarcação, navio (</strong><em>coberto, revestido</em>, com revestimento, convés, etc.; aramaico <span dir=\"rtl\">ܣܦܺܝܢܳܐ</span>; sobre o árabe <span dir=\"rtl\">سَفِينَةٌ</span> como empréstimo v. Frä<sup>216</sup><strong>)</strong>;—somente <span dir=\"rtl\">יַרְכְּתֵי הַסּ׳</span> <a data-ref=\"Jonah 1:5\" href=\"/Jonah.1.5\">Jon 1:5</a>.",
       "source_blob_sha": "546a07bd77a8e9a6a63f0c39c239f9ae825a2561",
-      "preview": "סְפִינָה: † סְפִינָה s. f. embarcação, navio (coberto, revestido, com revestimento, convés, etc.; aramaico ܣܦܺܝܢܳܐ;; sobre o árabe سَفِينَةٌ como empréstimo v. Frä216);—somente יַרְכְּ",
+      "preview": "סְפִינָה s. f. embarcação, navio (coberto, com convés); só em Jn 1:5, יַרְכְּתֵי הַסּ׳.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -864,7 +864,7 @@ window.ScripturaBDBHpt.batch069={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 706: O livro traz “Aram. ܣܦܺܝܢܳܐ; on Ar. سَفِينَةٌ as loan-word”: nada falta entre os dois.",
+      "printed_check_note": "BDB impresso, p. 706: “Aram. ܣܦܺܝܢܳܐ; on Ar. سَفِينَةٌ as loan-word v. Frä²¹⁶”: um só ponto e vírgula, nada falta.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
@@ -905,7 +905,7 @@ window.ScripturaBDBHpt.batch069={
       "ordinal": 6855,
       "headword": "סַף³",
       "ref": "BDB, סַף³",
-      "html": "† II. <big><span dir=\"rtl\">סַף</span></big><sub>24</sub>  <strong>s. m.</strong> <sup><a data-ref=\"Amos 9:1\" href=\"/Amos.9.1\">Am 9:1</a></sup> <strong>soleira, limiar (</strong>hebraico pós-bíblico id.<em>;</em> fenício v. Lzb i. <span dir=\"rtl\">סַף</span>; aramaico <span dir=\"rtl\">סִפָּא</span>, <span dir=\"rtl\">ܣܶܦܳܐ</span>, assírio <em>sippu</em> Dl <sup>509</sup>, todos id.<strong>)</strong>;—abs. <span dir=\"rtl\">ס׳</span> <a data-ref=\"II Kings 12:10\" href=\"/II_Kings.12.10\">2 K 12:10</a> +, também <span dir=\"rtl\">הַסָּ֑ף</span> <a data-ref=\"Judges 19:27\" href=\"/Judges.19.27\">Ju 19:27</a> + 3 vezes (Baer Ginsb), <span dir=\"rtl\">הַסָּ֑ף</span> <a data-ref=\"II Kings 25:8\" href=\"/II_Kings.25.8\">2 K 25:8</a>; suf. <span dir=\"rtl\">סִפִּי</span> <a data-ref=\"Ezekiel 43:8\" href=\"/Ezekiel.43.8\">Ez 43:8</a>, <span dir=\"rtl\">סִפָּם</span> v. <a data-ref=\"Ezekiel 43:8\" href=\"/Ezekiel.43.8\">8</a>; pl. <span dir=\"rtl\">סִפִּים</span> <a data-ref=\"Amos 9:1\" href=\"/Amos.9.1\">Am 9:1</a>; <a data-ref=\"Isaiah 6:4\" href=\"/Isaiah.6.4\">Is 6:4</a> + 6 vezes Ez Cr;—<em>soleira, limiar</em> <a data-ref=\"Judges 19:27\" href=\"/Judges.19.27\">Ju 19:27</a>; <a data-ref=\"Amos 9:1\" href=\"/Amos.9.1\">Am 9:1</a>; <a data-ref=\"Isaiah 6:4\" href=\"/Isaiah.6.4\">Is 6:4</a> <a data-ref=\"Ezekiel 41:16\" href=\"/Ezekiel.41.16\">Ez 41:16</a><sup>(×2)</sup>; <a data-ref=\"Ezekiel 43:8\" href=\"/Ezekiel.43.8\">43:8</a><sup>(×2)</sup>; <a data-ref=\"II Chronicles 3:7\" href=\"/II_Chronicles.3.7\">2 Ch 3:7</a>, <span dir=\"rtl\">ס׳הַבַּיִת</span> <a data-ref=\"I Kings 14:17\" href=\"/I_Kings.14.17\">1 K 14:17</a>, <span dir=\"rtl\">ס׳ הַשַּׁעַר</span> <a data-ref=\"Ezekiel 40:6\" href=\"/Ezekiel.40.6\">Ez 40:6</a>, <a data-ref=\"Ezekiel 40:7\" href=\"/Ezekiel.40.7\">7</a>, cf. v. <a data-ref=\"Ezekiel 40:6\" href=\"/Ezekiel.40.6\">6</a> b; <span dir=\"rtl\">שֹׁמֵר הַסַּף</span> = porteiro, importante oficial do templo, <a data-ref=\"Jeremiah 35:4\" href=\"/Jeremiah.35.4\">Je 35:4</a>, assim <span dir=\"rtl\">שֹׁמְרֵי הַסּ׳</span> <a data-ref=\"II Kings 12:10\" href=\"/II_Kings.12.10\">2 K 12:10</a> (sacerdotes), <a data-ref=\"II Kings 22:4\" href=\"/II_Kings.22.4\">22:4</a> = <a data-ref=\"II Chronicles 34:9\" href=\"/II_Chronicles.34.9\">2 Ch 34:9</a> (levitas!), <a data-ref=\"II Kings 23:4\" href=\"/II_Kings.23.4\">2 K 23:4</a>; <a data-ref=\"II Kings 25:18\" href=\"/II_Kings.25.18\">25:18</a> = <a data-ref=\"Jeremiah 52:24\" href=\"/Jeremiah.52.24\">Je 52:24</a>; na Pérsia, de palácio <a data-ref=\"Esther 2:21\" href=\"/Esther.2.21\">Est 2:21</a>; <a data-ref=\"Esther 6:2\" href=\"/Esther.6.2\">6:2</a>; do tabernáculo <span dir=\"rtl\">שׁ׳ הַסִּפִּים</span> <a data-ref=\"I Chronicles 9:19\" href=\"/I_Chronicles.9.19\">1 Ch 9:19</a>; <span dir=\"rtl\">שֹׁעֲרֵי הַסּ׳</span> <a data-ref=\"II Chronicles 23:4\" href=\"/II_Chronicles.23.4\">2 Ch 23:4</a> (levitas), <span dir=\"rtl\">שֹׁעֲרִים בַּסּ׳</span> <a data-ref=\"I Chronicles 9:22\" href=\"/I_Chronicles.9.22\">1 Ch 9:22</a>; col. <span dir=\"rtl\">חֹרֶב בַּסָּ֑ף</span> <a data-ref=\"Zephaniah 2:14\" href=\"/Zephaniah.2.14\">Zp 2:14</a> <em>desolação nos limiares</em>.",
+      "html": "† II. <big><span dir=\"rtl\">סַף</span></big><sub>24</sub>  <strong>s. m.</strong> <sup><a data-ref=\"Amos 9:1\" href=\"/Amos.9.1\">Am 9:1</a></sup> <strong>soleira, limiar (</strong>hebraico pós-bíblico id.<em>;</em> fenício v. Lzb i. <span dir=\"rtl\">סַף</span>; aramaico <span dir=\"rtl\">סִפָּא</span>, <span dir=\"rtl\">ܣܶܦܳܐ</span>, árabe <em>sippu</em> Dl <sup>509</sup>, todos id.<strong>)</strong>;—abs. <span dir=\"rtl\">ס׳</span> <a data-ref=\"II Kings 12:10\" href=\"/II_Kings.12.10\">2 K 12:10</a> +, também <span dir=\"rtl\">הַסָּ֑ף</span> <a data-ref=\"Judges 19:27\" href=\"/Judges.19.27\">Ju 19:27</a> + 3 vezes (Baer Ginsb), <span dir=\"rtl\">הַסָּ֑ף</span> <a data-ref=\"II Kings 25:8\" href=\"/II_Kings.25.8\">2 K 25:8</a>; suf. <span dir=\"rtl\">סִפִּי</span> <a data-ref=\"Ezekiel 43:8\" href=\"/Ezekiel.43.8\">Ez 43:8</a>, <span dir=\"rtl\">סִפָּם</span> v. <a data-ref=\"Ezekiel 43:8\" href=\"/Ezekiel.43.8\">8</a>; pl. <span dir=\"rtl\">סִפִּים</span> <a data-ref=\"Amos 9:1\" href=\"/Amos.9.1\">Am 9:1</a>; <a data-ref=\"Isaiah 6:4\" href=\"/Isaiah.6.4\">Is 6:4</a> + 6 vezes Ez Cr;—<em>soleira, limiar</em> <a data-ref=\"Judges 19:27\" href=\"/Judges.19.27\">Ju 19:27</a>; <a data-ref=\"Amos 9:1\" href=\"/Amos.9.1\">Am 9:1</a>; <a data-ref=\"Isaiah 6:4\" href=\"/Isaiah.6.4\">Is 6:4</a> <a data-ref=\"Ezekiel 41:16\" href=\"/Ezekiel.41.16\">Ez 41:16</a><sup>(×2)</sup>; <a data-ref=\"Ezekiel 43:8\" href=\"/Ezekiel.43.8\">43:8</a><sup>(×2)</sup>; <a data-ref=\"II Chronicles 3:7\" href=\"/II_Chronicles.3.7\">2 Ch 3:7</a>, <span dir=\"rtl\">ס׳הַבַּיִת</span> <a data-ref=\"I Kings 14:17\" href=\"/I_Kings.14.17\">1 K 14:17</a>, <span dir=\"rtl\">ס׳ הַשַּׁעַר</span> <a data-ref=\"Ezekiel 40:6\" href=\"/Ezekiel.40.6\">Ez 40:6</a>, <a data-ref=\"Ezekiel 40:7\" href=\"/Ezekiel.40.7\">7</a>, cf. v. <a data-ref=\"Ezekiel 40:6\" href=\"/Ezekiel.40.6\">6</a> b; <span dir=\"rtl\">שֹׁמֵר הַסַּף</span> = porteiro, importante oficial do templo, <a data-ref=\"Jeremiah 35:4\" href=\"/Jeremiah.35.4\">Je 35:4</a>, assim <span dir=\"rtl\">שֹׁמְרֵי הַסּ׳</span> <a data-ref=\"II Kings 12:10\" href=\"/II_Kings.12.10\">2 K 12:10</a> (sacerdotes), <a data-ref=\"II Kings 22:4\" href=\"/II_Kings.22.4\">22:4</a> = <a data-ref=\"II Chronicles 34:9\" href=\"/II_Chronicles.34.9\">2 Ch 34:9</a> (levitas!), <a data-ref=\"II Kings 23:4\" href=\"/II_Kings.23.4\">2 K 23:4</a>; <a data-ref=\"II Kings 25:18\" href=\"/II_Kings.25.18\">25:18</a> = <a data-ref=\"Jeremiah 52:24\" href=\"/Jeremiah.52.24\">Je 52:24</a>; na Pérsia, de palácio <a data-ref=\"Esther 2:21\" href=\"/Esther.2.21\">Est 2:21</a>; <a data-ref=\"Esther 6:2\" href=\"/Esther.6.2\">6:2</a>; do tabernáculo <span dir=\"rtl\">שׁ׳ הַסִּפִּים</span> <a data-ref=\"I Chronicles 9:19\" href=\"/I_Chronicles.9.19\">1 Ch 9:19</a>; <span dir=\"rtl\">שֹׁעֲרֵי הַסּ׳</span> <a data-ref=\"II Chronicles 23:4\" href=\"/II_Chronicles.23.4\">2 Ch 23:4</a> (levitas), <span dir=\"rtl\">שֹׁעֲרִים בַּסּ׳</span> <a data-ref=\"I Chronicles 9:22\" href=\"/I_Chronicles.9.22\">1 Ch 9:22</a>; col. <span dir=\"rtl\">חֹרֶב בַּסָּ֑ף</span> <a data-ref=\"Zephaniah 2:14\" href=\"/Zephaniah.2.14\">Zp 2:14</a> <em>desolação nos limiares</em>.",
       "source_blob_sha": "546a07bd77a8e9a6a63f0c39c239f9ae825a2561",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
@@ -918,7 +918,7 @@ window.ScripturaBDBHpt.batch069={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860-rascunhos-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 706: O livro traz “הַסָּ֑ף Ju 19:27 + 3 t. (Baer Ginsb), הַסָּ֑ף 2 K 25:8”, as duas formas com qamats e atnah: o erro de citação é do próprio livro. Não traz “(sepo,)” depois da forma siríaca.",
+      "printed_check_note": "BDB impresso, p. 706: “Aram. סִפָּא, ܣܶܦܳܐ, Ar. sippu Dl⁵⁰⁹”, sem “(sepo,)”; “Ar.” com r nítido; as duas formas הַסָּ֑ף iguais; “2 K 25⁸”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -970,7 +970,7 @@ window.ScripturaBDBHpt.batch069={
       "translator": "R001",
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06841-06860-rascunhos-revisados.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 706: O livro traz “וַיִּסְפֹּק Nu 24:10” e, no lema, “[I. שָׂפַק]”, sem hiriq no qof.",
+      "printed_check_note": "BDB impresso, p. 706: “סָפַק, [I. שָׂפַק], vb.” sem vogal no qof; “וַיִּסְפֹּק Nu 24¹⁰”.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1041,7 +1041,7 @@ window.ScripturaBDBHpt.batch069={
       "translation_note": "rascunho anterior recuperado de relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880-rascunhos-revisados.json",
       "review_status": "AUDITORIA_INDEPENDENTE",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 708: O livro traz “c. כְּמוֹ (q.v.) ψ 73:15”, “Jb 38:37 read יִסְפֹּר” e, em 1 K 3:8, “לֹא יִמָּנֶה”."
+      "printed_check_note": "BDB impresso, p. 708: “c. כְּמוֹ (q.v.) ψ 73¹⁵”; “Jb 38³⁷ read יִסְפֹּר”; “1 K 3⁸ (‖ לֹא יִמָּנֶה)”."
     },
     {
       "ordinal": 6863,
@@ -1058,7 +1058,7 @@ window.ScripturaBDBHpt.batch069={
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880.json",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 708: O livro traz “מֹשְׁכִים בְּשֵׁבֶט ס׳ Ju 5:14”.",
+      "printed_check_note": "BDB impresso, p. 708: “leaders of Isr. מֹשְׁכִים בְּשֵׁבֶט ס׳ Ju 5¹⁴”, com kaf; o holem confunde-se com o ponto do shin.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {

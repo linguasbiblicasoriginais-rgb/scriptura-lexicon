@@ -838,7 +838,7 @@ window.ScripturaBDBHpt.batch016={
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01534-01553.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 144: A forma siríaca está impressa ܐܶܬܓܰܐ̱ܝ, com álef depois do gamal e um traço sob esse álef.",
+      "printed_check_note": "BDB impresso, p. 144: Lê-se ܐܬܓܐܝ, com álef vertical depois do gamal, traço sob ele e sinais vocálicos sobre o primeiro álef e o gamal.",
       "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
@@ -1032,7 +1032,7 @@ window.ScripturaBDBHpt.batch016={
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01554-01573.md",
       "printed_check_status": "CONFERIDO_NO_IMPRESSO",
-      "printed_check_note": "BDB impresso, p. 145: Está impresso 'redeeming a field Lv 25:26.33 (H)'.",
+      "printed_check_note": "BDB impresso, p. 145: Lê-se “redeeming a field Lv 25:26.33 (H) Ru 4:4.6”.",
       "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
