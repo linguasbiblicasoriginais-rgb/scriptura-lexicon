@@ -38,6 +38,7 @@ for o in ORD:
     rot = lambda m: f'‹{m[1]} {ls[int(m[1])-1][1]}›'
     L = [f'### {o} {s["headword"]}', 'EN ' + re.sub(r'‹(\d+)›', rot, comp).strip(), 'PT ' + compacto(r['html']).strip()]
     if s['headword'] not in r['preview'] or len(r['preview']) < 200: L.append('RESUMO ' + r['preview'])
+    if r['translation_status'] == 'RASCUNHO' and r.get('translation_note'): L.append('NOTA DO TRADUTOR ' + r['translation_note'])
     a, b = formas(s['html']), formas(r['html'])
     if a != b: L.append(f'FORMAS faltam {dict(a - b)} sobram {dict(b - a)}')
     k = raiz(s['headword']); vis = collections.Counter(); tab = {(x[0], x[1]): x for x in DS.get(str(o), [])}
