@@ -164,4 +164,31 @@ window.ScripturaSourceCatalog = Object.freeze({
         coverColor: "#292e3e",
         note: "Cada volume tem sua própria edição, paginação e ISBN. A data de 2011 em reimpressões não substitui a data original de cada volume.",
         reference: "regras/Rfontes-consulta.txt"
-    }});
+    },
+    "BDB": {
+        title: "A Hebrew and English Lexicon of the Old Testament",
+        authors: "Francis Brown; S. R. Driver; Charles A. Briggs",
+        publisher: "Clarendon Press, Oxford",
+        date: "1906",
+        edition: "Seção hebraica",
+        isbn: null,
+        pages: null,
+        coverUrl: null,
+        coverColor: "#4a4a63",
+        note: "O acervo eletrônico procede da Sefaria (BDB Dictionary) e foi traduzido para o português no projeto. O livro impresso foi consultado em parte dos artigos, sem cotejo integral.",
+        reference: "regras/Rfontes-consulta.txt"
+    },
+    "BDBA": {
+        title: "A Hebrew and English Lexicon of the Old Testament",
+        authors: "Francis Brown; S. R. Driver; Charles A. Briggs",
+        publisher: "Clarendon Press, Oxford",
+        date: "1906",
+        edition: "Seção aramaica",
+        isbn: null,
+        pages: null,
+        coverUrl: null,
+        coverColor: "#4a4a63",
+        note: "O acervo eletrônico procede da Sefaria (BDB Aramaic Dictionary) e foi traduzido para o português no projeto. O livro impresso foi consultado em parte dos artigos, sem cotejo integral.",
+        reference: "regras/Rfontes-consulta.txt"
+    }
+});
