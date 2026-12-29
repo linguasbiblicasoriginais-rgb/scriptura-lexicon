@@ -1,0 +1,412 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I02",
+   "quando": "2026-12-24T19:11:15+00:00",
+   "resultado": {
+    "P": 3,
+    "C": 12,
+    "A": 3
+   },
+   "artigos": [
+    {
+     "o": 569,
+     "r": "P",
+     "nota": "vocalização do lamed em Jz 16.16 não se define no escâner",
+     "escaner": {
+      "pagina": 49,
+      "leitura": "a segunda letra samaritana tem a forma de resh, como na fonte digital; sob o lamed de ותאלצהו vê-se um traço e só um ponto isolado, sem definir patah ou hatef-patah.",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "162c27c87cce48a4",
+     "pt_antes": "3bb25f9b54619b67",
+     "pt_depois": "3bb25f9b54619b67",
+     "links": 1
+    },
+    {
+     "o": 623,
+     "r": "C",
+     "nota": "2 Cr 29.30 confirmado; corrigida a citação de Driver",
+     "edicoes": [
+      {
+       "de": "Sm i. 25, 5",
+       "para": "Sm i. 24, 5",
+       "por": "o impresso traz i. 24, 5"
+      }
+     ],
+     "fonte": [
+      "\"29:36\" por 29:30, \"Nu 15:28\" por 15:38, \"ψ 106:24\" por 106:34 e \"Sm i. 25, 5\" por i. 24, 5"
+     ],
+     "escaner": {
+      "pagina": 56,
+      "leitura": "2 Cr 29, com os versículos 27.30 (não 36); também Nm 15.38 e Sl 106.34, já corrigidos na tabela; a obra citada é Dr Sm i. 24, 5.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8d6515bc274d9758",
+     "pt_antes": "0a4b973eef5c2052",
+     "pt_depois": "a8785983b996c126",
+     "links": 279
+    },
+    {
+     "o": 630,
+     "r": "C",
+     "nota": "citação de GFM é Jz 4.5, partida em dois links",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Judges 4:5",
+       "tipo": "partida",
+       "por": "o impresso traz GFM Ju 4,5"
+      },
+      {
+       "n": 9,
+       "alvo": "Judges 4:5",
+       "tipo": "partida",
+       "por": "o impresso traz GFM Ju 4,5"
+      }
+     ],
+     "fonte": [
+      "\"GFM; Ju 4, 5\" partido em dois links; no impresso é sobrescrito de GFM"
+     ],
+     "escaner": {
+      "pagina": 1120,
+      "leitura": "nos Addenda (nota à p. 57a), a citação é GFM com \"Ju 4, 5\" sobrescrito: capítulo 4, versículo 5, completa.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0b1527cbc40ef20e",
+     "pt_antes": "66957e8d06979ee1",
+     "pt_depois": "66957e8d06979ee1",
+     "links": 82
+    },
+    {
+     "o": 656,
+     "r": "C",
+     "nota": "aramaico, abreviação Ethp. e particípio de Ez 21.12 corrigidos",
+     "edicoes": [
+      {
+       "de": "aramaico אֲנַה, ܐܶܢܰܚ etiópico; cf.",
+       "para": "aramaico אֲנַח, ܐܶܢܰܚ Ethp.; cf.",
+       "por": "o impresso traz אֲנַח e a abreviação do tronco siríaco Ethp."
+      },
+      {
+       "de": "נֶאְנָ֑ה",
+       "para": "נֶאְנָ֑ח",
+       "por": "o impresso traz esta forma"
+      }
+     ],
+     "fonte": [
+      "\"Ethiopic\" por Ethp.; אֲנַה por אֲנַח; נֶאְנָ֑ה por נֶאְנָ֑ח"
+     ],
+     "escaner": {
+      "pagina": 58,
+      "leitura": "aramaico אֲנַח; depois da forma siríaca vem \"Ethp.\", não etíope; particípio de Ez 21.12 נֶאְנָ֑ח, com sheva simples sob o alef.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cf8e8f71bb2a847d",
+     "pt_antes": "4a295ff8d9993909",
+     "pt_depois": "3fa3973c788dc90f",
+     "links": 18
+    },
+    {
+     "o": 679,
+     "r": "C",
+     "nota": "remissão final aponta para אִישׁ, não אִושׁ",
+     "refs": [
+      {
+       "n": 49,
+       "alvo": "BDB, אִישׁ",
+       "tipo": "lexico",
+       "por": "o impresso traz אִישׁ (p. 35)"
+      }
+     ],
+     "fonte": [
+      "rótulo \"אִושׁ\" por אִישׁ"
+     ],
+     "escaner": {
+      "pagina": 60,
+      "leitura": "a remissão final é אֲנָשִׁים v. אִישׁ (p. 35), com yod.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e9f43a63e4954084",
+     "pt_antes": "10c288175a831d74",
+     "pt_depois": "10c288175a831d74",
+     "links": 49
+    },
+    {
+     "o": 683,
+     "r": "C",
+     "nota": "plural feminino etíope completado",
+     "edicoes": [
+      {
+       "de": "አንትn",
+       "para": "አንትን",
+       "por": "o impresso traz esta forma"
+      }
+     ],
+     "fonte": [
+      "\"አንትn\", com letra latina, por አንትን"
+     ],
+     "escaner": {
+      "pagina": 61,
+      "leitura": "o plural feminino etíope é አንትን, com a sílaba final etíope.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e2089e79cd967b44",
+     "pt_antes": "d700cf04aaa067f1",
+     "pt_depois": "6f9a8647dee12c40",
+     "links": 0
+    },
+    {
+     "o": 712,
+     "r": "C",
+     "nota": "forma aramaica bíblica corrigida",
+     "edicoes": [
+      {
+       "de": "אֱבָר",
+       "para": "אֱסָר",
+       "por": "o impresso traz esta forma"
+      }
+     ],
+     "fonte": [
+      "\"אֱבָר\" por אֱסָר"
+     ],
+     "escaner": {
+      "pagina": 64,
+      "leitura": "o aramaico bíblico é אֱסָר, com samekh.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ce0bd8b65d768043",
+     "pt_antes": "e48f809fec1d4a92",
+     "pt_depois": "7da3c42381e08ca0",
+     "links": 17
+    },
+    {
+     "o": 714,
+     "r": "C",
+     "nota": "construto de Jó 12.18 e etíope corrigidos",
+     "edicoes": [
+      {
+       "de": "Construto מוּסַר ‹2›",
+       "para": "Construto מוֹסַר ‹2›",
+       "por": "o impresso traz esta forma"
+      },
+      {
+       "de": "ማእሰr",
+       "para": "ማእሰር",
+       "por": "o impresso traz esta forma"
+      }
+     ],
+     "fonte": [
+      "\"מוּסַר\" por מוֹסַר no construto; \"ማእሰr\", com letra latina, por ማእሰር"
+     ],
+     "escaner": {
+      "pagina": 64,
+      "leitura": "construto מוֹסַר em Jó 12.18, em lugar de מוּסַר; etíope ማእሰር.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d67a800c8242b445",
+     "pt_antes": "39e61859d5bcbcdd",
+     "pt_depois": "4bd0b934e8c7b760",
+     "links": 22
+    },
+    {
+     "o": 733,
+     "r": "A",
+     "nota": "עֵיפָפָה é a grafia do próprio impresso em Jó 10.22",
+     "escaner": {
+      "pagina": 66,
+      "leitura": "o próprio livro traz עֵיפָפָה, com dois pês; conservado como impresso.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a0e06409066349fa",
+     "pt_antes": "e1d5629990f8c60b",
+     "pt_depois": "e1d5629990f8c60b",
+     "links": 9
+    },
+    {
+     "o": 751,
+     "r": "C",
+     "nota": "vocalização de Gn 43.31 corrigida",
+     "edicoes": [
+      {
+       "de": "וְיִּתְאַפַּק",
+       "para": "וַיִּתְאַפַּק",
+       "por": "o impresso traz esta forma"
+      }
+     ],
+     "fonte": [
+      "\"וְיִּתְאַפַּק\" por וַיִּתְאַפַּק"
+     ],
+     "escaner": {
+      "pagina": 67,
+      "leitura": "a forma de Gn 43.31 é וַיִּתְאַפַּק, com patah no vav.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "abfdabb173fa9ae7",
+     "pt_antes": "a54d1a4230607e00",
+     "pt_depois": "c2fe09b350910adf",
+     "links": 13
+    },
+    {
+     "o": 753,
+     "r": "C",
+     "nota": "forma de Js 13.4 corrigida",
+     "edicoes": [
+      {
+       "de": "אֲכֵּ֑קָה",
+       "para": "אֲפֵ֑קָה",
+       "por": "o impresso traz esta forma"
+      }
+     ],
+     "fonte": [
+      "\"אֲכֵּ֑קָה\" por אֲפֵ֑קָה"
+     ],
+     "escaner": {
+      "pagina": 68,
+      "leitura": "a forma de Js 13.4 é אֲפֵ֑קָה, com pê.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "40ea6279768b195b",
+     "pt_antes": "491de07aa116487e",
+     "pt_depois": "10e26aa5bf366655",
+     "links": 22
+    },
+    {
+     "o": 757,
+     "r": "C",
+     "nota": "ordem das letras da raiz ע/غ restaurada",
+     "edicoes": [
+      {
+       "de": "(غ)פּ׳ ע",
+       "para": "(غ)ע פּ׳",
+       "por": "ordem das letras no impresso"
+      }
+     ],
+     "fonte": [
+      "\"(غ)פּ׳ ע\": ordem das letras trocada"
+     ],
+     "escaner": {
+      "pagina": 68,
+      "leitura": "depois do sinal de raiz vêm, da esquerda para a direita, (غ), ע e פּ׳, isto é, a raiz abreviada ע(غ)פ׳.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "36b94bcccf6cb6e5",
+     "pt_antes": "c3e9e455782efca8",
+     "pt_depois": "955b91b900915c4c",
+     "links": 0
+    },
+    {
+     "o": 760,
+     "r": "C",
+     "nota": "segunda forma siríaca corrigida pelos Addenda",
+     "edicoes": [
+      {
+       "de": "(e ܦܽܘܪܝܳܐ)",
+       "para": "(e ܦܘܪܝܘܢ)",
+       "por": "o impresso traz esta forma"
+      }
+     ],
+     "fonte": [
+      "segunda forma siríaca repetida, em lugar de ܦܘܪܝܘܢ"
+     ],
+     "escaner": {
+      "pagina": 1120,
+      "leitura": "os Addenda (nota à p. 68a) trazem duas formas siríacas distintas: ܦܽܘܪܝܳܐ e, entre parênteses, ܦܘܪܝܘܢ sem vogais.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "bd53c1391dceafd7",
+     "pt_antes": "b123de130a6a5a95",
+     "pt_depois": "bb0fef5a5a33f725",
+     "links": 1
+    },
+    {
+     "o": 765,
+     "r": "P",
+     "nota": "kasra e damma conferem; sinal final sobre o ta ilegível",
+     "escaner": {
+      "pagina": 68,
+      "leitura": "a palavra árabe tem kasra sob o alef e damma sobre o fa, como na fonte digital; o sinal sobre o ta está borrado.",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "4b22a8f80872ac58",
+     "pt_antes": "8762a82fd6683739",
+     "pt_depois": "8762a82fd6683739",
+     "links": 0
+    },
+    {
+     "o": 789,
+     "r": "C",
+     "nota": "interrogação pertence ao Hifil",
+     "edicoes": [
+      {
+       "de": "(com עַל).?¶<b>Hifil</b>",
+       "para": "(com עַל).¶?<b>Hifil</b>",
+       "por": "no impresso o \"?\" precede Hiph."
+      }
+     ],
+     "fonte": [
+      "\"?\" colocado no fim do parágrafo anterior, em vez de antes de Hiph."
+     ],
+     "escaner": {
+      "pagina": 70,
+      "leitura": "\"Qal Pt. Ju 9:25 (c. ל), 2 Ch 20:22 (c. עַל).\" segue o Piel, como no texto; o \"?\" precede \"Hiph.\" e marca o Hifil como duvidoso.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "092c306522fc14b4",
+     "pt_antes": "08f524b38b4e57ec",
+     "pt_depois": "6bd07e53de374b79",
+     "links": 59
+    },
+    {
+     "o": 832,
+     "r": "P",
+     "nota": "letra após מֶאֱ danificada no próprio impresso",
+     "escaner": {
+      "pagina": 72,
+      "leitura": "a forma tem מֶאֱ, uma letra estreita e danificada, um vão e וֹז; a letra danificada não se identifica com segurança.",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "673c08d713d84626",
+     "pt_antes": "1ce743c6fa3a21a2",
+     "pt_depois": "1ce743c6fa3a21a2",
+     "links": 1
+    },
+    {
+     "o": 883,
+     "r": "A",
+     "nota": "a série de Lv 6 termina em 16 também no impresso",
+     "fonte": [
+      "\"16\" é erro do próprio impresso em Lv 6 (sentido: 6:6)"
+     ],
+     "escaner": {
+      "pagina": 77,
+      "leitura": "o próprio livro traz Lv 6 com os versículos 2.3.5.16; o destino 6.6 da tabela continua como emenda.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a3169f9fe4556cc7",
+     "pt_antes": "8a6be0dc96b7ba5f",
+     "pt_depois": "8a6be0dc96b7ba5f",
+     "links": 151
+    },
+    {
+     "o": 890,
+     "r": "A",
+     "nota": "remissão impressa é שׁבע; destino do link já corrigido",
+     "fonte": [
+      "\"שׁבל\" por שׁבע no rótulo da remissão"
+     ],
+     "escaner": {
+      "pagina": 78,
+      "leitura": "a remissão impressa é שׁבע, não שׁבל; o destino atual, אַשְׁבֵּעַ², já serve, mas o rótulo visível do link vem da fonte digital.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0e3ce3f104d2c9c4",
+     "pt_antes": "b70e93ac7d2e663a",
+     "pt_depois": "b70e93ac7d2e663a",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

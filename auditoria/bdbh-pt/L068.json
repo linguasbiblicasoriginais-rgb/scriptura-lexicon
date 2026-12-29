@@ -1,0 +1,426 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L068",
+   "quando": "2026-12-24T19:15:14+00:00",
+   "resultado": {
+    "C": 9,
+    "A": 24
+   },
+   "artigos": [
+    {
+     "o": 2717,
+     "r": "C",
+     "nota": "cabeçalho embaralhado reordenado; Lv 13:20 emendado",
+     "edicoes": [
+      {
+       "de": "<b>substantivo masculino.</b> ^{‹1›} + <b>barba e feminino.</b> ^{‹2›} + <b>queixo (</b>",
+       "para": "<b>substantivo masculino</b> ^{‹1›} + <b>e feminino</b> ^{‹2›} + <b>barba, queixo (</b>",
+       "por": "a fonte digital intercalou as glosas no gênero: masculino e feminino; sentidos barba, queixo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Leviticus 13:29",
+       "tipo": "emenda",
+       "por": "Lv 13:20 não traz זקן; 13:29 é a primeira ocorrência absoluta no livro e é citado na acepção 1"
+      }
+     ],
+     "fonte": [
+      "'n.m. + beard and f. + chin': ordem embaralhada de 'n.m. and f. beard, chin'",
+      "'Lv 13:20' por 13:29"
+     ],
+     "fonte_sha": "b6587bbc0eb1c270",
+     "pt_antes": "934b7b6cf4994b11",
+     "pt_depois": "62631c29d57b2dad",
+     "links": 30
+    },
+    {
+     "o": 2718,
+     "r": "A",
+     "nota": "formas, siglas e 34 links conferem; 'she-camal' traduzido como camela",
+     "fonte": [
+      "'she-camal' por she-camel"
+     ],
+     "fonte_sha": "0b4b26d26d4f8b0f",
+     "pt_antes": "64e8c13f21b76ba9",
+     "pt_depois": "64e8c13f21b76ba9",
+     "links": 34
+    },
+    {
+     "o": 2719,
+     "r": "A",
+     "nota": "186 links em ordem; 'v prob. gloss' lido como versículo; código de Dt certo",
+     "fonte_sha": "e8c8ba0e2aad443a",
+     "pt_antes": "5b3d5a54624801a0",
+     "pt_depois": "5b3d5a54624801a0",
+     "links": 186
+    },
+    {
+     "o": 2720,
+     "r": "A",
+     "nota": "glosa, forma de Gn 48:10 e sigla E conferem",
+     "fonte_sha": "f1d892939184b34c",
+     "pt_antes": "590b24fbd8aafe1c",
+     "pt_depois": "590b24fbd8aafe1c",
+     "links": 1
+    },
+    {
+     "o": 2721,
+     "r": "A",
+     "nota": "formas e três usos de לעת זקנה conferem",
+     "fonte_sha": "c6f05970389e4d86",
+     "pt_antes": "6957c283e303c380",
+     "pt_depois": "6957c283e303c380",
+     "links": 10
+    },
+    {
+     "o": 2722,
+     "r": "A",
+     "nota": "filho tardio; Gn 21:2 e 21:7 trazem לזקניו",
+     "fonte_sha": "f4d2861050750d22",
+     "pt_antes": "98fc58e9f12f33a4",
+     "pt_depois": "98fc58e9f12f33a4",
+     "links": 4
+    },
+    {
+     "o": 2723,
+     "r": "A",
+     "nota": "cognatos, Nöldeke e sentido figurado de Sl 145/146 conferem",
+     "fonte_sha": "c34ebdc50dce2c6d",
+     "pt_antes": "a6c475c731d7a93d",
+     "pt_depois": "a6c475c731d7a93d",
+     "links": 2
+    },
+    {
+     "o": 2725,
+     "r": "A",
+     "nota": "odre, obrigação e anel junto das línguas certas",
+     "fonte_sha": "268c7dae1736bd07",
+     "pt_antes": "41f69d91b06c56c4",
+     "pt_depois": "41f69d91b06c56c4",
+     "links": 0
+    },
+    {
+     "o": 2726,
+     "r": "A",
+     "nota": "quatro passagens e paralelos conferem; sigla hebraica truncada na fonte",
+     "fonte": [
+      "Is 45:14: 'בַּוּ׳ יַעֲבֹ֑רוּ' por בַּזּ׳ (UXLC: בזקים)"
+     ],
+     "fonte_sha": "58a6f30971da824b",
+     "pt_antes": "f07ef447b7fa92d3",
+     "pt_depois": "f07ef447b7fa92d3",
+     "links": 4
+    },
+    {
+     "o": 2727,
+     "r": "A",
+     "nota": "algema/algemas em Jr 40:1 e 40:4; 'menacle' traduzido certo",
+     "fonte": [
+      "'menacle' por manacle"
+     ],
+     "fonte_sha": "995a462fde2cb1b9",
+     "pt_antes": "e3af068b59874d60",
+     "pt_depois": "e3af068b59874d60",
+     "links": 2
+    },
+    {
+     "o": 2728,
+     "r": "A",
+     "nota": "três remissões a זור I e II na ordem da fonte",
+     "fonte_sha": "a1c131da18f98226",
+     "pt_antes": "dd246b1ac27eb185",
+     "pt_depois": "dd246b1ac27eb185",
+     "links": 3
+    },
+    {
+     "o": 2729,
+     "r": "A",
+     "nota": "remissão a זור III confere",
+     "fonte_sha": "3a3c8d50c35fa5b9",
+     "pt_antes": "5996646ace4d6435",
+     "pt_depois": "5996646ace4d6435",
+     "links": 1
+    },
+    {
+     "o": 2730,
+     "r": "C",
+     "nota": "regência de 'preferível' corrigida; cognatos conferem",
+     "edicoes": [
+      {
+       "de": "mais preferível que Thes RobGes. que comparam",
+       "para": "preferível a Thes RobGes., que comparam",
+       "por": "'mais preferível que' é erro de português"
+      }
+     ],
+     "fonte_sha": "f4474a304bdee9eb",
+     "pt_antes": "7f0f8a8dbb303b8c",
+     "pt_depois": "6aa942e9cf78c6f6",
+     "links": 1
+    },
+    {
+     "o": 2731,
+     "r": "A",
+     "nota": "filiação, Sealtiel e Pedaías, e títulos em Ageu conferem",
+     "fonte_sha": "cbb9f5273249218d",
+     "pt_antes": "3e098954f7f276a9",
+     "pt_depois": "3e098954f7f276a9",
+     "links": 24
+    },
+    {
+     "o": 2732,
+     "r": "A",
+     "nota": "'proposes' é verbo legítimo de Robinson; sinal < e fontes do Arnom conferem",
+     "fonte_sha": "ce2603962a3c522d",
+     "pt_antes": "03dff29e9354d8b4",
+     "pt_depois": "03dff29e9354d8b4",
+     "links": 5
+    },
+    {
+     "o": 2733,
+     "r": "A",
+     "nota": "Qal, Niph., Pi. e Pu. com 53 links conferem; Co suprime",
+     "fonte_sha": "0077f8d499f4517e",
+     "pt_antes": "8804b9e746f36d6b",
+     "pt_depois": "8804b9e746f36d6b",
+     "links": 53
+    },
+    {
+     "o": 2734,
+     "r": "A",
+     "nota": "forcado de seis dentes; Is 30:24 e Jr 15:7 conferem",
+     "fonte_sha": "25ca754c78e27b54",
+     "pt_antes": "270b22d294499a1b",
+     "pt_depois": "270b22d294499a1b",
+     "links": 2
+    },
+    {
+     "o": 2735,
+     "r": "A",
+     "nota": "remissão de Sl 72:6 a זרף confere",
+     "fonte_sha": "e923a332ba44e64f",
+     "pt_antes": "b6acc099acfece24",
+     "pt_depois": "b6acc099acfece24",
+     "links": 2
+    },
+    {
+     "o": 2736,
+     "r": "A",
+     "nota": "remissão de Pr 30:31 a זור III confere",
+     "fonte_sha": "1f61c184e4f621e1",
+     "pt_antes": "cff8d895ce79ea4d",
+     "pt_depois": "cff8d895ce79ea4d",
+     "links": 2
+    },
+    {
+     "o": 2737,
+     "r": "C",
+     "nota": "Jo 4:8 é Jonas 4:8; demais formas conferem",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "Jonah 4:8",
+       "tipo": "emenda",
+       "por": "Joel 4:8 não traz זרח; Jonas 4:8 tem o infinitivo כזרח, citado de novo na acepção 1a"
+      }
+     ],
+     "fonte": [
+      "'Jo 4:8' por 'Jon 4:8'"
+     ],
+     "fonte_sha": "5d0e92d5dd542c38",
+     "pt_antes": "ea4204108c9ff0dc",
+     "pt_depois": "ea4204108c9ff0dc",
+     "links": 32
+    },
+    {
+     "o": 2738,
+     "r": "A",
+     "nota": "Is 60:3, brilho de Sião, confere",
+     "fonte_sha": "d0e89802156df9e5",
+     "pt_antes": "15f476f5e16e0988",
+     "pt_depois": "15f476f5e16e0988",
+     "links": 1
+    },
+    {
+     "o": 2739,
+     "r": "C",
+     "nota": "'and' residual traduzido; personagens e variantes gregas conferem",
+     "edicoes": [
+      {
+       "de": "^{BN77, and Anm.}",
+       "para": "^{BN77, e Anm.}",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "2a89f563f1c29714",
+     "pt_antes": "db5cfe47fdbc6f52",
+     "pt_depois": "a15c88ec5954e575",
+     "links": 24
+    },
+    {
+     "o": 2740,
+     "r": "A",
+     "nota": "dois clãs, de זרח 1 e 4, conferem; '17' solto vem da fonte",
+     "fonte": [
+      "'‹Jos 7:17›(×2)17': o segundo 17 sobra depois de (×2)"
+     ],
+     "fonte_sha": "a409db49656bc58b",
+     "pt_antes": "54513e6dad16bf0b",
+     "pt_depois": "54513e6dad16bf0b",
+     "links": 5
+    },
+    {
+     "o": 2741,
+     "r": "A",
+     "nota": "sacerdote e chefe de família; verbo no perfeito confere",
+     "fonte_sha": "a6d69cc38ae5c400",
+     "pt_antes": "aa3eaf414a74cdb6",
+     "pt_depois": "aa3eaf414a74cdb6",
+     "links": 4
+    },
+    {
+     "o": 2742,
+     "r": "C",
+     "nota": "Sl 37:35 partido em dois links; '22' é Lv 24:22",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Psalms 37:35",
+       "tipo": "partida",
+       "por": "'ψ 37, 35' é Sl 37:35, que traz אזרח"
+      },
+      {
+       "n": 2,
+       "alvo": "Psalms 37:35",
+       "tipo": "partida",
+       "por": "'35' é o versículo de Sl 37:35"
+      },
+      {
+       "n": 16,
+       "alvo": "Leviticus 24:22",
+       "tipo": "contexto",
+       "por": "segue 24:16; Lv 24:22 traz כאזרח"
+      }
+     ],
+     "fonte": [
+      "'ψ 37, 35' partido em duas citações"
+     ],
+     "fonte_sha": "969fac243ae91959",
+     "pt_antes": "e63422ef814f1589",
+     "pt_depois": "e63422ef814f1589",
+     "links": 21
+    },
+    {
+     "o": 2743,
+     "r": "C",
+     "nota": "artigo confere; resumo não trazia o sentido",
+     "resumo": "אֶזְרָחִי: adjetivo gentílico: ezraíta, da família de Zerá.",
+     "fonte_sha": "af0ac2eeb3b0b68d",
+     "pt_antes": "d2f85ba0fda5023f",
+     "pt_depois": "d2f85ba0fda5023f",
+     "links": 4
+    },
+    {
+     "o": 2744,
+     "r": "C",
+     "nota": "artigo confere; resumo não trazia o sentido",
+     "resumo": "יִזְרָ֑ח: adjetivo gentílico: izraíta; talvez ler zeraíta.",
+     "fonte_sha": "e307f2398b091d6e",
+     "pt_antes": "52d14ea19f7d1339",
+     "pt_depois": "52d14ea19f7d1339",
+     "links": 3
+    },
+    {
+     "o": 2745,
+     "r": "A",
+     "nota": "imperfeito 'nascerá/brilhará', variantes gregas e supervisor conferem",
+     "fonte_sha": "ec9e95108da69336",
+     "pt_antes": "d44e6373f13c1296",
+     "pt_depois": "d44e6373f13c1296",
+     "links": 2
+    },
+    {
+     "o": 2746,
+     "r": "C",
+     "nota": "dois destinos corrigidos; subdivisões e siglas conferem",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Numbers 21:11",
+       "tipo": "emenda",
+       "por": "Nm 21:10 não traz מזרח; 21:11 traz ממזרח השמש e é citado na acepção 1"
+      },
+      {
+       "n": 65,
+       "alvo": "I Chronicles 12:16",
+       "tipo": "versificacao",
+       "por": "o v. 15 de van der Hooght é o 12:16 do UXLC, com למזרח ולמערב"
+      }
+     ],
+     "fonte": [
+      "'Nu 21:10' por 21:11",
+      "'c. לְמִזְרַח הַגָּ֑יְא לְ': o לְ final pertence a 'c. לְ, למזרח הגיא'"
+     ],
+     "fonte_sha": "79ea00165c3dbb3d",
+     "pt_antes": "10c12574aed7c8c1",
+     "pt_depois": "10c12574aed7c8c1",
+     "links": 80
+    },
+    {
+     "o": 2747,
+     "r": "A",
+     "nota": "Qal com sufixo e Poel conferem com Sl 90:5 e 77:18",
+     "fonte_sha": "ef184ba992308d23",
+     "pt_antes": "083eb2ce1eba71b0",
+     "pt_depois": "083eb2ce1eba71b0",
+     "links": 2
+    },
+    {
+     "o": 2748,
+     "r": "C",
+     "nota": "'v 4' é Is 25:4; demais citações conferem",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "Isaiah 25:4",
+       "tipo": "contexto",
+       "por": "segue 25:4, onde está כזרם קיר; Is 28:4 não traz זרם"
+      }
+     ],
+     "fonte": [
+      "parêntese a mais em '(‖ מָטָר))'"
+     ],
+     "fonte_sha": "20278d3bec2d67f0",
+     "pt_antes": "01e3724c936a910c",
+     "pt_depois": "01e3724c936a910c",
+     "links": 13
+    },
+    {
+     "o": 2749,
+     "r": "A",
+     "nota": "emissão; citação de Ez 23:20 intacta",
+     "fonte_sha": "aacd80be150814b2",
+     "pt_antes": "f58908aff383e3ca",
+     "pt_depois": "f58908aff383e3ca",
+     "links": 1
+    },
+    {
+     "o": 2750,
+     "r": "A",
+     "nota": "83 links e troncos conferem; 'filed' entendido como campo",
+     "fonte": [
+      "'filed (שׂדה)' por field",
+      "Jr 2:2: 'לֹא וְרוּעָה' por זְרוּעָה"
+     ],
+     "fonte_sha": "c076a5337a9aafd7",
+     "pt_antes": "eec7e3abef7e07da",
+     "pt_depois": "eec7e3abef7e07da",
+     "links": 83
+    }
+   ]
+  }
+ ]
+}

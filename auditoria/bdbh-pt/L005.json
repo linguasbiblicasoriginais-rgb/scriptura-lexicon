@@ -1,0 +1,650 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L005",
+   "quando": "2026-12-24T15:25:31+00:00",
+   "resultado": {
+    "C": 12,
+    "A": 41
+   },
+   "artigos": [
+    {
+     "o": 208,
+     "r": "C",
+     "nota": "versículo de 1 S 10, qualificador «certos» e pontuação das acepções 5 e 6",
+     "edicoes": [
+      {
+       "de": "‹12› +; ver o versículo ‹13› onde א׳ é inserido segundo 𝔊 e 𝔙;",
+       "para": "‹12› + versículo ‹13›, onde א׳ é inserido segundo 𝔊 e 𝔙;",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      },
+      {
+       "de": "como garantias de acontecimentos previstos",
+       "para": "como garantias de certos acontecimentos preditos",
+       "por": "qualificador «certain» omitido"
+      },
+      {
+       "de": "‹72›; provavelmente pertencem a esta acepção;",
+       "para": "‹72›, provavelmente pertencem a esta acepção;",
+       "por": "ponto e vírgula separava sujeito e verbo"
+      },
+      {
+       "de": "<i>por exemplo</i>; arco-íris,",
+       "para": "<i>por exemplo</i>, o arco-íris,",
+       "por": "pontuação separava o exemplo"
+      }
+     ],
+     "fonte": [
+      "parêntese aberto antes de «v. מוֹפֵת Dt 13:3» nunca se fecha"
+     ],
+     "fonte_sha": "6c680d39681b5680",
+     "pt_antes": "4efb20179ccbb30a",
+     "pt_depois": "a1e54a48f53e103b",
+     "links": 87
+    },
+    {
+     "o": 209,
+     "r": "A",
+     "nota": "judeu de Ne 3.25; «Judæan» confere",
+     "fonte_sha": "f6eff74843e8a2aa",
+     "pt_antes": "23a66eac86604bcb",
+     "pt_depois": "23a66eac86604bcb",
+     "links": 1
+    },
+    {
+     "o": 210,
+     "r": "C",
+     "nota": "«v 11» é versículo; demais ais e dativos conferem",
+     "edicoes": [
+      {
+       "de": "אוֹי לְנַפְשָׁם; ver o versículo ‹17›",
+       "para": "אוֹי לְנַפְשָׁם versículo ‹17›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      }
+     ],
+     "fonte": [
+      "לִמִי אוֹי por לְמִי (Pv 23.29)"
+     ],
+     "fonte_sha": "71f363f90d68f91a",
+     "pt_antes": "9b2b1ec4ff49c821",
+     "pt_depois": "0c74e7588f7dfcad",
+     "links": 23
+    },
+    {
+     "o": 211,
+     "r": "A",
+     "nota": "igualdade com אוֹי e forma do Salmo 120.5",
+     "fonte_sha": "0bafa88a663447ad",
+     "pt_antes": "0bafa88a663447ad",
+     "pt_depois": "0bafa88a663447ad",
+     "links": 2
+    },
+    {
+     "o": 212,
+     "r": "A",
+     "nota": "duas formas árabes junto de «clamar»; «provavelmente» mantido",
+     "fonte_sha": "9cb7c6009e552423",
+     "pt_antes": "70f1a5e32f5216e9",
+     "pt_depois": "70f1a5e32f5216e9",
+     "links": 0
+    },
+    {
+     "o": 213,
+     "r": "A",
+     "nota": "étimo árabe e siríaco; glosa «uivador» e sigla Ba",
+     "fonte_sha": "c9d8db4a14c49ee5",
+     "pt_antes": "24601db28aa74127",
+     "pt_depois": "24601db28aa74127",
+     "links": 3
+    },
+    {
+     "o": 214,
+     "r": "A",
+     "nota": "«talvez» do grito, falcão árabe e uso genérico em Dt",
+     "fonte_sha": "79dc216ef3010584",
+     "pt_antes": "469d6d534c175a80",
+     "pt_depois": "469d6d534c175a80",
+     "links": 3
+    },
+    {
+     "o": 215,
+     "r": "A",
+     "nota": "horeu e pai de Rispa separados corretamente",
+     "fonte_sha": "bcf85cca4e18cefb",
+     "pt_antes": "a5f818c8372e03fb",
+     "pt_depois": "a5f818c8372e03fb",
+     "links": 6
+    },
+    {
+     "o": 216,
+     "r": "A",
+     "nota": "datas 562–560 a.C. e glosa babilônica",
+     "fonte_sha": "59aa4e3eced0a3ec",
+     "pt_antes": "41e4758ca8c252a5",
+     "pt_depois": "41e4758ca8c252a5",
+     "links": 2
+    },
+    {
+     "o": 217,
+     "r": "A",
+     "nota": "remissão a יאל e árabe «tornar-se espesso»",
+     "fonte_sha": "c9bc02c0a7ebb3e9",
+     "pt_antes": "09e3edb7dae7ad66",
+     "pt_depois": "09e3edb7dae7ad66",
+     "links": 1
+    },
+    {
+     "o": 218,
+     "r": "A",
+     "nota": "adjetivo e substantivo distintos; 19 ocorrências em Provérbios",
+     "fonte_sha": "e3b05d155064f99a",
+     "pt_antes": "c17474f28618c1e5",
+     "pt_depois": "c17474f28618c1e5",
+     "links": 17
+    },
+    {
+     "o": 219,
+     "r": "A",
+     "nota": "«id.» e Zc 11.15",
+     "fonte_sha": "cdd5262c41bafc4b",
+     "pt_antes": "b9ce5c6ece1dfd27",
+     "pt_depois": "b9ce5c6ece1dfd27",
+     "links": 1
+    },
+    {
+     "o": 220,
+     "r": "A",
+     "nota": "12 ocorrências, aliteração e contraste com תְּבוּנָה",
+     "fonte_sha": "b7dc9566f765ab1a",
+     "pt_antes": "32f3ef686682c849",
+     "pt_depois": "32f3ef686682c849",
+     "links": 13
+    },
+    {
+     "o": 221,
+     "r": "A",
+     "nota": "árabe, targúmico, sabeu e sobrescritos de Nö, DHM, Lag",
+     "fonte_sha": "1f16e60497191763",
+     "pt_antes": "bb5107f2cce95550",
+     "pt_depois": "bb5107f2cce95550",
+     "links": 1
+    },
+    {
+     "o": 222,
+     "r": "A",
+     "nota": "sentido depreciativo e glosa literal do Salmo 73.4",
+     "fonte_sha": "2def12822f3d6c84",
+     "pt_antes": "879704c07e505ff2",
+     "pt_depois": "879704c07e505ff2",
+     "links": 1
+    },
+    {
+     "o": 223,
+     "r": "A",
+     "nota": "ketiv/qerê de 2 Rs 24.15",
+     "fonte_sha": "c3224322944ff5c5",
+     "pt_antes": "75791112f76ad426",
+     "pt_depois": "75791112f76ad426",
+     "links": 2
+    },
+    {
+     "o": 224,
+     "r": "C",
+     "nota": "três «v» lidos como «ver»; aparato de Co em Ezequiel confere",
+     "edicoes": [
+      {
+       "de": "א׳ יהוה; ver o versículo ‹15›",
+       "para": "א׳ יהוה versículo ‹15›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      },
+      {
+       "de": "א׳ הַבַּיִת; ver o versículo ‹21›",
+       "para": "א׳ הַבַּיִת versículo ‹21›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      },
+      {
+       "de": "א׳ הַמִּשְׁפָּט; ver o versículo ‹27›",
+       "para": "א׳ הַמִּשְׁפָּט versículo ‹27›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      }
+     ],
+     "fonte_sha": "1d92696d889066ef",
+     "pt_antes": "9a0e3de8ee91cca4",
+     "pt_depois": "99f65004df89e7b9",
+     "links": 43
+    },
+    {
+     "o": 225,
+     "r": "A",
+     "nota": "duas genealogias de 1 Crônicas",
+     "fonte_sha": "32e30909ecf0455b",
+     "pt_antes": "3900d02364f747e1",
+     "pt_depois": "3900d02364f747e1",
+     "links": 4
+    },
+    {
+     "o": 226,
+     "r": "C",
+     "nota": "«v» corrigido no Salmo 114, Êxodo 29 e Levítico 8; Nm 29.8 confere",
+     "edicoes": [
+      {
+       "de": "(הֶהָרִים רָקְדוּ כְּא׳); ver o versículo ‹16›",
+       "para": "(הֶהָרִים רָקְדוּ כְּא׳), versículo ‹16›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      },
+      {
+       "de": "א׳ מִלֻּאִים; ver o versículo ‹29›",
+       "para": "א׳ מִלֻּאִים versículo ‹29›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      },
+      {
+       "de": "א׳ הַמִּלֻּאִים; ver o versículo ‹35›",
+       "para": "א׳ הַמִּלֻּאִים versículo ‹35›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      },
+      {
+       "de": "א׳ הָעֹלָה; ver o versículo ‹37›",
+       "para": "א׳ הָעֹלָה versículo ‹37›",
+       "por": "\"v\" da fonte é \"versículo\", não \"ver o versículo\""
+      }
+     ],
+     "fonte_sha": "b73a26d72e67884f",
+     "pt_antes": "d8408664d46c88fe",
+     "pt_depois": "113374ffb59ab82c",
+     "links": 101
+    },
+    {
+     "o": 227,
+     "r": "C",
+     "nota": "«Co better» é juízo do BDB sobre a leitura de Co",
+     "edicoes": [
+      {
+       "de": "(Co considera melhor אֵילָיו)",
+       "para": "(melhor, com Co, אֵילָיו)",
+       "por": "o BDB prefere a leitura de Co; a tradução atribuía o juízo a Co"
+      }
+     ],
+     "fonte_sha": "91216c435a22ffb4",
+     "pt_antes": "a48c1a5833fcfcc9",
+     "pt_depois": "29b7cda0b95a3dde",
+     "links": 18
+    },
+    {
+     "o": 228,
+     "r": "A",
+     "nota": "leituras אֵל/אֵילֵי, qerê e supressão de Co em Ez 32.21",
+     "fonte_sha": "479c9e0ecd07e06d",
+     "pt_antes": "39b626126aecf646",
+     "pt_depois": "39b626126aecf646",
+     "links": 16
+    },
+    {
+     "o": 229,
+     "r": "C",
+     "nota": "sinal «>» antes da supressão de Co estava invertido",
+     "edicoes": [
+      {
+       "de": "(Co prefere suprimir; ver 𝔙 e 𝔄)",
+       "para": "(preferível à supressão proposta por Co; ver 𝔙 e 𝔄)",
+       "por": "\">\" indica que a forma é preferível à supressão"
+      }
+     ],
+     "fonte_sha": "a052488288905fe6",
+     "pt_antes": "1eb6ed7b27544196",
+     "pt_depois": "bd6bbbfade5a6c7c",
+     "links": 11
+    },
+    {
+     "o": 230,
+     "r": "A",
+     "nota": "alternativa «palmeira?» e formas אֵילַת/אֵילוֹת",
+     "fonte_sha": "d7f16e297cc12400",
+     "pt_antes": "10bd73d0c8a51fa9",
+     "pt_depois": "10bd73d0c8a51fa9",
+     "links": 8
+    },
+    {
+     "o": 231,
+     "r": "C",
+     "nota": "«12 fontes» não é versículo; pontuação do parêntese",
+     "edicoes": [
+      {
+       "de": "70 palmeiras); <b>)</b> segunda",
+       "para": "70 palmeiras)<b>)</b>; segunda",
+       "por": "ponto e vírgula deslocado para dentro do parêntese"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "«12» é o número de fontes de Elim: Ex 15:27 traz שתים עשרה עינת מים"
+      }
+     ],
+     "fonte_sha": "5c52ed2087847208",
+     "pt_antes": "2bab46cf845c4d57",
+     "pt_depois": "cf1b8304ca996ce2",
+     "links": 8
+    },
+    {
+     "o": 232,
+     "r": "A",
+     "nota": "crítica a Sta, leitura de Gn 49.21 e lista de árvores",
+     "fonte_sha": "dccb117ae94a979f",
+     "pt_antes": "b1352bd416ac145c",
+     "pt_depois": "b1352bd416ac145c",
+     "links": 23
+    },
+    {
+     "o": 233,
+     "r": "A",
+     "nota": "cinco homônimos; «Oseias, último rei» com sujeito correto",
+     "fonte_sha": "365f6fe089fa039e",
+     "pt_antes": "da5419979b1340f9",
+     "pt_depois": "da5419979b1340f9",
+     "links": 14
+    },
+    {
+     "o": 234,
+     "r": "C",
+     "nota": "parêntese de Débora restaurado; Jz 4.5 é a tamareira do contexto",
+     "edicoes": [
+      {
+       "de": "ler א׳ דְּבוֹרָה; cf. também ‹17›",
+       "para": "ler א׳ דְּבוֹרָה (e cf. ‹17›",
+       "por": "parêntese de abertura omitido, com fechamento solto"
+      }
+     ],
+     "fonte_sha": "5c4fd788859c18d5",
+     "pt_antes": "76c890cd6aeacdef",
+     "pt_depois": "ade4be09132be454",
+     "links": 21
+    },
+    {
+     "o": 235,
+     "r": "A",
+     "nota": "Zebulom, hitita, juiz e cidade de Dã; leitura de Th Klo",
+     "fonte_sha": "397089934ddefd3f",
+     "pt_antes": "6e687415ec28d252",
+     "pt_depois": "6e687415ec28d252",
+     "links": 9
+    },
+    {
+     "o": 236,
+     "r": "A",
+     "nota": "gentílico coletivo de Nm 26.26",
+     "fonte_sha": "779f7c28fb917c0a",
+     "pt_antes": "5b0e86eadb7171cf",
+     "pt_depois": "5b0e86eadb7171cf",
+     "links": 1
+    },
+    {
+     "o": 237,
+     "r": "A",
+     "nota": "Gn 14.6 e 36.41 servem ao contexto; formas gregas",
+     "fonte_sha": "1dfe1a4187f251c9",
+     "pt_antes": "5486f35ad73a651d",
+     "pt_depois": "5486f35ad73a651d",
+     "links": 5
+    },
+    {
+     "o": 238,
+     "r": "A",
+     "nota": "bosque, «palmeiras?» e quatro citações",
+     "fonte": [
+      "rótulo אֵיל פָּאוָן por אֵיל פָּארָן"
+     ],
+     "fonte_sha": "0f05103f6b864460",
+     "pt_antes": "daac810104e310b4",
+     "pt_depois": "daac810104e310b4",
+     "links": 6
+    },
+    {
+     "o": 239,
+     "r": "A",
+     "nota": "ketiv/qerê e leituras de Co; Ez 40.37 é a emenda discutida",
+     "fonte_sha": "3bcbda6921004643",
+     "pt_antes": "f3948c7d4e1a4c51",
+     "pt_depois": "f3948c7d4e1a4c51",
+     "links": 8
+    },
+    {
+     "o": 240,
+     "r": "A",
+     "nota": "cognatos nas línguas certas; símiles de Is, Ct, Lm, Sl",
+     "fonte_sha": "0a5400ad3122ac0f",
+     "pt_antes": "c1042d4083281b4e",
+     "pt_depois": "c1042d4083281b4e",
+     "links": 16
+    },
+    {
+     "o": 241,
+     "r": "A",
+     "nota": "citações paralelas do Salmo 18 e 2 Sm 22; Yom. 29a",
+     "fonte": [
+      "מְשַׁיֶּה por מְשַׁוֶּה (Sl 18.34)",
+      "אִילָה por אֵילָה (sobre Gn 49.21)"
+     ],
+     "fonte_sha": "551bb2522ef081cf",
+     "pt_antes": "f13cdc4db1e49bf0",
+     "pt_depois": "f13cdc4db1e49bf0",
+     "links": 20
+    },
+    {
+     "o": 242,
+     "r": "A",
+     "nota": "Dã, Benjamim e Zebulom; Epifânio e Jâlo",
+     "fonte_sha": "b0ba113a45e04486",
+     "pt_antes": "962e0132de7bc250",
+     "pt_depois": "962e0132de7bc250",
+     "links": 12
+    },
+    {
+     "o": 243,
+     "r": "A",
+     "nota": "rios Karûn e Kerkhah, curso inferior e superior",
+     "fonte_sha": "d53a8c1ed6d4061f",
+     "pt_antes": "278389bd2a3bc188",
+     "pt_depois": "278389bd2a3bc188",
+     "links": 2
+    },
+    {
+     "o": 244,
+     "r": "C",
+     "nota": "«blade» e as cláusulas de Os 8.7 e Nm 22.33",
+     "edicoes": [
+      {
+       "de": "a espiga não produzirá farinha",
+       "para": "a haste não produzirá farinha",
+       "por": "«blade» é haste ou folha, não espiga"
+      },
+      {
+       "de": "em ‹18› לוּלֵי deve-se ler (ver esse verbete); <i>se não</i> ela se tivesse desviado",
+       "para": "em ‹18› deve-se ler לוּלֵי (ver esse verbete); <i>se</i> ela <i>não</i> se tivesse desviado",
+       "por": "ordem agramatical em português"
+      }
+     ],
+     "fonte_sha": "eca5910fc30947ba",
+     "pt_antes": "fc30874e40bd2b44",
+     "pt_depois": "92c934a1b88d450b",
+     "links": 18
+    },
+    {
+     "o": 245,
+     "r": "A",
+     "nota": "remissão a II. אול",
+     "fonte_sha": "5e80182d6a068774",
+     "pt_antes": "885137912eed9434",
+     "pt_depois": "885137912eed9434",
+     "links": 1
+    },
+    {
+     "o": 246,
+     "r": "A",
+     "nota": "grego de 𝔊, assonância com כֻּלָּם e grifos",
+     "fonte_sha": "f60af86419bd64a6",
+     "pt_antes": "0f8dc7b8c18f6137",
+     "pt_depois": "0f8dc7b8c18f6137",
+     "links": 20
+    },
+    {
+     "o": 247,
+     "r": "A",
+     "nota": "radical medial ى e glosas árabes",
+     "fonte_sha": "e99753d53fad1d9d",
+     "pt_antes": "71be4ab2e5bf742a",
+     "pt_depois": "71be4ab2e5bf742a",
+     "links": 0
+    },
+    {
+     "o": 248,
+     "r": "C",
+     "nota": "«travaileth» do Salmo 7.15; três acepções e siglas conferem",
+     "edicoes": [
+      {
+       "de": "<i>eis que ele concebe aflição</i>",
+       "para": "<i>eis que ele está em dores de parto com aflição</i>",
+       "por": "«travaileth» é ter dores de parto; «conceber» vem no membro paralelo"
+      }
+     ],
+     "fonte_sha": "584880bbf9f587aa",
+     "pt_antes": "6163fe4f108f2668",
+     "pt_depois": "06c011434ff1801d",
+     "links": 63
+    },
+    {
+     "o": 249,
+     "r": "A",
+     "nota": "objeto «a mim ou a si mesma» e ditografia de Co",
+     "fonte_sha": "811729cb78421a12",
+     "pt_antes": "01e487e5126ca39d",
+     "pt_depois": "01e487e5126ca39d",
+     "links": 1
+    },
+    {
+     "o": 250,
+     "r": "A",
+     "nota": "radical medial و e particípio árabe",
+     "fonte_sha": "1cc0d7efd12249a9",
+     "pt_antes": "c2548c8e7af51d91",
+     "pt_depois": "c2548c8e7af51d91",
+     "links": 0
+    },
+    {
+     "o": 251,
+     "r": "A",
+     "nota": "plural intensivo ou assimilado; RV e AV em Pv 11.7",
+     "fonte_sha": "e5dd7cff61edfc3f",
+     "pt_antes": "fed1e85b7271671d",
+     "pt_depois": "fed1e85b7271671d",
+     "links": 16
+    },
+    {
+     "o": 252,
+     "r": "A",
+     "nota": "chefe rubenita de Nm 16.1",
+     "fonte_sha": "f335fefc7656efcf",
+     "pt_antes": "dbaaf7ff1f890e40",
+     "pt_depois": "dbaaf7ff1f890e40",
+     "links": 1
+    },
+    {
+     "o": 253,
+     "r": "A",
+     "nota": "forma אונון, Lida a noroeste; Ne 7.37 confere",
+     "fonte_sha": "71213e7b1bc064dd",
+     "pt_antes": "8b6d23d1c53fb279",
+     "pt_depois": "8b6d23d1c53fb279",
+     "links": 5
+    },
+    {
+     "o": 254,
+     "r": "A",
+     "nota": "horeu e judaíta em 1 Crônicas",
+     "fonte_sha": "4bb03417ec710842",
+     "pt_antes": "35246878b029e2b7",
+     "pt_depois": "35246878b029e2b7",
+     "links": 4
+    },
+    {
+     "o": 255,
+     "r": "A",
+     "nota": "seis citações e marcas de duplicidade",
+     "fonte_sha": "8398c65f89f6e26a",
+     "pt_antes": "86b613a6127c5584",
+     "pt_depois": "86b613a6127c5584",
+     "links": 6
+    },
+    {
+     "o": 256,
+     "r": "A",
+     "nota": "remissão a אֹן",
+     "fonte_sha": "c49d7d7aade5c7ed",
+     "pt_antes": "d6ec55c397cb8bb9",
+     "pt_depois": "d6ec55c397cb8bb9",
+     "links": 1
+    },
+    {
+     "o": 257,
+     "r": "A",
+     "nota": "ketiv de 2 Cr 8.18 e remissão dupla",
+     "fonte_sha": "d045b64c295e1a3f",
+     "pt_antes": "c88af766c8fb91e8",
+     "pt_depois": "c88af766c8fb91e8",
+     "links": 3
+    },
+    {
+     "o": 258,
+     "r": "C",
+     "nota": "«crpt.» refere-se a אוּפָז, não a Is 13.12",
+     "edicoes": [
+      {
+       "de": "‹6›; considerando כֶּתֶם אוֹפִיר ‹7› corrompido; ver Siegf",
+       "para": "‹6›, em vista de כֶּתֶם אוֹפִיר ‹7›. Corrompido; ver Siegf",
+       "por": "a fonte apoia-se em Is 13.12; corrompido é o texto com אוּפָז, segundo Siegf"
+      }
+     ],
+     "fonte_sha": "8860d6848415d15f",
+     "pt_antes": "05ef0d083338dada",
+     "pt_depois": "462d38b02b4d7376",
+     "links": 14
+    },
+    {
+     "o": 259,
+     "r": "C",
+     "nota": "condicional «Se 2 = 1» e sujeito da Arábia restaurados",
+     "edicoes": [
+      {
+       "de": "<b>1</b>; o sul da Arábia, provavelmente o sudeste (cf. Di ‹23›) fornecia",
+       "para": "<b>1</b>, o sul da Arábia, provavelmente o sudeste (cf. Di ‹23›), fornecia",
+       "por": "ponto e vírgula rompia a oração condicional"
+      }
+     ],
+     "fonte": [
+      "כֶּחֶם א׳ por כֶּתֶם (Is 13.12)",
+      "«peacockes» por «peacocks»"
+     ],
+     "fonte_sha": "91bb8465510be4fe",
+     "pt_antes": "21de017e82b298f3",
+     "pt_depois": "d55d56e7e67be17d",
+     "links": 24
+    },
+    {
+     "o": 260,
+     "r": "A",
+     "nota": "Qal em três sentidos, Hifil e hipótese de imperfeito Qal",
+     "fonte": [
+      "בִּדַבָרִים por בִּדְבָרִים (Pv 29.20, texto בִּדְבָרָיו)",
+      "לַמַחַסוֹר por לְמַחְסוֹר (Pv 21.5)"
+     ],
+     "fonte_sha": "018a13a675482c06",
+     "pt_antes": "77227fee4071313f",
+     "pt_depois": "77227fee4071313f",
+     "links": 17
+    }
+   ]
+  }
+ ]
+}

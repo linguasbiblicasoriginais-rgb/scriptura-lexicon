@@ -1,0 +1,609 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L213",
+   "quando": "2026-12-25T16:21:15+00:00",
+   "resultado": {
+    "A": 50,
+    "C": 4,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 9252,
+     "r": "A",
+     "nota": "Dt 33:20 com נָּד por גָּד na fonte; citações de Sl 25, 81 e Dt conferem",
+     "fonte": [
+      "\"מַר׳ נָּ֑ד\" em Dt 33:20: o UXLC traz מַרְחִיב גָּד; troca de ג por נ"
+     ],
+     "fonte_sha": "7f25dfe4622773ef",
+     "pt_antes": "7c334f98e7282045",
+     "pt_depois": "7c334f98e7282045",
+     "links": 38
+    },
+    {
+     "o": 9253,
+     "r": "A",
+     "nota": "Jó 38:18 herdado de Jó 36:16 está certo; gênero conferido",
+     "fonte": [
+      "\"ZAW xvl\" por \"xvi\""
+     ],
+     "fonte_sha": "f905d4049d5c3231",
+     "pt_antes": "82ef504e2be2853a",
+     "pt_depois": "82ef504e2be2853a",
+     "links": 3
+    },
+    {
+     "o": 9254,
+     "r": "A",
+     "nota": "contagens e série de medidas em 1 Rs 6, Ez 41 e Êx 27 conferem",
+     "fonte": [
+      "\"wall (קִיד)\" por קִיר"
+     ],
+     "fonte_sha": "af40c303db8edd18",
+     "pt_antes": "c83be9fb3d6b0efb",
+     "pt_depois": "c83be9fb3d6b0efb",
+     "links": 48
+    },
+    {
+     "o": 9255,
+     "r": "A",
+     "nota": "Sl 101:5 e 119:96, Pr 28:25 e Eclo 47:23c ligados às glosas certas",
+     "fonte_sha": "97c253e2f3aa4867",
+     "pt_antes": "1ff0ac0519d7599f",
+     "pt_depois": "1ff0ac0519d7599f",
+     "links": 23
+    },
+    {
+     "o": 9256,
+     "r": "C",
+     "nota": "Hebreus 3.11 corrigido para 11.31",
+     "fonte": [
+      "\"so Heb 3:11\": Raabe é citada em Hb 11:31; a fonte digital inverteu os números"
+     ],
+     "edicoes": [
+      {
+       "de": "(assim Hb 3.11;",
+       "para": "(assim Hb 11.31;",
+       "por": "Raabe (Ρααβ) é mencionada em Hebreus 11.31, não em 3.11"
+      }
+     ],
+     "fonte_sha": "1ff342de3ddde9e8",
+     "pt_antes": "2a43f4e9fffd030e",
+     "pt_depois": "de69cef049f49c45",
+     "links": 5
+    },
+    {
+     "o": 9257,
+     "r": "A",
+     "nota": "gênero, Ne 8, Et 4:1 s. e usos da praça conferem",
+     "fonte": [
+      "\"רְחֹב v 15\": no UXLC Jz 19:15 tem a grafia plena רחוב; a forma defectiva está em 2 Sm 21:12"
+     ],
+     "fonte_sha": "35d9a9f742b13efc",
+     "pt_antes": "8dda91430f1067b3",
+     "pt_depois": "8dda91430f1067b3",
+     "links": 62
+    },
+    {
+     "o": 9258,
+     "r": "A",
+     "nota": "lugares e homens distintos; Bete-Reobe em 1 Sm 14:47 só pela 𝔊",
+     "fonte": [
+      "\"Πααβ, Ποωβ\" por Ρααβ, Ροωβ (Π por Ρ)"
+     ],
+     "fonte_sha": "c33ae9f63aebd726",
+     "pt_antes": "7ce2d85413a88b39",
+     "pt_depois": "7ce2d85413a88b39",
+     "links": 11
+    },
+    {
+     "o": 9259,
+     "r": "A",
+     "nota": "três lugares, latitude e distância conferem; v. 22 é Gn 26:22",
+     "fonte": [
+      "\"τῆν Ροωβως[θ]\" por τὴν"
+     ],
+     "fonte_sha": "2e275392e5547c93",
+     "pt_antes": "290d2c55c504825e",
+     "pt_depois": "290d2c55c504825e",
+     "links": 6
+    },
+    {
+     "o": 9260,
+     "r": "A",
+     "nota": "1 Cr 23:17, 26:25 e 24:21 conferem; parêntese desequilibrado como na fonte",
+     "fonte_sha": "506238cd0444eec5",
+     "pt_antes": "a7e50932ad1476de",
+     "pt_depois": "a7e50932ad1476de",
+     "links": 3
+    },
+    {
+     "o": 9261,
+     "r": "A",
+     "nota": "contagens de 1 Rs e 2 Cr e paralelo 2 Cr 9:31 conferem",
+     "fonte_sha": "bc32a294fb87796d",
+     "pt_antes": "aba86d9e5b64dcc9",
+     "pt_depois": "aba86d9e5b64dcc9",
+     "links": 17
+    },
+    {
+     "o": 9262,
+     "r": "A",
+     "nota": "sinal < antes de מֶרְחָב יָהּ vertido corretamente como preferível",
+     "fonte_sha": "4cad29384484e90b",
+     "pt_antes": "b7080f4fa09a8422",
+     "pt_depois": "b7080f4fa09a8422",
+     "links": 6
+    },
+    {
+     "o": 9263,
+     "r": "A",
+     "nota": "moinho manual; árabe, aramaico e siríaco nos lugares certos",
+     "fonte_sha": "e2179d19e0b8b124",
+     "pt_antes": "e8f5a0978227db9b",
+     "pt_depois": "e8f5a0978227db9b",
+     "links": 0
+    },
+    {
+     "o": 9264,
+     "r": "P",
+     "nota": "\"provavelmente = 8\" não faz sentido; sigla perdida, sem prova interna",
+     "fonte": [
+      "\"(hand-)mill (prob. = 8)\": \"8\" parece leitura errada de uma sigla ou sinal"
+     ],
+     "impresso": "Ver o que segue \"prob. =\" depois de \"(hand-)mill\", onde a fonte digital traz \"8\".",
+     "fonte_sha": "01e40c2749560178",
+     "pt_antes": "772a72a7bde78315",
+     "pt_depois": "772a72a7bde78315",
+     "links": 6
+    },
+    {
+     "o": 9265,
+     "r": "A",
+     "nota": "Kt de Ct 1:17 e dupla remissão conferem",
+     "fonte_sha": "233b3a0be6936a76",
+     "pt_antes": "25842b4779e4f7a0",
+     "pt_depois": "25842b4779e4f7a0",
+     "links": 3
+    },
+    {
+     "o": 9266,
+     "r": "A",
+     "nota": "remissão a רחה confere",
+     "fonte_sha": "5d53d6f0f51dcb86",
+     "pt_antes": "e6dd040724cbb70b",
+     "pt_depois": "e6dd040724cbb70b",
+     "links": 1
+    },
+    {
+     "o": 9267,
+     "r": "A",
+     "nota": "cognatos de ovelha e transposição assíria laḫru conferem",
+     "fonte_sha": "d259e674cdf8b7ba",
+     "pt_antes": "433c93ce0c41e22c",
+     "pt_depois": "433c93ce0c41e22c",
+     "links": 1
+    },
+    {
+     "o": 9268,
+     "r": "A",
+     "nota": "gênero por Is 53:7; Gn 31:38 e 32:15 conferem",
+     "fonte_sha": "9d175886c30d6377",
+     "pt_antes": "bdb43419662be4bb",
+     "pt_depois": "bdb43419662be4bb",
+     "links": 5
+    },
+    {
+     "o": 9269,
+     "r": "A",
+     "nota": "contagens JE/P, túmulo em Gn 35:20 e 1 Sm 10:2 conferem",
+     "fonte_sha": "46172fc3a2802186",
+     "pt_antes": "389b0a134e67e3cb",
+     "pt_depois": "389b0a134e67e3cb",
+     "links": 12
+    },
+    {
+     "o": 9270,
+     "r": "A",
+     "nota": "árabe com خ e com ح distinguidos; siglas Nö, Fell, Prät preservadas",
+     "fonte": [
+      "\"zmg xi (1886)\" por \"xl\" (cf. ZMG xl em רַחֲמִים)",
+      "vírgula dupla depois de ܪܚܶܡ"
+     ],
+     "fonte_sha": "c2f5d5ac03592d39",
+     "pt_antes": "4d02004ba4cd2233",
+     "pt_depois": "4d02004ba4cd2233",
+     "links": 1
+    },
+    {
+     "o": 9271,
+     "r": "C",
+     "nota": "Sl 107:36 emendado para 107:39, onde está עֹצֶר",
+     "fonte": [
+      "\"ψ 107:36\" por 107:39",
+      "\"סָגַר (בְּעַר)\" por בְּעַד",
+      "\"רַחַם רַחֲמָהַיִם\" por רַחֲמָתַיִם (Jz 5:30)"
+     ],
+     "refs": [
+      {
+       "n": 39,
+       "alvo": "Psalms 107:39",
+       "tipo": "emenda",
+       "por": "Perles lê עֹצֶר רחם; o UXLC traz מֵעֹצֶר רָעָה em 107:39, e 107:36 não tem עצר"
+      }
+     ],
+     "fonte_sha": "cb63680cafd3cf2c",
+     "pt_antes": "10bc02ceb613df04",
+     "pt_depois": "10bc02ceb613df04",
+     "links": 43
+    },
+    {
+     "o": 9272,
+     "r": "A",
+     "nota": "Qr/Kt de Lm 3:22 e 2 Sm 24:14 e série de Ne 9 conferem",
+     "fonte_sha": "3733813a660e8a3a",
+     "pt_antes": "4f06f84cb96e84fd",
+     "pt_depois": "4f06f84cb96e84fd",
+     "links": 44
+    },
+    {
+     "o": 9273,
+     "r": "A",
+     "nota": "\"v. not in\" é versículo; Os 1 e 2 e Jr 21, 50 conferem",
+     "fonte_sha": "8fd014f186a512f6",
+     "pt_antes": "f222f07675f57fca",
+     "pt_depois": "f222f07675f57fca",
+     "links": 62
+    },
+    {
+     "o": 9274,
+     "r": "A",
+     "nota": "ordem רחום וחנון e inversa; Sl 78:38 e 112:4 conferem",
+     "fonte_sha": "fc7bd8eb94ced958",
+     "pt_antes": "b4189f1b12f80c51",
+     "pt_depois": "b4189f1b12f80c51",
+     "links": 13
+    },
+    {
+     "o": 9275,
+     "r": "A",
+     "nota": "idem remete a compassivo; Lm 4:10 confere",
+     "fonte_sha": "d02581778247aef1",
+     "pt_antes": "cfdb4408e0168a8a",
+     "pt_depois": "cfdb4408e0168a8a",
+     "links": 1
+    },
+    {
+     "o": 9276,
+     "r": "A",
+     "nota": "glosa moça(-semelhante) e formas gregas conferem",
+     "fonte_sha": "c6651cf17cd7a1a4",
+     "pt_antes": "85d7c930f2e3d5bc",
+     "pt_depois": "85d7c930f2e3d5bc",
+     "links": 1
+    },
+    {
+     "o": 9277,
+     "r": "A",
+     "nota": "remissão à p. 520 confere",
+     "fonte_sha": "19c2c469732f5893",
+     "pt_antes": "65c085a09ea27bd3",
+     "pt_depois": "65c085a09ea27bd3",
+     "links": 0
+    },
+    {
+     "o": 9278,
+     "r": "A",
+     "nota": "v. 15 é Ne 12:15; paralelos de Harim em Ne 7:42 e Ed 2:39 conferem",
+     "fonte_sha": "9e92835a337e1e75",
+     "pt_antes": "a871d77c3da2b781",
+     "pt_depois": "a871d77c3da2b781",
+     "links": 10
+    },
+    {
+     "o": 9279,
+     "r": "A",
+     "nota": "1 Cr 6:12, 19 e 8:14 (ירמות) conferem; seis homônimos completos",
+     "fonte_sha": "6dceb9517720c1dc",
+     "pt_antes": "dd81fd0ce9363bb3",
+     "pt_depois": "dd81fd0ce9363bb3",
+     "links": 12
+    },
+    {
+     "o": 9280,
+     "r": "A",
+     "nota": "El vertido corretamente apesar do defeito; Jr 36:26 confere",
+     "fonte": [
+      "\"may E†l have compassion\": sinal espúrio em El"
+     ],
+     "fonte_sha": "c99cf1563447408b",
+     "pt_antes": "2d88b1a6186bb479",
+     "pt_depois": "2d88b1a6186bb479",
+     "links": 8
+    },
+    {
+     "o": 9281,
+     "r": "A",
+     "nota": "Neguebe e cidades em 1 Sm 27:10 e 30:29 conferem",
+     "fonte_sha": "5b0f8153dea9007e",
+     "pt_antes": "6ec8cfcaf1895d26",
+     "pt_depois": "6ec8cfcaf1895d26",
+     "links": 2
+    },
+    {
+     "o": 9282,
+     "r": "A",
+     "nota": "árabe abutre e nome de unidade conferem",
+     "fonte_sha": "b3e9b906762cc42f",
+     "pt_antes": "d0c3315ea0122848",
+     "pt_depois": "d0c3315ea0122848",
+     "links": 0
+    },
+    {
+     "o": 9283,
+     "r": "A",
+     "nota": "samaritano רחמה junto de Lv 11:18; acento em Dt 14:17",
+     "fonte_sha": "2da504dac776a8c8",
+     "pt_antes": "4e34f2f19f1599df",
+     "pt_depois": "4e34f2f19f1599df",
+     "links": 2
+    },
+    {
+     "o": 9284,
+     "r": "A",
+     "nota": "idem e remissão ao precedente conferem",
+     "fonte_sha": "2b39c768135e7e14",
+     "pt_antes": "ea4a6a8b6ed10fe9",
+     "pt_depois": "ea4a6a8b6ed10fe9",
+     "links": 1
+    },
+    {
+     "o": 9285,
+     "r": "A",
+     "nota": "raiz aparente e sentido duvidoso conferem",
+     "fonte_sha": "474ed39e5aafbae7",
+     "pt_antes": "aaaacb011c44bab9",
+     "pt_depois": "aaaacb011c44bab9",
+     "links": 0
+    },
+    {
+     "o": 9286,
+     "r": "C",
+     "nota": "\"child of Caleb\" é filho ou filha, não descendente",
+     "edicoes": [
+      {
+       "de": "descendente de Calebe ‹1›",
+       "para": "filho ou filha de Calebe ‹1›",
+       "por": "\"child\" com sexo incerto; em 1Cr 2:48 a concubina de Calebe dá à luz Tiraná"
+      }
+     ],
+     "resumo": "תִּרְחֲנָה: nome próprio (masculino? feminino?); Tiraná, filho ou filha de Calebe",
+     "fonte_sha": "6baac21ecc6b25f9",
+     "pt_antes": "86fa765c779ab728",
+     "pt_depois": "ed1cba5230cdb5b4",
+     "links": 1
+    },
+    {
+     "o": 9287,
+     "r": "A",
+     "nota": "árabe رَخَفَ e ossos em Jr 23:9 conferem",
+     "fonte_sha": "559db22772803e14",
+     "pt_antes": "522abb86068fb42b",
+     "pt_depois": "522abb86068fb42b",
+     "links": 1
+    },
+    {
+     "o": 9288,
+     "r": "A",
+     "nota": "siríaco Pael e glosa chocar de Jerônimo conferem",
+     "fonte_sha": "e0d2fb5612802079",
+     "pt_antes": "f77a69d34ec24d00",
+     "pt_depois": "f77a69d34ec24d00",
+     "links": 2
+    },
+    {
+     "o": 9289,
+     "r": "A",
+     "nota": "objetos do Qal, Êx 40:31 e intransitivo reflexivo conferem",
+     "fonte": [
+      "\"ZMG xi (1886)\" por \"xl\""
+     ],
+     "fonte_sha": "005822ee71e79272",
+     "pt_antes": "23f59e33a1b3dc2b",
+     "pt_depois": "23f59e33a1b3dc2b",
+     "links": 55
+    },
+    {
+     "o": 9290,
+     "r": "A",
+     "nota": "Sl 60:10 = 108:10; bacia de lavar confere",
+     "fonte_sha": "e51370b667e868f8",
+     "pt_antes": "d5490a7cb214dba9",
+     "pt_depois": "d5490a7cb214dba9",
+     "links": 2
+    },
+    {
+     "o": 9291,
+     "r": "A",
+     "nota": "Ct 4:2 e 6:6 em símile conferem",
+     "fonte_sha": "cf7ad1a9d65ea9c9",
+     "pt_antes": "7966c8c6b94c746a",
+     "pt_depois": "7966c8c6b94c746a",
+     "links": 2
+    },
+    {
+     "o": 9292,
+     "r": "A",
+     "nota": "Sl 22:20, Pr 4:24 e 30:8 e conjecturas de Ec 12:6 conferem",
+     "fonte": [
+      "ה por ח em יַרְהִיקֶנָּה (Pr 22:15), תַּרְהִיק (Jó 22:23) e הַרְהֵק (Pr 4:24)",
+      "\"הִרִחִיק\" por הִרְחִיק (Jó 19:13)"
+     ],
+     "fonte_sha": "f7837c2336e9b389",
+     "pt_antes": "e8a82067335aa8f1",
+     "pt_depois": "e8a82067335aa8f1",
+     "links": 76
+    },
+    {
+     "o": 9293,
+     "r": "A",
+     "nota": "adjetivo verbal substantivado; Sl 73:27 confere",
+     "fonte": [
+      "\"רְהֵקֶיךָ\" por רְחֵקֶיךָ"
+     ],
+     "fonte_sha": "3852727b08879cfa",
+     "pt_antes": "dca1b72df939873f",
+     "pt_depois": "dca1b72df939873f",
+     "links": 1
+    },
+    {
+     "o": 9294,
+     "r": "A",
+     "nota": "sete construções com preposição, Êx 20:18, 21 e Js 9:6 conferem",
+     "fonte": [
+      "\"Jos 6:9\" por 9:6",
+      "\"tress\" por \"trees\"",
+      "\"ψ 139:2; 139:2 transfer to b.\": citação repetida com instrução que parece vir das correções do BDB"
+     ],
+     "fonte_sha": "37b79145f428217d",
+     "pt_antes": "5239a6c16f471170",
+     "pt_depois": "5239a6c16f471170",
+     "links": 95
+    },
+    {
+     "o": 9295,
+     "r": "A",
+     "nota": "terra distante, de longe e para longe distinguidos; Is 17:13 confere",
+     "fonte": [
+      "\"c. צֶרֶץ\" por אֶרֶץ",
+      "\"מֶרְחַק\" em Sl 138:6: o UXLC traz מִמֶּרְחָק, com qamets"
+     ],
+     "fonte_sha": "5c2a3435db2579d4",
+     "pt_antes": "efcb4b77877cc35d",
+     "pt_depois": "efcb4b77877cc35d",
+     "links": 23
+    },
+    {
+     "o": 9296,
+     "r": "A",
+     "nota": "\"more\" lido corretamente como mover-se; réptil confere",
+     "fonte": [
+      "\"creep, more, flutter\" por \"move\""
+     ],
+     "fonte_sha": "1a4480cbb4825357",
+     "pt_antes": "5106011f80b143b5",
+     "pt_depois": "5106011f80b143b5",
+     "links": 1
+    },
+    {
+     "o": 9297,
+     "r": "A",
+     "nota": "Lv 2:7 e 7:9 e hebraico pós-bíblico רָחוֹשׁ conferem",
+     "fonte_sha": "2f15a71137fa7dc3",
+     "pt_antes": "f3e53fb35424d898",
+     "pt_depois": "f3e53fb35424d898",
+     "links": 2
+    },
+    {
+     "o": 9298,
+     "r": "A",
+     "nota": "De Is² tratado como edição; árabes رَخُوَ e رَخْتٌ distintos",
+     "fonte": [
+      "\"De Is (2)\" é a 2.ª edição, Is²"
+     ],
+     "fonte_sha": "f24c704c4560bc64",
+     "pt_antes": "769814fd7d61d95a",
+     "pt_depois": "769814fd7d61d95a",
+     "links": 1
+    },
+    {
+     "o": 9299,
+     "r": "C",
+     "nota": "יִרְטָבוּ é plural, não singular",
+     "fonte": [
+      "\"Impf. 3 ms.\" para יִרְטָ֑בוּ, forma de 3 mpl."
+     ],
+     "edicoes": [
+      {
+       "de": "3.ª pessoa masculina singular מִזֶּרֶם הָרִים יִרְטָ֑בוּ ‹1›",
+       "para": "3.ª pessoa masculina plural מִזֶּרֶם הָרִים יִרְטָ֑בוּ ‹1›",
+       "por": "a forma citada, יִרְטָבוּ, tem a desinência plural (Jó 24:8)"
+      }
+     ],
+     "fonte_sha": "f40d3d8d2ddc0f9c",
+     "pt_antes": "ac50077d3f07d99a",
+     "pt_depois": "87e475e8c889cc37",
+     "links": 1
+    },
+    {
+     "o": 9300,
+     "r": "A",
+     "nota": "úmido, suculento, viçoso; Jó 8:16 confere",
+     "fonte_sha": "cfc49ed760fd2fd1",
+     "pt_antes": "684098a8c1900a4a",
+     "pt_depois": "684098a8c1900a4a",
+     "links": 1
+    },
+    {
+     "o": 9301,
+     "r": "A",
+     "nota": "leitura preferida de יָרַט e sufixo de 1.ª pessoa conferem",
+     "fonte_sha": "6edfdba120a4e24e",
+     "pt_antes": "35ee7d078bd76038",
+     "pt_depois": "35ee7d078bd76038",
+     "links": 1
+    },
+    {
+     "o": 9302,
+     "r": "A",
+     "nota": "aramaico tremer, raro nos troncos derivados",
+     "fonte_sha": "cdcdeec89cba271c",
+     "pt_antes": "704f354c5600fc33",
+     "pt_depois": "704f354c5600fc33",
+     "links": 0
+    },
+    {
+     "o": 9303,
+     "r": "A",
+     "nota": "mappiq de Gie distingue sujeito e objeto; tradução correta",
+     "fonte_sha": "16291932400b38e0",
+     "pt_antes": "b6c1e168b97141ac",
+     "pt_depois": "b6c1e168b97141ac",
+     "links": 1
+    },
+    {
+     "o": 9304,
+     "r": "A",
+     "nota": "transposição de טרפשׁ e colchetes conferem; Jó 33:25",
+     "fonte_sha": "02abed4840051bf9",
+     "pt_antes": "39716753bf57e716",
+     "pt_depois": "39716753bf57e716",
+     "links": 1
+    },
+    {
+     "o": 9305,
+     "r": "A",
+     "nota": "Piel e Pual, conjectura de Du em Is 13:18 conferem",
+     "fonte": [
+      "\"י֫֒רֻטָּ֑שׁוּ\" (Os 14:1) com acentos espúrios; UXLC יְרֻטָּשׁוּ"
+     ],
+     "fonte_sha": "43900e61cb25085b",
+     "pt_antes": "e216acfcb72e6953",
+     "pt_depois": "e216acfcb72e6953",
+     "links": 6
+    },
+    {
+     "o": 9306,
+     "r": "A",
+     "nota": "remissão a רוה confere",
+     "fonte_sha": "5552878fe1faf799",
+     "pt_antes": "f5ef67a20da77568",
+     "pt_depois": "f5ef67a20da77568",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

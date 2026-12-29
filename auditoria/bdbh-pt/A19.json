@@ -1,0 +1,220 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A19",
+   "quando": "2026-12-24T18:58:22+00:00",
+   "resultado": {
+    "A": 13,
+    "C": 2,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 1308,
+     "r": "A",
+     "nota": "tribo, filho de Bilã e judeu de Esdras conferem; destinos Gn 43:15 e Jz 1:21 corretos",
+     "fonte_sha": "fcd5be8c3a0b818c",
+     "pt_antes": "079b7faeedbc558d",
+     "pt_depois": "079b7faeedbc558d",
+     "links": 101
+    },
+    {
+     "o": 1311,
+     "r": "C",
+     "nota": "Lv 19:9 resolvido como 18:9; nove acepções, glosas e formas conferem",
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "Leviticus 18:9",
+       "tipo": "emenda",
+       "por": "19:9 trata da colheita; 18:9 traz בת־אביך e repete a série Gn 20:12, Lv 18:9, Dt 27:22 já citada para a filha nascida de mulher (cf. Dt 27:22 בת־אביו)"
+      }
+     ],
+     "fonte": [
+      "\"Lv 19:9\" por 18:9",
+      "\"בְּחוּלַת ב׳ ע׳\" por בְּתוּלַת (Jr 14:17)"
+     ],
+     "impresso": "Em בַּת 1, \"begotten by a man\", confirmar se a citação é Lv 18:9.",
+     "fonte_sha": "79003f647915e148",
+     "pt_antes": "187e292f143203c8",
+     "pt_depois": "187e292f143203c8",
+     "links": 269
+    },
+    {
+     "o": 1313,
+     "r": "A",
+     "nota": "etimologia com interrogação, Urias e Davi, forma בַּת־שָׁ֑בַע e Sl 51:2 conferem",
+     "fonte": [
+      "\"afterwords\" por afterwards"
+     ],
+     "fonte_sha": "847a78941ad9ae16",
+     "pt_antes": "bf95ae15b7fa92bf",
+     "pt_depois": "bf95ae15b7fa92bf",
+     "links": 11
+    },
+    {
+     "o": 1316,
+     "r": "C",
+     "nota": "regência de \"cf. opp.\" em Jó 27:18; demais acepções do Qal e Nifal conferem",
+     "edicoes": [
+      {
+       "de": "cf. oposto a ‹248›",
+       "para": "cf. o oposto em ‹248›",
+       "por": "\"cf. opp.\" manda comparar o caso contrário; \"cf. oposto a\" deixa a frase truncada e muda a relação"
+      }
+     ],
+     "fonte": [
+      "\"cf. indef. obj.\" por \"c. indef. obj.\" (1 Rs 9:19)",
+      "\"idolt-temples\", \"alter\"",
+      "\"<b>>Qal</b> 2 a\" com sinal > sobrando",
+      "\"(to Solomon) 1 K 11:38\": no versículo a promessa é dirigida a Jeroboão",
+      "marca HTML \"<span dir=rtl>\" solta antes de ויכן"
+     ],
+     "fonte_sha": "07391a2f8d49318e",
+     "pt_antes": "4bd25f190abf49d0",
+     "pt_depois": "3ab209658b6cd42d",
+     "links": 306
+    },
+    {
+     "o": 1319,
+     "r": "P",
+     "nota": "\"as 3 Ne 9:5\": o grego de Cadmiel e Banu não corresponde a Ne 9:5; obra citada incerta",
+     "fonte": [
+      "\"as 3 ‹Ne 9:5› Καδμιηλου καὶ Βαννου\": o \"3\" sem nome de obra sugere 3 Esdras (possivelmente 5:26), sem prova no UXLC"
+     ],
+     "impresso": "Em בָּנִי 2, ler a sigla e a citação que precedem Καδμιηλου καὶ Βαννου (Ne 9:5 ou 3 Esdras 5:26?).",
+     "fonte_sha": "7c0b2538e48afce2",
+     "pt_antes": "5c650d3582ee74c7",
+     "pt_depois": "5c650d3582ee74c7",
+     "links": 20
+    },
+    {
+     "o": 1324,
+     "r": "A",
+     "nota": "Iamnia, Yebna, 𝔊L e as duas cidades conferem",
+     "fonte": [
+      "\"E†l causeth\" por \"El causeth\""
+     ],
+     "fonte_sha": "f9957b3c52fff636",
+     "pt_antes": "da26ecf7e9e2f9c9",
+     "pt_depois": "da26ecf7e9e2f9c9",
+     "links": 5
+    },
+    {
+     "o": 1327,
+     "r": "A",
+     "nota": "idem, outra leitura יִבְנִיָּה, nota de Baer e formas gregas conferem",
+     "fonte_sha": "1bb83dcf6950f203",
+     "pt_antes": "bcc33939a30c7cd1",
+     "pt_depois": "bcc33939a30c7cd1",
+     "links": 1
+    },
+    {
+     "o": 1330,
+     "r": "A",
+     "nota": "P e textos tardios, distinção de דְּמוּת e supressão por B Co conferem",
+     "fonte": [
+      "\"an alter\" por \"an altar\""
+     ],
+     "fonte_sha": "a972b94af9c297ee",
+     "pt_antes": "de97539dd89595bf",
+     "pt_depois": "de97539dd89595bf",
+     "links": 23
+    },
+    {
+     "o": 1340,
+     "r": "A",
+     "nota": "\"proposes\" vertido como propriamente; Lv 16:6 e 16:11, Am 9:10 e ditografia conferem",
+     "fonte": [
+      "\"proposes separation\" por prop.",
+      "\"מִתַּהַת לְ׳\" por מִתַּחַת",
+      "\"11:6, 11\" por Lv 16:6, 11",
+      "\"Monataschrift\" por Monatsschrift"
+     ],
+     "fonte_sha": "d1209832f3a59032",
+     "pt_antes": "f4d74e6b4aae18c0",
+     "pt_depois": "f4d74e6b4aae18c0",
+     "links": 77
+    },
+    {
+     "o": 1347,
+     "r": "A",
+     "nota": "nomes de relação, Baal com e sem artigo, Êx 21:22 e nota do Hexateuco conferem",
+     "fonte": [
+      "\"Ex 21:3, 32\" por 21:3, 22"
+     ],
+     "fonte_sha": "ad3e09ddcd880f77",
+     "pt_antes": "c951cf254496d05b",
+     "pt_depois": "c951cf254496d05b",
+     "links": 168
+    },
+    {
+     "o": 1349,
+     "r": "A",
+     "nota": "Paneas, Cesareia de Filipe, gruta de Pã e alternativa Ḥâsbêyâ conferem",
+     "fonte": [
+      "\"Bânid̂s\" parece erro por Bâniâs"
+     ],
+     "fonte_sha": "929cece5456bb31b",
+     "pt_antes": "9a22066948798f77",
+     "pt_depois": "9a22066948798f77",
+     "links": 3
+    },
+    {
+     "o": 1352,
+     "r": "A",
+     "nota": "etimologia, fronteira de Efraim, Tell ʿAsûr e ressalva de Rob conferem",
+     "fonte": [
+      "lema \"בַּ֫עַל תָצוֹר\" por בַּעַל חָצוֹר (2 Sm 13:23 בְּבַעַל חָצוֹר)",
+      "parêntese aberto antes de \"with ע\" não fechado"
+     ],
+     "fonte_sha": "499f55cde834e448",
+     "pt_antes": "b11f1dc720aa71da",
+     "pt_depois": "b11f1dc720aa71da",
+     "links": 2
+    },
+    {
+     "o": 1361,
+     "r": "A",
+     "nota": "equivalências com Quiriate-Baal e Quiriate-Jearim e ditografia do י conferem",
+     "fonte_sha": "12856e363d0a6581",
+     "pt_antes": "51dc57d68883ff65",
+     "pt_depois": "51dc57d68883ff65",
+     "links": 11
+    },
+    {
+     "o": 1366,
+     "r": "A",
+     "nota": "glosa Yah é senhor; 1 Cr 12:6 no UXLC contém בעליה",
+     "fonte_sha": "ea0251989cfc8fcc",
+     "pt_antes": "b5dac023327d9768",
+     "pt_depois": "b5dac023327d9768",
+     "links": 1
+    },
+    {
+     "o": 1373,
+     "r": "A",
+     "nota": "sujeitos do Qal, fórmula deuteronômica do Piel e Dt 5:23 conferem",
+     "fonte": [
+      "parêntese sobrando em \"(sacrifice of children) בָּאֵשׁ)\"",
+      "forma siríaca ܒܥܰܪ sem nome da língua"
+     ],
+     "fonte_sha": "6269f1c0df6380b8",
+     "pt_antes": "9feb2be992babd3b",
+     "pt_depois": "9feb2be992babd3b",
+     "links": 119
+    },
+    {
+     "o": 1393,
+     "r": "A",
+     "nota": "Lag em Am 9:1, objeto omitido em Jl 2:8 e Piel de Lm 2:17 conferem",
+     "fonte_sha": "621dc0b68d0ca39d",
+     "pt_antes": "0c788a63e202583d",
+     "pt_depois": "0c788a63e202583d",
+     "links": 31
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L221",
+   "quando": "2026-12-25T16:21:21+00:00",
+   "resultado": {
+    "P": 2,
+    "A": 62,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 9736,
+     "r": "P",
+     "nota": "Mq 3.2 repetido para mal e virtude: conferir; três destinos corrigidos",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "Genesis 37:8",
+       "tipo": "contexto",
+       "por": "'8' continua 37:5: ויוספו עוד שנא אתו"
+      },
+      {
+       "n": 49,
+       "alvo": "Psalms 45:8",
+       "tipo": "versificacao",
+       "por": "אהבת צדק ותשנא רשע está em 45:8 no hebraico"
+      },
+      {
+       "n": 82,
+       "alvo": "Proverbs 28:16",
+       "tipo": "emenda",
+       "por": "28:16 traz שנאי בצע; 28:1 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "Mi 3:2 aparece como exemplo de odiar o mal e, logo depois, a virtude; o texto só serve ao segundo",
+      "Pr 28:1 por 28:16"
+     ],
+     "impresso": "em Qal 1 b, qual citação segue Ex 18:21 em 'especially evil' (fonte digital: Mi 3:2)",
+     "fonte_sha": "9c73efb5833e64da",
+     "pt_antes": "5e2a86739345e763",
+     "pt_depois": "5e2a86739345e763",
+     "links": 110
+    },
+    {
+     "o": 9737,
+     "r": "A",
+     "nota": "Dt 21.15 e 16; leitura הַשְּׂנוּאָה conferem",
+     "fonte_sha": "a365cac2489e8d61",
+     "pt_antes": "59f5df4258c43cdb",
+     "pt_depois": "59f5df4258c43cdb",
+     "links": 3
+    },
+    {
+     "o": 9738,
+     "r": "C",
+     "nota": "construto de Pr 25.10 é na verdade Sl 25.19",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Psalms 25:19",
+       "tipo": "emenda",
+       "por": "שנאת construto está em Sl 25:19 (ושנאת חמס שנאוני), citado no próprio artigo; Pr 25:10 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "Pr 25:10 por ψ 25:19"
+     ],
+     "fonte_sha": "f260ea39fe5d8dc8",
+     "pt_antes": "6ff2f64d038fe00a",
+     "pt_depois": "6ff2f64d038fe00a",
+     "links": 20
+    },
+    {
+     "o": 9739,
+     "r": "A",
+     "nota": "nome amorreu, picos do Hermom e siglas conferem",
+     "fonte_sha": "c6a3fe2b8b5c3743",
+     "pt_antes": "d286667017f744e3",
+     "pt_depois": "d286667017f744e3",
+     "links": 6
+    },
+    {
+     "o": 9740,
+     "r": "A",
+     "nota": "comparação árabe do pericárdio e raiz סעף conferem",
+     "fonte_sha": "01a0087448bc4440",
+     "pt_antes": "c9e49ba7e1804d8e",
+     "pt_depois": "c9e49ba7e1804d8e",
+     "links": 0
+    },
+    {
+     "o": 9741,
+     "r": "A",
+     "nota": "Jó 4.13 e 20.2; variante de Baer confere",
+     "fonte_sha": "24365629071458e3",
+     "pt_antes": "f46b2165af959737",
+     "pt_depois": "f46b2165af959737",
+     "links": 2
+    },
+    {
+     "o": 9742,
+     "r": "A",
+     "nota": "Sl 94.19 e 139.23 têm o lema; glosas conferem",
+     "fonte_sha": "64224e290f62fa76",
+     "pt_antes": "95dbac812899093e",
+     "pt_depois": "95dbac812899093e",
+     "links": 4
+    },
+    {
+     "o": 9743,
+     "r": "A",
+     "nota": "cognatos árabe, etíope, siríaco e assírio conferem",
+     "fonte_sha": "7e17138bb773de3b",
+     "pt_antes": "89ea72e3912d558d",
+     "pt_depois": "89ea72e3912d558d",
+     "links": 0
+    },
+    {
+     "o": 9744,
+     "r": "P",
+     "nota": "Lv 14.10 sem o lema, destino não provado; 13.20, 13.4 e cap. 13 corrigidos",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Leviticus 13:20",
+       "tipo": "contexto",
+       "por": "ושערה הפך לבן está em 13:20"
+      },
+      {
+       "n": 10,
+       "alvo": "Leviticus 13:4",
+       "tipo": "contexto",
+       "por": "ושערה לא הפך לבן está em 13:4"
+      },
+      {
+       "n": 28,
+       "alvo": "Leviticus 13",
+       "tipo": "rotulo",
+       "por": "'+ 10 times 13' é o capítulo 13, não o versículo 13"
+      }
+     ],
+     "fonte": [
+      "Lv 14:10 não menciona cabelo; a citação deve estar errada"
+     ],
+     "impresso": "em 2, a citação que segue Lv 14:8, 9 (fonte digital: 10) em 'incl. head, beard, eyebrows'",
+     "fonte_sha": "a1247b59f9bc5f5b",
+     "pt_antes": "0097b37e40d8e3f8",
+     "pt_depois": "0097b37e40d8e3f8",
+     "links": 28
+    },
+    {
+     "o": 9745,
+     "r": "A",
+     "nota": "construto, coletivo de Jó 4.15 e plural conferem",
+     "fonte": [
+      "§ 122 times por § 122 t"
+     ],
+     "fonte_sha": "a4a9b97f5a29e2c4",
+     "pt_antes": "0f6b4e2f96fbbed2",
+     "pt_depois": "0f6b4e2f96fbbed2",
+     "links": 9
+    },
+    {
+     "o": 9746,
+     "r": "A",
+     "nota": "três formas do Qal e paralelos com שָׁמַם conferem",
+     "fonte_sha": "a92e913f87c73272",
+     "pt_antes": "11d644f79a1ca984",
+     "pt_depois": "11d644f79a1ca984",
+     "links": 5
+    },
+    {
+     "o": 9747,
+     "r": "A",
+     "nota": "prop. bem traduzido por propriamente; Jó 18.20 confere",
+     "fonte": [
+      "proposes por prop."
+     ],
+     "fonte_sha": "f4eb1512c7b58a50",
+     "pt_antes": "4fb24d58f19b4caf",
+     "pt_depois": "4fb24d58f19b4caf",
+     "links": 3
+    },
+    {
+     "o": 9748,
+     "r": "A",
+     "nota": "Gn 27.11 e 23, masculino e feminino plural",
+     "fonte_sha": "7e741fdf43554971",
+     "pt_antes": "a484ef60ad0af1c4",
+     "pt_depois": "a484ef60ad0af1c4",
+     "links": 2
+    },
+    {
+     "o": 9749,
+     "r": "A",
+     "nota": "expressões com עִזִּים e חַטָּאת; glosa de Dn 8.21",
+     "fonte_sha": "35235a97b8582ccf",
+     "pt_antes": "8c3f16e4747ded22",
+     "pt_depois": "8c3f16e4747ded22",
+     "links": 22
+    },
+    {
+     "o": 9750,
+     "r": "A",
+     "nota": "glosa literal e Lv 4.28; 5.6 conferem",
+     "fonte_sha": "6dce93b78b6de29b",
+     "pt_antes": "37e24cbe754ae3f9",
+     "pt_depois": "37e24cbe754ae3f9",
+     "links": 2
+    },
+    {
+     "o": 9751,
+     "r": "A",
+     "nota": "ה locativo, sudeste de Efraim e formas gregas",
+     "fonte_sha": "74e24240bf7f0b4a",
+     "pt_antes": "244928c2ac31e9c7",
+     "pt_depois": "244928c2ac31e9c7",
+     "links": 1
+    },
+    {
+     "o": 9752,
+     "r": "A",
+     "nota": "sátiro; 2Rs 23.8 com leitura do TM confere",
+     "fonte_sha": "eff4253c2ad3283c",
+     "pt_antes": "66dadbb1d8290a81",
+     "pt_depois": "66dadbb1d8290a81",
+     "links": 5
+    },
+    {
+     "o": 9753,
+     "r": "A",
+     "nota": "singular e plural, medidas, pão e farinha conferem",
+     "fonte_sha": "32131f71f75e0d42",
+     "pt_antes": "2ce3d40dd38d636c",
+     "pt_depois": "2ce3d40dd38d636c",
+     "links": 34
+    },
+    {
+     "o": 9754,
+     "r": "A",
+     "nota": "1Cr 24.8 e grego Σεωρειμ conferem",
+     "fonte_sha": "adbd908b6ba05074",
+     "pt_antes": "1c87204f5dfef9c4",
+     "pt_depois": "1c87204f5dfef9c4",
+     "links": 1
+    },
+    {
+     "o": 9755,
+     "r": "A",
+     "nota": "terra, monte, gentílico e Judá separados corretamente",
+     "fonte": [
+      "Sâtrîs é provavelmente Sârîs"
+     ],
+     "impresso": "em 2, a grafia do nome da colina (Sâtrîs ou Sârîs)",
+     "fonte_sha": "d50c473ce1521aad",
+     "pt_antes": "a1cf67e887d61ae4",
+     "pt_depois": "a1cf67e887d61ae4",
+     "links": 45
+    },
+    {
+     "o": 9756,
+     "r": "A",
+     "nota": "quatro troncos e crítica a Thes conferem",
+     "fonte_sha": "7fcea44c98ad66d4",
+     "pt_antes": "59057555f53768aa",
+     "pt_depois": "59057555f53768aa",
+     "links": 4
+    },
+    {
+     "o": 9757,
+     "r": "A",
+     "nota": "construto de Is 28.2 e paralelo conferem",
+     "fonte_sha": "26052f1bc82c08f8",
+     "pt_antes": "aaa218182310ba31",
+     "pt_depois": "aaa218182310ba31",
+     "links": 1
+    },
+    {
+     "o": 9758,
+     "r": "C",
+     "nota": "espaço faltante depois de י׳ separado",
+     "edicoes": [
+      {
+       "de": "י׳בְּסוּפָה וּבִשׂ׳",
+       "para": "י׳ בְּסוּפָה וּבִשׂ׳",
+       "por": "palavras coladas"
+      }
+     ],
+     "fonte": [
+      "י׳בְּסוּפָה sem espaço"
+     ],
+     "fonte_sha": "2b7c51752face0b4",
+     "pt_antes": "a482475d4d9914fe",
+     "pt_depois": "b7ef909314acbc2c",
+     "links": 2
+    },
+    {
+     "o": 9759,
+     "r": "A",
+     "nota": "negação de Dt 32.17 e ressalva do acusativo conferem",
+     "fonte_sha": "2ecc30ff8858932b",
+     "pt_antes": "614671bf2cf8d8ed",
+     "pt_depois": "614671bf2cf8d8ed",
+     "links": 1
+    },
+    {
+     "o": 9760,
+     "r": "A",
+     "nota": "raiz suposta, artigo de uma linha",
+     "fonte_sha": "95f4f921c7b2e7fe",
+     "pt_antes": "00e2b998b59108c4",
+     "pt_depois": "00e2b998b59108c4",
+     "links": 0
+    },
+    {
+     "o": 9761,
+     "r": "A",
+     "nota": "si vera l., versões e proposta de Lag conferem",
+     "fonte_sha": "016b4878fbf6e841",
+     "pt_antes": "73a0d371aad1749e",
+     "pt_depois": "73a0d371aad1749e",
+     "links": 1
+    },
+    {
+     "o": 9762,
+     "r": "A",
+     "nota": "sinal < e remissão a ספד corretos",
+     "fonte_sha": "f810bfd21280fb11",
+     "pt_antes": "de225f6255ae734b",
+     "pt_depois": "de225f6255ae734b",
+     "links": 2
+    },
+    {
+     "o": 9763,
+     "r": "A",
+     "nota": "assírio, siríaco e dois termos árabes conferem",
+     "fonte_sha": "df583bc2e5a23e46",
+     "pt_antes": "7f6e22a4c217df5c",
+     "pt_depois": "7f6e22a4c217df5c",
+     "links": 0
+    },
+    {
+     "o": 9764,
+     "r": "C",
+     "nota": "quatro destinos corrigidos; עִמְגֵי por עִמְקֵי na fonte",
+     "refs": [
+      {
+       "n": 54,
+       "alvo": "Psalms 31:19",
+       "tipo": "emenda",
+       "por": "תאלמנה שפתי שקר está em 31:19"
+      },
+      {
+       "n": 67,
+       "alvo": "Psalms 63:6",
+       "tipo": "versificacao",
+       "por": "ושפתי רננות está em 63:6 no hebraico"
+      },
+      {
+       "n": 69,
+       "alvo": "Job 32:20",
+       "tipo": "emenda",
+       "por": "אפתח שפתי ואענה está em 32:20"
+      },
+      {
+       "n": 70,
+       "alvo": "Job 32:21",
+       "tipo": "contexto",
+       "por": "acompanha 32:20: numeração de Ginsburg para o mesmo versículo"
+      }
+     ],
+     "fonte": [
+      "עִמְגֵי שׂ׳ por עִמְקֵי שׂ׳ (Ez 3:5)",
+      "ψ 31:9 por 31:19",
+      "Jb 30:20 por 32:20",
+      "מִצְוִת por מִצְוַת (Jb 23:12)"
+     ],
+     "fonte_sha": "907a65a43a79a085",
+     "pt_antes": "33903425483fee12",
+     "pt_depois": "33903425483fee12",
+     "links": 120
+    },
+    {
+     "o": 9765,
+     "r": "A",
+     "nota": "siríaco moderno, 2Sm 19.25 e עָטָה conferem",
+     "fonte_sha": "f4e168737418a3a5",
+     "pt_antes": "ad79acf6d9652aae",
+     "pt_depois": "ad79acf6d9652aae",
+     "links": 7
+    },
+    {
+     "o": 9766,
+     "r": "A",
+     "nota": "remissão a III. ספח",
+     "fonte_sha": "c0b77d033caace60",
+     "pt_antes": "4128b997c40ae21e",
+     "pt_depois": "4128b997c40ae21e",
+     "links": 1
+    },
+    {
+     "o": 9767,
+     "r": "A",
+     "nota": "remissão a II. ספח",
+     "fonte_sha": "acb323bfae40946b",
+     "pt_antes": "9da633b1b048543c",
+     "pt_depois": "9da633b1b048543c",
+     "links": 1
+    },
+    {
+     "o": 9768,
+     "r": "A",
+     "nota": "1Sm 30.28 e remissão à p. 1050",
+     "fonte_sha": "73d6a73752fa297b",
+     "pt_antes": "5e70fb12d997744b",
+     "pt_depois": "5e70fb12d997744b",
+     "links": 2
+    },
+    {
+     "o": 9769,
+     "r": "A",
+     "nota": "remissão a ספן",
+     "fonte_sha": "8a0eb5e93faa9bfd",
+     "pt_antes": "e5adf933517da249",
+     "pt_depois": "e5adf933517da249",
+     "links": 1
+    },
+    {
+     "o": 9770,
+     "r": "A",
+     "nota": "duas formas remetem a ספק",
+     "fonte_sha": "4546a9049c71d0ed",
+     "pt_antes": "2542005aadee84f5",
+     "pt_depois": "2542005aadee84f5",
+     "links": 1
+    },
+    {
+     "o": 9771,
+     "r": "A",
+     "nota": "contraste do árabe com sentido escasso confere",
+     "fonte_sha": "0286ad9db536633c",
+     "pt_antes": "66333ff001cfeffb",
+     "pt_depois": "66333ff001cfeffb",
+     "links": 1
+    },
+    {
+     "o": 9772,
+     "r": "A",
+     "nota": "Jó 20.22; variante ס׳ de van d. H. confere",
+     "fonte_sha": "d609eca0d7dc5a14",
+     "pt_antes": "b26db081434ff3d3",
+     "pt_depois": "b26db081434ff3d3",
+     "links": 1
+    },
+    {
+     "o": 9773,
+     "r": "A",
+     "nota": "remissão a שׂקק",
+     "fonte_sha": "0a0344ee11232d08",
+     "pt_antes": "180ce15c5bf98085",
+     "pt_depois": "180ce15c5bf98085",
+     "links": 1
+    },
+    {
+     "o": 9774,
+     "r": "A",
+     "nota": "leitura נִשְׁקַד עַל e versões conferem",
+     "fonte_sha": "146212e25ed927ab",
+     "pt_antes": "159210e3f737d7fd",
+     "pt_depois": "159210e3f737d7fd",
+     "links": 2
+    },
+    {
+     "o": 9775,
+     "r": "A",
+     "nota": "negação 'em lugar algum' confere",
+     "fonte_sha": "7b85cde5268fa6a6",
+     "pt_antes": "bdacd391b84fd7ee",
+     "pt_depois": "bdacd391b84fd7ee",
+     "links": 0
+    },
+    {
+     "o": 9776,
+     "r": "A",
+     "nota": "saco e pano de saco; ordem das citações confere",
+     "fonte_sha": "461688cca0729e93",
+     "pt_antes": "6258d2f881ac4db7",
+     "pt_depois": "6258d2f881ac4db7",
+     "links": 54
+    },
+    {
+     "o": 9777,
+     "r": "A",
+     "nota": "Targum de Jó e Peshitta de 1Sm 18.9 conferem",
+     "fonte_sha": "7c5210da173b65d0",
+     "pt_antes": "fb5ad6bd14697a7b",
+     "pt_depois": "fb5ad6bd14697a7b",
+     "links": 4
+    },
+    {
+     "o": 9778,
+     "r": "A",
+     "nota": "remissão a שׂרר",
+     "fonte_sha": "f20834ec2ff00726",
+     "pt_antes": "57ab138514253002",
+     "pt_depois": "57ab138514253002",
+     "links": 1
+    },
+    {
+     "o": 9779,
+     "r": "A",
+     "nota": "2Rs 19.37 = Is 37.38; exilado de Zc 7.2",
+     "fonte": [
+      "van d. H. שׂ׳ repete a forma do lema; esperado שׁ׳"
+     ],
+     "impresso": "se a variante de van d. H. é שׁ׳",
+     "fonte_sha": "e1fdbc36e120804d",
+     "pt_antes": "90ac3add933415de",
+     "pt_depois": "90ac3add933415de",
+     "links": 5
+    },
+    {
+     "o": 9780,
+     "r": "A",
+     "nota": "Pual de Jó 40.17 e Hitpael de Lm 1.14",
+     "fonte_sha": "ad100890bf9774ec",
+     "pt_antes": "adf4806bddfaf955",
+     "pt_depois": "adf4806bddfaf955",
+     "links": 2
+    },
+    {
+     "o": 9781,
+     "r": "A",
+     "nota": "videira de Gn 40 e figueira de Jl 1.7",
+     "fonte_sha": "d53c813c66c54304",
+     "pt_antes": "60ecbfb5d32fb6e3",
+     "pt_depois": "60ecbfb5d32fb6e3",
+     "links": 4
+    },
+    {
+     "o": 9782,
+     "r": "A",
+     "nota": "cinco citações da genealogia de Pelegue",
+     "fonte_sha": "e60b9d548cb48c1d",
+     "pt_antes": "6bd87e942f13a5e3",
+     "pt_depois": "6bd87e942f13a5e3",
+     "links": 5
+    },
+    {
+     "o": 9783,
+     "r": "A",
+     "nota": "cavalo corrige house da fonte; ditografia de Benn",
+     "fonte": [
+      "house por horse"
+     ],
+     "fonte_sha": "fba3239fd107a470",
+     "pt_antes": "26330e7fcebd10fe",
+     "pt_depois": "26330e7fcebd10fe",
+     "links": 1
+    },
+    {
+     "o": 9784,
+     "r": "A",
+     "nota": "listas JE/D, Ketiv/Qerê de Jó 27.15 conferem",
+     "fonte": [
+      "הָ֑רֶב por חָ֑רֶב (Je 31:2)",
+      "לְאָבְלוֹ por לְאָכְלוֹ (Jb 20:21)"
+     ],
+     "fonte_sha": "49ecb0b69b8e4fea",
+     "pt_antes": "a1a305f0eb66ae64",
+     "pt_depois": "a1a305f0eb66ae64",
+     "links": 36
+    },
+    {
+     "o": 9785,
+     "r": "A",
+     "nota": "Js 19.10 e 12; formas gregas conferem",
+     "fonte_sha": "045a37cd9e363488",
+     "pt_antes": "c3a41e9f5fec3eb0",
+     "pt_depois": "c3a41e9f5fec3eb0",
+     "links": 2
+    },
+    {
+     "o": 9786,
+     "r": "A",
+     "nota": "entrançar com interrogação; Lag, empréstimo avéstico",
+     "fonte_sha": "5b79370eed0a864d",
+     "pt_antes": "391599fe4c6f04c5",
+     "pt_depois": "391599fe4c6f04c5",
+     "links": 0
+    },
+    {
+     "o": 9787,
+     "r": "A",
+     "nota": "versículos 13 e 11 são numeração da LXX (B, Luciano), mantidos",
+     "fonte_sha": "44c47a4e2f4d3638",
+     "pt_antes": "6771f9c6fb639c2f",
+     "pt_depois": "6771f9c6fb639c2f",
+     "links": 8
+    },
+    {
+     "o": 9788,
+     "r": "A",
+     "nota": "Is 44.13; σάρδιον na lapidação confere",
+     "fonte_sha": "7fd0b9e430f87cfa",
+     "pt_antes": "6060c578010b4329",
+     "pt_depois": "6060c578010b4329",
+     "links": 1
+    },
+    {
+     "o": 9789,
+     "r": "A",
+     "nota": "remissão a שׂרר com dupla classe",
+     "fonte_sha": "cbe4c4a3d22b2bbe",
+     "pt_antes": "a7bb9eb79f13f118",
+     "pt_depois": "a7bb9eb79f13f118",
+     "links": 1
+    },
+    {
+     "o": 9790,
+     "r": "A",
+     "nota": "Os 12.4–5 e leitura apocopada conferem",
+     "fonte_sha": "cdbf27c0210bfa57",
+     "pt_antes": "4eb7ae016754088a",
+     "pt_depois": "4eb7ae016754088a",
+     "links": 4
+    },
+    {
+     "o": 9791,
+     "r": "C",
+     "nota": "Ne 13.3 e Ez 37.16 corrigidos; capítulos de 1Rs conferem",
+     "refs": [
+      {
+       "n": 95,
+       "alvo": "Nehemiah 13:3",
+       "tipo": "emenda",
+       "por": "ויבדילו כל ערב מישראל está em 13:3; 10:3 é lista de nomes"
+      },
+      {
+       "n": 123,
+       "alvo": "Ezekiel 37:16",
+       "tipo": "contexto",
+       "por": "a frase fala de Ez; 37:16 traz בית ישראל"
+      }
+     ],
+     "fonte": [
+      "E†l por El (com sinal de quantidade perdido)",
+      "Ne 10:3 por 13:3"
+     ],
+     "fonte_sha": "a3fc6187a63beb75",
+     "pt_antes": "90f77310b0c16592",
+     "pt_depois": "90f77310b0c16592",
+     "links": 146
+    },
+    {
+     "o": 9792,
+     "r": "C",
+     "nota": "paralelo de 2Sm 17.25 é 1Cr 2.17",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Chronicles 2:17",
+       "tipo": "emenda",
+       "por": "יתר הישמעאלי está em 2:17; 2:19 não traz o gentílico"
+      }
+     ],
+     "fonte": [
+      "1 Ch 2:19 por 2:17"
+     ],
+     "fonte_sha": "8670af866686d563",
+     "pt_antes": "2ad28c2795451b84",
+     "pt_depois": "2ad28c2795451b84",
+     "links": 6
+    },
+    {
+     "o": 9793,
+     "r": "C",
+     "nota": "faltava o nome Esdras em 5 b",
+     "edicoes": [
+      {
+       "de": "pai de ‹15›",
+       "para": "pai de Esdras ‹15›",
+       "por": "a fonte fundiu o nome Ezra com a citação Ezr 7:1"
+      }
+     ],
+     "fonte": [
+      "'father of Ezra 7:1' por 'father of Ezra Ezr 7:1'"
+     ],
+     "fonte_sha": "d0869e3411a7781e",
+     "pt_antes": "669c866ab9639f14",
+     "pt_depois": "90fd6952d6bee5c8",
+     "links": 20
+    },
+    {
+     "o": 9794,
+     "r": "A",
+     "nota": "interrogação em governar mantida",
+     "fonte_sha": "9f6efca0c419c90a",
+     "pt_antes": "4dca793d946e98d1",
+     "pt_depois": "4dca793d946e98d1",
+     "links": 1
+    },
+    {
+     "o": 9795,
+     "r": "A",
+     "nota": "Is 9.5 e 6 conferem",
+     "fonte_sha": "2d8a7e21a0d2ee4c",
+     "pt_antes": "c373d908127261bd",
+     "pt_depois": "c373d908127261bd",
+     "links": 2
+    },
+    {
+     "o": 9796,
+     "r": "A",
+     "nota": "três citações de Sera e nomes sabeus",
+     "fonte": [
+      "אלשרך destoa de שרח; talvez אלשרח"
+     ],
+     "impresso": "o terceiro nome sabeu, אלשרך ou אלשרח",
+     "fonte_sha": "f06e2833581af32e",
+     "pt_antes": "cba16407dc5ebd19",
+     "pt_depois": "cba16407dc5ebd19",
+     "links": 3
+    },
+    {
+     "o": 9797,
+     "r": "A",
+     "nota": "Qal e Nifal; infinitivo absoluto truncado como na fonte",
+     "fonte": [
+      "'Inf. abs. c.' cortado antes de Niph.; שָׂרוֹט ficou no parágrafo do Nifal",
+      "sing por sign",
+      "seratched por scratched"
+     ],
+     "impresso": "o fim do Qal: 'Inf. abs. c.' e o que segue até Niph.",
+     "fonte_sha": "371298b7aefd91a8",
+     "pt_antes": "b3d25e4918670b60",
+     "pt_depois": "b3d25e4918670b60",
+     "links": 3
+    },
+    {
+     "o": 9798,
+     "r": "A",
+     "nota": "citação hebraica de Lv 19.28 confere",
+     "fonte_sha": "ac354d93f667f356",
+     "pt_antes": "3a8d21d7f4808eb7",
+     "pt_depois": "3a8d21d7f4808eb7",
+     "links": 1
+    },
+    {
+     "o": 9799,
+     "r": "A",
+     "nota": "idem = incisão; remissão ao Qal",
+     "fonte_sha": "78ad61bba8bac978",
+     "pt_antes": "148126784d478232",
+     "pt_depois": "148126784d478232",
+     "links": 1
+    },
+    {
+     "o": 9800,
+     "r": "A",
+     "nota": "remissão a שׂרר",
+     "fonte_sha": "4811418c6ce98d2d",
+     "pt_antes": "ae8a327064786554",
+     "pt_depois": "ae8a327064786554",
+     "links": 1
+    },
+    {
+     "o": 9801,
+     "r": "A",
+     "nota": "remissão a I. שׂרה",
+     "fonte_sha": "008624118790b55e",
+     "pt_antes": "78bc7b7db4d2f213",
+     "pt_depois": "78bc7b7db4d2f213",
+     "links": 1
+    },
+    {
+     "o": 9802,
+     "r": "A",
+     "nota": "nome sidônio; Dt 3.9 e Sl 29.6",
+     "fonte": [
+      "van d. H. al. שׂ׳ repete a forma do lema; esperado שׁ׳"
+     ],
+     "impresso": "se a variante de van d. H. e outros é שׁ׳",
+     "fonte_sha": "30939619b397567f",
+     "pt_antes": "abdcaeed8578f7e7",
+     "pt_depois": "abdcaeed8578f7e7",
+     "links": 4
+    },
+    {
+     "o": 9803,
+     "r": "A",
+     "nota": "três termos árabes distintos e Jr 2.23",
+     "fonte_sha": "3f2ed7c7394f0882",
+     "pt_antes": "4c189f8eac88ee72",
+     "pt_depois": "4c189f8eac88ee72",
+     "links": 1
+    },
+    {
+     "o": 9804,
+     "r": "A",
+     "nota": "correia, etimologia com interrogação mantida",
+     "fonte_sha": "9af8876fcf07b828",
+     "pt_antes": "557a3e7169f2ac74",
+     "pt_depois": "557a3e7169f2ac74",
+     "links": 2
+    },
+    {
+     "o": 9805,
+     "r": "A",
+     "nota": "leitura (נְבוֹ) שֹׁזְבָּן e remissão p. 613a",
+     "fonte_sha": "d447aaaa5eaac9ee",
+     "pt_antes": "defa07048e7f1838",
+     "pt_depois": "defa07048e7f1838",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

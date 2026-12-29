@@ -1,0 +1,150 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S16",
+   "quando": "2026-12-25T21:22:23+00:00",
+   "resultado": {
+    "C": 8
+   },
+   "artigos": [
+    {
+     "o": 8065,
+     "r": "C",
+     "nota": "Remissão ao substantivo [פֶּרֶז], não à raiz",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, פֶּ֫רֶז",
+       "tipo": "lexico",
+       "por": "glosa líder/leadership pede o substantivo [פֶּרֶז], não a raiz"
+      }
+     ],
+     "fonte_sha": "53a870927b77b8d2",
+     "pt_antes": "e715153d3a859c66",
+     "pt_depois": "e715153d3a859c66",
+     "links": 5
+    },
+    {
+     "o": 8067,
+     "r": "C",
+     "nota": "Remissão ao verbete pleno de אֶפְרֹחַ",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, אֶפְרֹחַ²",
+       "tipo": "lexico",
+       "por": "\"young of bird … infr.\" é o verbete pleno; o atual só remete a פרח"
+      }
+     ],
+     "fonte_sha": "f8a92f697463a536",
+     "pt_antes": "02b5cc361938d9f4",
+     "pt_depois": "02b5cc361938d9f4",
+     "links": 34
+    },
+    {
+     "o": 8112,
+     "r": "C",
+     "nota": "Abreviatura כ׳ remete a כִּפֶּר, não a כרר",
+     "refs": [
+      {
+       "n": 67,
+       "alvo": "BDB, כִּפֶּר",
+       "tipo": "lexico",
+       "por": "a abreviatura retoma וְכֻפַּר de Is 28:18, tratado em כִּפֶּר"
+      }
+     ],
+     "fonte_sha": "6ae3ddd2e933a8d6",
+     "pt_antes": "79db2492c29c4ddc",
+     "pt_depois": "79db2492c29c4ddc",
+     "links": 68
+    },
+    {
+     "o": 8118,
+     "r": "C",
+     "nota": "Remissão ao verbo פָּרַס partir, não à Pérsia",
+     "refs": [
+      {
+       "n": 67,
+       "alvo": "BDB, פָּרַס²",
+       "tipo": "lexico",
+       "por": "Mi 3:3 e La 4:4 são tratados no verbo partir, não em Pérsia"
+      }
+     ],
+     "fonte_sha": "5df171f0650280eb",
+     "pt_antes": "4f5190379fc05016",
+     "pt_depois": "4f5190379fc05016",
+     "links": 83
+    },
+    {
+     "o": 8271,
+     "r": "C",
+     "nota": "Remissão ao substantivo קִיא vômito, não ao verbo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, קִיא²",
+       "tipo": "lexico",
+       "por": "substantivo vômito de Is 28:8, citado nesse verbete"
+      }
+     ],
+     "fonte_sha": "e5034ba309196d3f",
+     "pt_antes": "ad2a5319e8ee5054",
+     "pt_depois": "ad2a5319e8ee5054",
+     "links": 7
+    },
+    {
+     "o": 8326,
+     "r": "C",
+     "nota": "Forma verbal וַאֲצַפֶּה ligada ao verbo I. צפה",
+     "refs": [
+      {
+       "n": 29,
+       "alvo": "BDB, צָפָה³",
+       "tipo": "lexico",
+       "por": "וַאֲצַפֶּה é forma verbal de I. צפה, vigiar"
+      }
+     ],
+     "fonte_sha": "45cf897363bc66bc",
+     "pt_antes": "e4cdbc95b3fef2d5",
+     "pt_depois": "e4cdbc95b3fef2d5",
+     "links": 29
+    },
+    {
+     "o": 8458,
+     "r": "C",
+     "nota": "Rótulo צנן acompanha o numeral III",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, צנן³",
+       "tipo": "lexico",
+       "por": "o rótulo completa o numeral III. imediatamente anterior"
+      }
+     ],
+     "fonte_sha": "1801a15f6f5f5589",
+     "pt_antes": "7e5987e1c6e7d747",
+     "pt_depois": "7e5987e1c6e7d747",
+     "links": 4
+    },
+    {
+     "o": 8731,
+     "r": "C",
+     "nota": "Remissão ao povo שׁוֹעַ, não ao adjetivo nobre",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, שׁוֹעַ⁴",
+       "tipo": "lexico",
+       "por": "nome gentílico de Ez 23:23, identificado com Sutû"
+      }
+     ],
+     "fonte_sha": "1e31c3456191dcd1",
+     "pt_antes": "2a4fb258ae611ddf",
+     "pt_depois": "2a4fb258ae611ddf",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K10",
+   "quando": "2026-12-28T22:32:21+00:00",
+   "resultado": {
+    "A": 29,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 9318,
+     "r": "A",
+     "nota": "(×2) ausente no livro; citação única de Dr",
+     "escaner": {
+      "pagina": 937,
+      "leitura": "O livro traz Dr^{2 S 4, 4}, citação única, sem repetição.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "75bb8c83a59e1eca",
+     "pt_antes": "8317ae5e9fed61ef",
+     "pt_depois": "8317ae5e9fed61ef",
+     "links": 22
+    },
+    {
+     "o": 9349,
+     "r": "A",
+     "nota": "ordem das formas árabes confere",
+     "escaner": {
+      "pagina": 940,
+      "leitura": "O livro traz مَاشٍ calumniator, fr. مَشَى go about, Qor 2:19 al.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4e35e32feec5cd2a",
+     "pt_antes": "734c67351ff9ec6a",
+     "pt_depois": "734c67351ff9ec6a",
+     "links": 22
+    },
+    {
+     "o": 9418,
+     "r": "A",
+     "nota": "cinco formas hebraicas conferem com a imagem",
+     "escaner": {
+      "pagina": 944,
+      "leitura": "O livro traz שֶׁבַע [שָׁלוֹשׁ] שָׁנִים ר׳, כָּבֵד, זַלְעֲפוֹת, דֶּבֶר, צָמָא; La 5:9 e Ez 5:2 são do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9427b90e9e596006",
+     "pt_antes": "18f54a11a1438682",
+     "pt_depois": "18f54a11a1438682",
+     "links": 48
+    },
+    {
+     "o": 9424,
+     "r": "A",
+     "nota": "árabe e dez formas hebraicas conferem",
+     "escaner": {
+      "pagina": 944,
+      "leitura": "O livro traz رَعَى, יִרְעֶנָּה, צֹאן, הִרְבִּיץ e בְּשִׁבְטֶ֑ךָ; na p. 945, רֹעֶה, כְּלִי, אֹבִיל, רֹעִי e בְּכָרִי(—ַי).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8a7873c849930f0f",
+     "pt_antes": "957193d7fe430807",
+     "pt_depois": "957193d7fe430807",
+     "links": 142
+    },
+    {
+     "o": 9430,
+     "r": "A",
+     "nota": "formas árabes junto das glosas certas",
+     "escaner": {
+      "pagina": 945,
+      "leitura": "O livro traz Bed. رَاعِى, راعيها master, owner; Ar. أُرْعُوَّةٌ, Eth. አርዑት: yoke.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ce77ca7c9cb71d2a",
+     "pt_antes": "4497d4c894fbf8b6",
+     "pt_depois": "4497d4c894fbf8b6",
+     "links": 8
+    },
+    {
+     "o": 9498,
+     "r": "A",
+     "nota": "trecho reposto completo; Ez 34:19 confere no UXLC",
+     "escaner": {
+      "pagina": 952,
+      "leitura": "O livro traz (water) befouled (by trampling);—cstr. מִרְפַּשׂ רַגְלֵיכֶם Ez 34:19, e o artigo termina aí.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eaf8d26183cea6b0",
+     "pt_antes": "65d08388da905f09",
+     "pt_depois": "65d08388da905f09",
+     "links": 0
+    },
+    {
+     "o": 9503,
+     "r": "A",
+     "nota": "slag e seyame conferem",
+     "escaner": {
+      "pagina": 952,
+      "leitura": "O livro traz slag, refuse; há dois pontos (seyame) sobre o rish; as vogais siríacas são pequenas demais para distinguir com segurança.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "26c9a15824829819",
+     "pt_antes": "aece8a50053e7584",
+     "pt_depois": "aece8a50053e7584",
+     "links": 0
+    },
+    {
+     "o": 9632,
+     "r": "A",
+     "nota": "trecho reposto completo, formas e destinos conferem",
+     "escaner": {
+      "pagina": 962,
+      "leitura": "O livro traz o artigo como reposto: swerver, revolter (?), deeds that swerve (fr. the right?), Ho 5:2 e ψ 101:3, até I hate.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "966b643786e9c13c",
+     "pt_antes": "d1719802e3ae64d5",
+     "pt_depois": "d1719802e3ae64d5",
+     "links": 0
+    },
+    {
+     "o": 9640,
+     "r": "A",
+     "nota": "Jó 40:40 não existe; link sem destino confere",
+     "escaner": {
+      "pagina": 963,
+      "leitura": "O livro traz לְמוֹ 40^{4.40} e without modifier 1 K 18:23.25 Jb 14:15; Ez 30:21; o 40:40 é erro do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3166f0d17a12354d",
+     "pt_antes": "d74325dd951d8ae9",
+     "pt_depois": "d74325dd951d8ae9",
+     "links": 410
+    },
+    {
+     "o": 9690,
+     "r": "A",
+     "nota": "אֶבֶן com bet confere",
+     "escaner": {
+      "pagina": 967,
+      "leitura": "O livro traz אֶבֶן מ׳ Lv 26:1.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4a9e0964a74ae78e",
+     "pt_antes": "845e239ca80c4cfb",
+     "pt_depois": "845e239ca80c4cfb",
+     "links": 12
+    },
+    {
+     "o": 9707,
+     "r": "A",
+     "nota": "particípios e remissão a II. סכר conferem",
+     "escaner": {
+      "pagina": 969,
+      "leitura": "O livro traz Pt. act. שֹׂכֵר, pl. שֹׂכְרִים e Ezr 4:5 v. II. סכר, com kaf.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "95459fd56416cfe2",
+     "pt_antes": "ac82c291d5e59238",
+     "pt_depois": "ac82c291d5e59238",
+     "links": 29
+    },
+    {
+     "o": 9720,
+     "r": "A",
+     "nota": "אָחוֹר confere",
+     "escaner": {
+      "pagina": 969,
+      "leitura": "O livro traz cf. אָחוֹר d, com het.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e59f4772ebdb5243",
+     "pt_antes": "7176c9dda8f59757",
+     "pt_depois": "7176c9dda8f59757",
+     "links": 46
+    },
+    {
+     "o": 9755,
+     "r": "A",
+     "nota": "Sârîs confere",
+     "escaner": {
+      "pagina": 973,
+      "leitura": "O livro traz hill-ruin Sârîs c. 9 miles W. of Jerus.; em 1 c, van d. H. שׁ׳.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d50c473ce1521aad",
+     "pt_antes": "db06d90a5440586a",
+     "pt_depois": "db06d90a5440586a",
+     "links": 45
+    },
+    {
+     "o": 9779,
+     "r": "A",
+     "nota": "shin e Bêl conferem",
+     "escaner": {
+      "pagina": 974,
+      "leitura": "O livro traz van d. H. שׁ׳, com ponto à direita, e [Ašur, Bêl, or Nergal].",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e1fdbc36e120804d",
+     "pt_antes": "61ccf37a3a7521c1",
+     "pt_depois": "61ccf37a3a7521c1",
+     "links": 5
+    },
+    {
+     "o": 9796,
+     "r": "A",
+     "nota": "אלשרח confere",
+     "escaner": {
+      "pagina": 976,
+      "leitura": "O livro traz אלשרח DHM, com het final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f06e2833581af32e",
+     "pt_antes": "4b3b23e9d77345c6",
+     "pt_depois": "4b3b23e9d77345c6",
+     "links": 3
+    },
+    {
+     "o": 9802,
+     "r": "A",
+     "nota": "shin confere em ampliação",
+     "escaner": {
+      "pagina": 976,
+      "leitura": "O livro traz van d. H. al. שׁ׳, com ponto à direita.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "30939619b397567f",
+     "pt_antes": "a12bc802936fbc14",
+     "pt_depois": "a12bc802936fbc14",
+     "links": 4
+    },
+    {
+     "o": 9813,
+     "r": "C",
+     "nota": "“for thy fathers” é “para teus pais”; o restante confere",
+     "escaner": {
+      "pagina": 977,
+      "leitura": "O livro traz like the burnings (of spices; cf. √ 2 a) for thy fathers; formas, Je 34:5, Is 33:12 e Am 2:1 conferem.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "<i>em honra de teus pais</i>",
+       "para": "<i>para teus pais</i>",
+       "por": "o livro traz “for thy fathers”; “em honra de” era acréscimo"
+      }
+     ],
+     "fonte_sha": "a368d726f21c2fe9",
+     "pt_antes": "71a5dd53ce98f580",
+     "pt_depois": "f79ce497a17e639d",
+     "links": 0
+    },
+    {
+     "o": 9835,
+     "r": "A",
+     "nota": "partícula שֶׁ· e הֲוֵי conferem",
+     "escaner": {
+      "pagina": 979,
+      "leitura": "O livro traz Ec 12:3 בַּיּוֹם שֶׁ·; na p. 980, Aboth 3:2 הֲוֵי מתפלל, com vav, e Lk 6:42.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "57270bdeaa5abcca",
+     "pt_antes": "df38697741146b7c",
+     "pt_depois": "df38697741146b7c",
+     "links": 147
+    },
+    {
+     "o": 9881,
+     "r": "A",
+     "nota": "their captives é do livro",
+     "escaner": {
+      "pagina": 985,
+      "leitura": "O livro traz pt. c. sf. = their captives, etc.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c2e4c5a6542b5dea",
+     "pt_antes": "54fb94c615808b9e",
+     "pt_depois": "54fb94c615808b9e",
+     "links": 47
+    },
+    {
+     "o": 9882,
+     "r": "A",
+     "nota": "sequência dos quatro links confere com o livro",
+     "escaner": {
+      "pagina": 985,
+      "leitura": "O livro traz אֶרֶץ שׁ׳ Je 30:10 46:27 2 Ch 6:37.38, sem 16.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fa4887b66efc45cc",
+     "pt_antes": "0e2676abfddf479b",
+     "pt_depois": "0e2676abfddf479b",
+     "links": 59
+    },
+    {
+     "o": 9904,
+     "r": "A",
+     "nota": "trecho reposto completo, inclusive Kt e Qr",
+     "escaner": {
+      "pagina": 987,
+      "leitura": "O livro traz o artigo como reposto; o círculo está sobre o kaf final de וּשְׁבִילְיךָ֯; ψ 77:20 e Je 18:15 conferem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "68342ba3a3e351bb",
+     "pt_antes": "7d05653c718c5ab5",
+     "pt_depois": "7d05653c718c5ab5",
+     "links": 0
+    },
+    {
+     "o": 9917,
+     "r": "A",
+     "nota": "glosa da acepção 1 confere",
+     "escaner": {
+      "pagina": 988,
+      "leitura": "O livro traz 1. seven-fold, seven times as much, Is 30:26 Pr 6:31.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5010b53b213b6c24",
+     "pt_antes": "83fdb2c1ab2dc267",
+     "pt_depois": "83fdb2c1ab2dc267",
+     "links": 8
+    },
+    {
+     "o": 9923,
+     "r": "A",
+     "nota": "הַזֹּה confere em ampliação",
+     "escaner": {
+      "pagina": 989,
+      "leitura": "O livro traz Jos 2:17 read הַזֹּה: patah no he, dagesh e holem no zayin.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5b67cf7b0ed61035",
+     "pt_antes": "090f7324667547c9",
+     "pt_depois": "090f7324667547c9",
+     "links": 41
+    },
+    {
+     "o": 9980,
+     "r": "A",
+     "nota": "pe confere na emenda de We",
+     "escaner": {
+      "pagina": 995,
+      "leitura": "O livro traz We (and most since) וּשְׁדֵפָֽה׃ לְפָנַי קֻמְךָ וגו׳, com pe.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "be4cb16bf42114e8",
+     "pt_antes": "2470ad2a0fb538f3",
+     "pt_depois": "2470ad2a0fb538f3",
+     "links": 2
+    },
+    {
+     "o": 9984,
+     "r": "A",
+     "nota": "Ex 28:10 traz שְׁמוֹת הַשִּׁשָּׁה; destino confirmado no UXLC",
+     "escaner": {
+      "pagina": 995,
+      "leitura": "O livro traz after n. (late) †Ex 28:2 e Nu 31:40 + (P); o 28:2 é erro do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e57714cfac70cc21",
+     "pt_antes": "8280dcb51b310470",
+     "pt_depois": "8280dcb51b310470",
+     "links": 38
+    },
+    {
+     "o": 9999,
+     "r": "A",
+     "nota": "remissão a I. שׁוֹבָב confere; נְתִיבוֹח é erro do livro, conservado",
+     "escaner": {
+      "pagina": 998,
+      "leitura": "O livro traz Je 50:6 v. I. שׁוֹבָב e Hiph. Pf. 3 ms. Gn 41:13 +, sem forma; em Is 58:12 o próprio livro imprime נְתִיבוֹח, com het, por נְתִיבוֹת.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "נְתִיבוֹח em Is 58:12: het por taw, erro do próprio livro"
+     ],
+     "fonte_sha": "81220984d3afb3c1",
+     "pt_antes": "dc5585bec6d7f3d1",
+     "pt_depois": "dc5585bec6d7f3d1",
+     "links": 768
+    },
+    {
+     "o": 10027,
+     "r": "A",
+     "nota": "שַׁוִּי confere",
+     "escaner": {
+      "pagina": 1001,
+      "leitura": "O livro traz cf. 𝔗 שַׁוִּי כְּ Gn 48:20 Je 29:22, com vav; o árabe é سَوَى, sem shadda visível.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b673373bc04f86a3",
+     "pt_antes": "bf204f455b5c4ae9",
+     "pt_depois": "bf204f455b5c4ae9",
+     "links": 12
+    },
+    {
+     "o": 10028,
+     "r": "A",
+     "nota": "سَاخَ e Lm 3:20 conferem",
+     "escaner": {
+      "pagina": 1001,
+      "leitura": "O livro traz Ar. سَاخَ (و) sink down e Impf. תָּשׁוּחַ עָלַי נַפְשִׁי La 3:20 Qr.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "87c3e3da9dbe5d00",
+     "pt_antes": "84436816cc714e6e",
+     "pt_depois": "84436816cc714e6e",
+     "links": 12
+    },
+    {
+     "o": 10108,
+     "r": "A",
+     "nota": "nada falta depois de Pr 26:13",
+     "escaner": {
+      "pagina": 1006,
+      "leitura": "O livro traz lit. 28:8 Pr 26:13. e o artigo termina aí.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c8f26a2dd0c50ad0",
+     "pt_antes": "57a3ceecdd4b673e",
+     "pt_depois": "57a3ceecdd4b673e",
+     "links": 9
+    },
+    {
+     "o": 10168,
+     "r": "A",
+     "nota": "trecho reposto completo; formas e destinos conferem",
+     "escaner": {
+      "pagina": 1010,
+      "leitura": "O livro traz n.[m.] urine;—pl. sf. שֵׁינֵיהֶם 2 K 18:27=Is 36:12 (both Kt; Qr מֵימֵי רַגְלֵיהֶם).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ffd2f8eda518e7fd",
+     "pt_antes": "4339da75c665bd88",
+     "pt_depois": "4339da75c665bd88",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

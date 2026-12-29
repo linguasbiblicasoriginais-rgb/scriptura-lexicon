@@ -1,0 +1,544 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L041",
+   "quando": "2026-12-24T18:58:26+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 46,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 1869,
+     "r": "C",
+     "nota": "'v 32' após Je 49:29 é versículo, não veja-se",
+     "edicoes": [
+      {
+       "de": "veja-se ‹28›",
+       "para": "versículo ‹28›",
+       "por": "'v 32' = versículo 32 de Jr 49, que traz גמליהם"
+      }
+     ],
+     "fonte_sha": "5cc0043ed10f673b",
+     "pt_antes": "c5501f369bf49542",
+     "pt_depois": "17604b7ae69267fd",
+     "links": 63
+    },
+    {
+     "o": 1870,
+     "r": "A",
+     "nota": "danita; Nu 13:12 e nome próprio masculino conferem",
+     "fonte_sha": "d97675a3f0c6b625",
+     "pt_antes": "20db418257713337",
+     "pt_depois": "20db418257713337",
+     "links": 1
+    },
+    {
+     "o": 1871,
+     "r": "A",
+     "nota": "três formas árabes de جمم e suas glosas nos lugares certos",
+     "fonte_sha": "bfd7793c83022bd5",
+     "pt_antes": "d690e8268cf5be70",
+     "pt_depois": "d690e8268cf5be70",
+     "links": 0
+    },
+    {
+     "o": 1872,
+     "r": "C",
+     "nota": "árvore da vida é Gn 3:22; cegonha é Jr 8:7; demais citações conferem",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Genesis 3:22",
+       "tipo": "emenda",
+       "por": "'take also of the tree of life' = וְלָקַח גַּם מֵעֵץ הַחַיִּים, Gn 3:22; a fonte traz v 27"
+      },
+      {
+       "n": 171,
+       "alvo": "Jeremiah 8:7",
+       "tipo": "emenda",
+       "por": "'yea, the stork knoweth' = גַּם־חֲסִידָה בַשָּׁמַיִם יָדְעָה, Jr 8:7; a fonte traz 8:17"
+      }
+     ],
+     "fonte": [
+      "'v 27' por v 22 (Gn 3:22)",
+      "'Je 8:17' por Je 8:7",
+      "'וְהִיא־גַס־הִוא' com samekh; Gn 20:5 traz גַם",
+      "Nu 11:15 tem infinitivo absoluto ligado ao verbo (הרגני נא הרג), mas sem גם"
+     ],
+     "fonte_sha": "4264c3cf666d0ee8",
+     "pt_antes": "b6c67134b9ce4223",
+     "pt_depois": "b6c67134b9ce4223",
+     "links": 246
+    },
+    {
+     "o": 1873,
+     "r": "C",
+     "nota": "colchetes do lema omitidos; 'propõe' legítimo (St proposes)",
+     "edicoes": [
+      {
+       "de": "† מְגַמָּה ",
+       "para": "† [מְגַמָּה] ",
+       "por": "a fonte traz o lema entre colchetes (forma absoluta não atestada)"
+      }
+     ],
+     "fonte_sha": "a5b9d1a5d384246f",
+     "pt_antes": "0c15fa709d3c5c33",
+     "pt_depois": "815c95cade268f1d",
+     "links": 2
+    },
+    {
+     "o": 1874,
+     "r": "A",
+     "nota": "raiz aramaica גְּמַץ 'cavar' e 'talvez denominativo' conferem",
+     "fonte_sha": "76aec1a894e92c1f",
+     "pt_antes": "efc8c68a283c50db",
+     "pt_depois": "efc8c68a283c50db",
+     "links": 0
+    },
+    {
+     "o": 1875,
+     "r": "A",
+     "nota": "empréstimo aramaico; Pr 26:27 citado pelas versões 𝔗 𝔖, com ℌ שַׁחַת",
+     "fonte_sha": "b9b51e51d5642da4",
+     "pt_antes": "033afd3fe63b31c2",
+     "pt_depois": "033afd3fe63b31c2",
+     "links": 2
+    },
+    {
+     "o": 1876,
+     "r": "A",
+     "nota": "glosas de Qal 1 e 2, paralelos פסס e אפס, leitura גמל conferem",
+     "fonte_sha": "0cb568bde7cdaaa0",
+     "pt_antes": "4a416e0abdd346ab",
+     "pt_depois": "4a416e0abdd346ab",
+     "links": 10
+    },
+    {
+     "o": 1877,
+     "r": "A",
+     "nota": "proposta de Lag sobre גמדים em Ez 27:11 legítima; Capadócia e Gimirrai conferem",
+     "fonte_sha": "eb90df12b5aa7fe3",
+     "pt_antes": "4324d2577d0bda06",
+     "pt_depois": "4324d2577d0bda06",
+     "links": 8
+    },
+    {
+     "o": 1878,
+     "r": "A",
+     "nota": "Gemarias filho de Safã e filho de Hilquias; citações distribuídas corretamente",
+     "fonte_sha": "bcc61968c12c55d2",
+     "pt_antes": "6447f14a2379b1d4",
+     "pt_depois": "6447f14a2379b1d4",
+     "links": 5
+    },
+    {
+     "o": 1879,
+     "r": "A",
+     "nota": "remissão a גנן confere",
+     "fonte_sha": "98b5033964887fcd",
+     "pt_antes": "59c939dfcddfbea5",
+     "pt_depois": "59c939dfcddfbea5",
+     "links": 1
+    },
+    {
+     "o": 1880,
+     "r": "A",
+     "nota": "troncos, pessoas e sujeitos conferem; Ex 20:15 e Dt 5:19 trazem תגנב",
+     "fonte_sha": "29d2bb9e568d3ca7",
+     "pt_antes": "6c0f5b18bafafd96",
+     "pt_depois": "6c0f5b18bafafd96",
+     "links": 64
+    },
+    {
+     "o": 1881,
+     "r": "C",
+     "nota": "'pret.' é beth pretii, não 'provavelmente'",
+     "edicoes": [
+      {
+       "de": "בְּ׳ provavelmente cf. Di",
+       "para": "בְּ׳ de preço (<i>pretii</i>) cf. Di",
+       "por": "pret. = pretii: 'será vendido por seu furto', Ex 22:2"
+      }
+     ],
+     "fonte_sha": "1c7a81b0dfa24814",
+     "pt_antes": "db4d9775cfc4732e",
+     "pt_depois": "de9ce8c93bd5a25c",
+     "links": 2
+    },
+    {
+     "o": 1882,
+     "r": "A",
+     "nota": "contagens, 'que arromba', janela, noite e raptor de homens conferem",
+     "fonte_sha": "374a217435c83a99",
+     "pt_antes": "a1befed8c6095d1b",
+     "pt_depois": "a1befed8c6095d1b",
+     "links": 20
+    },
+    {
+     "o": 1883,
+     "r": "A",
+     "nota": "palmireno גנבא e Hadade edomita conferem",
+     "fonte_sha": "d218f7c522413eb7",
+     "pt_antes": "16d851dcb07bc247",
+     "pt_depois": "16d851dcb07bc247",
+     "links": 1
+    },
+    {
+     "o": 1884,
+     "r": "P",
+     "nota": "'etíope estar escondido' após siríaco ܓܢܰܙ parece ser Ethpe./Ethpa. mal expandido",
+     "fonte": [
+      "'ܓܢܰܙ Ethiopic be hidden, Ethiopic ገነዘ': o primeiro 'Ethiopic' parece expansão errada de Ethp. (tronco siríaco)"
+     ],
+     "impresso": "Ver a abreviação entre o siríaco ܓܢܙ e 'be hidden': Ethpe., Ethpa. ou outra.",
+     "fonte_sha": "64698961940d20ff",
+     "pt_antes": "9f2370379781fd8b",
+     "pt_depois": "9f2370379781fd8b",
+     "links": 0
+    },
+    {
+     "o": 1885,
+     "r": "A",
+     "nota": "arcas (?), tesouraria e empréstimo persa conferem; גנזי nos três versículos",
+     "fonte_sha": "45fabe8a06c4e03b",
+     "pt_antes": "59794f0219acf0e6",
+     "pt_depois": "59794f0219acf0e6",
+     "links": 3
+    },
+    {
+     "o": 1886,
+     "r": "A",
+     "nota": "empréstimo persa e as duas leituras gregas conferem",
+     "fonte_sha": "3bfeb7ea2aa319bb",
+     "pt_antes": "efe0d685dc1b2597",
+     "pt_depois": "efe0d685dc1b2597",
+     "links": 1
+    },
+    {
+     "o": 1887,
+     "r": "A",
+     "nota": "Qal/Hifil, regências על, אל e בעד e hipótese de Ba conferem",
+     "fonte_sha": "124b65c7bca0ffa9",
+     "pt_antes": "6ff0d72f9d751651",
+     "pt_depois": "6ff0d72f9d751651",
+     "links": 10
+    },
+    {
+     "o": 1888,
+     "r": "A",
+     "nota": "fenício CIS, jardim do rei, Éden e Ez 31 conferem",
+     "fonte_sha": "5509756a54f53904",
+     "pt_antes": "1900a35337b7f5fd",
+     "pt_depois": "1900a35337b7f5fd",
+     "links": 49
+    },
+    {
+     "o": 1889,
+     "r": "A",
+     "nota": "formas, paralelos e lugares de culto conferem; defeitos hebraicos da fonte mantidos",
+     "fonte": [
+      "'ג׳עֲלֵינָהָר' sem espaços (= ג׳ עֲלֵי נָהָר, Nu 24:6)",
+      "'עַל־גַּנּוֹ' em Jb 8:16; o texto traz וְעַל גַּנָּתוֹ, forma que o próprio artigo dá antes"
+     ],
+     "fonte_sha": "d2917cca1a5f702e",
+     "pt_antes": "cab3a67d2da1b990",
+     "pt_depois": "cab3a67d2da1b990",
+     "links": 23
+    },
+    {
+     "o": 1890,
+     "r": "A",
+     "nota": "pai de Tibni; 1 Rs 16:21-22 confere",
+     "fonte_sha": "d5a83f2cc1f60324",
+     "pt_antes": "ef75c24403107887",
+     "pt_depois": "ef75c24403107887",
+     "links": 2
+    },
+    {
+     "o": 1891,
+     "r": "A",
+     "nota": "equivalência com o verbete seguinte confere",
+     "fonte_sha": "3b0ca546b23dec82",
+     "pt_antes": "04fd732e9998b415",
+     "pt_depois": "04fd732e9998b415",
+     "links": 1
+    },
+    {
+     "o": 1892,
+     "r": "A",
+     "nota": "sacerdote entre os exilados regressados; Ne 10:7 e 12:16 conferem",
+     "fonte_sha": "ecccfb103ea84e7e",
+     "pt_antes": "4a509d622b18e6ab",
+     "pt_depois": "4a509d622b18e6ab",
+     "links": 2
+    },
+    {
+     "o": 1893,
+     "r": "A",
+     "nota": "74 links em ordem; usos figurados e leitura מָגִנִּי עָלַי conferem",
+     "fonte_sha": "8f728dd0e3acbfdf",
+     "pt_antes": "4fd135a7b79830ba",
+     "pt_depois": "4fd135a7b79830ba",
+     "links": 74
+    },
+    {
+     "o": 1894,
+     "r": "A",
+     "nota": "duas interpretações e citação do Alcorão 6.25 conferem",
+     "fonte_sha": "6e7b1831f6262cd3",
+     "pt_antes": "0de254d6cd96c9ea",
+     "pt_depois": "0de254d6cd96c9ea",
+     "links": 1
+    },
+    {
+     "o": 1895,
+     "r": "A",
+     "nota": "Piel, denominativo de מגן e variante de Is 64:6 conferem",
+     "fonte_sha": "d86e4f0fc40aece0",
+     "pt_antes": "71de1ce3092640e1",
+     "pt_depois": "71de1ce3092640e1",
+     "links": 8
+    },
+    {
+     "o": 1896,
+     "r": "A",
+     "nota": "mugir; Jb 6:5 e 1 Sm 6:12 conferem",
+     "fonte_sha": "d1c5d58ad09d370e",
+     "pt_antes": "206e596a087be6fd",
+     "pt_depois": "206e596a087be6fd",
+     "links": 2
+    },
+    {
+     "o": 1897,
+     "r": "A",
+     "nota": "próximo de Jerusalém, localização desconhecida; Jr 31:39 confere",
+     "fonte_sha": "db5b827c609ae5aa",
+     "pt_antes": "787b28980e281737",
+     "pt_depois": "787b28980e281737",
+     "links": 1
+    },
+    {
+     "o": 1898,
+     "r": "A",
+     "nota": "sujeitos e objetos do Qal, sinal < do Nifal e touro/vaca conferem",
+     "fonte_sha": "7ef3d94fa170f9d0",
+     "pt_antes": "793a1e0c9977b839",
+     "pt_depois": "793a1e0c9977b839",
+     "links": 17
+    },
+    {
+     "o": 1899,
+     "r": "A",
+     "nota": "Ez 16:5 e glosa 'repugnância' conferem",
+     "fonte_sha": "e23dd0213b6854e2",
+     "pt_antes": "6cb1245203f43773",
+     "pt_depois": "6cb1245203f43773",
+     "links": 1
+    },
+    {
+     "o": 1900,
+     "r": "A",
+     "nota": "'aparentemente um cananeu' e ressalva de VB conservados",
+     "fonte_sha": "92547980da076f8e",
+     "pt_antes": "8e951fc1824312c9",
+     "pt_depois": "8e951fc1824312c9",
+     "links": 9
+    },
+    {
+     "o": 1901,
+     "r": "A",
+     "nota": "regência com בְּ e exceções; variante הַזְּרֹעַ de Ml 2:3 conferem",
+     "fonte_sha": "dac34f32d1b71b04",
+     "pt_antes": "cbde192ffb1c4ab6",
+     "pt_depois": "cbde192ffb1c4ab6",
+     "links": 25
+    },
+    {
+     "o": 1902,
+     "r": "A",
+     "nota": "divisão homem/Deus e contagens conferem",
+     "fonte_sha": "814e92a35999b2d0",
+     "pt_antes": "33f197bab72b0bba",
+     "pt_depois": "33f197bab72b0bba",
+     "links": 17
+    },
+    {
+     "o": 1903,
+     "r": "A",
+     "nota": "Dt 28:20 e glosa conferem",
+     "fonte_sha": "48260a99446e9d69",
+     "pt_antes": "fa84c0cd73804558",
+     "pt_depois": "fa84c0cd73804558",
+     "links": 1
+    },
+    {
+     "o": 1904,
+     "r": "A",
+     "nota": "Ketiv/Qere, sinal < e quatro troncos conferem",
+     "fonte_sha": "2f7e853cd51d946e",
+     "pt_antes": "b9b5250a03769d77",
+     "pt_depois": "b9b5250a03769d77",
+     "links": 17
+    },
+    {
+     "o": 1905,
+     "r": "A",
+     "nota": "monte em Efraim ao sul de Timnate-Sera; ravinas conferem",
+     "fonte_sha": "e9281dd460f85490",
+     "pt_antes": "6ae37e67fa9973ff",
+     "pt_depois": "6ae37e67fa9973ff",
+     "links": 4
+    },
+    {
+     "o": 1906,
+     "r": "A",
+     "nota": "chefe de Edom, filho de Elifaz; três citações conferem",
+     "fonte_sha": "db483d3e083d8995",
+     "pt_antes": "501d27b98ed0d677",
+     "pt_depois": "501d27b98ed0d677",
+     "links": 3
+    },
+    {
+     "o": 1907,
+     "r": "A",
+     "nota": "remissão a גפף confere",
+     "fonte_sha": "42b76dd253039df1",
+     "pt_antes": "7866fd2a9449700d",
+     "pt_depois": "7866fd2a9449700d",
+     "links": 1
+    },
+    {
+     "o": 1908,
+     "r": "A",
+     "nota": "raiz do seguinte com interrogação sobre o sentido conservada",
+     "fonte_sha": "175f14e9929f36d0",
+     "pt_antes": "5af7f1fdc2c520b0",
+     "pt_depois": "5af7f1fdc2c520b0",
+     "links": 0
+    },
+    {
+     "o": 1909,
+     "r": "C",
+     "nota": "Zc 2:10 não menciona videira; o certo é 3:10",
+     "refs": [
+      {
+       "n": 45,
+       "alvo": "Zechariah 3:10",
+       "tipo": "emenda",
+       "por": "Zc 3:10 traz אֶל־תַּחַת גֶּפֶן; 2:10 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "'Zc 2:10' por Zc 3:10"
+     ],
+     "fonte_sha": "efb0866b00885942",
+     "pt_antes": "6488ead33119f752",
+     "pt_depois": "6488ead33119f752",
+     "links": 74
+    },
+    {
+     "o": 1910,
+     "r": "A",
+     "nota": "siríaco 'curvo, convexo' e árabe com dois sentidos opostos conferem",
+     "fonte_sha": "216b7080963fca32",
+     "pt_antes": "6ef17ef124005ea4",
+     "pt_depois": "6ef17ef124005ea4",
+     "links": 0
+    },
+    {
+     "o": 1911,
+     "r": "A",
+     "nota": "'sozinho (com seu corpo)' e lei do escravo conferem",
+     "fonte_sha": "caf6f75c9bbfafb9",
+     "pt_antes": "01ebf9d2925e41cf",
+     "pt_depois": "01ebf9d2925e41cf",
+     "links": 6
+    },
+    {
+     "o": 1912,
+     "r": "A",
+     "nota": "hipóteses de Thes e de Lag sobre גפרית conferem",
+     "fonte_sha": "c460ab54ca70edc8",
+     "pt_antes": "0dfd02159f05b5a8",
+     "pt_depois": "0dfd02159f05b5a8",
+     "links": 1
+    },
+    {
+     "o": 1913,
+     "r": "A",
+     "nota": "formas aramaicas e siríacas, étimo bactriano e Gn 6:14 (Di) conferem",
+     "fonte_sha": "9af914f88445598a",
+     "pt_antes": "70410e53da7f8174",
+     "pt_depois": "70410e53da7f8174",
+     "links": 9
+    },
+    {
+     "o": 1914,
+     "r": "A",
+     "nota": "remissão a I. גור confere",
+     "fonte_sha": "4150db962aef097a",
+     "pt_antes": "34d5068f1736213d",
+     "pt_depois": "34d5068f1736213d",
+     "links": 1
+    },
+    {
+     "o": 1915,
+     "r": "A",
+     "nota": "remissão a גיר confere",
+     "fonte_sha": "05ddc4a3f4fb84c9",
+     "pt_antes": "df067744a5978c7c",
+     "pt_depois": "df067744a5978c7c",
+     "links": 1
+    },
+    {
+     "o": 1916,
+     "r": "A",
+     "nota": "Nu 26:38-40 citado justamente pela ausência do nome; confere",
+     "fonte_sha": "c77d8e1f888f85e9",
+     "pt_antes": "e20b51cd56ed733a",
+     "pt_depois": "e20b51cd56ed733a",
+     "links": 10
+    },
+    {
+     "o": 1917,
+     "r": "A",
+     "nota": "denominativos árabe e aramaico com 'aparentemente' conferem",
+     "fonte_sha": "c5d5b91cf7fd3174",
+     "pt_antes": "71a27d0302d3e2ef",
+     "pt_depois": "71a27d0302d3e2ef",
+     "links": 0
+    },
+    {
+     "o": 1918,
+     "r": "A",
+     "nota": "prurido, sarna; assírio garabu e três citações conferem",
+     "fonte_sha": "68cc9fa5f20b5dd1",
+     "pt_antes": "54a9db9cd705aa4d",
+     "pt_depois": "54a9db9cd705aa4d",
+     "links": 3
+    },
+    {
+     "o": 1919,
+     "r": "A",
+     "nota": "herói de Davi e colina a sudoeste de Jerusalém conferem",
+     "fonte_sha": "9bf0d80de3a0220f",
+     "pt_antes": "3abfd6068702c0bf",
+     "pt_depois": "3abfd6068702c0bf",
+     "links": 3
+    },
+    {
+     "o": 1920,
+     "r": "A",
+     "nota": "remissão a גרר confere",
+     "fonte_sha": "c705650a13128dff",
+     "pt_antes": "b03a98a5d5b1baac",
+     "pt_depois": "b03a98a5d5b1baac",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

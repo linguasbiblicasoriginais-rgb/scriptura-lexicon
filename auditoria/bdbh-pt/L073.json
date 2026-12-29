@@ -1,0 +1,610 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L073",
+   "quando": "2026-12-24T23:54:27+00:00",
+   "resultado": {
+    "C": 6,
+    "P": 1,
+    "A": 47
+   },
+   "artigos": [
+    {
+     "o": 2927,
+     "r": "C",
+     "nota": "sentidos 1a–f e 2a–b conferidos; Êx 37:7 emendado para 33:7",
+     "refs": [
+      {
+       "n": 55,
+       "alvo": "Exodus 33:7",
+       "tipo": "emenda",
+       "por": "Êx 33:7 traz מחוץ למחנה duas vezes, como indica (×2); 37:7 trata dos querubins"
+      }
+     ],
+     "fonte": [
+      "\"37:7\" (×2) por 33:7",
+      "\"cr. Pr 24:27\" por \"cf.\""
+     ],
+     "fonte_sha": "aaefe4818550126e",
+     "pt_antes": "762937c692be3ea8",
+     "pt_depois": "762937c692be3ea8",
+     "links": 107
+    },
+    {
+     "o": 2928,
+     "r": "P",
+     "nota": "Ez 46:9 não traz חיצונה nem o átrio exterior; destino não provado",
+     "impresso": "Conferir a citação \"Ez 46:9\" na lista de החצר החיצונה, antes de 46:20, 21.",
+     "fonte": [
+      "\"Ez 46:9\" não contém חיצון; 46:20 e 46:21 contêm",
+      "הַמְּלָאבָה por הַמְּלָאכָה (Ne 11:16)"
+     ],
+     "fonte_sha": "fd650b873151bad8",
+     "pt_antes": "2baa9d987baa5a07",
+     "pt_depois": "2baa9d987baa5a07",
+     "links": 28
+    },
+    {
+     "o": 2929,
+     "r": "A",
+     "nota": "cognatos árabe, siríaco e grego junto das glosas certas",
+     "fonte_sha": "45fadf387e66760d",
+     "pt_antes": "23ed7e7889c94682",
+     "pt_depois": "23ed7e7889c94682",
+     "links": 0
+    },
+    {
+     "o": 2930,
+     "r": "A",
+     "nota": "citação de Ki e remissão a Ez conferem",
+     "fonte_sha": "99b64b31db299004",
+     "pt_antes": "5e08676011a7780e",
+     "pt_depois": "5e08676011a7780e",
+     "links": 1
+    },
+    {
+     "o": 2931,
+     "r": "A",
+     "nota": "assírio, árabe e etíope nas glosas certas",
+     "fonte_sha": "c89a278399a69949",
+     "pt_antes": "b75357aee4b32783",
+     "pt_depois": "b75357aee4b32783",
+     "links": 0
+    },
+    {
+     "o": 2932,
+     "r": "A",
+     "nota": "Ketib/Qere de Sl 74:11 na ordem certa",
+     "fonte_sha": "7d5b180434fd2829",
+     "pt_antes": "d999e924e953ef9d",
+     "pt_depois": "d999e924e953ef9d",
+     "links": 1
+    },
+    {
+     "o": 2933,
+     "r": "A",
+     "nota": "flexões, três sentidos e emendas בְּחֵקִי e כְּלִמַּת conferem",
+     "fonte_sha": "9a3f351135d45e28",
+     "pt_antes": "92010d75b5e0087e",
+     "pt_depois": "92010d75b5e0087e",
+     "links": 48
+    },
+    {
+     "o": 2934,
+     "r": "A",
+     "nota": "Hucoque em 1Cr; leitura חֶלְקַת de Js 19:25 legítima",
+     "fonte_sha": "2dae4613de9b97a1",
+     "pt_antes": "0b14655f6bef6837",
+     "pt_depois": "0b14655f6bef6837",
+     "links": 4
+    },
+    {
+     "o": 2935,
+     "r": "A",
+     "nota": "Qal único de Is 29:22 e cognatos conferem",
+     "fonte_sha": "5b077d1cfc9a096b",
+     "pt_antes": "4bc729b51c903838",
+     "pt_depois": "4bc729b51c903838",
+     "links": 1
+    },
+    {
+     "o": 2936,
+     "r": "A",
+     "nota": "Et 8:15 e 1:6; dúvida (?) preservada",
+     "fonte_sha": "6b1da730e00cf2b1",
+     "pt_antes": "d103623daa199f1f",
+     "pt_depois": "d103623daa199f1f",
+     "links": 3
+    },
+    {
+     "o": 2937,
+     "r": "A",
+     "nota": "parêntese de Is 19:9 e remissão a חוּר conferem",
+     "fonte_sha": "d300cb3757ceb97d",
+     "pt_antes": "f0ada499852cfb1b",
+     "pt_depois": "f0ada499852cfb1b",
+     "links": 2
+    },
+    {
+     "o": 2938,
+     "r": "A",
+     "nota": "Gn 40:16 e remissão ao homônimo II conferem",
+     "fonte_sha": "beac6b0adf102ed3",
+     "pt_antes": "ae9b056ef4b29b1c",
+     "pt_depois": "ae9b056ef4b29b1c",
+     "links": 2
+    },
+    {
+     "o": 2939,
+     "r": "A",
+     "nota": "cinco homens chamados Hur, siglas E e P conferem",
+     "fonte_sha": "9444a8d502567f07",
+     "pt_antes": "849396b7d913e6f3",
+     "pt_depois": "849396b7d913e6f3",
+     "links": 17
+    },
+    {
+     "o": 2940,
+     "r": "A",
+     "nota": "remissão a III. חרר confere",
+     "fonte_sha": "7f2e09d3c9c0736d",
+     "pt_antes": "4b70593d8a98228a",
+     "pt_depois": "4b70593d8a98228a",
+     "links": 1
+    },
+    {
+     "o": 2941,
+     "r": "A",
+     "nota": "variante הִדָּי de 2Sm 23:30 legítima",
+     "fonte_sha": "98c542dd396ad59a",
+     "pt_antes": "0e71b1b59a045657",
+     "pt_depois": "0e71b1b59a045657",
+     "links": 2
+    },
+    {
+     "o": 2942,
+     "r": "A",
+     "nota": "gileadita de Gade, forma grega confere",
+     "fonte_sha": "08a1a0cc730a82f8",
+     "pt_antes": "4494f4cbee07e57a",
+     "pt_depois": "4494f4cbee07e57a",
+     "links": 1
+    },
+    {
+     "o": 2943,
+     "r": "A",
+     "nota": "lema com ה; Gn 38 traz חירה, os links servem",
+     "fonte": [
+      "lema הִירָה por חִירָה"
+     ],
+     "fonte_sha": "9cb5946d1307a5a0",
+     "pt_antes": "b4c31242ea2e6e81",
+     "pt_depois": "b4c31242ea2e6e81",
+     "links": 2
+    },
+    {
+     "o": 2944,
+     "r": "A",
+     "nota": "remissão tripla e página 27 b conferem",
+     "fonte_sha": "6850a9310af0377d",
+     "pt_antes": "a8e6fd3f2aad4b75",
+     "pt_depois": "a8e6fd3f2aad4b75",
+     "links": 3
+    },
+    {
+     "o": 2945,
+     "r": "A",
+     "nota": "glosas árabes de خَارَ e خَوْرٌ conferem",
+     "fonte_sha": "51c1342ad98599cd",
+     "pt_antes": "e5ce70e4ea5c4f13",
+     "pt_depois": "e5ce70e4ea5c4f13",
+     "links": 0
+    },
+    {
+     "o": 2946,
+     "r": "A",
+     "nota": "topônimo de Nm 33:32 e página 151 conferem",
+     "fonte_sha": "a447ab32f9f2d03f",
+     "pt_antes": "a9f54cdfe26aee42",
+     "pt_depois": "a9f54cdfe26aee42",
+     "links": 1
+    },
+    {
+     "o": 2947,
+     "r": "A",
+     "nota": "remissões a II e III חרר conferem",
+     "fonte_sha": "88099d7a3dc5863f",
+     "pt_antes": "db4a80366d5ecd01",
+     "pt_depois": "db4a80366d5ecd01",
+     "links": 2
+    },
+    {
+     "o": 2948,
+     "r": "C",
+     "nota": "conjecturas etimológicas conferem; resíduo inglês \"with map\" traduzido",
+     "edicoes": [
+      {
+       "de": "(with map)",
+       "para": "(com mapa)",
+       "por": "inglês residual em observação descritiva"
+      }
+     ],
+     "fonte": [
+      "\"Syriac desert\" por \"Syrian desert\"; a tradução traz \"deserto sírio\""
+     ],
+     "fonte_sha": "03e071ea1b696ddc",
+     "pt_antes": "43390463a0a0aa4b",
+     "pt_depois": "5cb8f2e01ab9248d",
+     "links": 3
+    },
+    {
+     "o": 2949,
+     "r": "A",
+     "nota": "Qal e Hifil conferem; ψψ vertido por \"nos salmos\"",
+     "fonte_sha": "d6d87c317031f381",
+     "pt_antes": "c1c3e5a6f220fe5f",
+     "pt_depois": "c1c3e5a6f220fe5f",
+     "links": 37
+    },
+    {
+     "o": 2950,
+     "r": "A",
+     "nota": "advérbio de Sl 90:10 confere",
+     "fonte_sha": "07e7528ccd76ea68",
+     "pt_antes": "d0fa80a629c84741",
+     "pt_depois": "d0fa80a629c84741",
+     "links": 1
+    },
+    {
+     "o": 2951,
+     "r": "A",
+     "nota": "cognatos e Ec 2:25 conferem",
+     "fonte_sha": "3562db5b2e73441d",
+     "pt_antes": "3a1148f20ab8899b",
+     "pt_depois": "3a1148f20ab8899b",
+     "links": 1
+    },
+    {
+     "o": 2952,
+     "r": "A",
+     "nota": "aspas de 'filho' e equivalência com lugar conservadas",
+     "fonte_sha": "2e558e19ba642eca",
+     "pt_antes": "24afd2c26b1e4fec",
+     "pt_depois": "24afd2c26b1e4fec",
+     "links": 1
+    },
+    {
+     "o": 2953,
+     "r": "A",
+     "nota": "pares paralelos de Samuel e Crônicas conferem",
+     "fonte": [
+      "há \"1.\" sem \"2.\" correspondente"
+     ],
+     "fonte_sha": "f20e979cb8b51de8",
+     "pt_antes": "bfc9523267267955",
+     "pt_depois": "bfc9523267267955",
+     "links": 5
+    },
+    {
+     "o": 2954,
+     "r": "C",
+     "nota": "quatro links de 1Sm 17 pertencem a 2Sm 17",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "II Samuel 17:6",
+       "tipo": "emenda",
+       "por": "חושי ocorre em 2Sm 17:6; 1Sm 17 é o relato de Golias"
+      },
+      {
+       "n": 11,
+       "alvo": "II Samuel 17:7",
+       "tipo": "emenda",
+       "por": "חושי ocorre em 2Sm 17:7; 1Sm 17 é o relato de Golias"
+      },
+      {
+       "n": 12,
+       "alvo": "II Samuel 17:8",
+       "tipo": "emenda",
+       "por": "חושי ocorre em 2Sm 17:8; 1Sm 17 é o relato de Golias"
+      },
+      {
+       "n": 13,
+       "alvo": "II Samuel 17:15",
+       "tipo": "emenda",
+       "por": "חושי ocorre em 2Sm 17:15; 1Sm 17 é o relato de Golias"
+      }
+     ],
+     "fonte": [
+      "\"1 S 17:6, 7, 8, 15\" por 2 S 17"
+     ],
+     "fonte_sha": "36c9557a9a7a9123",
+     "pt_antes": "fb68639251ff073a",
+     "pt_depois": "fb68639251ff073a",
+     "links": 14
+    },
+    {
+     "o": 2955,
+     "r": "A",
+     "nota": "duas grafias em 1Cr 8:8 e 8:11 conferem",
+     "fonte_sha": "7b1130baa81ad3e6",
+     "pt_antes": "0322ce9daef04ca6",
+     "pt_depois": "0322ce9daef04ca6",
+     "links": 2
+    },
+    {
+     "o": 2956,
+     "r": "A",
+     "nota": "variante שׁוּחָם de Nm 26:42 legítima",
+     "fonte": [
+      "שׁוּחָתִי por שׁוּחָמִי (Nm 26:42-43)"
+     ],
+     "fonte_sha": "6082160468c01cb0",
+     "pt_antes": "643bcb3ad8c5ce08",
+     "pt_depois": "643bcb3ad8c5ce08",
+     "links": 6
+    },
+    {
+     "o": 2957,
+     "r": "A",
+     "nota": "grafias defectiva e plena distribuídas corretamente",
+     "fonte_sha": "22f1fe7febb2da83",
+     "pt_antes": "8a62e93cb33db02e",
+     "pt_depois": "8a62e93cb33db02e",
+     "links": 4
+    },
+    {
+     "o": 2958,
+     "r": "A",
+     "nota": "remissão a חתם confere",
+     "fonte_sha": "b5ea647f2e05b106",
+     "pt_antes": "befe16ee09eeef43",
+     "pt_depois": "befe16ee09eeef43",
+     "links": 1
+    },
+    {
+     "o": 2959,
+     "r": "A",
+     "nota": "remissão a חֲזָהאֵל confere",
+     "fonte_sha": "0fefbba04b61f58d",
+     "pt_antes": "afab781e50c86c50",
+     "pt_depois": "afab781e50c86c50",
+     "links": 2
+    },
+    {
+     "o": 2960,
+     "r": "A",
+     "nota": "flexões, sentidos 1–3 e nota de Jó 8:17 conferem",
+     "fonte": [
+      "תֶּחֱזֶ֫ינָת por תֶּחֱזֶ֫ינָה (Is 33:17)",
+      "וְנֶחֱזֶת por וְנֶחֱזֶה (Ct 7:1)"
+     ],
+     "fonte_sha": "e4a93983e47101af",
+     "pt_antes": "5d2fe97dd7e3173b",
+     "pt_depois": "5d2fe97dd7e3173b",
+     "links": 90
+    },
+    {
+     "o": 2961,
+     "r": "A",
+     "nota": "remissão ao verbete seguinte confere",
+     "fonte_sha": "8b7f5f0c5aa54ffc",
+     "pt_antes": "d285f73830eccf95",
+     "pt_depois": "d285f73830eccf95",
+     "links": 1
+    },
+    {
+     "o": 2962,
+     "r": "A",
+     "nota": "videntes nomeados e nota sobre Is 28:15 conferem",
+     "fonte_sha": "02630151ad177cac",
+     "pt_antes": "956bf7f9966899fd",
+     "pt_depois": "956bf7f9966899fd",
+     "links": 28
+    },
+    {
+     "o": 2963,
+     "r": "A",
+     "nota": "quatro sentidos, paralelos e supressão de Co conferem",
+     "fonte_sha": "a0f9cdeb746a5a1c",
+     "pt_antes": "4ef64b2ced1c9657",
+     "pt_depois": "4ef64b2ced1c9657",
+     "links": 39
+    },
+    {
+     "o": 2964,
+     "r": "A",
+     "nota": "construto de 2Cr 9:29 e remissão conferem",
+     "fonte_sha": "76790508fdc7ba80",
+     "pt_antes": "26aab108779b1e82",
+     "pt_depois": "26aab108779b1e82",
+     "links": 2
+    },
+    {
+     "o": 2965,
+     "r": "A",
+     "nota": "sinal < antes de אֲחֵרוֹת vertido com a preferência correta",
+     "fonte": [
+      "קֶרֶן הָזוּת por קֶרֶן חָזוּת (Dn 8:5)",
+      "marca <span dir=\"rtl\"> solta antes de אֲחֵרוֹת"
+     ],
+     "fonte_sha": "9c23c4d29a35ec73",
+     "pt_antes": "cae8f9dbb92e1081",
+     "pt_depois": "cae8f9dbb92e1081",
+     "links": 13
+    },
+    {
+     "o": 2966,
+     "r": "A",
+     "nota": "formas e três sentidos conferem; Zc 13:4 comparado",
+     "fonte": [
+      "בְּהִנָּֽכְאֹתוֹ por בְּהִנָּֽבְאֹתוֹ (Zc 13:4)"
+     ],
+     "fonte_sha": "f061e745264d69e2",
+     "pt_antes": "d5e9df2499b3ae70",
+     "pt_depois": "d5e9df2499b3ae70",
+     "links": 20
+    },
+    {
+     "o": 2967,
+     "r": "A",
+     "nota": "\"propõe\" legítimo; 1Rs 11:23 é comparação com a Septuaginta",
+     "fonte": [
+      "\"king of Aramaic\" por \"king of Aram\"; a tradução traz \"rei de Arã\""
+     ],
+     "fonte_sha": "990a88b32f8fc5b1",
+     "pt_antes": "4825bbb1e8b8d8fe",
+     "pt_depois": "4825bbb1e8b8d8fe",
+     "links": 2
+    },
+    {
+     "o": 2968,
+     "r": "A",
+     "nota": "formas plena e contraída; variante חזאל legítima",
+     "fonte": [
+      "\"king of Aramaic\" por \"king of Aram\"; a tradução traz \"rei de Arã\""
+     ],
+     "fonte_sha": "ca4dfb81a61f92cb",
+     "pt_antes": "4752dcc76f988f53",
+     "pt_depois": "4752dcc76f988f53",
+     "links": 21
+    },
+    {
+     "o": 2969,
+     "r": "A",
+     "nota": "levita gersonita de 1Cr 23:9 confere",
+     "fonte_sha": "409ae6a0ecaecbf2",
+     "pt_antes": "ebedf9c05eb3ea16",
+     "pt_depois": "ebedf9c05eb3ea16",
+     "links": 1
+    },
+    {
+     "o": 2970,
+     "r": "A",
+     "nota": "glosa no perfeito e Ne 11:5 conferem",
+     "fonte_sha": "05a9b2b9427f2588",
+     "pt_antes": "366e9d5830ca2e45",
+     "pt_depois": "366e9d5830ca2e45",
+     "links": 1
+    },
+    {
+     "o": 2971,
+     "r": "C",
+     "nota": "cinco homônimos conferem; versículo de 1Cr 12 ajustado",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Chronicles 12:5",
+       "tipo": "versificacao",
+       "por": "UXLC traz וְיַחֲזִיאֵל em 12:5; numeração com um versículo a mais"
+      }
+     ],
+     "fonte_sha": "84ea26cd6073d2cb",
+     "pt_antes": "a221051cd47c6773",
+     "pt_depois": "a221051cd47c6773",
+     "links": 6
+    },
+    {
+     "o": 2972,
+     "r": "C",
+     "nota": "Ez da fonte é Esdras 10:15, que traz וְיַחְזְיָה",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Ezra 10:15",
+       "tipo": "emenda",
+       "por": "Ed 10:15 traz וְיַחְזְיָה בֶן־תִּקְוָה; Ez 10:15 trata dos querubins"
+      }
+     ],
+     "fonte": [
+      "\"Ez 10:15\" por \"Ezr 10:15\""
+     ],
+     "fonte_sha": "41c1bd1213a8e710",
+     "pt_antes": "c7e7115a3ab25f6f",
+     "pt_depois": "c7e7115a3ab25f6f",
+     "links": 1
+    },
+    {
+     "o": 2973,
+     "r": "A",
+     "nota": "Nm 24, Ez 13:7 e Gn 15:1 com siglas JE e R",
+     "fonte_sha": "23dba4e6c94a1b42",
+     "pt_antes": "aeba23c4d6982272",
+     "pt_depois": "aeba23c4d6982272",
+     "links": 8
+    },
+    {
+     "o": 2974,
+     "r": "A",
+     "nota": "duplas ocorrências em 1Rs 7:4-5 conferem",
+     "fonte_sha": "f6015d1d1de66540",
+     "pt_antes": "f485d530f03dd34b",
+     "pt_depois": "f485d530f03dd34b",
+     "links": 2
+    },
+    {
+     "o": 2975,
+     "r": "A",
+     "nota": "duas grafias e crítica de RS à lista conferem",
+     "fonte_sha": "aa71ad16bf959b0e",
+     "pt_antes": "bd0efd9b26086a62",
+     "pt_depois": "bd0efd9b26086a62",
+     "links": 2
+    },
+    {
+     "o": 2976,
+     "r": "A",
+     "nota": "cognatos árabes e sabeu conferem",
+     "fonte_sha": "c65a643cdf21d38c",
+     "pt_antes": "5a7b4af462d7531d",
+     "pt_depois": "5a7b4af462d7531d",
+     "links": 0
+    },
+    {
+     "o": 2977,
+     "r": "A",
+     "nota": "sacrifícios, porção de Arão e contagens conferem",
+     "fonte_sha": "e0a506eb380b1962",
+     "pt_antes": "e26d662b6831ef8d",
+     "pt_depois": "e26d662b6831ef8d",
+     "links": 18
+    },
+    {
+     "o": 2978,
+     "r": "A",
+     "nota": "cognato assírio e remissão a Buz em Gn 22:21 legítimos",
+     "fonte_sha": "45a424f6558f842e",
+     "pt_antes": "94edd897bad198ce",
+     "pt_depois": "94edd897bad198ce",
+     "links": 3
+    },
+    {
+     "o": 2979,
+     "r": "A",
+     "nota": "duas raízes árabes e glosas conferem",
+     "fonte_sha": "519e464bcb62c254",
+     "pt_antes": "caff784f96970be5",
+     "pt_depois": "caff784f96970be5",
+     "links": 0
+    },
+    {
+     "o": 2980,
+     "r": "C",
+     "nota": "colchetes do lema, omitidos na tradução, restituídos",
+     "edicoes": [
+      {
+       "de": "† חֲזִיז",
+       "para": "† [חֲזִיז]",
+       "por": "colchetes do lema (forma não atestada) omitidos"
+      }
+     ],
+     "fonte_sha": "546a283a750e5970",
+     "pt_antes": "cd0c2ee430967e55",
+     "pt_depois": "66e8ecf9693f13de",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

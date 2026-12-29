@@ -1,0 +1,709 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L035",
+   "quando": "2026-12-24T18:58:23+00:00",
+   "resultado": {
+    "C": 7,
+    "A": 56,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 1514,
+     "r": "C",
+     "nota": "paralelo de 1Rs 10.10 corrigido para 2Cr 9.9",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "II Chronicles 9:9",
+       "tipo": "emenda",
+       "por": "1Rs 10.2, 10, 25 = 2Cr 9.1, 9, 24; 9.9 traz os bálsamos da rainha, 9.19 fala de leões; o artigo repete 1Rs 10.10 = 2Cr 9.9"
+      }
+     ],
+     "fonte": [
+      "2 Ch 9:19 por 9:9"
+     ],
+     "fonte_sha": "b680466b3083d608",
+     "pt_antes": "26f499684a8d28e7",
+     "pt_depois": "26f499684a8d28e7",
+     "links": 34
+    },
+    {
+     "o": 1515,
+     "r": "A",
+     "nota": "citações de Basemate e Maalate conferem; Gn 28.9 legítimo",
+     "fonte_sha": "ce5af4eff6b055fb",
+     "pt_antes": "870d7e6c2c6ad62b",
+     "pt_depois": "870d7e6c2c6ad62b",
+     "links": 9
+    },
+    {
+     "o": 1516,
+     "r": "A",
+     "nota": "nome e filiação a Issacar conferem",
+     "fonte_sha": "7629dadb9e6bae83",
+     "pt_antes": "f07e27ffd087103a",
+     "pt_depois": "f07e27ffd087103a",
+     "links": 1
+    },
+    {
+     "o": 1517,
+     "r": "A",
+     "nota": "dois homônimos e três links conferem",
+     "fonte_sha": "5890c4946c69f438",
+     "pt_antes": "c527b79a0c25bd04",
+     "pt_depois": "c527b79a0c25bd04",
+     "links": 3
+    },
+    {
+     "o": 1518,
+     "r": "A",
+     "nota": "formas, 30 links, três sentidos do Piel e Hitpael conferem",
+     "fonte_sha": "f1d2c07bdbaf3576",
+     "pt_antes": "309a1d9292044fd5",
+     "pt_depois": "309a1d9292044fd5",
+     "links": 30
+    },
+    {
+     "o": 1519,
+     "r": "C",
+     "nota": "dois links herdaram 1 Crônicas; são de 2 Samuel 19",
+     "refs": [
+      {
+       "n": 132,
+       "alvo": "II Samuel 19:13",
+       "tipo": "contexto",
+       "por": "2Sm 19.13 traz עצמי ובשרי אתם; 1Cr 19.13 não"
+      },
+      {
+       "n": 133,
+       "alvo": "II Samuel 19:14",
+       "tipo": "contexto",
+       "por": "2Sm 19.14 traz עצמי ובשרי אתה; 1Cr 19.14 não"
+      }
+     ],
+     "fonte": [
+      "'בכשׂרכם' em Lv 19.28, erro tipográfico por בבשׂרכם"
+     ],
+     "fonte_sha": "f6be3d6ecd6d984f",
+     "pt_antes": "cd94ba040e116725",
+     "pt_depois": "cd94ba040e116725",
+     "links": 183
+    },
+    {
+     "o": 1520,
+     "r": "A",
+     "nota": "três sentidos e nove links conferem",
+     "fonte_sha": "e218563505005962",
+     "pt_antes": "22501efa1ab39266",
+     "pt_depois": "22501efa1ab39266",
+     "links": 9
+    },
+    {
+     "o": 1521,
+     "r": "A",
+     "nota": "variantes gregas e localização conferem",
+     "fonte_sha": "df3fa6ae1370504f",
+     "pt_antes": "0fc3a20d3cf61833",
+     "pt_depois": "0fc3a20d3cf61833",
+     "links": 4
+    },
+    {
+     "o": 1522,
+     "r": "A",
+     "nota": "51 links, troncos e distinção ferver/cozinhar conferem; Nas. = nasoreu",
+     "fonte_sha": "a87a147d78248761",
+     "pt_antes": "8e33dc35ce2a16d0",
+     "pt_depois": "8e33dc35ce2a16d0",
+     "links": 51
+    },
+    {
+     "o": 1523,
+     "r": "A",
+     "nota": "forma feminina e atribuição a P conferem",
+     "fonte_sha": "bc30b456252fcc0c",
+     "pt_antes": "04cec1a9b01b7b15",
+     "pt_depois": "04cec1a9b01b7b15",
+     "links": 2
+    },
+    {
+     "o": 1524,
+     "r": "A",
+     "nota": "glosa e remissão ao versículo 24 conferem",
+     "fonte_sha": "46036257ac88d7cb",
+     "pt_antes": "90f12d569bb02b62",
+     "pt_depois": "90f12d569bb02b62",
+     "links": 2
+    },
+    {
+     "o": 1525,
+     "r": "A",
+     "nota": "etimologia interrogada e Esdras 4.7 conferem",
+     "fonte_sha": "181f3ece94a2a503",
+     "pt_antes": "2ca1052ed9d6501e",
+     "pt_depois": "2ca1052ed9d6501e",
+     "links": 2
+    },
+    {
+     "o": 1526,
+     "r": "A",
+     "nota": "dúvida etimológica e duas formas árabes conferem",
+     "fonte_sha": "646091bc30e23ee0",
+     "pt_antes": "c124c1df3e61dffd",
+     "pt_depois": "c124c1df3e61dffd",
+     "links": 0
+    },
+    {
+     "o": 1527,
+     "r": "C",
+     "nota": "'v a' é Dt 32.14a; 'type' é símbolo",
+     "edicoes": [
+      {
+       "de": "‹30› quanto à letra a;",
+       "para": "‹30› no versículo 14a;",
+       "por": "'v a' = primeira metade do versículo; Dt 32.14a traz בקר e צאן"
+      },
+      {
+       "de": "posteriormente, um tipo de fertilidade",
+       "para": "posteriormente, símbolo de fertilidade",
+       "por": "'type' = figura, símbolo; 'um tipo de' muda o sentido"
+      }
+     ],
+     "fonte": [
+      "'v a' por v. a (Dt 32.14a)",
+      "parêntese excedente após Na 1:4"
+     ],
+     "fonte_sha": "40395d8a8dc2444d",
+     "pt_antes": "7946e8c39aea13f8",
+     "pt_depois": "15fa54886fb1a927",
+     "links": 33
+    },
+    {
+     "o": 1528,
+     "r": "A",
+     "nota": "localização e Js 15.62 conferem",
+     "fonte_sha": "78268cd674fafa34",
+     "pt_antes": "587dc958bc756af9",
+     "pt_depois": "587dc958bc756af9",
+     "links": 1
+    },
+    {
+     "o": 1529,
+     "r": "A",
+     "nota": "remissão a בושׁ confere",
+     "fonte_sha": "ab6ef6b86aa93e64",
+     "pt_antes": "732d009854e636a9",
+     "pt_depois": "732d009854e636a9",
+     "links": 1
+    },
+    {
+     "o": 1530,
+     "r": "C",
+     "nota": "Po. de raiz forte é Poel, não Polel",
+     "edicoes": [
+      {
+       "de": "<b>Polel</b>",
+       "para": "<b>Poel</b>",
+       "por": "raiz de três consoantes בשׁס sem duplicação da última: Poel"
+      }
+     ],
+     "resumo": "בשׁס: verbo: Poel, provavelmente pisotear.",
+     "fonte_sha": "ffa7a77e08212936",
+     "pt_antes": "30742687dba62752",
+     "pt_depois": "a934fc147bcab42d",
+     "links": 1
+    },
+    {
+     "o": 1531,
+     "r": "A",
+     "nota": "remissão a בושׁ confere",
+     "fonte_sha": "79ed1bab18903b9b",
+     "pt_antes": "9e4a45dbda0b5d38",
+     "pt_depois": "9e4a45dbda0b5d38",
+     "links": 1
+    },
+    {
+     "o": 1532,
+     "r": "A",
+     "nota": "glosa filha e remissão a בן conferem",
+     "fonte_sha": "895bcea535735294",
+     "pt_antes": "f1353fa1a2887797",
+     "pt_depois": "f1353fa1a2887797",
+     "links": 1
+    },
+    {
+     "o": 1533,
+     "r": "C",
+     "nota": "nome da medida em português é bato",
+     "edicoes": [
+      {
+       "de": "<i>bate</i>",
+       "para": "<i>bato</i>",
+       "por": "forma portuguesa da medida é 'bato'"
+      }
+     ],
+     "resumo": "בַּת³: bato (medida); remissão e variantes.",
+     "fonte_sha": "3baff71e61220db1",
+     "pt_antes": "c29ddbca41cb9ad3",
+     "pt_depois": "80d76550f526a894",
+     "links": 1
+    },
+    {
+     "o": 1534,
+     "r": "A",
+     "nota": "Arã-Naaraim e Padã-Arã corretos; nove links conferem",
+     "fonte": [
+      "'Aramaic-Naharaim' e 'Paddan-Aramaic' são expansões erradas de Aram-Naharaim e Paddan-Aram"
+     ],
+     "fonte_sha": "7e2108ff812d46e4",
+     "pt_antes": "7c84f064ef82adb3",
+     "pt_depois": "7c84f064ef82adb3",
+     "links": 9
+    },
+    {
+     "o": 1535,
+     "r": "A",
+     "nota": "variantes בתול, כסיל e ביתאל nos paralelos são legítimas",
+     "fonte_sha": "5ff9b2c74e003fa2",
+     "pt_antes": "1caec0c7836c25f6",
+     "pt_depois": "1caec0c7836c25f6",
+     "links": 4
+    },
+    {
+     "o": 1536,
+     "r": "A",
+     "nota": "remissão ao segundo בתואל confere",
+     "fonte_sha": "151420cf0ca39f83",
+     "pt_antes": "9c8f980f8bc46fa8",
+     "pt_depois": "9c8f980f8bc46fa8",
+     "links": 1
+    },
+    {
+     "o": 1537,
+     "r": "A",
+     "nota": "dupla remissão e página 124 conferem",
+     "fonte_sha": "e2ab011cc669a0c2",
+     "pt_antes": "b6e1d14acad6d205",
+     "pt_depois": "b6e1d14acad6d205",
+     "links": 2
+    },
+    {
+     "o": 1538,
+     "r": "A",
+     "nota": "remissão a בית confere",
+     "fonte_sha": "7b6225ddbcb1d294",
+     "pt_antes": "2393ce4106b599f4",
+     "pt_depois": "2393ce4106b599f4",
+     "links": 1
+    },
+    {
+     "o": 1539,
+     "r": "A",
+     "nota": "glosa árabe confere",
+     "fonte_sha": "74179e5503d4b8b6",
+     "pt_antes": "94c6f2a9da8b2fd2",
+     "pt_depois": "94c6f2a9da8b2fd2",
+     "links": 0
+    },
+    {
+     "o": 1540,
+     "r": "A",
+     "nota": "57 links, expressões com בת e formas conferem",
+     "fonte": [
+      "'NH בְּתוּלָא, ܒܬܽܘܠܴܐ' traz formas aramaica e siríaca sem nomear as línguas"
+     ],
+     "fonte_sha": "d4fa2a6127ed1ba9",
+     "pt_antes": "35e5691a80b31275",
+     "pt_depois": "35e5691a80b31275",
+     "links": 57
+    },
+    {
+     "o": 1541,
+     "r": "A",
+     "nota": "formas construtas e sufixadas correspondem aos versículos listados",
+     "fonte_sha": "3b535d06d268816d",
+     "pt_antes": "3318c0f9d622a5dc",
+     "pt_depois": "3318c0f9d622a5dc",
+     "links": 10
+    },
+    {
+     "o": 1542,
+     "r": "A",
+     "nota": "assírio, árabe e Ez 16.40 conferem",
+     "fonte_sha": "bb31b74b32617753",
+     "pt_antes": "9aea0a1c0bac7f1e",
+     "pt_depois": "9aea0a1c0bac7f1e",
+     "links": 1
+    },
+    {
+     "o": 1543,
+     "r": "A",
+     "nota": "Qal e Piel em Gn 15.10 conferem",
+     "fonte_sha": "24e5bf7a08a641bd",
+     "pt_antes": "8ffce6f2d77b3471",
+     "pt_depois": "8ffce6f2d77b3471",
+     "links": 2
+    },
+    {
+     "o": 1544,
+     "r": "A",
+     "nota": "interpretações de Ct 2.17 e siglas conferem",
+     "fonte_sha": "1c80e3ff55a0b61c",
+     "pt_antes": "285877b58fece6ff",
+     "pt_depois": "285877b58fece6ff",
+     "links": 5
+    },
+    {
+     "o": 1545,
+     "r": "A",
+     "nota": "provavelmente e 2Sm 2.29 conferem",
+     "fonte_sha": "4e0672f2a12ec52c",
+     "pt_antes": "223dfcc65a0fa23e",
+     "pt_depois": "223dfcc65a0fa23e",
+     "links": 1
+    },
+    {
+     "o": 1546,
+     "r": "A",
+     "nota": "interrogação e três verbos latinos traduzidos conferem",
+     "fonte_sha": "334fc1f8c0ff57c8",
+     "pt_antes": "4268fdaf2bc47cf4",
+     "pt_depois": "4268fdaf2bc47cf4",
+     "links": 0
+    },
+    {
+     "o": 1547,
+     "r": "C",
+     "nota": "bate corrigido para bato; medidas e autores conferem",
+     "edicoes": [
+      {
+       "de": "<b>bate (</b>",
+       "para": "<b>bato (</b>",
+       "por": "forma portuguesa da medida é 'bato'"
+      },
+      {
+       "de": "<i>um bate justo</i>",
+       "para": "<i>um bato justo</i>",
+       "por": "idem"
+      },
+      {
+       "de": "A capacidade efetiva do bate",
+       "para": "A capacidade efetiva do bato",
+       "por": "idem"
+      }
+     ],
+     "resumo": "בַּת⁴: substantivo masculino (também feminino): bato, medida de líquidos.",
+     "fonte_sha": "e358b3047a00464c",
+     "pt_antes": "317264fe97124e23",
+     "pt_depois": "2f414e2894bd3b4a",
+     "links": 16
+    },
+    {
+     "o": 1548,
+     "r": "A",
+     "nota": "glosa e Is 7.19 conferem",
+     "fonte_sha": "af7c0ead31c6f33e",
+     "pt_antes": "06b875379b4be014",
+     "pt_depois": "06b875379b4be014",
+     "links": 1
+    },
+    {
+     "o": 1549,
+     "r": "A",
+     "nota": "razões da vocalização e alternativa de Che conferem",
+     "fonte_sha": "b91a373f1926028c",
+     "pt_antes": "de56e1b883ea2558",
+     "pt_depois": "de56e1b883ea2558",
+     "links": 1
+    },
+    {
+     "o": 1550,
+     "r": "A",
+     "nota": "valores 3 e 3000 e ausência no AT conferem",
+     "fonte_sha": "fe2d38933852a2a8",
+     "pt_antes": "1e3e4c34a007b2ac",
+     "pt_depois": "1e3e4c34a007b2ac",
+     "links": 0
+    },
+    {
+     "o": 1551,
+     "r": "A",
+     "nota": "remissão a נאה confere",
+     "fonte_sha": "490ef2fff0b6cba0",
+     "pt_antes": "ec96a73c99891d3f",
+     "pt_depois": "ec96a73c99891d3f",
+     "links": 1
+    },
+    {
+     "o": 1552,
+     "r": "C",
+     "nota": "'Ethiopic' é má expansão de Ethp.; forma siríaca suspeita",
+     "edicoes": [
+      {
+       "de": "frequentemente etiópico אֶתְגָּאֵי",
+       "para": "frequentemente Etpaal אֶתְגָּאֵי",
+       "por": "a forma é aramaica, com prefixo את־ e dagesh; 'Ethp.' foi expandido como 'Ethiopic'"
+      }
+     ],
+     "fonte": [
+      "'often Ethiopic אֶתְגָּאֵי' por Ethp.",
+      "ܐܶܬܓܰܠܻܝ tem lâmade onde se espera álafe"
+     ],
+     "impresso": "Forma siríaca após אֶתְגָּאֵי: ܐܶܬܓܰܠܻܝ (com lâmade) ou com álafe?",
+     "fonte_sha": "07b38a8565cd05ec",
+     "pt_antes": "e3dffe96459d398a",
+     "pt_depois": "f8901b2665dbb164",
+     "links": 13
+    },
+    {
+     "o": 1553,
+     "r": "A",
+     "nota": "erro de copista e paralelo de Jeremias conferem",
+     "fonte_sha": "5b882f54635921a5",
+     "pt_antes": "e45c65752d3dda71",
+     "pt_depois": "e45c65752d3dda71",
+     "links": 2
+    },
+    {
+     "o": 1554,
+     "r": "A",
+     "nota": "Qerê e Ketiv de Sl 123.4 conferem",
+     "fonte_sha": "abea2940a17bfddc",
+     "pt_antes": "ae990c85615a1621",
+     "pt_depois": "ae990c85615a1621",
+     "links": 9
+    },
+    {
+     "o": 1555,
+     "r": "A",
+     "nota": "glosa e Pv 8.13 conferem",
+     "fonte_sha": "ec53b06a069db2b2",
+     "pt_antes": "bcec32d89aa92ffa",
+     "pt_depois": "bcec32d89aa92ffa",
+     "links": 1
+    },
+    {
+     "o": 1556,
+     "r": "A",
+     "nota": "três sentidos e 22 links conferem",
+     "fonte_sha": "cf3421c4263b0163",
+     "pt_antes": "c9a27461ce5a0a0e",
+     "pt_depois": "c9a27461ce5a0a0e",
+     "links": 22
+    },
+    {
+     "o": 1557,
+     "r": "A",
+     "nota": "51 links, siglas em Ez 7.24 e opinião de Ew conferem",
+     "fonte_sha": "40ccb65a1caa285a",
+     "pt_antes": "a9dda77000ed9aef",
+     "pt_depois": "a9dda77000ed9aef",
+     "links": 51
+    },
+    {
+     "o": 1558,
+     "r": "A",
+     "nota": "glosas e substituição proposta em Sl 74.20 conferem",
+     "fonte_sha": "4d65532c1e58379e",
+     "pt_antes": "6bd8bb6a639b84db",
+     "pt_depois": "6bd8bb6a639b84db",
+     "links": 10
+    },
+    {
+     "o": 1559,
+     "r": "A",
+     "nota": "etimologia e Nm 13.15 conferem",
+     "fonte_sha": "366fb096c28df647",
+     "pt_antes": "b2a2e19b0ee18378",
+     "pt_depois": "b2a2e19b0ee18378",
+     "links": 1
+    },
+    {
+     "o": 1560,
+     "r": "A",
+     "nota": "Ketiv, Qerê e juízo de preferência conferem",
+     "fonte_sha": "2b9c0e034312b86d",
+     "pt_antes": "c06011e59ba98566",
+     "pt_depois": "c06011e59ba98566",
+     "links": 2
+    },
+    {
+     "o": 1561,
+     "r": "A",
+     "nota": "remissões ao precedente e a גאה conferem",
+     "fonte_sha": "affb5c8f588c3e88",
+     "pt_antes": "2bad7ec9d2a3383b",
+     "pt_depois": "2bad7ec9d2a3383b",
+     "links": 0
+    },
+    {
+     "o": 1562,
+     "r": "A",
+     "nota": "contração, exclamação e leitura alternativa conferem",
+     "fonte_sha": "14e040d2138bc734",
+     "pt_antes": "0f050bf44c0798ab",
+     "pt_depois": "0f050bf44c0798ab",
+     "links": 4
+    },
+    {
+     "o": 1563,
+     "r": "A",
+     "nota": "remissão a גיא confere",
+     "fonte_sha": "b93fc902657d7853",
+     "pt_antes": "6f4b2ec4a42523a1",
+     "pt_depois": "6f4b2ec4a42523a1",
+     "links": 1
+    },
+    {
+     "o": 1564,
+     "r": "P",
+     "nota": "Lv 25.23 não trata de resgate; 25.33 ou 25.25 possíveis",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Isaiah 59:20",
+       "tipo": "emenda",
+       "por": "única ocorrência de גואל em Isaías 59, com a grafia plena citada"
+      }
+     ],
+     "fonte": [
+      "Lv 25:23 em 'redeeming a field': versículo sem גאל",
+      "'Is 59' sem versículo",
+      "'Is 3' e 'Is 1' por partes de Isaías (Is², Is¹)",
+      "'Lv' solto antes de 'Impf. יִגָּאֵל'"
+     ],
+     "impresso": "Sentido 1.c, resgate de campo: versículo após Lv 25.26 (23, 25 ou 33?).",
+     "fonte_sha": "19c2d008dd9bdfe2",
+     "pt_antes": "c7fe549e6a073c74",
+     "pt_depois": "c7fe549e6a073c74",
+     "links": 105
+    },
+    {
+     "o": 1565,
+     "r": "A",
+     "nota": "sinal < preservado; duas análises gramaticais conferem",
+     "fonte_sha": "51f560af5b46e7e4",
+     "pt_antes": "93aa1f25ed391229",
+     "pt_depois": "93aa1f25ed391229",
+     "links": 2
+    },
+    {
+     "o": 1566,
+     "r": "A",
+     "nota": "quatro sentidos e variante גלותך conferem",
+     "fonte_sha": "24a320bbcc1dbe1f",
+     "pt_antes": "c0d8c8e0b5e1987f",
+     "pt_depois": "c0d8c8e0b5e1987f",
+     "links": 18
+    },
+    {
+     "o": 1567,
+     "r": "A",
+     "nota": "três pessoas e citações conferem",
+     "fonte_sha": "231c0dc16741b799",
+     "pt_antes": "57806acfaa83cb2d",
+     "pt_depois": "57806acfaa83cb2d",
+     "links": 3
+    },
+    {
+     "o": 1568,
+     "r": "A",
+     "nota": "cinco troncos conferem; Ne 7.64 correto pela tabela",
+     "fonte_sha": "e37255a1bbc5550b",
+     "pt_antes": "8abcd20b78d6205e",
+     "pt_depois": "8abcd20b78d6205e",
+     "links": 15
+    },
+    {
+     "o": 1569,
+     "r": "A",
+     "nota": "gênero entre colchetes e Ne 13.29 conferem",
+     "fonte_sha": "7098773239f40b9d",
+     "pt_antes": "d834d0006342eec0",
+     "pt_depois": "d834d0006342eec0",
+     "links": 1
+    },
+    {
+     "o": 1570,
+     "r": "A",
+     "nota": "glosa e remissão a גבב conferem",
+     "fonte_sha": "e59d4c4a1e303e9e",
+     "pt_antes": "0ab23d858197fa14",
+     "pt_depois": "0ab23d858197fa14",
+     "links": 1
+    },
+    {
+     "o": 1571,
+     "r": "A",
+     "nota": "remissão a גוב e página 155 conferem",
+     "fonte_sha": "fe78cd8431e0cb44",
+     "pt_antes": "fd625c0706e4279b",
+     "pt_depois": "fd625c0706e4279b",
+     "links": 1
+    },
+    {
+     "o": 1572,
+     "r": "A",
+     "nota": "glosa gafanhoto e remissão conferem",
+     "fonte_sha": "33e9949bfb6d0a30",
+     "pt_antes": "885940628fae4c62",
+     "pt_depois": "885940628fae4c62",
+     "links": 1
+    },
+    {
+     "o": 1573,
+     "r": "A",
+     "nota": "cova, viga e remissão a גוב conferem",
+     "fonte_sha": "50ea9c016bd8eda7",
+     "pt_antes": "19655d9eb8a92263",
+     "pt_depois": "19655d9eb8a92263",
+     "links": 1
+    },
+    {
+     "o": 1574,
+     "r": "A",
+     "nota": "classe e remissão a גבב conferem",
+     "fonte_sha": "45b464dc9aa8d351",
+     "pt_antes": "e0fe31cc34faf9f3",
+     "pt_depois": "e0fe31cc34faf9f3",
+     "links": 1
+    },
+    {
+     "o": 1575,
+     "r": "A",
+     "nota": "formas árabes e aramaicas e glosas conferem",
+     "fonte": [
+      "'tributate' por 'tribute'; sentido inequívoco"
+     ],
+     "fonte_sha": "056fd9ad16462cfa",
+     "pt_antes": "15d9a76f80123bc0",
+     "pt_depois": "15d9a76f80123bc0",
+     "links": 0
+    },
+    {
+     "o": 1576,
+     "r": "A",
+     "nota": "Ez 47.11 confirmado pela tabela; duas acepções conferem",
+     "fonte_sha": "4b71b4201971e962",
+     "pt_antes": "634b32de18e0528b",
+     "pt_depois": "634b32de18e0528b",
+     "links": 3
+    },
+    {
+     "o": 1577,
+     "r": "A",
+     "nota": "glosas e cognatos conferem; parêntese deslocado como na fonte",
+     "fonte": [
+      "'hill; be) or make hollow': parêntese e 'be' fora de lugar; parêntese final ausente"
+     ],
+     "fonte_sha": "a186d56191dc1322",
+     "pt_antes": "9f6e96bb1c9739da",
+     "pt_depois": "9f6e96bb1c9739da",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L201",
+   "quando": "2026-12-25T11:26:30+00:00",
+   "resultado": {
+    "A": 3,
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 8683,
+     "r": "A",
+     "nota": "84 links, siglas de fonte e grego de Nm 14:5 conferem",
+     "fonte": [
+      "\"ק׳ נוים\" em Jr 50:9: erro tipográfico por גוים (UXLC קהל גוים); mantido como na fonte"
+     ],
+     "fonte_sha": "b24873c44350e76a",
+     "pt_antes": "da272bb511bdf0e2",
+     "pt_depois": "da272bb511bdf0e2",
+     "links": 84
+    },
+    {
+     "o": 8686,
+     "r": "A",
+     "nota": "parênteses, árabe, Ec 12:10-11 e remissão a סֹפֶרֶת conferem",
+     "fonte_sha": "c4701225c2542f7f",
+     "pt_antes": "f9189b3b528f7c9f",
+     "pt_depois": "f9189b3b528f7c9f",
+     "links": 13
+    },
+    {
+     "o": 8697,
+     "r": "C",
+     "nota": "glosa targúmica reordenada; troncos, regências e homônimo III חוה conferem",
+     "edicoes": [
+      {
+       "de": "𝔗 קַוִּין de aranha: <i>fios, teia</i>",
+       "para": "𝔗 קַוִּין <i>fios, teia</i> de aranha",
+       "por": "spider’s threads, web: a ordem deixava 'de aranha' solto"
+      }
+     ],
+     "fonte": [
+      "\"3 pl. קִיּוּ\" em Sl 56:7: o UXLC traz קִוּוּ; provável troca de letra na fonte",
+      "parêntese aberto em \"(but read prob. צִיִּים…\" não fecha na fonte"
+     ],
+     "impresso": "Forma do Piel Pf. 3 pl. citada para Sl 56:7: קִוּוּ ou קִיּוּ?",
+     "fonte_sha": "6a85735ceca60484",
+     "pt_antes": "c71a3d8e7878fa72",
+     "pt_depois": "4083fed891b1028f",
+     "links": 60
+    },
+    {
+     "o": 8698,
+     "r": "C",
+     "nota": "chord de Sl 19:5 é corda musical; Qere/Ketiv conferem",
+     "edicoes": [
+      {
+       "de": "<i>seu cordão</i> = <i>música</i>",
+       "para": "<i>sua corda</i> = <i>música</i>",
+       "por": "chord = corda de instrumento, não cordão"
+      }
+     ],
+     "fonte": [
+      "\"תֹהוּ קַו־\" em Is 34:11: ordem invertida; UXLC קַו־תֹהוּ"
+     ],
+     "fonte_sha": "11d7ca01ffa4531f",
+     "pt_antes": "c71bc5f1f66cc22b",
+     "pt_depois": "375d01476d3fea5d",
+     "links": 25
+    },
+    {
+     "o": 8712,
+     "r": "C",
+     "nota": "cinco destinos errados provados pelo UXLC; texto traduzido confere",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "Exodus 20:18",
+       "tipo": "contexto",
+       "por": "'Gi v 15' é a numeração de Ginsburg para o mesmo versículo de Ex 20:18; não Ex 9:15"
+      },
+      {
+       "n": 15,
+       "alvo": "I Samuel 12:17",
+       "tipo": "emenda",
+       "por": "קֹלוֹת (trovões) está em 1Sm 12:17, não em 2:17"
+      },
+      {
+       "n": 23,
+       "alvo": "Judges 18:3",
+       "tipo": "emenda",
+       "por": "Jz 18:3 הכירו את קול הנער; Jr 18:3 não tem קול nem הכיר"
+      },
+      {
+       "n": 41,
+       "alvo": "Jonah 2:10",
+       "tipo": "emenda",
+       "por": "louvor: Jn 2:10 בקול תודה; Jl 2:10 não tem קול"
+      },
+      {
+       "n": 109,
+       "alvo": "Exodus 19:16",
+       "tipo": "emenda",
+       "por": "וקל שפר está em Ex 19:16, não em 9:16"
+      }
+     ],
+     "fonte": [
+      "\"1 S 2:17\" por 1 S 12:17",
+      "\"Je 18:3\" por Ju 18:3",
+      "\"Jo 2:10\" por Jon 2:10",
+      "\"Ex 9:16\" por Ex 19:16",
+      "parêntese sem abertura depois de \"cf. Bev\""
+     ],
+     "fonte_sha": "1f6725e6fc837acd",
+     "pt_antes": "94f0f6941f580bac",
+     "pt_depois": "94f0f6941f580bac",
+     "links": 240
+    },
+    {
+     "o": 8714,
+     "r": "C",
+     "nota": "364 links conferidos; duas correções gramaticais e quatro destinos",
+     "edicoes": [
+      {
+       "de": "falecido <i>irmão</i>, representá-lo.",
+       "para": "falecido <i>irmão</i>, isto é, o representará.",
+       "por": "represent him continua 'he shall'; o infinitivo ficava solto"
+      },
+      {
+       "de": "(em lugar de TM וּבִתְק׳;",
+       "para": "(em lugar do TM וּבִתְק׳;",
+       "por": "falta do artigo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 54,
+       "alvo": "I Kings 2:19",
+       "tipo": "emenda",
+       "por": "1Rs 2:19 ויקם המלך… וישתחו לה; 2Rs 2:19 não tem o verbo"
+      },
+      {
+       "n": 106,
+       "alvo": "I Samuel 24:8",
+       "tipo": "versificacao",
+       "por": "'Gi v 7' é a numeração de Ginsburg para o mesmo versículo, 24:8 no UXLC"
+      },
+      {
+       "n": 185,
+       "alvo": "I Samuel 24:21",
+       "tipo": "versificacao",
+       "por": "'Gi v 20' é a numeração de Ginsburg para o mesmo versículo, 24:21 no UXLC"
+      },
+      {
+       "n": 314,
+       "alvo": "Micah 5:4",
+       "tipo": "versificacao",
+       "por": "והקמנו עליו שבעה רעים está em Mq 5:4 no UXLC"
+      }
+     ],
+     "fonte": [
+      "\"2 K 2:19\" por 1 K 2:19",
+      "\"הָקִיס\" em Dt 29:12: erro tipográfico por הָקִים",
+      "Mi 7:6 citado duas vezes na mesma série (c. ב pers.)"
+     ],
+     "impresso": "Qal 2, 'c. ב pers.': a série traz mesmo Mi 7:6 duas vezes, antes e depois de Sl 27:12?",
+     "fonte_sha": "33c766a476696fb8",
+     "pt_antes": "017bfd32f881ec98",
+     "pt_depois": "9764205e95662e9a",
+     "links": 364
+    },
+    {
+     "o": 8723,
+     "r": "C",
+     "nota": "primeiro 24:12 herdou Deuteronômio; é 1Cr 24:12",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Chronicles 24:12",
+       "tipo": "contexto",
+       "por": "ליקים está em 1Cr 24:12; o livro herdado era Deuteronômio"
+      }
+     ],
+     "fonte_sha": "5450d3934d76a1e1",
+     "pt_antes": "4064fd7bd01140ae",
+     "pt_depois": "4064fd7bd01140ae",
+     "links": 3
+    },
+    {
+     "o": 8726,
+     "r": "C",
+     "nota": "Rt 3:4 e Lv 14:13 provados; ordem de Ne 2:14 corrigida",
+     "edicoes": [
+      {
+       "de": "‹100› (transitável) <i>lugar;</i>",
+       "para": "‹100› <i>lugar</i> (transitável);",
+       "por": "(passable) place: ordem portuguesa"
+      }
+     ],
+     "refs": [
+      {
+       "n": 106,
+       "alvo": "Ruth 3:4",
+       "tipo": "emenda",
+       "por": "lugar de dormir: Rt 3:4 המקום אשר ישכב שם; 4:10 trata da porta da cidade"
+      },
+      {
+       "n": 165,
+       "alvo": "Leviticus 14:13",
+       "tipo": "emenda",
+       "por": "במקום הקדש está em Lv 14:13; 14:30 não tem מקום"
+      }
+     ],
+     "fonte": [
+      "\"Ru 4:10\" por Ru 3:4",
+      "\"14:30\" por Lv 14:13",
+      "\"Ec 3:30\" por Ec 3:20",
+      "Gn 40:13 e 41:13 trazem כֵּן, não מקום; paralelo de sentido (posto, cargo)",
+      "falta vírgula em \"place locality\""
+     ],
+     "fonte_sha": "99428a919a12fa4c",
+     "pt_antes": "022dacaf4115eed7",
+     "pt_depois": "5f1cc4f163c32df2",
+     "links": 205
+    },
+    {
+     "o": 8734,
+     "r": "C",
+     "nota": "inglês residual completion traduzido no texto e no resumo",
+     "edicoes": [
+      {
+       "de": "(completion)",
+       "para": "(conclusão)",
+       "por": "inglês residual"
+      }
+     ],
+     "resumo": "† [תְּקוּפָה] s.f. retorno cíclico, circuito: a conclusão do ano (Êx 34.22; 2Cr 24.23), dos dias (1Sm 1.20); circuito do sol (Sl 19.7).",
+     "fonte_sha": "d7253e3229162b2c",
+     "pt_antes": "c1422c410be9f531",
+     "pt_depois": "3f47fa534e65a7c8",
+     "links": 5
+    },
+    {
+     "o": 8738,
+     "r": "A",
+     "nota": "grego Κωε, Κως, Ακκως e equivalência Ed 2:61 = Ne 7:63 conferem",
+     "fonte_sha": "d63a8d75a8fc54e6",
+     "pt_antes": "ec2ce9d2b7e66cac",
+     "pt_depois": "ec2ce9d2b7e66cac",
+     "links": 6
+    },
+    {
+     "o": 8755,
+     "r": "C",
+     "nota": "ponto intruso, versificação de 1Cr 12 e homônimo do adjetivo קָטֹן",
+     "edicoes": [
+      {
+       "de": "(+ מִן comparativo.)",
+       "para": "(+ מִן comparativo)",
+       "por": "ponto intruso"
+      }
+     ],
+     "refs": [
+      {
+       "n": 56,
+       "alvo": "I Chronicles 12:15",
+       "tipo": "versificacao",
+       "por": "הקטן… והגדול está em 1Cr 12:15 no UXLC"
+      },
+      {
+       "n": 57,
+       "alvo": "I Chronicles 12:15",
+       "tipo": "versificacao",
+       "por": "v 13 de van der Hooght é o mesmo versículo, 12:15 no UXLC"
+      },
+      {
+       "n": 59,
+       "alvo": "BDB, קָטֹן²",
+       "tipo": "lexico",
+       "por": "a remissão é ao adjetivo קָטֹן, não ao verbo"
+      }
+     ],
+     "fonte_sha": "1ecebc44374f6ff8",
+     "pt_antes": "82d185db94a3e2f0",
+     "pt_depois": "8a4da2b5d02427bb",
+     "links": 59
+    },
+    {
+     "o": 8757,
+     "r": "C",
+     "nota": "Gn 48:17 não traz o adjetivo; o irmão menor está em 48:19",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Genesis 48:19",
+       "tipo": "emenda",
+       "por": "אחיו הקטן está em Gn 48:19; 48:17 não tem קטן"
+      }
+     ],
+     "fonte": [
+      "\"Gn 48:17\" por Gn 48:19",
+      "\"קְטֹן בַּנָיו\": UXLC בָּנָיו"
+     ],
+     "fonte_sha": "8e4fe7b344cc345b",
+     "pt_antes": "94fb7e38bfa2ce62",
+     "pt_depois": "94fb7e38bfa2ce62",
+     "links": 39
+    },
+    {
+     "o": 8764,
+     "r": "C",
+     "nota": "'+ 11 vezes 7' é o capítulo Nm 7, não versículo",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "Numbers 7",
+       "tipo": "rotulo",
+       "por": "'+ 11 times [Nu] 7' remete ao capítulo; Nm 7:7 não tem קטרת"
+      }
+     ],
+     "fonte_sha": "c3b3c80f216f8cbe",
+     "pt_antes": "9fa2e1c3091bd55e",
+     "pt_depois": "9fa2e1c3091bd55e",
+     "links": 39
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I03",
+   "quando": "2026-12-24T19:11:16+00:00",
+   "resultado": {
+    "A": 6,
+    "C": 12
+   },
+   "artigos": [
+    {
+     "o": 893,
+     "r": "A",
+     "nota": "siríaco ܝܫܕ confirmado no livro, sem alafe inicial",
+     "escaner": {
+      "pagina": 78,
+      "leitura": "traz ܝܫܕ, com primeira letra em dente ligado (iode), não alafe; confirma o texto digital",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2a5a23834c15d58e",
+     "pt_antes": "f0b11fc508fe1088",
+     "pt_depois": "f0b11fc508fe1088",
+     "links": 2
+    },
+    {
+     "o": 934,
+     "r": "C",
+     "nota": "artigo truncado completado: glosa, forma com sufixo e citação",
+     "escaner": {
+      "pagina": 81,
+      "leitura": "†[אֶ֫שֶׁר] n.[m.] happiness, only sf. בְּאָשְׁרִי in my happiness Gn 30:13 (J).",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "<b>s.</b>[<b>m.</b>",
+       "para": "<b>s.</b>[<b>m.</b>] <b>felicidade</b>, somente com sufixo: בְּאָשְׁרִי, <i>em minha felicidade</i>, Gn 30.13 (J).",
+       "por": "texto perdido na fonte digital, restituído pelo livro impresso"
+      }
+     ],
+     "fonte": [
+      "artigo interrompido em 'n.[m.'; faltam '] happiness, only sf. בְּאָשְׁרִי in my happiness Gn 30:13 (J)'; a citação ficou sem link; a tiragem consultada não traz ', or אָשָׁר, cf. Lag BN 143'"
+     ],
+     "resumo": "אֶ֫שֶׁר: substantivo masculino, felicidade; só em בְּאָשְׁרִי, «em minha felicidade» (Gn 30.13).",
+     "fonte_sha": "30cd826111e17fef",
+     "pt_antes": "db89158de1e456be",
+     "pt_depois": "7ab1d6f8c0fea510",
+     "links": 0
+    },
+    {
+     "o": 936,
+     "r": "C",
+     "nota": "segunda forma árabe corrigida para أَثَرٌ",
+     "escaner": {
+      "pagina": 81,
+      "leitura": "as formas árabes são إِثْرٌ e أَثَرٌ, esta com rāʾ final",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "إِثْرٌ, أَثَمٌ",
+       "para": "إِثْرٌ, أَثَرٌ",
+       "por": "o livro traz rāʾ final, não mīm"
+      }
+     ],
+     "fonte": [
+      "árabe أَثَمٌ por أَثَرٌ"
+     ],
+     "fonte_sha": "d70051a2f1fcb37a",
+     "pt_antes": "e6ece7ae59aa3230",
+     "pt_depois": "6c82a4949de2691f",
+     "links": 8
+    },
+    {
+     "o": 943,
+     "r": "C",
+     "nota": "letra latina r na palavra etíope trocada por ር",
+     "escaner": {
+      "pagina": 81,
+      "leitura": "a palavra etíope é አሠር፡, com ር final",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "አሠr (idem)",
+       "para": "አሠር፡ (idem)",
+       "por": "letra etíope final substituída por r latino na fonte digital"
+      }
+     ],
+     "fonte": [
+      "etíope አሠr por አሠር፡"
+     ],
+     "fonte_sha": "fdfcffdff22b7ebb",
+     "pt_antes": "9096cbd5890766b1",
+     "pt_depois": "25e98c36feb4ba74",
+     "links": 339
+    },
+    {
+     "o": 981,
+     "r": "C",
+     "nota": "citações confirmadas; corrigido בְּהֹדֶשׁ para בְּחֹדֶשׁ e holem de רֹאשׁ",
+     "escaner": {
+      "pagina": 90,
+      "leitura": "p. 89 traz 1 S 17:11 entre Dt 33:26 e Na 3:9; p. 90 traz ψ 109:25 depois de הֵנִיעַ בְּרֹאשׁ e, pouco antes, חֹדֶשׁ בְּחֹדֶשׁ",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "חֹדֶשׁ בְּהֹדֶשׁ",
+       "para": "חֹדֶשׁ בְּחֹדֶשׁ",
+       "por": "o livro traz ח na segunda palavra"
+      },
+      {
+       "de": "הֵנִיעַ בְּרֹאֹשׁ",
+       "para": "הֵנִיעַ בְּרֹאשׁ",
+       "por": "o livro traz um só holem, sem ponto sobre o alef"
+      },
+      {
+       "de": "הֵנִיעַ רֹאֹשׁ",
+       "para": "הֵנִיעַ רֹאשׁ",
+       "por": "o livro traz um só holem, sem ponto sobre o alef"
+      }
+     ],
+     "fonte": [
+      "חֹדֶשׁ בְּהֹדֶשׁ por חֹדֶשׁ בְּחֹדֶשׁ; as citações 1 S 17:11 e ψ 109:25 são do próprio livro"
+     ],
+     "fonte_sha": "6e8bb37a81aabd53",
+     "pt_antes": "e723bb57db901989",
+     "pt_depois": "fbbf34a2e93d6ae1",
+     "links": 431
+    },
+    {
+     "o": 1009,
+     "r": "C",
+     "nota": "árabe antes de Dozy 49 corrigido para بَبَّةٌ",
+     "escaner": {
+      "pagina": 93,
+      "leitura": "a palavra árabe tem dois bāʾ, com ponto abaixo de cada um: بَبَّةٌ",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "بَنَّةٌ",
+       "para": "بَبَّةٌ",
+       "por": "o livro traz bāʾ, com ponto abaixo, na segunda letra"
+      }
+     ],
+     "fonte": [
+      "árabe بَنَّةٌ por بَبَّةٌ"
+     ],
+     "fonte_sha": "beb009722e773dcb",
+     "pt_antes": "2dbbd95c03868104",
+     "pt_depois": "7ea7ef13907c399d",
+     "links": 3
+    },
+    {
+     "o": 1017,
+     "r": "A",
+     "nota": "בִּגְדוֹ Ez 9:3 está assim impresso; provável erro do livro",
+     "escaner": {
+      "pagina": 94,
+      "leitura": "traz sf. בִּגְדוֹ Ez 9:3 + (14 t. without dag. lene); a citação, embora não contenha a forma, é do próprio livro",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f81d757d4b2f9ca1",
+     "pt_antes": "e4da444f84822323",
+     "pt_depois": "e4da444f84822323",
+     "links": 49
+    },
+    {
+     "o": 1065,
+     "r": "C",
+     "nota": "particípio sem forma impressa; contagem corrigida de 12 para 2",
+     "escaner": {
+      "pagina": 100,
+      "leitura": "Pt. Pr 11:12 + 2 t., sem forma hebraica antes da citação",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "particípio ‹10› + 12 vezes",
+       "para": "particípio ‹10› + 2 vezes",
+       "por": "o livro traz '+ 2 t.'"
+      }
+     ],
+     "fonte": [
+      "'+ 12 times' por '+ 2 t.'"
+     ],
+     "fonte_sha": "8a0e0a0f96574d6a",
+     "pt_antes": "2c09a4257d6c1f4a",
+     "pt_depois": "ec47979c963f390a",
+     "links": 21
+    },
+    {
+     "o": 1094,
+     "r": "C",
+     "nota": "sabeu בום confirmado; segunda palavra corrigida para מהבאם",
+     "escaner": {
+      "pagina": 101,
+      "leitura": "Sab. בום; מהבאם, com mem final; e Qal Pf. Je 48:39 sem forma hebraica antes da citação",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "מהבאס",
+       "para": "מהבאם",
+       "por": "o livro traz mem final, não sâmeque"
+      }
+     ],
+     "fonte": [
+      "sabeu מהבאס por מהבאם"
+     ],
+     "fonte_sha": "77e4c9b5099d4907",
+     "pt_antes": "ea5458b91e6e36f2",
+     "pt_depois": "71883e89e8ad9b16",
+     "links": 104
+    },
+    {
+     "o": 1111,
+     "r": "C",
+     "nota": "Stu. liga-se a Jz 1.4; o acréscimo sobre erro ficou entre parênteses",
+     "escaner": {
+      "pagina": 103,
+      "leitura": "see also Stu. Ju 1:4; 17th (mile-)stone fr. Neapolis; a tiragem consultada não traz 'error in Ju 1:4, 5 (v. GFM)' nem a nota de Nestle",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "ver também Stu. sobre o erro em ‹4›, ‹5› (ver GFM). ‹6›; ‹7›.º",
+       "para": "ver também Stu. (erro em ‹4›, ‹5›; ver GFM) ‹6›; ‹7›.º",
+       "por": "no livro, Jz 1.4 é a citação de Stu.; o acréscimo digital foi intercalado entre ambos"
+      }
+     ],
+     "fonte": [
+      "'error in Ju 1:4, 5 (v. GFM).' intercalado entre 'Stu.' e 'Ju 1:4'; ausente da tiragem consultada"
+     ],
+     "fonte_sha": "5bf3c099adec4bfe",
+     "pt_antes": "bc064dcf2240eaa5",
+     "pt_depois": "9920492bb2f0d644",
+     "links": 7
+    },
+    {
+     "o": 1122,
+     "r": "A",
+     "nota": "o versículo 5 após ψ 135:4 é do próprio livro",
+     "escaner": {
+      "pagina": 104,
+      "leitura": "Jacob ψ 135:4.5; inheritance ψ 47:5",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fddee52a7b145bf5",
+     "pt_antes": "d972a5b649d642fa",
+     "pt_depois": "d972a5b649d642fa",
+     "links": 182
+    },
+    {
+     "o": 1145,
+     "r": "A",
+     "nota": "sobrescrito Nu 5:25 confirmado",
+     "escaner": {
+      "pagina": 105,
+      "leitura": "n.f. com Nu 5:25 em sobrescrito",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ff6f5863bb7703e8",
+     "pt_antes": "f440778043d7cf2d",
+     "pt_depois": "f440778043d7cf2d",
+     "links": 84
+    },
+    {
+     "o": 1165,
+     "r": "A",
+     "nota": "Jos 22:15 está assim impresso na acepção 5.a",
+     "escaner": {
+      "pagina": 109,
+      "leitura": "P ... Nu 16:32 18:31 Jos 22:15; confirma a citação, ainda que o versículo não traga o lema",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e22b384201b19025",
+     "pt_antes": "3bb262c5d7fd0843",
+     "pt_depois": "3bb262c5d7fd0843",
+     "links": 524
+    },
+    {
+     "o": 1225,
+     "r": "C",
+     "nota": "grego ἐμὶ corrigido para ἐπὶ",
+     "escaner": {
+      "pagina": 114,
+      "leitura": "𝔊 2:1 τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθηλ",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "ἐμὶ",
+       "para": "ἐπὶ",
+       "por": "o livro traz ἐπὶ"
+      }
+     ],
+     "fonte": [
+      "ἐμὶ por ἐπὶ; 'Pethel' por 'Bethel'"
+     ],
+     "fonte_sha": "9c370ca48927a7e4",
+     "pt_antes": "b5f40185657b530c",
+     "pt_depois": "490c2c0b8ecf3989",
+     "links": 7
+    },
+    {
+     "o": 1263,
+     "r": "C",
+     "nota": "ordem hebraica na conjectura de Hoffmann restituída",
+     "escaner": {
+      "pagina": 117,
+      "leitura": "lê-se, da direita para a esquerda, בלט שׁ[ר] אצר, antes de Balaṭ",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "אצר בלט שׁ[ר]",
+       "para": "בלט שׁ[ר] אצר",
+       "por": "o livro traz a ordem בלט שׁ[ר] אצר"
+      }
+     ],
+     "fonte": [
+      "palavras hebraicas fora de ordem: אצר בלט שׁ[ר]"
+     ],
+     "fonte_sha": "a08b515144fb9aec",
+     "pt_antes": "503baeb0ae09c680",
+     "pt_depois": "b83c41cdd9464b2e",
+     "links": 4
+    },
+    {
+     "o": 1311,
+     "r": "A",
+     "nota": "Lv 19:9 é erro do livro impresso; conservado",
+     "escaner": {
+      "pagina": 123,
+      "leitura": "begotten by a man ... 28:2 Lv 19:9 Dt 27:22; o erro (Lv 18:9 está na lista anterior) é do próprio livro",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "79003f647915e148",
+     "pt_antes": "187e292f143203c8",
+     "pt_depois": "187e292f143203c8",
+     "links": 269
+    },
+    {
+     "o": 1319,
+     "r": "C",
+     "nota": "citação correta é 3 Esdras 5.26; Ne 9.5 vem da fonte digital",
+     "escaner": {
+      "pagina": 125,
+      "leitura": "taking בני as n.pr., as 3 Ezr 5:26 Καδμιηλου καὶ Βαννου; Ne 9:5 não aparece ali",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "como em 3 ‹13› Καδμιηλου",
+       "para": "como em ‹13› Καδμιηλου",
+       "por": "o livro traz 3 Ezr 5:26; o rótulo passa a \"3 Esdras 5.26\" e perde o destino Ne 9:5, criado pela fonte digital"
+      }
+     ],
+     "fonte": [
+      "'3 Ne 9:5' por '3 Ezr 5:26'"
+     ],
+     "refs": [
+      {
+       "n": 13,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "o livro cita 3 Esdras 5.26, fora do UXLC"
+      }
+     ],
+     "fonte_sha": "7c0b2538e48afce2",
+     "pt_antes": "5c650d3582ee74c7",
+     "pt_depois": "ac68c0f12b3fe803",
+     "links": 20
+    },
+    {
+     "o": 1389,
+     "r": "C",
+     "nota": "árabe denominativo vocalizado como no livro: بَصَّلَ",
+     "escaner": {
+      "pagina": 130,
+      "leitura": "Ar. بَصَّلَ, com o sinal combinado de xadá e fatha sobre o ṣād, como em أَسَّسَ (p. 84), e fatha final",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "بَصٌلَ",
+       "para": "بَصَّلَ",
+       "por": "o sinal sobre o ṣād é xadá com fatha, não tanwin"
+      }
+     ],
+     "fonte": [
+      "árabe بَصٌلَ por بَصَّلَ"
+     ],
+     "fonte_sha": "64b5c2c43fd1310f",
+     "pt_antes": "031b37cb99f7ef29",
+     "pt_depois": "e9903eb3b7ac6f00",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

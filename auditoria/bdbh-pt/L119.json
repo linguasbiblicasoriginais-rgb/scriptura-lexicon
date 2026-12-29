@@ -1,0 +1,1165 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L119",
+   "quando": "2026-12-25T01:21:04+00:00",
+   "resultado": {
+    "C": 19,
+    "A": 91
+   },
+   "artigos": [
+    {
+     "o": 5026,
+     "r": "C",
+     "nota": "nota crítica residual em inglês (Jó 7:16) traduzida; Nifal conferido com o UXLC",
+     "edicoes": [
+      {
+       "de": "< join to preceding Me Siegf Du); <a data-ref=\"Job 34:33\" href=\"/Job.34.33\">",
+       "para": "&lt; ligar ao precedente Me Siegf Du); <a data-ref=\"Job 34:33\" href=\"/Job.34.33\">",
+       "por": "inglês residual; sinal < solto escapado para não engolir o link 34:33"
+      }
+     ],
+     "fonte_sha": "e907082d345b7b31",
+     "pt_antes": "ea398c8bcb6a74b4",
+     "pt_depois": "83829723cf8b2e20",
+     "links": 97
+    },
+    {
+     "o": 5027,
+     "r": "A",
+     "nota": "La 3:45, glosa \"escória e refugo\" confere",
+     "fonte_sha": "a14700e4197374a5",
+     "pt_antes": "e3c98c97bb2360c2",
+     "pt_depois": "e3c98c97bb2360c2",
+     "links": 1
+    },
+    {
+     "o": 5028,
+     "r": "A",
+     "nota": "forma secundária de מסס; crítica de GHoffm Du e Bu preservada",
+     "fonte_sha": "d74eabc4483f5bc8",
+     "pt_antes": "7c5a687cf80af105",
+     "pt_depois": "7c5a687cf80af105",
+     "links": 2
+    },
+    {
+     "o": 5029,
+     "r": "A",
+     "nota": "só remissão a אפה, raiz certa; forma do lema intacta",
+     "fonte_sha": "134cf19e5c20a536",
+     "pt_antes": "134cf19e5c20a536",
+     "pt_depois": "134cf19e5c20a536",
+     "links": 1
+    },
+    {
+     "o": 5030,
+     "r": "A",
+     "nota": "só remissão a אפל, raiz certa; forma do lema intacta",
+     "fonte_sha": "53fd7aa89372d5f3",
+     "pt_antes": "53fd7aa89372d5f3",
+     "pt_depois": "53fd7aa89372d5f3",
+     "links": 1
+    },
+    {
+     "o": 5031,
+     "r": "A",
+     "nota": "camelo branco; conjectura מָאֹץ de Lag; Zc 6:3 e 6:7 servem",
+     "fonte_sha": "af7ba536ec2c60fa",
+     "pt_antes": "0cecc146d7e25eaf",
+     "pt_depois": "0cecc146d7e25eaf",
+     "links": 2
+    },
+    {
+     "o": 5032,
+     "r": "A",
+     "nota": "lepra maligna com \"?\" mantido; variante samaritana מרראת intacta",
+     "fonte_sha": "f042b6d1f4e7c4b7",
+     "pt_antes": "59170fcca142d2b4",
+     "pt_depois": "59170fcca142d2b4",
+     "links": 6
+    },
+    {
+     "o": 5033,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a אָרַב",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אָרַב",
+       "tipo": "lexico",
+       "por": "raiz verbal \"ficar de emboscada\", não a cidade Arabe"
+      }
+     ],
+     "fonte_sha": "b7209c2607b6e315",
+     "pt_antes": "b7209c2607b6e315",
+     "pt_depois": "b7209c2607b6e315",
+     "links": 1
+    },
+    {
+     "o": 5034,
+     "r": "A",
+     "nota": "só remissão a ארר, raiz certa; forma do lema intacta",
+     "fonte_sha": "f662600b878d3ed6",
+     "pt_antes": "f662600b878d3ed6",
+     "pt_depois": "f662600b878d3ed6",
+     "links": 1
+    },
+    {
+     "o": 5035,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a בָּדַל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בָּדַל",
+       "tipo": "lexico",
+       "por": "raiz verbal \"separar\", não o substantivo \"pedaço\""
+      }
+     ],
+     "fonte_sha": "61fe07b3e95e7fb7",
+     "pt_antes": "61fe07b3e95e7fb7",
+     "pt_depois": "61fe07b3e95e7fb7",
+     "links": 1
+    },
+    {
+     "o": 5036,
+     "r": "A",
+     "nota": "só remissão a בוא, raiz certa; forma do lema intacta",
+     "fonte_sha": "d1615858063e93cc",
+     "pt_antes": "d1615858063e93cc",
+     "pt_depois": "d1615858063e93cc",
+     "links": 1
+    },
+    {
+     "o": 5037,
+     "r": "A",
+     "nota": "só remissão a בוך, raiz certa; forma do lema intacta",
+     "fonte_sha": "33148e9bacdaaef1",
+     "pt_antes": "33148e9bacdaaef1",
+     "pt_depois": "33148e9bacdaaef1",
+     "links": 1
+    },
+    {
+     "o": 5038,
+     "r": "A",
+     "nota": "etimologias assírias, exceções do artigo em Gn 9 e glosa de ψ 29:10 conferem",
+     "fonte_sha": "bfc8ba727896f299",
+     "pt_antes": "d3338ca14a489b6c",
+     "pt_depois": "d3338ca14a489b6c",
+     "links": 18
+    },
+    {
+     "o": 5039,
+     "r": "A",
+     "nota": "só remissão a בין, raiz certa; forma do lema intacta",
+     "fonte_sha": "c8489afcaa554a49",
+     "pt_antes": "c8489afcaa554a49",
+     "pt_depois": "c8489afcaa554a49",
+     "links": 1
+    },
+    {
+     "o": 5040,
+     "r": "A",
+     "nota": "só remissão a בוס, raiz certa; forma do lema intacta",
+     "fonte_sha": "67c0ec8e8dc9a701",
+     "pt_antes": "67c0ec8e8dc9a701",
+     "pt_depois": "67c0ec8e8dc9a701",
+     "links": 1
+    },
+    {
+     "o": 5041,
+     "r": "A",
+     "nota": "só remissão a נבע, raiz certa; forma do lema intacta",
+     "fonte_sha": "df45f0cacf766611",
+     "pt_antes": "df45f0cacf766611",
+     "pt_depois": "df45f0cacf766611",
+     "links": 0
+    },
+    {
+     "o": 5042,
+     "r": "A",
+     "nota": "só remissão a בוק, raiz certa; forma do lema intacta",
+     "fonte_sha": "92051c1531b94908",
+     "pt_antes": "92051c1531b94908",
+     "pt_depois": "92051c1531b94908",
+     "links": 1
+    },
+    {
+     "o": 5043,
+     "r": "A",
+     "nota": "só remissão a בושׁ, raiz certa; forma do lema intacta",
+     "fonte_sha": "27fcf7854316795a",
+     "pt_antes": "27fcf7854316795a",
+     "pt_depois": "27fcf7854316795a",
+     "links": 1
+    },
+    {
+     "o": 5044,
+     "r": "A",
+     "nota": "só remissão a בחר, raiz certa; forma do lema intacta",
+     "fonte_sha": "f5e442f0e425f96a",
+     "pt_antes": "f5e442f0e425f96a",
+     "pt_depois": "f5e442f0e425f96a",
+     "links": 1
+    },
+    {
+     "o": 5045,
+     "r": "A",
+     "nota": "só remissão a נבט, raiz certa; forma do lema intacta",
+     "fonte_sha": "1150a62d4462a211",
+     "pt_antes": "1150a62d4462a211",
+     "pt_depois": "1150a62d4462a211",
+     "links": 1
+    },
+    {
+     "o": 5046,
+     "r": "A",
+     "nota": "só remissão a בטא, raiz certa; forma do lema intacta",
+     "fonte_sha": "894d2e5167ca8cc1",
+     "pt_antes": "894d2e5167ca8cc1",
+     "pt_depois": "894d2e5167ca8cc1",
+     "links": 1
+    },
+    {
+     "o": 5047,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a בָּטַח",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בָּטַח",
+       "tipo": "lexico",
+       "por": "I. בטח \"confiar\", de que deriva מִבְטָח; II. é outra raiz"
+      }
+     ],
+     "fonte_sha": "c4b3efb7267db96b",
+     "pt_antes": "c4b3efb7267db96b",
+     "pt_depois": "c4b3efb7267db96b",
+     "links": 1
+    },
+    {
+     "o": 5048,
+     "r": "A",
+     "nota": "só remissão a בלג, raiz certa; forma do lema intacta",
+     "fonte_sha": "99478cd193781395",
+     "pt_antes": "99478cd193781395",
+     "pt_depois": "99478cd193781395",
+     "links": 1
+    },
+    {
+     "o": 5049,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a בָּלַק",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בָּלַק",
+       "tipo": "lexico",
+       "por": "verbo \"devastar\", não o nome próprio Balaque"
+      }
+     ],
+     "fonte_sha": "3600112f3e4d8fae",
+     "pt_antes": "3600112f3e4d8fae",
+     "pt_depois": "3600112f3e4d8fae",
+     "links": 1
+    },
+    {
+     "o": 5050,
+     "r": "A",
+     "nota": "só remissão a בנה, raiz certa; forma do lema intacta",
+     "fonte_sha": "c473867a5017d491",
+     "pt_antes": "c473867a5017d491",
+     "pt_depois": "c473867a5017d491",
+     "links": 1
+    },
+    {
+     "o": 5051,
+     "r": "A",
+     "nota": "só remissão a סִבְּכַי, raiz certa; forma do lema intacta",
+     "fonte_sha": "30f5b44d7a174d61",
+     "pt_antes": "30f5b44d7a174d61",
+     "pt_depois": "30f5b44d7a174d61",
+     "links": 1
+    },
+    {
+     "o": 5052,
+     "r": "A",
+     "nota": "só remissão a בצר, raiz certa; forma do lema intacta",
+     "fonte_sha": "d62e02b0402daebc",
+     "pt_antes": "d62e02b0402daebc",
+     "pt_depois": "d62e02b0402daebc",
+     "links": 1
+    },
+    {
+     "o": 5053,
+     "r": "A",
+     "nota": "chefe edomita; variantes gregas intactas; parêntese solto como na fonte",
+     "fonte_sha": "b79f96fc228a3ef9",
+     "pt_antes": "1b2a5e15704297bf",
+     "pt_depois": "1b2a5e15704297bf",
+     "links": 2
+    },
+    {
+     "o": 5054,
+     "r": "A",
+     "nota": "só remissão a ברח, raiz certa; forma do lema intacta",
+     "fonte_sha": "436a1351cb170d35",
+     "pt_antes": "436a1351cb170d35",
+     "pt_depois": "436a1351cb170d35",
+     "links": 1
+    },
+    {
+     "o": 5055,
+     "r": "A",
+     "nota": "só remissão a בשׂם, raiz certa; forma do lema intacta",
+     "fonte_sha": "47348f12d9018608",
+     "pt_antes": "47348f12d9018608",
+     "pt_depois": "47348f12d9018608",
+     "links": 1
+    },
+    {
+     "o": 5056,
+     "r": "A",
+     "nota": "só remissão a בושׁ, raiz certa; forma do lema intacta",
+     "fonte_sha": "8b8e85a4b49d670d",
+     "pt_antes": "8b8e85a4b49d670d",
+     "pt_depois": "8b8e85a4b49d670d",
+     "links": 1
+    },
+    {
+     "o": 5057,
+     "r": "A",
+     "nota": "só remissão a בשׁל, raiz certa; forma do lema intacta",
+     "fonte_sha": "8fd56cdf106bd02b",
+     "pt_antes": "8fd56cdf106bd02b",
+     "pt_depois": "8fd56cdf106bd02b",
+     "links": 1
+    },
+    {
+     "o": 5058,
+     "r": "A",
+     "nota": "empréstimo maḫḫû; Rabe-Mague como chefe dos adivinhos",
+     "fonte_sha": "2f82e8b9a0154194",
+     "pt_antes": "93931f76a358ec4a",
+     "pt_depois": "93931f76a358ec4a",
+     "links": 2
+    },
+    {
+     "o": 5059,
+     "r": "A",
+     "nota": "só remissão a גבשׁ, raiz certa; forma do lema intacta",
+     "fonte_sha": "8332d68750d81e5f",
+     "pt_antes": "8332d68750d81e5f",
+     "pt_depois": "8332d68750d81e5f",
+     "links": 1
+    },
+    {
+     "o": 5060,
+     "r": "A",
+     "nota": "só remissão a גבל, raiz certa; forma do lema intacta",
+     "fonte_sha": "2351a1c4f13438ce",
+     "pt_antes": "2351a1c4f13438ce",
+     "pt_depois": "2351a1c4f13438ce",
+     "links": 1
+    },
+    {
+     "o": 5061,
+     "r": "A",
+     "nota": "só remissão a גבע, raiz certa; forma do lema intacta",
+     "fonte_sha": "605926186065f866",
+     "pt_antes": "605926186065f866",
+     "pt_depois": "605926186065f866",
+     "links": 1
+    },
+    {
+     "o": 5062,
+     "r": "A",
+     "nota": "duas formas árabes e glosa \"ser glorioso\" conferem",
+     "fonte_sha": "22c07594fda0cde6",
+     "pt_antes": "19df5f07f6bfe9dc",
+     "pt_depois": "19df5f07f6bfe9dc",
+     "links": 0
+    },
+    {
+     "o": 5063,
+     "r": "A",
+     "nota": "dons da natureza em Dt 33; Ct 7:14 traz מגדים",
+     "fonte_sha": "fdad19fa288fe7ca",
+     "pt_antes": "15b18d67d7031b2c",
+     "pt_depois": "15b18d67d7031b2c",
+     "links": 13
+    },
+    {
+     "o": 5064,
+     "r": "A",
+     "nota": "quatro citações de presentes conferem",
+     "fonte_sha": "b81b74737bc51ba4",
+     "pt_antes": "c7102c3f90cf3662",
+     "pt_depois": "c7102c3f90cf3662",
+     "links": 4
+    },
+    {
+     "o": 5065,
+     "r": "A",
+     "nota": "variantes gregas de Gn e Cr, sabeu e palmireno conferem",
+     "fonte_sha": "4060746d43e145bc",
+     "pt_antes": "b52b5afda7fffd66",
+     "pt_depois": "b52b5afda7fffd66",
+     "links": 2
+    },
+    {
+     "o": 5066,
+     "r": "A",
+     "nota": "só remissão a גדד, raiz certa; forma do lema intacta",
+     "fonte_sha": "5cc855a27e355b14",
+     "pt_antes": "5cc855a27e355b14",
+     "pt_depois": "5cc855a27e355b14",
+     "links": 1
+    },
+    {
+     "o": 5067,
+     "r": "A",
+     "nota": "só remissão a גדל, raiz certa; forma do lema intacta",
+     "fonte_sha": "be864012bf0e98d0",
+     "pt_antes": "be864012bf0e98d0",
+     "pt_depois": "be864012bf0e98d0",
+     "links": 1
+    },
+    {
+     "o": 5068,
+     "r": "A",
+     "nota": "só remissão a גוג, raiz certa; forma do lema intacta",
+     "fonte_sha": "a9d5cbab56c8cbf9",
+     "pt_antes": "fb0a39800785d1a5",
+     "pt_depois": "fb0a39800785d1a5",
+     "links": 0
+    },
+    {
+     "o": 5069,
+     "r": "A",
+     "nota": "só remissão a גור, I e III, raiz certa; forma do lema intacta",
+     "fonte_sha": "5bc26e277c282c69",
+     "pt_antes": "5bc26e277c282c69",
+     "pt_depois": "5bc26e277c282c69",
+     "links": 3
+    },
+    {
+     "o": 5070,
+     "r": "A",
+     "nota": "só remissão a גזר, raiz certa; forma do lema intacta",
+     "fonte_sha": "cc2eb18e090842fd",
+     "pt_antes": "cc2eb18e090842fd",
+     "pt_depois": "cc2eb18e090842fd",
+     "links": 1
+    },
+    {
+     "o": 5071,
+     "r": "A",
+     "nota": "só remissão a נגל, raiz certa; forma do lema intacta",
+     "fonte_sha": "36f8ad575fd7ddc6",
+     "pt_antes": "36f8ad575fd7ddc6",
+     "pt_depois": "36f8ad575fd7ddc6",
+     "links": 1
+    },
+    {
+     "o": 5072,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a גָּלַל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, גָּלַל",
+       "tipo": "lexico",
+       "por": "II. גלל \"enrolar\", de que deriva מְגִלָּה \"rolo\""
+      }
+     ],
+     "fonte_sha": "7a735877a4322e09",
+     "pt_antes": "7a735877a4322e09",
+     "pt_depois": "7a735877a4322e09",
+     "links": 1
+    },
+    {
+     "o": 5073,
+     "r": "A",
+     "nota": "só remissão a גמם, raiz certa; forma do lema intacta",
+     "fonte_sha": "17f6939ab1a0bba2",
+     "pt_antes": "17f6939ab1a0bba2",
+     "pt_depois": "17f6939ab1a0bba2",
+     "links": 1
+    },
+    {
+     "o": 5074,
+     "r": "A",
+     "nota": "só remissão a גנן, raiz certa; forma do lema intacta",
+     "fonte_sha": "0461ab0c5b5e8375",
+     "pt_antes": "0461ab0c5b5e8375",
+     "pt_depois": "0461ab0c5b5e8375",
+     "links": 1
+    },
+    {
+     "o": 5075,
+     "r": "A",
+     "nota": "só remissão a גער, raiz certa; forma do lema intacta",
+     "fonte_sha": "ed60c5d1bd64661b",
+     "pt_antes": "ed60c5d1bd64661b",
+     "pt_depois": "ed60c5d1bd64661b",
+     "links": 1
+    },
+    {
+     "o": 5076,
+     "r": "A",
+     "nota": "só remissão a נגף, raiz certa; forma do lema intacta",
+     "fonte_sha": "c71d06886f8d35e3",
+     "pt_antes": "c71d06886f8d35e3",
+     "pt_depois": "c71d06886f8d35e3",
+     "links": 0
+    },
+    {
+     "o": 5077,
+     "r": "A",
+     "nota": "Ne 10:21 e três formas gregas conferem",
+     "fonte_sha": "49853e527f2a3e1e",
+     "pt_antes": "8a3a6d53b01e8129",
+     "pt_depois": "8a3a6d53b01e8129",
+     "links": 1
+    },
+    {
+     "o": 5078,
+     "r": "A",
+     "nota": "2 Rs 9:33 cita o Targum; construto antes de preposição mantido",
+     "fonte_sha": "f5f4866ce89210ce",
+     "pt_antes": "5eb3a56e6a5e399c",
+     "pt_depois": "5eb3a56e6a5e399c",
+     "links": 3
+    },
+    {
+     "o": 5079,
+     "r": "A",
+     "nota": "dois lugares; propostas de We e Klo com \"improvavelmente\" conferem",
+     "fonte_sha": "9247a55d53e09213",
+     "pt_antes": "2bbd31a3370c7269",
+     "pt_depois": "2bbd31a3370c7269",
+     "links": 2
+    },
+    {
+     "o": 5080,
+     "r": "A",
+     "nota": "só remissão a גרר, raiz certa; forma do lema intacta",
+     "fonte_sha": "76a28e2940c92d17",
+     "pt_antes": "76a28e2940c92d17",
+     "pt_depois": "76a28e2940c92d17",
+     "links": 1
+    },
+    {
+     "o": 5081,
+     "r": "A",
+     "nota": "só remissão a גרע, raiz certa; forma do lema intacta",
+     "fonte_sha": "221ebe4645b1c443",
+     "pt_antes": "221ebe4645b1c443",
+     "pt_depois": "221ebe4645b1c443",
+     "links": 0
+    },
+    {
+     "o": 5082,
+     "r": "A",
+     "nota": "só remissão a גרף, raiz certa; forma do lema intacta",
+     "fonte_sha": "6d57027f9fa39e73",
+     "pt_antes": "6d57027f9fa39e73",
+     "pt_depois": "6d57027f9fa39e73",
+     "links": 1
+    },
+    {
+     "o": 5083,
+     "r": "A",
+     "nota": "só remissão a גרשׁ, raiz certa; forma do lema intacta",
+     "fonte_sha": "972797208c6f874a",
+     "pt_antes": "972797208c6f874a",
+     "pt_depois": "972797208c6f874a",
+     "links": 1
+    },
+    {
+     "o": 5084,
+     "r": "A",
+     "nota": "só remissão a מדד, raiz certa; forma do lema intacta",
+     "fonte_sha": "27821ce20c2e78f6",
+     "pt_antes": "27821ce20c2e78f6",
+     "pt_depois": "27821ce20c2e78f6",
+     "links": 1
+    },
+    {
+     "o": 5085,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a דָּבַר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דָּבַר",
+       "tipo": "lexico",
+       "por": "raiz verbal que encabeça a família, não o substantivo \"palavra\""
+      }
+     ],
+     "fonte_sha": "35517df3bbe7c355",
+     "pt_antes": "35517df3bbe7c355",
+     "pt_depois": "35517df3bbe7c355",
+     "links": 1
+    },
+    {
+     "o": 5086,
+     "r": "A",
+     "nota": "troncos, críticas de Hc 3:6 e versificação de Zc 2:6 conferem",
+     "fonte_sha": "a5d329a06c5f5abc",
+     "pt_antes": "a0c00141b6ef047d",
+     "pt_depois": "a0c00141b6ef047d",
+     "links": 52
+    },
+    {
+     "o": 5087,
+     "r": "A",
+     "nota": "três acepções e remissões a מִדָּה, מָדוּ e מדה conferem",
+     "fonte_sha": "d6f0d2312575a43d",
+     "pt_antes": "b422776b13fecc6d",
+     "pt_depois": "b422776b13fecc6d",
+     "links": 26
+    },
+    {
+     "o": 5088,
+     "r": "A",
+     "nota": "quatro acepções; Ez 48:16 traz מִדּוֹתֶיהָ; supressões de Co mantidas",
+     "fonte_sha": "199a3fc10f654c41",
+     "pt_antes": "00b478a9a4358ac5",
+     "pt_depois": "00b478a9a4358ac5",
+     "links": 61
+    },
+    {
+     "o": 5089,
+     "r": "A",
+     "nota": "Jó 38:5 e paralelo קָו conferem",
+     "fonte_sha": "077837b230514e73",
+     "pt_antes": "1eec302f10496c8a",
+     "pt_depois": "1eec302f10496c8a",
+     "links": 1
+    },
+    {
+     "o": 5090,
+     "r": "A",
+     "nota": "Js 15:61, localização desconhecida; gregos intactos",
+     "fonte_sha": "6731150426bba807",
+     "pt_antes": "1099ee1d932718ec",
+     "pt_depois": "1099ee1d932718ec",
+     "links": 1
+    },
+    {
+     "o": 5091,
+     "r": "A",
+     "nota": "empréstimo mandattu e aramaico מִנְדָּה conferem",
+     "fonte_sha": "385467d3caf488df",
+     "pt_antes": "3a97e11a4561d0f3",
+     "pt_depois": "3a97e11a4561d0f3",
+     "links": 1
+    },
+    {
+     "o": 5092,
+     "r": "A",
+     "nota": "forma secundária de מדד, raiz do seguinte",
+     "fonte": [
+      "\"secndary\" por \"secondary\""
+     ],
+     "fonte_sha": "da7ed0a48227a274",
+     "pt_antes": "4cccc86556d751bc",
+     "pt_depois": "4cccc86556d751bc",
+     "links": 0
+    },
+    {
+     "o": 5093,
+     "r": "A",
+     "nota": "plural sufixado em 2 S 10:4 e 1 Cr 19:4",
+     "fonte_sha": "41430fdf20e913b0",
+     "pt_antes": "85359586bb082a01",
+     "pt_depois": "85359586bb082a01",
+     "links": 2
+    },
+    {
+     "o": 5094,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a רָהַב",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, רָהַב",
+       "tipo": "lexico",
+       "por": "raiz verbal de מַרְהֵבָה, não o adjetivo"
+      }
+     ],
+     "fonte_sha": "5266d382aa1d7b95",
+     "pt_antes": "f695880304d4f873",
+     "pt_depois": "f695880304d4f873",
+     "links": 2
+    },
+    {
+     "o": 5095,
+     "r": "A",
+     "nota": "só remissão a דוה, raiz certa; forma do lema intacta",
+     "fonte_sha": "d9b1ea9abbae730e",
+     "pt_antes": "d9b1ea9abbae730e",
+     "pt_depois": "d9b1ea9abbae730e",
+     "links": 1
+    },
+    {
+     "o": 5096,
+     "r": "A",
+     "nota": "só remissão a נדח, raiz certa; forma do lema intacta",
+     "fonte_sha": "454be8b321b824b1",
+     "pt_antes": "454be8b321b824b1",
+     "pt_depois": "454be8b321b824b1",
+     "links": 1
+    },
+    {
+     "o": 5097,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a דִּין",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דִּין",
+       "tipo": "lexico",
+       "por": "raiz verbal \"julgar\", não o substantivo"
+      }
+     ],
+     "fonte_sha": "048f4267c5168dcb",
+     "pt_antes": "048f4267c5168dcb",
+     "pt_depois": "048f4267c5168dcb",
+     "links": 1
+    },
+    {
+     "o": 5098,
+     "r": "A",
+     "nota": "Qr de 2 S 21:20; \"v. i.\" remete a I. מִדָּה",
+     "fonte_sha": "54a81236b8c989ec",
+     "pt_antes": "94db0ce8aeec7a87",
+     "pt_depois": "94db0ce8aeec7a87",
+     "links": 2
+    },
+    {
+     "o": 5099,
+     "r": "A",
+     "nota": "remissão a ידע e página 396 mantidas",
+     "fonte_sha": "d6e68af0d007a74c",
+     "pt_antes": "d6e68af0d007a74c",
+     "pt_depois": "d6e68af0d007a74c",
+     "links": 1
+    },
+    {
+     "o": 5100,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a דּוּר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דּוּר",
+       "tipo": "lexico",
+       "por": "raiz verbal \"empilhar\", de que deriva מְדוּרָה, não o substantivo \"círculo\""
+      }
+     ],
+     "fonte_sha": "88c8696946e8b472",
+     "pt_antes": "88c8696946e8b472",
+     "pt_depois": "88c8696946e8b472",
+     "links": 1
+    },
+    {
+     "o": 5101,
+     "r": "A",
+     "nota": "só remissão a דחה, raiz certa; forma do lema intacta",
+     "fonte_sha": "1f57cde8c63751c9",
+     "pt_antes": "1f57cde8c63751c9",
+     "pt_depois": "1f57cde8c63751c9",
+     "links": 1
+    },
+    {
+     "o": 5102,
+     "r": "A",
+     "nota": "só remissão a דחף, raiz certa; forma do lema intacta",
+     "fonte_sha": "4aa51a86e4fc9960",
+     "pt_antes": "4aa51a86e4fc9960",
+     "pt_depois": "4aa51a86e4fc9960",
+     "links": 1
+    },
+    {
+     "o": 5103,
+     "r": "C",
+     "nota": "conector inglês na sigla COT traduzido; Gn 10:2 e reis da Média conferem",
+     "edicoes": [
+      {
+       "de": "^{Gloss, and on Gn 10:2}",
+       "para": "^{Gloss, e sobre Gn 10:2}",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "53671c304bd18fb6",
+     "pt_antes": "926c1a932d772f83",
+     "pt_depois": "cc5c209557ef7da6",
+     "links": 16
+    },
+    {
+     "o": 5104,
+     "r": "C",
+     "nota": "\"Median\" é \"da Média\"; \"mediano\" significa outra coisa",
+     "edicoes": [
+      {
+       "de": "<b>adj. gent. medo, mediano</b>",
+       "para": "<b>adj. gent. medo, da Média</b>",
+       "por": "falso cognato: Median = natural da Média"
+      }
+     ],
+     "resumo": "מָדִי: adj. gent. medo, da Média.",
+     "fonte_sha": "9821f31f04a61472",
+     "pt_antes": "720e0f72fec214c5",
+     "pt_depois": "9ed7e5c3cfaefce6",
+     "links": 1
+    },
+    {
+     "o": 5105,
+     "r": "A",
+     "nota": "2 Cr 30:3; seção 1e de מה e דַּי conferem",
+     "fonte_sha": "3d5dcef6818cc814",
+     "pt_antes": "20223d74ed9509e1",
+     "pt_depois": "20223d74ed9509e1",
+     "links": 3
+    },
+    {
+     "o": 5106,
+     "r": "A",
+     "nota": "Js 15:61, deserto de Judá",
+     "fonte_sha": "9be835af1ad3cba3",
+     "pt_antes": "44541814d242c97f",
+     "pt_depois": "44541814d242c97f",
+     "links": 1
+    },
+    {
+     "o": 5107,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a דִּין",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דִּין",
+       "tipo": "lexico",
+       "por": "raiz verbal \"julgar\", não o substantivo"
+      }
+     ],
+     "fonte_sha": "3f625d4910534761",
+     "pt_antes": "3f625d4910534761",
+     "pt_depois": "3f625d4910534761",
+     "links": 1
+    },
+    {
+     "o": 5108,
+     "r": "A",
+     "nota": "\"v. i.\" remete a I. מָדוֹן, contenda",
+     "fonte_sha": "2e97a7624ddb54c1",
+     "pt_antes": "2e97a7624ddb54c1",
+     "pt_depois": "2e97a7624ddb54c1",
+     "links": 1
+    },
+    {
+     "o": 5109,
+     "r": "A",
+     "nota": "só remissão a דוך, raiz certa; forma do lema intacta",
+     "fonte_sha": "c62a9949c165d7d9",
+     "pt_antes": "c62a9949c165d7d9",
+     "pt_depois": "c62a9949c165d7d9",
+     "links": 1
+    },
+    {
+     "o": 5110,
+     "r": "A",
+     "nota": "só remissão a דמן, raiz certa; forma do lema intacta",
+     "fonte_sha": "8626ee07775f61cb",
+     "pt_antes": "8626ee07775f61cb",
+     "pt_depois": "8626ee07775f61cb",
+     "links": 1
+    },
+    {
+     "o": 5111,
+     "r": "A",
+     "nota": "só remissão a דין, raiz certa; forma do lema intacta",
+     "fonte_sha": "423173d63b989426",
+     "pt_antes": "423173d63b989426",
+     "pt_depois": "423173d63b989426",
+     "links": 0
+    },
+    {
+     "o": 5112,
+     "r": "A",
+     "nota": "remissões a I. מָדוֹן e ao gentílico midianita",
+     "fonte_sha": "63af5b8470d711f5",
+     "pt_antes": "63af5b8470d711f5",
+     "pt_depois": "63af5b8470d711f5",
+     "links": 2
+    },
+    {
+     "o": 5113,
+     "r": "A",
+     "nota": "só remissão a ידע, raiz certa; forma do lema intacta",
+     "fonte_sha": "d8c43d6889e3ef4f",
+     "pt_antes": "d8c43d6889e3ef4f",
+     "pt_depois": "d8c43d6889e3ef4f",
+     "links": 0
+    },
+    {
+     "o": 5114,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a דָּקַר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דָּקַר",
+       "tipo": "lexico",
+       "por": "verbo \"traspassar\", não o nome próprio"
+      }
+     ],
+     "fonte_sha": "5bc313b1d3f26270",
+     "pt_antes": "13c06a5fd7c241d3",
+     "pt_depois": "13c06a5fd7c241d3",
+     "links": 1
+    },
+    {
+     "o": 5115,
+     "r": "A",
+     "nota": "só remissão a דרג, raiz certa; forma do lema intacta",
+     "fonte_sha": "28f00255eedcfbb2",
+     "pt_antes": "28f00255eedcfbb2",
+     "pt_depois": "28f00255eedcfbb2",
+     "links": 1
+    },
+    {
+     "o": 5116,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a דּוּר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דּוּר",
+       "tipo": "lexico",
+       "por": "raiz verbal \"empilhar\", de que deriva מְדוּרָה, não o substantivo \"círculo\""
+      }
+     ],
+     "fonte_sha": "f3999d69eecb7a1b",
+     "pt_antes": "f3999d69eecb7a1b",
+     "pt_depois": "f3999d69eecb7a1b",
+     "links": 1
+    },
+    {
+     "o": 5117,
+     "r": "A",
+     "nota": "só remissão a דרך, raiz certa; forma do lema intacta",
+     "fonte_sha": "325671d0352baae4",
+     "pt_antes": "325671d0352baae4",
+     "pt_depois": "325671d0352baae4",
+     "links": 1
+    },
+    {
+     "o": 5118,
+     "r": "A",
+     "nota": "só remissão a דרשׁ, raiz certa; forma do lema intacta",
+     "fonte_sha": "e18f9892f85b4faf",
+     "pt_antes": "e18f9892f85b4faf",
+     "pt_depois": "e18f9892f85b4faf",
+     "links": 1
+    },
+    {
+     "o": 5119,
+     "r": "C",
+     "nota": "remissão a דרשׁ deve ser a דושׁ, \"trilhar\" (Is 21.10)",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דּוּשׁ",
+       "tipo": "lexico",
+       "por": "מְדֻשָׁתִי, Is 21:10, \"meu trilhado\", deriva de דושׁ"
+      }
+     ],
+     "fonte": [
+      "\"v. דרשׁ\" por \"v. דושׁ\""
+     ],
+     "impresso": "Conferir se a remissão de [מְדֻשָׁה] é a דושׁ, e não a דרשׁ.",
+     "fonte_sha": "423be3f442b1b004",
+     "pt_antes": "423be3f442b1b004",
+     "pt_depois": "423be3f442b1b004",
+     "links": 1
+    },
+    {
+     "o": 5121,
+     "r": "A",
+     "nota": "Hitpalpel; J e E, oposição a חַשְׁתִּי e sujeito visão conferem",
+     "fonte": [
+      "\"הִתְמַהְתָ֑הְנוּ\" por הִתְמַהְמָ֑הְנוּ (Gn 43:10)"
+     ],
+     "fonte_sha": "8e717d91a6c3ce07",
+     "pt_antes": "815853b38330499c",
+     "pt_depois": "815853b38330499c",
+     "links": 17
+    },
+    {
+     "o": 5122,
+     "r": "A",
+     "nota": "só remissão a הום, raiz certa; forma do lema intacta",
+     "fonte_sha": "f0f435dafc4ac4c9",
+     "pt_antes": "f0f435dafc4ac4c9",
+     "pt_depois": "f0f435dafc4ac4c9",
+     "links": 1
+    },
+    {
+     "o": 5123,
+     "r": "A",
+     "nota": "só remissão a אמן, raiz certa; forma do lema intacta",
+     "fonte_sha": "2fa05a65f3364db2",
+     "pt_antes": "2fa05a65f3364db2",
+     "pt_depois": "2fa05a65f3364db2",
+     "links": 0
+    },
+    {
+     "o": 5124,
+     "r": "A",
+     "nota": "só remissão a יטב, raiz certa; forma do lema intacta",
+     "fonte_sha": "620af27829365b31",
+     "pt_antes": "620af27829365b31",
+     "pt_depois": "620af27829365b31",
+     "links": 1
+    },
+    {
+     "o": 5125,
+     "r": "A",
+     "nota": "vinho enfraquecido; comparação com מוהל e árabe conferem",
+     "fonte_sha": "6131e0ac305a13c3",
+     "pt_antes": "9bd0592005a1324e",
+     "pt_depois": "9bd0592005a1324e",
+     "links": 1
+    },
+    {
+     "o": 5126,
+     "r": "A",
+     "nota": "só remissão a הלך, raiz certa; forma do lema intacta",
+     "fonte_sha": "16d8a26460a96196",
+     "pt_antes": "16d8a26460a96196",
+     "pt_depois": "16d8a26460a96196",
+     "links": 1
+    },
+    {
+     "o": 5127,
+     "r": "A",
+     "nota": "só remissão a II. הלל, raiz certa; forma do lema intacta",
+     "fonte_sha": "1ed964fbef42cac7",
+     "pt_antes": "1ed964fbef42cac7",
+     "pt_depois": "1ed964fbef42cac7",
+     "links": 1
+    },
+    {
+     "o": 5128,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a הָלַם",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, הָלַם",
+       "tipo": "lexico",
+       "por": "verbo \"golpear\", não o nome próprio Helém"
+      }
+     ],
+     "fonte_sha": "1cf538c3b4d5a7df",
+     "pt_antes": "1cf538c3b4d5a7df",
+     "pt_depois": "1cf538c3b4d5a7df",
+     "links": 1
+    },
+    {
+     "o": 5129,
+     "r": "A",
+     "nota": "só remissão a המר, raiz certa; forma do lema intacta",
+     "fonte_sha": "7fe11d9f0658165c",
+     "pt_antes": "7fe11d9f0658165c",
+     "pt_depois": "7fe11d9f0658165c",
+     "links": 1
+    },
+    {
+     "o": 5130,
+     "r": "A",
+     "nota": "só remissão a הפך, raiz certa; forma do lema intacta",
+     "fonte_sha": "9d718efa99276310",
+     "pt_antes": "9d718efa99276310",
+     "pt_depois": "9d718efa99276310",
+     "links": 1
+    },
+    {
+     "o": 5131,
+     "r": "A",
+     "nota": "Nifal, Piel e transitivo; 1 S 23:22 é remissão entre colchetes",
+     "fonte_sha": "f40f81f15505b39d",
+     "pt_antes": "947746058d18c7cc",
+     "pt_depois": "947746058d18c7cc",
+     "links": 89
+    },
+    {
+     "o": 5132,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a מָהַר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מָהַר",
+       "tipo": "lexico",
+       "por": "I. מהר \"apressar-se\", do qual é particípio Piel"
+      }
+     ],
+     "fonte_sha": "b702082150309362",
+     "pt_antes": "ce8477a71a4ec2fe",
+     "pt_depois": "ce8477a71a4ec2fe",
+     "links": 3
+    },
+    {
+     "o": 5133,
+     "r": "C",
+     "nota": "remissão abria homônimo errado; destino passa a מָהַר",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "BDB, מָהַר",
+       "tipo": "lexico",
+       "por": "I. מהר \"apressar-se\", cujas passagens são citadas; III. é \"adquirir por dote\""
+      }
+     ],
+     "fonte_sha": "dfde970c4e4906c3",
+     "pt_antes": "6d758eb5d53260cb",
+     "pt_depois": "6d758eb5d53260cb",
+     "links": 17
+    },
+    {
+     "o": 5134,
+     "r": "A",
+     "nota": "escriba hábil e \"pronto na justiça\" conferem",
+     "fonte_sha": "0421c49cf3dbca4d",
+     "pt_antes": "a7a4930ebc086e8c",
+     "pt_depois": "a7a4930ebc086e8c",
+     "links": 4
+    },
+    {
+     "o": 5135,
+     "r": "A",
+     "nota": "acusativo adverbial, posição do verbo e leitura מַהֲרָה conferem",
+     "fonte_sha": "e9a316e74be03e87",
+     "pt_antes": "313a3b572f0ec064",
+     "pt_depois": "313a3b572f0ec064",
+     "links": 21
+    },
+    {
+     "o": 5136,
+     "r": "A",
+     "nota": "herói de Davi; quatro formas gregas intactas",
+     "fonte_sha": "8071a944e31f2169",
+     "pt_antes": "72c6812727c42562",
+     "pt_depois": "72c6812727c42562",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

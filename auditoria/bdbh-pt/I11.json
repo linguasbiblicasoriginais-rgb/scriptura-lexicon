@@ -1,0 +1,340 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I11",
+   "quando": "2026-12-26T02:21:49+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 8
+   },
+   "artigos": [
+    {
+     "o": 4039,
+     "r": "C",
+     "nota": "grafia alemã corrigida; \"prop. … and comp.\" sustenta \"propõe … e compara\"",
+     "edicoes": [
+      {
+       "de": "<i>ungebergid</i>",
+       "para": "<i>ungeberdig</i>",
+       "por": "o livro traz ungeberdig"
+      }
+     ],
+     "fonte": [
+      "\"ungebergid\" na fonte digital; o livro traz \"ungeberdig\"",
+      "\"proposes\" é expansão de \"prop.\""
+     ],
+     "escaner": {
+      "pagina": 418,
+      "leitura": "traz “De ‘ungeberdig’” e “Thes prop. durus, saevus, and comp. עזז”, com a abreviação “prop.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d4f630eecb255a08",
+     "pt_antes": "be15c8fc2f2ead39",
+     "pt_depois": "4251492ea0826350",
+     "links": 1
+    },
+    {
+     "o": 4056,
+     "r": "A",
+     "nota": "citação de Wetzst em Del confirmada: Jó 31:39",
+     "escaner": {
+      "pagina": 419,
+      "leitura": "traz “Wetzst” com “Del Jb 31, 39” em sobrescrito; a citação atual é a do livro",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a3a081164f603d79",
+     "pt_antes": "5d5a4e907459aaa5",
+     "pt_depois": "5d5a4e907459aaa5",
+     "links": 1
+    },
+    {
+     "o": 4060,
+     "r": "A",
+     "nota": "o artigo impresso termina em n.pr.m., sem texto perdido",
+     "escaner": {
+      "pagina": 419,
+      "leitura": "traz só “יַעְנַי n.pr.m.*”; os Addenda da p. 1124 (419a) nada acrescentam sobre este nome",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "680bf7bc1b468267",
+     "pt_antes": "6557218bfdcf2ee3",
+     "pt_depois": "6557218bfdcf2ee3",
+     "links": 0
+    },
+    {
+     "o": 4066,
+     "r": "C",
+     "nota": "vocalização do perfeito Nifal em Is 40:14",
+     "edicoes": [
+      {
+       "de": "perfeito נֵוֹעַץ ‹79›",
+       "para": "perfeito נוֹעַץ ‹79›",
+       "por": "o livro traz נוֹעַץ"
+      }
+     ],
+     "fonte": [
+      "נֵוֹעַץ na fonte digital; o livro traz נוֹעַץ (o TM tem נוֹעָץ)"
+     ],
+     "escaner": {
+      "pagina": 419,
+      "leitura": "traz נוֹעַץ, com patah e sem tsere sob o nun, para Is 40:14",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ba37dacee8b6601d",
+     "pt_antes": "7363ab3176823963",
+     "pt_depois": "abb87504970d133d",
+     "links": 109
+    },
+    {
+     "o": 4067,
+     "r": "A",
+     "nota": "Is 16:3 confirmado como no livro; emenda de Pr 12:15 também confirmada",
+     "fonte": [
+      "חֵבִיא em Is 16:3 é erro do próprio livro por הֵבִיא",
+      "Pr 12:5 na fonte digital; o livro traz Pr 12:15"
+     ],
+     "escaner": {
+      "pagina": 420,
+      "leitura": "traz חֵבִיא ע׳, com het, em Is 16:3 (erro do próprio livro, conservado); na lista de “good counsel” traz Pr 12:15, não 12:5",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ef54a5d4f955f097",
+     "pt_antes": "380156a50a6180a9",
+     "pt_depois": "380156a50a6180a9",
+     "links": 99
+    },
+    {
+     "o": 4086,
+     "r": "A",
+     "nota": "lema com sheva confirmado",
+     "escaner": {
+      "pagina": 421,
+      "leitura": "traz o lema [יְפִי], com sheva; a linha anterior remete יְפִי a יֳפִי",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e1e0fae2bea2b812",
+     "pt_antes": "f2ab01ccb8f6f2f3",
+     "pt_depois": "f2ab01ccb8f6f2f3",
+     "links": 26
+    },
+    {
+     "o": 4098,
+     "r": "C",
+     "nota": "לָהּ restaurado; Ez 24:16 é do próprio livro",
+     "edicoes": [
+      {
+       "de": "שָׂם לָתּ עֲלִילֹת",
+       "para": "שָׂם לָהּ עֲלִילֹת",
+       "por": "o livro traz לָהּ"
+      }
+     ],
+     "fonte": [
+      "לָתּ na fonte digital; o livro traz לָהּ",
+      "Ez 24:16 é erro do próprio livro; a ferrugem do caldeirão está em Ez 24:6 e 24:12"
+     ],
+     "escaner": {
+      "pagina": 423,
+      "leitura": "em Qal 1 e traz Ez 24:16 (erro do próprio livro, conservado: a ferrugem está em 24:6 e 24:12); em Hiph. 4 k, p. 425, traz שָׂם לָהּ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0782a964c42e827a",
+     "pt_antes": "938ae268ef58f182",
+     "pt_depois": "bb63cc1cca27ceb2",
+     "links": 697
+    },
+    {
+     "o": 4128,
+     "r": "C",
+     "nota": "glosa perdida recuperada: altar-hearth",
+     "edicoes": [
+      {
+       "de": "somente de 3, a placa",
+       "para": "somente da <i>lareira do altar</i>, a placa",
+       "por": "o livro traz altar-hearth"
+      }
+     ],
+     "fonte": [
+      "\"3\" na fonte digital no lugar de \"altar-hearth\""
+     ],
+     "escaner": {
+      "pagina": 429,
+      "leitura": "traz “only of altar-hearth, the plate or top of altar”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1cd492d2111a9e91",
+     "pt_antes": "1b908e10192e7b09",
+     "pt_depois": "afd36803573451eb",
+     "links": 1
+    },
+    {
+     "o": 4145,
+     "r": "C",
+     "nota": "abreviação após adj. conforme o livro",
+     "edicoes": [
+      {
+       "de": "intens.",
+       "para": "intrans.",
+       "por": "o livro traz intrans."
+      }
+     ],
+     "fonte": [
+      "\"intrans.\" está no próprio livro; talvez erro por \"intens.\""
+     ],
+     "escaner": {
+      "pagina": 430,
+      "leitura": "traz “adj. intrans. very precious, dear”, e não “intens.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a72d4ce77b588304",
+     "pt_antes": "b862c8657f356b70",
+     "pt_depois": "548d92d0f1cce080",
+     "links": 1
+    },
+    {
+     "o": 4172,
+     "r": "A",
+     "nota": "Dt 1:10 e Mi 4:4 são do livro; links emendados mantidos",
+     "fonte": [
+      "Dt 1:10 e Mi 4:4 são erros do próprio livro; תורה está em Dt 1:5 e Mi 4:2"
+     ],
+     "escaner": {
+      "pagina": 436,
+      "leitura": "traz “Dr on Dt 1:10 24:8 33:10” e “Is 2:3 = Mi 4:4”; os números são do próprio livro, e os destinos já emendados (Dt 1:5; Mi 4:2) ficam",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b67bf1bb17a450ef",
+     "pt_antes": "b4d1175952140358",
+     "pt_depois": "b4d1175952140358",
+     "links": 230
+    },
+    {
+     "o": 4194,
+     "r": "A",
+     "nota": "sinal = único, entre 1 Cr 25:22 e 24:30",
+     "escaner": {
+      "pagina": 438,
+      "leitura": "traz “b. id. 1 Ch 25:22 = c. יְרִימוֹת 24:30”; 23:23 e 25:4 não têm sinal de igualdade",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4726205990c2746f",
+     "pt_antes": "39274a2e9830078b",
+     "pt_depois": "39274a2e9830078b",
+     "links": 13
+    },
+    {
+     "o": 4223,
+     "r": "A",
+     "nota": "v 18 confirmado depois de Dt 29:17",
+     "fonte": [
+      "v 18 está no próprio livro; no TM as duas ocorrências de פן ישׁ estão em Dt 29:17"
+     ],
+     "escaner": {
+      "pagina": 441,
+      "leitura": "traz “29:17 פן ישׁ בכם אישׁ, v 18”, como a fonte digital",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "834f07c796f83678",
+     "pt_antes": "b244e6485735a2b8",
+     "pt_depois": "b244e6485735a2b8",
+     "links": 107
+    },
+    {
+     "o": 4233,
+     "r": "A",
+     "nota": "v 6 após o plural confirmado",
+     "fonte": [
+      "v 6 está no próprio livro, mas Lv 25:6 traz o singular; o plural está em 25:23 e 25:45"
+     ],
+     "escaner": {
+      "pagina": 444,
+      "leitura": "traz “pl. תּוֹשָׁבִים v 6 + 2 t.”; o número é do próprio livro",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4afa6325cde4c3ad",
+     "pt_antes": "db16c1bf7fb8b616",
+     "pt_depois": "db16c1bf7fb8b616",
+     "links": 21
+    },
+    {
+     "o": 4290,
+     "r": "C",
+     "nota": "duas glosas da acepção 1 recuperadas",
+     "edicoes": [
+      {
+       "de": "<b>1.</b>  3 em antítese a",
+       "para": "<b>1.</b>  <i>região plana, planalto, planície:</i> em antítese a",
+       "por": "o livro traz level country, table-land, plain"
+      },
+      {
+       "de": "do planalto elevado ou 3 entre",
+       "para": "do platô elevado ou <i>planalto</i> entre",
+       "por": "o livro traz elevated plateau or table-land"
+      }
+     ],
+     "fonte": [
+      "\"3\" na fonte digital no lugar de \"level country, table-land, plain:\" e de \"table-land\""
+     ],
+     "escaner": {
+      "pagina": 449,
+      "leitura": "traz “1. level country, table-land, plain: antith. הר(ים)” e “elevated plateau or table-land between the Arnon and Heshbon”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b8f18e428c394697",
+     "pt_antes": "c637d4d9703b2f39",
+     "pt_depois": "64830149754799f2",
+     "links": 26
+    },
+    {
+     "o": 4298,
+     "r": "C",
+     "nota": "glosa da acepção a recuperada; ordem das citações confirmada",
+     "edicoes": [
+      {
+       "de": "<b>a.</b>  2 ‹14›",
+       "para": "<b>a.</b>  <i>estaca de tenda</i> ‹14›",
+       "por": "o livro traz tent-pin"
+      }
+     ],
+     "fonte": [
+      "\"2\" na fonte digital no lugar de \"tent-pin\"",
+      "o livro liga יְתַד הָאֹהֶל ao v 22, mas a expressão está em Jz 4:21"
+     ],
+     "escaner": {
+      "pagina": 450,
+      "leitura": "traz “a. tent-pin Ju 5:26 4:21; יְתַד הָאֹהֶל v 22”, na mesma ordem da tradução",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "184bcf264ce173a4",
+     "pt_antes": "0dd1162e555e3e2f",
+     "pt_depois": "1b4b4c6882750278",
+     "links": 34
+    },
+    {
+     "o": 4306,
+     "r": "C",
+     "nota": "glosa do árabe وَتَنَ recuperada",
+     "edicoes": [
+      {
+       "de": "وَتَنَ 2, especialmente",
+       "para": "وَتَنَ <i>ser perpétuo, inesgotável</i>, especialmente",
+       "por": "o livro traz be perpetual, never-failing"
+      }
+     ],
+     "fonte": [
+      "\"2\" na fonte digital no lugar de \"be perpetual, never-failing\""
+     ],
+     "escaner": {
+      "pagina": 450,
+      "leitura": "traz “Ar. وَتَنَ be perpetual, never-failing, esp. of water”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c3a5a103f32cdce7",
+     "pt_antes": "e38b94efec5587de",
+     "pt_depois": "55c49656d9ccfbfd",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

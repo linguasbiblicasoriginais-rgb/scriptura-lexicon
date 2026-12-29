@@ -1,0 +1,135 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A133",
+   "quando": "2026-12-25T21:22:16+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 8
+   },
+   "artigos": [
+    {
+     "o": 8931,
+     "r": "C",
+     "nota": "417 links e críticas > e < conferidos; \"v 7\" repetido em Qal 5c corrigido",
+     "refs": [
+      {
+       "n": 228,
+       "alvo": "Exodus 2:8",
+       "tipo": "emenda",
+       "por": "a fonte repete 2:7; o acusativo de pessoa está em 2:8 (ותקרא את אם הילד), e 2:7 já foi citado com ל"
+      }
+     ],
+     "fonte": [
+      "Qal 5c: \"Ex 2:7 (+ ל pers.), v 7\": o segundo deve ser v 8",
+      "\"Is 2\" no Pual é Is² (parte de Isaías)",
+      "Ne 7:63 com link para 7:62; já tratado na tabela"
+     ],
+     "fonte_sha": "e6b0b8d852233b30",
+     "pt_antes": "3af1aaf2fb992295",
+     "pt_depois": "3af1aaf2fb992295",
+     "links": 417
+    },
+    {
+     "o": 8937,
+     "r": "A",
+     "nota": "לִקְרַאת preposicional, Nifal com עַל/לִפְנֵי e Hifil com dois acusativos conferem",
+     "fonte_sha": "a8d9fd14becd30c5",
+     "pt_antes": "929372d8ecfea89d",
+     "pt_depois": "929372d8ecfea89d",
+     "links": 65
+    },
+    {
+     "o": 8939,
+     "r": "C",
+     "nota": "troncos e listas do Hifil 2 conferidos; Lv 3:6 não trata de levitas",
+     "refs": [
+      {
+       "n": 139,
+       "alvo": "Numbers 3:6",
+       "tipo": "emenda",
+       "por": "a lista é de pessoas (Arão, filhos, levitas); Lv 3:6 trata de ovelha; Nm 3:6 diz הקרב את מטה לוי"
+      }
+     ],
+     "fonte": [
+      "Hifil 2a(1): \"Lv 3:6\" por Nu 3:6",
+      "\"לְפְנֵי\" por לִפְנֵי, duas vezes",
+      "\"selection by let\" por \"by lot\""
+     ],
+     "impresso": "Hifil 2a(1): ver se a citação entre Ex 40:14 e Lv 7:35 é Nu 3:6, e não Lv 3:6.",
+     "fonte_sha": "0727de6e9d0b7e0d",
+     "pt_antes": "631a909320eef456",
+     "pt_depois": "631a909320eef456",
+     "links": 202
+    },
+    {
+     "o": 8943,
+     "r": "A",
+     "nota": "Jó 17:12 com três leituras, ψ 22:12 e Is 50:8 conferem",
+     "fonte": [
+      "\"Is 50:3\" por 50:8, já tratado na tabela"
+     ],
+     "fonte_sha": "74efa9aa9c5f3a2e",
+     "pt_antes": "bd425b334d27b064",
+     "pt_depois": "bd425b334d27b064",
+     "links": 83
+    },
+    {
+     "o": 8947,
+     "r": "A",
+     "nota": "subdivisões 1f(1)-(8), sede de לֵב e רוּחַ e entranhas em P conferem",
+     "fonte_sha": "bf6bf861b0b07d31",
+     "pt_antes": "9371b4cceaa957cf",
+     "pt_depois": "9371b4cceaa957cf",
+     "links": 109
+    },
+    {
+     "o": 8950,
+     "r": "A",
+     "nota": "formas árabes, dagesh dirimente e Hifil com cidades (Nm 35:11) conferem",
+     "fonte_sha": "c4379fed8a50731d",
+     "pt_antes": "081c99666ca8347f",
+     "pt_depois": "081c99666ca8347f",
+     "links": 36
+    },
+    {
+     "o": 8971,
+     "r": "A",
+     "nota": "Qerê preferível ao Ketiv, árabe قَرَحَ/قَرَعَ e nomes próprios de MI conferem",
+     "fonte_sha": "a3237b398781dc44",
+     "pt_antes": "211471b198e49b53",
+     "pt_depois": "211471b198e49b53",
+     "links": 6
+    },
+    {
+     "o": 8976,
+     "r": "A",
+     "nota": "três portadores do nome, glosa de Gn 36:16 e títulos dos Salmos conferem",
+     "fonte_sha": "5b2fa5ad8fd4b87b",
+     "pt_antes": "b094ccb49ad1e56d",
+     "pt_depois": "b094ccb49ad1e56d",
+     "links": 29
+    },
+    {
+     "o": 8977,
+     "r": "A",
+     "nota": "plural e coletivo, variante van d. H. em 1 Cr 12 conferem",
+     "fonte_sha": "b4b7803591e1751a",
+     "pt_antes": "500bc6dbe3d3d9d9",
+     "pt_depois": "500bc6dbe3d3d9d9",
+     "links": 9
+    },
+    {
+     "o": 8981,
+     "r": "A",
+     "nota": "Eclo 43:20 sem destino, leitura de Baer e emenda ao Nifal conferem",
+     "fonte_sha": "e4f897b956ecd70e",
+     "pt_antes": "a691a6e7c87c292a",
+     "pt_depois": "a691a6e7c87c292a",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

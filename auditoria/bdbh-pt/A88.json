@@ -1,0 +1,339 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A88",
+   "quando": "2026-12-25T06:25:12+00:00",
+   "resultado": {
+    "A": 22,
+    "C": 2,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 5522,
+     "r": "A",
+     "nota": "192 links, seções P/D e glosas das versões inglesas conferem; Nm 15:9 correto",
+     "fonte_sha": "12c25f641acee6ff",
+     "pt_antes": "6fc8b551bd7b2367",
+     "pt_depois": "6fc8b551bd7b2367",
+     "links": 192
+    },
+    {
+     "o": 5546,
+     "r": "C",
+     "nota": "'distinctly of territory' estava ambíguo; Dt 3:13 e 1 Cr 12 conferem",
+     "edicoes": [
+      {
+       "de": "(distintamente do território)",
+       "para": "(claramente do território)",
+       "por": "'distinctly of territory' = refere-se claramente ao território; 'distintamente do' sugere 'diferentemente do'"
+      }
+     ],
+     "fonte": [
+      "הֲצִי por חֲצִי (duas vezes) e כְּנֵי por בְּנֵי, erros tipográficos",
+      "Dt 7:13 por Dt 3:13"
+     ],
+     "fonte_sha": "0bf39b902d19d5c6",
+     "pt_antes": "5725d7df7f14fba9",
+     "pt_depois": "b4b37b7124605922",
+     "links": 124
+    },
+    {
+     "o": 5607,
+     "r": "A",
+     "nota": "𝔊^{BA} restituído corretamente; TM e Qr/Kt conferem",
+     "fonte": [
+      "𝔊^{Biblical Aramaic} é expansão errada de 𝔊^{BA}"
+     ],
+     "fonte_sha": "8367b30b16609ce1",
+     "pt_antes": "60a9eaef602bfda0",
+     "pt_depois": "60a9eaef602bfda0",
+     "links": 7
+    },
+    {
+     "o": 5612,
+     "r": "A",
+     "nota": "troncos, pessoas e sc. לִלְקֹט / לָתֵת conferem",
+     "fonte": [
+      "Inf. מְעֹם por מְעֹט (Lv 25:16)"
+     ],
+     "fonte_sha": "43f503f71881d13d",
+     "pt_antes": "dc82d8f662b73474",
+     "pt_depois": "dc82d8f662b73474",
+     "links": 32
+    },
+    {
+     "o": 5627,
+     "r": "A",
+     "nota": "We suprime בן; leitura Klo HPS e associado de Ismael conferem",
+     "fonte": [
+      "בֵּיח por בֵּית"
+     ],
+     "fonte_sha": "2ed2ea345e067d0e",
+     "pt_antes": "77e56d0233700ce7",
+     "pt_depois": "77e56d0233700ce7",
+     "links": 8
+    },
+    {
+     "o": 5628,
+     "r": "A",
+     "nota": "Lv 5:21 e 2 Cr 12:2 conferem; ℌ למסר preservado",
+     "fonte": [
+      "בַּהֵרֶם por בַּחֵרֶם (1 Cr 2:7)",
+      "2 Ch 12:3 por 12:2"
+     ],
+     "fonte_sha": "fa8095c2b7d01448",
+     "pt_antes": "debd0a0315b766df",
+     "pt_depois": "debd0a0315b766df",
+     "links": 47
+    },
+    {
+     "o": 5630,
+     "r": "A",
+     "nota": "supressão em 2 Sm 13:18 e Êx 39:23 (abertura) conferem",
+     "fonte": [
+      "39:28 por 39:23"
+     ],
+     "fonte_sha": "18677ac2b7a10f28",
+     "pt_antes": "fb369f1df53ca48e",
+     "pt_depois": "fb369f1df53ca48e",
+     "links": 38
+    },
+    {
+     "o": 5693,
+     "r": "A",
+     "nota": "Qal/Nifal e leituras יִמְצוּ / יָמֹצּוּ conferem",
+     "fonte": [
+      "(viz. בּוֹס) por כּוֹס"
+     ],
+     "fonte_sha": "4d95ede125a4ec38",
+     "pt_antes": "a5228309269ddb09",
+     "pt_depois": "a5228309269ddb09",
+     "links": 12
+    },
+    {
+     "o": 5701,
+     "r": "A",
+     "nota": "remissão a I. צוק confere; falta só o ponto final",
+     "fonte_sha": "db5a2c6da27a3f82",
+     "pt_antes": "0e988c91ae8f12c1",
+     "pt_depois": "0e988c91ae8f12c1",
+     "links": 1
+    },
+    {
+     "o": 5718,
+     "r": "A",
+     "nota": "2 Rs 23:9 confere; siglas J/E/P e contagens preservadas",
+     "fonte": [
+      "2 K 23:6 por 23:9"
+     ],
+     "fonte_sha": "78969267c921a5ce",
+     "pt_antes": "5680c41eb3da48c6",
+     "pt_depois": "5680c41eb3da48c6",
+     "links": 55
+    },
+    {
+     "o": 5802,
+     "r": "A",
+     "nota": "remissão a רוץ e numeral I. de [מְרוּצָה] conferem",
+     "fonte_sha": "2f09f40d05a710cd",
+     "pt_antes": "a7bda063a1366b4f",
+     "pt_depois": "a7bda063a1366b4f",
+     "links": 1
+    },
+    {
+     "o": 5835,
+     "r": "C",
+     "nota": "'der. species' são os troncos derivados, não formas derivadas",
+     "edicoes": [
+      {
+       "de": "somente em formas derivadas",
+       "para": "somente nos troncos derivados",
+       "por": "der. spec. = nos troncos derivados (Nifal, Hifil)"
+      }
+     ],
+     "resumo": "† [מָרַץ] vb. estar doente, somente nos troncos derivados; Niph. ser penoso, grave (destruição, maldição); Hiph. fazer adoecer, perturbar",
+     "fonte": [
+      "'stong' por 'strong'"
+     ],
+     "fonte_sha": "21491ca7d745985a",
+     "pt_antes": "da602917be1f8e45",
+     "pt_depois": "f733452ba8703155",
+     "links": 9
+    },
+    {
+     "o": 5902,
+     "r": "A",
+     "nota": "contagens do Hexateuco e Lv 8:21, 2 Cr 24:9, Êx 20:19-22 conferem",
+     "fonte": [
+      "Lv 8:27 por 8:21",
+      "pontuação ',.' antes de 'Kings'"
+     ],
+     "fonte_sha": "b975c6e2c9cdb4cd",
+     "pt_antes": "352530872d421447",
+     "pt_depois": "352530872d421447",
+     "links": 93
+    },
+    {
+     "o": 5912,
+     "r": "A",
+     "nota": "Lv 21:12 confere; duas acepções e fórmulas com שׁ׳ preservadas",
+     "fonte": [
+      "21:21 por 21:12"
+     ],
+     "fonte_sha": "eb4be2c49f3bdda5",
+     "pt_antes": "7fe77c9301e5abee",
+     "pt_depois": "7fe77c9301e5abee",
+     "links": 23
+    },
+    {
+     "o": 5914,
+     "r": "A",
+     "nota": "Dn 9:25-26: distinção dos versículos e autores confere",
+     "fonte": [
+      "מְשִׁיהֶ֑ךָ por מְשִׁיחֶ֑ךָ (Sl 84:10)"
+     ],
+     "fonte_sha": "77e6bc379cb5031a",
+     "pt_antes": "aba836c6e8899e26",
+     "pt_depois": "aba836c6e8899e26",
+     "links": 49
+    },
+    {
+     "o": 6001,
+     "r": "P",
+     "nota": "Gn 37:27 tem אל־תהי sem נא; destino não provado; J. passou a YHWH",
+     "edicoes": [
+      {
+       "de": "onde está a palavra de J.?",
+       "para": "onde está a palavra de YHWH?",
+       "por": "nome divino em tradução = YHWH; 'J.' confunde-se com a fonte J"
+      },
+      {
+       "de": "cumprirei meus votos a J.,",
+       "para": "cumprirei meus votos a YHWH,",
+       "por": "nome divino em tradução = YHWH"
+      }
+     ],
+     "fonte": [
+      "Gn 37:27 citado para אַל־נָא na 3.ª pessoa, mas o versículo traz אַל־תְּהִי sem נָא; 18:32 seria paralelo possível, sem prova",
+      "Je 45:7 por 45:3"
+     ],
+     "impresso": "Em 3 c, qual é a citação entre Gn 18:30 e Nu 12:12 (37:27?).",
+     "fonte_sha": "1612ac5c538e767f",
+     "pt_antes": "9dcc692536f326ef",
+     "pt_depois": "e85bb133c97c6146",
+     "links": 98
+    },
+    {
+     "o": 6005,
+     "r": "A",
+     "nota": "Piʿlel × Nifal de I. אוה e grupos de autores conferem; Sl 33:1",
+     "fonte": [
+      "ψ 31:1 por 33:1"
+     ],
+     "fonte_sha": "919ea9a6c8659000",
+     "pt_antes": "3f6c07e8bfe7c5f5",
+     "pt_depois": "3f6c07e8bfe7c5f5",
+     "links": 10
+    },
+    {
+     "o": 6009,
+     "r": "A",
+     "nota": "Is², Zc 1–8 e exclusões H D, Hc, Jn conferem",
+     "fonte": [
+      "Is ^{2} e Zc 1 (1–8) designam partes dos livros; os links eram falsos",
+      "אֶלֹהֵי por אֱלֹהֵי (Am 3:13)"
+     ],
+     "fonte_sha": "04c3d4a71324f1cd",
+     "pt_antes": "c5b394989535b5ad",
+     "pt_depois": "c5b394989535b5ad",
+     "links": 86
+    },
+    {
+     "o": 6011,
+     "r": "A",
+     "nota": "Dt 5:18 e Jr 9:1 conferem; '3 fpl.' é pessoa verbal",
+     "fonte": [
+      "Je 9:2 e Dt 5:17 seguem outra numeração"
+     ],
+     "fonte_sha": "ec104a01118c5792",
+     "pt_antes": "625a27b2ccfe8228",
+     "pt_depois": "625a27b2ccfe8228",
+     "links": 47
+    },
+    {
+     "o": 6017,
+     "r": "A",
+     "nota": "Qal, acusativo cognato e emenda de Co conferem; parêntese aberto na fonte",
+     "fonte": [
+      "parêntese de '(emend. Co v. נַאֲקָה' não fechado",
+      "וִנְאָ֑קוּ por יִנְאָ֑קוּ (Jó 24:12 no UXLC: יִנְאָקוּ)"
+     ],
+     "fonte_sha": "34c2967ee1d52b5b",
+     "pt_antes": "aafa6ef449a54c5f",
+     "pt_depois": "aafa6ef449a54c5f",
+     "links": 3
+    },
+    {
+     "o": 6020,
+     "r": "A",
+     "nota": "distâncias de Bēt Nūbā, Lida e leitura גֹּב conferem",
+     "fonte_sha": "4b3305f699e2c23c",
+     "pt_antes": "8bf8a739cf6a0648",
+     "pt_depois": "8bf8a739cf6a0648",
+     "links": 10
+    },
+    {
+     "o": 6021,
+     "r": "A",
+     "nota": "glosas árabes I, III, IV e hipótese נבע conferem",
+     "fonte": [
+      "colchete deslocado em نَبَأَ]نَبَأَ"
+     ],
+     "fonte_sha": "6a473ef70af0bb69",
+     "pt_antes": "05a9c42302257f46",
+     "pt_depois": "05a9c42302257f46",
+     "links": 1
+    },
+    {
+     "o": 6022,
+     "r": "A",
+     "nota": "ψψ vertido como Salmos; Is 39:3 e omissões de 𝔊 conferem",
+     "fonte": [
+      "הֶבֶל נביאים por חֶבֶל",
+      "Is 39:1 por 39:3"
+     ],
+     "fonte_sha": "2a4293b4aa3b9583",
+     "pt_antes": "5c52b8999d85db85",
+     "pt_depois": "5c52b8999d85db85",
+     "links": 193
+    },
+    {
+     "o": 8442,
+     "r": "A",
+     "nota": "três acepções, símile de Ez 16:7 e Josué em Zc 6:12 conferem",
+     "fonte": [
+      "Ze 3:8 por Zc 3:8"
+     ],
+     "fonte_sha": "416d045b85ec736b",
+     "pt_antes": "b8106113e1e1fde0",
+     "pt_depois": "b8106113e1e1fde0",
+     "links": 18
+    },
+    {
+     "o": 8472,
+     "r": "A",
+     "nota": "'proposes' vertido como propriamente; Mq 6:8 confere",
+     "fonte": [
+      "'proposes' por prop. (= propriamente)"
+     ],
+     "fonte_sha": "c11f0e0c68472d41",
+     "pt_antes": "44299c9b726f3f16",
+     "pt_depois": "44299c9b726f3f16",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

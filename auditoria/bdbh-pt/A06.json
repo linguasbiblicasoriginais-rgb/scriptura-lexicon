@@ -1,0 +1,397 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A06",
+   "quando": "2026-12-24T15:35:33+00:00",
+   "resultado": {
+    "A": 29,
+    "P": 1,
+    "C": 3
+   },
+   "artigos": [
+    {
+     "o": 482,
+     "r": "A",
+     "nota": "todas as subdivisões 1–4 e os 523 links conferidos; 4:3→4:8 e 29:13→29:12 servem",
+     "fonte": [
+      "\"Gn 31:42 (ε)\": provável erro por \"(E)\", o documento eloísta; mantido como na fonte",
+      "\"Is 2\" (n 295, 400, 504) e \"Is 3\" (n 396): siglas Is² e Is³ sem o sobrescrito, não capítulos"
+     ],
+     "fonte_sha": "a8a013e6b9ebcee2",
+     "pt_antes": "2987c7a4abf683f7",
+     "pt_depois": "2987c7a4abf683f7",
+     "links": 523
+    },
+    {
+     "o": 483,
+     "r": "A",
+     "nota": "glosa, Nu 11.26-27 e 34.21, remissões a Nö e DHM conferem",
+     "fonte_sha": "0feb28763e61753c",
+     "pt_antes": "cbf610fdcacb0c23",
+     "pt_depois": "cbf610fdcacb0c23",
+     "links": 4
+    },
+    {
+     "o": 484,
+     "r": "A",
+     "nota": "interrogação da glosa e termo árabe preservados",
+     "fonte_sha": "52c616333b3847e6",
+     "pt_antes": "e84a7e1c56783c95",
+     "pt_depois": "e84a7e1c56783c95",
+     "links": 2
+    },
+    {
+     "o": 485,
+     "r": "A",
+     "nota": "gadita e coreíta; 12.13 na numeração hebraica confere",
+     "fonte_sha": "d5d9387d7efe1590",
+     "pt_antes": "a48c7b151d934c6e",
+     "pt_depois": "a48c7b151d934c6e",
+     "links": 2
+    },
+    {
+     "o": 486,
+     "r": "A",
+     "nota": "dois chefes e pares paralelos; Gn 10.18 é rubrica de COT",
+     "fonte_sha": "1e6af2e8e2ddf457",
+     "pt_antes": "79d7688e884f56b1",
+     "pt_depois": "79d7688e884f56b1",
+     "links": 5
+    },
+    {
+     "o": 487,
+     "r": "A",
+     "nota": "seis personagens; paralelos coatitas em 1Cr 6.12, 6.19 e 1Sm 1.1",
+     "fonte_sha": "f50cc8a0ccb10b8f",
+     "pt_antes": "83c29e919a7d2706",
+     "pt_depois": "83c29e919a7d2706",
+     "links": 26
+    },
+    {
+     "o": 488,
+     "r": "A",
+     "nota": "glosa dupla e seis alíneas; 1Cr 12.12 hebraico confere",
+     "fonte_sha": "6acf8ff160079baa",
+     "pt_antes": "bf649b0937500d28",
+     "pt_depois": "bf649b0937500d28",
+     "links": 13
+    },
+    {
+     "o": 489,
+     "r": "A",
+     "nota": "variante אֱלִיָּתָה em 1Cr 25.27 confere",
+     "fonte_sha": "851b2109d2cc05c1",
+     "pt_antes": "d4ebe70e59aeb4fa",
+     "pt_depois": "d4ebe70e59aeb4fa",
+     "links": 2
+    },
+    {
+     "o": 490,
+     "r": "A",
+     "nota": "remissão simples a אֶלְדָּד",
+     "fonte_sha": "039f45d89c1d23ce",
+     "pt_antes": "65e0894910b7b82d",
+     "pt_depois": "65e0894910b7b82d",
+     "links": 1
+    },
+    {
+     "o": 491,
+     "r": "A",
+     "nota": "leitura sugerida בעלידע em 1Cr 14.7 e três personagens",
+     "fonte_sha": "0d46fd5535637447",
+     "pt_antes": "55c2944b9b0ded8b",
+     "pt_depois": "55c2944b9b0ded8b",
+     "links": 6
+    },
+    {
+     "o": 492,
+     "r": "A",
+     "nota": "contagens 4, 62 e 65 e quatro personagens",
+     "fonte_sha": "6c40028c3a141c03",
+     "pt_antes": "50d685d3aefad1f1",
+     "pt_depois": "50d685d3aefad1f1",
+     "links": 9
+    },
+    {
+     "o": 493,
+     "r": "A",
+     "nota": "grafias com e sem alef; 1Cr 12.21 hebraico tem אליהוא",
+     "fonte_sha": "b5c8abfbca533298",
+     "pt_antes": "c4cb3ca0721a7faa",
+     "pt_depois": "c4cb3ca0721a7faa",
+     "links": 18
+    },
+    {
+     "o": 494,
+     "r": "A",
+     "nota": "glosa e os dois paralelos dos chefes",
+     "fonte_sha": "7eda19d13fb030c2",
+     "pt_antes": "f9002b817801803a",
+     "pt_depois": "f9002b817801803a",
+     "links": 2
+    },
+    {
+     "o": 495,
+     "r": "A",
+     "nota": "Jó 29.4 apoia חרף, outono; interrogação mantida",
+     "fonte_sha": "3cf8b8ac8cca0fcf",
+     "pt_antes": "db6cac3ac8eb2567",
+     "pt_depois": "db6cac3ac8eb2567",
+     "links": 2
+    },
+    {
+     "o": 496,
+     "r": "A",
+     "nota": "forma pausal e glosa conferem",
+     "fonte_sha": "7f69267935aa7226",
+     "pt_antes": "3d51d795e5914384",
+     "pt_depois": "3d51d795e5914384",
+     "links": 7
+    },
+    {
+     "o": 497,
+     "r": "A",
+     "nota": "chefes de Gade e de Gérson distintos",
+     "fonte_sha": "59b082529b91b40d",
+     "pt_antes": "f0cc51235a63a1d4",
+     "pt_depois": "f0cc51235a63a1d4",
+     "links": 6
+    },
+    {
+     "o": 498,
+     "r": "A",
+     "nota": "oito alíneas; Harim em Ed 10.31",
+     "fonte": [
+      "\"־עֶ֑זרֶ\": segol deslocado para o resh; esperado ־עֶ֑זֶר"
+     ],
+     "fonte_sha": "da47462280f1e72d",
+     "pt_antes": "b379fcfb61557207",
+     "pt_depois": "b379fcfb61557207",
+     "links": 16
+    },
+    {
+     "o": 499,
+     "r": "P",
+     "nota": "sentido de \"< = Etl is kinsman\" incerto; provável \"El\", falta confirmar no impresso",
+     "fonte": [
+      "\"< = Etl is kinsman\": \"Etl\" não é palavra inglesa; provável \"El\""
+     ],
+     "impresso": "Ler o fim da alínea b: sinal \"< =\" e palavra impressa como \"Etl is kinsman\".",
+     "fonte_sha": "91f0873b89e6f4d7",
+     "pt_antes": "b4c95b01671554e2",
+     "pt_depois": "b4c95b01671554e2",
+     "links": 4
+    },
+    {
+     "o": 500,
+     "r": "A",
+     "nota": "filho de Esaú e amigo de Jó; dúvida da glosa mantida",
+     "fonte_sha": "c52109acd03c5fe0",
+     "pt_antes": "d14a33465c34a7e1",
+     "pt_depois": "d14a33465c34a7e1",
+     "links": 14
+    },
+    {
+     "o": 520,
+     "r": "A",
+     "nota": "1Cr 12.6 hebraico tem אלעוזי; formas sabeias como na fonte",
+     "fonte": [
+      "\"אלעת֡ (אלעז)\": acento hebraico intruso na forma sabeia"
+     ],
+     "impresso": "Conferir a forma sabeia antes de (אלעז).",
+     "fonte_sha": "ae1b09b120c60a26",
+     "pt_antes": "4a5ab76e9ca6484e",
+     "pt_depois": "4a5ab76e9ca6484e",
+     "links": 2
+    },
+    {
+     "o": 521,
+     "r": "A",
+     "nota": "inserção em 1Cr 27.4 segundo Dr; seis personagens",
+     "fonte_sha": "372ed6e40b372772",
+     "pt_antes": "84d5084034f69d6a",
+     "pt_depois": "84d5084034f69d6a",
+     "links": 24
+    },
+    {
+     "o": 527,
+     "r": "A",
+     "nota": "glosa alternativa e grupos α–δ de levitas",
+     "fonte_sha": "ca5418553da0ff2f",
+     "pt_antes": "451e11e9afeb76de",
+     "pt_depois": "451e11e9afeb76de",
+     "links": 13
+    },
+    {
+     "o": 528,
+     "r": "A",
+     "nota": "leitura das versões וְאָלָה, Qal, Hifil e juramento falso conferem",
+     "fonte_sha": "6d2577ae241eada1",
+     "pt_antes": "f5abc0caa4c42c08",
+     "pt_depois": "f5abc0caa4c42c08",
+     "links": 14
+    },
+    {
+     "o": 529,
+     "r": "A",
+     "nota": "quatro acepções, expressões com בוא e נשׂא e paralelos",
+     "fonte_sha": "2a59d2bb9e7f5a5f",
+     "pt_antes": "1ae353f838a8421f",
+     "pt_depois": "1ae353f838a8421f",
+     "links": 35
+    },
+    {
+     "o": 530,
+     "r": "A",
+     "nota": "forma com sufixo em Lm 3.65",
+     "fonte_sha": "8ef39f032274e651",
+     "pt_antes": "73d0b30742b42285",
+     "pt_depois": "73d0b30742b42285",
+     "links": 1
+    },
+    {
+     "o": 531,
+     "r": "A",
+     "nota": "imperativo fs. em Jl 1.8; aramaico e siríaco",
+     "fonte_sha": "c0adb0fe16eb6b12",
+     "pt_antes": "43967aa4fcd2189d",
+     "pt_depois": "43967aa4fcd2189d",
+     "links": 2
+    },
+    {
+     "o": 532,
+     "r": "A",
+     "nota": "dupla remissão a II. אול e איל",
+     "fonte_sha": "1ba4b53ea3fc9b4f",
+     "pt_antes": "f9473be833844cc8",
+     "pt_depois": "f9473be833844cc8",
+     "links": 2
+    },
+    {
+     "o": 537,
+     "r": "A",
+     "nota": "Nifal, oitava forma árabe e particípio de Jó 15.16",
+     "fonte_sha": "c1bf7f39fb275deb",
+     "pt_antes": "79179bc8050912ab",
+     "pt_depois": "79179bc8050912ab",
+     "links": 4
+    },
+    {
+     "o": 542,
+     "r": "A",
+     "nota": "qerê de Jr 14.14, hipótese sabeia e contraste irônico conferem",
+     "fonte_sha": "f2db45a98010e1a1",
+     "pt_antes": "1a314ad8b28ea720",
+     "pt_depois": "1a314ad8b28ea720",
+     "links": 19
+    },
+    {
+     "o": 545,
+     "r": "A",
+     "nota": "usos nos profetas, paralelos e carvalho do pranto",
+     "fonte_sha": "55342221396cf7e8",
+     "pt_antes": "a6c83db354e72e50",
+     "pt_depois": "a6c83db354e72e50",
+     "links": 15
+    },
+    {
+     "o": 557,
+     "r": "C",
+     "nota": "usos legais conferem; retirados pontos que separavam rótulo e forma",
+     "edicoes": [
+      {
+       "de": "plural. אַלְמָנוֹת",
+       "para": "plural אַלְמָנוֹת",
+       "por": "ponto intruso entre o rótulo gramatical e a forma"
+      },
+      {
+       "de": "plural com sufixo. אַלְמְנֹתָיו",
+       "para": "plural com sufixo אַלְמְנֹתָיו",
+       "por": "ponto intruso entre o rótulo gramatical e a forma"
+      }
+     ],
+     "fonte_sha": "b8f4d61230fa3644",
+     "pt_antes": "091e61c2f39e5092",
+     "pt_depois": "70fa88ad35ac0608",
+     "links": 58
+    },
+    {
+     "o": 564,
+     "r": "C",
+     "nota": "\"א׳ + other num.\" é soma, não sucessão; pontos intrusos retirados",
+     "edicoes": [
+      {
+       "de": "com sufixo. אַלְפִּי",
+       "para": "com sufixo אַלְפִּי",
+       "por": "ponto intruso entre o rótulo gramatical e a forma"
+      },
+      {
+       "de": "dual. אַלְפַּיִם",
+       "para": "dual אַלְפַּיִם",
+       "por": "ponto intruso entre o rótulo gramatical e a forma"
+      },
+      {
+       "de": "plural. אֲלָפִים",
+       "para": "plural אֲלָפִים",
+       "por": "ponto intruso entre o rótulo gramatical e a forma"
+      },
+      {
+       "de": "estado construto. אַלְפֵי",
+       "para": "estado construto אַלְפֵי",
+       "por": "ponto intruso entre o rótulo gramatical e a forma"
+      },
+      {
+       "de": "em plural construto. ‹36›",
+       "para": "em plural construto ‹36›",
+       "por": "ponto intruso entre o rótulo gramatical e a forma"
+      },
+      {
+       "de": "א׳ seguido de outro numeral, geralmente o precede",
+       "para": "א׳ somado a outro numeral geralmente o precede",
+       "por": "\"+ other num.\" indica soma; \"seguido de\" contradiz a frase, que trata da posição"
+      },
+      {
+       "de": "<i>número</i>. × א׳ + <i>número adicional</i>",
+       "para": "<i>número</i> × א׳ + <i>número adicional</i>",
+       "por": "ponto da abreviação \"no.\" que ficou na fórmula"
+      },
+      {
+       "de": "<i>substantivo</i> + <i>número</i>. × א׳",
+       "para": "<i>substantivo</i> + <i>número</i> × א׳",
+       "por": "ponto da abreviação \"no.\" que ficou na fórmula"
+      }
+     ],
+     "fonte": [
+      "\"ifexpr.\" por \"if expr.\""
+     ],
+     "fonte_sha": "744444ea055ee9f9",
+     "pt_antes": "cbef8cdff4276dfb",
+     "pt_depois": "e4467a2ea6ef4896",
+     "links": 111
+    },
+    {
+     "o": 569,
+     "r": "C",
+     "nota": "Piel de Jz 16.16; ponto intruso; samaritano duvidoso",
+     "edicoes": [
+      {
+       "de": "feminino singular. וַתְּאַלַצֵהוּ",
+       "para": "feminino singular וַתְּאַלַצֵהוּ",
+       "por": "ponto intruso entre o rótulo gramatical e a forma"
+      }
+     ],
+     "fonte": [
+      "samaritano \"ࠀࠓࠑ\" corresponde a ארץ, com resh; esperado ࠀࠋࠑ (אלץ)",
+      "\"וַתְּאַלַצֵהוּ\": o UXLC tem וַתְּאַֽלֲצֵ֑הוּ em Jz 16.16"
+     ],
+     "impresso": "Conferir a segunda letra da forma samaritana e a vocalização de וַתְּאַלַצֵהוּ.",
+     "fonte_sha": "162c27c87cce48a4",
+     "pt_antes": "f290292bc67e887d",
+     "pt_depois": "3bb25f9b54619b67",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

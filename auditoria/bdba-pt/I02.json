@@ -1,0 +1,345 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I02",
+   "quando": "2026-12-28T22:15:53+00:00",
+   "resultado": {
+    "C": 9,
+    "A": 2,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 307,
+     "r": "C",
+     "nota": "etíope e siríaco de \"jarro\" repostos; remissão impressa é חַסְפַּס",
+     "edicoes": [
+      {
+       "de": "ܚܨܰܦ <i>jarro</i>",
+       "para": "ܚܶܙܒܳܐ <i>jarro</i>",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      },
+      {
+       "de": "etiópico ܚܶܙܒܳܐ: <i>jarro</i>",
+       "para": "etiópico ጻሕብ: <i>jarro</i>",
+       "por": "o livro traz a palavra em escrita etíope"
+      },
+      {
+       "de": "ܚܨܒܢܐ plural",
+       "para": "ܚܨܒ̈ܢܐ plural",
+       "por": "o livro traz os dois pontos do plural (seyame)"
+      }
+     ],
+     "fonte": [
+      "formas deslocadas: \"ܚܨܰܦ jar\" por ܚܶܙܒܳܐ e \"Ethiopic ܚܶܙܒܳܐ\" por ጻሕብ",
+      "rótulo do link \"חַסְפַּם\" por חַסְפַּס"
+     ],
+     "escaner": {
+      "pagina": 1093,
+      "leitura": "O livro traz siríaco ܚܶܙܒܳܐ \"jar\" (PS 1238), etíope ጻሕብ \"jar\" (Di 1265), plural cristão-palestinense ܚܨܒ̈ܢܐ com seyame e a remissão [חַסְפַּס].",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f4a1c7a4717f2075",
+     "pt_antes": "07c13efb61a8a7bc",
+     "pt_depois": "c98ef1667564490b",
+     "links": 10
+    },
+    {
+     "o": 309,
+     "r": "C",
+     "nota": "siríaco de \"ser audacioso\" é ܚܨܰܦ",
+     "edicoes": [
+      {
+       "de": "ܚܳܫܰܚ",
+       "para": "ܚܨܰܦ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      }
+     ],
+     "fonte": [
+      "\"ܚܳܫܰܚ be audacious\" por ܚܨܰܦ (forma de חשח deslocada)"
+     ],
+     "escaner": {
+      "pagina": 1093,
+      "leitura": "O livro traz siríaco ܚܨܰܦ \"be audacious\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b54f44d04f997239",
+     "pt_antes": "7770a34baded7c69",
+     "pt_depois": "753b8e80c6abc236",
+     "links": 2
+    },
+    {
+     "o": 315,
+     "r": "C",
+     "nota": "siríaco de \"necessitado de\" é ܚܳܫܰܚ",
+     "edicoes": [
+      {
+       "de": "ܚܫܰܚܬܳܐ",
+       "para": "ܚܳܫܰܚ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      }
+     ],
+     "fonte": [
+      "\"ܚܫܰܚܬܳܐ in need of\" por ܚܳܫܰܚ (forma do verbete seguinte)"
+     ],
+     "escaner": {
+      "pagina": 1093,
+      "leitura": "O livro traz siríaco ܚܳܫܰܚ \"in need of\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b96a229a96dafdf0",
+     "pt_antes": "4c458feee64f7ee3",
+     "pt_depois": "ea6fbed0a5665c64",
+     "links": 1
+    },
+    {
+     "o": 323,
+     "r": "A",
+     "nota": "o livro traz \"cf. 6:18\"; destino emendado para Ed 7:18 mantido",
+     "fonte": [
+      "\"cf. 6:18\" é erro do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 1094,
+      "leitura": "O próprio livro traz \"Ezr 5:17 (cf. 6:18, BH טוֹב 5)\"; o erro de citação é do livro, e o destino fica em Ed 7:18, provado pelo UXLC.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5cc471d3d34161c7",
+     "pt_antes": "de9d529672c3454c",
+     "pt_depois": "de9d529672c3454c",
+     "links": 4
+    },
+    {
+     "o": 326,
+     "r": "A",
+     "nota": "o livro traz \"ψ 124:3\"; destino emendado para Sl 123:4 mantido",
+     "fonte": [
+      "\"ψ 124:3\" é erro do próprio livro, por 123:4"
+     ],
+     "escaner": {
+      "pagina": 1094,
+      "leitura": "O próprio livro traz \"רַבַּת ψ 124:3\"; o erro de citação é do livro, e o destino fica em Sl 123:4, provado pelo UXLC.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9f0c4dfbeb0291cc",
+     "pt_antes": "abc1e23810fe77d0",
+     "pt_depois": "abc1e23810fe77d0",
+     "links": 2
+    },
+    {
+     "o": 332,
+     "r": "C",
+     "nota": "siríaco de \"unha\" é ܛܶܦܪܳܐ",
+     "edicoes": [
+      {
+       "de": "siríaco ܝܰܓܪܳܐ",
+       "para": "siríaco ܛܶܦܪܳܐ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      }
+     ],
+     "fonte": [
+      "\"ܝܰܓܪܳܐ\" (forma de יְגַר) por ܛܶܦܪܳܐ"
+     ],
+     "escaner": {
+      "pagina": 1094,
+      "leitura": "O livro traz siríaco ܛܶܦܪܳܐ depois do targúmico טוּפְרָא.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e1dae080a4fe5f6b",
+     "pt_antes": "7562197dfc6371c3",
+     "pt_depois": "9cb01eb0c63f36a6",
+     "links": 4
+    },
+    {
+     "o": 338,
+     "r": "P",
+     "nota": "gênero é Dn 5:5; último algarismo de \"7:2?\" borrado, destino 7:25 mantido",
+     "fonte": [
+      "\"Dn 5:2\" por Dn 5:5 do livro",
+      "\"7:28\": algarismo borrado no livro; só Dn 7:25 traz ידה"
+     ],
+     "escaner": {
+      "pagina": 1094,
+      "leitura": "O gênero traz \"Dn 5, 5\", o que confirma a emenda; na acepção 2, lê-se \"7:2\" e o último algarismo está borrado (5 ou 8), sem leitura segura.",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "1653854443fcca63",
+     "pt_antes": "047c13a0ee80849c",
+     "pt_depois": "047c13a0ee80849c",
+     "links": 26
+    },
+    {
+     "o": 396,
+     "r": "C",
+     "nota": "siríaco de \"torcer em nó\" é ܟܦܶܬ; duas vocalizações do Pael corrigidas",
+     "edicoes": [
+      {
+       "de": "ܟܪܳܐ",
+       "para": "ܟܦܶܬ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      },
+      {
+       "de": "לְכַפָתָה",
+       "para": "לְכַפָּתָה",
+       "por": "o livro e o UXLC (Dn 3:20) trazem daguexe no פ"
+      },
+      {
+       "de": "מְכַפִּתִין",
+       "para": "מְכַפְּתִין",
+       "por": "o livro e o UXLC (Dn 3:23) trazem shevá no פ"
+      }
+     ],
+     "fonte": [
+      "\"ܟܪܳܐ twist into a knot\" por ܟܦܶܬ",
+      "\"לְכַפָתָה\" por לְכַפָּתָה; \"מְכַפִּתִין\" por מְכַפְּתִין"
+     ],
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "O livro traz siríaco ܟܦܰܬ \"form knots\" e ܟܦܶܬ \"twist into a knot\"; no Pael, לְכַפָּתָה e מְכַפְּתִין.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "06a43b3a10ba94db",
+     "pt_antes": "bb782b0eba4d2f53",
+     "pt_depois": "5773c743ff04522f",
+     "links": 4
+    },
+    {
+     "o": 397,
+     "r": "C",
+     "nota": "as quatro formas siríacas estavam deslocadas uma posição",
+     "edicoes": [
+      {
+       "de": "ܟܶܪܝܰܬ ܠܝ",
+       "para": "ܟܪܳܐ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      },
+      {
+       "de": "ܟܰܪܝܽܘܬܳܐ",
+       "para": "ܟܶܪܝܰܬ ܠܝ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      },
+      {
+       "de": "ܟܪܰܗ",
+       "para": "ܟܰܪܝܽܘܬܳܐ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      },
+      {
+       "de": "ܟܰܪܒܳܠܬܳܐ",
+       "para": "ܟܪܰܗ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      }
+     ],
+     "fonte": [
+      "as quatro formas siríacas deslocadas uma posição; \"ܟܰܪܒܳܠܬܳܐ\" pertence ao verbete seguinte"
+     ],
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "O livro traz ܟܪܳܐ \"be short, abridged\", ܟܶܪܝܰܬ ܠܝ \"it grieved me\", ܟܰܪܝܽܘܬܳܐ \"pain, grief\" e ܟܪܰܗ (der. spec.) \"be ill\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "79bd4e1c001e17b9",
+     "pt_antes": "8f0fe0ccf9c74538",
+     "pt_depois": "7802316c0a370ef5",
+     "links": 1
+    },
+    {
+     "o": 398,
+     "r": "C",
+     "nota": "siríaco ܟܰܪܒܳܠܬܳܐ, hebraico [כרבל] e asterisco de M 67*",
+     "edicoes": [
+      {
+       "de": "ܟܳܪܘܿܙ",
+       "para": "ܟܰܪܒܳܠܬܳܐ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      },
+      {
+       "de": "[כדבל]",
+       "para": "[כרבל]",
+       "por": "ר lido como ד na fonte digital"
+      },
+      {
+       "de": "Andr^{M 67}",
+       "para": "Andr^{M 67*}",
+       "por": "o livro traz asterisco"
+      }
+     ],
+     "fonte": [
+      "\"ܟܳܪܘܿܙ\" por ܟܰܪܒܳܠܬܳܐ",
+      "\"[כדבל]\" por [כרבל]",
+      "\"M 67\" por M 67*"
+     ],
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "O livro traz siríaco ܟܰܪܒܳܠܬܳܐ, \"BH [כרבל]\" e \"Andr M 67*\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "50cb70eece493197",
+     "pt_antes": "4f16834052c27fc5",
+     "pt_depois": "53809712344ccc94",
+     "links": 1
+    },
+    {
+     "o": 399,
+     "r": "C",
+     "nota": "siríaco ܟܳܪܘܿܙ, cristão-palestinense [ܟܪܘܙ] e sigla M",
+     "edicoes": [
+      {
+       "de": "siríaco ܟܪܘܙ",
+       "para": "siríaco ܟܳܪܘܿܙ",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      },
+      {
+       "de": "[ܟܪܙ]",
+       "para": "[ܟܪܘܙ]",
+       "por": "forma siríaca trocada na fonte digital; o livro traz a certa"
+      },
+      {
+       "de": "M-A^{§ 88}",
+       "para": "M^{§ 88}",
+       "por": "o livro traz só a sigla M"
+      }
+     ],
+     "fonte": [
+      "\"ܟܪܘܙ\" e \"[ܟܪܙ]\" por ܟܳܪܘܿܙ e [ܟܪܘܙ]",
+      "\"M-A\" por M"
+     ],
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "O livro traz siríaco ܟܳܪܘܿܙ (com zeqafa e ponto sobre o waw), cristão-palestinense [ܟܪܘܙ] e \"Bev Dn 5, 29 M § 88\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d32db12f636c81f1",
+     "pt_antes": "890d13b090f4df65",
+     "pt_depois": "d62900407c869aa8",
+     "links": 2
+    },
+    {
+     "o": 408,
+     "r": "C",
+     "nota": "\"4:18\", \"5:8\" e \"BA\" são do próprio livro; papiro H, não II",
+     "edicoes": [
+      {
+       "de": "S-C^{Pap.II 12, 14 +}",
+       "para": "S-C^{Pap. H 12, 14 +}",
+       "por": "H lido como II na fonte digital"
+      }
+     ],
+     "fonte": [
+      "\"Pap.II\" por Pap. H",
+      "\"Dn 4:18\" e \"Ezr 5:8\" sem paralelo no UXLC e \"BA\" por BH são do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 1098,
+      "leitura": "O próprio livro traz \"Dn 4:16.18\" (acepção 1), \"5:8.11\" (acepção 4 c) e \"BA לְ\" (por BH); a citação de papiro é \"S-C Pap. H 12, 14+\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b009fdecb6199f0d",
+     "pt_antes": "3a67226d04ab6d09",
+     "pt_depois": "68443284f3a82ee2",
+     "links": 115
+    }
+   ]
+  }
+ ]
+}

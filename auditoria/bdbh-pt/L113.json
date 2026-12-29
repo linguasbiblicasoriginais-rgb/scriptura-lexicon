@@ -1,0 +1,515 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L113",
+   "quando": "2026-12-25T01:17:05+00:00",
+   "resultado": {
+    "A": 32,
+    "C": 9
+   },
+   "artigos": [
+    {
+     "o": 4677,
+     "r": "A",
+     "nota": "seis acepções, γρύψ, siglas de Ex 25 a Ez 41 e nota do Apocalipse conferem",
+     "fonte_sha": "e602d3b57115e05a",
+     "pt_antes": "1f6da299851aee68",
+     "pt_depois": "1f6da299851aee68",
+     "links": 37
+    },
+    {
+     "o": 4678,
+     "r": "A",
+     "nota": "2 S 20:23 é Ketiv הכרי; o UXLC mostra o Qerê; citação legítima",
+     "fonte_sha": "2209287d6ddf24e4",
+     "pt_antes": "9080f123f128ec8e",
+     "pt_depois": "9080f123f128ec8e",
+     "links": 3
+    },
+    {
+     "o": 4679,
+     "r": "A",
+     "nota": "dupla remissão a כרת, Querite e כריתות, confere",
+     "fonte_sha": "caa3a7d3aee95560",
+     "pt_antes": "a50a5cb041a70f45",
+     "pt_depois": "a50a5cb041a70f45",
+     "links": 1
+    },
+    {
+     "o": 4680,
+     "r": "A",
+     "nota": "pares aramaico-siríaco e glosas envolver, fardo, cidade, rolo conferem",
+     "fonte_sha": "843951391cdfe51e",
+     "pt_antes": "ca5295a5baa6f1c7",
+     "pt_depois": "ca5295a5baa6f1c7",
+     "links": 0
+    },
+    {
+     "o": 4681,
+     "r": "C",
+     "nota": "Citação de Ester corrigida pelo texto hebraico",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Esther 8:15",
+       "tipo": "emenda",
+       "por": "ותכריך בוץ וארגמן está em Est 8:15; 9:15 trata dos trezentos mortos em Susã"
+      }
+     ],
+     "fonte": [
+      "Est 9:15 por Est 8:15"
+     ],
+     "fonte_sha": "f8156a6069e36c09",
+     "pt_antes": "675b30d00ab2b40e",
+     "pt_depois": "675b30d00ab2b40e",
+     "links": 1
+    },
+    {
+     "o": 4682,
+     "r": "C",
+     "nota": "Sentido de set, dito de rebordo e engaste",
+     "edicoes": [
+      {
+       "de": "<i>prover de uma borda, cercar, colocar</i>",
+       "para": "<i>prover de uma borda, cercar, engastar</i>",
+       "por": "set, ao lado de rim e enclose, é engastar, não colocar"
+      }
+     ],
+     "fonte_sha": "c1a0b53d90713398",
+     "pt_antes": "68ffb13f8a34480e",
+     "pt_depois": "6c2a250c57b23d51",
+     "links": 0
+    },
+    {
+     "o": 4683,
+     "r": "A",
+     "nota": "altar, Ex 27:5 e 38:4, ambos P; borda, rebordo confere",
+     "fonte_sha": "3ccf42e39845b718",
+     "pt_antes": "54d1ae70ae4eebfb",
+     "pt_depois": "54d1ae70ae4eebfb",
+     "links": 2
+    },
+    {
+     "o": 4684,
+     "r": "A",
+     "nota": "κρόκος, κάγκαμον, sabeu כמכם e Hitpael de כרכם conferem",
+     "fonte_sha": "6cc7d53bab7a45e1",
+     "pt_antes": "a673e6a509fcc213",
+     "pt_depois": "a673e6a509fcc213",
+     "links": 1
+    },
+    {
+     "o": 4685,
+     "r": "A",
+     "nota": "formas gregas e egípcias, margem oriental e inscrição hitita conforme a fonte",
+     "fonte_sha": "84cb113d7506e67a",
+     "pt_antes": "f6e2163cef968277",
+     "pt_depois": "f6e2163cef968277",
+     "links": 3
+    },
+    {
+     "o": 4686,
+     "r": "A",
+     "nota": "eunuco de Assuero, Est 1:10, confere",
+     "fonte_sha": "cef572c3e0d0b88c",
+     "pt_antes": "ac155ae225c970bc",
+     "pt_depois": "ac155ae225c970bc",
+     "links": 1
+    },
+    {
+     "o": 4687,
+     "r": "A",
+     "nota": "remissões a כרכרה e à raiz כרר abrem os verbetes certos",
+     "fonte_sha": "92e8b7c2bf805cbf",
+     "pt_antes": "7474c7305c367227",
+     "pt_depois": "7474c7305c367227",
+     "links": 2
+    },
+    {
+     "o": 4688,
+     "r": "C",
+     "nota": "Am 5:11 e Is 27:2 corrigidos; demais verbos regentes conferem",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Isaiah 27:2",
+       "tipo": "partida",
+       "por": "Is 27:2 partido em dois links; כרם חמד está no versículo 2"
+      },
+      {
+       "n": 3,
+       "alvo": "Isaiah 27:2",
+       "tipo": "partida",
+       "por": "continuação de Is 27:2"
+      },
+      {
+       "n": 10,
+       "alvo": "Amos 5:11",
+       "tipo": "emenda",
+       "por": "כרמי חמד está em Am 5:11; 5:1 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "Am 5:1 por Am 5:11",
+      "Is 27:2 partido em dois links"
+     ],
+     "fonte_sha": "fb0933b02b47c7cb",
+     "pt_antes": "95a9a55d0329e218",
+     "pt_depois": "95a9a55d0329e218",
+     "links": 46
+    },
+    {
+     "o": 4689,
+     "r": "A",
+     "nota": "viticultores, paralelos יגבים e אכרים conferem",
+     "fonte_sha": "69f48336f3ef5af0",
+     "pt_antes": "6089536cf1766f93",
+     "pt_depois": "6089536cf1766f93",
+     "links": 5
+    },
+    {
+     "o": 4690,
+     "r": "A",
+     "nota": "Carmi rubenita e judaíta; 1 Ch 2:9 apoia a leitura כלובי",
+     "fonte_sha": "a946ad31cc0adcbf",
+     "pt_antes": "15a2559a4703d92b",
+     "pt_depois": "15a2559a4703d92b",
+     "links": 9
+    },
+    {
+     "o": 4691,
+     "r": "A",
+     "nota": "gentílico de I. כרמי, Nu 26:6, confere",
+     "fonte_sha": "99868a26b6a93ad4",
+     "pt_antes": "3e0d71b915d362ae",
+     "pt_depois": "3e0d71b915d362ae",
+     "links": 1
+    },
+    {
+     "o": 4692,
+     "r": "A",
+     "nota": "oposições de Is 29:17 e 32:15 e remissão ao Carmelo conferem",
+     "fonte_sha": "0d2f8635c66e3215",
+     "pt_antes": "535ef2ad5b94afb0",
+     "pt_depois": "535ef2ad5b94afb0",
+     "links": 19
+    },
+    {
+     "o": 4693,
+     "r": "A",
+     "nota": "monte e cidade separados; Ct 7:6 remete a כרמיל corretamente",
+     "fonte_sha": "8864e477caa1f80d",
+     "pt_antes": "ecfad2465ed66c95",
+     "pt_depois": "ecfad2465ed66c95",
+     "links": 23
+    },
+    {
+     "o": 4694,
+     "r": "A",
+     "nota": "Nabal, חצרו e Abigail; correção proposta a 1 S 27:3 confere",
+     "fonte_sha": "b493c444ba58c6bf",
+     "pt_antes": "2fd9919416a164d5",
+     "pt_depois": "2fd9919416a164d5",
+     "links": 7
+    },
+    {
+     "o": 4695,
+     "r": "A",
+     "nota": "empréstimo persa; paralelos ארגמן e תכלת; Gi e Gr sobre cabelo conferem",
+     "fonte_sha": "45bac0d7ec0d27ec",
+     "pt_antes": "dc43c6ef89f1cd13",
+     "pt_depois": "dc43c6ef89f1cd13",
+     "links": 6
+    },
+    {
+     "o": 4696,
+     "r": "A",
+     "nota": "edomita, Gn 36:26 = 1 Ch 1:41, confere",
+     "fonte_sha": "6a857a990b6d316c",
+     "pt_antes": "c6f503327ace5e25",
+     "pt_depois": "c6f503327ace5e25",
+     "links": 2
+    },
+    {
+     "o": 4697,
+     "r": "A",
+     "nota": "remissão a כסם abre o verbo tosquiar, confere",
+     "fonte_sha": "dae55b69f0042230",
+     "pt_antes": "62b6fe3e679c828a",
+     "pt_depois": "62b6fe3e679c828a",
+     "links": 1
+    },
+    {
+     "o": 4698,
+     "r": "C",
+     "nota": "Gn 49:9 e ordem de joelhos vacilantes",
+     "edicoes": [
+      {
+       "de": "<i>vacilantes</i> (fracos) joelhos",
+       "para": "joelhos <i>vacilantes</i> (fracos)",
+       "por": "ordem inglesa conservada, agramatical em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 49:9",
+       "tipo": "emenda",
+       "por": "כרע רבץ está em Gn 49:9, citado também na acepção 2; 49:6 não traz o verbo"
+      }
+     ],
+     "fonte": [
+      "Gn 49:6 por Gn 49:9"
+     ],
+     "fonte_sha": "f629b57a5854dd48",
+     "pt_antes": "aad80b356e40b207",
+     "pt_depois": "0e48f8545222c369",
+     "links": 49
+    },
+    {
+     "o": 4699,
+     "r": "A",
+     "nota": "pernas flexíveis dos ortópteros e expressão ritual de P conferem",
+     "fonte_sha": "abfd8df94bbd1ec5",
+     "pt_antes": "eaed20cad42c59cd",
+     "pt_depois": "eaed20cad42c59cd",
+     "links": 12
+    },
+    {
+     "o": 4700,
+     "r": "A",
+     "nota": "sânscrito, persa e árabe conferem; parêntese aberto como na fonte",
+     "fonte_sha": "c9627eb5e3d5fb9f",
+     "pt_antes": "323ea940141e1203",
+     "pt_depois": "323ea940141e1203",
+     "links": 1
+    },
+    {
+     "o": 4701,
+     "r": "A",
+     "nota": "Pilpel em 2 S 6:14 e 6:16, onde ocorre מכרכר; citações legítimas",
+     "fonte_sha": "3ee85cf45af6af38",
+     "pt_antes": "609003444ecd8fea",
+     "pt_depois": "609003444ecd8fea",
+     "links": 2
+    },
+    {
+     "o": 4702,
+     "r": "A",
+     "nota": "cordeiro e aríete distinguidos; variante שרים de Co em Ez 21:27 confere",
+     "fonte_sha": "692643d74bf6afc1",
+     "pt_antes": "8ccc9d4e9b70d3bd",
+     "pt_depois": "8ccc9d4e9b70d3bd",
+     "links": 12
+    },
+    {
+     "o": 4703,
+     "r": "A",
+     "nota": "glosa de Du e Che em Is 66:20 confere; itálico deslocado sem efeito no sentido",
+     "fonte_sha": "f23edc187f819c6a",
+     "pt_antes": "46b86fc04f0c9d5c",
+     "pt_depois": "46b86fc04f0c9d5c",
+     "links": 1
+    },
+    {
+     "o": 4705,
+     "r": "A",
+     "nota": "árabe كَرِشَ, ser enrugado, confere",
+     "fonte_sha": "b88310a51cecce45",
+     "pt_antes": "29d478339bbfd9e7",
+     "pt_depois": "29d478339bbfd9e7",
+     "links": 0
+    },
+    {
+     "o": 4706,
+     "r": "A",
+     "nota": "mandaico, etíope e assírio junto das glosas certas; Je 51:34 confere",
+     "fonte_sha": "78e63aea64e44793",
+     "pt_antes": "53419211115d2bb9",
+     "pt_depois": "53419211115d2bb9",
+     "links": 1
+    },
+    {
+     "o": 4707,
+     "r": "A",
+     "nota": "remissão a כורש, Ciro, confere",
+     "fonte_sha": "11a8bdd171210ce6",
+     "pt_antes": "f7cdd7d4d268ed69",
+     "pt_depois": "f7cdd7d4d268ed69",
+     "links": 1
+    },
+    {
+     "o": 4708,
+     "r": "A",
+     "nota": "príncipe persa de Est 1:14 confere",
+     "fonte_sha": "2c91dda4e9058d7a",
+     "pt_antes": "9335790ef9a9ba34",
+     "pt_depois": "9335790ef9a9ba34",
+     "links": 1
+    },
+    {
+     "o": 4709,
+     "r": "C",
+     "nota": "Três trechos da acepção 4 e da nota sobre Is 57:8",
+     "edicoes": [
+      {
+       "de": "אֲמָנָה é usado por ברית",
+       "para": "אֲמָנָה é usado em lugar de ברית",
+       "por": "used for indica substituição; por era ambíguo"
+      },
+      {
+       "de": "o que é mais fácil e dá",
+       "para": "o que é o mais fácil e dá",
+       "por": "superlativo easiest"
+      },
+      {
+       "de": "lê וַתִּכְרִי depois de ‹164›",
+       "para": "lê וַתִּכְרִי segundo ‹164›",
+       "por": "after = conforme Os 3:2, onde ocorre ואכרה, não posição"
+      }
+     ],
+     "fonte_sha": "eea111a8fe8c7ca9",
+     "pt_antes": "2239fa591b5cac74",
+     "pt_depois": "113141aba5347609",
+     "links": 340
+    },
+    {
+     "o": 4710,
+     "r": "A",
+     "nota": "documento de divórcio e quatro versículos conferem",
+     "fonte_sha": "d5a50887963e3869",
+     "pt_antes": "ea8baaca25ed8dc1",
+     "pt_depois": "ea8baaca25ed8dc1",
+     "links": 8
+    },
+    {
+     "o": 4711,
+     "r": "A",
+     "nota": "ribeiro de Elias; el-Kelt e Ajlun com Rob e Buhl conferem",
+     "fonte_sha": "e77965bb2116ed08",
+     "pt_antes": "eb8743998bfb69f4",
+     "pt_depois": "eb8743998bfb69f4",
+     "links": 2
+    },
+    {
+     "o": 4712,
+     "r": "C",
+     "nota": "Primeira remissão aponta para o substantivo cisterna",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, כָּרָה²",
+       "tipo": "lexico",
+       "por": "[כָּרָה] entre colchetes é o subst. fem. que cita כרת de Zp 2:6"
+      }
+     ],
+     "fonte_sha": "925190c0dd18b598",
+     "pt_antes": "ce02cdfc49d31452",
+     "pt_depois": "ce02cdfc49d31452",
+     "links": 3
+    },
+    {
+     "o": 4713,
+     "r": "C",
+     "nota": "Remissões a Creta e a כרה, cisterna, corrigidas",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, כַּפְתּוֹר²",
+       "tipo": "lexico",
+       "por": "כפתר, pátria dos filisteus, é o nome de território II, não o gentílico"
+      },
+      {
+       "n": 15,
+       "alvo": "BDB, כָּרָה²",
+       "tipo": "lexico",
+       "por": "o subst. [כרה] discute כרת de Zp 2:6 e a leitura de We; o verbo é a remissão seguinte"
+      }
+     ],
+     "fonte_sha": "eae7d8fd4be5f244",
+     "pt_antes": "1b7ae8736139e625",
+     "pt_depois": "1b7ae8736139e625",
+     "links": 16
+    },
+    {
+     "o": 4714,
+     "r": "A",
+     "nota": "remissão a כבש, cordeiro, abre o verbete certo",
+     "fonte_sha": "fedf4ddbcecbc0d3",
+     "pt_antes": "fedf4ddbcecbc0d3",
+     "pt_depois": "fedf4ddbcecbc0d3",
+     "links": 1
+    },
+    {
+     "o": 4715,
+     "r": "A",
+     "nota": "filho de Naor, personificação ou antepassado suposto, confere",
+     "fonte_sha": "9b542c2718ef7cb7",
+     "pt_antes": "584d0a6e4ea29e74",
+     "pt_depois": "584d0a6e4ea29e74",
+     "links": 1
+    },
+    {
+     "o": 4716,
+     "r": "C",
+     "nota": "Citações de 2 Reis e Ezequiel corrigidas",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "II Kings 25:5",
+       "tipo": "contexto",
+       "por": "חיל כשדים está em 25:5, paralelo de Je 39:5 e 52:8"
+      },
+      {
+       "n": 20,
+       "alvo": "II Kings 25:10",
+       "tipo": "contexto",
+       "por": "חיל כשדים está em 25:10, paralelo de Je 39:8 e 52:14"
+      },
+      {
+       "n": 74,
+       "alvo": "Ezekiel 12:13",
+       "tipo": "emenda",
+       "por": "ארץ כשדים está em Ez 12:13; 12:3 não traz a expressão"
+      }
+     ],
+     "fonte": [
+      "2 K 24:5, 10 por 2 K 25:5, 10",
+      "Ez 12:3 por Ez 12:13"
+     ],
+     "fonte_sha": "16c2115e29893b6e",
+     "pt_antes": "5a2eb0c2797b746a",
+     "pt_depois": "5a2eb0c2797b746a",
+     "links": 86
+    },
+    {
+     "o": 4717,
+     "r": "A",
+     "nota": "três verbos de Dt 32:15 e cognatos conferem",
+     "fonte_sha": "fac1be26d5c03714",
+     "pt_antes": "18be741ae7dfd47e",
+     "pt_depois": "18be741ae7dfd47e",
+     "links": 1
+    },
+    {
+     "o": 4718,
+     "r": "C",
+     "nota": "Remissão ao gentílico, não ao nome próprio",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, כּוּשָׁי",
+       "tipo": "lexico",
+       "por": "I. כושי, adj. gent., traz as formas כשיים e כשית; II. é nome próprio masculino"
+      }
+     ],
+     "fonte_sha": "5b7651ace2760d44",
+     "pt_antes": "5b7651ace2760d44",
+     "pt_depois": "5b7651ace2760d44",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

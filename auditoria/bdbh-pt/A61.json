@@ -1,0 +1,292 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A61",
+   "quando": "2026-12-25T01:17:00+00:00",
+   "resultado": {
+    "A": 23,
+    "C": 1,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 3992,
+     "r": "A",
+     "nota": "Gn 36 como capítulo do chefe edomita; v. 11 e 42; Am 1:11 conferidos",
+     "fonte_sha": "6f297bf72aacf326",
+     "pt_antes": "faa2375cf3a85335",
+     "pt_depois": "faa2375cf3a85335",
+     "links": 16
+    },
+    {
+     "o": 3996,
+     "r": "A",
+     "nota": "Remissão a מוּר e derivação de אמר (p. 56b) conferem",
+     "fonte_sha": "c1b322a1ca8c8927",
+     "pt_antes": "1f0148b6642acde7",
+     "pt_depois": "1f0148b6642acde7",
+     "links": 3
+    },
+    {
+     "o": 3998,
+     "r": "A",
+     "nota": "Ketiv e Qere de Jz 16:26 e emenda הֲמִשֵּׁנִי nos lugares certos",
+     "fonte_sha": "6dc850aa86135849",
+     "pt_antes": "1d50bb3e4eccea0d",
+     "pt_depois": "1d50bb3e4eccea0d",
+     "links": 1
+    },
+    {
+     "o": 4001,
+     "r": "A",
+     "nota": "Qal mamar, Hifil amamentar; série de lactente e ama de leite confere",
+     "fonte_sha": "b450f36992913efb",
+     "pt_antes": "3e18f4ef58ab1257",
+     "pt_depois": "3e18f4ef58ab1257",
+     "links": 60
+    },
+    {
+     "o": 4006,
+     "r": "A",
+     "nota": "Troncos II e V árabes, crítica a Bae e emenda de Lag conferem",
+     "fonte_sha": "906a7dcbd65c83df",
+     "pt_antes": "a21332b2d2e8859c",
+     "pt_depois": "a21332b2d2e8859c",
+     "links": 84
+    },
+    {
+     "o": 4008,
+     "r": "A",
+     "nota": "Gênero por Ez 13:14 e Jó 22:16; portas סור e הסוסים conferem",
+     "fonte_sha": "1c8bd14e78e9503e",
+     "pt_antes": "060d406f9093c7b8",
+     "pt_depois": "060d406f9093c7b8",
+     "links": 30
+    },
+    {
+     "o": 4010,
+     "r": "A",
+     "nota": "Is 28:16 é o versículo com מוסד; construção de 2 Cr 8:16 confere",
+     "fonte_sha": "de90e3f0935d3842",
+     "pt_antes": "a80cfb799aef37ef",
+     "pt_depois": "a80cfb799aef37ef",
+     "links": 4
+    },
+    {
+     "o": 4011,
+     "r": "A",
+     "nota": "Qere, Ketiv e particípio Pual de Co em Ez 41:8 conferem",
+     "fonte_sha": "1e8824e11bbd6247",
+     "pt_antes": "d2158d5ce94175bb",
+     "pt_depois": "d2158d5ce94175bb",
+     "links": 3
+    },
+    {
+     "o": 4013,
+     "r": "A",
+     "nota": "Sigla K³ preservada; leitura de Co contra o TM confere",
+     "fonte_sha": "1ba5a235b807c6b8",
+     "pt_antes": "7f906aa48dafa48e",
+     "pt_depois": "7f906aa48dafa48e",
+     "links": 2
+    },
+    {
+     "o": 4018,
+     "r": "A",
+     "nota": "Divisões a–d, Efraim/Manassés e os cinco homônimos conferem",
+     "fonte_sha": "c047f57adf999817",
+     "pt_antes": "647451aa71da1559",
+     "pt_depois": "647451aa71da1559",
+     "links": 74
+    },
+    {
+     "o": 4020,
+     "r": "A",
+     "nota": "Siglas do Qal, homem/Deus no Piel e Nitpael conferem",
+     "fonte": [
+      "חִיָּסְרוּ em Sl 2:10; o texto bíblico traz הִוָּסְרוּ"
+     ],
+     "impresso": "Niph., imperativo m. pl. de Sl 2:10: confirmar הִוָּסְרוּ em vez de חִיָּסְרוּ.",
+     "fonte_sha": "6743ad87b780f6dd",
+     "pt_antes": "f50770fb59869348",
+     "pt_depois": "f50770fb59869348",
+     "links": 69
+    },
+    {
+     "o": 4022,
+     "r": "A",
+     "nota": "Supressões de Co e 𝔊 em Ez 5:15 e Jr 30:14 conferem",
+     "fonte_sha": "e350729cecf786fe",
+     "pt_antes": "05c7e974cfca5afc",
+     "pt_depois": "05c7e974cfca5afc",
+     "links": 62
+    },
+    {
+     "o": 4025,
+     "r": "C",
+     "nota": "regências incompletas no Poel e no Hofal; tronco e versículos conferem",
+     "edicoes": [
+      {
+       "de": "seguido de acus. pessoa + אֶל de lugar",
+       "para": "seguido de acus. de pessoa + אֶל de lugar",
+       "por": "preposição faltante: acc. pers."
+      },
+      {
+       "de": "<i>ser posto, colocado diante;</i>",
+       "para": "<i>ser posto, colocado diante de;</i>",
+       "por": "“before” traduz לִפְנֵי; faltava a preposição"
+      }
+     ],
+     "fonte": [
+      "יְעָרָהּ em Êx 21:8; o texto bíblico traz יְעָדָהּ"
+     ],
+     "impresso": "Qal, perfeito de Êx 21:8: confirmar יְעָדָהּ (dálete) em vez de יְעָרָהּ.",
+     "fonte_sha": "75bf18037d039b2c",
+     "pt_antes": "e71b233066261f90",
+     "pt_depois": "f75366510cd5c21f",
+     "links": 46
+    },
+    {
+     "o": 4026,
+     "r": "A",
+     "nota": "“proposes” vertido como “propriamente”; contagens de P e remissão a עוד conferem",
+     "fonte": [
+      "“proposes” por prop. (= propriamente)",
+      "שׁכט em Sl 74:2; o texto bíblico traz שֵׁבֶט"
+     ],
+     "impresso": "Acepção 3, Sl 74:2: confirmar שׁבט נחלתך em vez de שׁכט.",
+     "fonte_sha": "98cf3118801d3627",
+     "pt_antes": "2e05c8366ceb2340",
+     "pt_depois": "2e05c8366ceb2340",
+     "links": 91
+    },
+    {
+     "o": 4027,
+     "r": "A",
+     "nota": "Cinco acepções, notas de Gn 1:14 e Dn 12:7, Sota 9:15 conferem",
+     "fonte_sha": "05162483c498e4b3",
+     "pt_antes": "7f74b28d6ac14ca7",
+     "pt_depois": "7f74b28d6ac14ca7",
+     "links": 114
+    },
+    {
+     "o": 4037,
+     "r": "A",
+     "nota": "Remissão abre I. יַ֫עַר, bosque, sentido de Ez 34:25",
+     "fonte_sha": "5c01456cb97f4389",
+     "pt_antes": "1bdc64ac68f8cd60",
+     "pt_depois": "1bdc64ac68f8cd60",
+     "links": 1
+    },
+    {
+     "o": 4039,
+     "r": "P",
+     "nota": "Thes prop.: “propõe” ou “propriamente”; “and comp.” favorece verbo, sem prova",
+     "fonte": [
+      "“Thes proposes durus, saevus” pode ser expansão errada de prop.",
+      "“ungebergid” parece erro por ungebärdig"
+     ],
+     "impresso": "Ver se está “prop.” ou “proposes” depois de Thes, e a grafia da palavra alemã de De.",
+     "fonte_sha": "d4f630eecb255a08",
+     "pt_antes": "be15c8fc2f2ead39",
+     "pt_depois": "be15c8fc2f2ead39",
+     "links": 1
+    },
+    {
+     "o": 4040,
+     "r": "A",
+     "nota": "Forma dupla do nome e remissão a (וְ)יַעֲזִיאֵל conferem",
+     "fonte_sha": "0846821b8a21f96f",
+     "pt_antes": "6b7e17102842fba2",
+     "pt_depois": "6b7e17102842fba2",
+     "links": 1
+    },
+    {
+     "o": 4043,
+     "r": "A",
+     "nota": "Remissão abre I. עוּר, despertar",
+     "fonte_sha": "efa6b78319852b8e",
+     "pt_antes": "1017f2c20187e12c",
+     "pt_depois": "1017f2c20187e12c",
+     "links": 1
+    },
+    {
+     "o": 4046,
+     "r": "A",
+     "nota": "Exceções de Jó 30:13 e Is 47:12; 48:17 conferem",
+     "fonte_sha": "2c546b16336a756d",
+     "pt_antes": "4961faaab852c810",
+     "pt_depois": "4961faaab852c810",
+     "links": 36
+    },
+    {
+     "o": 4047,
+     "r": "A",
+     "nota": "Versículo 8 no UXLC, 7 em van d. H; optativo confere",
+     "fonte_sha": "b81ec41a47d1635b",
+     "pt_antes": "a1567a0a36d89fcd",
+     "pt_depois": "a1567a0a36d89fcd",
+     "links": 2
+    },
+    {
+     "o": 4048,
+     "r": "A",
+     "nota": "Tronco V árabe e glosas latinas preservados",
+     "fonte_sha": "2a979ae66b650886",
+     "pt_antes": "649dd5a2da5de7d1",
+     "pt_depois": "649dd5a2da5de7d1",
+     "links": 0
+    },
+    {
+     "o": 4056,
+     "r": "P",
+     "nota": "Jó 31:39 pode situar nota de Wetzstein no comentário; trata de solo, sem prova",
+     "fonte": [
+      "Wetzst^{Del} Jb 31:39: o versículo não menciona o avestruz (cf. Jó 30:29)"
+     ],
+     "impresso": "Ver a citação de Jó que acompanha Wetzst em Del: 31:39, 30:29 ou 39:13.",
+     "fonte_sha": "a3a081164f603d79",
+     "pt_antes": "5d5a4e907459aaa5",
+     "pt_depois": "5d5a4e907459aaa5",
+     "links": 1
+    },
+    {
+     "o": 4066,
+     "r": "A",
+     "nota": "Regências, objeto cognato, Pr 11:14 e 2 Rs 6:8 conferem",
+     "fonte": [
+      "נֵוֹעַץ em Is 40:14; o texto bíblico traz נוֹעָץ"
+     ],
+     "impresso": "Niph., perfeito de Is 40:14: confirmar a vocalização de נֵוֹעַץ.",
+     "fonte_sha": "ba37dacee8b6601d",
+     "pt_antes": "7363ab3176823963",
+     "pt_depois": "7363ab3176823963",
+     "links": 109
+    },
+    {
+     "o": 4067,
+     "r": "A",
+     "nota": "Is 46:11 Ketiv/Qere e Pr 12:15 confirmados; sentidos conferem",
+     "fonte": [
+      "חֵבִיא ע׳ em Is 16:3; o texto bíblico traz הָבִיאִי (Hifil de בוא)"
+     ],
+     "impresso": "Is 16:3: confirmar הֵבִיא ע׳ em vez de חֵבִיא ע׳.",
+     "fonte_sha": "ef54a5d4f955f097",
+     "pt_antes": "380156a50a6180a9",
+     "pt_depois": "380156a50a6180a9",
+     "links": 99
+    },
+    {
+     "o": 4071,
+     "r": "A",
+     "nota": "Verbo e substantivo árabes com as glosas certas",
+     "fonte_sha": "be4eb0291c7c3ece",
+     "pt_antes": "974872d2f3fe70ad",
+     "pt_depois": "974872d2f3fe70ad",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

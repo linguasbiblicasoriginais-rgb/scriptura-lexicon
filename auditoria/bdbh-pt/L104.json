@@ -1,0 +1,389 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L104",
+   "quando": "2026-12-25T00:05:17+00:00",
+   "resultado": {
+    "C": 7,
+    "A": 16
+   },
+   "artigos": [
+    {
+     "o": 4311,
+     "r": "C",
+     "nota": "tronco, formas e glosas conferem; duas citações da fonte emendadas",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "I Samuel 2:36",
+       "tipo": "emenda",
+       "por": "particípio נוֹתָר está em 2:36 (כָּל־הַנּוֹתָר); 2:26 não tem a raiz"
+      },
+      {
+       "n": 77,
+       "alvo": "I Chronicles 18:4",
+       "tipo": "emenda",
+       "por": "וַיּוֹתֵר está em 1 Cr 18:4, paralelo de 2 S 8:4; 2 Cr 18:4 não tem a raiz"
+      }
+     ],
+     "fonte": [
+      "\"1 S 2:26\" por 1 S 2:36",
+      "\"2 Ch 18:4\" por 1 Ch 18:4",
+      "parêntese não fechado em \"(denom. from יֶתֶר?\""
+     ],
+     "fonte_sha": "7aecc57dc6fa457a",
+     "pt_antes": "ed495cdb0d368001",
+     "pt_depois": "ed495cdb0d368001",
+     "links": 112
+    },
+    {
+     "o": 4312,
+     "r": "A",
+     "nota": "remissão a תור em Pr 12:26 correta",
+     "fonte_sha": "89b81cada3199dbb",
+     "pt_antes": "89b81cada3199dbb",
+     "pt_depois": "89b81cada3199dbb",
+     "links": 2
+    },
+    {
+     "o": 4313,
+     "r": "C",
+     "nota": "acepções 1 a 3 conferem; Ex 23:11 partido e Je 39:9 emendado",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Exodus 23:11",
+       "tipo": "partida",
+       "por": "\"Ex 23\" + \"11\" = Ex 23:11 (וְיִתְרָם)"
+      },
+      {
+       "n": 8,
+       "alvo": "Exodus 23:11",
+       "tipo": "partida",
+       "por": "\"Ex 23\" + \"11\" = Ex 23:11 (וְיִתְרָם)"
+      },
+      {
+       "n": 32,
+       "alvo": "Jeremiah 39:9",
+       "tipo": "emenda",
+       "por": "יֶתֶר הָעָם הַנִּשְׁאָרִים ocorre duas vezes em 39:9, paralelo de 2 R 25:11; falta em 36:9"
+      }
+     ],
+     "fonte": [
+      "\"Je 36:9\" por Je 39:9",
+      "abs. \"יֶ֫תָר\" e cstr. \"יֶתֶ֫ר\" com vocalização ou acento anômalos"
+     ],
+     "fonte_sha": "91cfeb7355e237b0",
+     "pt_antes": "02a7a401e2017766",
+     "pt_depois": "02a7a401e2017766",
+     "links": 64
+    },
+    {
+     "o": 4314,
+     "r": "A",
+     "nota": "cognatos, Kt/Qr de Jó 30:11 e conjectura יְתֵדָם conferem",
+     "fonte": [
+      "\"proposes as hanging over\" por \"prop. as\"; tradução já traz \"propriamente\""
+     ],
+     "fonte_sha": "10f0f2ee0e6f39c8",
+     "pt_antes": "3c5aca2d6102454f",
+     "pt_depois": "3c5aca2d6102454f",
+     "links": 11
+    },
+    {
+     "o": 4315,
+     "r": "A",
+     "nota": "cinco homônimos e formas gregas conferem; v. 39 é de 𝔊L",
+     "fonte_sha": "9065846e2aef666b",
+     "pt_antes": "b0220e8c33aabc46",
+     "pt_depois": "b0220e8c33aabc46",
+     "links": 11
+    },
+    {
+     "o": 4316,
+     "r": "A",
+     "nota": "pai de Amasa e remissão a III. יֶתֶר 3 conferem",
+     "fonte_sha": "3e9dcf85f4e270c3",
+     "pt_antes": "a0be419743b85d88",
+     "pt_depois": "a0be419743b85d88",
+     "links": 2
+    },
+    {
+     "o": 4317,
+     "r": "A",
+     "nota": "paralelo Is 15:7 = Je 48:36 e constructo conferem",
+     "fonte_sha": "711f7249dda11977",
+     "pt_antes": "4d7afa94c4e6e04e",
+     "pt_depois": "4d7afa94c4e6e04e",
+     "links": 2
+    },
+    {
+     "o": 4318,
+     "r": "A",
+     "nota": "nove citações de E e equivalência com יֶתֶר conferem",
+     "fonte_sha": "421df3fca2d84315",
+     "pt_antes": "7bec084d6df7f0a3",
+     "pt_depois": "7bec084d6df7f0a3",
+     "links": 10
+    },
+    {
+     "o": 4319,
+     "r": "A",
+     "nota": "gentílico, variantes gregas e leitura הַיַּתִּירִי conferem",
+     "fonte_sha": "8768818b3848b73a",
+     "pt_antes": "d7c70daf6d4b6431",
+     "pt_depois": "d7c70daf6d4b6431",
+     "links": 4
+    },
+    {
+     "o": 4320,
+     "r": "C",
+     "nota": "glosa de יֹתֵר שֶׁ׳ corrigida; demais usos conferem",
+     "edicoes": [
+      {
+       "de": "יֹתֵר שֶׁ׳ = <i>além disso</i> ‹10›",
+       "para": "יֹתֵר שֶׁ׳ = <i>além de que</i> ‹10›",
+       "por": "\"besides that\" traduz locução conjuntiva com שֶׁ, não o advérbio \"além disso\""
+      }
+     ],
+     "fonte": [
+      "\"proposes Qal pt.\" por \"prop. Qal pt.\"; tradução já traz \"propriamente\""
+     ],
+     "fonte_sha": "34f4c5ea0fbd6668",
+     "pt_antes": "12b9183456272d0a",
+     "pt_depois": "1b0cce08ce7c4c2e",
+     "links": 10
+    },
+    {
+     "o": 4321,
+     "r": "A",
+     "nota": "descrição do lobo caudado, nota de GFM e onze citações conferem",
+     "fonte_sha": "4052945b3b303007",
+     "pt_antes": "e9896244487a26cb",
+     "pt_depois": "e9896244487a26cb",
+     "links": 11
+    },
+    {
+     "o": 4322,
+     "r": "A",
+     "nota": "usos absoluto e construto e glosas de Eclesiastes conferem",
+     "fonte": [
+      "\"יִתְדוֹן הָעוֹשֶׂה\" por יִתְרוֹן הָעוֹשֶׂה (Ec 3:9)"
+     ],
+     "fonte_sha": "0aa12e4373e88b21",
+     "pt_antes": "3f07b10478278b3c",
+     "pt_depois": "3f07b10478278b3c",
+     "links": 11
+    },
+    {
+     "o": 4323,
+     "r": "A",
+     "nota": "edomita e aserita; v. 38 é numeração de 𝔊L",
+     "fonte_sha": "124919295e5c41e3",
+     "pt_antes": "46b30e543a1b26e9",
+     "pt_depois": "46b30e543a1b26e9",
+     "links": 5
+    },
+    {
+     "o": 4324,
+     "r": "A",
+     "nota": "filho de Hemã e bibliografia sobre a lista conferem",
+     "fonte_sha": "7eaad13dcb0afd52",
+     "pt_antes": "3cf3e8adf7293825",
+     "pt_depois": "3cf3e8adf7293825",
+     "links": 2
+    },
+    {
+     "o": 4325,
+     "r": "A",
+     "nota": "duas acepções e oposição a מַחְסוֹר conferem",
+     "fonte": [
+      "\"2.\" repetido no início da acepção 2 (\"2. 2, מוֹתַר\")"
+     ],
+     "fonte_sha": "74716862c43646ad",
+     "pt_antes": "be3c5b7adc4ce02f",
+     "pt_depois": "be3c5b7adc4ce02f",
+     "links": 4
+    },
+    {
+     "o": 4326,
+     "r": "A",
+     "nota": "cordas de tenda, do tabernáculo e de arco conferem",
+     "fonte_sha": "bccb300c21e07475",
+     "pt_antes": "fa156574e3b2f8b9",
+     "pt_depois": "fa156574e3b2f8b9",
+     "links": 10
+    },
+    {
+     "o": 4327,
+     "r": "C",
+     "nota": "identificações e formas gregas conferem; ponto intruso retirado",
+     "edicoes": [
+      {
+       "de": "<b>(</b>√ duvidosa.<b>)</b>",
+       "para": "<b>(</b>√ duvidosa<b>)</b>",
+       "por": "ponto da abreviatura \"dub.\" sobrou depois da palavra por extenso"
+      }
+     ],
+     "fonte_sha": "19750959f2c4d7f1",
+     "pt_antes": "2a5c1fc761765ff3",
+     "pt_depois": "21ee421bb75f917c",
+     "links": 5
+    },
+    {
+     "o": 4328,
+     "r": "A",
+     "nota": "sexto filho de Davi; classe mantida como na fonte",
+     "fonte": [
+      "\"n.m.\" onde se espera \"n.pr.m.\" (nome de pessoa)"
+     ],
+     "fonte_sha": "98b24e8c2039ded8",
+     "pt_antes": "64aac264fa3892ab",
+     "pt_depois": "64aac264fa3892ab",
+     "links": 2
+    },
+    {
+     "o": 4329,
+     "r": "A",
+     "nota": "chefe edomita e três formas gregas conferem",
+     "fonte_sha": "582bde98d40a9464",
+     "pt_antes": "be90c37da39b151a",
+     "pt_depois": "be90c37da39b151a",
+     "links": 2
+    },
+    {
+     "o": 4330,
+     "r": "A",
+     "nota": "valores numéricos 20, 21 e 22 conferem",
+     "fonte_sha": "e5f946a44046c26f",
+     "pt_antes": "a36e896d19688315",
+     "pt_depois": "a36e896d19688315",
+     "links": 0
+    },
+    {
+     "o": 4331,
+     "r": "C",
+     "nota": "quatro trechos corrigidos; Js 7:8, Sl 17:14 e três citações partidas resolvidos",
+     "edicoes": [
+      {
+       "de": "[também com formas nominais,",
+       "para": "[também com formas do nominativo,",
+       "por": "\"nom. forms\" são os pronomes no nominativo (cf. árabe كَأَنَا), não formas nominais"
+      },
+      {
+       "de": "(como árabe مَثَلُ",
+       "para": "(como o árabe مَثَلُ",
+       "por": "faltava o artigo"
+      },
+      {
+       "de": "‹68› + cft. (v.",
+       "para": "‹68› + frequentemente (v.",
+       "por": "\"cft.\" é erro da fonte por \"oft.\"; resíduo sem sentido em português"
+      },
+      {
+       "de": "= <i>quanto a</i> ‹215›",
+       "para": "= <i>como a respeito de</i> ‹215›",
+       "por": "\"as concerning\" = כְּ + עַל, paralelo a \"as over\"; faltava \"como\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Joshua 7:3",
+       "tipo": "emenda",
+       "por": "7:8 não tem כְּ; 7:3 traz כְּאַלְפַּיִם e כִּשְׁלֹשֶׁת אֲלָפִים, \"cerca de\", o uso ilustrado"
+      },
+      {
+       "n": 64,
+       "alvo": "Psalms 17:12",
+       "tipo": "emenda",
+       "por": "כְּ no predicado está em 17:12 (דִּמְיֹנוֹ כְּאַרְיֵה); 17:14 não tem כְּ"
+      },
+      {
+       "n": 171,
+       "alvo": "Ezekiel 22:22",
+       "tipo": "partida",
+       "por": "\"Ez 22\" + \"22\" = Ez 22:22 (כְּהִתּוּךְ … כֵּן)"
+      },
+      {
+       "n": 172,
+       "alvo": "Ezekiel 22:22",
+       "tipo": "partida",
+       "por": "\"Ez 22\" + \"22\" = Ez 22:22 (כְּהִתּוּךְ … כֵּן)"
+      },
+      {
+       "n": 199,
+       "alvo": "Isaiah 23:5",
+       "tipo": "partida",
+       "por": "כְּשֵׁמַע צֹר está em Is 23:5; a fonte perdeu o versículo"
+      }
+     ],
+     "fonte": [
+      "\"proposes subst.\" por \"prop. subst.\"",
+      "\"before tone-syll. ךָּ\" com kaf final, provável כָּ",
+      "\"+ cft.\" por \"+ oft.\"",
+      "\"Jos 7:8\" por provável 7:3",
+      "\"ψ 17:14\" por 17:12",
+      "\"כאדיאל\" por כאריאל (Is 29:2)",
+      "\"כְּעֵינֵיכֶם\" por בְּעֵינֵיכֶם (Hg 2:3)",
+      "\"בָּאוֹרָה\" por כָּאוֹרָה (Sl 139:12)",
+      "\"Is 23 b\" sem o versículo 5",
+      "כְּעַל: primeira alínea marcada \"b.\" em vez de \"a.\"",
+      "\"כְּעַל וְשַׁלֵּם\" por כְּעַל יְשַׁלֵּם (Is 59:18)"
+     ],
+     "impresso": "Conferir \"before tone-syll. ךָּ\" (כָּ?) e a citação \"Jos 7:8\" (7:3?) em 1 a.",
+     "fonte_sha": "8389ae836abdf67f",
+     "pt_antes": "db9db367847d86f2",
+     "pt_depois": "eff883e62bb9eb92",
+     "links": 231
+    },
+    {
+     "o": 4332,
+     "r": "C",
+     "nota": "valores conferem; remissão a כֵּן 2 b levada ao advérbio",
+     "refs": [
+      {
+       "n": 53,
+       "alvo": "BDB, כֵּן²",
+       "tipo": "lexico",
+       "por": "\"v. כֵּן 2 b\" é o advérbio I. כֵּן, que trata כַּאֲשֶׁר … כֵּן; o link ia ao adjetivo II. כֵּן"
+      }
+     ],
+     "fonte_sha": "b4c57cf338e76590",
+     "pt_antes": "9286beda5d07aebe",
+     "pt_depois": "9286beda5d07aebe",
+     "links": 102
+    },
+    {
+     "o": 4333,
+     "r": "C",
+     "nota": "sentido e conjecturas conferem; Je 13:21 estava partido",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Jeremiah 13:21",
+       "tipo": "partida",
+       "por": "\"Je 13\" + \"21\" = Je 13:21 (כְּמוֹ אֵשֶׁת לֵדָה)"
+      },
+      {
+       "n": 21,
+       "alvo": "Jeremiah 13:21",
+       "tipo": "partida",
+       "por": "\"Je 13\" + \"21\" = Je 13:21 (כְּמוֹ אֵשֶׁת לֵדָה)"
+      }
+     ],
+     "fonte": [
+      "\"proposes a subst.\" por \"prop. a subst.\"",
+      "\"לָלֶרֶת\" por לָלֶדֶת (Is 26:17)",
+      "\"sq. ܕ ? like as\": interrogação espúria após o dalat, não reproduzida na tradução"
+     ],
+     "fonte_sha": "bde743142d476798",
+     "pt_antes": "8542e257a088a6d5",
+     "pt_depois": "8542e257a088a6d5",
+     "links": 56
+    }
+   ]
+  }
+ ]
+}

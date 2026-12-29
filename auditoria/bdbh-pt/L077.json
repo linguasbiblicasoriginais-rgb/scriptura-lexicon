@@ -1,0 +1,440 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L077",
+   "quando": "2026-12-24T23:54:29+00:00",
+   "resultado": {
+    "C": 7,
+    "A": 31
+   },
+   "artigos": [
+    {
+     "o": 3079,
+     "r": "C",
+     "nota": "troncos, glosas e siglas conferem; citação de Asa (חלא) corrigida para 16:12",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "II Chronicles 16:12",
+       "tipo": "emenda",
+       "por": "16:12 traz וַיֶּחֱלֶא אָסָא, a forma חלא da doença de Asa citada; 16:2 trata de prata e ouro"
+      }
+     ],
+     "fonte": [
+      "2 Ch 16:2 por 16:12",
+      "הֶהֱלֵתִי em Mi 6:13; o texto traz הֶחֱלֵיתִי"
+     ],
+     "fonte_sha": "ecec240b7e97c31b",
+     "pt_antes": "aadfbc8567599206",
+     "pt_depois": "aadfbc8567599206",
+     "links": 106
+    },
+    {
+     "o": 3080,
+     "r": "A",
+     "nota": "sufixo de Ec 5:16 a suprimir e paralelos מַכְאֹב, מָזוֹר, מַכָּה conferem",
+     "fonte_sha": "749251a70d3d6c09",
+     "pt_antes": "68c50755308b6814",
+     "pt_depois": "68c50755308b6814",
+     "links": 31
+    },
+    {
+     "o": 3081,
+     "r": "A",
+     "nota": "gênero entre colchetes e construto de 2 Cr 21:15 conferem",
+     "fonte_sha": "5b69fce8fcaca055",
+     "pt_antes": "0411bf6bdf9bc82d",
+     "pt_depois": "0411bf6bdf9bc82d",
+     "links": 2
+    },
+    {
+     "o": 3082,
+     "r": "A",
+     "nota": "distribuição JE e paralelo כל־נֶגַע conferem",
+     "fonte_sha": "a2f03460486695c4",
+     "pt_antes": "ce5c536b0a12de18",
+     "pt_depois": "ce5c536b0a12de18",
+     "links": 5
+    },
+    {
+     "o": 3083,
+     "r": "A",
+     "nota": "plural intensivo; 2 Rs 8:29 ilustra חלה por ferimentos, link legítimo",
+     "fonte_sha": "f8dfc0572d52c394",
+     "pt_antes": "680ea4a1d67a7a1b",
+     "pt_depois": "680ea4a1d67a7a1b",
+     "links": 3
+    },
+    {
+     "o": 3084,
+     "r": "A",
+     "nota": "acepções 1a, 1b e 2 conferem; formas árabes e siríacas intactas",
+     "fonte_sha": "a02970dbc963a970",
+     "pt_antes": "ced3843dfad80fa6",
+     "pt_depois": "ced3843dfad80fa6",
+     "links": 27
+    },
+    {
+     "o": 3085,
+     "r": "A",
+     "nota": "títulos de salmos; Aq. Symm. 𝔙 com מְחֹלֹת 'dança' conferem",
+     "fonte_sha": "e3f8141c3bf02a8f",
+     "pt_antes": "d85beffb6c8a6c06",
+     "pt_depois": "d85beffb6c8a6c06",
+     "links": 2
+    },
+    {
+     "o": 3086,
+     "r": "A",
+     "nota": "as duas formas árabes e suas glosas estão no lugar certo",
+     "fonte_sha": "11fb2d11c61a1738",
+     "pt_antes": "8b76e05d43509bd5",
+     "pt_depois": "8b76e05d43509bd5",
+     "links": 0
+    },
+    {
+     "o": 3087,
+     "r": "A",
+     "nota": "qualificadores de nariz/orelha e pescoço/peito mantidos; Ct 7:2 traz חלאים",
+     "fonte_sha": "2668eee72da925d1",
+     "pt_antes": "d0755b5e7c93283c",
+     "pt_depois": "d0755b5e7c93283c",
+     "links": 2
+    },
+    {
+     "o": 3088,
+     "r": "A",
+     "nota": "Aser, localização desconhecida e remissão a Di conferem",
+     "fonte_sha": "09f12d9fb61fc79b",
+     "pt_antes": "3e7a4759d127578a",
+     "pt_depois": "3e7a4759d127578a",
+     "links": 1
+    },
+    {
+     "o": 3089,
+     "r": "A",
+     "nota": "forma de Os 2:15 e remissão a Now Che conferem",
+     "fonte_sha": "7592d49d4a68579c",
+     "pt_antes": "9de4f6d176da3e87",
+     "pt_depois": "9de4f6d176da3e87",
+     "links": 1
+    },
+    {
+     "o": 3090,
+     "r": "C",
+     "nota": "'>' como preferível correto; citação de Schrader corrigida para 17:6",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "II Kings 17:6",
+       "tipo": "emenda",
+       "por": "בַּחְלַח ocorre em 17:6, único versículo do capítulo com o lema; 17:8 não o menciona"
+      }
+     ],
+     "fonte": [
+      "Schr COT on 2 K 17:8, por 17:6"
+     ],
+     "fonte_sha": "909ef12d1df075b6",
+     "pt_antes": "9563aaf27eb3b19a",
+     "pt_depois": "9563aaf27eb3b19a",
+     "links": 4
+    },
+    {
+     "o": 3091,
+     "r": "A",
+     "nota": "latim do Onomástico traduzido; distâncias de Hebrom conferem",
+     "fonte_sha": "99658850f18bf370",
+     "pt_antes": "94ae683d0a224ff8",
+     "pt_depois": "94ae683d0a224ff8",
+     "links": 1
+    },
+    {
+     "o": 3092,
+     "r": "C",
+     "nota": "'v. i.' é numeral I do lema חול, não 'abaixo'",
+     "edicoes": [
+      {
+       "de": "Ver abaixo ‹1›.",
+       "para": "Ver I. ‹1›.",
+       "por": "'v. i. חול' = ver I. חול (numeral do lema), não 'vide infra'"
+      }
+     ],
+     "resumo": "חַלְחָלָה²: substantivo feminino; ver I. חול.",
+     "fonte": [
+      "'v. i. חול' com numeral I em minúscula"
+     ],
+     "fonte_sha": "151045525789a3b6",
+     "pt_antes": "37520a489c0dfacc",
+     "pt_depois": "78903c9f0d2aaf9c",
+     "links": 1
+    },
+    {
+     "o": 3093,
+     "r": "A",
+     "nota": "emenda וַיַּחְלְטוּהָ, grego e atribuição Qal/Hifil conferem",
+     "fonte_sha": "6619301e0edd1777",
+     "pt_antes": "4bf6321a9a4fdf32",
+     "pt_depois": "4bf6321a9a4fdf32",
+     "links": 1
+    },
+    {
+     "o": 3094,
+     "r": "A",
+     "nota": "'si vera l.' e formas árabe e aramaica conferem",
+     "fonte_sha": "9d69e25e13cc11e1",
+     "pt_antes": "78fb9b77975907fc",
+     "pt_depois": "78fb9b77975907fc",
+     "links": 1
+    },
+    {
+     "o": 3095,
+     "r": "A",
+     "nota": "Ketiv/Qere de Sl 10:10 e nota sobre o TM conferem",
+     "fonte_sha": "d38740a02322692f",
+     "pt_antes": "476d95b86a497d88",
+     "pt_depois": "476d95b86a497d88",
+     "links": 4
+    },
+    {
+     "o": 3096,
+     "r": "C",
+     "nota": "particípio plural de Ez 32:26 estava no singular",
+     "edicoes": [
+      {
+       "de": "<i>traspassado pela espada</i>",
+       "para": "<i>traspassados pela espada</i>",
+       "por": "מְחֻלֲלֵי é plural construto"
+      }
+     ],
+     "fonte": [
+      "הֶרֶב por חֶרֶב em Ez 32:26",
+      "parêntese fechado sem abertura após 'my sickness'"
+     ],
+     "fonte_sha": "d4dcf36091ef1ae9",
+     "pt_antes": "70a94158fd975ca1",
+     "pt_depois": "50b5ab772bc79b5a",
+     "links": 9
+    },
+    {
+     "o": 3097,
+     "r": "A",
+     "nota": "contagens, RV 'feridos' e série חַלְלֵי חֶרֶב conferem",
+     "fonte_sha": "0f80d4c18d9303c9",
+     "pt_antes": "8736690e03082d11",
+     "pt_depois": "8736690e03082d11",
+     "links": 40
+    },
+    {
+     "o": 3098,
+     "r": "A",
+     "nota": "subdivisões a–e e remissões internas a c e d conferem",
+     "fonte_sha": "1184a0d339c5387c",
+     "pt_antes": "a258663bc23c846b",
+     "pt_depois": "a258663bc23c846b",
+     "links": 19
+    },
+    {
+     "o": 3099,
+     "r": "A",
+     "nota": "plurais masculino/feminino e emenda de Jr 22:14 mantidos como na fonte",
+     "fonte": [
+      "'read יו סָפוֹן' em Jr 22:14: emenda truncada, só a terminação de חַלּוֹנָיו"
+     ],
+     "impresso": "Conferir a emenda de Jr 22:14 antes de 'Mich Hi Gf Or Gie' (fonte digital: יו סָפוֹן).",
+     "fonte_sha": "37765eb2cf0fe8d3",
+     "pt_antes": "d6b5d45253256ec3",
+     "pt_depois": "d6b5d45253256ec3",
+     "links": 41
+    },
+    {
+     "o": 3100,
+     "r": "A",
+     "nota": "glosa e cinco citações conferem",
+     "fonte_sha": "3b531e1c6bc98d5d",
+     "pt_antes": "210330ecd9f1a6d5",
+     "pt_depois": "210330ecd9f1a6d5",
+     "links": 5
+    },
+    {
+     "o": 3101,
+     "r": "A",
+     "nota": "'<' como menos preferível; particípio de I. חוּל 'dançarinos' confere",
+     "fonte_sha": "9e574f5843c53141",
+     "pt_antes": "64457bc7236e7885",
+     "pt_depois": "64457bc7236e7885",
+     "links": 2
+    },
+    {
+     "o": 3102,
+     "r": "C",
+     "nota": "'cause' é erro por 'caves'; מְעָרוֹת significa cavernas",
+     "edicoes": [
+      {
+       "de": "<i>causa das rochas</i>",
+       "para": "<i>cavernas das rochas</i>",
+       "por": "מְעָרוֹת צֻרִים = cavernas das rochas; 'cause' é erro por 'caves'"
+      }
+     ],
+     "fonte": [
+      "'cause of the rocks' por 'caves of the rocks'"
+     ],
+     "fonte_sha": "4ecbdee723216adf",
+     "pt_antes": "fc7097067d97a551",
+     "pt_depois": "bc102a6ef395df07",
+     "links": 1
+    },
+    {
+     "o": 3103,
+     "r": "C",
+     "nota": "verbo 'profane' do árabe X fora traduzido como adjetivo; 187 links conferidos",
+     "edicoes": [
+      {
+       "de": "ou <i>livre, profano, dessacralizar, violar;</i>",
+       "para": "ou <i>livre, profanar, dessacralizar, violar;</i>",
+       "por": "'profane' é verbo na série 'profane, desecrate, violate'"
+      }
+     ],
+     "fonte": [
+      "אָו הוּחַל por אָז הוּחַל em Gn 4:26"
+     ],
+     "fonte_sha": "b08f45252685b245",
+     "pt_antes": "ace5c4d038202ebe",
+     "pt_depois": "8d98704d1c12e0d8",
+     "links": 187
+    },
+    {
+     "o": 3104,
+     "r": "A",
+     "nota": "'v 6' como versículo e oposição a קֹדֶשׁ conferem",
+     "fonte_sha": "3aad7db11f79e347",
+     "pt_antes": "8ff366279dfa6244",
+     "pt_depois": "8ff366279dfa6244",
+     "links": 7
+    },
+    {
+     "o": 3105,
+     "r": "A",
+     "nota": "três interpretações de Ez 21:30 e siglas conferem",
+     "fonte_sha": "fea48503a5c5b8e5",
+     "pt_antes": "6ae09f23a1274d95",
+     "pt_depois": "6ae09f23a1274d95",
+     "links": 4
+    },
+    {
+     "o": 3106,
+     "r": "C",
+     "nota": "retirada tradução parentética do latim que não consta da fonte",
+     "edicoes": [
+      {
+       "de": "<i>ad profanum! (para o profano!)</i>",
+       "para": "<i>ad profanum!</i>",
+       "por": "glosa acrescentada, ausente da fonte"
+      }
+     ],
+     "fonte_sha": "f03a5bf1b99b2da9",
+     "pt_antes": "06a07a37e0ff3c65",
+     "pt_depois": "b3704cad7584e3f4",
+     "links": 23
+    },
+    {
+     "o": 3107,
+     "r": "A",
+     "nota": "leitura הַתְּהִלָּה, sentidos de בַּתְּחִלָּה e fontes J/E conferem",
+     "fonte_sha": "c0480e641ece582b",
+     "pt_antes": "6d0747de9aaee686",
+     "pt_depois": "6d0747de9aaee686",
+     "links": 28
+    },
+    {
+     "o": 3108,
+     "r": "A",
+     "nota": "Etpeel, Afel e as duas citações conferem",
+     "fonte_sha": "22dcee40107eb88d",
+     "pt_antes": "cb79f4acc85da3c8",
+     "pt_depois": "cb79f4acc85da3c8",
+     "links": 2
+    },
+    {
+     "o": 3109,
+     "r": "A",
+     "nota": "identificação com חֶלְדַּי de Zc 6:10 confere",
+     "fonte_sha": "10982f197872f2ac",
+     "pt_antes": "4b672238ae70c09f",
+     "pt_depois": "4b672238ae70c09f",
+     "links": 2
+    },
+    {
+     "o": 3110,
+     "r": "A",
+     "nota": "divisão a–c, fonte E e ditografia de Jr 29:8 conferem",
+     "fonte_sha": "364070670308777c",
+     "pt_antes": "23d000a94b90d3e7",
+     "pt_depois": "23d000a94b90d3e7",
+     "links": 37
+    },
+    {
+     "o": 3111,
+     "r": "A",
+     "nota": "lista de sonhadores, multiplicadores e formas sufixadas conferem",
+     "fonte_sha": "58435fa1c025a66d",
+     "pt_antes": "2ba4bc044da11450",
+     "pt_depois": "2ba4bc044da11450",
+     "links": 66
+    },
+    {
+     "o": 3112,
+     "r": "A",
+     "nota": "negações do argumento de Di e De e sentido de '>' conferem",
+     "fonte": [
+      "'perferring' por 'preferring'"
+     ],
+     "fonte_sha": "5409829b29dab512",
+     "pt_antes": "83a2c8625b4d4ece",
+     "pt_depois": "83a2c8625b4d4ece",
+     "links": 2
+    },
+    {
+     "o": 3113,
+     "r": "A",
+     "nota": "raiz quadrilítera e sentido desconhecido conferem",
+     "fonte_sha": "c59527d9d80c77f6",
+     "pt_antes": "eae9f4462c3481b7",
+     "pt_depois": "eae9f4462c3481b7",
+     "links": 0
+    },
+    {
+     "o": 3114,
+     "r": "A",
+     "nota": "צוּר הַח׳ versus ח׳ צוּר e símile de Is 50:7 conferem",
+     "fonte_sha": "2a74047584d9ae47",
+     "pt_antes": "a10bac47bdb94643",
+     "pt_depois": "a10bac47bdb94643",
+     "links": 7
+    },
+    {
+     "o": 3115,
+     "r": "A",
+     "nota": "remissões a I. e II. חול conferem",
+     "fonte_sha": "aafe87adc91092b8",
+     "pt_antes": "da8507caf33bd4f6",
+     "pt_depois": "da8507caf33bd4f6",
+     "links": 2
+    },
+    {
+     "o": 3116,
+     "r": "A",
+     "nota": "transitivo/intransitivo, Mesa, árabe e Hifil 1–2 conferem",
+     "fonte": [
+      "חֶחֱלִף por הֶחֱלִף em Gn 31:7",
+      "תַּחֲלִיפֵם sem citação junto da forma (Sl 102:27 aparece adiante)"
+     ],
+     "fonte_sha": "2798db4ee0bd4b10",
+     "pt_antes": "af7eb61b9e81d85f",
+     "pt_depois": "af7eb61b9e81d85f",
+     "links": 42
+    }
+   ]
+  }
+ ]
+}

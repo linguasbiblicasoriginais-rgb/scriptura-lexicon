@@ -1,0 +1,239 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A48",
+   "quando": "2026-12-24T23:57:47+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 16
+   },
+   "artigos": [
+    {
+     "o": 3079,
+     "r": "C",
+     "nota": "Qal 'unto dying' e crítica final de Os 7:5 (Vrss, Hi-St) corrigidas",
+     "edicoes": [
+      {
+       "de": "<i>estar enfermo até morrer</i>",
+       "para": "<i>estar enfermo a ponto de morrer</i>",
+       "por": "'sick unto dying' é doença mortal; 'até morrer' sugere que Ezequias morreu"
+      },
+      {
+       "de": "preferível às versões Hi-St que leem",
+       "para": "preferível às versões e a Hi-St, que leem",
+       "por": "Vrss (versões antigas) e Hi-St (Hitzig-Steiner) são testemunhos distintos"
+      }
+     ],
+     "fonte": [
+      "'2 Ch 16:2' por 16:12",
+      "'הֶהֱלֵתִי' (Mq 6:13) por הֶחֱלֵיתִי"
+     ],
+     "fonte_sha": "ecec240b7e97c31b",
+     "pt_antes": "aadfbc8567599206",
+     "pt_depois": "00eeaab22d095042",
+     "links": 106
+    },
+    {
+     "o": 3090,
+     "r": "A",
+     "nota": "crítica a Hal (Cilícia) e formas assírias conferem",
+     "fonte": [
+      "'2 K 17:8' por 17:6, onde ocorre חלח"
+     ],
+     "fonte_sha": "909ef12d1df075b6",
+     "pt_antes": "9563aaf27eb3b19a",
+     "pt_depois": "9563aaf27eb3b19a",
+     "links": 4
+    },
+    {
+     "o": 3092,
+     "r": "A",
+     "nota": "remissão a I. חול confere",
+     "fonte": [
+      "'v. i. חול' é 'v. I. חול'"
+     ],
+     "fonte_sha": "151045525789a3b6",
+     "pt_antes": "78903c9f0d2aaf9c",
+     "pt_depois": "78903c9f0d2aaf9c",
+     "links": 1
+    },
+    {
+     "o": 3096,
+     "r": "A",
+     "nota": "cognatos, Poel/Poal e leituras de Sl 77:11 e Ez 28:9 conferem",
+     "fonte": [
+      "'מְחֻלֲלֵי הֶרֶב' (Ez 32:26) por חֶרֶב",
+      "parêntese fechado sem abertura depois de 'my sickness'"
+     ],
+     "fonte_sha": "d4dcf36091ef1ae9",
+     "pt_antes": "50b5ab772bc79b5a",
+     "pt_depois": "50b5ab772bc79b5a",
+     "links": 9
+    },
+    {
+     "o": 3097,
+     "r": "A",
+     "nota": "contagens, coletivo singular e חללי חרב/רעב/יהוה conferem",
+     "fonte_sha": "0f80d4c18d9303c9",
+     "pt_antes": "8736690e03082d11",
+     "pt_depois": "8736690e03082d11",
+     "links": 40
+    },
+    {
+     "o": 3099,
+     "r": "C",
+     "nota": "glosa de Jr 22:14 omitia o possessivo do sufixo discutido",
+     "edicoes": [
+      {
+       "de": "<i>abre para si janelas;</i>",
+       "para": "<i>abre para si as suas janelas;</i>",
+       "por": "'cutteth him out his windows': faltava 'his', o sufixo de חַלּוֹנָי(ו)"
+      }
+     ],
+     "fonte_sha": "37765eb2cf0fe8d3",
+     "pt_antes": "d6b5d45253256ec3",
+     "pt_depois": "f721c9ee9fc82845",
+     "links": 41
+    },
+    {
+     "o": 3102,
+     "r": "A",
+     "nota": "מערות צרים vertido por cavernas, sentido certo",
+     "fonte": [
+      "'cause of the rocks' por 'caves of the rocks'"
+     ],
+     "fonte_sha": "4ecbdee723216adf",
+     "pt_antes": "bc102a6ef395df07",
+     "pt_depois": "bc102a6ef395df07",
+     "links": 1
+    },
+    {
+     "o": 3103,
+     "r": "A",
+     "nota": "Nifal a Hofal, listas de 'começar' e nota de Os 8:10 conferem",
+     "fonte": [
+      "'אָו הוּחַל' (Gn 4:26) por אָז הוּחַל"
+     ],
+     "fonte_sha": "b08f45252685b245",
+     "pt_antes": "8d98704d1c12e0d8",
+     "pt_depois": "8d98704d1c12e0d8",
+     "links": 187
+    },
+    {
+     "o": 3106,
+     "r": "A",
+     "nota": "construções com ל, מן, אם e מיהוה conferem",
+     "fonte_sha": "f03a5bf1b99b2da9",
+     "pt_antes": "b3704cad7584e3f4",
+     "pt_depois": "b3704cad7584e3f4",
+     "links": 23
+    },
+    {
+     "o": 3111,
+     "r": "A",
+     "nota": "sonhos ordinários, proféticos e de falsos profetas; multiplicadores conferem",
+     "fonte_sha": "58435fa1c025a66d",
+     "pt_antes": "2ba4bc044da11450",
+     "pt_depois": "2ba4bc044da11450",
+     "links": 66
+    },
+    {
+     "o": 3116,
+     "r": "A",
+     "nota": "cognatos, Sl 90:5-6 'brotar' e Hifil conferem",
+     "fonte": [
+      "'חֶחֱלִף' (Gn 31:7) por הֶחֱלִף",
+      "'תַּחֲלִיפֵם' sem citação (é ψ 102:27)"
+     ],
+     "fonte_sha": "2798db4ee0bd4b10",
+     "pt_antes": "af7eb61b9e81d85f",
+     "pt_depois": "af7eb61b9e81d85f",
+     "links": 42
+    },
+    {
+     "o": 3117,
+     "r": "A",
+     "nota": "uso preposicional e paralelo aramaico de תחת conferem",
+     "fonte": [
+      "'Gn 4:23' por 4:25, onde ocorre תַּחַת",
+      "'עֲבֹדֶתֶם' (Nm 18:21) por עֲבֹדָתָם"
+     ],
+     "fonte_sha": "6e9d14b819ce7fc3",
+     "pt_antes": "9cd596ab6c96f705",
+     "pt_depois": "9cd596ab6c96f705",
+     "links": 3
+    },
+    {
+     "o": 3126,
+     "r": "A",
+     "nota": "versículos de van d. H. em 1Cr 12 e crítica a Thes conferem",
+     "fonte": [
+      "'ḫhilṣu' por ḫilṣu"
+     ],
+     "fonte_sha": "a92bb42c53ebda9e",
+     "pt_antes": "cc7f24613134a83b",
+     "pt_depois": "cc7f24613134a83b",
+     "links": 33
+    },
+    {
+     "o": 3130,
+     "r": "A",
+     "nota": "Nifal transitivo improvável, Piel e Hifil duvidoso conferem",
+     "fonte": [
+      "'Ex 5:1' por Ez 5:1"
+     ],
+     "fonte_sha": "b9a23c67cce6f5f4",
+     "pt_antes": "7d6207dd6e182b32",
+     "pt_depois": "7d6207dd6e182b32",
+     "links": 94
+    },
+    {
+     "o": 3131,
+     "r": "A",
+     "nota": "cinco acepções, paralelos com נחלה e Jó 17:5 conferem",
+     "fonte": [
+      "'אַדְמַת הַקֹּרֶשׁ' (Zc 2:16) por הַקֹּדֶשׁ"
+     ],
+     "fonte_sha": "1bd6305474bba27a",
+     "pt_antes": "0a909f1b94b43c49",
+     "pt_depois": "0a909f1b94b43c49",
+     "links": 79
+    },
+    {
+     "o": 3139,
+     "r": "A",
+     "nota": "seis Hilquias, grafias longa e breve e parentescos conferem",
+     "fonte": [
+      "'Ne 4:8' por 8:4"
+     ],
+     "fonte_sha": "af48835d66def357",
+     "pt_antes": "4349ee945667a36e",
+     "pt_depois": "4349ee945667a36e",
+     "links": 32
+    },
+    {
+     "o": 3152,
+     "r": "A",
+     "nota": "ψψ vertido por Salmos; Cam e nome dos egípcios conferem",
+     "fonte_sha": "84f96ddaae679dc4",
+     "pt_antes": "1b3f6782cdf8e543",
+     "pt_depois": "1b3f6782cdf8e543",
+     "links": 20
+    },
+    {
+     "o": 3160,
+     "r": "A",
+     "nota": "sentidos mau, idolátrico e bom; Nifal e Piel conferem",
+     "fonte": [
+      "'חֲמוּרֵיהֵם' (Is 44:9) por חֲמוּדֵיהֶם"
+     ],
+     "fonte_sha": "664d6a06b9adb309",
+     "pt_antes": "265d8ab87e0a2c25",
+     "pt_depois": "265d8ab87e0a2c25",
+     "links": 37
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A137",
+   "quando": "2026-12-25T21:26:35+00:00",
+   "resultado": {
+    "C": 1,
+    "A": 7,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 9143,
+     "r": "C",
+     "nota": "remissão de Jz 5.15 abria a raiz II שׁלח; corrigida para o verbo",
+     "refs": [
+      {
+       "n": 86,
+       "alvo": "BDB, שָׁלַח",
+       "tipo": "lexico",
+       "por": "שֻׁלַּח בְּרַגְלָיו (Jz 5.15) é o Pual do verbo I. שָׁלַח 'enviar', não a raiz II. שׁלח 'esfolar'"
+      }
+     ],
+     "fonte": [
+      "רהץ por רחץ: grafia da fonte mantida",
+      "Dt 32:25 por 32:35"
+     ],
+     "fonte_sha": "4502ca491bdb5373",
+     "pt_antes": "cc66e84722d79da3",
+     "pt_depois": "cc66e84722d79da3",
+     "links": 113
+    },
+    {
+     "o": 9149,
+     "r": "A",
+     "nota": "Lv 24.16 confirmado para יִרְגְּמוּ; construções com ב, עַל e acusativo conferem",
+     "fonte": [
+      "Lv 20:16 por 24:16"
+     ],
+     "fonte_sha": "716233898c83d2ac",
+     "pt_antes": "43c3f2c0172e26ad",
+     "pt_depois": "43c3f2c0172e26ad",
+     "links": 26
+    },
+    {
+     "o": 9168,
+     "r": "A",
+     "nota": "conjecturas de Lm 1.13, Jr 5.31 e Is 41.2 conferem; homônimos certos",
+     "fonte": [
+      "רִדֵם e רֹדֵם por רֹדֵם (Sl 68.28) e הָרֹרִים por הָרֹדִים (1Rs 5.30): grafias da fonte mantidas"
+     ],
+     "fonte_sha": "264e1d0819f93217",
+     "pt_antes": "40445bb983b75f39",
+     "pt_depois": "40445bb983b75f39",
+     "links": 45
+    },
+    {
+     "o": 9172,
+     "r": "A",
+     "nota": "Dn 8.18 confirmado para נִרְדַּמְתִּי; Nifal e formas conferem",
+     "fonte": [
+      "Dn 8:8 por 8:18"
+     ],
+     "fonte_sha": "62dc451a40285ffb",
+     "pt_antes": "f5827d07ba0f0d85",
+     "pt_depois": "f5827d07ba0f0d85",
+     "links": 11
+    },
+    {
+     "o": 9176,
+     "r": "A",
+     "nota": "seis troncos, críticas a Ez 35.6, Jó 30.15 e Jz 20.43 conferem",
+     "fonte": [
+      "רֹדְכָּם por רֹדְפָם (Sl 35.6); תְּדַדֵּף por תְּרַדֵּף (Pv 13.21); אַהֲרֵי/אַהַר por אַחֲרֵי/אַחַר: mantidos"
+     ],
+     "fonte_sha": "56dbe7c0efb15522",
+     "pt_antes": "5c0b2e883ae763f9",
+     "pt_depois": "5c0b2e883ae763f9",
+     "links": 130
+    },
+    {
+     "o": 9177,
+     "r": "P",
+     "nota": "𝔙 𝔙 repetido: faltam as versões que apoiam מְרַדֵּף",
+     "fonte": [
+      "'but 𝔙 𝔙 מְרַדֵּף (Dat.)': sigla repetida; uma delas deve ser outra versão"
+     ],
+     "impresso": "Quais siglas de versões vêm antes de מְרַדֵּף e se segue mesmo '(Dat.)'.",
+     "fonte_sha": "ab5ea3531e29932a",
+     "pt_antes": "7118514d0a96163d",
+     "pt_depois": "7118514d0a96163d",
+     "links": 1
+    },
+    {
+     "o": 9194,
+     "r": "P",
+     "nota": "artigo truncado após 'n.[m.'; tradução traz só o que há",
+     "fonte": [
+      "texto termina em 'n.[m.': faltam sentido, formas e citações"
+     ],
+     "impresso": "Texto completo do verbete [מָרוּד] depois de 'n.[m.', sob a raiz רוד.",
+     "fonte_sha": "ab981ddd831555b9",
+     "pt_antes": "5c467db7091e6c60",
+     "pt_depois": "5c467db7091e6c60",
+     "links": 0
+    },
+    {
+     "o": 9201,
+     "r": "A",
+     "nota": "nove acepções, contagens, siglas e remissões a לֵב, דִּין e נבא conferem",
+     "fonte": [
+      "Nu 26:16 por 27:16; רוּחַ חַוִּים por חַיִּים; רוחֵ חֲדָשָׁה por רוּחַ חֲדָשָׁה; ן(וֹ)תֵן por נ(וֹ)תֵן: grafias mantidas"
+     ],
+     "fonte_sha": "dd151cf328eaff4c",
+     "pt_antes": "2177547248a8540d",
+     "pt_depois": "2177547248a8540d",
+     "links": 355
+    },
+    {
+     "o": 9202,
+     "r": "A",
+     "nota": "Ct 2.13 e 1.3 confirmados; 'proposes' vertido por 'propriamente'",
+     "fonte": [
+      "'proposes breath' por 'prop. breath'",
+      "Ct 2:3 por 2:13; Ct 1:13 por 1:3"
+     ],
+     "fonte_sha": "ea08bab584743d36",
+     "pt_antes": "641df3a995617147",
+     "pt_depois": "641df3a995617147",
+     "links": 31
+    },
+    {
+     "o": 9208,
+     "r": "A",
+     "nota": "troncos, Kt/Qr, 2Rs 6.7 e homônimos de רמם e רָאמוֹת conferem",
+     "fonte": [
+      "2 K 6^{7}: o 7 é versículo, não expoente",
+      "colchete aberto em '[Bae conj. כֶּרֶם' sem fechamento"
+     ],
+     "fonte_sha": "08ab915d3c730e4f",
+     "pt_antes": "4de37e2cf70c979c",
+     "pt_depois": "4de37e2cf70c979c",
+     "links": 250
+    }
+   ]
+  }
+ ]
+}

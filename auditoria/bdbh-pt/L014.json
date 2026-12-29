@@ -1,0 +1,561 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L014",
+   "quando": "2026-12-24T15:31:27+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 39,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 623,
+     "r": "C",
+     "nota": "três versículos errados na fonte; «v 22» lido como «ver»; espaço faltante",
+     "edicoes": [
+      {
+       "de": "<i>idem</i> + ל indicando a pessoa; ver v. ‹233›",
+       "para": "<i>idem</i> + ל indicando a pessoa, v. ‹233›",
+       "por": "«id. + ל of pers. v 22»: v é versículo; «ver» é acréscimo"
+      },
+      {
+       "de": "mas ver‹279›",
+       "para": "mas ver ‹279›",
+       "por": "espaço faltante"
+      }
+     ],
+     "refs": [
+      {
+       "n": 205,
+       "alvo": "Numbers 15:38",
+       "tipo": "emenda",
+       "por": "Nm 15.28 não tem אמר; 15.38 traz וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ, a construção com אֶל descrita"
+      },
+      {
+       "n": 211,
+       "alvo": "Psalms 106:34",
+       "tipo": "emenda",
+       "por": "Sl 106.24 não tem אמר; 106.34 traz אֲשֶׁר אָמַר יהוה לָהֶם, com ל e אֲשֶׁר"
+      },
+      {
+       "n": 216,
+       "alvo": "II Chronicles 29:30",
+       "tipo": "emenda",
+       "por": "2Cr 29.36 não tem אמר; 29.30 traz וַיֹּאמֶר ... לְהַלֵּל, ordem com infinitivo, logo após 29.27"
+      }
+     ],
+     "fonte": [
+      "«Nu 15:28», «ψ 106:24» e «2 Ch 29:36»: versículos sem אמר; prováveis 15.38, 106.34 e 29.30",
+      "«חֶאָמַר» (Jó 34.31): erro por הֶאָמַר",
+      "«command by leter»: erro por letter"
+     ],
+     "fonte_sha": "8d6515bc274d9758",
+     "pt_antes": "fb953ce82d7d82de",
+     "pt_depois": "2d828ee1c263eaa9",
+     "links": 279
+    },
+    {
+     "o": 624,
+     "r": "A",
+     "nota": "paralelos ‖ e expressões com אִמְרֵי conferem; Sl 77.9 correto",
+     "fonte": [
+      "«אִמְרֵיישֶׁר» (Jó 6.25): falta a separação, אִמְרֵי־יֹשֶׁר"
+     ],
+     "fonte_sha": "7c1f899fe9b2f748",
+     "pt_antes": "15a1c28132ae03e6",
+     "pt_depois": "15a1c28132ae03e6",
+     "links": 67
+    },
+    {
+     "o": 625,
+     "r": "A",
+     "nota": "coletivo com verbo plural em Sl 119.103; + 16 ocorrências conferem",
+     "fonte_sha": "61e3f43dad27c6d4",
+     "pt_antes": "d80d620e825f21a8",
+     "pt_depois": "d80d620e825f21a8",
+     "links": 23
+    },
+    {
+     "o": 626,
+     "r": "A",
+     "nota": "forma única אֶמְרָתוֹ de Lm 2.17 confere",
+     "fonte_sha": "cea4a1dcfe944dbb",
+     "pt_antes": "31c3a16ae3b653a1",
+     "pt_depois": "31c3a16ae3b653a1",
+     "links": 1
+    },
+    {
+     "o": 627,
+     "r": "A",
+     "nota": "parentesco com Esaú e dúvida em «eloquente?» mantidos",
+     "fonte_sha": "24bdf2c86483adec",
+     "pt_antes": "dd04b5245cfe7870",
+     "pt_depois": "dd04b5245cfe7870",
+     "links": 3
+    },
+    {
+     "o": 628,
+     "r": "A",
+     "nota": "Is 17.9: divisão entre os que leem הָאֱמֹרִי e os demais confere",
+     "fonte_sha": "9a00db4ee997b5e6",
+     "pt_antes": "8de70550250856a8",
+     "pt_depois": "8de70550250856a8",
+     "links": 4
+    },
+    {
+     "o": 629,
+     "r": "A",
+     "nota": "cinco portadores; Ne 7.40 e 7.61 corretos pela tabela",
+     "fonte_sha": "73f59180dda94638",
+     "pt_antes": "b80d40ea4124f3f5",
+     "pt_depois": "b80d40ea4124f3f5",
+     "links": 10
+    },
+    {
+     "o": 630,
+     "r": "C",
+     "nota": "ponto intruso no parêntese; divisões a–e e fontes J/E/D conferem",
+     "edicoes": [
+      {
+       "de": "e outros.<b>)</b>",
+       "para": "e outros<b>)</b>",
+       "por": "ponto da abreviatura «al.» mantido por engano"
+      }
+     ],
+     "fonte_sha": "0b1527cbc40ef20e",
+     "pt_antes": "b42d04dee7f5a136",
+     "pt_depois": "66957e8d06979ee1",
+     "links": 82
+    },
+    {
+     "o": 631,
+     "r": "A",
+     "nota": "dois portadores e as duas interrogações do sentido conferem",
+     "fonte_sha": "2458b6d5f5d848f1",
+     "pt_antes": "b063214ac5f872d4",
+     "pt_depois": "b063214ac5f872d4",
+     "links": 2
+    },
+    {
+     "o": 632,
+     "r": "A",
+     "nota": "oito portadores; Amarias bisavô de Sofonias confere com Sf 1.1",
+     "fonte_sha": "d3d72d4dc1044c23",
+     "pt_antes": "1481a17bc05ea54e",
+     "pt_depois": "1481a17bc05ea54e",
+     "links": 17
+    },
+    {
+     "o": 633,
+     "r": "A",
+     "nota": "Mixná e três formas construtas de Ester conferem",
+     "fonte_sha": "0a75f6621905d014",
+     "pt_antes": "d076555f6a095a9b",
+     "pt_depois": "d076555f6a095a9b",
+     "links": 4
+    },
+    {
+     "o": 634,
+     "r": "C",
+     "nota": "comentário editorial sobre a datação removido; «f.» é uma página",
+     "edicoes": [
+      {
+       "de": "que, segundo a datação adotada pela fonte, reinou por volta",
+       "para": "que reinou por volta",
+       "por": "acréscimo editorial ausente do inglês"
+      },
+      {
+       "de": "ii. 296 ss.",
+       "para": "ii. 296 s.",
+       "por": "«f.» = e seguinte, não «ss.»"
+      }
+     ],
+     "fonte_sha": "ba6667233f7e2761",
+     "pt_antes": "6125832ad511e1fa",
+     "pt_depois": "489d71a95e1aae63",
+     "links": 2
+    },
+    {
+     "o": 635,
+     "r": "A",
+     "nota": "etimologia dupla (משׁה / أَمْسٌ) e leitura de Hoffmann conferem",
+     "fonte_sha": "f2ff8a618be8848b",
+     "pt_antes": "762f8c321352744f",
+     "pt_depois": "762f8c321352744f",
+     "links": 6
+    },
+    {
+     "o": 636,
+     "r": "A",
+     "nota": "remissão dupla a אמן confere",
+     "fonte_sha": "59455b697fe2e83d",
+     "pt_antes": "bcd34acb27c97fbd",
+     "pt_depois": "bcd34acb27c97fbd",
+     "links": 1
+    },
+    {
+     "o": 637,
+     "r": "A",
+     "nota": "remissão a מתח confere",
+     "fonte_sha": "98a7c48d032298a4",
+     "pt_antes": "77fbf88108222fa1",
+     "pt_depois": "77fbf88108222fa1",
+     "links": 1
+    },
+    {
+     "o": 638,
+     "r": "A",
+     "nota": "página 33 e destino אַי conferem",
+     "fonte_sha": "930476a0e70a1a7a",
+     "pt_antes": "5088688da9f3c6cb",
+     "pt_depois": "5088688da9f3c6cb",
+     "links": 1
+    },
+    {
+     "o": 639,
+     "r": "C",
+     "nota": "«507 f.» é uma página seguinte; Jr 43.13 é citação legítima",
+     "edicoes": [
+      {
+       "de": "GS 75, 507 ss. e mapa",
+       "para": "GS 75, 507 s. e mapa",
+       "por": "«f.» = e seguinte"
+      }
+     ],
+     "fonte_sha": "3e189dfb46b9c0a8",
+     "pt_antes": "07faf7bdfd4513e4",
+     "pt_depois": "926ece7285acf681",
+     "links": 9
+    },
+    {
+     "o": 640,
+     "r": "A",
+     "nota": "grafia אָֽנָּ֫ה nos seis versículos marcados é legítima",
+     "fonte_sha": "6c644fcd824b1480",
+     "pt_antes": "c9eb7830427e5e7d",
+     "pt_depois": "c9eb7830427e5e7d",
+     "links": 12
+    },
+    {
+     "o": 641,
+     "r": "A",
+     "nota": "objeção de Nö ao assírio annabu mantida",
+     "fonte_sha": "925f7b3d6242e1ee",
+     "pt_antes": "413b058207c2732b",
+     "pt_depois": "413b058207c2732b",
+     "links": 0
+    },
+    {
+     "o": 642,
+     "r": "A",
+     "nota": "cognatos árabe, siríaco e assírio nos lugares certos",
+     "fonte_sha": "780a3c0ca9e8f436",
+     "pt_antes": "4bdaa22c633d6b2d",
+     "pt_depois": "4bdaa22c633d6b2d",
+     "links": 2
+    },
+    {
+     "o": 643,
+     "r": "A",
+     "nota": "remissão a אָן sob אַי confere",
+     "fonte_sha": "914820d3fdfed65f",
+     "pt_antes": "7f805f2d5dc638da",
+     "pt_depois": "7f805f2d5dc638da",
+     "links": 2
+    },
+    {
+     "o": 644,
+     "r": "A",
+     "nota": "perfeito consecutivo e paralelo אָבַל conferem",
+     "fonte_sha": "203cefcb7aaf2604",
+     "pt_antes": "b76ce85b0b446bf1",
+     "pt_depois": "b76ce85b0b446bf1",
+     "links": 2
+    },
+    {
+     "o": 645,
+     "r": "A",
+     "nota": "combinação תַּאֲנִיָּה וַאֲנִיָּה nas duas passagens confere",
+     "fonte_sha": "8fe2407e386838e9",
+     "pt_antes": "791a29dc11e02eea",
+     "pt_depois": "791a29dc11e02eea",
+     "links": 2
+    },
+    {
+     "o": 646,
+     "r": "A",
+     "nota": "id. e ib. retomam o artigo anterior",
+     "fonte_sha": "3450930228f2a348",
+     "pt_antes": "145ff0b73351e713",
+     "pt_depois": "145ff0b73351e713",
+     "links": 0
+    },
+    {
+     "o": 647,
+     "r": "A",
+     "nota": "glosa «lamento do povo» e Manassés conferem",
+     "fonte_sha": "b067a9ce0f51b9e4",
+     "pt_antes": "ac88a43ad4185669",
+     "pt_depois": "ac88a43ad4185669",
+     "links": 1
+    },
+    {
+     "o": 648,
+     "r": "A",
+     "nota": "raiz II, dois nomes assírios e إِنَآءٌ conferem",
+     "fonte_sha": "7bc59467e0ab663f",
+     "pt_antes": "a099146521c657a8",
+     "pt_depois": "a099146521c657a8",
+     "links": 0
+    },
+    {
+     "o": 649,
+     "r": "A",
+     "nota": "gênero duplo, frotas de Salomão e de Hirão conferem",
+     "fonte_sha": "4b9b58c270f98baa",
+     "pt_antes": "d2546c82551b1d95",
+     "pt_depois": "d2546c82551b1d95",
+     "links": 10
+    },
+    {
+     "o": 650,
+     "r": "C",
+     "nota": "2Cr 20.26 não fala de navios; o certo é 20.36",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "II Chronicles 20:36",
+       "tipo": "emenda",
+       "por": "20.26 é o vale de Beraca; 20.36 traz אֳנִיּוֹת לָלֶכֶת תַּרְשִׁישׁ"
+      }
+     ],
+     "fonte": [
+      "«2 Ch 20:26»: erro por 20:36"
+     ],
+     "fonte_sha": "49d890fbe3343619",
+     "pt_antes": "2747136394e59967",
+     "pt_depois": "2747136394e59967",
+     "links": 38
+    },
+    {
+     "o": 651,
+     "r": "C",
+     "nota": "pual «be allowed to meet» trazia causação em vez de permissão",
+     "edicoes": [
+      {
+       "de": "<i>ser levado a encontrar, ser enviado</i>",
+       "para": "<i>ter permissão de encontrar, ser enviado</i>",
+       "por": "«be allowed to meet»: permissão, não causação"
+      }
+     ],
+     "fonte_sha": "9b7f63a1fcf576ee",
+     "pt_antes": "aa7f2bcf5b9f926b",
+     "pt_depois": "1c8924bc7d9194ab",
+     "links": 4
+    },
+    {
+     "o": 652,
+     "r": "A",
+     "nota": "תַּאֲנָתָהּ referida à jumenta selvagem de Jr 2.24",
+     "fonte_sha": "961a91200976e98d",
+     "pt_antes": "c36102b85327b5c8",
+     "pt_depois": "c36102b85327b5c8",
+     "links": 1
+    },
+    {
+     "o": 653,
+     "r": "A",
+     "nota": "regência מִן e Sansão conferem",
+     "fonte_sha": "4288ff8ff248e89d",
+     "pt_antes": "74408a5944bca859",
+     "pt_depois": "74408a5944bca859",
+     "links": 1
+    },
+    {
+     "o": 654,
+     "r": "A",
+     "nota": "remissão à grafia com א confere",
+     "fonte_sha": "7da8d3b44deccbc4",
+     "pt_antes": "25c02bd68a41ac19",
+     "pt_depois": "25c02bd68a41ac19",
+     "links": 1
+    },
+    {
+     "o": 655,
+     "r": "A",
+     "nota": "Jr 42.6 é ketiv; UXLC traz o qerê, link legítimo",
+     "fonte_sha": "72ffb2c8c6a133bf",
+     "pt_antes": "8d007ee74deece10",
+     "pt_depois": "8d007ee74deece10",
+     "links": 2
+    },
+    {
+     "o": 656,
+     "r": "P",
+     "nota": "falta a forma etiópica na fonte; exige o livro impresso",
+     "fonte": [
+      "«Ethiopic cf. Assyrian»: forma etiópica ausente",
+      "«נֶאְנָ֑ה» (Ez 21.12): o UXLC traz נֶאֱנָ֑ח"
+     ],
+     "fonte_sha": "cf8e8f71bb2a847d",
+     "pt_antes": "4a295ff8d9993909",
+     "pt_depois": "4a295ff8d9993909",
+     "links": 18
+    },
+    {
+     "o": 657,
+     "r": "A",
+     "nota": "sufixo com rafe e paralelos שְׁאָגָה, שִׂיחַ, תַּאֲוָה conferem",
+     "fonte_sha": "2d13a7ad33b8f7ea",
+     "pt_antes": "0ba4538ce0819f33",
+     "pt_depois": "0ba4538ce0819f33",
+     "links": 15
+    },
+    {
+     "o": 658,
+     "r": "A",
+     "nota": "remissão «abaixo» confere",
+     "fonte_sha": "734ea83d2858f937",
+     "pt_antes": "60580b3cf13c541b",
+     "pt_depois": "60580b3cf13c541b",
+     "links": 0
+    },
+    {
+     "o": 659,
+     "r": "A",
+     "nota": "Kn compara en-Naʿûra; pequeno Hermom confere",
+     "fonte_sha": "b0eaf219fdaf84a3",
+     "pt_antes": "6b96beafed5d5562",
+     "pt_depois": "6b96beafed5d5562",
+     "links": 1
+    },
+    {
+     "o": 660,
+     "r": "A",
+     "nota": "particípio, ênfase, pleonasmo tardio e resposta isolada conferem",
+     "fonte": [
+      "«ܐܶܢܳܐ:»: dois-pontos intruso após a forma siríaca"
+     ],
+     "fonte_sha": "a85c1e3181629f3a",
+     "pt_antes": "c22c3807e70bf167",
+     "pt_depois": "c22c3807e70bf167",
+     "links": 18
+    },
+    {
+     "o": 661,
+     "r": "A",
+     "nota": "ketiv/qerê de Jr 42.6 e amárico እና conferem",
+     "fonte_sha": "d5d0376d6778fac9",
+     "pt_antes": "706ea1271762f488",
+     "pt_depois": "706ea1271762f488",
+     "links": 1
+    },
+    {
+     "o": 662,
+     "r": "A",
+     "nota": "remissão a I. אנה confere",
+     "fonte_sha": "4acbebda4c647559",
+     "pt_antes": "b04d960398f44638",
+     "pt_depois": "b04d960398f44638",
+     "links": 2
+    },
+    {
+     "o": 663,
+     "r": "C",
+     "nota": "«f.» vertido como «ss.»; contagens e listas אני/אנכי conferem",
+     "edicoes": [
+      {
+       "de": "W^{SG 95 ss., 98–101}",
+       "para": "W^{SG 95 s., 98–101}",
+       "por": "«f.» = e seguinte"
+      },
+      {
+       "de": "JPh. xi. 224 ss.",
+       "para": "JPh. xi. 224 s.",
+       "por": "«f.» = e seguinte"
+      }
+     ],
+     "fonte": [
+      "«Is 38:10; (Hez.) 49:4»: ponto e vírgula deslocado; (Hez.) refere-se a Is 38.10"
+     ],
+     "fonte_sha": "c1bc0f6f3ceeb004",
+     "pt_antes": "5c938f8e6735d961",
+     "pt_depois": "76ca1edc4dfc8e17",
+     "links": 100
+    },
+    {
+     "o": 664,
+     "r": "A",
+     "nota": "correspondência אָנֹכִי/אֲנִי; Js 2.17-18 contém אנחנו",
+     "fonte_sha": "427ca069597991f6",
+     "pt_antes": "dbfbb4346ec0a28f",
+     "pt_depois": "dbfbb4346ec0a28f",
+     "links": 17
+    },
+    {
+     "o": 665,
+     "r": "A",
+     "nota": "2Sm 17.12 como perfeito de נוּחַ confere",
+     "fonte_sha": "592d3ba7127e2228",
+     "pt_antes": "6c93dab30b3772b5",
+     "pt_depois": "6c93dab30b3772b5",
+     "links": 6
+    },
+    {
+     "o": 666,
+     "r": "A",
+     "nota": "אֲנָ֑ךְ salvo uma vez; muro vertical de Am 7.7 confere",
+     "fonte_sha": "250e18cb9237c238",
+     "pt_antes": "cff69199efd08d73",
+     "pt_depois": "cff69199efd08d73",
+     "links": 4
+    },
+    {
+     "o": 667,
+     "r": "A",
+     "nota": "remissão acima, a אֲנִי, confere",
+     "fonte_sha": "7ab4221552a81c0e",
+     "pt_antes": "c3273436e144c856",
+     "pt_depois": "c3273436e144c856",
+     "links": 1
+    },
+    {
+     "o": 668,
+     "r": "A",
+     "nota": "hitpoel; עַל no membro paralelo e acusativo conferem",
+     "fonte_sha": "2bcbf870ce6787bd",
+     "pt_antes": "db467aaa4de1e039",
+     "pt_depois": "db467aaa4de1e039",
+     "links": 2
+    },
+    {
+     "o": 669,
+     "r": "A",
+     "nota": "אֵין אֹנֵס aplicado a beber, Et 1.8, confere",
+     "fonte_sha": "7809ac537b4950eb",
+     "pt_antes": "b3f7b2c4043c25eb",
+     "pt_depois": "b3f7b2c4043c25eb",
+     "links": 1
+    },
+    {
+     "o": 670,
+     "r": "C",
+     "nota": "ponto intruso no parêntese; regência בְּ e formas conferem",
+     "edicoes": [
+      {
+       "de": "nos derivados.<b>)</b>",
+       "para": "nos derivados<b>)</b>",
+       "por": "ponto da abreviatura «deriv.» mantido por engano"
+      }
+     ],
+     "fonte_sha": "5a4661b6465266af",
+     "pt_antes": "b3ae95196b853bdc",
+     "pt_depois": "0b51e44d49142005",
+     "links": 16
+    }
+   ]
+  }
+ ]
+}

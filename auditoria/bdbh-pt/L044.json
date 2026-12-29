@@ -1,0 +1,323 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L044",
+   "quando": "2026-12-24T19:01:43+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 28
+   },
+   "artigos": [
+    {
+     "o": 2014,
+     "r": "C",
+     "nota": "quatro correções; 473 links na ordem; REF 254 e 423 corretas",
+     "edicoes": [
+      {
+       "de": "<i>e Abner havia conversado com</i>",
+       "para": "<i>e a fala de Abner havia sido com</i>",
+       "por": "a glosa omitia 'speech', o próprio sentido ilustrado"
+      },
+      {
+       "de": "<i>palavra de ordem</i>",
+       "para": "<i>palavra de comando</i>",
+       "por": "'word of command'; 'palavra de ordem' em português é lema, slogan"
+      },
+      {
+       "de": "cumprem sua palavra de ordem",
+       "para": "cumprem sua palavra de comando",
+       "por": "mesmo motivo"
+      },
+      {
+       "de": "+ 32: vezes em K.",
+       "para": "+ 32 vezes em Rs",
+       "por": "sigla inglesa de Reis (Kings) e dois-pontos espúrio"
+      }
+     ],
+     "fonte": [
+      "'+ 32: times K.': dois-pontos espúrio",
+      "'דְּבַר דַמִּשְׁפָּט' por דְּבַר הַמִּשְׁפָּט (Dt 17:9): erro tipográfico",
+      "trecho final 'Oldest tradition (Jerome) seems to waver between דָּג and דָּגָן … v. בית ד׳' é adendo do artigo דָּגוֹן, deslocado para o fim de דָּבָר",
+      "parêntese não fechado em '(vid. אשׁר 6 a;'"
+     ],
+     "fonte_sha": "9b6d498a8ad7e25c",
+     "pt_antes": "1b50748b952ee62b",
+     "pt_depois": "726f4f92e8650cad",
+     "links": 473
+    },
+    {
+     "o": 2015,
+     "r": "A",
+     "nota": "1 S 4:8 וּבַדָּבֶר por TM, v. 15 a e peste do gado conferem",
+     "fonte_sha": "2c87fa84c6e4ab10",
+     "pt_antes": "e708528a20f2311c",
+     "pt_depois": "e708528a20f2311c",
+     "links": 27
+    },
+    {
+     "o": 2016,
+     "r": "A",
+     "nota": "artigo com sufixo (Ges § 127) e Is 5:17 conferem",
+     "fonte_sha": "bec83b5fc737dd66",
+     "pt_antes": "3cda92d9d41cf197",
+     "pt_depois": "3cda92d9d41cf197",
+     "links": 2
+    },
+    {
+     "o": 2017,
+     "r": "A",
+     "nota": "hápax plural, 1 Rs 5:23, balsas/jangadas",
+     "fonte_sha": "e0ef4b5cb6f2d4d8",
+     "pt_antes": "f906c337a1667ab8",
+     "pt_depois": "f906c337a1667ab8",
+     "links": 1
+    },
+    {
+     "o": 2018,
+     "r": "A",
+     "nota": "י como desinência de genitivo e Sl 110:4 conferem",
+     "fonte_sha": "80252474a4e840af",
+     "pt_antes": "c50b4e496b31f19f",
+     "pt_depois": "c50b4e496b31f19f",
+     "links": 5
+    },
+    {
+     "o": 2019,
+     "r": "A",
+     "nota": "1 S 14:26: emenda דְּבֹרוֹ pelo TM דְּבַשׁ; link legítimo",
+     "fonte_sha": "c0535ba365e9a4f4",
+     "pt_antes": "2301805e5d8ce75f",
+     "pt_depois": "2301805e5d8ce75f",
+     "links": 5
+    },
+    {
+     "o": 2020,
+     "r": "A",
+     "nota": "ama de Rebeca e profetisa; dez links na ordem",
+     "fonte_sha": "3673c3c3bfc4ab3e",
+     "pt_antes": "ea0b3e1f57b0c09d",
+     "pt_depois": "ea0b3e1f57b0c09d",
+     "links": 10
+    },
+    {
+     "o": 2021,
+     "r": "A",
+     "nota": "cidade levítica em Issacar, Debûrije, três links conferem",
+     "fonte_sha": "5488fc0b05f7fa52",
+     "pt_antes": "cb3b30b3f878cc67",
+     "pt_depois": "cb3b30b3f878cc67",
+     "links": 3
+    },
+    {
+     "o": 2022,
+     "r": "A",
+     "nota": "2 Rs 10:25 traz עיר, emendado para דְּבִיר; crítica a 'oráculo' correta",
+     "fonte_sha": "ceb67faaa75e9c28",
+     "pt_antes": "7a6328c17083271c",
+     "pt_depois": "7a6328c17083271c",
+     "links": 17
+    },
+    {
+     "o": 2023,
+     "r": "A",
+     "nota": "locativo, Lôdebâr, Quiriate-Sefer e Quiriate-Saná nos lugares certos",
+     "fonte_sha": "805cbf25323ec908",
+     "pt_antes": "6ad7286a3af2a286",
+     "pt_depois": "6ad7286a3af2a286",
+     "links": 19
+    },
+    {
+     "o": 2024,
+     "r": "A",
+     "nota": "leitura הַדָּבָר preferida; 'menos provavelmente' preservado",
+     "fonte_sha": "7d11958500b3d25f",
+     "pt_antes": "cfe4ce1fbe157613",
+     "pt_depois": "cfe4ce1fbe157613",
+     "links": 2
+    },
+    {
+     "o": 2025,
+     "r": "A",
+     "nota": "Dt 33:3, glosa e marca (poema) conferem",
+     "fonte_sha": "51fa317b6e0a2787",
+     "pt_antes": "9fec9c0de5890472",
+     "pt_depois": "9fec9c0de5890472",
+     "links": 1
+    },
+    {
+     "o": 2026,
+     "r": "A",
+     "nota": "danita, Lv 24:11",
+     "fonte_sha": "ddff91896733dc5f",
+     "pt_antes": "4b192b6e038c053f",
+     "pt_depois": "4b192b6e038c053f",
+     "links": 1
+    },
+    {
+     "o": 2027,
+     "r": "A",
+     "nota": "paralelo שִׂפְתוֹתַיִךְ, λαλιά e eloquium preservados",
+     "fonte_sha": "7f841e177decd366",
+     "pt_antes": "871676b91830c6cd",
+     "pt_depois": "871676b91830c6cd",
+     "links": 1
+    },
+    {
+     "o": 2028,
+     "r": "A",
+     "nota": "desertos nomeados e divisões a/b/c conferem; Js 15:62 traz 'seis cidades'",
+     "fonte_sha": "760f184ed17e5ccf",
+     "pt_antes": "794c009a368b5e04",
+     "pt_depois": "794c009a368b5e04",
+     "links": 55
+    },
+    {
+     "o": 2029,
+     "r": "A",
+     "nota": "árabe IX, cor entre negro e vermelho, denominativo de دِبْسُ",
+     "fonte_sha": "d9c5a7dc1444bae4",
+     "pt_antes": "1d23148f1dea229d",
+     "pt_depois": "1d23148f1dea229d",
+     "links": 0
+    },
+    {
+     "o": 2030,
+     "r": "A",
+     "nota": "emenda הָלַךְ דְּבֹרוֹ, dibs, siglas J/D/H/P e 62 links conferem",
+     "fonte_sha": "2e0b256299e02ab5",
+     "pt_antes": "bb01b7d2a1c0753e",
+     "pt_depois": "bb01b7d2a1c0753e",
+     "links": 62
+    },
+    {
+     "o": 2031,
+     "r": "A",
+     "nota": "corcova de camelo; localidade na fronteira de Zebulom",
+     "fonte_sha": "53601075f5c62b4c",
+     "pt_antes": "6f285528f6603a04",
+     "pt_depois": "6f285528f6603a04",
+     "links": 2
+    },
+    {
+     "o": 2032,
+     "r": "C",
+     "nota": "marcação HTML residual retirada; emendas de 1 Cr 4:3 conferem",
+     "edicoes": [
+      {
+       "de": "Öt (< <span dir=\"rtl\">אלה בני אביע׳",
+       "para": "Öt (< אלה בני אביע׳",
+       "por": "etiqueta HTML intrusa e não fechada"
+      }
+     ],
+     "fonte": [
+      "etiqueta HTML '<span dir=\"rtl\">' não fechada dentro do texto"
+     ],
+     "fonte_sha": "2cbd4a403c84401d",
+     "pt_antes": "07f839ae1dfb87de",
+     "pt_depois": "414a503834398c6a",
+     "links": 2
+    },
+    {
+     "o": 2033,
+     "r": "A",
+     "nota": "Qal imperfeito, Gn 48:16 (E)",
+     "fonte_sha": "45f7e70016c52c5d",
+     "pt_antes": "149b2a2d6bbcfec2",
+     "pt_depois": "149b2a2d6bbcfec2",
+     "links": 1
+    },
+    {
+     "o": 2034,
+     "r": "A",
+     "nota": "Qere/Ketiv de Ne 13:16 e coletivo/individual conferem; REF legítimas",
+     "fonte_sha": "3cf94519f60da581",
+     "pt_antes": "0274060e8c8d5530",
+     "pt_depois": "0274060e8c8d5530",
+     "links": 29
+    },
+    {
+     "o": 2035,
+     "r": "A",
+     "nota": "sufixos de Ez 47:10, uso tardio em Jn 2:2 e Ne 13:16 conferem",
+     "fonte_sha": "ab9942a4b9c7b366",
+     "pt_antes": "ab0d21c85eabe509",
+     "pt_depois": "ab0d21c85eabe509",
+     "links": 23
+    },
+    {
+     "o": 2036,
+     "r": "A",
+     "nota": "dúvida Qal/Hifil/Piel com Ges, Sta e Nö confere",
+     "fonte_sha": "3a1a2961c7634745",
+     "pt_antes": "1c86bb36479618b0",
+     "pt_depois": "1c86bb36479618b0",
+     "links": 1
+    },
+    {
+     "o": 2037,
+     "r": "A",
+     "nota": "distribuição Qere/Ketiv de Jr 16:16 confere",
+     "fonte_sha": "dffd47e86e6a4b3e",
+     "pt_antes": "5679727ee3043fad",
+     "pt_depois": "5679727ee3043fad",
+     "links": 5
+    },
+    {
+     "o": 2038,
+     "r": "A",
+     "nota": "metáfora de Am 4:2 e crocodilo em Jó 40:26 conferem",
+     "fonte_sha": "7e14efed8f2cc5bf",
+     "pt_antes": "e286b43a7ae8586a",
+     "pt_depois": "e286b43a7ae8586a",
+     "links": 3
+    },
+    {
+     "o": 2039,
+     "r": "A",
+     "nota": "'We propõe דָּגוֹ' é sentido próprio; 1 S 31:10 é paralelo legítimo",
+     "fonte_sha": "f639d39937f19fd5",
+     "pt_antes": "850dd7780e6840e0",
+     "pt_depois": "850dd7780e6840e0",
+     "links": 19
+    },
+    {
+     "o": 2040,
+     "r": "A",
+     "nota": "denominativo de דֶּגֶל e particípio passivo de Ct 5:10 conferem",
+     "fonte_sha": "e62240a8552c5d22",
+     "pt_antes": "0cb54dbeabeb389e",
+     "pt_depois": "0cb54dbeabeb389e",
+     "links": 1
+    },
+    {
+     "o": 2041,
+     "r": "A",
+     "nota": "estandartes tribais de Nm 1, 2 e 10 e Ct 2:4 conferem",
+     "fonte_sha": "b7d14ad66aef1646",
+     "pt_antes": "1fb103c11615ea74",
+     "pt_depois": "1fb103c11615ea74",
+     "links": 21
+    },
+    {
+     "o": 2042,
+     "r": "A",
+     "nota": "emendas de Gr Che, Bi e Now em Sl 20:6 conferem",
+     "fonte_sha": "7e8de1f5674afa84",
+     "pt_antes": "100c29dd15d444c8",
+     "pt_depois": "100c29dd15d444c8",
+     "links": 3
+    },
+    {
+     "o": 2043,
+     "r": "A",
+     "nota": "derivações de Ol e We, cereal/Ceres, conferem",
+     "fonte_sha": "9ee72e08b9a7159b",
+     "pt_antes": "41cd3b3d23d31f05",
+     "pt_depois": "41cd3b3d23d31f05",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

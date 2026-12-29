@@ -1,0 +1,77 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A108",
+   "quando": "2026-12-25T11:20:17+00:00",
+   "resultado": {
+    "A": 4,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 6431,
+     "r": "A",
+     "nota": "troncos, siglas e idiotismos conferem; 2 Cr 18.19, Sl 37.24 e 1 Cr 12.20-21 confirmados",
+     "fonte": [
+      "Hiph. 6: \"proposes drop young\" por prop. (= propriamente); a tradução já traz o sentido certo",
+      "2 Ch 18:9 por 18:19 e ψ 37:34 por 37:24; destinos já corrigidos na tabela"
+     ],
+     "fonte_sha": "54dfe16d61ec7621",
+     "pt_antes": "5caeecaf2174e81c",
+     "pt_depois": "5caeecaf2174e81c",
+     "links": 379
+    },
+    {
+     "o": 6444,
+     "r": "A",
+     "nota": "Jó 27.3 mantido: כל עוד נשמתי בי é paralelo de 2 Sm 1.9, citado ali",
+     "fonte": [
+      "4 a (3): \"he will not dwell in good circumstances\"; o hebraico de Sl 25.13 (נפשׁו בטוב תלין) não tem negação",
+      "5 c: יַקִּיפוּ עָלָיו em Sl 17.9; o texto massorético traz עָלָי",
+      "7: כמו שׁער בג׳ em Pv 23.7, por בנ׳"
+     ],
+     "impresso": "em 4 a (3), se há \"not\" na glosa de Sl 25.13; em 3 b, se a citação é Jó 27.3 ou 27.8",
+     "fonte_sha": "41eb5511f30b2326",
+     "pt_antes": "504a519da0c0d96d",
+     "pt_depois": "504a519da0c0d96d",
+     "links": 515
+    },
+    {
+     "o": 6530,
+     "r": "A",
+     "nota": "remissão simples; abre o verbo רָגַן, raiz do particípio nifal",
+     "fonte_sha": "03d57342f555bfb7",
+     "pt_antes": "b8c07d21fb42380a",
+     "pt_depois": "b8c07d21fb42380a",
+     "links": 1
+    },
+    {
+     "o": 6618,
+     "r": "P",
+     "nota": "verbete cortado após n.[m.; a tradução reproduz só o que a fonte traz",
+     "fonte": [
+      "texto termina em \"n.[m.\", sem fechar o colchete; faltam glosa, cognatos e citação (o termo ocorre em Is 9.4)"
+     ],
+     "impresso": "transcrever o verbete [סְאוֹן ?] inteiro: glosa, cognatos e citação depois de n.[m.",
+     "fonte_sha": "adfc12d4c0cd35c0",
+     "pt_antes": "11397d9f27866b66",
+     "pt_depois": "11397d9f27866b66",
+     "links": 0
+    },
+    {
+     "o": 6620,
+     "r": "A",
+     "nota": "Pilpel, sufixo e as duas interpretações de Is 27.8 conferem; parêntese aberto como na fonte",
+     "fonte": [
+      "\"Vrss (not 𝔊, Ges De cf. AV RV\": falta fechar o parêntese, provavelmente depois de 𝔊"
+     ],
+     "fonte_sha": "8105f43e976844e5",
+     "pt_antes": "15b89f5e0cba88a8",
+     "pt_depois": "15b89f5e0cba88a8",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

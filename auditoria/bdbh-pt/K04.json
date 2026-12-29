@@ -1,0 +1,452 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K04",
+   "quando": "2026-12-28T22:32:17+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 28
+   },
+   "artigos": [
+    {
+     "o": 3420,
+     "r": "C",
+     "nota": "artigo reposto confere, salvo vogal siríaca",
+     "edicoes": [
+      {
+       "de": "aramaico ܚܶܪܝܳܐ",
+       "para": "aramaico ܚܰܪܝܳܐ",
+       "por": "o livro traz ptaha sobre o hete"
+      }
+     ],
+     "escaner": {
+      "pagina": 351,
+      "leitura": "texto reposto confere por inteiro; no siríaco, o sinal sobre o hete é ptaha, igual ao de ܚܰܪܶܫ na p. 361: ܚܰܪܝܳܐ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "088b987be4ba2baf",
+     "pt_antes": "ea7c1f017fd05bd6",
+     "pt_depois": "7c9155f98055acd6",
+     "links": 0
+    },
+    {
+     "o": 3483,
+     "r": "A",
+     "nota": "חוֹרֹנֵן com het",
+     "escaner": {
+      "pagina": 357,
+      "leitura": "traz (i.e. prob. חוֹרֹנֵן), com het",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fdeede74225d645b",
+     "pt_antes": "7f4b1529f96d6aae",
+     "pt_depois": "7f4b1529f96d6aae",
+     "links": 9
+    },
+    {
+     "o": 3491,
+     "r": "A",
+     "nota": "imperfeito com iode",
+     "escaner": {
+      "pagina": 357,
+      "leitura": "traz יְחָ֫רֶף ψ 74:10, com iode e shevá",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a96d9731db9bcf9d",
+     "pt_antes": "15bf73686bfee8ab",
+     "pt_depois": "15bf73686bfee8ab",
+     "links": 47
+    },
+    {
+     "o": 3498,
+     "r": "A",
+     "nota": "het no lema e no Ketiv",
+     "escaner": {
+      "pagina": 358,
+      "leitura": "traz חֲרִיפִי Qr, חרופי Kt, ambos com het",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f8d2514614a23d60",
+     "pt_antes": "f5dca309545cf305",
+     "pt_depois": "f5dca309545cf305",
+     "links": 3
+    },
+    {
+     "o": 3539,
+     "r": "A",
+     "nota": "terceira forma etiópica com ስ",
+     "escaner": {
+      "pagina": 361,
+      "leitura": "traz ሐረስ, ሐርስ, ሐራስ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b465890f6eb80fd8",
+     "pt_antes": "e8961ac5d202f21c",
+     "pt_depois": "e8961ac5d202f21c",
+     "links": 1
+    },
+    {
+     "o": 3569,
+     "r": "A",
+     "nota": "lema entre colchetes",
+     "escaner": {
+      "pagina": 365,
+      "leitura": "traz [חָשֹׁךְ] adj. obscure, low, sem parêntese vazio",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "da47551d40da88d9",
+     "pt_antes": "9dcb7a548035dd87",
+     "pt_depois": "9dcb7a548035dd87",
+     "links": 1
+    },
+    {
+     "o": 3604,
+     "r": "A",
+     "nota": "Piel com het",
+     "escaner": {
+      "pagina": 368,
+      "leitura": "traz יוֹמָם חִתְּמוּ־לָמוֹ Jb 24:16, com het",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3a31ceb515752cb8",
+     "pt_antes": "35033715a1eac518",
+     "pt_depois": "35033715a1eac518",
+     "links": 41
+    },
+    {
+     "o": 3617,
+     "r": "A",
+     "nota": "נִחַת com tav",
+     "escaner": {
+      "pagina": 369,
+      "leitura": "traz שְׁמִי נִחַת Mal 2:5; a última letra tem o pé do tav",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8c478fe8c590a070",
+     "pt_antes": "77a71c2af485d7f5",
+     "pt_depois": "77a71c2af485d7f5",
+     "links": 73
+    },
+    {
+     "o": 3631,
+     "r": "A",
+     "nota": "בֶּן־טָֽבְאַ֑ל com tet",
+     "escaner": {
+      "pagina": 370,
+      "leitura": "traz בֶּן־טָֽבְאַ֑ל Is 7:6, com tet",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c2dbb37bf5565f0f",
+     "pt_antes": "74152ab0dcb12d5d",
+     "pt_depois": "74152ab0dcb12d5d",
+     "links": 1
+    },
+    {
+     "o": 3679,
+     "r": "A",
+     "nota": "טוּס com samekh",
+     "escaner": {
+      "pagina": 377,
+      "leitura": "traz Aram. ܛܳܣ, טוּס fly, com samekh",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0c358ee5ab1bd409",
+     "pt_antes": "d66c695c7a62e4c8",
+     "pt_depois": "d66c695c7a62e4c8",
+     "links": 1
+    },
+    {
+     "o": 3752,
+     "r": "A",
+     "nota": "glosa de 2.a conferida",
+     "escaner": {
+      "pagina": 384,
+      "leitura": "traz 2. pl.: a. Nile-arms, Nile-canals, יְאֹרֵי מִצְרַיִם Is 7:18",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fc56baf85e49a1ae",
+     "pt_antes": "3e64fab92898812d",
+     "pt_depois": "3e64fab92898812d",
+     "links": 72
+    },
+    {
+     "o": 3782,
+     "r": "A",
+     "nota": "3.ª masc. sing.; formas anômalas são do livro",
+     "escaner": {
+      "pagina": 386,
+      "leitura": "traz Pf. 3 ms. יָבֵשׁ; siríaco com nun inicial; חֹבִישׁ Ez 19:12 com het e נָּ֑רֶם com nun, erros do próprio livro",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5e6bbc3f937b7942",
+     "pt_antes": "ee99fffb3107f69f",
+     "pt_depois": "ee99fffb3107f69f",
+     "links": 85
+    },
+    {
+     "o": 3814,
+     "r": "A",
+     "nota": "arm-joints; sem 11",
+     "escaner": {
+      "pagina": 389,
+      "leitura": "traz אַצִּילוֹת יָדֶיךָ arm-joints Je 38:12 Ez 13:18 e רְפֵי יָדַיִם 17:2 weak-handed, weak, sem número",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a4102aeb49f35249",
+     "pt_antes": "7a202f412c8c4ca9",
+     "pt_depois": "7a202f412c8c4ca9",
+     "links": 523
+    },
+    {
+     "o": 3826,
+     "r": "A",
+     "nota": "início do Qal e adendo conferidos",
+     "escaner": {
+      "pagina": 392,
+      "leitura": "traz Qal Imv. יְדוּ אֶל־ shoot (arrows) at Je 50:14; na p. 1124, read (נה)ירתא SAC 80, also Id. JQ 1904, 59?; o último algarismo está borrado, talvez 3 ou 8",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b5612ab9adc15014",
+     "pt_antes": "df6ab6069e13ffca",
+     "pt_depois": "df6ab6069e13ffca",
+     "links": 141
+    },
+    {
+     "o": 3857,
+     "r": "A",
+     "nota": "sem parênteses soltos",
+     "escaner": {
+      "pagina": 397,
+      "leitura": "traz A Ιουθ, 𝔊L [Ι]ουδ (on form of name Jastr…), sem os dois parênteses",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "42abf211690480ee",
+     "pt_antes": "6c05e92fd5f2c76b",
+     "pt_depois": "6c05e92fd5f2c76b",
+     "links": 1
+    },
+    {
+     "o": 3881,
+     "r": "A",
+     "nota": "sigla 𝔗",
+     "escaner": {
+      "pagina": 401,
+      "leitura": "traz once (late) בְּיוֹמָם (cf. 𝔗 בְּיֵמָם 1 S 25:16 Jb 5:14)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c5ce65ce8f511284",
+     "pt_antes": "bf44b11b15013426",
+     "pt_depois": "bf44b11b15013426",
+     "links": 35
+    },
+    {
+     "o": 3888,
+     "r": "A",
+     "nota": "Ιωυναν e dois asteriscos",
+     "escaner": {
+      "pagina": 402,
+      "leitura": "traz in these 𝔊 Ιωυναν, v. Lag BN 84 Anm. **",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c69cba57f9388fbe",
+     "pt_antes": "35b9c2665a0c23d9",
+     "pt_depois": "35b9c2665a0c23d9",
+     "links": 17
+    },
+    {
+     "o": 3980,
+     "r": "A",
+     "nota": "glosas 8a e 9; āmu",
+     "escaner": {
+      "pagina": 411,
+      "leitura": "traz shore of sea, sea-shore; =west, westward (orig. sea-ward…); e, na p. 410, iâmu, (āmu), sea",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "44554bd2e250acff",
+     "pt_antes": "e77c93162b3d56ef",
+     "pt_depois": "e77c93162b3d56ef",
+     "links": 166
+    },
+    {
+     "o": 4020,
+     "r": "A",
+     "nota": "he inicial; segunda letra curta, talvez vav quebrado",
+     "escaner": {
+      "pagina": 416,
+      "leitura": "traz he inicial com hireq; da segunda letra só se vê a cabeça, como iode, sem daguesh; pode ser vav danificado na impressão (הִוָּסְרוּ), mas a imagem não o decide",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6743ad87b780f6dd",
+     "pt_antes": "2e22a615b59b3524",
+     "pt_depois": "2e22a615b59b3524",
+     "links": 69
+    },
+    {
+     "o": 4025,
+     "r": "A",
+     "nota": "יְעָדָהּ com dálete",
+     "escaner": {
+      "pagina": 416,
+      "leitura": "traz יְעָדָהּ Ex 21:8 + 2 t., com dálete",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "75bf18037d039b2c",
+     "pt_antes": "d3c6e203323bb969",
+     "pt_depois": "d3c6e203323bb969",
+     "links": 46
+    },
+    {
+     "o": 4026,
+     "r": "A",
+     "nota": "שׁבט com bete",
+     "escaner": {
+      "pagina": 417,
+      "leitura": "traz (‖ שׁבט נחלתך) ψ 74:2, com bete",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "98cf3118801d3627",
+     "pt_antes": "8fbb79a5861105cb",
+     "pt_depois": "8fbb79a5861105cb",
+     "links": 91
+    },
+    {
+     "o": 4039,
+     "r": "C",
+     "nota": "ungeberdig confere; prop. = propriamente",
+     "edicoes": [
+      {
+       "de": "Thes propõe <i>durus, saevus</i>",
+       "para": "Thes propriamente <i>durus, saevus</i>",
+       "por": "o livro traz prop. (properly), mal expandido na fonte digital"
+      }
+     ],
+     "fonte": [
+      "proposes por prop. (= properly)"
+     ],
+     "escaner": {
+      "pagina": 418,
+      "leitura": "traz De ‘ungeberdig’ e Thes prop. durus, saevus, and comp. עזז; prop. é a abreviatura de properly",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d4f630eecb255a08",
+     "pt_antes": "4251492ea0826350",
+     "pt_depois": "8afe32f83a4d2d1a",
+     "links": 1
+    },
+    {
+     "o": 4066,
+     "r": "A",
+     "nota": "נוֹעַץ sem tsere",
+     "escaner": {
+      "pagina": 419,
+      "leitura": "traz Pf. נוֹעַץ Is 40:14, só com holem e patah",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ba37dacee8b6601d",
+     "pt_antes": "abb87504970d133d",
+     "pt_depois": "abb87504970d133d",
+     "links": 109
+    },
+    {
+     "o": 4098,
+     "r": "A",
+     "nota": "לָהּ com he; Ez 24:16 é do livro",
+     "escaner": {
+      "pagina": 423,
+      "leitura": "traz, na p. 425, שָׂם לָהּ עֲלִילֹת דְּבָרִים; na p. 423, rust… Ez 24:16, número do próprio livro",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0782a964c42e827a",
+     "pt_antes": "bb63cc1cca27ceb2",
+     "pt_depois": "bb63cc1cca27ceb2",
+     "links": 697
+    },
+    {
+     "o": 4128,
+     "r": "A",
+     "nota": "altar-hearth",
+     "escaner": {
+      "pagina": 429,
+      "leitura": "traz only of altar-hearth, the plate or top of altar",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1cd492d2111a9e91",
+     "pt_antes": "afd36803573451eb",
+     "pt_depois": "afd36803573451eb",
+     "links": 1
+    },
+    {
+     "o": 4145,
+     "r": "A",
+     "nota": "intrans.",
+     "escaner": {
+      "pagina": 430,
+      "leitura": "traz adj. intrans. very precious, dear",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a72d4ce77b588304",
+     "pt_antes": "548d92d0f1cce080",
+     "pt_depois": "548d92d0f1cce080",
+     "links": 1
+    },
+    {
+     "o": 4290,
+     "r": "A",
+     "nota": "glosas da acepção 1",
+     "escaner": {
+      "pagina": 449,
+      "leitura": "traz level country, table-land, plain: e elevated plateau or table-land between the Arnon and Heshbon",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b8f18e428c394697",
+     "pt_antes": "64830149754799f2",
+     "pt_depois": "64830149754799f2",
+     "links": 26
+    },
+    {
+     "o": 4298,
+     "r": "A",
+     "nota": "tent-pin",
+     "escaner": {
+      "pagina": 450,
+      "leitura": "traz a. tent-pin Ju 5:26 4:21; יְתַד הָאֹהֶל v 22",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "184bcf264ce173a4",
+     "pt_antes": "1b4b4c6882750278",
+     "pt_depois": "1b4b4c6882750278",
+     "links": 34
+    },
+    {
+     "o": 4306,
+     "r": "A",
+     "nota": "glosa do árabe",
+     "escaner": {
+      "pagina": 450,
+      "leitura": "traz وَتَنَ be perpetual, never-failing, esp. of water",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c3a5a103f32cdce7",
+     "pt_antes": "55c49656d9ccfbfd",
+     "pt_depois": "55c49656d9ccfbfd",
+     "links": 0
+    },
+    {
+     "o": 4307,
+     "r": "A",
+     "nota": "ever-flowing; Jr 5.15",
+     "escaner": {
+      "pagina": 450,
+      "leitura": "traz compar. and superl.);— 1. ever-flowing (opp. אַכְזָב), an ever-flowing wādy, e a citação única Je 5:15",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4f364aad3dbc30b0",
+     "pt_antes": "f1bc3fe52a542ff6",
+     "pt_depois": "f1bc3fe52a542ff6",
+     "links": 21
+    }
+   ]
+  }
+ ]
+}

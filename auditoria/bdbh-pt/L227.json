@@ -1,0 +1,452 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L227",
+   "quando": "2026-12-25T16:27:41+00:00",
+   "resultado": {
+    "C": 4,
+    "A": 35
+   },
+   "artigos": [
+    {
+     "o": 9999,
+     "r": "C",
+     "nota": "768 links conferidos; quatro citações emendadas e três remissões a verbetes",
+     "refs": [
+      {
+       "n": 61,
+       "alvo": "Joshua 10:21",
+       "tipo": "emenda",
+       "por": "10:31 não tem o verbo; 10:21 traz וישבו ... בשלום, único caso em Josué"
+      },
+      {
+       "n": 145,
+       "alvo": "I Kings 12:5",
+       "tipo": "emenda",
+       "por": "12:15 não tem o verbo; 12:5 traz לכו ... ושובו אלי, oposto a הלך e com אל de pessoa"
+      },
+      {
+       "n": 275,
+       "alvo": "BDB, פֶּ֫שַׁע",
+       "tipo": "lexico",
+       "por": "na expressão שָׁבֵי פֶשַׁע está o substantivo, não o verbo"
+      },
+      {
+       "n": 470,
+       "alvo": "Genesis 42:25",
+       "tipo": "emenda",
+       "por": "42:35 não tem o verbo; 42:25 traz o infinitivo ולהשיב"
+      },
+      {
+       "n": 504,
+       "alvo": "Exodus 15:19",
+       "tipo": "emenda",
+       "por": "15:9 não tem o verbo; 15:19 traz וישב יהוה עלהם את מי הים, acusativo de coisa e על de pessoa"
+      },
+      {
+       "n": 747,
+       "alvo": "BDB, מִן־",
+       "tipo": "lexico",
+       "por": "preposição hebraica, não a do aramaico bíblico"
+      },
+      {
+       "n": 767,
+       "alvo": "BDB, מִן־",
+       "tipo": "lexico",
+       "por": "preposição hebraica, não a do aramaico bíblico"
+      }
+     ],
+     "fonte": [
+      "Hifil, «Pf. 3 ms. Gn 41:13»: falta a forma hebraica (no versículo, הֵשִׁיב)",
+      "«Jos 10:31» por 10:21; «1 K 12:15» por 12:5; «Gn 42:35» por 42:25; «Ex 15:9» por 15:19",
+      "«Ex 18:8, 17; 20:22» por Ezequiel (já na tabela)",
+      "Pōʿl. 2 b: נְתִיבוֹח por נְתִיבוֹת",
+      "Pōʿl. 4: «cf. Hiph. 8»; o sentido correspondente está em Hiph. 10",
+      "Hifil 1 d: «Dt 22:2 (P)», sigla de fonte estranha a Deuteronômio"
+     ],
+     "impresso": "Hifil: forma do Perfeito 3 ms. antes de Gn 41:13 (falta na fonte); Qal 2: se é Js 10:21 após «מִן pers.»; Pōʿl. 4: se remete a Hiph. 8 ou 10",
+     "fonte_sha": "81220984d3afb3c1",
+     "pt_antes": "79a987564356c46f",
+     "pt_depois": "79a987564356c46f",
+     "links": 768
+    },
+    {
+     "o": 10000,
+     "r": "A",
+     "nota": "Mq 2:8 e Is 30:15 conferem; glosa dupla íntegra",
+     "fonte_sha": "6d4b7155562029c3",
+     "pt_antes": "2aff8fa0f9cee95d",
+     "pt_depois": "2aff8fa0f9cee95d",
+     "links": 2
+    },
+    {
+     "o": 10001,
+     "r": "A",
+     "nota": "interrogação, leitura שְׁבִית e remissão a ישׁב conferem",
+     "fonte_sha": "3283dd10a71bb663",
+     "pt_antes": "d38477f9391c7bed",
+     "pt_depois": "d38477f9391c7bed",
+     "links": 4
+    },
+    {
+     "o": 10002,
+     "r": "A",
+     "nota": "Kt/Qr de Jr 50:6 e parêntese do particípio Pōʿl conferem",
+     "fonte_sha": "dda247d26577ad0c",
+     "pt_antes": "e9fa507360509483",
+     "pt_depois": "e9fa507360509483",
+     "links": 4
+    },
+    {
+     "o": 10003,
+     "r": "A",
+     "nota": "dois homens, quatro citações e forma grega conferem",
+     "fonte_sha": "46b1069985dbd096",
+     "pt_antes": "357f1e48bfa26042",
+     "pt_depois": "357f1e48bfa26042",
+     "links": 4
+    },
+    {
+     "o": 10004,
+     "r": "A",
+     "nota": "leitura שׁוֹבֵינוּ em Mq 2:4; Israel e Amom certos",
+     "fonte_sha": "d047b705765fb598",
+     "pt_antes": "7cd72021b00a5166",
+     "pt_depois": "7cd72021b00a5166",
+     "links": 4
+    },
+    {
+     "o": 10005,
+     "r": "A",
+     "nota": "Kt ישיב e remissão a שְׁאָר יָשׁוּב conferem",
+     "fonte_sha": "37f9e9245101ae8d",
+     "pt_antes": "888c4c8062a07380",
+     "pt_depois": "888c4c8062a07380",
+     "links": 5
+    },
+    {
+     "o": 10006,
+     "r": "A",
+     "nota": "Nm 26:24 e artigo coletivo conferem",
+     "fonte_sha": "0ef0c691e730ed5b",
+     "pt_antes": "930497e84c1908e7",
+     "pt_depois": "930497e84c1908e7",
+     "links": 1
+    },
+    {
+     "o": 10007,
+     "r": "A",
+     "nota": "1 Cr 4:22 e grego de 𝔊L intactos",
+     "fonte_sha": "56d63bb3510cdd08",
+     "pt_antes": "f80b5097447dca56",
+     "pt_depois": "f80b5097447dca56",
+     "links": 1
+    },
+    {
+     "o": 10008,
+     "r": "A",
+     "nota": "1 Cr 12:7 segue a numeração do UXLC; leitura אִשְׁבַּעַל confere",
+     "fonte_sha": "e56a338257409b19",
+     "pt_antes": "64043310b96be6c3",
+     "pt_depois": "64043310b96be6c3",
+     "links": 4
+    },
+    {
+     "o": 10009,
+     "r": "A",
+     "nota": "1 Cr 3:20 e formas gregas conferem",
+     "fonte_sha": "2020a9f5c93fc9f3",
+     "pt_antes": "b4857d67db03ab52",
+     "pt_depois": "b4857d67db03ab52",
+     "links": 1
+    },
+    {
+     "o": 10010,
+     "r": "A",
+     "nota": "dezoito citações conferidas; plurais de Jeremias e Ez 37:23 certos",
+     "fonte_sha": "addc427c3aedcf0d",
+     "pt_antes": "e0ec6cbf28c835e3",
+     "pt_depois": "e0ec6cbf28c835e3",
+     "links": 18
+    },
+    {
+     "o": 10011,
+     "r": "A",
+     "nota": "1 Cr 4:34 e grego conferem",
+     "fonte_sha": "b1a893e19cb33a11",
+     "pt_antes": "2303af7d95154f5c",
+     "pt_depois": "2303af7d95154f5c",
+     "links": 1
+    },
+    {
+     "o": 10012,
+     "r": "A",
+     "nota": "três sentidos; retorno do ano e Jó 34:36, 21:34 conferem",
+     "fonte_sha": "27b1d5aef6e044af",
+     "pt_antes": "1c53c8337078f5ea",
+     "pt_depois": "1c53c8337078f5ea",
+     "links": 9
+    },
+    {
+     "o": 10013,
+     "r": "A",
+     "nota": "nome sabeu e siglas Os, Hal, DHM conferem",
+     "fonte_sha": "071dcd85e807b2d0",
+     "pt_antes": "61a52a7456f6610d",
+     "pt_depois": "61a52a7456f6610d",
+     "links": 1
+    },
+    {
+     "o": 10014,
+     "r": "A",
+     "nota": "שׁוֹבַךְ em 2 Sm e שׁוֹפַךְ em 1 Cr conferem",
+     "fonte_sha": "adcd5bf370974cc5",
+     "pt_antes": "2deedf90eb9d700f",
+     "pt_depois": "2deedf90eb9d700f",
+     "links": 4
+    },
+    {
+     "o": 10015,
+     "r": "A",
+     "nota": "remissão a שׁבל confere",
+     "fonte_sha": "2769908b1c6ac06f",
+     "pt_antes": "981b4eccb312c160",
+     "pt_depois": "981b4eccb312c160",
+     "links": 1
+    },
+    {
+     "o": 10016,
+     "r": "A",
+     "nota": "duas formas e remissão a שׁבק conferem",
+     "fonte_sha": "86d0ab393d8d9ebc",
+     "pt_antes": "d779465275059492",
+     "pt_depois": "d779465275059492",
+     "links": 1
+    },
+    {
+     "o": 10017,
+     "r": "A",
+     "nota": "raiz do seguinte e formas paralelas conferem",
+     "fonte_sha": "193b7618462ba299",
+     "pt_antes": "11ae9ad7afb99a72",
+     "pt_depois": "11ae9ad7afb99a72",
+     "links": 0
+    },
+    {
+     "o": 10018,
+     "r": "A",
+     "nota": "Jó 19:4 e leitura proposta com interrogação conferem",
+     "fonte_sha": "03a7a1af03cb3062",
+     "pt_antes": "274f6156fa66a670",
+     "pt_depois": "274f6156fa66a670",
+     "links": 1
+    },
+    {
+     "o": 10019,
+     "r": "A",
+     "nota": "Jó 5:21, van d. H. e remissão conferem",
+     "fonte_sha": "7f570a17614d30d6",
+     "pt_antes": "2b5a1083267b4bb5",
+     "pt_depois": "2b5a1083267b4bb5",
+     "links": 1
+    },
+    {
+     "o": 10020,
+     "r": "A",
+     "nota": "Sl 91:6 e remissão a שׁדד conferem",
+     "fonte_sha": "c30e9d4bc2140df7",
+     "pt_antes": "743cc8dfddf81957",
+     "pt_depois": "743cc8dfddf81957",
+     "links": 2
+    },
+    {
+     "o": 10021,
+     "r": "A",
+     "nota": "quatro troncos, propostas de Bu e Du, Kt de Jó 30:22 conferem",
+     "fonte_sha": "aa6212da19a51b1f",
+     "pt_antes": "67b707ff0e944efc",
+     "pt_depois": "67b707ff0e944efc",
+     "links": 23
+    },
+    {
+     "o": 10022,
+     "r": "A",
+     "nota": "Gn 14:5, aposto e remissão a קִרְיָתַיִם conferem",
+     "fonte_sha": "f0b0abe0d3e95d9a",
+     "pt_antes": "cf2b2ba8bd41370f",
+     "pt_depois": "cf2b2ba8bd41370f",
+     "links": 2
+    },
+    {
+     "o": 10023,
+     "r": "C",
+     "nota": "abreviatura ע׳ é עֵמֶק, não עָוָה",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, עֵ֫מֶק",
+       "tipo": "lexico",
+       "por": "ע׳ abrevia עֵמֶק, do próprio nome עֵמֶק שָׁוֵה"
+      }
+     ],
+     "fonte_sha": "db539a41de2866d0",
+     "pt_antes": "ad21ca062b6b6afc",
+     "pt_depois": "ad21ca062b6b6afc",
+     "links": 2
+    },
+    {
+     "o": 10024,
+     "r": "A",
+     "nota": "Gn 46:17 e 1 Cr 7:30 conferem",
+     "fonte_sha": "6e59d0e26e165246",
+     "pt_antes": "0640907e7a0582f2",
+     "pt_depois": "0640907e7a0582f2",
+     "links": 2
+    },
+    {
+     "o": 10025,
+     "r": "A",
+     "nota": "Aser e filho de Saul; 1 Cr 8:33, 9:39 conferem",
+     "fonte_sha": "12343bcdb5fd370d",
+     "pt_antes": "465457bc4a4a57de",
+     "pt_depois": "465457bc4a4a57de",
+     "links": 7
+    },
+    {
+     "o": 10026,
+     "r": "A",
+     "nota": "Nm 26:44 e artigo coletivo conferem",
+     "fonte_sha": "8d95aa9ebc412ff3",
+     "pt_antes": "a448525493c5984f",
+     "pt_depois": "a448525493c5984f",
+     "links": 1
+    },
+    {
+     "o": 10027,
+     "r": "A",
+     "nota": "Piel pôr e produzir; Sl 89:20, 21:6 e Oseias conferem",
+     "fonte": [
+      "𝔗 שַׁזִּי כְּ: provável erro por שַׁוִּי, da raiz שׁוי do artigo"
+     ],
+     "impresso": "forma do Targum em Gn 48:20 e Jr 29:22: שַׁזִּי ou שַׁוִּי",
+     "fonte_sha": "b673373bc04f86a3",
+     "pt_antes": "daa1a4a9db38ee59",
+     "pt_depois": "daa1a4a9db38ee59",
+     "links": 12
+    },
+    {
+     "o": 10028,
+     "r": "C",
+     "nota": "citação do Qal/Hifil emendada; primeira forma árabe suspeita",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Lamentations 3:20",
+       "tipo": "emenda",
+       "por": "3:26 não tem o verbo; 3:20 traz ותשוח עלי נפשי, o texto citado"
+      }
+     ],
+     "fonte": [
+      "«La 3:26» por 3:20",
+      "árabe وَاخَ (و) «sink down»: provável سَاخَ, com a primeira letra perdida"
+     ],
+     "impresso": "forma árabe de «sink down» no início: وَاخَ ou سَاخَ",
+     "fonte_sha": "87c3e3da9dbe5d00",
+     "pt_antes": "13bf2e0a10544249",
+     "pt_depois": "13bf2e0a10544249",
+     "links": 12
+    },
+    {
+     "o": 10029,
+     "r": "A",
+     "nota": "Jr 18:22 Qr e figura da meretriz conferem",
+     "fonte_sha": "8a00bfd85be49f50",
+     "pt_antes": "ce5cefca47c92d4d",
+     "pt_depois": "ce5cefca47c92d4d",
+     "links": 5
+    },
+    {
+     "o": 10030,
+     "r": "A",
+     "nota": "Kt de Jr 18:22 e Sl 119:85 conferem",
+     "fonte_sha": "2787f348bd74eaeb",
+     "pt_antes": "37f4e7c6aa7b3207",
+     "pt_depois": "37f4e7c6aa7b3207",
+     "links": 3
+    },
+    {
+     "o": 10031,
+     "r": "A",
+     "nota": "34 citações conferidas; distinção final sobre שְׁאוֹל íntegra",
+     "fonte_sha": "356a741ff1e77b4e",
+     "pt_antes": "5c97691ee7eea4dd",
+     "pt_depois": "5c97691ee7eea4dd",
+     "links": 34
+    },
+    {
+     "o": 10032,
+     "r": "A",
+     "nota": "margens do Eufrates e fontes assírias conferem",
+     "fonte_sha": "1c46de02c87129dc",
+     "pt_antes": "2aa9465fcd5158e2",
+     "pt_depois": "2aa9465fcd5158e2",
+     "links": 2
+    },
+    {
+     "o": 10033,
+     "r": "C",
+     "nota": "abreviatura ח׳ é חוּשָׁה, não a letra ח",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, חוּשָׁה",
+       "tipo": "lexico",
+       "por": "ח׳ abrevia חוּשָׁה, citado logo antes; verbete traz o ‘filho’ de חוּר em 1 Cr 4:4"
+      }
+     ],
+     "fonte_sha": "ff66f65edd9c62e9",
+     "pt_antes": "a6096f90c819c04d",
+     "pt_depois": "a6096f90c819c04d",
+     "links": 3
+    },
+    {
+     "o": 10034,
+     "r": "A",
+     "nota": "cinco citações de Bildade e assírio Su-ḫa-ai conferem",
+     "fonte_sha": "a61fc4276e6959ad",
+     "pt_antes": "148be7c5caa44ea7",
+     "pt_depois": "148be7c5caa44ea7",
+     "links": 5
+    },
+    {
+     "o": 10035,
+     "r": "A",
+     "nota": "Nm 26:42 e Gn 46:23 חֻשִׁים conferem",
+     "fonte_sha": "9df3a585dae5b64c",
+     "pt_antes": "9ef0b3f1905c3508",
+     "pt_depois": "9ef0b3f1905c3508",
+     "links": 2
+    },
+    {
+     "o": 10036,
+     "r": "A",
+     "nota": "Nm 26:42 e coletivo conferem",
+     "fonte_sha": "5684c58ac5efc45f",
+     "pt_antes": "b1b4e59131176886",
+     "pt_depois": "b1b4e59131176886",
+     "links": 1
+    },
+    {
+     "o": 10037,
+     "r": "A",
+     "nota": "remissão a שׁחח confere",
+     "fonte_sha": "6415e636c777152a",
+     "pt_antes": "d9339045151302c9",
+     "pt_depois": "d9339045151302c9",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

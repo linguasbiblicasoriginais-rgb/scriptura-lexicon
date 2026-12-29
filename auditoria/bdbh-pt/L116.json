@@ -1,0 +1,593 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L116",
+   "quando": "2026-12-25T01:21:03+00:00",
+   "resultado": {
+    "A": 50,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 4814,
+     "r": "A",
+     "nota": "formas, siglas e 87 citações conferem; dois erros tipográficos hebraicos da fonte",
+     "fonte": [
+      "לְבָב֫וֹנָה por לְבָנ֫וֹנָה (1 Rs 5:28)",
+      "בָּל־הַלּ׳ por כָּל־הַלּ׳ (Js 13:5)"
+     ],
+     "fonte_sha": "867bee120a2cdfc0",
+     "pt_antes": "7bcee0594996d9dc",
+     "pt_depois": "7bcee0594996d9dc",
+     "links": 87
+    },
+    {
+     "o": 4815,
+     "r": "A",
+     "nota": "formas, siglas e citações de Gn e Os conferem",
+     "fonte_sha": "b18cebd8974865e7",
+     "pt_antes": "3382679389e074d2",
+     "pt_depois": "3382679389e074d2",
+     "links": 2
+    },
+    {
+     "o": 4816,
+     "r": "A",
+     "nota": "três sentidos, cognatos e etimologia conferem; chave final como na fonte",
+     "fonte": [
+      "chave '}' solta no fim do artigo",
+      "لَبِنٌ aparece duas vezes seguidas na lista árabe"
+     ],
+     "fonte_sha": "d4f096e79e398a8c",
+     "pt_antes": "a2737a0a7a583a4d",
+     "pt_depois": "a2737a0a7a583a4d",
+     "links": 17
+    },
+    {
+     "o": 4817,
+     "r": "A",
+     "nota": "denominativo, acusativo cognato e formas do Qal conferem",
+     "fonte_sha": "34aaa2756ee51152",
+     "pt_antes": "228b0fdfa9684c93",
+     "pt_depois": "228b0fdfa9684c93",
+     "links": 3
+    },
+    {
+     "o": 4818,
+     "r": "A",
+     "nota": "dois sentidos, Qr/Kt e Tafnes conferem",
+     "fonte_sha": "432e08829eda3736",
+     "pt_antes": "495e6962386a7c6e",
+     "pt_depois": "495e6962386a7c6e",
+     "links": 4
+    },
+    {
+     "o": 4819,
+     "r": "A",
+     "nota": "remissão a Thes e Bae sobre Sl 9:1 confere",
+     "fonte_sha": "b60b928150ae530e",
+     "pt_antes": "d130430d5e0e6a34",
+     "pt_depois": "d130430d5e0e6a34",
+     "links": 1
+    },
+    {
+     "o": 4820,
+     "r": "A",
+     "nota": "remissão a שִׁיחוֹר לִבְנָת confere",
+     "fonte_sha": "dae9300a8526f29f",
+     "pt_antes": "dae9300a8526f29f",
+     "pt_depois": "dae9300a8526f29f",
+     "links": 1
+    },
+    {
+     "o": 4821,
+     "r": "C",
+     "nota": "três destinos corrigidos; texto e formas conferem",
+     "refs": [
+      {
+       "n": 46,
+       "alvo": "Leviticus 6:3",
+       "tipo": "emenda",
+       "por": "לבש + על בשרו está em Lv 6:3; 16:3 não fala de veste"
+      },
+      {
+       "n": 95,
+       "alvo": "I Chronicles 12:19",
+       "tipo": "versificacao",
+       "por": "ורוח לבשה את עמשי é 12:19 no UXLC"
+      },
+      {
+       "n": 116,
+       "alvo": "II Samuel 1:24",
+       "tipo": "emenda",
+       "por": "המלבשכם ocorre em 2 Sm 1:24"
+      }
+     ],
+     "fonte": [
+      "Lv 16:3 por Lv 6:3",
+      "1 S 1:24 por 2 S 1:24"
+     ],
+     "fonte_sha": "01995cfe203f4b69",
+     "pt_antes": "5fe6e7e001cc9b46",
+     "pt_depois": "5fe6e7e001cc9b46",
+     "links": 146
+    },
+    {
+     "o": 4822,
+     "r": "A",
+     "nota": "usos figurados e siglas conferem; vocalização da fonte mantida",
+     "fonte": [
+      "לְבוּשׁוּ por לְבוּשׁוֹ (Is 63:1)",
+      "פְּנֵיּ com daguesh espúrio por פְּנֵי (Jó 41:5)"
+     ],
+     "fonte_sha": "fcbe770068e7f234",
+     "pt_antes": "68555118dcb81ebf",
+     "pt_depois": "68555118dcb81ebf",
+     "links": 44
+    },
+    {
+     "o": 4823,
+     "r": "C",
+     "nota": "destino de מַלְבּוּשֵׁךְ e citação partida de 2 Cr 9:4",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Ezekiel 16:13",
+       "tipo": "emenda",
+       "por": "מלבושך está em Ez 16:13, citado adiante no artigo"
+      },
+      {
+       "n": 13,
+       "alvo": "II Chronicles 9:4",
+       "tipo": "partida",
+       "por": "2 Ch 9 e 4 formam 2 Cr 9:4b"
+      }
+     ],
+     "fonte": [
+      "Ez 16:3 por Ez 16:13"
+     ],
+     "fonte_sha": "329e46c4461bf0b7",
+     "pt_antes": "21cd65c92fca9bb6",
+     "pt_depois": "21cd65c92fca9bb6",
+     "links": 15
+    },
+    {
+     "o": 4824,
+     "r": "A",
+     "nota": "glosa de Is 59:17 completa",
+     "fonte_sha": "66fce6abaf4439d9",
+     "pt_antes": "d2173a4cf7406722",
+     "pt_depois": "d2173a4cf7406722",
+     "links": 1
+    },
+    {
+     "o": 4825,
+     "r": "C",
+     "nota": "ordem da glosa siríaca truncada em português",
+     "edicoes": [
+      {
+       "de": "<i>um</i> (<i>de sobremesa</i>) <i>prato</i>",
+       "para": "<i>um prato</i> (<i>de sobremesa</i>)",
+       "por": "ordem inglesa deixava a glosa ininteligível"
+      }
+     ],
+     "fonte_sha": "0d940285d83bd7c8",
+     "pt_antes": "f450cc69fe1e7bc5",
+     "pt_depois": "37572ffd10fa564c",
+     "links": 10
+    },
+    {
+     "o": 4827,
+     "r": "A",
+     "nota": "formas gregas e remissão a דְּבִיר 2 b conferem",
+     "fonte_sha": "6e09047000b78e83",
+     "pt_antes": "45eb96ddadfaf900",
+     "pt_depois": "45eb96ddadfaf900",
+     "links": 2
+    },
+    {
+     "o": 4828,
+     "r": "A",
+     "nota": "remissão a ילד, infinitivo construto, confere",
+     "fonte_sha": "bb2ae1adf1e057b5",
+     "pt_antes": "28e3f140a5f8747e",
+     "pt_depois": "28e3f140a5f8747e",
+     "links": 1
+    },
+    {
+     "o": 4829,
+     "r": "A",
+     "nota": "remissão a לֹא confere",
+     "fonte_sha": "9c7576b2b37a23a1",
+     "pt_antes": "9c7576b2b37a23a1",
+     "pt_depois": "9c7576b2b37a23a1",
+     "links": 1
+    },
+    {
+     "o": 4830,
+     "r": "A",
+     "nota": "troncos árabes ii, iv, v, viii preservados",
+     "fonte_sha": "668ac910597a6ca3",
+     "pt_antes": "ab5db24d6cd248ca",
+     "pt_depois": "ab5db24d6cd248ca",
+     "links": 0
+    },
+    {
+     "o": 4831,
+     "r": "A",
+     "nota": "chama e lâmina, paralelos de Is conferem",
+     "fonte": [
+      "הַמִּזְבֵּהַ por הַמִּזְבֵּחַ (Jz 13:20)"
+     ],
+     "fonte_sha": "6f422ec81f6971ca",
+     "pt_antes": "aede11f76dcd5909",
+     "pt_depois": "aede11f76dcd5909",
+     "links": 14
+    },
+    {
+     "o": 4832,
+     "r": "A",
+     "nota": "verbos subordinados a cada citação conferem; לַבַּת de Ex 3:2 legítimo",
+     "fonte_sha": "8d64c858a31c55d9",
+     "pt_antes": "9b35078739c7beab",
+     "pt_depois": "9b35078739c7beab",
+     "links": 31
+    },
+    {
+     "o": 4833,
+     "r": "A",
+     "nota": "remissão a לֶהָבָה confere",
+     "fonte_sha": "1ebf23e78a905329",
+     "pt_antes": "1ebf23e78a905329",
+     "pt_depois": "1ebf23e78a905329",
+     "links": 2
+    },
+    {
+     "o": 4834,
+     "r": "A",
+     "nota": "crítica > Jäger e Jastrow sobre ־יָה confere",
+     "fonte_sha": "f17bcc105045f44e",
+     "pt_antes": "e958d79289d4c93e",
+     "pt_depois": "e958d79289d4c93e",
+     "links": 3
+    },
+    {
+     "o": 4835,
+     "r": "A",
+     "nota": "identificação provável com לוּבִים confere",
+     "fonte_sha": "52dbf903f32851ec",
+     "pt_antes": "86132e0a89200a57",
+     "pt_depois": "86132e0a89200a57",
+     "links": 2
+    },
+    {
+     "o": 4836,
+     "r": "A",
+     "nota": "glosa árabe e regência conferem",
+     "fonte_sha": "f4942217c2ded78a",
+     "pt_antes": "9fe29d80af7f952c",
+     "pt_depois": "9fe29d80af7f952c",
+     "links": 0
+    },
+    {
+     "o": 4837,
+     "r": "A",
+     "nota": "glosa, 'tardio' e cf. Now conferem",
+     "fonte_sha": "79abf7b542693483",
+     "pt_antes": "9ee15e8f5cab772d",
+     "pt_depois": "9ee15e8f5cab772d",
+     "links": 1
+    },
+    {
+     "o": 4838,
+     "r": "A",
+     "nota": "filiação e formas gregas conferem",
+     "fonte_sha": "328c6f08be52d285",
+     "pt_antes": "5ae47b7dac8334e3",
+     "pt_depois": "5ae47b7dac8334e3",
+     "links": 1
+    },
+    {
+     "o": 4839,
+     "r": "A",
+     "nota": "apocopado feminino e Targum conferem",
+     "fonte_sha": "a4af752cfeb18627",
+     "pt_antes": "cb0d71251d99fbad",
+     "pt_depois": "cb0d71251d99fbad",
+     "links": 1
+    },
+    {
+     "o": 4840,
+     "r": "A",
+     "nota": "glosas latinas mantidas; Hithpalp. como substantivo confere",
+     "fonte_sha": "d0f8dfe2836ebfdf",
+     "pt_antes": "f828e4ccda31c0aa",
+     "pt_depois": "f828e4ccda31c0aa",
+     "links": 1
+    },
+    {
+     "o": 4841,
+     "r": "A",
+     "nota": "sujeitos e paralelos do Piel conferem",
+     "fonte": [
+      "לִהּטָה por לִהֲטָה (Jl 1:19)"
+     ],
+     "fonte_sha": "6e7e7ceb7057b9fb",
+     "pt_antes": "5cb698144788664c",
+     "pt_depois": "5cb698144788664c",
+     "links": 16
+    },
+    {
+     "o": 4842,
+     "r": "A",
+     "nota": "construto único de Gn 3:24 confere",
+     "fonte_sha": "153c9c2de758ab3a",
+     "pt_antes": "6216ab3c4810a46f",
+     "pt_depois": "6216ab3c4810a46f",
+     "links": 1
+    },
+    {
+     "o": 4843,
+     "r": "A",
+     "nota": "remissão a לוּט confere",
+     "fonte_sha": "809012e265c3282d",
+     "pt_antes": "809012e265c3282d",
+     "pt_depois": "809012e265c3282d",
+     "links": 1
+    },
+    {
+     "o": 4844,
+     "r": "A",
+     "nota": "glosa de Pr 18:8 e comparação etiópica conferem",
+     "fonte_sha": "c859605efb7b8f19",
+     "pt_antes": "e439d4e566849e5e",
+     "pt_depois": "e439d4e566849e5e",
+     "links": 2
+    },
+    {
+     "o": 4845,
+     "r": "A",
+     "nota": "alternativa hebraica/aramaica e citações de Dn conferem",
+     "fonte_sha": "64fe401613d95ba5",
+     "pt_antes": "f8012cc9d8fd9ec8",
+     "pt_depois": "f8012cc9d8fd9ec8",
+     "links": 5
+    },
+    {
+     "o": 4846,
+     "r": "A",
+     "nota": "transposição de קְהִלָּה e versões antigas conferem",
+     "fonte_sha": "8b7b9bf872fd9380",
+     "pt_antes": "9e943cfa5870c0f7",
+     "pt_depois": "9e943cfa5870c0f7",
+     "links": 1
+    },
+    {
+     "o": 4847,
+     "r": "A",
+     "nota": "Kt de 1 Sm e remissão a לֹא conferem",
+     "fonte_sha": "dd3af84402378c76",
+     "pt_antes": "dd3af84402378c76",
+     "pt_depois": "dd3af84402378c76",
+     "links": 3
+    },
+    {
+     "o": 4848,
+     "r": "C",
+     "nota": "v. 5 e v. 15 são de Gn 23, não de Gn 30",
+     "refs": [
+      {
+       "n": 29,
+       "alvo": "Genesis 23:5",
+       "tipo": "contexto",
+       "por": "לאמר לו encerra Gn 23:5; contexto é 23:13"
+      },
+      {
+       "n": 30,
+       "alvo": "Genesis 23:15",
+       "tipo": "contexto",
+       "por": "אדני שמעני, após לאמר לו de 23:14"
+      }
+     ],
+     "fonte_sha": "f9d0c7f165c3947a",
+     "pt_antes": "31fbc05ba02b7141",
+     "pt_depois": "31fbc05ba02b7141",
+     "links": 35
+    },
+    {
+     "o": 4849,
+     "r": "A",
+     "nota": "todas as formas לוּלֵי legítimas; sintaxe por alíneas confere",
+     "fonte": [
+      "'&i>c.' é marcação quebrada por '&c.'",
+      "'ܕ ? …' traz interrogação solta na expressão siríaca"
+     ],
+     "fonte_sha": "c4de3445ccaebd38",
+     "pt_antes": "0b3b89496e6a6263",
+     "pt_depois": "0b3b89496e6a6263",
+     "links": 23
+    },
+    {
+     "o": 4850,
+     "r": "A",
+     "nota": "paralelos כְּמוֹ e בְּמוֹ conferem",
+     "fonte_sha": "eb94b59c3341cb80",
+     "pt_antes": "e036c51b1e9edab5",
+     "pt_depois": "e036c51b1e9edab5",
+     "links": 5
+    },
+    {
+     "o": 4851,
+     "r": "A",
+     "nota": "emendas a Jr 46:9 e Ez 30:5 legítimas; gregos conferem",
+     "fonte_sha": "c27374cd4f285a39",
+     "pt_antes": "b3e43374d86f35db",
+     "pt_depois": "b3e43374d86f35db",
+     "links": 8
+    },
+    {
+     "o": 4852,
+     "r": "A",
+     "nota": "dois sentidos, formas gregas e oposição a Sta conferem",
+     "fonte_sha": "ba8b1a8a78c74e60",
+     "pt_antes": "741ef4b973d6adf8",
+     "pt_depois": "741ef4b973d6adf8",
+     "links": 10
+    },
+    {
+     "o": 4853,
+     "r": "A",
+     "nota": "remissão a לֹא דְבָר confere",
+     "fonte_sha": "662f1c958d240cff",
+     "pt_antes": "c49894bedbb98d6e",
+     "pt_depois": "c49894bedbb98d6e",
+     "links": 1
+    },
+    {
+     "o": 4854,
+     "r": "A",
+     "nota": "regências עַל, אֶל, עִם conferem; erros hebraicos da fonte mantidos",
+     "fonte": [
+      "נִלְוֶח por נִלְוֶה (Is 56:3)",
+      "מַטֵה לֵנִי por מַטֵּה לֵוִי (Nm 18:2)",
+      "'Aasshur' por 'Asshur'"
+     ],
+     "fonte_sha": "fd8d1ceada3e79d9",
+     "pt_antes": "3c22a4d047a65e23",
+     "pt_depois": "3c22a4d047a65e23",
+     "links": 21
+    },
+    {
+     "o": 4855,
+     "r": "A",
+     "nota": "Qal tomar, Hiphil emprestar; regências conferem",
+     "fonte_sha": "b79b4c2e5c3fb198",
+     "pt_antes": "aa2a47b823a8a02f",
+     "pt_depois": "aa2a47b823a8a02f",
+     "links": 22
+    },
+    {
+     "o": 4856,
+     "r": "A",
+     "nota": "raiz III, glosas árabe e assíria conferem",
+     "fonte_sha": "6de5a6ec33306949",
+     "pt_antes": "3324b1e2cdaf55c2",
+     "pt_depois": "3324b1e2cdaf55c2",
+     "links": 0
+    },
+    {
+     "o": 4857,
+     "r": "A",
+     "nota": "paralelos עֲנָקִים e עֲטֶרֶת conferem",
+     "fonte_sha": "053e2f5590bf1862",
+     "pt_antes": "fa881988cbb0213d",
+     "pt_depois": "fa881988cbb0213d",
+     "links": 2
+    },
+    {
+     "o": 4858,
+     "r": "A",
+     "nota": "dúvida e possível igualdade com לְוֹיָה preservadas",
+     "fonte_sha": "dab03dfaad15827f",
+     "pt_antes": "a3fd8af30189e47c",
+     "pt_depois": "a3fd8af30189e47c",
+     "links": 3
+    },
+    {
+     "o": 4859,
+     "r": "A",
+     "nota": "identificações por versículo e Sl 74:13 (v. 13) conferem",
+     "fonte_sha": "76f1019c992de604",
+     "pt_antes": "5bfb05b9f2b1f006",
+     "pt_depois": "5bfb05b9f2b1f006",
+     "links": 7
+    },
+    {
+     "o": 4860,
+     "r": "A",
+     "nota": "glosas de Pr 3:21 e 4:21 com intercalações conferem",
+     "fonte_sha": "91be1d7d62410adc",
+     "pt_antes": "9180f423304d490c",
+     "pt_depois": "9180f423304d490c",
+     "links": 10
+    },
+    {
+     "o": 4861,
+     "r": "A",
+     "nota": "construto único e siglas Ol, Kö conferem",
+     "fonte_sha": "0c962c2e21dc63e0",
+     "pt_antes": "587a8ffa63b22499",
+     "pt_depois": "587a8ffa63b22499",
+     "links": 1
+    },
+    {
+     "o": 4862,
+     "r": "A",
+     "nota": "cognatos e madeira de Gn 30:37 conferem",
+     "fonte": [
+      "parêntese aberto em '(J; +' sem fechamento"
+     ],
+     "fonte_sha": "a60c173a9e764bfb",
+     "pt_antes": "3c15e884f7474481",
+     "pt_depois": "3c15e884f7474481",
+     "links": 1
+    },
+    {
+     "o": 4863,
+     "r": "A",
+     "nota": "fontes J, E, P, JE e grego de Gn 28:19 conferem",
+     "fonte_sha": "e4dbad23149fe5eb",
+     "pt_antes": "fd71edf0dd049e66",
+     "pt_depois": "fd71edf0dd049e66",
+     "links": 8
+    },
+    {
+     "o": 4864,
+     "r": "A",
+     "nota": "ressalva final = לחה confere",
+     "fonte_sha": "aa0e064b167e2000",
+     "pt_antes": "e92d273d2caa4f19",
+     "pt_depois": "e92d273d2caa4f19",
+     "links": 0
+    },
+    {
+     "o": 4866,
+     "r": "A",
+     "nota": "Qr/Kt de Jr 48:5 e posição ao sul do Arnom conferem",
+     "fonte_sha": "ac222d8af0024d63",
+     "pt_antes": "45847ce627549834",
+     "pt_depois": "45847ce627549834",
+     "links": 2
+    },
+    {
+     "o": 4867,
+     "r": "A",
+     "nota": "leitura לָאט contra TM לָאַט e glosa de Is 25:7 conferem",
+     "fonte_sha": "90f12035a3784f18",
+     "pt_antes": "eba7eafaeedb1cd5",
+     "pt_depois": "eba7eafaeedb1cd5",
+     "links": 6
+    },
+    {
+     "o": 4868,
+     "r": "A",
+     "nota": "בַּלָּאט e לַהֲטֵיהֶם são variantes legítimas em Jz e Ex",
+     "fonte_sha": "b15cdf635c5d720a",
+     "pt_antes": "235c8900cbca2e73",
+     "pt_depois": "235c8900cbca2e73",
+     "links": 12
+    },
+    {
+     "o": 4869,
+     "r": "A",
+     "nota": "remissão ao verbo acima confere",
+     "fonte_sha": "d98e589f631845f1",
+     "pt_antes": "0f01e1728bfe3d9e",
+     "pt_depois": "0f01e1728bfe3d9e",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

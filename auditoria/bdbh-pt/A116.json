@@ -1,0 +1,79 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A116",
+   "quando": "2026-12-25T21:17:43+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 7297,
+     "r": "C",
+     "nota": "268 links conferidos; corrigida a frase de לְרָצוֹן",
+     "edicoes": [
+      {
+       "de": "conforme a condição do ofertante é ‹148›",
+       "para": "conforme o caráter do ofertante ‹148›",
+       "por": "'character of offerer' é o caráter (Jr 6:20), não a condição; 'é' traduzia um 'is' que duplica a abreviatura Is"
+      }
+     ],
+     "fonte": [
+      "'according to character of offerer is Is 56:7': 'is' é repetição da abreviatura Is",
+      "'cf. העלה 9': o sentido correspondente é Hiph. 8 no artigo עָלָה"
+     ],
+     "fonte_sha": "31654e1978ea4e84",
+     "pt_antes": "34fc2fcad5eaab05",
+     "pt_depois": "fcb332dc87f80c64",
+     "links": 268
+    },
+    {
+     "o": 7304,
+     "r": "A",
+     "nota": "Escorpiões, Adumim e homônimos de גּוּר e צִיץ conferem",
+     "fonte": [
+      "'ii. הֶרֶם' por חֶרֶס (Ju 8:13, UXLC: מִלְמַעֲלֵה הֶחָרֶס)"
+     ],
+     "fonte_sha": "1fb559d32890833f",
+     "pt_antes": "9fb3ca63d6ff9585",
+     "pt_depois": "9fb3ca63d6ff9585",
+     "links": 25
+    },
+    {
+     "o": 7305,
+     "r": "A",
+     "nota": "locuções מִמַּעַל, מַעְלָה, לְמַעְלָה e מִלְמַעְלָה completas; Ez 37:8 correto",
+     "fonte": [
+      "Is 37:31: 'זעשׂה' por ועשׂה (UXLC)",
+      "Ez 37:3 por 37:8, já redirecionado"
+     ],
+     "fonte_sha": "4def2c73cbd6ffd2",
+     "pt_antes": "799f09ce1938cbf0",
+     "pt_depois": "799f09ce1938cbf0",
+     "links": 110
+    },
+    {
+     "o": 7307,
+     "r": "C",
+     "nota": "corrigida sigla duplicada antes de ψ 120–134",
+     "edicoes": [
+      {
+       "de": "títulos dos Sl‹22›",
+       "para": "títulos de ‹22›",
+       "por": "o link já gera a sigla do livro; 'Sl' colado a duplicava"
+      }
+     ],
+     "fonte": [
+      "'titles of ψ' seguido de link que já contém ψ"
+     ],
+     "fonte_sha": "500a19da8dbe3370",
+     "pt_antes": "ad0a45959d387961",
+     "pt_depois": "080a3a6e4445709a",
+     "links": 25
+    }
+   ]
+  }
+ ]
+}

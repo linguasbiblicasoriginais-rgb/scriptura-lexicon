@@ -1,0 +1,639 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L067",
+   "quando": "2026-12-24T19:15:14+00:00",
+   "resultado": {
+    "C": 12,
+    "A": 40
+   },
+   "artigos": [
+    {
+     "o": 2665,
+     "r": "C",
+     "nota": "'altogether' corrigido; acepções 1–3 e paralelos conferem",
+     "edicoes": [
+      {
+       "de": "inteiramente עָֽשְׂתָה מְזִמֹּת הַֽנְדָרִים וּבְשַׂר קֹדֶשׁ יַעֲבִרוּ מֵעָלַיִךְ רָעָתֵךְ",
+       "para": "no conjunto עָֽשְׂתָה מְזִמֹּת הַֽנְדָרִים וּבְשַׂר קֹדֶשׁ יַעֲבִרוּ מֵעָלַיִךְ רָעָתֵךְ",
+       "por": "altogether resume a leitura do trecho inteiro, não é advérbio de modo"
+      }
+     ],
+     "fonte": [
+      "parêntese não fechado em '(both c. חָשַׁב.'",
+      "טוֹכ por טוֹב"
+     ],
+     "fonte_sha": "a5bf27ed551ffd1a",
+     "pt_antes": "89c272da63aed7b4",
+     "pt_depois": "ac373d06a440cb58",
+     "links": 30
+    },
+    {
+     "o": 2666,
+     "r": "A",
+     "nota": "glosa árabe com interrogação e as três formas gregas conferem",
+     "fonte_sha": "a66052ea2b98f176",
+     "pt_antes": "603d5da1050bf01c",
+     "pt_depois": "603d5da1050bf01c",
+     "links": 2
+    },
+    {
+     "o": 2667,
+     "r": "A",
+     "nota": "Pual particípio; glosas do Pael aramaico e siríaco conferem",
+     "fonte_sha": "86dd65f62a8f6b63",
+     "pt_antes": "9a0e1358b93a96d6",
+     "pt_depois": "9a0e1358b93a96d6",
+     "links": 4
+    },
+    {
+     "o": 2668,
+     "r": "C",
+     "nota": "samaritano separado do aramaico bíblico; formas mandaicas conferem",
+     "edicoes": [
+      {
+       "de": "ver aramaico bíblico samaritano ࠆࠁࠍ, palmireno זבנא",
+       "para": "ver aramaico bíblico; samaritano ࠆࠁࠍ, palmireno זבנא",
+       "por": "são duas línguas: remissão ao aramaico bíblico e, à parte, a forma samaritana"
+      }
+     ],
+     "fonte": [
+      "'v. Biblical Aramaic Sam.' sem pontuação entre a remissão e a forma samaritana"
+     ],
+     "fonte_sha": "cbbaa0ab6d543f4b",
+     "pt_antes": "6e7ce10e4b5ce33f",
+     "pt_depois": "abc297e9834cedf4",
+     "links": 4
+    },
+    {
+     "o": 2669,
+     "r": "C",
+     "nota": "quatro remissões de salmos corrigidas; construções com ל, אל e acusativo conferem",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Psalms 138:1",
+       "tipo": "emenda",
+       "por": "אֲזַמְּרֶךָּ está em Sl 138:1; 131:1 não tem o verbo"
+      },
+      {
+       "n": 33,
+       "alvo": "Psalms 59:18",
+       "tipo": "emenda",
+       "por": "seguido de אֶל־: אֵלֶיךָ אֲזַמֵּרָה em 59:18; '1–8' é leitura errada de 18"
+      },
+      {
+       "n": 58,
+       "alvo": "Psalms 108:3",
+       "tipo": "contexto",
+       "por": "v 3 segue 108:2: nebel e lira como acompanhamento"
+      },
+      {
+       "n": 59,
+       "alvo": "Psalms 108:4",
+       "tipo": "contexto",
+       "por": "v 4 de Sl 108, já citado acima (אֲזַמֶּרְךָ)"
+      }
+     ],
+     "fonte": [
+      "'ψ 131:1' por 138:1",
+      "'59:1–8' por 59:18"
+     ],
+     "fonte_sha": "1caaa84b7f01e127",
+     "pt_antes": "abacefc42e2eb11f",
+     "pt_depois": "abacefc42e2eb11f",
+     "links": 66
+    },
+    {
+     "o": 2670,
+     "r": "A",
+     "nota": "leitura זִמְרָתִי e três acepções conferem; Gn 43:11 remete a II",
+     "fonte_sha": "878aad56082f03cf",
+     "pt_antes": "894fad2620e9b26b",
+     "pt_depois": "894fad2620e9b26b",
+     "links": 16
+    },
+    {
+     "o": 2671,
+     "r": "A",
+     "nota": "remissão a I. זִמְרָה confere",
+     "fonte_sha": "7ec54508a00db5b6",
+     "pt_antes": "d5c4bfb0665baeab",
+     "pt_depois": "d5c4bfb0665baeab",
+     "links": 1
+    },
+    {
+     "o": 2672,
+     "r": "C",
+     "nota": "retirado 'acima' acrescentado; canto hostil de Is 25:5 confere",
+     "edicoes": [
+      {
+       "de": "ver II. ‹13› sob ‹14› acima.",
+       "para": "ver II. ‹13› sob ‹14›.",
+       "por": "'acima' não está na fonte; II. זמר vem depois"
+      }
+     ],
+     "fonte_sha": "39818aea8d95390b",
+     "pt_antes": "faa7164e9cb335c2",
+     "pt_depois": "603a7d265b3f1961",
+     "links": 14
+    },
+    {
+     "o": 2673,
+     "r": "A",
+     "nota": "fórmulas dos títulos e contagens do resumo (34, 23, 5, 4, 2) conferem",
+     "fonte_sha": "3adc852f020dc33d",
+     "pt_antes": "408c7cff060e4eb3",
+     "pt_depois": "408c7cff060e4eb3",
+     "links": 58
+    },
+    {
+     "o": 2674,
+     "r": "A",
+     "nota": "Qal e Nifal, sujeito כֶּרֶם e sigla H conferem",
+     "fonte_sha": "97bfc9fcff6d1ee4",
+     "pt_antes": "f6a65c7e23713fcd",
+     "pt_depois": "f6a65c7e23713fcd",
+     "links": 3
+    },
+    {
+     "o": 2675,
+     "r": "A",
+     "nota": "crítica '> others singing' bem vertida; remissão a I. זמר confere",
+     "fonte_sha": "2b536db41953fb15",
+     "pt_antes": "a4bf48bddfb68a64",
+     "pt_depois": "a4bf48bddfb68a64",
+     "links": 2
+    },
+    {
+     "o": 2676,
+     "r": "A",
+     "nota": "rito de Ez 8:17 com texto duvidoso e Reissigbündel conferem",
+     "fonte": [
+      "הַוּ׳ por הַזּ׳ (duas vezes; Ez 8:17 הַזְּמוֹרָה)"
+     ],
+     "fonte_sha": "ec40f4b777adc423",
+     "pt_antes": "068c757eff18969a",
+     "pt_depois": "068c757eff18969a",
+     "links": 10
+    },
+    {
+     "o": 2677,
+     "r": "A",
+     "nota": "podadeira; três paralelos com אִתִּים conferem",
+     "fonte": [
+      "lema מַזִמֵרָה por מַזְמֵרָה"
+     ],
+     "fonte_sha": "73c987d015ac1ee6",
+     "pt_antes": "c2b4e4a0cfe8e3e4",
+     "pt_depois": "c2b4e4a0cfe8e3e4",
+     "links": 4
+    },
+    {
+     "o": 2678,
+     "r": "A",
+     "nota": "espevitadeiras do templo; equivalências Reis, Crônicas e Jeremias conferem",
+     "fonte_sha": "7e1d9f972a32174f",
+     "pt_antes": "ddb3e6b0b15ef3a5",
+     "pt_depois": "ddb3e6b0b15ef3a5",
+     "links": 5
+    },
+    {
+     "o": 2679,
+     "r": "C",
+     "nota": "'é 4 aramaico' corrigido para igualdade; glosas de DHM conferem",
+     "edicoes": [
+      {
+       "de": "árabe ذمر é 4 aramaico",
+       "para": "árabe ذمر = aramaico",
+       "por": "'is 4' é corrupção do sinal de igualdade entre as formas árabe e aramaica"
+      }
+     ],
+     "fonte": [
+      "'Arabic ذمر is 4 Aramaic': '4' intruso, provavelmente por '='"
+     ],
+     "impresso": "Conferir o que está entre ذمر e Aramaic ܕܰܡܶܪ ('is 4' na fonte digital): sinal de igualdade ou outro texto.",
+     "fonte_sha": "7a656b83c0a6a40b",
+     "pt_antes": "ade9fa9d2dc57e49",
+     "pt_depois": "3a705f82b60ec733",
+     "links": 1
+    },
+    {
+     "o": 2680,
+     "r": "A",
+     "nota": "preferência de BDB e adversários (Thes Tu Kn SS) conferem",
+     "fonte_sha": "b0d4cdd6773782c4",
+     "pt_antes": "f08848d71b01bd1f",
+     "pt_depois": "f08848d71b01bd1f",
+     "links": 2
+    },
+    {
+     "o": 2681,
+     "r": "A",
+     "nota": "carneiro ou cabra montesa; ressalva de Tristram sobre a camurça confere",
+     "fonte_sha": "ba40bb06267fc2ff",
+     "pt_antes": "b02ab8073a7f04f9",
+     "pt_depois": "b02ab8073a7f04f9",
+     "links": 1
+    },
+    {
+     "o": 2682,
+     "r": "C",
+     "nota": "neto de Judá remetido a 1 Cr 2:6; demais Zinris conferem",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Chronicles 2:6",
+       "tipo": "emenda",
+       "por": "filhos de Zerá: Zinri; 2 Cr 2:6 não o menciona"
+      }
+     ],
+     "fonte": [
+      "'2 Ch 2:6' por 1 Ch 2:6"
+     ],
+     "fonte_sha": "a38b76875ad1b54f",
+     "pt_antes": "175979226f1564fc",
+     "pt_depois": "175979226f1564fc",
+     "links": 13
+    },
+    {
+     "o": 2683,
+     "r": "A",
+     "nota": "reis de Zinri com Elão e Média; omissão em 𝔊 confere",
+     "fonte_sha": "34580c9b9b8cf9d6",
+     "pt_antes": "48a5431bdb1b1384",
+     "pt_depois": "48a5431bdb1b1384",
+     "links": 1
+    },
+    {
+     "o": 2684,
+     "r": "A",
+     "nota": "filho de Abraão e Quetura; variante Ζεμραμ de 𝔊L confere",
+     "fonte_sha": "ae8523d28ee9d046",
+     "pt_antes": "4d9f49571cd053ad",
+     "pt_depois": "4d9f49571cd053ad",
+     "links": 2
+    },
+    {
+     "o": 2685,
+     "r": "A",
+     "nota": "benjamita; leituras de 𝔊, 𝔊A e 𝔊L conferem",
+     "fonte_sha": "541abc24ccd7c581",
+     "pt_antes": "f1097522db1c7ef6",
+     "pt_depois": "f1097522db1c7ef6",
+     "links": 1
+    },
+    {
+     "o": 2686,
+     "r": "A",
+     "nota": "expressão מִזַּן אֶל זַן e plural de 2 Cr conferem",
+     "fonte_sha": "914fb1adae686357",
+     "pt_antes": "17fcdfeec5e35d5b",
+     "pt_depois": "17fcdfeec5e35d5b",
+     "links": 3
+    },
+    {
+     "o": 2687,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido confere",
+     "fonte_sha": "9a0ad01cb875925c",
+     "pt_antes": "bbe788a86810e473",
+     "pt_depois": "bbe788a86810e473",
+     "links": 0
+    },
+    {
+     "o": 2688,
+     "r": "A",
+     "nota": "cauda literal, figurada e toco de tição; glosa de Is 9:14 confere",
+     "fonte_sha": "75e4b63a8fde2b2d",
+     "pt_antes": "b1ff2ea4f5138ac4",
+     "pt_depois": "b1ff2ea4f5138ac4",
+     "links": 14
+    },
+    {
+     "o": 2689,
+     "r": "A",
+     "nota": "denominativo Piel; 'ferir pela retaguarda' nos dois textos confere",
+     "fonte_sha": "d99a234ac981dec0",
+     "pt_antes": "da161c34471a18ca",
+     "pt_depois": "da161c34471a18ca",
+     "links": 2
+    },
+    {
+     "o": 2690,
+     "r": "C",
+     "nota": "Ez 16:28 restabelecido; quatro acepções do Qal, Pual e Hifil conferem",
+     "refs": [
+      {
+       "n": 66,
+       "alvo": "Ezekiel 16:28",
+       "tipo": "emenda",
+       "por": "וַתִּזְנִים com acusativo de pessoa; Êx 16:28 trata do maná"
+      }
+     ],
+     "fonte": [
+      "'Ex 16:28' por Ez 16:28",
+      "הַזְגוֹת por הַזְנוֹת (2 Cr 21:13)"
+     ],
+     "fonte_sha": "d2b339e7ab59ae87",
+     "pt_antes": "58b39f99832c8299",
+     "pt_depois": "58b39f99832c8299",
+     "links": 126
+    },
+    {
+     "o": 2691,
+     "r": "A",
+     "nota": "derivação de זנן com assírio zanânu e divisão a–c conferem",
+     "fonte_sha": "f4a0493fc97d694b",
+     "pt_antes": "61e10d84bf851bdd",
+     "pt_depois": "61e10d84bf851bdd",
+     "links": 15
+    },
+    {
+     "o": 2692,
+     "r": "A",
+     "nota": "divisão sexual, internacional e religiosa; sugestão de We confere",
+     "fonte_sha": "3a6e0b2d43d7d561",
+     "pt_antes": "540d9851d2a08a4f",
+     "pt_depois": "540d9851d2a08a4f",
+     "links": 19
+    },
+    {
+     "o": 2693,
+     "r": "C",
+     "nota": "23:35 restabelecido; Ketib e Qere distribuídos como na fonte",
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "Ezekiel 23:35",
+       "tipo": "contexto",
+       "por": "segue 23:29; 23:35 tem תַּזְנוּתָיִךְ, 16:35 não"
+      }
+     ],
+     "fonte_sha": "b0dee0cf274be2c0",
+     "pt_antes": "0b2eeb94452ad275",
+     "pt_depois": "0b2eeb94452ad275",
+     "links": 22
+    },
+    {
+     "o": 2694,
+     "r": "C",
+     "nota": "glosa árabe corrigida; sujeitos e objetos da rejeição conferem",
+     "edicoes": [
+      {
+       "de": "árabe زَنَحَ <i>repelido</i>",
+       "para": "árabe زَنَحَ <i>repeliu</i>",
+       "por": "glosa de verbo árabe no perfeito, não particípio"
+      }
+     ],
+     "fonte": [
+      "וְנַחְתָּנוּ por זְנַחְתָּנוּ (Sl 60:3)"
+     ],
+     "fonte_sha": "7ca89b5b39eb7076",
+     "pt_antes": "5d3f8f7a59eedff0",
+     "pt_depois": "9eec7de5476ac92e",
+     "links": 36
+    },
+    {
+     "o": 2695,
+     "r": "A",
+     "nota": "Hifil de Is 19:6, leitura proposta e derivação elativa conferem",
+     "fonte_sha": "66b786222613e3b8",
+     "pt_antes": "7463b40dd52d33db",
+     "pt_depois": "7463b40dd52d33db",
+     "links": 1
+    },
+    {
+     "o": 2696,
+     "r": "A",
+     "nota": "dois lugares, direções sudeste e sudoeste, objeção de Di conferem",
+     "fonte_sha": "62d6f32ac36210c7",
+     "pt_antes": "2cfe887811d88678",
+     "pt_depois": "2cfe887811d88678",
+     "links": 5
+    },
+    {
+     "o": 2697,
+     "r": "A",
+     "nota": "Piel 'saltar', filhote de leão e glosas NH e siríaca conferem",
+     "fonte_sha": "e219ed9d240c8f30",
+     "pt_antes": "141b802475ce27d6",
+     "pt_depois": "141b802475ce27d6",
+     "links": 1
+    },
+    {
+     "o": 2698,
+     "r": "A",
+     "nota": "remissão a יָזַע confere",
+     "fonte_sha": "6efd71ff911cc970",
+     "pt_antes": "23caec8e4924e84e",
+     "pt_depois": "23caec8e4924e84e",
+     "links": 1
+    },
+    {
+     "o": 2699,
+     "r": "A",
+     "nota": "remissão a זְוָעָה sob זוּעַ confere",
+     "fonte_sha": "e2cd92bed31acae9",
+     "pt_antes": "27f476b4ca61026e",
+     "pt_depois": "27f476b4ca61026e",
+     "links": 2
+    },
+    {
+     "o": 2700,
+     "r": "A",
+     "nota": "descendente de Seir; formas de 𝔊, 𝔊L e samaritana conferem",
+     "fonte_sha": "7955292ea97b09e7",
+     "pt_antes": "9e2e5b3f1dcee5c4",
+     "pt_depois": "9e2e5b3f1dcee5c4",
+     "links": 3
+    },
+    {
+     "o": 2701,
+     "r": "A",
+     "nota": "Nifal de Jó 17:1 e hipótese de erro por נדעכו conferem",
+     "fonte_sha": "15cb4a1c4d4821eb",
+     "pt_antes": "73d0e697c9adf0c5",
+     "pt_depois": "73d0e697c9adf0c5",
+     "links": 1
+    },
+    {
+     "o": 2702,
+     "r": "A",
+     "nota": "indignar-se e sentido denominativo de amaldiçoar conferem; parêntese como na fonte",
+     "fonte": [
+      "parêntese aberto antes de ‖ יִקְּבֻהוּ não se fecha"
+     ],
+     "fonte_sha": "275ebfbe21a8ac32",
+     "pt_antes": "49d5ce11c2cfa14f",
+     "pt_depois": "49d5ce11c2cfa14f",
+     "links": 20
+    },
+    {
+     "o": 2703,
+     "r": "A",
+     "nota": "paralelos חרון אף, עברה, קצף e אף conferem",
+     "fonte_sha": "e4fc67d889265639",
+     "pt_antes": "c7998f0efb4d99f0",
+     "pt_depois": "c7998f0efb4d99f0",
+     "links": 36
+    },
+    {
+     "o": 2704,
+     "r": "A",
+     "nota": "mau humor e enfurecer-se; construções com עַל e עִם conferem",
+     "fonte": [
+      "וַעְפּוֹ por זַעְפּוֹ (2 Cr 26:19)"
+     ],
+     "fonte_sha": "9a89508527a31918",
+     "pt_antes": "06ef03bd51550c73",
+     "pt_depois": "06ef03bd51550c73",
+     "links": 10
+    },
+    {
+     "o": 2705,
+     "r": "A",
+     "nota": "ira de rei, de Deus e furor do mar conferem",
+     "fonte": [
+      "כעם por כעס (2 Cr 16:10)"
+     ],
+     "fonte_sha": "1e89d291a8978655",
+     "pt_antes": "9b699b552bb20b0c",
+     "pt_depois": "9b699b552bb20b0c",
+     "links": 10
+    },
+    {
+     "o": 2706,
+     "r": "A",
+     "nota": "adjetivo aplicado só a Acabe, paralelo סַר confere",
+     "fonte_sha": "0d1026abb4762cee",
+     "pt_antes": "6649cde5492b22a2",
+     "pt_depois": "6649cde5492b22a2",
+     "links": 2
+    },
+    {
+     "o": 2707,
+     "r": "C",
+     "nota": "Jr 11:11 restabelecido; regências do Qal, Nifal e Hifil conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Jeremiah 11:11",
+       "tipo": "emenda",
+       "por": "וְזָעֲקוּ consecutivo ocorre em Jr 11:11, 11:12 e 47:2 (= 1 + 2 vezes); Jz 11:11 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "'Ju 11:11' por Je 11:11",
+      "parêntese sobrando após ψ 142:2"
+     ],
+     "fonte_sha": "6ce02fcb2a083117",
+     "pt_antes": "1a373bac38cc5637",
+     "pt_depois": "1a373bac38cc5637",
+     "links": 100
+    },
+    {
+     "o": 2708,
+     "r": "A",
+     "nota": "três acepções, sujeito e objeto em Is 15 conferem",
+     "fonte_sha": "14142cfa50c5ddcc",
+     "pt_antes": "adef986b236785bc",
+     "pt_depois": "adef986b236785bc",
+     "links": 22
+    },
+    {
+     "o": 2709,
+     "r": "A",
+     "nota": "glosas árabe e aramaica e remissão a צער conferem",
+     "fonte_sha": "a5ef33a8bfd83bf8",
+     "pt_antes": "78ed9b979cc034d0",
+     "pt_depois": "78ed9b979cc034d0",
+     "links": 1
+    },
+    {
+     "o": 2710,
+     "r": "A",
+     "nota": "diminutivo; usos de quantidade e de tempo conferem",
+     "fonte_sha": "b1e5bc5f50631fa7",
+     "pt_antes": "43fe9786b6aa295a",
+     "pt_depois": "43fe9786b6aa295a",
+     "links": 3
+    },
+    {
+     "o": 2711,
+     "r": "C",
+     "nota": "Is³ desligado do capítulo 3; tempo e número conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is³ (parte de Isaías), não capítulo 3; exemplo é Is 24:6"
+      }
+     ],
+     "fonte": [
+      "'Is 3' por Is³"
+     ],
+     "fonte_sha": "1905e9be0d07df6b",
+     "pt_antes": "37ef0dfe59aa6141",
+     "pt_depois": "37ef0dfe59aa6141",
+     "links": 5
+    },
+    {
+     "o": 2712,
+     "r": "A",
+     "nota": "propostas de Wetzstein e Furrer, rejeição de Di conferem",
+     "fonte_sha": "1bd7a24d70838fa1",
+     "pt_antes": "0cad58758c9cd3fa",
+     "pt_depois": "0cad58758c9cd3fa",
+     "links": 1
+    },
+    {
+     "o": 2713,
+     "r": "A",
+     "nota": "origem armênia, egípcia e aramaica atribuídas às autoridades certas",
+     "fonte_sha": "10f461ecc0600b63",
+     "pt_antes": "c3057860d3a5378e",
+     "pt_depois": "c3057860d3a5378e",
+     "links": 4
+    },
+    {
+     "o": 2714,
+     "r": "C",
+     "nota": "v 11 remetido a Is 50:11; glosas aramaicas e siríacas conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Isaiah 50:11",
+       "tipo": "contexto",
+       "por": "v 11 segue Is 50:11: וּבְזִיקוֹת בִּעַרְתֶּם"
+      }
+     ],
+     "fonte_sha": "2e726cca53e00ad3",
+     "pt_antes": "c3fba0e0ed32e9bc",
+     "pt_depois": "c3fba0e0ed32e9bc",
+     "links": 4
+    },
+    {
+     "o": 2715,
+     "r": "A",
+     "nota": "grilhões; remissão a II. זקק confere",
+     "fonte_sha": "b9d751700019ecfe",
+     "pt_antes": "8c22fb448914d86c",
+     "pt_depois": "8c22fb448914d86c",
+     "links": 1
+    },
+    {
+     "o": 2716,
+     "r": "A",
+     "nota": "raiz de sentido duvidoso confere",
+     "fonte_sha": "40eeff0df3d1875b",
+     "pt_antes": "48aa55ddf3e6b51a",
+     "pt_depois": "48aa55ddf3e6b51a",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L061",
+   "quando": "2026-12-24T19:15:11+00:00",
+   "resultado": {
+    "C": 1,
+    "A": 13
+   },
+   "artigos": [
+    {
+     "o": 2501,
+     "r": "C",
+     "nota": "450 links lidos; \"elsewhere of Horeb\" desambiguado; duas citações acertadas",
+     "edicoes": [
+      {
+       "de": "—הַר הָאֱלֹהִים nos demais lugares de Horebe (Sinai) ‹195›",
+       "para": "—הַר הָאֱלֹהִים nos demais lugares, a respeito de Horebe (Sinai) ‹195›",
+       "por": "\"elsewhere of Horeb\": a tradução lia-se como \"em outros lugares de Horebe\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 313,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "\"וכצבאים על ההרים למהר\" (gazelas nos montes) está em 12:9 no UXLC"
+      },
+      {
+       "n": 342,
+       "alvo": "Jeremiah 3:23",
+       "tipo": "emenda",
+       "por": "culto ilícito nos montes, paralelo a גבעות: \"לשקר מגבעות המון הרים\" é 3:23; 3:25 não tem הר nem גבעה"
+      }
+     ],
+     "fonte": [
+      "הַר שִׂראֹן em Dt 4:48: o UXLC traz שִׂיאֹן",
+      "versículo 25 em Jr 3: o contexto exige 3:23",
+      "מִדְּבָּר, וְהַגְּבָעוֹתּ e נְחשֶׁת com pontuação defeituosa na edição digital"
+     ],
+     "fonte_sha": "0bd829145f4e1133",
+     "pt_antes": "ccea5bad6dfd53b0",
+     "pt_depois": "fa4c0e9bfe8800b7",
+     "links": 450
+    },
+    {
+     "o": 2502,
+     "r": "A",
+     "nota": "cinco formas flexionadas e remissão a הר conferem",
+     "fonte_sha": "04a8aa08168eb0d3",
+     "pt_antes": "0f9ff9fc3d9f4705",
+     "pt_depois": "0f9ff9fc3d9f4705",
+     "links": 1
+    },
+    {
+     "o": 2503,
+     "r": "A",
+     "nota": "heróis de Davi, leituras gregas e emendas propostas conferem",
+     "fonte_sha": "de8cd6dff72a5df6",
+     "pt_antes": "55ea8b4ab93b731a",
+     "pt_depois": "55ea8b4ab93b731a",
+     "links": 7
+    },
+    {
+     "o": 2504,
+     "r": "A",
+     "nota": "emenda יָשֵׁן e supressão de בני conferem; 2Sm 23.32 é o paralelo citado",
+     "fonte_sha": "58a1dd50d9b50b57",
+     "pt_antes": "3a3f8415b253fc1b",
+     "pt_depois": "3a3f8415b253fc1b",
+     "links": 3
+    },
+    {
+     "o": 2505,
+     "r": "A",
+     "nota": "remissão a שׁמע e página 1036 a conferem",
+     "fonte_sha": "fbad3728af4c35b4",
+     "pt_antes": "c0453427b061064a",
+     "pt_depois": "c0453427b061064a",
+     "links": 1
+    },
+    {
+     "o": 2506,
+     "r": "A",
+     "nota": "dupla remissão a אַשְׁפֹּת sob שׁפת confere",
+     "fonte_sha": "0df73abbaf1ba699",
+     "pt_antes": "9e0a01a5b41848ba",
+     "pt_depois": "9e0a01a5b41848ba",
+     "links": 2
+    },
+    {
+     "o": 2507,
+     "r": "A",
+     "nota": "remissão a נתך confere",
+     "fonte_sha": "43e4c68f19cd2622",
+     "pt_antes": "7ebccc52d625a6ac",
+     "pt_depois": "7ebccc52d625a6ac",
+     "links": 1
+    },
+    {
+     "o": 2508,
+     "r": "A",
+     "nota": "remissão a חבר confere",
+     "fonte_sha": "ce7416496a05b967",
+     "pt_antes": "dcd6a4dea836ba59",
+     "pt_depois": "dcd6a4dea836ba59",
+     "links": 1
+    },
+    {
+     "o": 2509,
+     "r": "A",
+     "nota": "oficial persa de Assuero; quatro versículos de Ester 4",
+     "fonte_sha": "a438e5036a409468",
+     "pt_antes": "86206bee95e28765",
+     "pt_depois": "86206bee95e28765",
+     "links": 4
+    },
+    {
+     "o": 2510,
+     "r": "A",
+     "nota": "Piel único em 1Rs 18.27; formação secundária de תלל Hifil confere",
+     "fonte_sha": "18b4190f4fe23a35",
+     "pt_antes": "ccdf7a0a137a9d7b",
+     "pt_depois": "ccdf7a0a137a9d7b",
+     "links": 2
+    },
+    {
+     "o": 2511,
+     "r": "A",
+     "nota": "plural masculino, glosa de Jó 17.2 e siglas conferem",
+     "fonte_sha": "02fac7795a6beeea",
+     "pt_antes": "dd88143871d7f5d7",
+     "pt_depois": "dd88143871d7f5d7",
+     "links": 1
+    },
+    {
+     "o": 2512,
+     "r": "A",
+     "nota": "classe, glosa e Is 30.10 conferem",
+     "fonte": [
+      "apóstrofo solto no fim do verbete"
+     ],
+     "fonte_sha": "86b0e7e688f88e52",
+     "pt_antes": "76a73949d99b5cd0",
+     "pt_depois": "76a73949d99b5cd0",
+     "links": 1
+    },
+    {
+     "o": 2513,
+     "r": "A",
+     "nota": "Sl 62.4 tem תהותתו; o link já aponta para הוּת",
+     "fonte": [
+      "remissão impressa como הזת; o destino do link e Sl 62.4 (תְּהוֹתְתוּ) mostram הות"
+     ],
+     "fonte_sha": "192ea3ecf1f4e9f7",
+     "pt_antes": "6a07330979eb50bb",
+     "pt_depois": "6a07330979eb50bb",
+     "links": 2
+    },
+    {
+     "o": 2514,
+     "r": "A",
+     "nota": "sexta letra, numeral 6 e ressalva sobre o AT conferem",
+     "fonte_sha": "727b586dc4d48772",
+     "pt_antes": "e1810484d9fedae7",
+     "pt_depois": "e1810484d9fedae7",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

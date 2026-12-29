@@ -1,0 +1,276 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A100",
+   "quando": "2026-12-25T11:14:14+00:00",
+   "resultado": {
+    "A": 14,
+    "C": 4,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 6267,
+     "r": "A",
+     "nota": "três sentidos, contagens 183/89/56 e fontes J, E, P conferem; 1 Cr 12:32 por versificação",
+     "fonte_sha": "6bb94a7cc8dd6d46",
+     "pt_antes": "5bf16f643dcedf8b",
+     "pt_depois": "5bf16f643dcedf8b",
+     "links": 85
+    },
+    {
+     "o": 6268,
+     "r": "A",
+     "nota": "leito de repouso, esquife, leito de marfim; ressalva 'provavelmente' em 2 Cr 24:25 mantida",
+     "fonte_sha": "56a9e8c19577d97d",
+     "pt_antes": "c3cf65d6ea21146a",
+     "pt_depois": "c3cf65d6ea21146a",
+     "links": 42
+    },
+    {
+     "o": 6274,
+     "r": "A",
+     "nota": "sentidos literal e figurado, sujeitos e opostos conferem; três destinos corrigidos são certos",
+     "fonte": [
+      "Niph.: a fonte traz נִמָּ֑עוּ; Is 40:24 no UXLC tem נִטָּעוּ (mem por tet)",
+      "parêntese aberto em '(opp. id.,' sem fechamento"
+     ],
+     "impresso": "Niph., Is 40:24: conferir se o impresso traz נִטָּ֑עוּ em vez de נִמָּ֑עוּ",
+     "fonte_sha": "491ffae194380a07",
+     "pt_antes": "e0804ea203a69e85",
+     "pt_depois": "e0804ea203a69e85",
+     "links": 83
+    },
+    {
+     "o": 6283,
+     "r": "A",
+     "nota": "glosa etimológica de Lewy, 𝔊 e 𝔊L e adjetivo gentílico conferem",
+     "fonte_sha": "1ef10643d79ae808",
+     "pt_antes": "358239e11126ddf1",
+     "pt_depois": "358239e11126ddf1",
+     "links": 3
+    },
+    {
+     "o": 6311,
+     "r": "C",
+     "nota": "resíduo inglês na citação de Nowack; Gn 37:25 confirmado",
+     "edicoes": [
+      {
+       "de": "Arch. i. 64 (and 249)",
+       "para": "Arch. i. 64 (e 249)",
+       "por": "conjunção inglesa não traduzida"
+      }
+     ],
+     "resumo": "נְכֹאת n. f. uma especiaria, geralmente entendida como goma adragante; mercadoria e presente (Gn 37:25; 43:11)",
+     "fonte": [
+      "'astralagus' por 'astragalus'"
+     ],
+     "fonte_sha": "24df1ec327c3fe13",
+     "pt_antes": "b936b406eba01c7a",
+     "pt_depois": "908939b604a9ec01",
+     "links": 3
+    },
+    {
+     "o": 6313,
+     "r": "C",
+     "nota": "texto confere; só o resumo mantinha a sigla inglesa Ecclus",
+     "resumo": "נֶ֫כֶד n. [m.] descendência, posteridade; sempre com נִין em expressão fixa (Gn 21:23; Is 14:22; Jb 18:19)",
+     "fonte_sha": "370372125a419679",
+     "pt_antes": "ad04ec4bfeb9f413",
+     "pt_depois": "ad04ec4bfeb9f413",
+     "links": 3
+    },
+    {
+     "o": 6314,
+     "r": "C",
+     "nota": "395 links lidos; dois destinos de Josué emendados; marrada do bode recomposta",
+     "edicoes": [
+      {
+       "de": "do bode que fere (dá uma marrada no) carneiro, de modo",
+       "para": "do bode que fere (dando marrada com o chifre) o carneiro, de modo",
+       "por": "'butting with horn': faltava 'com o chifre' e o parêntese absorvia o objeto"
+      }
+     ],
+     "refs": [
+      {
+       "n": 285,
+       "alvo": "Joshua 8:22",
+       "tipo": "emenda",
+       "por": "8:12 não tem o verbo; 8:22 ויכו אותם עד בלתי השאיר é a derrota do exército; 8:21 e 8:24 já são citados em outros sentidos"
+      },
+      {
+       "n": 299,
+       "alvo": "Joshua 12:7",
+       "tipo": "emenda",
+       "por": "12:12 é lista de reis sem o verbo; no capítulo ele só ocorre em 12:1, 6 e 7, e os dois primeiros já estão citados"
+      }
+     ],
+     "fonte": [
+      "Jos 8:12 e 12:12 sem o verbo",
+      "Hoph. part. pl. מֻפִּים por מֻכִּים (Ex 5:16)",
+      "Hoph. וַיּכֻּוּ por וַיֻּכּוּ (Ex 5:14)",
+      "בָּחֶם por בָּהֶם (2 Ch 13:17)",
+      "עַד־כְּלֵּה por עַד־כַּלֵּה (2 K 13:17)"
+     ],
+     "impresso": "Hiph. 3, 'defeat': conferir Jos 8:12 (8:22?) e 12:12 (12:7?); Hoph. pt. pl. מֻפִּים (מֻכִּים?)",
+     "fonte_sha": "250db905b51680a0",
+     "pt_antes": "da54f618c14bbfb4",
+     "pt_depois": "f66be3241d65651d",
+     "links": 395
+    },
+    {
+     "o": 6318,
+     "r": "A",
+     "nota": "golpe, ferida, matança, derrota e praga com os acusativos cognatos conferem; אבל abre אָכַל",
+     "fonte": [
+      "'v. אבל' por אכל, raiz de מַכֹּלֶת",
+      "plural absoluto מַכּוֹת repetido após 'etc.'"
+     ],
+     "fonte_sha": "507a515eba4fb6bb",
+     "pt_antes": "a4b6cd06e5faa246",
+     "pt_depois": "a4b6cd06e5faa246",
+     "links": 59
+    },
+    {
+     "o": 6319,
+     "r": "A",
+     "nota": "avô do Neco bíblico, datas 611–605 e formas gregas conferem",
+     "fonte": [
+      "פַּרְעֹת נְכוֹ em Je 46:2; o UXLC tem פַּרְעֹה נְכוֹ"
+     ],
+     "fonte_sha": "feb338f4561b14fe",
+     "pt_antes": "e1dc8821560f9888",
+     "pt_depois": "e1dc8821560f9888",
+     "links": 8
+    },
+    {
+     "o": 6321,
+     "r": "A",
+     "nota": "árabe 'casar-se' e siríaco 'manso' ligados às formas certas",
+     "fonte": [
+      "siríaco ܒܰܟܻܝܚ por ܢܰܟܻܝܚ (bet inicial por nun), como mostra o derivado ܢܟܻܝܚܽܘܬܳܐ"
+     ],
+     "fonte_sha": "a7deb6457da904d1",
+     "pt_antes": "a96a295c92bc08b5",
+     "pt_depois": "a96a295c92bc08b5",
+     "links": 0
+    },
+    {
+     "o": 6331,
+     "r": "P",
+     "nota": "ordem dos troncos árabes e 'PS proposes' só se decidem no impresso",
+     "fonte": [
+      "troncos árabes embaralhados: 'ii. change, alter' aparece duas vezes e 'repudiate' fica solto",
+      "'PS proposes ܢܘܽܟܪܳܝܳܐ alienus' pode ser expansão errada de 'prop.'",
+      "'(proposes unknown' por 'prop.' = propriamente"
+     ],
+     "impresso": "ordem e glosas dos troncos árabes I, II e IV de نكر, e a palavra abreviada entre 'PS' e ܢܘܽܟܪܳܝܳܐ",
+     "fonte_sha": "c76942cb885a87e6",
+     "pt_antes": "1665bf3b8f57cb20",
+     "pt_depois": "1665bf3b8f57cb20",
+     "links": 0
+    },
+    {
+     "o": 6358,
+     "r": "A",
+     "nota": "derramar, libar e fundir com seus objetos conferem; Jr 32:29 confirmado",
+     "fonte": [
+      "Qal 2 ms. תִּסְּכוּ (Ex 30:9) é forma de 2 mpl.",
+      "'19' solto antes de Ez 20:28, repetição de Je 44:19"
+     ],
+     "fonte_sha": "c51c02a474b6fe48",
+     "pt_antes": "ef6f90d975e6bac1",
+     "pt_depois": "ef6f90d975e6bac1",
+     "links": 40
+    },
+    {
+     "o": 6359,
+     "r": "A",
+     "nota": "séries de Nm 28–29 e imagens fundidas conferem; destinos Nm 15:5 e 2 Rs 16 corretos",
+     "fonte_sha": "a5473eb88b513432",
+     "pt_antes": "7ee6b33e12e52745",
+     "pt_depois": "7ee6b33e12e52745",
+     "links": 75
+    },
+    {
+     "o": 6371,
+     "r": "A",
+     "nota": "arrancar, partir, marchar, Niph. e Hiph. conferem; leitura יְתֵדָם na ordem certa",
+     "fonte": [
+      "Hiph. '3 fs.' תַּסִּיעִי (2 K 4:4) é 2 fs.",
+      "falta abrir parêntese em 'Gn 35:21 both J)'"
+     ],
+     "fonte_sha": "5129e7713e12e382",
+     "pt_antes": "e063fd4a8ae89cea",
+     "pt_depois": "e063fd4a8ae89cea",
+     "links": 128
+    },
+    {
+     "o": 6381,
+     "r": "A",
+     "nota": "ferradura, levirato etíope e lançar a sandália sobre Edom conferem; Js 9:13 correto",
+     "fonte": [
+      "'favoursformer' por 'favours former'",
+      "falta abrir parêntese antes de 'cf. Burton'"
+     ],
+     "fonte_sha": "3132b69ed11d2d20",
+     "pt_antes": "7c53ae766bb04258",
+     "pt_depois": "7c53ae766bb04258",
+     "links": 39
+    },
+    {
+     "o": 6386,
+     "r": "A",
+     "nota": "três sentidos e nome do bordão conferem; 32:6 é Eclesiástico, sem destino",
+     "fonte_sha": "ab02c2db138810e7",
+     "pt_antes": "d1b4791f577f9dcc",
+     "pt_depois": "d1b4791f577f9dcc",
+     "links": 11
+    },
+    {
+     "o": 6398,
+     "r": "A",
+     "nota": "árabe, siríaco e Eclo 45:9 com glosas certas; rugivit traduzido entre colchetes",
+     "fonte_sha": "c847c0692bd36d6e",
+     "pt_antes": "11a5ec685d00c97a",
+     "pt_depois": "11a5ec685d00c97a",
+     "links": 0
+    },
+    {
+     "o": 6409,
+     "r": "A",
+     "nota": "nota Ketiv/Qerê no Pentateuco e grupos virgem, desposada, viúva, serva conferem",
+     "fonte": [
+      "parêntese aberto em '(Qr' sem fechamento"
+     ],
+     "fonte_sha": "9589392a2b765cbb",
+     "pt_antes": "9c33e15060fdb864",
+     "pt_depois": "9c33e15060fdb864",
+     "links": 69
+    },
+    {
+     "o": 6410,
+     "r": "C",
+     "nota": "expressões com נ׳ conferem; Ez 23:2 não traz o termo",
+     "refs": [
+      {
+       "n": 35,
+       "alvo": "Ezekiel 23:3",
+       "tipo": "emenda",
+       "por": "23:2 só apresenta as duas mulheres; 23:3 traz בנעוריהן, 'na sua juventude', das duas irmãs"
+      }
+     ],
+     "fonte": [
+      "Ez 23:2 por 23:3",
+      "נְעוּרי sem a vogal final; Jb 31:18 tem נְעוּרַי"
+     ],
+     "fonte_sha": "84d392dbc0cae471",
+     "pt_antes": "2aacf5c47eb3e3c9",
+     "pt_depois": "2aacf5c47eb3e3c9",
+     "links": 56
+    }
+   ]
+  }
+ ]
+}

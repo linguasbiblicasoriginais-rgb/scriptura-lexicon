@@ -1,0 +1,232 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I04",
+   "quando": "2026-12-28T22:15:53+00:00",
+   "resultado": {
+    "A": 7,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 656,
+     "r": "A",
+     "nota": "הָפֵץ com he está no próprio livro; erro impresso conservado",
+     "fonte": [
+      "o livro impresso traz הָפֵץ, com he, erro tipográfico por חָפֵץ; conservado"
+     ],
+     "escaner": {
+      "pagina": 1109,
+      "leitura": "\"cf. NH חֵפֶץ thing, from הָפֵץ delight in, crave\": he nítido, diferente do het de חֵפֶץ; o erro é do próprio livro e foi conservado.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "766685b87010c654",
+     "pt_antes": "cb9fa0cb05ac6bc9",
+     "pt_depois": "cb9fa0cb05ac6bc9",
+     "links": 1
+    },
+    {
+     "o": 673,
+     "r": "A",
+     "nota": "Ezr 4:18.23; 5:23.23 está assim no livro; conservado",
+     "fonte": [
+      "o livro impresso traz \"Ezr 4^{18.23}; 5^{23.23}\"; Esdras 5 não tem versículo 23, e Dn 5:23 não traz קרי; citação duvidosa do próprio livro, conservada"
+     ],
+     "escaner": {
+      "pagina": 1110,
+      "leitura": "\"קֱרִי ק׳ Ezr 4^{18.23}; 5^{23.23}; with שְׁפַר\": a citação 5:23 repetida é do próprio livro e foi conservada.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "30eab4b88977d733",
+     "pt_antes": "c8c2dffc902c3c7d",
+     "pt_depois": "c8c2dffc902c3c7d",
+     "links": 42
+    },
+    {
+     "o": 745,
+     "r": "C",
+     "nota": "siríaco é a abreviatura ܣ׳, não ܣܐ",
+     "edicoes": [
+      {
+       "de": "siríaco ܣܐ;",
+       "para": "siríaco ܣ׳;",
+       "por": "o livro traz semkath com sinal de abreviação, paralelo a ס׳"
+      }
+     ],
+     "fonte": [
+      "a fonte digital traz ܣܐ onde o livro traz a abreviatura ܣ׳",
+      "rótulo do link 1: a fonte digital traz שׂנא; o livro traz שׂגא (destino já correto)"
+     ],
+     "escaner": {
+      "pagina": 1113,
+      "leitura": "\"𝔗 ס׳, Syr. ܣ׳; v. BH שׂגא\": semkath seguido do sinal de abreviação, sem alaph; a remissão hebraica tem gimel.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "be8d715fa4eb7ae0",
+     "pt_antes": "485df1ab6efb6475",
+     "pt_depois": "864832c77d587108",
+     "links": 4
+    },
+    {
+     "o": 754,
+     "r": "C",
+     "nota": "siríaco é a abreviatura ܣ׳; שַׁעְרֵהּ com shin confere",
+     "edicoes": [
+      {
+       "de": "siríaco ܣܐ;",
+       "para": "siríaco ܣ׳;",
+       "por": "o livro traz semkath com sinal de abreviação, paralelo a ס׳"
+      }
+     ],
+     "fonte": [
+      "a fonte digital traz ܣܐ onde o livro traz a abreviatura ܣ׳",
+      "o livro traz שַׁעְרֵהּ com ponto de shin, embora o lema tenha sin; conservado"
+     ],
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "\"𝔗 ס׳, Syr. ܣ׳; v. BH I. שׂער\": semkath seguido do sinal de abreviação, sem alaph; a forma com sufixo está impressa שַׁעְרֵהּ, com shin.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eb811164bf368ab0",
+     "pt_antes": "31230b6810fb575e",
+     "pt_depois": "2c62a57b07a2b8a8",
+     "links": 5
+    },
+    {
+     "o": 772,
+     "r": "A",
+     "nota": "livro traz \"v. וְ foll.\"; tradução e remissão conferem",
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "\"שַׁוִּיו Qr (v. וְ foll.; > Peʿîl שְׁוִי Kt, v. K...)\": é v., com vav e sheva, como no texto digital.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c5d1e04d502a240c",
+     "pt_antes": "41d6c89de97a9aba",
+     "pt_depois": "41d6c89de97a9aba",
+     "links": 2
+    },
+    {
+     "o": 780,
+     "r": "C",
+     "nota": "artigo termina em \"Be-Ry.\"; só faltava o ponto final",
+     "edicoes": [
+      {
+       "de": "preferível a perfeito passivo Be-Ry",
+       "para": "preferível a perfeito passivo Be-Ry.",
+       "por": "o livro termina aqui, com ponto final"
+      }
+     ],
+     "fonte": [
+      "a fonte digital omite só o ponto final; o artigo não está truncado"
+     ],
+     "escaner": {
+      "pagina": 1115,
+      "leitura": "O artigo termina em \"(so 𝔊 𝔙); > Pf. pass. Be-Ry.\", com ponto final; nada falta.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "24eb99b7177c9f74",
+     "pt_antes": "640f92576a7bd942",
+     "pt_depois": "2494a7b6f203f96b",
+     "links": 1
+    },
+    {
+     "o": 794,
+     "r": "A",
+     "nota": "שְׁלִיטִין com sheva está no livro; o UXLC tem שַׁלִּיטִין",
+     "fonte": [
+      "o livro impresso traz שְׁלִיטִין, com sheva e sem daguesh; o UXLC em Ezr 4:20 traz שַׁלִּיטִין; conservado"
+     ],
+     "escaner": {
+      "pagina": 1115,
+      "leitura": "\"mpl. שְׁלִיטִין Ezr 4^{20}, -טִן Dn 4^{23}\": sheva sob o shin e lamed sem daguesh; vocalização do próprio livro, conservada.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ab7aac7a1ea08159",
+     "pt_antes": "e3dcac84396bdd06",
+     "pt_depois": "e3dcac84396bdd06",
+     "links": 14
+    },
+    {
+     "o": 799,
+     "r": "A",
+     "nota": "livro traz Dn 4:27, sem \"céu\"; destino 7:27 da tabela mantido",
+     "fonte": [
+      "o livro impresso traz 27 na série de Dn 4, mas Dn 4:27 não tem שְׁמַיָּא; Dn 7:27 tem e falta na lista; o erro é do próprio livro, e o destino Dn 7:27 já está na tabela"
+     ],
+     "escaner": {
+      "pagina": 1116,
+      "leitura": "\"Je 10^{11} Dn 4^{8.10.17.19.20.27.28}\": o 27 está na série do capítulo 4; o erro é do próprio livro, pois a palavra ocorre em Dn 7:27, não em 4:27.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3b5acc0dd1ebf5e5",
+     "pt_antes": "fb374faf9dba8b26",
+     "pt_depois": "fb374faf9dba8b26",
+     "links": 37
+    },
+    {
+     "o": 800,
+     "r": "A",
+     "nota": "cristão-palestinense ܫܡ, com um só mim, confere",
+     "escaner": {
+      "pagina": 1116,
+      "leitura": "\"v. BH; Chr-Pal. ܫܡ, Schulth^{209}\": shin e um só mim final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4aa1dfceed99e603",
+     "pt_antes": "601cf994d81dfa38",
+     "pt_depois": "601cf994d81dfa38",
+     "links": 1
+    },
+    {
+     "o": 808,
+     "r": "C",
+     "nota": "Hafel יְהַשְׁנֵא, com yod; sobrescrito de K recomposto",
+     "edicoes": [
+      {
+       "de": "וְהַשְׁנֵא",
+       "para": "יְהַשְׁנֵא",
+       "por": "o livro traz yod, como o UXLC em Ezr 6:11"
+      },
+      {
+       "de": "(K^{§ 47 e}), e Beisp. 3)",
+       "para": "(K^{§ 47 e), e Beisp. 3})",
+       "por": "no livro toda a referência está no sobrescrito; o parêntese após e pertence a ela"
+      }
+     ],
+     "fonte": [
+      "a fonte digital traz וְהַשְׁנֵא onde o livro traz יְהַשְׁנֵא",
+      "a fonte digital fecha cedo demais o sobrescrito de K § 47 e), and Beisp. 3"
+     ],
+     "escaner": {
+      "pagina": 1116,
+      "leitura": "\"Haph. Impf. 3 ms. יְהַשְׁנֵא Ezr 6^{11}\": yod com sheva; e \"(K^{§ 47 e), and Beisp. 3})\", tudo sobrescrito.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e0b799cbee3cd66a",
+     "pt_antes": "a0e2d9f38e37333c",
+     "pt_depois": "8f3a743ed9fc5f70",
+     "links": 41
+    },
+    {
+     "o": 837,
+     "r": "A",
+     "nota": "תְּחֹתֹהִי, sem vav, está no livro; conservado",
+     "fonte": [
+      "o livro impresso traz תְּחֹתֹהִי, sem vav; o UXLC em Dn 4:9 traz תְּחֹתוֹהִי; conservado"
+     ],
+     "escaner": {
+      "pagina": 1117,
+      "leitura": "\"4^{9} תְּחֹתֹהִי (so 𝔗^{O} Lv 15^{10}...)\": dois holens defectivos, sem vav; grafia do próprio livro, conservada.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4e6e366eb603ffcd",
+     "pt_antes": "316d029193daa987",
+     "pt_depois": "316d029193daa987",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

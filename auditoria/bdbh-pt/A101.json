@@ -1,0 +1,245 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A101",
+   "quando": "2026-12-25T11:14:15+00:00",
+   "resultado": {
+    "A": 14,
+    "C": 3,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 6421,
+     "r": "A",
+     "nota": "glosas de Pu. e Hiph., formas etiópicas e remissão a דּוּד conferem",
+     "fonte_sha": "2af2ccf8e5e43826",
+     "pt_antes": "f76f39fb7c72d1e3",
+     "pt_depois": "f76f39fb7c72d1e3",
+     "links": 23
+    },
+    {
+     "o": 6425,
+     "r": "A",
+     "nota": "bloco Hom/Tristr/M’Lean-Dyer repetido como na fonte; sentidos e links conferem",
+     "fonte": [
+      "trecho 'v. also Hom… quince.' duplicado na fonte digital"
+     ],
+     "fonte_sha": "99a554a1b2416353",
+     "pt_antes": "641b69bd66d5afc8",
+     "pt_depois": "641b69bd66d5afc8",
+     "links": 6
+    },
+    {
+     "o": 6427,
+     "r": "A",
+     "nota": "variantes gregas, TM תִּפְסַח e Jos 17:7 conferem; lema corrompido na fonte",
+     "fonte": [
+      "lema 'תַּפּוּדַן' por תַּפּוּחַ, forma confirmada em Jos 15:34; 12:17; 17:8"
+     ],
+     "fonte_sha": "5c86f517816f47a8",
+     "pt_antes": "8d3fb5212e5b3d66",
+     "pt_depois": "8d3fb5212e5b3d66",
+     "links": 7
+    },
+    {
+     "o": 6428,
+     "r": "A",
+     "nota": "Kt de Esdras e Qr de Neemias corretamente distribuídos; Ne 7:52 confere",
+     "fonte": [
+      "pontuação 'Ne 7:52; Kt, Qr' separa Kt da forma נפושׁסים, a que pertence"
+     ],
+     "fonte_sha": "7f82ea0602480aff",
+     "pt_antes": "55a8505532e36b2c",
+     "pt_depois": "55a8505532e36b2c",
+     "links": 4
+    },
+    {
+     "o": 6432,
+     "r": "A",
+     "nota": "preferência Baer/Ginsburg sobre van d. H. e quatro citações conferem",
+     "fonte_sha": "8696be7cf955f0ab",
+     "pt_antes": "6ab6399d99a05250",
+     "pt_depois": "6ab6399d99a05250",
+     "links": 4
+    },
+    {
+     "o": 6443,
+     "r": "A",
+     "nota": "troncos árabes III e V, línguas e links de 1 Macabeus conferem",
+     "fonte": [
+      "primeira forma árabe نَفَسٌ 'soul' repete a vocalização da segunda; esperado نَفْسٌ"
+     ],
+     "fonte_sha": "a2c6d82a40bbc261",
+     "pt_antes": "333e5913b8a62685",
+     "pt_depois": "333e5913b8a62685",
+     "links": 2
+    },
+    {
+     "o": 6455,
+     "r": "A",
+     "nota": "101 links, acepções de Niph., Hiph. e Hoph. e críticas textuais conferem",
+     "fonte": [
+      "'cf. Qal Ex 15:8' no Hiph. 3: a forma é Niph. (נִצְּבוּ), como no próprio artigo"
+     ],
+     "fonte_sha": "952030250360060c",
+     "pt_antes": "5cf36252926b72ee",
+     "pt_depois": "5cf36252926b72ee",
+     "links": 101
+    },
+    {
+     "o": 6456,
+     "r": "C",
+     "nota": "o '3' solto pertence à remissão Niph. 3",
+     "edicoes": [
+      {
+       "de": "<b>Niph. </b>¶<b>3</b>  .",
+       "para": "<b>Niph. 3</b>.",
+       "por": "a remissão é à acepção 3 do Niph. de נצב ('delegado, prefeito'); não existe acepção 3 vazia neste verbete"
+      }
+     ],
+     "fonte": [
+      "'Niph. ¶3 .': a fonte digital transformou o número da remissão 'Niph. 3' em nova acepção"
+     ],
+     "fonte_sha": "88ce5e31fc447db1",
+     "pt_antes": "b27fd037e6ce4657",
+     "pt_depois": "0eb4e7a089807240",
+     "links": 2
+    },
+    {
+     "o": 6457,
+     "r": "A",
+     "nota": "leituras coluna/prefeito/guarnição, siglas e 1 Cr 11:16 conferem",
+     "fonte_sha": "870d76fc493bf8a1",
+     "pt_antes": "3b5858b78ad38446",
+     "pt_depois": "3b5858b78ad38446",
+     "links": 19
+    },
+    {
+     "o": 6472,
+     "r": "A",
+     "nota": "discussão do Saltério do Diretor, contagens 39/9/5/2 e versões gregas conferem",
+     "fonte_sha": "0d481c4d4401269c",
+     "pt_antes": "14be3137d8711aa0",
+     "pt_depois": "14be3137d8711aa0",
+     "links": 17
+    },
+    {
+     "o": 6473,
+     "r": "A",
+     "nota": "quatro acepções, 48 links e remissão a II נֵצַח conferem",
+     "fonte_sha": "b2bf847e24590e7a",
+     "pt_antes": "0b4e8ebf4f10e931",
+     "pt_depois": "0b4e8ebf4f10e931",
+     "links": 48
+    },
+    {
+     "o": 6476,
+     "r": "A",
+     "nota": "variantes gregas e Ne 7:56 conferem",
+     "fonte_sha": "2a41a2e6813e26e8",
+     "pt_antes": "979db023a0797217",
+     "pt_depois": "979db023a0797217",
+     "links": 2
+    },
+    {
+     "o": 6477,
+     "r": "P",
+     "nota": "destino de 'v. Dr 1 S 26:2' em 2 S 20:6 segue sem prova",
+     "fonte": [
+      "'v. Dr 1 S 26:2': 1 S 26:2 não contém הציל nem עין e não esclarece 2 S 20:6"
+     ],
+     "impresso": "Em Hiph. 1, sobre 2 S 20:6, ler a remissão que segue 'irretrievably, v. Dr' (fonte digital: 1 S 26:2).",
+     "fonte_sha": "258554e55db7d1c0",
+     "pt_antes": "33b3cb91bb81521b",
+     "pt_depois": "33b3cb91bb81521b",
+     "links": 104
+    },
+    {
+     "o": 6492,
+     "r": "A",
+     "nota": "glosa árabe e leitura marginal de Eclo 40:15 conferem",
+     "fonte_sha": "be704de103e2c720",
+     "pt_antes": "a63388bc45e934a0",
+     "pt_depois": "a63388bc45e934a0",
+     "links": 0
+    },
+    {
+     "o": 6507,
+     "r": "A",
+     "nota": "Ne 7:50 e 7:62 conferem no UXLC; formas gregas intactas",
+     "fonte_sha": "0e4f101eb9597925",
+     "pt_antes": "5fa68b0537b1af01",
+     "pt_depois": "5fa68b0537b1af01",
+     "links": 4
+    },
+    {
+     "o": 6508,
+     "r": "A",
+     "nota": "targuns, Je 49:12a e regências de Niph. e Piel conferem",
+     "fonte_sha": "ed92cb0729d2d94d",
+     "pt_antes": "d2684e87220d349e",
+     "pt_depois": "d2684e87220d349e",
+     "links": 62
+    },
+    {
+     "o": 6514,
+     "r": "C",
+     "nota": "'der. species' uniformizado; sujeitos, preposições e 64 links conferem",
+     "edicoes": [
+      {
+       "de": "em conjugações derivadas",
+       "para": "nos troncos derivados",
+       "por": "'in der. species' designa os troncos verbais derivados; forma fixada nas instruções"
+      }
+     ],
+     "fonte": [
+      "preposição árabe عَلَ sem a letra final; esperado عَلَى"
+     ],
+     "fonte_sha": "93433afbfaf1fe52",
+     "pt_antes": "4462b3492acf9663",
+     "pt_depois": "8042fa2d40b35ed5",
+     "links": 64
+    },
+    {
+     "o": 6520,
+     "r": "C",
+     "nota": "'v' de versículo desenvolvido; regências e links conferem",
+     "edicoes": [
+      {
+       "de": "הַקֵּף v ‹15›",
+       "para": "הַקֵּף, versículo ‹15›",
+       "por": "'v 11' é 'versículo 11', não 'veja'"
+      },
+      {
+       "de": "cf. v ‹19›",
+       "para": "cf. versículo ‹19›",
+       "por": "'v 11' é 'versículo 11', não 'veja'"
+      }
+     ],
+     "fonte": [
+      "'‖ סָבָב' em Hiph. 1a por סָבַב, como no restante do artigo"
+     ],
+     "fonte_sha": "c7fc073370f19be8",
+     "pt_antes": "b49fc5d4484fa011",
+     "pt_depois": "7ea2c64cec5baf7a",
+     "links": 34
+    },
+    {
+     "o": 6526,
+     "r": "P",
+     "nota": "glosa árabe 'strike in carve' corrompida; 'gravar, entalhar' é reconstrução",
+     "fonte": [
+      "'strike in carve': falta pontuação ou palavra na glosa de نَقَشَ"
+     ],
+     "impresso": "Na etimologia, ler a glosa inglesa exata do árabe نَقَشَ (fonte digital: 'strike in carve').",
+     "fonte_sha": "cee49dd84aadc382",
+     "pt_antes": "1fee5f451b34bc80",
+     "pt_depois": "1fee5f451b34bc80",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

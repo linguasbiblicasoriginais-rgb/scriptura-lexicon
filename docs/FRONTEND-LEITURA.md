@@ -1,3 +1,13 @@
+## BDB: referências em tela dividida — 24/12/2026
+
+Por determinação do mantenedor, uma referência clicada num verbete do BDB (hebraico ou aramaico) divide a tela ao meio: o verbete continua à esquerda, no mesmo ponto de leitura, e o conteúdo referido abre à direita. Vale para passagens bíblicas e para remissões a outros verbetes do BDB. Até 760 px de largura, o verbete fica em cima e a referência embaixo.
+
+- `ui/split-reference.js` e `ui/split-reference.css` concentram o comportamento. O painel é um `iframe` do próprio site, reaproveitado entre cliques; uma referência clicada dentro dele abre nele mesmo, e o botão de voltar retorna à anterior.
+- O endereço da página principal não muda. Esc ou o botão × desfazem a divisão. Ctrl, Shift ou o botão do meio conservam o comportamento do navegador.
+- Com a tela dividida, quem rola é o `body`, e não a janela: código novo que dependa de `window.scrollY` deve considerar `document.body.scrollTop`.
+- Os artigos ainda sem tradução trazem links crus da fonte (`/Job.28.1`), que davam em página inexistente. O destino é obtido de `data-ref`, sem a tabela verificada de `lexicons/bdbh-pt-destinos.js`, que só se aplica na tradução.
+- Teste: `tests/split-reference-browser.mjs`.
+
 ## DGP: fragmentos técnicos do XML fora da busca — 19/10/2026
 
 A captura da interface mostrou registros intitulados `⟦fragmento sem lema no XML · …⟧` como se fossem lemas. Nos módulos DGP há casos marcados com `data-source-fragment="true"`; por exemplo, `entry-dgp-26069` aparece após `μέγας`, com uma definição que parece continuação de acepções. Sem cotejar o XML e a edição impressa, não se pode recuperar automaticamente o verdadeiro cabeçalho, nem afirmar que todas as continuações pertencem ao item precedente.

@@ -1,0 +1,41 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A38",
+   "quando": "2026-12-24T23:54:23+00:00",
+   "resultado": {
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 2501,
+     "r": "C",
+     "nota": "450 links conferidos; relação dos testemunhos em Ex 19.18 e 'falar no monte'",
+     "edicoes": [
+      {
+       "de": "leia-se הָעָם, assim os códices 𝔊 Di)",
+       "para": "leia-se הָעָם, assim códices, 𝔊 e Di)",
+       "por": "são três testemunhos distintos (Codd., 𝔊, Di), não 'os códices 𝔊 Di'"
+      },
+      {
+       "de": "<i>falar</i> com alguém <i>sobre o monte</i> é",
+       "para": "<i>falar</i> com alguém <i>no monte</i> é",
+       "por": "'upon' é o lugar da fala; 'falar sobre o monte' significa falar a respeito dele"
+      }
+     ],
+     "fonte": [
+      "'idolary' por 'idolatry'",
+      "מִדְּבָּר com dagesh indevido no ד",
+      "וְהַגְּבָעוֹתּ com dagesh indevido no ת final",
+      "'v 25' em Je 3 por v. 23 (já corrigido no link)"
+     ],
+     "fonte_sha": "0bd829145f4e1133",
+     "pt_antes": "fa4c0e9bfe8800b7",
+     "pt_depois": "27229b7c2373c11e",
+     "links": 450
+    }
+   ]
+  }
+ ]
+}

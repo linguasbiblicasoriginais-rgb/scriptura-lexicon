@@ -1,0 +1,652 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L065",
+   "quando": "2026-12-24T19:15:13+00:00",
+   "resultado": {
+    "C": 6,
+    "A": 56
+   },
+   "artigos": [
+    {
+     "o": 2571,
+     "r": "C",
+     "nota": "Pt. זָב está em Jr 49.4, não em 49.9",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Jeremiah 49:4",
+       "tipo": "emenda",
+       "por": "UXLC Jr 49.4 traz זָב עִמְקֵךְ, citado no próprio artigo; 49.9-10 não têm a forma"
+      }
+     ],
+     "fonte": [
+      "«Je 49:9 f.» por Jr 49.4",
+      "«מִבִּשָׂרוֹ» por מִבְּשָׂרוֹ (Lv 15.2)"
+     ],
+     "fonte_sha": "491f7fd80af6885d",
+     "pt_antes": "9795e11745073511",
+     "pt_depois": "9795e11745073511",
+     "links": 46
+    },
+    {
+     "o": 2572,
+     "r": "A",
+     "nota": "versículos de Lv 15 e nota de Mt 9.20 conferem",
+     "fonte_sha": "2566e7695d748ca8",
+     "pt_antes": "f43408ddc90b1e86",
+     "pt_depois": "f43408ddc90b1e86",
+     "links": 12
+    },
+    {
+     "o": 2573,
+     "r": "A",
+     "nota": "remissão à p. 259 conservada",
+     "fonte_sha": "c1dbf19e7a492d6a",
+     "pt_antes": "9a7ebeb4b2413263",
+     "pt_depois": "9a7ebeb4b2413263",
+     "links": 0
+    },
+    {
+     "o": 2574,
+     "r": "A",
+     "nota": "remissão a זיד confere",
+     "fonte_sha": "60c995c7c7f8ab9d",
+     "pt_antes": "57c81857f914f90d",
+     "pt_depois": "57c81857f914f90d",
+     "links": 1
+    },
+    {
+     "o": 2575,
+     "r": "A",
+     "nota": "glosas do árabe زَوَى completas",
+     "fonte_sha": "3d6e536e38d501a5",
+     "pt_antes": "582866b11676e8db",
+     "pt_depois": "582866b11676e8db",
+     "links": 0
+    },
+    {
+     "o": 2576,
+     "r": "C",
+     "nota": "v. antes de Lv 1.5 é remissão, não versículo",
+     "edicoes": [
+      {
+       "de": "banhados em sangue, v. ‹4›",
+       "para": "banhados em sangue, ver ‹4›",
+       "por": "v. = veja-se; no PT 'v.' designa versículo"
+      }
+     ],
+     "fonte_sha": "cf2db503c93c0684",
+     "pt_antes": "718549d0460aa7ee",
+     "pt_depois": "3ef7dd33dc00ed04",
+     "links": 7
+    },
+    {
+     "o": 2577,
+     "r": "A",
+     "nota": "glosa de Sl 144.13 e observação sobre מְ radical conferem",
+     "fonte_sha": "a8c323c2b3573f1c",
+     "pt_antes": "e74e3b2cc152002f",
+     "pt_depois": "e74e3b2cc152002f",
+     "links": 1
+    },
+    {
+     "o": 2578,
+     "r": "A",
+     "nota": "glosas assírias e sigla V R conferem",
+     "fonte_sha": "9b630b9a524abf4f",
+     "pt_antes": "a1114b5c2f3e08be",
+     "pt_depois": "a1114b5c2f3e08be",
+     "links": 0
+    },
+    {
+     "o": 2579,
+     "r": "A",
+     "nota": "cadeia Thes/De/Dl/Di e ressalva a Sl 80.14 conferem",
+     "fonte_sha": "40537a3eceea3dfc",
+     "pt_antes": "c9e5411c0fffc00a",
+     "pt_depois": "c9e5411c0fffc00a",
+     "links": 10
+    },
+    {
+     "o": 2580,
+     "r": "A",
+     "nota": "simeonita e filho de Roboão nos links certos",
+     "fonte": [
+      "«Rehoboan» por Rehoboam"
+     ],
+     "fonte_sha": "621f424f7acf4765",
+     "pt_antes": "223dec2bd55b27d2",
+     "pt_depois": "223dec2bd55b27d2",
+     "links": 2
+    },
+    {
+     "o": 2581,
+     "r": "A",
+     "nota": "equivalência com זִינָא e leitura proposta conferem",
+     "fonte_sha": "b16eb95f9c45ad1d",
+     "pt_antes": "d728c6273b2c269c",
+     "pt_depois": "d728c6273b2c269c",
+     "links": 2
+    },
+    {
+     "o": 2582,
+     "r": "A",
+     "nota": "nome assírio Zazâ e descendência de Jerameel conferem",
+     "fonte_sha": "fe24d6ee52b74bad",
+     "pt_antes": "20efffac8f3cac6e",
+     "pt_depois": "20efffac8f3cac6e",
+     "links": 1
+    },
+    {
+     "o": 2583,
+     "r": "A",
+     "nota": "32 links, supressões de Co e contagens conferem",
+     "fonte_sha": "3cb030a0c57e172f",
+     "pt_antes": "37c0593468966fb7",
+     "pt_depois": "37c0593468966fb7",
+     "links": 32
+    },
+    {
+     "o": 2584,
+     "r": "A",
+     "nota": "oficial de Davi; forma da fonte mantida",
+     "fonte": [
+      "«יָזִיו הַהַגְרִי»: o lema e 1 Cr 27.31 trazem יָזִיז"
+     ],
+     "fonte_sha": "d85ab7f898c3be25",
+     "pt_antes": "91a112850cb13d57",
+     "pt_depois": "91a112850cb13d57",
+     "links": 1
+    },
+    {
+     "o": 2585,
+     "r": "A",
+     "nota": "parentesco duvidoso com I. זוז preservado",
+     "fonte_sha": "1f5ec09ad2e4b745",
+     "pt_antes": "d771114d35e44a70",
+     "pt_depois": "d771114d35e44a70",
+     "links": 0
+    },
+    {
+     "o": 2586,
+     "r": "C",
+     "nota": "and residual; forma proposta por Lagarde é duvidosa",
+     "edicoes": [
+      {
+       "de": "^{crit. n., and OP 472 f.}",
+       "para": "^{crit. n., e OP 472 f.}",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "«מִבִּיו» parece erro por מִבִּיז (cf. ביזא, teta); mantida a forma da fonte"
+     ],
+     "impresso": "Ler a forma proposta por Lagarde: מִבִּיו ou מִבִּיז?",
+     "fonte_sha": "85300a318bb00b53",
+     "pt_antes": "bb9fbdca3f1c421f",
+     "pt_depois": "469164e1ab9301d3",
+     "links": 1
+    },
+    {
+     "o": 2587,
+     "r": "A",
+     "nota": "identificação com zanzumins e topônimo Ziza conferem",
+     "fonte_sha": "e2e94e992fafac44",
+     "pt_antes": "3766cb9452a9677e",
+     "pt_depois": "3766cb9452a9677e",
+     "links": 1
+    },
+    {
+     "o": 2588,
+     "r": "A",
+     "nota": "variantes gregas e remissão a Ben-Zoete conferem",
+     "fonte_sha": "afaaa8ec41655e65",
+     "pt_antes": "1d94da473f84c473",
+     "pt_depois": "1d94da473f84c473",
+     "links": 2
+    },
+    {
+     "o": 2589,
+     "r": "A",
+     "nota": "remissão a זוה confere",
+     "fonte_sha": "9e5864cb259be648",
+     "pt_antes": "1f1f548d5b97e03d",
+     "pt_depois": "1f1f548d5b97e03d",
+     "links": 1
+    },
+    {
+     "o": 2590,
+     "r": "A",
+     "nota": "glosa intransitiva do árabe زَالَ correta",
+     "fonte_sha": "bb4b33435fe844d7",
+     "pt_antes": "641fe2e97f2d82a4",
+     "pt_depois": "641fe2e97f2d82a4",
+     "links": 0
+    },
+    {
+     "o": 2591,
+     "r": "C",
+     "nota": "pronome refere-se à espada, feminino",
+     "edicoes": [
+      {
+       "de": "não há outro <i>exceto</i> ele",
+       "para": "não há outra <i>exceto</i> ela",
+       "por": "1 Sm 21.10: אַחֶרֶת זוּלָתָהּ, feminino, a espada de Golias"
+      }
+     ],
+     "fonte": [
+      "«proposes removal» por prop. = propriamente",
+      "«18:32» após 2 S 7:22 é ψ 18:32 (o link já aponta certo)"
+     ],
+     "fonte_sha": "1f73e26930e52c99",
+     "pt_antes": "bd2bbb812ba54058",
+     "pt_depois": "a240e799e14e2a31",
+     "links": 36
+    },
+    {
+     "o": 2592,
+     "r": "A",
+     "nota": "glosas aramaicas e paralelo de Is 46.6 conferem",
+     "fonte_sha": "7707b5a0185575d7",
+     "pt_antes": "368d76839df6e6ea",
+     "pt_depois": "368d76839df6e6ea",
+     "links": 1
+    },
+    {
+     "o": 2593,
+     "r": "A",
+     "nota": "forma siríaca e samaritanas já corrigidas pelo impresso, p. 266",
+     "fonte": [
+      "«Syriac ࠆࠄࠍ»: letras samaritanas (z-h-n) sob rótulo siríaco",
+      "«adulteres» por adulterers"
+     ],
+     "fonte_sha": "427e812903002f3e",
+     "pt_antes": "9720d9d7bef39205",
+     "pt_depois": "9720d9d7bef39205",
+     "links": 1
+    },
+    {
+     "o": 2594,
+     "r": "A",
+     "nota": "citação de Di e referências a צֵדָה conferem",
+     "fonte_sha": "832070bca7648671",
+     "pt_antes": "8cd4b541ca03fdc5",
+     "pt_depois": "8cd4b541ca03fdc5",
+     "links": 4
+    },
+    {
+     "o": 2595,
+     "r": "A",
+     "nota": "remissão a זנה confere",
+     "fonte_sha": "7c1c2c11952abd0c",
+     "pt_antes": "61f8b14660f7cf2a",
+     "pt_depois": "61f8b14660f7cf2a",
+     "links": 1
+    },
+    {
+     "o": 2596,
+     "r": "A",
+     "nota": "Qal, Pilpel e glosas árabes e assírias conferem",
+     "fonte_sha": "462c15acd7f0035c",
+     "pt_antes": "3c44d89de6223810",
+     "pt_depois": "3c44d89de6223810",
+     "links": 5
+    },
+    {
+     "o": 2597,
+     "r": "A",
+     "nota": "distribuição entre זְוָעָה, זַעֲוָה, Kt e Qr confere",
+     "fonte_sha": "1f0af5e996de09bd",
+     "pt_antes": "161c4bb46512858a",
+     "pt_depois": "161c4bb46512858a",
+     "links": 13
+    },
+    {
+     "o": 2598,
+     "r": "A",
+     "nota": "gadita e formas gregas conferem",
+     "fonte_sha": "26cd089c9add925a",
+     "pt_antes": "ffdb2591b52dd132",
+     "pt_depois": "ffdb2591b52dd132",
+     "links": 1
+    },
+    {
+     "o": 2599,
+     "r": "A",
+     "nota": "horeu e as duas passagens paralelas conferem",
+     "fonte_sha": "96e82efb9bbdee74",
+     "pt_antes": "a7aca01f9441753a",
+     "pt_depois": "a7aca01f9441753a",
+     "links": 2
+    },
+    {
+     "o": 2600,
+     "r": "A",
+     "nota": "86 links, subdivisões a–d, Nifal e Hofal conferem",
+     "fonte_sha": "904025e28d71a500",
+     "pt_antes": "b383f580bae820f4",
+     "pt_depois": "b383f580bae820f4",
+     "links": 86
+    },
+    {
+     "o": 2601,
+     "r": "A",
+     "nota": "crítica à derivação de I. זוּר bem vertida",
+     "fonte_sha": "9f26b6af9f215e2a",
+     "pt_antes": "5b9631120d504a02",
+     "pt_depois": "5b9631120d504a02",
+     "links": 1
+    },
+    {
+     "o": 2602,
+     "r": "A",
+     "nota": "𝔊, 𝔙 e provável erro por זָרָה conferem",
+     "fonte_sha": "2e60aff9a30477b8",
+     "pt_antes": "292eed7f9c00a606",
+     "pt_depois": "292eed7f9c00a606",
+     "links": 1
+    },
+    {
+     "o": 2603,
+     "r": "C",
+     "nota": "o objeto espremido é o velo",
+     "edicoes": [
+      {
+       "de": "<i>espremer</i> (torcer ou retorcer) <i>para extrair</i> de um velo",
+       "para": "<i>espremer</i> (torcer ou retorcer) um velo",
+       "por": "press out a fleece: o velo é objeto direto (Jz 6.38)"
+      }
+     ],
+     "fonte": [
+      "«וַיָּ֫וַר» por וַיָּזַר (Jz 6.38)"
+     ],
+     "fonte_sha": "b89e590bef1c86ee",
+     "pt_antes": "9732113e801a14a7",
+     "pt_depois": "0511df4e94a1875e",
+     "links": 8
+    },
+    {
+     "o": 2604,
+     "r": "A",
+     "nota": "aro da arca, mesa e altar; cognatos conferem",
+     "fonte_sha": "3d75de3dd167936a",
+     "pt_antes": "8d525f8070a38ea5",
+     "pt_depois": "8d525f8070a38ea5",
+     "links": 10
+    },
+    {
+     "o": 2605,
+     "r": "A",
+     "nota": "identificações galgo, cavalo, galo, corvo e estorninho conferem",
+     "fonte_sha": "480ea8ec35660a52",
+     "pt_antes": "29342c5547c87111",
+     "pt_depois": "29342c5547c87111",
+     "links": 2
+    },
+    {
+     "o": 2606,
+     "r": "A",
+     "nota": "divergência sobre os acentos em Jr 30.13 confere",
+     "fonte_sha": "7fb350eafd85e850",
+     "pt_antes": "424906e22ac61b18",
+     "pt_depois": "424906e22ac61b18",
+     "links": 7
+    },
+    {
+     "o": 2607,
+     "r": "A",
+     "nota": "remissão a זוז confere",
+     "fonte_sha": "024547fe454e7770",
+     "pt_antes": "a8467e27603ae25e",
+     "pt_depois": "a8467e27603ae25e",
+     "links": 1
+    },
+    {
+     "o": 2608,
+     "r": "A",
+     "nota": "peitoral em Êx 28.28 e 39.21 confere",
+     "fonte_sha": "9104495c7eeb3ad2",
+     "pt_antes": "b3dbbfc4b29495f1",
+     "pt_depois": "b3dbbfc4b29495f1",
+     "links": 2
+    },
+    {
+     "o": 2609,
+     "r": "A",
+     "nota": "cognatos aramaicos, siríaco, árabe e sabeu conferem",
+     "fonte": [
+      "«drap, drip»: provável drop, drip"
+     ],
+     "fonte_sha": "8527feac19e61563",
+     "pt_antes": "96c62d65d0f5badf",
+     "pt_depois": "96c62d65d0f5badf",
+     "links": 4
+    },
+    {
+     "o": 2610,
+     "r": "A",
+     "nota": "Zuḫal/Saturno e pedra de Zoelete conferem",
+     "fonte_sha": "aaf07256e4caaf09",
+     "pt_antes": "74c7ad256cf78f69",
+     "pt_depois": "74c7ad256cf78f69",
+     "links": 3
+    },
+    {
+     "o": 2611,
+     "r": "A",
+     "nota": "derivação alternativa e 𝔗 conferem",
+     "fonte_sha": "55cf71fffeb2a603",
+     "pt_antes": "f63445e29d6e26b9",
+     "pt_depois": "f63445e29d6e26b9",
+     "links": 1
+    },
+    {
+     "o": 2612,
+     "r": "A",
+     "nota": "Qal, Hifil e destinos de Neemias já emendados conferem",
+     "fonte_sha": "1427260c00e9fe24",
+     "pt_antes": "05ca5a5e96328c60",
+     "pt_depois": "05ca5a5e96328c60",
+     "links": 19
+    },
+    {
+     "o": 2613,
+     "r": "A",
+     "nota": "Ml 3.15 já emendado; paralelos e Sl 19.14 conferem",
+     "fonte_sha": "230cf8c5863087d5",
+     "pt_antes": "f9836ef52123edc8",
+     "pt_depois": "f9836ef52123edc8",
+     "links": 15
+    },
+    {
+     "o": 2614,
+     "r": "C",
+     "nota": "זְדוֹן לִבֶּךָ está em Jr 49.16",
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "Jeremiah 49:16",
+       "tipo": "emenda",
+       "por": "UXLC Jr 49.16 traz זְדוֹן לִבֶּךָ, paralelo de Ob 3 e já citado no artigo; 46.16 não traz"
+      }
+     ],
+     "fonte": [
+      "«Je 46:16» por Jr 49.16"
+     ],
+     "fonte_sha": "b0df7f3206a7b561",
+     "pt_antes": "b00439186b57d767",
+     "pt_depois": "b00439186b57d767",
+     "links": 19
+    },
+    {
+     "o": 2615,
+     "r": "A",
+     "nota": "águas impetuosas de Sl 124.5 confere",
+     "fonte_sha": "849b4ad1d3fcb4c9",
+     "pt_antes": "896c169eda5cf5e2",
+     "pt_depois": "896c169eda5cf5e2",
+     "links": 1
+    },
+    {
+     "o": 2616,
+     "r": "A",
+     "nota": "guisado de Gn 25 e 2 Rs 4 confere",
+     "fonte_sha": "1d29f243d787bb19",
+     "pt_antes": "18599721b00ed9f9",
+     "pt_depois": "18599721b00ed9f9",
+     "links": 9
+    },
+    {
+     "o": 2617,
+     "r": "A",
+     "nota": "três lemas e remissão conferem",
+     "fonte_sha": "a3d5806a169a7885",
+     "pt_antes": "b872386e93ff2555",
+     "pt_depois": "b872386e93ff2555",
+     "links": 1
+    },
+    {
+     "o": 2618,
+     "r": "A",
+     "nota": "dupla remissão confere",
+     "fonte_sha": "7b460af5b18b8066",
+     "pt_antes": "d5218736158322b0",
+     "pt_depois": "d5218736158322b0",
+     "links": 2
+    },
+    {
+     "o": 2619,
+     "r": "A",
+     "nota": "equivalência com זִיזָה confere",
+     "fonte_sha": "517354fb54f925b2",
+     "pt_antes": "2f886b7c91a08011",
+     "pt_depois": "2f886b7c91a08011",
+     "links": 2
+    },
+    {
+     "o": 2620,
+     "r": "A",
+     "nota": "remissão a זוע confere",
+     "fonte_sha": "d91214b07118d1dc",
+     "pt_antes": "dce5d6f39f8f49a0",
+     "pt_depois": "dce5d6f39f8f49a0",
+     "links": 1
+    },
+    {
+     "o": 2621,
+     "r": "A",
+     "nota": "duas cidades e o filho de Jealelel conferem",
+     "fonte_sha": "f84d9aa6bf37765c",
+     "pt_antes": "f228a996fce942ab",
+     "pt_depois": "f228a996fce942ab",
+     "links": 10
+    },
+    {
+     "o": 2622,
+     "r": "A",
+     "nota": "plural gentílico e título de Sl 54 conferem",
+     "fonte_sha": "4b27f229a95db789",
+     "pt_antes": "91dd70457e99bf64",
+     "pt_depois": "91dd70457e99bf64",
+     "links": 3
+    },
+    {
+     "o": 2623,
+     "r": "A",
+     "nota": "formas gregas e parênteses conferem",
+     "fonte_sha": "45ba78428bf4cef5",
+     "pt_antes": "11df224d1ddd9865",
+     "pt_depois": "11df224d1ddd9865",
+     "links": 2
+    },
+    {
+     "o": 2624,
+     "r": "A",
+     "nota": "v. i. corretamente lido como ver I.",
+     "fonte_sha": "c716988179ccd9ea",
+     "pt_antes": "788ef61d6537993d",
+     "pt_depois": "788ef61d6537993d",
+     "links": 1
+    },
+    {
+     "o": 2625,
+     "r": "A",
+     "nota": "remissão a זור confere",
+     "fonte_sha": "6ad88b42647e7b25",
+     "pt_antes": "11006607396c9650",
+     "pt_depois": "11006607396c9650",
+     "links": 1
+    },
+    {
+     "o": 2626,
+     "r": "A",
+     "nota": "58 links, coletivos e monte das Oliveiras conferem",
+     "fonte": [
+      "«olive-branch, spring» por sprig",
+      "«Ez 11:33» por Ez 11.23 (já na tabela)"
+     ],
+     "fonte_sha": "5fc5ad1f89a47646",
+     "pt_antes": "5219759800f28c4d",
+     "pt_depois": "5219759800f28c4d",
+     "links": 58
+    },
+    {
+     "o": 2627,
+     "r": "A",
+     "nota": "interrogação da etimologia e formas gregas conferem",
+     "fonte_sha": "737847fb9461a140",
+     "pt_antes": "2d6e7c5eb0f7b75b",
+     "pt_depois": "2d6e7c5eb0f7b75b",
+     "links": 1
+    },
+    {
+     "o": 2628,
+     "r": "A",
+     "nota": "parentesco com לַעְדָּן e יְחִיאֵלִי confere",
+     "fonte_sha": "0d447a6ae299a548",
+     "pt_antes": "c3c2b6dc97355bb4",
+     "pt_depois": "c3c2b6dc97355bb4",
+     "links": 2
+    },
+    {
+     "o": 2629,
+     "r": "A",
+     "nota": "remissão a זכך confere",
+     "fonte_sha": "249d7c340f63a620",
+     "pt_antes": "d5063ebea2c09705",
+     "pt_depois": "d5063ebea2c09705",
+     "links": 1
+    },
+    {
+     "o": 2630,
+     "r": "A",
+     "nota": "Qal, Piel, Hitpael e paralelos conferem",
+     "fonte_sha": "9ed335d27d5dafe4",
+     "pt_antes": "542cac9b8293e356",
+     "pt_depois": "542cac9b8293e356",
+     "links": 17
+    },
+    {
+     "o": 2631,
+     "r": "A",
+     "nota": "remissão a זכך confere",
+     "fonte_sha": "b8848140781dcb5c",
+     "pt_antes": "3f4d78009949ada5",
+     "pt_depois": "3f4d78009949ada5",
+     "links": 1
+    },
+    {
+     "o": 2632,
+     "r": "A",
+     "nota": "Qal, Hifil e referências de Jó conferem",
+     "fonte_sha": "061c2349baf70bde",
+     "pt_antes": "86d1b62b40f7d557",
+     "pt_depois": "86d1b62b40f7d557",
+     "links": 6
+    }
+   ]
+  }
+ ]
+}

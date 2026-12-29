@@ -1,0 +1,131 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L167",
+   "quando": "2026-12-25T06:25:16+00:00",
+   "resultado": {
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 5499,
+     "r": "C",
+     "nota": "três correções de sentido; doze links conferidos e corrigidos; formas originais intactas",
+     "edicoes": [
+      {
+       "de": "‹388› (AV <i>dentre</i>)",
+       "para": "‹388› (AV <i>a partir de</i>)",
+       "por": "AV 'out of thy hatred': origem/causa, não partitivo 'dentre'"
+      },
+      {
+       "de": "ele é (um) dos nossos parentes resgatadores",
+       "para": "ele é (um) dos nossos parentes",
+       "por": "'kinsmen' é só 'parentes'; 'resgatadores' foi acrescentado"
+      },
+      {
+       "de": "para a casa de Israel <i>o</i> fazer etc.",
+       "para": "para a casa de Israel <i>em relação ao</i> fazer etc.",
+       "por": "'for the doing': o complemento comparativo de מִן tinha virado sujeito"
+      }
+     ],
+     "refs": [
+      {
+       "n": 67,
+       "alvo": "BDB, חָפְשִׁי",
+       "tipo": "lexico",
+       "por": "o link abria מַנְגִּינָה; חָפְשִׁי cita Jó 3:19 com מן"
+      },
+      {
+       "n": 94,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'2 e' é a seção 2 e deste artigo (causa eficiente), não Is 22:2"
+      },
+      {
+       "n": 127,
+       "alvo": "Numbers 22:1",
+       "tipo": "emenda",
+       "por": "מֵעֵבֶר לְיַרְדֵּן está em Nm 22:1; Nm 21:1 não tem a expressão"
+      },
+      {
+       "n": 165,
+       "alvo": "Psalms 110:2",
+       "tipo": "emenda",
+       "por": "poder exercido a partir de um lugar: ישלח יהוה מציון está no v. 2"
+      },
+      {
+       "n": 194,
+       "alvo": "Psalms 16:4",
+       "tipo": "emenda",
+       "por": "נִסְכֵּיהֶם מִדָּם está no v. 4"
+      },
+      {
+       "n": 230,
+       "alvo": "Job 14:4",
+       "tipo": "emenda",
+       "por": "מִי יִתֵּן טָהוֹר מִטָּמֵא é Jó 14:4"
+      },
+      {
+       "n": 336,
+       "alvo": "Psalms 18:16",
+       "tipo": "contexto",
+       "por": "מִגַּעֲרָתְךָ יהוה está no Sl 18:16; livro herdado de Jó por engano"
+      },
+      {
+       "n": 526,
+       "alvo": "BDB, אַ֫יִן⁴",
+       "tipo": "lexico",
+       "por": "מאין de Jr 10:6, 7 é tratado em II. אַיִן, p. 35"
+      },
+      {
+       "n": 788,
+       "alvo": "BDB, רַב³",
+       "tipo": "lexico",
+       "por": "o link abria o verbete aramaico; I. רַב trata רב מן em 1Rs 12:28 e Ez 44:6"
+      },
+      {
+       "n": 813,
+       "alvo": "Genesis 31:24",
+       "tipo": "contexto",
+       "por": "paralelo de Gn 31:29 com פֶּן־תְּדַבֵּר; não Gn 27:24"
+      },
+      {
+       "n": 906,
+       "alvo": "BDB, אַחַר",
+       "tipo": "lexico",
+       "por": "a preposição אַחֲרֵי está em אַחַר; o link abria o adjetivo אַחֲרַי"
+      },
+      {
+       "n": 918,
+       "alvo": "BDB, עַד⁴",
+       "tipo": "lexico",
+       "por": "עַד לְ é seção de III. עַד, que cita Ed 3:13 e 2Cr 26:15; o link abria לְ"
+      }
+     ],
+     "fonte": [
+      "Nu 21:1 por Nu 22:1",
+      "ψ 110:1 por ψ 110:2",
+      "ψ 16:1 por ψ 16:4",
+      "Jb 16:4 por Jb 14:4",
+      "Ct 4:1: שֶׁנָּֽלְשׁוּ por שֶׁגָּלְשׁוּ (UXLC)",
+      "1 c: מִשְּׂנֵי עֶבְרֵיהֶם por מִשְּׁנֵי",
+      "2 f: עיני מִכַּעַם por מִכַּעַס (ψ 6:8, UXLC)",
+      "6 d: רַב טִן por רַב מִן",
+      "7 b: 'Jacob’s eyes' em Gn 27:1; o texto fala de Isaque",
+      "4 b: Dt 15:1 citado com מִקְצֵה; o UXLC traz מִקֵּץ",
+      "3 b (c/d): Qor '19:19'; a frase árabe citada é de 19:98",
+      "2 f: 'Ez 7:27' repetido depois de 16:61; a segunda citação parece errada, destino sem prova",
+      "5 d: 'Ew Hietc.' por 'Ew Hi etc.'",
+      "9 a: falta o fecho e a separação em 'Siegfr Wild.מִלְמַעְלָה'"
+     ],
+     "impresso": "Na seção 2 f, ler a citação depois de Ez 16:61: a fonte repete 7:27.",
+     "fonte_sha": "7d6bfa1462e0b9c5",
+     "pt_antes": "552d79fcd3341cc4",
+     "pt_depois": "1401472f9ea44a40",
+     "links": 955
+    }
+   ]
+  }
+ ]
+}

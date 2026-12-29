@@ -1,0 +1,349 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L168",
+   "quando": "2026-12-25T06:25:16+00:00",
+   "resultado": {
+    "A": 9,
+    "C": 9,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 6023,
+     "r": "A",
+     "nota": "Nifal e Hitpael, profetas falsos e pagãos, e 134 citações conferem",
+     "fonte": [
+      "Je 23:21 está como נִבָּ֑נוּ; o UXLC traz נִבָּֽאוּ, 3 pl."
+     ],
+     "fonte_sha": "4c8545e04e92db47",
+     "pt_antes": "5faf4c079cbf6ae8",
+     "pt_depois": "5faf4c079cbf6ae8",
+     "links": 134
+    },
+    {
+     "o": 6028,
+     "r": "C",
+     "nota": "Ne 7:34 da fonte é 7:33: ali estão os homens do outro Nebo",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Nehemiah 7:33",
+       "tipo": "emenda",
+       "por": "UXLC Ne 7:33 traz אנשי נבו אחר; 7:34 trata de Elão"
+      }
+     ],
+     "fonte": [
+      "rótulo Ne 7:34 por 7:33"
+     ],
+     "fonte_sha": "99f98fa935f3b9e8",
+     "pt_antes": "32ba5f5e0ad78506",
+     "pt_depois": "32ba5f5e0ad78506",
+     "links": 14
+    },
+    {
+     "o": 6031,
+     "r": "C",
+     "nota": "cinco destinos: Je 39:5 e 39:11, 2 K 24:1 partido, Judite",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Jeremiah 39:5",
+       "tipo": "contexto",
+       "por": "segue 39:1; UXLC 39:5 traz נבוכדראצר מלך בבל"
+      },
+      {
+       "n": 14,
+       "alvo": "Jeremiah 39:11",
+       "tipo": "contexto",
+       "por": "v. 11 do capítulo 39; UXLC traz נבוכדראצר מלך בבל"
+      },
+      {
+       "n": 34,
+       "alvo": "II Kings 24:1",
+       "tipo": "partida",
+       "por": "Schr COT 2 K 24, 1 é uma só citação, repetida no artigo"
+      },
+      {
+       "n": 35,
+       "alvo": "II Kings 24:1",
+       "tipo": "partida",
+       "por": "1 é o versículo de 2 K 24, não o capítulo 1"
+      },
+      {
+       "n": 63,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Jud 1:1 ao lado de Tobias, segundo 𝔊, é Judite, não Juízes"
+      }
+     ],
+     "fonte": [
+      "Tiele Bab.-Assyrian Gesch: expansão indevida de Bab.-Ass. Gesch.",
+      "parêntese aberto antes de נ׳ often om. não fecha"
+     ],
+     "fonte_sha": "e6663900ecc7ccbc",
+     "pt_antes": "d572feeeee50edc6",
+     "pt_depois": "d572feeeee50edc6",
+     "links": 63
+    },
+    {
+     "o": 6036,
+     "r": "P",
+     "nota": "Mand. denom. não faz sentido aqui; provável demon (demônio mandeu)",
+     "fonte": [
+      "Mand. denom. ܢܒܰܙ: provável erro por Mand. demon"
+     ],
+     "impresso": "Ver se está Mand. demon (ou dæmon) em vez de denom. antes da forma siríaca ܢܒܰܙ, e a própria forma",
+     "fonte_sha": "5729760bae35eeab",
+     "pt_antes": "1ac3d99e35e3b1a6",
+     "pt_depois": "1ac3d99e35e3b1a6",
+     "links": 1
+    },
+    {
+     "o": 6037,
+     "r": "C",
+     "nota": "glosa sabeia separada da sigla Mordt; 119:6 deslocado antes de Gn 15:5",
+     "edicoes": [
+      {
+       "de": "que olha com consideração para Mordt",
+       "para": "que olha com consideração para [alguém], Mordt",
+       "por": "Mordt é o autor citado, não o objeto do olhar"
+      }
+     ],
+     "fonte": [
+      "sq. ה loc., 119:6 Gn 15:5: ψ 119:6 rege אֶל־ e já é citado adiante; número intruso ou trocado"
+     ],
+     "impresso": "Ver o que está entre 'sq. ה loc.,' e 'Gn 15:5', onde a fonte digital traz 119:6",
+     "fonte_sha": "a741e6416b23d1c5",
+     "pt_antes": "a33e09c1148a1e17",
+     "pt_depois": "681333680247542e",
+     "links": 82
+    },
+    {
+     "o": 6038,
+     "r": "A",
+     "nota": "sentido de objeto de esperança, Cuxe e Tiro conferem",
+     "fonte": [
+      "מַבָּטָס por מַבָּטָם, Is 20:5 no UXLC"
+     ],
+     "fonte_sha": "ac0eab978c5ac2ea",
+     "pt_antes": "98bf480742216157",
+     "pt_depois": "98bf480742216157",
+     "links": 7
+    },
+    {
+     "o": 6043,
+     "r": "C",
+     "nota": "connexions são os parentes de Eliaquim; 1 S 1:24 estava partido",
+     "edicoes": [
+      {
+       "de": "fig. das relações de Eliaquim",
+       "para": "fig. dos parentes de Eliaquim",
+       "por": "connexions designa os familiares, Is 22:24"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Samuel 1:24",
+       "tipo": "partida",
+       "por": "nota de Baer a 1 S 1, 24; UXLC traz ונבל יין"
+      },
+      {
+       "n": 5,
+       "alvo": "I Samuel 1:24",
+       "tipo": "partida",
+       "por": "24 é o versículo de 1 S 1, não capítulo"
+      }
+     ],
+     "fonte": [
+      "Je 48:12 está como כֵּלִים יָרִוקוּ; o UXLC traz וְכֵלָיו יָרִיקוּ"
+     ],
+     "fonte_sha": "d80e0c43d0b1dfd5",
+     "pt_antes": "da1f01c754e11f6d",
+     "pt_depois": "ccf1777e4b3f168a",
+     "links": 16
+    },
+    {
+     "o": 6044,
+     "r": "A",
+     "nota": "harpa ou alaúde; ψψ Chr. vertido por Sl e Cr; parêntese aberto na fonte",
+     "fonte_sha": "b488d5adb7cf520b",
+     "pt_antes": "95bb98b438bdc277",
+     "pt_depois": "95bb98b438bdc277",
+     "links": 35
+    },
+    {
+     "o": 6045,
+     "r": "A",
+     "nota": "árabe em sentido contrário, Qal duvidoso e Piel com acusativo conferem",
+     "fonte": [
+      "Pt. מִנַבֵּל por מְנַבֵּל, Mi 7:6 no UXLC"
+     ],
+     "fonte_sha": "d5141879b90c62da",
+     "pt_antes": "dd593d8f20a2d175",
+     "pt_depois": "dd593d8f20a2d175",
+     "links": 12
+    },
+    {
+     "o": 6050,
+     "r": "A",
+     "nota": "leituras de Jb 14:18 e símiles de folha e flor conferem",
+     "fonte": [
+      "תִּכֹּל por תִּבֹּל, Ex 18:18 no UXLC"
+     ],
+     "fonte_sha": "f062ea74533817cf",
+     "pt_antes": "ba31915b4af10105",
+     "pt_depois": "ba31915b4af10105",
+     "links": 32
+    },
+    {
+     "o": 6053,
+     "r": "C",
+     "nota": "v 6 depois de 145:7 é ψ 145:6, não 94:6",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Psalms 145:6",
+       "tipo": "contexto",
+       "por": "cf. also v 6 segue 145:7; UXLC 145:6 é o paralelo do louvor; 94:6 fala de matar viúvas"
+      }
+     ],
+     "fonte_sha": "29db7a9d3bc6b7b6",
+     "pt_antes": "39698c6d14f29961",
+     "pt_depois": "39698c6d14f29961",
+     "links": 20
+    },
+    {
+     "o": 6059,
+     "r": "C",
+     "nota": "casa deles em Ne 3:23, from a distance e ψ 38:18",
+     "edicoes": [
+      {
+       "de": "<i>diante de</i> suas casas",
+       "para": "<i>diante de</i> sua casa",
+       "por": "their house é singular; Ne 3:23 נגד ביתם"
+      },
+      {
+       "de": "<i>a certa distância, de</i> ou <i>à distância</i>",
+       "para": "<i>a certa distância, de longe</i> ou <i>à distância</i>",
+       "por": "from or at a distance ficou truncado em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Psalms 38:18",
+       "tipo": "emenda",
+       "por": "נֶגְדִּי não ocorre em 38:11; UXLC 38:18 traz ומכאובי נגדי תמיד, citado no próprio artigo"
+      }
+     ],
+     "fonte": [
+      "נֶגְדִּי ψ 38:11 por 38:18"
+     ],
+     "fonte_sha": "b3e4f3f7098c9483",
+     "pt_antes": "c0c94cba6c5ac84a",
+     "pt_depois": "0ae34bf054f915d1",
+     "links": 116
+    },
+    {
+     "o": 6060,
+     "r": "C",
+     "nota": "9:20 dos coraítas é 1 Crônicas, não 2 Crônicas",
+     "refs": [
+      {
+       "n": 40,
+       "alvo": "I Chronicles 9:20",
+       "tipo": "contexto",
+       "por": "UXLC 1 Cr 9:20: Fineias נגיד היה עליהם; 2 Cr 9:20 trata dos vasos de Salomão"
+      }
+     ],
+     "fonte_sha": "acaa8ff6de0aa6bd",
+     "pt_antes": "6ff5836bcd399016",
+     "pt_depois": "6ff5836bcd399016",
+     "links": 49
+    },
+    {
+     "o": 6065,
+     "r": "A",
+     "nota": "Qal com שׁוֹר, Piel figurado e Hitpael de guerra conferem",
+     "fonte": [
+      "push or thrush at por thrust at"
+     ],
+     "fonte_sha": "8a77a6b72d414858",
+     "pt_antes": "0ca611b0f31c9b52",
+     "pt_depois": "0ca611b0f31c9b52",
+     "links": 17
+    },
+    {
+     "o": 6070,
+     "r": "C",
+     "nota": "ordem de mocking song corrigida; parêntese aberto como na fonte",
+     "edicoes": [
+      {
+       "de": "<i>objeto de</i> escarnecedor <i>cântico</i>",
+       "para": "<i>objeto de cântico</i> escarnecedor",
+       "por": "ordem inglesa decalcada, antinatural em português"
+      }
+     ],
+     "fonte_sha": "22c222b300b44b49",
+     "pt_antes": "798ba61905d13008",
+     "pt_depois": "900395d336cc246e",
+     "links": 20
+    },
+    {
+     "o": 6072,
+     "r": "A",
+     "nota": "regências do Qal e Hifil, Ne 7:73 em 7:72 e remissões conferem",
+     "fonte_sha": "66e9720a1b0cf5b6",
+     "pt_antes": "0745944c00f6999d",
+     "pt_depois": "0745944c00f6999d",
+     "links": 141
+    },
+    {
+     "o": 6073,
+     "r": "A",
+     "nota": "três acepções e citações de Lv 13 e 14 conferem",
+     "fonte": [
+      "נָ֑נַע por נָ֑גַע, Lv 13:13 no UXLC"
+     ],
+     "fonte_sha": "1f7e583b0a313c61",
+     "pt_antes": "c9f22a9297774e9c",
+     "pt_depois": "c9f22a9297774e9c",
+     "links": 62
+    },
+    {
+     "o": 6076,
+     "r": "A",
+     "nota": "golpe, mortandade e praga; inserção em 2 S 24:15 confere",
+     "fonte_sha": "7615863760623e9d",
+     "pt_antes": "b1bc11be10326301",
+     "pt_depois": "b1bc11be10326301",
+     "links": 29
+    },
+    {
+     "o": 6078,
+     "r": "C",
+     "nota": "Perf. נ׳ está em 2 K 23:35, não 23:25",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "II Kings 23:35",
+       "tipo": "emenda",
+       "por": "UXLC 23:35 traz נגש את הכסף, citado adiante no artigo; 23:25 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "2 K 23:25 por 23:35",
+      "תִּנְנֹּ֑שׂוּ por תִּנְגֹּ֑שׂוּ, Is 58:3 no UXLC"
+     ],
+     "fonte_sha": "c74a089d2f8616eb",
+     "pt_antes": "acda613543cee7cd",
+     "pt_depois": "acda613543cee7cd",
+     "links": 30
+    }
+   ]
+  }
+ ]
+}

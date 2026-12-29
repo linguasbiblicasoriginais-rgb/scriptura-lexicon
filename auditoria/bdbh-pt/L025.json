@@ -1,0 +1,732 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L025",
+   "quando": "2026-12-24T15:39:56+00:00",
+   "resultado": {
+    "A": 53,
+    "C": 6,
+    "P": 3
+   },
+   "artigos": [
+    {
+     "o": 1072,
+     "r": "A",
+     "nota": "formas de Et 3.15, Êx 14.3 e Jl 1.18 e proposta de Merx conferem",
+     "fonte": [
+      "\"the be disturbed\" por \"then be disturbed\""
+     ],
+     "fonte_sha": "25feb18dfceff2ff",
+     "pt_antes": "709081332e03973c",
+     "pt_depois": "709081332e03973c",
+     "links": 7
+    },
+    {
+     "o": 1073,
+     "r": "A",
+     "nota": "duas citações hebraicas e glosas de Is 22.5 e Mq 7.4 conferem",
+     "fonte_sha": "a0511cb648d194ff",
+     "pt_antes": "36c790a4005b4495",
+     "pt_depois": "36c790a4005b4495",
+     "links": 2
+    },
+    {
+     "o": 1074,
+     "r": "C",
+     "nota": "sigla da Academia de Viena restaurada; mês e deuses palmirenos conferem",
+     "edicoes": [
+      {
+       "de": "Ber. Wien. Akkadian cviii. 977",
+       "para": "Ber. Wien. Ak. cviii. 977",
+       "por": "Ak. = Akademie, não acádio"
+      }
+     ],
+     "fonte": [
+      "\"Ber. Wien. Akkadian\": Ak. (Akademie) mal expandido"
+     ],
+     "fonte_sha": "f32f2a8b5c2a0d35",
+     "pt_antes": "01c700f817e56788",
+     "pt_depois": "914757ce4e7b7c2e",
+     "links": 1
+    },
+    {
+     "o": 1075,
+     "r": "A",
+     "nota": "remissão a יבול e glosa conferem",
+     "fonte_sha": "a2c0804794818ebc",
+     "pt_antes": "b7635f3bfb380441",
+     "pt_depois": "b7635f3bfb380441",
+     "links": 1
+    },
+    {
+     "o": 1076,
+     "r": "A",
+     "nota": "nome próprio masculino; remissão a בין",
+     "fonte_sha": "2f4d70708468b678",
+     "pt_antes": "781c1cd73f78cdb2",
+     "pt_depois": "781c1cd73f78cdb2",
+     "links": 1
+    },
+    {
+     "o": 1077,
+     "r": "A",
+     "nota": "nome próprio masculino; remissão a בנה",
+     "fonte_sha": "2c1d972e22fe2549",
+     "pt_antes": "79df77dfa00908f5",
+     "pt_depois": "79df77dfa00908f5",
+     "links": 1
+    },
+    {
+     "o": 1078,
+     "r": "A",
+     "nota": "Qal, Poʿl, Hithpoʿl e Hoph. com sujeitos e objetos corretos",
+     "fonte": [
+      "Hoph. מוּרָ֑ס por מוּבָס (Is 14:19, UXLC מוּבָֽס)"
+     ],
+     "fonte_sha": "5a5bd6758d22f722",
+     "pt_antes": "b9ab6bcafe2e38c2",
+     "pt_depois": "b9ab6bcafe2e38c2",
+     "links": 21
+    },
+    {
+     "o": 1079,
+     "r": "A",
+     "nota": "equivalência Jebus/Jerusalém em Jz 19.10 e 1Cr 11.4 confere",
+     "fonte_sha": "6a523e84b051a516",
+     "pt_antes": "7c46052b50c42461",
+     "pt_depois": "7c46052b50c42461",
+     "links": 4
+    },
+    {
+     "o": 1080,
+     "r": "A",
+     "nota": "41 links, siglas J/E/D/P e as duas acepções conferem",
+     "fonte_sha": "64d453867b7894a0",
+     "pt_antes": "4eb32e5c39042a38",
+     "pt_depois": "4eb32e5c39042a38",
+     "links": 41
+    },
+    {
+     "o": 1081,
+     "r": "A",
+     "nota": "glosa de Che e remissão a מבוכה/בוך conferem",
+     "fonte_sha": "eb8b301256162d36",
+     "pt_antes": "7a0ccd3cdc398361",
+     "pt_depois": "7a0ccd3cdc398361",
+     "links": 5
+    },
+    {
+     "o": 1082,
+     "r": "A",
+     "nota": "construto e queda de Acazias em 2Cr 22.7 conferem",
+     "fonte_sha": "43e67ee86737c1cf",
+     "pt_antes": "5c4a64955b16c58e",
+     "pt_depois": "5c4a64955b16c58e",
+     "links": 1
+    },
+    {
+     "o": 1083,
+     "r": "A",
+     "nota": "raízes בעע e quadriliteral; latim conservado com glosa",
+     "fonte_sha": "11fb1f3f01c9932e",
+     "pt_antes": "824e703647a8d816",
+     "pt_depois": "824e703647a8d816",
+     "links": 0
+    },
+    {
+     "o": 1084,
+     "r": "C",
+     "nota": "nome da língua siríaca estava em inglês",
+     "edicoes": [
+      {
+       "de": "Syriac ܒܰܥܒܘܽܥ̈ܝܴܬܳܐ",
+       "para": "siríaco ܒܰܥܒܘܽܥ̈ܝܴܬܳܐ",
+       "por": "resíduo inglês"
+      }
+     ],
+     "fonte_sha": "ca9e87ea5bedf9ed",
+     "pt_antes": "d51ecd31ab42fdd8",
+     "pt_depois": "28afcb6d4072556f",
+     "links": 2
+    },
+    {
+     "o": 1085,
+     "r": "A",
+     "nota": "preferência por ביץ e duas formas árabes conferem",
+     "fonte_sha": "2371eee4688b9238",
+     "pt_antes": "0e343392d4955266",
+     "pt_depois": "0e343392d4955266",
+     "links": 0
+    },
+    {
+     "o": 1086,
+     "r": "A",
+     "nota": "formas do plural e aves/víbora ligadas às citações certas",
+     "fonte_sha": "7efc9ccfd4b5211b",
+     "pt_antes": "cc2ad8a684108a56",
+     "pt_depois": "cc2ad8a684108a56",
+     "links": 11
+    },
+    {
+     "o": 1087,
+     "r": "A",
+     "nota": "etimologias, paralelo 2Sm 6.14 e supressão de Ez 27.16 conferem",
+     "fonte_sha": "09a72573d613de1a",
+     "pt_antes": "6eb8a8a214079f0d",
+     "pt_depois": "6eb8a8a214079f0d",
+     "links": 10
+    },
+    {
+     "o": 1088,
+     "r": "A",
+     "nota": "equivalência com בקק intacta",
+     "fonte_sha": "30ff692124d32a2b",
+     "pt_antes": "30ff692124d32a2b",
+     "pt_depois": "30ff692124d32a2b",
+     "links": 0
+    },
+    {
+     "o": 1089,
+     "r": "A",
+     "nota": "três substantivos de Na 2.11 traduzidos na ordem da glosa",
+     "fonte": [
+      "ordem trocada na citação de Na 2:11: UXLC בּוּקָה וּמְבוּקָה וּמְבֻלָּקָה"
+     ],
+     "fonte_sha": "dfde0f4c37ad9141",
+     "pt_antes": "8d314ca662ed9892",
+     "pt_depois": "8d314ca662ed9892",
+     "links": 1
+    },
+    {
+     "o": 1090,
+     "r": "A",
+     "nota": "idem desenvolvido como vazio; remissão acima",
+     "fonte_sha": "a07418ca78d2efda",
+     "pt_antes": "4cb5c572165a801a",
+     "pt_depois": "4cb5c572165a801a",
+     "links": 1
+    },
+    {
+     "o": 1091,
+     "r": "A",
+     "nota": "cisterna; remissão a באר",
+     "fonte_sha": "8c398e0cd24e6f53",
+     "pt_antes": "3cc7da14132537db",
+     "pt_depois": "3cc7da14132537db",
+     "links": 1
+    },
+    {
+     "o": 1092,
+     "r": "A",
+     "nota": "pureza; remissão a בר sob ברר",
+     "fonte_sha": "0fd8e2adfcdc0959",
+     "pt_antes": "faefb1162e611b99",
+     "pt_depois": "faefb1162e611b99",
+     "links": 2
+    },
+    {
+     "o": 1093,
+     "r": "C",
+     "nota": "q.v. truncava a frase; ‹2›–‹4› ilustram תור, legítimas",
+     "edicoes": [
+      {
+       "de": "no hebraico posterior ברר queira ver)",
+       "para": "no hebraico posterior ברר, ver esse verbete)",
+       "por": "q.v. mal traduzido"
+      }
+     ],
+     "fonte_sha": "ba18c2a13c8a7273",
+     "pt_antes": "12cb42e12f2f011a",
+     "pt_depois": "73abf9cdc85b6d9e",
+     "links": 4
+    },
+    {
+     "o": 1094,
+     "r": "P",
+     "nota": "Ez 9.6 é Ed 9.6; Is 2 e a forma sabaica בום dependem do impresso",
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Ezra 9:6",
+       "tipo": "emenda",
+       "por": "Ed 9:6 traz בֹּשְׁתִּי וְנִכְלַמְתִּי; Ez 9:6 não tem בוש"
+      },
+      {
+       "n": 45,
+       "alvo": "Ezra 9:6",
+       "tipo": "emenda",
+       "por": "Ed 9:6 traz בֹּשְׁתִּי וְנִכְלַמְתִּי; Ez 9:6 não tem בוש"
+      }
+     ],
+     "fonte": [
+      "\"Ez 9:6\" por \"Ezr 9:6\" (duas vezes)",
+      "\"Is 2\" sem versículo",
+      "\"Pf. Je 48:39\" sem a forma hebraica (UXLC בּוֹשׁ)"
+     ],
+     "impresso": "Na etimologia, a forma sabaica dada como בום; no Qal 1, a citação \"Is 2\" entre Is 37:27 e 45:16; a forma antes de Je 48:39.",
+     "fonte_sha": "77e4c9b5099d4907",
+     "pt_antes": "ea5458b91e6e36f2",
+     "pt_depois": "ea5458b91e6e36f2",
+     "links": 104
+    },
+    {
+     "o": 1095,
+     "r": "A",
+     "nota": "quatro citações, com Ob v. 10, conferem",
+     "fonte_sha": "32744c63fceb544a",
+     "pt_antes": "4bc23afc9bd91957",
+     "pt_depois": "4bc23afc9bd91957",
+     "links": 4
+    },
+    {
+     "o": 1096,
+     "r": "A",
+     "nota": "forma de Ew e Os 10.6 conferem",
+     "fonte_sha": "1a66f0d4149ebc3a",
+     "pt_antes": "70c1b1c6704395ff",
+     "pt_depois": "70c1b1c6704395ff",
+     "links": 1
+    },
+    {
+     "o": 1097,
+     "r": "A",
+     "nota": "ψ 45.5 é paralelo sintático de Mq 1.11; Jerubaal e Esbaal legítimos",
+     "fonte_sha": "67ab76ee681ba1f3",
+     "pt_antes": "a1f803c3ee333006",
+     "pt_depois": "a1f803c3ee333006",
+     "links": 37
+    },
+    {
+     "o": 1098,
+     "r": "A",
+     "nota": "plural com sufixo e pudenda conferem",
+     "fonte_sha": "a5d396725bcd973c",
+     "pt_antes": "bc49ed528b22ed97",
+     "pt_depois": "bc49ed528b22ed97",
+     "links": 1
+    },
+    {
+     "o": 1099,
+     "r": "A",
+     "nota": "remissão a בזז",
+     "fonte_sha": "a25b2a51221755e0",
+     "pt_antes": "1648da92ecf1e24d",
+     "pt_depois": "1648da92ecf1e24d",
+     "links": 1
+    },
+    {
+     "o": 1100,
+     "r": "A",
+     "nota": "rios de Cuxe em Is 18.2, 7; aramaico e siríaco intactos",
+     "fonte_sha": "090724450c2e65ec",
+     "pt_antes": "5d08a97689158b00",
+     "pt_depois": "5d08a97689158b00",
+     "links": 2
+    },
+    {
+     "o": 1101,
+     "r": "A",
+     "nota": "regências com acusativo, לְ, עַל e infinitivo conferem; Pv 16.17 é paralelo",
+     "fonte": [
+      "\"cf. بَزَا\" sem o nome da língua (árabe)"
+     ],
+     "fonte_sha": "4d2e8f14f985b635",
+     "pt_antes": "6aac08932df4c4bf",
+     "pt_depois": "6aac08932df4c4bf",
+     "links": 68
+    },
+    {
+     "o": 1102,
+     "r": "A",
+     "nota": "citação de Et 1.18 e forma pausal conferem",
+     "fonte_sha": "4799f4d97785b701",
+     "pt_antes": "99ef054fe5ca7a90",
+     "pt_depois": "99ef054fe5ca7a90",
+     "links": 1
+    },
+    {
+     "o": 1103,
+     "r": "A",
+     "nota": "remissão a בזז",
+     "fonte_sha": "44b8041074198397",
+     "pt_antes": "4fc0e1c853b9553a",
+     "pt_depois": "4fc0e1c853b9553a",
+     "links": 1
+    },
+    {
+     "o": 1104,
+     "r": "A",
+     "nota": "REFs legítimas: formas contratas de בזז; regências e troncos conferem",
+     "fonte": [
+      "\"2 ms. תִּבּוֹז\" em Is 24:3, onde o sujeito é הָאָרֶץ (3 fs.)"
+     ],
+     "fonte_sha": "0b1c4c36d43b6899",
+     "pt_antes": "0bc29ef6ce05e057",
+     "pt_depois": "0bc29ef6ce05e057",
+     "links": 65
+    },
+    {
+     "o": 1105,
+     "r": "A",
+     "nota": "Qr/Kt de Ez 25.7 e grupos היה לבז conferem",
+     "fonte_sha": "2638c4bf7c5d9719",
+     "pt_antes": "31ed233ea9513646",
+     "pt_depois": "31ed233ea9513646",
+     "links": 34
+    },
+    {
+     "o": 1106,
+     "r": "A",
+     "nota": "distinção despojo/despojamento e citações conferem",
+     "fonte_sha": "05e0c0a326d5a158",
+     "pt_antes": "98acd9f65ef0931d",
+     "pt_depois": "98acd9f65ef0931d",
+     "links": 11
+    },
+    {
+     "o": 1107,
+     "r": "A",
+     "nota": "remissão a בזה",
+     "fonte_sha": "08f7735a05550654",
+     "pt_antes": "25b90de249c7ea77",
+     "pt_depois": "25b90de249c7ea77",
+     "links": 1
+    },
+    {
+     "o": 1108,
+     "r": "A",
+     "nota": "leitura ובנותיה da 𝔊, apoiada por Ne 11.27",
+     "fonte_sha": "5d975eb53f1d78c1",
+     "pt_antes": "6bfd8ee6721376c7",
+     "pt_depois": "6bfd8ee6721376c7",
+     "links": 4
+    },
+    {
+     "o": 1109,
+     "r": "A",
+     "nota": "glosas aramaica e árabe; dúvida de Lane mantida",
+     "fonte_sha": "90273c238b309fcf",
+     "pt_antes": "d4c67946755c623d",
+     "pt_depois": "d4c67946755c623d",
+     "links": 0
+    },
+    {
+     "o": 1110,
+     "r": "A",
+     "nota": "supressão por Hi Co e omissão na 𝔊 conferem",
+     "fonte_sha": "0d0b59d7fbf2bd9f",
+     "pt_antes": "b1016323183743f6",
+     "pt_depois": "b1016323183743f6",
+     "links": 1
+    },
+    {
+     "o": 1111,
+     "r": "P",
+     "nota": "ordinal do marco miliário restaurado; trecho de Stu. corrompido na fonte",
+     "edicoes": [
+      {
+       "de": "‹7› marco miliário",
+       "para": "‹7›.º marco miliário",
+       "por": "17th é ordinal"
+      }
+     ],
+     "fonte": [
+      "\"see also Stu. error in Ju 1:4, 5 (v. GFM). Ju 1:4; 17th (mile-)stone\": pontuação e citações embaralhadas"
+     ],
+     "impresso": "O trecho entre \"see also Stu.\" e \"17th (mile-)stone\": ordem, pontuação e citações de Ju 1:4, 5.",
+     "fonte_sha": "5bf3c099adec4bfe",
+     "pt_antes": "4a8f1329135b4ef6",
+     "pt_depois": "bc064dcf2240eaa5",
+     "links": 7
+    },
+    {
+     "o": 1112,
+     "r": "A",
+     "nota": "imperativo proposto para ψ 68.31 e versões conferem",
+     "fonte_sha": "e3328e736102d276",
+     "pt_antes": "d873779c56463fbc",
+     "pt_depois": "d873779c56463fbc",
+     "links": 2
+    },
+    {
+     "o": 1113,
+     "r": "C",
+     "nota": "sc. membro, spado é explicação, não exemplo",
+     "edicoes": [
+      {
+       "de": "por exemplo <i>spado</i>",
+       "para": "isto é, <i>spado</i>",
+       "por": "spado explica ligatus membro"
+      }
+     ],
+     "fonte": [
+      "\"e.g. spado\" por \"i.e. spado\""
+     ],
+     "fonte_sha": "80ec2847f5df3fe1",
+     "pt_antes": "0b0d29940b26d6f8",
+     "pt_depois": "f64f10a9a756e274",
+     "links": 1
+    },
+    {
+     "o": 1114,
+     "r": "A",
+     "nota": "baal em Jr 3.14 e 31.32 é contexto da hipótese; siríaco intacto",
+     "fonte_sha": "1ffd5dc5b4f5fd91",
+     "pt_antes": "162e4441112bdc5e",
+     "pt_depois": "162e4441112bdc5e",
+     "links": 3
+    },
+    {
+     "o": 1115,
+     "r": "A",
+     "nota": "Kt מבחלת contra Qr מבהלת em Pv 20.21 confere",
+     "fonte": [
+      "\"Qal ; only Pu.\": rótulo Qal intruso",
+      "marca HTML \"<span dir=rtl>\" aparente no texto inglês"
+     ],
+     "fonte_sha": "4cb9aba824d72d8b",
+     "pt_antes": "a8dda64c884b98a0",
+     "pt_depois": "a8dda64c884b98a0",
+     "links": 2
+    },
+    {
+     "o": 1116,
+     "r": "A",
+     "nota": "acepções 1, 2a–d, Nifal e Pual de Ez 21.18 conferem",
+     "fonte": [
+      "\"i. viiii.\" por \"i. viii.\" (troncos do verbo árabe)"
+     ],
+     "fonte_sha": "f48e75cd10a081a1",
+     "pt_antes": "e19b1f7032376ac1",
+     "pt_depois": "e19b1f7032376ac1",
+     "links": 34
+    },
+    {
+     "o": 1117,
+     "r": "C",
+     "nota": "frase sobre Ez 21.18 no texto massorético estava quebrada",
+     "edicoes": [
+      {
+       "de": "Sobre ‹2› o texto massorético, ver",
+       "para": "Sobre ‹2› no texto massorético, ver",
+       "por": "sintaxe quebrada"
+      }
+     ],
+     "fonte_sha": "99c4279b27bbdca1",
+     "pt_antes": "79d4c38ddb0c3e97",
+     "pt_depois": "b907e686a724981a",
+     "links": 2
+    },
+    {
+     "o": 1118,
+     "r": "A",
+     "nota": "torre de vigia, Is 32.14",
+     "fonte_sha": "2cd9c9573d6912ed",
+     "pt_antes": "bc57f3f04cbcd923",
+     "pt_depois": "bc57f3f04cbcd923",
+     "links": 1
+    },
+    {
+     "o": 1119,
+     "r": "A",
+     "nota": "Qr/Kt de Is 23.13 e dagueche implícito conferem",
+     "fonte_sha": "f2c94cde584d04ff",
+     "pt_antes": "5bea99781b007739",
+     "pt_depois": "5bea99781b007739",
+     "links": 1
+    },
+    {
+     "o": 1120,
+     "r": "A",
+     "nota": "ensaiador de metais, Jr 6.27; siglas de gramáticas intactas",
+     "fonte_sha": "9465e71033423c43",
+     "pt_antes": "1606af9463271a14",
+     "pt_depois": "1606af9463271a14",
+     "links": 1
+    },
+    {
+     "o": 1121,
+     "r": "A",
+     "nota": "forma Kt e remissão a בחון",
+     "fonte_sha": "707418699e97909f",
+     "pt_antes": "be657b313706d526",
+     "pt_depois": "be657b313706d526",
+     "links": 2
+    },
+    {
+     "o": 1122,
+     "r": "P",
+     "nota": "três destinos corrigidos; falta decidir ψ 135.5, que não fala de escolha",
+     "edicoes": [
+      {
+       "de": "construto מִן, וְנִבְחַר מות מחיים",
+       "para": "construído com מִן, וְנִבְחַר מות מחיים",
+       "por": "trata-se da regência com מִן, não do estado construto"
+      }
+     ],
+     "refs": [
+      {
+       "n": 110,
+       "alvo": "Deuteronomy 23:17",
+       "tipo": "emenda",
+       "por": "lugar para habitar: בַּמָּקוֹם אֲשֶׁר־יִבְחַר"
+      },
+      {
+       "n": 125,
+       "alvo": "I Chronicles 21:10",
+       "tipo": "emenda",
+       "por": "paralelo de 2Sm 24:12: בְּחַר־לְךָ"
+      },
+      {
+       "n": 171,
+       "alvo": "II Samuel 6:1",
+       "tipo": "contexto",
+       "por": "כָּל־בָּחוּר בְּיִשְׂרָאֵל está em 2Sm 6:1"
+      }
+     ],
+     "fonte": [
+      "\"Dt 23:7\" por 23:17",
+      "\"1 Ch 21:20\" por 21:10",
+      "\"2 Ch 6:1\" por 2 S 6:1",
+      "\"cstr. מִן\": regência com מִן, não estado construto",
+      "\"ψ 135:5\" sem בחר"
+     ],
+     "impresso": "Na acepção 3a, a citação após Jacó: \"ψ 135:4, 5\" (o v. 5 não traz בחר).",
+     "fonte_sha": "fddee52a7b145bf5",
+     "pt_antes": "6926a27c70299fa5",
+     "pt_depois": "d972a5b649d642fa",
+     "links": 182
+    },
+    {
+     "o": 1123,
+     "r": "C",
+     "nota": "Ez 33 é Ez 23; Is 9.17 segue a numeração inglesa",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Isaiah 9:16",
+       "tipo": "versificacao",
+       "por": "עַל־בַּחוּרָיו está em 9:16 no hebraico"
+      },
+      {
+       "n": 33,
+       "alvo": "Ezekiel 23:6",
+       "tipo": "emenda",
+       "por": "בַּחוּרֵי חֶמֶד em Ez 23:6"
+      },
+      {
+       "n": 34,
+       "alvo": "Ezekiel 23:12",
+       "tipo": "emenda",
+       "por": "בַּחוּרֵי חֶמֶד em Ez 23:12"
+      },
+      {
+       "n": 35,
+       "alvo": "Ezekiel 23:23",
+       "tipo": "emenda",
+       "por": "בַּחוּרֵי חֶמֶד em Ez 23:23"
+      }
+     ],
+     "fonte": [
+      "\"Ez 33:6, 12, 23\" por Ez 23:6, 12, 23"
+     ],
+     "fonte_sha": "00d644b2c4d4b03c",
+     "pt_antes": "666097b46ca48958",
+     "pt_depois": "666097b46ca48958",
+     "links": 47
+    },
+    {
+     "o": 1124,
+     "r": "A",
+     "nota": "testemunhos de Nm 11.28 e formas de Ec conferem",
+     "fonte_sha": "795e6ce3c2060159",
+     "pt_antes": "a6d03315f7c07426",
+     "pt_depois": "a6d03315f7c07426",
+     "links": 3
+    },
+    {
+     "o": 1125,
+     "r": "A",
+     "nota": "emenda בהר de We Dr e citações conferem",
+     "fonte_sha": "81e9ca75688a46f5",
+     "pt_antes": "1752c46c6d9b4022",
+     "pt_depois": "1752c46c6d9b4022",
+     "links": 13
+    },
+    {
+     "o": 1126,
+     "r": "A",
+     "nota": "localização, glosa e equivalência com עלמון conferem",
+     "fonte_sha": "cbb5d94accfc6420",
+     "pt_antes": "51bedf41993cb3c5",
+     "pt_depois": "51bedf41993cb3c5",
+     "links": 5
+    },
+    {
+     "o": 1127,
+     "r": "A",
+     "nota": "glosa teofórica e filho de Davi conferem",
+     "fonte_sha": "901b9dfa64b900d6",
+     "pt_antes": "5c5456843f69f50e",
+     "pt_depois": "5c5456843f69f50e",
+     "links": 3
+    },
+    {
+     "o": 1128,
+     "r": "A",
+     "nota": "complementos ligados às citações certas; supressão de וטוב",
+     "fonte_sha": "5b5d3bab898b241d",
+     "pt_antes": "5879de02fd65f23b",
+     "pt_depois": "5879de02fd65f23b",
+     "links": 15
+    },
+    {
+     "o": 1129,
+     "r": "A",
+     "nota": "abetos seletos e erro de copista conferem",
+     "fonte_sha": "7e60d7e7ddc1b093",
+     "pt_antes": "0efc78f74364de59",
+     "pt_depois": "0efc78f74364de59",
+     "links": 3
+    },
+    {
+     "o": 1130,
+     "r": "A",
+     "nota": "guerreiro de Davi, 1Cr 11.38",
+     "fonte_sha": "e863d16d1c3766d1",
+     "pt_antes": "b8a7156715dc466a",
+     "pt_depois": "b8a7156715dc466a",
+     "links": 1
+    },
+    {
+     "o": 1131,
+     "r": "A",
+     "nota": "variante ברחמי de 2Sm 23.31 legítima; Dr mantido",
+     "fonte_sha": "6a12ff41eb26a86d",
+     "pt_antes": "167979414672fbe5",
+     "pt_depois": "167979414672fbe5",
+     "links": 2
+    },
+    {
+     "o": 1132,
+     "r": "A",
+     "nota": "Qal e Piel, oposição de Pv 12.18 conferem",
+     "fonte_sha": "89290d9123abefc0",
+     "pt_antes": "170762fbf4376265",
+     "pt_depois": "170762fbf4376265",
+     "links": 4
+    },
+    {
+     "o": 1133,
+     "r": "A",
+     "nota": "citações de Nm 30.7, 9 conferem",
+     "fonte_sha": "9227a6a84099dbe5",
+     "pt_antes": "a981930881bcb1d5",
+     "pt_depois": "a981930881bcb1d5",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

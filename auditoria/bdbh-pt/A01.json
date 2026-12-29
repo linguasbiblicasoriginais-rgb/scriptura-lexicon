@@ -1,0 +1,482 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A01",
+   "quando": "2026-12-24T15:31:22+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 23,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 8,
+     "r": "P",
+     "nota": "link 149: Ez 38:14 sem אבד; só Cornill ou o impresso decidem; demais 224 links conferidos",
+     "fonte": [
+      "\"v. also Co 38:14\": o versículo não traz אבד; pode remeter ao comentário de Cornill a Ez 38:14 ou ter número errado; sem prova, link mantido",
+      "\"מִן־הָאָרֶץ א׳ הָסִיד\" (Mi 7:2): UXLC traz חסיד; ה por ח na fonte, mantido no PT"
+     ],
+     "fonte_sha": "3289cf527b0309ea",
+     "pt_antes": "ca299579ab29e2f0",
+     "pt_depois": "ca299579ab29e2f0",
+     "links": 225
+    },
+    {
+     "o": 14,
+     "r": "A",
+     "nota": "Sentidos opostos do etiópico, árabe e Najd; 63 links trazem forma de אבה, inclusive תבא",
+     "fonte_sha": "12b858a6a0bf5dd9",
+     "pt_antes": "2a472bbd3b66002a",
+     "pt_depois": "2a472bbd3b66002a",
+     "links": 63
+    },
+    {
+     "o": 15,
+     "r": "A",
+     "nota": "Grupos de paralelos (עני, דל, צדיק), \"both/all\" e 70 links na mesma posição",
+     "fonte_sha": "117a608a67980002",
+     "pt_antes": "1744ebb6aeac24b1",
+     "pt_depois": "1744ebb6aeac24b1",
+     "links": 70
+    },
+    {
+     "o": 18,
+     "r": "A",
+     "nota": "Hipóteses de Thes, Ba, DlW e Jen distintas; \"dub.\" e nom. prim. bilíteres corretos",
+     "fonte_sha": "0e0533af86015371",
+     "pt_antes": "081c20f8150566b3",
+     "pt_depois": "081c20f8150566b3",
+     "links": 0
+    },
+    {
+     "o": 19,
+     "r": "C",
+     "nota": "Nove acepções conferidas; bisavô/trisavô corretos; link 5 não é remissão",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "אֲבִי aqui é a forma do estado construto de אָב (Gn 4:20); o verbete BDB אֲבִי remete ao nome próprio אֲבִיָּהוּ"
+      }
+     ],
+     "fonte": [
+      "\"On Hal’s proposes אֲבִר v.\": má expansão de \"prop.\"",
+      "forma construta אֲבִי transformada em remissão pela edição digital"
+     ],
+     "fonte_sha": "0b2d298b6d6c5a14",
+     "pt_antes": "c9f6beddcce86902",
+     "pt_depois": "c9f6beddcce86902",
+     "links": 186
+    },
+    {
+     "o": 23,
+     "r": "A",
+     "nota": "Grafias Ketiv/Qerê de Abigail nos lugares certos; link 17 em 2 S 17:25 confirmado",
+     "fonte_sha": "e0aa664d87edd3ab",
+     "pt_antes": "aabb6bb9d8bb53fb",
+     "pt_depois": "aabb6bb9d8bb53fb",
+     "links": 17
+    },
+    {
+     "o": 33,
+     "r": "A",
+     "nota": "Erro por אָכִישׁ e por אֲחִימֶלֶךְ corretos; sinal \">\" e 24/40 ocorrências preservados",
+     "fonte_sha": "f41f72b0ea193e6c",
+     "pt_antes": "2a423530b90c0695",
+     "pt_depois": "2a423530b90c0695",
+     "links": 17
+    },
+    {
+     "o": 34,
+     "r": "A",
+     "nota": "Dúvida de 1 Rs 4:11 e proposta de Klo mantidas; três personagens",
+     "fonte_sha": "89dd63a0d391edd1",
+     "pt_antes": "4c4211d0bdd8b779",
+     "pt_depois": "4c4211d0bdd8b779",
+     "links": 11
+    },
+    {
+     "o": 45,
+     "r": "A",
+     "nota": "Etimologia de Lag, inserção em 13:27 e supressão em 13:38 corretas; link 17 em 1 Rs 2:28",
+     "fonte": [
+      "\"1 K 1:6; 2:7, 2\": falta o 8 de 2:28 (UXLC 1 Rs 2:28 traz אבשלום)"
+     ],
+     "fonte_sha": "2783cef625a2821f",
+     "pt_antes": "184d588fb543be6e",
+     "pt_depois": "184d588fb543be6e",
+     "links": 19
+    },
+    {
+     "o": 46,
+     "r": "A",
+     "nota": "\"2 S 1 K 1 Ch\" lido como três livros; leitura אב׳ בן־אחמלך preservada",
+     "fonte": [
+      "\"2 S 1› K 1 Ch\": o 1 pertence a 1 K; link falso já suspenso"
+     ],
+     "fonte_sha": "1e4d8647bd0b8e5c",
+     "pt_antes": "74d6ac599cd35782",
+     "pt_depois": "74d6ac599cd35782",
+     "links": 8
+    },
+    {
+     "o": 48,
+     "r": "A",
+     "nota": "Siríaco e hipótese \"less prob.\" de AW e Ges, derivada de אָבָה, corretos",
+     "fonte_sha": "cbec614be817a702",
+     "pt_antes": "590a121eba51cb23",
+     "pt_depois": "590a121eba51cb23",
+     "links": 2
+    },
+    {
+     "o": 60,
+     "r": "A",
+     "nota": "Imagem da fumaça e do matagal correta; link 2 em Jz 7:13 traz מתהפך",
+     "fonte": [
+      "\"הִתִהַפֵּךְ Ju 7:3\": o versículo certo é 7:13; pontuação הִתִ da fonte mantida"
+     ],
+     "fonte_sha": "2b8f3d52e6abed13",
+     "pt_antes": "2930a6302ed9f9e4",
+     "pt_depois": "2930a6302ed9f9e4",
+     "links": 2
+    },
+    {
+     "o": 61,
+     "r": "A",
+     "nota": "Seguidos de על/אל/כי distribuídos como no EN; \"play the mourner\" e A B Co corretos",
+     "fonte_sha": "b98319631458b367",
+     "pt_antes": "2b7abf7d5a847bb6",
+     "pt_depois": "2b7abf7d5a847bb6",
+     "links": 48
+    },
+    {
+     "o": 62,
+     "r": "A",
+     "nota": "Contrastes e paralelos separados; Is 61:3 como vestes; remissão a II. אָבֵל certa",
+     "fonte": [
+      "parêntese não fechado após \"בּ׳ מִשְׁתֶּה\", mantido"
+     ],
+     "fonte_sha": "4736553238bf17d3",
+     "pt_antes": "c0ba7715aaaaf155",
+     "pt_depois": "c0ba7715aaaaf155",
+     "links": 28
+    },
+    {
+     "o": 64,
+     "r": "A",
+     "nota": "Predicativo de Lm 1:4 e uso substantivado corretos; \"for Zion, or of Zion\" mantido",
+     "fonte": [
+      "parêntese não fechado após \"‖ קדר\", mantido"
+     ],
+     "fonte_sha": "7c20a461eeae37de",
+     "pt_antes": "cab1666580c200b4",
+     "pt_depois": "cab1666580c200b4",
+     "links": 14
+    },
+    {
+     "o": 71,
+     "r": "A",
+     "nota": "Nove acepções; Js 7:25a/b, 14 libras, prumo/plumbum e הָאַרְגָּב conferidos; tábuas em Dt 5:22",
+     "fonte_sha": "e86afd8b89894a9e",
+     "pt_antes": "6394f62eaa185269",
+     "pt_depois": "6394f62eaa185269",
+     "links": 219
+    },
+    {
+     "o": 84,
+     "r": "A",
+     "nota": "\"3 textual\" já vertido como três ocorrências; glosa \"?fleeing, flying\" e עָפָר corretas",
+     "fonte": [
+      "\"+ 3 textual\" por \"+ 3 t.\" (= 3 times)"
+     ],
+     "fonte_sha": "063b2aadf04a802d",
+     "pt_antes": "3adf37f15e42ca6c",
+     "pt_depois": "3adf37f15e42ca6c",
+     "links": 10
+    },
+    {
+     "o": 86,
+     "r": "A",
+     "nota": "Denominativo, κόνις/κονίω, citação de Pirke Aboth e comparação חבק corretos",
+     "fonte_sha": "2424c6795e9a18cf",
+     "pt_antes": "e86e37d584136047",
+     "pt_depois": "e86e37d584136047",
+     "links": 2
+    },
+    {
+     "o": 108,
+     "r": "A",
+     "nota": "\"2 t.\" é contagem, não versículo; plural sem מַיִם e sentido de junco corretos",
+     "fonte": [
+      "\"+ ‹2›t.\" transformou a contagem em link"
+     ],
+     "fonte_sha": "464852eae6e96346",
+     "pt_antes": "c951d7e7f15fe264",
+     "pt_depois": "c951d7e7f15fe264",
+     "links": 14
+    },
+    {
+     "o": 121,
+     "r": "A",
+     "nota": "Remissão simples a גָּרַף, com destino léxico correto",
+     "fonte_sha": "d1165179f31c2572",
+     "pt_antes": "a1656d65651ba270",
+     "pt_depois": "a1656d65651ba270",
+     "links": 1
+    },
+    {
+     "o": 130,
+     "r": "C",
+     "nota": "Oito contagens e sigla inglesa residual corrigidas; Dt 5:24 confirmado no UXLC",
+     "edicoes": [
+      {
+       "de": "39 ocorrências textuais",
+       "para": "39 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "27 ocorrências textuais",
+       "para": "27 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "19 ocorrências textuais",
+       "para": "19 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "28 ocorrências textuais",
+       "para": "28 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "24 ocorrências textuais",
+       "para": "24 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "(6 ocorrências textuais",
+       "para": "(6 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "41 ocorrências textuais",
+       "para": "41 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "87 ocorrências textuais",
+       "para": "87 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "na literatura sapiencial (WisdLt)",
+       "para": "na literatura sapiencial",
+       "por": "abreviação inglesa duplicada, já traduzida"
+      }
+     ],
+     "fonte": [
+      "\"n textual\" por \"n t.\" (= n times) em todo o artigo",
+      "\"(‖ אישׁ\" sem fechamento antes de Ez 2:1, mantido"
+     ],
+     "fonte_sha": "cfb8f023bbbc5bd3",
+     "pt_antes": "e710c5e942ee07d6",
+     "pt_depois": "9a8214e8fe666828",
+     "links": 174
+    },
+    {
+     "o": 131,
+     "r": "C",
+     "nota": "Cinco contagens e \"as tilled\" corrigidos; 164 links conferidos",
+     "edicoes": [
+      {
+       "de": "quando <i>cultivada</i>",
+       "para": "enquanto <i>cultivada</i>",
+       "por": "\"as tilled\" explica o nome (terra por ser cultivada), não uma condição temporal"
+      },
+      {
+       "de": "+ 2 ocorrências textuais",
+       "para": "+ 2 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "+ 9 ocorrências textuais",
+       "para": "+ 9 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "+ 16 ocorrências textuais em Ez",
+       "para": "+ 16 ocorrências em Ez",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "+ 16 ocorrências textuais em Dt",
+       "para": "+ 16 ocorrências em Dt",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "41 ocorrências textuais",
+       "para": "41 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      }
+     ],
+     "fonte": [
+      "\"n textual\" por \"n t.\" (= n times) em todo o artigo",
+      "parêntese de \"(= ארץ\" não fechado, mantido"
+     ],
+     "fonte_sha": "8e2533869a0bc415",
+     "pt_antes": "e07aa6db6abf5f06",
+     "pt_depois": "fe74224473faac06",
+     "links": 164
+    },
+    {
+     "o": 139,
+     "r": "C",
+     "nota": "\"and\" sem traduzir e três contagens corrigidos; leituras אדם/ארם de 2 S 8 conferidas",
+     "edicoes": [
+      {
+       "de": "‹24› and ‹25›",
+       "para": "‹24› e ‹25›",
+       "por": "inglês não traduzido"
+      },
+      {
+       "de": "31 ocorrências textuais",
+       "para": "31 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "32 ocorrências textuais",
+       "para": "32 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "9 ocorrências textuais",
+       "para": "9 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      }
+     ],
+     "fonte": [
+      "\"n textual\" por \"n t.\" (= n times) em todo o artigo",
+      "\"elderson\" por \"elder son\""
+     ],
+     "fonte_sha": "68e0e798ad94c290",
+     "pt_antes": "2d583db031e59e42",
+     "pt_depois": "d0397553348f4a20",
+     "links": 38
+    },
+    {
+     "o": 145,
+     "r": "A",
+     "nota": "Quatro hipóteses, intransitivo/transitivo e formas árabes عدن, دان, ادى nos lugares certos",
+     "fonte_sha": "3d30f6eb1504fc02",
+     "pt_antes": "d974abf17e560daa",
+     "pt_depois": "d974abf17e560daa",
+     "links": 2
+    },
+    {
+     "o": 146,
+     "r": "C",
+     "nota": "Contagem do tabernáculo corrigida; espigas, encaixes e variante de Ez 41:22 corretos",
+     "edicoes": [
+      {
+       "de": "52 ocorrências textuais",
+       "para": "52 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      }
+     ],
+     "fonte": [
+      "\"n textual\" por \"n t.\" (= n times) em todo o artigo"
+     ],
+     "fonte_sha": "3721e72992d30f11",
+     "pt_antes": "c1dc974aac3eb004",
+     "pt_depois": "3855c4cd282851b9",
+     "links": 13
+    },
+    {
+     "o": 147,
+     "r": "C",
+     "nota": "Duas citações, contagem e separador corrigidos; formas de אדון conferidas nos links",
+     "edicoes": [
+      {
+       "de": "51 ocorrências textuais",
+       "para": "51 ocorrências",
+       "por": "\"n textual\" é má expansão de \"n t.\" (= n vezes); \"textuais\" não tem sentido"
+      },
+      {
+       "de": "‹298› em Ezequiel (131 vezes)",
+       "para": "‹298›; em Ezequiel (131 vezes)",
+       "por": "sem separador, Obadias 1 parecia pertencer a Ezequiel"
+      },
+      {
+       "de": "‹305› em Ezequiel (80 vezes)",
+       "para": "‹305›; em Ezequiel (80 vezes)",
+       "por": "sem separador, Amós 8:11 parecia pertencer a Ezequiel"
+      }
+     ],
+     "refs": [
+      {
+       "n": 113,
+       "alvo": "I Chronicles 12:20",
+       "tipo": "versificacao",
+       "por": "\"yippol el-adonav Sha'ul\" (אדניו = rei Saul), paralelo de 1 S 29:4, está em 12:20 no UXLC (12:19 na numeração inglesa); 12:19 não traz אדון"
+      },
+      {
+       "n": 217,
+       "alvo": "Ezekiel 21:14",
+       "tipo": "emenda",
+       "por": "a nota supõe אדני sem יהוה; 21:12 já traz אדני יהוה; 21:14 (כה אמר אדני) é o único caso de Ez fora de 18:25, 29 e 33:17, 20, já citados"
+      }
+     ],
+     "fonte": [
+      "\"n textual\" por \"n t.\" (= n times) em todo o artigo",
+      "\"Ez 21:12\" por 21:14",
+      "\"noChron\" por \"not Chr\""
+     ],
+     "fonte_sha": "8904ad6d912e8905",
+     "pt_antes": "222cb490b9060a28",
+     "pt_depois": "ba706c8b039de84b",
+     "links": 335
+    },
+    {
+     "o": 148,
+     "r": "A",
+     "nota": "Localidade babilônica; remissão ao nome próprio I. כְּרוּב, não ao querubim",
+     "fonte_sha": "a81e2bb66e01c40f",
+     "pt_antes": "4aea04d19b808cb6",
+     "pt_depois": "4aea04d19b808cb6",
+     "links": 2
+    },
+    {
+     "o": 149,
+     "r": "A",
+     "nota": "\"id.\" remete ao artigo anterior; Ne 7:61 traz אדון",
+     "fonte_sha": "c7681600d08278c1",
+     "pt_antes": "387009ad5d49a635",
+     "pt_depois": "387009ad5d49a635",
+     "links": 1
+    },
+    {
+     "o": 159,
+     "r": "A",
+     "nota": "Correção por אַרְדְּ sustentada por Nm 26:40 e Gn 46:21; cidade distinta da pessoa",
+     "fonte_sha": "365fc7b0cc6a8d4b",
+     "pt_antes": "de92b8cf323dd035",
+     "pt_depois": "de92b8cf323dd035",
+     "links": 5
+    },
+    {
+     "o": 160,
+     "r": "A",
+     "nota": "Dúvida de Ez 17:8, uso figurado de Jr 25:34 e \"sacerdotes?\" de Sl 16:3 mantidos",
+     "fonte_sha": "124915494e18b859",
+     "pt_antes": "6af6bd593e8990bb",
+     "pt_depois": "6af6bd593e8990bb",
+     "links": 32
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,671 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L229",
+   "quando": "2026-12-25T16:27:43+00:00",
+   "resultado": {
+    "A": 47,
+    "C": 8,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 10127,
+     "r": "A",
+     "nota": "cognatos e a língua de cada forma conferem",
+     "fonte_sha": "4da06b23c0ab0d59",
+     "pt_antes": "a0b13028ffd9cd21",
+     "pt_depois": "a0b13028ffd9cd21",
+     "links": 0
+    },
+    {
+     "o": 10128,
+     "r": "A",
+     "nota": "Is 47.11, Os 6.3 e Sl 110.3: emendas e siglas conferem",
+     "fonte": [
+      "\"כַּנִפֵי\" (Sl 139.9) por כַּנְפֵי"
+     ],
+     "fonte_sha": "1282af8f6c3587c4",
+     "pt_antes": "5d0ec0206abcab12",
+     "pt_depois": "5d0ec0206abcab12",
+     "links": 31
+    },
+    {
+     "o": 10129,
+     "r": "C",
+     "nota": "remissão de Os 6.3 leva ao substantivo aurora, não ao verbo \"ser negro\"",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "BDB, שַׁ֫חַר",
+       "tipo": "lexico",
+       "por": "Os 6.3 é discutido no substantivo שַׁ֫חַר, não em I. שָׁחַר \"ser negro\""
+      }
+     ],
+     "fonte": [
+      "\"תְּשַׁהֵר\" (Jó 8.5) por תְּשַׁחֵר, como no UXLC"
+     ],
+     "fonte_sha": "2983cef16d035d1e",
+     "pt_antes": "733f99159b731a0f",
+     "pt_depois": "733f99159b731a0f",
+     "links": 14
+    },
+    {
+     "o": 10130,
+     "r": "A",
+     "nota": "remissão a I. שָׁחַר (ser negro) confere",
+     "fonte_sha": "ed9c8a99248f0b98",
+     "pt_antes": "4c7735e7e74fd0ea",
+     "pt_depois": "4c7735e7e74fd0ea",
+     "links": 1
+    },
+    {
+     "o": 10131,
+     "r": "A",
+     "nota": "ditografia do מ e leitura de Du conferem",
+     "fonte_sha": "a8c379ce508b3fa9",
+     "pt_antes": "e239f0470eeab0e6",
+     "pt_depois": "e239f0470eeab0e6",
+     "links": 1
+    },
+    {
+     "o": 10132,
+     "r": "A",
+     "nota": "1Cr 8.26 e forma grega conferem",
+     "fonte_sha": "df7df2866f60baa7",
+     "pt_antes": "fe45f8aefecfb427",
+     "pt_depois": "fe45f8aefecfb427",
+     "links": 1
+    },
+    {
+     "o": 10133,
+     "r": "A",
+     "nota": "1Cr 8.8 e formas gregas conferem",
+     "fonte_sha": "38b4c6d63a028c74",
+     "pt_antes": "6b2ae498cded4e4b",
+     "pt_depois": "6b2ae498cded4e4b",
+     "links": 1
+    },
+    {
+     "o": 10134,
+     "r": "C",
+     "nota": "146 links conferidos; dois versículos errados na fonte, provados pelo UXLC",
+     "refs": [
+      {
+       "n": 42,
+       "alvo": "I Samuel 23:10",
+       "tipo": "emenda",
+       "por": "לְשַׁחֵת לָעִיר, piel com ל e cidade, está em 23.10; 23.11 não traz o verbo"
+      },
+      {
+       "n": 111,
+       "alvo": "Jeremiah 51:25",
+       "tipo": "emenda",
+       "por": "objeto \"terra\": הַמַּשְׁחִית אֶת־כָּל־הָאָרֶץ está em 51.25; 51.1 só tem רוּחַ מַשְׁחִית, citado adiante"
+      }
+     ],
+     "fonte": [
+      "\"1 S 23:11\" por 23:10",
+      "\"earth Je 51:1\" por 51:25",
+      "\"חֶעֱמִיקוּ\" por הֶעֱמִיקוּ; \"הַשְׁהֵת\" por הַשְׁחֵת; \"מְהַשְּׁבִים\" por מְחַשְּׁבִים"
+     ],
+     "fonte_sha": "3f59a0d8600a6457",
+     "pt_antes": "d2f954ca5e8c1baa",
+     "pt_depois": "d2f954ca5e8c1baa",
+     "links": 146
+    },
+    {
+     "o": 10135,
+     "r": "A",
+     "nota": "\"monte da corrupção\" de 2Rs 23.13 e autores conferem",
+     "fonte_sha": "d1acaac7e6ab1891",
+     "pt_antes": "19a526bcb607a3b1",
+     "pt_depois": "19a526bcb607a3b1",
+     "links": 13
+    },
+    {
+     "o": 10136,
+     "r": "A",
+     "nota": "Ez 9.1 e idem conferem",
+     "fonte_sha": "e0f24c96ba695370",
+     "pt_antes": "2fb8033f29eed5cd",
+     "pt_depois": "2fb8033f29eed5cd",
+     "links": 1
+    },
+    {
+     "o": 10137,
+     "r": "A",
+     "nota": "Is 52.14, desfiguração do rosto, confere",
+     "fonte_sha": "476752ff41b829d4",
+     "pt_antes": "88a524aefeece3f2",
+     "pt_depois": "88a524aefeece3f2",
+     "links": 1
+    },
+    {
+     "o": 10138,
+     "r": "A",
+     "nota": "Lv 22.25, sentido ritual e fonte H conferem",
+     "fonte_sha": "5ff78608de393a93",
+     "pt_antes": "62ae14aae96e08a6",
+     "pt_depois": "62ae14aae96e08a6",
+     "links": 1
+    },
+    {
+     "o": 10139,
+     "r": "A",
+     "nota": "remissão a שׁוּחַ confere",
+     "fonte_sha": "cefe5b02ddb406d3",
+     "pt_antes": "b87cf1498d032edf",
+     "pt_depois": "b87cf1498d032edf",
+     "links": 1
+    },
+    {
+     "o": 10140,
+     "r": "A",
+     "nota": "empréstimo egípcio, nomes botânicos e Êx 25–38 conferem",
+     "fonte": [
+      "\"ZMG xivi\" por xlvi (1892), já corrigido na tradução"
+     ],
+     "fonte_sha": "f2448c8ce110e6ba",
+     "pt_antes": "e4b02a9e11e9ba4b",
+     "pt_depois": "e4b02a9e11e9ba4b",
+     "links": 9
+    },
+    {
+     "o": 10141,
+     "r": "A",
+     "nota": "Sitim do Jordão e vale de Jl 4.18 distinguidos",
+     "fonte_sha": "8e68aacdcbb863b3",
+     "pt_antes": "4bd406e24efa7a61",
+     "pt_depois": "4bd406e24efa7a61",
+     "links": 7
+    },
+    {
+     "o": 10142,
+     "r": "A",
+     "nota": "distinção de פָּרַשׂ, Vulgata e Jó 12.23 conferem",
+     "fonte_sha": "96b6e386d2c4497f",
+     "pt_antes": "893de7a1a6fd6c25",
+     "pt_depois": "893de7a1a6fd6c25",
+     "links": 6
+    },
+    {
+     "o": 10143,
+     "r": "A",
+     "nota": "construto de Ez 26.5 e 14 confere",
+     "fonte_sha": "41897369003c44ca",
+     "pt_antes": "f6966dcb4adb8653",
+     "pt_depois": "f6966dcb4adb8653",
+     "links": 2
+    },
+    {
+     "o": 10144,
+     "r": "A",
+     "nota": "Ez 47.10 e idem conferem",
+     "fonte_sha": "9934a54586a69cb9",
+     "pt_antes": "8dbb1ff87267ef5b",
+     "pt_depois": "8dbb1ff87267ef5b",
+     "links": 1
+    },
+    {
+     "o": 10145,
+     "r": "A",
+     "nota": "duas remissões, שׁוֹט e שִׁטִּים, conferem",
+     "fonte_sha": "f42dcd99f8819376",
+     "pt_antes": "d461b21039c1f8d6",
+     "pt_depois": "d461b21039c1f8d6",
+     "links": 2
+    },
+    {
+     "o": 10146,
+     "r": "C",
+     "nota": "remissão a נַחַל (torrente) apontava para a raiz II. נחל",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, נַ֫חַל",
+       "tipo": "lexico",
+       "por": "trata-se de נַחַל \"torrente\", não da raiz II. נחל"
+      }
+     ],
+     "fonte_sha": "6d5353b88b1e6797",
+     "pt_antes": "b9f319a79d75ee42",
+     "pt_depois": "b9f319a79d75ee42",
+     "links": 38
+    },
+    {
+     "o": 10147,
+     "r": "A",
+     "nota": "Is 54.8: צ por ט e sentido de \">\" conferem",
+     "fonte_sha": "d5acf523415a8e71",
+     "pt_antes": "733b8dacf7bd127a",
+     "pt_depois": "733b8dacf7bd127a",
+     "links": 11
+    },
+    {
+     "o": 10148,
+     "r": "A",
+     "nota": "assírio, sabeu, árabe, nabateu e palmireno junto das formas certas",
+     "fonte_sha": "e4738338baa7c213",
+     "pt_antes": "e950cb1bac5bcfde",
+     "pt_depois": "e950cb1bac5bcfde",
+     "links": 0
+    },
+    {
+     "o": 10149,
+     "r": "A",
+     "nota": "\"proposes\" já vertido como \"propriamente\"; versículos de Êx 5 e Js conferem",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)",
+      "\"שׁ פְטִים\" por שֹׁפְטִים, partido na fonte digital"
+     ],
+     "fonte_sha": "1eb3c4cd9ff62e3c",
+     "pt_antes": "1ed8da97c5ecc686",
+     "pt_depois": "1ed8da97c5ecc686",
+     "links": 30
+    },
+    {
+     "o": 10150,
+     "r": "A",
+     "nota": "Kt preferido ao Qr שׁרטי, que é o do UXLC",
+     "fonte_sha": "ce4654a5e8458e83",
+     "pt_antes": "7d8119d8fbf3f570",
+     "pt_depois": "7d8119d8fbf3f570",
+     "links": 1
+    },
+    {
+     "o": 10151,
+     "r": "A",
+     "nota": "Jó 38.33, domínio dos céus sobre a terra, confere",
+     "fonte_sha": "45664507644783c0",
+     "pt_antes": "505fae5673fd4113",
+     "pt_depois": "505fae5673fd4113",
+     "links": 1
+    },
+    {
+     "o": 10152,
+     "r": "A",
+     "nota": "etimologia árabe e três citações conferem; vocalização árabe duvidosa",
+     "fonte": [
+      "\"شَيِىَٔ\" com hamza deslocado, provavelmente شَيِئَ"
+     ],
+     "impresso": "Conferir a forma do verbo árabe \"desejar\" (شَيِئَ?).",
+     "fonte_sha": "bf1922718b42645c",
+     "pt_antes": "ab2a67e1ced51ca8",
+     "pt_depois": "ab2a67e1ced51ca8",
+     "links": 4
+    },
+    {
+     "o": 10153,
+     "r": "A",
+     "nota": "Ketiv de 2Sm 20.25 e remissão a שְׁוָא conferem",
+     "fonte_sha": "413f4b738db0f744",
+     "pt_antes": "f57c95c412a2f4e1",
+     "pt_depois": "f57c95c412a2f4e1",
+     "links": 2
+    },
+    {
+     "o": 10154,
+     "r": "A",
+     "nota": "Js 19.19 e formas gregas conferem",
+     "fonte_sha": "1bf877b27b88d13e",
+     "pt_antes": "d35d7114031276ee",
+     "pt_depois": "d35d7114031276ee",
+     "links": 1
+    },
+    {
+     "o": 10155,
+     "r": "A",
+     "nota": "remissão a יָשַׁב confere",
+     "fonte_sha": "1f2c50826e33ced5",
+     "pt_antes": "afa308a45d6411ea",
+     "pt_depois": "afa308a45d6411ea",
+     "links": 1
+    },
+    {
+     "o": 10156,
+     "r": "A",
+     "nota": "remissão a שׁוּב confere",
+     "fonte_sha": "acd8f52e29b2b5a0",
+     "pt_antes": "cd78297990ba8d59",
+     "pt_depois": "cd78297990ba8d59",
+     "links": 1
+    },
+    {
+     "o": 10157,
+     "r": "A",
+     "nota": "\"<\" vertido como leitura preferível; samaritano תשא confere",
+     "fonte_sha": "d827310599c3b20c",
+     "pt_antes": "964a559a8137c6d0",
+     "pt_depois": "964a559a8137c6d0",
+     "links": 1
+    },
+    {
+     "o": 10158,
+     "r": "A",
+     "nota": "1Cr 11.42 e formas gregas conferem",
+     "fonte_sha": "de4b8f802d7a842b",
+     "pt_antes": "dbf55b3a9073db74",
+     "pt_depois": "dbf55b3a9073db74",
+     "links": 1
+    },
+    {
+     "o": 10159,
+     "r": "A",
+     "nota": "remissão a שׁוּחַ confere",
+     "fonte_sha": "26102059fc9a5b5a",
+     "pt_antes": "5d3f3be69cbcc647",
+     "pt_depois": "5d3f3be69cbcc647",
+     "links": 1
+    },
+    {
+     "o": 10160,
+     "r": "A",
+     "nota": "braço oriental do Nilo e derivação duvidosa conferem",
+     "fonte_sha": "8d4fce0f456e5ac5",
+     "pt_antes": "1274bc8697a5a259",
+     "pt_depois": "1274bc8697a5a259",
+     "links": 4
+    },
+    {
+     "o": 10161,
+     "r": "A",
+     "nota": "localização ao sul do Carmelo e grego conferem",
+     "fonte_sha": "fc345628367eb7ca",
+     "pt_antes": "2c3aff1134b81203",
+     "pt_depois": "2c3aff1134b81203",
+     "links": 1
+    },
+    {
+     "o": 10162,
+     "r": "A",
+     "nota": "remissão a I. שׁוּט confere",
+     "fonte_sha": "7813f55918f812db",
+     "pt_antes": "62ed5483d9858a9e",
+     "pt_depois": "62ed5483d9858a9e",
+     "links": 1
+    },
+    {
+     "o": 10163,
+     "r": "A",
+     "nota": "nome de lugar e remissão a שִׁלֹה conferem",
+     "fonte_sha": "b7950a1014102e47",
+     "pt_antes": "4e9ccf768469d70e",
+     "pt_depois": "4e9ccf768469d70e",
+     "links": 1
+    },
+    {
+     "o": 10164,
+     "r": "A",
+     "nota": "cinco opiniões, versões antigas e Ez 21.32 conferem",
+     "fonte": [
+      "\"𝔗 Jer\" provavelmente 𝔗^{Jer} (Targum de Jerusalém)",
+      "\"שִׁלוּ\" por שִׁלוֹ",
+      "\"עֵד־בֹּא\" por עַד־בֹּא"
+     ],
+     "fonte_sha": "ae338640614dbafc",
+     "pt_antes": "327f36e48e975a93",
+     "pt_depois": "327f36e48e975a93",
+     "links": 2
+    },
+    {
+     "o": 10165,
+     "r": "A",
+     "nota": "remissão a שׁלל confere",
+     "fonte_sha": "2df05278f7384629",
+     "pt_antes": "e2aea30631be1a69",
+     "pt_depois": "e2aea30631be1a69",
+     "links": 1
+    },
+    {
+     "o": 10166,
+     "r": "A",
+     "nota": "1Cr 4.20 e formas gregas conferem",
+     "fonte_sha": "84df4a581f0bd5b5",
+     "pt_antes": "dfb48ce7048ec380",
+     "pt_depois": "dfb48ce7048ec380",
+     "links": 1
+    },
+    {
+     "o": 10167,
+     "r": "A",
+     "nota": "tronco assírio Iphte. e formas etíope, siríaca e árabe conferem",
+     "fonte_sha": "c1d567ec3d0298fe",
+     "pt_antes": "73fe5eb0034cfdbc",
+     "pt_depois": "73fe5eb0034cfdbc",
+     "links": 0
+    },
+    {
+     "o": 10168,
+     "r": "P",
+     "nota": "fonte truncada depois de \"n.m.\": faltam glosa, formas e citações",
+     "impresso": "Copiar o artigo inteiro de שַׁיִן/שֵׁין: glosa, formas e citações depois de \"n.m.\".",
+     "fonte": [
+      "artigo truncado: só \"† [שַׁיִן, שֵׁין] n.m.\""
+     ],
+     "fonte_sha": "ffd2f8eda518e7fd",
+     "pt_antes": "38d084f837a53a5d",
+     "pt_depois": "38d084f837a53a5d",
+     "links": 0
+    },
+    {
+     "o": 10169,
+     "r": "A",
+     "nota": "raiz secundária e seis citações da fórmula conferem",
+     "fonte_sha": "57b8c1689097afb5",
+     "pt_antes": "e3d47bd2a0d2428f",
+     "pt_depois": "e3d47bd2a0d2428f",
+     "links": 6
+    },
+    {
+     "o": 10170,
+     "r": "A",
+     "nota": "remissão a Nö confere",
+     "fonte_sha": "3646c03ce5d33a39",
+     "pt_antes": "08f1b642817ba676",
+     "pt_depois": "08f1b642817ba676",
+     "links": 0
+    },
+    {
+     "o": 10171,
+     "r": "C",
+     "nota": "Jz 5.12 partido, Sl 46.1 herdado de Isaías e homônimo de חָדָשׁ corrigidos",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Judges 5:12",
+       "tipo": "partida",
+       "por": "\"Ju 5:12\" partido em \"Ju 5\" e \"12\"; דַּבְּרִי־שִׁיר está em 5.12"
+      },
+      {
+       "n": 3,
+       "alvo": "Judges 5:12",
+       "tipo": "partida",
+       "por": "segunda metade de Jz 5.12, não o capítulo 12"
+      },
+      {
+       "n": 34,
+       "alvo": "BDB, חָדָשׁ",
+       "tipo": "lexico",
+       "por": "\"cântico novo\" é tratado no adjetivo חָדָשׁ, não no verbo"
+      },
+      {
+       "n": 35,
+       "alvo": "Psalms 46:1",
+       "tipo": "contexto",
+       "por": "título de salmo; Sl 46.1 traz עַל־עֲלָמוֹת שִׁיר; Isaías foi herdado"
+      }
+     ],
+     "fonte": [
+      "\"Ju 5;12\" por Ju 5:12"
+     ],
+     "fonte_sha": "15b310d0fcc3370f",
+     "pt_antes": "26878dd57a20a389",
+     "pt_depois": "26878dd57a20a389",
+     "links": 56
+    },
+    {
+     "o": 10172,
+     "r": "A",
+     "nota": "emenda de Am 8.3 e citações de Dt 31 conferem",
+     "fonte_sha": "11bb4307e31c2bef",
+     "pt_antes": "08f662f79c6366e3",
+     "pt_depois": "08f662f79c6366e3",
+     "links": 16
+    },
+    {
+     "o": 10173,
+     "r": "A",
+     "nota": "emendas de Jó 33.27, Ez 40.44 e Sl 138.5 conferem",
+     "fonte": [
+      "\"Pōʿl.\" abrevia Pōʿlēl (Polel: שֹׁרְרוּ); mantido \"Poel\" pela convenção da edição"
+     ],
+     "fonte_sha": "f7f9eb2429ee0ff2",
+     "pt_antes": "83ba553e93c8033e",
+     "pt_depois": "83ba553e93c8033e",
+     "links": 65
+    },
+    {
+     "o": 10174,
+     "r": "A",
+     "nota": "cognatos e 1Cr 29.2 conferem",
+     "fonte_sha": "d16e2ebe87376bae",
+     "pt_antes": "898545aa4949b6f7",
+     "pt_depois": "898545aa4949b6f7",
+     "links": 1
+    },
+    {
+     "o": 10175,
+     "r": "A",
+     "nota": "Et 1.6 a e b e remissões conferem",
+     "fonte_sha": "cd9c9921d57b9fa4",
+     "pt_antes": "a6eef89ff0dffc0d",
+     "pt_depois": "a6eef89ff0dffc0d",
+     "links": 5
+    },
+    {
+     "o": 10176,
+     "r": "A",
+     "nota": "1Rs 4.3 e remissão a שְׂרָיָה conferem",
+     "fonte_sha": "b72a993f83443bf8",
+     "pt_antes": "fd2e807efdea4084",
+     "pt_depois": "fd2e807efdea4084",
+     "links": 2
+    },
+    {
+     "o": 10177,
+     "r": "A",
+     "nota": "Qr/Kt de 1Rs 14.25 e dinastia conferem",
+     "fonte_sha": "ed7baea27a68dd14",
+     "pt_antes": "20b9cee6b15d326b",
+     "pt_depois": "20b9cee6b15d326b",
+     "links": 6
+    },
+    {
+     "o": 10178,
+     "r": "C",
+     "nota": "\"v. 30\" é versículo; Jó 38.10 herdara o capítulo 14; remissões iam ao aramaico",
+     "edicoes": [
+      {
+       "de": "עָלָיו, ver ‹112›",
+       "para": "עָלָיו, versículo ‹112›",
+       "por": "\"v.\" aqui é versículo: Êx 21.30 repete יוּשַׁת עָלָיו"
+      }
+     ],
+     "refs": [
+      {
+       "n": 80,
+       "alvo": "Job 38:10",
+       "tipo": "contexto",
+       "por": "חֻקִּי, o limite do mar, está em Jó 38.10; capítulo 14 herdado da citação anterior"
+      },
+      {
+       "n": 66,
+       "alvo": "BDB, שׂוּם",
+       "tipo": "lexico",
+       "por": "remissão ao verbo hebraico שׂוּם, שִׂים, não ao aramaico"
+      },
+      {
+       "n": 106,
+       "alvo": "BDB, שׂוּם",
+       "tipo": "lexico",
+       "por": "remissão ao verbo hebraico שׂוּם, שִׂים, não ao aramaico"
+      }
+     ],
+     "fonte": [
+      "\"חֹק\" impresso \"הֹק\" em \"תָּשִׁית לִי הֹק\" (Jó 14.13)"
+     ],
+     "fonte_sha": "579b0c09a6fb96ee",
+     "pt_antes": "2f0c5a54001a8721",
+     "pt_depois": "7746deac0c877b76",
+     "links": 112
+    },
+    {
+     "o": 10179,
+     "r": "C",
+     "nota": "abreviação inglesa \"cp.\" vertida",
+     "edicoes": [
+      {
+       "de": "cp. siríaco",
+       "para": "cf. siríaco",
+       "por": "abreviação inglesa (compare) não traduzida"
+      }
+     ],
+     "fonte": [
+      "\"Beitrlige\" por Beiträge, já corrigido na tradução"
+     ],
+     "fonte_sha": "a3c88449697ffea0",
+     "pt_antes": "b03cb77dc7e07ba7",
+     "pt_depois": "b0ccfc38c75c4955",
+     "links": 3
+    },
+    {
+     "o": 10180,
+     "r": "C",
+     "nota": "Gn 5.8 estava ligado ao capítulo 4",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Genesis 5:8",
+       "tipo": "contexto",
+       "por": "sequência 5.3, 4, 6, 7, 8; Gn 5.8 traz כָּל־יְמֵי־שֵׁת; 4.8 não menciona Sete"
+      }
+     ],
+     "fonte_sha": "ae96381d6dfbc74a",
+     "pt_antes": "96e9c1302e3cebf9",
+     "pt_depois": "96e9c1302e3cebf9",
+     "links": 12
+    },
+    {
+     "o": 10181,
+     "r": "A",
+     "nota": "nobres × costumes, sentido de \">\" e Is 19.10 conferem",
+     "fonte_sha": "3d65909ce3fdb098",
+     "pt_antes": "40c7f2bee47bc7ed",
+     "pt_depois": "40c7f2bee47bc7ed",
+     "links": 3
+    },
+    {
+     "o": 10182,
+     "r": "C",
+     "nota": "\"fig. Assyrian\" é a Assíria, não a língua",
+     "edicoes": [
+      {
+       "de": "(figurado, do assírio)",
+       "para": "(figurado, da Assíria)",
+       "por": "em Is 10.17 são os espinheiros da Assíria; \"do assírio\" sugeria a língua"
+      }
+     ],
+     "fonte": [
+      "\"fig. Assyrian\" por fig. of Assyria"
+     ],
+     "fonte_sha": "0d13c0a7f16f4280",
+     "pt_antes": "171a368ae0774e98",
+     "pt_depois": "3ff7d3c147ad4a93",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

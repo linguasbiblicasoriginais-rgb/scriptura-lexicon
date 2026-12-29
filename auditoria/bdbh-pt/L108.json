@@ -1,0 +1,306 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L108",
+   "quando": "2026-12-25T01:17:03+00:00",
+   "resultado": {
+    "P": 1,
+    "C": 1,
+    "A": 19
+   },
+   "artigos": [
+    {
+     "o": 4459,
+     "r": "P",
+     "nota": "538 links conferidos; Nu 5:10 e «v 23» (Sl 44) ficam sem prova do destino",
+     "edicoes": [
+      {
+       "de": "(prova da intoxicação v ‹429›)",
+       "para": "(prova da embriaguez v ‹429›)",
+       "por": "intoxication = embriaguez (Is 28:7); intoxicação é falso cognato"
+      }
+     ],
+     "refs": [
+      {
+       "n": 112,
+       "alvo": "Numbers 22:33",
+       "tipo": "emenda",
+       "por": "o artigo manda ler לולי por אולי; אולי … כי עתה está em 22:33, não em 22:23"
+      },
+      {
+       "n": 416,
+       "alvo": "Isaiah 32:5",
+       "tipo": "contexto",
+       "por": "v 5 = 32:5, onde נבל e כילי já não são estimados"
+      },
+      {
+       "n": 429,
+       "alvo": "Isaiah 28:7",
+       "tipo": "contexto",
+       "por": "v 7 = 28:7, a embriaguez provada por 28:8"
+      },
+      {
+       "n": 438,
+       "alvo": "Isaiah 21:1",
+       "tipo": "contexto",
+       "por": "v 1–5 = 21:1-5, afirmações fundamentadas por 21:6 ss."
+      },
+      {
+       "n": 465,
+       "alvo": "Psalms 44:23",
+       "tipo": "emenda",
+       "por": "a citação «por amor de ti somos mortos» (כי עליך הרגנו) é 44:23"
+      },
+      {
+       "n": 190,
+       "alvo": "BDB, עַד⁴",
+       "tipo": "lexico",
+       "por": "עד כי: preposição/conjunção III. עַד, não II. עַד «presa»"
+      },
+      {
+       "n": 191,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "על כי: verbete da preposição, não a remissão a עלה"
+      },
+      {
+       "n": 193,
+       "alvo": "BDB, תַּ֫חַת",
+       "tipo": "lexico",
+       "por": "תחת כי: preposição, não II. תַּחַת nome próprio"
+      },
+      {
+       "n": 189,
+       "alvo": "BDB, יַ֫עַן²",
+       "tipo": "lexico",
+       "por": "יען כי «porque»: verbete da conjunção, não o topônimo II. יַעַן de 2 S 24:6"
+      }
+     ],
+     "fonte": [
+      "Nu 22:23 por 22:33",
+      "ψ 44:24 por 44:23; o «v 23» que segue também é suspeito",
+      "Nu 5:10 não contém כי",
+      "כי החרשׁתר por כי החרשׁתי (Sl 32:3)",
+      "parêntese desordenado em «24) זְכֹר in a command)» por «24 (זְכֹר in a command)»",
+      "ordem invertida das palavras hebraicas nas citações de 1 S 14:39 e 2 S 2:27 (parênteses digitais)",
+      "erros tipográficos interrrog. e similiarly"
+     ],
+     "impresso": "Em 2 b, conferir Nu 5:10 (seria 5:20?); em 3 c, os números de «ψ 44:24 (he cannot do this, v 23)».",
+     "fonte_sha": "f488f417f84b38eb",
+     "pt_antes": "8873f6553a4ea00f",
+     "pt_depois": "ef17cf804fdbe5d8",
+     "links": 538
+    },
+    {
+     "o": 4460,
+     "r": "C",
+     "nota": "Dt 11:22 e Je 37:10 provados; «sq. vb.» desambiguado",
+     "edicoes": [
+      {
+       "de": "seguido de v. ‹22›",
+       "para": "seguido de verbo ‹22›",
+       "por": "sq. vb. = seguido de verbo; «v.» se confunde com ver/versículo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Deuteronomy 11:22",
+       "tipo": "emenda",
+       "por": "כי אם־שמר תשמרון («pois se») está em 11:22; 11:20 não tem כי אם"
+      },
+      {
+       "n": 19,
+       "alvo": "Jeremiah 37:10",
+       "tipo": "emenda",
+       "por": "כי אם־הכיתם («pois embora») está em 37:10; 37:20 não tem כי אם"
+      }
+     ],
+     "fonte": [
+      "Dt 11:20 por 11:22",
+      "Je 37:20 por 37:10",
+      "כֻּי אִם־חָֽי por כִּי (1 S 2:15)",
+      "עַר אִם por עַד אִם",
+      "«they heir» por «thy heir»"
+     ],
+     "fonte_sha": "8a94475369588306",
+     "pt_antes": "5779b340a08191bd",
+     "pt_depois": "bc6d3383716e126b",
+     "links": 118
+    },
+    {
+     "o": 4461,
+     "r": "A",
+     "nota": "dez passagens, glosa «pois por isso» e Jó 34:27 com אשר על כן conferem",
+     "fonte_sha": "3209628691cbca7e",
+     "pt_antes": "a10ac0bd7870c54c",
+     "pt_depois": "a10ac0bd7870c54c",
+     "links": 14
+    },
+    {
+     "o": 4462,
+     "r": "A",
+     "nota": "marca a ferro; remissão abre כָּוָה",
+     "fonte_sha": "238e04e65197bf90",
+     "pt_antes": "a4f96f7bf9420d69",
+     "pt_depois": "a4f96f7bf9420d69",
+     "links": 1
+    },
+    {
+     "o": 4463,
+     "r": "A",
+     "nota": "פִּידוֹ em Jó 12:5 (לפיד) sustenta a leitura proposta",
+     "fonte_sha": "aab0944311db3cc3",
+     "pt_antes": "317abf8802a0c67e",
+     "pt_depois": "317abf8802a0c67e",
+     "links": 2
+    },
+    {
+     "o": 4464,
+     "r": "A",
+     "nota": "árabe كَادَ e كَيْدٌ intactos; sentidos completos",
+     "fonte_sha": "d05e9f749922e3c6",
+     "pt_antes": "5e26a543d7478928",
+     "pt_depois": "5e26a543d7478928",
+     "links": 0
+    },
+    {
+     "o": 4465,
+     "r": "A",
+     "nota": "1 Sm 17:7 traz חנית, como o artigo diz; Js 8:18 e 26 conferem",
+     "fonte_sha": "ab1f41ce195e49f1",
+     "pt_antes": "055a27f9aca0cebf",
+     "pt_depois": "055a27f9aca0cebf",
+     "links": 12
+    },
+    {
+     "o": 4466,
+     "r": "A",
+     "nota": "nomes gregos e נָכוֹן de 2 Sm 6:6 conferem",
+     "fonte_sha": "4c6c51823976f419",
+     "pt_antes": "60bf9bf1253215c2",
+     "pt_depois": "60bf9bf1253215c2",
+     "links": 2
+    },
+    {
+     "o": 4467,
+     "r": "A",
+     "nota": "remissão a כדד confere",
+     "fonte_sha": "c32c58ea616ea388",
+     "pt_antes": "108dbbe4344a886c",
+     "pt_depois": "108dbbe4344a886c",
+     "links": 1
+    },
+    {
+     "o": 4468,
+     "r": "A",
+     "nota": "remissão a כדר confere",
+     "fonte_sha": "4e69c3462c0607a8",
+     "pt_antes": "323fa7dbe3a4ed02",
+     "pt_depois": "323fa7dbe3a4ed02",
+     "links": 1
+    },
+    {
+     "o": 4469,
+     "r": "A",
+     "nota": "assírio, árabe/persa e siríaco nos termos certos; siglas Jen, Zim, Hpt conferem",
+     "fonte_sha": "a5b5cc0e24d3c049",
+     "pt_antes": "ba7ea262f4ea25d4",
+     "pt_depois": "ba7ea262f4ea25d4",
+     "links": 1
+    },
+    {
+     "o": 4470,
+     "r": "A",
+     "nota": "remissão a I. כור confere",
+     "fonte_sha": "a07714e13469b4e4",
+     "pt_antes": "9ba71f7709d24395",
+     "pt_depois": "9ba71f7709d24395",
+     "links": 1
+    },
+    {
+     "o": 4471,
+     "r": "A",
+     "nota": "Is 32:5 e 32:7 trazem כילי e כלי; remissão a נכל",
+     "fonte_sha": "cb1019593abfe2da",
+     "pt_antes": "cb1019593abfe2da",
+     "pt_depois": "cb1019593abfe2da",
+     "links": 3
+    },
+    {
+     "o": 4472,
+     "r": "A",
+     "nota": "assírio kalappatu e קרדמות de Sl 74:5 conferem",
+     "fonte_sha": "d2fff44ea27ce3b4",
+     "pt_antes": "a4aaf6ac3950cdd3",
+     "pt_depois": "a4aaf6ac3950cdd3",
+     "links": 2
+    },
+    {
+     "o": 4473,
+     "r": "A",
+     "nota": "remissão a כום confere",
+     "fonte_sha": "07cb257cac32cc23",
+     "pt_antes": "c66b161b1913b924",
+     "pt_depois": "c66b161b1913b924",
+     "links": 1
+    },
+    {
+     "o": 4474,
+     "r": "A",
+     "nota": "pesos e dinheiro separados; persa, etiópico e palmireno conferem",
+     "fonte_sha": "d561cb05b9849be8",
+     "pt_antes": "5810cfc8f4e7f7c0",
+     "pt_depois": "5810cfc8f4e7f7c0",
+     "links": 6
+    },
+    {
+     "o": 4475,
+     "r": "A",
+     "nota": "formas כיר e כירים e remissão a I. כור conferem",
+     "fonte_sha": "3b0336328b338f2a",
+     "pt_antes": "516e80f7d7785f13",
+     "pt_depois": "516e80f7d7785f13",
+     "links": 1
+    },
+    {
+     "o": 4476,
+     "r": "A",
+     "nota": "remissão a כשׁר confere",
+     "fonte_sha": "6d90d12ef135e5ec",
+     "pt_antes": "fdfe1d760d3356ce",
+     "pt_depois": "fdfe1d760d3356ce",
+     "links": 1
+    },
+    {
+     "o": 4477,
+     "r": "A",
+     "nota": "link já corrigido para כֹּה; p. 462 acima",
+     "fonte_sha": "487fa4f775474844",
+     "pt_antes": "ad050b64651843de",
+     "pt_depois": "ad050b64651843de",
+     "links": 1
+    },
+    {
+     "o": 4478,
+     "r": "A",
+     "nota": "remissão a כרר; ponto e vírgula final como na fonte",
+     "fonte_sha": "9a7e98f3a2e81d51",
+     "pt_antes": "c4f20c12021c3ff1",
+     "pt_depois": "c4f20c12021c3ff1",
+     "links": 1
+    },
+    {
+     "o": 4479,
+     "r": "A",
+     "nota": "remissão a I. כלל confere",
+     "fonte_sha": "b70d8a1408f4a0dd",
+     "pt_antes": "713722d9de3a6165",
+     "pt_depois": "713722d9de3a6165",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

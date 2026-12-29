@@ -1,0 +1,178 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A69",
+   "quando": "2026-12-25T01:21:01+00:00",
+   "resultado": {
+    "A": 15,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4534,
+     "r": "A",
+     "nota": "MI, Kammusunadbi e Kt conferem; Jz 11.24 é o versículo com Quemos",
+     "fonte_sha": "dc0148e76e7cba06",
+     "pt_antes": "6a9f409ffeb15ba8",
+     "pt_depois": "6a9f409ffeb15ba8",
+     "links": 8
+    },
+    {
+     "o": 4551,
+     "r": "A",
+     "nota": "epigrafia (Nerab, Teima, neopúnico) e emenda de Os 4.4 conferem",
+     "fonte_sha": "888dd1d229e69a66",
+     "pt_antes": "09a756ad7ba28dc8",
+     "pt_depois": "09a756ad7ba28dc8",
+     "links": 4
+    },
+    {
+     "o": 4554,
+     "r": "P",
+     "nota": "link 6: Pr 8.13 não contém כן; destino certo sem prova",
+     "fonte": [
+      "'Pr 6:29; 8:13': Pr 8:13 não contém כן"
+     ],
+     "impresso": "Acepção 1a: qual citação vem entre Pr 6:29 e 2 S 16:23, onde a fonte digital traz 8:13.",
+     "fonte_sha": "38f4c707d2b237cb",
+     "pt_antes": "02b46558d1148ce2",
+     "pt_depois": "02b46558d1148ce2",
+     "links": 422
+    },
+    {
+     "o": 4555,
+     "r": "A",
+     "nota": "remissão abre כּוּן, raiz correta",
+     "fonte_sha": "1a10c573d21868f7",
+     "pt_antes": "1a10c573d21868f7",
+     "pt_depois": "1a10c573d21868f7",
+     "links": 1
+    },
+    {
+     "o": 4565,
+     "r": "A",
+     "nota": "glosa de 1Rs 7.31 e עַל־כַּנּוֹ em Dn 11 conferem",
+     "fonte_sha": "821fbb9a9dced850",
+     "pt_antes": "029d47c923fe85bd",
+     "pt_depois": "029d47c923fe85bd",
+     "links": 23
+    },
+    {
+     "o": 4570,
+     "r": "A",
+     "nota": "mosquito/piolho, variantes de Êx 8 e crítica a Brd De conferem",
+     "fonte": [
+      "etíope 'ቍማl' traz 'l' latino em lugar de ል (ቍማል)"
+     ],
+     "fonte_sha": "f44d0297bd78a639",
+     "pt_antes": "cfd357b3b2c9a9f1",
+     "pt_depois": "cfd357b3b2c9a9f1",
+     "links": 12
+    },
+    {
+     "o": 4574,
+     "r": "A",
+     "nota": "formas Niph./Hiph., contagens e regências לִפְנֵי/מִפְּנֵי/תַּחַת conferem",
+     "fonte_sha": "a650af87ead32c79",
+     "pt_antes": "356c3eb6765e426e",
+     "pt_depois": "356c3eb6765e426e",
+     "links": 56
+    },
+    {
+     "o": 4576,
+     "r": "A",
+     "nota": "siglas J/E/P, formas de Amarna e sentidos 1–2 conferem",
+     "fonte_sha": "88249a1d31bce8e3",
+     "pt_antes": "c69136dffb84dfe2",
+     "pt_depois": "c69136dffb84dfe2",
+     "links": 56
+    },
+    {
+     "o": 4578,
+     "r": "A",
+     "nota": "gentílico, listas de povos e siglas JE/JED/D conferem",
+     "fonte_sha": "6314fe3d42f06b32",
+     "pt_antes": "8993e33f29d008dc",
+     "pt_depois": "8993e33f29d008dc",
+     "links": 80
+    },
+    {
+     "o": 4579,
+     "r": "A",
+     "nota": "remissão abre כְּנַעַן²; leitura de Zc 11.7, 11 confere",
+     "fonte": [
+      "rótulo da remissão 'כְּנַעַו' por כְּנַעַן"
+     ],
+     "fonte_sha": "3e473434b6b57c78",
+     "pt_antes": "d378154ee78dbcc9",
+     "pt_depois": "d378154ee78dbcc9",
+     "links": 8
+    },
+    {
+     "o": 4582,
+     "r": "A",
+     "nota": "Êx 37.9, Sl 63.8 e Ez 10.21 provados; Dn 9.27 confere",
+     "fonte_sha": "807cdb7cf5e8315a",
+     "pt_antes": "e16486d073cfc0b0",
+     "pt_depois": "e16486d073cfc0b0",
+     "links": 90
+    },
+    {
+     "o": 4585,
+     "r": "A",
+     "nota": "Sl 43.4 provado; ψψ vertido Sl; verbos com כ׳ conferem",
+     "fonte": [
+      "'accompainment' por 'accompaniment'"
+     ],
+     "fonte_sha": "6499325678b90ef6",
+     "pt_antes": "46c47d130c78f3c0",
+     "pt_depois": "46c47d130c78f3c0",
+     "links": 64
+    },
+    {
+     "o": 4591,
+     "r": "A",
+     "nota": "seis sentidos do Piel, Sl 143.9, Ez 31.15, Pual e Hithp. conferem",
+     "fonte": [
+      "Hc 2.17: 'יְכַסֶּ֑דָּ' por יְכַסֶּךָּ (UXLC)"
+     ],
+     "fonte_sha": "fe0c4658226330e3",
+     "pt_antes": "91d3e956726b03a8",
+     "pt_depois": "91d3e956726b03a8",
+     "links": 189
+    },
+    {
+     "o": 4617,
+     "r": "A",
+     "nota": "Êx 9.32 provado pelo lema; plural de Ez 4.9 confere",
+     "fonte_sha": "baffc5da5e6c26f6",
+     "pt_antes": "7adab60f72d2385a",
+     "pt_depois": "7adab60f72d2385a",
+     "links": 4
+    },
+    {
+     "o": 4620,
+     "r": "A",
+     "nota": "cognatos de imposto e Nm 31.28–41 conferem",
+     "fonte_sha": "b29e1395c82ba511",
+     "pt_antes": "b64ca45f57c753e8",
+     "pt_depois": "b64ca45f57c753e8",
+     "links": 6
+    },
+    {
+     "o": 4622,
+     "r": "A",
+     "nota": "Sl 84.3 provado; glosas de Sf 2.1 e árabe moderno conferem",
+     "fonte": [
+      "Sf 2.1: 'נִכְלסָ֑ף' por נִכְסָף (UXLC)"
+     ],
+     "fonte_sha": "626ce9701f09dacd",
+     "pt_antes": "fac59a99d0619de3",
+     "pt_depois": "fac59a99d0619de3",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}

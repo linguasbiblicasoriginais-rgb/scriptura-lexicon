@@ -1,0 +1,384 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L013",
+   "quando": "2026-12-24T15:31:26+00:00",
+   "resultado": {
+    "C": 4,
+    "A": 31
+   },
+   "artigos": [
+    {
+     "o": 588,
+     "r": "C",
+     "nota": "«v 27» é versículo; «1000 +» recuperado; Ez 42:16 conferido (Kt/Qr)",
+     "edicoes": [
+      {
+       "de": "(Co propõe suprimir); ver ‹63›",
+       "para": "(Co propõe suprimir), v. ‹63›",
+       "por": "«v» = versículo (Ez 40:27), não remissão «ver»"
+      },
+      {
+       "de": "com numerais de 11 a 1000, geralmente",
+       "para": "com numerais de 11 a 1000 ou mais, geralmente",
+       "por": "qualificador «+» de «11–1000 +» omitido"
+      },
+      {
+       "de": "Rev. d’Assyrian i. 124",
+       "para": "Rev. d’Assyr. i. 124",
+       "por": "título da revista mal expandido na fonte digital (Revue d’Assyriologie)"
+      },
+      {
+       "de": "Bab.-Assyrian Längenmaasse 1877",
+       "para": "Bab.-Assyr. Längenmaasse 1877",
+       "por": "título alemão mal expandido na fonte digital"
+      }
+     ],
+     "fonte": [
+      "«Rev. d’Assyrian» e «Bab.-Assyrian Längenmaasse»: expansão errada de «Assyr.» em títulos",
+      "«חָמֵשׁ וְעֶשְׂרִים אֵמָּה»: vocalização errada por אַמָּה"
+     ],
+     "fonte_sha": "a29fe3b6788b0879",
+     "pt_antes": "657be70bcf93e15e",
+     "pt_depois": "3307590ff1a1802f",
+     "links": 101
+    },
+    {
+     "o": 589,
+     "r": "C",
+     "nota": "propostas de Thes, De, Ew, Di e Dl conferidas; parêntese sobrando",
+     "edicoes": [
+      {
+       "de": "<b>)</b>); somente",
+       "para": "<b>)</b>; somente",
+       "por": "parêntese de fechamento duplicado, ausente na fonte"
+      }
+     ],
+     "fonte_sha": "79a1edff19549094",
+     "pt_antes": "c15f904f6c555e02",
+     "pt_depois": "16afdcb8a997ed6d",
+     "links": 2
+    },
+    {
+     "o": 590,
+     "r": "A",
+     "nota": "colina junto a Gibeão, 2Sm 2:24, confere",
+     "fonte_sha": "c1b70130db17a1ff",
+     "pt_antes": "bb1c97fac2841407",
+     "pt_depois": "bb1c97fac2841407",
+     "links": 1
+    },
+    {
+     "o": 591,
+     "r": "C",
+     "nota": "formas plurais e tribos de Ismael e Midiã conferem; parêntese sobrando",
+     "edicoes": [
+      {
+       "de": "<b>)</b>) somente no plural",
+       "para": "<b>)</b> somente no plural",
+       "por": "parêntese de fechamento duplicado, ausente na fonte"
+      }
+     ],
+     "fonte_sha": "97c23bcb33af273c",
+     "pt_antes": "fde5fce840d5ea9c",
+     "pt_depois": "df03c2ab9826788a",
+     "links": 6
+    },
+    {
+     "o": 592,
+     "r": "A",
+     "nota": "variantes gregas Ἀμαμ (L, A) e Σην (B) conferem",
+     "fonte_sha": "1548bc0621b4dd59",
+     "pt_antes": "b6df73b3a3ffd12e",
+     "pt_depois": "b6df73b3a3ffd12e",
+     "links": 1
+    },
+    {
+     "o": 593,
+     "r": "A",
+     "nota": "cinco sentidos do Nifal e regências do Hifil conferidos; 2Cr 1:9 e 6:17 certos",
+     "fonte": [
+      "rótulo «ψ 31:23» usa a numeração inglesa; o link vai a Sl 31:24, que traz אמונים נצר יהוה"
+     ],
+     "fonte_sha": "b5d387dd6c14848d",
+     "pt_antes": "247f7a1d430fff5d",
+     "pt_depois": "247f7a1d430fff5d",
+     "links": 120
+    },
+    {
+     "o": 594,
+     "r": "A",
+     "nota": "repetição «fidelidade, fidelidade» reproduz a glosa literal da fonte",
+     "fonte_sha": "57b1329bd540ace7",
+     "pt_antes": "01303177b5a35f74",
+     "pt_depois": "01303177b5a35f74",
+     "links": 1
+    },
+    {
+     "o": 595,
+     "r": "A",
+     "nota": "doxologias e alternativas em Is 65:16 (Amém/fidelidade/verdade) conferem",
+     "fonte_sha": "161553506b809b08",
+     "pt_antes": "054108d432af9e59",
+     "pt_depois": "054108d432af9e59",
+     "links": 14
+    },
+    {
+     "o": 596,
+     "r": "A",
+     "nota": "Êx 28:11 citado pela versão siríaca de חרש; nabateu e assírio conferem",
+     "fonte_sha": "09b51c92e46782ee",
+     "pt_antes": "6acbff52e1052ac0",
+     "pt_depois": "6acbff52e1052ac0",
+     "links": 3
+    },
+    {
+     "o": 597,
+     "r": "A",
+     "nota": "בָּנִים לֹא אֵמֻן בָּם e plural abstrato אֱמוּנִים conferem",
+     "fonte_sha": "a8b20171e87fd441",
+     "pt_antes": "e18e76b01372ca8b",
+     "pt_depois": "e18e76b01372ca8b",
+     "links": 8
+    },
+    {
+     "o": 598,
+     "r": "A",
+     "nota": "Hc 2:4, com «fé» preterida, e associações com חסד e צדק conferem",
+     "fonte_sha": "e25117d978765b3e",
+     "pt_antes": "132ee56907b76158",
+     "pt_depois": "132ee56907b76158",
+     "links": 54
+    },
+    {
+     "o": 599,
+     "r": "A",
+     "nota": "glosa e Et 2:20 conferem",
+     "fonte_sha": "16f47fc1228c06eb",
+     "pt_antes": "547d068596a1661c",
+     "pt_depois": "547d068596a1661c",
+     "links": 1
+    },
+    {
+     "o": 600,
+     "r": "A",
+     "nota": "formação de אֹמֶן com ָה e fontes E/JE conferem",
+     "fonte_sha": "994da79271e67526",
+     "pt_antes": "c09e11a8e339e3c8",
+     "pt_depois": "c09e11a8e339e3c8",
+     "links": 2
+    },
+    {
+     "o": 601,
+     "r": "A",
+     "nota": "Ne 10:1 (aliança) e Ne 11:23 (provisão dos cantores) conferem",
+     "fonte_sha": "f7b09b71dc473734",
+     "pt_antes": "49aadb55ef1b1ae6",
+     "pt_depois": "49aadb55ef1b1ae6",
+     "links": 2
+    },
+    {
+     "o": 602,
+     "r": "A",
+     "nota": "Qerê/ketiv de 2Rs 5:12, Chrysorrhoas e Nahr Baradâ conferem",
+     "fonte_sha": "369cbf6d37b5ef0f",
+     "pt_antes": "895c8a7ec67b9578",
+     "pt_depois": "895c8a7ec67b9578",
+     "links": 3
+    },
+    {
+     "o": 603,
+     "r": "A",
+     "nota": "uso interrogativo e forma הַאֻמְנָם conferem",
+     "fonte_sha": "588953e3add3a060",
+     "pt_antes": "216b85972784c1cc",
+     "pt_depois": "216b85972784c1cc",
+     "links": 5
+    },
+    {
+     "o": 604,
+     "r": "A",
+     "nota": "uso asseverativo e irônico, Jó 9:2 e 12:2, conferem",
+     "fonte_sha": "35700a9592887e1b",
+     "pt_antes": "4912980c77f04ee5",
+     "pt_depois": "4912980c77f04ee5",
+     "links": 9
+    },
+    {
+     "o": 605,
+     "r": "A",
+     "nota": "cinco acepções e subdivisões a–d conferidas com as frases hebraicas",
+     "fonte_sha": "4104a329d74d4bcc",
+     "pt_antes": "30158002c7a3546f",
+     "pt_depois": "30158002c7a3546f",
+     "links": 125
+    },
+    {
+     "o": 606,
+     "r": "A",
+     "nota": "testemunhas de Pv 8:30 e leitura המון em Jr 52:15 conferem",
+     "fonte_sha": "dd736fb7d59c68c2",
+     "pt_antes": "663f48c312619b94",
+     "pt_depois": "663f48c312619b94",
+     "links": 2
+    },
+    {
+     "o": 607,
+     "r": "A",
+     "nota": "três portadores; Ne 7:59 traz אמון e Ed 2:57 אמי",
+     "fonte_sha": "ac6937d4bab5bf80",
+     "pt_antes": "faf00edee2c0532f",
+     "pt_depois": "faf00edee2c0532f",
+     "links": 17
+    },
+    {
+     "o": 608,
+     "r": "C",
+     "nota": "1Cr 4:20 traz שימון (Simão), não Simeão",
+     "edicoes": [
+      {
+       "de": "um filho de Simeão ‹5›",
+       "para": "um filho de Simão ‹5›",
+       "por": "1Cr 4:20 traz שִׁימוֹן, pessoa distinta de Simeão (שמעון)"
+      }
+     ],
+     "resumo": "אַמְנוֹן: Amnom, primogênito de Davi; outro, filho de Simão (1Cr 4.20).",
+     "fonte_sha": "03201a27e63bd56d",
+     "pt_antes": "dc33043c3744fd1b",
+     "pt_depois": "db05b9adb305d97e",
+     "links": 5
+    },
+    {
+     "o": 609,
+     "r": "A",
+     "nota": "alternativa entre diminutivo e erro textual conferida",
+     "fonte_sha": "763ebaf7bb6e8405",
+     "pt_antes": "4e729998a4df6e9f",
+     "pt_depois": "4e729998a4df6e9f",
+     "links": 2
+    },
+    {
+     "o": 610,
+     "r": "A",
+     "nota": "derivação de אֱמֶת com sufixo -י confere",
+     "fonte_sha": "01338781534c9278",
+     "pt_antes": "6f3c1a4e84b9e6bd",
+     "pt_depois": "6f3c1a4e84b9e6bd",
+     "links": 2
+    },
+    {
+     "o": 611,
+     "r": "A",
+     "nota": "parentescos e listas de cantores conferidos em 1Cr 6, 15, 16 e 25",
+     "fonte_sha": "86f3158f455ee5db",
+     "pt_antes": "5972ad2f3e561538",
+     "pt_depois": "5972ad2f3e561538",
+     "links": 22
+    },
+    {
+     "o": 612,
+     "r": "A",
+     "nota": "«id.» remete ao sentido do verbete anterior; grego Ἀμαν confere",
+     "fonte_sha": "06cecb13cc01ebdc",
+     "pt_antes": "e59c085e28681e66",
+     "pt_depois": "e59c085e28681e66",
+     "links": 1
+    },
+    {
+     "o": 613,
+     "r": "A",
+     "nota": "remissão ao segundo יָמַן confere",
+     "fonte_sha": "09f151383e63ebfd",
+     "pt_antes": "60893ff1aba868bd",
+     "pt_depois": "60893ff1aba868bd",
+     "links": 1
+    },
+    {
+     "o": 614,
+     "r": "A",
+     "nota": "formas, sujeitos e paralelos de Qal a Hifil conferem com a fonte",
+     "fonte": [
+      "falta o parêntese de abertura em «‖ id. + אַל־תַּעֲרֹץ וְאַל תֵּחָת)»"
+     ],
+     "fonte_sha": "b577ea0a3f5a978f",
+     "pt_antes": "e7aa592345980376",
+     "pt_depois": "e7aa592345980376",
+     "links": 64
+    },
+    {
+     "o": 615,
+     "r": "A",
+     "nota": "sentido figurado em Jó 17:9 confere",
+     "fonte_sha": "29f216c3846de13a",
+     "pt_antes": "1a51d7afa7bb6763",
+     "pt_depois": "1a51d7afa7bb6763",
+     "links": 1
+    },
+    {
+     "o": 616,
+     "r": "A",
+     "nota": "«proposes» é aqui verbo legítimo: emenda de Stade conferida",
+     "fonte_sha": "14b47f9aedc3a6a6",
+     "pt_antes": "db2114ebc2072b93",
+     "pt_depois": "db2114ebc2072b93",
+     "links": 1
+    },
+    {
+     "o": 617,
+     "r": "A",
+     "nota": "remissão «o seguinte» e treze citações do pai de Isaías conferem",
+     "fonte_sha": "248c80dc518b9a74",
+     "pt_antes": "e59ebd5c758f7ea5",
+     "pt_depois": "e59ebd5c758f7ea5",
+     "links": 13
+    },
+    {
+     "o": 618,
+     "r": "A",
+     "nota": "«v 7» e «v 2» como versículos; Zc 6:2 traz אדמים, base da emenda",
+     "fonte_sha": "29e91791f6f98cb8",
+     "pt_antes": "a8bd9da7fbb00aba",
+     "pt_depois": "a8bd9da7fbb00aba",
+     "links": 4
+    },
+    {
+     "o": 619,
+     "r": "A",
+     "nota": "Is 28:2, assírios como instrumento, e leitura אֹמֶץ conferem",
+     "fonte_sha": "728f6f1fbee292b2",
+     "pt_antes": "f919f7d5115755d5",
+     "pt_depois": "f919f7d5115755d5",
+     "links": 9
+    },
+    {
+     "o": 620,
+     "r": "A",
+     "nota": "1Cr 9:12 citado por não trazer o nome; confere",
+     "fonte_sha": "eb38ff6c3c3878c7",
+     "pt_antes": "2e0eeb8c9b1e9612",
+     "pt_depois": "2e0eeb8c9b1e9612",
+     "links": 3
+    },
+    {
+     "o": 621,
+     "r": "A",
+     "nota": "quatro portadores e contagens de 2Rs 14 e 2Cr 25 conferem",
+     "fonte_sha": "93c7ee8eb4444fda",
+     "pt_antes": "bf24071c4780911b",
+     "pt_depois": "bf24071c4780911b",
+     "links": 19
+    },
+    {
+     "o": 622,
+     "r": "A",
+     "nota": "construto plural מַאֲמַצֵּי־כֹחַ em Jó 36:19 confere",
+     "fonte_sha": "36fbfdb150228483",
+     "pt_antes": "6a003d3f801b4406",
+     "pt_depois": "6a003d3f801b4406",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

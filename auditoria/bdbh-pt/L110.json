@@ -1,0 +1,435 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L110",
+   "quando": "2026-12-25T01:17:04+00:00",
+   "resultado": {
+    "P": 1,
+    "C": 7,
+    "A": 24
+   },
+   "artigos": [
+    {
+     "o": 4554,
+     "r": "P",
+     "nota": "Pr 8:13 não contém כן e o destino certo não tem prova; demais links corrigidos",
+     "refs": [
+      {
+       "n": 55,
+       "alvo": "Judges 7:17",
+       "tipo": "emenda",
+       "por": "מִמֶּנִּי תִרְאוּ וְכֵן תַּעֲשׂוּ está em Jz 7:17, não 7:16"
+      },
+      {
+       "n": 224,
+       "alvo": "Nehemiah 5:12",
+       "tipo": "partida",
+       "por": "citação partida em dois links; כן נעשה כאשר אתה אומר"
+      },
+      {
+       "n": 225,
+       "alvo": "Nehemiah 5:12",
+       "tipo": "partida",
+       "por": "citação partida em dois links; capítulo 5, versículo 12"
+      },
+      {
+       "n": 228,
+       "alvo": "Jeremiah 3:20",
+       "tipo": "partida",
+       "por": "citação partida em dois links; כן בגדתם"
+      },
+      {
+       "n": 229,
+       "alvo": "Jeremiah 3:20",
+       "tipo": "partida",
+       "por": "citação partida em dois links; capítulo 3, versículo 20"
+      },
+      {
+       "n": 240,
+       "alvo": "Ecclesiastes 8:10",
+       "tipo": "partida",
+       "por": "citação partida em dois links; ובכן ראיתי"
+      },
+      {
+       "n": 241,
+       "alvo": "Ecclesiastes 8:10",
+       "tipo": "partida",
+       "por": "citação partida em dois links; capítulo 8, versículo 10"
+      }
+     ],
+     "fonte": [
+      "\"Ju 7:16\" por 7:17",
+      "\"Ne 5; 12\", \"Je 3; 20\" e \"Ec 8; 10\" por Ne 5:12, Je 3:20 e Ec 8:10",
+      "\"Pr 6:29; 8:13\": Pr 8:13 não contém כן"
+     ],
+     "impresso": "Em 1 a, a citação que segue Pr 6:29 (a fonte digital traz 8:13).",
+     "fonte_sha": "38f4c707d2b237cb",
+     "pt_antes": "02b46558d1148ce2",
+     "pt_depois": "02b46558d1148ce2",
+     "links": 422
+    },
+    {
+     "o": 4555,
+     "r": "C",
+     "nota": "remissão abria o topônimo II. כּוּן em vez da raiz verbal",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, כּוּן",
+       "tipo": "lexico",
+       "por": "II. כֵּן deriva do verbo I. כון; o link abria o nome de lugar de 1 Cr 18:8"
+      }
+     ],
+     "fonte_sha": "1a10c573d21868f7",
+     "pt_antes": "1a10c573d21868f7",
+     "pt_depois": "1a10c573d21868f7",
+     "links": 1
+    },
+    {
+     "o": 4556,
+     "r": "A",
+     "nota": "link abre I. כנן, raiz de III. כֵּן",
+     "fonte_sha": "29af2a56e82a8d0d",
+     "pt_antes": "29af2a56e82a8d0d",
+     "pt_depois": "29af2a56e82a8d0d",
+     "links": 1
+    },
+    {
+     "o": 4557,
+     "r": "A",
+     "nota": "link abre II. כנן, raiz de IV. כֵּן",
+     "fonte_sha": "75950aef599e6f9a",
+     "pt_antes": "75950aef599e6f9a",
+     "pt_depois": "75950aef599e6f9a",
+     "links": 1
+    },
+    {
+     "o": 4558,
+     "r": "A",
+     "nota": "crítica a Is 44:5 Piel e leitura Pual conferem",
+     "fonte_sha": "fbbcef807c2dcf13",
+     "pt_antes": "e8f82046c8dcf9b8",
+     "pt_depois": "e8f82046c8dcf9b8",
+     "links": 5
+    },
+    {
+     "o": 4559,
+     "r": "A",
+     "nota": "Sl 80:16 e remissão a כנן, p. 488",
+     "fonte_sha": "902242d26ecc91b6",
+     "pt_antes": "2ddea08d78147190",
+     "pt_depois": "2ddea08d78147190",
+     "links": 2
+    },
+    {
+     "o": 4560,
+     "r": "A",
+     "nota": "\"propõe\" é verbo legítimo: Mez propõe בְּנֵי עֶדֶן",
+     "fonte_sha": "f8fab90bc4480ab3",
+     "pt_antes": "a71440d783dea61d",
+     "pt_depois": "a71440d783dea61d",
+     "links": 1
+    },
+    {
+     "o": 4561,
+     "r": "A",
+     "nota": "remissão a כְּנָת, p. 490",
+     "fonte_sha": "83c291b35e0ec821",
+     "pt_antes": "83c291b35e0ec821",
+     "pt_depois": "83c291b35e0ec821",
+     "links": 1
+    },
+    {
+     "o": 4562,
+     "r": "A",
+     "nota": "três remissões abrem Joaquim, Jeconias e verbo כון",
+     "fonte_sha": "72922932baf3fb97",
+     "pt_antes": "d7a1f8edd674faaf",
+     "pt_depois": "d7a1f8edd674faaf",
+     "links": 3
+    },
+    {
+     "o": 4563,
+     "r": "A",
+     "nota": "variantes e remissões a IV. כֵּן e II. כנן",
+     "fonte_sha": "e77ff94d0edfee8c",
+     "pt_antes": "cbc8b100d4c2df8e",
+     "pt_depois": "cbc8b100d4c2df8e",
+     "links": 2
+    },
+    {
+     "o": 4564,
+     "r": "A",
+     "nota": "forma paralela de כון; glosa confere",
+     "fonte_sha": "e51bad2a412255aa",
+     "pt_antes": "2d001b595f3e1f39",
+     "pt_depois": "2d001b595f3e1f39",
+     "links": 0
+    },
+    {
+     "o": 4565,
+     "r": "C",
+     "nota": "omissão de עַל em Dn 11:7 estava na voz ativa",
+     "edicoes": [
+      {
+       "de": "עַל omite v ‹23›",
+       "para": "עַל é omitido no v ‹23›",
+       "por": "\"עַל om. v 7\": a preposição é omitida no versículo, não omite"
+      }
+     ],
+     "fonte_sha": "821fbb9a9dced850",
+     "pt_antes": "050a79c58a3a6035",
+     "pt_depois": "029d47c923fe85bd",
+     "links": 23
+    },
+    {
+     "o": 4566,
+     "r": "A",
+     "nota": "levita e izarita; formas gregas de A e 𝔊L conferem",
+     "fonte_sha": "9558e560a464949f",
+     "pt_antes": "b4acbcbbabcc8eec",
+     "pt_depois": "b4acbcbbabcc8eec",
+     "links": 3
+    },
+    {
+     "o": 4567,
+     "r": "A",
+     "nota": "Ne 9:4; variantes gregas e omissão em B",
+     "fonte_sha": "d0e7c9842062274d",
+     "pt_antes": "f5f6a1ee08d05eb6",
+     "pt_depois": "f5f6a1ee08d05eb6",
+     "links": 1
+    },
+    {
+     "o": 4568,
+     "r": "A",
+     "nota": "Qere e remissão a כּוֹנַנְיָהוּ",
+     "fonte_sha": "d02e4185a24ee413",
+     "pt_antes": "fd7b3580e2776b3e",
+     "pt_depois": "fd7b3580e2776b3e",
+     "links": 2
+    },
+    {
+     "o": 4569,
+     "r": "A",
+     "nota": "\"conj.\" é conjectura em Kö; significado duvidoso",
+     "fonte_sha": "7baef6b75ef26b74",
+     "pt_antes": "70fcc9e12c6a9610",
+     "pt_depois": "70fcc9e12c6a9610",
+     "links": 0
+    },
+    {
+     "o": 4570,
+     "r": "C",
+     "nota": "\"vermin\" traduzido como vermes; etiópico com letra latina na fonte",
+     "edicoes": [
+      {
+       "de": "<i>vermes parasitas</i>",
+       "para": "<i>bichos parasitas</i>",
+       "por": "\"vermin\" designa insetos parasitas como piolhos, não vermes"
+      }
+     ],
+     "fonte": [
+      "etiópico \"ቍማl\" com l latino, provavelmente ቍማል",
+      "itálico e parêntese deslocados em \"like this). Note.—\""
+     ],
+     "impresso": "A última letra da palavra etíope para \"piolho\" (ቍማl na fonte digital).",
+     "fonte_sha": "f44d0297bd78a639",
+     "pt_antes": "a470b05845b08b94",
+     "pt_depois": "cfd357b3b2c9a9f1",
+     "links": 12
+    },
+    {
+     "o": 4571,
+     "r": "A",
+     "nota": "crítica gramatical a κατάρτισαι e leitura כֹּ֫נָּה conferem",
+     "fonte_sha": "f0784296407a5235",
+     "pt_antes": "7179028ad6dce9d5",
+     "pt_depois": "7179028ad6dce9d5",
+     "links": 1
+    },
+    {
+     "o": 4572,
+     "r": "A",
+     "nota": "transposição de Co em Ez 22:21 e explicação de Is 28:20",
+     "fonte_sha": "98e63ea18ea4a13c",
+     "pt_antes": "a19abb0a426c5161",
+     "pt_depois": "a19abb0a426c5161",
+     "links": 18
+    },
+    {
+     "o": 4573,
+     "r": "A",
+     "nota": "dual ou plural; derivação de Di e comparação de Thes",
+     "fonte_sha": "f753c7ff81ee52cf",
+     "pt_antes": "401774468cb75d03",
+     "pt_depois": "401774468cb75d03",
+     "links": 7
+    },
+    {
+     "o": 4574,
+     "r": "A",
+     "nota": "Nifal reflexivo e passivo, Hifil; preposições conferem",
+     "fonte_sha": "a650af87ead32c79",
+     "pt_antes": "356c3eb6765e426e",
+     "pt_depois": "356c3eb6765e426e",
+     "links": 56
+    },
+    {
+     "o": 4575,
+     "r": "A",
+     "nota": "Je 10:17 e remissão ao sentido árabe da raiz",
+     "fonte_sha": "da420e0b38a5c109",
+     "pt_antes": "db87c9832e5e2c94",
+     "pt_depois": "db87c9832e5e2c94",
+     "links": 1
+    },
+    {
+     "o": 4576,
+     "r": "C",
+     "nota": "particípio \"personif.\" traduzido como substantivo",
+     "edicoes": [
+      {
+       "de": "כנען é personificação ‹53›",
+       "para": "כנען é personificado ‹53›",
+       "por": "\"is personif.\" = é personificado"
+      }
+     ],
+     "fonte_sha": "88249a1d31bce8e3",
+     "pt_antes": "51cde0d167cf1fbf",
+     "pt_depois": "c69136dffb84dfe2",
+     "links": 56
+    },
+    {
+     "o": 4577,
+     "r": "A",
+     "nota": "omissão em 𝔊 B, outros e Co; três citações",
+     "fonte_sha": "59865102ed32bf32",
+     "pt_antes": "2436a410224e9518",
+     "pt_depois": "2436a410224e9518",
+     "links": 3
+    },
+    {
+     "o": 4578,
+     "r": "A",
+     "nota": "classificação JE/D/P e povos associados conferem",
+     "fonte_sha": "6314fe3d42f06b32",
+     "pt_antes": "8993e33f29d008dc",
+     "pt_depois": "8993e33f29d008dc",
+     "links": 80
+    },
+    {
+     "o": 4579,
+     "r": "C",
+     "nota": "remissão a II. כְּנַעַן abria o próprio verbete",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, כְּנַ֫עַן²",
+       "tipo": "lexico",
+       "por": "\"cf. ii. כנען\" remete ao substantivo mercador, não a este verbete"
+      }
+     ],
+     "fonte": [
+      "\"כְּנַעַו\" por כְּנַעַן na remissão"
+     ],
+     "fonte_sha": "3e473434b6b57c78",
+     "pt_antes": "d378154ee78dbcc9",
+     "pt_depois": "d378154ee78dbcc9",
+     "links": 8
+    },
+    {
+     "o": 4580,
+     "r": "A",
+     "nota": "pai de Zedequias e benjamita; formas gregas",
+     "fonte_sha": "4b81a53d14ec3c9e",
+     "pt_antes": "6c9a5fc29db48fde",
+     "pt_depois": "6c9a5fc29db48fde",
+     "links": 5
+    },
+    {
+     "o": 4581,
+     "r": "A",
+     "nota": "árabe e aramaico são denominativos",
+     "fonte_sha": "dadb21208e3075c4",
+     "pt_antes": "a42054d5bc57a89f",
+     "pt_depois": "a42054d5bc57a89f",
+     "links": 0
+    },
+    {
+     "o": 4582,
+     "r": "C",
+     "nota": "três citações sem o texto pedido, emendadas pelo UXLC",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "Ezekiel 10:21",
+       "tipo": "emenda",
+       "por": "Ez 10:21 tem וארבע כנפים לאחד, dual para mais de duas; 1:21 não tem asas"
+      },
+      {
+       "n": 55,
+       "alvo": "Exodus 37:9",
+       "tipo": "emenda",
+       "por": "querubins com כנפים e בכנפיהם (duas vezes) em Êx 37:9; 39:9 trata do peitoral"
+      },
+      {
+       "n": 68,
+       "alvo": "Psalms 63:8",
+       "tipo": "emenda",
+       "por": "ובצל כנפיך ארנן está em Sl 63:8"
+      }
+     ],
+     "fonte": [
+      "\"Ez 1:6, 21\" por 1:6; 10:21",
+      "\"Ex 39:9\" por 37:9",
+      "\"ψ 63:5\" por 63:8"
+     ],
+     "fonte_sha": "807cdb7cf5e8315a",
+     "pt_antes": "e16486d073cfc0b0",
+     "pt_depois": "e16486d073cfc0b0",
+     "links": 90
+    },
+    {
+     "o": 4583,
+     "r": "A",
+     "nota": "\"> outros\" e ressalva sobre o árabe preservados",
+     "fonte_sha": "70185251dade2a96",
+     "pt_antes": "7b4535354b678a2e",
+     "pt_depois": "7b4535354b678a2e",
+     "links": 1
+    },
+    {
+     "o": 4584,
+     "r": "A",
+     "nota": "raiz possível; significado desconhecido",
+     "fonte_sha": "046872baec2a48a9",
+     "pt_antes": "99bf4348b9244cbf",
+     "pt_depois": "99bf4348b9244cbf",
+     "links": 0
+    },
+    {
+     "o": 4585,
+     "r": "C",
+     "nota": "Sl 42:4 emendado para 43:4; ψψ vertido corretamente por Sl",
+     "refs": [
+      {
+       "n": 59,
+       "alvo": "Psalms 43:4",
+       "tipo": "emenda",
+       "por": "הודה ב com lira: ואודך בכנור em Sl 43:4; 42:4 não tem lira"
+      }
+     ],
+     "fonte": [
+      "\"ψ 42:4\" por 43:4"
+     ],
+     "fonte_sha": "6499325678b90ef6",
+     "pt_antes": "46c47d130c78f3c0",
+     "pt_depois": "46c47d130c78f3c0",
+     "links": 64
+    }
+   ]
+  }
+ ]
+}

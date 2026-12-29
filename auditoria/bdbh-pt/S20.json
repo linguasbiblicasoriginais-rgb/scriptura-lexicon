@@ -1,0 +1,150 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S20",
+   "quando": "2026-12-25T21:22:25+00:00",
+   "resultado": {
+    "C": 8
+   },
+   "artigos": [
+    {
+     "o": 10465,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 29,
+       "alvo": "BDB, רָאָה²",
+       "tipo": "lexico",
+       "por": "verbo ver, Hithp. olhar um ao outro; o atual é erro textual de Dt 14:13"
+      }
+     ],
+     "fonte_sha": "c4d9bfcf81f6c75e",
+     "pt_antes": "1f9766af8c68d7f2",
+     "pt_depois": "1f9766af8c68d7f2",
+     "links": 29
+    },
+    {
+     "o": 10530,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 76,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "preposição, seção 1 d cita Sl 42:5; o atual só remete a עלה"
+      }
+     ],
+     "fonte_sha": "8deb464437408360",
+     "pt_antes": "c185ef3532d37129",
+     "pt_depois": "c185ef3532d37129",
+     "links": 100
+    },
+    {
+     "o": 10560,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "preposição, seção II. 8 cita Sl 16:6; o atual só remete a עלה"
+      }
+     ],
+     "fonte_sha": "7cca376dab4b8107",
+     "pt_antes": "0049f88dff62fdfa",
+     "pt_depois": "0049f88dff62fdfa",
+     "links": 3
+    },
+    {
+     "o": 10583,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 53,
+       "alvo": "BDB, כִּכָּר²",
+       "tipo": "lexico",
+       "por": "talento, peso; o atual é só remissão a כרר"
+      }
+     ],
+     "fonte_sha": "812017256ab61405",
+     "pt_antes": "475928f789e3a303",
+     "pt_depois": "475928f789e3a303",
+     "links": 53
+    },
+    {
+     "o": 10692,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, תָּעַב",
+       "tipo": "lexico",
+       "por": "verbo Pi. que trata Am 6:8 e remete de volta a II. תאב"
+      }
+     ],
+     "fonte_sha": "3f09cf58c8f5f590",
+     "pt_antes": "f290ebe0a4a57303",
+     "pt_depois": "f290ebe0a4a57303",
+     "links": 2
+    },
+    {
+     "o": 10753,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, תָּפַף",
+       "tipo": "lexico",
+       "por": "verbo tamborilar, que traz a leitura de 1 S 21:14"
+      }
+     ],
+     "fonte_sha": "ccef21da5d34a759",
+     "pt_antes": "34c318f57a4b3879",
+     "pt_depois": "34c318f57a4b3879",
+     "links": 3
+    },
+    {
+     "o": 10880,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 35,
+       "alvo": "BDB, שַׂלְמָה²",
+       "tipo": "lexico",
+       "por": "verbete pleno que discute Mi 2:8; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "cdfd02093d841042",
+     "pt_antes": "c65b719bcaa4a1e2",
+     "pt_depois": "c65b719bcaa4a1e2",
+     "links": 35
+    },
+    {
+     "o": 10925,
+     "r": "C",
+     "nota": "remissão corrigida para o homônimo certo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עוּד²",
+       "tipo": "lexico",
+       "por": "verbo denominativo testemunhar, p. 730, base de testemunho"
+      }
+     ],
+     "fonte_sha": "e42129be9987a67a",
+     "pt_antes": "9e8a4f6add05f322",
+     "pt_depois": "9e8a4f6add05f322",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,861 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L017",
+   "quando": "2026-12-24T15:35:36+00:00",
+   "resultado": {
+    "A": 53,
+    "C": 18
+   },
+   "artigos": [
+    {
+     "o": 763,
+     "r": "A",
+     "nota": "glosa de Belém, אֶפְרָת em Gn 48:7 e 1 S 10:2 (paralelo) conferem",
+     "fonte_sha": "d5f6aace9dd342cc",
+     "pt_antes": "37afd0b6255803ad",
+     "pt_depois": "37afd0b6255803ad",
+     "links": 14
+    },
+    {
+     "o": 764,
+     "r": "A",
+     "nota": "sentidos efraimita/efratita e pessoas referidas conferem",
+     "fonte_sha": "faf8d59725ed3985",
+     "pt_antes": "af3cbef6a4ac8e18",
+     "pt_depois": "af3cbef6a4ac8e18",
+     "links": 6
+    },
+    {
+     "o": 765,
+     "r": "A",
+     "nota": "posição de Thes, Add. e Ba sobre מוֹפֵת confere",
+     "fonte": [
+      "إِفُتٌ parece erro de vocalização (provável إِفْتٌ)"
+     ],
+     "impresso": "A vocalização da primeira palavra árabe (إِفُتٌ) no verbete אפת.",
+     "fonte_sha": "4b22a8f80872ac58",
+     "pt_antes": "8762a82fd6683739",
+     "pt_depois": "8762a82fd6683739",
+     "links": 0
+    },
+    {
+     "o": 766,
+     "r": "A",
+     "nota": "contagens, paralelos com אות e verbos נתן/שׂים/עשׂה conferem",
+     "fonte_sha": "e618d2377da9d636",
+     "pt_antes": "c1341d9ee5de6f7b",
+     "pt_depois": "c1341d9ee5de6f7b",
+     "links": 54
+    },
+    {
+     "o": 767,
+     "r": "A",
+     "nota": "Nu 26:16 é paralelo de אָזְנִי; 'forma mais curta' confere",
+     "fonte_sha": "40fe9f24cf326f98",
+     "pt_antes": "228fd62d015c967d",
+     "pt_depois": "228fd62d015c967d",
+     "links": 3
+    },
+    {
+     "o": 768,
+     "r": "A",
+     "nota": "remissão a II. צבע confere",
+     "fonte_sha": "1eda2297ee25e9f7",
+     "pt_antes": "41648bd3fcfb8354",
+     "pt_depois": "41648bd3fcfb8354",
+     "links": 1
+    },
+    {
+     "o": 769,
+     "r": "A",
+     "nota": "i.q. وَصَلَ e nota sobre o א conferem",
+     "fonte_sha": "c2b738390dcc0906",
+     "pt_antes": "2cc6287563ea4ed7",
+     "pt_depois": "2cc6287563ea4ed7",
+     "links": 0
+    },
+    {
+     "o": 770,
+     "r": "A",
+     "nota": "acepções a e b, Lag وِصْلَ e leitura הָאַרְגָּב conferem",
+     "fonte_sha": "5108ec8937be9bd9",
+     "pt_antes": "435ae5ebad35f6ab",
+     "pt_depois": "435ae5ebad35f6ab",
+     "links": 33
+    },
+    {
+     "o": 771,
+     "r": "C",
+     "nota": "parêntese de Kö fechado; demais formas conferem",
+     "edicoes": [
+      {
+       "de": "(Kö^{i 390} = Qal",
+       "para": "(Kö^{i 390}) = Qal",
+       "por": "parêntese de fechamento omitido"
+      }
+     ],
+     "fonte_sha": "c980e16afecae841",
+     "pt_antes": "094b68a56ce4b124",
+     "pt_depois": "3b97cdd5bee7eedc",
+     "links": 9
+    },
+    {
+     "o": 772,
+     "r": "A",
+     "nota": "identificação com אָצַל mantida como duvidosa",
+     "fonte_sha": "38447235319e3ea4",
+     "pt_antes": "41c86314be79411f",
+     "pt_depois": "41c86314be79411f",
+     "links": 3
+    },
+    {
+     "o": 773,
+     "r": "A",
+     "nota": "etimologia 'nobre' com 'talvez'; citações duplas conferem",
+     "fonte_sha": "2dc4257421a8dd80",
+     "pt_antes": "21c6c9bf8d03702f",
+     "pt_depois": "21c6c9bf8d03702f",
+     "links": 4
+    },
+    {
+     "o": 774,
+     "r": "A",
+     "nota": "leitura adverbial de Symm 𝔙 Köh WR confere",
+     "fonte_sha": "c47f7b6e161e2b73",
+     "pt_antes": "68aa3dc18a67f253",
+     "pt_depois": "68aa3dc18a67f253",
+     "links": 1
+    },
+    {
+     "o": 775,
+     "r": "C",
+     "nota": "prop. = propriamente na etimologia de Ges",
+     "edicoes": [
+      {
+       "de": "provavelmente um homem de ascendência",
+       "para": "propriamente, um homem de ascendência",
+       "por": "'proposes' é má expansão de prop. = propriamente"
+      }
+     ],
+     "fonte": [
+      "'proposes a man having' por prop. (= propriamente)"
+     ],
+     "fonte_sha": "6067bc85770889bc",
+     "pt_antes": "a820d2e4f40b71cd",
+     "pt_depois": "e788293a0d0655b8",
+     "links": 5
+    },
+    {
+     "o": 776,
+     "r": "A",
+     "nota": "cotovelo, articulações dos braços e termo arquitetônico conferem",
+     "fonte_sha": "d92cc4978fadcc31",
+     "pt_antes": "d9839c340a37fe7e",
+     "pt_depois": "d9839c340a37fe7e",
+     "links": 4
+    },
+    {
+     "o": 777,
+     "r": "A",
+     "nota": "glosa do nome e pai de Safã conferem",
+     "fonte_sha": "b833dda8ba20081b",
+     "pt_antes": "a94cb557dbde6053",
+     "pt_depois": "a94cb557dbde6053",
+     "links": 2
+    },
+    {
+     "o": 778,
+     "r": "A",
+     "nota": "árabe أَضِمَ 'estar irado' confere",
+     "fonte_sha": "6c8574b98ed47698",
+     "pt_antes": "e58749bfb65d2924",
+     "pt_depois": "e58749bfb65d2924",
+     "links": 0
+    },
+    {
+     "o": 779,
+     "r": "A",
+     "nota": "dois portadores do nome distinguidos",
+     "fonte_sha": "a2a954057bd8cc8a",
+     "pt_antes": "7565b1ac41fc167c",
+     "pt_depois": "7565b1ac41fc167c",
+     "links": 2
+    },
+    {
+     "o": 780,
+     "r": "A",
+     "nota": "remissão a II. צעד confere",
+     "fonte_sha": "b34f57ad57bf4f8a",
+     "pt_antes": "6afda8e7ad8e77a2",
+     "pt_depois": "6afda8e7ad8e77a2",
+     "links": 1
+    },
+    {
+     "o": 781,
+     "r": "A",
+     "nota": "Hifil denominativo de אוֹצָר e objeto חמס ושד conferem",
+     "fonte_sha": "6dc707f761023c12",
+     "pt_antes": "41fec80f23cba969",
+     "pt_depois": "41fec80f23cba969",
+     "links": 8
+    },
+    {
+     "o": 782,
+     "r": "A",
+     "nota": "'tesouro' ou 'aliança' com إِصْرٌ confere",
+     "fonte_sha": "cf3f291d240143fe",
+     "pt_antes": "b6e1c1a76facced2",
+     "pt_depois": "b6e1c1a76facced2",
+     "links": 5
+    },
+    {
+     "o": 783,
+     "r": "C",
+     "nota": "YHWH restituído no arsenal de Je 50:25",
+     "edicoes": [
+      {
+       "de": "o <i>arsenal</i> ‹75›",
+       "para": "o <i>arsenal</i> de YHWH ‹75›",
+       "por": "'of Yahweh’s' omitido"
+      }
+     ],
+     "fonte": [
+      "forma אוֹצְרֹתָֽי com Dt 32:34 aparece duas vezes, redundante"
+     ],
+     "fonte_sha": "e92c50354f21c641",
+     "pt_antes": "ff54576f1fdf00de",
+     "pt_depois": "22f10cb7381239ac",
+     "links": 81
+    },
+    {
+     "o": 784,
+     "r": "A",
+     "nota": "remissão a קדח confere",
+     "fonte": [
+      "lema אֶקדָּח sem o sheva do ק (esperado אֶקְדָּח)"
+     ],
+     "fonte_sha": "d52c67b1ef4037a2",
+     "pt_antes": "038cd8ce0ae83407",
+     "pt_depois": "038cd8ce0ae83407",
+     "links": 1
+    },
+    {
+     "o": 785,
+     "r": "A",
+     "nota": "lista de Dt 14:5, siglas e αἴξ conferem",
+     "fonte_sha": "fb74328c0ee2ba64",
+     "pt_antes": "f53ce315686d1ab1",
+     "pt_depois": "f53ce315686d1ab1",
+     "links": 2
+    },
+    {
+     "o": 786,
+     "r": "A",
+     "nota": "remissão a יְאֹר em Am 8:8 confere",
+     "fonte_sha": "34fdc171aa633f70",
+     "pt_antes": "1a20508ccb47a12f",
+     "pt_depois": "1a20508ccb47a12f",
+     "links": 2
+    },
+    {
+     "o": 787,
+     "r": "A",
+     "nota": "conjectura de Thes אֲרִי confere",
+     "fonte_sha": "0957c4ecbbcdf399",
+     "pt_antes": "1bd90da1cc5223c7",
+     "pt_depois": "1bd90da1cc5223c7",
+     "links": 1
+    },
+    {
+     "o": 788,
+     "r": "C",
+     "nota": "remissão deve ir ao I. ארה",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, אָרָה",
+       "tipo": "lexico",
+       "por": "o rótulo é I. ארה (lema אָרָה, 'colher'); o alvo atual ארה é o II."
+      }
+     ],
+     "fonte_sha": "3e004e5abcd87868",
+     "pt_antes": "417d19c38701a9c0",
+     "pt_depois": "417d19c38701a9c0",
+     "links": 3
+    },
+    {
+     "o": 789,
+     "r": "C",
+     "nota": "contagens e abreviações traduzidas",
+     "edicoes": [
+      {
+       "de": "‹14› + 11 times",
+       "para": "‹14› + 11 vezes",
+       "por": "resíduo de inglês"
+      },
+      {
+       "de": "‹15› + 4 times",
+       "para": "‹15› + 4 vezes",
+       "por": "resíduo de inglês"
+      },
+      {
+       "de": "‹16› + 2 times",
+       "para": "‹16› + 2 vezes",
+       "por": "resíduo de inglês"
+      },
+      {
+       "de": "Dozy (knot), Frey",
+       "para": "Dozy (nó), Frey",
+       "por": "resíduo de inglês"
+      },
+      {
+       "de": "(c. ל)",
+       "para": "(com ל)",
+       "por": "abreviação inglesa c. = com"
+      },
+      {
+       "de": "(c. עַל)",
+       "para": "(com עַל)",
+       "por": "abreviação inglesa c. = com"
+      }
+     ],
+     "fonte": [
+      "'Dozy (knot) Frey': glosa solta, sem a forma árabe a que se refere"
+     ],
+     "fonte_sha": "092c306522fc14b4",
+     "pt_antes": "b94d008c5976340f",
+     "pt_depois": "08f524b38b4e57ec",
+     "links": 59
+    },
+    {
+     "o": 790,
+     "r": "A",
+     "nota": "dois sentidos e paralelo מְעוֹנוֹת conferem",
+     "fonte_sha": "38f916e8101afa63",
+     "pt_antes": "bb9d372af5fe7ed0",
+     "pt_depois": "bb9d372af5fe7ed0",
+     "links": 2
+    },
+    {
+     "o": 791,
+     "r": "C",
+     "nota": "edição de Lag em português; formas gregas conferem",
+     "edicoes": [
+      {
+       "de": "^{On. 254, 2nd ed. 260}",
+       "para": "^{On. 254, 2ª ed. 260}",
+       "por": "resíduo de inglês"
+      },
+      {
+       "de": "^{119, 2nd ed. 152}",
+       "para": "^{119, 2ª ed. 152}",
+       "por": "resíduo de inglês"
+      }
+     ],
+     "fonte_sha": "4da2d4648a2cc498",
+     "pt_antes": "fc7fe1d47e3c1058",
+     "pt_depois": "9a17e1608af3cc14",
+     "links": 1
+    },
+    {
+     "o": 792,
+     "r": "A",
+     "nota": "ressalva 'mas cf. Dr' mantida",
+     "fonte_sha": "17a420649471b537",
+     "pt_antes": "c6bda7bbad19250e",
+     "pt_depois": "c6bda7bbad19250e",
+     "links": 1
+    },
+    {
+     "o": 793,
+     "r": "A",
+     "nota": "uso só figurado e Now conferem",
+     "fonte_sha": "d687eeb9ba5b16f5",
+     "pt_antes": "5da7fd3506dcd042",
+     "pt_depois": "5da7fd3506dcd042",
+     "links": 2
+    },
+    {
+     "o": 794,
+     "r": "A",
+     "nota": "glosa literal 'artimanhas das suas mãos' confere",
+     "fonte_sha": "a3951e14b5d8dbb4",
+     "pt_antes": "7fef3a6b36dbc755",
+     "pt_depois": "7fef3a6b36dbc755",
+     "links": 1
+    },
+    {
+     "o": 795,
+     "r": "A",
+     "nota": "comportas celestes, olhos em Ec 12:3 e dúvida mantidas",
+     "fonte_sha": "07f201f8356acac9",
+     "pt_antes": "954ec39fedc0197a",
+     "pt_depois": "954ec39fedc0197a",
+     "links": 15
+    },
+    {
+     "o": 796,
+     "r": "C",
+     "nota": "parêntese duplicado removido",
+     "edicoes": [
+      {
+       "de": "cf. Klo ad loc.)<b>)</b>",
+       "para": "cf. Klo ad loc.<b>)</b>",
+       "por": "parêntese duplicado"
+      }
+     ],
+     "fonte_sha": "c7b855a68282e0e8",
+     "pt_antes": "1ae768c72946f61f",
+     "pt_depois": "df8f657e82dc36d0",
+     "links": 1
+    },
+    {
+     "o": 797,
+     "r": "C",
+     "nota": "remissão ao particípio de ארב sem duplicação",
+     "edicoes": [
+      {
+       "de": "(cf. o particípio de ‹8› Pt.)",
+       "para": "(cf. ‹8›, particípio)",
+       "por": "'Pt.' traduzido e também mantido"
+      }
+     ],
+     "fonte_sha": "6fff4d130b4e780b",
+     "pt_antes": "422b644e5482b8d4",
+     "pt_depois": "f4642bae33f727ef",
+     "links": 8
+    },
+    {
+     "o": 798,
+     "r": "A",
+     "nota": "remissão a בֵּית אַרְבֵאל confere",
+     "fonte_sha": "ab6b46f3372632ec",
+     "pt_antes": "38cbd983b1fb2286",
+     "pt_depois": "38cbd983b1fb2286",
+     "links": 1
+    },
+    {
+     "o": 799,
+     "r": "A",
+     "nota": "remissão a I. רבה confere",
+     "fonte_sha": "e07738ade6b50f5a",
+     "pt_antes": "c95262218deaebb6",
+     "pt_depois": "c95262218deaebb6",
+     "links": 1
+    },
+    {
+     "o": 800,
+     "r": "A",
+     "nota": "formas do numeral e remissão a I. רבע conferem",
+     "fonte_sha": "fc9a5e92ec123b02",
+     "pt_antes": "584a1b58c68b2cd3",
+     "pt_depois": "584a1b58c68b2cd3",
+     "links": 1
+    },
+    {
+     "o": 801,
+     "r": "A",
+     "nota": "pessoas verbais, tranças de Sansão e מְנוֹר conferem",
+     "fonte_sha": "da44bf4f47455f3a",
+     "pt_antes": "32c409549613939b",
+     "pt_depois": "32c409549613939b",
+     "links": 19
+    },
+    {
+     "o": 802,
+     "r": "A",
+     "nota": "supressão de הַיְתַד e glosa de Jb 7:6 conferem",
+     "fonte_sha": "2479cfcf3e44ee7c",
+     "pt_antes": "e739740753007726",
+     "pt_depois": "e739740753007726",
+     "links": 2
+    },
+    {
+     "o": 803,
+     "r": "A",
+     "nota": "remissão a רגב confere",
+     "fonte_sha": "2f0b82c29e812656",
+     "pt_antes": "aebfee1a54646102",
+     "pt_depois": "aebfee1a54646102",
+     "links": 1
+    },
+    {
+     "o": 804,
+     "r": "A",
+     "nota": "remissão a רגז confere",
+     "fonte_sha": "452302d661634df8",
+     "pt_antes": "36b64d3258fc57c4",
+     "pt_depois": "36b64d3258fc57c4",
+     "links": 1
+    },
+    {
+     "o": 805,
+     "r": "A",
+     "nota": "2 Ch 2:13 e 3:14 têm ארגמן, contraste legítimo",
+     "fonte_sha": "3f7697b1d1ab82d4",
+     "pt_antes": "a2119a9af4fb0ff3",
+     "pt_depois": "a2119a9af4fb0ff3",
+     "links": 7
+    },
+    {
+     "o": 806,
+     "r": "A",
+     "nota": "etimologias, combinações com תכלת e omissão de שֵׁשׁ conferem",
+     "fonte_sha": "a5aa29610e298c75",
+     "pt_antes": "b394a91fa97b343e",
+     "pt_depois": "b394a91fa97b343e",
+     "links": 44
+    },
+    {
+     "o": 807,
+     "r": "A",
+     "nota": "filho/neto de Benjamim; 1 Ch 8:3 traz a variante אדר",
+     "fonte_sha": "b33793b184116de8",
+     "pt_antes": "ca26291f04235684",
+     "pt_depois": "ca26291f04235684",
+     "links": 3
+    },
+    {
+     "o": 808,
+     "r": "A",
+     "nota": "gentílico com artigo como coletivo confere",
+     "fonte_sha": "664fc2916544da03",
+     "pt_antes": "775ae9d4ab193d8e",
+     "pt_depois": "775ae9d4ab193d8e",
+     "links": 1
+    },
+    {
+     "o": 809,
+     "r": "A",
+     "nota": "equivalência com אֲרוֹדִי confere",
+     "fonte_sha": "a72f97e7985d1f5b",
+     "pt_antes": "7b5e61f177f2b928",
+     "pt_depois": "7b5e61f177f2b928",
+     "links": 2
+    },
+    {
+     "o": 810,
+     "r": "A",
+     "nota": "usos com e sem artigo distinguidos",
+     "fonte_sha": "662757a490891f4a",
+     "pt_antes": "a961cfe828431002",
+     "pt_depois": "a961cfe828431002",
+     "links": 2
+    },
+    {
+     "o": 811,
+     "r": "A",
+     "nota": "filho de Calebe, tribo de Judá, confere",
+     "fonte_sha": "c0a92eb19c577987",
+     "pt_antes": "4dfc5290d5029e42",
+     "pt_depois": "4dfc5290d5029e42",
+     "links": 1
+    },
+    {
+     "o": 812,
+     "r": "A",
+     "nota": "localização insular ao norte de Trípoli confere",
+     "fonte_sha": "9caab2c6d0dccb4d",
+     "pt_antes": "9186b1c7725f9aa1",
+     "pt_depois": "9186b1c7725f9aa1",
+     "links": 3
+    },
+    {
+     "o": 813,
+     "r": "A",
+     "nota": "assírio Arudai e coletivo conferem",
+     "fonte_sha": "cca897af2c737f96",
+     "pt_antes": "02e315e57b23b7e4",
+     "pt_depois": "02e315e57b23b7e4",
+     "links": 2
+    },
+    {
+     "o": 814,
+     "r": "A",
+     "nota": "etimologia persa incerta e tradição de 𝔊 conferem",
+     "fonte_sha": "8401fedb4469b006",
+     "pt_antes": "59f5fb173c4ae680",
+     "pt_depois": "59f5fb173c4ae680",
+     "links": 1
+    },
+    {
+     "o": 815,
+     "r": "A",
+     "nota": "Hari-dâta e Φαραδαθα conferem",
+     "fonte_sha": "2097c8c5bbec9081",
+     "pt_antes": "ea180740162bc302",
+     "pt_depois": "ea180740162bc302",
+     "links": 1
+    },
+    {
+     "o": 816,
+     "r": "A",
+     "nota": "uvas da videira e mirra ligadas aos versículos certos",
+     "fonte_sha": "feef0508606b3658",
+     "pt_antes": "e77b3b7cd3252be3",
+     "pt_depois": "e77b3b7cd3252be3",
+     "links": 4
+    },
+    {
+     "o": 817,
+     "r": "C",
+     "nota": "etiópico traduzido; 2 S 1:23 da tabela confere",
+     "edicoes": [
+      {
+       "de": "Ethiopic አርዌ",
+       "para": "etiópico አርዌ",
+       "por": "resíduo de inglês"
+      }
+     ],
+     "fonte": [
+      "2 S 1:33 por 1:23"
+     ],
+     "fonte_sha": "454e53d25339e33b",
+     "pt_antes": "8e92bae6e290cfc5",
+     "pt_depois": "5d5609f4c7611ecc",
+     "links": 45
+    },
+    {
+     "o": 818,
+     "r": "C",
+     "nota": "árabe traduzido; variantes de 2 Ch 32:28 conferem",
+     "edicoes": [
+      {
+       "de": "Arabic آرِىٌّ",
+       "para": "árabe آرِىٌّ",
+       "por": "resíduo de inglês"
+      }
+     ],
+     "fonte_sha": "3594a64071e8447a",
+     "pt_antes": "a763520c4e0d737d",
+     "pt_depois": "4e5c60cdaa698828",
+     "links": 9
+    },
+    {
+     "o": 819,
+     "r": "C",
+     "nota": "1 Ch 12:8 é 12:9 no hebraico",
+     "edicoes": [
+      {
+       "de": "(c. עמדים;",
+       "para": "(com עמדים;",
+       "por": "abreviação inglesa c. = com"
+      }
+     ],
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "'faces de leão' (ופני אריה פניהם) está em 12:9 no UXLC; 12:8 é lista de nomes"
+      }
+     ],
+     "fonte_sha": "110fdadb6d3df7b0",
+     "pt_antes": "a429793bad53176b",
+     "pt_depois": "8fd26a388ea000a4",
+     "links": 48
+    },
+    {
+     "o": 820,
+     "r": "A",
+     "nota": "dúvida textual, artigo e Klo conferem",
+     "fonte_sha": "95b310126826f2df",
+     "pt_antes": "4dbdde6e405c51dc",
+     "pt_depois": "4dbdde6e405c51dc",
+     "links": 1
+    },
+    {
+     "o": 821,
+     "r": "C",
+     "nota": "parêntese excedente e q.v. de Du corrigidos",
+     "edicoes": [
+      {
+       "de": "<i>leoa de El</i><b>)</b>), nome",
+       "para": "<i>leoa de El</i><b>)</b> nome",
+       "por": "parêntese excedente"
+      },
+      {
+       "de": "‹5› (veja-se o verbete)",
+       "para": "‹5› (veja-se essa passagem)",
+       "por": "q.v. remete ao comentário de Du a Is 29:1, não a verbete"
+      }
+     ],
+     "fonte": [
+      "marca '†' intrusa em 'hearth of †El'"
+     ],
+     "fonte_sha": "ee83e1809b4634b8",
+     "pt_antes": "8b9b58803308f182",
+     "pt_depois": "d6550227b9bce058",
+     "links": 13
+    },
+    {
+     "o": 822,
+     "r": "A",
+     "nota": "formas gregas ligadas a Nu e Gn corretos",
+     "fonte_sha": "de69c2a04af357c6",
+     "pt_antes": "f2c3b140fc9f30aa",
+     "pt_depois": "f2c3b140fc9f30aa",
+     "links": 5
+    },
+    {
+     "o": 823,
+     "r": "C",
+     "nota": "espaço restituído; etimologias de Ges, Hi, De, Ew conferem",
+     "edicoes": [
+      {
+       "de": "הילילו«lamentai",
+       "para": "הילילו «lamentai",
+       "por": "espaço ausente"
+      }
+     ],
+     "fonte_sha": "0bc8e049c28980bb",
+     "pt_antes": "01c7ca71d99b9f75",
+     "pt_depois": "f80b2771b597bad2",
+     "links": 1
+    },
+    {
+     "o": 824,
+     "r": "C",
+     "nota": "pontuação separa glosa e autor",
+     "edicoes": [
+      {
+       "de": "<i>lareira</i> Ew",
+       "para": "<i>lareira;</i> Ew",
+       "por": "ponto e vírgula omitido unia glosa e sigla"
+      }
+     ],
+     "fonte_sha": "3358c98fe0e9a0a7",
+     "pt_antes": "0e4f9aad5220a91c",
+     "pt_depois": "ff87859f30c4dcf3",
+     "links": 0
+    },
+    {
+     "o": 825,
+     "r": "C",
+     "nota": "altar-hearth = lareira do altar, como em I. אֲרִיאֵל",
+     "edicoes": [
+      {
+       "de": "<b>lareira, superfície do altar (</b>",
+       "para": "<b>lareira, lareira do altar (</b>",
+       "por": "'altar-hearth' é a lareira do altar"
+      },
+      {
+       "de": "designa a superfície do altar",
+       "para": "designa a lareira do altar",
+       "por": "'altar-hearth' é a lareira do altar"
+      }
+     ],
+     "resumo": "אֲרִאֵיל: lareira, lareira do altar; etimologias concorrentes e leituras de Ezequiel.",
+     "fonte_sha": "27e1d5604d91d1ec",
+     "pt_antes": "285ee16d4bdab7e7",
+     "pt_depois": "150128b0017e9426",
+     "links": 6
+    },
+    {
+     "o": 826,
+     "r": "C",
+     "nota": "edição de Lag em português; distância de Siquém e רוּמָה conferem",
+     "edicoes": [
+      {
+       "de": "146, 2nd ed. 178",
+       "para": "146, 2ª ed. 178",
+       "por": "resíduo de inglês"
+      }
+     ],
+     "fonte_sha": "84099953e788842d",
+     "pt_antes": "320a1d4fce8243a6",
+     "pt_depois": "5d1f4f0f73ffbae4",
+     "links": 3
+    },
+    {
+     "o": 827,
+     "r": "A",
+     "nota": "quetive/qerê de cada versículo e Ὀρνα conferem",
+     "fonte_sha": "c207a14d3f44a744",
+     "pt_antes": "b868451d0c78fb70",
+     "pt_depois": "b868451d0c78fb70",
+     "links": 9
+    },
+    {
+     "o": 828,
+     "r": "A",
+     "nota": "dois sentidos de أَرَزَ conferem",
+     "fonte_sha": "c26e8952a61cccf3",
+     "pt_antes": "297dac5c75594940",
+     "pt_depois": "297dac5c75594940",
+     "links": 0
+    },
+    {
+     "o": 829,
+     "r": "C",
+     "nota": "resíduos traduzidos; três acepções e contagens conferem",
+     "edicoes": [
+      {
+       "de": "(all P)",
+       "para": "(todos P)",
+       "por": "resíduo de inglês"
+      },
+      {
+       "de": "‹71› & ‹72›",
+       "para": "‹71› e ‹72›",
+       "por": "& = e"
+      }
+     ],
+     "fonte_sha": "0011de575560840f",
+     "pt_antes": "2726a119a6ee753c",
+     "pt_depois": "6068b884f580f34c",
+     "links": 84
+    },
+    {
+     "o": 830,
+     "r": "A",
+     "nota": "coletivo feminino, painéis de cedro, confere",
+     "fonte_sha": "cb8317ed286aecce",
+     "pt_antes": "a976bc5622b1d300",
+     "pt_depois": "a976bc5622b1d300",
+     "links": 1
+    },
+    {
+     "o": 831,
+     "r": "A",
+     "nota": "árabe أَرَزَ e forma אֲרֻזִים conferem",
+     "fonte_sha": "898a73918210e558",
+     "pt_antes": "d2e2dddf3b0ca102",
+     "pt_depois": "d2e2dddf3b0ca102",
+     "links": 1
+    },
+    {
+     "o": 832,
+     "r": "A",
+     "nota": "localidade, Ju 5:23 e glosa 'refúgio' conferem",
+     "fonte": [
+      "'מֶאֱ וֹז' com letra perdida (provável מֶאֱרוֹז)"
+     ],
+     "impresso": "A forma hebraica após 'expl. as =', impressa aqui como מֶאֱ וֹז.",
+     "fonte_sha": "673c08d713d84626",
+     "pt_antes": "1ce743c6fa3a21a2",
+     "pt_depois": "1ce743c6fa3a21a2",
+     "links": 1
+    },
+    {
+     "o": 833,
+     "r": "C",
+     "nota": "espaço antes da acepção 2; línguas e glosas conferem",
+     "edicoes": [
+      {
+       "de": "‹5›).<b>2.</b>",
+       "para": "‹5›). <b>2.</b>",
+       "por": "espaço ausente"
+      }
+     ],
+     "fonte_sha": "c6eb51b1fd913d2a",
+     "pt_antes": "4a912d1f00d4b3a3",
+     "pt_depois": "bc0534e4710c7c1b",
+     "links": 9
+    }
+   ]
+  }
+ ]
+}

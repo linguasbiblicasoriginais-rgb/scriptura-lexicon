@@ -1,0 +1,171 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A67",
+   "quando": "2026-12-25T01:21:00+00:00",
+   "resultado": {
+    "A": 9,
+    "P": 1,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 4403,
+     "r": "A",
+     "nota": "troncos, 46 links, 2 S 20.3 e emenda de Klo conferem",
+     "fonte": [
+      "כִּלְבַּלְתָּם em Ne 9:21, erro tipográfico por כִּלְכַּלְתָּם"
+     ],
+     "fonte_sha": "a5979faba5b1b8ff",
+     "pt_antes": "4f124afcdc808007",
+     "pt_depois": "4f124afcdc808007",
+     "links": 46
+    },
+    {
+     "o": 4407,
+     "r": "P",
+     "nota": "Nm 29.7 não traz כון; 1 Cr 12.39 passa a 12.40 no UXLC",
+     "refs": [
+      {
+       "n": 92,
+       "alvo": "I Chronicles 12:40",
+       "tipo": "versificacao",
+       "por": "הֵכִינוּ está em 12:40 no UXLC, que tem um versículo a mais"
+      },
+      {
+       "n": 144,
+       "alvo": "I Chronicles 12:40",
+       "tipo": "versificacao",
+       "por": "כִּי־הֵכִינוּ לָהֶם אֲחֵיהֶם está em 12:40 no UXLC"
+      }
+     ],
+     "fonte": [
+      "Nu 29:7 não contém כון (em Números só 23:1 e 23:29); Jó 29:7 contém אָכִין, mas não se ajusta a 'all JE'",
+      "'dat. ethiopic' por 'dat. ethical' (dativo ético)",
+      "חִכּוֹן em Am 4:12, por הִכּוֹן",
+      "הֲכִינָתּ em Je 33:2, por הֲכִינָהּ",
+      "הָכֵרו em Jos 4:3, forma duvidosa na emenda atribuída a Di",
+      "'is is not right', palavra duplicada"
+     ],
+     "impresso": "Hiph. 2b: referência impressa depois de Nu 23:1, 29 (29:7?); e, no inf. abs. do Hiph., a forma que Di lê em Jos 4:3 (הָכֵרו?)",
+     "fonte_sha": "8f8877e3d14ba59b",
+     "pt_antes": "42473d4a2ace58a1",
+     "pt_depois": "42473d4a2ace58a1",
+     "links": 274
+    },
+    {
+     "o": 4414,
+     "r": "A",
+     "nota": "Dn 8.11 partido em dois links já corrigidos; 'si vera l.' e siglas conferem",
+     "fonte": [
+      "'Dn 8' e '11' são uma só citação, Dn 8:11"
+     ],
+     "fonte_sha": "ea5d1d4045abec68",
+     "pt_antes": "9dc34b3c5ba3e79d",
+     "pt_depois": "9dc34b3c5ba3e79d",
+     "links": 24
+    },
+    {
+     "o": 4416,
+     "r": "A",
+     "nota": "três leituras gregas intactas; כִּידֹן é o paralelo de 1 Cr 13.9",
+     "fonte_sha": "3e6cac74a37ca354",
+     "pt_antes": "d52696e42471ae68",
+     "pt_depois": "d52696e42471ae68",
+     "links": 2
+    },
+    {
+     "o": 4419,
+     "r": "A",
+     "nota": "Jr 46.12 já aponta para 49.12; cognatos e sentidos figurados conferem",
+     "fonte": [
+      "Je 46:12 por Je 49:12",
+      "כּ֯יֹס em Pr 23:31, grafia mista do Ketiv"
+     ],
+     "fonte_sha": "c9a8b291cc24d4e8",
+     "pt_antes": "3a67fa0e03f128d2",
+     "pt_depois": "3a67fa0e03f128d2",
+     "links": 35
+    },
+    {
+     "o": 4440,
+     "r": "C",
+     "nota": "'then of' lido como preposição 'depois de'; faltava a vírgula",
+     "edicoes": [
+      {
+       "de": "depois de vãs pretensões humanas",
+       "para": "depois, de vãs pretensões humanas",
+       "por": "EN 'then of empty human pretensions': 'then' é advérbio de sequência; sem vírgula o sentido vira 'após vãs pretensões'"
+      }
+     ],
+     "fonte_sha": "a3a0c6b97f75f41f",
+     "pt_antes": "53a331dbcad85ead",
+     "pt_depois": "0e72e5b0176e1b90",
+     "links": 43
+    },
+    {
+     "o": 4445,
+     "r": "A",
+     "nota": "'in As' é 'em assírio'; formas gregas e as duas localidades conferem",
+     "fonte": [
+      "אַכְוִ֫יבָה em Jos 19:29, por אַכְזִ֫יבָה",
+      "'prounciation' por 'pronunciation'"
+     ],
+     "fonte_sha": "dfbbb32ea314b46e",
+     "pt_antes": "a597a5ca8bd0afb8",
+     "pt_depois": "a597a5ca8bd0afb8",
+     "links": 7
+    },
+    {
+     "o": 4449,
+     "r": "A",
+     "nota": "Pv 27.4 já resolvido; glosa da expressão hebraica confere",
+     "fonte": [
+      "'pr' solto antes de 27:4 é a sigla de Provérbios"
+     ],
+     "fonte_sha": "08a6c5d2c9a1d0ce",
+     "pt_antes": "b869a6c4e48d0e4d",
+     "pt_depois": "b869a6c4e48d0e4d",
+     "links": 1
+    },
+    {
+     "o": 4452,
+     "r": "A",
+     "nota": "siríaco, etíope, Pi. com מִן/לְ e Jó 27.11 sem link conferem",
+     "fonte": [
+      "חַשְׁמִיד em 1 K 13:34, por הִשְׁמִיד"
+     ],
+     "fonte_sha": "664f58ab794b6b02",
+     "pt_antes": "3bd521995910b23e",
+     "pt_depois": "3bd521995910b23e",
+     "links": 55
+    },
+    {
+     "o": 4454,
+     "r": "A",
+     "nota": "Jr 51.15 e Sl 111.6 certos; subdivisões 1a–e e 2–5 completas",
+     "fonte": [
+      "זְרוֹעַ כֹּתוֹ em Is 44:12, por כֹּחוֹ",
+      "Je 51:51 por 51:15",
+      "ψ 116:6 por 111:6",
+      "parêntese final de '(cf. חַיִל' não fechado"
+     ],
+     "fonte_sha": "8432e6112ef41b08",
+     "pt_antes": "f4a4856ca036e44f",
+     "pt_depois": "f4a4856ca036e44f",
+     "links": 138
+    },
+    {
+     "o": 4456,
+     "r": "A",
+     "nota": "Nifal, Piel 1–4 e Hitpael com paralelo Sl 18.45 conferem",
+     "fonte_sha": "b2e481ce688f714a",
+     "pt_antes": "e2a1eb0fce544c15",
+     "pt_depois": "e2a1eb0fce544c15",
+     "links": 34
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A36",
+   "quando": "2026-12-24T19:15:11+00:00",
+   "resultado": {
+    "A": 6,
+    "C": 2,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2421,
+     "r": "A",
+     "nota": "213 links, troncos e paralelos conferem; quatro formas originais defeituosas já na fonte",
+     "fonte": [
+      "siríaco Pael ܗܰܥܶܠ, com ܥ; o sentido cecinit, laudavit pede ܗܰܠܶܠ",
+      "אֲכָֽרֲכֶ֑ךָּ (Sl 145:2) por אֲבָֽרֲכֶ֑ךָּ",
+      "אַל־תָּרִימוּקָ֑רֶן sem espaço entre as palavras",
+      "בִּכְלַי הַשִּׁיר (2 Cr 23:13) por בִּכְלֵי",
+      "\"31 s. אֲהַלֵּל\": falta \"1\" antes de \"s.\"; a tradução traz 1.ª pessoa"
+     ],
+     "impresso": "forma siríaca do Pael no cabeçalho: ܗܰܥܶܠ ou ܗܰܠܶܠ",
+     "fonte_sha": "29d012f7e4ae4f9d",
+     "pt_antes": "c0aae153a72fd8b1",
+     "pt_depois": "c0aae153a72fd8b1",
+     "links": 213
+    },
+    {
+     "o": 2422,
+     "r": "A",
+     "nota": "glosa 'ele louvou', Hillel e remissão a פִּרְעָתוֹן conferem",
+     "fonte_sha": "f2ed8903a678b316",
+     "pt_antes": "6e1f705e6c9f3be6",
+     "pt_depois": "6e1f705e6c9f3be6",
+     "links": 3
+    },
+    {
+     "o": 2430,
+     "r": "A",
+     "nota": "Ketiv/Qere de Jr 49:25, críticas de Is 61:3 e Sl 9:15 conferem",
+     "fonte": [
+      "árabe يَهْلِيلٌ com ي inicial; a glosa (grito de fórmula sagrada) corresponde a تَهْلِيلٌ",
+      "\"ψ 19:15\" por ψ 9:15, já corrigido na tabela"
+     ],
+     "impresso": "letra inicial da forma árabe no cabeçalho: يَهْلِيلٌ ou تَهْلِيلٌ",
+     "fonte_sha": "f3e833a85fdef205",
+     "pt_antes": "c88e60665800db75",
+     "pt_depois": "c88e60665800db75",
+     "links": 73
+    },
+    {
+     "o": 2440,
+     "r": "C",
+     "nota": "dois destinos de 1 Crônicas corrigidos; formas com prefixos conferem",
+     "refs": [
+      {
+       "n": 92,
+       "alvo": "I Chronicles 1:31",
+       "tipo": "emenda",
+       "por": "1:31 traz אלה הם בני ישמעאל, idêntico a Gn 25:16; 1:36 não traz הם"
+      },
+      {
+       "n": 100,
+       "alvo": "I Chronicles 12:16",
+       "tipo": "versificacao",
+       "por": "אלה הם אשר עברו está em 12:16 no UXLC; 12:15 traz só אלה"
+      }
+     ],
+     "fonte": [
+      "\"1 Ch 1:36\" por 1 Ch 1:31",
+      "כִּדְוֵי לַחֻמִי em 2 c por לַחְמִי, como no próprio item 6 a",
+      "هُنَّ, هُمْ sem o nome da língua (árabe)",
+      "numeração passa de 4 a 6 e 4 b começa em (β)"
+     ],
+     "fonte_sha": "34bbac187b409c0a",
+     "pt_antes": "9678d7cec1a96142",
+     "pt_depois": "9678d7cec1a96142",
+     "links": 165
+    },
+    {
+     "o": 2441,
+     "r": "A",
+     "nota": "cinco sentidos, símiles e emenda דָּמָם de Zc 9:15 conferem",
+     "fonte_sha": "3df538e295b8145b",
+     "pt_antes": "aae4fd24b9dd06ff",
+     "pt_depois": "aae4fd24b9dd06ff",
+     "links": 55
+    },
+    {
+     "o": 2442,
+     "r": "C",
+     "nota": "'crying' de 1 Sm 4:14 é clamor, não choro; Ez 32:20 confere",
+     "edicoes": [
+      {
+       "de": "de choro קוֹל ה׳ ‹37›",
+       "para": "de clamor קוֹל ה׳ ‹37›",
+       "por": "crying é paralelo a קוֹל צְעָקָה, clamor da cidade em 1 Sm 4:13-14, não pranto"
+      }
+     ],
+     "fonte": [
+      "\"Ez 32:30\" por Ez 32:20, já corrigido na tabela"
+     ],
+     "fonte_sha": "985c1fc3b5e8beec",
+     "pt_antes": "eddc951fe5d013a9",
+     "pt_depois": "c57a79d02dda94f2",
+     "links": 109
+    },
+    {
+     "o": 2447,
+     "r": "A",
+     "nota": "Qere/Ketiv de Jr 51:34 e 2 Sm 22:15 e instrumental de 2 Cr 15:6 conferem",
+     "fonte": [
+      "\"2 Ch 15:16\" por 15:6, já corrigido na tabela"
+     ],
+     "fonte_sha": "5f61325fb9f377d7",
+     "pt_antes": "fdc13b549ceee31e",
+     "pt_depois": "fdc13b549ceee31e",
+     "links": 29
+    },
+    {
+     "o": 2454,
+     "r": "A",
+     "nota": "prop. vertido 'propriamente'; מכמרות e רֶשֶׁת de Sl 140:6 conferem",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)"
+     ],
+     "fonte_sha": "566ce1a386c656b6",
+     "pt_antes": "37fcfa98d50be6eb",
+     "pt_depois": "37fcfa98d50be6eb",
+     "links": 3
+    },
+    {
+     "o": 2456,
+     "r": "P",
+     "nota": "Lv 10:8 sem הֵן; 10:18 e 10:19 possíveis, ambos já citados em a",
+     "fonte": [
+      "\"Lv 10:8\" no sentido b: o versículo não traz הֵן"
+     ],
+     "impresso": "sentido b, após Ex 4:1: número do versículo de Lv 10 (10:18, 10:19 ou outro)",
+     "fonte_sha": "0a5be1bab804382d",
+     "pt_antes": "69c723a38b1fcb04",
+     "pt_depois": "69c723a38b1fcb04",
+     "links": 75
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,691 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L039",
+   "quando": "2026-12-24T18:58:25+00:00",
+   "resultado": {
+    "A": 60,
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 1762,
+     "r": "A",
+     "nota": "links 1–42 e glosas do Qal e Nifal conferem",
+     "fonte_sha": "1618a7a13f8f30dc",
+     "pt_antes": "6827a228de47ed83",
+     "pt_depois": "6827a228de47ed83",
+     "links": 42
+    },
+    {
+     "o": 1763,
+     "r": "A",
+     "nota": "גֵּזֶל אָח e supressão de אח em 𝔊 Co conferem",
+     "fonte_sha": "8eff4986261dc058",
+     "pt_antes": "6a2fc55a1b01fbeb",
+     "pt_depois": "6a2fc55a1b01fbeb",
+     "links": 11
+    },
+    {
+     "o": 1764,
+     "r": "A",
+     "nota": "formas construta e plural e acusativo cognato conferem",
+     "fonte_sha": "e4f9a54c7fa450cb",
+     "pt_antes": "9d2663103139bfae",
+     "pt_depois": "9d2663103139bfae",
+     "links": 9
+    },
+    {
+     "o": 1765,
+     "r": "A",
+     "nota": "glosa latina de Frey mantida e traduzida",
+     "fonte_sha": "05b9728a78a3624d",
+     "pt_antes": "e41511c10f66219b",
+     "pt_depois": "e41511c10f66219b",
+     "links": 0
+    },
+    {
+     "o": 1766,
+     "r": "A",
+     "nota": "pombo e filhote de águia junto dos versículos certos",
+     "fonte_sha": "45b4905214fc9c9d",
+     "pt_antes": "91187040547a0604",
+     "pt_depois": "91187040547a0604",
+     "links": 3
+    },
+    {
+     "o": 1767,
+     "r": "A",
+     "nota": "formas árabes e aramaicas pareadas corretamente",
+     "fonte_sha": "def66b3c8508f490",
+     "pt_antes": "7ab92eead314a612",
+     "pt_depois": "7ab92eead314a612",
+     "links": 0
+    },
+    {
+     "o": 1768,
+     "r": "A",
+     "nota": "paralelos de Jl 1:4 e citação de Am 4:9 conferem",
+     "fonte_sha": "fe11b8f919da5c53",
+     "pt_antes": "bd1d6a93ea73b6bf",
+     "pt_depois": "bd1d6a93ea73b6bf",
+     "links": 7
+    },
+    {
+     "o": 1769,
+     "r": "A",
+     "nota": "Ne 7:51 traz בני גזם",
+     "fonte_sha": "e58e814f78927111",
+     "pt_antes": "0fe1876de8e3c2be",
+     "pt_depois": "0fe1876de8e3c2be",
+     "links": 2
+    },
+    {
+     "o": 1770,
+     "r": "A",
+     "nota": "árabe e etíope com suas glosas",
+     "fonte_sha": "90836610dfefa291",
+     "pt_antes": "57b0800c6af878f4",
+     "pt_depois": "57b0800c6af878f4",
+     "links": 0
+    },
+    {
+     "o": 1771,
+     "r": "A",
+     "nota": "ramo de Jessé e paralelos שֹׁרֶשׁ, נטע, זרע conferem",
+     "fonte_sha": "87b6d34df2573751",
+     "pt_antes": "66c341814754cc8e",
+     "pt_depois": "66c341814754cc8e",
+     "links": 7
+    },
+    {
+     "o": 1772,
+     "r": "C",
+     "nota": "artigos faltantes antes de templo, mão e terra",
+     "edicoes": [
+      {
+       "de": "excluído de (מִן) templo ‹19›, de (מִן) mão de Yahweh ‹20›",
+       "para": "excluído do (מִן) templo ‹19›, da (מִן) mão de Yahweh ‹20›",
+       "por": "regência: artigo obrigatório"
+      },
+      {
+       "de": "de (מִן) terra dos viventes ‹21›",
+       "para": "da (מִן) terra dos viventes ‹21›",
+       "por": "regência: artigo obrigatório"
+      }
+     ],
+     "fonte": [
+      "\"נִגֳז֑רוּ\" em ψ 88:6: vocalização deslocada; o UXLC traz נִגְזָֽרוּ"
+     ],
+     "fonte_sha": "a1f197ecc8d4dbdb",
+     "pt_antes": "d7313af17ad965b3",
+     "pt_depois": "e68870e662888218",
+     "links": 24
+    },
+    {
+     "o": 1773,
+     "r": "A",
+     "nota": "metades de animais e porções do mar conferem",
+     "fonte_sha": "2db3eeb02bb5fa37",
+     "pt_antes": "c272134f1c9373b6",
+     "pt_depois": "c272134f1c9373b6",
+     "links": 2
+    },
+    {
+     "o": 1774,
+     "r": "A",
+     "nota": "formas pausais, locativo e distância de Jerusalém conferem",
+     "fonte_sha": "552a397f58ac8db9",
+     "pt_antes": "6c6a663677471fe7",
+     "pt_depois": "6c6a663677471fe7",
+     "links": 14
+    },
+    {
+     "o": 1775,
+     "r": "A",
+     "nota": "Qere e Ketiv na ordem da fonte",
+     "fonte_sha": "8c77236e15cd82f3",
+     "pt_antes": "24aeb1137cabd7f1",
+     "pt_depois": "24aeb1137cabd7f1",
+     "links": 1
+    },
+    {
+     "o": 1776,
+     "r": "A",
+     "nota": "leituras de RV e VB conferem",
+     "fonte_sha": "58631f0f373d7936",
+     "pt_antes": "6b91f1f6b8834a56",
+     "pt_depois": "6b91f1f6b8834a56",
+     "links": 1
+    },
+    {
+     "o": 1777,
+     "r": "A",
+     "nota": "polimento/entalhe e pátio do templo conferem",
+     "fonte_sha": "e2681275a2b89ae3",
+     "pt_antes": "9b9616aed709df56",
+     "pt_depois": "9b9616aed709df56",
+     "links": 10
+    },
+    {
+     "o": 1778,
+     "r": "A",
+     "nota": "1Cr 20:3 é paralelo com במגרות, citação legítima",
+     "fonte_sha": "f001d0eb396206da",
+     "pt_antes": "04caf6181949ba1b",
+     "pt_depois": "04caf6181949ba1b",
+     "links": 2
+    },
+    {
+     "o": 1779,
+     "r": "A",
+     "nota": "remissão a גַּיְא",
+     "fonte_sha": "caf27ffd7c688c45",
+     "pt_antes": "3fee10bc71fae503",
+     "pt_depois": "3fee10bc71fae503",
+     "links": 1
+    },
+    {
+     "o": 1780,
+     "r": "A",
+     "nota": "duas remissões entre colchetes",
+     "fonte_sha": "e1c7507581d5128f",
+     "pt_antes": "0614d24e0a4c9fde",
+     "pt_depois": "0614d24e0a4c9fde",
+     "links": 2
+    },
+    {
+     "o": 1781,
+     "r": "A",
+     "nota": "qualificador provavelmente mantido",
+     "fonte_sha": "b3ffb9b23d6545ef",
+     "pt_antes": "17d44f29013be727",
+     "pt_depois": "17d44f29013be727",
+     "links": 0
+    },
+    {
+     "o": 1782,
+     "r": "A",
+     "nota": "todas as citações trazem גחל; supressões de 𝔊 De Che conferem",
+     "fonte_sha": "77cc8ff54c16d441",
+     "pt_antes": "b412f1d01a5522a4",
+     "pt_depois": "b412f1d01a5522a4",
+     "links": 26
+    },
+    {
+     "o": 1783,
+     "r": "A",
+     "nota": "três formas árabes e interrogação mantidas",
+     "fonte_sha": "001f8f6971d24d44",
+     "pt_antes": "ef47a0ab6f9feb73",
+     "pt_depois": "ef47a0ab6f9feb73",
+     "links": 0
+    },
+    {
+     "o": 1784,
+     "r": "A",
+     "nota": "Naor, Abraão e רְאוּמָה conferem",
+     "fonte_sha": "f0f541248aa6a80d",
+     "pt_antes": "4a1db98a7ef390f2",
+     "pt_depois": "4a1db98a7ef390f2",
+     "links": 1
+    },
+    {
+     "o": 1785,
+     "r": "C",
+     "nota": "espaço entre siríaco e a forma",
+     "edicoes": [
+      {
+       "de": "(siríacoܓܗܰܢ PS)",
+       "para": "(siríaco ܓܗܰܢ PS)",
+       "por": "falta de espaço"
+      }
+     ],
+     "fonte": [
+      "\"Syriacܓܗܰܢ\" sem espaço"
+     ],
+     "fonte_sha": "eef242bc556089f8",
+     "pt_antes": "91e34c57ee4abab9",
+     "pt_depois": "a86faa9c5ee4303d",
+     "links": 0
+    },
+    {
+     "o": 1786,
+     "r": "A",
+     "nota": "assírio giḫinnu e dúvida de Zim mantidos",
+     "fonte_sha": "27833936ee253799",
+     "pt_antes": "5f93e1319b1a398c",
+     "pt_depois": "5f93e1319b1a398c",
+     "links": 3
+    },
+    {
+     "o": 1787,
+     "r": "A",
+     "nota": "interrogação e glosa árabe mantidas",
+     "fonte_sha": "6c5549c2f3e602a2",
+     "pt_antes": "e42ef1ea970d5866",
+     "pt_depois": "e42ef1ea970d5866",
+     "links": 0
+    },
+    {
+     "o": 1788,
+     "r": "A",
+     "nota": "Ne 7:49 traz בני גחר",
+     "fonte_sha": "9920850cc931cfea",
+     "pt_antes": "a3fb45ef888c9e66",
+     "pt_depois": "a3fb45ef888c9e66",
+     "links": 2
+    },
+    {
+     "o": 1789,
+     "r": "A",
+     "nota": "80 links, subdivisões a–g e siglas conferem",
+     "fonte_sha": "321a0dde570e7b80",
+     "pt_antes": "ae7aa384717fdf39",
+     "pt_depois": "ae7aa384717fdf39",
+     "links": 80
+    },
+    {
+     "o": 1790,
+     "r": "A",
+     "nota": "doze links e as duas grafias conferem",
+     "fonte_sha": "0086ce1d5147c374",
+     "pt_antes": "62fdcf2a45ded03a",
+     "pt_depois": "62fdcf2a45ded03a",
+     "links": 12
+    },
+    {
+     "o": 1791,
+     "r": "A",
+     "nota": "assírio gâdu e dúvida mantidos",
+     "fonte_sha": "d81d2f1a626e6bb1",
+     "pt_antes": "08ddf68759741700",
+     "pt_depois": "08ddf68759741700",
+     "links": 0
+    },
+    {
+     "o": 1792,
+     "r": "A",
+     "nota": "‹12› é Gn 32:33, segunda ocorrência no versículo",
+     "fonte_sha": "2f4e44ec1af674c3",
+     "pt_antes": "7867e2b72c75a494",
+     "pt_depois": "7867e2b72c75a494",
+     "links": 14
+    },
+    {
+     "o": 1793,
+     "r": "A",
+     "nota": "Hitzig e Hifil distinguidos; Sl 71:6 e Jó 41:12 legítimos",
+     "fonte": [
+      "\"so Ew Co <b>Hi.</b> rather\": Hi. é Hitzig, em negrito como se fosse tronco verbal"
+     ],
+     "fonte_sha": "57e7559ab885c020",
+     "pt_antes": "f2266097c526f62c",
+     "pt_depois": "f2266097c526f62c",
+     "links": 13
+    },
+    {
+     "o": 1794,
+     "r": "A",
+     "nota": "etimologia duvidosa e localização conferem",
+     "fonte_sha": "dd6a1d2256e3504f",
+     "pt_antes": "23fc1204bcb52d31",
+     "pt_depois": "23fc1204bcb52d31",
+     "links": 1
+    },
+    {
+     "o": 1795,
+     "r": "A",
+     "nota": "duas teorias de localização e siglas conferem",
+     "fonte": [
+      "\"גִוחוֹן\" em 2 Ch 32:30: o UXLC traz גיחון"
+     ],
+     "fonte_sha": "07cb1544b780c3ea",
+     "pt_antes": "ac1d062648810f8a",
+     "pt_depois": "ac1d062648810f8a",
+     "links": 6
+    },
+    {
+     "o": 1796,
+     "r": "A",
+     "nota": "remissão a גַּיְא",
+     "fonte_sha": "6f87a68440f43e23",
+     "pt_antes": "1e0f834468f804d0",
+     "pt_depois": "1e0f834468f804d0",
+     "links": 1
+    },
+    {
+     "o": 1797,
+     "r": "A",
+     "nota": "67 links, Ketiv/Qere e sentido tremer conferem",
+     "fonte_sha": "b32f14c75245c760",
+     "pt_antes": "e4ae2885d4cfa055",
+     "pt_depois": "e4ae2885d4cfa055",
+     "links": 67
+    },
+    {
+     "o": 1798,
+     "r": "A",
+     "nota": "paralelos שׂמחה e links conferem",
+     "fonte_sha": "b1e3360b65e95def",
+     "pt_antes": "2f1d812150e5c133",
+     "pt_depois": "2f1d812150e5c133",
+     "links": 12
+    },
+    {
+     "o": 1799,
+     "r": "A",
+     "nota": "samaritano, grego e talmúdico pareados corretamente",
+     "fonte_sha": "aa14eed9b89fbce1",
+     "pt_antes": "6270550e7827b22b",
+     "pt_depois": "6270550e7827b22b",
+     "links": 1
+    },
+    {
+     "o": 1800,
+     "r": "A",
+     "nota": "emenda de Is 9:2 e construto antes de וְ conferem",
+     "fonte_sha": "8261cdca837d8e00",
+     "pt_antes": "a5c36cc137b8f55b",
+     "pt_depois": "a5c36cc137b8f55b",
+     "links": 3
+    },
+    {
+     "o": 1801,
+     "r": "A",
+     "nota": "Js 15:51 e nota de Dr sobre a raiz conferem",
+     "fonte_sha": "a34146cf82fd32b7",
+     "pt_antes": "5eb90ba22754fbe6",
+     "pt_depois": "5eb90ba22754fbe6",
+     "links": 3
+    },
+    {
+     "o": 1802,
+     "r": "A",
+     "nota": "1Cr 11:36 traz הפלני, emendado pelo próprio BDB",
+     "fonte_sha": "c560c5a553c6a10c",
+     "pt_antes": "810c6d5a8ff6a2c8",
+     "pt_depois": "810c6d5a8ff6a2c8",
+     "links": 3
+    },
+    {
+     "o": 1803,
+     "r": "A",
+     "nota": "remissão a גנן",
+     "fonte_sha": "5967e00cdaddc69a",
+     "pt_antes": "06b4ffb8422733e7",
+     "pt_depois": "06b4ffb8422733e7",
+     "links": 1
+    },
+    {
+     "o": 1804,
+     "r": "A",
+     "nota": "aramaico, hebraico novo e árabe com suas glosas",
+     "fonte_sha": "9870cb88543aaabb",
+     "pt_antes": "848343732ae590ee",
+     "pt_depois": "848343732ae590ee",
+     "links": 0
+    },
+    {
+     "o": 1805,
+     "r": "A",
+     "nota": "empréstimo aramaico e Is 27:9 conferem",
+     "fonte_sha": "ec3925a22e0f1b0d",
+     "pt_antes": "8e97c9d6ceef9b2f",
+     "pt_depois": "8e97c9d6ceef9b2f",
+     "links": 1
+    },
+    {
+     "o": 1806,
+     "r": "A",
+     "nota": "remissões a גֵּר e גור",
+     "fonte_sha": "c1cf9b842dff0669",
+     "pt_antes": "db3fb925cd13575c",
+     "pt_depois": "db3fb925cd13575c",
+     "links": 3
+    },
+    {
+     "o": 1807,
+     "r": "A",
+     "nota": "Ketiv de Jó 7:5 e remissão",
+     "fonte_sha": "d7a929477f23208a",
+     "pt_antes": "65e10d8f93c9f199",
+     "pt_depois": "65e10d8f93c9f199",
+     "links": 2
+    },
+    {
+     "o": 1808,
+     "r": "A",
+     "nota": "Calebe e 1Cr 2:47 conferem",
+     "fonte_sha": "6ef53f548410944e",
+     "pt_antes": "03f5ff12904cb54f",
+     "pt_depois": "03f5ff12904cb54f",
+     "links": 1
+    },
+    {
+     "o": 1809,
+     "r": "A",
+     "nota": "três formas remetidas a גלל",
+     "fonte_sha": "9747691627888b51",
+     "pt_antes": "f3bd2454fc117976",
+     "pt_depois": "f3bd2454fc117976",
+     "links": 1
+    },
+    {
+     "o": 1810,
+     "r": "A",
+     "nota": "2Sm 20:8 refere-se à palavra siríaca da Peshitta",
+     "fonte_sha": "4f00f73113feefaa",
+     "pt_antes": "aef80a930c4f4ca6",
+     "pt_depois": "aef80a930c4f4ca6",
+     "links": 1
+    },
+    {
+     "o": 1811,
+     "r": "A",
+     "nota": "fenício e Ez 5:1 conferem",
+     "fonte_sha": "2b2213ae45f5b606",
+     "pt_antes": "806457500640d347",
+     "pt_depois": "806457500640d347",
+     "links": 1
+    },
+    {
+     "o": 1812,
+     "r": "A",
+     "nota": "usos com e sem artigo e paralelos conferem",
+     "fonte_sha": "816e3f2612d2eea9",
+     "pt_antes": "17133fbc99d7bd31",
+     "pt_depois": "17133fbc99d7bd31",
+     "links": 10
+    },
+    {
+     "o": 1813,
+     "r": "A",
+     "nota": "três formas remetidas a גלל",
+     "fonte_sha": "de24b4c0df336a05",
+     "pt_antes": "12418b74b3e81418",
+     "pt_depois": "12418b74b3e81418",
+     "links": 1
+    },
+    {
+     "o": 1814,
+     "r": "C",
+     "nota": "ponto e vírgula duplicado em torno da glosa latina",
+     "edicoes": [
+      {
+       "de": "<i>obducere, inducere;</i> (cobrir, revestir); árabe",
+       "para": "<i>obducere, inducere</i> (cobrir, revestir); árabe",
+       "por": "pontuação duplicada"
+      }
+     ],
+     "fonte": [
+      "etíope \"ገlለደ\" contém a letra latina l"
+     ],
+     "impresso": "Conferir a palavra etíope, digitalizada como ገlለደ, com letra latina no meio.",
+     "fonte_sha": "72e8b1fc28a4f2aa",
+     "pt_antes": "3e24552be284d582",
+     "pt_depois": "6c79920396c49271",
+     "links": 0
+    },
+    {
+     "o": 1815,
+     "r": "A",
+     "nota": "citação de Jó 16:15 confere",
+     "fonte_sha": "e44972bec0fb7100",
+     "pt_antes": "b27b4b76bad9c789",
+     "pt_depois": "b27b4b76bad9c789",
+     "links": 1
+    },
+    {
+     "o": 1816,
+     "r": "C",
+     "nota": "nota intrusa, versículo lido como veja-se, 1Sm 3:21",
+     "edicoes": [
+      {
+       "de": "(cobrir, velar), &amp; 11:",
+       "para": "(cobrir, velar), e 11:",
+       "por": "entidade HTML residual por \"e\""
+      },
+      {
+       "de": "ערוה ‹82› (Êx 20.26 na numeração citada) (E)",
+       "para": "ערוה ‹82› (E)",
+       "por": "nota editorial intrusa"
+      },
+      {
+       "de": "véu, veja-se ‹128›",
+       "para": "véu, versículo ‹128›",
+       "por": "\"v 2\" é versículo 2, não veja-se"
+      }
+     ],
+     "refs": [
+      {
+       "n": 61,
+       "alvo": "I Samuel 3:21",
+       "tipo": "emenda",
+       "por": "3:1 não tem o verbo; 3:21 traz נגלה יהוה אל שמואל, Nifal perfeito"
+      }
+     ],
+     "fonte": [
+      "\"1 S 3:1\" para נִגְלָה: deve ser 3:21",
+      "\"& 11: ገለየ\": 11 parece ser II mal lido",
+      "\"(18 t.times in all)\": abreviação expandida em duplicidade",
+      "\"Je 20:1, 4, 7, 14\" no Hifil: deve ser 29:1, 4, 7, 14"
+     ],
+     "impresso": "Conferir se antes do etíope ገለየ está \"II\" e não \"11\".",
+     "fonte_sha": "5914b143a5fdf85e",
+     "pt_antes": "9f1909efd809b9a6",
+     "pt_depois": "f378fa4508ebaca1",
+     "links": 206
+    },
+    {
+     "o": 1817,
+     "r": "A",
+     "nota": "divisão coletivo/abstrato e expressões com גולה conferem",
+     "fonte_sha": "5fab0835f0287e00",
+     "pt_antes": "c04b33cc6af75764",
+     "pt_depois": "c04b33cc6af75764",
+     "links": 47
+    },
+    {
+     "o": 1818,
+     "r": "C",
+     "nota": "nota intrusa retirada; abs. aqui é abstrato",
+     "edicoes": [
+      {
+       "de": "‹2› (rótulo digital: Ob 20:20); com",
+       "para": "‹2›; com",
+       "por": "nota editorial intrusa"
+      },
+      {
+       "de": "<b>1.</b>  absoluto. <i>exílio</i>",
+       "para": "<b>1.</b>  abstrato. <i>exílio</i>",
+       "por": "abs. opõe-se a coletivo, como em גּוֹלָה (\"abstract\"); as formas citadas não são estado absoluto"
+      }
+     ],
+     "fonte": [
+      "\"Ob 20:20\" por Ob 20",
+      "\"abs. exile\": abs. = abstract",
+      "\"גָּלוּתֵינוּ\" em Ez 33:21; 40:1: o UXLC traz גלותנו, sem yod"
+     ],
+     "fonte_sha": "83a8d1092f60d9ed",
+     "pt_antes": "c495deaf05801d37",
+     "pt_depois": "fb9cc09cf35f35a2",
+     "links": 19
+    },
+    {
+     "o": 1819,
+     "r": "A",
+     "nota": "espelhos ou gazes com as respectivas versões",
+     "fonte_sha": "307e9d92530a185f",
+     "pt_antes": "23aa81146408a34b",
+     "pt_depois": "23aa81146408a34b",
+     "links": 2
+    },
+    {
+     "o": 1820,
+     "r": "A",
+     "nota": "Elanã, לַחְמִי e versículos conferem",
+     "fonte_sha": "339809ee2805007c",
+     "pt_antes": "966f41e8479c99ed",
+     "pt_depois": "966f41e8479c99ed",
+     "links": 8
+    },
+    {
+     "o": 1821,
+     "r": "A",
+     "nota": "Dã e etimologia duvidosa conferem",
+     "fonte_sha": "960aebafcf6bc6de",
+     "pt_antes": "eeef3ecbea173aa8",
+     "pt_depois": "eeef3ecbea173aa8",
+     "links": 1
+    },
+    {
+     "o": 1822,
+     "r": "A",
+     "nota": "remissão a גיל",
+     "fonte_sha": "4474bdd968ba879a",
+     "pt_antes": "a6f2e48af011641e",
+     "pt_depois": "a6f2e48af011641e",
+     "links": 1
+    },
+    {
+     "o": 1823,
+     "r": "A",
+     "nota": "remissão a גלל",
+     "fonte_sha": "050afba4d4348ba1",
+     "pt_antes": "b2e347cbe12caeae",
+     "pt_depois": "b2e347cbe12caeae",
+     "links": 1
+    },
+    {
+     "o": 1824,
+     "r": "A",
+     "nota": "Piel, Pual, Hitpael e objetos conferem",
+     "fonte_sha": "c0423ad93e7ed0ee",
+     "pt_antes": "7396a86071303994",
+     "pt_depois": "7396a86071303994",
+     "links": 38
+    },
+    {
+     "o": 1825,
+     "r": "A",
+     "nota": "glosa árabe e uso divino conferem",
+     "fonte_sha": "4a00989f9a4e4cb3",
+     "pt_antes": "5257f045ddc76e85",
+     "pt_depois": "5257f045ddc76e85",
+     "links": 0
+    },
+    {
+     "o": 1826,
+     "r": "A",
+     "nota": "𝔗 palestinense em Sl 4:9 e siríaco conferem",
+     "fonte_sha": "e75cd3858549b3e7",
+     "pt_antes": "779dec77d96addbc",
+     "pt_depois": "779dec77d96addbc",
+     "links": 11
+    }
+   ]
+  }
+ ]
+}

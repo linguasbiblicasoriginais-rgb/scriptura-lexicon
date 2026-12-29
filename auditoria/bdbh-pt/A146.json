@@ -1,0 +1,167 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A146",
+   "quando": "2026-12-25T21:26:41+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 10
+   },
+   "artigos": [
+    {
+     "o": 9984,
+     "r": "C",
+     "nota": "Êx 28:2 sem numeral; 28:10 é o único caso posposto em Êxodo",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Exodus 28:10",
+       "tipo": "emenda",
+       "por": "28:2 não contém 'seis'; em todo o Êxodo só 28:10 (P) traz o numeral depois do substantivo: שְׁמוֹת הַשִּׁשָּׁה"
+      }
+     ],
+     "fonte": [
+      "'Ex 28:2' por 28:10",
+      "'Nu 31:40 + (P)': falta o número de ocorrências depois de '+'"
+     ],
+     "impresso": "Em 1 a, conferir se a citação é Ex 28:10; em 2, o número depois de 'Nu 31:40 +'.",
+     "fonte_sha": "e57714cfac70cc21",
+     "pt_antes": "8280dcb51b310470",
+     "pt_depois": "8280dcb51b310470",
+     "links": 38
+    },
+    {
+     "o": 9993,
+     "r": "A",
+     "nota": "colchete de Sl 139:20 e parêntese de Dt 5:17 equilibrados no PT",
+     "fonte": [
+      "colchete aberto em '[MT lifted up in vain' sem fechamento",
+      "parêntese sem abertura em '= עֵד שָֽׁקֶר Ex 20:16)'"
+     ],
+     "fonte_sha": "01bbeed9a408035c",
+     "pt_antes": "6ac19525bd47faef",
+     "pt_depois": "6ac19525bd47faef",
+     "links": 54
+    },
+    {
+     "o": 9996,
+     "r": "A",
+     "nota": "genitivo objetivo, Qr/Kt de Pv 1:27 e emenda de Sl 35:8b conferem",
+     "fonte_sha": "93609aca941efe34",
+     "pt_antes": "bd097a2280257cbf",
+     "pt_depois": "bd097a2280257cbf",
+     "links": 20
+    },
+    {
+     "o": 9997,
+     "r": "A",
+     "nota": "plural emendado e derivação de Du a partir de נשׁא conferem",
+     "fonte_sha": "c9ad38c757623548",
+     "pt_antes": "ddf102f6aea1ee26",
+     "pt_depois": "ddf102f6aea1ee26",
+     "links": 6
+    },
+    {
+     "o": 9999,
+     "r": "C",
+     "nota": "768 links em ordem; corrigida a glosa de Ct 7:1",
+     "edicoes": [
+      {
+       "de": "<i>voltar-se</i> (virar o rosto) ‹53›",
+       "para": "<i>voltar-se</i> (dar meia-volta) ‹53›",
+       "por": "'face about' é dar meia-volta, não virar o rosto"
+      }
+     ],
+     "fonte": [
+      "Hiph. 'Pf. 3 ms. Gn 41:13 +': falta a forma hebraica",
+      "'נְתִיבוֹח' por נְתִיבוֹת (Is 58:12)",
+      "'Dt 22:2 (P)': sigla P improvável em Deuteronômio",
+      "Hiph. 4 a: parêntese sem abertura em 'cf. Qal 7 f)'",
+      "citações com número errado, já remetidas ao versículo certo: Jos 10:31, 1 K 12:15, Gn 42:35, Ex 15:9"
+     ],
+     "impresso": "No início do Hiph., a forma hebraica do Pf. 3 ms. antes de Gn 41:13.",
+     "fonte_sha": "81220984d3afb3c1",
+     "pt_antes": "79a987564356c46f",
+     "pt_depois": "56da1b7ede604a73",
+     "links": 768
+    },
+    {
+     "o": 10021,
+     "r": "A",
+     "nota": "glosas de Jó 33:27, Sl 131:2 e Sl 119:30 conferem; Nitpael e Nifal certos",
+     "fonte_sha": "aa6212da19a51b1f",
+     "pt_antes": "67b707ff0e944efc",
+     "pt_depois": "67b707ff0e944efc",
+     "links": 23
+    },
+    {
+     "o": 10023,
+     "r": "A",
+     "nota": "nome de lugar, remissão a עמק e grego Σαυη conferem",
+     "fonte_sha": "db539a41de2866d0",
+     "pt_antes": "ad21ca062b6b6afc",
+     "pt_depois": "ad21ca062b6b6afc",
+     "links": 2
+    },
+    {
+     "o": 10028,
+     "r": "A",
+     "nota": "distinção de Buhl entre I e II conservada; Lm 3:20 pelo contexto",
+     "fonte": [
+      "árabe 'وَاخَ (و)' com glosa 'sink down': provável ساخ, primeira letra trocada",
+      "'La 3:26' por 3:20"
+     ],
+     "impresso": "A primeira letra da forma árabe glosada 'sink down' (وَاخَ ou سَاخَ).",
+     "fonte_sha": "87c3e3da9dbe5d00",
+     "pt_antes": "13bf2e0a10544249",
+     "pt_depois": "13bf2e0a10544249",
+     "links": 12
+    },
+    {
+     "o": 10033,
+     "r": "A",
+     "nota": "‘filho’ de Hur; formas gregas e igualdade com חושה conferem",
+     "fonte_sha": "ff66f65edd9c62e9",
+     "pt_antes": "a6096f90c819c04d",
+     "pt_depois": "a6096f90c819c04d",
+     "links": 3
+    },
+    {
+     "o": 10039,
+     "r": "A",
+     "nota": "Qr preferível ao Kt em Is 28:15; 2Cr 10:14 pelo contexto",
+     "fonte": [
+      "'2 Ch 10:11, 12' por 10:11, 14"
+     ],
+     "fonte_sha": "47db22727fe6f71b",
+     "pt_antes": "f6dac5114eebc92b",
+     "pt_depois": "f6dac5114eebc92b",
+     "links": 16
+    },
+    {
+     "o": 10061,
+     "r": "A",
+     "nota": "assírio Sutû, Sutî, localização e siglas conferem",
+     "fonte_sha": "47d89ef95c4a9257",
+     "pt_antes": "dad6c40dc3e6ad07",
+     "pt_depois": "dad6c40dc3e6ad07",
+     "links": 1
+    },
+    {
+     "o": 10066,
+     "r": "A",
+     "nota": "perna inferior e coxa distinguidas; Êx 29:22 confere com שוק הימין",
+     "fonte": [
+      "'Ex 29:32' por 29:22",
+      "'xvl' e 'vl' por xvi e vi nos volumes de ZAW e ZPV"
+     ],
+     "fonte_sha": "91f896e63b81cb4f",
+     "pt_antes": "0621732fcdeab125",
+     "pt_depois": "0621732fcdeab125",
+     "links": 19
+    }
+   ]
+  }
+ ]
+}

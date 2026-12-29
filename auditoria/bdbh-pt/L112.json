@@ -1,0 +1,384 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L112",
+   "quando": "2026-12-25T01:17:05+00:00",
+   "resultado": {
+    "C": 6,
+    "A": 28
+   },
+   "artigos": [
+    {
+     "o": 4641,
+     "r": "C",
+     "nota": "três destinos corrigidos; frases e siglas conferem",
+     "refs": [
+      {
+       "n": 49,
+       "alvo": "Job 36:32",
+       "tipo": "emenda",
+       "por": "a frase citada על־כפים כסה אור está em Jó 36:32, não em 36:22"
+      },
+      {
+       "n": 65,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "(3) é o número da terceira expressão da lista, entre (2) e (4)"
+      },
+      {
+       "n": 115,
+       "alvo": "Psalms 18:1",
+       "tipo": "contexto",
+       "por": "paralelo de 2 Sm 22:1 com a indicação (título): é o título do Salmo 18, que traz מכף"
+      }
+     ],
+     "fonte": [
+      "הַכּום por הַכּוֹס em Gn 40:11",
+      "כַּכּוֹת por כַּפּוֹת em 'always כַּכּוֹת'",
+      "Jb 36:22 por Jb 36:32"
+     ],
+     "fonte_sha": "af6f356533dd822b",
+     "pt_antes": "6f1a9d056349eadc",
+     "pt_depois": "6f1a9d056349eadc",
+     "links": 159
+    },
+    {
+     "o": 4642,
+     "r": "A",
+     "nota": "ramo, fronde; remissão a כַּף 4 d e oposição a אגמון conferem",
+     "fonte_sha": "d4588fb4f8976326",
+     "pt_antes": "1edfe10a7f5a2051",
+     "pt_depois": "1edfe10a7f5a2051",
+     "links": 4
+    },
+    {
+     "o": 4643,
+     "r": "A",
+     "nota": "glosas de RS, assírio kuppuru e siglas sobrescritas conferem",
+     "fonte_sha": "18f95d2f2b0549df",
+     "pt_antes": "3f496b0e4ce7d68a",
+     "pt_depois": "3f496b0e4ce7d68a",
+     "links": 1
+    },
+    {
+     "o": 4644,
+     "r": "A",
+     "nota": "dois sentidos, ποινή/wergeld e censo de Ex 30 conferem",
+     "fonte_sha": "b04d1f325a6b865b",
+     "pt_antes": "452a9f3441eb85d9",
+     "pt_depois": "452a9f3441eb85d9",
+     "links": 16
+    },
+    {
+     "o": 4645,
+     "r": "C",
+     "nota": "uma regência corrigida; tronco, listas de citações e glosas conferem",
+     "edicoes": [
+      {
+       "de": "por causa de (מִן) as impurezas",
+       "para": "por causa das (מִן) impurezas",
+       "por": "regência: 'por causa de as' é erro de português"
+      }
+     ],
+     "fonte": [
+      "תִּטְחָ֑רוּ por תִּטְהָ֑רוּ em Lv 16:30"
+     ],
+     "fonte_sha": "6f35b8772bdc47b3",
+     "pt_antes": "4176af6236b20eca",
+     "pt_depois": "adf8cf504f150191",
+     "links": 131
+    },
+    {
+     "o": 4646,
+     "r": "A",
+     "nota": "expressões com הכ׳ e glosas conferem; erro hebraico só na fonte",
+     "fonte": [
+      "הַטַּאת por חַטַּאת em 'sin-offering of the atonement'"
+     ],
+     "fonte_sha": "3fc7a6c830d88b00",
+     "pt_antes": "1f96297dda6b94ec",
+     "pt_depois": "1f96297dda6b94ec",
+     "links": 8
+    },
+    {
+     "o": 4647,
+     "r": "A",
+     "nota": "medidas da placa, querubins, 𝔊 e série de citações conferem",
+     "fonte_sha": "f19fb3b583be8a91",
+     "pt_antes": "9c87d4ce36a505ba",
+     "pt_depois": "9c87d4ce36a505ba",
+     "links": 23
+    },
+    {
+     "o": 4648,
+     "r": "A",
+     "nota": "cabeçalho de raiz II confere",
+     "fonte_sha": "7d88f838c4e1ce89",
+     "pt_antes": "41d3201f9a782226",
+     "pt_depois": "41d3201f9a782226",
+     "links": 0
+    },
+    {
+     "o": 4649,
+     "r": "A",
+     "nota": "betume; cognatos árabe, siríaco e assírio conferem",
+     "fonte_sha": "d240365200b68e63",
+     "pt_antes": "530a485b7ac73756",
+     "pt_depois": "530a485b7ac73756",
+     "links": 2
+    },
+    {
+     "o": 4650,
+     "r": "A",
+     "nota": "denominativo de ii. כֹּפֶר; perf. 2 m. sg. confere",
+     "fonte_sha": "35b35edce0a5e8ae",
+     "pt_antes": "105548ca55d3028d",
+     "pt_depois": "105548ca55d3028d",
+     "links": 1
+    },
+    {
+     "o": 4651,
+     "r": "A",
+     "nota": "cabeçalho de raiz III confere",
+     "fonte_sha": "09d121b9cbdfeb70",
+     "pt_antes": "b2b5ca5ebe1a8b30",
+     "pt_depois": "b2b5ca5ebe1a8b30",
+     "links": 0
+    },
+    {
+     "o": 4652,
+     "r": "A",
+     "nota": "paralelos לביא, שחל, אריה e leitura de Co conferem",
+     "fonte_sha": "2a3191b989354893",
+     "pt_antes": "ac00c351cd92f031",
+     "pt_depois": "ac00c351cd92f031",
+     "links": 36
+    },
+    {
+     "o": 4653,
+     "r": "A",
+     "nota": "hena; cognatos, Löw e plural de Ct 4 conferem",
+     "fonte_sha": "6132e649e95a6f77",
+     "pt_antes": "3e34bebb17ead8f6",
+     "pt_depois": "3e34bebb17ead8f6",
+     "links": 2
+    },
+    {
+     "o": 4654,
+     "r": "A",
+     "nota": "Kt/Qri de Js 18:24, Kefr ’Ânaʾ e distância conferem",
+     "fonte_sha": "3c18dbc6a5c087e8",
+     "pt_antes": "493ea2d96ec45f83",
+     "pt_depois": "493ea2d96ec45f83",
+     "links": 3
+    },
+    {
+     "o": 4655,
+     "r": "A",
+     "nota": "construto único de 1 Sm 6:18 confere",
+     "fonte_sha": "c9281d43c2f6a0bb",
+     "pt_antes": "8401960b846167a3",
+     "pt_depois": "8401960b846167a3",
+     "links": 1
+    },
+    {
+     "o": 4656,
+     "r": "C",
+     "nota": "remissão correta; resumo genérico",
+     "resumo": "כְּפַר הָעַמּוֹנִי: remissão a כָּפָר.",
+     "fonte_sha": "0c2041451f034ad9",
+     "pt_antes": "9b434c84f85feab2",
+     "pt_depois": "9b434c84f85feab2",
+     "links": 1
+    },
+    {
+     "o": 4658,
+     "r": "A",
+     "nota": "provável identidade com o anterior; apelativo em 𝔊 confere",
+     "fonte_sha": "83f88b196c9679ac",
+     "pt_antes": "fccb17226a0d9ce8",
+     "pt_depois": "fccb17226a0d9ce8",
+     "links": 1
+    },
+    {
+     "o": 4659,
+     "r": "A",
+     "nota": "sabeu, etiópico e nabateu junto das glosas certas",
+     "fonte_sha": "34ca7dd771661daf",
+     "pt_antes": "fca7987c40ef5bf6",
+     "pt_depois": "fca7987c40ef5bf6",
+     "links": 0
+    },
+    {
+     "o": 4660,
+     "r": "A",
+     "nota": "taça do templo; multiplicadores ×4 e ×2 conferem",
+     "fonte_sha": "be79e68b978c3c90",
+     "pt_antes": "bc9de216f4a99f8b",
+     "pt_depois": "bc9de216f4a99f8b",
+     "links": 4
+    },
+    {
+     "o": 4661,
+     "r": "A",
+     "nota": "geada; três citações e sigla P conferem",
+     "fonte_sha": "7fb0cbfbc5016c96",
+     "pt_antes": "db4b5bb2cbb052d5",
+     "pt_depois": "db4b5bb2cbb052d5",
+     "links": 3
+    },
+    {
+     "o": 4662,
+     "r": "C",
+     "nota": "resíduo tipográfico 'id.i' corrigido; cognatos e La 3:16 conferem",
+     "edicoes": [
+      {
+       "de": "<i>id.i</i> כָּפַשׁ",
+       "para": "<i>id.;</i> כָּפַשׁ",
+       "por": "'id.i' é erro tipográfico evidente por 'id.;'"
+      }
+     ],
+     "fonte": [
+      "'id.i' por 'id.;' depois de 'NH Hiph.'"
+     ],
+     "fonte_sha": "0c9e907b5467b9e6",
+     "pt_antes": "643740361ce68075",
+     "pt_depois": "65a9e2be5a7cc6c6",
+     "links": 1
+    },
+    {
+     "o": 4663,
+     "r": "A",
+     "nota": "capitel e botão; 𝔊, Josefo, 𝔙 e pares de Êxodo conferem",
+     "fonte_sha": "aebbfa026b2f4aed",
+     "pt_antes": "82ee4027d906d243",
+     "pt_depois": "82ee4027d906d243",
+     "links": 12
+    },
+    {
+     "o": 4664,
+     "r": "A",
+     "nota": "Creta; opiniões rivais e autores corretamente atribuídos",
+     "fonte_sha": "06bf5b9ed5cbe28b",
+     "pt_antes": "a3330924eca81c96",
+     "pt_depois": "a3330924eca81c96",
+     "links": 4
+    },
+    {
+     "o": 4665,
+     "r": "C",
+     "nota": "nome gentílico na forma portuguesa; citações conferem",
+     "edicoes": [
+      {
+       "de": "os ‘Awwim’ de",
+       "para": "os aveus de",
+       "por": "nome próprio bíblico na forma portuguesa usual (Dt 2:23, העוים)"
+      }
+     ],
+     "fonte_sha": "154370f4674148ac",
+     "pt_antes": "bfcd25e564f70cfc",
+     "pt_depois": "bbc0d92a4cbdfeba",
+     "links": 3
+    },
+    {
+     "o": 4666,
+     "r": "A",
+     "nota": "sela-cesto; remissão a כור confere",
+     "fonte_sha": "9b6a457ca6434877",
+     "pt_antes": "47132bc3991c5b0b",
+     "pt_depois": "47132bc3991c5b0b",
+     "links": 1
+    },
+    {
+     "o": 4667,
+     "r": "C",
+     "nota": "abreviação def. corrigida; Sl 65:14 e Schwally conferem",
+     "edicoes": [
+      {
+       "de": "como pl. definido",
+       "para": "como pl. defectivo",
+       "por": "def. = escrita defectiva; כר em Is 30:23 não tem artigo, logo não é 'definido'"
+      }
+     ],
+     "fonte_sha": "c0f041cac400d42b",
+     "pt_antes": "dd1dab7b4b69e8ba",
+     "pt_depois": "817c1fbbcca597aa",
+     "links": 6
+    },
+    {
+     "o": 4668,
+     "r": "A",
+     "nota": "medida; Ez 45:11 trata do חמר, citação legítima",
+     "fonte_sha": "546b74e7c116ad90",
+     "pt_antes": "706c032626acbf6f",
+     "pt_depois": "706c032626acbf6f",
+     "links": 11
+    },
+    {
+     "o": 4669,
+     "r": "A",
+     "nota": "alternativa denominativo/quadrilítero e colchete de Kriegs[?] conferem",
+     "fonte_sha": "9d9349df2b6a62a1",
+     "pt_antes": "2b458808dbb35309",
+     "pt_depois": "2b458808dbb35309",
+     "links": 2
+    },
+    {
+     "o": 4670,
+     "r": "A",
+     "nota": "cognatos no lugar; Sl 22:17 legítimo pela remissão a II. כור",
+     "fonte_sha": "9fcf8328b220b4e4",
+     "pt_antes": "0710988eddf775ae",
+     "pt_depois": "0710988eddf775ae",
+     "links": 26
+    },
+    {
+     "o": 4671,
+     "r": "A",
+     "nota": "glosa, 𝔊, We e Böhme sobre Sf 2:6 conferem",
+     "fonte_sha": "983ba73c8638872a",
+     "pt_antes": "518cf1a8bd3a813b",
+     "pt_depois": "518cf1a8bd3a813b",
+     "links": 1
+    },
+    {
+     "o": 4672,
+     "r": "A",
+     "nota": "interrogação e ressalva de incerteza preservadas",
+     "fonte_sha": "70385e67b727fc49",
+     "pt_antes": "1799ddd1865f870c",
+     "pt_depois": "1799ddd1865f870c",
+     "links": 1
+    },
+    {
+     "o": 4673,
+     "r": "A",
+     "nota": "dagesh dirimente, alemão de Levy e regência com על conferem",
+     "fonte_sha": "565d68aba6685864",
+     "pt_antes": "3558bf6ec7349653",
+     "pt_depois": "3558bf6ec7349653",
+     "links": 8
+    },
+    {
+     "o": 4674,
+     "r": "A",
+     "nota": "acusativo cognato e dúvida textual de Nö conferem",
+     "fonte_sha": "9020f5b0a2729c02",
+     "pt_antes": "3c5b29fdcd190e18",
+     "pt_depois": "3c5b29fdcd190e18",
+     "links": 1
+    },
+    {
+     "o": 4675,
+     "r": "A",
+     "nota": "substantivo feminino e remissão ao precedente conferem",
+     "fonte_sha": "bd403ac78fe4ce25",
+     "pt_antes": "02f04320de7588a5",
+     "pt_depois": "02f04320de7588a5",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

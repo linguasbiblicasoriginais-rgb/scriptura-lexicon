@@ -1,0 +1,581 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L084",
+   "quando": "2026-12-24T23:57:49+00:00",
+   "resultado": {
+    "C": 12,
+    "A": 30
+   },
+   "artigos": [
+    {
+     "o": 3411,
+     "r": "C",
+     "nota": "citação Êx 29:9 partida; verbo no plural com vários sujeitos",
+     "edicoes": [
+      {
+       "de": "Talm Co elimina עולם",
+       "para": "Talm Co suprimem עולם",
+       "por": "sujeito plural: 𝔊 𝔖 𝔙 Talm Co"
+      }
+     ],
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Exodus 29:9",
+       "tipo": "partida",
+       "por": "\"29; 9\" é 29:9, que traz לחקת עולם"
+      },
+      {
+       "n": 21,
+       "alvo": "Exodus 29:9",
+       "tipo": "partida",
+       "por": "segunda metade de 29:9; 28:9 não tem חקה"
+      }
+     ],
+     "fonte": [
+      "\"29;9\" por 29:9",
+      "\"תורות יח׳\" por \"תורות וח׳\""
+     ],
+     "fonte_sha": "7fb85c1cc29473ac",
+     "pt_antes": "e8810df7513bf924",
+     "pt_depois": "47b4cdbbf4bfaf96",
+     "links": 168
+    },
+    {
+     "o": 3412,
+     "r": "A",
+     "nota": "ה locativo, distância e siglas Rob/Survey conferem",
+     "fonte_sha": "21328f8effedb403",
+     "pt_antes": "bb181ea177dc2b1d",
+     "pt_depois": "bb181ea177dc2b1d",
+     "links": 1
+    },
+    {
+     "o": 3413,
+     "r": "A",
+     "nota": "erro por חלקת; os dois versículos de Josué trazem חלקת",
+     "fonte_sha": "34eb89e4cf4867e0",
+     "pt_antes": "5f22254c8d712317",
+     "pt_depois": "5f22254c8d712317",
+     "links": 3
+    },
+    {
+     "o": 3414,
+     "r": "A",
+     "nota": "remissão a חֹק acima confere",
+     "fonte_sha": "a5b33d2c92cfc1a6",
+     "pt_antes": "4fe166b7d598b347",
+     "pt_depois": "4fe166b7d598b347",
+     "links": 1
+    },
+    {
+     "o": 3415,
+     "r": "A",
+     "nota": "troncos, \"v 2\" e \"v 23\" como versículo, glosas por acepção",
+     "fonte_sha": "db597c0ff9609f2a",
+     "pt_antes": "5a9f1681491b6d30",
+     "pt_depois": "5a9f1681491b6d30",
+     "links": 45
+    },
+    {
+     "o": 3416,
+     "r": "A",
+     "nota": "indagações do coração, אין חקר e לא חקר conferem",
+     "fonte": [
+      "\"abs. הֵ֫קֶר\" por חֵ֫קֶר (mantido como na fonte)"
+     ],
+     "fonte_sha": "940b7717f776056e",
+     "pt_antes": "67cc786717ffd40e",
+     "pt_depois": "67cc786717ffd40e",
+     "links": 14
+    },
+    {
+     "o": 3417,
+     "r": "A",
+     "nota": "Jó 38:16 traz ובחקר, paralelo pertinente",
+     "fonte_sha": "a3c3e36451368f5c",
+     "pt_antes": "88ed3d6623bfc1d1",
+     "pt_depois": "88ed3d6623bfc1d1",
+     "links": 3
+    },
+    {
+     "o": 3418,
+     "r": "A",
+     "nota": "remissões ii e iii conferem com a fonte",
+     "fonte_sha": "cdcce1ea0f687325",
+     "pt_antes": "949241d6dd371cf5",
+     "pt_depois": "949241d6dd371cf5",
+     "links": 3
+    },
+    {
+     "o": 3419,
+     "r": "A",
+     "nota": "raiz alternativa חרה e significado desconhecido",
+     "fonte_sha": "d8f70302b5785564",
+     "pt_antes": "2fb6f2b4ff7753e6",
+     "pt_depois": "2fb6f2b4ff7753e6",
+     "links": 0
+    },
+    {
+     "o": 3421,
+     "r": "A",
+     "nota": "Ketiv מחראות e Qerê מוצאות preservados",
+     "fonte_sha": "2cf1aa27fc5a7ad1",
+     "pt_antes": "b4d2705df72d6a6f",
+     "pt_depois": "b4d2705df72d6a6f",
+     "links": 1
+    },
+    {
+     "o": 3422,
+     "r": "C",
+     "nota": "\"for MT החרים\" em Is 11:15 estava ambíguo",
+     "edicoes": [
+      {
+       "de": "(pelo TM החרים)",
+       "para": "(em lugar do TM החרים)",
+       "por": "\"for MT\" = em lugar do TM; \"pelo TM\" lê-se como \"segundo o TM\""
+      }
+     ],
+     "fonte_sha": "67fa37aee6605825",
+     "pt_antes": "7b52721a0c64edbc",
+     "pt_depois": "cef79b3f5d343e9b",
+     "links": 23
+    },
+    {
+     "o": 3423,
+     "r": "A",
+     "nota": "oferta não umedecida com azeite; bocado seco",
+     "fonte_sha": "f553eb730f30e3ed",
+     "pt_antes": "af9b9d525c2d1c75",
+     "pt_depois": "af9b9d525c2d1c75",
+     "links": 2
+    },
+    {
+     "o": 3424,
+     "r": "C",
+     "nota": "duas ocorrências de \"for MT חֶרֶב\" (Dt 28:22; Zc 11:17)",
+     "edicoes": [
+      {
+       "de": "(pelo TM חֶרֶב; ver Di",
+       "para": "(em lugar do TM חֶרֶב; ver Di",
+       "por": "\"for MT\" = em lugar do TM; \"pelo TM\" lê-se como \"segundo o TM\""
+      },
+      {
+       "de": "(pelo TM חֶרֶב, ver v. b",
+       "para": "(em lugar do TM חֶרֶב, ver v. b",
+       "por": "\"for MT\" = em lugar do TM; \"pelo TM\" lê-se como \"segundo o TM\""
+      }
+     ],
+     "fonte_sha": "4bde7de3de14ad6d",
+     "pt_antes": "acafc61819b7ca7d",
+     "pt_depois": "8f84650d8aa81929",
+     "links": 16
+    },
+    {
+     "o": 3425,
+     "r": "A",
+     "nota": "oposições a mar e Jordão; siglas J e E",
+     "fonte_sha": "4b87ad3a5c3347d2",
+     "pt_antes": "c5595d2fd324a322",
+     "pt_depois": "c5595d2fd324a322",
+     "links": 8
+    },
+    {
+     "o": 3426,
+     "r": "A",
+     "nota": "construto plural e metáfora da febre",
+     "fonte_sha": "307bd1b5fb7952d4",
+     "pt_antes": "a6486e29ac55c702",
+     "pt_depois": "a6486e29ac55c702",
+     "links": 1
+    },
+    {
+     "o": 3427,
+     "r": "C",
+     "nota": "Ez 6:2 é 6:6; \"for the untranslateable\" corrigido",
+     "edicoes": [
+      {
+       "de": "(הֶחֱרַבְתִּי pelo intraduzível הַרְבּוֹת)",
+       "para": "(הֶחֱרַבְתִּי em lugar do intraduzível הַרְבּוֹת)",
+       "por": "\"for\" indica substituição do texto; \"pelo\" é ambíguo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Ezekiel 6:6",
+       "tipo": "emenda",
+       "por": "6:6 traz הערים תחרבנה; 6:2 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"Ez 6:2\" por Ez 6:6",
+      "\"60:12; 3 fpl.\": o 3 é a pessoa verbal, não citação",
+      "falta \"vb.\" no cabeçalho"
+     ],
+     "fonte_sha": "b8d8363577107903",
+     "pt_antes": "51d032a7c6b39677",
+     "pt_depois": "f8eef2fa18acdee3",
+     "links": 39
+    },
+    {
+     "o": 3428,
+     "r": "A",
+     "nota": "definição por מאין אדם; oposição a בצורות",
+     "fonte_sha": "df13c6fd61542908",
+     "pt_antes": "1e477c781c4e301c",
+     "pt_depois": "1e477c781c4e301c",
+     "links": 11
+    },
+    {
+     "o": 3429,
+     "r": "A",
+     "nota": "\"v a\" como versículo; leituras חֶרֶב/חֹרֶב de 𝔊 𝔙 Co",
+     "fonte_sha": "9eb042e21bb65062",
+     "pt_antes": "44633ce9b6288f3f",
+     "pt_depois": "44633ce9b6288f3f",
+     "links": 5
+    },
+    {
+     "o": 3430,
+     "r": "A",
+     "nota": "sinônimo de Sinai em E e D; exceção Dt 33",
+     "fonte_sha": "0fba0a8b909315d8",
+     "pt_antes": "6a7c1fe79f389994",
+     "pt_depois": "6a7c1fe79f389994",
+     "links": 19
+    },
+    {
+     "o": 3431,
+     "r": "C",
+     "nota": "\"Is 2\" é Is², não capítulo 2",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"Is 2 8 times\" é Is² (Segundo Isaías) numa contagem de ocorrências"
+      }
+     ],
+     "fonte": [
+      "\"Is 2\" por Is²",
+      "\"ה׳ מעולם\" (Ez 26:20) por ח׳ מעולם"
+     ],
+     "fonte_sha": "bd12e781f4c16a92",
+     "pt_antes": "f8ceb6e3e5adf2d1",
+     "pt_depois": "f8ceb6e3e5adf2d1",
+     "links": 59
+    },
+    {
+     "o": 3432,
+     "r": "C",
+     "nota": "siríaco \"smith\" é erro por \"smite\"",
+     "edicoes": [
+      {
+       "de": "siríaco ܚܪܰܒ <i>ferreiro, matar</i>",
+       "para": "siríaco ܚܪܰܒ <i>ferir, matar</i>",
+       "por": "\"smith, slay\" é erro tipográfico por \"smite, slay\""
+      }
+     ],
+     "fonte": [
+      "\"smith, slay\" por \"smite, slay\""
+     ],
+     "fonte_sha": "2e3b75fe98bf959e",
+     "pt_antes": "8f852a4a24846134",
+     "pt_depois": "77097995a2982939",
+     "links": 5
+    },
+    {
+     "o": 3433,
+     "r": "C",
+     "nota": "duas citações erradas provadas; concordância de שביות",
+     "edicoes": [
+      {
+       "de": "são <i>cativos da</i> (tomados pela) <i>espada</i>",
+       "para": "são <i>cativas da</i> (tomadas pela) <i>espada</i>",
+       "por": "שְׁבֻיוֹת é feminino: as filhas de Labão"
+      }
+     ],
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "I Samuel 15:33",
+       "tipo": "emenda",
+       "por": "15:33 traz חַרְבֶּ֔ךָ; 17:33 não tem חרב"
+      },
+      {
+       "n": 93,
+       "alvo": "II Kings 10:25",
+       "tipo": "emenda",
+       "por": "2 Rs 10:25 traz ויכום לפי חרב; 1 Rs 10:25 trata de tributos"
+      }
+     ],
+     "fonte": [
+      "\"1 S 17:33\" por 1 S 15:33",
+      "\"1 K 10:25\" por 2 K 10:25",
+      "\"read to hand\" por \"ready to hand\"",
+      "<span dir=\"rtl\"> sem fechamento antes de חללי־ח׳"
+     ],
+     "fonte_sha": "b1b5c2d0e453d397",
+     "pt_antes": "49a89aed0f6fd92a",
+     "pt_depois": "8a1cc0a58edb0d50",
+     "links": 164
+    },
+    {
+     "o": 3434,
+     "r": "A",
+     "nota": "Harbona em Et 7:9 com ה final; etimologia persa",
+     "fonte_sha": "9754f222f8ab88a1",
+     "pt_antes": "9ef0f40f00c3805f",
+     "pt_depois": "9ef0f40f00c3805f",
+     "links": 2
+    },
+    {
+     "o": 3435,
+     "r": "A",
+     "nota": "remissão ao verbete precedente",
+     "fonte_sha": "a39c87f297dfd008",
+     "pt_antes": "97b9a13a33b4f498",
+     "pt_depois": "97b9a13a33b4f498",
+     "links": 0
+    },
+    {
+     "o": 3436,
+     "r": "C",
+     "nota": "\"for MT ויחגרו\" em 2 S 22:46",
+     "edicoes": [
+      {
+       "de": "(pelo TM וְיַחְגְרוּ",
+       "para": "(em lugar do TM וְיַחְגְרוּ",
+       "por": "\"for MT\" = em lugar do TM; \"pelo TM\" lê-se como \"segundo o TM\""
+      }
+     ],
+     "fonte_sha": "40019c72cf77f65a",
+     "pt_antes": "ffda014ccaf9387b",
+     "pt_depois": "d10f091a6656196b",
+     "links": 7
+    },
+    {
+     "o": 3437,
+     "r": "A",
+     "nota": "raiz quadrilítera e glosa árabe de Frey",
+     "fonte_sha": "c2921e24c57c42e7",
+     "pt_antes": "773cba89930818bc",
+     "pt_depois": "773cba89930818bc",
+     "links": 0
+    },
+    {
+     "o": 3438,
+     "r": "A",
+     "nota": "cognatos e enxame de gafanhotos; lista de Lv 11:22",
+     "fonte_sha": "7d24a7aab60a179d",
+     "pt_antes": "e8156d0588e70561",
+     "pt_depois": "e8156d0588e70561",
+     "links": 1
+    },
+    {
+     "o": 3439,
+     "r": "C",
+     "nota": "Is 41:6 é 41:5; frase da carniça truncava o sentido",
+     "edicoes": [
+      {
+       "de": "pelo TM אַחֲרֶיךָ",
+       "para": "em lugar do TM אַחֲרֶיךָ",
+       "por": "\"for MT\" = em lugar do TM; \"pelo TM\" lê-se como \"segundo o TM\""
+      },
+      {
+       "de": "alimentação imperturbada de aves e feras de carniça",
+       "para": "aves e feras alimentando-se imperturbadas de carniça",
+       "por": "\"feeding on carrion by fowl and beast\": carniça é o alimento, não atributo das feras"
+      }
+     ],
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "Isaiah 41:5",
+       "tipo": "emenda",
+       "por": "41:5 traz יֶחֱרָ֑דוּ; 41:6 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"Is 41:6\" por Is 41:5"
+     ],
+     "fonte_sha": "dd921105ba4005ff",
+     "pt_antes": "e48baee90c4a12fd",
+     "pt_depois": "d0e9c268185dda8d",
+     "links": 61
+    },
+    {
+     "o": 3440,
+     "r": "A",
+     "nota": "regências על, ב e אל nos versículos certos",
+     "fonte_sha": "de7ba836b81848db",
+     "pt_antes": "1f419114ada86d75",
+     "pt_depois": "1f419114ada86d75",
+     "links": 9
+    },
+    {
+     "o": 3441,
+     "r": "A",
+     "nota": "fonte de Harode, acampamento de Gideão",
+     "fonte_sha": "5a576636a3931d9c",
+     "pt_antes": "e5419c7e3de58b35",
+     "pt_depois": "e5419c7e3de58b35",
+     "links": 2
+    },
+    {
+     "o": 3442,
+     "r": "C",
+     "nota": "1 S 23:25b é 2 S; 1 Cr 11:27 partida",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "II Samuel 23:25",
+       "tipo": "emenda",
+       "por": "2 S 23:25b traz אליקא החרדי"
+      },
+      {
+       "n": 5,
+       "alvo": "I Chronicles 11:27",
+       "tipo": "partida",
+       "por": "\"1 Ch 11, 27\" é 11:27"
+      },
+      {
+       "n": 6,
+       "alvo": "I Chronicles 11:27",
+       "tipo": "partida",
+       "por": "segunda metade de 1 Ch 11:27"
+      }
+     ],
+     "fonte": [
+      "\"1 S 23:25b\" por 2 S 23:25b",
+      "\"1 Ch 11, 27\" por 1 Ch 11:27"
+     ],
+     "fonte_sha": "a8bac6f5d120d8f7",
+     "pt_antes": "c13fd81d43e26d3f",
+     "pt_depois": "c13fd81d43e26d3f",
+     "links": 7
+    },
+    {
+     "o": 3443,
+     "r": "A",
+     "nota": "conjectura חרדה por הרי em Ez 38:21; genitivo objetivo",
+     "fonte_sha": "a84cf68986fa58f0",
+     "pt_antes": "55988d8ee4ac7b63",
+     "pt_depois": "55988d8ee4ac7b63",
+     "links": 14
+    },
+    {
+     "o": 3444,
+     "r": "A",
+     "nota": "estação do deserto, localização desconhecida",
+     "fonte_sha": "f5513c2a8262ff3e",
+     "pt_antes": "48dfff7ad1afca26",
+     "pt_depois": "48dfff7ad1afca26",
+     "links": 2
+    },
+    {
+     "o": 3445,
+     "r": "C",
+     "nota": "\"Is 2\" na nota é Is²",
+     "refs": [
+      {
+       "n": 89,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"Je Ez Is 2 Pr\" enumera livros: Is² (Segundo Isaías)"
+      }
+     ],
+     "fonte": [
+      "\"Is 2\" por Is²"
+     ],
+     "fonte_sha": "da00bbd42545332c",
+     "pt_antes": "207763dcec2e3855",
+     "pt_depois": "207763dcec2e3855",
+     "links": 100
+    },
+    {
+     "o": 3446,
+     "r": "C",
+     "nota": "\"אף om.\" é passivo: אף omitido",
+     "edicoes": [
+      {
+       "de": "אף omite, ‹40›",
+       "para": "אף omitido, ‹40›",
+       "por": "\"om.\" aqui = omitido; אף não é sujeito"
+      }
+     ],
+     "fonte_sha": "c38e502eb9d759ff",
+     "pt_antes": "320a3833c7d7de81",
+     "pt_depois": "f76d2a03a8d332b5",
+     "links": 52
+    },
+    {
+     "o": 3447,
+     "r": "A",
+     "nota": "sujeitos da ira: Moisés, Jônatas, Efraim, Rezim, Deus",
+     "fonte_sha": "e7ed76e5eab20aa6",
+     "pt_antes": "88e15ce2c20db217",
+     "pt_depois": "88e15ce2c20db217",
+     "links": 6
+    },
+    {
+     "o": 3448,
+     "r": "A",
+     "nota": "remissão a חרחיה confere",
+     "fonte_sha": "c58312bbb04ca96b",
+     "pt_antes": "8989708be3919253",
+     "pt_depois": "8989708be3919253",
+     "links": 0
+    },
+    {
+     "o": 3449,
+     "r": "A",
+     "nota": "pai de um construtor do muro, Ne 3:10",
+     "fonte_sha": "3e8f5a42ada89f01",
+     "pt_antes": "2739612bc6efdcfd",
+     "pt_depois": "2739612bc6efdcfd",
+     "links": 1
+    },
+    {
+     "o": 3450,
+     "r": "A",
+     "nota": "cognatos aramaico, siríaco e árabe com glosas",
+     "fonte_sha": "922e7953c304a70a",
+     "pt_antes": "3b6eeb04fc180bad",
+     "pt_depois": "3b6eeb04fc180bad",
+     "links": 0
+    },
+    {
+     "o": 3451,
+     "r": "A",
+     "nota": "Ct 1:10 com o parêntese \"é formoso\"",
+     "fonte_sha": "058c1a11b42f767e",
+     "pt_antes": "df96dab3ac849f7b",
+     "pt_depois": "df96dab3ac849f7b",
+     "links": 1
+    },
+    {
+     "o": 3452,
+     "r": "A",
+     "nota": "variante van d. H. חרהיה, igual ao UXLC",
+     "fonte_sha": "fcc4d809b42faad0",
+     "pt_antes": "829365a35ca21093",
+     "pt_depois": "829365a35ca21093",
+     "links": 1
+    },
+    {
+     "o": 3453,
+     "r": "A",
+     "nota": "dupla grafia e remissão a i. חרר",
+     "fonte_sha": "f23f15af08dd9cb9",
+     "pt_antes": "5938bb87eeb74907",
+     "pt_depois": "5938bb87eeb74907",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K03",
+   "quando": "2026-12-28T22:32:16+00:00",
+   "resultado": {
+    "A": 30
+   },
+   "artigos": [
+    {
+     "o": 2231,
+     "r": "A",
+     "nota": "artigo reposto confere com o livro, números e siglas inclusive",
+     "escaner": {
+      "pagina": 204,
+      "leitura": "Li o artigo todo ampliado, de “unit (appar. of weight …” a “cf. Ryle Ezr 2:69.)”: texto, números, siglas e citações conferem com a tradução. Siríaco: consoantes ܕܪܝܟܘܢܐ; os sinais superiores não se distinguem com segurança.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "732ed056ad7c272e",
+     "pt_antes": "9b5795f1833c8e72",
+     "pt_depois": "9b5795f1833c8e72",
+     "links": 0
+    },
+    {
+     "o": 2256,
+     "r": "A",
+     "nota": "quatro formas; a terceira com ponto",
+     "escaner": {
+      "pagina": 209,
+      "leitura": "Traz “הֲ, הַ, הַ·, הֶ”; o ponto à esquerda do terceiro he é nítido.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7c526c3146af3bf1",
+     "pt_antes": "91f47ce3c40b38f8",
+     "pt_depois": "91f47ce3c40b38f8",
+     "links": 97
+    },
+    {
+     "o": 2327,
+     "r": "A",
+     "nota": "Qal de הוה (= היה)",
+     "escaner": {
+      "pagina": 218,
+      "leitura": "Traz “as Qal of הוה (= היה)”; na p. 219, “Ez 6:7 + 48 t. Ez”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4a0bd69bf4597e7b",
+     "pt_antes": "f407407135381f22",
+     "pt_depois": "f407407135381f22",
+     "links": 380
+    },
+    {
+     "o": 2350,
+     "r": "A",
+     "nota": "teta final na primeira forma grega",
+     "escaner": {
+      "pagina": 221,
+      "leitura": "Traz “𝔊 Ἰωσαφαθ, Ἰωσα-φατ”, a segunda partida no fim da linha.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a2b4a93465ce4520",
+     "pt_antes": "8ad005e4ebb34e53",
+     "pt_depois": "8ad005e4ebb34e53",
+     "links": 24
+    },
+    {
+     "o": 2413,
+     "r": "A",
+     "nota": "Ez 3:4, 11 depois de Is 26:20",
+     "escaner": {
+      "pagina": 234,
+      "leitura": "Traz “cf. Is 22:15 26:20 Ez 3:4.11”; os dois versículos têm לך־בא, o que combina com o contexto.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f31bec6957ddc0ea",
+     "pt_antes": "e514a62c7cf58eac",
+     "pt_depois": "e514a62c7cf58eac",
+     "links": 1062
+    },
+    {
+     "o": 2421,
+     "r": "A",
+     "nota": "siríaco Pael com dois lamades",
+     "escaner": {
+      "pagina": 237,
+      "leitura": "Traz “Syr. Pa. ܗܰܠܶܠ”, com dois traços oblíquos paralelos de lamade.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "29d012f7e4ae4f9d",
+     "pt_antes": "8122503eed87d852",
+     "pt_depois": "8122503eed87d852",
+     "links": 213
+    },
+    {
+     "o": 2430,
+     "r": "A",
+     "nota": "tāʾ inicial no árabe",
+     "escaner": {
+      "pagina": 239,
+      "leitura": "Traz تَهْلِيلٌ, com dois pontos sobre a primeira letra.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f3e833a85fdef205",
+     "pt_antes": "466d33a945fbfd80",
+     "pt_depois": "466d33a945fbfd80",
+     "links": 73
+    },
+    {
+     "o": 2456,
+     "r": "A",
+     "nota": "Lv 10:18 no sentido b",
+     "escaner": {
+      "pagina": 243,
+      "leitura": "Traz “will not believe me?, Lv 10:18 25:20”; Lv 10:18 começa com הֵן.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0a5be1bab804382d",
+     "pt_antes": "a6003aed8afac7b5",
+     "pt_depois": "a6003aed8afac7b5",
+     "links": 75
+    },
+    {
+     "o": 2481,
+     "r": "A",
+     "nota": "Ez 26:15 e כְּצֹאן conferem; vogal inicial borrada",
+     "escaner": {
+      "pagina": 247,
+      "leitura": "Em Ez 26:15 a primeira palavra está muito borrada: o fim (רג) parece tav e a vogal do bet parece segol, sem certeza absoluta; tsere sob o resh e הֶרֶג são claros. Também “(= בְּהֵהָרֵג)” e כְּצֹאן conferem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "dc7b48a8d9f1965f",
+     "pt_antes": "91a8a6f131f4b789",
+     "pt_depois": "91a8a6f131f4b789",
+     "links": 220
+    },
+    {
+     "o": 2535,
+     "r": "A",
+     "nota": "זבדבל e זֶבֶד com dálete",
+     "escaner": {
+      "pagina": 256,
+      "leitura": "Traz זבדבל = Ζαβδιβηλος e זֶבֶד טוֹב; a barra superior ultrapassa a haste, como em dálete.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ec4f0f504a52888d",
+     "pt_antes": "2574aecb8692cd73",
+     "pt_depois": "2574aecb8692cd73",
+     "links": 4
+    },
+    {
+     "o": 2586,
+     "r": "A",
+     "nota": "proposta de Lagarde com záin",
+     "escaner": {
+      "pagina": 265,
+      "leitura": "Traz “who proposes, plausibly, מִבִּיז”, com záin final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "85300a318bb00b53",
+     "pt_antes": "e59225c6303250cd",
+     "pt_depois": "e59225c6303250cd",
+     "links": 1
+    },
+    {
+     "o": 2593,
+     "r": "A",
+     "nota": "siríaco e duas formas samaritanas",
+     "escaner": {
+      "pagina": 266,
+      "leitura": "Traz “Syr. ܙܳܢ; Sam.” e duas formas: a letra média da primeira tem dois traços (vav), a da segunda, três (he): ࠆࠅࠍ, ࠆࠄࠍ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "427e812903002f3e",
+     "pt_antes": "9c9f8af15d673f52",
+     "pt_depois": "9c9f8af15d673f52",
+     "links": 1
+    },
+    {
+     "o": 2679,
+     "r": "A",
+     "nota": "texto da p. 275 e adendo da p. 1123 conferem",
+     "escaner": {
+      "pagina": 275,
+      "leitura": "P. 275: “Lane 978,* Sab. דֿמר protect; Aram. … wonder at, admire”; p. 1123, 275a: “Ar. ذمر is urge with chiding, reproof, ذِمَارٌ thing involving blame (if not protected, defended); this hardly supports meaning choice products for II. זִמְרָה”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7a656b83c0a6a40b",
+     "pt_antes": "a9e888ffd8a6d997",
+     "pt_depois": "a9e888ffd8a6d997",
+     "links": 1
+    },
+    {
+     "o": 2724,
+     "r": "A",
+     "nota": "Piel, Pual e adendo conferem",
+     "escaner": {
+      "pagina": 279,
+      "leitura": "P. 279: “36:27 obj. מָטָר (v. Di).* Pi. Pf. וְזִקַּק consec. Mal 3:3 (‖ וְטִהַר) … כַּזָּהָב etc. Pu. Pt. מְזֻקָּק refined, of gold 1 Ch 28:18”; p. 1123, 279a: “perh. prop. strain or filter through, cf. Jb 36:27 Is 25:6”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "326f46b0023d85f9",
+     "pt_antes": "73a01288375ed0d5",
+     "pt_depois": "73a01288375ed0d5",
+     "links": 6
+    },
+    {
+     "o": 2751,
+     "r": "A",
+     "nota": "acepção 2 d: corn-product, corn-crop",
+     "escaner": {
+      "pagina": 282,
+      "leitura": "Traz “Esp. d. seed as corn-product, corn-crop, so (although not quite clearly) Dt 22:9”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7ec6eac89fb7c5d4",
+     "pt_antes": "35ab1ec82cd4b3d8",
+     "pt_depois": "35ab1ec82cd4b3d8",
+     "links": 246
+    },
+    {
+     "o": 2788,
+     "r": "A",
+     "nota": "etíope ሐበለ e Sab. Denkm.",
+     "escaner": {
+      "pagina": 286,
+      "leitura": "Traz “Sab.Denkm. 48.49; Eth. ሐበለ: Zim”, com ሐ inicial.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "075b461b072ccb6f",
+     "pt_antes": "8b6a7459c08a5ba0",
+     "pt_depois": "8b6a7459c08a5ba0",
+     "links": 33
+    },
+    {
+     "o": 2789,
+     "r": "A",
+     "nota": "הים com mem final na acepção 3",
+     "escaner": {
+      "pagina": 286,
+      "leitura": "Traz “and del. ח׳ הים; without הים, v 7”; no título, Jos 2,14 e Zp 2,6.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "436f8a3f52cb49b3",
+     "pt_antes": "fd642e6854dfd49c",
+     "pt_depois": "fd642e6854dfd49c",
+     "links": 66
+    },
+    {
+     "o": 2871,
+     "r": "A",
+     "nota": "siríaco e árabe nos lugares certos",
+     "escaner": {
+      "pagina": 294,
+      "leitura": "Traz “Aram. ܚܰܕܶܬ and חַדֵּשׁ; Ar. حَدَثَ be new”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6d75381abf8aee9a",
+     "pt_antes": "c5331291a9d54573",
+     "pt_depois": "c5331291a9d54573",
+     "links": 19
+    },
+    {
+     "o": 2873,
+     "r": "A",
+     "nota": "emenda de 1 Sm 10:27 com dálete",
+     "escaner": {
+      "pagina": 294,
+      "leitura": "Traz “In 1 S 10:27b rd. prob. כְּמֵחֹדֶשׁ for MT כמחריש”, com dálete.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "07e674070a2f9e70",
+     "pt_antes": "0bb828b3aae2bbb8",
+     "pt_depois": "0bb828b3aae2bbb8",
+     "links": 175
+    },
+    {
+     "o": 2909,
+     "r": "A",
+     "nota": "sigla 𝔗 entre 𝔖 e Ew",
+     "escaner": {
+      "pagina": 298,
+      "leitura": "Traz “but 𝔊 𝔖 𝔗 Ew Gesch. iii. 211 Anm. 1=H iii. 155 n. 2”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0c34773f25c01989",
+     "pt_antes": "eb48849a3315d641",
+     "pt_depois": "eb48849a3315d641",
+     "links": 3
+    },
+    {
+     "o": 2916,
+     "r": "A",
+     "nota": "formas etíopes, Jäger e árabe conferem",
+     "escaner": {
+      "pagina": 298,
+      "leitura": "Traz ኄለ ኀየለ be strong, ኀይል strength, army, ኀያል strong; “(ḫaiialtu Jäger BAS i. 461); poss. comp. Ar. خَيْلٌ horses”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f541eeb4e16d5bab",
+     "pt_antes": "75a4ffea5b7b6724",
+     "pt_depois": "75a4ffea5b7b6724",
+     "links": 3
+    },
+    {
+     "o": 2928,
+     "r": "A",
+     "nota": "הַמְּלָאכָה com caf; lista do átrio confere",
+     "escaner": {
+      "pagina": 300,
+      "leitura": "Traz הַמְּלָאכָה הַחִיצוֹנָה Ne 11:16; na acepção 1, 42:1.3.7.8.9.14 44:19.1 46:9.20.21.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fd650b873151bad8",
+     "pt_antes": "d68ae96a02f13a50",
+     "pt_depois": "d68ae96a02f13a50",
+     "links": 28
+    },
+    {
+     "o": 3021,
+     "r": "A",
+     "nota": "quatro formas com ח conferem",
+     "escaner": {
+      "pagina": 311,
+      "leitura": "Impressão falhada, mas legível: חָיוּ Nu 14:38, Pi. וְחִיּוּ Sta, וִיחִי ψ 49:10, תִּחְיֶה Jos 6:17; nas duas primeiras a haste de ח está gasta.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "00f597fee27eb4f1",
+     "pt_antes": "da664b363deec5c6",
+     "pt_depois": "da664b363deec5c6",
+     "links": 220
+    },
+    {
+     "o": 3069,
+     "r": "A",
+     "nota": "Ḫilbunim e Hilbunu conferem",
+     "escaner": {
+      "pagina": 317,
+      "leitura": "Traz “Ḫilbunim or Hilbunu”: sinal sob o primeiro H, nenhum sob o segundo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "64533c6895f7cc6a",
+     "pt_antes": "373e484047ffe91d",
+     "pt_depois": "373e484047ffe91d",
+     "links": 1
+    },
+    {
+     "o": 3099,
+     "r": "A",
+     "nota": "terminação com qamets em Jr 22:14",
+     "escaner": {
+      "pagina": 319,
+      "leitura": "Traz “but rd. ־ָיו סָפוֹן Mich Hi Gf Or Gie”, com qamets sob o traço.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "37765eb2cf0fe8d3",
+     "pt_antes": "42abf08a8d0f1ebf",
+     "pt_depois": "42abf08a8d0f1ebf",
+     "links": 41
+    },
+    {
+     "o": 3226,
+     "r": "A",
+     "nota": "ח׳ הָאֲנָשִׁים e חֲמִשִּׁים conferem",
+     "escaner": {
+      "pagina": 331,
+      "leitura": "Traz “ח׳ הָאֲנָשִׁים Ju 18:7.14.17” e חֲמִשִּׁים fifty, com shin. Antes de Jos 10:5 o próprio livro traz חַמְּלָכִים, com ח (erro tipográfico por he), conservado.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2afc275abf093279",
+     "pt_antes": "3216632f3cc60d34",
+     "pt_depois": "3216632f3cc60d34",
+     "links": 94
+    },
+    {
+     "o": 3246,
+     "r": "A",
+     "nota": "sigla Ew em Ct 7:1",
+     "escaner": {
+      "pagina": 334,
+      "leitura": "Traz “Ct 7:1 is put here by Ew Hi Öt al.”, com w nítido.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "35a526c42f35f213",
+     "pt_antes": "fec0f2d02d180a79",
+     "pt_depois": "fec0f2d02d180a79",
+     "links": 14
+    },
+    {
+     "o": 3382,
+     "r": "A",
+     "nota": "etiópico ሐጹር completo",
+     "escaner": {
+      "pagina": 346,
+      "leitura": "Traz “ሐጸረ: surround, enclose by wall, etc.; ሐጹር: enclosure”, com ር final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "59fa6fbb9d8d0dff",
+     "pt_antes": "22178a6e4730921f",
+     "pt_depois": "22178a6e4730921f",
+     "links": 0
+    },
+    {
+     "o": 3383,
+     "r": "A",
+     "nota": "Sl 100:4 com tav",
+     "escaner": {
+      "pagina": 346,
+      "leitura": "Traz חֲצֵרֹתָיו ψ 100:4, com tav; na p. 347, 3 b, “2 Ch 23:5 Ne 8:1.6 13:7”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8019dc6eeee76963",
+     "pt_antes": "29e882b0913e1130",
+     "pt_depois": "29e882b0913e1130",
+     "links": 100
+    },
+    {
+     "o": 3410,
+     "r": "A",
+     "nota": "38:10 é Jó, apesar da sigla omitida",
+     "escaner": {
+      "pagina": 349,
+      "leitura": "Traz “of sea Je 5:22 Pr 8:29 38:10; waters Jb 26:10”: falta “Jb” antes de 38:10; Pr não tem cap. 38, e Jó 38:10 trata do limite (חֻקִּי) do mar.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eba2546bff368e1a",
+     "pt_antes": "cf065eea5e20bb9f",
+     "pt_depois": "cf065eea5e20bb9f",
+     "links": 128
+    }
+   ]
+  }
+ ]
+}

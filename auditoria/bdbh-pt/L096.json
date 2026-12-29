@@ -1,0 +1,648 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L096",
+   "quando": "2026-12-25T00:01:25+00:00",
+   "resultado": {
+    "C": 13,
+    "A": 26
+   },
+   "artigos": [
+    {
+     "o": 3950,
+     "r": "C",
+     "nota": "\"del. Co\" é supressão; três acepções e 31 links conferidos",
+     "edicoes": [
+      {
+       "de": "mas a última omitida por Co",
+       "para": "mas a última suprimida por Co",
+       "por": "del. = suprimir, não omitir"
+      }
+     ],
+     "fonte": [
+      "\"reproofs fordiscipline\": falta espaço entre \"for\" e \"discipline\""
+     ],
+     "fonte_sha": "d024727c377e9096",
+     "pt_antes": "c81e9f09cfd9e57b",
+     "pt_depois": "b7efb07aeeb85d0a",
+     "links": 31
+    },
+    {
+     "o": 3951,
+     "r": "C",
+     "nota": "glosa de VB em Jr 3:5 e sete destinos corrigidos",
+     "edicoes": [
+      {
+       "de": "<i>seguiste teu próprio caminho</i>",
+       "para": "<i>conseguiste o que querias</i>",
+       "por": "\"hast had thy way\" é conseguir o que se quer, conforme a acepção \"ter êxito\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Numbers 13:30",
+       "tipo": "emenda",
+       "por": "13:20 não tem o verbo; 13:30 traz o inf. abs. יכול נוכל"
+      },
+      {
+       "n": 23,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is 2 é Is² (Dêutero-Isaías), na lista de fontes"
+      },
+      {
+       "n": 36,
+       "alvo": "Genesis 45:3",
+       "tipo": "contexto",
+       "por": "v 3 segue Gn 45:1; 45:3 traz ולא יכלו אחיו לענות"
+      },
+      {
+       "n": 103,
+       "alvo": "Isaiah 29:11",
+       "tipo": "partida",
+       "por": "Is 29:11 dividido em dois links; traz לא אוכל"
+      },
+      {
+       "n": 104,
+       "alvo": "Isaiah 29:11",
+       "tipo": "partida",
+       "por": "Is 29:11 dividido em dois links; traz לא אוכל"
+      },
+      {
+       "n": 141,
+       "alvo": "I Samuel 17:9",
+       "tipo": "emenda",
+       "por": "17:19 não tem o verbo; 17:9 traz אוכל לו, prevalecer com לְ"
+      }
+     ],
+     "fonte": [
+      "\"Nu 13:20\" por Nu 13:30",
+      "\"1 S 17:19\" por 1 S 17:9",
+      "\"Is 2\" por Is²"
+     ],
+     "fonte_sha": "ff2747f2d674ffd4",
+     "pt_antes": "1c46b43cbcad0ebc",
+     "pt_depois": "3439b7ec1c790d64",
+     "links": 151
+    },
+    {
+     "o": 3952,
+     "r": "A",
+     "nota": "remissão a יְהוּכַל e página 220b conferem",
+     "fonte_sha": "7d3c515a1ebf9747",
+     "pt_antes": "42d1152419df2195",
+     "pt_depois": "42d1152419df2195",
+     "links": 1
+    },
+    {
+     "o": 3953,
+     "r": "A",
+     "nota": "formas gregas de 𝔊, A e 𝔊L e Qere/Ketiv conferem",
+     "fonte_sha": "d5c1d67c8b7dc4c2",
+     "pt_antes": "19bab4d6f29e69e8",
+     "pt_depois": "19bab4d6f29e69e8",
+     "links": 2
+    },
+    {
+     "o": 3954,
+     "r": "A",
+     "nota": "remissão a יְהוֹיָכִין e (וּ) conferem",
+     "fonte_sha": "9f490204fee34a57",
+     "pt_antes": "1de6cdb1da9e7f32",
+     "pt_depois": "1de6cdb1da9e7f32",
+     "links": 1
+    },
+    {
+     "o": 3955,
+     "r": "C",
+     "nota": "\"in\" residual e assírio frequente corrigidos; quatro destinos ajustados",
+     "edicoes": [
+      {
+       "de": "+ 5 vezes in ‹174›",
+       "para": "+ 5 vezes em ‹174›",
+       "por": "inglês residual"
+      },
+      {
+       "de": "cf. frequentemente o assírio",
+       "para": "cf. o frequente assírio",
+       "por": "freq. qualifica a expressão assíria, não o verbo comparar"
+      }
+     ],
+     "refs": [
+      {
+       "n": 58,
+       "alvo": "I Samuel 4:19",
+       "tipo": "emenda",
+       "por": "14:19 trata de Saul; 4:19 descreve o parto da nora de Eli"
+      },
+      {
+       "n": 121,
+       "alvo": "I Chronicles 3:5",
+       "tipo": "contexto",
+       "por": "a forma נולדו está em 1 Cr 3:5, não em Gn 3:5"
+      },
+      {
+       "n": 122,
+       "alvo": "I Chronicles 20:8",
+       "tipo": "contexto",
+       "por": "a forma נולדו está em 1 Cr 20:8, não em Gn 20:8"
+      },
+      {
+       "n": 256,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "VR 1:8 é a coletânea cuneiforme de Rawlinson, vol. V"
+      }
+     ],
+     "fonte": [
+      "\"יֹלֵר\" por יֹלֵד no particípio ativo",
+      "\"sf. Pr 23:25\" sem a forma hebraica",
+      "\"1 S 14:19\" por 1 S 4:19",
+      "parêntese fechado sem abertura depois de Ges § 69 s"
+     ],
+     "impresso": "Qal, particípio f. com sufixo: forma hebraica que falta antes de Pr 23:25.",
+     "fonte_sha": "bcadda339a706a3e",
+     "pt_antes": "1116d9dad67d42af",
+     "pt_depois": "1ff3ca3894b701e0",
+     "links": 267
+    },
+    {
+     "o": 3956,
+     "r": "C",
+     "nota": "glosa do latim entre colchetes; \"originário\" restituído",
+     "edicoes": [
+      {
+       "de": "si vera l. (se a leitura for verdadeira)",
+       "para": "si vera l. [se a leitura for verdadeira]",
+       "por": "glosa nossa vai entre colchetes"
+      },
+      {
+       "de": "(com ו)",
+       "para": "(com ו originário)",
+       "por": "\"orig.\" fora omitido"
+      }
+     ],
+     "fonte": [
+      "\"Bear\" por Baer (editor do texto massorético)"
+     ],
+     "fonte_sha": "36ba55bca8875c22",
+     "pt_antes": "f9c7b1db7d42e66f",
+     "pt_depois": "66f77b664e77fbbb",
+     "links": 2
+    },
+    {
+     "o": 3957,
+     "r": "C",
+     "nota": "seis links de Gn 42 passam a Gn 33; Êx 2:5 passa a 21:5",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "Genesis 33:2",
+       "tipo": "contexto",
+       "por": "a série segue Gn 33:1; 33:2 menciona os filhos (ילדים) de Jacó"
+      },
+      {
+       "n": 22,
+       "alvo": "Genesis 33:5",
+       "tipo": "contexto",
+       "por": "a série segue Gn 33:1; 33:5 menciona os filhos (ילדים) de Jacó"
+      },
+      {
+       "n": 23,
+       "alvo": "Genesis 33:6",
+       "tipo": "contexto",
+       "por": "a série segue Gn 33:1; 33:6 menciona os filhos (ילדים) de Jacó"
+      },
+      {
+       "n": 24,
+       "alvo": "Genesis 33:7",
+       "tipo": "contexto",
+       "por": "a série segue Gn 33:1; 33:7 menciona os filhos (ילדים) de Jacó"
+      },
+      {
+       "n": 25,
+       "alvo": "Genesis 33:13",
+       "tipo": "contexto",
+       "por": "a série segue Gn 33:1; 33:13 menciona os filhos (ילדים) de Jacó"
+      },
+      {
+       "n": 26,
+       "alvo": "Genesis 33:14",
+       "tipo": "contexto",
+       "por": "a série segue Gn 33:1; 33:14 menciona os filhos (ילדים) de Jacó"
+      },
+      {
+       "n": 38,
+       "alvo": "Exodus 21:5",
+       "tipo": "contexto",
+       "por": "v 5 segue Êx 21:4; 21:5 traz ואת בני"
+      }
+     ],
+     "fonte_sha": "c5f27b3560ed61ee",
+     "pt_antes": "942caeded7430aa8",
+     "pt_depois": "942caeded7430aa8",
+     "links": 93
+    },
+    {
+     "o": 3958,
+     "r": "A",
+     "nota": "núbil, Diná e oposição a יֶלֶד conferem",
+     "fonte_sha": "65417e857a5b8967",
+     "pt_antes": "ff5a3b8048947b5f",
+     "pt_depois": "ff5a3b8048947b5f",
+     "links": 6
+    },
+    {
+     "o": 3959,
+     "r": "A",
+     "nota": "formas de Ec 11 e Sl 110:3 conferem",
+     "fonte_sha": "0a6426941cd1af3b",
+     "pt_antes": "be2b18bfc21eb6b0",
+     "pt_depois": "be2b18bfc21eb6b0",
+     "links": 3
+    },
+    {
+     "o": 3960,
+     "r": "A",
+     "nota": "pontuação irregular por יָלוּד e formas plurais conferem",
+     "fonte_sha": "805eccc013e0c52a",
+     "pt_antes": "e4618c3f2a0e3774",
+     "pt_depois": "e4618c3f2a0e3774",
+     "links": 11
+    },
+    {
+     "o": 3961,
+     "r": "A",
+     "nota": "uso para escravo e expressões com הרפה e הענק conferem",
+     "fonte_sha": "317bdac3165787a6",
+     "pt_antes": "178dd7aaccef8042",
+     "pt_depois": "178dd7aaccef8042",
+     "links": 15
+    },
+    {
+     "o": 3962,
+     "r": "C",
+     "nota": "\"especially\" residual; sentidos de parentela, nascimento e prole conferem",
+     "edicoes": [
+      {
+       "de": "especially אֶרֶץ מ׳",
+       "para": "especialmente אֶרֶץ מ׳",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "\"ביתאביך\" sem espaço, por בית אביך"
+     ],
+     "fonte_sha": "d0dc5d3c20461b31",
+     "pt_antes": "3259de1de7c40fe4",
+     "pt_depois": "73d0a1ffe19a07ef",
+     "links": 26
+    },
+    {
+     "o": 3963,
+     "r": "A",
+     "nota": "identificação com Tel Milḥ e siglas de Rob, Guérin e Lag conferem",
+     "fonte_sha": "ea6b37589243e280",
+     "pt_antes": "cca38ed4a1a1a647",
+     "pt_depois": "cca38ed4a1a1a647",
+     "links": 5
+    },
+    {
+     "o": 3964,
+     "r": "A",
+     "nota": "judaíta em 1 Cr 2:29 confere",
+     "fonte_sha": "f76d355ca7941042",
+     "pt_antes": "6031de5f1d8a1852",
+     "pt_depois": "6031de5f1d8a1852",
+     "links": 1
+    },
+    {
+     "o": 3965,
+     "r": "A",
+     "nota": "divisões genealógicas de Nm 1 e metáfora de Gn 2:4 conferem",
+     "fonte": [
+      "\"(in) of families\": preposições sobrepostas na fonte"
+     ],
+     "fonte_sha": "49b6cad69dc38d51",
+     "pt_antes": "9ebac7595ae9409b",
+     "pt_depois": "9ebac7595ae9409b",
+     "links": 39
+    },
+    {
+     "o": 3966,
+     "r": "A",
+     "nota": "três verbetes reunidos, com Jalom em 1 Cr 4:17, conferem",
+     "fonte_sha": "d6c2add8add6f565",
+     "pt_antes": "4bbf7d8c4ff216cf",
+     "pt_depois": "4bbf7d8c4ff216cf",
+     "links": 3
+    },
+    {
+     "o": 3967,
+     "r": "C",
+     "nota": "supressão por 𝔊 e Co; Jr 49:3; \"We propõe\" correto",
+     "edicoes": [
+      {
+       "de": "(suprima-se 𝔊 Co)",
+       "para": "(𝔊 Co suprimem)",
+       "por": "del. 𝔊 Co diz que 𝔊 e Co suprimem"
+      }
+     ],
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Jeremiah 49:3",
+       "tipo": "contexto",
+       "por": "a forma הילילי está em Jr 49:3, não em Is 49:3"
+      }
+     ],
+     "fonte_sha": "bb2db22b92cfed56",
+     "pt_antes": "2f02f258a0f18bf9",
+     "pt_depois": "f228035833761fda",
+     "links": 51
+    },
+    {
+     "o": 3968,
+     "r": "A",
+     "nota": "construção de Dt 32:10 e versão alternativa conferem",
+     "fonte_sha": "b8867b751ceef239",
+     "pt_antes": "02ee5f571e5d2367",
+     "pt_depois": "02ee5f571e5d2367",
+     "links": 1
+    },
+    {
+     "o": 3969,
+     "r": "A",
+     "nota": "metáfora dos príncipes e paralelos com צעקה conferem",
+     "fonte_sha": "ff091eb9b0b3a6f8",
+     "pt_antes": "e586c87ed732c162",
+     "pt_depois": "e586c87ed732c162",
+     "links": 8
+    },
+    {
+     "o": 3970,
+     "r": "A",
+     "nota": "remissões a לוע e לעע conferem",
+     "fonte_sha": "2bbfd0047eb5420a",
+     "pt_antes": "591ed9df3b6d82da",
+     "pt_depois": "591ed9df3b6d82da",
+     "links": 3
+    },
+    {
+     "o": 3971,
+     "r": "C",
+     "nota": "glosa do latim entre colchetes",
+     "edicoes": [
+      {
+       "de": "Frey (esteve unido a alguém)",
+       "para": "Frey [esteve unido a alguém]",
+       "por": "glosa nossa vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "8ebdc0513d7efeb8",
+     "pt_antes": "c0e0d06f03e81231",
+     "pt_depois": "fc79a2de0a136710",
+     "links": 0
+    },
+    {
+     "o": 3972,
+     "r": "A",
+     "nota": "doença eruptiva e paralelo גָּרָב conferem",
+     "fonte_sha": "e3bbb7b049b8fb21",
+     "pt_antes": "2c4fa9b510db2fe9",
+     "pt_depois": "2c4fa9b510db2fe9",
+     "links": 2
+    },
+    {
+     "o": 3973,
+     "r": "A",
+     "nota": "comparação com לקק e árabe وَلَقَ conferem",
+     "fonte_sha": "3bc9b123d35567db",
+     "pt_antes": "f9d3e3c4510959ef",
+     "pt_depois": "f9d3e3c4510959ef",
+     "links": 0
+    },
+    {
+     "o": 3974,
+     "r": "C",
+     "nota": "supressão é de We; paralelos dos gafanhotos conferem",
+     "edicoes": [
+      {
+       "de": "(mas suprima-se segundo We)",
+       "para": "(mas We suprime)",
+       "por": "del. We diz que We suprime"
+      }
+     ],
+     "fonte_sha": "99fdf41750c7dc54",
+     "pt_antes": "41724aae0e10c21a",
+     "pt_depois": "8d5ef687e705cd7c",
+     "links": 11
+    },
+    {
+     "o": 3975,
+     "r": "A",
+     "nota": "remissão a לקט confere",
+     "fonte_sha": "889b95a4f0d73f4d",
+     "pt_antes": "7ad02e3d81edc789",
+     "pt_depois": "7ad02e3d81edc789",
+     "links": 1
+    },
+    {
+     "o": 3976,
+     "r": "A",
+     "nota": "equivalência com נְמוּאֵל e forma grega conferem",
+     "fonte_sha": "f1edf08c4ae59faf",
+     "pt_antes": "29e5ebe0362d2cf6",
+     "pt_depois": "29e5ebe0362d2cf6",
+     "links": 4
+    },
+    {
+     "o": 3977,
+     "r": "A",
+     "nota": "árabe pomba e nome de unidade conferem",
+     "fonte_sha": "aa1d410130373dda",
+     "pt_antes": "e7c89168a5643189",
+     "pt_depois": "e7c89168a5643189",
+     "links": 1
+    },
+    {
+     "o": 3978,
+     "r": "A",
+     "nota": "remissão a יִמְלָא sob מלא confere",
+     "fonte_sha": "10b520129994f270",
+     "pt_antes": "9b280fe02fbfd1fb",
+     "pt_depois": "9b280fe02fbfd1fb",
+     "links": 2
+    },
+    {
+     "o": 3979,
+     "r": "A",
+     "nota": "raiz suposta e dúvida de sentido conferem",
+     "fonte_sha": "170373b44f3fc1eb",
+     "pt_antes": "880191b6e9bef365",
+     "pt_depois": "880191b6e9bef365",
+     "links": 0
+    },
+    {
+     "o": 3980,
+     "r": "C",
+     "nota": "\"= 3\" é W (oeste) mal lido; \"also\" residual; quatro destinos",
+     "edicoes": [
+      {
+       "de": "+ 23 vezes, also יָ֫מָּה סוּף",
+       "para": "+ 23 vezes, também יָ֫מָּה סוּף",
+       "por": "inglês residual"
+      },
+      {
+       "de": "= 3 (originalmente 3, da posição",
+       "para": "= oeste (originalmente oeste, da posição",
+       "por": "W. (west) lido como 3 pela edição digital; o contexto dos pontos cardeais é inequívoco"
+      }
+     ],
+     "refs": [
+      {
+       "n": 80,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is 2 é Is² (Dêutero-Isaías), depois de Jó e Salmos"
+      },
+      {
+       "n": 85,
+       "alvo": "Genesis 7:11",
+       "tipo": "emenda",
+       "por": "6:11 fala de violência; 7:11 traz as fontes do grande abismo sob a terra"
+      },
+      {
+       "n": 86,
+       "alvo": "Exodus 20:4",
+       "tipo": "emenda",
+       "por": "20:4 traz במים מתחת לארץ, águas debaixo da terra"
+      },
+      {
+       "n": 87,
+       "alvo": "Deuteronomy 5:8",
+       "tipo": "emenda",
+       "por": "5:8 é o paralelo de Êx 20:4, com במים מתחת לארץ"
+      }
+     ],
+     "fonte": [
+      "\"= 3 (orig. 3\" por W (oeste)",
+      "\"10\" sem sentido antes de שְׂפַת הַיָּם em 8 a",
+      "\"6:11\", \"Ex 20:5\" e \"Dt 5:3\" por Gn 7:11, Êx 20:4 e Dt 5:8",
+      "\"Is 2\" por Is²"
+     ],
+     "impresso": "Acepção 8 a: o que está no lugar de \"10\" antes de שְׂפַת הַיָּם; acepção 9: \"= W\" no lugar de \"= 3\".",
+     "fonte_sha": "44554bd2e250acff",
+     "pt_antes": "4b173e1b1e9cc2cd",
+     "pt_depois": "7184e219fa9c8888",
+     "links": 166
+    },
+    {
+     "o": 3981,
+     "r": "C",
+     "nota": "nomes de Gn 36:24 na forma portuguesa; hipótese das fontes termais confere",
+     "edicoes": [
+      {
+       "de": "esse é o ‘Ana que",
+       "para": "esse é o Aná que",
+       "por": "nome bíblico na forma portuguesa"
+      },
+      {
+       "de": "jumentos de Ṣib‘ōn, seu pai",
+       "para": "jumentos de Zibeão, seu pai",
+       "por": "nome bíblico na forma portuguesa"
+      }
+     ],
+     "fonte_sha": "c20f9d408409d727",
+     "pt_antes": "5607f75cdde4b10a",
+     "pt_depois": "55d95fe79514304c",
+     "links": 1
+    },
+    {
+     "o": 3982,
+     "r": "A",
+     "nota": "comparação com אמן e hipótese do juramento conferem",
+     "fonte_sha": "0619b8253290289e",
+     "pt_antes": "2ef9814fd6a30a72",
+     "pt_depois": "2ef9814fd6a30a72",
+     "links": 0
+    },
+    {
+     "o": 3984,
+     "r": "A",
+     "nota": "Ketiv/Qere e Jaquim em 2 Cr 3:17 conferem",
+     "fonte_sha": "97ee1e24a0241f4a",
+     "pt_antes": "b605a4810852e609",
+     "pt_depois": "b605a4810852e609",
+     "links": 2
+    },
+    {
+     "o": 3985,
+     "r": "A",
+     "nota": "abreviação de בֶּן־יְמִינִי e quatro passagens conferem",
+     "fonte_sha": "3f0f170ca26202a9",
+     "pt_antes": "d63ec51401509e5e",
+     "pt_depois": "d63ec51401509e5e",
+     "links": 4
+    },
+    {
+     "o": 3986,
+     "r": "A",
+     "nota": "coortativo, forma como de אמן e 1 Cr 12:2 conferem",
+     "fonte_sha": "b84d18953f3c3770",
+     "pt_antes": "458aa308e06f7aae",
+     "pt_depois": "458aa308e06f7aae",
+     "links": 5
+    },
+    {
+     "o": 3987,
+     "r": "C",
+     "nota": "\"in\" e \"also\" residuais; partes do corpo e lados do templo conferem",
+     "edicoes": [
+      {
+       "de": "הַיְמָנִי in ‖ ‹2›",
+       "para": "הַיְמָנִי em ‖ ‹2›",
+       "por": "inglês residual"
+      },
+      {
+       "de": "cf. also <i>lado direito</i>",
+       "para": "cf. também <i>lado direito</i>",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "c0925bfb9c829fa6",
+     "pt_antes": "78b285ea1ded5e9d",
+     "pt_depois": "e7b2bfdd7cb3bc29",
+     "links": 19
+    },
+    {
+     "o": 3988,
+     "r": "C",
+     "nota": "ordem de \"nome levita (?)\" corrigida; Simeão e Judá conferem",
+     "edicoes": [
+      {
+       "de": "<b> levita</b> (?) nome, tempo de Esdras",
+       "para": "nome <b>levita</b> (?), tempo de Esdras",
+       "por": "ordem inglesa deixava a frase truncada"
+      }
+     ],
+     "fonte_sha": "f479e449fcf7b121",
+     "pt_antes": "a48f40346660ad42",
+     "pt_depois": "90c9f80c060a6131",
+     "links": 6
+    },
+    {
+     "o": 3989,
+     "r": "A",
+     "nota": "gentílico de II. ימין 1 com artigo coletivo confere",
+     "fonte_sha": "66f0cc7ccdc1a71e",
+     "pt_antes": "94176f9013796a39",
+     "pt_depois": "94176f9013796a39",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

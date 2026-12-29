@@ -1,0 +1,362 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I10",
+   "quando": "2026-12-26T02:21:48+00:00",
+   "resultado": {
+    "A": 7,
+    "C": 9
+   },
+   "artigos": [
+    {
+     "o": 3784,
+     "r": "A",
+     "nota": "forma grega de 𝔊L é do próprio livro",
+     "fonte": [
+      "Γαλαατίδιτος já está assim no livro; provável erro por Γαλααδίτιδος"
+     ],
+     "escaner": {
+      "pagina": 386,
+      "leitura": "O livro traz τῆς Γαλαατίδιτος, como a fonte digital.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "55964ca906fac082",
+     "pt_antes": "35d56db9287443ad",
+     "pt_depois": "35d56db9287443ad",
+     "links": 24
+    },
+    {
+     "o": 3792,
+     "r": "A",
+     "nota": "הוֹנָה com nun é do próprio livro",
+     "fonte": [
+      "הוֹנָה em Lm 1:12; 3:32 é erro do próprio livro; o texto bíblico de Lm 1:12 tem הוֹגָה"
+     ],
+     "escaner": {
+      "pagina": 387,
+      "leitura": "O livro traz הוֹנָה (nun, base reta) em Lm 1:12; 3:32, e הוֹגָהּ (guímel) em Lm 1:5.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d8a9f8defc1f3aa2",
+     "pt_antes": "22e76255263e5a26",
+     "pt_depois": "22e76255263e5a26",
+     "links": 17
+    },
+    {
+     "o": 3814,
+     "r": "C",
+     "nota": "número 9 era a glosa arm-joints; 11 é espúrio",
+     "edicoes": [
+      {
+       "de": "אַצִּילוֹת יָדֶיךָ 9 ‹73›",
+       "para": "אַצִּילוֹת יָדֶיךָ <i>articulações dos braços</i> ‹73›",
+       "por": "o livro traz a glosa arm-joints"
+      },
+      {
+       "de": "‹195› 11 <i>de mãos fracas, fraco</i>",
+       "para": "‹195› <i>de mãos fracas, fraco</i>",
+       "por": "o livro não traz o 11"
+      }
+     ],
+     "fonte": [
+      "«9» em lugar de «arm-joints»",
+      "«11» espúrio após 2 S 17:2"
+     ],
+     "escaner": {
+      "pagina": 389,
+      "leitura": "1 b: «אַצִּילוֹת יָדֶיךָ arm-joints Je 38:12 Ez 13:18»; 1 e (1): «רְפֵי יָדַיִם 17:2 weak-handed, weak», sem número.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a4102aeb49f35249",
+     "pt_antes": "57aac4dc2cbac436",
+     "pt_depois": "7a202f412c8c4ca9",
+     "links": 523
+    },
+    {
+     "o": 3826,
+     "r": "C",
+     "nota": "início do Qal recuperado; adendo da p. 1124 completado",
+     "edicoes": [
+      {
+       "de": "Vog^{ n.º 29}<b>)</b> palmireno ידתא 4 (flechas) <i>contra</i> ‹1›",
+       "para": "Vog^{ n.º 29}; em lugar do palmireno ידתא <i>piedoso</i>, leia-se (נה)ירתא SAC^{80}, também Id.^{JQ 1904, 59[?]}<b>)</b>—¶<b>Qal</b>  imperativo יְדוּ אֶל־ <i>atirar</i> (flechas) <i>contra</i> ‹1›",
+       "por": "texto do livro (p. 392) e do adendo (p. 1124), truncado na fonte digital"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada: «Palm. ידתא 4 (arrows) at» funde o adendo da p. 1124 com o início do Qal, omitindo «read (נה)ירתא SAC 80, also Id. JQ 1904» e «Qal Imv. יְדוּ אֶל־ shoot»"
+     ],
+     "escaner": {
+      "pagina": 392,
+      "leitura": "«ידתא pious Vog No. 29)*—Qal Imv. יְדוּ אֶל־ shoot (arrows) at Je 50:14»; Addenda p. 1124 (392a): «Palm. ידתא pious, read (נה)ירתא SAC 80, also Id. JQ 1904, 59[?]» (último algarismo borrado).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b5612ab9adc15014",
+     "pt_antes": "6a1b93634c61ea2b",
+     "pt_depois": "df6ab6069e13ffca",
+     "links": 141
+    },
+    {
+     "o": 3841,
+     "r": "A",
+     "nota": "Pr 21:12 e מֹצֵעוֹת são do próprio livro",
+     "fonte": [
+      "Pr 21:12 (provável 22:12) e מֹצֵעוֹת (por מֹעֵצוֹת) já estão assim no livro"
+     ],
+     "escaner": {
+      "pagina": 395,
+      "leitura": "1 e: Pr 3:20 (…), 21:12; 2 a: ‖ מֹצֵעוֹת 22:20.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "28cf658e79d12468",
+     "pt_antes": "37b61d62ddf227ca",
+     "pt_depois": "37b61d62ddf227ca",
+     "links": 113
+    },
+    {
+     "o": 3844,
+     "r": "A",
+     "nota": "ידיבעל confirmado no livro",
+     "escaner": {
+      "pagina": 396,
+      "leitura": "O livro traz Palm. ידיבעל.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9dfb6add692f87c3",
+     "pt_antes": "49914b9d6e849254",
+     "pt_depois": "49914b9d6e849254",
+     "links": 7
+    },
+    {
+     "o": 3852,
+     "r": "A",
+     "nota": "ול יהב é do próprio livro",
+     "escaner": {
+      "pagina": 396,
+      "leitura": "«Sab. והב DHM ZMG xxix. 1875, 614 f. ול יהב Id ib. 603»: ול é hebraico impresso, não «&».",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5062c6a246073521",
+     "pt_antes": "47ce7fc1d81ca7f0",
+     "pt_depois": "47ce7fc1d81ca7f0",
+     "links": 37
+    },
+    {
+     "o": 3857,
+     "r": "C",
+     "nota": "parênteses soltos removidos; não falta forma grega",
+     "edicoes": [
+      {
+       "de": "A Ιουθ), 𝔊L [Ι]ουδ) <b>(</b>",
+       "para": "A Ιουθ, 𝔊L [Ι]ουδ <b>(</b>",
+       "por": "o livro não traz os dois parênteses"
+      }
+     ],
+     "fonte": [
+      "parênteses de fechamento espúrios após Ιουθ e [Ι]ουδ"
+     ],
+     "escaner": {
+      "pagina": 397,
+      "leitura": "«Guérin Judée i. 322; A Ιουθ, 𝔊L [Ι]ουδ (on form of name Jastr …)», sem parênteses de fechamento soltos e sem outra forma de 𝔊.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "42abf211690480ee",
+     "pt_antes": "8e62d5a0cdc15207",
+     "pt_depois": "6c05e92fd5f2c76b",
+     "links": 1
+    },
+    {
+     "o": 3880,
+     "r": "A",
+     "nota": "1 K 8:40 e Ex 12:10 são do próprio livro",
+     "fonte": [
+      "1 K 8:40 após שְׂבַע יָמִים e Ex 12:10 (יוֹם omitido) já estão assim no livro"
+     ],
+     "escaner": {
+      "pagina": 399,
+      "leitura": "4 a (p. 399): שְׂבַע יָמִים Jb 42:17 1 K 8:40; 2 e (p. 398): Gn 8:5.13 Ex 12:10.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "35e1643f209b4c7d",
+     "pt_antes": "de9f74d907fbfeac",
+     "pt_depois": "de9f74d907fbfeac",
+     "links": 833
+    },
+    {
+     "o": 3881,
+     "r": "C",
+     "nota": "sigla é 𝔗, não 𝔊",
+     "edicoes": [
+      {
+       "de": "cf. 𝔊 בְּיֵמָם",
+       "para": "cf. 𝔗 בְּיֵמָם",
+       "por": "o livro traz 𝔗"
+      }
+     ],
+     "fonte": [
+      "𝔊 em lugar de 𝔗 antes de בְּיֵמָם"
+     ],
+     "escaner": {
+      "pagina": 401,
+      "leitura": "«once (late) בְּיוֹמָם (cf. 𝔗 בְּיֵמָם 1 S 25:16 Jb 5:14)».",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c5ce65ce8f511284",
+     "pt_antes": "9efbdd446fca136b",
+     "pt_depois": "bf44b11b15013426",
+     "links": 35
+    },
+    {
+     "o": 3888,
+     "r": "C",
+     "nota": "Ιωυναν confirmado; asteriscos da nota de Lagarde repostos",
+     "edicoes": [
+      {
+       "de": "Lag^{BN 84 Anm.}",
+       "para": "Lag^{BN 84 Anm. **}",
+       "por": "o livro traz dois asteriscos após Anm."
+      }
+     ],
+     "fonte": [
+      "omitidos os asteriscos de «Anm. **»"
+     ],
+     "escaner": {
+      "pagina": 402,
+      "leitura": "«in these 𝔊 Ιωυναν, v. Lag BN 84 Anm. **».",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c69cba57f9388fbe",
+     "pt_antes": "9260e061598bc7db",
+     "pt_depois": "35b9c2665a0c23d9",
+     "links": 17
+    },
+    {
+     "o": 3955,
+     "r": "A",
+     "nota": "a forma já falta no próprio livro",
+     "fonte": [
+      "falta forma hebraica antes de Pr 23:25 também no livro"
+     ],
+     "escaner": {
+      "pagina": 408,
+      "leitura": "«sf. Pr 23:25; יוֹלַדְתּוֹ Pr 17:25, etc.»: o livro não traz forma hebraica antes de Pr 23:25.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "bcadda339a706a3e",
+     "pt_antes": "b78165f3093c754d",
+     "pt_depois": "b78165f3093c754d",
+     "links": 267
+    },
+    {
+     "o": 3980,
+     "r": "C",
+     "nota": "glosas de 8a e 9 e forma assíria repostas",
+     "edicoes": [
+      {
+       "de": "<b>a.</b>  10 שְׂפַת הַיָּם",
+       "para": "<b>a.</b>  <i>costa do mar, beira-mar</i> שְׂפַת הַיָּם",
+       "por": "o livro traz a glosa, não o 10"
+      },
+      {
+       "de": "= oeste (originalmente oeste, da posição",
+       "para": "= <i>oeste, para oeste</i> (originalmente <i>em direção ao mar</i>, da posição",
+       "por": "o livro traz west, westward (orig. sea-ward)"
+      },
+      {
+       "de": "<i>iâmu</i>,, <i>mar</i>",
+       "para": "<i>iâmu</i>, (<i>āmu</i>), <i>mar</i>",
+       "por": "o livro traz (āmu)"
+      }
+     ],
+     "fonte": [
+      "«10» em lugar de «shore of sea, sea-shore»",
+      "dois «3» em lugar de «west, westward» e «sea-ward»",
+      "omitido «(āmu)» após iâmu"
+     ],
+     "escaner": {
+      "pagina": 411,
+      "leitura": "8 a: «shore of sea, sea-shore שְׂפַת הַיָּם»; 9: «=west, westward (orig. sea-ward, fr. position of Mediterr.…)»; etimologia (p. 410): «iâmu, (āmu), sea».",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "44554bd2e250acff",
+     "pt_antes": "f9830c5108c61d17",
+     "pt_depois": "e77c93162b3d56ef",
+     "links": 166
+    },
+    {
+     "o": 4020,
+     "r": "C",
+     "nota": "he confirmado; livro traz iode, não vav",
+     "edicoes": [
+      {
+       "de": "חִיָּסְרוּ",
+       "para": "הִיָסְרוּ",
+       "por": "o livro traz he inicial e iode sem daguesh"
+      }
+     ],
+     "fonte": [
+      "חִיָּסְרוּ por הִיָסְרוּ do livro; esta forma parece defeito tipográfico do próprio livro por הִוָּסְרוּ (Sl 2:10)"
+     ],
+     "escaner": {
+      "pagina": 416,
+      "leitura": "Imv. mpl. de Sl 2:10 começa por he; a segunda letra aparece como iode curto, sem daguesh: הִיָסְרוּ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6743ad87b780f6dd",
+     "pt_antes": "f50770fb59869348",
+     "pt_depois": "2e22a615b59b3524",
+     "links": 69
+    },
+    {
+     "o": 4025,
+     "r": "C",
+     "nota": "יְעָדָהּ com dálete confirmado",
+     "edicoes": [
+      {
+       "de": "יְעָרָהּ",
+       "para": "יְעָדָהּ",
+       "por": "o livro traz dálete"
+      }
+     ],
+     "fonte": [
+      "יְעָרָהּ por יְעָדָהּ"
+     ],
+     "escaner": {
+      "pagina": 416,
+      "leitura": "«Pf. sf. יְעָדוֹ 2 S 20:5; יְעָדָהּ Ex 21:8 + 2 t.», com dálete.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "75bf18037d039b2c",
+     "pt_antes": "6cdc76b40d697f01",
+     "pt_depois": "d3c6e203323bb969",
+     "links": 46
+    },
+    {
+     "o": 4026,
+     "r": "C",
+     "nota": "שׁבט com bete confirmado",
+     "edicoes": [
+      {
+       "de": "שׁכט נחלתך",
+       "para": "שׁבט נחלתך",
+       "por": "o livro traz bete"
+      }
+     ],
+     "fonte": [
+      "שׁכט por שׁבט"
+     ],
+     "escaner": {
+      "pagina": 417,
+      "leitura": "«עֲדָֽתְךָ ψ 74:2 (‖ שׁבט נחלתך)», com bete.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "98cf3118801d3627",
+     "pt_antes": "2e05c8366ceb2340",
+     "pt_depois": "8fbb79a5861105cb",
+     "links": 91
+    }
+   ]
+  }
+ ]
+}

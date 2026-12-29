@@ -1,0 +1,237 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L159",
+   "quando": "2026-12-25T06:18:01+00:00",
+   "resultado": {
+    "P": 2,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 5120,
+     "r": "P",
+     "nota": "Jb 6:5 não traz מה; provável 16:6, citado antes com 1 K 12:16",
+     "impresso": "Seção 2 a (transição do interrogativo para o negativo): a citação após 1 K 12:16 [cf. 2 S 20:1] é Jb 6:5 ou Jb 16:6?",
+     "edicoes": [
+      {
+       "de": "כַּמֶּה, proposes <i>o semelhante de quê?</i>",
+       "para": "כַּמֶּה, propriamente <i>o semelhante de quê?</i>",
+       "por": "prop. mal expandido pela edição digital"
+      }
+     ],
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Joel 4:4",
+       "tipo": "emenda",
+       "por": "מה אתם לי está em Jl 4:4; 4:14 não tem מה"
+      }
+     ],
+     "resumo": "מָה, pron. interrog. e indef.: quê?, como?, por quê?; quão…!; alguma coisa, o que quer que; com preposições: em quê?, quanto?, por quê?, até quando?",
+     "fonte": [
+      "'proposes the like of what?' é expansão errada de prop. (= propriamente)",
+      "'Jl 4:14 מה אתם לי': o texto é de Jl 4:4",
+      "'Jb 6:5' sem מה no versículo; provável 16:6",
+      "'(on the former occasion), J etc.': 'J' parece resto da citação de 1 Cr 15:13 (nome divino abreviado)"
+     ],
+     "fonte_sha": "4e0cdd02edbde4c5",
+     "pt_antes": "f907886c95687410",
+     "pt_depois": "455e9fb7b455f8c9",
+     "links": 370
+    },
+    {
+     "o": 5203,
+     "r": "P",
+     "nota": "Ju 13:21 não contém מוּת; só 13:22; demais citações erradas emendadas pelo UXLC",
+     "impresso": "Qal 2 b, lista de מוֹת יָמוּת: consta 'Ju 13:21, 22' ou só 13:22? E em Qal 1 a, após הכה: 'Ex 21:18, 20, 22' ou '21:18, 20; 22:1'?",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Numbers 14:2",
+       "tipo": "emenda",
+       "por": "a forma pausal מָתְנוּ está no fim de Nm 14:2; 14:9 não tem o verbo"
+      },
+      {
+       "n": 15,
+       "alvo": "I Samuel 2:33",
+       "tipo": "emenda",
+       "por": "יָמוּתוּ está em 2:33; 2:23 não tem o verbo"
+      },
+      {
+       "n": 66,
+       "alvo": "Exodus 22:1",
+       "tipo": "emenda",
+       "por": "וְהֻכָּה וָמֵת está em 22:1; 21:22 não menciona morte"
+      },
+      {
+       "n": 200,
+       "alvo": "I Samuel 25:37",
+       "tipo": "emenda",
+       "por": "וַיָּמָת em 25:37, seguido de 38 e 39; 25:17 não tem o verbo"
+      },
+      {
+       "n": 241,
+       "alvo": "Leviticus 15:31",
+       "tipo": "emenda",
+       "por": "וְלֹא יָמֻתוּ בְּטֻמְאָתָם está em 15:31"
+      },
+      {
+       "n": 259,
+       "alvo": "Ezekiel 33:11",
+       "tipo": "emenda",
+       "por": "וְלָמָּה תָמוּתוּ בֵּית יִשְׂרָאֵל está em 33:11"
+      },
+      {
+       "n": 393,
+       "alvo": "Numbers 3:10",
+       "tipo": "partida",
+       "por": "citação 3:10 partida em 3 e 10; יוּמָת em 3:10"
+      },
+      {
+       "n": 394,
+       "alvo": "Numbers 3:10",
+       "tipo": "partida",
+       "por": "citação 3:10 partida em 3 e 10"
+      },
+      {
+       "n": 395,
+       "alvo": "Numbers 3:38",
+       "tipo": "contexto",
+       "por": "capítulo 3, não 1: וְהַזָּר הַקָּרֵב יוּמָת em 3:38"
+      }
+     ],
+     "resumo": "מוּת, vb. morrer. Qal: morrer, ser morto como pena, perecer; Polel: matar, executar; Hifil: matar, fazer morrer; Hofal: ser morto, executado",
+     "fonte": [
+      "Nu 14:9 por 14:2 (מָתְנוּ)",
+      "1 S 2:23 por 2:33",
+      "Ex 21:22 por 22:1",
+      "1 S 25:17 por 25:37",
+      "Lv 15:21 por 15:31",
+      "Ez 33:1 por 33:11",
+      "'Nu 1:51; 3;10, 38' por 3:10, 38",
+      "Ju 13:21 sem o verbo"
+     ],
+     "fonte_sha": "77d5d459193a4463",
+     "pt_antes": "9338aa7e24332404",
+     "pt_depois": "9338aa7e24332404",
+     "links": 417
+    },
+    {
+     "o": 5237,
+     "r": "C",
+     "nota": "lema e equivalência iguais na fonte; Jó 38:32 traz מַזָּרוֹת; resumo truncado",
+     "impresso": "O lema e a forma antes de מ׳ בְּעִתּוֹ: confirmar מַזָּרוֹת (com ר) no lugar de מַזָּלוֹת.",
+     "resumo": "מַזָּלוֹת (em Jó 38:32, מַזָּרוֹת), subst. fem. pl.; prov. = מַזָּלוֹת, constelações; talvez uma estrela ou constelação específica",
+     "fonte": [
+      "lema 'מַזָּלוֹת … prob. = מַזָּלוֹת … ר = ל': o primeiro deve ser מַזָּרוֹת, como em Jó 38:32 e 𝔊 μαζουρωθ"
+     ],
+     "fonte_sha": "d60d72bca316e2a8",
+     "pt_antes": "d6f39b8b5ff9f5b3",
+     "pt_depois": "d6f39b8b5ff9f5b3",
+     "links": 1
+    },
+    {
+     "o": 5262,
+     "r": "C",
+     "nota": "'narrow' é erro digital por 'marrow'; cognatos e Jó 21:24 conferem",
+     "edicoes": [
+      {
+       "de": "<i>narrow, cérebro</i>",
+       "para": "<i>medula, cérebro</i>",
+       "por": "inglês residual; 'narrow' é erro por 'marrow'"
+      }
+     ],
+     "resumo": "מֹחַ, subst. masc.: medula; somente em Jó 21:24, figura de prosperidade",
+     "fonte": [
+      "'all narrow, brain' por 'all marrow, brain'"
+     ],
+     "fonte_sha": "9e954e984ec69f1d",
+     "pt_antes": "16c1bda389559917",
+     "pt_depois": "afb8abd8d5ead026",
+     "links": 1
+    },
+    {
+     "o": 5332,
+     "r": "C",
+     "nota": "'even' (tarde) lido como 'ainda'; 'but' residual; quatro citações emendadas",
+     "edicoes": [
+      {
+       "de": "(but מה ‹28›",
+       "para": "(mas מה ‹28›",
+       "por": "inglês residual"
+      },
+      {
+       "de": "<i>oxalá fosse</i> ainda!",
+       "para": "<i>oxalá fosse</i> tarde!",
+       "por": "'even' traduz עֶרֶב, a tarde, não o advérbio"
+      }
+     ],
+     "refs": [
+      {
+       "n": 40,
+       "alvo": "Job 38:29",
+       "tipo": "emenda",
+       "por": "genitivo מִבֶּטֶן מִי está em 38:29; 33:28 não tem מי"
+      },
+      {
+       "n": 47,
+       "alvo": "Proverbs 23:29",
+       "tipo": "emenda",
+       "por": "לְמִי ocorre seis vezes em 23:29; 20:29 não o tem"
+      },
+      {
+       "n": 206,
+       "alvo": "Jeremiah 2:24",
+       "tipo": "emenda",
+       "por": "תַּאֲנָתָהּ מִי יְשִׁיבֶנָּה está em 2:24"
+      },
+      {
+       "n": 234,
+       "alvo": "Song of Songs 8:5",
+       "tipo": "emenda",
+       "por": "מִי זֹאת עֹלָה está em 8:5; 8:3 não tem מי"
+      }
+     ],
+     "resumo": "מִי, pron. interrog. quem?, de pessoas; em pergunta indireta; em usos retóricos: desejo, desprezo, negação; às vezes quem quer que, qualquer pessoa",
+     "fonte": [
+      "Jb 33:28 por 38:29",
+      "Pr 20:29 (6 times) por 23:29",
+      "'Je 24' por Je 2:24",
+      "Ct 8:3 por 8:5",
+      "'מִי יַצִּילֵנוּ וגי' por וג׳"
+     ],
+     "fonte_sha": "3b450d9c3f259a73",
+     "pt_antes": "9ac9c52e8838e493",
+     "pt_depois": "52a21ac3ed614b9d",
+     "links": 269
+    },
+    {
+     "o": 5504,
+     "r": "C",
+     "nota": "minas de prata em Ne 7:70 e 7:71 do UXLC; pesos e frações conferem",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Nehemiah 7:70",
+       "tipo": "versificacao",
+       "por": "כסף מנים אלפים ומאתים está em 7:70 no UXLC"
+      },
+      {
+       "n": 7,
+       "alvo": "Nehemiah 7:71",
+       "tipo": "versificacao",
+       "por": "כסף מנים אלפים está em 7:71 no UXLC; 7:72 não fala de minas"
+      }
+     ],
+     "resumo": "מָנֶה, subst. masc.: mané, mina, peso de ouro e prata; 1/60 do talento; 50 siclos em Ez 45:12",
+     "fonte_sha": "630787ca362e0875",
+     "pt_antes": "622d31fb25fdfec8",
+     "pt_depois": "622d31fb25fdfec8",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

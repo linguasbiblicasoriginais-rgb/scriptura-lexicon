@@ -1,0 +1,443 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L053",
+   "quando": "2026-12-24T19:11:17+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 30,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2327,
+     "r": "C",
+     "nota": "inglês residual em sobrescritos; contagem de Ezequiel; 372 citações da seção II conferidas",
+     "edicoes": [
+      {
+       "de": "^{234 times}",
+       "para": "^{234 vezes}",
+       "por": "inglês residual"
+      },
+      {
+       "de": "(v. especially 230)",
+       "para": "(v. especialmente 230)",
+       "por": "inglês residual"
+      },
+      {
+       "de": "173 f. & Gn. Excurs. ii",
+       "para": "173 f. e Gn. Excurs. ii",
+       "por": "conjunção inglesa residual"
+      },
+      {
+       "de": "§ 112 and n. 3",
+       "para": "§ 112 e n. 3",
+       "por": "inglês residual"
+      },
+      {
+       "de": "‹238› + 4:8 vezes Ez",
+       "para": "‹238› + 48 vezes Ez",
+       "por": "4:8 é 48 lido como citação pela edição digital"
+      }
+     ],
+     "fonte": [
+      "\"+ 4:8 times Ez\": número 48 convertido em falsa citação",
+      "\"Qal of היה (= היה)\": igualdade tautológica; uma das formas deve ser הוה"
+     ],
+     "impresso": "Conferir a forma em \"Qal of היה (= היה)\" e o número de vezes em Ez após 6:7 (48?).",
+     "fonte_sha": "4a0bd69bf4597e7b",
+     "pt_antes": "91c9e65a8165e9ba",
+     "pt_depois": "9f85230625634971",
+     "links": 380
+    },
+    {
+     "o": 2328,
+     "r": "A",
+     "nota": "poemas antigos, ditografia de Is 38.11 e lista de Hallel conferidos",
+     "fonte_sha": "e08982f1b24d320c",
+     "pt_antes": "dd37a0187088bc5a",
+     "pt_depois": "dd37a0187088bc5a",
+     "links": 51
+    },
+    {
+     "o": 2329,
+     "r": "A",
+     "nota": "cinco homônimos, variantes de 𝔊 e referência COT a 1Rs 16.23 conferidos",
+     "fonte_sha": "0103eec324564feb",
+     "pt_antes": "ec8e6257a3fe945f",
+     "pt_depois": "ec8e6257a3fe945f",
+     "links": 25
+    },
+    {
+     "o": 2330,
+     "r": "C",
+     "nota": "link 7 é 2Cr 36.2,4, não 2.4",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "II Chronicles 36:2",
+       "tipo": "emenda",
+       "por": "\"v 2:4\" = versículos 2 e 4 do cap. 36; 36:2 e 36:4 trazem יוֹאָחָז; 2:4 não"
+      }
+     ],
+     "fonte": [
+      "\"v 2:4\" por \"v 2, 4\" (2 Ch 36)"
+     ],
+     "fonte_sha": "5441498a0c92855c",
+     "pt_antes": "71a5bb623d93e77a",
+     "pt_depois": "71a5bb623d93e77a",
+     "links": 25
+    },
+    {
+     "o": 2331,
+     "r": "A",
+     "nota": "seis homônimos; numeração de 2Rs 12 confere com o UXLC; árabe e sabeu corretos",
+     "fonte_sha": "72cadb3145e59a82",
+     "pt_antes": "f81c4fb12bb435d4",
+     "pt_depois": "f81c4fb12bb435d4",
+     "links": 64
+    },
+    {
+     "o": 2332,
+     "r": "A",
+     "nota": "três valentes de 1Cr 12.5 e 12.21 e oito levitas a–h conferidos",
+     "fonte_sha": "c6c8cd30f3b6831d",
+     "pt_antes": "6ff0ada62f36758c",
+     "pt_depois": "6ff0ada62f36758c",
+     "links": 16
+    },
+    {
+     "o": 2333,
+     "r": "A",
+     "nota": "treze homônimos; equivalências com Jônatas e Jeoacaz mantidas; links conferem",
+     "fonte_sha": "b649e33438758487",
+     "pt_antes": "3b5540d93e8fe406",
+     "pt_depois": "3b5540d93e8fe406",
+     "links": 37
+    },
+    {
+     "o": 2334,
+     "r": "P",
+     "nota": "2Sm 23.30 não traz Joiada; talvez 23.20 ou 23.22, sem prova",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "I Chronicles 11:22",
+       "tipo": "emenda",
+       "por": "\"1 Ch 1, 24\" = 11:22, 24; ambos trazem בניה(ו) בן יהוידע"
+      },
+      {
+       "n": 22,
+       "alvo": "I Chronicles 11:24",
+       "tipo": "emenda",
+       "por": "בניהו בן יהוידע está em 11:24; 1:24 é genealogia de Sem"
+      }
+     ],
+     "fonte": [
+      "\"1 Ch 1, 24\" por 1 Ch 11:22, 24",
+      "\"2 S 23:30\" não contém o nome Joiada"
+     ],
+     "impresso": "Conferir a citação de 2 S após Ἰωιαδαε no item 1 (23:30, 23:20 ou 23:22?).",
+     "fonte_sha": "966b0074c247024c",
+     "pt_antes": "cba99670395ada36",
+     "pt_depois": "cba99670395ada36",
+     "links": 57
+    },
+    {
+     "o": 2335,
+     "r": "A",
+     "nota": "formas alternativas Jeconias e Conias junto dos links certos; penúltimo rei correto",
+     "fonte_sha": "562b68ccfd822369",
+     "pt_antes": "d6d1344ca6a5ca6e",
+     "pt_depois": "d6d1344ca6a5ca6e",
+     "links": 20
+    },
+    {
+     "o": 2336,
+     "r": "A",
+     "nota": "mudança de nome de Eliaquim, 2Rs 23.34 e 2Cr 36.4, confere",
+     "fonte_sha": "446cc017d6ee03b2",
+     "pt_antes": "585c2602ea8123ba",
+     "pt_depois": "585c2602ea8123ba",
+     "links": 26
+    },
+    {
+     "o": 2337,
+     "r": "A",
+     "nota": "família sacerdotal, mestre de Esd 8.16 e judaíta conferidos",
+     "fonte_sha": "0b10ababbdc631e5",
+     "pt_antes": "dc4374c310150c2e",
+     "pt_depois": "dc4374c310150c2e",
+     "links": 7
+    },
+    {
+     "o": 2338,
+     "r": "A",
+     "nota": "contração de יהויוכל e códices com ζ, χ, ς por λ conferidos",
+     "fonte_sha": "c954a918682b76d8",
+     "pt_antes": "95211437e2d2eadf",
+     "pt_depois": "95211437e2d2eadf",
+     "links": 2
+    },
+    {
+     "o": 2339,
+     "r": "A",
+     "nota": "três etimologias alternativas e troca com Jônatas em 2Sm 21.21 conferidas",
+     "fonte_sha": "648ee5f61668b3e2",
+     "pt_antes": "4af7db5046e546db",
+     "pt_depois": "4af7db5046e546db",
+     "links": 17
+    },
+    {
+     "o": 2340,
+     "r": "A",
+     "nota": "dezesseis homônimos, temanita e sabeu com as formas certas",
+     "fonte_sha": "ce7e7f9a00bd11fc",
+     "pt_antes": "9d7c1d5ca54ea860",
+     "pt_depois": "9d7c1d5ca54ea860",
+     "links": 42
+    },
+    {
+     "o": 2341,
+     "r": "A",
+     "nota": "quatro etimologias, árabe عُدَّةٌ e عَدَّ, e Hafel de Dn 2.21 conferidos",
+     "fonte_sha": "a33e17d0634d0e81",
+     "pt_antes": "dde8f588adcbc19b",
+     "pt_depois": "dde8f588adcbc19b",
+     "links": 3
+    },
+    {
+     "o": 2342,
+     "r": "A",
+     "nota": "remissão do Ketiv de 2Rs 14.2 ao verbete seguinte",
+     "fonte_sha": "2a41e8e5ddff1073",
+     "pt_antes": "f3716976d333ec6b",
+     "pt_depois": "f3716976d333ec6b",
+     "links": 1
+    },
+    {
+     "o": 2343,
+     "r": "A",
+     "nota": "dual ou feminino plural, comparação babilônica Aḫulapia e Qr/Kt conferidos",
+     "fonte_sha": "70ebe0287433349f",
+     "pt_antes": "c7d3bc793b280da3",
+     "pt_depois": "c7d3bc793b280da3",
+     "links": 7
+    },
+    {
+     "o": 2344,
+     "r": "A",
+     "nota": "pai de Josué; formas plena e contraída com seus links corretos",
+     "fonte_sha": "b3fd049545e06127",
+     "pt_antes": "769b96ee411b414c",
+     "pt_depois": "769b96ee411b414c",
+     "links": 14
+    },
+    {
+     "o": 2345,
+     "r": "C",
+     "nota": "links 30–32 são 2Cr 22.5–7, não o capítulo 2",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "II Chronicles 22:5",
+       "tipo": "emenda",
+       "por": "\"2 Ch 2\" truncado; 22:5 traz יהורם בן אחאב מלך ישראל"
+      },
+      {
+       "n": 31,
+       "alvo": "II Chronicles 22:6",
+       "tipo": "emenda",
+       "por": "22:6 traz יהורם בן אחאב; 2:6 não"
+      },
+      {
+       "n": 32,
+       "alvo": "II Chronicles 22:7",
+       "tipo": "emenda",
+       "por": "22:7 traz יהורם; 2:7 não"
+      }
+     ],
+     "fonte": [
+      "\"2 Ch 2, 6, 7\" por 2 Ch 22:5, 6, 7"
+     ],
+     "fonte_sha": "d5fc6025751004ec",
+     "pt_antes": "9241065d0ef75980",
+     "pt_depois": "9241065d0ef75980",
+     "links": 45
+    },
+    {
+     "o": 2346,
+     "r": "A",
+     "nota": "filha de Jorão e mulher de Joiada; parêntese aberto como na fonte",
+     "fonte_sha": "fe194a499d9ecfd8",
+     "pt_antes": "9e18346d827a51a2",
+     "pt_depois": "9e18346d827a51a2",
+     "links": 3
+    },
+    {
+     "o": 2347,
+     "r": "A",
+     "nota": "remissão ao verbete precedente, Jeoseba",
+     "fonte_sha": "d02fbed425014b24",
+     "pt_antes": "ccc0d71a7bac146d",
+     "pt_depois": "ccc0d71a7bac146d",
+     "links": 0
+    },
+    {
+     "o": 2348,
+     "r": "C",
+     "nota": "suprimido \"original\", ausente do inglês; nove itens e links conferidos",
+     "edicoes": [
+      {
+       "de": "nome mudado por Moisés do original הוֹשֵׁעַ",
+       "para": "nome mudado por Moisés de הוֹשֵׁעַ",
+       "por": "acréscimo que não está na fonte"
+      }
+     ],
+     "fonte_sha": "342e006d224d06aa",
+     "pt_antes": "9d0e11ffcea2e68a",
+     "pt_depois": "7e4eff8ee7f850fa",
+     "links": 86
+    },
+    {
+     "o": 2349,
+     "r": "A",
+     "nota": "forma abreviada ou erro textual הוֹשָׁמָע; 1Cr 3.18 confere",
+     "fonte_sha": "5651bf8e5f0d2c94",
+     "pt_antes": "a137fe0a7fc6cac7",
+     "pt_depois": "a137fe0a7fc6cac7",
+     "links": 2
+    },
+    {
+     "o": 2350,
+     "r": "A",
+     "nota": "sete itens; exceções 5 e 6 e vale de Josafá conferidos",
+     "fonte": [
+      "𝔊 Ἰωσαφαω: provável erro digital de forma grega (desinência -αω anômala)"
+     ],
+     "impresso": "Conferir a primeira forma grega após 𝔊 no início do artigo (Ἰωσαφαω).",
+     "fonte_sha": "a2b4a93465ce4520",
+     "pt_antes": "ed269a3d22737926",
+     "pt_depois": "ed269a3d22737926",
+     "links": 24
+    },
+    {
+     "o": 2351,
+     "r": "A",
+     "nota": "2Sm 20.6 por אֲבִישַׁי com siglas 𝔖 We Dr conferido",
+     "fonte_sha": "80d04d5653826371",
+     "pt_antes": "39cea8128d33c39c",
+     "pt_depois": "39cea8128d33c39c",
+     "links": 13
+    },
+    {
+     "o": 2352,
+     "r": "A",
+     "nota": "quatro homônimos; Asafe e Joacaz como pais, variantes de 𝔊 conferidas",
+     "fonte_sha": "e45e6a36676d9071",
+     "pt_antes": "85770fb81a7e3b78",
+     "pt_depois": "85770fb81a7e3b78",
+     "links": 11
+    },
+    {
+     "o": 2353,
+     "r": "A",
+     "nota": "remissão a Jeoacaz",
+     "fonte_sha": "1f7f8c6b05344bba",
+     "pt_antes": "1f7f8c6b05344bba",
+     "pt_depois": "1f7f8c6b05344bba",
+     "links": 1
+    },
+    {
+     "o": 2354,
+     "r": "C",
+     "nota": "\"often\" residual na referência a Euting; etimologias e onze itens conferidos",
+     "edicoes": [
+      {
+       "de": "No. 5 + often",
+       "para": "No. 5 + frequentemente",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "0310a98aa675d8e1",
+     "pt_antes": "158386df807de2a1",
+     "pt_depois": "fbbccc9f998c971a",
+     "links": 21
+    },
+    {
+     "o": 2355,
+     "r": "A",
+     "nota": "remissão a Jeoás",
+     "fonte_sha": "b2132d9f150b2531",
+     "pt_antes": "b2132d9f150b2531",
+     "pt_depois": "b2132d9f150b2531",
+     "links": 1
+    },
+    {
+     "o": 2356,
+     "r": "A",
+     "nota": "remissão a Jeozabade",
+     "fonte_sha": "0046df0498e762f3",
+     "pt_antes": "0046df0498e762f3",
+     "pt_depois": "0046df0498e762f3",
+     "links": 1
+    },
+    {
+     "o": 2357,
+     "r": "A",
+     "nota": "equivalência com זָבָד em 2Cr 24.26; UXLC lê ויוזבד em 2Rs 12.22",
+     "fonte_sha": "568a91cdfd8d49fc",
+     "pt_antes": "adfcce37e933fb4a",
+     "pt_depois": "adfcce37e933fb4a",
+     "links": 3
+    },
+    {
+     "o": 2358,
+     "r": "A",
+     "nota": "remissão a Jeoanã",
+     "fonte_sha": "b93bdec929ef1165",
+     "pt_antes": "b93bdec929ef1165",
+     "pt_depois": "b93bdec929ef1165",
+     "links": 1
+    },
+    {
+     "o": 2359,
+     "r": "A",
+     "nota": "remissão a Jeoiada",
+     "fonte_sha": "95af9fb58098368e",
+     "pt_antes": "95af9fb58098368e",
+     "pt_depois": "95af9fb58098368e",
+     "links": 1
+    },
+    {
+     "o": 2360,
+     "r": "A",
+     "nota": "remissão a Joaquim",
+     "fonte_sha": "69cf5ee9b087da2d",
+     "pt_antes": "69cf5ee9b087da2d",
+     "pt_depois": "69cf5ee9b087da2d",
+     "links": 1
+    },
+    {
+     "o": 2361,
+     "r": "A",
+     "nota": "remissão a Jeoaquim",
+     "fonte_sha": "ba38bd8fd313a71e",
+     "pt_antes": "ba38bd8fd313a71e",
+     "pt_depois": "ba38bd8fd313a71e",
+     "links": 1
+    },
+    {
+     "o": 2362,
+     "r": "A",
+     "nota": "remissão a Jeoiaribe",
+     "fonte_sha": "72befff04fbcffd7",
+     "pt_antes": "72befff04fbcffd7",
+     "pt_depois": "72befff04fbcffd7",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

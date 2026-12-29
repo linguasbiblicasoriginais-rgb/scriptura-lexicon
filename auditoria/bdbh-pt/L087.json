@@ -1,0 +1,649 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L087",
+   "quando": "2026-12-24T23:57:50+00:00",
+   "resultado": {
+    "A": 39,
+    "C": 13
+   },
+   "artigos": [
+    {
+     "o": 3559,
+     "r": "A",
+     "nota": "Ec 7:29 e 2 Cr 26:15 conferem; v. b = versículo 15b",
+     "fonte_sha": "b30efc68d0e0b0e0",
+     "pt_antes": "60f04800aa935693",
+     "pt_depois": "60f04800aa935693",
+     "links": 2
+    },
+    {
+     "o": 3560,
+     "r": "A",
+     "nota": "oito portadores, variantes gregas e remissão a חשבניה 2 conferem",
+     "fonte_sha": "b9b026fd5279e15d",
+     "pt_antes": "7d4750f5306486dc",
+     "pt_depois": "7d4750f5306486dc",
+     "links": 15
+    },
+    {
+     "o": 3561,
+     "r": "A",
+     "nota": "nota de erro textual e grafias gregas conferem",
+     "fonte_sha": "31657e09f377fdfd",
+     "pt_antes": "bc15284bbd960708",
+     "pt_depois": "bc15284bbd960708",
+     "links": 1
+    },
+    {
+     "o": 3562,
+     "r": "A",
+     "nota": "dois portadores e omissão da 𝔊 em Ne 9:5 conferem",
+     "fonte_sha": "a8bf599ee9889750",
+     "pt_antes": "fb434474d1cb2b68",
+     "pt_depois": "fb434474d1cb2b68",
+     "links": 2
+    },
+    {
+     "o": 3563,
+     "r": "C",
+     "nota": "citação de מחשבות שלום corrigida",
+     "refs": [
+      {
+       "n": 46,
+       "alvo": "Jeremiah 29:11",
+       "tipo": "emenda",
+       "por": "UXLC 29:11 traz מחשבות שלום; 21:11 não traz o lema"
+      }
+     ],
+     "fonte": [
+      "«Je 21:11» por Je 29:11"
+     ],
+     "fonte_sha": "d4baff82e52e1f05",
+     "pt_antes": "55e30716be1871d4",
+     "pt_depois": "55e30716be1871d4",
+     "links": 69
+    },
+    {
+     "o": 3564,
+     "r": "A",
+     "nota": "omissão em B e variantes de A e 𝔊L conferem",
+     "fonte_sha": "2707d9d0ad31af3f",
+     "pt_antes": "945141f0d7e1c919",
+     "pt_depois": "945141f0d7e1c919",
+     "links": 1
+    },
+    {
+     "o": 3565,
+     "r": "C",
+     "nota": "remissão ao Qal corrigida para Is 65:6",
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "Isaiah 65:6",
+       "tipo": "emenda",
+       "por": "65:6 traz לא אחשה e é o versículo já citado no Qal; 65:5 não traz o verbo"
+      }
+     ],
+     "fonte": [
+      "«Qal 65:5» por 65:6"
+     ],
+     "fonte_sha": "7bdd7a248fd9afd8",
+     "pt_antes": "c5a9a632c6ee1a2e",
+     "pt_depois": "c5a9a632c6ee1a2e",
+     "links": 30
+    },
+    {
+     "o": 3566,
+     "r": "A",
+     "nota": "remissão à p. 302 a conservada",
+     "fonte_sha": "d51824939bb3d408",
+     "pt_antes": "e9f56e0aa1d5e47d",
+     "pt_depois": "e9f56e0aa1d5e47d",
+     "links": 0
+    },
+    {
+     "o": 3567,
+     "r": "C",
+     "nota": "Is 13:10 e leitura contra o TM corrigidos",
+     "edicoes": [
+      {
+       "de": "(onde ler חשׁך, pelo TM Baer חשׂך)",
+       "para": "(onde ler חשׁך, em lugar do TM Baer חשׂך)",
+       "por": "«for MT» é «em lugar do TM»; «pelo TM» sugeria o contrário"
+      }
+     ],
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Isaiah 13:10",
+       "tipo": "emenda",
+       "por": "UXLC 13:10 traz חשך השמש; 13:16 não"
+      }
+     ],
+     "fonte": [
+      "«Is 13:16» por Is 13:10",
+      "«3 fpl.» teve o 3 convertido em link"
+     ],
+     "fonte_sha": "4d4ad6e046cc2ba0",
+     "pt_antes": "ac8cd06033ea3356",
+     "pt_depois": "19cb06364bd69170",
+     "links": 33
+    },
+    {
+     "o": 3568,
+     "r": "C",
+     "nota": "Ez 8:12, Jl 2:2 e sigla «Id» corrigidos",
+     "edicoes": [
+      {
+       "de": "Id ‹37›",
+       "para": "‹37›",
+       "por": "«Id» é erro por «Is»; o link já é Isaías 45:3 e gera a sigla"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Ezekiel 8:12",
+       "tipo": "emenda",
+       "por": "UXLC Ez 8:12 traz בחשך e o artigo volta a ele com «v. supr.»; Ex 8:12 não"
+      },
+      {
+       "n": 72,
+       "alvo": "Joel 2:2",
+       "tipo": "emenda",
+       "por": "UXLC 2:2 traz יום חשך ואפלה; 2:4 não"
+      }
+     ],
+     "fonte": [
+      "«Ex 8:12» por Ez 8:12",
+      "«Jo 2:4» por Jo 2:2",
+      "«Id 45:3» por Is 45:3",
+      "parêntese aberto antes de ח׳ וצלמות não é fechado"
+     ],
+     "fonte_sha": "d9bd6f48bfc4d293",
+     "pt_antes": "e37662f3ff4b30b5",
+     "pt_depois": "b29f86b815399991",
+     "links": 83
+    },
+    {
+     "o": 3569,
+     "r": "A",
+     "nota": "glosa, oposição a מלכים e parêntese vazio como na fonte",
+     "fonte": [
+      "parêntese vazio «()» depois do lema"
+     ],
+     "impresso": "O que está no parêntese depois do lema חשך, vazio na fonte digital.",
+     "fonte_sha": "da47551d40da88d9",
+     "pt_antes": "84c57a65b7d5dca1",
+     "pt_depois": "84c57a65b7d5dca1",
+     "links": 1
+    },
+    {
+     "o": 3570,
+     "r": "C",
+     "nota": "leitura proposta contra o TM em Mq 3:6 corrigida",
+     "edicoes": [
+      {
+       "de": "(pelo TM חָֽשְׁכָה)",
+       "para": "(em lugar do TM חָֽשְׁכָה)",
+       "por": "«for MT» é «em lugar do TM»; «pelo TM» sugeria o contrário"
+      }
+     ],
+     "fonte_sha": "350f3bfbfddcf139",
+     "pt_antes": "b90fe13bf95bbd4c",
+     "pt_depois": "9f8b2e03a92e710b",
+     "links": 12
+    },
+    {
+     "o": 3571,
+     "r": "A",
+     "nota": "quatro sentidos e paralelo Sl 143:3 = Lm 3:6 conferem",
+     "fonte_sha": "e51525e58ea28366",
+     "pt_antes": "bdc53f698d70f984",
+     "pt_depois": "bdc53f698d70f984",
+     "links": 14
+    },
+    {
+     "o": 3572,
+     "r": "A",
+     "nota": "cognatos aramaico, siríaco, árabe e assírio nas línguas certas",
+     "fonte_sha": "2b53df919d7464b7",
+     "pt_antes": "1e64fb5ecac3b360",
+     "pt_depois": "1e64fb5ecac3b360",
+     "links": 1
+    },
+    {
+     "o": 3573,
+     "r": "A",
+     "nota": "cinco citações; Ne 7:22 confirmado no UXLC",
+     "fonte_sha": "576ec89aa86056fb",
+     "pt_antes": "de6a575b5076c02c",
+     "pt_depois": "de6a575b5076c02c",
+     "links": 5
+    },
+    {
+     "o": 3574,
+     "r": "A",
+     "nota": "𝔊, 𝔙, AV e supressão por Co conferem",
+     "fonte_sha": "c9187497a0641682",
+     "pt_antes": "43ded84870cdea6d",
+     "pt_depois": "43ded84870cdea6d",
+     "links": 3
+    },
+    {
+     "o": 3575,
+     "r": "A",
+     "nota": "«proposes» é verbo legítimo de Nestle; emendas conferem",
+     "fonte_sha": "38ea529816b9aaa1",
+     "pt_antes": "fc3406be6d8988cc",
+     "pt_depois": "fc3406be6d8988cc",
+     "links": 1
+    },
+    {
+     "o": 3576,
+     "r": "A",
+     "nota": "Js 15:27 e localização desconhecida conferem",
+     "fonte_sha": "17a2f8ccc639a08f",
+     "pt_antes": "4efd92be4cab1adf",
+     "pt_depois": "4efd92be4cab1adf",
+     "links": 1
+    },
+    {
+     "o": 3577,
+     "r": "A",
+     "nota": "estação de Nm 33:29-30 confere",
+     "fonte_sha": "373a778ca2612523",
+     "pt_antes": "e99c64a26a01112c",
+     "pt_depois": "e99c64a26a01112c",
+     "links": 2
+    },
+    {
+     "o": 3578,
+     "r": "A",
+     "nota": "dois termos árabes e as duas explicações de חשן conferem",
+     "fonte_sha": "b95562a52ada7569",
+     "pt_antes": "8155896e33b0625e",
+     "pt_depois": "8155896e33b0625e",
+     "links": 0
+    },
+    {
+     "o": 3579,
+     "r": "A",
+     "nota": "descrição do peitoral e 25 links conferem",
+     "fonte_sha": "1027903ac2072dd3",
+     "pt_antes": "80d0a0ee46624067",
+     "pt_depois": "80d0a0ee46624067",
+     "links": 25
+    },
+    {
+     "o": 3580,
+     "r": "A",
+     "nota": "emendas חשכת e חשך de Is 38:17 com autoridades certas",
+     "fonte_sha": "619e7576bdf57547",
+     "pt_antes": "95533baf6f96fde4",
+     "pt_depois": "95533baf6f96fde4",
+     "links": 12
+    },
+    {
+     "o": 3581,
+     "r": "A",
+     "nota": "construto e forma sufixada de Is 21:4 conferem",
+     "fonte_sha": "6d4f633adb08e200",
+     "pt_antes": "da9c849f1fd14bd6",
+     "pt_depois": "da9c849f1fd14bd6",
+     "links": 4
+    },
+    {
+     "o": 3582,
+     "r": "A",
+     "nota": "formas defectiva e plena; ouro e prata nas colunas certas",
+     "fonte_sha": "5f9db593fb249f66",
+     "pt_antes": "9b89ea2fc5d0531e",
+     "pt_depois": "9b89ea2fc5d0531e",
+     "links": 12
+    },
+    {
+     "o": 3583,
+     "r": "A",
+     "nota": "Piel e Pual; concordância com העמודים confere",
+     "fonte_sha": "876e0fa9720b4ec7",
+     "pt_antes": "599a611d6cdce083",
+     "pt_depois": "599a611d6cdce083",
+     "links": 3
+    },
+    {
+     "o": 3584,
+     "r": "A",
+     "nota": "raio que liga aro ao cubo; 1 Rs 7:33 confere",
+     "fonte_sha": "6e012a33192801ba",
+     "pt_antes": "9278c449c8ca8176",
+     "pt_depois": "9278c449c8ca8176",
+     "links": 1
+    },
+    {
+     "o": 3585,
+     "r": "A",
+     "nota": "ressalva fonética árabe ش e שׁ preservada",
+     "fonte_sha": "877e61c8547012dc",
+     "pt_antes": "43af08098442b075",
+     "pt_depois": "43af08098442b075",
+     "links": 0
+    },
+    {
+     "o": 3586,
+     "r": "A",
+     "nota": "variante חשכת do paralelo Sl 18:12 é citação legítima",
+     "fonte_sha": "20fadde3a01a3ddf",
+     "pt_antes": "6ce93e3909a2c71a",
+     "pt_depois": "6ce93e3909a2c71a",
+     "links": 2
+    },
+    {
+     "o": 3587,
+     "r": "A",
+     "nota": "cubo da roda e explicação etimológica conferem",
+     "fonte_sha": "4c6fb9f7f7a9ea19",
+     "pt_antes": "81a3c7f4ed762dd5",
+     "pt_depois": "81a3c7f4ed762dd5",
+     "links": 1
+    },
+    {
+     "o": 3588,
+     "r": "A",
+     "nota": "dois termos árabes e Lag conferem",
+     "fonte_sha": "ee3fef4626358d97",
+     "pt_antes": "a9512f7c33c17c8c",
+     "pt_depois": "a9512f7c33c17c8c",
+     "links": 0
+    },
+    {
+     "o": 3589,
+     "r": "C",
+     "nota": "concordância de «palhiço» corrigida",
+     "edicoes": [
+      {
+       "de": "como a palhiço em chamas",
+       "para": "como o palhiço em chamas",
+       "por": "«palhiço» é masculino"
+      }
+     ],
+     "fonte_sha": "588f218814e37be0",
+     "pt_antes": "e87524363098bcb8",
+     "pt_depois": "4c97a84764b08838",
+     "links": 3
+    },
+    {
+     "o": 3590,
+     "r": "A",
+     "nota": "remissão a חוש conservada",
+     "fonte_sha": "e21cf0940d70ced0",
+     "pt_antes": "27ca61f5e9124ccc",
+     "pt_depois": "27ca61f5e9124ccc",
+     "links": 1
+    },
+    {
+     "o": 3591,
+     "r": "A",
+     "nota": "remissão a חתת conservada",
+     "fonte_sha": "e15d2eabf1ada369",
+     "pt_antes": "79b4c7c12d0a5ad7",
+     "pt_depois": "79b4c7c12d0a5ad7",
+     "links": 1
+    },
+    {
+     "o": 3592,
+     "r": "A",
+     "nota": "Gn 28:1 legítimo, pelo paralelo בנות כנען",
+     "fonte_sha": "86a60c9289c4e211",
+     "pt_antes": "b54c91afc8a2b8b2",
+     "pt_depois": "b54c91afc8a2b8b2",
+     "links": 13
+    },
+    {
+     "o": 3593,
+     "r": "C",
+     "nota": "1 Sm 26:6 e leitura contra o TM corrigidos",
+     "edicoes": [
+      {
+       "de": "(pelo TM תחתים חָדְשִׁי",
+       "para": "(em lugar do TM תחתים חָדְשִׁי",
+       "por": "«for MT» é «em lugar do TM»; «pelo TM» sugeria o contrário"
+      }
+     ],
+     "refs": [
+      {
+       "n": 61,
+       "alvo": "I Samuel 26:6",
+       "tipo": "emenda",
+       "por": "26:6 traz אחימלך החתי, já citado na acepção 1; 2:6 não"
+      }
+     ],
+     "fonte": [
+      "«1 S 2:6» por 1 S 26:6",
+      "«COT on Gn 10:19»: o versículo não traz חת, que está em 10:15",
+      "הַחתִּי final sem a vogal do ח"
+     ],
+     "impresso": "Se a remissão a COT é sobre Gn 10:19 ou Gn 10:15.",
+     "fonte_sha": "8d28fba74a93809f",
+     "pt_antes": "47dfeedbda9b22b3",
+     "pt_depois": "5ae8efc22f84abd9",
+     "links": 64
+    },
+    {
+     "o": 3594,
+     "r": "C",
+     "nota": "colchetes do lema restituídos",
+     "edicoes": [
+      {
+       "de": "† חָתָה  <b>verbo: apanhar</b>",
+       "para": "† [חָתָה]  <b>verbo: apanhar</b>",
+       "por": "a fonte traz o lema entre colchetes"
+      }
+     ],
+     "fonte_sha": "fdf8f6167c83e79f",
+     "pt_antes": "487462b33328f4c8",
+     "pt_depois": "11c047af5bf152bc",
+     "links": 8
+    },
+    {
+     "o": 3595,
+     "r": "A",
+     "nota": "etimologia, cinco portadores e grafias gregas conferem",
+     "fonte_sha": "2fecb05f2dbbf968",
+     "pt_antes": "593920cfa768e737",
+     "pt_depois": "593920cfa768e737",
+     "links": 7
+    },
+    {
+     "o": 3596,
+     "r": "A",
+     "nota": "dois levitas e grafias gregas conferem",
+     "fonte_sha": "9b3eb64196a21c78",
+     "pt_antes": "1215ecadf9e46d44",
+     "pt_depois": "1215ecadf9e46d44",
+     "links": 3
+    },
+    {
+     "o": 3597,
+     "r": "A",
+     "nota": "três usos, ouro e bronze, e contagens conferem",
+     "fonte_sha": "aa6dd9954359d17d",
+     "pt_antes": "c043268a914c9e25",
+     "pt_depois": "c043268a914c9e25",
+     "links": 28
+    },
+    {
+     "o": 3598,
+     "r": "A",
+     "nota": "remissão a חתת conservada",
+     "fonte_sha": "5cce0b86aaa74e67",
+     "pt_antes": "3fa8faba5d4426b2",
+     "pt_depois": "3fa8faba5d4426b2",
+     "links": 1
+    },
+    {
+     "o": 3599,
+     "r": "A",
+     "nota": "Nifal de Dn 9:24 e cognatos conferem",
+     "fonte_sha": "5ee6c75f843088f3",
+     "pt_antes": "e58db67695ccae26",
+     "pt_depois": "e58db67695ccae26",
+     "links": 1
+    },
+    {
+     "o": 3600,
+     "r": "C",
+     "nota": "conjunção omitida na citação de Ez 16:4 restituída",
+     "edicoes": [
+      {
+       "de": "<i>de modo algum foste esfregada com sal, e de modo algum foste enfaixada</i>",
+       "para": "<i>e de modo algum foste esfregada com sal, e de modo algum foste enfaixada</i>",
+       "por": "«and not at all»: conjunção omitida"
+      }
+     ],
+     "fonte_sha": "db0af3e2bd97d7fe",
+     "pt_antes": "ea49abf77a966180",
+     "pt_depois": "51555bf314b1f5bb",
+     "links": 1
+    },
+    {
+     "o": 3601,
+     "r": "A",
+     "nota": "Jó 38:9 e figura das nuvens conferem",
+     "fonte_sha": "339c2d86b301cd13",
+     "pt_antes": "f2ae6a0cad0dcd62",
+     "pt_depois": "f2ae6a0cad0dcd62",
+     "links": 1
+    },
+    {
+     "o": 3602,
+     "r": "A",
+     "nota": "atadura do braço de Faraó em Ez 30:21 confere",
+     "fonte_sha": "9733910b443ce084",
+     "pt_antes": "87786f827bf1d694",
+     "pt_depois": "87786f827bf1d694",
+     "links": 1
+    },
+    {
+     "o": 3603,
+     "r": "A",
+     "nota": "identificação com Ḥeitela segundo Furrer confere",
+     "fonte_sha": "366bfb97012a2793",
+     "pt_antes": "f14fcf7036b9fbf6",
+     "pt_depois": "f14fcf7036b9fbf6",
+     "links": 2
+    },
+    {
+     "o": 3604,
+     "r": "C",
+     "nota": "Jó 33:16 e regência de בְּ corrigidos",
+     "edicoes": [
+      {
+       "de": "apor seu selo à disciplina de (בְּ), isto é",
+       "para": "apor seu selo à (בְּ) disciplina, isto é",
+       "por": "בְּ corresponde a «upon»; «de» sobrava e truncava a frase"
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Job 33:16",
+       "tipo": "emenda",
+       "por": "UXLC 33:16 traz יחתם; 33:6 não"
+      }
+     ],
+     "fonte": [
+      "«33:6» por 33:16",
+      "«Qal 1. Pi.»: Piel sem parágrafo próprio"
+     ],
+     "fonte_sha": "3a31ceb515752cb8",
+     "pt_antes": "5299357c8abd665b",
+     "pt_depois": "167308905f896fb1",
+     "links": 41
+    },
+    {
+     "o": 3605,
+     "r": "C",
+     "nota": "gravações na lâmina de ouro corrigidas para Êx 28:36",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "Exodus 28:36",
+       "tipo": "emenda",
+       "por": "UXLC 28:36 traz פתוחי חתם na lâmina de ouro; 28:26 trata de argolas"
+      }
+     ],
+     "fonte": [
+      "«26» por 28:36",
+      "«customsappar.» sem espaço"
+     ],
+     "fonte_sha": "9d34a19deb8fd683",
+     "pt_antes": "8c739d8d6a4c2d41",
+     "pt_depois": "8c739d8d6a4c2d41",
+     "links": 19
+    },
+    {
+     "o": 3606,
+     "r": "A",
+     "nota": "1 Cr 7:35 traz הלם, como o contexto pede",
+     "fonte_sha": "a6ed0df21e2ba090",
+     "pt_antes": "9bb3f77bb76d6faa",
+     "pt_depois": "9bb3f77bb76d6faa",
+     "links": 3
+    },
+    {
+     "o": 3607,
+     "r": "C",
+     "nota": "«v 18» é versículo, não remissão",
+     "edicoes": [
+      {
+       "de": "(J; por I. חֹתָם ver ‹2›)",
+       "para": "(J; por I. חֹתָם v. ‹2›)",
+       "por": "«v 18» = versículo 18"
+      }
+     ],
+     "fonte_sha": "d160786f0e78df85",
+     "pt_antes": "35d8f63d67fac5c6",
+     "pt_depois": "fe9e62e48e23b75c",
+     "links": 2
+    },
+    {
+     "o": 3608,
+     "r": "A",
+     "nota": "cognatos árabes e √ do seguinte conferem",
+     "fonte_sha": "9ac5e78bccb09bef",
+     "pt_antes": "9395428066cf0f20",
+     "pt_depois": "9395428066cf0f20",
+     "links": 0
+    },
+    {
+     "o": 3609,
+     "r": "A",
+     "nota": "masculino e feminino, contagens e bibliografia conferem",
+     "fonte_sha": "e7bc37e7e7b762ec",
+     "pt_antes": "4803e67eefba64e2",
+     "pt_depois": "4803e67eefba64e2",
+     "links": 24
+    },
+    {
+     "o": 3610,
+     "r": "C",
+     "nota": "emenda de Gn 19:12 passa a proposta de leitura",
+     "edicoes": [
+      {
+       "de": "(onde se lê חֲתָנֶיךָ",
+       "para": "(onde ler חֲתָנֶיךָ",
+       "por": "«where read» propõe leitura, não descreve o texto"
+      }
+     ],
+     "fonte_sha": "9d64a17280db8d2b",
+     "pt_antes": "d6fc5bb40800cb6d",
+     "pt_depois": "43fccb050d773b63",
+     "links": 25
+    }
+   ]
+  }
+ ]
+}

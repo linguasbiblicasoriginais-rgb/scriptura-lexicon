@@ -1,0 +1,429 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I09",
+   "quando": "2026-12-28T22:21:27+00:00",
+   "resultado": {
+    "A": 22,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 684,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܩܛܰܪ bind",
+     "escaner": {
+      "pagina": 1111,
+      "leitura": "siríaco ܩܛܰܪ bind e ܩܶܛܪܳܐ knot, letras, vogais e glosas iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eab8ccfd22867c70",
+     "pt_antes": "b9ae92933fe95a0e",
+     "pt_depois": "b9ae92933fe95a0e",
+     "links": 2
+    },
+    {
+     "o": 694,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܩܨܳܦܳܐ sadness",
+     "escaner": {
+      "pagina": 1111,
+      "leitura": "siríaco ܩܨܳܦܳܐ sadness, anxiety, igual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0197bb369fa4f1a5",
+     "pt_antes": "4c941de5d798416e",
+     "pt_depois": "4c941de5d798416e",
+     "links": 1
+    },
+    {
+     "o": 702,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: árabe أَكَلَ لَحْمَهُ id.",
+     "escaner": {
+      "pagina": 1111,
+      "leitura": "árabe أَكَلَ لَحْمَهُ id. e etíope በሊዐ: ሥጋ: iguais; o hamza e a vogal do primeiro alif estão borrados, consoantes conferem",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "250547227700eaae",
+     "pt_antes": "6ad4cc3f34b2c090",
+     "pt_depois": "6ad4cc3f34b2c090",
+     "links": 3
+    },
+    {
+     "o": 707,
+     "r": "C",
+     "nota": "formas orientais conferem; corrigido: הֶזְוֵי por חֶזְוֵי",
+     "edicoes": [
+      {
+       "de": "הֶזְוֵי רֵאשָׁךְ",
+       "para": "חֶזְוֵי רֵאשָׁךְ",
+       "por": "o livro traz ḥet, não he"
+      },
+      {
+       "de": "(K^{§§ 53, Anm. b}); 63 Gu^{ Hpt ad loc.})",
+       "para": "(K^{§§ 53, Anm. b); 63} Gu^{Hpt ad loc.})",
+       "por": "63 é parágrafo de K, em sobrescrito no livro"
+      }
+     ],
+     "fonte": [
+      "הֶזְוֵי por חֶזְוֵי; 63 fora do sobrescrito de K"
+     ],
+     "escaner": {
+      "pagina": 1112,
+      "leitura": "siríaco ܪܺܝܫ igual; o livro traz חֶזְוֵי רֵאשָׁךְ com ḥet e K com sobrescrito §§ 53, Anm. b); 63 seguido de Gu Hpt ad loc.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6d8646a4da39c587",
+     "pt_antes": "d5ef1c469f3f427d",
+     "pt_depois": "a55d9f0745a08571",
+     "links": 24
+    },
+    {
+     "o": 729,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: três formas siríacas ܪܳܙ",
+     "escaner": {
+      "pagina": 1112,
+      "leitura": "três formas siríacas ܪܳܙ, ܐܪܳܙ, ܪܳܐܙܳܐ, iguais e nessa ordem",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "346e717d3511e96c",
+     "pt_antes": "df896171c591603e",
+     "pt_depois": "df896171c591603e",
+     "links": 10
+    },
+    {
+     "o": 732,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: cristão-palestinense ܪܚܨ sem vogais",
+     "escaner": {
+      "pagina": 1113,
+      "leitura": "cristão-palestinense ܪܚܨ sem vogais e árabe رَخُصَ II have indulgence, permission, iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e3ddc5820d8ff8ef",
+     "pt_antes": "a037722ba62d966f",
+     "pt_depois": "a037722ba62d966f",
+     "links": 1
+    },
+    {
+     "o": 744,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܣܒܰܟ junto da raiz שׂבך",
+     "escaner": {
+      "pagina": 1113,
+      "leitura": "siríaco ܣܒܰܟ junto da raiz שׂבך, sem glosa, igual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8523a45bcb63ee31",
+     "pt_antes": "cc597d11624429e6",
+     "pt_depois": "cc597d11624429e6",
+     "links": 5
+    },
+    {
+     "o": 747,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܣܗܶܕ",
+     "escaner": {
+      "pagina": 1113,
+      "leitura": "siríaco ܣܗܶܕ e árabe شَهِدَ testify, iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a94924ef3d6f4583",
+     "pt_antes": "0a1d425736008953",
+     "pt_depois": "0a1d425736008953",
+     "links": 1
+    },
+    {
+     "o": 749,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܣܶܛܪܳܐ",
+     "escaner": {
+      "pagina": 1113,
+      "leitura": "siríaco ܣܶܛܪܳܐ, cristão-palestinense ܣܛܪ e árabe شَطْرٌ half, iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "548c5203d56ed638",
+     "pt_antes": "2e7597c548f446a9",
+     "pt_depois": "2e7597c548f446a9",
+     "links": 1
+    },
+    {
+     "o": 753,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܣܢܳܐ igual",
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "siríaco ܣܢܳܐ igual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6215ec68afca8df3",
+     "pt_antes": "7d52a6bd7a734c5f",
+     "pt_depois": "7d52a6bd7a734c5f",
+     "links": 2
+    },
+    {
+     "o": 757,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: cristão-palestinense ܫܐܪ sem vogais",
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "cristão-palestinense ܫܐܪ sem vogais, igual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ebc26eedd9678e59",
+     "pt_antes": "e921d52bca18d57b",
+     "pt_depois": "e921d52bca18d57b",
+     "links": 18
+    },
+    {
+     "o": 763,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܫܒܰܩ igual",
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "siríaco ܫܒܰܩ igual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f2bd36c6effa2e85",
+     "pt_antes": "2e60da35190d7f70",
+     "pt_depois": "2e60da35190d7f70",
+     "links": 5
+    },
+    {
+     "o": 764,
+     "r": "C",
+     "nota": "formas orientais conferem; corrigido: falta (šabasu) depois de šabâšu",
+     "edicoes": [
+      {
+       "de": "<i>šabâšu</i>, <i>dar a volta;</i>",
+       "para": "<i>šabâšu</i> (<i>šabasu</i>), <i>dar a volta;</i>",
+       "por": "o livro traz também a variante (šabasu)"
+      }
+     ],
+     "fonte": [
+      "falta (šabasu) depois de šabâšu; vírgula intrusa em 'turn, about'"
+     ],
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "siríaco ܫܰܒܶܫ flatter, allure e árabe شَوَّشَ confuse iguais; assírio šabâšu (šabasu), turn about",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a1d9f0d92877bd6b",
+     "pt_antes": "63c8ce97e9a5fc5f",
+     "pt_depois": "195c3dd7cc3e9dee",
+     "links": 1
+    },
+    {
+     "o": 766,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܫܕܰܠ beguile",
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "siríaco ܫܕܰܠ beguile, especialmente Pa., igual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3d31032b7c141f87",
+     "pt_antes": "8a21fa489f6808a6",
+     "pt_depois": "8a21fa489f6808a6",
+     "links": 1
+    },
+    {
+     "o": 778,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܫܰܚܶܛ igual (tet final",
+     "escaner": {
+      "pagina": 1115,
+      "leitura": "siríaco ܫܰܚܶܛ igual (tet final, não tau)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "320fffd5fd1f7fe5",
+     "pt_antes": "afb8f5f338d243cc",
+     "pt_depois": "afb8f5f338d243cc",
+     "links": 4
+    },
+    {
+     "o": 779,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܫܰܘܙܶܒ",
+     "escaner": {
+      "pagina": 1115,
+      "leitura": "siríaco ܫܰܘܙܶܒ e cristão-palestinense ܫܘܙܒ iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d9e02660b06a298d",
+     "pt_antes": "e8f8e940e5ca4846",
+     "pt_depois": "e8f8e940e5ca4846",
+     "links": 18
+    },
+    {
+     "o": 783,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܐܶܫܟܰܚ",
+     "escaner": {
+      "pagina": 1115,
+      "leitura": "siríaco ܐܶܫܟܰܚ e cristão-palestinense ܫܟܚ iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "abaeaba76efd36df",
+     "pt_antes": "26240edb0ae18f30",
+     "pt_depois": "26240edb0ae18f30",
+     "links": 28
+    },
+    {
+     "o": 805,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܫܰܡܶܫ",
+     "escaner": {
+      "pagina": 1116,
+      "leitura": "siríaco ܫܰܡܶܫ, ܬܶܫܡܶܫܬܳܐ e cristão-palestinense ܫܡܫ Pa, ܬܫܡܫ, iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7dd9767cfeb6650d",
+     "pt_antes": "ebb8146c17accbfb",
+     "pt_depois": "ebb8146c17accbfb",
+     "links": 1
+    },
+    {
+     "o": 812,
+     "r": "C",
+     "nota": "formas orientais conferem; corrigido: falta o asterisco de *שׁיע",
+     "edicoes": [
+      {
+       "de": "conjectura שׁיע",
+       "para": "conjectura *שׁיע",
+       "por": "o livro marca a forma como hipotética, com asterisco"
+      }
+     ],
+     "fonte": [
+      "falta o asterisco de *שׁיע"
+     ],
+     "escaner": {
+      "pagina": 1116,
+      "leitura": "siríaco ܫܳܥܬܳܐ moment, hour, cristão-palestinense ܫܥܳܐ, árabe سِعْوٌ, سَاعَةٌ e etíope ሳዕ time, ሰዓት hour, time conferem em letras e ordem; a vogal do ʿayn de ሰዓት não se distingue bem; conj. *שׁיע com asterisco",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cb9bbb4b454801a1",
+     "pt_antes": "798d98e819c763cb",
+     "pt_depois": "0367670510b7ba6c",
+     "links": 5
+    },
+    {
+     "o": 822,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܫܪܰܩ igual; hiss",
+     "escaner": {
+      "pagina": 1117,
+      "leitura": "siríaco ܫܪܰܩ igual; hiss, whistle",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ed5cfd7361f6ded1",
+     "pt_antes": "29ab15164ddf301f",
+     "pt_depois": "29ab15164ddf301f",
+     "links": 0
+    },
+    {
+     "o": 828,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܐܶܫܬܻܝ igual",
+     "escaner": {
+      "pagina": 1117,
+      "leitura": "siríaco ܐܶܫܬܻܝ igual, traço de i sob o tau",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "552fe3cf87ec4235",
+     "pt_antes": "454fbc3c3e5ce804",
+     "pt_depois": "454fbc3c3e5ce804",
+     "links": 11
+    },
+    {
+     "o": 835,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܬܘܰܗ igual",
+     "escaner": {
+      "pagina": 1117,
+      "leitura": "siríaco ܬܘܰܗ igual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1b002afc89a2a464",
+     "pt_antes": "d565c1829d17cd0f",
+     "pt_depois": "d565c1829d17cd0f",
+     "links": 1
+    },
+    {
+     "o": 840,
+     "r": "C",
+     "nota": "formas orientais conferem; corrigido: M 88 sem o asterisco de 88*, duas vezes",
+     "edicoes": [
+      {
+       "de": "ver também M^{88} Dr",
+       "para": "ver também M^{88 *} Dr",
+       "por": "o livro traz 88*"
+      },
+      {
+       "de": "ver So em M ^{88})",
+       "para": "ver So em M ^{88 *})",
+       "por": "o livro traz 88*"
+      }
+     ],
+     "fonte": [
+      "M 88 sem o asterisco de 88*, duas vezes"
+     ],
+     "escaner": {
+      "pagina": 1118,
+      "leitura": "siríaco ܬܽܘܠܬܳܐ e árabe ثُلُثٌ, ثُلْثٌ iguais; M 88* com asterisco nas duas vezes",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "afec3fa7c1b1591f",
+     "pt_antes": "a807b19c5178e30f",
+     "pt_depois": "fc9df9d90abcce9f",
+     "links": 3
+    },
+    {
+     "o": 842,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܬܠܻܝܬܳܝ igual; o traço de i está impresso acima do lamed",
+     "escaner": {
+      "pagina": 1118,
+      "leitura": "siríaco ܬܠܻܝܬܳܝ igual; o traço de i está impresso acima do lamed",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5a01ddda915e153e",
+     "pt_antes": "8d9faf6d7b2dbb07",
+     "pt_depois": "8d9faf6d7b2dbb07",
+     "links": 1
+    },
+    {
+     "o": 844,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: siríaco ܬܢܳܢ dentro dos colchetes",
+     "escaner": {
+      "pagina": 1118,
+      "leitura": "siríaco ܬܢܳܢ dentro dos colchetes e ܬܰܡܳܢ depois do Targum, iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "77fa8625e4f82eac",
+     "pt_antes": "3293a3080961532b",
+     "pt_depois": "3293a3080961532b",
+     "links": 4
+    },
+    {
+     "o": 861,
+     "r": "A",
+     "nota": "formas orientais e glosas conferidas no livro: árabe بَابٌ gate",
+     "escaner": {
+      "pagina": 1118,
+      "leitura": "árabe بَابٌ gate, الباب the court, الابواب Sublime Porte, iguais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f7be9b525bb0d916",
+     "pt_antes": "d3e7466069a1e921",
+     "pt_depois": "d3e7466069a1e921",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

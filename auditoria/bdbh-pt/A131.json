@@ -1,0 +1,181 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A131",
+   "quando": "2026-12-25T21:22:15+00:00",
+   "resultado": {
+    "A": 12,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 8683,
+     "r": "A",
+     "nota": "84 citações contêm קהל; siglas P/E/D, contagens e glosa de Dt 10:4 conferem",
+     "fonte": [
+      "Je 50:9: a fonte traz ק׳ נוים por ק׳ גוים (UXLC: קְהַל־גּוֹיִם)"
+     ],
+     "fonte_sha": "b24873c44350e76a",
+     "pt_antes": "da272bb511bdf0e2",
+     "pt_depois": "da272bb511bdf0e2",
+     "links": 84
+    },
+    {
+     "o": 8686,
+     "r": "A",
+     "nota": "parênteses aninhados, formas árabes e leitura de Ec 7:27 em lugar do TM conferem",
+     "fonte_sha": "c4701225c2542f7f",
+     "pt_antes": "f9189b3b528f7c9f",
+     "pt_depois": "f9189b3b528f7c9f",
+     "links": 13
+    },
+    {
+     "o": 8697,
+     "r": "A",
+     "nota": "Qal e Piel, regências e emendas de ψ 52:11 e Is 60:9 conferem",
+     "fonte": [
+      "ψ 56:7: a fonte traz קִיּוּ por קִוּוּ (UXLC: קִוּוּ)",
+      "parêntese aberto em Is 60:9, '(but read prob. צִיִּים', não se fecha"
+     ],
+     "fonte_sha": "6a85735ceca60484",
+     "pt_antes": "4083fed891b1028f",
+     "pt_depois": "4083fed891b1028f",
+     "links": 60
+    },
+    {
+     "o": 8698,
+     "r": "A",
+     "nota": "Qr/Kt, sentidos de medir e destruir conferem; remissão final abre I. קַו",
+     "fonte_sha": "11d7ca01ffa4531f",
+     "pt_antes": "375d01476d3fea5d",
+     "pt_depois": "375d01476d3fea5d",
+     "links": 25
+    },
+    {
+     "o": 8712,
+     "r": "A",
+     "nota": "240 links conferidos; Jz 18:3, Jn 2:10 e Êx 19:16 confirmados pelo UXLC",
+     "fonte": [
+      "1 S 2:17 por 1 S 12:17",
+      "Je 18:3 por Ju 18:3",
+      "Ex 9:16 por Ex 19:16",
+      "parêntese sem abertura em 'cf. Bev)'"
+     ],
+     "fonte_sha": "1f6725e6fc837acd",
+     "pt_antes": "94f0f6941f580bac",
+     "pt_depois": "94f0f6941f580bac",
+     "links": 240
+    },
+    {
+     "o": 8714,
+     "r": "C",
+     "nota": "link de הַקּוֹמִים corrigido para 2Rs 16:7; duas siglas uniformizadas",
+     "edicoes": [
+      {
+       "de": "hebraico pós-bíblico nas formas verbais derivadas e nos derivados",
+       "para": "hebraico pós-bíblico nos troncos derivados e nos derivados",
+       "por": "uniformidade: der. spec. = nos troncos derivados"
+      },
+      {
+       "de": "ܩܳܡ = hebr. bíblico",
+       "para": "ܩܳܡ = hebraico bíblico",
+       "por": "uniformidade: BH = hebraico bíblico"
+      }
+     ],
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "II Kings 16:7",
+       "tipo": "emenda",
+       "por": "הַקּוֹמִים עָלָי está em 2Rs 16:7; 16:17 não tem a forma"
+      }
+     ],
+     "fonte": [
+      "2 K 16:17 por 2 K 16:7",
+      "2 K 2:19 por 1 K 2:19",
+      "הָקִיס־אֹתְךָ por הָקִים־אֹתְךָ (Dt 29:12)",
+      "זֶרַע לִאָחִיךָ por לְאָחִיךָ (Gn 38:8)",
+      "Mi 7:6 citado duas vezes na mesma lista de ב pers."
+     ],
+     "fonte_sha": "33c766a476696fb8",
+     "pt_antes": "9764205e95662e9a",
+     "pt_depois": "876bf4630e3af123",
+     "links": 364
+    },
+    {
+     "o": 8723,
+     "r": "A",
+     "nota": "dois portadores, glosa e formas gregas Ιακειμ/Ελιακειμ conferem",
+     "fonte_sha": "5450d3934d76a1e1",
+     "pt_antes": "4064fd7bd01140ae",
+     "pt_depois": "4064fd7bd01140ae",
+     "links": 3
+    },
+    {
+     "o": 8726,
+     "r": "A",
+     "nota": "205 links conferidos; 'propõe' é verbo legítimo (Che); Rt 3:4 e Ec 3:20 confirmados",
+     "fonte": [
+      "Ru 4:10 por Ru 3:4",
+      "Ec 3:30 por Ec 3:20",
+      "Lv 14:30 por Lv 14:13",
+      "Gn 40:13 e 41:13 trazem כַּן, não מקום; paralelos de sentido (cargo)"
+     ],
+     "fonte_sha": "99428a919a12fa4c",
+     "pt_antes": "5f1cc4f163c32df2",
+     "pt_depois": "5f1cc4f163c32df2",
+     "links": 205
+    },
+    {
+     "o": 8734,
+     "r": "A",
+     "nota": "três formas construtas, circuito do sol e da lua (Eclo 43:7) conferem",
+     "fonte_sha": "d7253e3229162b2c",
+     "pt_antes": "3f47fa534e65a7c8",
+     "pt_depois": "3f47fa534e65a7c8",
+     "links": 5
+    },
+    {
+     "o": 8738,
+     "r": "A",
+     "nota": "nome em Judá e sacerdote; formas gregas e paralelo Ed 2:61 = Ne 7:63 conferem",
+     "fonte_sha": "d63a8d75a8fc54e6",
+     "pt_antes": "ec2ce9d2b7e66cac",
+     "pt_depois": "ec2ce9d2b7e66cac",
+     "links": 6
+    },
+    {
+     "o": 8755,
+     "r": "A",
+     "nota": "links contêm קטן; Ez 46:22 remete corretamente a II. קטר; 1Cr 12:15 no UXLC",
+     "fonte_sha": "1ecebc44374f6ff8",
+     "pt_antes": "8a4da2b5d02427bb",
+     "pt_depois": "8a4da2b5d02427bb",
+     "links": 59
+    },
+    {
+     "o": 8757,
+     "r": "A",
+     "nota": "remissão a קָטָן correta; Gn 48:19 confirmado pelo UXLC",
+     "fonte": [
+      "Gn 48:17 por Gn 48:19"
+     ],
+     "fonte_sha": "8e4fe7b344cc345b",
+     "pt_antes": "94fb7e38bfa2ce62",
+     "pt_depois": "94fb7e38bfa2ce62",
+     "links": 39
+    },
+    {
+     "o": 8764,
+     "r": "A",
+     "nota": "três sentidos, nomes do altar do incenso e contagens de Nm 7 conferem",
+     "fonte_sha": "c3b3c80f216f8cbe",
+     "pt_antes": "9fa2e1c3091bd55e",
+     "pt_depois": "9fa2e1c3091bd55e",
+     "links": 39
+    }
+   ]
+  }
+ ]
+}

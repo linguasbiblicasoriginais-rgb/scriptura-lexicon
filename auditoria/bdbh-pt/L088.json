@@ -1,0 +1,524 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L088",
+   "quando": "2026-12-25T00:01:22+00:00",
+   "resultado": {
+    "A": 39,
+    "C": 7
+   },
+   "artigos": [
+    {
+     "o": 3611,
+     "r": "A",
+     "nota": "tronco Hitpael, preposições בְּ/אֶת/לְ e paralelos 2 Rs 8.18 = 2 Cr 21.6 conferem",
+     "fonte_sha": "1faed80aed8f2543",
+     "pt_antes": "b9ced2e282d12c1c",
+     "pt_depois": "b9ced2e282d12c1c",
+     "links": 21
+    },
+    {
+     "o": 3612,
+     "r": "A",
+     "nota": "cognatos hebraico novo, aramaico e árabe junto das glosas certas",
+     "fonte_sha": "3cfd0d3d383deb73",
+     "pt_antes": "3d87cb6717f40a81",
+     "pt_depois": "3d87cb6717f40a81",
+     "links": 1
+    },
+    {
+     "o": 3613,
+     "r": "A",
+     "nota": "siríaco Pael e árabe 'morte' conferem; citação de Jó 9.12 correta",
+     "fonte_sha": "15b3e2b720ef978e",
+     "pt_antes": "4170960e58d099e1",
+     "pt_depois": "4170960e58d099e1",
+     "links": 1
+    },
+    {
+     "o": 3614,
+     "r": "C",
+     "nota": "glosa de Pv 23.28 repetia 'à espreita'",
+     "edicoes": [
+      {
+       "de": "<i>também ela fica à espreita como</i> à espreita de <i>presa</i>",
+       "para": "<i>também ela fica à espreita como</i> por <i>presa</i>",
+       "por": "'as for prey': expressão duplicada na tradução"
+      }
+     ],
+     "fonte_sha": "6640987cf323656c",
+     "pt_antes": "311f460ee45ae9c0",
+     "pt_depois": "bda7617b3cd5d8e1",
+     "links": 1
+    },
+    {
+     "o": 3615,
+     "r": "A",
+     "nota": "sentidos 1 e 2, supressão de Co e metáfora do Sheol conferem",
+     "fonte_sha": "e947a2491dfd7990",
+     "pt_antes": "da30f40718d396da",
+     "pt_depois": "da30f40718d396da",
+     "links": 15
+    },
+    {
+     "o": 3616,
+     "r": "A",
+     "nota": "sufixo 2.ª fem. sing. e sentido de Jr 2.34 conferem",
+     "fonte": [
+      "'n.m.' para forma de terminação feminina מַחְתֶּרֶת"
+     ],
+     "impresso": "Classe do lema: n.m. ou n.f.",
+     "fonte_sha": "38908aeb3368c988",
+     "pt_antes": "a096722f57e19b6e",
+     "pt_depois": "a096722f57e19b6e",
+     "links": 2
+    },
+    {
+     "o": 3617,
+     "r": "C",
+     "nota": "'no ‖' mal traduzido; barra simples de paralelo restituída",
+     "edicoes": [
+      {
+       "de": "| יָרֵא ‹23›",
+       "para": "‖ יָרֵא ‹23›",
+       "por": "sinal de paralelo, como em ‖ בּוֹשׁ na mesma lista"
+      },
+      {
+       "de": "‖ערץ ‹52› não ‖ ‹53›",
+       "para": "‖ערץ ‹52›; sem ‖ ‹53›",
+       "por": "'no ‖' = sem paralelo"
+      }
+     ],
+     "fonte": [
+      "'| יָרֵא' por '‖ יָרֵא'",
+      "Nifal 'נִחַח' em Ml 2.5; UXLC traz נחת"
+     ],
+     "impresso": "Nifal, Ml 2.5: confirmar נִחַת em lugar de נִחַח",
+     "fonte_sha": "8c478fe8c590a070",
+     "pt_antes": "9706622b95b647bf",
+     "pt_depois": "e2f621be0c463e30",
+     "links": 73
+    },
+    {
+     "o": 3618,
+     "r": "A",
+     "nota": "genitivo objetivo e לִבְלִי־חָת de Jó 41.25 conferem",
+     "fonte_sha": "6505bd1d9bfa943a",
+     "pt_antes": "1eea9f581ccf9dbf",
+     "pt_depois": "1eea9f581ccf9dbf",
+     "links": 5
+    },
+    {
+     "o": 3619,
+     "r": "A",
+     "nota": "leitura חַתִּים em Ez 32.30 e referência a Dr conferem",
+     "fonte_sha": "a37b87c1e1246282",
+     "pt_antes": "75607bf64a913403",
+     "pt_depois": "75607bf64a913403",
+     "links": 3
+    },
+    {
+     "o": 3620,
+     "r": "A",
+     "nota": "variante de Baer e nota da paronomásia conferem",
+     "fonte_sha": "03cb1aef8a0e0ead",
+     "pt_antes": "27e4fe73b08dbe6a",
+     "pt_depois": "27e4fe73b08dbe6a",
+     "links": 1
+    },
+    {
+     "o": 3621,
+     "r": "A",
+     "nota": "genitivo de origem 'proveniente de Deus' confere",
+     "fonte_sha": "d5e7d26fada48ac8",
+     "pt_antes": "5b7402ea02bf67c9",
+     "pt_depois": "5b7402ea02bf67c9",
+     "links": 1
+    },
+    {
+     "o": 3622,
+     "r": "A",
+     "nota": "parentesco Otniel, Quenaz e Calebe confere",
+     "fonte_sha": "64992fa362775ee5",
+     "pt_antes": "ee034add7ae9545b",
+     "pt_depois": "ee034add7ae9545b",
+     "links": 1
+    },
+    {
+     "o": 3623,
+     "r": "A",
+     "nota": "plural חַתְחַתִּים e paralelo ירא conferem",
+     "fonte_sha": "0d488230611380a7",
+     "pt_antes": "874869070abb06f3",
+     "pt_depois": "874869070abb06f3",
+     "links": 1
+    },
+    {
+     "o": 3624,
+     "r": "A",
+     "nota": "leituras de Co, Ketiv/Qere e remissões a חִתִּי/חֵת conferem; parêntese aberto como na fonte",
+     "fonte": [
+      "'ח׳ גבור תם' com espaço, por גבורתם",
+      "parêntese aberto depois de 'see VB'"
+     ],
+     "fonte_sha": "fe216d1c2fc11d28",
+     "pt_antes": "8d6625898533c3cd",
+     "pt_depois": "8d6625898533c3cd",
+     "links": 22
+    },
+    {
+     "o": 3625,
+     "r": "A",
+     "nota": "opostos e glosas de Provérbios 10, 13, 14 e 18 conferem",
+     "fonte_sha": "a2693b55f0a87023",
+     "pt_antes": "4a89cdcb58b45fed",
+     "pt_depois": "4a89cdcb58b45fed",
+     "links": 14
+    },
+    {
+     "o": 3626,
+     "r": "A",
+     "nota": "remissão à p. 366 confere",
+     "fonte_sha": "b26f174130c4b280",
+     "pt_antes": "5caa061e13a7265f",
+     "pt_depois": "5caa061e13a7265f",
+     "links": 0
+    },
+    {
+     "o": 3627,
+     "r": "A",
+     "nota": "numerais 9, 15 e 16 e razão da grafia conferem",
+     "fonte_sha": "4f50668544799ba3",
+     "pt_antes": "991617692fe645c7",
+     "pt_depois": "991617692fe645c7",
+     "links": 1
+    },
+    {
+     "o": 3628,
+     "r": "A",
+     "nota": "Pilpel 1.ª sing. e debate ע״ו/ע״ע conferem",
+     "fonte_sha": "88d6134af3e0222f",
+     "pt_antes": "93463c938e613e0c",
+     "pt_depois": "93463c938e613e0c",
+     "links": 1
+    },
+    {
+     "o": 3629,
+     "r": "A",
+     "nota": "glosas sinônimas broom/besom reunidas em 'vassoura'; remissão confere",
+     "fonte_sha": "00409bb10f637e50",
+     "pt_antes": "765d7c94c73a29a4",
+     "pt_depois": "765d7c94c73a29a4",
+     "links": 1
+    },
+    {
+     "o": 3630,
+     "r": "A",
+     "nota": "etimologia de Wkl e cognatos siríaco, etíope e árabe conferem",
+     "fonte_sha": "c829c9c29c5299d3",
+     "pt_antes": "68baab753bccd83b",
+     "pt_depois": "68baab753bccd83b",
+     "links": 2
+    },
+    {
+     "o": 3631,
+     "r": "A",
+     "nota": "vocalização pejorativa, forma pausada e identificação de Wkl conferem",
+     "fonte": [
+      "'בֶּן־מָֽבְאַ֑ל' por בֶּן־טָֽבְאַ֑ל"
+     ],
+     "impresso": "Is 7.6: confirmar בֶּן־טָבְאַל em lugar de בֶּן־מָבְאַל",
+     "fonte_sha": "c2dbb37bf5565f0f",
+     "pt_antes": "282b81cf73810c5b",
+     "pt_depois": "282b81cf73810c5b",
+     "links": 1
+    },
+    {
+     "o": 3632,
+     "r": "A",
+     "nota": "nota de Baer/van d. H, acusativos cognatos e símiles conferem",
+     "fonte_sha": "46f7f5aa6f706d4f",
+     "pt_antes": "f6b4ab869200cff1",
+     "pt_depois": "f6b4ab869200cff1",
+     "links": 22
+    },
+    {
+     "o": 3633,
+     "r": "A",
+     "nota": "símiles, metáforas e versículos de Is 34 e Ez 21 conferem",
+     "fonte_sha": "a70ea23f2dd952f0",
+     "pt_antes": "67b01c3004676fa5",
+     "pt_depois": "67b01c3004676fa5",
+     "links": 17
+    },
+    {
+     "o": 3634,
+     "r": "A",
+     "nota": "filho de Naor com a concubina; grego Ταβεκ(χ) confere",
+     "fonte_sha": "cba80b731c098a54",
+     "pt_antes": "6745439ede5ed151",
+     "pt_depois": "6745439ede5ed151",
+     "links": 1
+    },
+    {
+     "o": 3635,
+     "r": "A",
+     "nota": "acusativo cognato e remissão a I. טֶבַח 1 conferem",
+     "fonte_sha": "d834d154d488b3d8",
+     "pt_antes": "4090a95ac9d1911a",
+     "pt_depois": "4090a95ac9d1911a",
+     "links": 3
+    },
+    {
+     "o": 3636,
+     "r": "C",
+     "nota": "'slaughterers' não são algozes; siglas J/E e versículos conferem",
+     "edicoes": [
+      {
+       "de": "<i>algozes</i> reais",
+       "para": "<i>abatedores</i> reais",
+       "por": "slaughterers = os que abatem animais, não executores"
+      }
+     ],
+     "fonte_sha": "195aed26c274f8f6",
+     "pt_antes": "d1bc49d27141a811",
+     "pt_depois": "4405bb01a7da0903",
+     "links": 18
+    },
+    {
+     "o": 3637,
+     "r": "A",
+     "nota": "cozinheiras, perfumistas e padeiras com seus termos hebraicos",
+     "fonte_sha": "550b33200718ce5c",
+     "pt_antes": "1ea06a00def07e4a",
+     "pt_depois": "1ea06a00def07e4a",
+     "links": 1
+    },
+    {
+     "o": 3638,
+     "r": "A",
+     "nota": "fenício מטבח CIS e figura implícita conferem",
+     "fonte_sha": "4fc8aba02728ceb0",
+     "pt_antes": "0f077702792ccc6b",
+     "pt_depois": "0f077702792ccc6b",
+     "links": 1
+    },
+    {
+     "o": 3639,
+     "r": "A",
+     "nota": "formas gregas e leitura em 2 Sm 8.8 por בֶּטַח conferem",
+     "fonte_sha": "e6054ef96789c20f",
+     "pt_antes": "055abf8ae9c9e27f",
+     "pt_depois": "055abf8ae9c9e27f",
+     "links": 2
+    },
+    {
+     "o": 3641,
+     "r": "A",
+     "nota": "etimologia, linhagem de Merari e 𝔊L conferem",
+     "fonte_sha": "24614b4b0ef38d18",
+     "pt_antes": "5a13c3ba79e2c9fc",
+     "pt_depois": "5a13c3ba79e2c9fc",
+     "links": 1
+    },
+    {
+     "o": 3642,
+     "r": "C",
+     "nota": "inglês residual em título de obra",
+     "edicoes": [
+      {
+       "de": "Dl em Baer’s Ezech ^{xii}",
+       "para": "Dl em Baer, Ezech ^{xii}",
+       "por": "genitivo inglês residual"
+      }
+     ],
+     "fonte_sha": "a1ba505b966cb7c5",
+     "pt_antes": "ca67134fa8743064",
+     "pt_depois": "fc6a94472fa9b2fa",
+     "links": 0
+    },
+    {
+     "o": 3643,
+     "r": "A",
+     "nota": "construção de Ez 23.15 e crítica a Hi-Sm conferem",
+     "fonte_sha": "2d4812699cc243bf",
+     "pt_antes": "c24204bb60db47b1",
+     "pt_depois": "c24204bb60db47b1",
+     "links": 2
+    },
+    {
+     "o": 3644,
+     "r": "A",
+     "nota": "Qal, Pual e Hofal, com lama, cova e pedestais, conferem",
+     "fonte_sha": "bb594eb238ba9a54",
+     "pt_antes": "5f1deb3331768917",
+     "pt_depois": "5f1deb3331768917",
+     "links": 16
+    },
+    {
+     "o": 3645,
+     "r": "C",
+     "nota": "missivas seladas: versículos pertencem a Ester 8",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Esther 8:8",
+       "tipo": "contexto",
+       "por": "8.8 traz טבעת duas vezes e חתם; 3.8 não trata de selo"
+      },
+      {
+       "n": 18,
+       "alvo": "Esther 8:10",
+       "tipo": "contexto",
+       "por": "8.10: ויחתם בטבעת המלך; 3.10 é a entrega do anel, já citada no link 14"
+      }
+     ],
+     "fonte": [
+      "'Est 3:12; 8 (×2), 10': falta o capítulo 8 antes de 8 e 10"
+     ],
+     "fonte_sha": "a2b9ebf76c5d08de",
+     "pt_antes": "7168a33ddcfdf482",
+     "pt_depois": "7168a33ddcfdf482",
+     "links": 22
+    },
+    {
+     "o": 3646,
+     "r": "A",
+     "nota": "netineus; Ed 2.43 = Ne 7.46 confirmado no UXLC",
+     "fonte_sha": "11c578df50fbfdda",
+     "pt_antes": "8dd16a5d7e9a46ae",
+     "pt_depois": "8dd16a5d7e9a46ae",
+     "links": 2
+    },
+    {
+     "o": 3647,
+     "r": "A",
+     "nota": "raiz e qualificador 'duvidoso' conferem",
+     "fonte_sha": "f5149f2bb3982c6a",
+     "pt_antes": "ea170d57540b5e85",
+     "pt_depois": "ea170d57540b5e85",
+     "links": 0
+    },
+    {
+     "o": 3648,
+     "r": "A",
+     "nota": "glosa 'umbigo' de 𝔊 𝔙 e os dois versículos conferem",
+     "fonte_sha": "a0fe04383aae6a24",
+     "pt_antes": "0b31cb45a2d57fba",
+     "pt_depois": "0b31cb45a2d57fba",
+     "links": 2
+    },
+    {
+     "o": 3649,
+     "r": "A",
+     "nota": "Ramman, remissão a Wkl e pai de Ben-Hadade conferem",
+     "fonte_sha": "aef8a122f3e36306",
+     "pt_antes": "b3f61566e6f8748e",
+     "pt_depois": "b3f61566e6f8748e",
+     "links": 1
+    },
+    {
+     "o": 3650,
+     "r": "A",
+     "nota": "empréstimo assírio e 'mês lamacento' conferem; Ne 1.1 é remissão a Schr",
+     "fonte_sha": "a7627bc8d98a910e",
+     "pt_antes": "bb8b5edb164a8ee4",
+     "pt_depois": "bb8b5edb164a8ee4",
+     "links": 2
+    },
+    {
+     "o": 3651,
+     "r": "A",
+     "nota": "perseguição de Gideão e local desconhecido conferem",
+     "fonte_sha": "efad7f14de4bbff5",
+     "pt_antes": "08f0c66d35201b91",
+     "pt_depois": "08f0c66d35201b91",
+     "links": 1
+    },
+    {
+     "o": 3652,
+     "r": "C",
+     "nota": "dois versículos com dígito perdido em Levítico",
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "Leviticus 17:15",
+       "tipo": "emenda",
+       "por": "17.15 traz lavar vestes, banhar-se e וטהר; 17.5 não"
+      },
+      {
+       "n": 40,
+       "alvo": "Leviticus 13:13",
+       "tipo": "emenda",
+       "por": "13.13 traz וטהר את הנגע (Piel); 13.3 traz וטמא"
+      }
+     ],
+     "fonte": [
+      "'Lv 17:5' por 17:15",
+      "'Lv 13:3' por 13:13",
+      "particípio 'מְטַחֵר' por מְטַהֵר",
+      "'purificaion' por purification"
+     ],
+     "impresso": "Particípio Piel: confirmar מְטַהֵר em lugar de מְטַחֵר",
+     "fonte_sha": "912d82aef2634c95",
+     "pt_antes": "841ea108b4246f9f",
+     "pt_depois": "841ea108b4246f9f",
+     "links": 120
+    },
+    {
+     "o": 3653,
+     "r": "A",
+     "nota": "Êx 24.10 e dias da purificação em Lv 12 conferem",
+     "fonte_sha": "11d0fa967e7d962e",
+     "pt_antes": "505a7ff0bfb399e3",
+     "pt_depois": "505a7ff0bfb399e3",
+     "links": 3
+    },
+    {
+     "o": 3654,
+     "r": "C",
+     "nota": "'D. f.' é dagesh forte, não 'feminino'",
+     "edicoes": [
+      {
+       "de": "(D. feminino segundo Ges",
+       "para": "(dagesh forte segundo Ges",
+       "por": "D. f. = Dagesh forte; Ges § 20 trata do dagesh"
+      }
+     ],
+     "fonte_sha": "db07c80644d2c3d1",
+     "pt_antes": "ef574feeaf8fea79",
+     "pt_depois": "bb47bbd3b116f3a3",
+     "links": 1
+    },
+    {
+     "o": 3655,
+     "r": "A",
+     "nota": "leproso, nazireu, fluxo, mortos e Ne 12.45 conferem",
+     "fonte_sha": "27a5581e71be1e51",
+     "pt_antes": "575b5c6e4a308dc5",
+     "pt_depois": "575b5c6e4a308dc5",
+     "links": 17
+    },
+    {
+     "o": 3656,
+     "r": "A",
+     "nota": "103 links nas seções cerimonial, física e ética conferem; 1 Sm 20.26 Pual",
+     "fonte_sha": "035e5b9a224975a5",
+     "pt_antes": "2c0ba0c4f1266b58",
+     "pt_depois": "2c0ba0c4f1266b58",
+     "links": 103
+    },
+    {
+     "o": 3657,
+     "r": "A",
+     "nota": "Dt 5.30 = 5.33 no UXLC confere; cinco sentidos e Hifil conferem",
+     "fonte_sha": "b8714287d1abc2e5",
+     "pt_antes": "a9a65038935ab834",
+     "pt_depois": "a9a65038935ab834",
+     "links": 56
+    }
+   ]
+  }
+ ]
+}

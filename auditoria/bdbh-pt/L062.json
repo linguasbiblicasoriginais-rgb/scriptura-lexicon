@@ -1,0 +1,366 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L062",
+   "quando": "2026-12-24T19:15:12+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 25,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 2515,
+     "r": "P",
+     "nota": "imperativos plurais e nove links corrigidos; faltam provar Gn 31:10, Je 32:29 e ψ 19:5",
+     "edicoes": [
+      {
+       "de": "וּקְחוּ קֶמַח <i>então</i> traze farinha",
+       "para": "וּקְחוּ קֶמַח <i>então</i> trazei farinha",
+       "por": "imperativo plural em hebraico"
+      },
+      {
+       "de": "וְנִשְׁמַרְתֶּם acautela-te, <i>portanto</i>",
+       "para": "וְנִשְׁמַרְתֶּם acautelai-vos, <i>portanto</i>",
+       "por": "2.ª pessoa do plural em hebraico"
+      }
+     ],
+     "refs": [
+      {
+       "n": 108,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is 2 é Is² (Deutero-Isaías), entre Je, Jó e Salmos"
+      },
+      {
+       "n": 161,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "6–7 é a numeração ascendente 'seis… sete' de Pr 6:16 e Jb 5:19, não versículos"
+      },
+      {
+       "n": 164,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "7–8 é a numeração ascendente 'sete… oito' de Mi 5:4, não versículos"
+      },
+      {
+       "n": 172,
+       "alvo": "Joshua 15:47",
+       "tipo": "emenda",
+       "por": "Js 15:27 não tem וגבול; 15:47 traz והים הגדול וגבול, o idiotismo tratado"
+      },
+      {
+       "n": 267,
+       "alvo": "I Chronicles 12:34",
+       "tipo": "versificacao",
+       "por": "בלא לב ולב está em 12:34 no UXLC"
+      },
+      {
+       "n": 361,
+       "alvo": "Ecclesiastes 1:17",
+       "tipo": "contexto",
+       "por": "o texto trata de Ec; 1:17 tem ואתנה com waw consecutivo"
+      },
+      {
+       "n": 362,
+       "alvo": "Ecclesiastes 4:1",
+       "tipo": "contexto",
+       "por": "o texto trata de Ec; 4:1 tem ואראה"
+      },
+      {
+       "n": 363,
+       "alvo": "Ecclesiastes 4:7",
+       "tipo": "contexto",
+       "por": "o texto trata de Ec; 4:7 tem ואראה"
+      },
+      {
+       "n": 381,
+       "alvo": "Exodus 14:2",
+       "tipo": "emenda",
+       "por": "דבר … וישבו está em 14:2; 14:1 é só a fórmula introdutória"
+      }
+     ],
+     "fonte": [
+      "Ex 14:1 por 14:2; Jos 15:27 por 15:47",
+      "זָ֝רָ֗ע por וָ֝רָ֗ע (ψ 10:15) e דֹּר זָדֹ֑ר por דֹּר וָדֹ֑ר (Dt 32:7)",
+      "דְּרָבֶיךָ por דְּרָכֶיךָ (Jb 4:6)",
+      "'proposes' duas vezes por prop. (= propriamente)",
+      "'they heart' por 'thy heart'; 'pricipal' por 'principal'",
+      "parêntese de fechamento perdido depois de 'Is 13:20 + often'",
+      "Gn 31:10 não mostra contraste; Je 32:29 não tem וָ; ψ 19:5 não é provérbio comparativo"
+     ],
+     "impresso": "Conferir as citações: Gn 31:10 (1 e, contraste), Je 32:29 (וָ com acento conjuntivo) e ψ 19:5 (1 j, Vav adaequationis).",
+     "fonte_sha": "2d637864fe633c85",
+     "pt_antes": "d1ce3d05749b9884",
+     "pt_depois": "4848fce0af83af34",
+     "links": 490
+    },
+    {
+     "o": 2516,
+     "r": "A",
+     "nota": "emenda de Co וארנבן, 𝔊 e remissões a Ez 27:18 conferem",
+     "fonte_sha": "06d644744c96c8d6",
+     "pt_antes": "a2112784ec547787",
+     "pt_depois": "a2112784ec547787",
+     "links": 3
+    },
+    {
+     "o": 2517,
+     "r": "A",
+     "nota": "objeto de verbo perdido; 𝔊 Ζωοβ e emenda זהב conferem",
+     "fonte_sha": "d4866cb824b1e587",
+     "pt_antes": "a8ac5ac9468fa447",
+     "pt_depois": "a8ac5ac9468fa447",
+     "links": 1
+    },
+    {
+     "o": 2518,
+     "r": "A",
+     "nota": "contagens de וָוֵי e וָוֵיהֶם e as dezesseis citações de P conferem",
+     "fonte_sha": "31d8455fe42cb5da",
+     "pt_antes": "654c77e1239c4a3e",
+     "pt_depois": "654c77e1239c4a3e",
+     "links": 16
+    },
+    {
+     "o": 2519,
+     "r": "A",
+     "nota": "duas formas árabes com seus sentidos conferem",
+     "fonte_sha": "04566236338b5923",
+     "pt_antes": "23b68a420e4263b5",
+     "pt_depois": "23b68a420e4263b5",
+     "links": 1
+    },
+    {
+     "o": 2520,
+     "r": "A",
+     "nota": "ditografia proposta e ressalva si vera l. conferem",
+     "fonte_sha": "b256843375d81907",
+     "pt_antes": "f280d49714049bda",
+     "pt_depois": "f280d49714049bda",
+     "links": 1
+    },
+    {
+     "o": 2521,
+     "r": "A",
+     "nota": "etimologia persa e glosa alemã preservadas",
+     "fonte_sha": "a6917925c287b700",
+     "pt_antes": "129419569386d068",
+     "pt_depois": "129419569386d068",
+     "links": 1
+    },
+    {
+     "o": 2522,
+     "r": "A",
+     "nota": "remissão a ילד confere",
+     "fonte_sha": "0b135d8e476abdc5",
+     "pt_antes": "96f6c974f04fabc4",
+     "pt_depois": "96f6c974f04fabc4",
+     "links": 1
+    },
+    {
+     "o": 2523,
+     "r": "A",
+     "nota": "quatro leituras gregas e ressalva textual conferem",
+     "fonte_sha": "c5b280c59eabecef",
+     "pt_antes": "5ff08a2ec8de6edf",
+     "pt_depois": "5ff08a2ec8de6edf",
+     "links": 1
+    },
+    {
+     "o": 2524,
+     "r": "A",
+     "nota": "נחבי בן־ופסי e leitura de 𝔊 conferem",
+     "fonte_sha": "3b119c8928e7c338",
+     "pt_antes": "57fa3a517b2d7f70",
+     "pt_depois": "57fa3a517b2d7f70",
+     "links": 1
+    },
+    {
+     "o": 2525,
+     "r": "A",
+     "nota": "emenda יואל והשני e paralelo 1 S 8:2 conferem; UXLC 6:13 tem o lema",
+     "fonte_sha": "251d9d6bea338c53",
+     "pt_antes": "2b203477fae2729f",
+     "pt_depois": "2b203477fae2729f",
+     "links": 2
+    },
+    {
+     "o": 2526,
+     "r": "A",
+     "nota": "etimologia zende e dez citações de Ester conferem",
+     "fonte_sha": "5d86529d9f6ee131",
+     "pt_antes": "26c3b5d1cee72f83",
+     "pt_depois": "26c3b5d1cee72f83",
+     "links": 10
+    },
+    {
+     "o": 2527,
+     "r": "A",
+     "nota": "valor numérico 7 e negação do uso antigo conferem",
+     "fonte_sha": "ffdff7100df67fa4",
+     "pt_antes": "63e1041235c35101",
+     "pt_depois": "63e1041235c35101",
+     "links": 0
+    },
+    {
+     "o": 2528,
+     "r": "A",
+     "nota": "sentidos do árabe ذأب e formas cognatas de lobo conferem",
+     "fonte_sha": "42c10dd7d5283bba",
+     "pt_antes": "391c6905230dd7f4",
+     "pt_depois": "391c6905230dd7f4",
+     "links": 0
+    },
+    {
+     "o": 2529,
+     "r": "A",
+     "nota": "cognatos, estados e símiles de Benjamim, caldeus, príncipes e juízes conferem",
+     "fonte_sha": "d2a15b28e4fbafcd",
+     "pt_antes": "8501c8fd2267973f",
+     "pt_depois": "8501c8fd2267973f",
+     "links": 13
+    },
+    {
+     "o": 2530,
+     "r": "A",
+     "nota": "príncipe midianita e topônimo יקב־זאב conferem",
+     "fonte_sha": "eae6fef2b457bc65",
+     "pt_antes": "be7ba9c04e5e3d5f",
+     "pt_depois": "be7ba9c04e5e3d5f",
+     "links": 4
+    },
+    {
+     "o": 2531,
+     "r": "A",
+     "nota": "pronome feminino e remissão a זה conferem",
+     "fonte_sha": "255c5b1022b3a904",
+     "pt_antes": "f358f2b0436b9a2a",
+     "pt_depois": "f358f2b0436b9a2a",
+     "links": 1
+    },
+    {
+     "o": 2532,
+     "r": "A",
+     "nota": "ذَبَّ e ذَبْذَبَ com seus sentidos; ressalva denominativa confere",
+     "fonte_sha": "93a3901888c5a056",
+     "pt_antes": "3cce072d57ca1da1",
+     "pt_depois": "3cce072d57ca1da1",
+     "links": 0
+    },
+    {
+     "o": 2533,
+     "r": "A",
+     "nota": "'moscas mortas' contra 𝔊 De (menos provável); remissão a בעל confere",
+     "fonte": [
+      "árabe دُبَابٌ por ذُبَابٌ (cf. raiz ذَبَّ no artigo anterior)"
+     ],
+     "fonte_sha": "6f7e5e9a046f51ff",
+     "pt_antes": "3e03e9ac4212b943",
+     "pt_depois": "3e03e9ac4212b943",
+     "links": 3
+    },
+    {
+     "o": 2534,
+     "r": "A",
+     "nota": "nota sobre palmireno זבי, Ketiv e Qere זכי conferem",
+     "fonte_sha": "f2c8f1c2b92d7fc4",
+     "pt_antes": "44ea76153b61bc8a",
+     "pt_depois": "44ea76153b61bc8a",
+     "links": 4
+    },
+    {
+     "o": 2535,
+     "r": "A",
+     "nota": "explicação do nome Zebulom e nomes palmirenos conferem com a fonte",
+     "fonte": [
+      "זֶבֶר טוֹב por זֵבֶד טוֹב (Gn 30:20)",
+      "זברבל por provável זבדבל, dado o grego Ζαβδιβηλος"
+     ],
+     "impresso": "Conferir o nome palmireno equivalente a Ζαβδιβηλος: זברבל ou זבדבל.",
+     "fonte_sha": "ec4f0f504a52888d",
+     "pt_antes": "466c90d96554641d",
+     "pt_depois": "466c90d96554641d",
+     "links": 4
+    },
+    {
+     "o": 2536,
+     "r": "A",
+     "nota": "variante com tsere em K³ e remissão ao precedente conferem",
+     "fonte": [
+      "'of. foregoing' por 'cf. foregoing'; tradução já traz cf."
+     ],
+     "fonte_sha": "f8b6e90fed16ec3d",
+     "pt_antes": "ceff2da84c45f799",
+     "pt_depois": "ceff2da84c45f799",
+     "links": 1
+    },
+    {
+     "o": 2537,
+     "r": "A",
+     "nota": "cinco personagens, leituras de 𝔊 e nomes sabeus conferem",
+     "fonte_sha": "7e769c676fb47262",
+     "pt_antes": "975d19ab23049ea7",
+     "pt_depois": "975d19ab23049ea7",
+     "links": 9
+    },
+    {
+     "o": 2538,
+     "r": "A",
+     "nota": "glosa 'concedido' e oficial de Salomão conferem",
+     "fonte_sha": "19f899db4bfd14ce",
+     "pt_antes": "cef38996dbe903fb",
+     "pt_depois": "cef38996dbe903fb",
+     "links": 1
+    },
+    {
+     "o": 2539,
+     "r": "A",
+     "nota": "Ketiv זבוד, Qere זכור e leituras gregas conferem",
+     "fonte_sha": "2af4b7345f0ea2c2",
+     "pt_antes": "ea620e49ac40e331",
+     "pt_depois": "ea620e49ac40e331",
+     "links": 1
+    },
+    {
+     "o": 2540,
+     "r": "C",
+     "nota": "sujeito de 'om. MT' e destino da mãe de Zedequias corrigidos",
+     "edicoes": [
+      {
+       "de": "‹2› omite no texto massorético",
+       "para": "‹2› o texto massorético omite",
+       "por": "om. MT = o texto massorético omite; a frase estava sem sujeito"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "II Kings 24:18",
+       "tipo": "contexto",
+       "por": "2 Rs 24:18 nomeia Hamutal, filha de Jeremias, mãe de Zedequias"
+      }
+     ],
+     "fonte_sha": "6e1b2883e16227fa",
+     "pt_antes": "da332b40e186ee41",
+     "pt_depois": "bff21a9d9eb9de1b",
+     "links": 4
+    },
+    {
+     "o": 2541,
+     "r": "A",
+     "nota": "quatro personagens, זמרי/זכרי e nome Zebedeu conferem",
+     "fonte": [
+      "Mk 1:9 não menciona Zebedeu; esperava-se Mk 1:19"
+     ],
+     "fonte_sha": "316f897440d43dd0",
+     "pt_antes": "04472e612fa08b74",
+     "pt_depois": "04472e612fa08b74",
+     "links": 9
+    }
+   ]
+  }
+ ]
+}

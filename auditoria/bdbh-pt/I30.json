@@ -1,0 +1,192 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I30",
+   "quando": "2026-12-26T02:29:42+00:00",
+   "resultado": {
+    "A": 3,
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 10810,
+     "r": "A",
+     "nota": "raiz ימא confirmada",
+     "escaner": {
+      "pagina": 1066,
+      "leitura": "= south country, √ ימא (cf. II. תֵּימָן acc. to Nö)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c59c57ed8627538b",
+     "pt_antes": "527760ef33c0e21a",
+     "pt_depois": "527760ef33c0e21a",
+     "links": 6
+    },
+    {
+     "o": 10882,
+     "r": "C",
+     "nota": "glosa de Is 47.9 recuperada; וָיֹשֶׁר corrigido",
+     "edicoes": [
+      {
+       "de": "‹8› 2 בְּעֶצֶם תֻּמּוֹ",
+       "para": "‹8› <i>segundo a sua plena medida;</i> בְּעֶצֶם תֻּמּוֹ",
+       "por": "a fonte trocou a glosa pelo número 2"
+      },
+      {
+       "de": "תֹּם רָישֶׁר",
+       "para": "תֹּם וָיֹשֶׁר",
+       "por": "o livro traz ו, não ר"
+      }
+     ],
+     "fonte": [
+      "glosa 'acc. to their full measure;' substituída por '2'",
+      "'תֹּם רָישֶׁר' por 'תֹּם וָיֹשֶׁר'"
+     ],
+     "escaner": {
+      "pagina": 1070,
+      "leitura": "כְּתֻמָּם Is 47:9 acc. to their full measure; בְּעֶצֶם תֻּמּוֹ Jb 21:23; תֹּם וָיֹשֶׁר ψ 25:21",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9ea5f655c2995f4f",
+     "pt_antes": "c4a0306b9be732b8",
+     "pt_depois": "475837c3936595c6",
+     "links": 38
+    },
+    {
+     "o": 10891,
+     "r": "C",
+     "nota": "os dois '5' são a glosa 'date-palm'",
+     "edicoes": [
+      {
+       "de": "ተምር: <i>tamareira</i> idem, ተመርት 5",
+       "para": "ተምር: idem, ተመርት: <i>tamareira</i>",
+       "por": "glosa trocada pelo número 5 e deslocada"
+      },
+      {
+       "de": "ܬܡܰܪܬܳܐ 5",
+       "para": "ܬܡܰܪܬܳܐ <i>tamareira</i>",
+       "por": "glosa trocada pelo número 5"
+      }
+     ],
+     "fonte": [
+      "glosa 'date-palm' substituída por '5' em dois lugares e deslocada para antes de 'id.'"
+     ],
+     "escaner": {
+      "pagina": 1071,
+      "leitura": "Eth. ተምር: id., ተመርት: date-palm, Aram. תַּמְרָא, ܬܡܰܪܬܳܐ date-palm, NH תָּמָר date(-palm)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4860edd204610a50",
+     "pt_antes": "b35cabb0e1edc0dd",
+     "pt_depois": "65423d056651142d",
+     "links": 0
+    },
+    {
+     "o": 10894,
+     "r": "A",
+     "nota": "'(s. p. 346)' confirmado; sem remissão a חצצון תמר",
+     "escaner": {
+      "pagina": 1071,
+      "leitura": "בַּעַל תָּמָר v. בַּעַל (s. p. 346). Fim do artigo",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4f4f7ae88b3fd4e8",
+     "pt_antes": "586cc1365645d49e",
+     "pt_depois": "586cc1365645d49e",
+     "links": 15
+    },
+    {
+     "o": 10945,
+     "r": "C",
+     "nota": "sinal de igualdade restituído",
+     "edicoes": [
+      {
+       "de": "תִּפְלָה—hebraico bíblico",
+       "para": "תִּפְלָה = hebraico bíblico",
+       "por": "o livro traz '=', não travessão"
+      }
+     ],
+     "fonte": [
+      "'תִּפְלָה—BH' por 'תִּפְלָה = BH'"
+     ],
+     "escaner": {
+      "pagina": 1074,
+      "leitura": "NH תָּפֵל unsalted, of fish, תִּפְלָה = BH; Ar.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "bf46186d94ec1e8e",
+     "pt_antes": "818affdd4864ec72",
+     "pt_depois": "2ca3df2bf3fcc42a",
+     "links": 3
+    },
+    {
+     "o": 10960,
+     "r": "C",
+     "nota": "'9' é a glosa 'fire-place'",
+     "edicoes": [
+      {
+       "de": "é aramaico, = 9, cf.",
+       "para": "é aramaico, = <i>lugar do fogo</i>, cf.",
+       "por": "glosa trocada pelo número 9"
+      }
+     ],
+     "fonte": [
+      "glosa 'fire-place' substituída por '9'"
+     ],
+     "escaner": {
+      "pagina": 1075,
+      "leitura": "al. think Aram., = fire-place, cf. שׁפת",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5cc5c4dfabdb0a91",
+     "pt_antes": "39f12d743b61cc32",
+     "pt_depois": "136ee421e5ae1a62",
+     "links": 16
+    },
+    {
+     "o": 10968,
+     "r": "A",
+     "nota": "חֵרִיעַ impresso; sem 6:1 depois de כַּפֶּיךָ",
+     "fonte": [
+      "o próprio livro traz חֵרִיעַ, por הֵרִיעַ, e omite Pr 6:1 depois de ת׳ לַזָּר כַּפֶּיךָ"
+     ],
+     "escaner": {
+      "pagina": 1075,
+      "leitura": "opp. חֵרִיעַ sound an alarm; ת׳ לַזָּר כַּפֶּיךָ, ת׳ כַּף 17:18 22:26",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c4943298158a6663",
+     "pt_antes": "bd5174e9134a6e97",
+     "pt_depois": "bd5174e9134a6e97",
+     "links": 66
+    },
+    {
+     "o": 11013,
+     "r": "C",
+     "nota": "עֶשְׂרִים confirmado; אִישׁ corrigido",
+     "edicoes": [
+      {
+       "de": "אִישׂ",
+       "para": "אִישׁ",
+       "por": "o livro traz o ponto de shin"
+      }
+     ],
+     "fonte": [
+      "o próprio livro traz תְּשַׁע־עֶשְׂרִים, por עֶשְׂרֵה",
+      "'אִישׂ' por 'אִישׁ'"
+     ],
+     "escaner": {
+      "pagina": 1077,
+      "leitura": "as ordinal שְׁנַת תְּשַׁע־עֶשְׂרִים שָׁנָה לְ 2 K 25:8; תִּשְׁעָה עָשָׂר אִישׁ 2 S 2:30",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "68b8d2d0e562788b",
+     "pt_antes": "748d178761828b84",
+     "pt_depois": "49e1e4d218e448fa",
+     "links": 29
+    }
+   ]
+  }
+ ]
+}

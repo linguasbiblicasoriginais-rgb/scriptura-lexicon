@@ -1,0 +1,109 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A87",
+   "quando": "2026-12-25T06:25:11+00:00",
+   "resultado": {
+    "P": 2,
+    "A": 3,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 5120,
+     "r": "P",
+     "nota": "Jb 6:5 sem מה; candidatos 16:6 e 6:25, sem prova única; YHWH restituído",
+     "edicoes": [
+      {
+       "de": "(na ocasião anterior), J etc.",
+       "para": "(na ocasião anterior), YHWH etc.",
+       "por": "J é a abreviação do nome divino (1Cr 15:13 prossegue פָּרַץ יְהוָה); não é sigla de fonte"
+      }
+     ],
+     "fonte": [
+      "\"Jb 6:5\" na lista da transição do interrogativo para o negativo: o versículo não traz מה; 16:6 (já citado com 1 K 12:16) e 6:25 (queda de um algarismo) são possíveis",
+      "\"J etc.\" está pelo nome divino, sujeito de פרץ em 1 Ch 15:13",
+      "\"proposes\" por prop. (= propriamente) em כַּמָּה",
+      "\"Jl 4:14\" por 4:4"
+     ],
+     "impresso": "Em 2 a, na lista '1 K 12:16 [cf. 2 S 20:1] Jb 6:5; 31:1; Ct 5:8; 8:4', ler o capítulo e versículo de Jó (16:6 ou 6:25?).",
+     "fonte_sha": "4e0cdd02edbde4c5",
+     "pt_antes": "455e9fb7b455f8c9",
+     "pt_depois": "7353fee582a18df8",
+     "links": 370
+    },
+    {
+     "o": 5203,
+     "r": "P",
+     "nota": "Ju 13:21 não traz מוּת; só 13:22 tem מוֹת נָמוּת; demais emendas conferem",
+     "fonte": [
+      "\"Ju 13:21, 22\" para מוֹת יָמוּת: 13:21 não contém o verbo",
+      "\"17 3 fpl.\": o 3 é a pessoa verbal, não versículo",
+      "citações erradas já emendadas: Nu 14:9, 1 S 2:23, Ex 21:22, 1 S 25:17, Lv 15:21, Ez 33:1"
+     ],
+     "impresso": "No Qal 2 b, sob מוֹת יָמוּת, ler a citação de Juízes entre Gn 20:7 e 2 S 12:14 (13:21, 22 ou só 13:22?).",
+     "fonte_sha": "77d5d459193a4463",
+     "pt_antes": "fd6f12b6019b5797",
+     "pt_depois": "fd6f12b6019b5797",
+     "links": 417
+    },
+    {
+     "o": 5237,
+     "r": "A",
+     "nota": "ר = ל e Jó 38:32 mostram lema מַזָּרוֹת; tradução segue a fonte",
+     "fonte": [
+      "lema e texto trazem מַזָּלוֹת onde o sentido (ר = ל; 𝔊 μαζουρωθ; Jb 38:32 מַזָּרוֹת) pede מַזָּרוֹת"
+     ],
+     "impresso": "Ler o lema do verbete de Jb 38:32: מַזָּרוֹת (com ר) em vez de מַזָּלוֹת?",
+     "fonte_sha": "d60d72bca316e2a8",
+     "pt_antes": "d6f39b8b5ff9f5b3",
+     "pt_depois": "d6f39b8b5ff9f5b3",
+     "links": 1
+    },
+    {
+     "o": 5262,
+     "r": "A",
+     "nota": "narrow lido como marrow; medula, cérebro corretos",
+     "fonte": [
+      "\"narrow, brain\" por \"marrow, brain\""
+     ],
+     "fonte_sha": "9e954e984ec69f1d",
+     "pt_antes": "c35fa42fe34043e1",
+     "pt_depois": "c35fa42fe34043e1",
+     "links": 1
+    },
+    {
+     "o": 5332,
+     "r": "C",
+     "nota": "J. em Ex 32:26 é YHWH; remissões e emendas conferem",
+     "edicoes": [
+      {
+       "de": "<i>quem</i> está do lado de J.? (venha)",
+       "para": "<i>quem</i> está do lado de YHWH? (venha)",
+       "por": "J. abrevia o nome divino (מי לי׳); a tradução usa YHWH"
+      }
+     ],
+     "fonte": [
+      "\"on J.’s side\": J. está pelo nome divino, מי לי׳ em Ex 32:26",
+      "\"וגי\" por וג׳ em 1 S 4:8",
+      "citações erradas já emendadas: Jb 33:28, Pr 20:29, Je 24, Ct 8:3"
+     ],
+     "fonte_sha": "3b450d9c3f259a73",
+     "pt_antes": "52a21ac3ed614b9d",
+     "pt_depois": "86d3364b5e971cf6",
+     "links": 269
+    },
+    {
+     "o": 5504,
+     "r": "A",
+     "nota": "pesos, frações, 50 siclos e versificação de Ne 7:70–71 conferem",
+     "fonte_sha": "630787ca362e0875",
+     "pt_antes": "efd9932cc1602e11",
+     "pt_depois": "efd9932cc1602e11",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

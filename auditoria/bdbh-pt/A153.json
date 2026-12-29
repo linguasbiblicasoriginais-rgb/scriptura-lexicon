@@ -1,0 +1,383 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A153",
+   "quando": "2026-12-25T21:26:46+00:00",
+   "resultado": {
+    "A": 33,
+    "P": 3
+   },
+   "artigos": [
+    {
+     "o": 10567,
+     "r": "A",
+     "nota": "Js 6, Êx 20.18 (Gi v. 15), Qr/Kt de Js 6.9 e 13 vezes conferem",
+     "fonte_sha": "2f2da55c5ac2d366",
+     "pt_antes": "d736f99e47882241",
+     "pt_depois": "d736f99e47882241",
+     "links": 52
+    },
+    {
+     "o": 10568,
+     "r": "P",
+     "nota": "fonte truncada após a classe; faltam glosa, citação e discussão",
+     "impresso": "Ler o artigo שׁפרור inteiro: glosa, citação e discussão após 'n.[m.'",
+     "fonte": [
+      "texto termina em 'n.[m.'"
+     ],
+     "fonte_sha": "2fe5ab3e6753b2e2",
+     "pt_antes": "08c73b48d17169bf",
+     "pt_depois": "08c73b48d17169bf",
+     "links": 0
+    },
+    {
+     "o": 10571,
+     "r": "A",
+     "nota": "remissão dupla שטף sob שׁטף correta",
+     "fonte_sha": "2bcb75eaa64daaca",
+     "pt_antes": "7136614c9022e6c5",
+     "pt_depois": "7136614c9022e6c5",
+     "links": 2
+    },
+    {
+     "o": 10572,
+     "r": "A",
+     "nota": "Lm 1.14: נִשְׁקַד em lugar do TM נִשְׂקַד; regências de עַל conferem",
+     "fonte_sha": "0c970a0cdf7421da",
+     "pt_antes": "25e7f8566f6a78d7",
+     "pt_depois": "25e7f8566f6a78d7",
+     "links": 22
+    },
+    {
+     "o": 10574,
+     "r": "A",
+     "nota": "particípio Pual e itálico parcial de 'flores de' conferem",
+     "fonte_sha": "7fdfe9c893dde589",
+     "pt_antes": "35482004405864c5",
+     "pt_depois": "35482004405864c5",
+     "links": 4
+    },
+    {
+     "o": 10575,
+     "r": "A",
+     "nota": "homônimos de מַשְׁקֶה, 1Cr 11.17 e נשׁקה de Am 8.8 conferem",
+     "fonte_sha": "d3845b48e82906db",
+     "pt_antes": "340ed9730e180e62",
+     "pt_depois": "340ed9730e180e62",
+     "links": 74
+    },
+    {
+     "o": 10580,
+     "r": "P",
+     "nota": "Js 14.5 não traz שׁקט nem repouso; restante confere; destino sem prova",
+     "impresso": "Ler o versículo citado depois de 'Jos 14:15 (D?), cf. v' com a sigla (P)",
+     "fonte": [
+      "Is 32.17: 'חַשְׁקֵט' por הַשְׁקֵט",
+      "'upon its less' por lees; traduzido 'borras'",
+      "'cf. v 5 (P)' após Jos 14:15 não serve ao sentido"
+     ],
+     "fonte_sha": "89b485a3e65eb004",
+     "pt_antes": "cc7b853fb6c324cf",
+     "pt_depois": "cc7b853fb6c324cf",
+     "links": 66
+    },
+    {
+     "o": 10582,
+     "r": "A",
+     "nota": "cognatos árabes, 2Sm 18.12 שָׁקֻל e passivo do Qal conferem",
+     "fonte_sha": "885ad521c3340dbb",
+     "pt_antes": "53045322cc0b4a7e",
+     "pt_depois": "53045322cc0b4a7e",
+     "links": 30
+    },
+    {
+     "o": 10583,
+     "r": "A",
+     "nota": "emenda de Ez 45.12, dois padrões, frações e valores conferem",
+     "fonte_sha": "812017256ab61405",
+     "pt_antes": "475928f789e3a303",
+     "pt_depois": "475928f789e3a303",
+     "links": 53
+    },
+    {
+     "o": 10585,
+     "r": "A",
+     "nota": "2Rs 25.16, 2Sm 21.16a/b com שֶׁקֶל e בַּמּ׳ conferem",
+     "fonte": [
+      "'1 K 25:16' por 2 K 25:16"
+     ],
+     "fonte_sha": "94f1d16e1acf10d4",
+     "pt_antes": "6cf70f58bed95e90",
+     "pt_depois": "6cf70f58bed95e90",
+     "links": 33
+    },
+    {
+     "o": 10587,
+     "r": "A",
+     "nota": "amoreira para συκάμινος e remissão a בלס conferem",
+     "fonte": [
+      "remissão 'בָּלַם' por בָּלַס"
+     ],
+     "fonte_sha": "37421ece21ab9240",
+     "pt_antes": "94c83d31e98caf80",
+     "pt_depois": "94c83d31e98caf80",
+     "links": 10
+    },
+    {
+     "o": 10603,
+     "r": "A",
+     "nota": "cinco acepções, contagens e Jr 8.8 conferem",
+     "fonte_sha": "7be10f7f72c26710",
+     "pt_antes": "eb816000d298bc67",
+     "pt_depois": "eb816000d298bc67",
+     "links": 87
+    },
+    {
+     "o": 10608,
+     "r": "A",
+     "nota": "crítica '>' e Is 35.7 conferem; colchete desparelhado da fonte sanado",
+     "fonte": [
+      "parêntese aberto e colchete fechado: '(Rob^{BR i. 42}]'"
+     ],
+     "fonte_sha": "f5b779a3320303e3",
+     "pt_antes": "9352ade4f432353e",
+     "pt_depois": "9352ade4f432353e",
+     "links": 3
+    },
+    {
+     "o": 10621,
+     "r": "P",
+     "nota": "fonte truncada: só lema e classe, sem texto nem remissão",
+     "impresso": "Ler o que segue 'שָׁרוֹן n.pr.loc.': texto ou remissão a ישׁר",
+     "fonte": [
+      "texto termina em 'n.pr.loc.'"
+     ],
+     "fonte_sha": "211f94482f75a759",
+     "pt_antes": "f72a80884baaed0f",
+     "pt_depois": "f72a80884baaed0f",
+     "links": 0
+    },
+    {
+     "o": 10635,
+     "r": "A",
+     "nota": "Gn 7.21, subdivisão aquáticos, répteis e insetos conferem",
+     "fonte_sha": "8b14e14ef486d5f6",
+     "pt_antes": "c24ff80893680518",
+     "pt_depois": "c24ff80893680518",
+     "links": 20
+    },
+    {
+     "o": 10636,
+     "r": "A",
+     "nota": "Lm 2.15-16 no Targum e Zc 10.8 conferem",
+     "fonte": [
+      "'Lv 2:15, 16' por La; 'Zc 10:1' por 10:8",
+      "'(+ חָרַק שֵׁן)' está após 1 K 9:8, mas pertence a La 2:16"
+     ],
+     "fonte_sha": "ec2994cb5a035adf",
+     "pt_antes": "3a2c50c351c91790",
+     "pt_depois": "3a2c50c351c91790",
+     "links": 18
+    },
+    {
+     "o": 10647,
+     "r": "A",
+     "nota": "crítica '<' a favor de Schwally e Jó 40.16 conferem",
+     "fonte_sha": "8f9ce74249eaa1bc",
+     "pt_antes": "9f40cfc5a8d201e6",
+     "pt_depois": "9f40cfc5a8d201e6",
+     "links": 3
+    },
+    {
+     "o": 10648,
+     "r": "A",
+     "nota": "Jó 36.30 e 13.27 com as leituras de Du e Bu conferem",
+     "fonte_sha": "4e3861a8d6a89aeb",
+     "pt_antes": "34b9614127e8f7b7",
+     "pt_depois": "34b9614127e8f7b7",
+     "links": 40
+    },
+    {
+     "o": 10649,
+     "r": "A",
+     "nota": "Piel, Pual, Poel, Poal e Hifil bem distribuídos; Jó 31.12 confere",
+     "fonte_sha": "d747669d7bf60350",
+     "pt_antes": "5c1f52f74af9e7ab",
+     "pt_depois": "5c1f52f74af9e7ab",
+     "links": 8
+    },
+    {
+     "o": 10652,
+     "r": "A",
+     "nota": "Êx 33.11, 1Sm 2.11 𝔊 e divisões a-e do culto conferem",
+     "fonte_sha": "eb5b300ca400a3d2",
+     "pt_antes": "5888d453fa264ff2",
+     "pt_depois": "5888d453fa264ff2",
+     "links": 99
+    },
+    {
+     "o": 10657,
+     "r": "A",
+     "nota": "Reinisch apud DHM, שׁשׁי errôneo e Êx 39.24 conferem",
+     "fonte": [
+      "'Reinischap. DHM' por Reinisch ap. DHM"
+     ],
+     "fonte_sha": "50b0e27da6665d96",
+     "pt_antes": "cc1c53f48e8d544d",
+     "pt_depois": "cc1c53f48e8d544d",
+     "links": 40
+    },
+    {
+     "o": 10659,
+     "r": "A",
+     "nota": "formas gregas, Ed 1.8 e Ag 1.1 de Nowack conferem",
+     "fonte_sha": "27d2d5cdb442a7e4",
+     "pt_antes": "680267ffd1e6999f",
+     "pt_depois": "680267ffd1e6999f",
+     "links": 7
+    },
+    {
+     "o": 10660,
+     "r": "A",
+     "nota": "remissão a I. שֵׁשׁ, numeral, correta",
+     "fonte_sha": "1555e37b6707ad05",
+     "pt_antes": "4afd325d3a0ed9e7",
+     "pt_depois": "4afd325d3a0ed9e7",
+     "links": 2
+    },
+    {
+     "o": 10662,
+     "r": "A",
+     "nota": "Nm 13.22 e formas gregas conferem",
+     "fonte_sha": "19e9674e82924e78",
+     "pt_antes": "bb7471a1ae526af9",
+     "pt_depois": "bb7471a1ae526af9",
+     "links": 4
+    },
+    {
+     "o": 10663,
+     "r": "A",
+     "nota": "remissão a I. שֵׁשׁ, numeral, correta",
+     "fonte_sha": "01351628746ddd17",
+     "pt_antes": "7851c099ee0a176b",
+     "pt_depois": "7851c099ee0a176b",
+     "links": 2
+    },
+    {
+     "o": 10671,
+     "r": "A",
+     "nota": "1Sm 1.15, 1Rs 13.23, Zc 9.15 דָּמָם e Pr 26.6 conferem",
+     "fonte": [
+      "'1 S 15' por 1 S 1:15; '1 K 13:33' por 13:23",
+      "colchete desparelhado em '[ܫܬܐ], ܐܶܫܬܻܝ]'"
+     ],
+     "fonte_sha": "fa0cc97d5be149ba",
+     "pt_antes": "39a4d29a1dbd1486",
+     "pt_depois": "39a4d29a1dbd1486",
+     "links": 114
+    },
+    {
+     "o": 10674,
+     "r": "A",
+     "nota": "2Sm 13.27 é leitura de 𝔊; acepção tardia 'bebida' confere",
+     "fonte_sha": "009e00e155e2dc64",
+     "pt_antes": "b7fd54cfe0d421fb",
+     "pt_depois": "b7fd54cfe0d421fb",
+     "links": 41
+    },
+    {
+     "o": 10676,
+     "r": "A",
+     "nota": "glosa e 2Sm 10.4 conferem; forma pós-bíblica שִׁיה é suspeita na fonte",
+     "fonte": [
+      "NH 'שִׁיה': forma pós-bíblica duvidosa"
+     ],
+     "impresso": "Conferir a forma do hebraico pós-bíblico impressa como שִׁיה após 'cf. NH'",
+     "fonte_sha": "fdd79294748e5926",
+     "pt_antes": "4d91057209e77463",
+     "pt_depois": "4d91057209e77463",
+     "links": 3
+    },
+    {
+     "o": 10679,
+     "r": "A",
+     "nota": "remissão a שָׁת, fundamento, sob שׁית correta",
+     "fonte_sha": "e4dd2dfccf9a57b5",
+     "pt_antes": "5194e653f1a900f1",
+     "pt_depois": "5194e653f1a900f1",
+     "links": 2
+    },
+    {
+     "o": 10680,
+     "r": "A",
+     "nota": "remissão a שְׁנַיִם sob III. שׁנה correta",
+     "fonte_sha": "7694706526823c76",
+     "pt_antes": "579bda5c963921be",
+     "pt_depois": "579bda5c963921be",
+     "links": 2
+    },
+    {
+     "o": 10689,
+     "r": "A",
+     "nota": "Kt/Qr de Ez 40.21, Targum e árabe conferem",
+     "fonte_sha": "9d2c7ad94c1d03f9",
+     "pt_antes": "e648d4cf32c522e5",
+     "pt_depois": "e648d4cf32c522e5",
+     "links": 23
+    },
+    {
+     "o": 10696,
+     "r": "A",
+     "nota": "II. אלה abre o verbo jurar, amaldiçoar, correto",
+     "fonte_sha": "bc40051c1e6b225b",
+     "pt_antes": "7148336dce384dab",
+     "pt_depois": "7148336dce384dab",
+     "links": 2
+    },
+    {
+     "o": 10701,
+     "r": "A",
+     "nota": "figueira/figo, púnico תין e raiz III אנה conferem",
+     "fonte": [
+      "vírgula dupla após تِينٌ"
+     ],
+     "fonte_sha": "327b59c6080877f5",
+     "pt_antes": "5650a625e0152c2d",
+     "pt_depois": "5650a625e0152c2d",
+     "links": 42
+    },
+    {
+     "o": 10705,
+     "r": "A",
+     "nota": "crítica '>' a Buhl, Js 15.9a/b e 19.13 conferem",
+     "fonte_sha": "14e3beb472fd5b4a",
+     "pt_antes": "34a95a6807850b46",
+     "pt_depois": "34a95a6807850b46",
+     "links": 7
+    },
+    {
+     "o": 10708,
+     "r": "A",
+     "nota": "remissão a תַּחֲרֵעַ e página 357 conferem",
+     "fonte_sha": "642db9fa52a5c12e",
+     "pt_antes": "224c463b1c9f7ac5",
+     "pt_depois": "224c463b1c9f7ac5",
+     "links": 2
+    },
+    {
+     "o": 10732,
+     "r": "A",
+     "nota": "2Cr 8.4 e leitura תָּמָר em ambos os lugares conferem",
+     "fonte": [
+      "'2 Ch 8:8' por 8:4"
+     ],
+     "fonte_sha": "1e910acc4a486d99",
+     "pt_antes": "d06f0ee46e8334cc",
+     "pt_depois": "d06f0ee46e8334cc",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

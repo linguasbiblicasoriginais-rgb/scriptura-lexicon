@@ -1,0 +1,265 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A83",
+   "quando": "2026-12-25T06:17:56+00:00",
+   "resultado": {
+    "A": 18,
+    "C": 3,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 8052,
+     "r": "A",
+     "nota": "Qal, Hifil e as 39 citações conferem; dúvida em Is 45:8 preservada",
+     "fonte_sha": "630759b36eed7dd9",
+     "pt_antes": "559c3442d5204b2d",
+     "pt_depois": "559c3442d5204b2d",
+     "links": 39
+    },
+    {
+     "o": 8058,
+     "r": "A",
+     "nota": "Farwa e Sâḳ el Farwain, com \"menos provável\", conferem",
+     "fonte_sha": "1f7ae16dbe35c66d",
+     "pt_antes": "297c92e26974f463",
+     "pt_depois": "297c92e26974f463",
+     "links": 1
+    },
+    {
+     "o": 8101,
+     "r": "A",
+     "nota": "dez acepções do Qal, Nifal, Pual e Hitpael; remissão a פצר correta",
+     "fonte_sha": "ccc770761705e2a2",
+     "pt_antes": "ec1e884728111844",
+     "pt_depois": "ec1e884728111844",
+     "links": 65
+    },
+    {
+     "o": 8153,
+     "r": "A",
+     "nota": "remissão a פֶּתִי sob I. פתה abre os verbetes certos",
+     "fonte_sha": "da51026a7c4aaa78",
+     "pt_antes": "da51026a7c4aaa78",
+     "pt_depois": "da51026a7c4aaa78",
+     "links": 2
+    },
+    {
+     "o": 8157,
+     "r": "A",
+     "nota": "árabe e siríaco intactos; remissões vão ao denominativo; Pv 24:28 confere",
+     "fonte": [
+      "\"ZMG xi (1886)\": volume incompatível com o ano (1886 = xl)"
+     ],
+     "fonte_sha": "658476fb79b529c8",
+     "pt_antes": "af30d44fe7c2212a",
+     "pt_depois": "af30d44fe7c2212a",
+     "links": 5
+    },
+    {
+     "o": 8227,
+     "r": "A",
+     "nota": "\"propriamente\" traduz prop.; árabe e etiópico intactos",
+     "fonte": [
+      "\"proposes\" por prop. (propriamente)"
+     ],
+     "fonte_sha": "d04f36fd77810f53",
+     "pt_antes": "59eb66e1ac3c43c2",
+     "pt_depois": "59eb66e1ac3c43c2",
+     "links": 1
+    },
+    {
+     "o": 8230,
+     "r": "A",
+     "nota": "\"propriamente particípio passivo\"; Jr 12:9 confere",
+     "fonte": [
+      "\"proposes\" por prop. (propriamente)"
+     ],
+     "fonte_sha": "0025d5cd07f96c87",
+     "pt_antes": "db0d21b14e574f48",
+     "pt_depois": "db0d21b14e574f48",
+     "links": 1
+    },
+    {
+     "o": 8253,
+     "r": "C",
+     "nota": "remissão a אֱמֶת abria o verbete vazio \"v. אמן\"; contagens conferem",
+     "fonte": [
+      "\"c. מְן comp.\": vocalização errada por מִן"
+     ],
+     "refs": [
+      {
+       "n": 99,
+       "alvo": "BDB, אֱמֶת",
+       "tipo": "lexico",
+       "por": "o contexto (Is 43:9, \"correto, verdade\") pede o substantivo אֱמֶת, não a entrada remissiva \"v. אמן\""
+      }
+     ],
+     "fonte_sha": "8d6a0766409c3a8e",
+     "pt_antes": "77c24174e831ac12",
+     "pt_depois": "77c24174e831ac12",
+     "links": 101
+    },
+    {
+     "o": 8255,
+     "r": "A",
+     "nota": "cinco personagens, contagens e distinção Joaquim/Jeoaquim conferem",
+     "fonte_sha": "2356e07ad78c4a10",
+     "pt_antes": "ff9a09e5a9585e75",
+     "pt_depois": "ff9a09e5a9585e75",
+     "links": 25
+    },
+    {
+     "o": 8263,
+     "r": "P",
+     "nota": "faltam as formas originais árabe, assíria e de Tel el-Amarna antes de \"costas\"",
+     "fonte": [
+      "\"cf.Arabic Assyrian TelAm. back\": as três formas citadas foram perdidas"
+     ],
+     "impresso": "Ler as formas árabe, assíria e de Tel el-Amarna que precedem \"back\" em II. צֹהַר.",
+     "fonte_sha": "2a9e6282d67b4f06",
+     "pt_antes": "ed68458521f29ffe",
+     "pt_depois": "ed68458521f29ffe",
+     "links": 1
+    },
+    {
+     "o": 8285,
+     "r": "A",
+     "nota": "assírio, árabe, aramaico, siríaco e palmireno na ordem; ז secundário",
+     "fonte_sha": "af83b46b821e9e36",
+     "pt_antes": "6fe1979486b81da2",
+     "pt_depois": "6fe1979486b81da2",
+     "links": 0
+    },
+    {
+     "o": 8304,
+     "r": "A",
+     "nota": "favo, duas citações e leituras de 𝔊 e 𝔙 conferem",
+     "fonte_sha": "7d0a9ed3ccdb9e3e",
+     "pt_antes": "7c025a6442e91629",
+     "pt_depois": "7c025a6442e91629",
+     "links": 2
+    },
+    {
+     "o": 8305,
+     "r": "A",
+     "nota": "antepassado de Elcana; variantes gregas, Qr/Kt e צוֹפַי conferem",
+     "fonte_sha": "f7708988adc81d9f",
+     "pt_antes": "3ad7fa9528ebe976",
+     "pt_depois": "3ad7fa9528ebe976",
+     "links": 4
+    },
+    {
+     "o": 8311,
+     "r": "A",
+     "nota": "flor e lâmina de ouro; emenda em Is 28:4 e citações conferem",
+     "fonte_sha": "641bda912a6dd883",
+     "pt_antes": "141eda1de94acc02",
+     "pt_depois": "141eda1de94acc02",
+     "links": 19
+    },
+    {
+     "o": 8323,
+     "r": "A",
+     "nota": "emendas em Lm 5:5 e Sl 75:6, plural intensivo e Ne 3:5 conferem",
+     "fonte_sha": "32aedaba58749e0f",
+     "pt_antes": "4aa7903c2b7170d6",
+     "pt_depois": "4aa7903c2b7170d6",
+     "links": 49
+    },
+    {
+     "o": 8360,
+     "r": "C",
+     "nota": "\"f. אִיִּים\" é \"seguido de\", não \"feminino\"",
+     "edicoes": [
+      {
+       "de": "(f. אִיִּים v ‹3›)",
+       "para": "(seguido de אִיִּים v. ‹3›)",
+       "por": "\"f.\" = followed by: אִיִּים abre o versículo seguinte (Is 13:22); em português \"f.\" seria lido como feminino"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" por prop. (propriamente)"
+     ],
+     "fonte_sha": "ee34976687eb0608",
+     "pt_antes": "c5dae6af4bac3344",
+     "pt_depois": "6be5309512df7076",
+     "links": 8
+    },
+    {
+     "o": 8377,
+     "r": "A",
+     "nota": "asas, penas e poste indicador nas leituras certas; צִיּוּן e נֵס intactos",
+     "fonte": [
+      "\"sing-post\" por sign-post"
+     ],
+     "fonte_sha": "9fca53d86d5944c4",
+     "pt_antes": "74e092bfe59758c7",
+     "pt_depois": "74e092bfe59758c7",
+     "links": 1
+    },
+    {
+     "o": 8385,
+     "r": "A",
+     "nota": "dores de parto, terror e angústia; seis formas e citações conferem",
+     "fonte": [
+      "\"proposes\" por prop. (propriamente)"
+     ],
+     "fonte_sha": "069a97c0e409f8d2",
+     "pt_antes": "0a819918d884017f",
+     "pt_depois": "0a819918d884017f",
+     "links": 10
+    },
+    {
+     "o": 8388,
+     "r": "A",
+     "nota": "adjetivo e substantivo distinguidos; remissão a צָלָה correta",
+     "fonte_sha": "551316cc4a090ebe",
+     "pt_antes": "85a67c0fa45d186f",
+     "pt_depois": "85a67c0fa45d186f",
+     "links": 4
+    },
+    {
+     "o": 8389,
+     "r": "A",
+     "nota": "Jordão, Am 5:6 com \"para que não\" e possessão pelo Espírito conferem",
+     "fonte_sha": "7262ebc463dc7482",
+     "pt_antes": "158da11d69a01f94",
+     "pt_depois": "158da11d69a01f94",
+     "links": 14
+    },
+    {
+     "o": 8397,
+     "r": "A",
+     "nota": "Is 18:1, asas de insetos, e ressalva sobre outras interpretações conferem",
+     "fonte_sha": "f2a29286f53511e1",
+     "pt_antes": "6b6419459ca50337",
+     "pt_depois": "6b6419459ca50337",
+     "links": 1
+    },
+    {
+     "o": 8405,
+     "r": "C",
+     "nota": "sombra de nuvem está em Is 25:5, não 25:4",
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "Isaiah 25:5",
+       "tipo": "emenda",
+       "por": "\"of cloud\": UXLC Is 25:5 traz בְּצֵל עָב (sombra de nuvem); 25:4 não tem nuvem e já é citado a seguir para a proteção de Deus"
+      }
+     ],
+     "fonte": [
+      "\"of cloud Is 25:4\": o versículo com צֵל עָב é Is 25:5"
+     ],
+     "fonte_sha": "a479f404d7c94628",
+     "pt_antes": "20295d1da85c721b",
+     "pt_depois": "20295d1da85c721b",
+     "links": 60
+    }
+   ]
+  }
+ ]
+}

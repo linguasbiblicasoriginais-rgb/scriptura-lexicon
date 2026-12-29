@@ -1,0 +1,836 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L098",
+   "quando": "2026-12-25T00:05:14+00:00",
+   "resultado": {
+    "A": 47,
+    "C": 16,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 4032,
+     "r": "A",
+     "nota": "Is 28:17, árabe وَعَى/وُعَاءٌ e Baldensperger conferem",
+     "fonte": [
+      "\"collat. ides\" por \"idea\""
+     ],
+     "fonte_sha": "9d4e3f4d33c2e76e",
+     "pt_antes": "140034022adc6ee3",
+     "pt_depois": "140034022adc6ee3",
+     "links": 2
+    },
+    {
+     "o": 4033,
+     "r": "A",
+     "nota": "formas יָעֵי, הַיָּעִים, יָעָיו e \"+ 7 vezes\" conferem",
+     "fonte_sha": "c629552912db58f9",
+     "pt_antes": "c022ec2e62f2bd97",
+     "pt_depois": "c022ec2e62f2bd97",
+     "links": 12
+    },
+    {
+     "o": 4034,
+     "r": "A",
+     "nota": "quatro formas do nome, itens 1 a 3 e grego da 𝔊 conferem",
+     "fonte_sha": "f48cd7ab1c13e1f0",
+     "pt_antes": "68675eb123c5b2b5",
+     "pt_depois": "68675eb123c5b2b5",
+     "links": 13
+    },
+    {
+     "o": 4035,
+     "r": "A",
+     "nota": "remissão a עוץ confere",
+     "fonte_sha": "9d5a3a8e3048cfea",
+     "pt_antes": "b9bc01b812495ac1",
+     "pt_depois": "b9bc01b812495ac1",
+     "links": 1
+    },
+    {
+     "o": 4036,
+     "r": "A",
+     "nota": "remissão a עוּר confere (יעור/יעיר)",
+     "fonte_sha": "2f8c2460b7148cfd",
+     "pt_antes": "cbcd9110c0790dfb",
+     "pt_depois": "cbcd9110c0790dfb",
+     "links": 1
+    },
+    {
+     "o": 4037,
+     "r": "C",
+     "nota": "remissão apontava para o favo de mel",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, יַ֫עַר",
+       "tipo": "lexico",
+       "por": "יעורים é o Ketiv de Ez 34:25, tratado em I. יַעַר (bosque), não em II. יַעַר (favo de mel)"
+      }
+     ],
+     "fonte_sha": "5c01456cb97f4389",
+     "pt_antes": "1bdc64ac68f8cd60",
+     "pt_depois": "1bdc64ac68f8cd60",
+     "links": 1
+    },
+    {
+     "o": 4038,
+     "r": "A",
+     "nota": "remissão a עוּשׁ confere",
+     "fonte_sha": "2cb962c29eb5dba0",
+     "pt_antes": "b4d8c7b4f84cf6ce",
+     "pt_depois": "b4d8c7b4f84cf6ce",
+     "links": 1
+    },
+    {
+     "o": 4039,
+     "r": "P",
+     "nota": "decidir se \"Thes proposes\" é prop. (= propriamente); os dois sentidos cabem",
+     "impresso": "em יעז, ver se está \"Thes prop. durus, saevus\" ou \"proposes\"",
+     "fonte": [
+      "\"Thes proposes durus, saevus\": possível expansão errada de prop.",
+      "\"ungebergid\": erro tipográfico do alemão (ungebärdig)"
+     ],
+     "fonte_sha": "d4f630eecb255a08",
+     "pt_antes": "be15c8fc2f2ead39",
+     "pt_depois": "be15c8fc2f2ead39",
+     "links": 1
+    },
+    {
+     "o": 4040,
+     "r": "C",
+     "nota": "remissão levava a Gaza (עַזָּה)",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, (וְ)יַעֲזִיאֵל",
+       "tipo": "lexico",
+       "por": "os nomes יעזיאל e יעזיהו têm verbete próprio entre os derivados de עזז; עַזָּה é Gaza"
+      }
+     ],
+     "fonte": [
+      "remete a \"עזה\"; os nomes estão entre os derivados de עזז"
+     ],
+     "fonte_sha": "0846821b8a21f96f",
+     "pt_antes": "6b7e17102842fba2",
+     "pt_depois": "6b7e17102842fba2",
+     "links": 1
+    },
+    {
+     "o": 4041,
+     "r": "A",
+     "nota": "remissão a I. עזר confere",
+     "fonte_sha": "ec6661978f26fad9",
+     "pt_antes": "7078c190ee7104af",
+     "pt_depois": "7078c190ee7104af",
+     "links": 1
+    },
+    {
+     "o": 4042,
+     "r": "A",
+     "nota": "Is 61:10, paralelo הלבישני e remissão a עטה conferem",
+     "fonte_sha": "995bfb9ee07c3e8c",
+     "pt_antes": "83aedf6c1fce4527",
+     "pt_depois": "83aedf6c1fce4527",
+     "links": 2
+    },
+    {
+     "o": 4043,
+     "r": "C",
+     "nota": "remissão apontava para a raiz de \"pele\"",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עוּר",
+       "tipo": "lexico",
+       "por": "יָעִיר é derivado de I. עוּר (ver verbete יָעוֹר), não de III. עור (pele)"
+      }
+     ],
+     "fonte_sha": "efa6b78319852b8e",
+     "pt_antes": "1017f2c20187e12c",
+     "pt_depois": "1017f2c20187e12c",
+     "links": 1
+    },
+    {
+     "o": 4044,
+     "r": "A",
+     "nota": "remissão a עוּשׁ confere",
+     "fonte_sha": "4b17fb1924ed2aaf",
+     "pt_antes": "5a0893ea3e1ebfc3",
+     "pt_depois": "5a0893ea3e1ebfc3",
+     "links": 1
+    },
+    {
+     "o": 4045,
+     "r": "A",
+     "nota": "remissão a עכן confere",
+     "fonte_sha": "7f77b20b97f99c37",
+     "pt_antes": "1b7f983ba427bce5",
+     "pt_depois": "1b7f983ba427bce5",
+     "links": 1
+    },
+    {
+     "o": 4046,
+     "r": "C",
+     "nota": "ordem de \"homens sem valor\" corrigida; 36 citações conferem",
+     "edicoes": [
+      {
+       "de": "<i>sem valor</i> homens ‹30›",
+       "para": "homens <i>sem valor</i> ‹30›",
+       "por": "ordem inglesa decalcada"
+      }
+     ],
+     "fonte_sha": "2c546b16336a756d",
+     "pt_antes": "09774b12fd3fecee",
+     "pt_depois": "4961faaab852c810",
+     "links": 36
+    },
+    {
+     "o": 4047,
+     "r": "C",
+     "nota": "\"v. 7\" de van d. H. é o 12:8 do UXLC",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Chronicles 12:8",
+       "tipo": "versificacao",
+       "por": "v. 7 na numeração de van der Hooght; o UXLC traz ויועאלה em 12:8"
+      }
+     ],
+     "fonte_sha": "b81ec41a47d1635b",
+     "pt_antes": "a1567a0a36d89fcd",
+     "pt_depois": "a1567a0a36d89fcd",
+     "links": 2
+    },
+    {
+     "o": 4048,
+     "r": "C",
+     "nota": "\"v. ascend\" é a forma V do verbo árabe",
+     "edicoes": [
+      {
+       "de": "veja <i>subir</i>, Kam. Frey",
+       "para": "V. <i>subir</i>, Kam. Frey",
+       "por": "v. é o número da forma verbal árabe (V, تَوَعَّلَ, subir o monte), com os léxicos Kam. e Frey; não é \"veja\""
+      }
+     ],
+     "fonte": [
+      "\"v. ascend\": v. minúsculo indica a forma V do árabe"
+     ],
+     "fonte_sha": "2a979ae66b650886",
+     "pt_antes": "45911e7fa9f59f32",
+     "pt_depois": "649dd5a2da5de7d1",
+     "links": 0
+    },
+    {
+     "o": 4049,
+     "r": "A",
+     "nota": "cognatos aramaico, siríaco, árabe, assírio e etíope intactos",
+     "fonte_sha": "d26fcea27df3e749",
+     "pt_antes": "2267e0fcd1422ad7",
+     "pt_depois": "2267e0fcd1422ad7",
+     "links": 4
+    },
+    {
+     "o": 4050,
+     "r": "A",
+     "nota": "Jz 4 e 5 e a nota sobre o ‘juiz’ em 5:6 conferem",
+     "fonte_sha": "8906a01052b442f1",
+     "pt_antes": "d702e05eea720dff",
+     "pt_depois": "d702e05eea720dff",
+     "links": 6
+    },
+    {
+     "o": 4051,
+     "r": "A",
+     "nota": "Pv 5:19 e \"= I. יָעֵל (fêmea)\" conferem",
+     "fonte_sha": "62802067d965289d",
+     "pt_antes": "baad41c9666d90da",
+     "pt_depois": "baad41c9666d90da",
+     "links": 1
+    },
+    {
+     "o": 4053,
+     "r": "A",
+     "nota": "remissão a I. עלם confere",
+     "fonte_sha": "ca0ff6bf019dbf96",
+     "pt_antes": "eb9c8e455d0e816c",
+     "pt_depois": "eb9c8e455d0e816c",
+     "links": 1
+    },
+    {
+     "o": 4054,
+     "r": "A",
+     "nota": "classe e remissão a I. ענה conferem",
+     "fonte_sha": "b31eef77a63ac54f",
+     "pt_antes": "5c592e153bb45099",
+     "pt_depois": "5c592e153bb45099",
+     "links": 1
+    },
+    {
+     "o": 4055,
+     "r": "A",
+     "nota": "2Sm 24:6 e remissão à p. 193 conferem",
+     "fonte_sha": "f137abdf3aa26bc0",
+     "pt_antes": "d2af74c4c026a7be",
+     "pt_depois": "d2af74c4c026a7be",
+     "links": 1
+    },
+    {
+     "o": 4056,
+     "r": "P",
+     "nota": "Jó 31:39 não trata do avestruz; Jó 30:29 ou 39:13 são possíveis, sem prova",
+     "impresso": "em יען, conferir a citação de \"Wetzst Del Jb 31:39\"",
+     "fonte": [
+      "\"Wetzst Del Jb 31:39\": o versículo não fala de avestruz"
+     ],
+     "fonte_sha": "a3a081164f603d79",
+     "pt_antes": "5d5a4e907459aaa5",
+     "pt_depois": "5d5a4e907459aaa5",
+     "links": 1
+    },
+    {
+     "o": 4057,
+     "r": "A",
+     "nota": "Lm 4:3, Ketiv כי ענים e Qere כַּיְעֵנִים conferem",
+     "fonte_sha": "70b8d716d4093dcd",
+     "pt_antes": "2094b95484bbe2f3",
+     "pt_depois": "2094b95484bbe2f3",
+     "links": 1
+    },
+    {
+     "o": 4058,
+     "r": "A",
+     "nota": "glosa duvidosa, usos simbólicos e paralelos com תַּנִּים conferem",
+     "fonte_sha": "bcfe1bc6c4c4916b",
+     "pt_antes": "2e982f885dfa5d7f",
+     "pt_depois": "2e982f885dfa5d7f",
+     "links": 11
+    },
+    {
+     "o": 4059,
+     "r": "A",
+     "nota": "Is 15:5 e remissão a I. עוּר Pilp. conferem",
+     "fonte": [
+      "\"Pilp,’\": pontuação espúria"
+     ],
+     "fonte_sha": "7248aa24e3d32eff",
+     "pt_antes": "b1534ac13de60a15",
+     "pt_depois": "b1534ac13de60a15",
+     "links": 3
+    },
+    {
+     "o": 4060,
+     "r": "A",
+     "nota": "fonte traz só lema e classe; falta a citação (nome em 1Cr 5:12)",
+     "impresso": "em יַעְנַי, ver o texto que falta depois de n.pr.m.",
+     "fonte": [
+      "artigo truncado: sem identificação nem citação (o nome ocorre em 1 Cr 5:12)"
+     ],
+     "fonte_sha": "680bf7bc1b468267",
+     "pt_antes": "6557218bfdcf2ee3",
+     "pt_depois": "6557218bfdcf2ee3",
+     "links": 0
+    },
+    {
+     "o": 4061,
+     "r": "A",
+     "nota": "Qal, Hofal, \"repetido por erro de v. 58\" e paralelos conferem",
+     "fonte_sha": "4c6b847fb8486018",
+     "pt_antes": "0c744e12ecedef18",
+     "pt_depois": "0c744e12ecedef18",
+     "links": 19
+    },
+    {
+     "o": 4062,
+     "r": "A",
+     "nota": "exceções de Jz 8:15 e 2Sm 16:2 e sentido espiritual conferem",
+     "fonte_sha": "f4ddd3fe2e5059ec",
+     "pt_antes": "01f6beaee2227461",
+     "pt_depois": "01f6beaee2227461",
+     "links": 4
+    },
+    {
+     "o": 4063,
+     "r": "A",
+     "nota": "aramaísmo segundo Lag e Dn 9:21 conferem",
+     "fonte_sha": "7d3480c6e94d5e93",
+     "pt_antes": "48cfe7c54e5aed06",
+     "pt_depois": "48cfe7c54e5aed06",
+     "links": 1
+    },
+    {
+     "o": 4064,
+     "r": "A",
+     "nota": "árabe يَفَعَ e يَفَعٌ com glosas certas",
+     "fonte_sha": "208b1a239f5f37ab",
+     "pt_antes": "a5d3137807c6ccea",
+     "pt_depois": "a5d3137807c6ccea",
+     "links": 0
+    },
+    {
+     "o": 4065,
+     "r": "A",
+     "nota": "chifres, cumes e prata, com as dúvidas da fonte, conferem",
+     "fonte_sha": "a4fcf858687323ca",
+     "pt_antes": "1c45a123b7dae967",
+     "pt_depois": "1c45a123b7dae967",
+     "links": 4
+    },
+    {
+     "o": 4066,
+     "r": "C",
+     "nota": "três expressões gramaticais corrigidas e dois destinos emendados",
+     "edicoes": [
+      {
+       "de": "com acus. cogn. + suf. pessoa ‹40›",
+       "para": "com acus. cogn. + suf. pessoal ‹40›",
+       "por": "sf. pers. = sufixo pessoal"
+      },
+      {
+       "de": "com acus. pessoa ‹43›",
+       "para": "com acus. de pessoa ‹43›",
+       "por": "acc. pers. = acusativo de pessoa"
+      },
+      {
+       "de": "(+ rel. oração)",
+       "para": "(+ oração relativa)",
+       "por": "ordem inglesa decalcada de rel. cl."
+      }
+     ],
+     "refs": [
+      {
+       "n": 70,
+       "alvo": "Proverbs 11:14",
+       "tipo": "emenda",
+       "por": "Pv 11:14 e 24:6 têm o mesmo ותשועה ברב יועץ; 11:4 não tem o lema"
+      },
+      {
+       "n": 92,
+       "alvo": "II Kings 6:8",
+       "tipo": "emenda",
+       "por": "fonte só dá o capítulo; ויועץ אל־עבדיו está em 2Rs 6:8"
+      }
+     ],
+     "fonte": [
+      "\"Pr 11:4\" por 11:14",
+      "\"2 K 6\" sem o versículo 8",
+      "נֵוֹעַץ (Is 40:14) com vogal intrusa; UXLC נוֹעָץ"
+     ],
+     "fonte_sha": "ba37dacee8b6601d",
+     "pt_antes": "693e2a1b90608fb4",
+     "pt_depois": "7363ab3176823963",
+     "links": 109
+    },
+    {
+     "o": 4067,
+     "r": "C",
+     "nota": "dois destinos emendados e itálico de \"consulta\" restrito",
+     "edicoes": [
+      {
+       "de": "<i>consulta política</i> ‹28›",
+       "para": "<i>consulta</i> política ‹28›",
+       "por": "só consultation está em itálico na fonte"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Isaiah 46:11",
+       "tipo": "emenda",
+       "por": "o Ketiv עצתו, citado \"acima\", é de Is 46:11; 46:10 tem עצתי"
+      },
+      {
+       "n": 57,
+       "alvo": "Proverbs 12:15",
+       "tipo": "emenda",
+       "por": "ושמע לעצה חכם está em Pv 12:15; 12:5 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "\"Is 46:10 Kt\" por 46:11",
+      "\"Pr 12:5\" por 12:15"
+     ],
+     "fonte_sha": "ef54a5d4f955f097",
+     "pt_antes": "05a8126480bfefeb",
+     "pt_depois": "380156a50a6180a9",
+     "links": 99
+    },
+    {
+     "o": 4068,
+     "r": "A",
+     "nota": "sentido bom (Pv 22:20) e mau e as sete formas conferem",
+     "fonte_sha": "eba5e265756a065e",
+     "pt_antes": "e402f20e090ac975",
+     "pt_depois": "e402f20e090ac975",
+     "links": 7
+    },
+    {
+     "o": 4069,
+     "r": "A",
+     "nota": "remissão a עקב confere",
+     "fonte_sha": "d50efde1c8c5c90b",
+     "pt_antes": "85d6394e7d07faf6",
+     "pt_depois": "85d6394e7d07faf6",
+     "links": 1
+    },
+    {
+     "o": 4070,
+     "r": "A",
+     "nota": "remissão a עֲקָן confere",
+     "fonte_sha": "32f3eeda15bf95c7",
+     "pt_antes": "6b9c62c105fb1f4d",
+     "pt_depois": "6b9c62c105fb1f4d",
+     "links": 1
+    },
+    {
+     "o": 4071,
+     "r": "C",
+     "nota": "adjetivo separado de \"lugar\" corrigido",
+     "edicoes": [
+      {
+       "de": "<i>áspero</i> ou <i>lugar difícil, monte</i>",
+       "para": "<i>lugar áspero</i> ou <i>difícil, monte</i>",
+       "por": "rough or difficult place: os dois adjetivos qualificam lugar"
+      }
+     ],
+     "fonte_sha": "be4eb0291c7c3ece",
+     "pt_antes": "dd377673872be12a",
+     "pt_depois": "974872d2f3fe70ad",
+     "links": 0
+    },
+    {
+     "o": 4072,
+     "r": "C",
+     "nota": "inglês residual \"so\" (duas vezes) e genitivo de י׳ corrigidos",
+     "edicoes": [
+      {
+       "de": "Qere, so Co)",
+       "para": "Qere, assim Co)",
+       "por": "inglês residual"
+      },
+      {
+       "de": "‹23›; so ‹24› e",
+       "para": "‹23›; assim ‹24› e",
+       "por": "inglês residual"
+      },
+      {
+       "de": "comparação dos י׳ juízos de ‹39›",
+       "para": "comparação dos juízos de י׳ ‹39›",
+       "por": "ordem quebrada: י׳’s judgements"
+      }
+     ],
+     "fonte_sha": "4872618a04f65985",
+     "pt_antes": "9ef0c2edcfaa18a6",
+     "pt_depois": "72ed45ef852b9b46",
+     "links": 77
+    },
+    {
+     "o": 4073,
+     "r": "A",
+     "nota": "MV identifica com I e a dúvida (?) conferem",
+     "fonte_sha": "5426b9d84aa11b44",
+     "pt_antes": "8a89ee946cc20403",
+     "pt_depois": "8a89ee946cc20403",
+     "links": 0
+    },
+    {
+     "o": 4074,
+     "r": "C",
+     "nota": "\"v. as in MT\" é o versículo do TM",
+     "edicoes": [
+      {
+       "de": "em lugar de v. como no TM",
+       "para": "em lugar do versículo como está no TM",
+       "por": "v. = versículo; frase sem artigo ficava obscura"
+      }
+     ],
+     "fonte": [
+      "הַשָּׁדֶה por הַשָּׂדֶה (1 S 14:25)"
+     ],
+     "fonte_sha": "2ae0ad9dc7d2cabf",
+     "pt_antes": "96d137f18eeb99ff",
+     "pt_depois": "c530162070d02f52",
+     "links": 8
+    },
+    {
+     "o": 4075,
+     "r": "A",
+     "nota": "1Sm 14:27 e as duas remissões conferem",
+     "fonte_sha": "50cad6c0e0dd924c",
+     "pt_antes": "c36f01feb1afef74",
+     "pt_depois": "c36f01feb1afef74",
+     "links": 3
+    },
+    {
+     "o": 4076,
+     "r": "A",
+     "nota": "1Cr 9:42, nota de corrupção e p. 221 conferem",
+     "fonte_sha": "65c316552ad391ae",
+     "pt_antes": "6e8a751b448595c2",
+     "pt_depois": "6e8a751b448595c2",
+     "links": 2
+    },
+    {
+     "o": 4077,
+     "r": "C",
+     "nota": "remissão a עור apontava para a raiz de \"pele\"",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, עוּר",
+       "tipo": "lexico",
+       "por": "יָעִיר é derivado de I. עוּר (ver verbete יָעוֹר), não de III. עור"
+      }
+     ],
+     "fonte_sha": "b06f64d83c5c254b",
+     "pt_antes": "c19db3bcae65b811",
+     "pt_depois": "c19db3bcae65b811",
+     "links": 3
+    },
+    {
+     "o": 4078,
+     "r": "A",
+     "nota": "Js 15:10, grego da 𝔊, Kesla e Rob conferem",
+     "fonte_sha": "d10b1be8b50e7ad9",
+     "pt_antes": "343d4505eeef8c8a",
+     "pt_depois": "343d4505eeef8c8a",
+     "links": 2
+    },
+    {
+     "o": 4079,
+     "r": "A",
+     "nota": "remissão a ערשׁ confere",
+     "fonte_sha": "575e210f0f47bc69",
+     "pt_antes": "529fd3d2a422ee04",
+     "pt_depois": "529fd3d2a422ee04",
+     "links": 1
+    },
+    {
+     "o": 4080,
+     "r": "A",
+     "nota": "três nomes e remissão a I. עשׂה conferem",
+     "fonte_sha": "8a4583b2cc525369",
+     "pt_antes": "e3f31a502adf9c64",
+     "pt_depois": "e3f31a502adf9c64",
+     "links": 1
+    },
+    {
+     "o": 4081,
+     "r": "A",
+     "nota": "remissão a פדה confere",
+     "fonte_sha": "8d8c05701b90e9d2",
+     "pt_antes": "2db8bebfec99a10b",
+     "pt_depois": "2db8bebfec99a10b",
+     "links": 1
+    },
+    {
+     "o": 4082,
+     "r": "C",
+     "nota": "parêntese sobre a defesa de Kö estava truncado",
+     "edicoes": [
+      {
+       "de": "(Kö^{i. 583 f.} a defesa é artificial)",
+       "para": "(a defesa de Kö^{i. 583 f.} é artificial)",
+       "por": "sintaxe quebrada: Kö defence is artificial"
+      }
+     ],
+     "fonte": [
+      "parêntese sem abertura em \"Kö Lgb. i. 581)\""
+     ],
+     "fonte_sha": "84655b9e6ae8d089",
+     "pt_antes": "c7c9f60483882401",
+     "pt_depois": "71b4faae01819c57",
+     "links": 13
+    },
+    {
+     "o": 4083,
+     "r": "C",
+     "nota": "destino de יְפַת emendado; demais citações conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Genesis 12:11",
+       "tipo": "emenda",
+       "por": "יפת מראה está em Gn 12:11, citado de novo adiante; 2:11 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "\"2:11\" por 12:11 (Gn)"
+     ],
+     "fonte_sha": "07cf3ce47674a989",
+     "pt_antes": "5a651747cad50bf1",
+     "pt_depois": "5a651747cad50bf1",
+     "links": 51
+    },
+    {
+     "o": 4084,
+     "r": "A",
+     "nota": "emendas יְפֵהפִיָּה/יְפֵיפִיָּה, Jr 46:20 e grego conferem",
+     "fonte_sha": "884584bf24b4da43",
+     "pt_antes": "58ad3c3de91c36f6",
+     "pt_depois": "58ad3c3de91c36f6",
+     "links": 2
+    },
+    {
+     "o": 4085,
+     "r": "A",
+     "nota": "remissão a יֳפִי confere",
+     "fonte_sha": "e14189222d965690",
+     "pt_antes": "4ed77c18134b53dd",
+     "pt_depois": "4ed77c18134b53dd",
+     "links": 1
+    },
+    {
+     "o": 4086,
+     "r": "C",
+     "nota": "quatro versículos sobre Tiro herdavam Ez 16",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Ezekiel 27:4",
+       "tipo": "contexto",
+       "por": "Tiro, depois de 27:3: כללו יפיך"
+      },
+      {
+       "n": 18,
+       "alvo": "Ezekiel 27:11",
+       "tipo": "contexto",
+       "por": "Tiro: המה כללו יפיך"
+      },
+      {
+       "n": 20,
+       "alvo": "Ezekiel 28:12",
+       "tipo": "contexto",
+       "por": "rei de Tiro, depois de 28:7: וכליל יפי"
+      },
+      {
+       "n": 21,
+       "alvo": "Ezekiel 28:17",
+       "tipo": "contexto",
+       "por": "rei de Tiro: גבה לבך ביפיך"
+      }
+     ],
+     "impresso": "em יפי \"beauty\", ver a vocalização do lema ([יְפִי] ou יֳפִי)",
+     "fonte": [
+      "lema [יְפִי], mas a remissão anterior cita יֳפִי"
+     ],
+     "fonte_sha": "e1e0fae2bea2b812",
+     "pt_antes": "f2ab01ccb8f6f2f3",
+     "pt_depois": "f2ab01ccb8f6f2f3",
+     "links": 26
+    },
+    {
+     "o": 4087,
+     "r": "A",
+     "nota": "formas יָפוֹ/יָפוֹא, cognatos e Jafa moderna conferem",
+     "fonte_sha": "4e700f9300974aeb",
+     "pt_antes": "1b59dbc6b685a723",
+     "pt_depois": "1b59dbc6b685a723",
+     "links": 4
+    },
+    {
+     "o": 4088,
+     "r": "A",
+     "nota": "forma paralela de פּוּחַ, Talm e Jr 4:31 conferem",
+     "fonte_sha": "337169b62d92d593",
+     "pt_antes": "3d54b7f13373133e",
+     "pt_depois": "3d54b7f13373133e",
+     "links": 1
+    },
+    {
+     "o": 4089,
+     "r": "C",
+     "nota": "\"of\" da fonte é \"or\": duas glosas alternativas",
+     "edicoes": [
+      {
+       "de": "<b>adj. respirando</b> de <b>expelir com sopro</b>",
+       "para": "<b>adj. respirando</b> ou <b>expelindo com sopro</b>",
+       "por": "breathing of puffing out é erro tipográfico por or; sentido inequívoco"
+      }
+     ],
+     "fonte": [
+      "\"breathing of puffing out\" por \"or\""
+     ],
+     "fonte_sha": "bf5234f9f8a0459a",
+     "pt_antes": "9b17017693a38bc0",
+     "pt_depois": "ab0efe9b6707de2b",
+     "links": 1
+    },
+    {
+     "o": 4090,
+     "r": "A",
+     "nota": "remissão a פלט confere",
+     "fonte_sha": "e501ab95988f1864",
+     "pt_antes": "27341df147cf59dd",
+     "pt_depois": "27341df147cf59dd",
+     "links": 1
+    },
+    {
+     "o": 4091,
+     "r": "A",
+     "nota": "remissão a פנה confere",
+     "fonte_sha": "82ee14ee0e28e7e6",
+     "pt_antes": "d671963f726741fe",
+     "pt_depois": "d671963f726741fe",
+     "links": 1
+    },
+    {
+     "o": 4092,
+     "r": "A",
+     "nota": "cognatos assírio, árabe e sabeu e sentidos 1 e 2 conferem",
+     "fonte_sha": "35429d7c121a918c",
+     "pt_antes": "959ac2e1cb09388a",
+     "pt_depois": "959ac2e1cb09388a",
+     "links": 16
+    },
+    {
+     "o": 4093,
+     "r": "A",
+     "nota": "Ez 28:7 e 28:17, príncipe e rei de Tiro, conferem",
+     "fonte_sha": "62ca2ae557ac1fea",
+     "pt_antes": "44dbfa32410dc30a",
+     "pt_depois": "44dbfa32410dc30a",
+     "links": 2
+    },
+    {
+     "o": 4094,
+     "r": "A",
+     "nota": "rei, filho de Davi, lugar em Zebulom e formas gregas conferem",
+     "fonte_sha": "9843eeaecea71b94",
+     "pt_antes": "3461c9e70142136d",
+     "pt_depois": "3461c9e70142136d",
+     "links": 5
+    },
+    {
+     "o": 4095,
+     "r": "A",
+     "nota": "1Cr 6:64, Js 13:18, Jr 48:21 e sabeu conferem",
+     "fonte_sha": "659aac2463c51581",
+     "pt_antes": "4aba844fdcff1e36",
+     "pt_depois": "4aba844fdcff1e36",
+     "links": 3
+    },
+    {
+     "o": 4096,
+     "r": "A",
+     "nota": "remissão a פתה (ser espaçoso) confere",
+     "fonte_sha": "366179b236540623",
+     "pt_antes": "f5b917dfc91e61a6",
+     "pt_depois": "f5b917dfc91e61a6",
+     "links": 1
+    },
+    {
+     "o": 4097,
+     "r": "A",
+     "nota": "dois nomes e remissão a פתח conferem",
+     "fonte_sha": "94c25d66bc01ae5c",
+     "pt_antes": "ccdc94350ab71cae",
+     "pt_depois": "ccdc94350ab71cae",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

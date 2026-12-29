@@ -1,0 +1,98 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A33",
+   "quando": "2026-12-24T19:15:09+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 2394,
+     "r": "P",
+     "nota": "Ex 1:21 provado; 1 Cr 11:13 (n 605) destoa do sujeito divino, sem prova do destino",
+     "edicoes": [
+      {
+       "de": "(Co emenda היה־לה a הָהֵל ",
+       "para": "(Co emenda היה־לה para הָהֵל ",
+       "por": "regência: em. X to Y = emendar X para Y"
+      },
+      {
+       "de": "(<i>decorrido, resultado</i>)?",
+       "para": "(<i>decorreu, resultou</i>)?",
+       "por": "glosas de 'como sucedeu o caso' devem concordar com o verbo finito"
+      },
+      {
+       "de": "(suprima-se Co cf. Da)",
+       "para": "(suprimido por Co cf. Da)",
+       "por": "del. Co = Co suprime; a sigla é o agente, não o objeto"
+      },
+      {
+       "de": "(suprima-se קוֹל 𝔊 Co)",
+       "para": "(קוֹל suprimido por 𝔊 Co)",
+       "por": "𝔊 e Co são os que suprimem קוֹל"
+      },
+      {
+       "de": "(suprima-se B códices 𝔊 Co)",
+       "para": "(suprimido por B códices 𝔊 Co)",
+       "por": "B, códices, 𝔊 e Co são as testemunhas que suprimem, não o que se suprime"
+      },
+      {
+       "de": "suprima-se 𝔊; ‖ נֶחֱלֵיתִי",
+       "para": "suprimido por 𝔊; ‖ נֶחֱלֵיתִי",
+       "por": "𝔊 suprime a palavra; o texto mandava suprimir 𝔊"
+      },
+      {
+       "de": "(cumprir a função de, servir de)",
+       "para": "(cumprirão a função de, servirão de)",
+       "por": "glosa de 'e se tornarão' deve concordar com o verbo finito"
+      }
+     ],
+     "refs": [
+      {
+       "n": 146,
+       "alvo": "Exodus 1:21",
+       "tipo": "emenda",
+       "por": "a lista é de וַיְהִי + כִּי temporal (E): Ex 1:21 traz ויהי כי יראו המילדת; Ex 3:21 traz והיה כי e já é citado em seu lugar (n 296)"
+      }
+     ],
+     "fonte": [
+      "θ. 'Ex 3:21 (E)' por Ex 1:21",
+      "'1 Ch 11:13' na lista de sujeito י׳/אלהים, mas ali o sujeito é humano",
+      "'(‹Gn 37:27›' e '(c. מִדֵּי־בֹּא,' com parêntese sem fechar",
+      "'but out hand' por 'but our hand'",
+      "'v. a. (e) supr.' parece remeter a a. (2)",
+      "'cf. I. 2 d, f, h' parece remeter a II. 2",
+      "Ex 30:21 e Gn 9:13 citados com וְהָיָה; o UXLC traz והיתה",
+      "'RVm;? < om.' com '?' solto; 'Sta ZAW 1866' (a revista começou em 1881; provável 1886)"
+     ],
+     "impresso": "Verbete הָיָה, III. 4. d (a): qual citação de 1 Crônicas vem entre 1 Rs 1:37 e 2 Cr 17:3 (a fonte digital traz 11:13, com sujeito humano).",
+     "fonte_sha": "1c89a1793500d074",
+     "pt_antes": "fef420d06c12f1c7",
+     "pt_depois": "3a0f6aae43ee46ed",
+     "links": 721
+    },
+    {
+     "o": 2396,
+     "r": "A",
+     "nota": "𝔗, Ps.-J. e 𝔖 Jerus. conferem; 1 Cr 13:12 e Dn 10:17 trazem היך",
+     "fonte_sha": "073a056499f111e0",
+     "pt_antes": "9f15ff48a9e179ee",
+     "pt_depois": "9f15ff48a9e179ee",
+     "links": 7
+    },
+    {
+     "o": 2397,
+     "r": "A",
+     "nota": "etimologia suméria, seções a–e, ψ 29:9 e הַה׳ sem link conferem",
+     "fonte_sha": "c85b377d138b7289",
+     "pt_antes": "3305f9a0f9e16a86",
+     "pt_depois": "3305f9a0f9e16a86",
+     "links": 106
+    }
+   ]
+  }
+ ]
+}

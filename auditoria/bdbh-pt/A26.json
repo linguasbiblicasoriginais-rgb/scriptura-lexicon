@@ -1,0 +1,73 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A26",
+   "quando": "2026-12-24T19:11:13+00:00",
+   "resultado": {
+    "A": 5
+   },
+   "artigos": [
+    {
+     "o": 2002,
+     "r": "A",
+     "nota": "gênero, cognatos, lista de fêmea/indeterminado e nota sobre o artigo conferem",
+     "fonte_sha": "76848bcdfc52b604",
+     "pt_antes": "e925c1a000b47ac4",
+     "pt_depois": "e925c1a000b47ac4",
+     "links": 19
+    },
+    {
+     "o": 2010,
+     "r": "A",
+     "nota": "92 links, regências (בְּ, לְ, אֶל, אַחֲרֵי, acusativo) e troncos conferem",
+     "fonte": [
+      "Qal 2 a: «דָּבַקְתּי» sem o hireq (UXLC Sl 119:31 דָּבַקְתִּי)",
+      "Hiph. 2: «sq. אַחֲרִי» por אַחֲרֵי"
+     ],
+     "fonte_sha": "4929917f635e6818",
+     "pt_antes": "bbeeb689ee68ccd0",
+     "pt_depois": "bbeeb689ee68ccd0",
+     "links": 92
+    },
+    {
+     "o": 2013,
+     "r": "A",
+     "nota": "quatro ramos árabes, 431 links, versificação de Dt 5 e Je 7:13 conferem",
+     "fonte": [
+      "Qal: «בְּדָרְרֶ֑ךָ» por בְּדָבְרֶךָ (UXLC Sl 51:6)",
+      "Pi. 1: «Je 17:13» por Je 7:13 (já resolvido na tabela)",
+      "Pi. 3 c: «Jos 9;21» é citação partida de Jos 9:21"
+     ],
+     "fonte_sha": "e9fd0a36219da9b6",
+     "pt_antes": "ef6f5849d0c96e1f",
+     "pt_depois": "ef6f5849d0c96e1f",
+     "links": 431
+    },
+    {
+     "o": 2014,
+     "r": "A",
+     "nota": "divisões I–IV, contagens, siglas J/E/D/P e 473 links conferem",
+     "fonte": [
+      "I. 1 h: «דְּבַר דַמִּשְׁפָּט» por דְּבַר הַמִּשְׁפָּט (UXLC Dt 17:9)",
+      "Fim do artigo: «Oldest tradition (Jerome) seems to waver between דָּג fish and דָּגָן grain» é adendo relativo a דָּגוֹן, colado aqui pela edição digital",
+      "IV. 2: «+ 32: times K.» com dois-pontos espúrio"
+     ],
+     "fonte_sha": "9b6d498a8ad7e25c",
+     "pt_antes": "726f4f92e8650cad",
+     "pt_depois": "726f4f92e8650cad",
+     "links": 473
+    },
+    {
+     "o": 2028,
+     "r": "A",
+     "nota": "desertos nomeados (a), (b), (c) e glosas de Os 2:5 e Jr 2:31 conferem",
+     "fonte_sha": "760f184ed17e5ccf",
+     "pt_antes": "794c009a368b5e04",
+     "pt_depois": "794c009a368b5e04",
+     "links": 55
+    }
+   ]
+  }
+ ]
+}

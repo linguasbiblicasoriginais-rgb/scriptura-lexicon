@@ -1,0 +1,239 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L052",
+   "quando": "2026-12-24T19:11:17+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 12
+   },
+   "artigos": [
+    {
+     "o": 2313,
+     "r": "C",
+     "nota": "sete seções conferidas; seis destinos, uma glosa e resíduo inglês corrigidos",
+     "edicoes": [
+      {
+       "de": "a oração é aligeirada e ganha relevo",
+       "para": "a oração é aligeirada e aliviada",
+       "por": "'relieved' = aliviada do peso, não 'ganha relevo'"
+      },
+      {
+       "de": "199, with Obs.",
+       "para": "199, com Obs.",
+       "por": "inglês residual"
+      },
+      {
+       "de": "198, with Obs.",
+       "para": "198, com Obs.",
+       "por": "inglês residual"
+      },
+      {
+       "de": "ובלילה ההוא e em <i>aquela</i> noite",
+       "para": "ובלילה ההוא e n<i>aquela</i> noite",
+       "por": "contração obrigatória: naquela"
+      },
+      {
+       "de": "בָּעֵת הַהִוא em <i>aquele</i> tempo",
+       "para": "בָּעֵת הַהִוא n<i>aquele</i> tempo",
+       "por": "contração obrigatória: naquele"
+      }
+     ],
+     "refs": [
+      {
+       "n": 38,
+       "alvo": "I Samuel 14:18",
+       "tipo": "partida",
+       "por": "'Dr 1 S 14, 18' é a nota de Driver a 1 S 14:18, partida em dois capítulos"
+      },
+      {
+       "n": 39,
+       "alvo": "I Samuel 14:18",
+       "tipo": "partida",
+       "por": "segunda metade de 1 S 14:18; Driver comenta versículos, não capítulos"
+      },
+      {
+       "n": 76,
+       "alvo": "Ezekiel 3:18",
+       "tipo": "emenda",
+       "por": "הוא רשע está em 3:18, idêntico a 33:8; 3:8 não traz o pronome"
+      },
+      {
+       "n": 156,
+       "alvo": "Numbers 13:32",
+       "tipo": "emenda",
+       "por": "ארץ אכלת יושביה הוא retoma o sujeito em 13:32; 13:22 não traz o pronome"
+      },
+      {
+       "n": 185,
+       "alvo": "I Samuel 6:9",
+       "tipo": "emenda",
+       "por": "מקרה הוא היה לנו está em 6:9"
+      },
+      {
+       "n": 243,
+       "alvo": "Psalms 77:11",
+       "tipo": "emenda",
+       "por": "חלותי היא está em 77:11"
+      }
+     ],
+     "fonte": [
+      "'v. הֵ֫מָּה is': falta o fecha-parêntese",
+      "'wealther' por 'wealth'",
+      "מִוַּרְעֲךָ por מִזַּרְעֲךָ (Gn 17:12)",
+      "'ar alike' por 'are alike'",
+      "'Ez 3:8' por 3:18; 'Nu 13:22' por 13:32; '1 S 6:19' por 6:9; 'ψ 77:10' por 77:11",
+      "'Dr 1 S 14, 18' partido em dois links"
+     ],
+     "fonte_sha": "2d6bfecfe0a2b2a0",
+     "pt_antes": "ece4995681e3296b",
+     "pt_depois": "4f99307c2bdcf35e",
+     "links": 274
+    },
+    {
+     "o": 2314,
+     "r": "A",
+     "nota": "imperativo de Jó 37.6, árabe e Corão 53.1 conferem",
+     "fonte_sha": "aacda266c86ef757",
+     "pt_antes": "fc1874f2c5f9b9c0",
+     "pt_depois": "fc1874f2c5f9b9c0",
+     "links": 1
+    },
+    {
+     "o": 2315,
+     "r": "A",
+     "nota": "remissão a הָבְנִי confere",
+     "fonte_sha": "b5d56cb923a52395",
+     "pt_antes": "b5d56cb923a52395",
+     "pt_depois": "b5d56cb923a52395",
+     "links": 1
+    },
+    {
+     "o": 2316,
+     "r": "A",
+     "nota": "De em Jó 39.20 e Sl 8.6; dois termos árabes conferem",
+     "fonte_sha": "015a801bb180424b",
+     "pt_antes": "faf8a50afc3d4fd3",
+     "pt_depois": "faf8a50afc3d4fd3",
+     "links": 2
+    },
+    {
+     "o": 2317,
+     "r": "C",
+     "nota": "glosas e paralelos conferem; Sl 145.5 e 1 Cr 16.27 corrigidos",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Psalms 145:5",
+       "tipo": "emenda",
+       "por": "הודך está em 145:5, não em 145:4"
+      },
+      {
+       "n": 23,
+       "alvo": "I Chronicles 16:27",
+       "tipo": "emenda",
+       "por": "הוד והדר לפניו, igual a Sl 96:6, está em 16:27"
+      },
+      {
+       "n": 28,
+       "alvo": "Psalms 145:5",
+       "tipo": "emenda",
+       "por": "הדר כבוד הודך é 145:5"
+      }
+     ],
+     "fonte": [
+      "'foretold of the צֶמַה' por צֶמַח (Zc 6:12)",
+      "'ψ 145:4' (duas vezes) por 145:5",
+      "'1 Ch 16:26' por 16:27"
+     ],
+     "fonte_sha": "780970053b5f824b",
+     "pt_antes": "4b25b262440dc499",
+     "pt_depois": "4b25b262440dc499",
+     "links": 36
+    },
+    {
+     "o": 2318,
+     "r": "A",
+     "nota": "homem de Aser em 1 Cr 7.37; glosas conferem",
+     "fonte_sha": "79ed25d961e91c4f",
+     "pt_antes": "8be0b1cb43653551",
+     "pt_depois": "8be0b1cb43653551",
+     "links": 1
+    },
+    {
+     "o": 2319,
+     "r": "A",
+     "nota": "Kt, Qr e equivalência com Ed 2.40 conferem",
+     "fonte_sha": "07440c4c2221d453",
+     "pt_antes": "f24808f76edcd20a",
+     "pt_depois": "f24808f76edcd20a",
+     "links": 3
+    },
+    {
+     "o": 2320,
+     "r": "A",
+     "nota": "três portadores e seis citações conferem",
+     "fonte_sha": "b34f5ca1a629cd82",
+     "pt_antes": "a15affe48bf01f53",
+     "pt_depois": "a15affe48bf01f53",
+     "links": 6
+    },
+    {
+     "o": 2321,
+     "r": "A",
+     "nota": "Qr de Ne 7.43 e remissão conferem",
+     "fonte_sha": "ff7877793089f4ef",
+     "pt_antes": "aa9f57ef0e1ded9e",
+     "pt_depois": "aa9f57ef0e1ded9e",
+     "links": 2
+    },
+    {
+     "o": 2322,
+     "r": "A",
+     "nota": "três grafias e remissão a ידה conferem",
+     "fonte_sha": "173f789878dede93",
+     "pt_antes": "38f19cafe2697afa",
+     "pt_depois": "38f19cafe2697afa",
+     "links": 1
+    },
+    {
+     "o": 2323,
+     "r": "A",
+     "nota": "etimologia, א otiosum e formas de Ec, Gn, Is, Ne conferem",
+     "fonte_sha": "0b875ab29da7b681",
+     "pt_antes": "b507466b95464161",
+     "pt_depois": "b507466b95464161",
+     "links": 13
+    },
+    {
+     "o": 2324,
+     "r": "A",
+     "nota": "três cognatos árabes, siríaco e acepções 1–2 conferem",
+     "fonte_sha": "a20634752201388d",
+     "pt_antes": "c33c2716b889c8a5",
+     "pt_depois": "c33c2716b889c8a5",
+     "links": 20
+    },
+    {
+     "o": 2325,
+     "r": "A",
+     "nota": "Kt/Qr de Jó 6.2 e remissão ao sentido 2 conferem",
+     "fonte_sha": "6373e748fe151657",
+     "pt_antes": "d624064f44225e77",
+     "pt_depois": "d624064f44225e77",
+     "links": 2
+    },
+    {
+     "o": 2326,
+     "r": "A",
+     "nota": "Ez 7.26 duplo e Is 47.11 com paralelos conferem",
+     "fonte_sha": "5359b0c29146956a",
+     "pt_antes": "c7a303040eda3cc1",
+     "pt_depois": "c7a303040eda3cc1",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

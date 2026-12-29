@@ -1,0 +1,768 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L095",
+   "quando": "2026-12-25T00:01:25+00:00",
+   "resultado": {
+    "C": 15,
+    "A": 48
+   },
+   "artigos": [
+    {
+     "o": 3885,
+     "r": "C",
+     "nota": "(עַל) duplicado removido; ofertas, comparações e Sl 56:1 conferem",
+     "edicoes": [
+      {
+       "de": "יוֹנַח אֵלֶם רְחֹקִים (עַל) (עַל) provavelmente",
+       "para": "יוֹנַח אֵלֶם רְחֹקִים (עַל) provavelmente",
+       "por": "(עַל) duplicado; a fonte traz uma vez"
+      }
+     ],
+     "fonte": [
+      "\"יוֹנַח אֵלֶם\" por \"יוֹנַת אֵלֶם\" (Sl 56:1; o próprio artigo traz יוֹנַת)",
+      "\"retun\" por \"return\""
+     ],
+     "fonte_sha": "89565df5bacf49fe",
+     "pt_antes": "eecac3037bff012e",
+     "pt_depois": "5d315642bd37ffc4",
+     "links": 38
+    },
+    {
+     "o": 3886,
+     "r": "A",
+     "nota": "Jeroboão II, גַּת הַחֵפֶר e as remissões de Jonas 1–4 conferem",
+     "fonte_sha": "cf8758c0729e7d9d",
+     "pt_antes": "892f34175bf6f58f",
+     "pt_depois": "892f34175bf6f58f",
+     "links": 17
+    },
+    {
+     "o": 3887,
+     "r": "A",
+     "nota": "remissão ao particípio de יָנָה confere",
+     "fonte_sha": "a0407bc33d5af9f8",
+     "pt_antes": "bb13bd996056de1f",
+     "pt_depois": "bb13bd996056de1f",
+     "links": 1
+    },
+    {
+     "o": 3888,
+     "r": "C",
+     "nota": "letras egípcias e trecho de WMM duplicados; gentílico e versículos conferem",
+     "edicoes": [
+      {
+       "de": "<i>Y</i>^{e}e<i>-v</i>^{a}a<i>n-(n)a</i>, veja WMM^{369 f. cf. also 24 ff.} cf. também 24 ss.; veja",
+       "para": "<i>Y</i>^{e}<i>-v</i>^{a}<i>n-(n)a</i>, veja WMM^{369 f. cf. também 24 ff.}; veja",
+       "por": "sobrescritos e remissão repetidos fora da marca; \"cf. also\" em inglês"
+      },
+      {
+       "de": "p. 255^{a}a.",
+       "para": "p. 255^{a}.",
+       "por": "letra da coluna duplicada"
+      }
+     ],
+     "fonte_sha": "c69cba57f9388fbe",
+     "pt_antes": "d2b7d7700e4b0889",
+     "pt_depois": "9260e061598bc7db",
+     "links": 17
+    },
+    {
+     "o": 3889,
+     "r": "A",
+     "nota": "Joel 4:6 e a tradução \"vendestes aos filhos dos jônios\" conferem",
+     "fonte_sha": "b5f51c2decfd6cdc",
+     "pt_antes": "87256fac6a3627cc",
+     "pt_depois": "87256fac6a3627cc",
+     "links": 3
+    },
+    {
+     "o": 3890,
+     "r": "A",
+     "nota": "duas formas e remissão a יסף conferem",
+     "fonte_sha": "7875e07ef4999de4",
+     "pt_antes": "5f8eea63b57ea328",
+     "pt_depois": "5f8eea63b57ea328",
+     "links": 1
+    },
+    {
+     "o": 3891,
+     "r": "A",
+     "nota": "remissão a יעל confere",
+     "fonte_sha": "c81293078ef2ec3b",
+     "pt_antes": "dff482f2d5c0beca",
+     "pt_depois": "dff482f2d5c0beca",
+     "links": 1
+    },
+    {
+     "o": 3892,
+     "r": "A",
+     "nota": "remissão a II. עָמַם confere",
+     "fonte_sha": "48e9a542a0d5ecba",
+     "pt_antes": "345fefbc52070a34",
+     "pt_depois": "345fefbc52070a34",
+     "links": 0
+    },
+    {
+     "o": 3893,
+     "r": "A",
+     "nota": "remissão à p. 222 confere",
+     "fonte_sha": "e67b7413b7ddb57f",
+     "pt_antes": "720e6e348c7ce2af",
+     "pt_depois": "720e6e348c7ce2af",
+     "links": 0
+    },
+    {
+     "o": 3894,
+     "r": "A",
+     "nota": "remissão a ירה confere",
+     "fonte_sha": "a72dc10640b4dddf",
+     "pt_antes": "130418156998ddaa",
+     "pt_depois": "130418156998ddaa",
+     "links": 1
+    },
+    {
+     "o": 3895,
+     "r": "A",
+     "nota": "nome composto e remissão a שׁוּב conferem",
+     "fonte_sha": "5198ba1c45e7975a",
+     "pt_antes": "4df35a4307033d41",
+     "pt_depois": "4df35a4307033d41",
+     "links": 1
+    },
+    {
+     "o": 3896,
+     "r": "A",
+     "nota": "יוֹשָׁה, יְשַׁוְיָה e remissão a ישׁה conferem",
+     "fonte_sha": "18e1c3b67a067eb9",
+     "pt_antes": "66cc7bd20af90e57",
+     "pt_depois": "66cc7bd20af90e57",
+     "links": 1
+    },
+    {
+     "o": 3897,
+     "r": "C",
+     "nota": "glosa latina de Frey restituída; árabe وَزَى confere",
+     "edicoes": [
+      {
+       "de": "<i>foi reunido, aglomerado</i>, Frey",
+       "para": "<i>congregatus, conglomeratus fuit</i> [foi reunido, aglomerado], Frey",
+       "por": "glosa latina da fonte omitida"
+      }
+     ],
+     "fonte_sha": "3ef54487f591fd1a",
+     "pt_antes": "9843a1b8479195d3",
+     "pt_depois": "6b5a656c27f6df91",
+     "links": 0
+    },
+    {
+     "o": 3898,
+     "r": "A",
+     "nota": "Ketiv/Qere וִיזִו֯אֵל e herói de Davi em 1 Cr 12:3 conferem",
+     "fonte_sha": "2aa526d480664fda",
+     "pt_antes": "58942cc2229d122d",
+     "pt_depois": "58942cc2229d122d",
+     "links": 1
+    },
+    {
+     "o": 3899,
+     "r": "A",
+     "nota": "remissão a נזה confere",
+     "fonte_sha": "dd6018688a5a8e2c",
+     "pt_antes": "e93ce320f16e4088",
+     "pt_depois": "e93ce320f16e4088",
+     "links": 1
+    },
+    {
+     "o": 3900,
+     "r": "A",
+     "nota": "Pual מְיֻזָּנִים, glosa árabe e ressalva \"muito incerto\" conferem",
+     "fonte": [
+      "marca HTML <span dir=\"rtl\"> aberta e não fechada antes de מוּזָנִים, repetida na tradução"
+     ],
+     "fonte_sha": "d2408c5cb94bccec",
+     "pt_antes": "c1cdf266e6e64585",
+     "pt_depois": "c1cdf266e6e64585",
+     "links": 2
+    },
+    {
+     "o": 3901,
+     "r": "A",
+     "nota": "remissão a I. זוז, p. 265, confere",
+     "fonte_sha": "06312549ffb6822d",
+     "pt_antes": "1f8461a3e6144cb6",
+     "pt_depois": "1f8461a3e6144cb6",
+     "links": 1
+    },
+    {
+     "o": 3902,
+     "r": "A",
+     "nota": "remissões a זלא e זוּן e Jr 5:8 conferem",
+     "fonte_sha": "41484bd2b0ba6c87",
+     "pt_antes": "8dda7103838bb308",
+     "pt_depois": "8dda7103838bb308",
+     "links": 3
+    },
+    {
+     "o": 3903,
+     "r": "A",
+     "nota": "duas formas e remissão a I. אזן, p. 24, conferem",
+     "fonte_sha": "3c1010ceac518e8f",
+     "pt_antes": "89e978beabc3807e",
+     "pt_depois": "89e978beabc3807e",
+     "links": 1
+    },
+    {
+     "o": 3904,
+     "r": "C",
+     "nota": "tradução da glosa latina posta entre colchetes; árabe وَذَعَ confere",
+     "edicoes": [
+      {
+       "de": "<i>fluxit</i> aqua (Frey; a água correu)",
+       "para": "<i>fluxit</i> aqua [a água correu] (Frey)",
+       "por": "tradução nossa estava dentro do parêntese do BDB"
+      }
+     ],
+     "fonte_sha": "c19bdbd803a5fea7",
+     "pt_antes": "da3c300a3a21103c",
+     "pt_depois": "780224bd8ce20897",
+     "links": 0
+    },
+    {
+     "o": 3905,
+     "r": "C",
+     "nota": "\"del. Co\" corrigido; Ez 44:18 confere",
+     "edicoes": [
+      {
+       "de": "‹2› suprima-se segundo Co, veja nesse lugar.",
+       "para": "‹2› Co suprime, veja nesse lugar.",
+       "por": "\"del. Co\" informa que Co suprime; não é instrução"
+      }
+     ],
+     "fonte_sha": "e172c9fbeff4b7dd",
+     "pt_antes": "f949eb2a50cdf5bc",
+     "pt_depois": "2443c640c5ccd0ca",
+     "links": 2
+    },
+    {
+     "o": 3906,
+     "r": "A",
+     "nota": "formas זִיעָה, זֵיעָה, aramaico e siríaco e Gn 3:19 conferem",
+     "fonte_sha": "6af4ca254f5b6bc0",
+     "pt_antes": "b4273208f75f0c0d",
+     "pt_depois": "b4273208f75f0c0d",
+     "links": 1
+    },
+    {
+     "o": 3907,
+     "r": "A",
+     "nota": "duas formas e remissão a זרח, p. 280b, conferem",
+     "fonte_sha": "9bf4aa0009c11ee4",
+     "pt_antes": "7bd823537d991ed8",
+     "pt_depois": "7bd823537d991ed8",
+     "links": 1
+    },
+    {
+     "o": 3908,
+     "r": "A",
+     "nota": "remissão a זרע, p. 283a, confere",
+     "fonte_sha": "385f01c9680df34b",
+     "pt_antes": "2331edc5b87728f7",
+     "pt_depois": "2331edc5b87728f7",
+     "links": 1
+    },
+    {
+     "o": 3909,
+     "r": "A",
+     "nota": "dupla remissão חֻבָּה sob חבב confere",
+     "fonte_sha": "75b676eba8b316e4",
+     "pt_antes": "7b096e5944807975",
+     "pt_depois": "7b096e5944807975",
+     "links": 2
+    },
+    {
+     "o": 3910,
+     "r": "A",
+     "nota": "Qal jussivo, Piel \"une meu coração\" e variante יִחַדְּ conferem",
+     "fonte": [
+      "\"2 fs. Is 14:20\" por \"2 ms.\": o versículo dirige-se ao rei (שִׁחַתָּ, הָרָגְתָּ)"
+     ],
+     "fonte_sha": "37644c3c0d4b7963",
+     "pt_antes": "8037d626de5eec38",
+     "pt_depois": "8037d626de5eec38",
+     "links": 4
+    },
+    {
+     "o": 3911,
+     "r": "A",
+     "nota": "três acepções, יְחִידָתִי = \"minha vida\" e leitura מֵשִׁיב conferem",
+     "fonte_sha": "c18bf4a7d9032ded",
+     "pt_antes": "8a012d9f3b7f15ef",
+     "pt_depois": "8a012d9f3b7f15ef",
+     "links": 12
+    },
+    {
+     "o": 3912,
+     "r": "C",
+     "nota": "versificação de 1 Cr 12; acepções a, b, c conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "UXLC 12:18 traz יִהְיֶה־לִּי עֲלֵיכֶם לֵבָב לְיָחַד"
+      },
+      {
+       "n": 2,
+       "alvo": "I Chronicles 12:39",
+       "tipo": "versificacao",
+       "por": "UXLC 12:39 traz לֵב אֶחָד"
+      }
+     ],
+     "fonte": [
+      "\"stars of God\" em Jó 38:7: o hebraico citado, כּוֹכְבֵי בֹקֶר, é \"estrelas da manhã\"",
+      "לֳי֑חַד por לְיָ֑חַד (1 Cr 12:18)"
+     ],
+     "fonte_sha": "1a86b6c83db2d022",
+     "pt_antes": "eb21427e755d054b",
+     "pt_depois": "eb21427e755d054b",
+     "links": 48
+    },
+    {
+     "o": 3913,
+     "r": "C",
+     "nota": "glosa etimológica, Sl 4:9 e 1 Sm 30:24 corrigidos; listas conferem",
+     "edicoes": [
+      {
+       "de": "(em) <i>suas</i> (dele) ou <i>suas unidades (da coisa)</i> (cf.",
+       "para": "(em) <i>suas</i> [dele] ou <i>suas</i> [da coisa] <i>unidades</i> (cf.",
+       "por": "esclarecimentos nossos vão entre colchetes"
+      },
+      {
+       "de": "eu me <i>imediatamente</i> deitarei e dormirei",
+       "para": "<i>imediatamente</i> me deitarei e dormirei",
+       "por": "ordem agramatical em português"
+      },
+      {
+       "de": "יַחְדָּו יַחֲלֹֽקוּ׃ repartir-se-ão <i>juntos</i>",
+       "para": "יַחְדָּו יַחֲלֹֽקוּ׃ repartirão <i>juntos</i>",
+       "por": "\"they shall share\" é ativo: repartirão entre si, não serão repartidos"
+      }
+     ],
+     "fonte": [
+      "\"proposes (in) his or its unitednesses\" por \"prop.\" (= propriamente)"
+     ],
+     "fonte_sha": "c8fca4feb20232d0",
+     "pt_antes": "b2de925f5f5e29c5",
+     "pt_depois": "9e8f314eaf31aacf",
+     "links": 76
+    },
+    {
+     "o": 3914,
+     "r": "A",
+     "nota": "variantes Baer/van d. H. e formas gregas conferem",
+     "fonte_sha": "c9b94ee8d67c4385",
+     "pt_antes": "831fa98c0f8ea225",
+     "pt_depois": "831fa98c0f8ea225",
+     "links": 1
+    },
+    {
+     "o": 3915,
+     "r": "A",
+     "nota": "duas formas e remissão a חדה conferem",
+     "fonte_sha": "0bfac48e1bc8d2db",
+     "pt_antes": "922421220db1e522",
+     "pt_depois": "922421220db1e522",
+     "links": 1
+    },
+    {
+     "o": 3916,
+     "r": "A",
+     "nota": "remissão a חיה confere",
+     "fonte_sha": "d48ff704084dd2b5",
+     "pt_antes": "1e0cf2425e80fa97",
+     "pt_depois": "1e0cf2425e80fa97",
+     "links": 0
+    },
+    {
+     "o": 3917,
+     "r": "A",
+     "nota": "duas formas e remissão a חזה conferem",
+     "fonte_sha": "fa2e4885296e3320",
+     "pt_antes": "c25008d8ef618425",
+     "pt_depois": "c25008d8ef618425",
+     "links": 1
+    },
+    {
+     "o": 3918,
+     "r": "A",
+     "nota": "final (וּ) e remissão a חזק conferem",
+     "fonte_sha": "17ab731f61e4f24d",
+     "pt_antes": "108d5a890f70a44e",
+     "pt_depois": "108d5a890f70a44e",
+     "links": 1
+    },
+    {
+     "o": 3919,
+     "r": "A",
+     "nota": "paralelo אַחְזַי em Ne 11:13 e nota de Ryle conferem",
+     "fonte_sha": "27432b879c6864eb",
+     "pt_antes": "e610929d32a370cc",
+     "pt_depois": "e610929d32a370cc",
+     "links": 3
+    },
+    {
+     "o": 3920,
+     "r": "A",
+     "nota": "três formas e remissão a חיה conferem",
+     "fonte_sha": "b3fd7c9735a39750",
+     "pt_antes": "3dff39bbc5193472",
+     "pt_depois": "3dff39bbc5193472",
+     "links": 0
+    },
+    {
+     "o": 3921,
+     "r": "C",
+     "nota": "1 Sm 13:18 emendado; troncos, regências e conjecturas de Ez 19:5 conferem",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "I Samuel 13:8",
+       "tipo": "emenda",
+       "por": "13:18 não traz o verbo; 13:8 traz וייחל (Qere וַיּוֹחֶל), e o artigo cita 13:8 para o mesmo Ketiv"
+      }
+     ],
+     "fonte": [
+      "\"1 S 13:18 Kt\" por \"1 S 13:8\"",
+      "\"proposes shew a waiting attitude\" por \"prop.\" (= propriamente)"
+     ],
+     "fonte_sha": "f466eff5a5b36493",
+     "pt_antes": "3c668235350e4ab0",
+     "pt_depois": "3c668235350e4ab0",
+     "links": 73
+    },
+    {
+     "o": 3922,
+     "r": "A",
+     "nota": "Lm 3:26, crítica da construção e leitura וְיֹחִיל conferem",
+     "fonte_sha": "d85b4d38d4694575",
+     "pt_antes": "2837f2b1636a0cc4",
+     "pt_depois": "2837f2b1636a0cc4",
+     "links": 3
+    },
+    {
+     "o": 3923,
+     "r": "A",
+     "nota": "genitivo subjetivo, com e sem לְ, e formas sufixadas conferem",
+     "fonte_sha": "5745db75acf1362a",
+     "pt_antes": "5aed22b54472d6b9",
+     "pt_depois": "5aed22b54472d6b9",
+     "links": 12
+    },
+    {
+     "o": 3924,
+     "r": "A",
+     "nota": "\"espera por Deus!\" e três formas gregas conferem",
+     "fonte_sha": "566188b2c49f23be",
+     "pt_antes": "1b341fb242cc6ace",
+     "pt_depois": "1b341fb242cc6ace",
+     "links": 2
+    },
+    {
+     "o": 3925,
+     "r": "C",
+     "nota": "ponto intruso retirado; Nm 26:26 confere",
+     "edicoes": [
+      {
+       "de": "nome próprio coletivo. ‹1›",
+       "para": "nome próprio coletivo ‹1›",
+       "por": "ponto da abreviatura \"coll.\" mantido depois da palavra por extenso"
+      }
+     ],
+     "fonte_sha": "b3d68658d3fbed13",
+     "pt_antes": "d77ddc98fbb2185c",
+     "pt_depois": "32e4f8b65466809d",
+     "links": 1
+    },
+    {
+     "o": 3926,
+     "r": "C",
+     "nota": "tradução da glosa latina entre colchetes; Piel e cio conferem",
+     "edicoes": [
+      {
+       "de": "<i>incaluerunt</i> pecora, Frey (o gado aqueceu-se);",
+       "para": "<i>incaluerunt</i> pecora [o gado aqueceu-se], Frey;",
+       "por": "tradução nossa vai entre colchetes, junto da glosa"
+      }
+     ],
+     "fonte_sha": "1bbf27e12c813760",
+     "pt_antes": "ff4ccb0767f7ea5f",
+     "pt_depois": "85baae6e53c4a2a3",
+     "links": 5
+    },
+    {
+     "o": 3927,
+     "r": "C",
+     "nota": "Pr 16:4 emendado e falso-link Is²; demais listas conferem",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "Proverbs 16:14",
+       "tipo": "emenda",
+       "por": "16:4 não traz חמה; 16:14 traz חֲמַת־מֶלֶךְ מַלְאֲכֵי־מָוֶת, furor de homem"
+      },
+      {
+       "n": 43,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"Is 2\" é Is² (Isaías 40–66), na lista Je Is² Ez ψ"
+      }
+     ],
+     "fonte": [
+      "\"Pr 16:4\" por \"Pr 16:14\"",
+      "\"Is 2\" por Is²"
+     ],
+     "fonte_sha": "05e509c655dcf15f",
+     "pt_antes": "feaee28364a52933",
+     "pt_depois": "feaee28364a52933",
+     "links": 145
+    },
+    {
+     "o": 3928,
+     "r": "A",
+     "nota": "remissão a IV. חמר confere",
+     "fonte_sha": "c85c02fa06857893",
+     "pt_antes": "12bacac1cef600a3",
+     "pt_depois": "12bacac1cef600a3",
+     "links": 1
+    },
+    {
+     "o": 3929,
+     "r": "A",
+     "nota": "remissão a חמה confere",
+     "fonte_sha": "7b2141958dedd347",
+     "pt_antes": "40d1037e7ddf290b",
+     "pt_depois": "40d1037e7ddf290b",
+     "links": 1
+    },
+    {
+     "o": 3930,
+     "r": "C",
+     "nota": "glosa latina e sua tradução reorganizadas; siríaco e árabe conferem",
+     "edicoes": [
+      {
+       "de": "<i>discalceatus fuit;</i> esteve descalço; cf.",
+       "para": "<i>discalceatus fuit</i> [esteve descalço]; cf.",
+       "por": "tradução nossa solta no texto; vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "cb232e1a9ed22aa8",
+     "pt_antes": "faa4ca73d3844575",
+     "pt_depois": "3011d7329280552a",
+     "links": 0
+    },
+    {
+     "o": 3931,
+     "r": "C",
+     "nota": "tradução de discalceatio entre colchetes; Is 20 e Jr 2:25 conferem",
+     "edicoes": [
+      {
+       "de": "<i>discalceatio (descalçamento)</i>",
+       "para": "<i>discalceatio</i> [descalçamento]",
+       "por": "tradução nossa vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "d0f05ae6b259d251",
+     "pt_antes": "bfb8cb9ee77a08c8",
+     "pt_depois": "07c3636128c7e5be",
+     "links": 6
+    },
+    {
+     "o": 3932,
+     "r": "A",
+     "nota": "três formas e remissão a חצה conferem",
+     "fonte_sha": "0044834dd767143b",
+     "pt_antes": "b58bcb47bc259225",
+     "pt_depois": "b58bcb47bc259225",
+     "links": 1
+    },
+    {
+     "o": 3933,
+     "r": "A",
+     "nota": "Ketiv/Qere de 2 Sm 20:5 e remissão a Dr conferem",
+     "fonte_sha": "37553c256994384c",
+     "pt_antes": "738b45f561afedd4",
+     "pt_depois": "738b45f561afedd4",
+     "links": 2
+    },
+    {
+     "o": 3934,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido e derivados conferem",
+     "fonte_sha": "40e9e487962f4681",
+     "pt_antes": "df0d7a9fa8eee6e4",
+     "pt_depois": "df0d7a9fa8eee6e4",
+     "links": 0
+    },
+    {
+     "o": 3935,
+     "r": "A",
+     "nota": "סֵפֶר הַיַּחַשׂ, \"livro de genealogia\", Ne 7:5, confere",
+     "fonte_sha": "1630af1c3e864bd8",
+     "pt_antes": "046565dcb6cc3c8d",
+     "pt_depois": "046565dcb6cc3c8d",
+     "links": 1
+    },
+    {
+     "o": 3937,
+     "r": "A",
+     "nota": "remissão a חתה confere",
+     "fonte_sha": "2009987523cd623f",
+     "pt_antes": "699aa47e6ce4d8b0",
+     "pt_depois": "699aa47e6ce4d8b0",
+     "links": 1
+    },
+    {
+     "o": 3939,
+     "r": "A",
+     "nota": "\"provavelmente em Judá\" e 2 Rs 21:19 conferem",
+     "fonte_sha": "25f0771f32889a78",
+     "pt_antes": "deb4a5faef22f44b",
+     "pt_depois": "deb4a5faef22f44b",
+     "links": 1
+    },
+    {
+     "o": 3940,
+     "r": "A",
+     "nota": "estação do deserto, Nm 33:33-34 e Dt 10:7 conferem",
+     "fonte_sha": "22f98f7ae2f0ac25",
+     "pt_antes": "9495d9f954878cd3",
+     "pt_depois": "9495d9f954878cd3",
+     "links": 3
+    },
+    {
+     "o": 3941,
+     "r": "A",
+     "nota": "princesa edomita (f.) e antepassado de Semaías (m.) conferem",
+     "fonte_sha": "e76f6e625ca865c5",
+     "pt_antes": "7d0ed32309183204",
+     "pt_depois": "7d0ed32309183204",
+     "links": 3
+    },
+    {
+     "o": 3942,
+     "r": "A",
+     "nota": "superlativo מֵיטַב e Êx 22:4, 1 Sm 15, Gn 47 conferem",
+     "fonte_sha": "8c027c08b705cbdf",
+     "pt_antes": "101a8af9eeef7f1c",
+     "pt_depois": "101a8af9eeef7f1c",
+     "links": 5
+    },
+    {
+     "o": 3943,
+     "r": "A",
+     "nota": "duas formas e remissão a נטה conferem",
+     "fonte_sha": "fd9bf164670340fb",
+     "pt_antes": "1b917160956c4526",
+     "pt_depois": "1b917160956c4526",
+     "links": 1
+    },
+    {
+     "o": 3944,
+     "r": "A",
+     "nota": "remissão a טוּר confere",
+     "fonte_sha": "6ed173f0a64b9431",
+     "pt_antes": "e058fe04a4dc3e80",
+     "pt_depois": "e058fe04a4dc3e80",
+     "links": 1
+    },
+    {
+     "o": 3945,
+     "r": "A",
+     "nota": "hipótese de empréstimo, georgiano, armênio, grego e latim conferem",
+     "fonte_sha": "41b364558cc88e6c",
+     "pt_antes": "826486668685c4d9",
+     "pt_depois": "826486668685c4d9",
+     "links": 0
+    },
+    {
+     "o": 3946,
+     "r": "C",
+     "nota": "Dt 32:18 emendado; Ct 7:10 e \"v.\" ajustados; demais listas conferem",
+     "edicoes": [
+      {
+       "de": "(חֹמֶץ יַיִן וְחֹמֶץ שֵׁכָר), v ‹59›",
+       "para": "(חֹמֶץ יַיִן וְחֹמֶץ שֵׁכָר), v. ‹59›",
+       "por": "abreviatura de versículo sem ponto"
+      },
+      {
+       "de": "da boca do amado ‹101›",
+       "para": "da boca da pessoa amada ‹101›",
+       "por": "em Ct 7:10 (וְחִכֵּךְ) a boca é da mulher; \"lover\" não indica gênero"
+      }
+     ],
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Deuteronomy 32:38",
+       "tipo": "emenda",
+       "por": "32:18 não traz יין; 32:38 traz o construto יֵין נְסִיכָם"
+      }
+     ],
+     "fonte": [
+      "\"Dt 32:18\" por \"Dt 32:38\""
+     ],
+     "fonte_sha": "e81dffbb11ec09d2",
+     "pt_antes": "aabdce41e3c6ec67",
+     "pt_depois": "d7ef3424abb3ad19",
+     "links": 103
+    },
+    {
+     "o": 3947,
+     "r": "A",
+     "nota": "Ketiv יך por יד, 1 Sm 4:13, confere",
+     "fonte_sha": "eed7b9085eff003c",
+     "pt_antes": "79ef063449a61d19",
+     "pt_depois": "79ef063449a61d19",
+     "links": 1
+    },
+    {
+     "o": 3948,
+     "r": "C",
+     "nota": "versificação de 1 Cr 12; seis acepções do Hiphil e demais troncos conferem",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "UXLC 12:18 traz וְיוֹכַח"
+      },
+      {
+       "n": 17,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "UXLC 12:18 traz וְיוֹכַח"
+      }
+     ],
+     "fonte": [
+      "חֹכַחְתָּ por הֹכַחְתָּ (Gn 24:14)"
+     ],
+     "fonte_sha": "d3a7e04090b34b27",
+     "pt_antes": "27afcf0148e0471f",
+     "pt_depois": "27afcf0148e0471f",
+     "links": 71
+    },
+    {
+     "o": 3949,
+     "r": "A",
+     "nota": "dia de repreensão, Os 5:9 e 2 Rs 19:3, e plural conferem",
+     "fonte_sha": "3f580b666d798d5d",
+     "pt_antes": "8b5af986fd1c7fbf",
+     "pt_depois": "8b5af986fd1c7fbf",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

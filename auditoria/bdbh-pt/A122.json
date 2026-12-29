@@ -1,0 +1,199 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A122",
+   "quando": "2026-12-25T21:17:47+00:00",
+   "resultado": {
+    "A": 13,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 7685,
+     "r": "A",
+     "nota": "489 links, troncos, regências e destinos de tabela conferem; Js 22.26 falta na fonte",
+     "fonte": [
+      "II 3 fim: \"prepare to build (+ ל pers. and inf.)\" sem citação; pelo sentido e construção é Js 22:26 (נעשה נא לנו לבנות)",
+      "I 1 b: בָּעֲבֹדָח, erro tipográfico por בָּעֲבֹדָה",
+      "II 1 b: הֶעָשָׂוּי, vocalização anômala por הֶעָשׂוּי",
+      "I 1 a: \"2 K 14:13\" por 14:3; \"Dt 9:13\" por 5:13",
+      "II 2: \"hippop. producing fat Jb 15:27\", mas o versículo fala do ímpio"
+     ],
+     "impresso": "Qal II 3, fim: ver se há citação (Js 22:26) junto de 'prepare to build'",
+     "fonte_sha": "0c1861b9c4aca929",
+     "pt_antes": "26d8c8d37f118485",
+     "pt_depois": "26d8c8d37f118485",
+     "links": 489
+    },
+    {
+     "o": 7691,
+     "r": "A",
+     "nota": "subdivisões 1a–2c, siglas e coletivos conferem; Êx 5.4 traz ממעשיו",
+     "fonte": [
+      "2 c: מ׳ וַיִת, erro tipográfico por זַיִת (Hc 3:17 מעשה זית)",
+      "1 b: \"Ex 5:5\" por 5:4"
+     ],
+     "fonte_sha": "bb5425c8089087f1",
+     "pt_antes": "05e0c14124b5de94",
+     "pt_depois": "05e0c14124b5de94",
+     "links": 165
+    },
+    {
+     "o": 7694,
+     "r": "A",
+     "nota": "Esaú/Edom, contagens de Gn 25–36 e versículos de Obadias conferem",
+     "fonte_sha": "098bc21d4dc50596",
+     "pt_antes": "1a3044689ddb4e7f",
+     "pt_depois": "1a3044689ddb4e7f",
+     "links": 35
+    },
+    {
+     "o": 7698,
+     "r": "A",
+     "nota": "Gn 42.3 e Ed 8.24 confirmados pelo contexto; regência antes/depois do nome confere",
+     "fonte": [
+      "\"43:3\" por Gn 42:3",
+      "\"Ezr 8:4\" por 8:24"
+     ],
+     "fonte_sha": "cd141d6b66eaca23",
+     "pt_antes": "c826c6069cb3b74e",
+     "pt_depois": "c826c6069cb3b74e",
+     "links": 66
+    },
+    {
+     "o": 7699,
+     "r": "A",
+     "nota": "numerais 11–19 e gêneros conferem; Ne 5.14, Et 8.12, Nm 29.20 corretos",
+     "fonte": [
+      "\"Gn 14:4\" por 14:14",
+      "\"Nu 29:30\" por 29:20",
+      "\"8:5\" por Et 8:12",
+      "\"Na 5:14\" por Ne 5:14"
+     ],
+     "fonte_sha": "826f8ef49e2a4c6d",
+     "pt_antes": "ef0bfbfaaa71b7cd",
+     "pt_depois": "ef0bfbfaaa71b7cd",
+     "links": 66
+    },
+    {
+     "o": 7702,
+     "r": "C",
+     "nota": "artigo inglês \"(a)\" ficara na glosa; demais construções e destinos conferem",
+     "edicoes": [
+      {
+       "de": "<b>n.pl.indecl.</b> (a) vinte <b>(</b>",
+       "para": "<b>n.pl.indecl.</b> vinte, (uma) vintena <b>(</b>",
+       "por": "\"(a) twenty\": \"(a)\" é o artigo indefinido inglês, não item de lista nem artigo português"
+      }
+     ],
+     "fonte": [
+      "\"Nu 7:8\" por 7:88",
+      "\"Ex 12:8\" por 12:18"
+     ],
+     "fonte_sha": "bda66719f8001876",
+     "pt_antes": "16a33a238ddfe40c",
+     "pt_depois": "024855f3527f7387",
+     "links": 52
+    },
+    {
+     "o": 7703,
+     "r": "A",
+     "nota": "elipses de חֹדֶשׁ e de outros nomes, e grafias defectivas conferem",
+     "fonte_sha": "5f3589c13448211b",
+     "pt_antes": "fec90e10ab57de09",
+     "pt_depois": "fec90e10ab57de09",
+     "links": 23
+    },
+    {
+     "o": 7712,
+     "r": "A",
+     "nota": "Êx 20.18 e numeração de Ginsburg (v. 15) conferem; glosa de Is 7.4 fiel",
+     "fonte_sha": "1368cd95418369e7",
+     "pt_antes": "c8bfb40d9369fbed",
+     "pt_depois": "c8bfb40d9369fbed",
+     "links": 3
+    },
+    {
+     "o": 7714,
+     "r": "A",
+     "nota": "Jó 40.23 com Du/Gunk/Bu, cognatos e acusativos conferem",
+     "fonte_sha": "8e9c93f0a5e4701e",
+     "pt_antes": "2ea3a8d41aa9cff0",
+     "pt_depois": "2ea3a8d41aa9cff0",
+     "links": 48
+    },
+    {
+     "o": 7722,
+     "r": "A",
+     "nota": "1Sm 17.25 confirmado; contagens e glosa entre colchetes conferem",
+     "fonte": [
+      "\"18:17, 25\" sem livro, por 1 S 17:25"
+     ],
+     "fonte_sha": "dbdd6d5978258a40",
+     "pt_antes": "f0772e632e8ab400",
+     "pt_depois": "f0772e632e8ab400",
+     "links": 10
+    },
+    {
+     "o": 7724,
+     "r": "C",
+     "nota": "ponto indevido após \"improvável\"; cognatos, Jacob e formas conferem",
+     "edicoes": [
+      {
+       "de": "mas improvável.<b>)</b>;",
+       "para": "mas improvável<b>)</b>;",
+       "por": "o ponto era da abreviatura inglesa \"improb.\""
+      }
+     ],
+     "fonte_sha": "4dc2f0d0d529acf3",
+     "pt_antes": "f939878693b33827",
+     "pt_depois": "420b164608944511",
+     "links": 4
+    },
+    {
+     "o": 7732,
+     "r": "A",
+     "nota": "išten/ešrit, Ez 40.49 e 1Cr 12.14 conferem",
+     "fonte": [
+      "\"40:9\" por Ez 40:49"
+     ],
+     "fonte_sha": "30443ffcbbcd83f2",
+     "pt_antes": "5a3e861de1d01909",
+     "pt_depois": "5a3e861de1d01909",
+     "links": 18
+    },
+    {
+     "o": 7733,
+     "r": "A",
+     "nota": "formas -תָּרוֹת/-רֹת, transcrições, siglas e línguas conferem",
+     "fonte": [
+      "\"diety\" por deity; parêntese aberto em \"(cf. Assyrian ilâni...\" não fecha"
+     ],
+     "fonte_sha": "58e8dd25393979b7",
+     "pt_antes": "5c6c16d542398d7d",
+     "pt_depois": "5c6c16d542398d7d",
+     "links": 15
+    },
+    {
+     "o": 7739,
+     "r": "A",
+     "nota": "Piel e Hitpael, colchetes de [casas] e troncos derivados conferem",
+     "fonte_sha": "6f9efe945c2aeb3e",
+     "pt_antes": "fd5dadd772a682c4",
+     "pt_depois": "fd5dadd772a682c4",
+     "links": 2
+    },
+    {
+     "o": 7741,
+     "r": "A",
+     "nota": "cognatos árabes, contagens e usos figurados conferem",
+     "fonte_sha": "1970ba7d41f9f5a0",
+     "pt_antes": "5d3dc545ea81e3cd",
+     "pt_depois": "5d3dc545ea81e3cd",
+     "links": 21
+    }
+   ]
+  }
+ ]
+}

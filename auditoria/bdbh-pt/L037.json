@@ -1,0 +1,625 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L037",
+   "quando": "2026-12-24T18:58:24+00:00",
+   "resultado": {
+    "A": 48,
+    "C": 9
+   },
+   "artigos": [
+    {
+     "o": 1638,
+     "r": "A",
+     "nota": "Ketiv/Qerê de 1 S 9:26, supressões de Co e etiópico conferem",
+     "fonte_sha": "8c4c5a420572eeb5",
+     "pt_antes": "0f30d77e2b88d814",
+     "pt_depois": "0f30d77e2b88d814",
+     "links": 40
+    },
+    {
+     "o": 1639,
+     "r": "A",
+     "nota": "quatro formas e remissão a גדד conferem",
+     "fonte_sha": "5894050026bc07ae",
+     "pt_antes": "592a5149af226526",
+     "pt_depois": "592a5149af226526",
+     "links": 1
+    },
+    {
+     "o": 1640,
+     "nota": "nome do tronco: Hithpo. é Hitpoel",
+     "edicoes": [
+      {
+       "de": "<b>Hitpolel</b>",
+       "para": "<b>Hitpoel</b>",
+       "por": "Hithpo. = Hithpoel; Hitpolel seria Hithpol. e não cabe à raiz geminada גדד"
+      }
+     ],
+     "resumo": "verbo: penetrar, cortar; cortar-se, reunir-se em tropas; Qal e Hitpoel.",
+     "r": "C",
+     "fonte_sha": "ebbac1bc0af16ced",
+     "pt_antes": "003dd57fa62aa858",
+     "pt_depois": "8af48673d63b28d8",
+     "links": 24
+    },
+    {
+     "o": 1641,
+     "r": "A",
+     "nota": "três acepções; remissão a גַּד com 30.11 e versificação de 1 Cr 12 conferem",
+     "fonte_sha": "09543a3e7dee6b43",
+     "pt_antes": "bdfd9a35e738dd07",
+     "pt_depois": "bdfd9a35e738dd07",
+     "links": 38
+    },
+    {
+     "o": 1643,
+     "r": "A",
+     "nota": "formas גִּיד/גִּידָּא e Löw 155 conferem",
+     "fonte_sha": "9a919bd330cda247",
+     "pt_antes": "88dcd17a630c5c94",
+     "pt_depois": "88dcd17a630c5c94",
+     "links": 2
+    },
+    {
+     "o": 1644,
+     "r": "A",
+     "nota": "Ketiv בּגד, Qerê e grego ἐν τύχῃ conferem; duas acepções",
+     "fonte_sha": "4c6f49521c0f0fad",
+     "pt_antes": "1b504f933c23f8fd",
+     "pt_depois": "1b504f933c23f8fd",
+     "links": 2
+    },
+    {
+     "o": 1645,
+     "nota": "1 Cr 12.14 corrigido para 12.15; Js 21.36 já em 21.38",
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "I Chronicles 12:15",
+       "tipo": "versificacao",
+       "por": "UXLC 12:15 traz אלה מבני גד; 12:14 não menciona Gade"
+      }
+     ],
+     "r": "C",
+     "fonte_sha": "b4c3c00e6b727a8f",
+     "pt_antes": "a6bea570085f25b0",
+     "pt_depois": "a6bea570085f25b0",
+     "links": 37
+    },
+    {
+     "o": 1646,
+     "nota": "duas citações de 1 Cr 12 com numeração deslocada",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "UXLC 12:9 começa ומן הגדי"
+      },
+      {
+       "n": 15,
+       "alvo": "I Chronicles 12:38",
+       "tipo": "versificacao",
+       "por": "UXLC 12:38 traz הראובני והגדי"
+      }
+     ],
+     "r": "C",
+     "fonte_sha": "85e97c4adcc8b688",
+     "pt_antes": "a4b1099c813fcf0c",
+     "pt_depois": "a4b1099c813fcf0c",
+     "links": 16
+    },
+    {
+     "o": 1647,
+     "r": "A",
+     "nota": "formas nabateia e palmirena com a dúvida conferem",
+     "fonte_sha": "fc40593d90118c25",
+     "pt_antes": "48723766c923c02a",
+     "pt_depois": "48723766c923c02a",
+     "links": 2
+    },
+    {
+     "o": 1648,
+     "r": "A",
+     "nota": "remissão a חצר confere",
+     "fonte_sha": "22ab67094466125c",
+     "pt_antes": "33fcf553d0fb85ff",
+     "pt_depois": "33fcf553d0fb85ff",
+     "links": 1
+    },
+    {
+     "o": 1649,
+     "r": "A",
+     "nota": "glosa 'minha fortuna' e Nm 13.11 conferem",
+     "fonte_sha": "ffde980c47290ba2",
+     "pt_antes": "5fbbdd01cd1544bc",
+     "pt_depois": "5fbbdd01cd1544bc",
+     "links": 1
+    },
+    {
+     "o": 1650,
+     "r": "A",
+     "nota": "glosa 'Ēl é minha fortuna' e Nm 13.10 conferem",
+     "fonte_sha": "b09aed70bd2aa265",
+     "pt_antes": "afc7d31befeb31be",
+     "pt_depois": "afc7d31befeb31be",
+     "links": 1
+    },
+    {
+     "o": 1651,
+     "r": "A",
+     "nota": "remissão ao seguinte e a חֹר confere",
+     "fonte_sha": "ddd00947bd477d83",
+     "pt_antes": "8d2f7c26b19afcd9",
+     "pt_depois": "8d2f7c26b19afcd9",
+     "links": 1
+    },
+    {
+     "o": 1652,
+     "r": "A",
+     "nota": "paralelo de Nm 33.32 e sentido duvidoso conferem",
+     "fonte_sha": "2a30419bd2eeb7ee",
+     "pt_antes": "a08c4b4fd037d88f",
+     "pt_depois": "a08c4b4fd037d88f",
+     "links": 3
+    },
+    {
+     "o": 1653,
+     "r": "A",
+     "nota": "formas gregas, assírias e identificação Lejjûn conferem",
+     "fonte_sha": "768452c27244d1be",
+     "pt_antes": "b73041444891ecee",
+     "pt_depois": "b73041444891ecee",
+     "links": 12
+    },
+    {
+     "o": 1654,
+     "r": "A",
+     "nota": "interrogação e glosas da raiz conferem",
+     "fonte_sha": "91c1e3da9a55d980",
+     "pt_antes": "617cc784613e2469",
+     "pt_depois": "617cc784613e2469",
+     "links": 0
+    },
+    {
+     "o": 1655,
+     "r": "A",
+     "nota": "cognatos árabes, aramaico 'muro' e quatro citações conferem",
+     "fonte_sha": "f50fcb182b3ff896",
+     "pt_antes": "78b707a3f70bf890",
+     "pt_depois": "78b707a3f70bf890",
+     "links": 4
+    },
+    {
+     "o": 1656,
+     "r": "A",
+     "nota": "Ketiv de 1 Cr 12.16 é o versículo certo (גדותיו)",
+     "fonte_sha": "a90117ba2eb3da2c",
+     "pt_antes": "2b45858ded75f553",
+     "pt_depois": "2b45858ded75f553",
+     "links": 1
+    },
+    {
+     "o": 1657,
+     "r": "A",
+     "nota": "Gn 27.9 partido em dois links, ambos já no destino certo",
+     "fonte_sha": "cb9fcb23a886b17d",
+     "pt_antes": "df845b84e91957ce",
+     "pt_depois": "df845b84e91957ce",
+     "links": 23
+    },
+    {
+     "o": 1658,
+     "r": "A",
+     "nota": "plural com sufixo e paralelo הצאן conferem",
+     "fonte_sha": "8e33bd1ed1876dbe",
+     "pt_antes": "ab19a407313d44cd",
+     "pt_depois": "ab19a407313d44cd",
+     "links": 1
+    },
+    {
+     "o": 1659,
+     "nota": "'pregn.' é construção pregnante; demais troncos e citações conferem",
+     "edicoes": [
+      {
+       "de": "também em sentido pleno, sem infinitivo ‹113›",
+       "para": "também em sentido pregnante, sem infinitivo ‹113›",
+       "por": "pregn. = pregnante (infinitivo subentendido), não pleno"
+      },
+      {
+       "de": "também em sentido pleno, sem infinitivo ‹115›",
+       "para": "também em sentido pregnante, sem infinitivo ‹115›",
+       "por": "pregn. = pregnante, não pleno"
+      }
+     ],
+     "fonte": [
+      "parênteses desequilibrados em '(מְגַדְּלוֹת) Ct 5:13 𝔊 𝔙 Hi Bö De)'; mantidos"
+     ],
+     "r": "C",
+     "fonte_sha": "80b9722846e261ad",
+     "pt_antes": "cb50be0f51ca02b0",
+     "pt_depois": "fef2df904c118fcb",
+     "links": 133
+    },
+    {
+     "o": 1660,
+     "r": "A",
+     "nota": "particípio ou adjetivo verbal; Ez 16.26 confere",
+     "fonte_sha": "77be81b2084123e0",
+     "pt_antes": "754dbde7375a618c",
+     "pt_depois": "754dbde7375a618c",
+     "links": 4
+    },
+    {
+     "o": 1661,
+     "r": "A",
+     "nota": "Dt 5.21 já apontado para 5.24, onde está גדלו",
+     "fonte_sha": "b8e018009bd10b61",
+     "pt_antes": "16c36df6a888d735",
+     "pt_depois": "16c36df6a888d735",
+     "links": 16
+    },
+    {
+     "o": 1662,
+     "r": "A",
+     "nota": "borlas e festões; Nm 15.38-39 é paralelo de ציצת",
+     "fonte_sha": "b894057fe09262c1",
+     "pt_antes": "70a1715a3a45701a",
+     "pt_depois": "70a1715a3a45701a",
+     "links": 4
+    },
+    {
+     "o": 1663,
+     "nota": "duas citações corrigidas: acampamento e transgressão",
+     "refs": [
+      {
+       "n": 44,
+       "alvo": "I Chronicles 12:23",
+       "tipo": "versificacao",
+       "por": "UXLC 12:23 traz למחנה גדול, o 'acampamento' citado"
+      },
+      {
+       "n": 58,
+       "alvo": "Ezra 9:7",
+       "tipo": "emenda",
+       "por": "Ed 9:7 traz באשמה גדלה, a 'transgressão' citada; Ez 9:7 não tem גדול"
+      }
+     ],
+     "fonte": [
+      "'king of Assyrian' por 'king of Assyria'; traduzido pelo sentido"
+     ],
+     "r": "C",
+     "fonte_sha": "1ce478055219c4bd",
+     "pt_antes": "6971f9346104e1e5",
+     "pt_depois": "6971f9346104e1e5",
+     "links": 194
+    },
+    {
+     "o": 1664,
+     "r": "A",
+     "nota": "formas, plural intensivo e versículos 23 e 21 conferem",
+     "fonte_sha": "01840dd023183c24",
+     "pt_antes": "44ce0defd2bd4cfb",
+     "pt_depois": "44ce0defd2bd4cfb",
+     "links": 20
+    },
+    {
+     "o": 1665,
+     "r": "A",
+     "nota": "divergência entre RV e 𝔊 RVm confere",
+     "fonte_sha": "ccf211892ec14648",
+     "pt_antes": "1b084e5ab8239c29",
+     "pt_depois": "1b084e5ab8239c29",
+     "links": 1
+    },
+    {
+     "o": 1666,
+     "r": "A",
+     "nota": "duas famílias; Ne 7.49 e 7.58 trazem גדל",
+     "fonte_sha": "be6d30642cb4c81c",
+     "pt_antes": "151caaf9bafdf614",
+     "pt_depois": "151caaf9bafdf614",
+     "links": 4
+    },
+    {
+     "o": 1667,
+     "r": "A",
+     "nota": "três homônimos e filiação de Sf 1.1 conferem",
+     "fonte_sha": "7d1d5ff33109c62d",
+     "pt_antes": "10fb89bf995bdf11",
+     "pt_depois": "10fb89bf995bdf11",
+     "links": 5
+    },
+    {
+     "o": 1668,
+     "r": "A",
+     "nota": "intervalos de Jeremias e 24 vezes conferem",
+     "fonte_sha": "85f6721f03a83897",
+     "pt_antes": "e1202ae2acc42545",
+     "pt_depois": "e1202ae2acc42545",
+     "links": 8
+    },
+    {
+     "o": 1669,
+     "r": "A",
+     "nota": "nota sobre a lista de nomes e versículo 29 conferem",
+     "fonte_sha": "f9cd4f8e5f2e9522",
+     "pt_antes": "9812792ef56b60a1",
+     "pt_depois": "9812792ef56b60a1",
+     "links": 2
+    },
+    {
+     "o": 1670,
+     "r": "A",
+     "nota": "glosa e Jr 35.4 conferem; 'época de Josias' traduz a fonte",
+     "fonte_sha": "f1a89626c4e531b9",
+     "pt_antes": "087b7cb0f6715dd1",
+     "pt_depois": "087b7cb0f6715dd1",
+     "links": 1
+    },
+    {
+     "o": 1671,
+     "r": "A",
+     "nota": "torres nomeadas, MI e liḥyanita, canteiro de Ct 5.13 conferem",
+     "fonte_sha": "af727ca9424014b2",
+     "pt_antes": "cc88a69bfcc2e2c7",
+     "pt_depois": "cc88a69bfcc2e2c7",
+     "links": 55
+    },
+    {
+     "o": 1672,
+     "r": "A",
+     "nota": "Μαγδαλά, Mt 15.39 e Mejdel conferem",
+     "fonte_sha": "2a72edf5a6c82931",
+     "pt_antes": "9f9a9134b67b06a1",
+     "pt_depois": "9f9a9134b67b06a1",
+     "links": 1
+    },
+    {
+     "o": 1673,
+     "r": "A",
+     "nota": "Magdala, Mejdel e Ascalom conferem",
+     "fonte_sha": "8fafe107a1cfa0ed",
+     "pt_antes": "8d8e3a11f3df29d6",
+     "pt_depois": "8d8e3a11f3df29d6",
+     "links": 1
+    },
+    {
+     "o": 1674,
+     "r": "A",
+     "nota": "glosa 'torre do rebanho' e duas citações conferem",
+     "fonte_sha": "42792a082a531fc9",
+     "pt_antes": "c54aacbf50f0f3e7",
+     "pt_depois": "c54aacbf50f0f3e7",
+     "links": 2
+    },
+    {
+     "o": 1675,
+     "r": "A",
+     "nota": "Qerê/Ketiv de 2 S 22.51 e Sl 18.51 conferem",
+     "fonte_sha": "87d0967e2869ef0d",
+     "pt_antes": "778f9ceebc37a5a5",
+     "pt_depois": "778f9ceebc37a5a5",
+     "links": 2
+    },
+    {
+     "o": 1676,
+     "r": "A",
+     "nota": "forma copta, egípcia e fronteira nordeste conferem",
+     "fonte_sha": "791f1b0535e0e174",
+     "pt_antes": "137f9ccae74f82fe",
+     "pt_depois": "137f9ccae74f82fe",
+     "links": 7
+    },
+    {
+     "o": 1677,
+     "nota": "nota editorial intrusa retirada; Is 15.2 e Jr 48.37 são variantes legítimas",
+     "edicoes": [
+      {
+       "de": "estaca ou pino firme [fonte digital: <i>per or pin</i>] ‹27›",
+       "para": "estaca ou pino firme ‹27›",
+       "por": "nota editorial intrusa; per é erro evidente por peg"
+      }
+     ],
+     "fonte": [
+      "'secure per or pin' por 'secure peg or pin'",
+      "'3 mpl. תְּגַדֵּעוּן': a forma é 2 mpl. (Dt 7:5; 12:3); tradução mantém 3.ª pessoa"
+     ],
+     "r": "C",
+     "fonte_sha": "89ffa5c5c70007c5",
+     "pt_antes": "8f9e94a24377c96f",
+     "pt_depois": "c2885b067022ad0f",
+     "links": 47
+    },
+    {
+     "o": 1678,
+     "r": "A",
+     "nota": "remissões a Jerubaal e Jerubesete são variantes legítimas",
+     "fonte_sha": "ee26cededbc2a7b1",
+     "pt_antes": "d53c72fd5657ab0a",
+     "pt_depois": "d53c72fd5657ab0a",
+     "links": 7
+    },
+    {
+     "o": 1679,
+     "r": "A",
+     "nota": "forma plena de Nm 10.24 e patronímico conferem",
+     "fonte_sha": "e122cc96777d5d14",
+     "pt_antes": "2a2bc59c905a7d9a",
+     "pt_depois": "2a2bc59c905a7d9a",
+     "links": 5
+    },
+    {
+     "o": 1680,
+     "r": "A",
+     "nota": "limite da perseguição em Jz 20.45 confere",
+     "fonte_sha": "1b67269387fecde5",
+     "pt_antes": "497ae286e70bcf95",
+     "pt_depois": "497ae286e70bcf95",
+     "links": 1
+    },
+    {
+     "o": 1681,
+     "r": "A",
+     "nota": "acusativo simples e duplo, paralelos Reis/Isaías conferem",
+     "fonte_sha": "a7f963702cb28c67",
+     "pt_antes": "b0010e1e2222f4fe",
+     "pt_depois": "b0010e1e2222f4fe",
+     "links": 13
+    },
+    {
+     "o": 1682,
+     "r": "A",
+     "nota": "citação de Ez 5.15 e tradução conferem",
+     "fonte_sha": "c2e35250f6d88263",
+     "pt_antes": "6d4cf4b7cc422140",
+     "pt_depois": "6d4cf4b7cc422140",
+     "links": 1
+    },
+    {
+     "o": 1683,
+     "r": "A",
+     "nota": "paralelos חֵרֶם e חֶרְפָּה distribuídos corretamente; citações com variantes de grafia",
+     "fonte_sha": "c9f9c2dd03dda72e",
+     "pt_antes": "4c3317f1dc9f11be",
+     "pt_depois": "4c3317f1dc9f11be",
+     "links": 6
+    },
+    {
+     "o": 1684,
+     "r": "A",
+     "nota": "sentidos literal e figurado, acusativos cognatos conferem",
+     "fonte_sha": "26d1edd5f158d39a",
+     "pt_antes": "0cb56ea100ec05ca",
+     "pt_depois": "0cb56ea100ec05ca",
+     "links": 19
+    },
+    {
+     "o": 1685,
+     "r": "A",
+     "nota": "emendas de Co e Sl 62.4 conferem",
+     "fonte_sha": "d74c24a6dbe8de74",
+     "pt_antes": "e863ffdee229939a",
+     "pt_depois": "e863ffdee229939a",
+     "links": 22
+    },
+    {
+     "o": 1686,
+     "r": "A",
+     "nota": "Γαδερ, 𝔊L, Eusébio e Bete-Gader conferem",
+     "fonte_sha": "fec38521cfd1561d",
+     "pt_antes": "323e2d52116fc41b",
+     "pt_depois": "323e2d52116fc41b",
+     "links": 3
+    },
+    {
+     "o": 1687,
+     "nota": "Nm 32.26 corrigido para 32.36",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Numbers 32:36",
+       "tipo": "emenda",
+       "por": "32:36 traz וגדרת צאן, construto; 32:26 não tem a palavra, e o próprio artigo cita 32:36 adiante"
+      }
+     ],
+     "r": "C",
+     "fonte_sha": "d636f8fc7ad8016c",
+     "pt_antes": "f2a047a4d805870d",
+     "pt_depois": "f2a047a4d805870d",
+     "links": 22
+    },
+    {
+     "o": 1688,
+     "nota": "1 Cr 12.4 corrigido para 12.5",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Chronicles 12:5",
+       "tipo": "versificacao",
+       "por": "UXLC 12:5 traz הגדרתי"
+      }
+     ],
+     "r": "C",
+     "fonte_sha": "db234635091a02b9",
+     "pt_antes": "a5763a803e5a6efa",
+     "pt_depois": "a5763a803e5a6efa",
+     "links": 1
+    },
+    {
+     "o": 1689,
+     "r": "A",
+     "nota": "formas gregas com a interrogação conferem",
+     "fonte_sha": "fdb5a63555cc0dd9",
+     "pt_antes": "4456a4f91bb91cbf",
+     "pt_depois": "4456a4f91bb91cbf",
+     "links": 1
+    },
+    {
+     "o": 1690,
+     "r": "A",
+     "nota": "duas citações, a segunda com artigo, conferem",
+     "fonte_sha": "83eab5db6fa4da2c",
+     "pt_antes": "469ad8adc3a531fc",
+     "pt_depois": "469ad8adc3a531fc",
+     "links": 2
+    },
+    {
+     "o": 1691,
+     "r": "A",
+     "nota": "supressão proposta por 𝔊 e total elevado conferem",
+     "fonte_sha": "bb02df8a003aad80",
+     "pt_antes": "1c839a32c4de8e21",
+     "pt_depois": "1c839a32c4de8e21",
+     "links": 1
+    },
+    {
+     "o": 1692,
+     "r": "A",
+     "nota": "derivação de גֶּ֫דֶר ou גְּדֵרָה e grego conferem",
+     "fonte_sha": "bd6093404205427f",
+     "pt_antes": "0980ad5a4492feb2",
+     "pt_depois": "0980ad5a4492feb2",
+     "links": 1
+    },
+    {
+     "o": 1693,
+     "nota": "1 Cr 12.7 corrigido para 12.8",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Chronicles 12:8",
+       "tipo": "versificacao",
+       "por": "UXLC 12:8 traz מן הגדור"
+      }
+     ],
+     "r": "C",
+     "fonte_sha": "083c6d4cd62ed8f2",
+     "pt_antes": "7e6f1c295419fda8",
+     "pt_depois": "7e6f1c295419fda8",
+     "links": 7
+    },
+    {
+     "o": 1694,
+     "r": "A",
+     "nota": "cognatos aramaico e árabe da raiz conferem",
+     "fonte_sha": "58173e9836b6af3d",
+     "pt_antes": "8fc5ec116af893f2",
+     "pt_depois": "8fc5ec116af893f2",
+     "links": 0
+    },
+    {
+     "o": 1695,
+     "r": "A",
+     "nota": "três citações e paralelo קָמָה conferem",
+     "fonte_sha": "82dcb36fbc7acf32",
+     "pt_antes": "fd681053da3d4caa",
+     "pt_depois": "fd681053da3d4caa",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}

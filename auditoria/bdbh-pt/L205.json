@@ -1,0 +1,551 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L205",
+   "quando": "2026-12-25T11:26:32+00:00",
+   "resultado": {
+    "C": 6,
+    "A": 24,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 9072,
+     "r": "C",
+     "nota": "letras c./f. desenvolvidas por engano; doze destinos corrigidos",
+     "edicoes": [
+      {
+       "de": "†<b>com</b>  nação",
+       "para": "†<b>c.</b>  nação",
+       "por": "letra da subdivisão, não 'com'"
+      },
+      {
+       "de": "<b>feminino</b>  especialmente",
+       "para": "<b>f.</b>  especialmente",
+       "por": "letra da subdivisão, não 'feminino'"
+      },
+      {
+       "de": "<b>com</b>  de coisas",
+       "para": "<b>c.</b>  de coisas",
+       "por": "letra da subdivisão, não 'com'"
+      },
+      {
+       "de": "<i>o mais seleto, principal;</i> sobre MI^{20}",
+       "para": "<i>o mais seleto, principal;</i> em MI^{20}",
+       "por": "'on MI' = na inscrição de Mesa"
+      },
+      {
+       "de": "<i>topo da</i> (a) <i>esquina</i>",
+       "para": "<i>topo de</i> (a) <i>esquina</i>",
+       "por": "artigo duplicado; só ele vai entre parênteses na fonte"
+      },
+      {
+       "de": "נָשָׂא אֶת־רֹאשׁ פ׳ v. נָשָׂא",
+       "para": "נָשָׂא אֶת־רֹאשׁ פ׳ ver נָשָׂא",
+       "por": "v. = ver, não versículo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Genesis 40:16",
+       "tipo": "contexto",
+       "por": "segue Gn 40:20; 40:16 traz עַל־רֹאשִׁי"
+      },
+      {
+       "n": 6,
+       "alvo": "Hosea 4:13",
+       "tipo": "emenda",
+       "por": "Os 7:13 não tem o lema; 4:13 traz רָאשֵׁי הֶהָרִים, construto plural"
+      },
+      {
+       "n": 8,
+       "alvo": "BDB, מְרַאֲשׁוֹת²",
+       "tipo": "lexico",
+       "por": "'infr.' é o verbete completo sob esta raiz, não a remissão"
+      },
+      {
+       "n": 9,
+       "alvo": "I Chronicles 12:20",
+       "tipo": "versificacao",
+       "por": "בְּרָאשֵׁינוּ está em 12:20 no UXLC"
+      },
+      {
+       "n": 56,
+       "alvo": "II Samuel 2:25",
+       "tipo": "emenda",
+       "por": "colina: עַל רֹאשׁ־גִּבְעָה אֶחָת está em 2:25; 5:24 trata de árvores"
+      },
+      {
+       "n": 98,
+       "alvo": "I Chronicles 12:10",
+       "tipo": "versificacao",
+       "por": "v. 9 de van d. H. = 12:10 no UXLC (הָרֹאשׁ)"
+      },
+      {
+       "n": 162,
+       "alvo": "I Chronicles 23:11",
+       "tipo": "contexto",
+       "por": "segue 23:8; יַחַת הָרֹאשׁ"
+      },
+      {
+       "n": 163,
+       "alvo": "I Chronicles 23:19",
+       "tipo": "contexto",
+       "por": "segue 23:8; יְרִיָּהוּ הָרֹאשׁ"
+      },
+      {
+       "n": 164,
+       "alvo": "I Chronicles 23:20",
+       "tipo": "contexto",
+       "por": "segue 23:8; מִיכָה הָרֹאשׁ"
+      },
+      {
+       "n": 207,
+       "alvo": "BDB, אֱמֶת",
+       "tipo": "lexico",
+       "por": "verbete do substantivo; o alvo atual é só remissão a אמן"
+      },
+      {
+       "n": 215,
+       "alvo": "Jeremiah 18:16",
+       "tipo": "emenda",
+       "por": "וְיָנִיד בְּרֹאשׁוֹ está em 18:16"
+      },
+      {
+       "n": 230,
+       "alvo": "BDB, חוּל",
+       "tipo": "lexico",
+       "por": "pede-se I. חוּל, verbo; o alvo atual é o nome próprio"
+      }
+     ],
+     "fonte": [
+      "'Ho 7:13' por Ho 4:13",
+      "'2 S 8:25' por 2 S 2:25",
+      "'Je 8:16' por Je 18:16"
+     ],
+     "fonte_sha": "b0671070edf9a4ec",
+     "pt_antes": "120c7a0d8e55e5ff",
+     "pt_depois": "7f9eae354043f996",
+     "links": 233
+    },
+    {
+     "o": 9073,
+     "r": "A",
+     "nota": "plural com sufixo de Ez 36:11 e remissão a 4 b conferem",
+     "fonte_sha": "1243624b70a0258c",
+     "pt_antes": "e275e37711e6dbf0",
+     "pt_depois": "e275e37711e6dbf0",
+     "links": 1
+    },
+    {
+     "o": 9074,
+     "r": "A",
+     "nota": "aposição הָאֶבֶן הָר׳ e glosa de Zc 4:7 conferem",
+     "fonte_sha": "0aaef1c4f420bb95",
+     "pt_antes": "cd05cac324840018",
+     "pt_depois": "cd05cac324840018",
+     "links": 1
+    },
+    {
+     "o": 9075,
+     "r": "P",
+     "nota": "Ju 20:37 não traz o lema; pode ser 20:32 ou 20:39",
+     "edicoes": [
+      {
+       "de": "(2) de place ‹130›",
+       "para": "(2) de lugar ‹130›",
+       "por": "inglês residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Hosea 2:9",
+       "tipo": "emenda",
+       "por": "2:19 não tem o lema; 2:9 traz אִישִׁי הָרִאשׁוֹן"
+      },
+      {
+       "n": 63,
+       "alvo": "Job 15:7",
+       "tipo": "emenda",
+       "por": "'primeiro da humanidade': הֲרִאישׁוֹן אָדָם תִּוָּלֵד está em 15:7"
+      },
+      {
+       "n": 76,
+       "alvo": "I Chronicles 12:16",
+       "tipo": "versificacao",
+       "por": "v. 15 de van d. H. = 12:16 no UXLC (primeiro mês)"
+      },
+      {
+       "n": 106,
+       "alvo": "Deuteronomy 9:18",
+       "tipo": "emenda",
+       "por": "כָּרִאשֹׁנָה está em 9:18; 9:15 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "'Ho 2:19' por Ho 2:9",
+      "'Jb 15:17' por Jb 15:7",
+      "'Dt 9:15' por Dt 9:18",
+      "'Ju 20:37' sem o lema",
+      "הַשָּׁרִים por הַשָּׂרִים em Ezr 9:2"
+     ],
+     "impresso": "Na abertura, citação do feminino רִאשֹׁנָה: Ju 20:37, 20:32 ou 20:39?",
+     "fonte_sha": "c314da7a43412670",
+     "pt_antes": "7de1d7c2224d33ff",
+     "pt_depois": "da30d71063137e62",
+     "links": 131
+    },
+    {
+     "o": 9076,
+     "r": "A",
+     "nota": "leitura -נָה em Jr 25:1 e siglas Gie Du Kö conferem",
+     "fonte_sha": "a68d9379c0cf8324",
+     "pt_antes": "5de868abca14b12a",
+     "pt_depois": "5de868abca14b12a",
+     "links": 1
+    },
+    {
+     "o": 9077,
+     "r": "C",
+     "nota": "remissão levava ao verbete vazio homônimo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, מְרַאֲשׁוֹת²",
+       "tipo": "lexico",
+       "por": "'infr.' é o verbete completo; o outro só remete a ראשׁ"
+      }
+     ],
+     "fonte_sha": "492641daa889f608",
+     "pt_antes": "8c7488b60069c4f2",
+     "pt_depois": "8c7488b60069c4f2",
+     "links": 2
+    },
+    {
+     "o": 9078,
+     "r": "A",
+     "nota": "Gn 1:1 com oração temporal e a preferência '>' conferem",
+     "fonte": [
+      "תְּבוּאָחֶ֑ךָ por תְּבוּאָתֶ֑ךָ em Pr 3:9"
+     ],
+     "fonte_sha": "72e2cf98e743af38",
+     "pt_antes": "8a2570275769a989",
+     "pt_depois": "8a2570275769a989",
+     "links": 56
+    },
+    {
+     "o": 9079,
+     "r": "A",
+     "nota": "remissão à p. 601 e as duas grafias conferem",
+     "fonte_sha": "56787915a98bca07",
+     "pt_antes": "c07986f3b5691a6b",
+     "pt_depois": "c07986f3b5691a6b",
+     "links": 0
+    },
+    {
+     "o": 9080,
+     "r": "A",
+     "nota": "Qr/Kt de 1 S 26 e emenda de Jr 13:18 conferem; sigla 𝔅 suspeita",
+     "fonte": [
+      "'𝔅 𝔖 𝔙' em Je 13:18: provável 𝔊 lido como 𝔅"
+     ],
+     "impresso": "Em Je 13:18, a sigla antes de 𝔖 𝔙 é 𝔊 ou 𝔅?",
+     "fonte_sha": "ffe56e97a96f5fc4",
+     "pt_antes": "0e810396aafff6f7",
+     "pt_depois": "0e810396aafff6f7",
+     "links": 10
+    },
+    {
+     "o": 9081,
+     "r": "A",
+     "nota": "grafia רוֹשׁ de Dt 32:32 e os dois sentidos conferem",
+     "fonte_sha": "97964bf89311da74",
+     "pt_antes": "6f7e304243fd2802",
+     "pt_depois": "6f7e304243fd2802",
+     "links": 14
+    },
+    {
+     "o": 9082,
+     "r": "C",
+     "nota": "filho de Benjamim é nome próprio, não substantivo comum",
+     "edicoes": [
+      {
+       "de": "<b>substantivo masculino</b> filho de Benjamim",
+       "para": "<b>nome próprio masculino</b> filho de Benjamim",
+       "por": "a fonte traz n.m., mas trata-se de pessoa"
+      }
+     ],
+     "fonte": [
+      "'n.m.' por n.pr.m."
+     ],
+     "fonte_sha": "44b3f3826f77926f",
+     "pt_antes": "1fa3b70e1eafcdf1",
+     "pt_depois": "5438afcbd3ed94ef",
+     "links": 1
+    },
+    {
+     "o": 9083,
+     "r": "A",
+     "nota": "preferência por Rôs contra 'chefe' de Ew Sm e latim da Vulgata conferem",
+     "fonte_sha": "fe204d1b14d9d0e1",
+     "pt_antes": "21ded1dfbd0e1150",
+     "pt_depois": "21ded1dfbd0e1150",
+     "links": 3
+    },
+    {
+     "o": 9084,
+     "r": "A",
+     "nota": "remissão a I. רבב abre o verbo 'ser muitos'",
+     "fonte_sha": "4ffe831cc8004f5b",
+     "pt_antes": "f4cedb55a84fa877",
+     "pt_depois": "f4cedb55a84fa877",
+     "links": 1
+    },
+    {
+     "o": 9085,
+     "r": "A",
+     "nota": "remissão a II. רבב abre o verbo 'atirar'",
+     "fonte_sha": "914ace999c2d47d1",
+     "pt_antes": "562c7b029d5b812b",
+     "pt_depois": "562c7b029d5b812b",
+     "links": 1
+    },
+    {
+     "o": 9086,
+     "r": "A",
+     "nota": "remissão a ריב abre o verbo 'contender'",
+     "fonte_sha": "c47d6752052d43a8",
+     "pt_antes": "e57c098b25bd200c",
+     "pt_depois": "e57c098b25bd200c",
+     "links": 1
+    },
+    {
+     "o": 9087,
+     "r": "A",
+     "nota": "infinitivos רֹב, leitura de Os 9:7 e cognatos árabes conferem",
+     "fonte_sha": "29126e83761a078b",
+     "pt_antes": "af90658e3381255b",
+     "pt_depois": "af90658e3381255b",
+     "links": 36
+    },
+    {
+     "o": 9088,
+     "r": "C",
+     "nota": "três destinos corrigidos: Gn 37:34, Sl 129:2 e verbete חֶסֶד",
+     "refs": [
+      {
+       "n": 48,
+       "alvo": "Genesis 37:34",
+       "tipo": "emenda",
+       "por": "יָמִים רַבִּים está em 37:34; 37:24 não tem o lema"
+      },
+      {
+       "n": 75,
+       "alvo": "BDB, חֶ֫סֶד",
+       "tipo": "lexico",
+       "por": "pede-se I. חֶסֶד, bondade; o alvo atual é II., vergonha"
+      },
+      {
+       "n": 126,
+       "alvo": "Psalms 129:2",
+       "tipo": "contexto",
+       "por": "segue 129:1; רַבַּת צְרָרוּנִי repete-se em 129:2"
+      }
+     ],
+     "fonte": [
+      "'Gn 37:24' por 37:34",
+      "רֵבִּים por רַבִּים em 1 c",
+      "'§ 90 1' por § 90 l (duas vezes)"
+     ],
+     "fonte_sha": "114d971312e4729d",
+     "pt_antes": "10ddba8870a3a9bd",
+     "pt_depois": "10ddba8870a3a9bd",
+     "links": 151
+    },
+    {
+     "o": 9089,
+     "r": "A",
+     "nota": "títulos rab-mague, rab-saris, rabsaqué e paralelos 2 Rs/Is conferem",
+     "fonte_sha": "be76b7a0320f2245",
+     "pt_antes": "a4341f36fdce2268",
+     "pt_depois": "a4341f36fdce2268",
+     "links": 39
+    },
+    {
+     "o": 9090,
+     "r": "A",
+     "nota": "'proposes' já traduzido como 'propriamente'; distâncias e formas gregas conferem",
+     "fonte": [
+      "'proposes' por prop. (= propriamente)"
+     ],
+     "fonte_sha": "83bc0a13475d24bc",
+     "pt_antes": "5462c67b2c638552",
+     "pt_depois": "5462c67b2c638552",
+     "links": 14
+    },
+    {
+     "o": 9091,
+     "r": "P",
+     "nota": "Lv 27:16 não traz רֹב; destino certo sem prova",
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Job 32:7",
+       "tipo": "versificacao",
+       "por": "v. 8 de Gi = 32:7 no UXLC, וְרֹב שָׁנִים"
+      }
+     ],
+     "fonte": [
+      "'Lv 27:16' sem o lema"
+     ],
+     "impresso": "Em 1, multidão de coisas, após Ez 27:18: a citação é Lv 27:16, Lv 25:16 ou v 16 (Ez 27:16)?",
+     "fonte_sha": "df89dfa8e347eecb",
+     "pt_antes": "14a068296463a3c7",
+     "pt_depois": "14a068296463a3c7",
+     "links": 78
+    },
+    {
+     "o": 9092,
+     "r": "A",
+     "nota": "Kt/Qr de 1 S 18:7 e oposições 2, 100, 1000 conferem",
+     "fonte_sha": "03eeddc31e678e4c",
+     "pt_antes": "62234fee2352564e",
+     "pt_depois": "62234fee2352564e",
+     "links": 22
+    },
+    {
+     "o": 9093,
+     "r": "C",
+     "nota": "'12 × 10.000' é número, não citação; Ne 7:71 ajustado",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "12 é multiplicador (12 × 10.000) em Jn 4:11"
+      },
+      {
+       "n": 23,
+       "alvo": "Nehemiah 7:71",
+       "tipo": "versificacao",
+       "por": "par de 7:70 na mesma numeração; שְׁתֵּי רִבּוֹא está em 7:71"
+      }
+     ],
+     "fonte_sha": "c3fec4fb1d2b3148",
+     "pt_antes": "1d0215f956d7875c",
+     "pt_depois": "1d0215f956d7875c",
+     "links": 27
+    },
+    {
+     "o": 9094,
+     "r": "A",
+     "nota": "particípio Pual de Sl 144:13 e glosa conferem",
+     "fonte_sha": "c4ecb54660512b7c",
+     "pt_antes": "7a3a2020fe08b647",
+     "pt_depois": "7a3a2020fe08b647",
+     "links": 1
+    },
+    {
+     "o": 9095,
+     "r": "A",
+     "nota": "distância a nordeste de Nablus e formas gregas conferem",
+     "fonte_sha": "54fe43b6b3ad75b3",
+     "pt_antes": "b7ac6e81430ebabf",
+     "pt_depois": "b7ac6e81430ebabf",
+     "links": 1
+    },
+    {
+     "o": 9096,
+     "r": "A",
+     "nota": "grafias defectivas de Jr 3:3 e 14:22 e símiles conferem",
+     "fonte_sha": "e0d7abf275cf7f20",
+     "pt_antes": "cc93b714bdbb443a",
+     "pt_depois": "cc93b714bdbb443a",
+     "links": 10
+    },
+    {
+     "o": 9097,
+     "r": "A",
+     "nota": "etimologias concorrentes e separação Jeroboão I/II conferem",
+     "fonte_sha": "719a5feeec86edbf",
+     "pt_antes": "ef2fb884f6024919",
+     "pt_depois": "ef2fb884f6024919",
+     "links": 31
+    },
+    {
+     "o": 9098,
+     "r": "C",
+     "nota": "‖ l. é a linha paralela do verso, não passagem paralela",
+     "edicoes": [
+      {
+       "de": "(בַּעֲלֵי חִצִּים no paralelo;",
+       "para": "(בַּעֲלֵי חִצִּים na linha paralela;",
+       "por": "in ‖ l. = in parallel line"
+      },
+      {
+       "de": "(חִצָּיו no paralelo)",
+       "para": "(חִצָּיו na linha paralela)",
+       "por": "in ‖ l. = in parallel line; o paralelo 2 S 22:15 traz outra forma"
+      }
+     ],
+     "fonte_sha": "bf96a956fbfc37f5",
+     "pt_antes": "86a7d75d9e5cb199",
+     "pt_depois": "5731163a9fd35e4a",
+     "links": 2
+    },
+    {
+     "o": 9099,
+     "r": "A",
+     "nota": "variante רֹבָיו e 'seus projéteis' em Jó 16:13 conferem",
+     "fonte_sha": "fde7cce3e703c20d",
+     "pt_antes": "0d5a5f4158aaf4ed",
+     "pt_depois": "0d5a5f4158aaf4ed",
+     "links": 3
+    },
+    {
+     "o": 9100,
+     "r": "A",
+     "nota": "raiz e cognato árabe رَبَدَ 'confinar, atar' conferem",
+     "fonte_sha": "60027b1b2a9d5c4b",
+     "pt_antes": "78618a965f5bfefc",
+     "pt_depois": "78618a965f5bfefc",
+     "links": 0
+    },
+    {
+     "o": 9101,
+     "r": "A",
+     "nota": "absoluto de Ez 16:11 e construto de Gn 41:42 conferem",
+     "fonte_sha": "f672e4703e8b535d",
+     "pt_antes": "c0848f32835afae4",
+     "pt_depois": "c0848f32835afae4",
+     "links": 2
+    },
+    {
+     "o": 9102,
+     "r": "A",
+     "nota": "tronco V árabe e emenda de 1 S 9:25 conferem; sigla 𝔅 suspeita",
+     "fonte": [
+      "'𝔅 Th We Dr' em 1 S 9:25: provável 𝔊 lido como 𝔅"
+     ],
+     "impresso": "Em 1 S 9:25, a sigla antes de Th We Dr é 𝔊 ou 𝔅?",
+     "fonte_sha": "854a57ae17cc9908",
+     "pt_antes": "a5403b31d9a687c0",
+     "pt_depois": "a5403b31d9a687c0",
+     "links": 2
+    },
+    {
+     "o": 9103,
+     "r": "A",
+     "nota": "plural absoluto em Pr 7:16 e 31:22 confere",
+     "fonte_sha": "03e773128c182d93",
+     "pt_antes": "578f911b1ca25944",
+     "pt_depois": "578f911b1ca25944",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

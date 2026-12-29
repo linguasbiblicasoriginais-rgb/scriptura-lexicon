@@ -1,0 +1,254 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L020",
+   "quando": "2026-12-24T15:35:37+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 7
+   },
+   "artigos": [
+    {
+     "o": 943,
+     "r": "C",
+     "nota": "sete trechos corrigidos; três remissões herdaram livro errado (Jos 4:6; 1 Rs 8:35, 37)",
+     "edicoes": [
+      {
+       "de": "<i>aquele a quem …, aqueles a quem …, aquilo que</i> …; לַאֲשֶׁר",
+       "para": "<i>aquele que …, aqueles que …, aquilo que</i> …; לַאֲשֶׁר",
+       "por": "'him who…, those who…' = 'aquele que…, aqueles que…', não 'a quem'"
+      },
+      {
+       "de": "‹45›, paralelo a ‹46›.",
+       "para": "‹45› (com paralelo) ‹46› (com paralelo).",
+       "por": "o ‖ após cada citação indica paralelo em Crônicas; 1 Rs 8:41 e 9:20 não são paralelos entre si"
+      },
+      {
+       "de": "(acentuação segundo Ke e Di)",
+       "para": "(assim os acentos, Ke e Di)",
+       "por": "'accents Ke Di' são três autoridades da leitura, não acentuação proposta por Ke e Di"
+      },
+      {
+       "de": "quem vos rebelastes profundamente",
+       "para": "quem se rebelaram profundamente",
+       "por": "EN 'they have deeply rebelled'; Is 31:6 העמיקו, terceira pessoa do plural"
+      },
+      {
+       "de": "«ainda (será) <i>que</i> …»; veja-se o versículo ‹223›",
+       "para": "«ainda (será) <i>que</i> …»; versículo ‹223›",
+       "por": "'v 23' é outro exemplo do uso, não remissão"
+      },
+      {
+       "de": "cf. K no versículo ‹324›, ‹325›",
+       "para": "cf. Rs, versículos ‹324›, ‹325›",
+       "por": "K = Kings (Reis); sigla deixada em inglês"
+      },
+      {
+       "de": "falarão os que <i>não</i> têm aurora",
+       "para": "falarão os <i>que</i> não têm aurora",
+       "por": "o itálico da fonte recai em 'who', não na negação"
+      }
+     ],
+     "refs": [
+      {
+       "n": 320,
+       "alvo": "Joshua 4:6",
+       "tipo": "contexto",
+       "por": "'v 6 כי' segue Jos 4:21; Jos 4:6 traz כי ישאלון, paralelo exato de אשר ישאלון"
+      },
+      {
+       "n": 324,
+       "alvo": "I Kings 8:35",
+       "tipo": "contexto",
+       "por": "'cf. K v 35' = Reis; 1 Rs 8:35 traz כי יחטאו לך"
+      },
+      {
+       "n": 325,
+       "alvo": "I Kings 8:37",
+       "tipo": "contexto",
+       "por": "'cf. K v 35, 37' = Reis; 1 Rs 8:37 traz רעב כי יהיה"
+      }
+     ],
+     "fonte": [
+      "forma etíope 'አሠr' com letra latina r no lugar da última letra",
+      "'1 S 9:17 (זֶה)^{23}': o 23 sobrescrito é o versículo 9:23, sem link"
+     ],
+     "impresso": "Última letra da forma etíope transcrita 'አሠr' (cognato de أثر), no início do verbete.",
+     "fonte_sha": "fdfcffdff22b7ebb",
+     "pt_antes": "e763d8cab5d66b03",
+     "pt_depois": "08ffd1614fff2269",
+     "links": 339
+    },
+    {
+     "o": 944,
+     "r": "C",
+     "nota": "glosa de Ec 3:9 corrigida; demais usos e remissão a שֶׁל conferem",
+     "edicoes": [
+      {
+       "de": "<i>em (aquilo) que, no que</i> (<b>4 c</b>)",
+       "para": "<i>em</i> (aquilo em) <i>que</i> (<b>4 c</b>)",
+       "por": "EN 'in (that, in) which': segunda preposição subentendida, não glosa alternativa"
+      }
+     ],
+     "fonte_sha": "1f216427ecf97e62",
+     "pt_antes": "dbc266c3dcc48141",
+     "pt_depois": "a6d1e91f274c1ef8",
+     "links": 11
+    },
+    {
+     "o": 945,
+     "r": "A",
+     "nota": "remissão única à preposição כְּ, sem outro conteúdo",
+     "fonte_sha": "ede449cd0a94a6a1",
+     "pt_antes": "2c109a33e9022244",
+     "pt_depois": "2c109a33e9022244",
+     "links": 1
+    },
+    {
+     "o": 946,
+     "r": "A",
+     "nota": "Lv 4:26 é comparação legítima (מחטאתו) para Nm 6:11",
+     "fonte_sha": "1ad33863c87a2111",
+     "pt_antes": "23f1664d0e997b50",
+     "pt_depois": "23f1664d0e997b50",
+     "links": 10
+    },
+    {
+     "o": 947,
+     "r": "A",
+     "nota": "hitpoel, conjectura de Lag e Che e denominativo de Thes conferem",
+     "fonte": [
+      "falta o ḥolem em וְהִתְאשָׁ֑שׁוּ (UXLC Is 46:8 וְהִתְאֹשָׁ֑שׁוּ) e, do mesmo modo, em הִתְבּשָׁ֑שׁוּ"
+     ],
+     "fonte_sha": "6512ad2a5f4b45a6",
+     "pt_antes": "6686e642e53d2fe6",
+     "pt_depois": "6686e642e53d2fe6",
+     "links": 1
+    },
+    {
+     "o": 948,
+     "r": "A",
+     "nota": "parênteses de 'prensadas', Quir-Haresete e interpretação de Thes conferem",
+     "fonte_sha": "0940d17a2fd4953c",
+     "pt_antes": "2d75e9fdacb5b1fc",
+     "pt_depois": "2d75e9fdacb5b1fc",
+     "links": 5
+    },
+    {
+     "o": 949,
+     "r": "C",
+     "nota": "III. אנשׁ é uma só remissão; destino de אִשָּׁה era verbete remissivo",
+     "edicoes": [
+      {
+       "de": "sob ‹2›, ‹3›",
+       "para": "sob ‹2›. ‹3›",
+       "por": "'III. אנשׁ' é um único verbete numerado, não duas remissões"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אִשָּׁה",
+       "tipo": "lexico",
+       "por": "o artigo sob III. אנשׁ é BDB, אִשָּׁה (n.f.); אִשָּׁה² apenas remete a ele"
+      }
+     ],
+     "resumo": "אֵ֫שֶׁת: remissão a אִשָּׁה, sob III. אנשׁ.",
+     "fonte_sha": "2f4ff4c72673fa57",
+     "pt_antes": "9455137923e35ab4",
+     "pt_depois": "9bae9af3c8a7f953",
+     "links": 3
+    },
+    {
+     "o": 950,
+     "r": "A",
+     "nota": "contagens +2 e +3, oitava conjugação árabe e siglas geográficas conferem",
+     "fonte_sha": "6d6625522297deec",
+     "pt_antes": "50840ed81b001a94",
+     "pt_depois": "50840ed81b001a94",
+     "links": 9
+    },
+    {
+     "o": 951,
+     "r": "A",
+     "nota": "artigo e uso coletivo em 1 Cr 2:53 conferem",
+     "fonte_sha": "4a7637fb9db5cdab",
+     "pt_antes": "d14d8a11c0daef20",
+     "pt_depois": "d14d8a11c0daef20",
+     "links": 1
+    },
+    {
+     "o": 952,
+     "r": "A",
+     "nota": "etimologia de אֵשֶׁת com 'talvez' e as duas glosas preservadas",
+     "fonte_sha": "af83f65189e47841",
+     "pt_antes": "21d55233ebccd707",
+     "pt_depois": "21d55233ebccd707",
+     "links": 2
+    },
+    {
+     "o": 953,
+     "r": "C",
+     "nota": "Js 21:4 não traz a cidade; o destino certo é 21:14",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Joshua 21:14",
+       "tipo": "emenda",
+       "por": "Js 21:4 não menciona a cidade; Js 21:14 traz ואת אשתמע na lista levítica"
+      }
+     ],
+     "fonte": [
+      "'Jos 21:4' por 21:14"
+     ],
+     "fonte_sha": "c869e7e6f9cb4bf0",
+     "pt_antes": "981cd22b8aa8a70d",
+     "pt_depois": "981cd22b8aa8a70d",
+     "links": 9
+    },
+    {
+     "o": 954,
+     "r": "C",
+     "nota": "'3 fpl.' reintegrado à frase; dois números de versículo emendados e remissão a וְ corrigida",
+     "edicoes": [
+      {
+       "de": "‹9›; ‹10›; na terceira pessoa feminina do plural, em contrapartida,",
+       "para": "‹9›; na ‹10›ª pessoa feminina do plural, em contrapartida,",
+       "por": "o 3 pertence a '3 fpl.' (terceira pessoa); ficava solto e repetido como citação"
+      }
+     ],
+     "refs": [
+      {
+       "n": 41,
+       "alvo": "Numbers 22:33",
+       "tipo": "emenda",
+       "por": "'thee I had slain, and her I had kept alive' = Nm 22:33 גם אתכה הרגתי ואותה החייתי"
+      },
+      {
+       "n": 53,
+       "alvo": "I Kings 14:9",
+       "tipo": "emenda",
+       "por": "1 Rs 14:19 não tem את com sufixo; 14:9 traz ואתי השלכת, pronome enfático anteposto"
+      },
+      {
+       "n": 159,
+       "alvo": "BDB, וְ",
+       "tipo": "lexico",
+       "por": "trata do וְ hebraico de 1 Rs 11:1; o link apontava para o aramaico"
+      }
+     ],
+     "fonte": [
+      "'Nu 22:23' por 22:33",
+      "'1 K 14:19' por 14:9",
+      "'renderes' por 'rendered'; 'prefered' por 'preferred'"
+     ],
+     "fonte_sha": "9fdf47bb9302ed29",
+     "pt_antes": "d09af917033a84e2",
+     "pt_depois": "fc6961e8d9db95c5",
+     "links": 164
+    }
+   ]
+  }
+ ]
+}

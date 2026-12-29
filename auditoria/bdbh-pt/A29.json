@@ -1,0 +1,86 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A29",
+   "quando": "2026-12-24T19:11:14+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 5
+   },
+   "artigos": [
+    {
+     "o": 2229,
+     "r": "P",
+     "nota": "596 links, siglas e glosas conferem; resta o destino de La 1:5, sem דרך",
+     "impresso": "Em דֶּרֶךְ 1, entre Je 6:25 e Ez 21:24, ver se a citação de Lamentações é 1:4, 1:5 ou 1:12.",
+     "fonte": [
+      "\"La 1:5\": o versículo não traz דרך; Lm 1.4 (דרכי ציון) e 1.12 (עברי דרך) são possíveis, sem prova",
+      "\"דַּרְבָּם 1 K 2:4\": erro digital por דַּרְכָּם",
+      "\"24;4 2 S 16:13\": o 4 pertence a 1 S 24:4",
+      "\"Je 2:33\" (camelo, בכרה) está por Je 2:23; \"Ex 13:7\" por 13:17"
+     ],
+     "fonte_sha": "9cb104ec0edb3f18",
+     "pt_antes": "04022e02af3f10b0",
+     "pt_depois": "04022e02af3f10b0",
+     "links": 596
+    },
+    {
+     "o": 2234,
+     "r": "A",
+     "nota": "Edrei, distância e direção de Bosra, Eusébio e destino Nm 21.33 conferem",
+     "fonte_sha": "42438448014610bf",
+     "pt_antes": "669aeeb4e0761a6b",
+     "pt_depois": "669aeeb4e0761a6b",
+     "links": 10
+    },
+    {
+     "o": 2242,
+     "r": "A",
+     "nota": "supressões de 𝔖 e Co, portas e oposições conferem; Ez 42.10 traz הקדים, emendado",
+     "fonte": [
+      "parênteses desequilibrados em \"(del. 𝔖 Co in v 27 b; ... 12 times more in Ezek.) of wh. Co del. 2, cf. supr.)\""
+     ],
+     "fonte_sha": "36ec0584f1210466",
+     "pt_antes": "c9eb222a462d5fbe",
+     "pt_depois": "c9eb222a462d5fbe",
+     "links": 22
+    },
+    {
+     "o": 2244,
+     "r": "A",
+     "nota": "sete acepções do Qal, três do Nifal e nota de Sl 109.10 conferem",
+     "fonte": [
+      "\"Is 55:2\" para יִדְרְשׁוּן está por Is 58:2",
+      "parêntese não fechado em \"(cf. Qal 5 Gn 42:22 (E)\""
+     ],
+     "fonte_sha": "f3439d737c708c0b",
+     "pt_antes": "ff6d7e7d6b19404f",
+     "pt_depois": "ff6d7e7d6b19404f",
+     "links": 185
+    },
+    {
+     "o": 2248,
+     "r": "A",
+     "nota": "Qal, Piel causativo e denominativo, Pual e Hotpael conferem com as formas",
+     "fonte_sha": "2b1e5c2969e480c5",
+     "pt_antes": "bf16d8e6afa25fb3",
+     "pt_depois": "bf16d8e6afa25fb3",
+     "links": 20
+    },
+    {
+     "o": 2249,
+     "r": "A",
+     "nota": "gordura e cinzas separadas corretamente; Sl 63.5 já aponta para 63.6",
+     "fonte": [
+      "\"ψ 63:5\" segue a numeração inglesa; em hebraico é 63:6, como na primeira citação"
+     ],
+     "fonte_sha": "e6923f7da66e49b0",
+     "pt_antes": "3015fb6f8dadd659",
+     "pt_depois": "3015fb6f8dadd659",
+     "links": 18
+    }
+   ]
+  }
+ ]
+}

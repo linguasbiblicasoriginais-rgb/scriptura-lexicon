@@ -1,0 +1,131 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A142",
+   "quando": "2026-12-25T21:26:39+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 8,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 9640,
+     "r": "P",
+     "nota": "Jb 14:15 e o segundo \"40\" após Jb 40:4 seguem sem destino provado; restante confere",
+     "fonte": [
+      "\"Jb 14:15\" (‹182›) não traz שׂים; nenhum versículo do UXLC prova o destino",
+      "\"40:4, 40\" (‹118›): segundo número sem versículo; Jb 40:32 (שִׂים־עָלָיו כַּפֶּךָ) é possível, sem prova",
+      "\"SB Wiener Akkadian 1894\" é má expansão de \"Ak.\" (Akademie)",
+      "parêntese final de \"for MT וַיִּישֶׂם\" não é fechado"
+     ],
+     "impresso": "Em 1.d (\"without modifier\"), a citação de Jó entre 1 K 18:25 e Ez 30:21; em 1.b, o que segue \"לְמוֹ 40:4\".",
+     "fonte_sha": "3166f0d17a12354d",
+     "pt_antes": "d74325dd951d8ae9",
+     "pt_depois": "d74325dd951d8ae9",
+     "links": 410
+    },
+    {
+     "o": 9647,
+     "r": "A",
+     "nota": "Is 66:14 e Lm 4:21 servem; crítica a Is 35:1 e Ez 21:15 confere",
+     "fonte": [
+      "\"שָׂמַת\" por שָׂמַח em Lm 4:21",
+      "\"אֱלֵ י־גִיל\" com espaço intruso, por אֱלֵי־גִיל"
+     ],
+     "fonte_sha": "d00a89cf73c430bf",
+     "pt_antes": "54255df381544396",
+     "pt_depois": "54255df381544396",
+     "links": 34
+    },
+    {
+     "o": 9655,
+     "r": "A",
+     "nota": "regências עַל, ל, אֶל, ב e 2 Sm 6:21 no Piel conferem",
+     "fonte_sha": "539b348e8e3571fb",
+     "pt_antes": "d52de196566d73da",
+     "pt_depois": "d52de196566d73da",
+     "links": 51
+    },
+    {
+     "o": 9702,
+     "r": "A",
+     "nota": "sete acepções do Hifil, cognatos aramaicos e nota de Jr 50:9 conferem",
+     "fonte_sha": "60838a223fa9b15a",
+     "pt_antes": "028ccd679bd36efe",
+     "pt_depois": "028ccd679bd36efe",
+     "links": 78
+    },
+    {
+     "o": 9707,
+     "r": "A",
+     "nota": "cognatos, ב de preço e Hitpael em Ag 1:6 conferem",
+     "fonte": [
+      "particípio \"שׂבֵר\" por שֹׂכֵר (Pr 26:10)",
+      "\"v. ii. סבר\" por II. סכר (Ed 4:5 traz סֹכְרִים)"
+     ],
+     "fonte_sha": "95459fd56416cfe2",
+     "pt_antes": "c3dcb7eba9c4580d",
+     "pt_depois": "c3dcb7eba9c4580d",
+     "links": 29
+    },
+    {
+     "o": 9720,
+     "r": "A",
+     "nota": "Js 19:27 e Is 9:19 servem; formas árabes e locuções com עַל conferem",
+     "fonte": [
+      "\"אָתוֹר\" por אָחוֹר na acepção 3"
+     ],
+     "fonte_sha": "e59f4772ebdb5243",
+     "pt_antes": "2fcd1a52aab0ffde",
+     "pt_depois": "2fcd1a52aab0ffde",
+     "links": 46
+    },
+    {
+     "o": 9721,
+     "r": "A",
+     "nota": "três sentidos do Hifil e Ez 21:21, 2 Sm 14:19 conferem",
+     "fonte_sha": "fb94e3f5e258b11b",
+     "pt_antes": "4c0394109bc1d930",
+     "pt_depois": "4c0394109bc1d930",
+     "links": 10
+    },
+    {
+     "o": 9723,
+     "r": "A",
+     "nota": "\"3 fpl.\" é pessoa verbal, não versículo; ψψ vertido por Salmos; regências conferem",
+     "fonte_sha": "74aa5e0a6761a3f3",
+     "pt_antes": "3102c8c9fa07a40b",
+     "pt_depois": "3102c8c9fa07a40b",
+     "links": 115
+    },
+    {
+     "o": 9724,
+     "r": "C",
+     "nota": "concordância em \"both pred.\"; Sl 113:9 e Is 24:7 servem",
+     "edicoes": [
+      {
+       "de": "(ambos predicado com הָיָה)",
+       "para": "(ambos predicativos, com הָיָה)",
+       "por": "erro de concordância na versão de \"both pred. c.\""
+      }
+     ],
+     "fonte_sha": "75fda8f536ec2c6c",
+     "pt_antes": "e0494a06621d346f",
+     "pt_depois": "b7eb1d212e3c322e",
+     "links": 26
+    },
+    {
+     "o": 9725,
+     "r": "A",
+     "nota": "Gn 31:27 serve; quatro acepções e paralelos de Jeremias conferem",
+     "fonte_sha": "309dc188101ee6ad",
+     "pt_antes": "5487483875b4576b",
+     "pt_depois": "5487483875b4576b",
+     "links": 63
+    }
+   ]
+  }
+ ]
+}

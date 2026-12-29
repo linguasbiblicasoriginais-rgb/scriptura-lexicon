@@ -1,0 +1,910 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L008",
+   "quando": "2026-12-28T22:05:24+00:00",
+   "resultado": {
+    "A": 71,
+    "C": 11,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 781,
+     "r": "A",
+     "nota": "raiz do seguinte; formas hebraicas conferem",
+     "fonte_sha": "69d883a16db8d06c",
+     "pt_antes": "acbe1ae959888715",
+     "pt_depois": "acbe1ae959888715",
+     "links": 0
+    },
+    {
+     "o": 782,
+     "r": "A",
+     "nota": "sufixos e seis citações (Dn 4; 2; 7) conferem",
+     "fonte_sha": "e45373705efad14f",
+     "pt_antes": "ce0489b6a2c5952b",
+     "pt_depois": "ce0489b6a2c5952b",
+     "links": 6
+    },
+    {
+     "o": 783,
+     "r": "A",
+     "nota": "Hafel/Hitpeel, complementos e remissão a אֲתַר conferem",
+     "fonte_sha": "abaeaba76efd36df",
+     "pt_antes": "26240edb0ae18f30",
+     "pt_depois": "26240edb0ae18f30",
+     "links": 28
+    },
+    {
+     "o": 784,
+     "r": "A",
+     "nota": "remissão ao verbo כְּלַל aramaico (Shafel) correta",
+     "fonte_sha": "167c22d1b8b14495",
+     "pt_antes": "42b65f2de403daeb",
+     "pt_depois": "42b65f2de403daeb",
+     "links": 1
+    },
+    {
+     "o": 785,
+     "r": "A",
+     "nota": "Peal/Pael e citações Dn 4:18, Ezr 6:12 conferem",
+     "fonte_sha": "3d2480386c67deb8",
+     "pt_antes": "b34bd13a8b71af65",
+     "pt_depois": "b34bd13a8b71af65",
+     "links": 2
+    },
+    {
+     "o": 786,
+     "r": "A",
+     "nota": "morada de Deus; Ezr 7:15 confere",
+     "fonte_sha": "6c336a2d6253dfdb",
+     "pt_antes": "dc6a32d65b0b53c6",
+     "pt_depois": "dc6a32d65b0b53c6",
+     "links": 1
+    },
+    {
+     "o": 787,
+     "r": "A",
+     "nota": "raiz dupla e I. שׁלה tardio conferem",
+     "fonte_sha": "679be448e967bc90",
+     "pt_antes": "80a1ea2fc4c677a6",
+     "pt_depois": "80a1ea2fc4c677a6",
+     "links": 0
+    },
+    {
+     "o": 788,
+     "r": "A",
+     "nota": "Dn 4:1 e remissão de 3:29 ao seguinte conferem",
+     "fonte_sha": "7dda4375445a4cb7",
+     "pt_antes": "6a2ed83e489f779b",
+     "pt_depois": "6a2ed83e489f779b",
+     "links": 2
+    },
+    {
+     "o": 789,
+     "r": "A",
+     "nota": "Qr/Kt, siglas e Dn 4:14 (שאלתא) conferem",
+     "fonte_sha": "8a2d9a544be3d597",
+     "pt_antes": "579f1a86244824b9",
+     "pt_depois": "579f1a86244824b9",
+     "links": 5
+    },
+    {
+     "o": 790,
+     "r": "A",
+     "nota": "sufixo e Dn 4:24 conferem",
+     "fonte_sha": "9ea8b91b392077b5",
+     "pt_antes": "605c977a3e767e32",
+     "pt_depois": "605c977a3e767e32",
+     "links": 1
+    },
+    {
+     "o": 791,
+     "r": "A",
+     "nota": "Peal, regências e 22 citações Esdras/Daniel conferem",
+     "fonte_sha": "c287db25f684efde",
+     "pt_antes": "ba8d6aa67ee935b6",
+     "pt_depois": "ba8d6aa67ee935b6",
+     "links": 22
+    },
+    {
+     "o": 792,
+     "r": "C",
+     "nota": "uma remissão herdava Dn 3; é Dn 5:16",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Daniel 5:16",
+       "tipo": "contexto",
+       "por": "\"5:7, 16\": Dn 5:16 traz תשלט, governar; Dn 3:16 não traz o verbo"
+      }
+     ],
+     "fonte_sha": "1d1dc73a5e33e52e",
+     "pt_antes": "04d88897f03263cc",
+     "pt_depois": "04d88897f03263cc",
+     "links": 12
+    },
+    {
+     "o": 793,
+     "r": "A",
+     "nota": "soberania/reino e 6:27a/b conferem",
+     "fonte_sha": "c5ffa451f9044537",
+     "pt_antes": "df9b3b8da8576c73",
+     "pt_depois": "df9b3b8da8576c73",
+     "links": 19
+    },
+    {
+     "o": 794,
+     "r": "A",
+     "nota": "três acepções conferem; forma plural da fonte suspeita",
+     "fonte": [
+      "\"mpl. שְׁלִיטִין\": o texto de Ezr 4:20 traz שַׁלִּיטִין"
+     ],
+     "impresso": "Plural masculino de Ezr 4:20: שַׁלִּיטִין ou שְׁלִיטִין?",
+     "fonte_sha": "ab7aac7a1ea08159",
+     "pt_antes": "e3dcac84396bdd06",
+     "pt_depois": "e3dcac84396bdd06",
+     "links": 14
+    },
+    {
+     "o": 795,
+     "r": "C",
+     "nota": "latim \"dei\" deixado sem traduzir",
+     "edicoes": [
+      {
+       "de": "seguido de קֳדָם dei.",
+       "para": "seguido de קֳדָם de Deus.",
+       "por": "latim dei = de Deus; pers./rei foram traduzidos em todo o texto"
+      }
+     ],
+     "fonte_sha": "1cb3c059cf830078",
+     "pt_antes": "100753764a8587f5",
+     "pt_depois": "c1815404851f5a84",
+     "links": 3
+    },
+    {
+     "o": 796,
+     "r": "A",
+     "nota": "saudações; Ezr e Dn conferem",
+     "fonte_sha": "de8f8798e4e1f345",
+     "pt_antes": "358031aecc8937cf",
+     "pt_depois": "358031aecc8937cf",
+     "links": 5
+    },
+    {
+     "o": 797,
+     "r": "C",
+     "nota": "latim \"dei\" e \"vir.\" deixados sem traduzir",
+     "edicoes": [
+      {
+       "de": "<i>nome</i>, dei: ",
+       "para": "<i>nome</i>, de Deus: ",
+       "por": "latim dei = de Deus"
+      },
+      {
+       "de": "; vir.: ",
+       "para": "; de homem: ",
+       "por": "latim vir(i) = de homem"
+      }
+     ],
+     "fonte_sha": "50a1033e4da1dc1c",
+     "pt_antes": "11ec73fb27678a95",
+     "pt_depois": "aa799a5ff8a652cd",
+     "links": 15
+    },
+    {
+     "o": 798,
+     "r": "A",
+     "nota": "Hafel, objeto omitido (domínio), confere",
+     "fonte_sha": "aebfaa3818d9ef9c",
+     "pt_antes": "a33b9c439251a6a9",
+     "pt_depois": "a33b9c439251a6a9",
+     "links": 1
+    },
+    {
+     "o": 799,
+     "r": "P",
+     "nota": "Dn 4:27 não traz שְׁמַיָּא; destino certo sem prova",
+     "fonte": [
+      "\"4:27\" (link 7) entre as ocorrências do céu visível: o versículo não traz a palavra, e as demais ocorrências de Dn 4 já estão citadas"
+     ],
+     "impresso": "Acepção 1: ver se a lista de Dn 4 traz mesmo \"27\" entre 20 e 28, ou outro número.",
+     "fonte_sha": "3b5acc0dd1ebf5e5",
+     "pt_antes": "fb374faf9dba8b26",
+     "pt_depois": "fb374faf9dba8b26",
+     "links": 37
+    },
+    {
+     "o": 800,
+     "r": "C",
+     "nota": "duas línguas fundidas por falta de pontuação",
+     "edicoes": [
+      {
+       "de": "ver hebraico bíblico cristão-palestinense ܫܡ",
+       "para": "ver hebraico bíblico; cristão-palestinense ܫܡ",
+       "por": "são duas referências distintas: BH e Chr-Pal."
+      }
+     ],
+     "fonte": [
+      "\"v. BH Chr-Pal. ܫܡ\": falta pontuação entre BH e Chr-Pal.; forma siríaca possivelmente truncada"
+     ],
+     "impresso": "Forma cristã-palestinense citada de Schulth 209: ܫܡ ou ܫܡܡ?",
+     "fonte_sha": "4aa1dfceed99e603",
+     "pt_antes": "488d053140800c11",
+     "pt_depois": "601cf994d81dfa38",
+     "links": 1
+    },
+    {
+     "o": 801,
+     "r": "A",
+     "nota": "Peal/Hitpeel e citações conferem",
+     "fonte_sha": "1e69f44ef33f7db2",
+     "pt_antes": "5c8131fcd2c281c9",
+     "pt_depois": "5c8131fcd2c281c9",
+     "links": 17
+    },
+    {
+     "o": 802,
+     "r": "C",
+     "nota": "Ezr 4:7 não traz Samaria; é 4:17",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Ezra 4:17",
+       "tipo": "emenda",
+       "por": "só Ezr 4:10 e 4:17 trazem שמרין; 4:7 não traz"
+      }
+     ],
+     "fonte": [
+      "\"Ezr 4:7\" por Ezr 4:17"
+     ],
+     "fonte_sha": "efa52dd747106072",
+     "pt_antes": "d76d83ad34df6be9",
+     "pt_depois": "d76d83ad34df6be9",
+     "links": 2
+    },
+    {
+     "o": 803,
+     "r": "A",
+     "nota": "raiz e formas hebraicas conferem",
+     "fonte": [
+      "lema \"שׁמשֹׁ\" com ponto sobrante no fim, por שׁמשׁ"
+     ],
+     "fonte_sha": "a53344077737524a",
+     "pt_antes": "8ea66fad5bc4ce2f",
+     "pt_depois": "8ea66fad5bc4ce2f",
+     "links": 0
+    },
+    {
+     "o": 804,
+     "r": "A",
+     "nota": "gênero segundo D e Dn 6:15 conferem",
+     "fonte_sha": "61cb00333ef8cb68",
+     "pt_antes": "335cdfe883018c19",
+     "pt_depois": "335cdfe883018c19",
+     "links": 1
+    },
+    {
+     "o": 805,
+     "r": "A",
+     "nota": "línguas cognatas e formas siríacas conferem",
+     "fonte_sha": "7dd9767cfeb6650d",
+     "pt_antes": "ebb8146c17accbfb",
+     "pt_depois": "ebb8146c17accbfb",
+     "links": 1
+    },
+    {
+     "o": 806,
+     "r": "A",
+     "nota": "quatro citações de Esdras e hipótese iraniana conferem",
+     "fonte_sha": "519e4e738c72eac0",
+     "pt_antes": "45925807832be3a4",
+     "pt_depois": "45925807832be3a4",
+     "links": 4
+    },
+    {
+     "o": 807,
+     "r": "A",
+     "nota": "remissão à raiz aramaica שׁנן correta",
+     "fonte_sha": "682ed76c9f7ad5c3",
+     "pt_antes": "5939cd4e92e1df71",
+     "pt_depois": "5939cd4e92e1df71",
+     "links": 1
+    },
+    {
+     "o": 808,
+     "r": "C",
+     "nota": "última citação é Ezr 6:11, não Daniel",
+     "refs": [
+      {
+       "n": 41,
+       "alvo": "Ezra 6:11",
+       "tipo": "contexto",
+       "por": "segue Ezr 6:12; Ezr 6:11 traz יהשנא פתגמא, frustrar o edito"
+      }
+     ],
+     "fonte": [
+      "\"Impf. 3 ms. וְהַשְׁנֵא\": o texto de Ezr 6:11 traz יְהַשְׁנֵא (ו por י)"
+     ],
+     "impresso": "Hafel, Impf. 3 ms. de Ezr 6:11: יְהַשְׁנֵא ou וְהַשְׁנֵא?",
+     "fonte_sha": "e0b799cbee3cd66a",
+     "pt_antes": "a0e2d9f38e37333c",
+     "pt_depois": "a0e2d9f38e37333c",
+     "links": 41
+    },
+    {
+     "o": 809,
+     "r": "C",
+     "nota": "ano seis é Ezr 6:15, não Daniel",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Ezra 6:15",
+       "tipo": "contexto",
+       "por": "Ezr 6:15 traz שנת שת; a citação segue Ezr 4:24"
+      }
+     ],
+     "fonte_sha": "7c9d05ad08c480ee",
+     "pt_antes": "f1cba989dfe3e317",
+     "pt_depois": "f1cba989dfe3e317",
+     "links": 11
+    },
+    {
+     "o": 810,
+     "r": "A",
+     "nota": "remissões a שָׁנַן verbo e שֵׁן dente corretas",
+     "fonte_sha": "54e25af88b512056",
+     "pt_antes": "4269b2fef3c9dd3f",
+     "pt_depois": "4269b2fef3c9dd3f",
+     "links": 2
+    },
+    {
+     "o": 811,
+     "r": "A",
+     "nota": "dual, Kt/Qr e remissão a ישׁן conferem",
+     "fonte_sha": "c75f1200069aa2ec",
+     "pt_antes": "0fd1e725c600ec1a",
+     "pt_depois": "0fd1e725c600ec1a",
+     "links": 5
+    },
+    {
+     "o": 812,
+     "r": "A",
+     "nota": "cognatos árabe, etíope, assírio e bases Dn conferem",
+     "fonte_sha": "cb9bbb4b454801a1",
+     "pt_antes": "3a1a98dd1734bcac",
+     "pt_depois": "3a1a98dd1734bcac",
+     "links": 5
+    },
+    {
+     "o": 813,
+     "r": "A",
+     "nota": "particípio substantivado, Ezr 7:25 confere",
+     "fonte_sha": "276e7d5a8d192a7e",
+     "pt_antes": "b980976066bd4409",
+     "pt_depois": "b980976066bd4409",
+     "links": 1
+    },
+    {
+     "o": 814,
+     "r": "A",
+     "nota": "remissão ao verbo aramaico שְׁפַר correta",
+     "fonte_sha": "825d733eddba2a3e",
+     "pt_antes": "9a153972a08e48d1",
+     "pt_depois": "9a153972a08e48d1",
+     "links": 1
+    },
+    {
+     "o": 815,
+     "r": "A",
+     "nota": "negação de Dn 5:22 e formas do Hafel conferem",
+     "fonte_sha": "d43b1f0f72769972",
+     "pt_antes": "d32954a07f4faa37",
+     "pt_depois": "d32954a07f4faa37",
+     "links": 4
+    },
+    {
+     "o": 816,
+     "r": "A",
+     "nota": "baixo em posição; Dn 4:14 confere",
+     "fonte_sha": "9913a38dc30cc3ba",
+     "pt_antes": "8f93db09fa6df978",
+     "pt_depois": "8f93db09fa6df978",
+     "links": 1
+    },
+    {
+     "o": 817,
+     "r": "A",
+     "nota": "regências קֳדָם e עַל conferem",
+     "fonte_sha": "8caef9960dd5ccb9",
+     "pt_antes": "ab6195de65c0e816",
+     "pt_depois": "ab6195de65c0e816",
+     "links": 3
+    },
+    {
+     "o": 818,
+     "r": "A",
+     "nota": "folhagem; Dn 4:9, 18 conferem",
+     "fonte_sha": "ab1addc247035341",
+     "pt_antes": "7a3dda6322b81a88",
+     "pt_depois": "7a3dda6322b81a88",
+     "links": 2
+    },
+    {
+     "o": 819,
+     "r": "A",
+     "nota": "reduplicação duvidosa preservada; Dn 6:20 confere",
+     "fonte_sha": "ea685b5e128dc636",
+     "pt_antes": "79ebad09af70d1e9",
+     "pt_depois": "79ebad09af70d1e9",
+     "links": 1
+    },
+    {
+     "o": 820,
+     "r": "A",
+     "nota": "remissão à raiz aramaica שׁוק correta",
+     "fonte_sha": "7858b34d20b402a0",
+     "pt_antes": "3e3beef4e577024f",
+     "pt_depois": "3e3beef4e577024f",
+     "links": 1
+    },
+    {
+     "o": 821,
+     "r": "A",
+     "nota": "remissões a I. שׁרה e III. חָלַל corretas; troncos conferem",
+     "fonte": [
+      "colchete aberto antes de חָלַל não é fechado; fechado na tradução"
+     ],
+     "fonte_sha": "0b7da36f89738ef5",
+     "pt_antes": "e78c5a7c55e58401",
+     "pt_depois": "e78c5a7c55e58401",
+     "links": 13
+    },
+    {
+     "o": 822,
+     "r": "A",
+     "nota": "raiz onomatopaica e formas conferem",
+     "fonte_sha": "ed5cfd7361f6ded1",
+     "pt_antes": "29ab15164ddf301f",
+     "pt_depois": "29ab15164ddf301f",
+     "links": 0
+    },
+    {
+     "o": 823,
+     "r": "A",
+     "nota": "quatro citações de Dn 3 conferem",
+     "fonte_sha": "910cd6385628dcef",
+     "pt_antes": "ffd4708fa8e25872",
+     "pt_depois": "ffd4708fa8e25872",
+     "links": 4
+    },
+    {
+     "o": 824,
+     "r": "A",
+     "nota": "três versículos de Dn 4 conferem",
+     "fonte_sha": "70105e43adbca40a",
+     "pt_antes": "c7365b22bb634354",
+     "pt_depois": "c7365b22bb634354",
+     "links": 4
+    },
+    {
+     "o": 825,
+     "r": "A",
+     "nota": "Kt/Qr e sentido figurado conferem",
+     "fonte_sha": "11e3ffa4fddc815f",
+     "pt_antes": "c7fc3077a4bd347b",
+     "pt_depois": "c7fc3077a4bd347b",
+     "links": 1
+    },
+    {
+     "o": 826,
+     "r": "A",
+     "nota": "nome próprio; Ezr 5:14, 16 conferem",
+     "fonte_sha": "9ad76bf924f94f91",
+     "pt_antes": "dcf1992fe62fea4b",
+     "pt_depois": "dcf1992fe62fea4b",
+     "links": 2
+    },
+    {
+     "o": 827,
+     "r": "A",
+     "nota": "remissão à raiz aramaica שׁדת correta",
+     "fonte_sha": "1c08db7d847812d1",
+     "pt_antes": "6fead11ead720800",
+     "pt_depois": "6fead11ead720800",
+     "links": 1
+    },
+    {
+     "o": 828,
+     "r": "A",
+     "nota": "formas, regência com ב e remissão a I. שָׁתָה conferem",
+     "fonte": [
+      "sinal ׃ sobrante antes de שָׁתָה no rótulo da remissão"
+     ],
+     "fonte_sha": "552fe3cf87ec4235",
+     "pt_antes": "454fbc3c3e5ce804",
+     "pt_depois": "454fbc3c3e5ce804",
+     "links": 11
+    },
+    {
+     "o": 829,
+     "r": "A",
+     "nota": "estado enfático e Dn 5:10 conferem",
+     "fonte_sha": "eefa3c8843ae034b",
+     "pt_antes": "243cd74f1a3a08fa",
+     "pt_depois": "243cd74f1a3a08fa",
+     "links": 1
+    },
+    {
+     "o": 830,
+     "r": "A",
+     "nota": "remissão à raiz aramaica שׁדת correta",
+     "fonte_sha": "837142c0d5e2e04c",
+     "pt_antes": "1c2d8214d73c00a3",
+     "pt_depois": "1c2d8214d73c00a3",
+     "links": 1
+    },
+    {
+     "o": 831,
+     "r": "A",
+     "nota": "\"propõe\" traduz verbo legítimo; formas gregas e siglas conferem",
+     "fonte_sha": "68c7fc6127e897b7",
+     "pt_antes": "d5ba0571d516eed4",
+     "pt_depois": "d5ba0571d516eed4",
+     "links": 4
+    },
+    {
+     "o": 832,
+     "r": "A",
+     "nota": "particípio passivo e Dn 2:42 conferem",
+     "fonte_sha": "1d5645febd1decf7",
+     "pt_antes": "20066932028f7876",
+     "pt_depois": "20066932028f7876",
+     "links": 1
+    },
+    {
+     "o": 833,
+     "r": "A",
+     "nota": "remissão ao verbo aramaico דּוּר correta",
+     "fonte_sha": "4bbbba2eb7dd211e",
+     "pt_antes": "5ebb9c8fdb18ceff",
+     "pt_depois": "5ebb9c8fdb18ceff",
+     "links": 1
+    },
+    {
+     "o": 834,
+     "r": "C",
+     "nota": "quatro citações de Esdras abriam Daniel",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Ezra 6:5",
+       "tipo": "contexto",
+       "por": "Ezr 6:5 traz יהתיבון"
+      },
+      {
+       "n": 7,
+       "alvo": "Ezra 5:5",
+       "tipo": "contexto",
+       "por": "Ezr 5:5 traz יתיבון"
+      },
+      {
+       "n": 10,
+       "alvo": "Ezra 5:5",
+       "tipo": "contexto",
+       "por": "Ezr 5:5, devolver resposta; segue Ezr 6:5"
+      },
+      {
+       "n": 11,
+       "alvo": "Ezra 5:11",
+       "tipo": "contexto",
+       "por": "Ezr 5:11 traz פתגמא התיבונא"
+      }
+     ],
+     "fonte_sha": "d17308f092217c93",
+     "pt_antes": "f8ec0b8ebd6cd4bd",
+     "pt_depois": "f8ec0b8ebd6cd4bd",
+     "links": 13
+    },
+    {
+     "o": 835,
+     "r": "A",
+     "nota": "forma siríaca e Dn 3:24 conferem",
+     "fonte_sha": "1b002afc89a2a464",
+     "pt_antes": "d565c1829d17cd0f",
+     "pt_depois": "d565c1829d17cd0f",
+     "links": 1
+    },
+    {
+     "o": 836,
+     "r": "A",
+     "nota": "sacrifício e erva: citações conferem",
+     "fonte_sha": "c0a67e322dcc547b",
+     "pt_antes": "bfbde6808b4e7d05",
+     "pt_depois": "bfbde6808b4e7d05",
+     "links": 7
+    },
+    {
+     "o": 837,
+     "r": "C",
+     "nota": "v. 18 é Dn 4:18; enumeração de línguas separada",
+     "edicoes": [
+      {
+       "de": "(como hebraico bíblico siríaco 𝔗)",
+       "para": "(como hebraico bíblico, siríaco e 𝔗)",
+       "por": "são três línguas/fontes distintas"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Daniel 4:18",
+       "tipo": "contexto",
+       "por": "Dn 4:18 traz תחתוהי; Lv 15:10 era só parêntese"
+      }
+     ],
+     "fonte_sha": "4e6e366eb603ffcd",
+     "pt_antes": "81d2a6685b65a28a",
+     "pt_depois": "316d029193daa987",
+     "links": 7
+    },
+    {
+     "o": 838,
+     "r": "A",
+     "nota": "símile de Dn 7:9 confere",
+     "fonte_sha": "4e6870cdf7c1a23d",
+     "pt_antes": "88e40ddfc1238f43",
+     "pt_depois": "88e40ddfc1238f43",
+     "links": 1
+    },
+    {
+     "o": 839,
+     "r": "A",
+     "nota": "gêneros, posição do numeral e Ezr 6:15 conferem",
+     "fonte": [
+      "\">\" espúrio antes de \"three\"",
+      "\"Aum. 1\" por \"Anm. 1\""
+     ],
+     "fonte_sha": "002e926486747637",
+     "pt_antes": "a6446d4ebeec1712",
+     "pt_depois": "a6446d4ebeec1712",
+     "links": 11
+    },
+    {
+     "o": 840,
+     "r": "A",
+     "nota": "cognatos, \"um de três\" e Bev conferem",
+     "fonte_sha": "afec3fa7c1b1591f",
+     "pt_antes": "a807b19c5178e30f",
+     "pt_depois": "a807b19c5178e30f",
+     "links": 3
+    },
+    {
+     "o": 841,
+     "r": "A",
+     "nota": "triúnviro e relação com o precedente conferem",
+     "fonte_sha": "4b553b075365e587",
+     "pt_antes": "b1cd6bdc5b24cc01",
+     "pt_depois": "b1cd6bdc5b24cc01",
+     "links": 1
+    },
+    {
+     "o": 842,
+     "r": "A",
+     "nota": "Kt/Qr e Dn 2:39 conferem",
+     "fonte_sha": "5a01ddda915e153e",
+     "pt_antes": "8d9faf6d7b2dbb07",
+     "pt_depois": "8d9faf6d7b2dbb07",
+     "links": 1
+    },
+    {
+     "o": 843,
+     "r": "A",
+     "nota": "trinta dias; Dn 6:8, 13 conferem",
+     "fonte_sha": "472fd1f5ba95d73c",
+     "pt_antes": "86fd935fbf418706",
+     "pt_depois": "86fd935fbf418706",
+     "links": 2
+    },
+    {
+     "o": 844,
+     "r": "A",
+     "nota": "dialetos entre colchetes e Ezr 6:6 conferem",
+     "fonte_sha": "77fa8625e4f82eac",
+     "pt_antes": "3293a3080961532b",
+     "pt_depois": "3293a3080961532b",
+     "links": 4
+    },
+    {
+     "o": 845,
+     "r": "A",
+     "nota": "formas plurais e remissão a תָּמַהּ conferem",
+     "fonte_sha": "ff1cbfd5166d9e6c",
+     "pt_antes": "0283b1d8e6d2e784",
+     "pt_depois": "0283b1d8e6d2e784",
+     "links": 4
+    },
+    {
+     "o": 846,
+     "r": "A",
+     "nota": "raiz; três formas hebraicas conferem",
+     "fonte_sha": "e7ecac78bbd1307c",
+     "pt_antes": "8dcc5761245b32db",
+     "pt_depois": "8dcc5761245b32db",
+     "links": 0
+    },
+    {
+     "o": 847,
+     "r": "C",
+     "nota": "remissão ao verbo aramaico, não ao hebraico",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB Aramaic, יְדַע",
+       "tipo": "lexico",
+       "por": "תִּנְדַּע é imperfeito do verbo aramaico יְדַע, que cita Ezr 4:15"
+      }
+     ],
+     "fonte_sha": "66995d4997a3559c",
+     "pt_antes": "054a19456f5a477c",
+     "pt_depois": "054a19456f5a477c",
+     "links": 2
+    },
+    {
+     "o": 848,
+     "r": "A",
+     "nota": "feminino singular e Dn 7:5 conferem",
+     "fonte_sha": "aa8f3948469dc71c",
+     "pt_antes": "66bb6aaa3cbdd95e",
+     "pt_depois": "66bb6aaa3cbdd95e",
+     "links": 1
+    },
+    {
+     "o": 849,
+     "r": "A",
+     "nota": "advérbio; Dn 2:7 confere",
+     "fonte_sha": "c68aaa625bc6c8db",
+     "pt_antes": "2a87d215cf211fd9",
+     "pt_depois": "2a87d215cf211fd9",
+     "links": 1
+    },
+    {
+     "o": 850,
+     "r": "A",
+     "nota": "doze, 62 e segundo ano: citações conferem",
+     "fonte_sha": "96c1c03666c56fdd",
+     "pt_antes": "817e6a2cf9c82c60",
+     "pt_depois": "817e6a2cf9c82c60",
+     "links": 4
+    },
+    {
+     "o": 851,
+     "r": "A",
+     "nota": "Kt/Qr e citação do aramaico egípcio conferem",
+     "fonte_sha": "4d6fb2871c4e6781",
+     "pt_antes": "38348c80f70b63b5",
+     "pt_depois": "38348c80f70b63b5",
+     "links": 2
+    },
+    {
+     "o": 852,
+     "r": "C",
+     "nota": "remissão ao verbo-raiz תְּקֵף, não ao substantivo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB Aramaic, תְּקֵף",
+       "tipo": "lexico",
+       "por": "o rótulo é o verbo que encabeça a família; תְּקָף é o substantivo poder"
+      }
+     ],
+     "fonte_sha": "7dcf91d9aca63ec1",
+     "pt_antes": "054fe5dffc1a7668",
+     "pt_depois": "054fe5dffc1a7668",
+     "links": 1
+    },
+    {
+     "o": 853,
+     "r": "A",
+     "nota": "Peil, balança e Dn 5:27 conferem",
+     "fonte_sha": "93811d9101886422",
+     "pt_antes": "9c77dd8d2577e94c",
+     "pt_depois": "9c77dd8d2577e94c",
+     "links": 1
+    },
+    {
+     "o": 854,
+     "r": "A",
+     "nota": "remissão a מְנֵא substantivo (mina) correta",
+     "fonte_sha": "3a643d1eec8e5cf9",
+     "pt_antes": "ecce2f3c187d1cdd",
+     "pt_depois": "ecce2f3c187d1cdd",
+     "links": 3
+    },
+    {
+     "o": 855,
+     "r": "A",
+     "nota": "Hofal e Dn 4:33 conferem",
+     "fonte_sha": "72d4b295d110c357",
+     "pt_antes": "6509f374d725f113",
+     "pt_depois": "6509f374d725f113",
+     "links": 1
+    },
+    {
+     "o": 856,
+     "r": "A",
+     "nota": "Peal/Pael e sujeitos conferem",
+     "fonte_sha": "696d153ad7361d9d",
+     "pt_antes": "2741f93296190c23",
+     "pt_depois": "2741f93296190c23",
+     "links": 5
+    },
+    {
+     "o": 857,
+     "r": "A",
+     "nota": "construto e Dn 4:27 conferem",
+     "fonte_sha": "aca9783bf7d90612",
+     "pt_antes": "c1c42a24df36110c",
+     "pt_depois": "c1c42a24df36110c",
+     "links": 1
+    },
+    {
+     "o": 858,
+     "r": "A",
+     "nota": "idem do precedente; Dn 2:37 confere",
+     "fonte_sha": "f70e7bdeb0cde4d8",
+     "pt_antes": "0b97e67447d5830a",
+     "pt_depois": "0b97e67447d5830a",
+     "links": 1
+    },
+    {
+     "o": 859,
+     "r": "A",
+     "nota": "reino, animal, reis e maravilhas conferem",
+     "fonte_sha": "cf702b5e7cef2b61",
+     "pt_antes": "0eae3a3a57c1c758",
+     "pt_depois": "0eae3a3a57c1c758",
+     "links": 5
+    },
+    {
+     "o": 860,
+     "r": "A",
+     "nota": "remissão à raiz aramaica תנא correta",
+     "fonte_sha": "b6ea5b0114e2699c",
+     "pt_antes": "1765f3f02f02d7aa",
+     "pt_depois": "1765f3f02f02d7aa",
+     "links": 1
+    },
+    {
+     "o": 861,
+     "r": "A",
+     "nota": "árabe e remissão a I. שַׁעַר (porta) conferem",
+     "fonte_sha": "f7be9b525bb0d916",
+     "pt_antes": "8b288fe8c41a8901",
+     "pt_depois": "8b288fe8c41a8901",
+     "links": 4
+    },
+    {
+     "o": 862,
+     "r": "A",
+     "nota": "porteiro do templo; Ezr 7:24 confere",
+     "fonte_sha": "f9525756877962f3",
+     "pt_antes": "33ec3611a260bf75",
+     "pt_depois": "33ec3611a260bf75",
+     "links": 1
+    },
+    {
+     "o": 863,
+     "r": "A",
+     "nota": "formas gregas, siglas e hipótese persa conferem",
+     "fonte_sha": "bc14b16fd1e13279",
+     "pt_antes": "57d4473e3a7e9f93",
+     "pt_depois": "57d4473e3a7e9f93",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

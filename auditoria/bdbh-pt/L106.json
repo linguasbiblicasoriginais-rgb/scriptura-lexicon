@@ -1,0 +1,470 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L106",
+   "quando": "2026-12-25T01:17:02+00:00",
+   "resultado": {
+    "A": 39,
+    "P": 1,
+    "C": 3
+   },
+   "artigos": [
+    {
+     "o": 4394,
+     "r": "A",
+     "nota": "Piel denominativo; exceção dos levitas e Oseias 4.6 conferem com a fonte",
+     "fonte_sha": "3a748c0f048ae082",
+     "pt_antes": "92fada937646ae61",
+     "pt_depois": "92fada937646ae61",
+     "links": 36
+    },
+    {
+     "o": 4396,
+     "r": "A",
+     "nota": "gentílico em Ez 30.5; leitura לוּב com 𝔊 Sta Co preservada",
+     "fonte_sha": "824b1b6b49063f60",
+     "pt_antes": "a0eedc3ac5a02a26",
+     "pt_depois": "a0eedc3ac5a02a26",
+     "links": 1
+    },
+    {
+     "o": 4397,
+     "r": "A",
+     "nota": "קוֹבַע em Ez 23.24 é a variante citada; raiz duvidosa e formas conferem",
+     "fonte_sha": "345cb54104b3a011",
+     "pt_antes": "78ea8a40f482f91b",
+     "pt_depois": "78ea8a40f482f91b",
+     "links": 13
+    },
+    {
+     "o": 4398,
+     "r": "A",
+     "nota": "Nifal e paralelo שָׂרַף das vestes em Pv 6.27 conferem",
+     "fonte_sha": "431150226dee873e",
+     "pt_antes": "3d4b086fac31f60e",
+     "pt_depois": "3d4b086fac31f60e",
+     "links": 3
+    },
+    {
+     "o": 4399,
+     "r": "A",
+     "nota": "formas comparadas רִי, אִי, צִי, עִי e Is 3.24 conferem",
+     "fonte_sha": "5f3a404a25964f6b",
+     "pt_antes": "4a30002e1ae62078",
+     "pt_depois": "4a30002e1ae62078",
+     "links": 1
+    },
+    {
+     "o": 4400,
+     "r": "A",
+     "nota": "idem do verbete anterior, queimadura; Êx 21.25 confere",
+     "fonte_sha": "077f290a027e0b77",
+     "pt_antes": "111bade7c10b96a9",
+     "pt_depois": "111bade7c10b96a9",
+     "links": 1
+    },
+    {
+     "o": 4401,
+     "r": "A",
+     "nota": "mancha e cicatriz de queimadura; quatro citações de Lv 13 conferem",
+     "fonte_sha": "39fbaf9e79ac6720",
+     "pt_antes": "e616e8ff3172a5b0",
+     "pt_depois": "e616e8ff3172a5b0",
+     "links": 4
+    },
+    {
+     "o": 4402,
+     "r": "A",
+     "nota": "remissão simples a כבב",
+     "fonte_sha": "95595d62dd4a3311",
+     "pt_antes": "d4ca246839d15377",
+     "pt_depois": "d4ca246839d15377",
+     "links": 1
+    },
+    {
+     "o": 4403,
+     "r": "A",
+     "nota": "Qal, Pilpel, Polpal e Hifil; 2Sm 20.3 e 1Rs 18.13 servem",
+     "fonte": [
+      "כִּלְבַּלְתָּם (Ne 9:21) é erro tipográfico por כִּלְכַּלְתָּם"
+     ],
+     "fonte_sha": "a5979faba5b1b8ff",
+     "pt_antes": "4f124afcdc808007",
+     "pt_depois": "4f124afcdc808007",
+     "links": 46
+    },
+    {
+     "o": 4404,
+     "r": "A",
+     "nota": "sábio superado por Salomão; nota de formação Ba conferida",
+     "fonte_sha": "fa23759cd8ec63ad",
+     "pt_antes": "b02b854cb3965f94",
+     "pt_depois": "b02b854cb3965f94",
+     "links": 2
+    },
+    {
+     "o": 4405,
+     "r": "A",
+     "nota": "três formas árabes junto das glosas certas; tronco II mantido",
+     "fonte_sha": "43cdd6315029bb97",
+     "pt_antes": "5b00ca33fdb38bcd",
+     "pt_depois": "5b00ca33fdb38bcd",
+     "links": 1
+    },
+    {
+     "o": 4406,
+     "r": "A",
+     "nota": "Plêiades com talvez; opinião de Stern, Nö e Hoffm sobre Sírio confere",
+     "fonte_sha": "e9237b174d545e5e",
+     "pt_antes": "675fd8b08f45e74f",
+     "pt_depois": "675fd8b08f45e74f",
+     "links": 3
+    },
+    {
+     "o": 4407,
+     "r": "P",
+     "nota": "dativo ético corrigido; Nm 29.7 não traz כון, talvez Jó 29.7, sem prova suficiente",
+     "edicoes": [
+      {
+       "de": "(לְ dat. etiópico)",
+       "para": "(לְ dat. ético)",
+       "por": "\"dat. ethiopic\" é má expansão de dat. eth. (dativo ético): לְךָ com imperativo, Jr 46.14"
+      }
+     ],
+     "impresso": "No Hiph. 2b, a citação \"29:7\" entre Nu 23:29 e Jos 4:4 (talvez Jb 29:7); no início do Hiph., a leitura proposta para הָכִין em Jos 4:3, dada como הָכֵרו; e a forma do Niph. imperativo de Am 4:12.",
+     "fonte": [
+      "\"Nu 23:1, 29; 29:7 Jos 4:4 (all JE)\": Nm 29.7 não tem כון; Jó 29.7 traz אָכִין, mas não é JE",
+      "\"לְ dat. ethiopic\" por dat. ethicus",
+      "\"read הָכֵרו, v. Di\" (Jos 4:3): forma impossível, provavelmente הָכֵן ou הָכִינוּ",
+      "חִכּוֹן (Am 4:12) por הִכּוֹן",
+      "\"is is not right\" por \"it is not right\""
+     ],
+     "fonte_sha": "8f8877e3d14ba59b",
+     "pt_antes": "fba35df7e79c40f6",
+     "pt_depois": "42473d4a2ace58a1",
+     "links": 274
+    },
+    {
+     "o": 4409,
+     "r": "A",
+     "nota": "cidade de Hadadezer; בֵּרֹתַי em 2Sm 8.8 é o paralelo citado",
+     "fonte_sha": "623a590af0d4521c",
+     "pt_antes": "41841ca659ccb392",
+     "pt_depois": "41841ca659ccb392",
+     "links": 3
+    },
+    {
+     "o": 4410,
+     "r": "A",
+     "nota": "Ketiv e Qerê, levitas e três formas gregas conferem",
+     "fonte_sha": "5b9ca26161ab4ba1",
+     "pt_antes": "836dc114ded635b2",
+     "pt_depois": "836dc114ded635b2",
+     "links": 3
+    },
+    {
+     "o": 4411,
+     "r": "A",
+     "nota": "simeonita e coluna direita do templo conferem; grego da fonte suspeito",
+     "fonte": [
+      "𝔊 Ιαχελμ(ν): provavelmente Ιαχειμ(ν)"
+     ],
+     "impresso": "A forma grega de 𝔊 no sentido 1, dada como Ιαχελμ(ν).",
+     "fonte_sha": "5403bd0f02885313",
+     "pt_antes": "6c84a6cda1c22a82",
+     "pt_depois": "6c84a6cda1c22a82",
+     "links": 5
+    },
+    {
+     "o": 4412,
+     "r": "A",
+     "nota": "gentílico de יָכִין 1 com artigo, coletivo; Nm 26.12",
+     "fonte_sha": "7b65f301f1dc46aa",
+     "pt_antes": "362d534bcdd9cb37",
+     "pt_depois": "362d534bcdd9cb37",
+     "links": 1
+    },
+    {
+     "o": 4413,
+     "r": "A",
+     "nota": "variantes do nome e penúltimo rei de Judá conferem",
+     "fonte_sha": "5035906ee5a48e19",
+     "pt_antes": "4f72523d8a2afe0a",
+     "pt_depois": "4f72523d8a2afe0a",
+     "links": 11
+    },
+    {
+     "o": 4414,
+     "r": "C",
+     "nota": "citação do gênero Dn 8.11 partida em dois capítulos",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Daniel 8:11",
+       "tipo": "partida",
+       "por": "nota de gênero Dn 8:11 partida em Dn 8 e 11; o versículo traz מְכוֹן מִקְדָּשׁוֹ"
+      },
+      {
+       "n": 2,
+       "alvo": "Daniel 8:11",
+       "tipo": "partida",
+       "por": "segunda metade de Dn 8:11"
+      }
+     ],
+     "fonte": [
+      "\"n.m. Dn 8, 11\" por n.m. Dn 8:11"
+     ],
+     "fonte_sha": "ea5d1d4045abec68",
+     "pt_antes": "9dc34b3c5ba3e79d",
+     "pt_depois": "9dc34b3c5ba3e79d",
+     "links": 24
+    },
+    {
+     "o": 4416,
+     "r": "C",
+     "nota": "eira de Nacom; כִּידֹן em 1Cr 13.9 é o paralelo; resumo vago refeito",
+     "resumo": "נָכוֹן: nome próprio masculino; Nacom, só na expressão \"eira de Nacom\".",
+     "fonte_sha": "3e6cac74a37ca354",
+     "pt_antes": "d52696e42471ae68",
+     "pt_depois": "d52696e42471ae68",
+     "links": 2
+    },
+    {
+     "o": 4417,
+     "r": "A",
+     "nota": "três sentidos; Co suprime com códices de 𝔊, Ez 43.11",
+     "fonte_sha": "ccb52e80d89700b2",
+     "pt_antes": "f474ac20f6bc0a57",
+     "pt_depois": "f474ac20f6bc0a57",
+     "links": 3
+    },
+    {
+     "o": 4418,
+     "r": "A",
+     "nota": "empréstimo babilônico kamânu com provavelmente; Jr 7.18 e 44.19 conferem",
+     "fonte_sha": "f6faea060f7bdf5b",
+     "pt_antes": "9bb5422c52ef7ce5",
+     "pt_depois": "9bb5422c52ef7ce5",
+     "links": 2
+    },
+    {
+     "o": 4419,
+     "r": "C",
+     "nota": "Jr 46.12 não fala de cálice; o texto certo é Jr 49.12",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "Jeremiah 49:12",
+       "tipo": "emenda",
+       "por": "Jr 46.12 não tem כוס; Jr 49.12 diz לשתות הכוס, o cálice do juízo que as nações bebem"
+      }
+     ],
+     "fonte": [
+      "\"Je 46:12\" por Je 49:12"
+     ],
+     "fonte_sha": "c9a8b291cc24d4e8",
+     "pt_antes": "3a67fa0e03f128d2",
+     "pt_depois": "3a67fa0e03f128d2",
+     "links": 35
+    },
+    {
+     "o": 4420,
+     "r": "A",
+     "nota": "ave impura segundo as versões; onomatopeia com talvez",
+     "fonte_sha": "03176f8d72a49303",
+     "pt_antes": "3e8b7d6a6b998e6d",
+     "pt_depois": "3e8b7d6a6b998e6d",
+     "links": 4
+    },
+    {
+     "o": 4421,
+     "r": "A",
+     "nota": "glosas árabes, siríaco e latim de Thes conferem",
+     "fonte_sha": "224d2a0620573b4d",
+     "pt_antes": "c9222b4b5c9d933b",
+     "pt_depois": "c9222b4b5c9d933b",
+     "links": 0
+    },
+    {
+     "o": 4422,
+     "r": "A",
+     "nota": "adendo sobre palanquim de camelo traduzido; and pertence ao título de Burckhardt",
+     "fonte": [
+      "adendo \"for basket-saddle read < camel-palankeen\" fundido ao corpo do artigo",
+      "\"Bedouisns\" por Bedouins"
+     ],
+     "fonte_sha": "5a0e7e2d7a144f7b",
+     "pt_antes": "97e9b66f62f9af5d",
+     "pt_depois": "97e9b66f62f9af5d",
+     "links": 1
+    },
+    {
+     "o": 4423,
+     "r": "A",
+     "nota": "cadinho em metáfora do Egito e da aflição; línguas conferem",
+     "fonte": [
+      "\"in a smelting-pot of a affliction\": artigo \"a\" sobrando"
+     ],
+     "fonte_sha": "f90083e2554bbd69",
+     "pt_antes": "ef453518825b4ba3",
+     "pt_depois": "ef453518825b4ba3",
+     "links": 9
+    },
+    {
+     "o": 4424,
+     "r": "A",
+     "nota": "remissão a בּוֹר עָשָׁן, p. 92b",
+     "fonte_sha": "ec76ba0264d18a79",
+     "pt_antes": "2dd28819ed9c91bf",
+     "pt_depois": "2dd28819ed9c91bf",
+     "links": 1
+    },
+    {
+     "o": 4425,
+     "r": "A",
+     "nota": "dual em Lv 11.35, explicação de Ki e grego conferem",
+     "fonte_sha": "629fbaa6dba1e775",
+     "pt_antes": "f0642859d618d1ef",
+     "pt_depois": "f0642859d618d1ef",
+     "links": 1
+    },
+    {
+     "o": 4426,
+     "r": "A",
+     "nota": "quatro sentidos; todas as REF trazem כיור ou o paralelo הסירות",
+     "fonte_sha": "2b4ea013d32b2e52",
+     "pt_antes": "e619f7e709e9af4f",
+     "pt_depois": "e619f7e709e9af4f",
+     "links": 31
+    },
+    {
+     "o": 4427,
+     "r": "A",
+     "nota": "Sl 22.17 lido כארו contra o TM; ressalva si vera lectio mantida",
+     "fonte_sha": "fc3bba3e752022f8",
+     "pt_antes": "592e9dda8a68b381",
+     "pt_depois": "592e9dda8a68b381",
+     "links": 2
+    },
+    {
+     "o": 4428,
+     "r": "A",
+     "nota": "origem, com interrogação sobre lugar de escavação; três citações de Ezequiel",
+     "fonte_sha": "04920d8f2cc23ad8",
+     "pt_antes": "5c1a5771923b2c37",
+     "pt_depois": "5c1a5771923b2c37",
+     "links": 3
+    },
+    {
+     "o": 4429,
+     "r": "A",
+     "nota": "provável nome de arma em Gn 49.5; conjecturas em Di",
+     "fonte_sha": "77086627f43a6d1b",
+     "pt_antes": "dae4fe76acd36ac4",
+     "pt_depois": "dae4fe76acd36ac4",
+     "links": 1
+    },
+    {
+     "o": 4430,
+     "r": "A",
+     "nota": "Ciro; títulos מֶלֶךְ פָּרַס e הַמֶּלֶךְ com suas citações conferem",
+     "fonte_sha": "12c1da1230939cec",
+     "pt_antes": "9f9521a15487f69a",
+     "pt_depois": "9f9521a15487f69a",
+     "links": 15
+    },
+    {
+     "o": 4431,
+     "r": "A",
+     "nota": "filho de Cam, terra e povo; erro por כַּשׁ em Gn 10.8 confere",
+     "fonte": [
+      "𝔊 Χονς é erro provável por Χους"
+     ],
+     "fonte_sha": "f957447aa38cbec3",
+     "pt_antes": "b96f8b12facc0058",
+     "pt_depois": "b96f8b12facc0058",
+     "links": 31
+    },
+    {
+     "o": 4432,
+     "r": "A",
+     "nota": "benjamita do título do Salmo 7; grego confere",
+     "fonte_sha": "5102cdac662e32e0",
+     "pt_antes": "645a16e9e2dea496",
+     "pt_depois": "645a16e9e2dea496",
+     "links": 1
+    },
+    {
+     "o": 4433,
+     "r": "A",
+     "nota": "gentílico, ajudante de Joabe e leitura חַכּ׳ conferem",
+     "fonte": [
+      "lema כּוּשָׁי por כּוּשִׁי, forma usada no próprio artigo"
+     ],
+     "fonte_sha": "868a952a295c9fea",
+     "pt_antes": "98df7e389942a164",
+     "pt_depois": "98df7e389942a164",
+     "links": 25
+    },
+    {
+     "o": 4434,
+     "r": "A",
+     "nota": "bisavô de יְהוּדִי e pai de Sofonias conferem",
+     "fonte_sha": "b9ebe896d3d8d6eb",
+     "pt_antes": "fe889da85dd1aca8",
+     "pt_depois": "fe889da85dd1aca8",
+     "links": 2
+    },
+    {
+     "o": 4435,
+     "r": "A",
+     "nota": "gentílico ou territorial, Hc 3.7, paralelo מִדְיָן",
+     "fonte_sha": "25d2f659e663e2c7",
+     "pt_antes": "7665ff2035ddab8f",
+     "pt_depois": "7665ff2035ddab8f",
+     "links": 1
+    },
+    {
+     "o": 4436,
+     "r": "A",
+     "nota": "rei de Aram Naaraim; formas gregas de 𝔊 e 𝔊L conferem",
+     "fonte_sha": "e35379438f004096",
+     "pt_antes": "2f0dff659bcf13a1",
+     "pt_depois": "2f0dff659bcf13a1",
+     "links": 2
+    },
+    {
+     "o": 4437,
+     "r": "A",
+     "nota": "dupla remissão a כּוֹשָׁרָה e כָּשַׁר",
+     "fonte_sha": "069a021dad7c7660",
+     "pt_antes": "f586e9bf048d8cdf",
+     "pt_depois": "f586e9bf048d8cdf",
+     "links": 2
+    },
+    {
+     "o": 4438,
+     "r": "A",
+     "nota": "Sargão, colonos, milhas a nordeste da Babilônia conferem",
+     "fonte_sha": "617ccc3078747923",
+     "pt_antes": "cddd95d53e60c290",
+     "pt_depois": "cddd95d53e60c290",
+     "links": 3
+    },
+    {
+     "o": 4439,
+     "r": "A",
+     "nota": "Qal, Nifal, Piel e Hifil; regências לְ e בְּ conferem",
+     "fonte": [
+      "\"converstion\" por conversation"
+     ],
+     "fonte_sha": "e6ac028b78f83245",
+     "pt_antes": "27702de7994753cf",
+     "pt_depois": "27702de7994753cf",
+     "links": 23
+    }
+   ]
+  }
+ ]
+}

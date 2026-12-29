@@ -1,0 +1,315 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L094",
+   "quando": "2026-12-25T00:01:24+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 21,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 3861,
+     "r": "C",
+     "nota": "gentílico, feminino e plurais conferem; link de Ester 2:5 corrigido",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Esther 2:5",
+       "tipo": "contexto",
+       "por": "o EN traz \"Est 2:5\"; o UXLC lê אִישׁ יְהוּדִי em Ester 2:5; Jeremias foi herdado do link anterior"
+      }
+     ],
+     "fonte_sha": "d6fd52fc186592d8",
+     "pt_antes": "1f4460527021d53a",
+     "pt_depois": "1f4460527021d53a",
+     "links": 72
+    },
+    {
+     "o": 3862,
+     "r": "A",
+     "nota": "adjetivo feminino usado como advérbio; paralelos 2 Rs = Is = 2 Cr conferem",
+     "fonte_sha": "93866629c69a1656",
+     "pt_antes": "22513725180ccfb8",
+     "pt_depois": "22513725180ccfb8",
+     "links": 6
+    },
+    {
+     "o": 3863,
+     "r": "A",
+     "nota": "oficial de Jeoaquim; hipótese do apelativo e negação da ascendência preservadas",
+     "fonte_sha": "4dcb05ebdbf2df58",
+     "pt_antes": "93d8871d669ef7fc",
+     "pt_depois": "93d8871d669ef7fc",
+     "links": 3
+    },
+    {
+     "o": 3864,
+     "r": "A",
+     "nota": "esposa de Esaú, filha de Beeri; ausência em Gn 36 preservada",
+     "fonte_sha": "2a69c62b70ea869a",
+     "pt_antes": "8b4384859959e447",
+     "pt_depois": "8b4384859959e447",
+     "links": 2
+    },
+    {
+     "o": 3865,
+     "r": "A",
+     "nota": "Hitpael, particípio e glosa de Et 8:17 conferem",
+     "fonte_sha": "0d917a8cc0c0ac28",
+     "pt_antes": "64d8ff24047dcace",
+     "pt_depois": "64d8ff24047dcace",
+     "links": 1
+    },
+    {
+     "o": 3866,
+     "r": "A",
+     "nota": "remissão a הוה, p. 217 e seguintes, confere",
+     "fonte_sha": "bd775ce948737c6d",
+     "pt_antes": "475cae22bca73eab",
+     "pt_depois": "475cae22bca73eab",
+     "links": 1
+    },
+    {
+     "o": 3867,
+     "r": "A",
+     "nota": "remissão a יהוה, p. 220 acima, confere",
+     "fonte_sha": "553682a8633e89dd",
+     "pt_antes": "054ba483ba04d3c6",
+     "pt_depois": "054ba483ba04d3c6",
+     "links": 1
+    },
+    {
+     "o": 3868,
+     "r": "A",
+     "nota": "remissão a II. הלל, p. 239b, confere",
+     "fonte_sha": "5d56d66d7a5020bc",
+     "pt_antes": "81535c61859a75cc",
+     "pt_depois": "81535c61859a75cc",
+     "links": 1
+    },
+    {
+     "o": 3869,
+     "r": "A",
+     "nota": "remissão a הלם, p. 240b, confere",
+     "fonte_sha": "f0cc4de7a824ff74",
+     "pt_antes": "fea2a4001c486280",
+     "pt_depois": "fea2a4001c486280",
+     "links": 1
+    },
+    {
+     "o": 3870,
+     "r": "A",
+     "nota": "formas árabes e glosas latinas intactas",
+     "fonte_sha": "0ac7963889fb2eef",
+     "pt_antes": "6f18921391214bae",
+     "pt_depois": "6f18921391214bae",
+     "links": 0
+    },
+    {
+     "o": 3871,
+     "r": "A",
+     "nota": "Jaaz em Moabe; ה locativo, Seom e cidade levítica em Rúben conferem",
+     "fonte_sha": "1527c209a5cb299a",
+     "pt_antes": "9e4b475bd651ec17",
+     "pt_depois": "9e4b475bd651ec17",
+     "links": 8
+    },
+    {
+     "o": 3872,
+     "r": "A",
+     "nota": "Hitpael hebraico novo, Pael aramaico e forma árabe conferem",
+     "fonte_sha": "df469e623cc91556",
+     "pt_antes": "96427c7bf47dbf26",
+     "pt_depois": "96427c7bf47dbf26",
+     "links": 0
+    },
+    {
+     "o": 3873,
+     "r": "A",
+     "nota": "glosa de Pr 21:24 e acréscimo hebraico entre parênteses conferem",
+     "fonte_sha": "c667728bfbec5c7c",
+     "pt_antes": "e5711e8ab4e4fb89",
+     "pt_depois": "e5711e8ab4e4fb89",
+     "links": 2
+    },
+    {
+     "o": 3874,
+     "r": "A",
+     "nota": "lista dos catorze nomes com יו׳ completa",
+     "fonte_sha": "41fa0262e31bd89e",
+     "pt_antes": "6b033cc529c4ca2b",
+     "pt_depois": "6b033cc529c4ca2b",
+     "links": 1
+    },
+    {
+     "o": 3875,
+     "r": "A",
+     "nota": "leitura preferida יָשׁוּב, Qere e formas gregas conferem",
+     "fonte_sha": "b0a1bb1ea0ac61fd",
+     "pt_antes": "760d69eab603fcbd",
+     "pt_depois": "760d69eab603fcbd",
+     "links": 3
+    },
+    {
+     "o": 3876,
+     "r": "A",
+     "nota": "três nomes e duas remissões, a יבב e a יבל",
+     "fonte_sha": "d9523deda8da1231",
+     "pt_antes": "539436a2411c86fc",
+     "pt_depois": "539436a2411c86fc",
+     "links": 4
+    },
+    {
+     "o": 3877,
+     "r": "A",
+     "nota": "benjamita e herói de Davi; dúvida sobre raiz e sentido preservada",
+     "fonte_sha": "31949c327cddb19c",
+     "pt_antes": "57c0a7fb71845e68",
+     "pt_depois": "57c0a7fb71845e68",
+     "links": 2
+    },
+    {
+     "o": 3878,
+     "r": "A",
+     "nota": "equivalência com יֻטָּה e remissão a נטה conferem",
+     "fonte_sha": "2cb90a546fbc69d0",
+     "pt_antes": "094342465774f197",
+     "pt_depois": "094342465774f197",
+     "links": 1
+    },
+    {
+     "o": 3879,
+     "r": "A",
+     "nota": "remissões a יְהוּכַל e יהוה conferem",
+     "fonte_sha": "0e58e793d700faae",
+     "pt_antes": "4634fc5acd0ee3d7",
+     "pt_depois": "4634fc5acd0ee3d7",
+     "links": 2
+    },
+    {
+     "o": 3880,
+     "r": "P",
+     "nota": "833 links conferidos; restam 1 K 8:40 (שבע ימים) e Ex 12:10 sem destino certo",
+     "edicoes": [
+      {
+       "de": "por profeta e outros",
+       "para": "por profetas e outros",
+       "por": "\"proph.\" com \"and others\" abrevia o plural \"prophets\""
+      },
+      {
+       "de": "<i>teu, seu</i>, ou <i>seu dia</i>",
+       "para": "<i>teu dia, o dia dele</i>, ou <i>o dia deles</i>",
+       "por": "\"thy, his, or their day\": a tradução repetia \"seu\" e perdia a distinção de pessoa"
+      },
+      {
+       "de": "<i>algum dia, ou dez</i>",
+       "para": "<i>alguns dias, ou dez</i>",
+       "por": "יָמִים é plural e o parêntese \"dias ou uma dezena\" exige \"alguns dias\""
+      },
+      {
+       "de": "<b>1.</b> עַד (ה)יום",
+       "para": "<b>l.</b> עַד (ה)יום",
+       "por": "subdivisão \"l\" (entre k e m), lida como algarismo 1"
+      }
+     ],
+     "refs": [
+      {
+       "n": 206,
+       "alvo": "Hosea 2:15",
+       "tipo": "emenda",
+       "por": "יְמֵי הַבְּעָלִים está em Oseias 2:15; 2:11 não traz a expressão"
+      },
+      {
+       "n": 224,
+       "alvo": "Ezekiel 39:13",
+       "tipo": "contexto",
+       "por": "sequência 39:8, 11, 13; Ez 39:13 traz יוֹם הִכָּבְדִי; 30:13 não traz יום"
+      },
+      {
+       "n": 624,
+       "alvo": "Judges 19:8",
+       "tipo": "emenda",
+       "por": "בַּיּוֹם הַחֲמִישִׁי em Juízes só ocorre em 19:8; 19:18 não traz יום"
+      },
+      {
+       "n": 776,
+       "alvo": "Genesis 32:33",
+       "tipo": "emenda",
+       "por": "עַד הַיּוֹם הַזֶּה está em Gênesis 32:33; 31:33 não traz a expressão"
+      }
+     ],
+     "fonte": [
+      "\"שְׂבַע יָמִים Jb 42:17 1 K 8:40\": 1 Rs 8:40 não traz שבע ימים; há vários candidatos (Gn 35:29; 1 Cr 23:1; 29:28)",
+      "\"יוֹם often om. e.g. ... Ex 12:10\": o versículo não traz data; Ex 12:3 (בעשר לחדש) é o candidato provável",
+      "\"some day, or ten\" por \"some days, or ten\" (Gn 24:55, יָמִים)",
+      "\"† 1. עַד (ה)יום\": algarismo 1 por letra l",
+      "\"יִמֵי הַבְּעָלִים\" por יְמֵי",
+      "\"מִיָּמִים יָמִ֫ימָה v. e. (4) supr.\": a expressão é tratada em 6 c; não há e (4)",
+      "\"(sq. inf.) c. supr.\": עַד־יוֹם com infinitivo está em 7 d (1) β",
+      "2 h: \"(1) day of disaster or death\" sem (2) correspondente"
+     ],
+     "impresso": "Ver em 4 a a citação após שְׂבַע יָמִים Jb 42:17 (1 K 8:40?) e em 2 e a de Êxodo entre Gn 8:13 e 2 K 25:1 (Ex 12:10?).",
+     "fonte_sha": "35e1643f209b4c7d",
+     "pt_antes": "097edf378e1961e3",
+     "pt_depois": "c51542aa109ae15e",
+     "links": 833
+    },
+    {
+     "o": 3881,
+     "r": "C",
+     "nota": "inglês residual e forma hebraica duplicada removidos; citações conferem",
+     "edicoes": [
+      {
+       "de": "^{I. i. 10. 1(see note)} (veja nota)",
+       "para": "^{I. i. 10. 1(veja nota)}",
+       "por": "inglês residual \"see note\" e tradução duplicada fora do sobrescrito"
+      },
+      {
+       "de": "יֹם יֹם (יוֹם יוֹם) (יוֹם יוֹם)",
+       "para": "יֹם יֹם (יוֹם יוֹם)",
+       "por": "parêntese hebraico duplicado; a fonte o traz uma vez"
+      }
+     ],
+     "fonte": [
+      "\"cf. 𝔊 בְּיֵמָם 1 S 25:16 Jb 5:14\": forma aramaica atribuída à Septuaginta; provavelmente 𝔗 (Targum)"
+     ],
+     "impresso": "Conferir se a sigla antes de בְּיֵמָם (1 S 25:16; Jb 5:14) é 𝔗, e não 𝔊.",
+     "fonte_sha": "c5ce65ce8f511284",
+     "pt_antes": "954e8a347f2f3190",
+     "pt_depois": "9efbdd446fca136b",
+     "links": 35
+    },
+    {
+     "o": 3882,
+     "r": "A",
+     "nota": "raiz da palavra seguinte; sentido desconhecido",
+     "fonte_sha": "b518e6dfb76620a3",
+     "pt_antes": "896801e34d6cd8fc",
+     "pt_depois": "896801e34d6cd8fc",
+     "links": 0
+    },
+    {
+     "o": 3883,
+     "r": "A",
+     "nota": "absoluto e construto de Sl 40:3 e 69:3 conferem",
+     "fonte_sha": "8017921ffa522d70",
+     "pt_antes": "6afd3ed581b6f8f0",
+     "pt_depois": "6afd3ed581b6f8f0",
+     "links": 2
+    },
+    {
+     "o": 3884,
+     "r": "A",
+     "nota": "etimologias de Lag e Sta, com \"improvável\" e \"conjectura\", conferem",
+     "fonte_sha": "6f89e4afc0be632c",
+     "pt_antes": "bbc469fad2c01ea4",
+     "pt_depois": "bbc469fad2c01ea4",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

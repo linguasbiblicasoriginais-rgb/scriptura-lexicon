@@ -1,0 +1,184 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S13",
+   "quando": "2026-12-25T21:22:21+00:00",
+   "resultado": {
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 6268,
+     "r": "C",
+     "nota": "משכב aponta para o verbete completo, não para a remissão",
+     "refs": [
+      {
+       "n": 41,
+       "alvo": "BDB, מִשְׁכָּב²",
+       "tipo": "lexico",
+       "por": "substantivo 'leito' sob שׁכב; o atual só remete"
+      }
+     ],
+     "fonte_sha": "56a9e8c19577d97d",
+     "pt_antes": "c3cf65d6ea21146a",
+     "pt_depois": "c3cf65d6ea21146a",
+     "links": 42
+    },
+    {
+     "o": 6302,
+     "r": "C",
+     "nota": "נצץ aponta para I. נצץ, brilhar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, נָצַץ",
+       "tipo": "lexico",
+       "por": "ניצוץ 'faísca' vem listado sob I. נצץ 'brilhar', não II. 'falcão'"
+      }
+     ],
+     "fonte_sha": "af49ef4fc2462516",
+     "pt_antes": "af49ef4fc2462516",
+     "pt_depois": "af49ef4fc2462516",
+     "links": 1
+    },
+    {
+     "o": 6565,
+     "r": "C",
+     "nota": "אשה aponta para o verbete 'mulher'",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אִשָּׁה",
+       "tipo": "lexico",
+       "por": "plural de 'mulher', p. 61; o atual só remete"
+      }
+     ],
+     "fonte_sha": "fd75ceef15aef8d6",
+     "pt_antes": "1f5020e7aba326ff",
+     "pt_depois": "1f5020e7aba326ff",
+     "links": 1
+    },
+    {
+     "o": 6585,
+     "r": "C",
+     "nota": "אל aponta para II. אל, negação",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "BDB, אַל²",
+       "tipo": "lexico",
+       "por": "'no-death' em Pr 12:28: advérbio de negação, não o artigo árabe"
+      }
+     ],
+     "fonte_sha": "a2f1cfb05d3d78cf",
+     "pt_antes": "56682a40912a2967",
+     "pt_depois": "56682a40912a2967",
+     "links": 11
+    },
+    {
+     "o": 6623,
+     "r": "C",
+     "nota": "סבא aponta para o verbo, que trata Na 1:10",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, סָבָא",
+       "tipo": "lexico",
+       "por": "Na 1:10 סבואים é tratado no verbo; o adjetivo só traz Ez 23:42"
+      }
+     ],
+     "fonte_sha": "b1091c4816d68d5c",
+     "pt_antes": "a12a3298d6a55b8e",
+     "pt_depois": "a12a3298d6a55b8e",
+     "links": 7
+    },
+    {
+     "o": 6650,
+     "r": "C",
+     "nota": "מגן aponta para o verbo 'entregar'",
+     "refs": [
+      {
+       "n": 80,
+       "alvo": "BDB, מָגַן",
+       "tipo": "lexico",
+       "por": "מִגֵּן é o Piel de מָגַן 'entregar', p. 171 b; o atual só remete"
+      }
+     ],
+     "fonte_sha": "06719c22f9e4384a",
+     "pt_antes": "5d3bb185393988d0",
+     "pt_depois": "5d3bb185393988d0",
+     "links": 136
+    },
+    {
+     "o": 6651,
+     "r": "C",
+     "nota": "סגר aponta para I. סגר, fechar",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, סָגַר",
+       "tipo": "lexico",
+       "por": "citado o Qal, que trata Jó 28:15; II. סגר é só raiz"
+      }
+     ],
+     "fonte_sha": "19341422f4686c89",
+     "pt_antes": "d0db851ad4895981",
+     "pt_depois": "d0db851ad4895981",
+     "links": 4
+    },
+    {
+     "o": 6653,
+     "r": "C",
+     "nota": "סגר aponta para I. סגר, fechar",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "BDB, סָגַר",
+       "tipo": "lexico",
+       "por": "citado o Pual, que trata Is 24:22; II. סגר é só raiz"
+      }
+     ],
+     "fonte_sha": "fd7f4ac4a59efcec",
+     "pt_antes": "c4fb9a24cf82823f",
+     "pt_depois": "c4fb9a24cf82823f",
+     "links": 8
+    },
+    {
+     "o": 6957,
+     "r": "C",
+     "nota": "עבט aponta para o verbo, que trata Jl 2:7",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, עָבַט",
+       "tipo": "lexico",
+       "por": "a forma de Jl 2:7 é discutida no Piel do verbo"
+      }
+     ],
+     "fonte_sha": "5840a7fd54b0fdc1",
+     "pt_antes": "b84090606ced724d",
+     "pt_depois": "b84090606ced724d",
+     "links": 3
+    },
+    {
+     "o": 6967,
+     "r": "C",
+     "nota": "מרבק aponta para o verbete completo, que cita Am 6:4",
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "BDB, מַרְבֵּק²",
+       "tipo": "lexico",
+       "por": "substantivo 'estábulo' que cita Am 6:4; o atual só remete"
+      }
+     ],
+     "fonte_sha": "f9d241345146abd8",
+     "pt_antes": "98b875cca340b8e3",
+     "pt_depois": "98b875cca340b8e3",
+     "links": 47
+    }
+   ]
+  }
+ ]
+}

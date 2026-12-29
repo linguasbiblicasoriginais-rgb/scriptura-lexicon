@@ -1,0 +1,550 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L231",
+   "quando": "2026-12-25T16:27:45+00:00",
+   "resultado": {
+    "A": 35,
+    "P": 2,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 10222,
+     "r": "A",
+     "nota": "Qr em lugar de Kt em Jó 9.30 é defeito da fonte; citações conferem",
+     "fonte": [
+      "'< Qr בְּמוֹ' em Jó 9:30: o Qr é בְּמֵי; בְּמוֹ deve ser o Kt"
+     ],
+     "impresso": "Em Jó 9.30, ver se se lê '< Kt בְּמוֹ' em vez de '< Qr בְּמוֹ'.",
+     "fonte_sha": "20390290b4848f6a",
+     "pt_antes": "f93188b471bfadcd",
+     "pt_depois": "f93188b471bfadcd",
+     "links": 25
+    },
+    {
+     "o": 10223,
+     "r": "A",
+     "nota": "Hifil, feminino impessoal e Zalmom conferem",
+     "fonte_sha": "c234c34af463180b",
+     "pt_antes": "620daafbc65080da",
+     "pt_depois": "620daafbc65080da",
+     "links": 1
+    },
+    {
+     "o": 10224,
+     "r": "P",
+     "nota": "fonte truncada depois de שָׁגַג; faltam o fim da etimologia e as acepções",
+     "fonte": [
+      "artigo interrompido em '[for Heb. שָׁגָה, שָׁגַג'",
+      "'41:lc' por 41:1c"
+     ],
+     "impresso": "Completar o artigo I. שָׁלָה, שָׁלֵו depois de 'for Heb. שָׁגָה, שָׁגַג'.",
+     "fonte_sha": "f473ec4c84e7d755",
+     "pt_antes": "e1858e1598d9b984",
+     "pt_depois": "e1858e1598d9b984",
+     "links": 1
+    },
+    {
+     "o": 10225,
+     "r": "P",
+     "nota": "fonte truncada em 'n.[m.'; falta a definição e a citação",
+     "fonte": [
+      "artigo interrompido em 'n.[m.'"
+     ],
+     "resumo": "שָׁלוּ: substantivo masculino; cf. שַׁלְוָה (Sl 30.7).",
+     "impresso": "Completar o artigo שָׁלוּ depois de 'n.[m.]': definição e citações.",
+     "fonte_sha": "0598e8f9b40ec03d",
+     "pt_antes": "c0c9d75d54c854f5",
+     "pt_depois": "c0c9d75d54c854f5",
+     "links": 0
+    },
+    {
+     "o": 10226,
+     "r": "A",
+     "nota": "2Sm 3.27 e siríaco com PS 4167 conferem",
+     "fonte_sha": "affc3061596786ae",
+     "pt_antes": "accec588f7df16a3",
+     "pt_depois": "accec588f7df16a3",
+     "links": 1
+    },
+    {
+     "o": 10227,
+     "r": "A",
+     "nota": "remissão a שְׁאֵלָה confere",
+     "fonte_sha": "e4ca36be36c48c17",
+     "pt_antes": "4dbd9aeecda37cc5",
+     "pt_depois": "4dbd9aeecda37cc5",
+     "links": 1
+    },
+    {
+     "o": 10228,
+     "r": "A",
+     "nota": "citações curtas de Gn 38, 46 e 1Cr 4 conferem",
+     "fonte_sha": "a14e249b2097abaf",
+     "pt_antes": "45f8a89243695cc1",
+     "pt_depois": "45f8a89243695cc1",
+     "links": 8
+    },
+    {
+     "o": 10229,
+     "r": "A",
+     "nota": "remissão a שִׁילֹנִי e artigo coletivo conferem",
+     "fonte_sha": "a475350d03e7d54a",
+     "pt_antes": "a83c965f6b2a05b5",
+     "pt_depois": "a83c965f6b2a05b5",
+     "links": 4
+    },
+    {
+     "o": 10230,
+     "r": "A",
+     "nota": "conjecturas de Renan, Siegf, Bu, Du e Ez 23.42 conferem",
+     "fonte": [
+      "Zc 7:7 traz שְׁלִוָה; o texto massorético tem שְׁלֵוָה"
+     ],
+     "fonte_sha": "1d16885ac5b42c6e",
+     "pt_antes": "388c4561db9683b7",
+     "pt_depois": "388c4561db9683b7",
+     "links": 8
+    },
+    {
+     "o": 10231,
+     "r": "A",
+     "nota": "siríaco ܣܒܶܠܝ suspeito; Dn 11 e Pr 3.25; 6.15 conferem",
+     "fonte": [
+      "siríaco ܡܶܢ ܣܒܶܠܝ, 'out of quiet', parece erro por ܡܶܢ ܫܶܠܝ"
+     ],
+     "impresso": "Ler a forma siríaca glosada 'out of quiet' (ܡܶܢ ܣܒܶܠܝ ou ܡܶܢ ܫܶܠܝ).",
+     "fonte_sha": "75a75caa41094922",
+     "pt_antes": "8b7e9d5c313dc3ab",
+     "pt_depois": "8b7e9d5c313dc3ab",
+     "links": 17
+    },
+    {
+     "o": 10232,
+     "r": "A",
+     "nota": "leituras יָשֹׁל, יִשַּׁל e יִשְׁאַל com seus autores conferem",
+     "fonte_sha": "c2c11b94c917aae5",
+     "pt_antes": "7ead6f9b263c7127",
+     "pt_depois": "7ead6f9b263c7127",
+     "links": 3
+    },
+    {
+     "o": 10233,
+     "r": "A",
+     "nota": "cognatos árabe e aramaico e Dt 28.57 conferem",
+     "fonte_sha": "248d501f22c37a76",
+     "pt_antes": "dd8f44c2b8228a07",
+     "pt_depois": "dd8f44c2b8228a07",
+     "links": 1
+    },
+    {
+     "o": 10234,
+     "r": "A",
+     "nota": "33 links de Siló, por livro herdado, conferem",
+     "fonte": [
+      "תַּאֲנַתשִׁלֹה sem separação entre as duas palavras"
+     ],
+     "fonte_sha": "c13b13633b0beee9",
+     "pt_antes": "5b46ff9221c93835",
+     "pt_depois": "5b46ff9221c93835",
+     "links": 33
+    },
+    {
+     "o": 10235,
+     "r": "A",
+     "nota": "formas de 1Rs, 2Cr e remissão a II. שֵׁלָה conferem",
+     "fonte": [
+      "'Ahijajh' por Ahijah"
+     ],
+     "fonte_sha": "17b9ae4e17365019",
+     "pt_antes": "46c354c197e7acac",
+     "pt_depois": "46c354c197e7acac",
+     "links": 8
+    },
+    {
+     "o": 10236,
+     "r": "A",
+     "nota": "remissão à p. 529a confere",
+     "fonte_sha": "1062b05cae9107b6",
+     "pt_antes": "6168ad022c766bb6",
+     "pt_depois": "6168ad022c766bb6",
+     "links": 0
+    },
+    {
+     "o": 10237,
+     "r": "C",
+     "nota": "Ob 3 é Ob 13; sigla So (Socin) e S K corrigidos",
+     "edicoes": [
+      {
+       "de": "assim ^{Buhl} Ba^{ES 41} compara árabe",
+       "para": "So^{Buhl} Ba^{ES 41} comparam o árabe",
+       "por": "So é a sigla de Socin, não o advérbio 'assim'"
+      },
+      {
+       "de": "(frequente em S K)",
+       "para": "(frequente em Sm Rs)",
+       "por": "siglas inglesas de Samuel e Reis não traduzidas"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Obadiah 1:13",
+       "tipo": "emenda",
+       "por": "a forma תִּשְׁלַחְנָה está em Ob 13 (וְאַל־תִּשְׁלַחְנָה בְחֵילוֹ); Ob 3 não tem o verbo"
+      },
+      {
+       "n": 130,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "a preposição עַל é o verbete עַל²; o primeiro só remete a עלה"
+      }
+     ],
+     "fonte": [
+      "'Ob 3' por Ob 13",
+      "'subj. angle' por angel (Jz 6:21)"
+     ],
+     "fonte_sha": "395bc61b54f32cff",
+     "pt_antes": "81a0cff59164be14",
+     "pt_depois": "05362424cffcc420",
+     "links": 283
+    },
+    {
+     "o": 10238,
+     "r": "C",
+     "nota": "link de בְּעַד ia à raiz; demais remissões conferem",
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "BDB, בַּ֫עַד",
+       "tipo": "lexico",
+       "por": "Jl 2:8 trata da preposição בְּעַד, verbete בַּעַד, não da raiz בעד"
+      }
+     ],
+     "fonte_sha": "a05146aa7236ae50",
+     "pt_antes": "d945b70a5bcb15e4",
+     "pt_depois": "d945b70a5bcb15e4",
+     "links": 19
+    },
+    {
+     "o": 10239,
+     "r": "A",
+     "nota": "divisão 10.24a/b e 1.18a/b confere",
+     "fonte_sha": "365cf7f26484abc9",
+     "pt_antes": "96bbd338636bfe66",
+     "pt_depois": "96bbd338636bfe66",
+     "links": 9
+    },
+    {
+     "o": 10240,
+     "r": "A",
+     "nota": "Ne 3.15 = שִׁלֹחַ confere",
+     "fonte_sha": "061d8bab9bc577f5",
+     "pt_antes": "6a337f127081f4b9",
+     "pt_depois": "6a337f127081f4b9",
+     "links": 1
+    },
+    {
+     "o": 10241,
+     "r": "A",
+     "nota": "mãe de Josafá: plural inglês é erro tipográfico",
+     "fonte": [
+      "'mothers' por mother"
+     ],
+     "fonte_sha": "326df3d7039cb73e",
+     "pt_antes": "060862b76339fa2b",
+     "pt_depois": "060862b76339fa2b",
+     "links": 2
+    },
+    {
+     "o": 10242,
+     "r": "A",
+     "nota": "formas gregas e Js 15.32 conferem",
+     "fonte_sha": "4b0c8f680e135c58",
+     "pt_antes": "f3cc52b05bc4ba74",
+     "pt_depois": "f3cc52b05bc4ba74",
+     "links": 1
+    },
+    {
+     "o": 10243,
+     "r": "A",
+     "nota": "Sl 104.10 com Piel e bibliografia conferem",
+     "fonte_sha": "19df7900f43c2021",
+     "pt_antes": "8839ea365624fac5",
+     "pt_depois": "8839ea365624fac5",
+     "links": 2
+    },
+    {
+     "o": 10244,
+     "r": "A",
+     "nota": "dote em 1Rs 9.16 e Mq 1.14 conferem",
+     "fonte_sha": "77654c78df76e462",
+     "pt_antes": "5ffd4150c44ee25a",
+     "pt_depois": "5ffd4150c44ee25a",
+     "links": 4
+    },
+    {
+     "o": 10245,
+     "r": "A",
+     "nota": "remissão a I. שֶׁלַח 2 e Is 16.8 conferem",
+     "fonte_sha": "7784bb0bb9ac9e77",
+     "pt_antes": "b954ddcb7bf1484a",
+     "pt_depois": "b954ddcb7bf1484a",
+     "links": 2
+    },
+    {
+     "o": 10246,
+     "r": "A",
+     "nota": "citações de Dt 12 a 28 e Piel 3 conferem",
+     "fonte": [
+      "'understaking' por undertaking"
+     ],
+     "fonte_sha": "6abe6b71da34bc6d",
+     "pt_antes": "df6c9106ea16bedb",
+     "pt_depois": "df6c9106ea16bedb",
+     "links": 8
+    },
+    {
+     "o": 10247,
+     "r": "A",
+     "nota": "Is 11.14 e Et 9.19, 22 conferem",
+     "fonte_sha": "ab8b7965c94601cb",
+     "pt_antes": "88f40d47d418afe2",
+     "pt_depois": "88f40d47d418afe2",
+     "links": 3
+    },
+    {
+     "o": 10248,
+     "r": "A",
+     "nota": "Ec 8.8 traduzido pelo sentido certo; Sl 78.49 confere",
+     "fonte": [
+      "'three is no discharge' por there is no discharge"
+     ],
+     "fonte_sha": "5a20a8410b2999b6",
+     "pt_antes": "aa3740c4e9c7a280",
+     "pt_depois": "aa3740c4e9c7a280",
+     "links": 2
+    },
+    {
+     "o": 10249,
+     "r": "C",
+     "nota": "Ju 1, 7 é uma só citação, Jz 1.7",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Judges 1:7",
+       "tipo": "partida",
+       "por": "citação 'Ju 1, 7' partida; Jz 1:7 tem שֻׁלְחָנִי"
+      },
+      {
+       "n": 2,
+       "alvo": "Judges 1:7",
+       "tipo": "partida",
+       "por": "segunda parte de 'Ju 1, 7'"
+      }
+     ],
+     "fonte": [
+      "Juízes 1:7 partido em 'Ju 1' e '7', dentro da referência a GFM"
+     ],
+     "fonte_sha": "c76170c0b4c0c4ed",
+     "pt_antes": "c67bfcbbd93a3c33",
+     "pt_depois": "c67bfcbbd93a3c33",
+     "links": 2
+    },
+    {
+     "o": 10250,
+     "r": "C",
+     "nota": "1Rs 5.7, intervalo Êx 25–40 e '8 em número' corrigidos",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "I Kings 5:7",
+       "tipo": "emenda",
+       "por": "a mesa do rei está em 1Rs 5:7 (אֶל־שֻׁלְחַן הַמֶּלֶךְ); 5:1 não a menciona"
+      },
+      {
+       "n": 34,
+       "alvo": "Exodus 25",
+       "tipo": "rotulo",
+       "por": "25–40 são capítulos de Êxodo, não versículos do capítulo 25"
+      },
+      {
+       "n": 49,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'8 in no.' é a quantidade de mesas (Ez 40:41), não versículo"
+      }
+     ],
+     "fonte": [
+      "'5:1' por 5:7",
+      "'proposes' por prop. (propriamente)",
+      "'of wisdom (fig.)' repetido; a tradução traz uma vez"
+     ],
+     "fonte_sha": "cd504cf9c5548390",
+     "pt_antes": "aa035e8dc9537e73",
+     "pt_depois": "aa035e8dc9537e73",
+     "links": 56
+    },
+    {
+     "o": 10251,
+     "r": "A",
+     "nota": "cognatos, regências עַל e ב e Hifil conferem",
+     "fonte_sha": "87f32afa3d03c7b2",
+     "pt_antes": "12e497e2c9b824c1",
+     "pt_depois": "12e497e2c9b824c1",
+     "links": 10
+    },
+    {
+     "o": 10252,
+     "r": "A",
+     "nota": "Ec 7.19 e feminino de Ez 16.30 conferem",
+     "fonte_sha": "511b6d40ead0cb6e",
+     "pt_antes": "b7ef447ff27143af",
+     "pt_depois": "b7ef447ff27143af",
+     "links": 5
+    },
+    {
+     "o": 10253,
+     "r": "A",
+     "nota": "Ec 8.4, 8 com בְּ confere",
+     "fonte_sha": "98989ab4cb9f3f19",
+     "pt_antes": "07cb55be8c66871c",
+     "pt_depois": "07cb55be8c66871c",
+     "links": 2
+    },
+    {
+     "o": 10254,
+     "r": "A",
+     "nota": "assírio šalṭu e Zehnpf conferem",
+     "fonte_sha": "cfd075d1f7cef1d4",
+     "pt_antes": "c1522f57d7f44eb7",
+     "pt_depois": "c1522f57d7f44eb7",
+     "links": 0
+    },
+    {
+     "o": 10255,
+     "r": "A",
+     "nota": "alternativas aljavas/armas e Jr 51.11 conferem",
+     "fonte_sha": "3e3934ea15b9c5c5",
+     "pt_antes": "416ae918629ad5c1",
+     "pt_depois": "416ae918629ad5c1",
+     "links": 12
+    },
+    {
+     "o": 10256,
+     "r": "A",
+     "nota": "remissão a שַׁלִּיט confere",
+     "fonte_sha": "2f878ec728997680",
+     "pt_antes": "bc08f7cdfe688074",
+     "pt_depois": "bc08f7cdfe688074",
+     "links": 1
+    },
+    {
+     "o": 10257,
+     "r": "C",
+     "nota": "pessoa verbal truncada e numeral I. de חֶבֶל corrigidos",
+     "edicoes": [
+      {
+       "de": "‹3› feminina plural, consecutivo,",
+       "para": "‹3›.ª pessoa feminina plural, consecutivo,",
+       "por": "2 fpl. é a 2.ª pessoa feminina plural"
+      },
+      {
+       "de": "i. ‹100› <b>2</b>",
+       "para": "I. ‹100› <b>2</b>",
+       "por": "numeral do homônimo, como nas demais remissões"
+      }
+     ],
+     "fonte": [
+      "'ψ' solto antes de 'b.'",
+      "אַהֲרֵי גַוֶּךָ por אַחֲרֵי גַוֶּךָ (1Rs 14:9)"
+     ],
+     "fonte_sha": "72b8fa75ab4ee799",
+     "pt_antes": "f8beac1d71595e41",
+     "pt_depois": "13068818808e3eaa",
+     "links": 122
+    },
+    {
+     "o": 10258,
+     "r": "A",
+     "nota": "cormorão, bibliografia e Lv 11.17 conferem",
+     "fonte_sha": "8ed98205122cdfa4",
+     "pt_antes": "6375989def351fe3",
+     "pt_depois": "6375989def351fe3",
+     "links": 2
+    },
+    {
+     "o": 10259,
+     "r": "A",
+     "nota": "Is 6.13, derrubada de árvore, confere",
+     "fonte_sha": "51bba5ee89cc54a8",
+     "pt_antes": "6a839391794a12b4",
+     "pt_depois": "6a839391794a12b4",
+     "links": 1
+    },
+    {
+     "o": 10260,
+     "r": "A",
+     "nota": "interrogação e 1Cr 26.16 conferem",
+     "fonte_sha": "b336f6a78b2c1d03",
+     "pt_antes": "5ac8bb4dda6aaabf",
+     "pt_depois": "5ac8bb4dda6aaabf",
+     "links": 1
+    },
+    {
+     "o": 10261,
+     "r": "A",
+     "nota": "árabe, talmúdico e Rt 2.16 conferem",
+     "fonte_sha": "60323e2e193c6880",
+     "pt_antes": "cfd8c9c668b93d63",
+     "pt_depois": "cfd8c9c668b93d63",
+     "links": 1
+    },
+    {
+     "o": 10262,
+     "r": "A",
+     "nota": "Qr/Kt de Mq 1.8 e Jó 12.17, 19 conferem",
+     "fonte_sha": "620c97c300730854",
+     "pt_antes": "90ef4b04f20a6a69",
+     "pt_depois": "90ef4b04f20a6a69",
+     "links": 3
+    },
+    {
+     "o": 10263,
+     "r": "A",
+     "nota": "sabeu, árabe e Hitpoel conferem; citações de Hc e Ez também",
+     "fonte": [
+      "'cstr. לִשְׁלֹל' sem 'Inf.'; a tradução traz infinitivo construto"
+     ],
+     "fonte_sha": "dfa073234d0aff5e",
+     "pt_antes": "9d1e547f2a633ba4",
+     "pt_depois": "9d1e547f2a633ba4",
+     "links": 17
+    },
+    {
+     "o": 10264,
+     "r": "C",
+     "nota": "Dt 2.25 é Dt 2.35; demais citações conferem",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "Deuteronomy 2:35",
+       "tipo": "emenda",
+       "por": "וּשְׁלַל הֶעָרִים está em Dt 2:35; 2:25 não tem a expressão"
+      }
+     ],
+     "fonte": [
+      "'Dt 2:25' por 2:35",
+      "'Dt 20:14, cf. v 14' remete ao mesmo versículo; talvez faltem letras a/b"
+     ],
+     "fonte_sha": "c6a5596ce8d88f8d",
+     "pt_antes": "3a5458e2ae0b829a",
+     "pt_depois": "3a5458e2ae0b829a",
+     "links": 42
+    }
+   ]
+  }
+ ]
+}

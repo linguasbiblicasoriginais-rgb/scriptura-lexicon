@@ -1,0 +1,402 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L170",
+   "quando": "2026-12-25T06:25:17+00:00",
+   "resultado": {
+    "C": 13,
+    "A": 7
+   },
+   "artigos": [
+    {
+     "o": 6184,
+     "r": "C",
+     "nota": "sigla Ba (Barth, NB) desfeita de \"aramaico bíblico\"; \"Di supr. v.\" esclarecido",
+     "edicoes": [
+      {
+       "de": "aramaico bíblico^{NB 90}",
+       "para": "Ba^{NB 90}",
+       "por": "sigla de Barth, Nominalbildung, expandida errado na fonte digital"
+      },
+      {
+       "de": "(Di supr. v.)",
+       "para": "(Di suprime o v.)",
+       "por": "del. = suprime; \"supr.\" confunde-se com supra"
+      }
+     ],
+     "fonte": [
+      "\"Biblical Aramaic^{NB 90}\" por Ba^{NB 90} (Barth, Nominalbildung)"
+     ],
+     "fonte_sha": "20bd6e0dfd6f2b59",
+     "pt_antes": "961bfbea56f19605",
+     "pt_depois": "1754445bfc5f2230",
+     "links": 57
+    },
+    {
+     "o": 6185,
+     "r": "A",
+     "nota": "glosas de Is 30:28 e siglas Di Du Che conferem",
+     "fonte": [
+      "\"ther winnowing implement\" por \"other\""
+     ],
+     "fonte_sha": "69fb456da8718451",
+     "pt_antes": "b7b4f8f0ab9d51ff",
+     "pt_depois": "b7b4f8f0ab9d51ff",
+     "links": 1
+    },
+    {
+     "o": 6186,
+     "r": "C",
+     "nota": "genitivo de Is 19:16 recomposto; Nm 8:20 passa a 8:21",
+     "edicoes": [
+      {
+       "de": "<i>o brandir da</i> י׳ <i> mão</i>",
+       "para": "<i>o brandir da mão de</i> י׳",
+       "por": "ordem inglesa do genitivo deixava a frase agramatical"
+      }
+     ],
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Numbers 8:21",
+       "tipo": "emenda",
+       "por": "8:20 não traz תנופה; 8:21 traz \"וינף אהרן אתם תנופה\", como em נוף Hiph. 4"
+      }
+     ],
+     "fonte": [
+      "\"Nu 8 ... 20\" por 21",
+      "\"brandising\" por \"brandishing\""
+     ],
+     "fonte_sha": "f4d2ce428aa5dfcb",
+     "pt_antes": "0a7878b8f350ab37",
+     "pt_depois": "933578c5ea29df20",
+     "links": 31
+    },
+    {
+     "o": 6198,
+     "r": "C",
+     "nota": "\"retain\" traduzido; Eclo 43:4 não é Jeremias",
+     "edicoes": [
+      {
+       "de": "supr. aqui Now ^{Arch. ii. 40} &lt; retain Gf Gie",
+       "para": "suprimido aqui por Now ^{Arch. ii. 40} &lt; mantido por Gf Gie",
+       "por": "inglês residual e abreviação ambígua"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "a citação é de Eclesiástico 43:4 (Ecclus), fora do UXLC; o link abria Jeremias 43:4"
+      }
+     ],
+     "fonte_sha": "cb0d0a0088d2110f",
+     "pt_antes": "bdd54b00d16492a5",
+     "pt_depois": "8e5350213e551359",
+     "links": 28
+    },
+    {
+     "o": 6200,
+     "r": "C",
+     "nota": "Lv 14:27 (azeite) no lugar de Lv 8:27; regências de Hiph. conferem",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Leviticus 14:27",
+       "tipo": "contexto",
+       "por": "segue 14:16, sem link; 14:27 traz והזה ... מן השמן, \"azeite\""
+      }
+     ],
+     "fonte": [
+      "\"וַיִּן מִדָּמָהּ\" por וַיִּז (2 Rs 9:33)"
+     ],
+     "fonte_sha": "546d85491d9157ec",
+     "pt_antes": "f3b3d6c88222542a",
+     "pt_depois": "f3b3d6c88222542a",
+     "links": 37
+    },
+    {
+     "o": 6206,
+     "r": "C",
+     "nota": "Ez 16:12: YHWH adorna, não adora, Jerusalém",
+     "edicoes": [
+      {
+       "de": "fig. de י׳ adorando Jerusalém",
+       "para": "fig. de י׳ adornando Jerusalém",
+       "por": "\"adoring\" é erro da fonte por \"adorning\"; Ez 16:12 fala de joias"
+      },
+      {
+       "de": "RS^{Sem i. 434, 2d ed. 453}",
+       "para": "RS^{Sem i. 434, 2.ª ed. 453}",
+       "por": "abreviação inglesa residual"
+      }
+     ],
+     "fonte": [
+      "\"adoring Jerus.\" por \"adorning\""
+     ],
+     "fonte_sha": "b0e4248171148496",
+     "pt_antes": "9be2951c0ff888fc",
+     "pt_depois": "c3f037cbf6d21c6b",
+     "links": 22
+    },
+    {
+     "o": 6209,
+     "r": "C",
+     "nota": "subdivisões 1–3 e Nm 6 conferem; edição de RS em português",
+     "edicoes": [
+      {
+       "de": "RSSem ^{i. 464, 2d ed. 483}",
+       "para": "RSSem ^{i. 464, 2.ª ed. 483}",
+       "por": "abreviação inglesa residual"
+      }
+     ],
+     "fonte": [
+      "\"נֶוֶם\" por נֶזֶם",
+      "\"RSSem\" por RS^{Sem}",
+      "\"רֹאֹשׁ\" por רֹאשׁ"
+     ],
+     "fonte_sha": "1786fccf78b151c4",
+     "pt_antes": "104a2e98d81ca153",
+     "pt_depois": "9088f33be4158c29",
+     "links": 33
+    },
+    {
+     "o": 6210,
+     "r": "C",
+     "nota": "príncipe, nazireu e videira conferem; edição de RS em português",
+     "edicoes": [
+      {
+       "de": "RS^{Sem i. 463, 2d ed. 483}",
+       "para": "RS^{Sem i. 463, 2.ª ed. 483}",
+       "por": "abreviação inglesa residual"
+      }
+     ],
+     "fonte_sha": "825a91ff82a5454e",
+     "pt_antes": "07fb6b0ca65b5ca4",
+     "pt_depois": "18eb29532dfb1872",
+     "links": 28
+    },
+    {
+     "o": 6213,
+     "r": "A",
+     "nota": "simples remissão a נוח, igual à fonte",
+     "fonte_sha": "14ece7d0d23f2fc3",
+     "pt_antes": "3c9f25f92ea720f9",
+     "pt_depois": "3c9f25f92ea720f9",
+     "links": 0
+    },
+    {
+     "o": 6215,
+     "r": "A",
+     "nota": "Qal/Hiph., sujeitos e remissão a נוח Hiph. B conferem",
+     "fonte_sha": "be8a870c7db695ea",
+     "pt_antes": "380eb31c2e9faa7a",
+     "pt_depois": "380eb31c2e9faa7a",
+     "links": 57
+    },
+    {
+     "o": 6216,
+     "r": "C",
+     "nota": "\"1. 10\" e \"1. 4\" são linhas (l.)",
+     "edicoes": [
+      {
+       "de": "No. 9, 1. 10; No. 15, 1. 4",
+       "para": "No. 9, l. 10; No. 15, l. 4",
+       "por": "algarismo 1 lido por l. (= linha)"
+      }
+     ],
+     "fonte": [
+      "\"No. 9, 1. 10; No. 15, 1. 4\" por \"l. 10\", \"l. 4\""
+     ],
+     "fonte_sha": "5da38974431b5e4e",
+     "pt_antes": "fa00dc7169cc0f81",
+     "pt_depois": "1edf88cfede94b3e",
+     "links": 0
+    },
+    {
+     "o": 6217,
+     "r": "A",
+     "nota": "acepções 1a–e, 2 e 3 completas; tribos, levitas e YHWH conferem",
+     "fonte": [
+      "\"נחלת אבוה\" por נחלת אבות (cf. Pr 19:14)"
+     ],
+     "fonte_sha": "1f1b424bbfc66e85",
+     "pt_antes": "d3721d2070cb63d1",
+     "pt_depois": "d3721d2070cb63d1",
+     "links": 113
+    },
+    {
+     "o": 6218,
+     "r": "A",
+     "nota": "Qal, Pi., Hithp., Hiph., Hoph. e regências conferem",
+     "fonte": [
+      "\"נָמַלְתָּ\" por נָחַלְתָּ (Êx 23:30)",
+      "\"תִּתְנֶתָ֑לוּ\" por תִּתְנֶחָ֑לוּ (Nm 33:54)"
+     ],
+     "fonte_sha": "9c9b768ef457f62a",
+     "pt_antes": "44f2172d470319df",
+     "pt_depois": "44f2172d470319df",
+     "links": 89
+    },
+    {
+     "o": 6221,
+     "r": "C",
+     "nota": "linha de Hal, \"v. Comm.\" e Sl 124:4 partido",
+     "edicoes": [
+      {
+       "de": "Hal^{Rev. Sémit. iv. (1896), 80, 1. 14}",
+       "para": "Hal^{Rev. Sémit. iv. (1896), 80, l. 14}",
+       "por": "algarismo 1 lido por l. (= linha)"
+      },
+      {
+       "de": "v. Comm.;",
+       "para": "v. os comentários;",
+       "por": "abreviação inglesa de Commentaries"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Psalms 124:4",
+       "tipo": "partida",
+       "por": "\"ψ 124\" e \"4\" são uma só citação, com נחלה"
+      }
+     ],
+     "fonte": [
+      "\"1. 14\" por \"l. 14\"",
+      "\"נַהַל\" por נַחַל (Gn 26:17)",
+      "\"מַיִס\" por מַיִם (Jr 47:2)",
+      "\"אַרִנוֹן\" por אַרְנוֹן",
+      "\"Nu 21:4\" por 21:14",
+      "\"aslso\" por \"also\""
+     ],
+     "fonte_sha": "a7d41791dbfbd2d2",
+     "pt_antes": "281d494c21eba785",
+     "pt_depois": "0768f3562fedd719",
+     "links": 149
+    },
+    {
+     "o": 6222,
+     "r": "A",
+     "nota": "palmeira, árabe com n. de unidade e 𝔊 de Eclo 50:12 conferem",
+     "fonte_sha": "2c2c586cd9df7e2b",
+     "pt_antes": "af5f60ed88d3c712",
+     "pt_depois": "af5f60ed88d3c712",
+     "links": 2
+    },
+    {
+     "o": 6226,
+     "r": "C",
+     "nota": "\"der. species\" uniformizado; Jó 42:11 no lugar de Jeremias",
+     "edicoes": [
+      {
+       "de": "somente nas formas derivadas",
+       "para": "somente nos troncos derivados",
+       "por": "der. species = troncos derivados"
+      }
+     ],
+     "refs": [
+      {
+       "n": 108,
+       "alvo": "Job 42:11",
+       "tipo": "contexto",
+       "por": "Jr 42:11 não traz נחם; Jó 42:11 traz \"וינחמו אתו על כל הרעה\""
+      }
+     ],
+     "fonte": [
+      "\"מאם\" por מאס (Jó 42:6)",
+      "falta \"Jb\" antes de 42:11"
+     ],
+     "fonte_sha": "0513b368fe9241d5",
+     "pt_antes": "9e4e93a66d1f46fa",
+     "pt_depois": "394990e2d6e4712a",
+     "links": 129
+    },
+    {
+     "o": 6236,
+     "r": "A",
+     "nota": "plural abstrato e as cinco formas conferem",
+     "fonte": [
+      "\"תַּנִחוּמֶיךָ\" por תַּנְחוּמֶיךָ"
+     ],
+     "fonte_sha": "cd4dc5b386a712c7",
+     "pt_antes": "c449258cf37697de",
+     "pt_depois": "c449258cf37697de",
+     "links": 6
+    },
+    {
+     "o": 6247,
+     "r": "C",
+     "nota": "Leviatã está em Jó 3:8, não 3:6; edição de RS em português",
+     "edicoes": [
+      {
+       "de": "RS^{Kinship 197; Sem i. 421 f., 2d ed. 442}",
+       "para": "RS^{Kinship 197; Sem i. 421 f., 2.ª ed. 442}",
+       "por": "abreviação inglesa residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 38,
+       "alvo": "Job 3:8",
+       "tipo": "emenda",
+       "por": "3:6 não menciona לויתן; 3:8 traz \"העתידים ערר לויתן\""
+      }
+     ],
+     "fonte": [
+      "\"3:6\" por 3:8 junto de לִוְיָתָן",
+      "\"צִפִעֹנִי\" por צִפְעֹנִי"
+     ],
+     "fonte_sha": "8fcc123ab7ec5b39",
+     "pt_antes": "c10d74eeda3c02d7",
+     "pt_depois": "db4c666fd4aff152",
+     "links": 41
+    },
+    {
+     "o": 6250,
+     "r": "C",
+     "nota": "texto confere; resumo trazia \"somentePi.\" colado",
+     "resumo": "† II. [נָחַשׁ] vb. Pi. praticar adivinhação (com taça, hidromancia); observar sinais ou presságios",
+     "fonte": [
+      "\"נַהֵשׁ\" aramaico por נַחֵשׁ",
+      "\"תְּנַתֲשׁוּ\" por תְּנַחֲשׁוּ (Lv 19:26)"
+     ],
+     "fonte_sha": "33c3825446f3b87e",
+     "pt_antes": "a5e22d86eacd3566",
+     "pt_depois": "a5e22d86eacd3566",
+     "links": 19
+    },
+    {
+     "o": 6253,
+     "r": "C",
+     "nota": "montes de bronze em Zc 6:1; grilhão singular em Lm 3:7",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "Zechariah 6:1",
+       "tipo": "emenda",
+       "por": "6:8 não traz נחשת; 6:1 traz \"הרי נחשת\""
+      },
+      {
+       "n": 49,
+       "alvo": "Lamentations 3:7",
+       "tipo": "emenda",
+       "por": "\"la 3:9\" é Lamentações; 3:9 não traz a palavra, 3:7 traz נחשתי, já citado no início"
+      }
+     ],
+     "fonte": [
+      "\"Zc 6:8\" por 6:1",
+      "\"la 3:9\" por La 3:7",
+      "\"עוֹפֶרֶה\" por עוֹפֶרֶת"
+     ],
+     "fonte_sha": "9992f0dfba5161d0",
+     "pt_antes": "3c3570fb71c8d4c6",
+     "pt_depois": "3c3570fb71c8d4c6",
+     "links": 55
+    }
+   ]
+  }
+ ]
+}

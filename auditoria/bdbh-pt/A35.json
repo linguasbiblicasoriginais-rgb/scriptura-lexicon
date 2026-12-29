@@ -1,0 +1,43 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A35",
+   "quando": "2026-12-24T19:15:10+00:00",
+   "resultado": {
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2413,
+     "r": "P",
+     "nota": "1062 links conferidos; seguem sem prova os destinos 336, 666–667, 672, 720 e 731",
+     "impresso": "Conferir as citações: Is 48:11 (antes de ה׳ בַּגּוֹלָה), Ex 3:4, 11 e ψ 34:5 (em 5 f), Dt 13:15 e Ex 16:14 (em II. 3 a).",
+     "edicoes": [
+      {
+       "de": "em lugar de הֵלֶךְ que se veja;",
+       "para": "em lugar de הֵלֶךְ (ver essa palavra);",
+       "por": "q.v. mal desenvolvido; «que se veja» não remete ao verbete"
+      }
+     ],
+     "fonte": [
+      "Is 48:11 (336) não traz הלך; parece repetição do Je 48:11 seguinte, sem prova",
+      "Ex 3:4, 11 (666–667) não trazem imperativo de הלך; Ex 3:10 (לְכָה וְאֶשְׁלָחֲךָ) serviria ao contexto, sem prova",
+      "ψ 34:5 (672) não traz o verbo; o único לְכוּ do salmo está em 34:12",
+      "Dt 13:15 (720) não traz o verbo; 13:6 traz לָלֶכֶת בָּהּ",
+      "Ex 16:14 (731) não traz o verbo nem תּוֹרָה; Ex 16:28 traz תורתי, mas não הלך",
+      "«הָלַף הָלַךְ לוֹ» em Ct 2:11 (513): o UXLC traz חָלַף",
+      "«y 95ò2» (388) por ψ 95:2",
+      "«2 S 12:23» repetido (691 e 692)",
+      "locuções com preposição passam de θ a κ, sem ι",
+      "«(ε †in his ordinances»: falta fechar o parêntese"
+     ],
+     "fonte_sha": "f31bec6957ddc0ea",
+     "pt_antes": "cb067ee8a16a4b45",
+     "pt_depois": "0ae58febcf3dd0d5",
+     "links": 1062
+    }
+   ]
+  }
+ ]
+}

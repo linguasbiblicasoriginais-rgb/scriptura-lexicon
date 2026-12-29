@@ -1,0 +1,532 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A76",
+   "quando": "2026-12-25T01:29:21+00:00",
+   "resultado": {
+    "A": 39,
+    "C": 8
+   },
+   "artigos": [
+    {
+     "o": 5534,
+     "r": "A",
+     "nota": "I/II מֵן, מִנֵּהוּ corrigido em מְנָתוֹ e siglas conferem",
+     "fonte_sha": "4cdd0e906ec757d1",
+     "pt_antes": "f236cace66d55ec6",
+     "pt_depois": "f236cace66d55ec6",
+     "links": 5
+    },
+    {
+     "o": 5537,
+     "r": "C",
+     "nota": "Jó 38.15: a luz é negada aos ímpios",
+     "edicoes": [
+      {
+       "de": "luz dos ímpios ‹40›",
+       "para": "luz negada aos ímpios ‹40›",
+       "por": "light from wicked com withheld sq. מִן: retirada deles, não luz que lhes pertence"
+      }
+     ],
+     "fonte_sha": "1bffb55ff18d85a3",
+     "pt_antes": "f484e9c32f10e1e6",
+     "pt_depois": "f1160d9af6ca7b74",
+     "links": 42
+    },
+    {
+     "o": 5549,
+     "r": "A",
+     "nota": "quatro acepções, 30.000 homens de 1Rs 5.27 e Pv 12.24 conferem",
+     "fonte": [
+      "שָׁרֵי מִסִּים por שָׂרֵי (Êx 1.11)",
+      "וַיָּ֫שֶׁם por וַיָּ֫שֶׂם (Jz 1.28)"
+     ],
+     "fonte_sha": "116cfc53fe225b62",
+     "pt_antes": "d3469597650b93f5",
+     "pt_depois": "d3469597650b93f5",
+     "links": 34
+    },
+    {
+     "o": 5552,
+     "r": "A",
+     "nota": "remissão a סָגַר correta",
+     "fonte_sha": "649ab63f97d6b193",
+     "pt_antes": "649ab63f97d6b193",
+     "pt_depois": "649ab63f97d6b193",
+     "links": 1
+    },
+    {
+     "o": 5560,
+     "r": "A",
+     "nota": "dois links: סוּךְ² e שׂוּךְ conferem",
+     "fonte_sha": "6432ba3a222e1b41",
+     "pt_antes": "6432ba3a222e1b41",
+     "pt_depois": "6432ba3a222e1b41",
+     "links": 2
+    },
+    {
+     "o": 5565,
+     "r": "A",
+     "nota": "remissão ao verbo מָסַךְ, não a מָסָךְ, está certa",
+     "fonte_sha": "bc75b7e88c64aed0",
+     "pt_antes": "45bdce2e291771d6",
+     "pt_depois": "45bdce2e291771d6",
+     "links": 3
+    },
+    {
+     "o": 5572,
+     "r": "A",
+     "nota": "remissão a סָלַל correta",
+     "fonte_sha": "c22e32c1b09d917c",
+     "pt_antes": "c22e32c1b09d917c",
+     "pt_depois": "c22e32c1b09d917c",
+     "links": 1
+    },
+    {
+     "o": 5574,
+     "r": "A",
+     "nota": "Js 5.1 e a preferência por נִמְאֶסֶת em 1Sm 15.9 conferem",
+     "fonte_sha": "930c89a15e9a0a26",
+     "pt_antes": "e957996267dace7a",
+     "pt_depois": "e957996267dace7a",
+     "links": 33
+    },
+    {
+     "o": 5578,
+     "r": "A",
+     "nota": "\"I.\" de מַסָּע e raiz נסע conferem",
+     "fonte_sha": "62d556b866f9b4a7",
+     "pt_antes": "d8cebe0c1c30dc09",
+     "pt_depois": "d8cebe0c1c30dc09",
+     "links": 1
+    },
+    {
+     "o": 5584,
+     "r": "A",
+     "nota": "remissão a סָפַר para I, II מִסְפָּר e מִסְפֶּרֶת",
+     "fonte_sha": "e3213bc93685d7af",
+     "pt_antes": "e3213bc93685d7af",
+     "pt_depois": "e3213bc93685d7af",
+     "links": 1
+    },
+    {
+     "o": 5588,
+     "r": "A",
+     "nota": "siríaco, equivalentes 𝔗 𝔖 e glosa de Dt 16.10 conferem",
+     "fonte_sha": "f104a8a094c39040",
+     "pt_antes": "c143c0f42bc5119d",
+     "pt_depois": "c143c0f42bc5119d",
+     "links": 8
+    },
+    {
+     "o": 5596,
+     "r": "A",
+     "nota": "\"proposes\" é verbo aqui: Thes propõe מוֹע׳; glosas latinas entre colchetes",
+     "fonte_sha": "0615fb59f8dfc8e0",
+     "pt_antes": "08463a1ec2154e34",
+     "pt_depois": "08463a1ec2154e34",
+     "links": 2
+    },
+    {
+     "o": 5597,
+     "r": "A",
+     "nota": "remissão a מוֹעֵד sob יעד",
+     "fonte_sha": "b54cd129e9eed15f",
+     "pt_antes": "77fcfcb3c558873f",
+     "pt_depois": "77fcfcb3c558873f",
+     "links": 1
+    },
+    {
+     "o": 5602,
+     "r": "A",
+     "nota": "seis acepções, contagens e paralelos conferem",
+     "fonte": [
+      "árabe مّعَّى com vogais e shadda impossíveis"
+     ],
+     "impresso": "Vogais da primeira forma árabe (مّعَّى) na etimologia de מֵעֶה.",
+     "fonte_sha": "f4768eb02a9cff82",
+     "pt_antes": "3abf5e965f032e4e",
+     "pt_depois": "3abf5e965f032e4e",
+     "links": 41
+    },
+    {
+     "o": 5613,
+     "r": "C",
+     "nota": "v 56 é de Nm 26, não 33; demais citações conferem",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Numbers 26:56",
+       "tipo": "contexto",
+       "por": "v 56 continua Nm 26.54; o texto traz בֵּין רַב לִמְעָט, ausente em 33.56"
+      }
+     ],
+     "fonte": [
+      "הַבֹּהֲנִים por הַכֹּהֲנִים (2Cr 29.34)"
+     ],
+     "fonte_sha": "7ff9efe6123c7951",
+     "pt_antes": "b71a13fe3681b308",
+     "pt_depois": "b71a13fe3681b308",
+     "links": 87
+    },
+    {
+     "o": 5621,
+     "r": "A",
+     "nota": "עַיִן² (fonte) é o homônimo certo",
+     "fonte_sha": "ab377613fccc4ab7",
+     "pt_antes": "3ecd21c652ab08d8",
+     "pt_depois": "3ecd21c652ab08d8",
+     "links": 1
+    },
+    {
+     "o": 5632,
+     "r": "A",
+     "nota": "עַל² (preposição) é o homônimo certo",
+     "fonte_sha": "a7cd86e99a4db246",
+     "pt_antes": "a7cd86e99a4db246",
+     "pt_depois": "a7cd86e99a4db246",
+     "links": 1
+    },
+    {
+     "o": 5634,
+     "r": "A",
+     "nota": "remissão a עָלַל",
+     "fonte_sha": "4b2a10cc919016e3",
+     "pt_antes": "4b2a10cc919016e3",
+     "pt_depois": "4b2a10cc919016e3",
+     "links": 1
+    },
+    {
+     "o": 5646,
+     "r": "A",
+     "nota": "remissões a מועֵצָה e יעץ",
+     "fonte_sha": "a1f4dfef1f1601d3",
+     "pt_antes": "1be23cc7ffb732ad",
+     "pt_depois": "1be23cc7ffb732ad",
+     "links": 2
+    },
+    {
+     "o": 5650,
+     "r": "A",
+     "nota": "remissão a ערה para מַעַר e מַעֲרֶה",
+     "fonte_sha": "930242b4eeaa9b7c",
+     "pt_antes": "930242b4eeaa9b7c",
+     "pt_depois": "930242b4eeaa9b7c",
+     "links": 1
+    },
+    {
+     "o": 5659,
+     "r": "A",
+     "nota": "remissão a עָרָה",
+     "fonte_sha": "8ca46c9465a32b7b",
+     "pt_antes": "8ca46c9465a32b7b",
+     "pt_depois": "8ca46c9465a32b7b",
+     "links": 1
+    },
+    {
+     "o": 5676,
+     "r": "A",
+     "nota": "remissão a מֵיפַעַת sob יפע",
+     "fonte_sha": "e9bf12d5a614a660",
+     "pt_antes": "1ac207eb6a462712",
+     "pt_depois": "1ac207eb6a462712",
+     "links": 2
+    },
+    {
+     "o": 5692,
+     "r": "A",
+     "nota": "I. צוד leva a צוּד, certo para מְצָד",
+     "fonte_sha": "6df7405742c56aa8",
+     "pt_antes": "6df7405742c56aa8",
+     "pt_depois": "6df7405742c56aa8",
+     "links": 1
+    },
+    {
+     "o": 5703,
+     "r": "A",
+     "nota": "destino צוּר (sitiar) certo apesar do rótulo צוד",
+     "fonte": [
+      "II. צוד por II. צור"
+     ],
+     "fonte_sha": "794f98ff7598d960",
+     "pt_antes": "794f98ff7598d960",
+     "pt_depois": "794f98ff7598d960",
+     "links": 1
+    },
+    {
+     "o": 5707,
+     "r": "A",
+     "nota": "Ez 3.8-9 e supressão por 𝔊 Co conferem",
+     "fonte_sha": "ed5fb83db62d88d4",
+     "pt_antes": "f7c4829a505a2f5d",
+     "pt_depois": "f7c4829a505a2f5d",
+     "links": 21
+    },
+    {
+     "o": 5713,
+     "r": "A",
+     "nota": "remissão a צָעַד",
+     "fonte_sha": "18d4b8ebf0a5ce28",
+     "pt_antes": "18d4b8ebf0a5ce28",
+     "pt_depois": "18d4b8ebf0a5ce28",
+     "links": 1
+    },
+    {
+     "o": 5724,
+     "r": "C",
+     "nota": "espaço perdido após a terminação יִם; demais conferem",
+     "edicoes": [
+      {
+       "de": "geralmente considerado term. dual",
+       "para": " geralmente considerado term. dual",
+       "por": "palavra portuguesa colada à terminação hebraica"
+      }
+     ],
+     "fonte": [
+      "יִם—ַusually sem espaço"
+     ],
+     "fonte_sha": "8d8d5c143d47fc56",
+     "pt_antes": "379172add8ee3edb",
+     "pt_depois": "9336cd7406dd9446",
+     "links": 91
+    },
+    {
+     "o": 5726,
+     "r": "C",
+     "nota": "Agar é a forma portuguesa; 2Sm 23.21 confere",
+     "edicoes": [
+      {
+       "de": "<i>Hagar, a egípcia</i>",
+       "para": "<i>Agar, a egípcia</i>",
+       "por": "forma portuguesa usual do nome bíblico, já usada no restante da obra"
+      }
+     ],
+     "fonte_sha": "3606a75b98c19cb3",
+     "pt_antes": "a623fa9b6fd15e06",
+     "pt_depois": "9e818483f411d556",
+     "links": 31
+    },
+    {
+     "o": 5736,
+     "r": "A",
+     "nota": "ambos os links chegam a קָוָה",
+     "fonte_sha": "4f6fe9149ebb047b",
+     "pt_antes": "4f6fe9149ebb047b",
+     "pt_depois": "4f6fe9149ebb047b",
+     "links": 2
+    },
+    {
+     "o": 5746,
+     "r": "A",
+     "nota": "remissão a קָנָה para os três lemas",
+     "fonte_sha": "bcc3cd476763b24d",
+     "pt_antes": "bcc3cd476763b24d",
+     "pt_depois": "bcc3cd476763b24d",
+     "links": 1
+    },
+    {
+     "o": 5753,
+     "r": "A",
+     "nota": "quatro sentidos do Nifal e o Hifil de Zc 14.12 conferem",
+     "fonte_sha": "081ee466d20a7c3b",
+     "pt_antes": "75e62c2bf461717a",
+     "pt_depois": "75e62c2bf461717a",
+     "links": 18
+    },
+    {
+     "o": 5770,
+     "r": "A",
+     "nota": "remissão a שִׁמְרוֹן, cidade cananeia, correta",
+     "fonte_sha": "40178a3807b95c88",
+     "pt_antes": "40178a3807b95c88",
+     "pt_depois": "40178a3807b95c88",
+     "links": 2
+    },
+    {
+     "o": 5772,
+     "r": "A",
+     "nota": "remissão a רֹאשׁ",
+     "fonte_sha": "eb64c41dea4400cc",
+     "pt_antes": "eb64c41dea4400cc",
+     "pt_depois": "eb64c41dea4400cc",
+     "links": 1
+    },
+    {
+     "o": 5785,
+     "r": "A",
+     "nota": "leitura נַעֲרַת e alternativa de Lag Bu (רדה) conferem",
+     "fonte_sha": "7e7ca44f159f4e3f",
+     "pt_antes": "611bdc4dbb5a3af2",
+     "pt_depois": "611bdc4dbb5a3af2",
+     "links": 2
+    },
+    {
+     "o": 5786,
+     "r": "A",
+     "nota": "assírio Marduk, Jr 50.2 e título de Tiele conferem",
+     "fonte_sha": "667e30921dca7b3e",
+     "pt_antes": "110fa20555c8568b",
+     "pt_depois": "110fa20555c8568b",
+     "links": 1
+    },
+    {
+     "o": 5791,
+     "r": "A",
+     "nota": "Qal e Hifil, regências בְּ/עִם/acc. e emenda de Os 4.4 conferem",
+     "fonte_sha": "48ad80229bfbf3fc",
+     "pt_antes": "8f5f171d9b76d61f",
+     "pt_depois": "8f5f171d9b76d61f",
+     "links": 69
+    },
+    {
+     "o": 5811,
+     "r": "C",
+     "nota": "del. Co desenvolvido; Impf. 1ª pessoa e Ez 21 conferem",
+     "edicoes": [
+      {
+       "de": "v ‹12› (del. Co)",
+       "para": "v ‹12› (Co suprime)",
+       "por": "abreviação do BDB: Co suprime"
+      }
+     ],
+     "fonte": [
+      "Impf. i s. por 1 s."
+     ],
+     "fonte_sha": "2593bba5289b7430",
+     "pt_antes": "0352db85a0d89dee",
+     "pt_depois": "287a2286fe72440a",
+     "links": 26
+    },
+    {
+     "o": 5847,
+     "r": "C",
+     "nota": "an Arabian gum não é a goma arábica",
+     "edicoes": [
+      {
+       "de": "uma goma arábica, que exsuda",
+       "para": "uma goma da Arábia, que exsuda",
+       "por": "goma arábica é outro produto (de acácia); a fonte diz goma da Arábia"
+      }
+     ],
+     "fonte_sha": "ab572c7de660a7a6",
+     "pt_antes": "954596286d54f160",
+     "pt_depois": "d95d8c40a1832929",
+     "links": 19
+    },
+    {
+     "o": 5848,
+     "r": "A",
+     "nota": "remissão a I. מַר, adjetivo, correta",
+     "fonte_sha": "57ec283cbd47567b",
+     "pt_antes": "165c33c9d624a264",
+     "pt_depois": "165c33c9d624a264",
+     "links": 2
+    },
+    {
+     "o": 5859,
+     "r": "A",
+     "nota": "advérbio em Os 12.15 e remissão a תַּמְרוּר² conferem",
+     "fonte_sha": "16fd81d535b8ee27",
+     "pt_antes": "032f6bab403911aa",
+     "pt_depois": "032f6bab403911aa",
+     "links": 7
+    },
+    {
+     "o": 5877,
+     "r": "A",
+     "nota": "remissão a שׂוּךְ",
+     "fonte_sha": "9501b98d6f6b4e2c",
+     "pt_antes": "9501b98d6f6b4e2c",
+     "pt_depois": "9501b98d6f6b4e2c",
+     "links": 1
+    },
+    {
+     "o": 5911,
+     "r": "A",
+     "nota": "Os 8.10, conjecturas de We e listas de unção conferem",
+     "fonte_sha": "dfec86a50ab55409",
+     "pt_antes": "9c8ec22179adf378",
+     "pt_depois": "9c8ec22179adf378",
+     "links": 94
+    },
+    {
+     "o": 5932,
+     "r": "C",
+     "nota": "dois intervalos de Provérbios emendados: 22.17–24.22 e 1.8–9.18",
+     "edicoes": [
+      {
+       "de": "conteúdo em ‹43›;",
+       "para": "conteúdo em ‹43›–24.22;",
+       "por": "o destino passa a um só versículo; conserva o fim do intervalo"
+      },
+      {
+       "de": "‹49›–9 é anteposto",
+       "para": "‹49›–9.18 é anteposto",
+       "por": "1:8–9 designa 1.8 até o fim do cap. 9; a coleção seguinte começa em 10.1"
+      }
+     ],
+     "refs": [
+      {
+       "n": 43,
+       "alvo": "Proverbs 22:17",
+       "tipo": "emenda",
+       "por": "a coleção anterior vai até 22.16 e 22.17 abre os דִּבְרֵי חֲכָמִים"
+      }
+     ],
+     "fonte": [
+      "22:7–24:22 por 22:17–24:22",
+      "1:8–9 ligado a Proverbs 8-9; trata-se de 1:8–9:18"
+     ],
+     "fonte_sha": "c15fd295874afc11",
+     "pt_antes": "9ec5a12d90d3c7ae",
+     "pt_depois": "acaa2df7f6daa6bb",
+     "links": 58
+    },
+    {
+     "o": 5946,
+     "r": "A",
+     "nota": "remissão a שָׁמֵן para as quatro formas",
+     "fonte_sha": "a4d1595967a8d9e8",
+     "pt_antes": "a4d1595967a8d9e8",
+     "pt_depois": "a4d1595967a8d9e8",
+     "links": 1
+    },
+    {
+     "o": 5981,
+     "r": "A",
+     "nota": "formas com sufixo e listas de Gn 42–44 conferem",
+     "fonte_sha": "a31b842680245043",
+     "pt_antes": "bef80df9d87051f2",
+     "pt_depois": "bef80df9d87051f2",
+     "links": 23
+    },
+    {
+     "o": 5989,
+     "r": "A",
+     "nota": "subdivisões a–g, זַרְזִיר e emenda de Ez 29.7 conferem",
+     "fonte_sha": "3f23c4ced1afbcf8",
+     "pt_antes": "61a38d9d5eed21c2",
+     "pt_depois": "61a38d9d5eed21c2",
+     "links": 57
+    },
+    {
+     "o": 5992,
+     "r": "C",
+     "nota": "v. após forma árabe é o tronco V",
+     "edicoes": [
+      {
+       "de": "v. <i>estalar</i>",
+       "para": "tronco V <i>estalar</i>",
+       "por": "v. é o numeral do tronco árabe, não \"veja\""
+      }
+     ],
+     "fonte_sha": "5b8e23631aed131b",
+     "pt_antes": "133e49e08acf98a3",
+     "pt_depois": "a19380b06e896bc5",
+     "links": 10
+    }
+   ]
+  }
+ ]
+}

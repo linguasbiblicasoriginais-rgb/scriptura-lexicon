@@ -1,0 +1,377 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I08",
+   "quando": "2026-12-26T02:21:47+00:00",
+   "resultado": {
+    "C": 10,
+    "A": 6
+   },
+   "artigos": [
+    {
+     "o": 3021,
+     "r": "C",
+     "nota": "quatro formas do Qal corrigidas pelo impresso",
+     "edicoes": [
+      {
+       "de": "תָיוּ ‹11›",
+       "para": "חָיוּ ‹11›",
+       "por": "o livro traz ח, não ת"
+      },
+      {
+       "de": "וְתִיּוּ Sta",
+       "para": "וְחִיּוּ Sta",
+       "por": "o livro traz ח, não ת"
+      },
+      {
+       "de": "וִיתִי ‹17›",
+       "para": "וִיחִי ‹17›",
+       "por": "o livro traz ח, não ת"
+      },
+      {
+       "de": "תִּחְיַה ‹21›",
+       "para": "תִּחְיֶה ‹21›",
+       "por": "o livro traz segol"
+      }
+     ],
+     "fonte": [
+      "'תָיוּ', 'וְתִיּוּ', 'וִיתִי': ת por ח; 'תִּחְיַה' por תִּחְיֶה",
+      "'Ges § 761' também no livro; provável § 76 i"
+     ],
+     "escaner": {
+      "pagina": 311,
+      "leitura": "Qal: חָיוּ Nu 14:38; Pi. וְחִיּוּ em Zc 10:9; וִיחִי ψ 49:10; תִּחְיֶה Jos 6:17; a remissão (p. 310) está impressa como Ges § 761",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "00f597fee27eb4f1",
+     "pt_antes": "850cdc7987f78274",
+     "pt_depois": "da664b363deec5c6",
+     "links": 220
+    },
+    {
+     "o": 3027,
+     "r": "A",
+     "nota": "Ec 7:13 está assim no próprio livro",
+     "fonte": [
+      "Ec 7:13 não contém חיים; erro do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 313,
+      "leitura": "o livro traz Ec 2:17, 6:12, 7:13, 9:9 (duas vezes), 10:19; o número 7:13 é do impresso e foi conservado",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b798b3464e064195",
+     "pt_antes": "17a75df1cb17c990",
+     "pt_depois": "17a75df1cb17c990",
+     "links": 150
+    },
+    {
+     "o": 3069,
+     "r": "C",
+     "nota": "Ḫilbunim restaurado; Hilbunu confirmado sem sinal",
+     "edicoes": [
+      {
+       "de": "<i>Ḫibunim</i>",
+       "para": "<i>Ḫilbunim</i>",
+       "por": "o livro traz o l"
+      }
+     ],
+     "fonte": [
+      "'Ḫibunim' por Ḫilbunim"
+     ],
+     "escaner": {
+      "pagina": 317,
+      "leitura": "assírio Ḫilbunim (H com sinal inferior) ou Hilbunu (H simples)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "64533c6895f7cc6a",
+     "pt_antes": "d11ec9f6fd4a6b0d",
+     "pt_depois": "373e484047ffe91d",
+     "links": 1
+    },
+    {
+     "o": 3099,
+     "r": "C",
+     "nota": "emenda de Jr 22:14: terminação com qamets",
+     "edicoes": [
+      {
+       "de": "leia-se יו סָפוֹן",
+       "para": "leia-se ־ָיו סָפוֹן",
+       "por": "o livro traz a terminação ־ָיו, com qamets"
+      }
+     ],
+     "fonte": [
+      "'יו סָפוֹן' perdeu o traço com qamets (־ָיו)"
+     ],
+     "escaner": {
+      "pagina": 319,
+      "leitura": "but rd. ־ָיו סָפוֹן: traço com qamets sob ele antes de יו",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "37765eb2cf0fe8d3",
+     "pt_antes": "f721c9ee9fc82845",
+     "pt_depois": "42abf08a8d0f1ebf",
+     "links": 41
+    },
+    {
+     "o": 3213,
+     "r": "A",
+     "nota": "não há citação depois de argila de selo",
+     "escaner": {
+      "pagina": 330,
+      "leitura": "ח׳ חותם = seal-clay i.e. clay upon which seal is pressed, sem citação; segue b.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "272124974b460927",
+     "pt_antes": "ae79069dee73c9cb",
+     "pt_depois": "ae79069dee73c9cb",
+     "links": 18
+    },
+    {
+     "o": 3226,
+     "r": "C",
+     "nota": "ח׳ הָאֲנָשִׁים restaurado; ponto do shin em cinquenta",
+     "edicoes": [
+      {
+       "de": "+ 5 vezes; ‹32›",
+       "para": "+ 5 vezes; ח׳ הָאֲנָשִׁים ‹32›",
+       "por": "forma presente no livro, perdida na fonte digital"
+      },
+      {
+       "de": "חֲמִשִּׂים <i>cinquenta</i>",
+       "para": "חֲמִשִּׁים <i>cinquenta</i>",
+       "por": "o livro traz shin, não sin"
+      }
+     ],
+     "fonte": [
+      "barra invertida no lugar de 'ח׳ הָאֲנָשִׁים' antes de Ju 18:7",
+      "'חֲמִשִּׂים' por חֲמִשִּׁים"
+     ],
+     "escaner": {
+      "pagina": 331,
+      "leitura": "1.d: + 5 t.; ח׳ הָאֲנָשִׁים Ju 18:7.14.17; o plural é חֲמִשִּׁים, com shin",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2afc275abf093279",
+     "pt_antes": "044c0f1f3a1b91ba",
+     "pt_depois": "3216632f3cc60d34",
+     "links": 94
+    },
+    {
+     "o": 3246,
+     "r": "C",
+     "nota": "sigla Ew, não Ex, em Ct 7:1",
+     "edicoes": [
+      {
+       "de": "por Ex Hi Öt",
+       "para": "por Ew Hi Öt",
+       "por": "o livro traz Ew"
+      }
+     ],
+     "fonte": [
+      "'Ex Hi Öt' por 'by Ew Hi Öt'"
+     ],
+     "escaner": {
+      "pagina": 334,
+      "leitura": "is put here by Ew Hi Öt al.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "35a526c42f35f213",
+     "pt_antes": "90904b6b11fcd41b",
+     "pt_depois": "fec0f2d02d180a79",
+     "links": 14
+    },
+    {
+     "o": 3261,
+     "r": "A",
+     "nota": "última citação é Nu 7:20 no livro",
+     "escaner": {
+      "pagina": 335,
+      "leitura": "(all P; v Di Nu 7:20)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "30f7db7094cf0da6",
+     "pt_antes": "68c03e7ebb8d101a",
+     "pt_depois": "68c03e7ebb8d101a",
+     "links": 11
+    },
+    {
+     "o": 3287,
+     "r": "A",
+     "nota": "חֲנוּכָּה está assim no próprio livro",
+     "fonte": [
+      "חֲנוּכָּה 'hypocrisy' é provável erro do próprio livro por חֲנוּפָּה"
+     ],
+     "escaner": {
+      "pagina": 338,
+      "leitura": "o livro traz חֲנוּכָּה hypocrisy, com kaf; conservado (artigo começa na p. 337)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6ffc051ce8fbb6dc",
+     "pt_antes": "68588d148f0a5934",
+     "pt_depois": "68588d148f0a5934",
+     "links": 20
+    },
+    {
+     "o": 3382,
+     "r": "C",
+     "nota": "palavra etiópica completada com ር",
+     "edicoes": [
+      {
+       "de": "ሐጹr:",
+       "para": "ሐጹር:",
+       "por": "r latino no lugar da letra etiópica ር"
+      }
+     ],
+     "fonte": [
+      "'ሐጹr' com r latino por ሐጹር"
+     ],
+     "escaner": {
+      "pagina": 346,
+      "leitura": "etiópico ሐጹር: enclosure",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "59fa6fbb9d8d0dff",
+     "pt_antes": "20050caff9491b41",
+     "pt_depois": "22178a6e4730921f",
+     "links": 0
+    },
+    {
+     "o": 3383,
+     "r": "C",
+     "nota": "forma de Sl 100:4 corrigida; Ne 8:1, 6 confirmado",
+     "edicoes": [
+      {
+       "de": "חֲצֵרֹחָיו ‹14›",
+       "para": "חֲצֵרֹתָיו ‹14›",
+       "por": "o livro traz ת, não ח"
+      }
+     ],
+     "fonte": [
+      "'חֲצֵרֹחָיו' por חֲצֵרֹתָיו",
+      "Ne 8:1, 6 está assim no livro"
+     ],
+     "escaner": {
+      "pagina": 346,
+      "leitura": "sf. חֲצֵרֹתָיו ψ 100:4; na acepção 3b (p. 347): 2 Ch 23:5 Ne 8:1.6 13:7",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8019dc6eeee76963",
+     "pt_antes": "e8b7320331beb7f7",
+     "pt_depois": "29e882b0913e1130",
+     "links": 100
+    },
+    {
+     "o": 3410,
+     "r": "C",
+     "nota": "destino Jó 38:10 pelo número do livro",
+     "fonte": [
+      "'30:8' por 38:10; o próprio livro omite 'Jb'"
+     ],
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Job 38:10",
+       "tipo": "emenda",
+       "por": "o livro traz 38:10; Jó 38:10 fala do limite do mar (חֻקִּי); Provérbios não tem cap. 38"
+      }
+     ],
+     "escaner": {
+      "pagina": 349,
+      "leitura": "of sea Je 5:22 Pr 8:29 38:10; waters Jb 26:10 (o livro omite Jb antes de 38:10)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eba2546bff368e1a",
+     "pt_antes": "cf065eea5e20bb9f",
+     "pt_depois": "cf065eea5e20bb9f",
+     "links": 128
+    },
+    {
+     "o": 3420,
+     "r": "C",
+     "nota": "artigo completado pelo livro",
+     "edicoes": [
+      {
+       "de": "[<b>masculino</b>",
+       "para": "[<b>masculino</b>] <b>esterco, excremento</b> <b>(</b>hebraico pós-bíblico חרא (־ַי), <i>idem;</i> aramaico ܚܶܪܝܳܐ <i>idem;</i> mandeu חרא (sobre esta palavra e as línguas cognatas em geral, ver Nö^{M 56}); árabe خُرْءٌ <i>idem</i>, de onde o verbo خَرِئَ, da ação, e o substantivo مَخْرَأَةٌ, do lugar; amárico ሐራ: (Di^{Lex. Aeth. 88})<b>)</b>—plural com sufixo חַרְאֵיהֶם ‹+Isaiah 36:12|Is 36:12› Kt (Qr צוֹאָתָם); ‖ ‹+II Kings 18:27|2 K 18:27› tem חֲרִיהֶם (ver o singular חרי ‹+II Kings 6:25|6:25›; Qr como acima); חֲרִי יוֹנִים <i>esterco de pomba</i> ‹+II Kings 6:25|2 K 6:25› Kt (Qr דִּבְיוֹנִים); ver, ainda, Gei^{Urschrift, 409}.",
+       "por": "fonte digital truncada; texto copiado do livro"
+      }
+     ],
+     "fonte": [
+      "a fonte digital está truncada depois de 'n.[m.'"
+     ],
+     "resumo": "חֶרֶא ou חֲרִי: substantivo masculino; esterco, excremento; חֲרִי יוֹנִים, esterco de pomba",
+     "escaner": {
+      "pagina": 351,
+      "leitura": "artigo inteiro lido: dung, cognatos, formas de Is 36:12, 2 K 18:27, 6:25 e remissão a Gei Urschrift 409",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "088b987be4ba2baf",
+     "pt_antes": "71c3622eee567a73",
+     "pt_depois": "ea7c1f017fd05bd6",
+     "links": 0
+    },
+    {
+     "o": 3442,
+     "r": "A",
+     "nota": "הַהֲרוֹדִי, com he, está no próprio livro",
+     "fonte": [
+      "o livro traz הַהֲרוֹדִי, embora o lema peça ח; e '1 S 23:25b' por 2 S"
+     ],
+     "escaner": {
+      "pagina": 353,
+      "leitura": "= הַהֲרוֹרִי 1 Ch 11:27 (rd. הַהֲרוֹדִי); a segunda letra é ה nas duas formas",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a8bac6f5d120d8f7",
+     "pt_antes": "c13fd81d43e26d3f",
+     "pt_depois": "c13fd81d43e26d3f",
+     "links": 7
+    },
+    {
+     "o": 3469,
+     "r": "A",
+     "nota": "הֶהֱרִים está assim no próprio livro",
+     "fonte": [
+      "הֶהֱרִים por הֶחֱרִים é erro do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 355,
+      "leitura": "Pf. הֶהֱרִים Jos 8:26 + 5 t., com ה; a forma seguinte é הֶחֱרִם",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ee28f0ca91b3b8ac",
+     "pt_antes": "d6928bf5e40c7b78",
+     "pt_depois": "d6928bf5e40c7b78",
+     "links": 92
+    },
+    {
+     "o": 3483,
+     "r": "C",
+     "nota": "חוֹרֹנֵן com het; Js 13 está no livro",
+     "edicoes": [
+      {
+       "de": "provavelmente הוֹרֹנֵן",
+       "para": "provavelmente חוֹרֹנֵן",
+       "por": "o livro traz ח, não ה"
+      }
+     ],
+     "fonte": [
+      "'הוֹרֹנֵן' por חוֹרֹנֵן",
+      "'Jos 13:10.11' é erro do próprio livro por 10:10.11; os destinos já corrigidos na tabela permanecem"
+     ],
+     "escaner": {
+      "pagina": 357,
+      "leitura": "(i.e. prob. חוֹרֹנֵן); On חֹרֹנַיִם 𝔊 Jos 13:10.11 2 S 13:34",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fdeede74225d645b",
+     "pt_antes": "edf864900a4e9a9c",
+     "pt_depois": "7f4b1529f96d6aae",
+     "links": 9
+    }
+   ]
+  }
+ ]
+}

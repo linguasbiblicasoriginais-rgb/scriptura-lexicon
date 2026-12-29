@@ -1,0 +1,210 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L157",
+   "quando": "2026-12-25T06:17:59+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 3
+   },
+   "artigos": [
+    {
+     "o": 4493,
+     "r": "C",
+     "nota": "\"proposes\", v. 13b e q.v. corrigidos; Gn 24:45 e Gn 2:2 provados",
+     "edicoes": [
+      {
+       "de": "(proposes <i>chegar ao fim</i>)",
+       "para": "(propriamente <i>chegar ao fim</i>)",
+       "por": "prop. mal expandido pela edição digital"
+      },
+      {
+       "de": "(‖ כַּלּוֹתִי v b v. <b>Pi.</b>)",
+       "para": "(‖ כַּלּוֹתִי no versículo b, v. <b>Pi.</b>)",
+       "por": "\"v b\" é a segunda metade do versículo; \"v b v.\" ficava ininteligível"
+      },
+      {
+       "de": "(modificado de ‹134› v. esse verbete abaixo)",
+       "para": "(modificado de ‹134›, v. essa passagem abaixo)",
+       "por": "q.v. refere-se à passagem Lv 19:9, não a um verbete"
+      }
+     ],
+     "refs": [
+      {
+       "n": 104,
+       "alvo": "Genesis 24:45",
+       "tipo": "emenda",
+       "por": "Gn 24:25 não tem כלה; a forma citada אֲכַלֶּה está em Gn 24:45"
+      },
+      {
+       "n": 125,
+       "alvo": "Genesis 2:2",
+       "tipo": "emenda",
+       "por": "Gn 2:6 não tem כלה; Gn 2:2 traz וַיְכַל ... מְלַאכְתּוֹ, completar a obra"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)",
+      "אָפֵם (duas vezes) por אָפֵס, cf. Is 16:4 e 29:20",
+      "Gn 24:25 por Gn 24:45",
+      "Gn 2:6 por Gn 2:2"
+     ],
+     "fonte_sha": "06f081a65f4733cc",
+     "pt_antes": "4edaee0eafa59cf8",
+     "pt_depois": "c97b8e0d4ec7193a",
+     "links": 229
+    },
+    {
+     "o": 4519,
+     "r": "C",
+     "nota": "\"proposes\" corrigido; línguas, formas e citação de Nöldeke conferem",
+     "edicoes": [
+      {
+       "de": "como proposes <i>câmara nupcial fechada</i>",
+       "para": "como propriamente <i>câmara nupcial fechada</i>",
+       "por": "prop. mal expandido pela edição digital"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)"
+     ],
+     "fonte_sha": "4df12331516765d1",
+     "pt_antes": "b912a86ece23dd26",
+     "pt_depois": "db2ce512a1f41905",
+     "links": 0
+    },
+    {
+     "o": 4542,
+     "r": "A",
+     "nota": "grafias com samekh e sin, direções e contagens conferem; versículos trazem Micmás",
+     "fonte_sha": "3a531b84c6975dae",
+     "pt_antes": "f7c82cd0013f8fb1",
+     "pt_depois": "f7c82cd0013f8fb1",
+     "links": 14
+    },
+    {
+     "o": 4901,
+     "r": "C",
+     "nota": "três links corrigidos; regências בְּ, עִם, אֵת, עַל, אֶל e contagens conferem",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Psalms 56:2",
+       "tipo": "contexto",
+       "por": "\"v 2\" segue ψ 56:3; לֹחֵם está em Sl 56:2, não em 35:2"
+      },
+      {
+       "n": 89,
+       "alvo": "II Kings 8:29",
+       "tipo": "emenda",
+       "por": "2 Rs 8:2 não tem o verbo; 8:29 traz בְּהִלָּחֲמוֹ אֶת־חֲזָהאֵל"
+      },
+      {
+       "n": 113,
+       "alvo": "Jeremiah 37:8",
+       "tipo": "emenda",
+       "por": "Jr 34:8 não tem o verbo; 37:8 traz וְנִלְחֲמוּ עַל־הָעִיר e completa as 16 ocorrências"
+      }
+     ],
+     "fonte": [
+      "יִלָּהֵם por יִלָּחֵם (Ex 14:14)",
+      "וַוָּסֻרוּ por וַיָּסֻרוּ (1 K 22:32)",
+      "2 K 8:2 por 8:29",
+      "Je 34:8 por 37:8"
+     ],
+     "fonte_sha": "92b0754231c10fdb",
+     "pt_antes": "dadd7d453c8d7840",
+     "pt_depois": "dadd7d453c8d7840",
+     "links": 144
+    },
+    {
+     "o": 4904,
+     "r": "C",
+     "nota": "Pr 20:18 e numeração van d. H de 1 Cr 12 corrigidos; locuções conferem",
+     "refs": [
+      {
+       "n": 69,
+       "alvo": "I Chronicles 12:39",
+       "tipo": "versificacao",
+       "por": "v. 38 em van d. H é o mesmo versículo 12:39 do UXLC (אַנְשֵׁי מִלְחָמָה)"
+      },
+      {
+       "n": 95,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "v. 8 em van d. H é o mesmo versículo 12:9 do UXLC"
+      },
+      {
+       "n": 101,
+       "alvo": "I Chronicles 12:34",
+       "tipo": "versificacao",
+       "por": "v. 33 em van d. H é o mesmo versículo 12:34 do UXLC"
+      },
+      {
+       "n": 104,
+       "alvo": "I Chronicles 12:38",
+       "tipo": "versificacao",
+       "por": "v. 37 em van d. H é o mesmo versículo 12:38 do UXLC"
+      },
+      {
+       "n": 121,
+       "alvo": "Proverbs 20:18",
+       "tipo": "emenda",
+       "por": "Pv 20:8 não fala de guerra; 20:18 traz עֲשֵׂה מִלְחָמָה"
+      }
+     ],
+     "fonte": [
+      "Pr 20:8 por 20:18"
+     ],
+     "fonte_sha": "2f800a03569236db",
+     "pt_antes": "4d543df31bd7d01f",
+     "pt_depois": "4d543df31bd7d01f",
+     "links": 162
+    },
+    {
+     "o": 4921,
+     "r": "C",
+     "nota": "Sl 119:5 emendado para 119:55; locuções adverbiais e siglas conferem",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Psalms 119:55",
+       "tipo": "emenda",
+       "por": "Sl 119:5 não tem לילה; 119:55 traz זָכַרְתִּי בַלַּיְלָה שִׁמְךָ, devoção noturna"
+      }
+     ],
+     "fonte": [
+      "ψ 119:5 com (×2) por 119:55 (talvez também 119:62)"
+     ],
+     "impresso": "em 1., na lista de desejos piedosos: ψ 119:55 sozinho ou 119:55, 62, em lugar de 119:5 (×2)",
+     "fonte_sha": "11a326ffe9bf3123",
+     "pt_antes": "4acc2f122091f53f",
+     "pt_depois": "4acc2f122091f53f",
+     "links": 146
+    },
+    {
+     "o": 4941,
+     "r": "A",
+     "nota": "regências de Qal e Piel, contagens e siríaco Pa./Ettaph. conferem; Dt 5:31 serve",
+     "fonte_sha": "ff1bf96fe74bad67",
+     "pt_antes": "430062b7960da35d",
+     "pt_depois": "430062b7960da35d",
+     "links": 107
+    },
+    {
+     "o": 4965,
+     "r": "A",
+     "nota": "comparações de Zc, Dn, Na, Jó e Ez conferem; Ex 20:18 serve",
+     "fonte": [
+      "בִּיּוֹר אֵשׁ por כִּיּוֹר אֵשׁ (Zc 12:6)"
+     ],
+     "fonte_sha": "ffe14dc30c04d609",
+     "pt_antes": "463c516d46f86078",
+     "pt_depois": "463c516d46f86078",
+     "links": 23
+    }
+   ]
+  }
+ ]
+}

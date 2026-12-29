@@ -1,0 +1,390 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I19",
+   "quando": "2026-12-26T02:29:36+00:00",
+   "resultado": {
+    "A": 4,
+    "C": 10,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 7379,
+     "r": "A",
+     "nota": "Ju 5:8 está no livro nos dois lugares; conservado",
+     "escaner": {
+      "pagina": 766,
+      "leitura": "2b traz 'Ju 5^{8.14}' e 2d 'so prob. Ju 5^8 a (fighting) band; perh. also v14': o próprio livro diz 5:8",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "O livro impresso traz Ju 5:8 em 2b e 2d; עם falta em Jz 5:8 e ocorre em 5:18: provável erro do próprio BDB"
+     ],
+     "fonte_sha": "a5aef251e146c30f",
+     "pt_antes": "3abbaaa11c91ff8a",
+     "pt_depois": "3abbaaa11c91ff8a",
+     "links": 190
+    },
+    {
+     "o": 7402,
+     "r": "C",
+     "nota": "verbete completado do livro: etimologia, Qal e Hifil",
+     "escaner": {
+      "pagina": 770,
+      "leitura": "verbete inteiro legível, de 'As. [emêḳu] III. 2 implore' até 'opp. הַגְבֵּהַּ)'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "provavelmente assírio [<i>emêḳu</i>",
+       "para": "provavelmente assírio [<i>emêḳu</i>] III. 2 <i>implorar</i> (com fervor; ‘do <i>fundo</i> da alma’), <i>emûḳu, poder</i>, <i>nîmeḳu, sabedoria</i> (? como insondável); 𝔗 em derivados; siríaco nos troncos derivados<b>)</b>;—¶<b>Qal</b>  perf. 3 m. pl. עָֽמְקוּ ‹+Psalms 92:6|ψ 92:6› (dos desígnios de י׳; cf. assírio acima).¶<b>Hiph.</b>  <i>tornar profundo:</i> perf. 3 m. s. (simbólico) הֶעְמִיק הִרְחִ֑ב ‹+Isaiah 30:33|Is 30:33› (sc. Tofete; van d. H. הֶעֱמִיק, e assim nos seguintes); 3 m. pl. הֶעְמִיקוּ ‹+Hosea 5:2|Ho 5:2› a cova de Sitim(?) <i>tornaram profunda</i> (lendo שַׁחַת הַשִּׁטִּים We Now, cf. Che Gu^{Kau}); הֶעְמִיקוּ סָרָה ‹+Isaiah 31:6|Is 31:6› (fig.) <i>tornaram profunda</i> (sua) <i>apostasia;</i> seguido de verbo, com força adverbial, ה׳ שִׁחֵ֑תוּ ‹+Hosea 9:9|Ho 9:9› = <i>estão na profundeza da corrupção</i> (v. שחת); imperat. m. pl. הֶעְמִיקוּ (Ges^{§ 63 o}), seguido de inf., ‹+Jeremiah 49:8|Je 49:8›, ‹+Jeremiah 49:30|30› <i>fazei profunda a habitação</i> (de esconder-se, assim a maioria; > Gie <i>tomai um assento humilde</i>, como ‹+Jeremiah 13:18|13:13› ‹+Jeremiah 48:18|48:18›); part. הַמַּעֲמִיקִים לַסְתִּר ‹+Isaiah 29:15|Is 29:15› <i>os que escondem profundamente</i> de י׳ (seu) conselho; inf. abs. הַעְמֵק ‹+Isaiah 7:11|Is 7:11› = imperat. <i>torna profundo</i> (pede um sinal nas profundezas do Sheol, lendo שְׁאֹ֑לָה; oposto a הַגְבֵּהַּ).",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "[עָמֹק], verbo: ser profundo (Qal, dos desígnios de Deus); Hifil: tornar profundo; fig., aprofundar a apostasia, esconder-se fundo",
+     "fonte": [
+      "Fonte digital truncada depois de 'Assyrian [emêḳu'",
+      "O livro parece trazer Je 13:13; o paralelo 'take an abject seat' (הַשְׁפִּילוּ שֵׁבוּ) está em 13:18: rótulo conservado, link em 13:18"
+     ],
+     "fonte_sha": "583ea84707890799",
+     "pt_antes": "d044254b4f157544",
+     "pt_depois": "860a093317de5269",
+     "links": 0
+    },
+    {
+     "o": 7424,
+     "r": "P",
+     "nota": "Targum corrigido para עִנְּבָא; volume de ZMG (xii ou xli) ilegível",
+     "escaner": {
+      "pagina": 772,
+      "leitura": "𝔗 עִנְּבָא, com bet, nítido; o volume de ZMG, em corpo mínimo, não permite distinguir xii de xli",
+      "situacao": "ILEGIVEL"
+     },
+     "edicoes": [
+      {
+       "de": "𝔗 עִנְּכָא",
+       "para": "𝔗 עִנְּבָא",
+       "por": "o livro traz bet"
+      }
+     ],
+     "resumo": "ענב: raiz de 'uva'; cf. hebraico pós-bíblico, árabe, sabeu 'vinhedos' e aramaico; talvez também assírio inbu, 'fruto'",
+     "fonte": [
+      "Fonte digital traz עִנְּכָא; o livro, עִנְּבָא",
+      "ZMG xii (1887): o volume de 1887 é o xli; imagem sem definição para decidir"
+     ],
+     "fonte_sha": "8d92fde54a263512",
+     "pt_antes": "a586cc419119b37a",
+     "pt_depois": "c8a17e6169e63f9d",
+     "links": 0
+    },
+    {
+     "o": 7428,
+     "r": "C",
+     "nota": "final do Hitpael restaurado; 'affect languor' corrigido",
+     "escaner": {
+      "pagina": 772,
+      "leitura": "'(all c. עַל־י׳ [שַׁדַּי]); 3 fs. Is 55:2 (ב rei); Imv. ms. ψ 37:4. 3. c. עַל, in bad sense ... Is 57:4'; árabe: 'affect languor'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "(todos com [שַׁדַּי",
+       "para": "(todos com עַל־י׳ [שַׁדַּי]); 3 f. s. תִּתְעַנַּג ‹+Isaiah 55:2|Is 55:2› (ב de coisa); imperat. m. s. הִתְעַנַּג עַל־י׳ ‹+Psalms 37:4|ψ 37:4›. <b>3.</b>  com עַל, em mau sentido, <i>divertir-se à custa de, zombar de</i>, imperf. 2 m. pl. עַל־מִי תִּתְעַנָּ֑גוּ ‹+Isaiah 57:4|Is 57:4›.",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      },
+      {
+       "de": "<i>comportar-se amorosamente, após languidez</i>",
+       "para": "<i>comportar-se amorosamente, afetar languidez</i>",
+       "por": "o livro traz 'affect languor', não 'after languor'"
+      }
+     ],
+     "resumo": "[עָנֹג], verbo: ser macio, delicado; Pual: criado com delicadeza; Hitpael: ter hábitos delicados, deleitar-se; zombar de",
+     "fonte": [
+      "Fonte digital truncada depois de '(all c. [שַׁדַּי'",
+      "'after languor' por 'affect languor'"
+     ],
+     "fonte_sha": "18d0f6a4ac541a99",
+     "pt_antes": "39e7b6ad5042ef69",
+     "pt_depois": "64e337a2d0f501df",
+     "links": 7
+    },
+    {
+     "o": 7434,
+     "r": "C",
+     "nota": "parêntese de II. עָנָה fechado como no livro",
+     "escaner": {
+      "pagina": 773,
+      "leitura": "'de Jong Wild occupies him (II. עָנָה) with the joy, etc.': o artigo termina aí",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "(II. עָנָה <i>com a alegria</i>",
+       "para": "(II. עָנָה) <i>com a alegria</i>",
+       "por": "o livro fecha o parêntese depois de עָנָה"
+      }
+     ],
+     "fonte": [
+      "Parêntese de '(II. עָנָה' não fechado na fonte digital"
+     ],
+     "fonte_sha": "67eb54aa001bb3e3",
+     "pt_antes": "c044dc2395f72532",
+     "pt_depois": "d24c54321d4c9d41",
+     "links": 112
+    },
+    {
+     "o": 7449,
+     "r": "A",
+     "nota": "Piel 1: 'by war or in bondage' confirmado",
+     "escaner": {
+      "pagina": 776,
+      "leitura": "'a nation by war or in bondage Gn 15:13 (J)': a tradução já traz 'pela guerra'",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "Fonte digital traz 'by way' por 'by war'"
+     ],
+     "fonte_sha": "bd8da41daaabce50",
+     "pt_antes": "e9374e8161a24ff1",
+     "pt_depois": "e9374e8161a24ff1",
+     "links": 102
+    },
+    {
+     "o": 7462,
+     "r": "C",
+     "nota": "lema corrigido para עֲנָיָה",
+     "escaner": {
+      "pagina": 777,
+      "leitura": "lema עֲנָיָה, com nun",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "עֲכָיָה",
+       "para": "עֲנָיָה",
+       "por": "o livro traz nun"
+      }
+     ],
+     "resumo": "עֲנָיָה, nome próprio masculino: Anaías; Ne 8:4; 10:23",
+     "fonte": [
+      "Lema digital עֲכָיָה por עֲנָיָה"
+     ],
+     "fonte_sha": "affab10e7163392c",
+     "pt_antes": "e87d550fb147a9df",
+     "pt_depois": "7e432cb728a5ac5c",
+     "links": 2
+    },
+    {
+     "o": 7517,
+     "r": "C",
+     "nota": "artigo completado do livro, Is 58:3",
+     "escaner": {
+      "pagina": 780,
+      "leitura": "[עָצֵב, >עַצָּב] n.[m.] toiler ... Is 58:3 ... money lent on pledge ye exact",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "[עָצֵב, עַצָּב]  <b>substantivo</b> [<b>masculino</b>",
+       "para": "[עָצֵב, >עַצָּב]  <b>substantivo</b> [<b>masculino</b>] <b>trabalhador, o que labuta (</b>propriamente <i>sofredor;</i> menos bem עֶצֶב <i>labuta</i> Thes Kö^{ii. 1, 29} e outros<b>)</b>;—pl. com suf. עַצְּבֵיכֶם תִּנְגֹּ֑שׂוּ ‹+Isaiah 58:3|Is 58:3› (dagesh forte dirimens, Ges^{§ 20 h}) <i>a vossos trabalhadores forçais ao trabalho;</i> Klo Che עֲבֹט בְּיֶדְכֶם (cf. as versões, em parte) <i>dinheiro emprestado sob penhor</i> exigis.",
+       "por": "texto perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "[עָצֵב], substantivo masculino: trabalhador, o que labuta (propriamente 'sofredor'); só Is 58:3",
+     "fonte": [
+      "Fonte digital truncada depois de 'n.[m.'; falta também o sinal '>' antes de עַצָּב"
+     ],
+     "fonte_sha": "f9a13386ad9671da",
+     "pt_antes": "7bd9cff862539fbc",
+     "pt_depois": "968982b7599c2d3d",
+     "links": 0
+    },
+    {
+     "o": 7529,
+     "r": "C",
+     "nota": "leitura de Co em Ez 21:15 corrigida para עֹז",
+     "escaner": {
+      "pagina": 782,
+      "leitura": "'Co מֹאֲסֵי כָל־עֹז, Berthol וּמְאַסֵּף כָּל־עַז'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "מֹאֲסֵי כָל־עֹוֹ",
+       "para": "מֹאֲסֵי כָל־עֹז",
+       "por": "o livro traz zayin"
+      }
+     ],
+     "resumo": "עֵץ, substantivo masculino: árvore, árvores; madeira, objetos de madeira, lenha; poste ou forca; ídolos de madeira",
+     "fonte": [
+      "Fonte digital traz עֹוֹ por עֹז"
+     ],
+     "fonte_sha": "9b7fb560fa6b595e",
+     "pt_antes": "271d83c72ab993b6",
+     "pt_depois": "10e87fce36b6dd4c",
+     "links": 171
+    },
+    {
+     "o": 7551,
+     "r": "C",
+     "nota": "lema corrigido para (ה)עצנו",
+     "escaner": {
+      "pagina": 783,
+      "leitura": "(ה)עצנו, com vav final, igual ao de ענו e עניו na p. 777",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "(ה)עצנר",
+       "para": "(ה)עצנו",
+       "por": "o livro traz vav final"
+      }
+     ],
+     "resumo": "(ה)עצנו: 2Sm 23.8; remissão a עָדִין, sob I. עדן",
+     "fonte": [
+      "Lema digital עצנר por עצנו"
+     ],
+     "fonte_sha": "ba9c6508d916e118",
+     "pt_antes": "47ed7564d26a0468",
+     "pt_depois": "b0d35eda310d3fd6",
+     "links": 3
+    },
+    {
+     "o": 7560,
+     "r": "C",
+     "nota": "denominativo de עָקֵב, com bet",
+     "escaner": {
+      "pagina": 784,
+      "leitura": "'(denom. from עָקֵב; cf. Ar.'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "denom. de עָקֵ;",
+       "para": "denom. de עָקֵב;",
+       "por": "letra final perdida na fonte digital"
+      }
+     ],
+     "resumo": "עָקַב, verbo: seguir pelo calcanhar; fig. atacar insidiosamente, lograr, enganar; Piel duvidoso (Jó 37:4): reter",
+     "fonte": [
+      "עָקֵ por עָקֵב"
+     ],
+     "fonte_sha": "3d90b44c98f4a8e7",
+     "pt_antes": "dcf856bca6bc0bca",
+     "pt_depois": "11d731cde698aac8",
+     "links": 6
+    },
+    {
+     "o": 7567,
+     "r": "C",
+     "nota": "Os 12:3 no parêntese, em vez de 12:13 repetido",
+     "escaner": {
+      "pagina": 785,
+      "leitura": "'Ho 12:13 (+ 10:11 12:3 prob., v. Now), Mi 1:5.5'",
+      "situacao": "CONFERIDO"
+     },
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Hosea 12:3",
+       "tipo": "emenda",
+       "por": "o livro traz 12:3 no parêntese; o versículo contém יַעֲקֹב"
+      }
+     ],
+     "fonte": [
+      "Fonte digital repete Ho 12:13 por 12:3"
+     ],
+     "fonte_sha": "92d9954f2076efbf",
+     "pt_antes": "e4208a8bdf886aaf",
+     "pt_depois": "e4208a8bdf886aaf",
+     "links": 43
+    },
+    {
+     "o": 7586,
+     "r": "C",
+     "nota": "sigla 𝔗 restaurada antes de עַקְרַבָּא",
+     "escaner": {
+      "pagina": 785,
+      "leitura": "'Ar. عَقْرَبٌ; 𝔗 עַקְרַבָּא)'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "; עַקְרַבָּא<b>)</b>",
+       "para": "; 𝔗 עַקְרַבָּא<b>)</b>",
+       "por": "sigla do Targum perdida na fonte digital"
+      }
+     ],
+     "resumo": "עַקְרָב, substantivo: escorpião; no deserto, fig. de inimigos; açoites com pontas ou ferrões",
+     "fonte": [
+      "Falta 𝔗 antes de עַקְרַבָּא"
+     ],
+     "fonte_sha": "966c7e3afa414d8f",
+     "pt_antes": "1f6bf56e810eff99",
+     "pt_depois": "89c0f0c6e480e4ad",
+     "links": 6
+    },
+    {
+     "o": 7606,
+     "r": "A",
+     "nota": "לֹא em Ml 3:4 é do próprio livro; conservado",
+     "escaner": {
+      "pagina": 787,
+      "leitura": "'of offering לֹא ע׳ לי׳ Mal 3:4'",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "O próprio BDB traz לֹא ע׳ לי׳ em Ml 3:4, onde o texto é afirmativo (וְעָֽרְבָה לַיהוָה)"
+     ],
+     "fonte_sha": "c77c8096dd695ca7",
+     "pt_antes": "a0379551267defb6",
+     "pt_depois": "a0379551267defb6",
+     "links": 8
+    },
+    {
+     "o": 7616,
+     "r": "A",
+     "nota": "2 K 2:16 é do próprio livro; conservado",
+     "escaner": {
+      "pagina": 787,
+      "leitura": "'abs. ע׳ 2 K 2^{16}+'",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "O próprio BDB traz 2 K 2:16, sem עֶרֶב; provável erro por 2 K 16:15"
+     ],
+     "fonte_sha": "282446b0609dc53e",
+     "pt_antes": "bdf3059a8d54a48f",
+     "pt_depois": "bdf3059a8d54a48f",
+     "links": 57
+    },
+    {
+     "o": 7634,
+     "r": "P",
+     "nota": "Je 50:14: § 48 i; última cifra de § 22.4.2 ilegível",
+     "escaner": {
+      "pagina": 789,
+      "leitura": "'Ges^{§ 48 i}', com i destacado do 48; em Jo 2:5 lê-se '22. 4.' e uma cifra final borrada (2 ou 3)",
+      "situacao": "ILEGIVEL"
+     },
+     "edicoes": [
+      {
+       "de": "(Ges^{§ 481})",
+       "para": "(Ges^{§ 48 i})",
+       "por": "o livro traz a letra i, não o algarismo 1"
+      }
+     ],
+     "fonte": [
+      "'§ 481' por '§ 48 i'"
+     ],
+     "fonte_sha": "75d02b5290cae45e",
+     "pt_antes": "7bd214533f2ff5eb",
+     "pt_depois": "a98d432a6a9e1e77",
+     "links": 89
+    }
+   ]
+  }
+ ]
+}

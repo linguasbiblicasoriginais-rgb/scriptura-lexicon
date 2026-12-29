@@ -1,0 +1,168 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L163",
+   "quando": "2026-12-25T06:25:14+00:00",
+   "resultado": {
+    "A": 6,
+    "C": 3,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4395,
+     "r": "A",
+     "nota": "formas com sufixo, contagens e 'porção dos levitas' (Js 18.7) conferem",
+     "fonte_sha": "aff5eac8212ccafd",
+     "pt_antes": "c376ceb5223f8185",
+     "pt_depois": "c376ceb5223f8185",
+     "links": 18
+    },
+    {
+     "o": 4502,
+     "r": "C",
+     "nota": "1 K 11:8 e 11:11 são 2 Reis; demais acepções e links conferem",
+     "refs": [
+      {
+       "n": 78,
+       "alvo": "II Kings 11:8",
+       "tipo": "emenda",
+       "por": "2Rs 11.8 traz וכליו בידו e é o paralelo de 2Cr 23.7; 1Rs 11.8 não tem o lema"
+      },
+      {
+       "n": 80,
+       "alvo": "II Kings 11:11",
+       "tipo": "emenda",
+       "por": "2Rs 11.11 traz איש וכליו בידו; 1Rs 11.11 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "'proposes therefore' por 'prop.' (= propriamente)",
+      "'1 K 11:8' e '11:11' por '2 K'",
+      "כְּלֵי חָמָם em Gn 49:5 por חָמָס (UXLC)",
+      "כִּלֵי בֵית־טוֹבִיָּהוּ em Ne 13:8 por כְּלֵי",
+      "'>' solto antes de 'vessel, receptacle' na acepção 3",
+      "parêntese de fechamento sem par depois de 1 Ch 12:37"
+     ],
+     "fonte_sha": "cf3c041abe490617",
+     "pt_antes": "54a62f5dc631c7f0",
+     "pt_depois": "54a62f5dc631c7f0",
+     "links": 218
+    },
+    {
+     "o": 4514,
+     "r": "C",
+     "nota": "Ju 11:6 corrigido para Jz 7.16; troncos, notas e demais links conferem",
+     "refs": [
+      {
+       "n": 65,
+       "alvo": "Judges 7:16",
+       "tipo": "emenda",
+       "por": "a expressão citada בְּיַד־כֻּלָּם está em Jz 7.16; Jz 11.6 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "'Ju 11:6' por 'Ju 7:16'",
+      "נָתַן בְּיָדִי em Gn 39:4, onde o UXLC traz בְּיָדוֹ",
+      "מצדים כֻּלָּהּ em Ez 29:2 por מצרים",
+      "'is 29:11' por 'Is 29:11'",
+      "ponto deslocado: 'Epigr. Denk. 36–38;. Ethiopic'"
+     ],
+     "fonte_sha": "90713d8bee2654de",
+     "pt_antes": "dbe667041868f7c3",
+     "pt_depois": "dbe667041868f7c3",
+     "links": 341
+    },
+    {
+     "o": 4590,
+     "r": "A",
+     "nota": "'Akkad.' é da fonte; '>' em Ex 17.16 e emendas de Sl 45.7 conferem",
+     "fonte": [
+      "בִסְאֲךָ em ψ 89:5 por כִסְאֲךָ",
+      "חֹשִׁיב em Jb 36:7 por הֹשִׁיב/הוֹשִׁיב",
+      "הַכִּסֶּא em Ez 1:26 por הַכִּסֵּא",
+      "parêntese não fechado em '(c. הָיָה ψ 89:37'"
+     ],
+     "fonte_sha": "cda3042c7cd63dc2",
+     "pt_antes": "a7d51aba6b099df0",
+     "pt_depois": "a7d51aba6b099df0",
+     "links": 127
+    },
+    {
+     "o": 4623,
+     "r": "C",
+     "nota": "Zp 1:12 corrigido para Sf 1.11; pesos, contagens e verbos conferem",
+     "refs": [
+      {
+       "n": 50,
+       "alvo": "Zephaniah 1:11",
+       "tipo": "emenda",
+       "por": "Sf 1.11 traz נטילי כסף junto de עם כנען (mercadores); 1.12 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "'Zp 1:12' por 'Zp 1:11'",
+      "שְׂבָרִי em Zc 11:12 por שְׂכָרִי"
+     ],
+     "fonte_sha": "14f698733c314ad9",
+     "pt_antes": "00a52ff34ede1818",
+     "pt_depois": "00a52ff34ede1818",
+     "links": 200
+    },
+    {
+     "o": 4628,
+     "r": "A",
+     "nota": "Pv 12.16 e 27.3 são paralelos com כעס; quatro formas de Jó conferem",
+     "fonte_sha": "52813f13c1eef887",
+     "pt_antes": "05eafec04c10c0d0",
+     "pt_depois": "05eafec04c10c0d0",
+     "links": 10
+    },
+    {
+     "o": 4630,
+     "r": "P",
+     "nota": "forma assíria 'kaæpu' corrompida; o restante da tradução confere",
+     "fonte": [
+      "'Assyrian kaæpu': transliteração corrompida, com caractere impossível"
+     ],
+     "impresso": "Ler a transliteração assíria impressa no lugar de 'kaæpu', antes de Dl HWB 346.",
+     "fonte_sha": "1a9f97b9cd861ac2",
+     "pt_antes": "e732417a3d890b79",
+     "pt_depois": "e732417a3d890b79",
+     "links": 2
+    },
+    {
+     "o": 4639,
+     "r": "A",
+     "nota": "'O. textual' já lido como AT; versão de Hc 2.11 confere",
+     "fonte": [
+      "'(O. textual)' por 'O.T.' (= Antigo Testamento)"
+     ],
+     "fonte_sha": "4949a025c4da1413",
+     "pt_antes": "9061655248e1cc76",
+     "pt_depois": "9061655248e1cc76",
+     "links": 1
+    },
+    {
+     "o": 4657,
+     "r": "A",
+     "nota": "heveus, Benjamim, 𝔊 e bibliografia conferem; Ne 7.29 tem o lema",
+     "fonte_sha": "03f513ea224a0707",
+     "pt_antes": "91f5542e6b49f08d",
+     "pt_depois": "91f5542e6b49f08d",
+     "links": 4
+    },
+    {
+     "o": 4676,
+     "r": "A",
+     "nota": "lugar na Babilônia; Ne 7.61 traz כרוב",
+     "fonte_sha": "f25f36abecc6d080",
+     "pt_antes": "1c6713078ecc2d65",
+     "pt_depois": "1c6713078ecc2d65",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

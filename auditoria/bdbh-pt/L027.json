@@ -1,0 +1,606 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L027",
+   "quando": "2026-12-24T15:39:57+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 41,
+    "C": 7
+   },
+   "artigos": [
+    {
+     "o": 1165,
+     "r": "P",
+     "nota": "edições e links corrigidos; Js 22.15 (link 262) não traz בית",
+     "impresso": "Acepção 5a, lista de P após Nm 18.31: conferir a citação 'Jos 22:15', que não contém בית.",
+     "edicoes": [
+      {
+       "de": "‹41› comבנה; aqui",
+       "para": "‹41› com בנה; aqui",
+       "por": "espaço faltante"
+      },
+      {
+       "de": "<b>com</b>  figuradamente, de corpos humanos",
+       "para": "<b>c.</b>  figuradamente, de corpos humanos",
+       "por": "letra da subacepção c. lida como 'com'"
+      },
+      {
+       "de": "por exemplo <b>com</b>  †בֵּית שָׁאוּל",
+       "para": "por exemplo <b>c.</b>  †בֵּית שָׁאוּל",
+       "por": "letra da subacepção c. lida como 'com'"
+      },
+      {
+       "de": "‹456›; & (λ)",
+       "para": "‹456›; e (λ)",
+       "por": "'&' não traduzido"
+      },
+      {
+       "de": "como abreviatura בית ver",
+       "para": "como abreviatura de בית ver",
+       "por": "regência"
+      }
+     ],
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "Leviticus 18:9",
+       "tipo": "emenda",
+       "por": "מולדת בית או מולדת חוץ está em Lv 18.9"
+      },
+      {
+       "n": 79,
+       "alvo": "BDB, מְרִי",
+       "tipo": "lexico",
+       "por": "בית מרי remete a מְרִי, rebelião, não a מְרִיא, cevado"
+      },
+      {
+       "n": 152,
+       "alvo": "Judges 17:5",
+       "tipo": "contexto",
+       "por": "santuário local de Mica, בית אלהים, em Jz 17.5; segue Jz 18.31"
+      },
+      {
+       "n": 224,
+       "alvo": "BDB, בַּ֫יִן",
+       "tipo": "lexico",
+       "por": "בֵּין está em [בַּיִן], não em בִּיתָן"
+      },
+      {
+       "n": 241,
+       "alvo": "Leviticus 18:9",
+       "tipo": "emenda",
+       "por": "מולדת בית, da irmã, está em Lv 18.9; 18.19 é outro tema"
+      },
+      {
+       "n": 295,
+       "alvo": "I Chronicles 12:30",
+       "tipo": "versificacao",
+       "por": "בית שאול está em 12.30 do UXLC; 12.29 trata de Zadoque"
+      }
+     ],
+     "fonte": [
+      "Lv 19:9 e Lv 18:19 por Lv 18:9",
+      "מוֹלֶדֶת הוּץ por חוּץ",
+      "בֵּיתעֲבָדִים sem separação",
+      "אֲשֶׁד הַנָּשִׁים por אֲשֶׁר",
+      "בֵּיהֶ֑ךָ por בֵּיתְךָ (1 K 13:8)",
+      "מָשׂוֹשׂ בָּֽתֵּי em ordem inversa à de Is 32:13",
+      "parêntese de abertura faltante em 'c.בנה; here of nomad’s hut)'",
+      "הַמִּזִבֵּחַ por הַמִּזְבֵּחַ"
+     ],
+     "fonte_sha": "e22b384201b19025",
+     "pt_antes": "aac1d517dd9a9077",
+     "pt_depois": "efcd3313476917f2",
+     "links": 524
+    },
+    {
+     "o": 1166,
+     "r": "A",
+     "nota": "Ew Brd Di contra Ges De Che Or; inscrição moabita linha 27 conferida",
+     "fonte_sha": "3d016ae2ee72d8bb",
+     "pt_antes": "dc92ce4c47e0682f",
+     "pt_depois": "dc92ce4c47e0682f",
+     "links": 2
+    },
+    {
+     "o": 1167,
+     "r": "A",
+     "nota": "ressalva 'hardly likely unless' e בֵּית אוֹן traduzidas corretamente",
+     "fonte_sha": "c291ea2861ce5598",
+     "pt_antes": "22689944e4717f05",
+     "pt_depois": "22689944e4717f05",
+     "links": 8
+    },
+    {
+     "o": 1168,
+     "r": "A",
+     "nota": "Luz, Padã-Arã e emendas de Th; cada link contém Betel ou contexto",
+     "fonte": [
+      "'Paddan-Aramaic' por Paddan-Aram (abreviação mal expandida)",
+      "הָאֱלֹהִיס por הָאֱלֹהִים",
+      "עֶגְּלוֹת por עֶגְלוֹת"
+     ],
+     "fonte_sha": "fb8bce9177e9ee33",
+     "pt_antes": "733f0adea8d6a88a",
+     "pt_depois": "733f0adea8d6a88a",
+     "links": 39
+    },
+    {
+     "o": 1169,
+     "r": "A",
+     "nota": "gentílico com artigo; link 1 Rs 16.34",
+     "fonte_sha": "b859b0ee0c91bc20",
+     "pt_antes": "925f4cf5f1ddfa0a",
+     "pt_depois": "925f4cf5f1ddfa0a",
+     "links": 1
+    },
+    {
+     "o": 1170,
+     "r": "A",
+     "nota": "dúvida e remissão a אצל preservadas",
+     "fonte_sha": "5d9724ec493f88f3",
+     "pt_antes": "0cded87cbf4eaf66",
+     "pt_depois": "0cded87cbf4eaf66",
+     "links": 2
+    },
+    {
+     "o": 1171,
+     "r": "A",
+     "nota": "Arbel junto a Pela versus Irbid na Galileia; Jer = Jerônimo",
+     "fonte_sha": "0f52529cd0aa0ead",
+     "pt_antes": "fd4885ffb1064a96",
+     "pt_depois": "fd4885ffb1064a96",
+     "links": 1
+    },
+    {
+     "o": 1172,
+     "r": "A",
+     "nota": "três nomes equivalentes e leitura מען em Nm 32.3 conferidos",
+     "fonte_sha": "9d71df3dae83a063",
+     "pt_antes": "dd7f5ded398ab3ea",
+     "pt_depois": "dd7f5ded398ab3ea",
+     "links": 12
+    },
+    {
+     "o": 1173,
+     "r": "A",
+     "nota": "remissão a בית לבאות correta",
+     "fonte_sha": "efe676805d6e3fe7",
+     "pt_antes": "306fe8c77a3e9227",
+     "pt_depois": "306fe8c77a3e9227",
+     "links": 1
+    },
+    {
+     "o": 1174,
+     "r": "A",
+     "nota": "Jz 7.24 duas vezes; hipótese בֵּית עֲבָרָה com '?'",
+     "fonte_sha": "650fc5414772b3a1",
+     "pt_antes": "a350c5d6f37d751e",
+     "pt_depois": "a350c5d6f37d751e",
+     "links": 1
+    },
+    {
+     "o": 1175,
+     "r": "A",
+     "nota": "formas gregas 𝔊 e 𝔊L e nome masculino em 1 Cr 2.51",
+     "fonte_sha": "0f4de0bc6471cd84",
+     "pt_antes": "83ed58ecb84cd05e",
+     "pt_depois": "83ed58ecb84cd05e",
+     "links": 3
+    },
+    {
+     "o": 1176,
+     "r": "A",
+     "nota": "Ne 12.29 contém בית הגלגל",
+     "fonte_sha": "f8d026a5c1b7e20c",
+     "pt_antes": "800530bd72f37607",
+     "pt_depois": "800530bd72f37607",
+     "links": 2
+    },
+    {
+     "o": 1177,
+     "r": "A",
+     "nota": "cinco horas ao sul de Boṣra; interrogação mantida",
+     "fonte_sha": "a853c9e26cfff78a",
+     "pt_antes": "a21d5e439d1561be",
+     "pt_depois": "a21d5e439d1561be",
+     "links": 1
+    },
+    {
+     "o": 1178,
+     "r": "A",
+     "nota": "interrogações de topônimo e de Jenîn mantidas; gregos iguais",
+     "fonte_sha": "c5ffd24d93e1f7dc",
+     "pt_antes": "09fb1a8fce45b63e",
+     "pt_depois": "09fb1a8fce45b63e",
+     "links": 4
+    },
+    {
+     "o": 1179,
+     "r": "A",
+     "nota": "Nm 33.46-47 trazem עלמן דבלתימה; forma moabita intacta",
+     "fonte_sha": "89a225fb63fb790c",
+     "pt_antes": "d0042084ffe70fdc",
+     "pt_depois": "d0042084ffe70fdc",
+     "links": 3
+    },
+    {
+     "o": 1180,
+     "r": "C",
+     "nota": "Judá e Aser conferidos; traduções editoriais do latim removidas",
+     "edicoes": [
+      {
+       "de": "<i>domus tritici [casa de trigo]</i>",
+       "para": "<i>domus tritici</i>",
+       "por": "glosa editorial ausente da fonte"
+      },
+      {
+       "de": " [E até hoje se indica a grande aldeia de Capherdago entre Dióspolis e Jâmnia.]",
+       "para": "",
+       "por": "tradução editorial ausente da fonte"
+      },
+      {
+       "de": "‘piscis tristitiae’ [peixe da tristeza]]",
+       "para": "‘piscis tristitiae’]",
+       "por": "glosa editorial ausente da fonte"
+      }
+     ],
+     "fonte_sha": "ad6ba04c2894697e",
+     "pt_antes": "77023608015771e1",
+     "pt_depois": "cd2b709b14513c3a",
+     "links": 5
+    },
+    {
+     "o": 1181,
+     "r": "A",
+     "nota": "uma hora a leste do Jordão; falta ponto final também na fonte",
+     "fonte_sha": "ad35d4c7ab825971",
+     "pt_antes": "0e51fd3763bb8b84",
+     "pt_depois": "0e51fd3763bb8b84",
+     "links": 2
+    },
+    {
+     "o": 1182,
+     "r": "C",
+     "nota": "remissão já aponta para בֵּית הָרָם; resumo com texto editorial",
+     "resumo": "בֵּית הָרָן: topônimo; ver בֵּית הָרָם.",
+     "fonte_sha": "04acada3c3c0089b",
+     "pt_antes": "868682b130afaa76",
+     "pt_depois": "868682b130afaa76",
+     "links": 1
+    },
+    {
+     "o": 1183,
+     "r": "A",
+     "nota": "perdiz; Gn 50.11 é remissão a comentário de Di",
+     "fonte_sha": "08e32d418c65c4d3",
+     "pt_antes": "0a6028f1ca1b5d4b",
+     "pt_depois": "0a6028f1ca1b5d4b",
+     "links": 4
+    },
+    {
+     "o": 1184,
+     "r": "C",
+     "nota": "inferior e superior, uma hora a oeste; '&' residual",
+     "edicoes": [
+      {
+       "de": "‹26› 𝔊 & ‹27› 𝔊",
+       "para": "‹26› 𝔊 e ‹27› 𝔊",
+       "por": "'&' não traduzido"
+      }
+     ],
+     "fonte_sha": "3e83072abeb9bf98",
+     "pt_antes": "6985f9e8b84662fc",
+     "pt_depois": "76337d376fd5f8da",
+     "links": 27
+    },
+    {
+     "o": 1185,
+     "r": "A",
+     "nota": "alternativas Judá e território filisteu; leitura וּב׳ ח׳",
+     "fonte_sha": "0f111e95a6813f52",
+     "pt_antes": "8e052da2983e0ec2",
+     "pt_depois": "8e052da2983e0ec2",
+     "links": 2
+    },
+    {
+     "o": 1186,
+     "r": "A",
+     "nota": "variantes הישמת e הישמות nos versículos citados",
+     "fonte_sha": "1ca295753ab4f350",
+     "pt_antes": "d9a3ed4c6e04a3d3",
+     "pt_depois": "d9a3ed4c6e04a3d3",
+     "links": 4
+    },
+    {
+     "o": 1187,
+     "r": "A",
+     "nota": "'aparentemente' filisteu; 1 Sm 7.11",
+     "fonte_sha": "3ec40701dda0f58a",
+     "pt_antes": "f65125991bbc255b",
+     "pt_depois": "f65125991bbc255b",
+     "links": 1
+    },
+    {
+     "o": 1188,
+     "r": "A",
+     "nota": "ressalva das observações editoriais contra Schick preservada",
+     "fonte_sha": "6be2aed02bff845a",
+     "pt_antes": "b00ac81ed1849545",
+     "pt_depois": "b00ac81ed1849545",
+     "links": 2
+    },
+    {
+     "o": 1189,
+     "r": "A",
+     "nota": "leoas com '?'; Js 15.32 traz לבאות em Judá",
+     "fonte_sha": "ca2370bcb80121ed",
+     "pt_antes": "c1ce0f9b21366a55",
+     "pt_depois": "c1ce0f9b21366a55",
+     "links": 3
+    },
+    {
+     "o": 1190,
+     "r": "C",
+     "nota": "Judá e Zebulom; contagens iguais; nota editorial em Ne 7.26 removida",
+     "edicoes": [
+      {
+       "de": "‹20› [referência digital: Ne 7.25; remissão suspensa] =",
+       "para": "‹20› =",
+       "por": "texto editorial intruso; o link já vai a Ne 7.26"
+      }
+     ],
+     "fonte": [
+      "'Ju 12:8 = 11 times', provavelmente '+ 11 times'"
+     ],
+     "fonte_sha": "34a13b501874be79",
+     "pt_antes": "b1aae174f3fc613a",
+     "pt_depois": "14e7599e4526a26c",
+     "links": 26
+    },
+    {
+     "o": 1191,
+     "r": "A",
+     "nota": "proposta de leitura em 1 Cr 20.5 contra את לחמי",
+     "fonte_sha": "4081f7fd162a1fcc",
+     "pt_antes": "450ef4a23926f137",
+     "pt_depois": "450ef4a23926f137",
+     "links": 5
+    },
+    {
+     "o": 1192,
+     "r": "A",
+     "nota": "território filisteu, sítio desconhecido e texto duvidoso",
+     "fonte_sha": "a764b53612666424",
+     "pt_antes": "2973044f9a2a8f79",
+     "pt_depois": "2973044f9a2a8f79",
+     "links": 1
+    },
+    {
+     "o": 1193,
+     "r": "A",
+     "nota": "duas remissões: מִלּוֹא sob מלא",
+     "fonte_sha": "8a08db59051886d7",
+     "pt_antes": "98cddbbdf1c47306",
+     "pt_depois": "98cddbbdf1c47306",
+     "links": 2
+    },
+    {
+     "o": 1194,
+     "r": "A",
+     "nota": "remissão a בֵּית בַּעַל מְעוֹן acima",
+     "fonte_sha": "72ed7f1f843732ed",
+     "pt_antes": "fca3e68a047f46e8",
+     "pt_depois": "fca3e68a047f46e8",
+     "links": 1
+    },
+    {
+     "o": 1195,
+     "r": "C",
+     "nota": "leitura de 2 Sm 20.14 conforme v. 15; link de אָבֵל corrigido",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "BDB, אָבֵל²",
+       "tipo": "lexico",
+       "por": "'ii. אָבֵל' é o substantivo/topônimo Abel, não a raiz אבל"
+      }
+     ],
+     "fonte_sha": "4c575187d169c85f",
+     "pt_antes": "1464f0ae52d29d56",
+     "pt_depois": "1464f0ae52d29d56",
+     "links": 6
+    },
+    {
+     "o": 1196,
+     "r": "C",
+     "nota": "'possivelmente' topônimo; RV, MV, RVm e Ew conferidos",
+     "edicoes": [
+      {
+       "de": "<i>Far House [casa distante];</i>",
+       "para": "<i>Far House;</i>",
+       "por": "glosa editorial ausente da fonte"
+      }
+     ],
+     "fonte_sha": "a83a242504edea09",
+     "pt_antes": "cef304576f37080c",
+     "pt_depois": "636e78290686525d",
+     "links": 1
+    },
+    {
+     "o": 1197,
+     "r": "A",
+     "nota": "igualdade 1 Cr 4.31 = Js 19.5 mantida",
+     "fonte_sha": "b6f63b67063412f0",
+     "pt_antes": "6fb4c1f97be730d0",
+     "pt_depois": "6fb4c1f97be730d0",
+     "links": 2
+    },
+    {
+     "o": 1198,
+     "r": "A",
+     "nota": "leopardo; Is 15.6 confirma מי נמרים",
+     "fonte_sha": "9e685c64ab4f9835",
+     "pt_antes": "88ce9d8bcd4476b1",
+     "pt_depois": "88ce9d8bcd4476b1",
+     "links": 4
+    },
+    {
+     "o": 1199,
+     "r": "A",
+     "nota": "Paradisus, Jusieh e Bit-Adini com as interrogações",
+     "fonte_sha": "ac1798bee54b882c",
+     "pt_antes": "ac8db99155fd5960",
+     "pt_depois": "ac8db99155fd5960",
+     "links": 3
+    },
+    {
+     "o": 1200,
+     "r": "C",
+     "nota": "Ne 7.28 e Ed 2.24 conferem; nota editorial removida",
+     "edicoes": [
+      {
+       "de": "‹1› [referência digital: Ne 7.27; remissão suspensa] =",
+       "para": "‹1› =",
+       "por": "texto editorial intruso; o link já vai a Ne 7.28"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Chronicles 12:3",
+       "tipo": "emenda",
+       "por": "בני עזמות, nome masculino, está em 1 Cr 12.3; 12.13 não traz o nome"
+      }
+     ],
+     "fonte": [
+      "1 Ch 12:13 por 1 Ch 12:3"
+     ],
+     "fonte_sha": "c693b9819ccb823b",
+     "pt_antes": "6c7232136800430c",
+     "pt_depois": "9140ffeedb91e656",
+     "links": 4
+    },
+    {
+     "o": 1201,
+     "r": "A",
+     "nota": "distância de 7 milhas e ressalva de Rob",
+     "fonte_sha": "0d4cd3fcd71238e5",
+     "pt_antes": "84745aeb6830e000",
+     "pt_depois": "84745aeb6830e000",
+     "links": 1
+    },
+    {
+     "o": 1202,
+     "r": "A",
+     "nota": "templo de ʿAnât; 𝔊L Βηθαρωθ e Bittîr, 2 1/2 horas",
+     "fonte_sha": "8ea6e6f0429064eb",
+     "pt_antes": "9673d4cbbdb15e0b",
+     "pt_depois": "9673d4cbbdb15e0b",
+     "links": 1
+    },
+    {
+     "o": 1203,
+     "r": "A",
+     "nota": "Js 19.38 e Jz 1.33 duas vezes; variantes do nome moderno",
+     "fonte_sha": "cb2ffee4775d5da9",
+     "pt_antes": "e9180d5e929267c2",
+     "pt_depois": "e9180d5e929267c2",
+     "links": 3
+    },
+    {
+     "o": 1204,
+     "r": "A",
+     "nota": "casa de amarração; Beit Kâd e ressalva final",
+     "fonte_sha": "8e61c8798a675a68",
+     "pt_antes": "7dd38d71b82e81c1",
+     "pt_depois": "7dd38d71b82e81c1",
+     "links": 3
+    },
+    {
+     "o": 1205,
+     "r": "A",
+     "nota": "Judá e Benjamim distintos; gentílico e leitura de Klo",
+     "fonte_sha": "b9482fac52b84a6a",
+     "pt_antes": "880a2c95adaa7342",
+     "pt_depois": "880a2c95adaa7342",
+     "links": 7
+    },
+    {
+     "o": 1206,
+     "r": "A",
+     "nota": "הפלטי em 2 Sm 23.26 contra הפלוני em 1 Cr",
+     "fonte_sha": "bba367691477b709",
+     "pt_antes": "2c8ae70b179b13be",
+     "pt_depois": "2c8ae70b179b13be",
+     "links": 5
+    },
+    {
+     "o": 1207,
+     "r": "A",
+     "nota": "amorreus, Rúben e Moabe com os links certos",
+     "fonte_sha": "fdcf207ade85c376",
+     "pt_antes": "8728c6fce7614f69",
+     "pt_depois": "8728c6fce7614f69",
+     "links": 6
+    },
+    {
+     "o": 1208,
+     "r": "A",
+     "nota": "dispersão; Issacar; Js 19.21",
+     "fonte_sha": "c8a13233a8f383f0",
+     "pt_antes": "450b3172311433c5",
+     "pt_depois": "450b3172311433c5",
+     "links": 1
+    },
+    {
+     "o": 1209,
+     "r": "A",
+     "nota": "casa de rocha; 12 milhas ao sul de Jerusalém",
+     "fonte_sha": "a51fcd47f34a96ff",
+     "pt_antes": "680ad12f1f3cc76b",
+     "pt_depois": "680ad12f1f3cc76b",
+     "links": 4
+    },
+    {
+     "o": 1210,
+     "r": "A",
+     "nota": "רחב em Nm 13.21; Arã-Zobá e Reobe em 2 Sm 10.8",
+     "fonte_sha": "7c93bd861645e6e2",
+     "pt_antes": "d181a61f15dad627",
+     "pt_depois": "d181a61f15dad627",
+     "links": 4
+    },
+    {
+     "o": 1211,
+     "r": "A",
+     "nota": "'?' do topônimo e uso masculino em 1 Cr 4.12",
+     "fonte_sha": "5953e49469718900",
+     "pt_antes": "38af4387655b069a",
+     "pt_depois": "38af4387655b069a",
+     "links": 1
+    },
+    {
+     "o": 1212,
+     "r": "A",
+     "nota": "três grafias distribuídas pelos versículos; neo-hebraico בֵּישָׁן",
+     "fonte_sha": "1919364f05bc5b4e",
+     "pt_antes": "7558fc63a700f104",
+     "pt_depois": "7558fc63a700f104",
+     "links": 8
+    },
+    {
+     "o": 1213,
+     "r": "A",
+     "nota": "acácia; Jz 7.22",
+     "fonte_sha": "abd69ff90d7f2a6f",
+     "pt_antes": "d46e9349d62ce96b",
+     "pt_depois": "d46e9349d62ce96b",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

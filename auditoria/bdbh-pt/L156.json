@@ -1,0 +1,241 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L156",
+   "quando": "2026-12-25T06:17:59+00:00",
+   "resultado": {
+    "A": 6,
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 3640,
+     "r": "A",
+     "nota": "Nifal, Qal 1 e 2, tronco e 24 links conferem; ordem da fonte mantida",
+     "fonte": [
+      "\"Niph. Pf. 3 mpl. נִטְבְּלוּ Jos 3:15 be dipped\" está deslocado para antes de \"vb. dip\"; no fim ficou só o rótulo vazio \"Ni.\""
+     ],
+     "fonte_sha": "68ff1ee33dceb921",
+     "pt_antes": "937f020d7a34369a",
+     "pt_depois": "937f020d7a34369a",
+     "links": 24
+    },
+    {
+     "o": 3936,
+     "r": "A",
+     "nota": "transposição de 2 Cr 12:15 para 11:16, Hi Be e VB conferem",
+     "fonte_sha": "d9bdd1af1d885de4",
+     "pt_antes": "982ebebb26529784",
+     "pt_depois": "982ebebb26529784",
+     "links": 27
+    },
+    {
+     "o": 3938,
+     "r": "A",
+     "nota": "Qal 1-4, Hifil 1-5, auxiliares e nota final sobre 1 S 20:13 conferem",
+     "fonte_sha": "954c59ecc69afaec",
+     "pt_antes": "34492512a8a739f8",
+     "pt_depois": "34492512a8a739f8",
+     "links": 144
+    },
+    {
+     "o": 3983,
+     "r": "C",
+     "nota": "\"of course\" era curso do limite; c. = com; acréscimo retirado; dois links",
+     "edicoes": [
+      {
+       "de": "de situação, <b>c.</b> ",
+       "para": "de situação, com ",
+       "por": "c. aqui é a abreviação de \"com\", não a letra de subdivisão"
+      },
+      {
+       "de": "seguido de אֶל, naturalmente (הלך) do limite ‹81›",
+       "para": "seguido de אֶל, do curso (הלך) do limite ‹81›",
+       "por": "\"of course (הלך) of boundary\" fala do traçado da fronteira, não é advérbio"
+      },
+      {
+       "de": "desvio moral do curso reto, ",
+       "para": "desvio moral, ",
+       "por": "\"do curso reto\" não está na fonte"
+      },
+      {
+       "de": "<i>direita</i> coxa יֶרֶךְ יְמִינוֹ ‹93›",
+       "para": "coxa <i>direita</i> יֶרֶךְ יְמִינוֹ ‹93›",
+       "por": "ordem inglesa, agramatical em português"
+      },
+      {
+       "de": "<i>a direita</i> (superior) <i>perna</i> do animal sacrificial",
+       "para": "<i>a perna</i> (superior) <i>direita</i> do animal sacrificial",
+       "por": "ordem inglesa, agramatical em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 81,
+       "alvo": "Joshua 17:7",
+       "tipo": "emenda",
+       "por": "Js 17:7 traz והלך הגבול אל הימין, a construção citada; 17:1 não tem ימין nem limite"
+      },
+      {
+       "n": 94,
+       "alvo": "Judges 3:21",
+       "tipo": "emenda",
+       "por": "Jz 3:21 traz ירך ימינו; 3:24 não tem a expressão"
+      }
+     ],
+     "fonte": [
+      "\"c. מִן\" em 2a veio em negrito, como se fosse subdivisão",
+      "\"Jos 17:1\" por 17:7",
+      "\"Ju 3:16, 24\" por 3:16, 21",
+      "\"יַד־יִמִינוֹ\" (Gn 48:17) por יַד־יְמִינוֹ"
+     ],
+     "fonte_sha": "6a3e983855b90283",
+     "pt_antes": "3c723ae536ab1958",
+     "pt_depois": "dddcdb9384673087",
+     "links": 110
+    },
+    {
+     "o": 4052,
+     "r": "A",
+     "nota": "duas grafias do nome e paralelo Ne 7:58 = Ed 2:56 conferem",
+     "fonte_sha": "87fa995c0daa05b7",
+     "pt_antes": "b3e1ec798def2cf2",
+     "pt_depois": "b3e1ec798def2cf2",
+     "links": 2
+    },
+    {
+     "o": 4152,
+     "r": "C",
+     "nota": "supressão por 𝔊 Co, \"acc.\" residual e \"elsewhere of God\"",
+     "edicoes": [
+      {
+       "de": "‹143› (acc. פעלךָ em ritmo corrigido)",
+       "para": "‹143› (acus. פעלךָ em ritmo corrigido)",
+       "por": "abreviação inglesa residual"
+      },
+      {
+       "de": "alhures de Deus: <b>a.</b>",
+       "para": "nos demais lugares, de Deus: <b>a.</b>",
+       "por": "\"elsewhere of God\" indica o objeto do temor nas demais passagens"
+      },
+      {
+       "de": "(suprima 𝔊 Co)",
+       "para": "(𝔊 Co suprimem)",
+       "por": "são 𝔊 e Co que suprimem a palavra"
+      }
+     ],
+     "fonte_sha": "8a7917e7db03ec8f",
+     "pt_antes": "17f2e236e9b64c08",
+     "pt_depois": "3e522c3039e45057",
+     "links": 401
+    },
+    {
+     "o": 4154,
+     "r": "C",
+     "nota": "\"del. Co\" em Ez 1:18; sufixos objetivos e subjetivos conferem",
+     "edicoes": [
+      {
+       "de": "‖ גֹּבַהּ ‹14› (suprima Co)",
+       "para": "‖ גֹּבַהּ ‹14› (Co suprime)",
+       "por": "é Co que suprime a palavra"
+      }
+     ],
+     "fonte_sha": "e5ccbee4499122c7",
+     "pt_antes": "a42727b371a75e56",
+     "pt_depois": "7e8dccd5f2c324d1",
+     "links": 50
+    },
+    {
+     "o": 4167,
+     "r": "C",
+     "nota": "frase de Dt 17:11 e amigos de Jó; troncos e acusativos conferem",
+     "edicoes": [
+      {
+       "de": "os animais e a terra, os amigos de ‹91›, ‹92›",
+       "para": "os animais e a terra, os amigos de Jó ‹91›, ‹92›",
+       "por": "o nome Jó, parte da frase, ficou engolido pelo link da citação"
+      },
+      {
+       "de": "segundo a orientação com que eles <i>dirigirem</i> a ti",
+       "para": "segundo a orientação com que eles te <i>dirigem</i>",
+       "por": "tempo e regência errados: \"wherewith they direct thee\""
+      }
+     ],
+     "fonte": [
+      "\"the friends of Job 12:7\": o nome Job da frase foi absorvido pelo rótulo do link",
+      "\"2 f. sf. תּוֹרְךָ, תֹּרֶ֑ךָּ\": pelo contexto (Sl 45:5; Jó 12:7-8) as formas são de 3.ª fem. sing."
+     ],
+     "fonte_sha": "b7a600f605f3f532",
+     "pt_antes": "9f6db74059316033",
+     "pt_depois": "793c21e246abe3a2",
+     "links": 129
+    },
+    {
+     "o": 4188,
+     "r": "A",
+     "nota": "três grafias, contagens por fonte JE/D/P e nomes das planícies conferem",
+     "fonte_sha": "2b802d0299fc2047",
+     "pt_antes": "780236b30eca908b",
+     "pt_depois": "780236b30eca908b",
+     "links": 41
+    },
+    {
+     "o": 4408,
+     "r": "C",
+     "nota": "\"proposes\" = propriamente; v. de verbo confundia-se com veja",
+     "edicoes": [
+      {
+       "de": "proposes <i>firme, reto;</i>",
+       "para": "propriamente <i>firme, reto;</i>",
+       "por": "prop. mal expandido na fonte digital"
+      },
+      {
+       "de": "especialmente com v. <i>dicendi</i> ‹7›",
+       "para": "especialmente com verbos <i>dicendi</i> ‹7›",
+       "por": "vbb. = verbos; \"v.\" no artigo significa \"veja\""
+      },
+      {
+       "de": "também com v. <i>agendi</i> ‹12›",
+       "para": "também com verbo <i>agendi</i> ‹12›",
+       "por": "vb. = verbo, não \"veja\""
+      },
+      {
+       "de": "<i>coisas que não eram corretas</i> (v. <i>agendi</i>)",
+       "para": "<i>coisas que não eram corretas</i> (verbo <i>agendi</i>)",
+       "por": "vb. = verbo, não \"veja\""
+      },
+      {
+       "de": "com v. <i>agendi</i> לֹא־כֵן ‹21›",
+       "para": "com verbo <i>agendi</i> לֹא־כֵן ‹21›",
+       "por": "vb. = verbo, não \"veja\""
+      },
+      {
+       "de": "כֵּן יַאֲרִיךְ ‹10› o <i>direito</i>",
+       "para": "כֵּן יַאֲרִיךְ ‹10› (o) <i>direito</i>",
+       "por": "parênteses do BDB omitidos"
+      }
+     ],
+     "resumo": "† II. כֵּן adj. correto, verídico, honesto; como subst., o que é correto; adv. corretamente; pl. כֵּנִים (homens) honestos.",
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)",
+      "\"ψ\" ficou fora do link em \"ψ 65:10\""
+     ],
+     "fonte_sha": "5c1f9c9f9c7cd3cc",
+     "pt_antes": "0e63d1d708fe3876",
+     "pt_depois": "48a29740d67409f7",
+     "links": 33
+    },
+    {
+     "o": 4415,
+     "r": "A",
+     "nota": "base da pia, do altar e do efa; formas plurais e sufixos conferem",
+     "fonte_sha": "389e08d5b7c432b6",
+     "pt_antes": "e4dd64461ca4f4b1",
+     "pt_depois": "e4dd64461ca4f4b1",
+     "links": 18
+    }
+   ]
+  }
+ ]
+}

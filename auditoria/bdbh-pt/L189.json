@@ -1,0 +1,389 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L189",
+   "quando": "2026-12-25T11:20:22+00:00",
+   "resultado": {
+    "C": 10,
+    "A": 4,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 7380,
+     "r": "C",
+     "nota": "331 links conferidos; sete destinos corrigidos, texto fiel",
+     "refs": [
+      {
+       "n": 39,
+       "alvo": "I Chronicles 12:35",
+       "tipo": "versificacao",
+       "por": "ועמהם está em 12:35 no UXLC"
+      },
+      {
+       "n": 91,
+       "alvo": "Genesis 26:28",
+       "tipo": "emenda",
+       "por": "26:33 não tem עם; 26:28 diz היה יהוה עמך"
+      },
+      {
+       "n": 101,
+       "alvo": "BDB, אֵת²",
+       "tipo": "lexico",
+       "por": "é a preposição 'com' (II. אֵת), não a marca do objeto"
+      },
+      {
+       "n": 110,
+       "alvo": "I Chronicles 12:22",
+       "tipo": "versificacao",
+       "por": "עזרו עם דויד está em 12:22 no UXLC"
+      },
+      {
+       "n": 250,
+       "alvo": "Genesis 29:25",
+       "tipo": "contexto",
+       "por": "segue 29:14; 29:25 traz עבדתי עמך"
+      },
+      {
+       "n": 251,
+       "alvo": "Genesis 29:30",
+       "tipo": "contexto",
+       "por": "segue 29:14; 29:30 traz ויעבד עמו"
+      },
+      {
+       "n": 309,
+       "alvo": "BDB, אֵת²",
+       "tipo": "lexico",
+       "por": "é a preposição 'com' (II. אֵת), não o instrumento de ferro"
+      }
+     ],
+     "fonte": [
+      "'v 33' depois de Gn 26:3: o texto pede 26:28",
+      "'often Peculiar' sem pontuação entre as frases"
+     ],
+     "fonte_sha": "a416f30b7b754c5f",
+     "pt_antes": "9a30cf42d6acf914",
+     "pt_depois": "9a30cf42d6acf914",
+     "links": 331
+    },
+    {
+     "o": 7381,
+     "r": "C",
+     "nota": "Niphal de שאל com מעמדי está em 1Sm 20.28",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "I Samuel 20:28",
+       "tipo": "emenda",
+       "por": "נשאל נשאל דוד מעמדי; 20:23 não tem o verbo nem מעם"
+      }
+     ],
+     "fonte": [
+      "1 S 20:23 (Niph.) por 20:28",
+      "Est 7:17 por 7:7"
+     ],
+     "fonte_sha": "df182c759963e51f",
+     "pt_antes": "7064a393fe072855",
+     "pt_depois": "7064a393fe072855",
+     "links": 68
+    },
+    {
+     "o": 7387,
+     "r": "A",
+     "nota": "formas plenas e defectivas, Qr/Kt e 22 citações conferem",
+     "fonte_sha": "d68247e29d704412",
+     "pt_antes": "f8ac1ed61d629308",
+     "pt_depois": "f8ac1ed61d629308",
+     "links": 22
+    },
+    {
+     "o": 7389,
+     "r": "A",
+     "nota": "cinco homônimos, etimologia e preferência pelo Qr conferem",
+     "fonte_sha": "68aa9e05481ee817",
+     "pt_antes": "f668dd0b0f6dbf82",
+     "pt_depois": "f668dd0b0f6dbf82",
+     "links": 10
+    },
+    {
+     "o": 7391,
+     "r": "A",
+     "nota": "Kt de 2Sm 13.37 e remissão a עמיהוד corretos",
+     "fonte_sha": "d0a5ab2d039587a8",
+     "pt_antes": "f0ee25b348a883be",
+     "pt_depois": "f0ee25b348a883be",
+     "links": 2
+    },
+    {
+     "o": 7402,
+     "r": "P",
+     "nota": "fonte truncada após emêḳu; texto existente traduzido corretamente",
+     "fonte": [
+      "artigo termina em '[emêḳu', sem fechar colchete e sem as acepções"
+     ],
+     "impresso": "Fim do artigo עָמֹק: tudo o que segue a 'prob. Assyrian [emêḳu' (sentido assírio, troncos, formas, acepções e citações).",
+     "fonte_sha": "583ea84707890799",
+     "pt_antes": "d044254b4f157544",
+     "pt_depois": "d044254b4f157544",
+     "links": 0
+    },
+    {
+     "o": 7403,
+     "r": "C",
+     "nota": "sigla Je duplicada; versificação e homônimo de Refaim ajustados",
+     "edicoes": [
+      {
+       "de": "עִמְקֵךְ Je ‹7›",
+       "para": "עִמְקֵךְ ‹7›",
+       "por": "sigla inglesa solta, repetida pela citação gerada (Jr 49.4)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, נַ֫חַל",
+       "tipo": "lexico",
+       "por": "comparação com vale/torrente (I), não palmeira (II)"
+      },
+      {
+       "n": 60,
+       "alvo": "BDB, רְפָאִים³",
+       "tipo": "lexico",
+       "por": "vale de Refaim é tratado em II. רְפָאִים, nome gentílico"
+      },
+      {
+       "n": 64,
+       "alvo": "I Chronicles 12:16",
+       "tipo": "versificacao",
+       "por": "van d. H. v 15 = 12:16 no UXLC, onde está העמקים"
+      }
+     ],
+     "fonte": [
+      "'proposes' por prop. (propriamente)"
+     ],
+     "fonte_sha": "aa4ac7da174da01b",
+     "pt_antes": "b7d47b161d28467c",
+     "pt_depois": "c82544e4956b5980",
+     "links": 64
+    },
+    {
+     "o": 7422,
+     "r": "C",
+     "nota": "numeração de van der Hooght v 18 equivale a 12.19",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Chronicles 12:19",
+       "tipo": "versificacao",
+       "por": "van d. H. v 18 = 12:19 no UXLC, onde está עמשי"
+      }
+     ],
+     "fonte_sha": "8f3fe7632aaa8c03",
+     "pt_antes": "b0aca6409e9842a9",
+     "pt_depois": "b0aca6409e9842a9",
+     "links": 7
+    },
+    {
+     "o": 7425,
+     "r": "C",
+     "nota": "uvas de veneno estão em Dt 32.32",
+     "refs": [
+      {
+       "n": 24,
+       "alvo": "Deuteronomy 32:32",
+       "tipo": "emenda",
+       "por": "ענבי רוש está em 32:32; 32:12 não tem uvas"
+      }
+     ],
+     "fonte": [
+      "Dt 32:12 por 32:32 em ע׳ רוֹשׁ"
+     ],
+     "fonte_sha": "8b2ae62957c88f03",
+     "pt_antes": "4709ff2af11f7ffa",
+     "pt_depois": "4709ff2af11f7ffa",
+     "links": 24
+    },
+    {
+     "o": 7426,
+     "r": "C",
+     "nota": "18 1/2 é distância em milhas, não versículo",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "18 faz parte de '18 1/2 miles'"
+      }
+     ],
+     "fonte_sha": "802820f106315f4d",
+     "pt_antes": "572be133664b1d8d",
+     "pt_depois": "572be133664b1d8d",
+     "links": 3
+    },
+    {
+     "o": 7428,
+     "r": "P",
+     "nota": "fonte truncada no Hithpael 2; dois pontos espúrios retirados",
+     "edicoes": [
+      {
+       "de": "וְהִתְעַנְּגוּ consecutivo. ‹3›",
+       "para": "וְהִתְעַנְּגוּ consecutivo ‹3›",
+       "por": "ponto de abreviatura sobrando"
+      },
+      {
+       "de": "וְהִתְעַנַּגְתֶּם consecutivo. ‹4›",
+       "para": "וְהִתְעַנַּגְתֶּם consecutivo ‹4›",
+       "por": "ponto de abreviatura sobrando"
+      }
+     ],
+     "fonte": [
+      "artigo termina em '(all c. [שַׁדַּי', incompleto"
+     ],
+     "impresso": "Fim do artigo ענג, Hithp. 2: o que segue a 'all c. [שַׁדַּי' (regência, demais formas, acepções e citações).",
+     "fonte_sha": "18d0f6a4ac541a99",
+     "pt_antes": "6f56546653b28a39",
+     "pt_depois": "39e7b6ad5042ef69",
+     "links": 7
+    },
+    {
+     "o": 7434,
+     "r": "C",
+     "nota": "citações após ψψ são de Salmos; fim do Hifil aberto",
+     "refs": [
+      {
+       "n": 45,
+       "alvo": "Psalms 3:5",
+       "tipo": "contexto",
+       "por": "'especially ψψ, e.g.'; Sl 3:5 ויענני"
+      },
+      {
+       "n": 46,
+       "alvo": "Psalms 4:2",
+       "tipo": "contexto",
+       "por": "Salmos; 4:2 traz ענני"
+      },
+      {
+       "n": 47,
+       "alvo": "Psalms 20:2",
+       "tipo": "contexto",
+       "por": "Salmos; 20:2 traz יענך יהוה"
+      }
+     ],
+     "fonte": [
+      "Hiph. termina em '(II. עָנָה with the joy, etc.' sem fechar parêntese; possível corte"
+     ],
+     "impresso": "Fim do artigo I. עָנָה, Hiph. (Ec 5:19): o que segue a 'occupies him (II. עָנָה) with the joy, etc.'.",
+     "fonte_sha": "67eb54aa001bb3e3",
+     "pt_antes": "c044dc2395f72532",
+     "pt_depois": "c044dc2395f72532",
+     "links": 112
+    },
+    {
+     "o": 7436,
+     "r": "C",
+     "nota": "remissão a כְּ, versículo a, três citações trocadas",
+     "edicoes": [
+      {
+       "de": "(v. a ler עַתָּ בָּא Hi We Now al.)",
+       "para": "(no v. a, leia-se עַתָּ בָּא Hi We Now et al.)",
+       "por": "'v a' é o versículo a; a forma anterior lia-se como 'veja a ler'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "I Chronicles 12:33",
+       "tipo": "versificacao",
+       "por": "לעתים está em 12:33 no UXLC"
+      },
+      {
+       "n": 32,
+       "alvo": "BDB, כְּ",
+       "tipo": "lexico",
+       "por": "a frase trata de כְּ (p. 453); o rótulo ב é erro da fonte"
+      },
+      {
+       "n": 52,
+       "alvo": "II Samuel 11:2",
+       "tipo": "emenda",
+       "por": "ויהי לעת הערב está em 11:2, não em 11:12"
+      },
+      {
+       "n": 104,
+       "alvo": "I Chronicles 12:33",
+       "tipo": "versificacao",
+       "por": "יודעי בינה לעתים está em 12:33 no UXLC"
+      },
+      {
+       "n": 128,
+       "alvo": "Daniel 8:17",
+       "tipo": "emenda",
+       "por": "לעת קץ החזון está em 8:17, não em 8:7"
+      }
+     ],
+     "fonte": [
+      "'cf. ב 1 a, p. 453' por כְּ",
+      "2 S 11:12 por 11:2",
+      "Dn 8:7 por 8:17",
+      "Gn 24:12 por 24:11"
+     ],
+     "fonte_sha": "a397bf71a23747a0",
+     "pt_antes": "d6f0cbff5596812a",
+     "pt_depois": "038338c7a7d43a60",
+     "links": 141
+    },
+    {
+     "o": 7438,
+     "r": "C",
+     "nota": "ponto espúrio retirado; 46:34 é Gênesis e está certo",
+     "edicoes": [
+      {
+       "de": "v. acima. <b>1 a</b> <i>fim</i>",
+       "para": "v. acima <b>1 a</b> <i>fim</i>",
+       "por": "ponto partia a remissão"
+      }
+     ],
+     "fonte": [
+      "'proposes' por prop.",
+      "'disobedinet' por disobedient",
+      "Is 49:19 citado duas vezes em 1 b"
+     ],
+     "fonte_sha": "d5d5f0436041a469",
+     "pt_antes": "dd0f136f7700e4a6",
+     "pt_depois": "269636cf193295b7",
+     "links": 148
+    },
+    {
+     "o": 7439,
+     "r": "C",
+     "nota": "Atai de Gade está em 12.12 no UXLC",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "I Chronicles 12:12",
+       "tipo": "versificacao",
+       "por": "עתי הששי está em 12:12 no UXLC"
+      }
+     ],
+     "fonte_sha": "cd0b5e194449e91f",
+     "pt_antes": "fe7fdc6e0d524022",
+     "pt_depois": "fe7fdc6e0d524022",
+     "links": 4
+    },
+    {
+     "o": 7441,
+     "r": "A",
+     "nota": "contagens, tempos verbais e 57 citações de יען conferem",
+     "fonte": [
+      "'proposes' por prop. (propriamente)"
+     ],
+     "fonte_sha": "d5d9bbe33eeae1ce",
+     "pt_antes": "06bda8af0348365c",
+     "pt_depois": "06bda8af0348365c",
+     "links": 57
+    }
+   ]
+  }
+ ]
+}

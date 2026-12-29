@@ -1,0 +1,427 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L200",
+   "quando": "2026-12-25T11:26:29+00:00",
+   "resultado": {
+    "A": 4,
+    "C": 16
+   },
+   "artigos": [
+    {
+     "o": 8632,
+     "r": "A",
+     "nota": "máquina de ataque, formas ḳobolló/ḳŭbŭl e emenda em Ibleã conferem",
+     "fonte_sha": "2b91f3bb177f8fe3",
+     "pt_antes": "926a8740d6ef466f",
+     "pt_depois": "926a8740d6ef466f",
+     "links": 4
+    },
+    {
+     "o": 8633,
+     "r": "C",
+     "nota": "abreviação latina residual syn.; tronco, formas e versículos de Ml 3 conferem",
+     "edicoes": [
+      {
+       "de": "syn. גזל",
+       "para": "sin. גזל",
+       "por": "abreviação não traduzida"
+      }
+     ],
+     "resumo": "קָבַע v. duvidoso, talvez roubar (sin. גזל). Qal: Pr 22:23; Ml 3:8-9 (𝔊 We leem עָקַב, ludibriar).",
+     "fonte_sha": "7fee905d1b368998",
+     "pt_antes": "a97d6a27672f945e",
+     "pt_depois": "3eae84ea812205d0",
+     "links": 7
+    },
+    {
+     "o": 8635,
+     "r": "C",
+     "nota": "'עַל for אֶל' significa em lugar de; demais troncos e citações conferem",
+     "edicoes": [
+      {
+       "de": "(עַל para אֶל)",
+       "para": "(עַל em lugar de אֶל)",
+       "por": "'for' indica substituição, não direção"
+      }
+     ],
+     "fonte": [
+      "Niph. 2, Ez 29:5: 'read תִּקָּכֵר' deve ser תִּקָּבֵר (cf. o verbete קָבַר, Niph., que cita a mesma emenda)",
+      "'reading לִקְבֹּץ from לְקַלֵּס': 'from' por 'for'"
+     ],
+     "impresso": "Niph. 2, Ez 29:5: confirmar a forma תִּקָּבֵר onde a fonte traz תִּקָּכֵר",
+     "fonte_sha": "ad6dcaa0832ede96",
+     "pt_antes": "f614583b33220720",
+     "pt_depois": "05bcb786998cbe1a",
+     "links": 152
+    },
+    {
+     "o": 8638,
+     "r": "C",
+     "nota": "nota editorial intrusa retirada; etimologia alternativa restaurada",
+     "edicoes": [
+      {
+       "de": "[of na fonte] <i>El reúne</i>",
+       "para": "ou <i>El reúne</i>",
+       "por": "'of' é erro evidente por 'or'; nota editorial intrusa"
+      },
+      {
+       "de": "sob a √ acima.<b>)</b>",
+       "para": "sob a √ acima<b>)</b>",
+       "por": "ponto espúrio"
+      }
+     ],
+     "fonte": [
+      "'<i>gathering of Ēl</i>, of <i>Ēl gathereth</i>': 'of' por 'or'"
+     ],
+     "resumo": "קַבְצְאֵל, יְקַבְצְאֵל n.pr.loc. Cabzeel, no sul de Judá (reunião de El, ou El reúne): Js 15:21; 2 S 23:20 = 1 Cr 11:22; Ne 11:25.",
+     "fonte_sha": "9df2a51e2533d757",
+     "pt_antes": "9d1187a66be6c489",
+     "pt_depois": "f62a46657eb5ddac",
+     "links": 4
+    },
+    {
+     "o": 8640,
+     "r": "A",
+     "nota": "cognatos nas línguas certas; Ez 29:5 é emenda legítima",
+     "fonte": [
+      "וּקְבַרִתַּנְי (Gn 47:30): vocalização trocada, por וּקְבַרְתַּנִי",
+      "Pu.: שָׁ֫מַּה por שָׁ֫מָּה (Gn 25:10)"
+     ],
+     "fonte_sha": "007eb9f836f603eb",
+     "pt_antes": "fada1559a5abdfb8",
+     "pt_depois": "fada1559a5abdfb8",
+     "links": 68
+    },
+    {
+     "o": 8642,
+     "r": "C",
+     "nota": "v. 17 herdou Nm 11; é Nm 33:17",
+     "edicoes": [
+      {
+       "de": "p. 16 acima.<b>)</b>",
+       "para": "p. 16 acima<b>)</b>",
+       "por": "ponto espúrio"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Numbers 33:17",
+       "tipo": "contexto",
+       "por": "segue 33:16; Nm 33:17 traz מִקִּבְרֹת הַתַּאֲוָה; Nm 11:17 não"
+      }
+     ],
+     "fonte_sha": "d7329c9686510836",
+     "pt_antes": "e916b9fee1b6469a",
+     "pt_depois": "04ddfc67253e4382",
+     "links": 6
+    },
+    {
+     "o": 8645,
+     "r": "C",
+     "nota": "numeração de Ginsburg em 1 Sm 24; demais versículos trazem ויקד",
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "I Samuel 24:9",
+       "tipo": "versificacao",
+       "por": "'Gi v 8' é a numeração de Ginsburg para o mesmo versículo 24:9 do UXLC, onde está ויקד"
+      }
+     ],
+     "fonte_sha": "a85731fc11c610e2",
+     "pt_antes": "16e0fed028f71509",
+     "pt_depois": "16e0fed028f71509",
+     "links": 17
+    },
+    {
+     "o": 8647,
+     "r": "C",
+     "nota": "Dt 28:25 é 28:35; Nm 24:17 é emenda legítima",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Deuteronomy 28:35",
+       "tipo": "emenda",
+       "por": "קדקדך está em Dt 28:35, citado de novo no fim do artigo; 28:25 não o traz"
+      }
+     ],
+     "fonte": [
+      "'קָדְקֳדֶ֑ךָ Dt 28:25' por 28:35"
+     ],
+     "fonte_sha": "b57df4c60ac5cd9b",
+     "pt_antes": "2f6e8d993f453386",
+     "pt_depois": "2f6e8d993f453386",
+     "links": 18
+    },
+    {
+     "o": 8653,
+     "r": "C",
+     "nota": "'(3)' é o terceiro sentido de מִקּ׳, não Jn 4:3",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "é o item (3) da enumeração (1), (2), (3), 'para leste' com verbo de movimento"
+      }
+     ],
+     "fonte": [
+      "'יַרְחֵי קֹ' (Jó 29:2) por יַרְחֵי ק׳"
+     ],
+     "fonte_sha": "38f78f943f51dd66",
+     "pt_antes": "8dc18b5fc5d33c8c",
+     "pt_depois": "8dc18b5fc5d33c8c",
+     "links": 66
+    },
+    {
+     "o": 8654,
+     "r": "C",
+     "nota": "Sl 68:28 é 68:26; 1 Sm 20:25 é emenda legítima",
+     "refs": [
+      {
+       "n": 28,
+       "alvo": "Psalms 68:26",
+       "tipo": "emenda",
+       "por": "קִדְּמוּ שָׁרִים, 'ir adiante', está em Sl 68:26; 68:28 não traz o verbo"
+      }
+     ],
+     "fonte": [
+      "'ψ 68:28' por 68:26",
+      "'1s.' (1.ª pessoa singular) lido como citação"
+     ],
+     "fonte_sha": "b81cc182c853e436",
+     "pt_antes": "d68699c7b2ed7ae1",
+     "pt_depois": "d68699c7b2ed7ae1",
+     "links": 34
+    },
+    {
+     "o": 8655,
+     "r": "C",
+     "nota": "Co é quem suprime; Nm 3:28 é 3:38",
+     "edicoes": [
+      {
+       "de": "(suprima-se Co;",
+       "para": "(Co suprime;",
+       "por": "'del. Co' informa que Co suprime"
+      }
+     ],
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Numbers 3:38",
+       "tipo": "emenda",
+       "por": "קֵדְמָה está em Nm 3:38 (lado leste do tabernáculo); 3:28 não o traz"
+      }
+     ],
+     "fonte": [
+      "'Nu 3:28' por 3:38",
+      "'after פְּאַח' por פְּאַת",
+      "'c. ה loc. i. קִ֫דְמָה': 'i.' sem sentido claro e vocalização diferente do TM קֵ֫דְמָה"
+     ],
+     "impresso": "Cabeçalho: o que está em 'c. ה loc. i. קִ֫דְמָה' (vocalização e o 'i.')",
+     "fonte_sha": "86ff94368132b220",
+     "pt_antes": "689fdd75e8bad28f",
+     "pt_depois": "75f32cd0c174ef3f",
+     "links": 25
+    },
+    {
+     "o": 8659,
+     "r": "C",
+     "nota": "Berthol e Krae suprimem Ez 45:7; Am 4:9 remete ao comentário de Driver",
+     "edicoes": [
+      {
+       "de": "(suprima-se Berthol Krae)",
+       "para": "(Berthol Krae suprimem)",
+       "por": "'del.' informa quem suprime"
+      }
+     ],
+     "fonte_sha": "23d82c8f3b9619ae",
+     "pt_antes": "182876280ebef3e3",
+     "pt_depois": "e48aae54c02da25c",
+     "links": 58
+    },
+    {
+     "o": 8660,
+     "r": "A",
+     "nota": "sentidos e gregos conferem; lema da fonte traz ר por ד",
+     "fonte": [
+      "lema 'קְרוּמִים' por קְדוּמִים (Jz 5:21 no UXLC: נַחַל קְדוּמִים; cf. a remissão a קָדַם)"
+     ],
+     "impresso": "Lema: confirmar קְדוּמִים onde a fonte digital traz קְרוּמִים",
+     "fonte_sha": "44cfd041a2db4d4d",
+     "pt_antes": "716311be9b32e628",
+     "pt_depois": "716311be9b32e628",
+     "links": 1
+    },
+    {
+     "o": 8662,
+     "r": "C",
+     "nota": "numeração de Ginsburg em 1 Sm 24; Jó 18:20 e suas interpretações conferem",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Samuel 24:14",
+       "tipo": "versificacao",
+       "por": "'Gi v 13' é a numeração de Ginsburg para 24:14 do UXLC, onde está הַקַּדְמֹנִי"
+      }
+     ],
+     "fonte_sha": "1ca98afa8e8f14bf",
+     "pt_antes": "a361bf7077a9173b",
+     "pt_depois": "a361bf7077a9173b",
+     "links": 18
+    },
+    {
+     "o": 8665,
+     "r": "A",
+     "nota": "nome de levita, etimologia sabeia e formas gregas conferem",
+     "fonte_sha": "4677f3494b8fcb5a",
+     "pt_antes": "a02d833439ade297",
+     "pt_depois": "a02d833439ade297",
+     "links": 8
+    },
+    {
+     "o": 8673,
+     "r": "C",
+     "nota": "sigla Ch, 'al.' mal desenvolvido e falso-link Is².³",
+     "edicoes": [
+      {
+       "de": "(somente P e Ch)",
+       "para": "(somente P e Cr)",
+       "por": "Ch = Crônicas, forma inglesa residual"
+      },
+      {
+       "de": "(oráculo; alternativamente, <i>pela sua santidade</i>",
+       "para": "(oráculo; outros: <i>pela sua santidade</i>",
+       "por": "'al.' = alii, outros intérpretes"
+      }
+     ],
+     "refs": [
+      {
+       "n": 109,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'+ 6 times Is 2:3' = Is²·³ (partes de Isaías): além de 11:9, הר קדשי/הקדש ocorre exatamente 6 vezes (27:13; 56:7; 57:13; 65:11, 25; 66:20); Is 2:3 traz הר יהוה"
+      }
+     ],
+     "fonte": [
+      "'+ 6 times Is 2:3' por Is²·³",
+      "'הַר קם אלהים' (Ez 28:14) por הַר ק׳ אלהים"
+     ],
+     "impresso": "2 b, Ez 28:14: confirmar הַר ק׳ אלהים; 2 e: confirmar '+ 6 t. Is².³'",
+     "fonte_sha": "0db97f4237874907",
+     "pt_antes": "33bc24ace935a28f",
+     "pt_depois": "e4468b4331ca8209",
+     "links": 249
+    },
+    {
+     "o": 8674,
+     "r": "C",
+     "nota": "'Is 2' é Is², não Is 31:2; demais seções conferem",
+     "refs": [
+      {
+       "n": 45,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "é Is² (segunda parte de Isaías), que introduz 41:14 e seguintes; Is 31:2 não traz קדוש"
+      }
+     ],
+     "fonte": [
+      "'Is 2' por Is²"
+     ],
+     "fonte_sha": "bb6c673fd3ddf383",
+     "pt_antes": "710e7590ef874268",
+     "pt_depois": "710e7590ef874268",
+     "links": 128
+    },
+    {
+     "o": 8675,
+     "r": "C",
+     "nota": "Êx 37:28 é Ez 37:28; Nm 3:18 é 3:13",
+     "edicoes": [
+      {
+       "de": "+ לְעֵינֵי de pessoa. ‹164›",
+       "para": "+ לְעֵינֵי de pessoa ‹164›",
+       "por": "ponto espúrio que parte a frase"
+      }
+     ],
+     "refs": [
+      {
+       "n": 40,
+       "alvo": "Ezekiel 37:28",
+       "tipo": "emenda",
+       "por": "o particípio מְקַדֵּשׁ está em Ez 37:28, citado também no Pi. 4 d; Êx 37:28 trata dos varais"
+      },
+      {
+       "n": 159,
+       "alvo": "Numbers 3:13",
+       "tipo": "emenda",
+       "por": "הִקְדַּשְׁתִּי לִי כָל־בְּכוֹר está em Nm 3:13; 3:18 é lista de gersonitas"
+      }
+     ],
+     "fonte": [
+      "'Ex 37:28' por Ez 37:28",
+      "'Nu 3:18' por 3:13",
+      "Hithp. 'Impf. 3 ms. יִתְקַדְּשׁוּ' por 3 mpl.",
+      "'מִטֻּמְאֹה' por מִטֻּמְאֹת (Lv 16:19)"
+     ],
+     "fonte_sha": "b93d10193d4ebac4",
+     "pt_antes": "b7e47db3062fb815",
+     "pt_depois": "d11b15c4b8118383",
+     "links": 204
+    },
+    {
+     "o": 8676,
+     "r": "C",
+     "nota": "1 Rs 15:2 é 15:12; glosas dos dois gêneros conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Kings 15:12",
+       "tipo": "emenda",
+       "por": "הַקְּדֵשִׁים está em 1 Rs 15:12; 15:2 não o traz"
+      }
+     ],
+     "fonte": [
+      "'15:2' por 15:12"
+     ],
+     "fonte_sha": "437465148778030e",
+     "pt_antes": "0a97bbc356645d73",
+     "pt_depois": "0a97bbc356645d73",
+     "links": 10
+    },
+    {
+     "o": 8679,
+     "r": "C",
+     "nota": "frase sobre o particípio Piel refeita; Lv 16:23 é 16:33",
+     "edicoes": [
+      {
+       "de": "mas provavelmente <b>Pi.</b> pensava-se no partic.,",
+       "para": "mas provavelmente se tinha em mente o partic. do <b>Pi.</b>,",
+       "por": "frase desconexa; o BDB fala do particípio Piel"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Leviticus 16:33",
+       "tipo": "emenda",
+       "por": "o construto מִקְדַּשׁ הַקֹּדֶשׁ está em Lv 16:33, citado na seção 3; 16:23 traz só הַקֹּדֶשׁ"
+      }
+     ],
+     "fonte": [
+      "'Lv 16:23' por 16:33",
+      "'מִקְּדַּשׁ' com daguesh espúrio, por מִקְדַּשׁ",
+      "'Ges § 9300 Anm.' provavelmente por § 93 oo Anm."
+     ],
+     "impresso": "Cabeçalho: número do parágrafo de Gesenius lido como '§ 9300 Anm.' (93 oo?)",
+     "fonte_sha": "4812c9d05b8a9063",
+     "pt_antes": "a9425a0ee366bdc9",
+     "pt_depois": "647de6200963d035",
+     "links": 35
+    }
+   ]
+  }
+ ]
+}

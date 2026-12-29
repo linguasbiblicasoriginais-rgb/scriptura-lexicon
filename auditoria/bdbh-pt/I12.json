@@ -1,0 +1,371 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I12",
+   "quando": "2026-12-26T02:21:49+00:00",
+   "resultado": {
+    "C": 9,
+    "A": 6,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4307,
+     "r": "C",
+     "nota": "glosa da acepção 1 restaurada; Jr 5.15 é citação única",
+     "escaner": {
+      "pagina": 450,
+      "leitura": "acepção 1: 'ever-flowing (opp. אַכְזָב)', 'an ever-flowing wādy'; 'compar. and superl.);—'; 'Je 5:15'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "<b>1.</b>  perene (oposto a",
+       "para": "<b>1.</b>  <i>de fluxo contínuo</i> (oposto a",
+       "por": "o livro traz ever-flowing em itálico"
+      },
+      {
+       "de": "um uádi perene",
+       "para": "um uádi <i>de fluxo contínuo</i>",
+       "por": "o livro traz ever-flowing em itálico"
+      },
+      {
+       "de": "superlativo árabe;—",
+       "para": "superlativo árabe);—",
+       "por": "parêntese fechado no livro"
+      }
+     ],
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "Jeremiah 5:15",
+       "tipo": "partida",
+       "por": "o livro traz Je 5:15, uma só citação"
+      }
+     ],
+     "fonte": [
+      "'3' em lugar de 'ever-flowing', duas vezes; 'Je 5;15' por 'Je 5:15'; parêntese não fechado"
+     ],
+     "fonte_sha": "4f364aad3dbc30b0",
+     "pt_antes": "66db526623412d7b",
+     "pt_depois": "f1bc3fe52a542ff6",
+     "links": 21
+    },
+    {
+     "o": 4331,
+     "r": "C",
+     "nota": "forma pretônica כָּ; Js 7.3 confirmado",
+     "escaner": {
+      "pagina": 453,
+      "leitura": "'before tone-syll. כָּ, as כָּזֶה'; em 1 a, 'Jos 4:13 7:3'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "antes da sílaba tônica ךָּ",
+       "para": "antes da sílaba tônica כָּ",
+       "por": "o livro traz כָּ"
+      }
+     ],
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Joshua 7:3",
+       "tipo": "emenda",
+       "por": "o livro traz 7:3"
+      }
+     ],
+     "fonte": [
+      "'ךָּ' por 'כָּ'; 'Jos 7:8' por 'Jos 7:3'"
+     ],
+     "fonte_sha": "8389ae836abdf67f",
+     "pt_antes": "eff883e62bb9eb92",
+     "pt_depois": "96f040ba65aceaca",
+     "links": 231
+    },
+    {
+     "o": 4351,
+     "r": "A",
+     "nota": "glosa isolada confirmada",
+     "escaner": {
+      "pagina": 459,
+      "leitura": "'Aram. כְּבָא light of eyes; Ar. كَبَا id.', sem 'id.' antes da glosa",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0610ba73d1757449",
+     "pt_antes": "7e75297f53d1f0bf",
+     "pt_depois": "7e75297f53d1f0bf",
+     "links": 40
+    },
+    {
+     "o": 4359,
+     "r": "C",
+     "nota": "substantivo assírio é kibšu",
+     "escaner": {
+      "pagina": 460,
+      "leitura": "'subjugate, kibšu, step, path, Dl HWB'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "<i>kilšu</i>",
+       "para": "<i>kibšu</i>",
+       "por": "o livro traz kibšu"
+      }
+     ],
+     "fonte": [
+      "'kilšu' por 'kibšu'"
+     ],
+     "fonte_sha": "872c986c910e7209",
+     "pt_antes": "82fb01f6d87c25a5",
+     "pt_depois": "3a576d086ac335a2",
+     "links": 39
+    },
+    {
+     "o": 4407,
+     "r": "C",
+     "nota": "leitura de Di em Js 4.3 corrigida; Nm 29.7 é do próprio livro",
+     "escaner": {
+      "pagina": 466,
+      "leitura": "inf. abs.: 'so הָכִין 4:3 (rd. הָכֵין, v. Di)'; Hiph. 2 b: 'Nu 23:1.29 29:7 Jos 4:4 (all JE)'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "leia-se הָכֵרו, v. Di",
+       "para": "leia-se הָכֵין, v. Di",
+       "por": "o livro traz הָכֵין"
+      }
+     ],
+     "fonte": [
+      "'הָכֵרו' por 'הָכֵין'",
+      "'Nu 29:7' está assim no livro, embora o versículo não traga o verbo; conservado"
+     ],
+     "fonte_sha": "8f8877e3d14ba59b",
+     "pt_antes": "eccff83121cfbdd6",
+     "pt_depois": "6da872cdc969ca45",
+     "links": 274
+    },
+    {
+     "o": 4411,
+     "r": "C",
+     "nota": "grego da acepção 1 corrigido",
+     "escaner": {
+      "pagina": 467,
+      "leitura": "'𝔊 Ιαχειμ(ν)'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "Ιαχελμ(ν)",
+       "para": "Ιαχειμ(ν)",
+       "por": "o livro traz Ιαχειμ(ν)"
+      }
+     ],
+     "fonte": [
+      "'Ιαχελμ(ν)' por 'Ιαχειμ(ν)'"
+     ],
+     "fonte_sha": "5403bd0f02885313",
+     "pt_antes": "6c84a6cda1c22a82",
+     "pt_depois": "633c1abfb0e692c1",
+     "links": 5
+    },
+    {
+     "o": 4459,
+     "r": "C",
+     "nota": "Nm 5.20 em 2 b; Sl 44.24 com v. 23 confirmado",
+     "escaner": {
+      "pagina": 473,
+      "leitura": "2 b: 'Gn 38:16 Nu 5:20 10:32'; 3 c (p. 474): 'ψ 44:24 (he cannot do this, v 23) for for thy sake are we killed'",
+      "situacao": "CONFERIDO"
+     },
+     "refs": [
+      {
+       "n": 255,
+       "alvo": "Numbers 5:20",
+       "tipo": "emenda",
+       "por": "o livro traz Nu 5:20"
+      }
+     ],
+     "fonte": [
+      "'Nu 5:10' por 'Nu 5:20'",
+      "'ψ 44:24' e 'v 23' estão assim no livro; no UXLC são 44:23 e 44:22"
+     ],
+     "fonte_sha": "f488f417f84b38eb",
+     "pt_antes": "ef17cf804fdbe5d8",
+     "pt_depois": "ef17cf804fdbe5d8",
+     "links": 538
+    },
+    {
+     "o": 4492,
+     "r": "A",
+     "nota": "forma siríaca confirmada",
+     "escaner": {
+      "pagina": 477,
+      "leitura": "'Aram. ܟܽܘܠܒܳܫܳܐ in Lexx.', como na fonte digital",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "95991c04cbd09adc",
+     "pt_antes": "70e7269f0ea1d67a",
+     "pt_depois": "70e7269f0ea1d67a",
+     "links": 4
+    },
+    {
+     "o": 4504,
+     "r": "A",
+     "nota": "siríaco impresso com nun",
+     "escaner": {
+      "pagina": 480,
+      "leitura": "ܟܽܘܠܢܳܐ: o dente antes do alaf tem a altura do nun do mesmo tipo (cf. p. 509), não do yod",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro parece trazer ܟܽܘܠܢܳܐ, com nun; conservado"
+     ],
+     "fonte_sha": "556c5316ae68193f",
+     "pt_antes": "b87f28cf162efed8",
+     "pt_depois": "b87f28cf162efed8",
+     "links": 42
+    },
+    {
+     "o": 4523,
+     "r": "A",
+     "nota": "análise de הֶכְלַמְנוּם é do próprio livro",
+     "escaner": {
+      "pagina": 483,
+      "leitura": "'3 mpl. sf. הֶכְלַמְנוּם (Ges § 53, 3 R. 6) 1 S 25:7'",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz '3 mpl. sf.' para forma de 1.ª pessoa do plural; conservado"
+     ],
+     "fonte_sha": "9966ffca9275ee2a",
+     "pt_antes": "79b7b68bbeee2d81",
+     "pt_depois": "79b7b68bbeee2d81",
+     "links": 64
+    },
+    {
+     "o": 4554,
+     "r": "A",
+     "nota": "Pv 8.13 está no livro",
+     "escaner": {
+      "pagina": 485,
+      "leitura": "1 a: 'Pr 6:29 8:13 2 S 16:23'",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "'Pr 8:13' está assim no livro, embora o versículo não traga כֵּן; conservado"
+     ],
+     "fonte_sha": "38f4c707d2b237cb",
+     "pt_antes": "5ca861b1adc28c4b",
+     "pt_depois": "5ca861b1adc28c4b",
+     "links": 422
+    },
+    {
+     "o": 4570,
+     "r": "C",
+     "nota": "última letra etíope restaurada",
+     "escaner": {
+      "pagina": 488,
+      "leitura": "'Eth. ቍማል louse'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "ቍማl",
+       "para": "ቍማል",
+       "por": "o livro traz a letra ል"
+      }
+     ],
+     "fonte": [
+      "'ቍማl', com letra latina, por 'ቍማል'"
+     ],
+     "fonte_sha": "f44d0297bd78a639",
+     "pt_antes": "fde92ce089522eee",
+     "pt_depois": "8eadcf30b32ba41e",
+     "links": 12
+    },
+    {
+     "o": 4586,
+     "r": "C",
+     "nota": "forma de Norzi distinguida da de Baer",
+     "escaner": {
+      "pagina": 490,
+      "leitura": "Baer: nun com hatef-patah e rafe; Norzi: כִּֽנְרוֹת, com xevá e sem rafe",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "כִּֽנֲֿרוֹת Norzi",
+       "para": "כִּֽנְרוֹת Norzi",
+       "por": "o livro traz xevá simples, sem rafe"
+      }
+     ],
+     "fonte": [
+      "forma de Norzi repetia a de Baer"
+     ],
+     "fonte_sha": "6bf60ba124af4e72",
+     "pt_antes": "6dee5b52c79889fb",
+     "pt_depois": "820ad0ffbf5455de",
+     "links": 15
+    },
+    {
+     "o": 4630,
+     "r": "P",
+     "nota": "letras k-a-p-u claras; acento do a (á ou â) indistinto na digitalização",
+     "escaner": {
+      "pagina": 495,
+      "leitura": "'As. kapu Dl HWB 346', com acento sobre o a, agudo ou circunflexo, sem definição na imagem",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte": [
+      "'kaæpu' é corrupção da forma impressa, k-a-p-u com a acentuado"
+     ],
+     "fonte_sha": "1a9f97b9cd861ac2",
+     "pt_antes": "e732417a3d890b79",
+     "pt_depois": "e732417a3d890b79",
+     "links": 2
+    },
+    {
+     "o": 4735,
+     "r": "A",
+     "nota": "parêntese confirmado",
+     "escaner": {
+      "pagina": 508,
+      "leitura": "'writing (late Aram.; BA. כְּתָב, Syr. ܟܬܳܒ)', sem outra forma aramaica",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "35c7a4fe780c3195",
+     "pt_antes": "d02576998a1444ed",
+     "pt_depois": "d02576998a1444ed",
+     "links": 21
+    },
+    {
+     "o": 4748,
+     "r": "C",
+     "nota": "o livro traz any, não my, em Jó 30.18",
+     "escaner": {
+      "pagina": 509,
+      "leitura": "'פִּי כ׳ Jb 30:18 mouth of any tunic (i.e. its collar)'",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "boca da minha túnica",
+       "para": "boca de qualquer túnica",
+       "por": "o livro traz any tunic"
+      }
+     ],
+     "fonte": [
+      "'any tunic' está assim no livro; o hebraico כֻתָּנְתִּי pede 'my tunic'"
+     ],
+     "fonte_sha": "9809f48b8c247ea8",
+     "pt_antes": "5e3ccc0c92a824b7",
+     "pt_depois": "42d404ddf9d00cc5",
+     "links": 47
+    }
+   ]
+  }
+ ]
+}

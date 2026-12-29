@@ -1,0 +1,447 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L009",
+   "quando": "2026-12-24T15:31:24+00:00",
+   "resultado": {
+    "C": 11,
+    "A": 13,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 430,
+     "r": "C",
+     "nota": "glosas de אין, prefixos e «vezes» conferidos; prop., t. e v corrigidos",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> que designa «nada, coisa alguma»",
+       "para": "<b>substantivo</b>, propriamente «nada, coisa alguma»",
+       "por": "prop. = propriamente; qualificador omitido"
+      },
+      {
+       "de": "«<i>ele não existe</i>»; ver ‹25›",
+       "para": "«<i>ele não existe</i>»; versículo ‹25›",
+       "por": "v = versículo, não \"ver\""
+      },
+      {
+       "de": "(12 ocorrências textuais)",
+       "para": "(12 vezes)",
+       "por": "\"textual\" é má expansão de t. (= vezes)"
+      },
+      {
+       "de": "«<i>absolutamente nenhum</i>»",
+       "para": "«<i>nem mesmo um, absolutamente nenhum</i>»",
+       "por": "glosa \"even none\" omitida"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" (três vezes) por prop. = propriamente",
+      "\"12 textual\" por 12 t. = 12 vezes"
+     ],
+     "fonte_sha": "e1d45b327dab30b4",
+     "pt_antes": "9fae061394000b7c",
+     "pt_depois": "dccda27d35db9e2d",
+     "links": 170
+    },
+    {
+     "o": 431,
+     "r": "A",
+     "nota": "sinal > entendido como preferível à explicação dialetal de De",
+     "fonte_sha": "535e0fe711041401",
+     "pt_antes": "0bb38e785372bd4f",
+     "pt_depois": "0bb38e785372bd4f",
+     "links": 2
+    },
+    {
+     "o": 432,
+     "r": "A",
+     "nota": "equivalências ômer, hômer e bato; medidas justas e injustas conferidas",
+     "fonte_sha": "e90f9184eb312ef9",
+     "pt_antes": "ade604cbfe054b85",
+     "pt_depois": "ade604cbfe054b85",
+     "links": 35
+    },
+    {
+     "o": 433,
+     "r": "A",
+     "nota": "remissão única a אַי",
+     "fonte_sha": "17dd33bb16ea45bb",
+     "pt_antes": "7553ef5999a7ca5b",
+     "pt_depois": "7553ef5999a7ca5b",
+     "links": 1
+    },
+    {
+     "o": 434,
+     "r": "A",
+     "nota": "argumentos a favor e contra derivar de אנשׁ; formas árabes e sabeias conferidas",
+     "fonte_sha": "0985dff57292f382",
+     "pt_antes": "a17c96e1f1b6acc3",
+     "pt_depois": "a17c96e1f1b6acc3",
+     "links": 2
+    },
+    {
+     "o": 435,
+     "r": "C",
+     "nota": "v = versículo em três pontos; t. = vezes; glosa excedente em הבנים",
+     "edicoes": [
+      {
+       "de": "‹4› e mais duas ocorrências textuais",
+       "para": "‹4› e mais duas ocorrências",
+       "por": "\"textual\" é má expansão de t. (= vezes)"
+      },
+      {
+       "de": "(שִׁכְבַת זָ֑רַע); ver ‹21›",
+       "para": "(שִׁכְבַת זָ֑רַע); versículo ‹21›",
+       "por": "v = versículo, não \"ver\""
+      },
+      {
+       "de": "cf. ver ‹120›",
+       "para": "cf. o versículo ‹120›",
+       "por": "v = versículo, não \"ver\""
+      },
+      {
+       "de": "«<i>campeão, combatente</i>», ‹128› (cf. Dr), ver ‹129›",
+       "para": "«<i>campeão</i>», ‹128› (cf. Dr), versículo ‹129›",
+       "por": "v = versículo, não \"ver\"; a fonte traz só champion"
+      }
+     ],
+     "fonte": [
+      "\"+ 2 textual\" por + 2 t. = mais duas vezes"
+     ],
+     "fonte_sha": "ea2d58a0138f9d8a",
+     "pt_antes": "6d33cae42250d5b3",
+     "pt_depois": "33d8cf000a5791dc",
+     "links": 162
+    },
+    {
+     "o": 436,
+     "r": "C",
+     "nota": "2 Sm 4.1-2 são versículos citados com 𝔊 Dr; REF 13 e 14 legítimas",
+     "edicoes": [
+      {
+       "de": "ver também ‹13›, ‹14›",
+       "para": "também nos versículos ‹13›, ‹14›",
+       "por": "v = versículo, não \"ver\""
+      }
+     ],
+     "fonte_sha": "d3a2abdbe4194256",
+     "pt_antes": "f5ebb2dcbe501535",
+     "pt_depois": "78ce13a7e2159bb6",
+     "links": 20
+    },
+    {
+     "o": 437,
+     "r": "A",
+     "nota": "glosa homem de majestade e filiação a Manassés",
+     "fonte_sha": "0f75f23c47cb8838",
+     "pt_antes": "41be33b3d78aa316",
+     "pt_depois": "41be33b3d78aa316",
+     "links": 1
+    },
+    {
+     "o": 438,
+     "r": "A",
+     "nota": "pupila e meio da noite; ketiv/qerê de Pv 20.20 conferidos",
+     "fonte_sha": "d8356eaa379d8876",
+     "pt_antes": "56c7d9ddc26167d6",
+     "pt_depois": "56c7d9ddc26167d6",
+     "links": 5
+    },
+    {
+     "o": 439,
+     "r": "A",
+     "nota": "remissão a יִשַׁי",
+     "fonte_sha": "2f5e2ea6a2831499",
+     "pt_antes": "bf7ced6a5d502741",
+     "pt_depois": "bf7ced6a5d502741",
+     "links": 1
+    },
+    {
+     "o": 440,
+     "r": "C",
+     "nota": "אתיון pertence ao verbo אָתָה, não ao pronome; resumo limpo",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, אָתָה",
+       "tipo": "lexico",
+       "por": "אתיון (entrada) está sob o verbo אָתָה, vir; o link levava ao pronome אַתָּה"
+      }
+     ],
+     "resumo": "אִיתוֹן: qerê em Ezequiel 40.15; ver אתיון, sob אתה.",
+     "fonte_sha": "4539a95ee651daa0",
+     "pt_antes": "156c3c95bc8f760b",
+     "pt_depois": "156c3c95bc8f760b",
+     "links": 3
+    },
+    {
+     "o": 441,
+     "r": "A",
+     "nota": "remissão a אֵת, preposição com",
+     "fonte_sha": "9e010ab2ce763b56",
+     "pt_antes": "8faff34c13b68e2d",
+     "pt_depois": "8faff34c13b68e2d",
+     "links": 1
+    },
+    {
+     "o": 442,
+     "r": "C",
+     "nota": "links a אִי e I. אוה certos; resumo tinha texto editorial",
+     "resumo": "אִיתָמָר³: remissão a אִי, sob a raiz I. אוה.",
+     "fonte_sha": "1b723f793d045198",
+     "pt_antes": "d29b67243303423a",
+     "pt_depois": "d29b67243303423a",
+     "links": 2
+    },
+    {
+     "o": 443,
+     "r": "A",
+     "nota": "remissão de duas grafias a יתן",
+     "fonte_sha": "b7fbaa7ee8a5feab",
+     "pt_antes": "5ddf0c3cd23709cb",
+     "pt_depois": "5ddf0c3cd23709cb",
+     "links": 1
+    },
+    {
+     "o": 444,
+     "r": "C",
+     "nota": "nota final de autoridades conferida; Gn 34.15 legítimo; ênfase de 1 Sm 18.8",
+     "edicoes": [
+      {
+       "de": "«e ainda só lhe resta <i>o reino</i>»",
+       "para": "«e ainda lhe resta <i>somente</i> o reino»",
+       "por": "o destaque da fonte é em only, tradução de אך"
+      }
+     ],
+     "fonte_sha": "136f1c5915d7c312",
+     "pt_antes": "83d492e911fcd3c8",
+     "pt_depois": "076aac3e8377a134",
+     "links": 83
+    },
+    {
+     "o": 445,
+     "r": "C",
+     "nota": "cidade e distrito de Akkadi, Agade; pontuação após (?)",
+     "edicoes": [
+      {
+       "de": "setentrional (?) ;",
+       "para": "setentrional (?);",
+       "por": "espaço indevido antes do ponto e vírgula"
+      }
+     ],
+     "fonte_sha": "8a03ebe8db490dc8",
+     "pt_antes": "eb81d990d85e4d85",
+     "pt_depois": "96a5cb74811fedf0",
+     "links": 2
+    },
+    {
+     "o": 446,
+     "r": "A",
+     "nota": "remissão de duas formas a כזב",
+     "fonte_sha": "8a80048c397cf42a",
+     "pt_antes": "875f1ce48ba0f03c",
+     "pt_depois": "875f1ce48ba0f03c",
+     "links": 1
+    },
+    {
+     "o": 447,
+     "r": "A",
+     "nota": "remissão de três formas a כזר",
+     "fonte_sha": "527f60cfe2b424ac",
+     "pt_antes": "f35fb26e8cbe81aa",
+     "pt_depois": "f35fb26e8cbe81aa",
+     "links": 1
+    },
+    {
+     "o": 448,
+     "r": "C",
+     "nota": "quinze ocorrências são as de 1 Sm 27–29; paralelo siríaco conferido",
+     "edicoes": [
+      {
+       "de": "e outras quinze ocorrências textuais; ‹5› e ainda ‹6›",
+       "para": "e outras quinze ocorrências em ‹5›, e ainda ‹6›",
+       "por": "\"textual\" é má expansão de t. (= vezes); a contagem pertence a 1 Sm 27–29"
+      }
+     ],
+     "fonte": [
+      "\"+ 15 textual\" por + 15 t. = mais quinze vezes"
+     ],
+     "fonte_sha": "bf82e5639b5416f1",
+     "pt_antes": "8035249c63356ffa",
+     "pt_depois": "3bf145cda77362bd",
+     "links": 7
+    },
+    {
+     "o": 449,
+     "r": "P",
+     "nota": "Lv 16.25 não trata de fogo que devora; provável Nm 16.35, conferir no impresso",
+     "edicoes": [
+      {
+       "de": "אֲכֹל ‹20› e mais duas ocorrências textuais",
+       "para": "אֲכֹל ‹20› e mais duas ocorrências",
+       "por": "\"textual\" é má expansão de t. (= vezes)"
+      },
+      {
+       "de": "‹72›, ver também ‹73›",
+       "para": "‹72›, também o versículo ‹73›",
+       "por": "v = versículo, não \"ver\""
+      },
+      {
+       "de": "«<i>Ser comido</i>» por alguém:",
+       "para": "«<i>Ser comido</i>» pelo homem:",
+       "por": "by man: agente humano, em oposição ao fogo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 244,
+       "alvo": "Ezekiel 21:33",
+       "tipo": "emenda",
+       "por": "Ez 21.23 não tem o verbo; 21.33 traz להכיל com חרב, a mesma forma já citada no Hifil"
+      }
+     ],
+     "fonte": [
+      "\"Aramaic أَكَلَ\": palavra árabe; Ar. mal expandido",
+      "\"+ 2 textual\" por + 2 t. = mais duas vezes",
+      "\"Lv 16:25\" sob fogo vindo de YHWH: o texto não tem אכל; Nm 16.35 (ותאכל) serve",
+      "\"Ez 21:23\" no Hifil 2, por 21:33"
+     ],
+     "fonte_sha": "3c8a38fef18f195a",
+     "pt_antes": "2da9e50e919434ed",
+     "pt_depois": "9763440b52d4f20e",
+     "links": 244
+    },
+    {
+     "o": 450,
+     "r": "C",
+     "nota": "doze e dezessete são contagens; distribuição JED/P/D conferida",
+     "edicoes": [
+      {
+       "de": "e mais doze ocorrências textuais ‹8›",
+       "para": "e mais doze ocorrências em ‹8›",
+       "por": "\"textual\" é má expansão de t. (= vezes)"
+      },
+      {
+       "de": "dezessete ocorrências textuais",
+       "para": "dezessete ocorrências",
+       "por": "\"textual\" é má expansão de t. (= vezes)"
+      }
+     ],
+     "fonte": [
+      "\"+ 12 textual\" e \"17 textual\" por t. = vezes",
+      "\"(‖ טרף)^{27}\": 27 sobrescrito parece ser o versículo Sl 104.27, que traz אכלם"
+     ],
+     "fonte_sha": "03c86a8039740093",
+     "pt_antes": "2ebd10cbad0b5d63",
+     "pt_depois": "20aa025f822cd43f",
+     "links": 32
+    },
+    {
+     "o": 451,
+     "r": "C",
+     "nota": "seis citações de devoração são de Ezequiel, não de Êxodo",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Ezekiel 29:5",
+       "tipo": "emenda",
+       "por": "o versículo de Ezequiel traz לאכלה no sentido citado; o de Êxodo não"
+      },
+      {
+       "n": 10,
+       "alvo": "Ezekiel 34:5",
+       "tipo": "contexto",
+       "por": "o versículo de Ezequiel traz לאכלה no sentido citado; o de Êxodo não"
+      },
+      {
+       "n": 11,
+       "alvo": "Ezekiel 34:8",
+       "tipo": "contexto",
+       "por": "o versículo de Ezequiel traz לאכלה no sentido citado; o de Êxodo não"
+      },
+      {
+       "n": 12,
+       "alvo": "Ezekiel 34:10",
+       "tipo": "contexto",
+       "por": "o versículo de Ezequiel traz לאכלה no sentido citado; o de Êxodo não"
+      },
+      {
+       "n": 13,
+       "alvo": "Ezekiel 39:4",
+       "tipo": "contexto",
+       "por": "o versículo de Ezequiel traz לאכלה no sentido citado; o de Êxodo não"
+      },
+      {
+       "n": 14,
+       "alvo": "Ezekiel 35:12",
+       "tipo": "contexto",
+       "por": "o versículo de Ezequiel traz לאכלה no sentido citado; o de Êxodo não"
+      }
+     ],
+     "fonte": [
+      "\"Ex 29:5\" por Ez 29:5; o livro errado foi herdado por 34:5, 8, 10; 39:4; 35:12"
+     ],
+     "fonte_sha": "0dffeaf30d9079ea",
+     "pt_antes": "dab3a18117e09e45",
+     "pt_depois": "dab3a18117e09e45",
+     "links": 19
+    },
+    {
+     "o": 452,
+     "r": "A",
+     "nota": "emenda וָאֵכֶל, da raiz I. כלה, em Pv 30.1",
+     "fonte_sha": "abe498879ea06595",
+     "pt_antes": "b75b99188c603ebf",
+     "pt_depois": "b75b99188c603ebf",
+     "links": 2
+    },
+    {
+     "o": 453,
+     "r": "A",
+     "nota": "hápax de 1 Rs 19.8 e remissão a Ba",
+     "fonte_sha": "b22b8d35573df113",
+     "pt_antes": "a71d128079ce8645",
+     "pt_depois": "a71d128079ce8645",
+     "links": 1
+    },
+    {
+     "o": 454,
+     "r": "C",
+     "nota": "construto está em Gn 40.17; farinha em 1 Cr 12.41 hebraico",
+     "edicoes": [
+      {
+       "de": "‹3› e mais 21 ocorrências textuais",
+       "para": "‹3› e mais 21 ocorrências",
+       "por": "\"textual\" é má expansão de t. (= vezes)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Genesis 40:17",
+       "tipo": "emenda",
+       "por": "40.7 não tem a palavra; 40.17 traz o construto מאכל פרעה"
+      },
+      {
+       "n": 26,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "מאכל קמח está em 12.41 na numeração hebraica, indicada entre parênteses na fonte"
+      }
+     ],
+     "fonte": [
+      "\"Gn 40:7\" por 40:17",
+      "\"+ 21 textual\" e \"+ 3 textual\" por t. = vezes",
+      "\"appl.;\" deslocado antes de \"to honey\""
+     ],
+     "fonte_sha": "7b7db94e5b128ec4",
+     "pt_antes": "0f79370c5e661726",
+     "pt_depois": "8ddde1722d70a5ca",
+     "links": 38
+    }
+   ]
+  }
+ ]
+}

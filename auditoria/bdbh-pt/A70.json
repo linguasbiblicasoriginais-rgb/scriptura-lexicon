@@ -1,0 +1,233 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A70",
+   "quando": "2026-12-25T01:21:01+00:00",
+   "resultado": {
+    "A": 14,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 4626,
+     "r": "A",
+     "nota": "Qal, Piel e Hifil, contagens e 74 links na ordem; הַכְעִסֵו֯נִי intacto",
+     "fonte_sha": "1385338c55177dcf",
+     "pt_antes": "99916961a4741ddc",
+     "pt_depois": "99916961a4741ddc",
+     "links": 74
+    },
+    {
+     "o": 4627,
+     "r": "A",
+     "nota": "genitivos objetivos, RV e supressão de Co em Ez 20:28 conferem",
+     "fonte_sha": "a5239e29843c95e2",
+     "pt_antes": "fd014308efeadbca",
+     "pt_depois": "fd014308efeadbca",
+     "links": 30
+    },
+    {
+     "o": 4635,
+     "r": "A",
+     "nota": "fórmulas de P, 𝔊 τὸ διπλοῦν e etíope መክፈልት conferem",
+     "fonte_sha": "cfedacf28e711695",
+     "pt_antes": "91706879aadf64e3",
+     "pt_depois": "91706879aadf64e3",
+     "links": 6
+    },
+    {
+     "o": 4638,
+     "r": "A",
+     "nota": "Est 1:6 é citação do Targum, legítima no contexto",
+     "fonte_sha": "1dd3b023ee81f6a9",
+     "pt_antes": "8f7dc233a035431a",
+     "pt_depois": "8f7dc233a035431a",
+     "links": 2
+    },
+    {
+     "o": 4641,
+     "r": "C",
+     "nota": "itálico da glosa de Ct 5:5; demais acepções e 159 links conferem",
+     "edicoes": [
+      {
+       "de": "<i>as</i> <i>alças</i> (curvas) do ferrolho",
+       "para": "<i>as alças</i> (curvas) <i>do ferrolho</i>",
+       "por": "a glosa inteira é itálica na fonte; só \"(bent)\" fica fora"
+      }
+     ],
+     "fonte": [
+      "\"always כַּכּוֹת\": erro evidente por כַּפּוֹת",
+      "\"יר\" e \"יָר\" (1 d, p. 389): letra trocada por יד/יָד; o link abre יָד",
+      "\"הַכּום\" por הַכּוֹס em Gn 40:11",
+      "Jb 36:22 por 36:32, já emendado na tabela"
+     ],
+     "fonte_sha": "af6f356533dd822b",
+     "pt_antes": "6f1a9d056349eadc",
+     "pt_depois": "6e907be7d0bcf771",
+     "links": 159
+    },
+    {
+     "o": 4645,
+     "r": "A",
+     "nota": "tronco, regências com על, מן, ב e בעד, e substituição dos primogênitos conferem",
+     "fonte": [
+      "parênteses sem fechamento em \"(‖ ח֯תם חטאת;\" e \"(Ges§ 55, 9\""
+     ],
+     "fonte_sha": "6f35b8772bdc47b3",
+     "pt_antes": "adf8cf504f150191",
+     "pt_depois": "adf8cf504f150191",
+     "links": 131
+    },
+    {
+     "o": 4656,
+     "r": "A",
+     "nota": "remissão a כָּפָר abre o verbete \"aldeia\"",
+     "fonte_sha": "0c2041451f034ad9",
+     "pt_antes": "9b434c84f85feab2",
+     "pt_depois": "9b434c84f85feab2",
+     "links": 1
+    },
+    {
+     "o": 4662,
+     "r": "A",
+     "nota": "NH, árabe كَفِسَ, kapâšu e glosa de Lm 3:16 conferem",
+     "fonte": [
+      "\"id.i כָּפַשׁ\": erro evidente por \"id.; כָּפַשׁ\""
+     ],
+     "fonte_sha": "0c9e907b5467b9e6",
+     "pt_antes": "65a9e2be5a7cc6c6",
+     "pt_depois": "65a9e2be5a7cc6c6",
+     "links": 1
+    },
+    {
+     "o": 4665,
+     "r": "A",
+     "nota": "aveus expulsos de Gaza em Dt 2:23 e paralelo de Gênesis conferem",
+     "fonte_sha": "154370f4674148ac",
+     "pt_antes": "bbc0d92a4cbdfeba",
+     "pt_depois": "bbc0d92a4cbdfeba",
+     "links": 3
+    },
+    {
+     "o": 4667,
+     "r": "A",
+     "nota": "crítica a Schwally, plural defectivo e etimologias de כרה e כרר conferem",
+     "fonte_sha": "c0f041cac400d42b",
+     "pt_antes": "817c1fbbcca597aa",
+     "pt_depois": "817c1fbbcca597aa",
+     "links": 6
+    },
+    {
+     "o": 4677,
+     "r": "C",
+     "nota": "K e Ch são livros bíblicos, vertidos como Rs e Cr; restante confere",
+     "edicoes": [
+      {
+       "de": "K e Ch descrevem os querubins do templo",
+       "para": "Rs e Cr descrevem os querubins do templo",
+       "por": "siglas inglesas de Reis e Crônicas; na edição, Rs e Cr"
+      },
+      {
+       "de": "Ch (sem dúvida influenciado por Ez)",
+       "para": "Cr (sem dúvida influenciado por Ez)",
+       "por": "sigla portuguesa de Crônicas"
+      },
+      {
+       "de": "Ch também representa que eram tecidos",
+       "para": "Cr também representa que eram tecidos",
+       "por": "sigla portuguesa de Crônicas"
+      }
+     ],
+     "fonte_sha": "e602d3b57115e05a",
+     "pt_antes": "1f6da299851aee68",
+     "pt_depois": "ab55c495de5c5b5f",
+     "links": 37
+    },
+    {
+     "o": 4681,
+     "r": "A",
+     "nota": "link de Est 9:15 já emendado para 8:15, que traz ותכריך בוץ",
+     "fonte": [
+      "Est 9:15 por 8:15"
+     ],
+     "fonte_sha": "f8156a6069e36c09",
+     "pt_antes": "675b30d00ab2b40e",
+     "pt_depois": "675b30d00ab2b40e",
+     "links": 1
+    },
+    {
+     "o": 4682,
+     "r": "A",
+     "nota": "quadrilítera e os três sentidos de כִּרְכֵּב conferem",
+     "fonte_sha": "c1a0b53d90713398",
+     "pt_antes": "6c2a250c57b23d51",
+     "pt_depois": "6c2a250c57b23d51",
+     "links": 0
+    },
+    {
+     "o": 4688,
+     "r": "A",
+     "nota": "Is 27:2 partido e Am 5:11 já resolvidos; verbos regentes conferem",
+     "fonte": [
+      "Am 5:1 por 5:11, já emendado na tabela"
+     ],
+     "fonte_sha": "fb0933b02b47c7cb",
+     "pt_antes": "95a9a55d0329e218",
+     "pt_depois": "95a9a55d0329e218",
+     "links": 46
+    },
+    {
+     "o": 4698,
+     "r": "A",
+     "nota": "Gn 49:9 correto; sujeitos, sentidos pregnantes e Hifil conferem",
+     "fonte": [
+      "Gn 49:6 por 49:9, já emendado na tabela"
+     ],
+     "fonte_sha": "f629b57a5854dd48",
+     "pt_antes": "0e48f8545222c369",
+     "pt_depois": "0e48f8545222c369",
+     "links": 49
+    },
+    {
+     "o": 4709,
+     "r": "C",
+     "nota": "pessoa verbal na glosa de Is 57:8; 340 links conferem",
+     "edicoes": [
+      {
+       "de": "<i>fez para ti uma aliança com eles</i>",
+       "para": "<i>fizeste para ti uma aliança com eles</i>",
+       "por": "תִּכְרָת é 2ª pessoa (o próprio artigo a dá como 2 m. sg. em Is 57:8); RV: \"thou hast… made thee\""
+      }
+     ],
+     "fonte_sha": "eea111a8fe8c7ca9",
+     "pt_antes": "113141aba5347609",
+     "pt_depois": "33bedfe16d8f4a82",
+     "links": 340
+    },
+    {
+     "o": 4712,
+     "r": "C",
+     "nota": "remissão certa; resumo dizia só \"remissão\"",
+     "resumo": "כְּרֹת: forma de Sf 2.6; ver [כָּרָה], cisterna ou poço, sob I. כרה.",
+     "fonte_sha": "925190c0dd18b598",
+     "pt_antes": "ce02cdfc49d31452",
+     "pt_depois": "ce02cdfc49d31452",
+     "links": 3
+    },
+    {
+     "o": 4713,
+     "r": "A",
+     "nota": "manuscritos de 𝔊, Qr/Kt em 2 Sm 20:23 e leitura de We conferem",
+     "fonte": [
+      "parêntese aberto em \"(cf. Dr; 𝔊B\" sem fechamento"
+     ],
+     "fonte_sha": "eae7d8fd4be5f244",
+     "pt_antes": "1b7ae8736139e625",
+     "pt_depois": "1b7ae8736139e625",
+     "links": 16
+    }
+   ]
+  }
+ ]
+}

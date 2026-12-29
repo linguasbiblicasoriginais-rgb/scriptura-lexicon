@@ -1,0 +1,77 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A39",
+   "quando": "2026-12-24T23:54:24+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 3
+   },
+   "artigos": [
+    {
+     "o": 2515,
+     "r": "P",
+     "nota": "490 links conferidos no UXLC; faltam provar Gn 31:10, Je 32:29 (1.º) e ψ 19:5",
+     "edicoes": [
+      {
+       "de": "‹122› וְשֹׁמֵמָה <i>e isso</i> desolado",
+       "para": "‹122› וְשֹׁמֵמָה <i>e isso</i> desolada",
+       "por": "2 S 13:20 fala de Tamar; o particípio hebraico é feminino"
+      }
+     ],
+     "fonte": [
+      "link 35 «cf. 32:29» após Je 48:3: Je 32:29 não tem וָ com acento conjuntivo; o segundo Je 32:29 (link 230) serve: וּשְׂרָפוּהָ וְאֵת הַבָּתִּים",
+      "link 190 «31:10» entre os exemplos de contraste: Gn 31:10 não traz contraste",
+      "link 313 «ψ 19:5» entre os provérbios com waw adaequationis: o versículo não é comparação",
+      "formas com letra trocada: זָ֝רָ֗ע por וָרָע (ψ 10:15), דֹּר זָדֹ֑ר por דֹּר וָדֹר (Dt 32:7), דְּרָבֶיךָ por דְּרָכֶיךָ (Jb 4:6)",
+      "«proposes» por prop. (= propriamente), duas vezes em 2; «is, a rule» por «is, as a rule»"
+     ],
+     "impresso": "Conferir as citações «cf. 32:29» (após Je 48:3), «Gn 31:10» (1 e) e «ψ 19:5» (1 j).",
+     "fonte_sha": "2d637864fe633c85",
+     "pt_antes": "4848fce0af83af34",
+     "pt_depois": "1e6d30959a7ce167",
+     "links": 490
+    },
+    {
+     "o": 2540,
+     "r": "A",
+     "nota": "Ketiv/Qere, nomes gregos de 𝔊B, A, 𝔊L e link 2 Rs 24:18 conferem",
+     "fonte": [
+      "זְביּדָּ֯ה: forma mista de Ketiv e Qere, sem a vogal do bet"
+     ],
+     "fonte_sha": "6e1b2883e16227fa",
+     "pt_antes": "bff21a9d9eb9de1b",
+     "pt_depois": "bff21a9d9eb9de1b",
+     "links": 4
+    },
+    {
+     "o": 2544,
+     "r": "A",
+     "nota": "troncos, contagens, acepções I–III e Lv 22:29 (link 59) conferem",
+     "fonte": [
+      "ז trocado por ו em תִּוְבָּחֶנּוּ (Dt 15:21) e נִוְבְּחָה (Ex 3:18)",
+      "«Lv 22:5» por 22:29"
+     ],
+     "fonte_sha": "ccec59a8de0775e0",
+     "pt_antes": "05975997d339e46b",
+     "pt_depois": "05975997d339e46b",
+     "links": 118
+    },
+    {
+     "o": 2545,
+     "r": "A",
+     "nota": "divisões I e II 1–7, siglas H/P/JE e emendas dos links 6 e 83 conferem",
+     "fonte": [
+      "«Ez 34:15» por Ex 34:15",
+      "«1 S 11:5» por 11:15"
+     ],
+     "fonte_sha": "41256603964dcb33",
+     "pt_antes": "935ec26b45104976",
+     "pt_depois": "935ec26b45104976",
+     "links": 163
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,429 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I23",
+   "quando": "2026-12-26T02:29:38+00:00",
+   "resultado": {
+    "C": 14,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 8602,
+     "r": "C",
+     "nota": "רוּחִי restaurado; remissão final a II. צָרַר confirmada",
+     "escaner": {
+      "pagina": 865,
+      "leitura": "O livro traz צ׳־רוּחִי em Jb 7:11, com ח, e termina com 'III. צַר v. II. צָרַר'.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "צ׳־רוּהִי",
+       "para": "צ׳־רוּחִי",
+       "por": "o livro traz ח, não ה"
+      }
+     ],
+     "fonte": [
+      "רוּהִי por רוּחִי (Jb 7:11)"
+     ],
+     "fonte_sha": "34c3dd503f9de154",
+     "pt_antes": "6abea1cf9a048db6",
+     "pt_depois": "456a2065450ae067",
+     "links": 33
+    },
+    {
+     "o": 8629,
+     "r": "C",
+     "nota": "forma árabe glosada 'echinus' corrigida conforme o livro",
+     "escaner": {
+      "pagina": 866,
+      "leitura": "O livro traz a palavra árabe com tāʾ marbūṭa, tashdīd no bāʾ e tanwīn de nominativo (قبّةٌ); não se vê kasra sob o qāf.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "قِبَّةُن",
+       "para": "قبّةٌ",
+       "por": "o livro traz tanwīn sobre ة, não um nūn escrito; vogal do qāf não aparece"
+      }
+     ],
+     "fonte": [
+      "قِبَّةُن por قبّةٌ"
+     ],
+     "resumo": "קבה: raiz dos seguintes; árabe قبّةٌ echinus, parte membranosa do estômago; siríaco recolher, conter água; etíope sofrer de hidropisia",
+     "fonte_sha": "932b61e7823bd245",
+     "pt_antes": "f80bbd533c7468b6",
+     "pt_depois": "1097eb6cae2a021c",
+     "links": 0
+    },
+    {
+     "o": 8635,
+     "r": "C",
+     "nota": "conjetura de Ez 29:5 é תִּקָּבֵר",
+     "escaner": {
+      "pagina": 867,
+      "leitura": "Niph. 2, Ez 29:5: 'rd. תִּקָּבֵר Hi (not Sm) Co Berthol Toy Krae', com ב.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "תִּקָּכֵר",
+       "para": "תִּקָּבֵר",
+       "por": "o livro traz ב, não כ"
+      }
+     ],
+     "fonte": [
+      "תִּקָּכֵר por תִּקָּבֵר"
+     ],
+     "fonte_sha": "ad6dcaa0832ede96",
+     "pt_antes": "05bcb786998cbe1a",
+     "pt_depois": "2bde27c6d80eede3",
+     "links": 152
+    },
+    {
+     "o": 8655,
+     "r": "C",
+     "nota": "'i.' é o número do homônimo, não 'isto é'; vogal e פְּאַת corrigidos",
+     "escaner": {
+      "pagina": 870,
+      "leitura": "Cabeçalho: '[קֵדֶם], c. ה loc. I. קֵדְמָה adv.', com o algarismo romano I. (homônimo; II. קֵדְמָה é nome próprio) e ṣere; adiante, 'after פְּאַת'.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "com ה loc., isto é, קִ֫דְמָה",
+       "para": "com ה loc. I. קֵ֫דְמָה",
+       "por": "o livro traz o algarismo I. e ṣere sob o ק"
+      },
+      {
+       "de": "פְּאַח",
+       "para": "פְּאַת",
+       "por": "o livro traz ת"
+      }
+     ],
+     "fonte": [
+      "'i. קִ֫דְמָה' por 'I. קֵ֫דְמָה'",
+      "פְּאַח por פְּאַת"
+     ],
+     "resumo": "[קֵ֫דֶם], com ה loc. I. קֵ֫דְמָה: advérbio; para leste, em direção ao oriente; também substantivo após פְּאַת, lado oriental",
+     "fonte_sha": "86ff94368132b220",
+     "pt_antes": "cc57f6ea3e415f53",
+     "pt_depois": "c1967cbe16cc0e15",
+     "links": 25
+    },
+    {
+     "o": 8660,
+     "r": "C",
+     "nota": "lema corrigido para קְדוּמִים",
+     "escaner": {
+      "pagina": 870,
+      "leitura": "O lema impresso é קְדוּמִים, com ד, como nos verbetes vizinhos da raiz קדם.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "קְרוּמִים",
+       "para": "קְדוּמִים",
+       "por": "o livro traz ד, não ר"
+      }
+     ],
+     "fonte": [
+      "lema קְרוּמִים por קְדוּמִים"
+     ],
+     "resumo": "קְדוּמִים: substantivo masculino plural; só em Jz 5:21 (נַחַל ק׳), sentido duvidoso: nome próprio, antigo rio ou de ataque",
+     "fonte_sha": "44cfd041a2db4d4d",
+     "pt_antes": "716311be9b32e628",
+     "pt_depois": "5d19b642a2359616",
+     "links": 1
+    },
+    {
+     "o": 8673,
+     "r": "C",
+     "nota": "ק׳ restaurado em Ez 28:14; Is².³ confirmado como partes de Isaías",
+     "escaner": {
+      "pagina": 871,
+      "leitura": "2 b: 'הַר ק׳ אלהים Ez 28:14'; 2 e: 'Is 11:9 + 6 t. Is^{2.3}, Je 31:23', isto é, seis vezes em Is² e Is³.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "הַר קם אלהים",
+       "para": "הַר ק׳ אלהים",
+       "por": "o livro traz a abreviatura ק׳"
+      }
+     ],
+     "fonte": [
+      "הַר קם אלהים por הַר ק׳ אלהים",
+      "'Is 2:3' por Is².³"
+     ],
+     "fonte_sha": "0db97f4237874907",
+     "pt_antes": "e4468b4331ca8209",
+     "pt_depois": "7f829556a23fe4ea",
+     "links": 249
+    },
+    {
+     "o": 8679,
+     "r": "C",
+     "nota": "§ 93 oo, daguesh de Ex 15:17 e do construto, מְכוֹן",
+     "escaner": {
+      "pagina": 874,
+      "leitura": "O livro traz 'Ges^{§ 93 oo Anm.}'; מִקְּדָשׁ em Ex 15:17; cstr. מִקְדַּשׁ Lv 16:33; מְכוֹן מ׳ em Dn 8:11.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "§ 9300 Anm.",
+       "para": "§ 93 oo Anm.",
+       "por": "parágrafo 93, letra oo"
+      },
+      {
+       "de": "מִקְדָשׁ ‹2›",
+       "para": "מִקְּדָשׁ ‹2›",
+       "por": "o livro traz daguesh no ק"
+      },
+      {
+       "de": "מִקְּדַּשׁ ‹3›",
+       "para": "מִקְדַּשׁ ‹3›",
+       "por": "o livro não traz daguesh no ק"
+      },
+      {
+       "de": "מְבוֹן",
+       "para": "מְכוֹן",
+       "por": "o livro traz כ"
+      }
+     ],
+     "fonte": [
+      "'§ 9300' por '§ 93 oo'",
+      "מִקְדָשׁ por מִקְּדָשׁ (Ex 15:17)",
+      "מִקְּדַּשׁ por מִקְדַּשׁ",
+      "מְבוֹן por מְכוֹן",
+      "Lv 16:23 por 16:33"
+     ],
+     "resumo": "מִקְדָּשׁ: substantivo masculino; lugar sagrado, santuário: de Israel antigo, das nações, tabernáculo, templo e santuário futuro",
+     "fonte_sha": "4812c9d05b8a9063",
+     "pt_antes": "647de6200963d035",
+     "pt_depois": "6cfb5eb55bda28b0",
+     "links": 35
+    },
+    {
+     "o": 8697,
+     "r": "C",
+     "nota": "3 pl. do Piel é קִוּוּ",
+     "escaner": {
+      "pagina": 875,
+      "leitura": "Piel Pf. 3 pl.: קִוּוּ ψ 56:7 +, com dois ו.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "קִיּוּ",
+       "para": "קִוּוּ",
+       "por": "o livro traz ו, não י"
+      }
+     ],
+     "fonte": [
+      "קִיּוּ por קִוּוּ (ψ 56:7)"
+     ],
+     "fonte_sha": "6a85735ceca60484",
+     "pt_antes": "4083fed891b1028f",
+     "pt_depois": "00b4945e17ea7aa7",
+     "links": 60
+    },
+    {
+     "o": 8714,
+     "r": "A",
+     "nota": "repetição de Mi 7:6 é do livro; conservada",
+     "escaner": {
+      "pagina": 878,
+      "leitura": "O próprio livro repete a citação: 'c. ב pers. Mi 7:6 ψ 27:12 (false witness), Mi 7:6'.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "Mi 7:6 repetido no próprio livro"
+     ],
+     "fonte_sha": "33c766a476696fb8",
+     "pt_antes": "876bf4630e3af123",
+     "pt_depois": "876bf4630e3af123",
+     "links": 364
+    },
+    {
+     "o": 8762,
+     "r": "A",
+     "nota": "n.m. está no livro; gênero conservado",
+     "escaner": {
+      "pagina": 882,
+      "leitura": "O livro traz 'קְטוֹרָה n.m. smoke of sacrifice'.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz n.m. para קְטוֹרָה"
+     ],
+     "fonte_sha": "eebd0b0f26fada8f",
+     "pt_antes": "3814a5d588aa2b12",
+     "pt_depois": "3814a5d588aa2b12",
+     "links": 1
+    },
+    {
+     "o": 8774,
+     "r": "C",
+     "nota": "artigo truncado completado pelo livro, do etíope ao fim",
+     "escaner": {
+      "pagina": 883,
+      "leitura": "O livro completa o artigo depois do etíope: Qal, Impf. (Qal ou Hiph.), Hiph. e os usos literal e figurado, até Jb 20:15.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "etíope [[ቀይአ",
+       "para": "etíope [ቀይአ:] ቄአ: <i>vomitar</i><b>)</b>;—¶<b>Qal</b>  Pt. f. קָאָה ‹+Leviticus 18:28|Lv 18:28›, mas leia-se prov. קָ֫אָה, Pf. 3 fs. (Di Baen); Impf. (<b>Qal</b> ou <b>Hiph.</b>) 3 ms. וַיָּקִא ‹+Jonah 2:11|Jn 2:11›, suf. וַיְקִיאֶנּוּ ‹+Job 20:15|Jb 20:15›; 3 fs. תָּקִיא ‹+Leviticus 18:28|Lv 18:28› ‹+Leviticus 20:22|20:22›, וַתָּקִא ‹+Leviticus 18:25|18:25›; 2 ms. suf. תְּקִיאֶנָּה ‹+Proverbs 23:8|Pr 23:8›;¶<b>Hiph.</b>  Pf. suf. consec. וַהֲקִאֹתוֹ ‹+Proverbs 25:16|25:16›; todos <i>vomitar</i>:—com ac., lit. ‹+Proverbs 23:8|Pr 23:8› ‹+Proverbs 25:16|25:16› ‹+Jonah 2:11|Jn 2:11›; fig. da terra que expulsa os habitantes ‹+Leviticus 18:25|Lv 18:25›, ‹+Leviticus 18:28|28›^{(×2)} ‹+Leviticus 20:22|20:22› (todos H); de <i>regurgitar</i> riquezas ‹+Job 20:15|Jb 20:15›.",
+       "por": "trecho perdido na fonte digital, traduzido do livro"
+      }
+     ],
+     "fonte": [
+      "fonte digital truncada em 'Ethiopic [[ቀይአ'",
+      "o livro imprime וַיָּקִא, וַתָּקִא e וַהֲקִאֹתוֹ com ḥireq; o UXLC tem ṣere em Jn 2:11 e Pr 25:16"
+     ],
+     "resumo": "קִיא: verbo; vomitar, expelir, regurgitar; literal e figurado, da terra que expulsa os habitantes e de riquezas devolvidas",
+     "fonte_sha": "862d2fff17003041",
+     "pt_antes": "1f4b7018fb013904",
+     "pt_depois": "92e1417384efc8f3",
+     "links": 0
+    },
+    {
+     "o": 8829,
+     "r": "C",
+     "nota": "citação 1 S 25:29 restaurada",
+     "escaner": {
+      "pagina": 887,
+      "leitura": "Depois de יְקַלְּעֶנָּה o livro traz 25:29 (1 S), antes de 'he shall sling away'.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "יְקַלְּעֶנָּה",
+       "para": "יְקַלְּעֶנָּה ‹+I Samuel 25:29|25:29›",
+       "por": "citação presente no livro e omitida na fonte digital"
+      }
+     ],
+     "fonte": [
+      "falta '25:29' depois de יְקַלְּעֶנָּה"
+     ],
+     "fonte_sha": "78ecf4ca16781c2f",
+     "pt_antes": "d069a56001b7f3f8",
+     "pt_depois": "879b35f12312466e",
+     "links": 3
+    },
+    {
+     "o": 8830,
+     "r": "C",
+     "nota": "o '2' é resto da glosa 'sling-stones'",
+     "escaner": {
+      "pagina": 887,
+      "leitura": "Depois de Jb 41:20 o livro traz a glosa 'sling-stones', não um algarismo.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "‹4› 2, assim",
+       "para": "‹4› <i>pedras de funda</i>, assim",
+       "por": "glosa perdida na fonte digital"
+      }
+     ],
+     "fonte": [
+      "'2' por 'sling-stones'"
+     ],
+     "resumo": "I. קֶ֫לַע: substantivo masculino; funda; cavidade da funda (fig.); pedras de funda; Zc 9:15 é difícil",
+     "fonte_sha": "970c7ed0ec5fb181",
+     "pt_antes": "6568aa96b29a2de6",
+     "pt_depois": "4cc8cded72848364",
+     "links": 6
+    },
+    {
+     "o": 8856,
+     "r": "C",
+     "nota": "1 Cr 5:21 confirmado; מִקְנֶה אַף עַל em Jó 36:33",
+     "escaner": {
+      "pagina": 889,
+      "leitura": "Acepção 1: 'Je 9:9 1 Ch 5:21 +'; Jb 36:33 é citado como מִקְנֶה אַף עַל עוֹלֶה; o próprio livro traz Gn 3:18 no cabeçalho.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "מִקְנֶת אַף על עוֹלֶה",
+       "para": "מִקְנֶה אַף עַל עוֹלֶה",
+       "por": "o livro traz ה final e עַל vocalizado"
+      }
+     ],
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "I Chronicles 5:21",
+       "tipo": "emenda",
+       "por": "o livro impresso traz 1 Ch 5:21, versículo que contém מקניהם"
+      }
+     ],
+     "fonte": [
+      "'1 Ch 5:12' por 5:21",
+      "מִקְנֶת por מִקְנֶה (Jó 36:33)",
+      "Gn 3:18 (também no livro) por 31:18"
+     ],
+     "fonte_sha": "0a5d1d2b9ba2d7b6",
+     "pt_antes": "c089df0599034b0d",
+     "pt_depois": "1bf94521ea8a3067",
+     "links": 47
+    },
+    {
+     "o": 8857,
+     "r": "C",
+     "nota": "glosa da acepção 2 restaurada: preço de compra",
+     "escaner": {
+      "pagina": 889,
+      "leitura": "Acepção 2: 'purchase-price, Lv 25:16.16.51 27:22 (P)'.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "2, ‹13›",
+       "para": "<i>preço de compra</i>, ‹13›",
+       "por": "glosa 'purchase-price' perdida na fonte digital"
+      }
+     ],
+     "fonte": [
+      "'2' por 'purchase-price' na acepção 2"
+     ],
+     "resumo": "מִקְנָה: substantivo feminino; 1. compra, documento de compra; 2. preço de compra; 3. posse obtida por compra",
+     "fonte_sha": "1c571e38639b0388",
+     "pt_antes": "d452a9fbdc6a405e",
+     "pt_depois": "b4170cc395f7bd9c",
+     "links": 16
+    },
+    {
+     "o": 8867,
+     "r": "C",
+     "nota": "ק restaurado em עִם־קִנִּי; conjetura de Che confirmada",
+     "escaner": {
+      "pagina": 890,
+      "leitura": "O livro traz עִם־קִנִּי em Jb 29:18 e a conjetura de Che como בִּזִקֻנַי, igual ao texto atual.",
+      "situacao": "CONFERIDO"
+     },
+     "edicoes": [
+      {
+       "de": "עִם־נִּי",
+       "para": "עִם־קִנִּי",
+       "por": "o livro traz קִנִּי"
+      }
+     ],
+     "fonte": [
+      "עִם־נִּי por עִם־קִנִּי"
+     ],
+     "fonte_sha": "7864bc0ffe8731e7",
+     "pt_antes": "b5308df59fd05a1c",
+     "pt_depois": "680132ffa9e0b5c0",
+     "links": 18
+    }
+   ]
+  }
+ ]
+}

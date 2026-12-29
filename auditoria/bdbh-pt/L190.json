@@ -1,0 +1,683 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L190",
+   "quando": "2026-12-25T11:20:23+00:00",
+   "resultado": {
+    "C": 20,
+    "A": 11,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 7444,
+     "r": "C",
+     "nota": "nome divino, três remissões homônimas e Jr 32:19 corrigidos",
+     "edicoes": [
+      {
+       "de": "<i>com o propósito de</i> J. trazer",
+       "para": "<i>com o propósito de</i> YHWH trazer",
+       "por": "J. = nome divino; uniformidade YHWH"
+      },
+      {
+       "de": "<i>com a intenção de que</i> J. <i>pudesse</i>",
+       "para": "<i>com a intenção de que</i> YHWH <i>pudesse</i>",
+       "por": "J. = nome divino; uniformidade YHWH"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, מַ֫עַל³",
+       "tipo": "lexico",
+       "por": "o verbete II. מַעַל (acima) remete a este: 'abbrev. from מַעֲלֶה; cf. מַעַן'"
+      },
+      {
+       "n": 76,
+       "alvo": "BDB, עָבוּר²",
+       "tipo": "lexico",
+       "por": "בַּעֲבוּר é tratado em II. עָבוּר, não na preposição לְ"
+      },
+      {
+       "n": 123,
+       "alvo": "BDB, מַעֲנֶה²",
+       "tipo": "lexico",
+       "por": "é o verbete que trata Pr 16:4"
+      },
+      {
+       "n": 115,
+       "alvo": "Jeremiah 32:29",
+       "tipo": "emenda",
+       "por": "32:19 não tem לְמַעַן; 32:29 traz לְמַעַן הַכְעִסֵנִי, como 7:18 citado antes"
+      }
+     ],
+     "fonte": [
+      "32:19 (Je) não contém לְמַעַן: ler 32:29",
+      "זֹאתּ por זֹאת"
+     ],
+     "fonte_sha": "ca82bddf48f8947e",
+     "pt_antes": "f0fb842f97dde906",
+     "pt_depois": "f1b5957bd5bd70b6",
+     "links": 123
+    },
+    {
+     "o": 7450,
+     "r": "C",
+     "nota": "Qr/Kt conferidos; Sl 22:26 não tem עֲנָוִים, está em 22:27",
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Psalms 22:27",
+       "tipo": "emenda",
+       "por": "יֹאכְלוּ עֲנָוִים está em 22:27"
+      }
+     ],
+     "fonte": [
+      "22:26 por 22:27 (ψ)"
+     ],
+     "fonte_sha": "e3fe9b7758236900",
+     "pt_antes": "c411b0633ad455b0",
+     "pt_depois": "c411b0633ad455b0",
+     "links": 38
+    },
+    {
+     "o": 7453,
+     "r": "C",
+     "nota": "citação partida de Sl 9:13, 19 e paralelo com יתום corrigidos",
+     "edicoes": [
+      {
+       "de": "‹78› (Kt)^{19} (Qr)",
+       "para": "‹78› (Kt), 19 (Qr)",
+       "por": "19 é o versículo 9:19, não sobrescrito"
+      }
+     ],
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "Job 24:9",
+       "tipo": "emenda",
+       "por": "o paralelo יָתוֹם ‖ עָנִי está em Jó 24:9; 24:12 não tem o lema"
+      },
+      {
+       "n": 77,
+       "alvo": "Psalms 9:13",
+       "tipo": "partida",
+       "por": "ψ 9:13 partido em 'ψ 9' e '13'"
+      },
+      {
+       "n": 78,
+       "alvo": "Psalms 9:13",
+       "tipo": "partida",
+       "por": "ψ 9:13 (Kt עניים), não o Salmo 13"
+      }
+     ],
+     "fonte": [
+      "ψ 9;13 (Kt)^{19} (Qr) por ψ 9:13 (Kt), 19 (Qr)",
+      "Jb 24:12 por 24:9",
+      "ענו ואביון (Jb 24:14 etc.) por עני ואביון"
+     ],
+     "fonte_sha": "5388c74839c6bc4a",
+     "pt_antes": "340bb35e1499f552",
+     "pt_depois": "060f60230ab48af8",
+     "links": 93
+    },
+    {
+     "o": 7454,
+     "r": "A",
+     "nota": "1 S 9:16b e leitura de 2 S 16:12 conferem com a fonte",
+     "fonte": [
+      "להם עני (Dt 16:3) por לחם עני"
+     ],
+     "fonte_sha": "7a9549172d3ffd28",
+     "pt_antes": "daba6b963bf69821",
+     "pt_depois": "daba6b963bf69821",
+     "links": 44
+    },
+    {
+     "o": 7456,
+     "r": "A",
+     "nota": "línguas e formas conferem; v. = vel traduzido por 'ou'",
+     "fonte": [
+      "Pf. 3 ms. וְעָנוּ: a forma é 3 pl.",
+      "'3 fpl.' partido, com 3 lido como link",
+      "יַעֲגוּ (1 S 21:12) por יַעֲנוּ",
+      "עֲנוֹתגְּבוּרָה(חֲלוּשָׁה) sem espaços"
+     ],
+     "fonte_sha": "6aff2ebb6fe08e92",
+     "pt_antes": "89716629683194a8",
+     "pt_depois": "89716629683194a8",
+     "links": 26
+    },
+    {
+     "o": 7460,
+     "r": "C",
+     "nota": "Gn 30:22 não fala de cabras; é 30:32",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Genesis 30:32",
+       "tipo": "emenda",
+       "por": "30:22 trata de Raquel; 30:32 tem בָּעִזִּים e precede 33, 35"
+      }
+     ],
+     "fonte": [
+      "Gn 30:22 por 30:32"
+     ],
+     "fonte_sha": "02e3fd6cd5999e05",
+     "pt_antes": "29a41fb723bf5f70",
+     "pt_depois": "29a41fb723bf5f70",
+     "links": 45
+    },
+    {
+     "o": 7462,
+     "r": "A",
+     "nota": "lema da fonte diverge de Ne 8:4 e 10:23, que têm עֲנָיָה",
+     "fonte": [
+      "lema עֲכָיָה por עֲנָיָה (Ne 8:4; 10:23; grego Ανανια)"
+     ],
+     "impresso": "Confirmar que o lema impresso é עֲנָיָה, e não עֲכָיָה.",
+     "fonte_sha": "affab10e7163392c",
+     "pt_antes": "e87d550fb147a9df",
+     "pt_depois": "e87d550fb147a9df",
+     "links": 2
+    },
+    {
+     "o": 7463,
+     "r": "C",
+     "nota": "remissão abria o verbete ענו (Kt de עֻנִּי)",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עָנָו",
+       "tipo": "lexico",
+       "por": "עָנָיו é o Qr de Nm 12:3, tratado em עָנָו"
+      }
+     ],
+     "fonte_sha": "4279a5579dc0fc3c",
+     "pt_antes": "8e1d32e98a9b9b51",
+     "pt_depois": "8e1d32e98a9b9b51",
+     "links": 2
+    },
+    {
+     "o": 7470,
+     "r": "C",
+     "nota": "nota crítica de Ez 8:11: os críticos suprimem ע׳",
+     "edicoes": [
+      {
+       "de": "(suprimam-se ע׳ 𝔊 Co Berthol, não Toy)",
+       "para": "(𝔊 Co Berthol suprimem ע׳; Toy, não)",
+       "por": "'del. ע׳ 𝔊 Co' diz quem suprime; não é ordem"
+      }
+     ],
+     "fonte": [
+      "cstr. עֲנַזִ (Ho 6:4) por עֲנַן"
+     ],
+     "fonte_sha": "994f5f1d51993e7b",
+     "pt_antes": "3d26031993d3b9d6",
+     "pt_depois": "27d5478d67744ad4",
+     "links": 59
+    },
+    {
+     "o": 7481,
+     "r": "C",
+     "nota": "ordem inglesa da glosa e 1:28 herdado de 1 Crônicas",
+     "edicoes": [
+      {
+       "de": "<i>de pescoço comprido</i> (altos) <i>homens</i>",
+       "para": "<i>homens de pescoço comprido</i> (altos)",
+       "por": "ordem inglesa, sem sentido em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "Deuteronomy 1:28",
+       "tipo": "contexto",
+       "por": "בְּנֵי עֲנָקִים está em Dt 1:28; 1 Cr 1:28 não serve"
+      }
+     ],
+     "fonte": [
+      "1:28 sem indicação do livro (Dt)",
+      "יְלִידַי por יְלִידֵי"
+     ],
+     "fonte_sha": "52b2ae1015267094",
+     "pt_antes": "0c05d7f594f8ce8f",
+     "pt_depois": "a934e5e91e0a31d7",
+     "links": 24
+    },
+    {
+     "o": 7484,
+     "r": "A",
+     "nota": "divisão pessoa/lugar e formas gregas conferem",
+     "fonte_sha": "d55d1e6328225d74",
+     "pt_antes": "4c4e9bfe76a44e73",
+     "pt_depois": "4c4e9bfe76a44e73",
+     "links": 5
+    },
+    {
+     "o": 7488,
+     "r": "C",
+     "nota": "remissão a ב׳ עֲנָת abria Anatote",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, בֵּית־עֲנָת",
+       "tipo": "lexico",
+       "por": "ב׳ עֲנָת = בֵּית עֲנָת, não עֲנָתוֹת"
+      }
+     ],
+     "fonte_sha": "a32bdd884ae80400",
+     "pt_antes": "dc1387372a303ece",
+     "pt_depois": "dc1387372a303ece",
+     "links": 4
+    },
+    {
+     "o": 7489,
+     "r": "A",
+     "nota": "lugar e dois homens; Ne 7:27 e Buhl/GASm conferem",
+     "fonte_sha": "42e2e3862420fa8e",
+     "pt_antes": "eb876b544e111a1b",
+     "pt_depois": "eb876b544e111a1b",
+     "links": 16
+    },
+    {
+     "o": 7493,
+     "r": "A",
+     "nota": "'proposes' já vertido por 'propriamente'",
+     "fonte": [
+      "proposes por prop. (= propriamente)"
+     ],
+     "fonte_sha": "e93592362d57d37d",
+     "pt_antes": "528b18797da43087",
+     "pt_depois": "528b18797da43087",
+     "links": 6
+    },
+    {
+     "o": 7494,
+     "r": "A",
+     "nota": "Kt/Qr, targúmico e siríaco no lugar",
+     "fonte_sha": "077827f8edeaf273",
+     "pt_antes": "65bd1eb2c37a5824",
+     "pt_depois": "65bd1eb2c37a5824",
+     "links": 1
+    },
+    {
+     "o": 7496,
+     "r": "C",
+     "nota": "remissão da inscrição de Mesa ia ao verbo עָפַל",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "BDB, חוֹמָה²",
+       "tipo": "lexico",
+       "por": "חמת העפל é 'muro do Ofel'; חוֹמָה registra o cstr. חמת de MI 21"
+      }
+     ],
+     "fonte_sha": "7d77ebe2be0d5a8f",
+     "pt_antes": "2854c05eedeed403",
+     "pt_depois": "2854c05eedeed403",
+     "links": 11
+    },
+    {
+     "o": 7498,
+     "r": "A",
+     "nota": "Hifil e crítica '> Thes' conferem",
+     "fonte": [
+      "ordem לַעֲלוֹת וַיַּעְפִּלוּ; o texto traz וַיַּעְפִּלוּ לַעֲלוֹת"
+     ],
+     "fonte_sha": "7348e2f745a44a01",
+     "pt_antes": "47872fa134971c0c",
+     "pt_depois": "47872fa134971c0c",
+     "links": 1
+    },
+    {
+     "o": 7502,
+     "r": "C",
+     "nota": "v 4 herdou Salmo 18; é 2 Rs 23:4; dois símiles ajustados",
+     "edicoes": [
+      {
+       "de": "comparação com os espalhados, dispersos",
+       "para": "comparação dos espalhados, dispersos",
+       "por": "'sim. of': os dispersos são o comparado, não o termo de comparação"
+      },
+      {
+       "de": "(para esconder)",
+       "para": "(para se esconder)",
+       "por": "são as pessoas que se escondem (Is 2:19)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 62,
+       "alvo": "II Kings 23:4",
+       "tipo": "contexto",
+       "por": "cinzas (עֲפָרָם) em 2 Rs 23:4; Sl 18:4 não serve"
+      },
+      {
+       "n": 55,
+       "alvo": "BDB, דָּקַק",
+       "tipo": "lexico",
+       "por": "דָּק em Dt 9:21/Ex 32:20 é o verbo, tratado em דָּקַק"
+      },
+      {
+       "n": 86,
+       "alvo": "BDB, תֵּבֵל",
+       "tipo": "lexico",
+       "por": "o alvo atual é mera remissão 'v. יבל'"
+      }
+     ],
+     "fonte": [
+      "v 4 sem livro, após ψ 18:43: é 2 K 23:4"
+     ],
+     "fonte_sha": "2000ad694861b679",
+     "pt_antes": "0ccc36ce4693b6d7",
+     "pt_depois": "24ffb67f98c7829d",
+     "links": 118
+    },
+    {
+     "o": 7509,
+     "r": "C",
+     "nota": "forma defectiva עֶפְרֹן está em Gn 23:16, não 23:6",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Genesis 23:16",
+       "tipo": "emenda",
+       "por": "23:6 não tem o nome; 23:16 tem לְעֶפְרֹן, única defectiva do capítulo"
+      }
+     ],
+     "fonte": [
+      "23:6 por 23:16 (Gn)"
+     ],
+     "fonte_sha": "c1d2e171b5af36c1",
+     "pt_antes": "f581cca66b5bb3ff",
+     "pt_depois": "f581cca66b5bb3ff",
+     "links": 13
+    },
+    {
+     "o": 7511,
+     "r": "C",
+     "nota": "אבן העופרת está em Zc 5:8, não 5:5",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Zechariah 5:8",
+       "tipo": "emenda",
+       "por": "אֶבֶן הָעֹפֶרֶת só em 5:8"
+      }
+     ],
+     "fonte": [
+      "v 5 por v 8 (Zc 5)",
+      "Hpt^{1b. 83}: provável ib. 83"
+     ],
+     "fonte_sha": "e2c63fe20ffb4b9b",
+     "pt_antes": "904fc7de89d8a603",
+     "pt_depois": "904fc7de89d8a603",
+     "links": 11
+    },
+    {
+     "o": 7512,
+     "r": "C",
+     "nota": "עֵפָתָה (Jó 10:22) pertence a I. עֵיפָה, 'escuridão'",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עֵיפָה",
+       "tipo": "lexico",
+       "por": "o alvo atual é o nome próprio II. עֵיפָה"
+      }
+     ],
+     "fonte_sha": "720d72a5b19c2f10",
+     "pt_antes": "85f0aba973c308d3",
+     "pt_depois": "85f0aba973c308d3",
+     "links": 2
+    },
+    {
+     "o": 7517,
+     "r": "P",
+     "nota": "fonte truncada após '[m.'; falta todo o artigo",
+     "fonte": [
+      "artigo cortado em 'n.[m.': sem sentido, formas nem citações"
+     ],
+     "impresso": "Ler o artigo inteiro [עָצֵב, עַצָּב]: sentido, formas e citações faltam na fonte.",
+     "resumo": "[עָצֵב, עַצָּב] substantivo masculino",
+     "fonte_sha": "f9a13386ad9671da",
+     "pt_antes": "7bd9cff862539fbc",
+     "pt_depois": "7bd9cff862539fbc",
+     "links": 0
+    },
+    {
+     "o": 7529,
+     "r": "C",
+     "nota": "cinco citações e remissão de פְּרִי עֵץ corrigidas; Ez 21:15 duvidoso",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Genesis 2:9",
+       "tipo": "partida",
+       "por": "Gn 2:9 partido em dois links"
+      },
+      {
+       "n": 2,
+       "alvo": "Genesis 2:9",
+       "tipo": "partida",
+       "por": "Gn 2:9, não Gênesis 9"
+      },
+      {
+       "n": 14,
+       "alvo": "Jeremiah 17:8",
+       "tipo": "emenda",
+       "por": "17:8 כְּעֵץ שָׁתוּל עַל־מַיִם = Sl 1:3"
+      },
+      {
+       "n": 29,
+       "alvo": "Genesis 2:17",
+       "tipo": "emenda",
+       "por": "עֵץ הַדַּעַת טוֹב וָרָע está em 2:17; 2:16 é עֵץ־הַגָּן"
+      },
+      {
+       "n": 66,
+       "alvo": "BDB, פְּרִי",
+       "tipo": "lexico",
+       "por": "פְּרִי עֵץ é sintagma; o alvo atual é 'v. II. עצה'"
+      },
+      {
+       "n": 125,
+       "alvo": "II Chronicles 16:6",
+       "tipo": "emenda",
+       "por": "עֵצֶיהָ em 16:6, paralelo de 1 Rs 15:22"
+      }
+     ],
+     "fonte": [
+      "Je 17:18 por 17:8",
+      "Gn 2:16 por 2:17 (árvore do conhecimento)",
+      "2 Ch 16:5 por 16:6",
+      "עֵצְיךָ por עֵצְךָ (Dt 28:42)",
+      "Co מֹאֲסֵי כָל־עֹוֹ: última palavra corrompida"
+     ],
+     "impresso": "No fim do artigo (Ez 21:15), ler a conjectura de Co: מֹאֲסֵי כָל־עֹוֹ parece corrompida.",
+     "fonte_sha": "9b7fb560fa6b595e",
+     "pt_antes": "271d83c72ab993b6",
+     "pt_depois": "271d83c72ab993b6",
+     "links": 171
+    },
+    {
+     "o": 7539,
+     "r": "A",
+     "nota": "Qal/Hifil, cognatos e Êx 1:20 conferem",
+     "fonte_sha": "890fc577ef5a3ff2",
+     "pt_antes": "6e1420eef24ba665",
+     "pt_depois": "6e1420eef24ba665",
+     "links": 27
+    },
+    {
+     "o": 7542,
+     "r": "C",
+     "nota": "ossos de José: Js 24:32, não 24:22; leituras finais conferem",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "Joshua 24:32",
+       "tipo": "emenda",
+       "por": "עַצְמוֹת יוֹסֵף está em 24:32; 24:22 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "Jos 24:22 por 24:32"
+     ],
+     "fonte_sha": "a0973fe26faa97ed",
+     "pt_antes": "23b3fce616090384",
+     "pt_depois": "23b3fce616090384",
+     "links": 91
+    },
+    {
+     "o": 7544,
+     "r": "C",
+     "nota": "Sl 10:10 partido em dois links",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Psalms 10:10",
+       "tipo": "partida",
+       "por": "ψ 10:10 partido"
+      },
+      {
+       "n": 5,
+       "alvo": "Psalms 10:10",
+       "tipo": "partida",
+       "por": "ψ 10:10 partido"
+      }
+     ],
+     "fonte": [
+      "'31' repetido antes de adj.",
+      "עֲצוּמָין por עֲצוּמָיו (ψ 10:10)"
+     ],
+     "fonte_sha": "60f5de587bc5e388",
+     "pt_antes": "a2602e3a2e448db7",
+     "pt_depois": "a2602e3a2e448db7",
+     "links": 29
+    },
+    {
+     "o": 7551,
+     "r": "A",
+     "nota": "remissão a I. עָדִין certa; esse verbete escreve העצנו",
+     "fonte": [
+      "(ה)עצנר por (ה)עצנו (2 S 23:8; cf. verbete עָדִין)"
+     ],
+     "impresso": "Confirmar o lema: (ה)עצנו, e não (ה)עצנר.",
+     "fonte_sha": "ba9c6508d916e118",
+     "pt_antes": "47ed7564d26a0468",
+     "pt_depois": "47ed7564d26a0468",
+     "links": 3
+    },
+    {
+     "o": 7559,
+     "r": "C",
+     "nota": "Gn 49:19 partido, com alvo em Gênesis 19",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Genesis 49:19",
+       "tipo": "partida",
+       "por": "Gn 49:19 partido"
+      },
+      {
+       "n": 20,
+       "alvo": "Genesis 49:19",
+       "tipo": "partida",
+       "por": "Gn 49:19, não Gênesis 19"
+      }
+     ],
+     "fonte": [
+      "parêntese de fechamento sobrando após Ct 1:8"
+     ],
+     "fonte_sha": "74aca809263df84e",
+     "pt_antes": "df231f110557ef29",
+     "pt_depois": "df231f110557ef29",
+     "links": 21
+    },
+    {
+     "o": 7565,
+     "r": "C",
+     "nota": "Eclo 16:3 ligava a Salmo 16; remissão ao verbo עָקַב",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עָקַב",
+       "tipo": "lexico",
+       "por": "rótulo vocalizado: é o verbo, não a raiz"
+      },
+      {
+       "n": 17,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "é Eclesiástico 16:3, fora do UXLC, não Sl 16:3"
+      }
+     ],
+     "fonte_sha": "e05b819039c39d0d",
+     "pt_antes": "481051e4dafa7b60",
+     "pt_depois": "481051e4dafa7b60",
+     "links": 17
+    },
+    {
+     "o": 7566,
+     "r": "A",
+     "nota": "cinco pessoas/famílias e formas gregas conferem",
+     "fonte_sha": "6c83fb8f8e4bfaf3",
+     "pt_antes": "8f82cbd0521f3618",
+     "pt_depois": "8f82cbd0521f3618",
+     "links": 8
+    },
+    {
+     "o": 7567,
+     "r": "C",
+     "nota": "2 Sm 23:3 em lugar de 23:2; Os 12:13 repetido na fonte",
+     "refs": [
+      {
+       "n": 41,
+       "alvo": "II Samuel 23:3",
+       "tipo": "emenda",
+       "por": "אֱלֹהֵי יִשְׂרָאֵל ‖ צוּר יִשְׂרָאֵל está em 23:3"
+      }
+     ],
+     "fonte": [
+      "2 S 23:2 por 23:3",
+      "Ho 12:13 (+ 10:11; 12:13 prob.): repetição; um dos dois é talvez 12:3"
+     ],
+     "impresso": "Sentido 2, Israel do norte: ler os versículos de Oseias em 'Ho 12:13 (+ 10:11; 12:13 prob., v. Now)'; um deve ser outro (12:3?).",
+     "fonte_sha": "92d9954f2076efbf",
+     "pt_antes": "e4208a8bdf886aaf",
+     "pt_depois": "e4208a8bdf886aaf",
+     "links": 43
+    },
+    {
+     "o": 7587,
+     "r": "C",
+     "nota": "Ecrom em Jz 1:18; link de 1 Sm 5:10 abria 1 Sm 10",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Judges 1:18",
+       "tipo": "emenda",
+       "por": "1:8 trata de Jerusalém; 1:18 tem עֶקְרוֹן"
+      },
+      {
+       "n": 4,
+       "alvo": "I Samuel 5:10",
+       "tipo": "rotulo",
+       "por": "rótulo 5:10, link em 1 Sm 10"
+      }
+     ],
+     "fonte": [
+      "Ju 1:8 por 1:18"
+     ],
+     "fonte_sha": "abf9028fda4c961c",
+     "pt_antes": "b952c3d52b1c4a73",
+     "pt_depois": "b952c3d52b1c4a73",
+     "links": 12
+    }
+   ]
+  }
+ ]
+}

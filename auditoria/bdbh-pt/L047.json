@@ -1,0 +1,415 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L047",
+   "quando": "2026-12-24T19:01:44+00:00",
+   "resultado": {
+    "A": 29,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 2156,
+     "r": "A",
+     "nota": "glosas árabes, Qal/Nifal e as citações repetidas conferem",
+     "fonte": [
+      "'idirect' por 'direct'"
+     ],
+     "fonte_sha": "5fd8684c665a3a58",
+     "pt_antes": "7f2dd1be6924cd35",
+     "pt_depois": "7f2dd1be6924cd35",
+     "links": 18
+    },
+    {
+     "o": 2157,
+     "r": "A",
+     "nota": "série de opostos e paralelos (עשיר, הון, אביון) confere",
+     "fonte_sha": "6673d1c76ba8294a",
+     "pt_antes": "340309a51274ddac",
+     "pt_depois": "340309a51274ddac",
+     "links": 51
+    },
+    {
+     "o": 2158,
+     "r": "A",
+     "nota": "cabelo/pontas de urdidura e símile de Is 38 conferem",
+     "fonte_sha": "ca4a0c0866910aa8",
+     "pt_antes": "9c372a1f4e0ebe25",
+     "pt_depois": "9c372a1f4e0ebe25",
+     "links": 4
+    },
+    {
+     "o": 2159,
+     "r": "A",
+     "nota": "coletivo e observação sobre o plural do TM conferem",
+     "fonte_sha": "0bea35a5656e2510",
+     "pt_antes": "27accc3d13322bc1",
+     "pt_depois": "27accc3d13322bc1",
+     "links": 8
+    },
+    {
+     "o": 2160,
+     "r": "A",
+     "nota": "Dalila, seis versículos de Juízes 16 conferem",
+     "fonte_sha": "ab7c7648279c6473",
+     "pt_antes": "a8c3028dac55fe8a",
+     "pt_depois": "a8c3028dac55fe8a",
+     "links": 6
+    },
+    {
+     "o": 2161,
+     "r": "A",
+     "nota": "cidade de Judá, citação única confere",
+     "fonte_sha": "fbc2a656d3c65bcf",
+     "pt_antes": "814b6e327e097bcd",
+     "pt_depois": "814b6e327e097bcd",
+     "links": 1
+    },
+    {
+     "o": 2162,
+     "r": "A",
+     "nota": "glosa 'weeps itself away' (Che) vertida corretamente",
+     "fonte_sha": "1730155133897246",
+     "pt_antes": "02a81590121e0910",
+     "pt_depois": "02a81590121e0910",
+     "links": 3
+    },
+    {
+     "o": 2163,
+     "r": "A",
+     "nota": "citações de Pr 19:13 e 27:15 conferem",
+     "fonte_sha": "f92e25fa6f68c61d",
+     "pt_antes": "2e0029874a25c652",
+     "pt_depois": "2e0029874a25c652",
+     "links": 2
+    },
+    {
+     "o": 2164,
+     "r": "A",
+     "nota": "filho de Hamã confere",
+     "fonte_sha": "7b4fa08ccceb8b97",
+     "pt_antes": "361fc80bdc2b7dd2",
+     "pt_depois": "361fc80bdc2b7dd2",
+     "links": 1
+    },
+    {
+     "o": 2165,
+     "r": "A",
+     "nota": "regências (בְּ, אחרי, acusativo) conferem; parêntese aberto como na fonte",
+     "fonte": [
+      "parêntese não fechado em '(E; sq. אַחֲרֵי'"
+     ],
+     "fonte_sha": "7e20ce04f50f8315",
+     "pt_antes": "3fac294e75199799",
+     "pt_depois": "3fac294e75199799",
+     "links": 18
+    },
+    {
+     "o": 2166,
+     "r": "A",
+     "nota": "glosa e citação conferem",
+     "fonte_sha": "ab30f534f53af6c3",
+     "pt_antes": "32d98b5a24b96709",
+     "pt_depois": "32d98b5a24b96709",
+     "links": 1
+    },
+    {
+     "o": 2167,
+     "r": "A",
+     "nota": "remissão a דלה confere",
+     "fonte_sha": "31adc0b1c2254a6d",
+     "pt_antes": "a174b2e1dbdf3d6c",
+     "pt_depois": "a174b2e1dbdf3d6c",
+     "links": 1
+    },
+    {
+     "o": 2168,
+     "r": "C",
+     "nota": "cinco destinos emendados; 'v.' de remissão desfeito",
+     "edicoes": [
+      {
+       "de": "וְהָיָה עָלֶיךָ דָּמִים ‹227›, v. ‹228› acima",
+       "para": "וְהָיָה עָלֶיךָ דָּמִים ‹227›, ver ‹228› acima",
+       "por": "v. = vide (remissão a 2 S 21:1, tratado acima), não versículo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 45,
+       "alvo": "Ezekiel 32:6",
+       "tipo": "emenda",
+       "por": "Êx 32:6 não fala de sangue; Ez 32:6 traz מדמך; troca Ex/Ez"
+      },
+      {
+       "n": 102,
+       "alvo": "II Samuel 23:17",
+       "tipo": "emenda",
+       "por": "paralelo de 1 Cr 11:19; 23:17 traz הדם האנשים, 23:27 é lista de nomes"
+      },
+      {
+       "n": 270,
+       "alvo": "Exodus 7:20",
+       "tipo": "contexto",
+       "por": "segue 7:17; água transformada em sangue, não Êx 4"
+      },
+      {
+       "n": 271,
+       "alvo": "Exodus 7:19",
+       "tipo": "contexto",
+       "por": "segue 7:17; 7:19 traz דם duas vezes"
+      },
+      {
+       "n": 272,
+       "alvo": "Exodus 7:21",
+       "tipo": "contexto",
+       "por": "segue 7:17; 7:21 traz הדם"
+      }
+     ],
+     "fonte": [
+      "'Ex 32:6' por Ez 32:6",
+      "'2 S 23:27' por 2 S 23:17",
+      "'חָמָם (Bear)' por חָמָס (Baer), como mostra 'for חָמָס' na mesma frase",
+      "אִישׁ הַדָּמִים repetido: 2 S 16:8 e ψ 5:7 trazem איש דמים, sem artigo",
+      "parênteses não fechados em '(H & דִּמְכֶם' e '(‖ רִדְתִּי אֶל־שַׁחַת'"
+     ],
+     "fonte_sha": "525b0dfe24736ade",
+     "pt_antes": "a71af0133a0dd144",
+     "pt_depois": "b09907fd720d2bb8",
+     "links": 376
+    },
+    {
+     "o": 2169,
+     "r": "A",
+     "nota": "Qal, Piel, Hitpael e regências לְ/אֶל conferem",
+     "fonte": [
+      "'external a appearance': 'a' intruso"
+     ],
+     "fonte_sha": "94a753a431bc51a4",
+     "pt_antes": "17efdcf61e8fe527",
+     "pt_depois": "17efdcf61e8fe527",
+     "links": 55
+    },
+    {
+     "o": 2170,
+     "r": "A",
+     "nota": "referências de Ezequiel 1 e 10 e adverbial conferem",
+     "fonte": [
+      "'Co reads אהת' por אחת"
+     ],
+     "fonte_sha": "27f1a7fc6af79ad2",
+     "pt_antes": "6098ced848a395c1",
+     "pt_depois": "6098ced848a395c1",
+     "links": 33
+    },
+    {
+     "o": 2171,
+     "r": "A",
+     "nota": "leitura de ψ 17:12 confere",
+     "fonte_sha": "ddc641eef47d08cd",
+     "pt_antes": "e34a657cc662335d",
+     "pt_depois": "e34a657cc662335d",
+     "links": 1
+    },
+    {
+     "o": 2172,
+     "r": "C",
+     "nota": "o '3' solto pertence à pessoa verbal (3 fpl.)",
+     "edicoes": [
+      {
+       "de": "‹4› feminino plural jussivo",
+       "para": "‹4›.ª pessoa feminina plural jussivo",
+       "por": "3 fpl. = 3.ª pessoa feminina plural; o 3 não é citação"
+      }
+     ],
+     "fonte": [
+      "'3 fpl. juss.' partido: o 3 virou link de versículo"
+     ],
+     "fonte_sha": "f0be24f01544d371",
+     "pt_antes": "b910f22cf64e465d",
+     "pt_depois": "4c5c7f3a892a18a3",
+     "links": 30
+    },
+    {
+     "o": 2173,
+     "r": "A",
+     "nota": "interpretações de Is 38:10 e autores conferem",
+     "fonte": [
+      "'חרשׂ' por חרשׁ"
+     ],
+     "fonte_sha": "eb5743692899f782",
+     "pt_antes": "443b76281a985596",
+     "pt_depois": "443b76281a985596",
+     "links": 7
+    },
+    {
+     "o": 2174,
+     "r": "C",
+     "nota": "Po. é Poel; Jó 31:14 emendado para 31:34",
+     "edicoes": [
+      {
+       "de": "<b>Polel.</b>",
+       "para": "<b>Poel.</b>",
+       "por": "Po. é Poel"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Job 31:34",
+       "tipo": "emenda",
+       "por": "ואדם está em 31:34, não em 31:14; o próprio artigo cita 31:34 adiante"
+      }
+     ],
+     "fonte": [
+      "'Jb 31:14' por Jb 31:34"
+     ],
+     "fonte_sha": "a6a5599c3875d22a",
+     "pt_antes": "670f426d8c12ae65",
+     "pt_depois": "da8b96adc1cc2167",
+     "links": 48
+    },
+    {
+     "o": 2175,
+     "r": "A",
+     "nota": "sussurro articulado e ψ 107:29 conferem",
+     "fonte_sha": "bd87dc71afc59272",
+     "pt_antes": "cab365b2efc087ec",
+     "pt_depois": "cab365b2efc087ec",
+     "links": 3
+    },
+    {
+     "o": 2176,
+     "r": "A",
+     "nota": "variantes de Baer e Co e versões AV/RV conferem",
+     "fonte_sha": "314cea8e7cb6b138",
+     "pt_antes": "f2aeaf92503ebd0e",
+     "pt_depois": "f2aeaf92503ebd0e",
+     "links": 4
+    },
+    {
+     "o": 2177,
+     "r": "A",
+     "nota": "paralelos de Is 23:1 e 23:6 conferem",
+     "fonte_sha": "967df27f905d10b1",
+     "pt_antes": "33637c78d0607c44",
+     "pt_depois": "33637c78d0607c44",
+     "links": 3
+    },
+    {
+     "o": 2178,
+     "r": "A",
+     "nota": "raiz duvidosa e glosa árabe conferem",
+     "fonte_sha": "bc1c84333ae4d38e",
+     "pt_antes": "3833412ac9c50151",
+     "pt_depois": "3833412ac9c50151",
+     "links": 0
+    },
+    {
+     "o": 2179,
+     "r": "A",
+     "nota": "uso restrito a cadáveres confere",
+     "fonte_sha": "7305c7a882f58fc8",
+     "pt_antes": "a483bb83dc3ab669",
+     "pt_depois": "a483bb83dc3ab669",
+     "links": 6
+    },
+    {
+     "o": 2180,
+     "r": "A",
+     "nota": "proposta de ler רמנה e paralelos conferem",
+     "fonte_sha": "e33367b7547b8abc",
+     "pt_antes": "a04c256308633c65",
+     "pt_depois": "a04c256308633c65",
+     "links": 3
+    },
+    {
+     "o": 2181,
+     "r": "A",
+     "nota": "Moabe e remissão a Che conferem",
+     "fonte_sha": "9a2f76d7897d05e9",
+     "pt_antes": "4d44a15a054e642c",
+     "pt_depois": "4d44a15a054e642c",
+     "links": 2
+    },
+    {
+     "o": 2182,
+     "r": "A",
+     "nota": "Qere e glosa conferem",
+     "fonte_sha": "a198ccada2d168e9",
+     "pt_antes": "d81ed075ece35be6",
+     "pt_depois": "d81ed075ece35be6",
+     "links": 1
+    },
+    {
+     "o": 2183,
+     "r": "A",
+     "nota": "Benjamim, norte de Jerusalém, confere",
+     "fonte": [
+      "lema 'מַדְמנָה' sem a vogal do segundo mem (מַדְמֵנָה)",
+      "'Jeruslem' por Jerusalem"
+     ],
+     "fonte_sha": "3bedcfc02159bb7b",
+     "pt_antes": "5c68812ff516ff93",
+     "pt_depois": "5c68812ff516ff93",
+     "links": 1
+    },
+    {
+     "o": 2184,
+     "r": "A",
+     "nota": "lugar e pessoa, formas gregas do Onomástico conferem",
+     "fonte_sha": "ea8ceaf77e4e4d57",
+     "pt_antes": "07e153dadb2e2c96",
+     "pt_depois": "07e153dadb2e2c96",
+     "links": 2
+    },
+    {
+     "o": 2185,
+     "r": "A",
+     "nota": "formas árabes e infinitivo absoluto conferem",
+     "fonte_sha": "d97563e7b63c134c",
+     "pt_antes": "49ea175b67c25ef7",
+     "pt_depois": "49ea175b67c25ef7",
+     "links": 1
+    },
+    {
+     "o": 2186,
+     "r": "A",
+     "nota": "vinho ou azeite e expressão árabe conferem",
+     "fonte_sha": "7040967f6986a1a4",
+     "pt_antes": "d774d91f5bf47179",
+     "pt_depois": "d774d91f5bf47179",
+     "links": 1
+    },
+    {
+     "o": 2187,
+     "r": "A",
+     "nota": "supressões de 𝔊 Co e paralelo babilônico conferem",
+     "fonte": [
+      "'דִּמְעָתִי להם' por לחם (ψ 42:4)"
+     ],
+     "fonte_sha": "a09bd0956460b240",
+     "pt_antes": "0fba13608103f5f1",
+     "pt_depois": "0fba13608103f5f1",
+     "links": 33
+    },
+    {
+     "o": 2188,
+     "r": "C",
+     "nota": "formas do nome conferem; espaço faltante antes de Am 3:12",
+     "edicoes": [
+      {
+       "de": "(e‹14›",
+       "para": "(e ‹14›",
+       "por": "espaço faltante entre a conjunção e a citação"
+      }
+     ],
+     "fonte_sha": "e2065841ab06ae01",
+     "pt_antes": "89bbe5355ef92d54",
+     "pt_depois": "6fda0c7c8756f74f",
+     "links": 45
+    }
+   ]
+  }
+ ]
+}

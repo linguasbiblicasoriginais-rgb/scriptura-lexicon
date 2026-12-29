@@ -1,0 +1,526 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L031",
+   "quando": "2026-12-24T15:39:59+00:00",
+   "resultado": {
+    "C": 7,
+    "A": 37,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 1316,
+     "r": "C",
+     "nota": "intrusões editoriais retiradas; c. objeto indefinido; Pr 27:18 é Jó 27:18",
+     "edicoes": [
+      {
+       "de": "templos idolátricos [na fonte digital: idolt-temples];",
+       "para": "templos idolátricos;",
+       "por": "texto editorial intruso; o defeito fica registrado em fonte"
+      },
+      {
+       "de": "altar [na fonte digital: alter] ‹220›",
+       "para": "altar ‹220›",
+       "por": "texto editorial intruso; o defeito fica registrado em fonte"
+      },
+      {
+       "de": "cf. objeto indefinido ‹186›",
+       "para": "com objeto indefinido ‹186›",
+       "por": "c. (= com) mal desenvolvido como cf.; 1Rs 9.19 traz o verbo com objeto indefinido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 248,
+       "alvo": "Job 27:18",
+       "tipo": "contexto",
+       "por": "Pr 27:18 trata da figueira; Jó 27:18 traz בָּנָה כָעָשׁ בֵּיתוֹ, o oposto da casa que prospera em Pr 14:1"
+      }
+     ],
+     "fonte": [
+      "\"idolt-temples\" por \"idol-temples\"",
+      "\"alter\" por \"altar\"",
+      "\"cf. indef. obj.\" por \"c. indef. obj.\"",
+      "\"27:18\" herdou Provérbios; o livro é Jó",
+      "\"2 fpl. תִּבָּנֶינָה Is 44:26\": no versículo o sujeito são as cidades de Judá, 3.ª pessoa",
+      "\"cf. >Qal 2 a\": sinal > supérfluo"
+     ],
+     "fonte_sha": "07391a2f8d49318e",
+     "pt_antes": "584d532587e709f0",
+     "pt_depois": "4bd25f190abf49d0",
+     "links": 306
+    },
+    {
+     "o": 1317,
+     "r": "A",
+     "nota": "remissão a בֻּנִּי abaixo correta",
+     "fonte_sha": "0ea7c3e6dc5a7d36",
+     "pt_antes": "52b20a360a41c7df",
+     "pt_depois": "52b20a360a41c7df",
+     "links": 1
+    },
+    {
+     "o": 1318,
+     "r": "A",
+     "nota": "aqui \"proposes\" é verbo de BeRy; Ne 7:43 traz לבני",
+     "fonte_sha": "0f7e890d9f837557",
+     "pt_antes": "0372b03ed7679bf6",
+     "pt_depois": "0372b03ed7679bf6",
+     "links": 14
+    },
+    {
+     "o": 1319,
+     "r": "P",
+     "nota": "\"as 3 Ne 9:5\" com grego de Cadmiel e Banu: testemunha citada incerta",
+     "fonte": [
+      "\"as 3 Ne 9:5 Καδμιηλου καὶ Βαννου\": o \"3\" não tem sentido; talvez 3 Esdras ou a sigla 𝔊"
+     ],
+     "impresso": "No sentido 2, ver o que está impresso entre \"taking בני as n.pr., as\" e Καδμιηλου (3 Esdras? 𝔊?) e o número da citação.",
+     "fonte_sha": "7c0b2538e48afce2",
+     "pt_antes": "5c650d3582ee74c7",
+     "pt_depois": "5c650d3582ee74c7",
+     "links": 20
+    },
+    {
+     "o": 1320,
+     "r": "A",
+     "nota": "Ne 12:8 e Ed 8:33 trazem בנוי, a variante discutida",
+     "fonte_sha": "7fbe802eee10a2c6",
+     "pt_antes": "db100a6a5ffb5170",
+     "pt_depois": "db100a6a5ffb5170",
+     "links": 7
+    },
+    {
+     "o": 1321,
+     "r": "A",
+     "nota": "glosa dupla e remissão a בִּנְיָן conferem",
+     "fonte_sha": "d6996295aa269242",
+     "pt_antes": "4bb779a9fec5c8cf",
+     "pt_depois": "4bb779a9fec5c8cf",
+     "links": 2
+    },
+    {
+     "o": 1322,
+     "r": "A",
+     "nota": "alternância בניהו/בניה e versículos dos cinco grupos conferem",
+     "fonte_sha": "93b20c20c7bbaa8c",
+     "pt_antes": "4610b0fe40273028",
+     "pt_depois": "4610b0fe40273028",
+     "links": 39
+    },
+    {
+     "o": 1323,
+     "r": "A",
+     "nota": "siríaco, leituras de Co e Sm e versículo 1 conferem",
+     "fonte_sha": "95d0291d9ba26721",
+     "pt_antes": "cfef662680e3c57a",
+     "pt_depois": "cfef662680e3c57a",
+     "links": 7
+    },
+    {
+     "o": 1324,
+     "r": "C",
+     "nota": "nota editorial e acréscimo sobre a época retirados",
+     "edicoes": [
+      {
+       "de": "<i>El faz construir [na fonte digital: E†l]</i>",
+       "para": "<i>El faz construir</i>",
+       "por": "texto editorial intruso; o defeito fica registrado em fonte"
+      },
+      {
+       "de": "Yebna moderna (à época dos autores)",
+       "para": "Yebna moderna",
+       "por": "acréscimo ausente da fonte (mod.)"
+      }
+     ],
+     "fonte": [
+      "\"E†l\" por \"El\""
+     ],
+     "fonte_sha": "f9957b3c52fff636",
+     "pt_antes": "66b6f7f764f71840",
+     "pt_depois": "da26ecf7e9e2f9c9",
+     "links": 5
+    },
+    {
+     "o": 1325,
+     "r": "A",
+     "nota": "Js 15:46 é citado pela leitura grega Ἰεμναθ",
+     "fonte_sha": "ed27326b2325a62a",
+     "pt_antes": "1cf6238962be5bf6",
+     "pt_depois": "1cf6238962be5bf6",
+     "links": 2
+    },
+    {
+     "o": 1326,
+     "r": "A",
+     "nota": "o \"a\" após 1Cr 9:8 distingue a primeira ocorrência, como na fonte",
+     "fonte_sha": "13ded2ff07bf09d4",
+     "pt_antes": "a0f537ea5d0ce925",
+     "pt_depois": "a0f537ea5d0ce925",
+     "links": 2
+    },
+    {
+     "o": 1327,
+     "r": "C",
+     "nota": "\"idem\" isolado não informa o sentido no resumo",
+     "resumo": "II. יִבְנְיָה: nome próprio masculino: Yah edifica; um benjamita (1Cr 9.8b).",
+     "fonte_sha": "1bb83dcf6950f203",
+     "pt_antes": "bcc33939a30c7cd1",
+     "pt_depois": "bcc33939a30c7cd1",
+     "links": 1
+    },
+    {
+     "o": 1328,
+     "r": "A",
+     "nota": "construto e glosa de Ez 40:2 conferem",
+     "fonte_sha": "5c830f45dfa64941",
+     "pt_antes": "e9cdbb05814d12a9",
+     "pt_depois": "e9cdbb05814d12a9",
+     "links": 1
+    },
+    {
+     "o": 1329,
+     "r": "A",
+     "nota": "leitura סִבְּכַי confirmada em 1Cr 11:29",
+     "fonte_sha": "216449284c394265",
+     "pt_antes": "cf3ec51d5ef66b3e",
+     "pt_depois": "cf3ec51d5ef66b3e",
+     "links": 2
+    },
+    {
+     "o": 1330,
+     "r": "C",
+     "nota": "nota editorial em altar retirada; P e textos tardios conferem",
+     "edicoes": [
+      {
+       "de": "um altar [na fonte digital: alter] ‹11›",
+       "para": "um altar ‹11›",
+       "por": "texto editorial intruso; o defeito fica registrado em fonte"
+      }
+     ],
+     "fonte": [
+      "\"alter\" por \"altar\""
+     ],
+     "fonte_sha": "a972b94af9c297ee",
+     "pt_antes": "6367732a8a685aa6",
+     "pt_depois": "de97539dd89595bf",
+     "links": 23
+    },
+    {
+     "o": 1331,
+     "r": "A",
+     "nota": "raiz pressuposta e siglas Thes Sta conferem",
+     "fonte_sha": "31e6cc977784a4c5",
+     "pt_antes": "17f98cd163942257",
+     "pt_depois": "17f98cd163942257",
+     "links": 0
+    },
+    {
+     "o": 1332,
+     "r": "A",
+     "nota": "Josefo, הֶמְיָן persa e distribuição sacerdotal conferem",
+     "fonte_sha": "01e74a465c9a4e64",
+     "pt_antes": "20300cae38b5f6f1",
+     "pt_depois": "20300cae38b5f6f1",
+     "links": 13
+    },
+    {
+     "o": 1333,
+     "r": "A",
+     "nota": "remissão a בַּיִן entre colchetes mantida",
+     "fonte_sha": "d73da59aeaad1f61",
+     "pt_antes": "266dd2b3e398d957",
+     "pt_depois": "266dd2b3e398d957",
+     "links": 1
+    },
+    {
+     "o": 1334,
+     "r": "A",
+     "nota": "descendente de Jônatas; duas citações conferem",
+     "fonte_sha": "c5da5fa998c92d36",
+     "pt_antes": "f77da31ef4c69e00",
+     "pt_depois": "f77da31ef4c69e00",
+     "links": 2
+    },
+    {
+     "o": 1335,
+     "r": "A",
+     "nota": "interrogação antes da glosa mantida",
+     "fonte_sha": "a1061e6f2b003f39",
+     "pt_antes": "9404022575dd5a25",
+     "pt_depois": "9404022575dd5a25",
+     "links": 1
+    },
+    {
+     "o": 1336,
+     "r": "A",
+     "nota": "Ne 7:52 traz בני בסי; forma pausal de Esdras mantida",
+     "fonte_sha": "78229a7e0401cf0b",
+     "pt_antes": "50c7168a2054837e",
+     "pt_depois": "50c7168a2054837e",
+     "links": 2
+    },
+    {
+     "o": 1337,
+     "r": "A",
+     "nota": "árabe e aramaico junto das glosas certas",
+     "fonte_sha": "80fa1d2b2d1c3aa1",
+     "pt_antes": "0ac8ef021aa99dec",
+     "pt_depois": "0ac8ef021aa99dec",
+     "links": 0
+    },
+    {
+     "o": 1338,
+     "r": "A",
+     "nota": "duas grafias siríacas e nota de Nestle conferem",
+     "fonte_sha": "6ae5e3ea1f5c1e5e",
+     "pt_antes": "0ec353a16392a886",
+     "pt_depois": "0ec353a16392a886",
+     "links": 8
+    },
+    {
+     "o": 1339,
+     "r": "A",
+     "nota": "título do salmo corresponde a 34:1, בשנותו",
+     "fonte_sha": "e33e639079436de8",
+     "pt_antes": "38d06243bb144170",
+     "pt_depois": "38d06243bb144170",
+     "links": 1
+    },
+    {
+     "o": 1340,
+     "r": "C",
+     "nota": "prop. mal desenvolvido; Lv 16:6 e 16:11 já corretos",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> exprime <b>separação</b>",
+       "para": "<b>substantivo</b> propriamente <b>separação</b>",
+       "por": "\"proposes\" é expansão errada de prop. (= propriamente)"
+      }
+     ],
+     "fonte": [
+      "\"proposes separation\" por \"prop. separation\"",
+      "\"11:6, 11\" por Lv 16:6, 11",
+      "\"מִתַּהַת\" por \"מִתַּחַת\"",
+      "\"Monataschrift\" por \"Monatsschrift\""
+     ],
+     "fonte_sha": "d1209832f3a59032",
+     "pt_antes": "8f0a313d17a6559c",
+     "pt_depois": "f4d74e6b4aae18c0",
+     "links": 77
+    },
+    {
+     "o": 1341,
+     "r": "A",
+     "nota": "Nifal e as duas explicações do muro conferem",
+     "fonte_sha": "47b7e9844da68bf3",
+     "pt_antes": "109083ead89b9f0e",
+     "pt_depois": "109083ead89b9f0e",
+     "links": 7
+    },
+    {
+     "o": 1342,
+     "r": "A",
+     "nota": "dúvida e rapidez do cavalo mantidas",
+     "fonte_sha": "fbcf3a44e390ed6a",
+     "pt_antes": "4ccfe01663d6d6f7",
+     "pt_depois": "4ccfe01663d6d6f7",
+     "links": 0
+    },
+    {
+     "o": 1343,
+     "r": "A",
+     "nota": "hipóteses de Thes, Ew, Th, Öt e Klo conferem",
+     "fonte_sha": "09e72d7a77e1eb0c",
+     "pt_antes": "c5a1f16d99da888c",
+     "pt_depois": "c5a1f16d99da888c",
+     "links": 27
+    },
+    {
+     "o": 1344,
+     "r": "A",
+     "nota": "uso figurado e regência com בְּ conferem",
+     "fonte_sha": "28de7241d83c3063",
+     "pt_antes": "cb2605feeec92e7f",
+     "pt_depois": "cb2605feeec92e7f",
+     "links": 4
+    },
+    {
+     "o": 1345,
+     "r": "A",
+     "nota": "remissão de Jó 30:24 a עִי confere",
+     "fonte_sha": "70c457b95f8eb99a",
+     "pt_antes": "8b8f2ec85c5ca360",
+     "pt_depois": "8b8f2ec85c5ca360",
+     "links": 2
+    },
+    {
+     "o": 1346,
+     "r": "A",
+     "nota": "derivação alternativa de II. בָּעַל e leitura גָּעַלְתִּי conferem",
+     "fonte": [
+      "\"Pf. Mal 2:11\" sem a forma hebraica do perfeito"
+     ],
+     "fonte_sha": "0fd7c814375e2ae2",
+     "pt_antes": "707422406ae08a77",
+     "pt_depois": "707422406ae08a77",
+     "links": 23
+    },
+    {
+     "o": 1347,
+     "r": "A",
+     "nota": "Êx 21:22 confere; nomes de relação e plural enfático conferem",
+     "fonte": [
+      "\"32\" por Êx 21:22"
+     ],
+     "fonte_sha": "ad3e09ddcd880f77",
+     "pt_antes": "c951cf254496d05b",
+     "pt_depois": "c951cf254496d05b",
+     "links": 168
+    },
+    {
+     "o": 1348,
+     "r": "A",
+     "nota": "cidade de Simeão e dois homens distinguidos corretamente",
+     "fonte_sha": "2a7d1e9ace4c27c0",
+     "pt_antes": "9a49a604a41d8256",
+     "pt_depois": "9a49a604a41d8256",
+     "links": 4
+    },
+    {
+     "o": 1349,
+     "r": "C",
+     "nota": "acréscimo sobre a época retirado; alternativas de localização conferem",
+     "edicoes": [
+      {
+       "de": "ou a moderna (à época dos autores) <i>Bânid̂s</i>",
+       "para": "ou a moderna <i>Bânid̂s</i>",
+       "por": "acréscimo ausente da fonte (mod.)"
+      }
+     ],
+     "fonte": [
+      "\"Bânid̂s\": provável erro de leitura por \"Bâniâs\""
+     ],
+     "fonte_sha": "929cece5456bb31b",
+     "pt_antes": "7f72c08eb6dcb099",
+     "pt_depois": "9a22066948798f77",
+     "links": 3
+    },
+    {
+     "o": 1350,
+     "r": "A",
+     "nota": "pergunta sobre nome divino mantida",
+     "fonte_sha": "ad95397105e20b1a",
+     "pt_antes": "8054e6618272b1f5",
+     "pt_depois": "8054e6618272b1f5",
+     "links": 1
+    },
+    {
+     "o": 1351,
+     "r": "A",
+     "nota": "fenício e transcrição assíria conferem",
+     "fonte_sha": "64a1152fa7afc310",
+     "pt_antes": "cb90be724784bb03",
+     "pt_depois": "cb90be724784bb03",
+     "links": 5
+    },
+    {
+     "o": 1352,
+     "r": "C",
+     "nota": "acréscimo sobre a época retirado; lema da fonte traz ת por ח",
+     "edicoes": [
+      {
+       "de": "moderna (à época dos autores) <i>Tell ʿAsûr</i>",
+       "para": "moderna <i>Tell ʿAsûr</i>",
+       "por": "acréscimo ausente da fonte (mod.)"
+      }
+     ],
+     "fonte": [
+      "lema \"בַּ֫עַל תָצוֹר\" por \"בַּ֫עַל חָצוֹר\": 2Sm 13:23 traz בְּבַעַל חָצוֹר e o próprio artigo compara חצור"
+     ],
+     "fonte_sha": "499f55cde834e448",
+     "pt_antes": "78b48e95a4b83303",
+     "pt_depois": "b11f1dc720aa71da",
+     "links": 2
+    },
+    {
+     "o": 1353,
+     "r": "A",
+     "nota": "citação de Tristram e equivalência com בעל גד conferem",
+     "fonte_sha": "ec55043e0172a286",
+     "pt_antes": "1a9d348b520bfb6b",
+     "pt_depois": "1a9d348b520bfb6b",
+     "links": 2
+    },
+    {
+     "o": 1354,
+     "r": "A",
+     "nota": "equivalente בית בעל מעון e Maʿîn conferem",
+     "fonte_sha": "f41e57fb5f94f1ec",
+     "pt_antes": "93e31972785a423e",
+     "pt_depois": "93e31972785a423e",
+     "links": 4
+    },
+    {
+     "o": 1355,
+     "r": "A",
+     "nota": "duas interpretações, Baal de Peor e Baal-Peor, conferem",
+     "fonte_sha": "97977103509294ee",
+     "pt_antes": "3336a103971af648",
+     "pt_depois": "3336a103971af648",
+     "links": 6
+    },
+    {
+     "o": 1356,
+     "r": "A",
+     "nota": "vitória sobre filisteus e local desconhecido conferem",
+     "fonte_sha": "fb3cac8be521acce",
+     "pt_antes": "139e5a70e2f65de6",
+     "pt_depois": "139e5a70e2f65de6",
+     "links": 2
+    },
+    {
+     "o": 1357,
+     "r": "A",
+     "nota": "ʿAtâka como localização provável confere",
+     "fonte_sha": "c3f8c9894c587c76",
+     "pt_antes": "0a46583583f13eff",
+     "pt_depois": "0a46583583f13eff",
+     "links": 3
+    },
+    {
+     "o": 1358,
+     "r": "A",
+     "nota": "distância de 15 milhas e forma grega conferem",
+     "fonte": [
+      "\"Dispolis\" por \"Diospolis\""
+     ],
+     "fonte_sha": "847f25099dca9bab",
+     "pt_antes": "4dd25f90eddff64d",
+     "pt_depois": "4dd25f90eddff64d",
+     "links": 1
+    },
+    {
+     "o": 1359,
+     "r": "A",
+     "nota": "glosa alternativa e proximidade de Gibeá conferem",
+     "fonte_sha": "4f28f77a81842a89",
+     "pt_antes": "a6aa209f1b7911da",
+     "pt_depois": "a6aa209f1b7911da",
+     "links": 1
+    },
+    {
+     "o": 1360,
+     "r": "A",
+     "nota": "necromante e feiticeira junto das expressões certas",
+     "fonte_sha": "b025fb7b34e693e4",
+     "pt_antes": "e71452b70c212af6",
+     "pt_depois": "e71452b70c212af6",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

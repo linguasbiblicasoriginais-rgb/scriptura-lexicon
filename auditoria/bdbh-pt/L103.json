@@ -1,0 +1,515 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L103",
+   "quando": "2026-12-25T00:05:16+00:00",
+   "resultado": {
+    "A": 35,
+    "C": 8
+   },
+   "artigos": [
+    {
+     "o": 4264,
+     "r": "A",
+     "nota": "245 links, troncos e “propriamente” conferem",
+     "fonte": [
+      "“proposes” por prop. (= propriamente), duas vezes",
+      "מֹשֹּׁפְטֵי por מִשֹּׁפְטֵי (Sl 109.31)"
+     ],
+     "fonte_sha": "75afab3f11baf6a6",
+     "pt_antes": "709e0f8d76b6ca2c",
+     "pt_depois": "709e0f8d76b6ca2c",
+     "links": 245
+    },
+    {
+     "o": 4265,
+     "r": "A",
+     "nota": "glosas, 38 links e sufixos conferem; Sl 20.7 separado como vitória",
+     "fonte_sha": "70997e2987a241db",
+     "pt_antes": "78ed315c8ed43489",
+     "pt_depois": "78ed315c8ed43489",
+     "links": 38
+    },
+    {
+     "o": 4266,
+     "r": "C",
+     "nota": "dois qualificadores em inglês traduzidos",
+     "edicoes": [
+      {
+       "de": "‹14› (poem)",
+       "para": "‹14› (poema)",
+       "por": "inglês residual"
+      },
+      {
+       "de": "‹47› (song)",
+       "para": "‹47› (cântico)",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte_sha": "cdd868a6c2e29850",
+     "pt_antes": "1eb4f8002bf3feb6",
+     "pt_depois": "f816a4705e01fbe3",
+     "links": 90
+    },
+    {
+     "o": 4267,
+     "r": "A",
+     "nota": "nota sobre a raiz שׁוע e remissões ii./iii. conferem",
+     "fonte_sha": "12e81f220e575bab",
+     "pt_antes": "530fffb43fab7715",
+     "pt_depois": "530fffb43fab7715",
+     "links": 6
+    },
+    {
+     "o": 4268,
+     "r": "A",
+     "nota": "três citações de Bate-Sua e remissões p. 4, 46, 124 conferem",
+     "fonte_sha": "e4203ce191a3ad67",
+     "pt_antes": "512d8de6bcfc8724",
+     "pt_depois": "512d8de6bcfc8724",
+     "links": 6
+    },
+    {
+     "o": 4269,
+     "r": "A",
+     "nota": "interrogações e símbolo < mantidos como na fonte",
+     "fonte_sha": "fdbf3e4689278c52",
+     "pt_antes": "e8d449018293dec2",
+     "pt_depois": "e8d449018293dec2",
+     "links": 3
+    },
+    {
+     "o": 4270,
+     "r": "A",
+     "nota": "Aser e as duas formas gregas conferem",
+     "fonte_sha": "3a8ebbda7b3016ce",
+     "pt_antes": "5d9d33c811a536b9",
+     "pt_depois": "5d9d33c811a536b9",
+     "links": 1
+    },
+    {
+     "o": 4271,
+     "r": "A",
+     "nota": "quatro homônimos, tribos e formas gregas conferem",
+     "fonte_sha": "28708944fc044db2",
+     "pt_antes": "154c1f0680dd7d7b",
+     "pt_depois": "154c1f0680dd7d7b",
+     "links": 4
+    },
+    {
+     "o": 4272,
+     "r": "C",
+     "nota": "forma latina da Vulgata restaurada",
+     "edicoes": [
+      {
+       "de": "𝔙 <i>Isaías</i>",
+       "para": "𝔙 <i>Isaias</i>",
+       "por": "forma citada da Vulgata não se traduz"
+      }
+     ],
+     "fonte_sha": "76a6ef5804d3bcf7",
+     "pt_antes": "a7577452a3256700",
+     "pt_depois": "21b3330b0da4d6fc",
+     "links": 9
+    },
+    {
+     "o": 4273,
+     "r": "A",
+     "nota": "quatro homônimos (Zorobabel, Elão, Merari, Benjamim) conferem",
+     "fonte_sha": "d65cd7ddff5b0ade",
+     "pt_antes": "bbcd41298ef41101",
+     "pt_depois": "bbcd41298ef41101",
+     "links": 4
+    },
+    {
+     "o": 4274,
+     "r": "A",
+     "nota": "cinco homônimos; ressalva sobre Dt 32.44 preservada",
+     "fonte_sha": "ec06d4f0dcc9b772",
+     "pt_antes": "1892ddb59f350daa",
+     "pt_depois": "1892ddb59f350daa",
+     "links": 16
+    },
+    {
+     "o": 4275,
+     "r": "A",
+     "nota": "dois homônimos; Azarias ou Jezanias confere",
+     "fonte_sha": "b164db177998748d",
+     "pt_antes": "d14eb34d74034f10",
+     "pt_depois": "d14eb34d74034f10",
+     "links": 3
+    },
+    {
+     "o": 4276,
+     "r": "A",
+     "nota": "remissão à p. 221 confere",
+     "fonte_sha": "8fb1081a0ac69c2b",
+     "pt_antes": "eb7421bf86e5b980",
+     "pt_depois": "eb7421bf86e5b980",
+     "links": 0
+    },
+    {
+     "o": 4277,
+     "r": "A",
+     "nota": "só plural, atos salvíficos, Sl 68.21",
+     "fonte_sha": "19606d40469935ea",
+     "pt_antes": "3a5b59f3a4ccfc62",
+     "pt_depois": "3a5b59f3a4ccfc62",
+     "links": 1
+    },
+    {
+     "o": 4278,
+     "r": "A",
+     "nota": "Mesa, rei de Moabe; משע na estela confere",
+     "fonte_sha": "326a4f3f65068124",
+     "pt_antes": "daef5a0250d090e1",
+     "pt_depois": "daef5a0250d090e1",
+     "links": 1
+    },
+    {
+     "o": 4279,
+     "r": "A",
+     "nota": "filho de Calebe, 1Cr 2.42; sigla 𝔖L mantida",
+     "fonte": [
+      "𝔖L Μουσα: sigla provavelmente errada por 𝔊L (forma grega luciânica)"
+     ],
+     "fonte_sha": "9215c188f0a39890",
+     "pt_antes": "29927d89721bf939",
+     "pt_depois": "29927d89721bf939",
+     "links": 1
+    },
+    {
+     "o": 4280,
+     "r": "C",
+     "nota": "frase truncada sobre o livramento de Javé; v 13 é Is 46.13",
+     "edicoes": [
+      {
+       "de": "contrastado com o י׳ — livramento — está תְּשׁוּעַת אָדָם",
+       "para": "contrastado com o livramento de י׳ está תְּשׁוּעַת אָדָם",
+       "por": "genitivo “י׳’s deliverance” desfeito na tradução"
+      }
+     ],
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Isaiah 46:13",
+       "tipo": "contexto",
+       "por": "Is 46.13 traz ונתתי בציון תשועה לישראל תפארתי, com נתן e תפארת"
+      }
+     ],
+     "fonte": [
+      "תְּשׁוּעְתִי por תְּשׁוּעָתִי (Sl 38.23)"
+     ],
+     "fonte_sha": "4614db25f2938808",
+     "pt_antes": "d61ece0926b09e55",
+     "pt_depois": "38f41d019b95ab46",
+     "links": 43
+    },
+    {
+     "o": 4281,
+     "r": "A",
+     "nota": "persa, árabe e assírio junto das formas certas",
+     "fonte_sha": "1ed59158401bb0cb",
+     "pt_antes": "dae3535427f56e87",
+     "pt_depois": "dae3535427f56e87",
+     "links": 3
+    },
+    {
+     "o": 4282,
+     "r": "A",
+     "nota": "duas remissões, שׁפה e שׁפן, conferem",
+     "fonte_sha": "cc06b5995e725e45",
+     "pt_antes": "8d41bf4063a15ed6",
+     "pt_depois": "8d41bf4063a15ed6",
+     "links": 2
+    },
+    {
+     "o": 4283,
+     "r": "C",
+     "nota": "inglês residual no Piel; Pv 11.4 é 11.5",
+     "edicoes": [
+      {
+       "de": "< Ew Di Hi De Da, Impf. from <span dir=\"rtl\">",
+       "para": "< Ew Di Hi De Da, imperf. de <span dir=\"rtl\">",
+       "por": "inglês residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 29,
+       "alvo": "Proverbs 11:5",
+       "tipo": "emenda",
+       "por": "Pv 11.5 traz תישר דרכו; 11.4 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "Pr 11:4 por Pr 11:5 na lista de formas",
+      "זָהָד מְיָֻּר por זָהָב מְיֻשָּׁר (1Rs 6.35)"
+     ],
+     "fonte_sha": "492a74d4f701a0ab",
+     "pt_antes": "75385669b3cf87d7",
+     "pt_depois": "97cb64beb7b42d9c",
+     "links": 46
+    },
+    {
+     "o": 4284,
+     "r": "C",
+     "nota": "del. Co, e espaço antes de Sl 33.1",
+     "edicoes": [
+      {
+       "de": "(suprima-se Co)",
+       "para": "(Co suprime)",
+       "por": "“del. Co” informa que Co suprime"
+      },
+      {
+       "de": "nos Salmos tardios‹118›",
+       "para": "nos Salmos tardios ‹118›",
+       "por": "faltava espaço antes do link"
+      }
+     ],
+     "fonte": [
+      "רִשְׁרֵי־לֵב por יִשְׁרֵי־לֵב (Sl 7.11)",
+      "יִשְׁרִי־דֶרֶךְ por יִשְׁרֵי־דֶרֶךְ (Sl 37.14)"
+     ],
+     "fonte_sha": "3c3f515a2f9800c1",
+     "pt_antes": "076764201e7d07ef",
+     "pt_depois": "fa2e46917fcfcaa9",
+     "links": 126
+    },
+    {
+     "o": 4285,
+     "r": "A",
+     "nota": "três acepções e remissão a יָשָׁר 4 conferem",
+     "fonte": [
+      "יָשָׁרוֹ por יָשְׁרוֹ (Jó 33.23)"
+     ],
+     "fonte_sha": "3e31a829a065df4e",
+     "pt_antes": "96a239a8768acbab",
+     "pt_depois": "96a239a8768acbab",
+     "links": 19
+    },
+    {
+     "o": 4286,
+     "r": "A",
+     "nota": "filho de Calebe; nota de vocalização de Baer confere",
+     "fonte_sha": "be00ba348d9c3672",
+     "pt_antes": "9368c11191cbeb07",
+     "pt_depois": "9368c11191cbeb07",
+     "links": 1
+    },
+    {
+     "o": 4287,
+     "r": "A",
+     "nota": "forma construta e remissões a Bö e Kö conferem",
+     "fonte_sha": "b48ce13012988c65",
+     "pt_antes": "100f1c2dd3cf5f68",
+     "pt_depois": "100f1c2dd3cf5f68",
+     "links": 1
+    },
+    {
+     "o": 4288,
+     "r": "A",
+     "nota": "etimologias rivais e versões gregas e latinas conferem",
+     "fonte": [
+      "remissão a יָשָׁר 3 e; o artigo só vai até 3 c, onde está סֵפֶר הַיָּשָׁר"
+     ],
+     "fonte_sha": "c604c7f750197bd3",
+     "pt_antes": "faa4808daa8247c8",
+     "pt_depois": "faa4808daa8247c8",
+     "links": 4
+    },
+    {
+     "o": 4289,
+     "r": "A",
+     "nota": "liso do vinho, equidade e uso adverbial conferem",
+     "fonte_sha": "d37a0f44a0785434",
+     "pt_antes": "774a916d7e228dad",
+     "pt_depois": "774a916d7e228dad",
+     "links": 21
+    },
+    {
+     "o": 4291,
+     "r": "A",
+     "nota": "planície marítima e região transjordânica; Dt 3.10 traz המישר",
+     "fonte_sha": "1af3bdf84a072e41",
+     "pt_antes": "3262c380e41bbabf",
+     "pt_depois": "3262c380e41bbabf",
+     "links": 9
+    },
+    {
+     "o": 4292,
+     "r": "A",
+     "nota": "gentílico de Sarom, 1Cr 27.29",
+     "fonte": [
+      "שָׂרוֹנִי com sin; o UXLC traz השרוני, de שָׁרוֹן, com shin"
+     ],
+     "fonte_sha": "7f0ae36138b42a39",
+     "pt_antes": "caffb3143e1fd956",
+     "pt_depois": "caffb3143e1fd956",
+     "links": 1
+    },
+    {
+     "o": 4293,
+     "r": "C",
+     "nota": "ordem de adjetivo e substantivo na glosa árabe",
+     "edicoes": [
+      {
+       "de": "<i>fraco</i> ou <i>impotente</i> homem",
+       "para": "homem <i>fraco</i> ou <i>impotente</i>",
+       "por": "ordem inglesa, agramatical em português"
+      }
+     ],
+     "fonte_sha": "990d5533e7e70c05",
+     "pt_antes": "8522d2467baa9657",
+     "pt_depois": "afa2ddb2ab796728",
+     "links": 0
+    },
+    {
+     "o": 4294,
+     "r": "A",
+     "nota": "hápax de 2Cr 36.17 com זָקֵן confere",
+     "fonte_sha": "c453a0a3bd2ea388",
+     "pt_antes": "dff5d75cf1fe004e",
+     "pt_depois": "dff5d75cf1fe004e",
+     "links": 1
+    },
+    {
+     "o": 4295,
+     "r": "C",
+     "nota": "ordem de adjetivo e substantivo na glosa pós-bíblica",
+     "edicoes": [
+      {
+       "de": "<i>velhos, veneráveis</i> homens",
+       "para": "homens <i>velhos, veneráveis</i>",
+       "por": "ordem inglesa, agramatical em português"
+      }
+     ],
+     "fonte_sha": "afccde952c273cab",
+     "pt_antes": "e4933d77628624ab",
+     "pt_depois": "763b79c3e9fcf385",
+     "links": 6
+    },
+    {
+     "o": 4296,
+     "r": "A",
+     "nota": "nome gileadita, 1Cr 5.14",
+     "fonte_sha": "6f674b62a7b1a10a",
+     "pt_antes": "e73480d8412f1c5f",
+     "pt_depois": "e73480d8412f1c5f",
+     "links": 1
+    },
+    {
+     "o": 4297,
+     "r": "A",
+     "nota": "árabe وَتَدَ e caráter denominativo conferem",
+     "fonte_sha": "9d8f3b38a4a1b942",
+     "pt_antes": "c9325ef463793912",
+     "pt_depois": "c9325ef463793912",
+     "links": 0
+    },
+    {
+     "o": 4299,
+     "r": "A",
+     "nota": "remissão a תור e Jó 39.8 conferem",
+     "fonte_sha": "f657866d6f91dac4",
+     "pt_antes": "f657866d6f91dac4",
+     "pt_depois": "f657866d6f91dac4",
+     "links": 2
+    },
+    {
+     "o": 4300,
+     "r": "A",
+     "nota": "remissão a תלה confere",
+     "fonte_sha": "8fb8878cbf0146cd",
+     "pt_antes": "8fb8878cbf0146cd",
+     "pt_depois": "8fb8878cbf0146cd",
+     "links": 1
+    },
+    {
+     "o": 4301,
+     "r": "A",
+     "nota": "árabe, assírio tartaḫu e crítica da leitura conferem",
+     "fonte_sha": "372b4ec62d1940a7",
+     "pt_antes": "09984f8a30c19218",
+     "pt_depois": "09984f8a30c19218",
+     "links": 0
+    },
+    {
+     "o": 4302,
+     "r": "A",
+     "nota": "alternativas da arma e paralelo כִּידוֹן conferem",
+     "fonte_sha": "ce3a1912eaa28846",
+     "pt_antes": "343d06a96dc8bf6d",
+     "pt_depois": "343d06a96dc8bf6d",
+     "links": 1
+    },
+    {
+     "o": 4303,
+     "r": "A",
+     "nota": "árabe, siríaco e targum nas línguas certas",
+     "fonte_sha": "163295a7eafba798",
+     "pt_antes": "edacca85da2d47c5",
+     "pt_depois": "edacca85da2d47c5",
+     "links": 0
+    },
+    {
+     "o": 4304,
+     "r": "A",
+     "nota": "46 links e ressalva final sobre os pais conferem",
+     "fonte_sha": "655e0ae204776347",
+     "pt_antes": "3ad59592f9193cf5",
+     "pt_depois": "3ad59592f9193cf5",
+     "links": 46
+    },
+    {
+     "o": 4305,
+     "r": "A",
+     "nota": "valente de Davi, 1Cr 11.46, formas gregas conferem",
+     "fonte": [
+      "הַמּוֹאָכִי por הַמּוֹאָבִי (1Cr 11.46)"
+     ],
+     "fonte_sha": "8395aee7c6472ed7",
+     "pt_antes": "e1ef0b2f79edf771",
+     "pt_depois": "e1ef0b2f79edf771",
+     "links": 1
+    },
+    {
+     "o": 4308,
+     "r": "C",
+     "nota": "v 19 é 1Cr 15.19; Jedutum nas demais",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "I Chronicles 15:19",
+       "tipo": "contexto",
+       "por": "1Cr 15.19 traz והמשררים הימן אסף ואיתן; segue 15.17"
+      }
+     ],
+     "fonte_sha": "68ccf20d308944bb",
+     "pt_antes": "0f3554a5d9c8f4fc",
+     "pt_depois": "0f3554a5d9c8f4fc",
+     "links": 13
+    },
+    {
+     "o": 4309,
+     "r": "A",
+     "nota": "remissão a תנה confere",
+     "fonte_sha": "aedc488d60f9ceec",
+     "pt_antes": "aedc488d60f9ceec",
+     "pt_depois": "aedc488d60f9ceec",
+     "links": 1
+    },
+    {
+     "o": 4310,
+     "r": "A",
+     "nota": "Js 15.24 traz זיף, como diz o contexto",
+     "fonte_sha": "2eed506a9047b789",
+     "pt_antes": "e11b560fc1f56cf3",
+     "pt_depois": "e11b560fc1f56cf3",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A55",
+   "quando": "2026-12-25T00:05:12+00:00",
+   "resultado": {
+    "C": 1,
+    "A": 19,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 3705,
+     "r": "C",
+     "nota": "Piel 2: sujeito 'he' (Israel) perdido, parecia ser Deus; troncos e siglas H/P conferem",
+     "edicoes": [
+      {
+       "de": "e Deus o contaminou por isso ‹140›; contamina os lugares sagrados",
+       "para": "e Deus o contaminou por isso ‹140›; este contamina os lugares sagrados",
+       "por": "EN 'he defileth' é Israel; sem sujeito expresso, o PT atribuía o ato a Deus"
+      }
+     ],
+     "fonte": [
+      "Hothp.: אַהֲרֵי por אַחֲרֵי (Dt 24:4)"
+     ],
+     "fonte_sha": "7252c7c53c6fc3ab",
+     "pt_antes": "a05e170d470f8ab1",
+     "pt_depois": "762cf842b58e3a44",
+     "links": 193
+    },
+    {
+     "o": 3706,
+     "r": "A",
+     "nota": "divisões e siglas P/H conferem; ordem טמאה ארץ é a de Js 22:19",
+     "fonte_sha": "afa45a9f6f9b7dc4",
+     "pt_antes": "4b3f448eb4b2828d",
+     "pt_depois": "4b3f448eb4b2828d",
+     "links": 86
+    },
+    {
+     "o": 3707,
+     "r": "A",
+     "nota": "locuções de Lv 16 e Ez 36 e citação de 2 S 11:4 nos lugares certos",
+     "fonte_sha": "4523b1ee69a3cb07",
+     "pt_antes": "696b6270c2e1ccac",
+     "pt_depois": "696b6270c2e1ccac",
+     "links": 41
+    },
+    {
+     "o": 3710,
+     "r": "A",
+     "nota": "Sl 64:6 confirmado para מוֹקשׁים; dúvida Qal/Hifil de Ba mantida",
+     "fonte": [
+      "'ψ 64:5' para מוֹקשׁים; o versículo é 64:6 no UXLC"
+     ],
+     "fonte_sha": "179c2df373d89902",
+     "pt_antes": "251ed9928974fc5b",
+     "pt_depois": "251ed9928974fc5b",
+     "links": 40
+    },
+    {
+     "o": 3730,
+     "r": "A",
+     "nota": "distinção entre טַף, בָּחוּר וּבְתוּלָה e בְּנֵיהֶם e contagens JE/D/P conferem",
+     "fonte_sha": "86111b7694bacd0c",
+     "pt_antes": "a074a34a3cb3cfce",
+     "pt_depois": "a074a34a3cb3cfce",
+     "links": 42
+    },
+    {
+     "o": 3731,
+     "r": "A",
+     "nota": "assírio ṭapâšu correto; שׁמן está em Is 6:10",
+     "fonte": [
+      "'Is 6:11' por Is 6:10"
+     ],
+     "fonte_sha": "8b671130de7387d7",
+     "pt_antes": "e5acb7198e14b885",
+     "pt_depois": "e5acb7198e14b885",
+     "links": 2
+    },
+    {
+     "o": 3739,
+     "r": "A",
+     "nota": "exceções com perfeito e emenda de Sf 2:2a conferem",
+     "fonte_sha": "62497945516a09e3",
+     "pt_antes": "c764c4595e0d3c7e",
+     "pt_depois": "c764c4595e0d3c7e",
+     "links": 50
+    },
+    {
+     "o": 3740,
+     "r": "A",
+     "nota": "links de Ez 19 e 22 e emenda וַיִּטֹּר em Am 1:11 conferem",
+     "fonte": [
+      "'רָמַם וְטָרַף' por רָמַס וְטָרַף (Mq 5:7: ורמס וטרף)"
+     ],
+     "fonte_sha": "12c9084995e61f73",
+     "pt_antes": "f23186d3b783c6ca",
+     "pt_depois": "f23186d3b783c6ca",
+     "links": 39
+    },
+    {
+     "o": 3742,
+     "r": "A",
+     "nota": "três acepções conferem; י׳ em vez de י’s é só o possessivo inglês",
+     "fonte_sha": "63f833d4edb78cf0",
+     "pt_antes": "7458f033d235fed6",
+     "pt_depois": "7458f033d235fed6",
+     "links": 30
+    },
+    {
+     "o": 3746,
+     "r": "A",
+     "nota": "Sl 33:1 é o versículo de נאוה; fenício e siríaco conferem",
+     "fonte_sha": "78b69cecb5ca6680",
+     "pt_antes": "52d48e3ef70af729",
+     "pt_depois": "52d48e3ef70af729",
+     "links": 2
+    },
+    {
+     "o": 3751,
+     "r": "A",
+     "nota": "três graus do Hifil e emenda וַיֵּ֫לֶא em 1 S 17:39 conferem",
+     "fonte_sha": "b5842a0b51380833",
+     "pt_antes": "176576ab4ed70ac6",
+     "pt_depois": "176576ab4ed70ac6",
+     "links": 33
+    },
+    {
+     "o": 3752,
+     "r": "P",
+     "nota": "'a. 3,' antes de יְאֹרֵי מִצְרַים segue sem sentido demonstrável; demais itens conferem",
+     "impresso": "na acepção 2.a, o que está impresso entre 'a.' e יְאֹרֵי מִצְרַים, onde a fonte digital traz '3,'",
+     "fonte": [
+      "2.a: '3, יְאֹרֵי מִצְרַים', algarismo sem função clara, talvez trecho corrompido"
+     ],
+     "fonte_sha": "fc56baf85e49a1ae",
+     "pt_antes": "9d99b163545dc903",
+     "pt_depois": "9d99b163545dc903",
+     "links": 72
+    },
+    {
+     "o": 3761,
+     "r": "A",
+     "nota": "'3 fpl.' lido como 3.ª fem. plural; Hifil e Hofal conferem",
+     "fonte": [
+      "'3 fpl.' com o algarismo 3 tomado por citação"
+     ],
+     "fonte_sha": "457a4491569a1cb1",
+     "pt_antes": "f8bca9b22f7b60eb",
+     "pt_depois": "f8bca9b22f7b60eb",
+     "links": 34
+    },
+    {
+     "o": 3762,
+     "r": "A",
+     "nota": "'proposes' vertido como 'propriamente'; Is 30:25 e 44:4 conferem",
+     "fonte": [
+      "'proposes conduit' por prop. (= propriamente)"
+     ],
+     "fonte_sha": "43f752b278916184",
+     "pt_antes": "8af8504420ed4d37",
+     "pt_depois": "8af8504420ed4d37",
+     "links": 2
+    },
+    {
+     "o": 3771,
+     "r": "A",
+     "nota": "Sl 9:9 correto; paralelos de Sl 96 e 1 Cr 16 conferem",
+     "fonte_sha": "862e3c8bdeff1df4",
+     "pt_antes": "bce24f3b281198f4",
+     "pt_depois": "bce24f3b281198f4",
+     "links": 48
+    },
+    {
+     "o": 3782,
+     "r": "P",
+     "nota": "tradução confere; siríaco ܢܺܒܶܫ, חֹבִישׁ e נָּ֑רֶם dependem do impresso",
+     "impresso": "a forma siríaca do cabeçalho (ܢ ou ܝ inicial), חֹבִישׁ no Hifil (Ez 19:12) e תְּיַבֶּשׁ־נָּ֑רֶם em Pr 17:22",
+     "fonte": [
+      "siríaco ܢܺܒܶܫ, provável ܝܺܒܶܫ",
+      "חֹבִישׁ por הֹבִישׁ (Ez 19:12 e Joel)",
+      "תְּיַבֶּשׁ־נָּ֑רֶם por תְּיַבֶּשׁ־גָּ֑רֶם (Pr 17:22)",
+      "'Pf. 2 ms. יָבֵשׁ' por 3 ms. (Js 9:5)"
+     ],
+     "fonte_sha": "5e6bbc3f937b7942",
+     "pt_antes": "12e4b53a6196dad6",
+     "pt_depois": "12e4b53a6196dad6",
+     "links": 85
+    },
+    {
+     "o": 3783,
+     "r": "A",
+     "nota": "uvas secas, ossos e árvore de Ez 17:24 e 21:3 conferem",
+     "fonte_sha": "0344f055eb70fca4",
+     "pt_antes": "f62e01951f277905",
+     "pt_depois": "f62e01951f277905",
+     "links": 14
+    },
+    {
+     "o": 3792,
+     "r": "A",
+     "nota": "citações de Lm, Sf, Jó e Is trazem a raiz; castravit glosado entre colchetes",
+     "fonte": [
+      "Hiph. Pf. 'הוֹנָה' por הוֹגָה (Lm 1:12; 3:32)"
+     ],
+     "fonte_sha": "d8a9f8defc1f3aa2",
+     "pt_antes": "22e76255263e5a26",
+     "pt_depois": "22e76255263e5a26",
+     "links": 17
+    },
+    {
+     "o": 3793,
+     "r": "A",
+     "nota": "leitura שׁברון de Co em Ez 23:33 e remissão a Ez 21:11 conferem",
+     "fonte": [
+      "'but Co.; שׁברון with Codd.' com pontuação espúria depois de Co"
+     ],
+     "fonte_sha": "1949f76f77ccff17",
+     "pt_antes": "1162b16569d9a44f",
+     "pt_depois": "1162b16569d9a44f",
+     "links": 17
+    },
+    {
+     "o": 3799,
+     "r": "A",
+     "nota": "regência de דרך com בְּ e acusativo e bibliografia conferem",
+     "fonte_sha": "971f8237524ba8d0",
+     "pt_antes": "4ffbab28d525223f",
+     "pt_depois": "4ffbab28d525223f",
+     "links": 7
+    },
+    {
+     "o": 3800,
+     "r": "A",
+     "nota": "2 S 1:20 confirmado com Asquelom; paralelo מֶתֶג אַמָּה confere",
+     "fonte": [
+      "'1 S 1:20' por 2 S 1:20"
+     ],
+     "fonte_sha": "1a5f5db2cd2f76dd",
+     "pt_antes": "338cf284d40bf1c1",
+     "pt_depois": "338cf284d40bf1c1",
+     "links": 35
+    },
+    {
+     "o": 3803,
+     "r": "A",
+     "nota": "2 S 15:18 confirmado para הַגִּתִּים; Itai, Obede-Edom e Golias conferem",
+     "fonte": [
+      "'1 S 15:18' por 2 S 15:18"
+     ],
+     "fonte_sha": "8b8390ec5f0f56e4",
+     "pt_antes": "1fce2b2f0cd363a8",
+     "pt_depois": "1fce2b2f0cd363a8",
+     "links": 10
+    }
+   ]
+  }
+ ]
+}

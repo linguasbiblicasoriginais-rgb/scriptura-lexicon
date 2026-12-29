@@ -1,0 +1,100 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A66",
+   "quando": "2026-12-25T01:17:02+00:00",
+   "resultado": {
+    "A": 8
+   },
+   "artigos": [
+    {
+     "o": 4345,
+     "r": "A",
+     "nota": "Gn 49:6 confere com כבדי; formas aramaica, siríaca, árabe e etíope intactas",
+     "fonte_sha": "a41cded4fe6f74e6",
+     "pt_antes": "8bed6f9df5a03e91",
+     "pt_depois": "8bed6f9df5a03e91",
+     "links": 19
+    },
+    {
+     "o": 4351,
+     "r": "A",
+     "nota": "Pr 31:18 confere (נרה); Qal/Pi. e exceções da negação corretos",
+     "fonte": [
+      "Pr 21:18 por Pr 31:18",
+      "\"Aramaic כְּבָא light of eyes\": glosa nominal para um verbo, provavelmente truncada (\"of light of eyes\"?)",
+      "\"go, out\" por \"go out\""
+     ],
+     "impresso": "Ver a glosa do aramaico כְּבָא: \"light of eyes\" isolado ou \"id., of light of eyes\".",
+     "fonte_sha": "0610ba73d1757449",
+     "pt_antes": "647a87abd0808278",
+     "pt_depois": "647a87abd0808278",
+     "links": 40
+    },
+    {
+     "o": 4359,
+     "r": "A",
+     "nota": "Nm 8:7 confere (וכבסו); contagens de Lv e Nm e Hothp. corretos",
+     "fonte": [
+      "Nu 8:9 por Nu 8:7 (8:9 não traz כבס)",
+      "assírio \"kilšu\" (passo, caminho) é provável erro por \"kibšu\", da raiz kabâsu"
+     ],
+     "impresso": "Ver se o substantivo assírio glosado \"step, path\" é kibšu, não kilšu.",
+     "fonte_sha": "872c986c910e7209",
+     "pt_antes": "a092a10ee3bc22a0",
+     "pt_depois": "a092a10ee3bc22a0",
+     "links": 39
+    },
+    {
+     "o": 4362,
+     "r": "A",
+     "nota": "Di sobre Gn 35:16 em dois links aponta certo; expressões hebraicas intactas",
+     "fonte_sha": "38d55d6e19b710c2",
+     "pt_antes": "a983028b69df13f1",
+     "pt_depois": "a983028b69df13f1",
+     "links": 6
+    },
+    {
+     "o": 4370,
+     "r": "A",
+     "nota": "contagens 43, 61, 12, 5, 25, 22, 6 e 87 conferem; ܫ anômalo correto",
+     "fonte_sha": "eb4894e6de708c0f",
+     "pt_antes": "90f019e1065cb3fc",
+     "pt_depois": "90f019e1065cb3fc",
+     "links": 34
+    },
+    {
+     "o": 4376,
+     "r": "A",
+     "nota": "latim de Plínio com tradução entre colchetes; fumaça do Sinai correta",
+     "fonte": [
+      "\"smoke fo Sinai\" por \"smoke of Sinai\""
+     ],
+     "fonte_sha": "c7209f83ba87d837",
+     "pt_antes": "f437104ac9935346",
+     "pt_depois": "f437104ac9935346",
+     "links": 4
+    },
+    {
+     "o": 4388,
+     "r": "A",
+     "nota": "Pi. intransitivo e leitura proposta כָּֽהֲתָה corretos; Zc 11:17 duplo mantido",
+     "fonte_sha": "830e925e601e23ef",
+     "pt_antes": "4f4fdafa3a574c3c",
+     "pt_depois": "4f4fdafa3a574c3c",
+     "links": 12
+    },
+    {
+     "o": 4392,
+     "r": "A",
+     "nota": "contraste entre كَاهِنٌ e כֹּהֵן, sujeitos e siglas RS, We, Now conferem",
+     "fonte_sha": "fd8b90c6ff62ff2f",
+     "pt_antes": "93a3d5fc43d9201a",
+     "pt_depois": "93a3d5fc43d9201a",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,868 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L143",
+   "quando": "2026-12-25T01:32:45+00:00",
+   "resultado": {
+    "C": 4,
+    "A": 86
+   },
+   "artigos": [
+    {
+     "o": 7449,
+     "r": "C",
+     "nota": "\"by way\" é erro por \"by war\"; Ez 8:21 já corrigido para Esdras",
+     "edicoes": [
+      {
+       "de": "uma nação no caminho ou em servidão ‹36›",
+       "para": "uma nação, pela guerra ou em servidão ‹36›",
+       "por": "\"by way or in bondage\" é corrupção de \"by war\"; \"no caminho\" não faz sentido"
+      }
+     ],
+     "fonte": [
+      "\"a nation by way or in bondage\": provável \"by war or in bondage\"",
+      "\"Ez 8:21\" por \"Ezr 8:21\" no infinitivo Hithpael"
+     ],
+     "impresso": "Piel 1: conferir se está \"a nation by war or in bondage\".",
+     "fonte_sha": "bd8da41daaabce50",
+     "pt_antes": "884062dae371d901",
+     "pt_depois": "02d58599f4b88cf8",
+     "links": 102
+    },
+    {
+     "o": 7451,
+     "r": "A",
+     "nota": "contração por Maqqeph e leitura עֶזְרָֽתְךְ conferem; 2 S 22:36 é paralelo legítimo",
+     "fonte_sha": "51ba3bc304c6249f",
+     "pt_antes": "91e22569427b7a64",
+     "pt_depois": "91e22569427b7a64",
+     "links": 12
+    },
+    {
+     "o": 7452,
+     "r": "A",
+     "nota": "proposta de Che צַעֲקַת e queda do צ após ץ conferem",
+     "fonte_sha": "41312ba971fadaea",
+     "pt_antes": "7e4faa62cae5921c",
+     "pt_depois": "7e4faa62cae5921c",
+     "links": 1
+    },
+    {
+     "o": 7455,
+     "r": "A",
+     "nota": "glosa NH \"jejum\" e sufixo de Ed 9:5 conferem",
+     "fonte_sha": "550051fbed7e127d",
+     "pt_antes": "e852bddef8d91bef",
+     "pt_depois": "e852bddef8d91bef",
+     "links": 1
+    },
+    {
+     "o": 7457,
+     "r": "A",
+     "nota": "dois Anás, הַחֹרִי por הַחִוִּי e formas gregas conferem",
+     "fonte_sha": "d6fcd9ce97bd2d8c",
+     "pt_antes": "2c84c0e60a3cc5a9",
+     "pt_depois": "2c84c0e60a3cc5a9",
+     "links": 10
+    },
+    {
+     "o": 7458,
+     "r": "A",
+     "nota": "duas remissões, Kt ענו e עֲנוֹק, conferem",
+     "fonte_sha": "f579ee50dc1ab231",
+     "pt_antes": "f579ee50dc1ab231",
+     "pt_depois": "f579ee50dc1ab231",
+     "links": 2
+    },
+    {
+     "o": 7459,
+     "r": "A",
+     "nota": "árabe, siríaco e assírio de \"cabra\" junto dos termos certos",
+     "fonte_sha": "9a4bff4605408e0c",
+     "pt_antes": "002f5b8ae83a5a12",
+     "pt_depois": "002f5b8ae83a5a12",
+     "links": 0
+    },
+    {
+     "o": 7461,
+     "r": "A",
+     "nota": "dois levitas, Qr/Kt ענו e formas gregas conferem",
+     "fonte_sha": "24cc10cb87333c70",
+     "pt_antes": "222735eee59b45bf",
+     "pt_depois": "222735eee59b45bf",
+     "links": 3
+    },
+    {
+     "o": 7464,
+     "r": "A",
+     "nota": "remissão à p. 745 confere",
+     "fonte_sha": "9195906c74f5f12e",
+     "pt_antes": "9195906c74f5f12e",
+     "pt_depois": "9195906c74f5f12e",
+     "links": 0
+    },
+    {
+     "o": 7465,
+     "r": "A",
+     "nota": "remissão a II. [ענה] confere",
+     "fonte_sha": "ae3d3c1b87099294",
+     "pt_antes": "ae3d3c1b87099294",
+     "pt_depois": "ae3d3c1b87099294",
+     "links": 2
+    },
+    {
+     "o": 7466,
+     "r": "A",
+     "nota": "remissão a עֵין גַּנִּים confere",
+     "fonte_sha": "5b191ae1c579d511",
+     "pt_antes": "5b191ae1c579d511",
+     "pt_depois": "5b191ae1c579d511",
+     "links": 1
+    },
+    {
+     "o": 7467,
+     "r": "A",
+     "nota": "gentílico no Egito, \"forma duvidosa, localidade desconhecida\" confere",
+     "fonte_sha": "9fe0384ea16ba687",
+     "pt_antes": "205a5146ded54d3e",
+     "pt_depois": "205a5146ded54d3e",
+     "links": 2
+    },
+    {
+     "o": 7468,
+     "r": "A",
+     "nota": "omissão em 𝔊L e inserção de Che em 2 R 19:37 conferem",
+     "fonte_sha": "630da5a0f8bbf9b7",
+     "pt_antes": "0c009ef941ad5c27",
+     "pt_depois": "0c009ef941ad5c27",
+     "links": 3
+    },
+    {
+     "o": 7469,
+     "r": "A",
+     "nota": "sinal < antes do árabe عَنَّ mantido; NH e siríaco conferem",
+     "fonte_sha": "b732f0045bc424cb",
+     "pt_antes": "e9843c2d1257b2ef",
+     "pt_depois": "e9843c2d1257b2ef",
+     "links": 0
+    },
+    {
+     "o": 7471,
+     "r": "A",
+     "nota": "Piel infinitivo com acusativo cognato, Gn 9:14, confere",
+     "fonte_sha": "effd255794b5ada4",
+     "pt_antes": "8425bf4ab48842d6",
+     "pt_depois": "8425bf4ab48842d6",
+     "links": 1
+    },
+    {
+     "o": 7472,
+     "r": "A",
+     "nota": "Ges § 122t e Jó 3:5 conferem",
+     "fonte_sha": "e2aa2ea4f54fdfee",
+     "pt_antes": "14fd7548bde387f4",
+     "pt_depois": "14fd7548bde387f4",
+     "links": 1
+    },
+    {
+     "o": 7473,
+     "r": "A",
+     "nota": "Poel; hipóteses de Löw, We, RS e Ew com formas conferidas",
+     "fonte_sha": "9f089ddb70e93678",
+     "pt_antes": "d1ed3749799a18c6",
+     "pt_depois": "d1ed3749799a18c6",
+     "links": 16
+    },
+    {
+     "o": 7474,
+     "r": "A",
+     "nota": "Ne 10:27, sabeu e palmireno conferem",
+     "fonte_sha": "43f1470d5c572d38",
+     "pt_antes": "a0caf90f681befcd",
+     "pt_depois": "a0caf90f681befcd",
+     "links": 1
+    },
+    {
+     "o": 7475,
+     "r": "A",
+     "nota": "1 Cr 3:24 e formas gregas conferem",
+     "fonte_sha": "4b679b13c4731e67",
+     "pt_antes": "fc3ea2e1ee1e9e1a",
+     "pt_depois": "fc3ea2e1ee1e9e1a",
+     "links": 1
+    },
+    {
+     "o": 7476,
+     "r": "A",
+     "nota": "pessoa e lugar separados; Beit Ḫanîna a NNO. confere",
+     "fonte_sha": "7f6a622e654b2ae0",
+     "pt_antes": "1c1c388831a1f052",
+     "pt_depois": "1c1c388831a1f052",
+     "links": 2
+    },
+    {
+     "o": 7477,
+     "r": "A",
+     "nota": "\"ambos raros\" e siríaco ܥܢܳܦܳܐ conferem",
+     "fonte_sha": "de7733ddd5c2f29f",
+     "pt_antes": "99d4c87c12b6dc8d",
+     "pt_depois": "99d4c87c12b6dc8d",
+     "links": 0
+    },
+    {
+     "o": 7478,
+     "r": "A",
+     "nota": "coletivo singular, sufixo de *עֶנֶף e cedro/videira conferem",
+     "fonte_sha": "7d1734fdbc62f30a",
+     "pt_antes": "78e479f9782656a0",
+     "pt_depois": "78e479f9782656a0",
+     "links": 7
+    },
+    {
+     "o": 7479,
+     "r": "A",
+     "nota": "feminino singular עֲנֵפָה de Ez 19:10 confere",
+     "fonte_sha": "19fccd6d8185a103",
+     "pt_antes": "7f80f08c118abf8c",
+     "pt_depois": "7f80f08c118abf8c",
+     "links": 1
+    },
+    {
+     "o": 7480,
+     "r": "A",
+     "nota": "árabe, targúmico, siríaco e etíope de pescoço/colar conferem",
+     "fonte_sha": "12db50dc00633cfc",
+     "pt_antes": "c3a765cf37bbb5e2",
+     "pt_depois": "c3a765cf37bbb5e2",
+     "links": 0
+    },
+    {
+     "o": 7482,
+     "r": "A",
+     "nota": "aramaísmo segundo Lag; plurais em Jz 8:26 e Pv 1:9 conferem",
+     "fonte_sha": "30f1731960ad54ed",
+     "pt_antes": "353d50911e541c97",
+     "pt_depois": "353d50911e541c97",
+     "links": 4
+    },
+    {
+     "o": 7483,
+     "r": "A",
+     "nota": "Qal \"é colar para eles\" e Hiphil figurado conferem",
+     "fonte_sha": "bbaa0505f714416d",
+     "pt_antes": "f27d16e08e0cd22b",
+     "pt_depois": "f27d16e08e0cd22b",
+     "links": 2
+    },
+    {
+     "o": 7485,
+     "r": "A",
+     "nota": "fenício נענ[ש] e palmireno ענושותא conferem",
+     "fonte_sha": "64ce26cc9052055c",
+     "pt_antes": "5808e6548f3b4900",
+     "pt_depois": "5808e6548f3b4900",
+     "links": 0
+    },
+    {
+     "o": 7486,
+     "r": "A",
+     "nota": "multa sobre a terra e de indivíduo conferem",
+     "fonte_sha": "b60032afd3353425",
+     "pt_antes": "71f9d5d50c4f9064",
+     "pt_depois": "71f9d5d50c4f9064",
+     "links": 2
+    },
+    {
+     "o": 7487,
+     "r": "A",
+     "nota": "dois acusativos, Niphal com infinitivo Qal e paralelos conferem",
+     "fonte_sha": "c1ca776146c3ce0b",
+     "pt_antes": "3251f98ac7d8fdc3",
+     "pt_depois": "3251f98ac7d8fdc3",
+     "links": 9
+    },
+    {
+     "o": 7490,
+     "r": "A",
+     "nota": "gentílico, duas grafias e cinco citações conferem",
+     "fonte_sha": "af0aee10612134f6",
+     "pt_antes": "4d70bdaff2d4e209",
+     "pt_depois": "4d70bdaff2d4e209",
+     "links": 5
+    },
+    {
+     "o": 7491,
+     "r": "A",
+     "nota": "benjamita de 1 Cr 8:24 e formas gregas conferem",
+     "fonte_sha": "479610f0f982445c",
+     "pt_antes": "9d2c40e6a8ee3066",
+     "pt_depois": "9d2c40e6a8ee3066",
+     "links": 1
+    },
+    {
+     "o": 7492,
+     "r": "A",
+     "nota": "NH, árabe عَسَّ e siríaco; Ml 3:21 traz ועסותם",
+     "fonte_sha": "b769751bd306e622",
+     "pt_antes": "537a6cffa1ab851a",
+     "pt_depois": "537a6cffa1ab851a",
+     "links": 1
+    },
+    {
+     "o": 7495,
+     "r": "A",
+     "nota": "tumor em árabe/assírio e emendas de Hc 2:4 conferem",
+     "fonte_sha": "5fbb4f715bde0ea1",
+     "pt_antes": "6e7687bce93ec29a",
+     "pt_depois": "6e7687bce93ec29a",
+     "links": 3
+    },
+    {
+     "o": 7497,
+     "r": "A",
+     "nota": "Kt עפלים e Qr טחרים; versículos mostram o Qr, citações legítimas",
+     "fonte_sha": "dd5bfff10c84320e",
+     "pt_antes": "dd07421a62344066",
+     "pt_depois": "dd07421a62344066",
+     "links": 8
+    },
+    {
+     "o": 7499,
+     "r": "A",
+     "nota": "הָע׳ em Benjamim, 𝔊L Αφνη confere",
+     "fonte_sha": "04eb9f60bceb8376",
+     "pt_antes": "b2b4b64480c8d41b",
+     "pt_depois": "b2b4b64480c8d41b",
+     "links": 1
+    },
+    {
+     "o": 7500,
+     "r": "A",
+     "nota": "remissão a עוף confere",
+     "fonte_sha": "d0b1d9b131643bba",
+     "pt_antes": "d0b1d9b131643bba",
+     "pt_depois": "d0b1d9b131643bba",
+     "links": 1
+    },
+    {
+     "o": 7501,
+     "r": "A",
+     "nota": "árabe, assírio, Tel Am. e siríaco de \"pó\" conferem",
+     "fonte_sha": "e693c7261c6b4d0a",
+     "pt_antes": "206b7fad912adbcd",
+     "pt_depois": "206b7fad912adbcd",
+     "links": 0
+    },
+    {
+     "o": 7503,
+     "r": "A",
+     "nota": "2 S 16:13, parênteses e colchetes conferem",
+     "fonte_sha": "5ebb13c2f704410f",
+     "pt_antes": "cddb600ff3bf8c16",
+     "pt_depois": "cddb600ff3bf8c16",
+     "links": 1
+    },
+    {
+     "o": 7504,
+     "r": "A",
+     "nota": "árabe غُفُرٌ e NH עוֹפֶר conferem",
+     "fonte_sha": "15089cdde287ec46",
+     "pt_antes": "5f972a3c7a7c50cf",
+     "pt_depois": "5f972a3c7a7c50cf",
+     "links": 0
+    },
+    {
+     "o": 7505,
+     "r": "A",
+     "nota": "citações de Cantares e \"todos em comparações\" conferem",
+     "fonte_sha": "b25b2d8e3a843c6a",
+     "pt_antes": "ce73f6f2c3a6a455",
+     "pt_depois": "ce73f6f2c3a6a455",
+     "links": 6
+    },
+    {
+     "o": 7506,
+     "r": "A",
+     "nota": "Midiã, Judá, Manassés e variantes gregas conferem",
+     "fonte_sha": "ed47f6f26ae7cc90",
+     "pt_antes": "c5568428f2334c11",
+     "pt_depois": "c5568428f2334c11",
+     "links": 4
+    },
+    {
+     "o": 7507,
+     "r": "A",
+     "nota": "remissão a בֵּית לְע׳, p. 112, confere",
+     "fonte_sha": "74bd18fcfa7924c3",
+     "pt_antes": "9d483fed1c641d1a",
+     "pt_depois": "9d483fed1c641d1a",
+     "links": 1
+    },
+    {
+     "o": 7508,
+     "r": "A",
+     "nota": "Benjamim e Manassés, distância de Betel e nome pessoal conferem",
+     "fonte_sha": "8e52682ca859095e",
+     "pt_antes": "1d9ea059f4119c1d",
+     "pt_depois": "1d9ea059f4119c1d",
+     "links": 8
+    },
+    {
+     "o": 7510,
+     "r": "A",
+     "nota": "Qr de 2 Cr 13:19 e remissão a עֶפְרוֹן 2 conferem",
+     "fonte_sha": "2f97caf9f02074dc",
+     "pt_antes": "2f97caf9f02074dc",
+     "pt_depois": "2f97caf9f02074dc",
+     "links": 2
+    },
+    {
+     "o": 7513,
+     "r": "A",
+     "nota": "remissão a II. עצה confere",
+     "fonte_sha": "8277b5026019c415",
+     "pt_antes": "8277b5026019c415",
+     "pt_depois": "8277b5026019c415",
+     "links": 1
+    },
+    {
+     "o": 7514,
+     "r": "C",
+     "nota": "\"del.\" abreviado como \"supr.\" confundia-se com supra; demais formas conferem",
+     "edicoes": [
+      {
+       "de": "(אֶל pess.; supr. 𝔊 HPS)",
+       "para": "(אֶל pess.; 𝔊 HPS suprimem)",
+       "por": "del. = suprimem; \"supr.\" lê-se como supra"
+      }
+     ],
+     "fonte_sha": "e1c39e4d5f0f5dbc",
+     "pt_antes": "cf19dc980c99c138",
+     "pt_depois": "8772ff7cddb487c9",
+     "links": 16
+    },
+    {
+     "o": 7515,
+     "r": "A",
+     "nota": "dor, mágoa, labuta; plural e sufixo de Pv 5:10 conferem",
+     "fonte_sha": "628d79c55ea923c3",
+     "pt_antes": "3f0be5ac41e5d4d5",
+     "pt_depois": "3f0be5ac41e5d4d5",
+     "links": 6
+    },
+    {
+     "o": 7516,
+     "r": "A",
+     "nota": "\"cf. travail\" traduzido como na fonte; crítica a 𝔗 Thes confere",
+     "fonte": [
+      "\"(cf. travail)\": talvez \"(of travail)\", como em I. עֶצֶב 1"
+     ],
+     "fonte_sha": "423cc883ef80b4b8",
+     "pt_antes": "af6962c01ce82f96",
+     "pt_depois": "af6962c01ce82f96",
+     "links": 3
+    },
+    {
+     "o": 7518,
+     "r": "A",
+     "nota": "leitura proposta em Jó 7:15 legítima; \"menos provável ídolos\" confere",
+     "fonte_sha": "354a107c1bd49df3",
+     "pt_antes": "baa46c6ab10a45be",
+     "pt_depois": "baa46c6ab10a45be",
+     "links": 6
+    },
+    {
+     "o": 7519,
+     "r": "A",
+     "nota": "agricultura em Gn 3:17 e 5:29, parto em 3:16",
+     "fonte_sha": "df777ad78c248cd2",
+     "pt_antes": "42f8157712cab9e1",
+     "pt_depois": "42f8157712cab9e1",
+     "links": 3
+    },
+    {
+     "o": 7520,
+     "r": "A",
+     "nota": "construção pregnante e crítica com > conferem",
+     "fonte_sha": "e343c5a900ee5344",
+     "pt_antes": "0ba704748c0ffbf7",
+     "pt_depois": "0ba704748c0ffbf7",
+     "links": 1
+    },
+    {
+     "o": 7521,
+     "r": "A",
+     "nota": "emenda -בָהּ em Jr 44:19 e árabe عَضَبَ conferem",
+     "fonte_sha": "e43920448595ff33",
+     "pt_antes": "03f870393b3036cb",
+     "pt_depois": "03f870393b3036cb",
+     "links": 2
+    },
+    {
+     "o": 7522,
+     "r": "A",
+     "nota": "Conias = Joaquim correto; vaso modelado confere",
+     "fonte_sha": "8f7f699bf2af4266",
+     "pt_antes": "a668507145169535",
+     "pt_depois": "a668507145169535",
+     "links": 1
+    },
+    {
+     "o": 7523,
+     "r": "A",
+     "nota": "sufixo עָצְבִּי de Is 48:5 confere",
+     "fonte_sha": "24a4abed5cbff218",
+     "pt_antes": "3cc586e75eb58123",
+     "pt_depois": "3cc586e75eb58123",
+     "links": 1
+    },
+    {
+     "o": 7524,
+     "r": "A",
+     "nota": "plurais, paralelos e leitura אֱלֹהֵיהֶם por 1 Cr 14:12 conferem",
+     "fonte_sha": "5091f60f4aba7b26",
+     "pt_antes": "3c74d9d21341b1c3",
+     "pt_depois": "3c74d9d21341b1c3",
+     "links": 18
+    },
+    {
+     "o": 7525,
+     "r": "A",
+     "nota": "árabe, três formas etíopes e NH conferem; parêntese aberto na fonte",
+     "fonte_sha": "b1a5f3a86e296964",
+     "pt_antes": "04e577aeae87ff2e",
+     "pt_depois": "04e577aeae87ff2e",
+     "links": 0
+    },
+    {
+     "o": 7526,
+     "r": "C",
+     "nota": "\"prob. del.\" abreviado como \"supr.\" confundia-se com supra",
+     "edicoes": [
+      {
+       "de": "em ‹2› prov. supr. (assim",
+       "para": "em ‹2› provavelmente a suprimir (assim",
+       "por": "del. = suprimir; \"supr.\" lê-se como supra"
+      }
+     ],
+     "fonte_sha": "fca64b1660d19e34",
+     "pt_antes": "6a8eca4c82739b54",
+     "pt_depois": "0916ed7253027a2a",
+     "links": 2
+    },
+    {
+     "o": 7527,
+     "r": "A",
+     "nota": "árabe IV, etíope e leitura עצּם de Gr conferem",
+     "fonte_sha": "b0ece04ffa85e31f",
+     "pt_antes": "59957baa33bd0c53",
+     "pt_depois": "59957baa33bd0c53",
+     "links": 2
+    },
+    {
+     "o": 7528,
+     "r": "A",
+     "nota": "sabeu, árabe, etíope, assírio e א por dissimilação conferem",
+     "fonte_sha": "747c8f0e0faf5f5c",
+     "pt_antes": "7f10e541b80a66e9",
+     "pt_depois": "7f10e541b80a66e9",
+     "links": 0
+    },
+    {
+     "o": 7530,
+     "r": "C",
+     "nota": "remissão é ao homônimo I. עֵצָה, não a uma acepção 1",
+     "edicoes": [
+      {
+       "de": "<b>1.</b> עֵצָה v. sob ‹2›",
+       "para": "<b>I.</b> עֵצָה v. sob ‹2›",
+       "por": "o artigo é II. עֵצָה; \"1.\" é erro da fonte por \"I.\""
+      }
+     ],
+     "fonte": [
+      "\"1. עֵצָה v. sub. יָעַץ\" por \"I. עֵצָה\""
+     ],
+     "fonte_sha": "44bac8faad08d08f",
+     "pt_antes": "46af50c9288d8e82",
+     "pt_depois": "6148041cc233944c",
+     "links": 2
+    },
+    {
+     "o": 7531,
+     "r": "A",
+     "nota": "assírio, árabe e termos latinos conferem",
+     "fonte_sha": "cdcaeed948658168",
+     "pt_antes": "d59641a24479577d",
+     "pt_depois": "d59641a24479577d",
+     "links": 0
+    },
+    {
+     "o": 7532,
+     "r": "A",
+     "nota": "\"coluna vertebral\" ou \"osso sacro\", Lv 3:9, confere",
+     "fonte_sha": "7eb33edcd2cfd5a7",
+     "pt_antes": "3c7f8d0dc62db5ac",
+     "pt_depois": "3c7f8d0dc62db5ac",
+     "links": 1
+    },
+    {
+     "o": 7533,
+     "r": "A",
+     "nota": "árabe غَضْيَاءُ e غَضَا conferem",
+     "fonte_sha": "0e7291d9a405198e",
+     "pt_antes": "a9a95a3076bd81de",
+     "pt_depois": "a9a95a3076bd81de",
+     "links": 0
+    },
+    {
+     "o": 7534,
+     "r": "A",
+     "nota": "três grafias e paralelos Reis/Crônicas conferem",
+     "fonte_sha": "b20ee5b610bcbaa8",
+     "pt_antes": "ccbf7e3ecea3e41f",
+     "pt_depois": "ccbf7e3ecea3e41f",
+     "links": 7
+    },
+    {
+     "o": 7535,
+     "r": "A",
+     "nota": "árabe III, siríaco ܥܛܶܠ e Jz 18:9 conferem",
+     "fonte_sha": "951a0d5f77cad975",
+     "pt_antes": "9524b53af2b72bcd",
+     "pt_depois": "9524b53af2b72bcd",
+     "links": 1
+    },
+    {
+     "o": 7536,
+     "r": "A",
+     "nota": "14 ocorrências, \"+ 10 vezes em Pv\" e הֶע׳ conferem",
+     "fonte_sha": "41fc05dd9ee89ee6",
+     "pt_antes": "33e123be9ff6b4b2",
+     "pt_depois": "33e123be9ff6b4b2",
+     "links": 4
+    },
+    {
+     "o": 7537,
+     "r": "A",
+     "nota": "dual intensivo, crítica a Ew e conjecturas Bi/Siegf conferem",
+     "fonte_sha": "0e25193309bd5f8c",
+     "pt_antes": "d9762fbf9b92b8bb",
+     "pt_depois": "d9762fbf9b92b8bb",
+     "links": 2
+    },
+    {
+     "o": 7538,
+     "r": "A",
+     "nota": "\"id.\" e לֶחֶם ע׳ de Pv 31:27 conferem",
+     "fonte_sha": "2eb90748001979eb",
+     "pt_antes": "f3a370a3a096a815",
+     "pt_depois": "f3a370a3a096a815",
+     "links": 1
+    },
+    {
+     "o": 7540,
+     "r": "A",
+     "nota": "leitura בְּע׳ em Is 11:15 por בַּעְיָם legítima",
+     "fonte_sha": "626e3b1ad5e30db3",
+     "pt_antes": "ed5325899ca2c354",
+     "pt_depois": "ed5325899ca2c354",
+     "links": 5
+    },
+    {
+     "o": 7541,
+     "r": "A",
+     "nota": "três citações e paralelo כֹּחַ conferem",
+     "fonte_sha": "c432502a68cc3894",
+     "pt_antes": "25c759082990f012",
+     "pt_depois": "25c759082990f012",
+     "links": 3
+    },
+    {
+     "o": 7543,
+     "r": "A",
+     "nota": "Judá e Simeão com citações próprias conferem",
+     "fonte_sha": "0ce4e96225d06eac",
+     "pt_antes": "657f1d458888ba6e",
+     "pt_depois": "657f1d458888ba6e",
+     "links": 3
+    },
+    {
+     "o": 7545,
+     "r": "A",
+     "nota": "plural intensivo de Sl 68:36 confere",
+     "fonte_sha": "4a324650f6875568",
+     "pt_antes": "ff6ce4f1b77bd999",
+     "pt_depois": "ff6ce4f1b77bd999",
+     "links": 1
+    },
+    {
+     "o": 7546,
+     "r": "A",
+     "nota": "limite meridional e formas com ה locativo conferem",
+     "fonte_sha": "1ad2e5c2aaf3330d",
+     "pt_antes": "cd333a528a023cec",
+     "pt_depois": "cd333a528a023cec",
+     "links": 3
+    },
+    {
+     "o": 7547,
+     "r": "A",
+     "nota": "Piel denominativo de Jr 50:17; link repetido como na fonte",
+     "fonte_sha": "4e9a81656b008865",
+     "pt_antes": "e5eca34ecc93d951",
+     "pt_depois": "e5eca34ecc93d951",
+     "links": 2
+    },
+    {
+     "o": 7548,
+     "r": "A",
+     "nota": "siríaco, dois verbos árabes e nota ض = ܨ conferem",
+     "fonte_sha": "5fa34a5f97ca3125",
+     "pt_antes": "a78a502ca0e6236e",
+     "pt_depois": "a78a502ca0e6236e",
+     "links": 3
+    },
+    {
+     "o": 7549,
+     "r": "A",
+     "nota": "ressalva \"se a leitura for correta\" e crítica com > conferem",
+     "fonte_sha": "175d9f3fbb83fa32",
+     "pt_antes": "6cdfebbd40b24ff9",
+     "pt_depois": "6cdfebbd40b24ff9",
+     "links": 0
+    },
+    {
+     "o": 7550,
+     "r": "A",
+     "nota": "variante van d. H. e conjectura de Che conferem",
+     "fonte_sha": "af6f4543218f749e",
+     "pt_antes": "c904eb6224888f3f",
+     "pt_depois": "c904eb6224888f3f",
+     "links": 1
+    },
+    {
+     "o": 7552,
+     "r": "A",
+     "nota": "sentidos 1–2, omissão de כֹּחַ e Niphal conferem; 1 S 10:1 é acréscimo de 𝔊",
+     "fonte_sha": "fe2b267da8c92bc4",
+     "pt_antes": "14077ba818b20f4c",
+     "pt_depois": "14077ba818b20f4c",
+     "links": 54
+    },
+    {
+     "o": 7553,
+     "r": "A",
+     "nota": "\"riqueza\" em 𝔊 𝔙 e conjectura de Bu conferem",
+     "fonte_sha": "21e401aed37fe97e",
+     "pt_antes": "0bec6a83a8d7d350",
+     "pt_depois": "0bec6a83a8d7d350",
+     "links": 1
+    },
+    {
+     "o": 7554,
+     "r": "A",
+     "nota": "\"em consequência da coação\" e Perles em Sl 107:39 conferem",
+     "fonte_sha": "e810b51e791d4121",
+     "pt_antes": "6192952d4786a7c0",
+     "pt_depois": "6192952d4786a7c0",
+     "links": 4
+    },
+    {
+     "o": 7555,
+     "r": "A",
+     "nota": "rejeitada, a Baal, Maṣṣoth, tabernáculos e NH semanas conferem",
+     "fonte_sha": "de77e3f3c078c68c",
+     "pt_antes": "cac8de94d57a6e33",
+     "pt_depois": "cac8de94d57a6e33",
+     "links": 16
+    },
+    {
+     "o": 7556,
+     "r": "A",
+     "nota": "\"não tem impedimento para livrar\", 1 S 14:6, confere",
+     "fonte_sha": "786fc3ff68f49445",
+     "pt_antes": "987a9f1813e6dac1",
+     "pt_depois": "987a9f1813e6dac1",
+     "links": 1
+    },
+    {
+     "o": 7557,
+     "r": "A",
+     "nota": "\"sem domínio\", Pv 25:28, confere",
+     "fonte_sha": "0415c3081a55d2e8",
+     "pt_antes": "36175c28cd44a380",
+     "pt_depois": "36175c28cd44a380",
+     "links": 1
+    },
+    {
+     "o": 7558,
+     "r": "A",
+     "nota": "calcanhar e ii. עָקֹב na hipótese de Thes conferem",
+     "fonte_sha": "3dfebc0f689477db",
+     "pt_antes": "3b0d7c7d42f4077d",
+     "pt_depois": "3b0d7c7d42f4077d",
+     "links": 0
+    },
+    {
+     "o": 7560,
+     "r": "A",
+     "nota": "etimologia, Qal, Piel e leitura יְעַכְּבֵם conferem; עָקֵ truncado na fonte",
+     "fonte": [
+      "\"denom. from עָקֵ\": forma truncada, provável עָקֵב"
+     ],
+     "impresso": "Conferir a palavra hebraica após \"denom. from\": עָקֵב?",
+     "fonte_sha": "3d90b44c98f4a8e7",
+     "pt_antes": "5cc2fa13c76fdf91",
+     "pt_depois": "5cc2fa13c76fdf91",
+     "links": 6
+    },
+    {
+     "o": 7561,
+     "r": "A",
+     "nota": "adjetivo verbal e paráfrase de Sl 49:6 conferem",
+     "fonte_sha": "7eb7058b15e6b28a",
+     "pt_antes": "c714859970625d7a",
+     "pt_depois": "c714859970625d7a",
+     "links": 1
+    },
+    {
+     "o": 7562,
+     "r": "A",
+     "nota": "dois sentidos e denominativo de i. עָקֵב conferem",
+     "fonte_sha": "68d459c28c9f52de",
+     "pt_antes": "cf4cc0d3fd66cef2",
+     "pt_depois": "cf4cc0d3fd66cef2",
+     "links": 2
+    },
+    {
+     "o": 7563,
+     "r": "A",
+     "nota": "árabe, etíope, Is 40:4 e Eclesiástico 6:20 conferem",
+     "fonte_sha": "8ffdb5f6e83fc91e",
+     "pt_antes": "010d4e49977ad61b",
+     "pt_depois": "010d4e49977ad61b",
+     "links": 1
+    },
+    {
+     "o": 7564,
+     "r": "A",
+     "nota": "2 R 10:19 com בְע׳ confere",
+     "fonte_sha": "e797a33d676aeec6",
+     "pt_antes": "b23291572cd74b89",
+     "pt_depois": "b23291572cd74b89",
+     "links": 1
+    },
+    {
+     "o": 7568,
+     "r": "A",
+     "nota": "simeonita e três formas gregas conferem",
+     "fonte_sha": "7f800fdf0efa35e8",
+     "pt_antes": "a491301ce60a6994",
+     "pt_depois": "a491301ce60a6994",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L024",
+   "quando": "2026-12-24T15:39:56+00:00",
+   "resultado": {
+    "A": 20,
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 1047,
+     "r": "A",
+     "nota": "Nifal a Hifil, regências, Kt/Qr de Ed 4:4 e Pv 20:21 conferidos; Ec 5:1 e 7:9 certos",
+     "fonte_sha": "58cbe275d3594a11",
+     "pt_antes": "d8ef8f2e9cc5688e",
+     "pt_depois": "d8ef8f2e9cc5688e",
+     "links": 71
+    },
+    {
+     "o": 1048,
+     "r": "A",
+     "nota": "Glosas, aposição e tradução de Sl 78:33 conferem",
+     "fonte": [
+      "בַּבֶּהָלֶה por בַּבֶּהָלָה (Sl 78:33 no UXLC)"
+     ],
+     "fonte_sha": "5df4c1820c97301e",
+     "pt_antes": "fc97bff7fd1f0fcf",
+     "pt_depois": "fc97bff7fd1f0fcf",
+     "links": 6
+    },
+    {
+     "o": 1049,
+     "r": "A",
+     "nota": "Temas árabes IV e X e glosa etíope conferem",
+     "fonte_sha": "eb65839fde0b2a63",
+     "pt_antes": "0f0417a93b930de0",
+     "pt_depois": "0f0417a93b930de0",
+     "links": 0
+    },
+    {
+     "o": 1050,
+     "r": "C",
+     "nota": "«macho», remissão «so» a Lv 20:16 e Jó 18:3 corrigidos",
+     "edicoes": [
+      {
+       "de": "(em que בּ׳ é masculino; S ‹19›)",
+       "para": "(em que בּ׳ é macho; assim também ‹19›)",
+       "por": "«male» é o sexo do animal, não o gênero gramatical; «S» é «so» truncado: Lv 20:16 trata do mesmo caso"
+      }
+     ],
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Job 18:3",
+       "tipo": "emenda",
+       "por": "18:3 traz נחשבנו כבהמה; 18:2 não tem בהמה"
+      }
+     ],
+     "fonte": [
+      "«S 20:16» por «so 20:16»",
+      "«Jb 18:2» por Jb 18:3",
+      "הַשָּׂרֶה por הַשָּׂדֶה (1 S 17:44)"
+     ],
+     "fonte_sha": "8e033a92a1ad8172",
+     "pt_antes": "52234bac1a0ff89b",
+     "pt_depois": "e0bde530d468ce36",
+     "links": 83
+    },
+    {
+     "o": 1051,
+     "r": "C",
+     "nota": "Frase de Sl 73:22 agramatical corrigida; crítica a Is 30:6 confere",
+     "edicoes": [
+      {
+       "de": "<i>um Beemote era eu contigo</i> (<i>para com</i>) <i>ti</i>",
+       "para": "<i>um Beemote era eu com</i> (<i>para com</i>) <i>ti</i>",
+       "por": "«with (toward) thee»: «contigo (para com) ti» repetia o pronome"
+      }
+     ],
+     "fonte_sha": "3a43854eb0083192",
+     "pt_antes": "7fb70803bbdeab59",
+     "pt_depois": "632908a7a7b25c78",
+     "links": 5
+    },
+    {
+     "o": 1052,
+     "r": "A",
+     "nota": "Tema IV, إِبْهَامٌ = בֹּהֶן e explicação de Lane conferem",
+     "fonte_sha": "11955570704c4ec8",
+     "pt_antes": "a735d8b1471630ef",
+     "pt_depois": "a735d8b1471630ef",
+     "links": 0
+    },
+    {
+     "o": 1053,
+     "r": "A",
+     "nota": "Polegar/dedão com יַד/רֶגֶל, plural de [בְּהוֹן] e Cod. Sam. conferem",
+     "fonte_sha": "fdd02cb73594ecde",
+     "pt_antes": "fa44646f674a9b6e",
+     "pt_depois": "fa44646f674a9b6e",
+     "links": 12
+    },
+    {
+     "o": 1054,
+     "r": "A",
+     "nota": "Pedra de Boã, etimologia com interrogação e divisa Judá–Benjamim conferem",
+     "fonte_sha": "ef14cb2cc545eb57",
+     "pt_antes": "c5684be698e2afd1",
+     "pt_depois": "c5684be698e2afd1",
+     "links": 2
+    },
+    {
+     "o": 1055,
+     "r": "A",
+     "nota": "Hebraico pós-bíblico, aramaico, siríaco e Afel nos lugares certos",
+     "fonte_sha": "c9e4b093f4b0895a",
+     "pt_antes": "f160f03e646c2733",
+     "pt_depois": "f160f03e646c2733",
+     "links": 0
+    },
+    {
+     "o": 1056,
+     "r": "A",
+     "nota": "Erupção inofensiva; cognatos aramaico e árabe conferem",
+     "fonte_sha": "8b70017d704e3a14",
+     "pt_antes": "a936e41e1c3f95ef",
+     "pt_depois": "a936e41e1c3f95ef",
+     "links": 1
+    },
+    {
+     "o": 1057,
+     "r": "A",
+     "nota": "«not Pe.» = não Peal; etíope e árabe junto das glosas certas",
+     "fonte_sha": "b9940090f1be0cd8",
+     "pt_antes": "f37888bb2af56ab9",
+     "pt_depois": "f37888bb2af56ab9",
+     "links": 0
+    },
+    {
+     "o": 1058,
+     "r": "A",
+     "nota": "Queimadura, lepra, מִסְפַּחַת em Lv 13:6, úlcera e בֹּהַק conferem",
+     "fonte_sha": "4fe9afbab35aad37",
+     "pt_antes": "6b673fa226629b9d",
+     "pt_depois": "6b673fa226629b9d",
+     "links": 18
+    },
+    {
+     "o": 1059,
+     "r": "A",
+     "nota": "Adjetivo aplicado à luz; citação de Jó 37:21 intacta",
+     "fonte_sha": "23bc4184355a667f",
+     "pt_antes": "8d7aceda595522ca",
+     "pt_depois": "8d7aceda595522ca",
+     "links": 1
+    },
+    {
+     "o": 1060,
+     "r": "C",
+     "nota": "Resíduos ingleses, parêntese, glosas e sete remissões corrigidos; 516 links na ordem",
+     "edicoes": [
+      {
+       "de": "<i>o ferro entrou em sua alma</i>",
+       "para": "<i>o ferro veio sobre sua alma</i>",
+       "por": "«iron came upon his soul»: «upon» é sobre, não dentro"
+      },
+      {
+       "de": "(todos ‖ זָקֵן); on ‹174›",
+       "para": "(todos ‖ זָקֵן); sobre ‹174›",
+       "por": "«on» deixado em inglês"
+      },
+      {
+       "de": "(<i>sobrevir a</i>, praticamente = <i>subir</i>)",
+       "para": "(<i>subir sobre</i>, praticamente = <i>ascender</i>)",
+       "por": "«come up upon» exprime subida; «sobrevir» é acontecer"
+      },
+      {
+       "de": "so כַּסְפְּכֶם בָּא אֵלָ֑י ‹204› <i>teu dinheiro chegou a mim</i> = recebi teu dinheiro",
+       "para": "assim כַּסְפְּכֶם בָּא אֵלָ֑י ‹204› <i>vosso dinheiro chegou a mim</i> = recebi vosso dinheiro",
+       "por": "«so» deixado em inglês; sufixo כֶם é plural"
+      },
+      {
+       "de": "so ‹206›",
+       "para": "assim ‹206›",
+       "por": "«so» deixado em inglês"
+      },
+      {
+       "de": "so לְבֹא חֲמָת ‹269›",
+       "para": "assim לְבֹא חֲמָת ‹269›",
+       "por": "«so» deixado em inglês"
+      },
+      {
+       "de": "so ‹296›",
+       "para": "assim ‹296›",
+       "por": "«so» deixado em inglês"
+      },
+      {
+       "de": "so ‹411›",
+       "para": "assim ‹411›",
+       "por": "«so» deixado em inglês"
+      },
+      {
+       "de": "(בְּ)seio",
+       "para": "(בְּ) seio",
+       "por": "espaço faltante"
+      },
+      {
+       "de": "(בְּ)água",
+       "para": "(בְּ) água",
+       "por": "espaço faltante"
+      },
+      {
+       "de": "‹419› (seguido de לְ; a respeito",
+       "para": "‹419› (seguido de לְ); a respeito",
+       "por": "parêntese não fechado; a fonte o fecha"
+      }
+     ],
+     "refs": [
+      {
+       "n": 29,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "«3 f. pl.» é a 3.ª pessoa feminina plural do paradigma, não versículo 3"
+      },
+      {
+       "n": 105,
+       "alvo": "Leviticus 16:23",
+       "tipo": "emenda",
+       "por": "16:23 traz ובא אהרן אל אהל מועד; 16:22 trata do bode no deserto"
+      },
+      {
+       "n": 114,
+       "alvo": "Judges 16:1",
+       "tipo": "partida",
+       "por": "«16:1» foi partido em «16» e «1»; Jz 16:1 traz ויבא אליה"
+      },
+      {
+       "n": 115,
+       "alvo": "Judges 16:1",
+       "tipo": "partida",
+       "por": "segunda metade de «16:1»; Jz 15:1 já foi citado antes"
+      },
+      {
+       "n": 161,
+       "alvo": "II Chronicles 18:34",
+       "tipo": "contexto",
+       "por": "paralelo de 1Rs 22:36, com לעת בוא השמש; 1Rs 18:34 não fala do sol"
+      },
+      {
+       "n": 233,
+       "alvo": "I Samuel 12:12",
+       "tipo": "emenda",
+       "por": "12:12 traz נחש מלך בני עמון בא עליכם; 11:12 não tem בוא"
+      },
+      {
+       "n": 375,
+       "alvo": "Ecclesiastes 12:14",
+       "tipo": "emenda",
+       "por": "12:14 traz יבא במשפט; 12:4 não trata de julgamento"
+      }
+     ],
+     "fonte": [
+      "«Lv 16:22» por 16:23",
+      "«16;1» por 16:1",
+      "«18:34» sem o livro (2 Ch)",
+      "«1 S 11:12» por 12:12",
+      "«Ec 12:4» por 12:14",
+      "dois-pontos intruso em «24:^{(×2)}»"
+     ],
+     "fonte_sha": "87d443a3a4ebffb1",
+     "pt_antes": "176f5975fd8f5576",
+     "pt_depois": "a744688e0aa91e12",
+     "links": 516
+    },
+    {
+     "o": 1061,
+     "r": "A",
+     "nota": "Ez 8:5 e supressão por B e Co conferem",
+     "fonte_sha": "f5dfcaca8a507ce1",
+     "pt_antes": "a5fabe0902aebb7b",
+     "pt_depois": "a5fabe0902aebb7b",
+     "links": 1
+    },
+    {
+     "o": 1062,
+     "r": "A",
+     "nota": "Qr/Kt de Ez 42:9 e 2Sm 3:25, pôr do sol e ocidente conferem",
+     "fonte_sha": "c9e79f3567ac1250",
+     "pt_antes": "67637f4e62a362c7",
+     "pt_depois": "67637f4e62a362c7",
+     "links": 35
+    },
+    {
+     "o": 1063,
+     "r": "A",
+     "nota": "Qr de 2Sm 3:25, Ez 43:11 e assonância com מוצא conferem",
+     "fonte_sha": "154a1535be2fad45",
+     "pt_antes": "49db9d29255d7fc6",
+     "pt_depois": "49db9d29255d7fc6",
+     "links": 2
+    },
+    {
+     "o": 1064,
+     "r": "C",
+     "nota": "Remissão de «proveito da sabedoria» corrigida; Kt/Qr de Ez 48:18 conferem",
+     "refs": [
+      {
+       "n": 53,
+       "alvo": "Proverbs 3:14",
+       "tipo": "emenda",
+       "por": "3:14 traz תבואתה da sabedoria; 13:14 não tem תבואה, e segue 8:19"
+      }
+     ],
+     "fonte": [
+      "«Pr 13:14» por Pr 3:14",
+      "תָכְמָה por חָכְמָה"
+     ],
+     "fonte_sha": "a01eb4c15eba8233",
+     "pt_antes": "742c041c4b4a1fad",
+     "pt_depois": "742c041c4b4a1fad",
+     "links": 57
+    },
+    {
+     "o": 1065,
+     "r": "A",
+     "nota": "Jussivo, regências com acusativo, infinitivo e ל conferem",
+     "fonte": [
+      "«Pt. Pr 11:12» sem a forma hebraica do particípio (בָּז no UXLC)"
+     ],
+     "impresso": "Ver se o particípio בָּז está impresso antes de Pr 11:12 no Qal.",
+     "fonte_sha": "8a0e0a0f96574d6a",
+     "pt_antes": "2c09a4257d6c1f4a",
+     "pt_depois": "2c09a4257d6c1f4a",
+     "links": 21
+    },
+    {
+     "o": 1066,
+     "r": "A",
+     "nota": "Locução com גאוה, objeto de desprezo e uso judicial conferem",
+     "fonte_sha": "77089a68a8b1dd22",
+     "pt_antes": "e24da7369eebb538",
+     "pt_depois": "e24da7369eebb538",
+     "links": 15
+    },
+    {
+     "o": 1067,
+     "r": "A",
+     "nota": "Ne 3:36 e parêntese «objeto de» conferem",
+     "fonte_sha": "67624643e9d6ed40",
+     "pt_antes": "caf5584b7100e54b",
+     "pt_depois": "caf5584b7100e54b",
+     "links": 1
+    },
+    {
+     "o": 1068,
+     "r": "A",
+     "nota": "Filho de Naor, tribo com Dedã e Temá, e gadita conferem",
+     "fonte_sha": "53c0edcba6010917",
+     "pt_antes": "90fbb3f14923ee49",
+     "pt_depois": "90fbb3f14923ee49",
+     "links": 3
+    },
+    {
+     "o": 1069,
+     "r": "A",
+     "nota": "Etimologia de Derenbourg e pai de Eliú conferem",
+     "fonte_sha": "2b35df630d2d34cb",
+     "pt_antes": "e08145fe3b033d44",
+     "pt_depois": "e08145fe3b033d44",
+     "links": 2
+    },
+    {
+     "o": 1070,
+     "r": "A",
+     "nota": "Pai de Ezequiel, Ez 1:3",
+     "fonte_sha": "37e51a68acf740aa",
+     "pt_antes": "8009107c76d8a9a6",
+     "pt_depois": "8009107c76d8a9a6",
+     "links": 1
+    },
+    {
+     "o": 1071,
+     "r": "C",
+     "nota": "«v» lido como «veja-se» corrigido; variantes gregas conferem",
+     "edicoes": [
+      {
+       "de": "= בִּנּוּי veja-se ‹2› cuja leitura",
+       "para": "= בִּנּוּי no v. ‹2›, cuja leitura",
+       "por": "«v 24» é o versículo 24, não «ver»"
+      }
+     ],
+     "fonte_sha": "72a8cf738762356f",
+     "pt_antes": "f019502274808906",
+     "pt_depois": "e17fcdb99128d592",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

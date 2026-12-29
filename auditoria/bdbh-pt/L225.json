@@ -1,0 +1,632 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L225",
+   "quando": "2026-12-25T16:27:40+00:00",
+   "resultado": {
+    "C": 7,
+    "A": 41
+   },
+   "artigos": [
+    {
+     "o": 9919,
+     "r": "C",
+     "nota": "glosa \"seven oneself\"; Nm 14.23 e remissão a מָה corrigidos; Js 21.43 já tabelado",
+     "edicoes": [
+      {
+       "de": "<i>setear-se</i>",
+       "para": "<i>fazer-se sete</i>",
+       "por": "\"setear\" em português é ferir com setas; o EN diz \"seven oneself\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 126,
+       "alvo": "Numbers 14:23",
+       "tipo": "contexto",
+       "por": "\"14:16, 23 (JE)\": Nm 14.23 tem נשבעתי לאבתם; 11:23 não tem o verbo"
+      },
+      {
+       "n": 172,
+       "alvo": "BDB, מָה",
+       "tipo": "lexico",
+       "por": "remissão ao verbete hebraico מָה 2 a (b), não ao aramaico"
+      }
+     ],
+     "fonte": [
+      "\"לְהַשְׁבְּיעַ\" por לְהַשְׁבִּיעַ (1Sm 20.17)",
+      "\"לַשָּׁ֑קְר\" por לַשָּׁ֑קֶר (Zc 5.4)"
+     ],
+     "fonte_sha": "fd7357561768ff0a",
+     "pt_antes": "54ecd806a06b27d1",
+     "pt_depois": "f8440fd7537e8186",
+     "links": 173
+    },
+    {
+     "o": 9920,
+     "r": "A",
+     "nota": "filho de Bicri e gadita; oito versículos de 2Sm 20 e formas gregas conferem",
+     "fonte_sha": "417c2d1ab00ebbc2",
+     "pt_antes": "b39c5f3f4eb7078d",
+     "pt_depois": "b39c5f3f4eb7078d",
+     "links": 9
+    },
+    {
+     "o": 9921,
+     "r": "C",
+     "nota": "paralelo de Js 19.2 é 1Cr 4.28, não 4.23",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Chronicles 4:28",
+       "tipo": "emenda",
+       "por": "paralelo de Js 19.2: 1Cr 4.28 traz בבאר שבע ומולדה; 4:23 trata dos oleiros"
+      }
+     ],
+     "fonte": [
+      "\"1 Ch 4:23\" por 4:28"
+     ],
+     "fonte_sha": "76ddcd38e5519fcd",
+     "pt_antes": "3022bb82d668a31d",
+     "pt_depois": "3022bb82d668a31d",
+     "links": 2
+    },
+    {
+     "o": 9922,
+     "r": "A",
+     "nota": "três nomes compostos conferem, com o parêntese",
+     "fonte_sha": "3f1847e9c3c13499",
+     "pt_antes": "848dff3908e701e0",
+     "pt_depois": "848dff3908e701e0",
+     "links": 0
+    },
+    {
+     "o": 9923,
+     "r": "A",
+     "nota": "Hc 3.9 e suas quatro interpretações conferem; forma הַזּה de Js 2.17 duvidosa",
+     "fonte": [
+      "\"currupt\" por corrupt",
+      "\"read הַזּה\" sem a vogal da primeira consoante"
+     ],
+     "impresso": "Início do verbete: vocalização da forma proposta por Albrecht para Js 2.17 (a fonte traz הַזּה).",
+     "fonte_sha": "5b67cf7b0ed61035",
+     "pt_antes": "94381c3413c07023",
+     "pt_depois": "94381c3413c07023",
+     "links": 41
+    },
+    {
+     "o": 9924,
+     "r": "A",
+     "nota": "nome próprio com citação única, 1Cr 4.21",
+     "fonte_sha": "ed98df3d972e1187",
+     "pt_antes": "33cd1ec19914eb32",
+     "pt_depois": "33cd1ec19914eb32",
+     "links": 1
+    },
+    {
+     "o": 9925,
+     "r": "A",
+     "nota": "glosas latinas do siríaco e as duas formas de Êx 28 conferem",
+     "fonte_sha": "66426fbfc22d2c56",
+     "pt_antes": "9efafd99a3a8c45d",
+     "pt_depois": "9efafd99a3a8c45d",
+     "links": 2
+    },
+    {
+     "o": 9926,
+     "r": "A",
+     "nota": "cãibra ou vertigem; siglas e indecisão de Kit Bu Now conferem",
+     "fonte_sha": "88c075e4f7ca4ad5",
+     "pt_antes": "a37fa860573a6984",
+     "pt_depois": "a37fa860573a6984",
+     "links": 1
+    },
+    {
+     "o": 9927,
+     "r": "A",
+     "nota": "\"< Krochm\" vertido por preferível; citações de Êx 28 e 39 conferem",
+     "fonte": [
+      "\"in wrought\" por inwrought"
+     ],
+     "fonte_sha": "2a41178bed04000e",
+     "pt_antes": "ff76e914c47d537f",
+     "pt_depois": "ff76e914c47d537f",
+     "links": 12
+    },
+    {
+     "o": 9928,
+     "r": "A",
+     "nota": "gênero entre colchetes e Êx 28.4 conferem",
+     "fonte_sha": "d897d8abfab97744",
+     "pt_antes": "77362e5db56fab95",
+     "pt_depois": "77362e5db56fab95",
+     "links": 1
+    },
+    {
+     "o": 9929,
+     "r": "A",
+     "nota": "aramaico, siríaco e árabe junto das glosas certas",
+     "fonte_sha": "4d8c67a0cc341bd1",
+     "pt_antes": "90733c91de8076f5",
+     "pt_depois": "90733c91de8076f5",
+     "links": 0
+    },
+    {
+     "o": 9930,
+     "r": "A",
+     "nota": "Ne 10.25 e as duas formas gregas conferem",
+     "fonte_sha": "79ce1b8f93a9c8c3",
+     "pt_antes": "19b05ce59feb6300",
+     "pt_depois": "19b05ce59feb6300",
+     "links": 1
+    },
+    {
+     "o": 9931,
+     "r": "A",
+     "nota": "filho de Abraão e Quetura; \"Ch\" vertido como Crônicas",
+     "fonte_sha": "5135bd524d42c460",
+     "pt_antes": "3437d8bc91fb8544",
+     "pt_depois": "3437d8bc91fb8544",
+     "links": 2
+    },
+    {
+     "o": 9932,
+     "r": "C",
+     "nota": "cinco citações erradas da fonte provadas pelo UXLC; remissão a רוּחַ corrigida",
+     "refs": [
+      {
+       "n": 35,
+       "alvo": "Jeremiah 30:8",
+       "tipo": "emenda",
+       "por": "Jr 30.8 traz אשבר עלו מעל צוארך, com מֵעַל e jugo; 38:8 não tem o verbo"
+      },
+      {
+       "n": 51,
+       "alvo": "Jeremiah 48:38",
+       "tipo": "emenda",
+       "por": "\"supr.\" remete a Jr 48.38, já citado, com שברתי את מואב"
+      },
+      {
+       "n": 72,
+       "alvo": "Isaiah 14:29",
+       "tipo": "emenda",
+       "por": "vara quebrada: Is 14.29 נשבר שבט מכך; 14:21 não tem o verbo"
+      },
+      {
+       "n": 88,
+       "alvo": "Ezekiel 29:7",
+       "tipo": "emenda",
+       "por": "Ez 29.7 traz תשבר, forma já citada no artigo; 29:17 é só fórmula de data"
+      },
+      {
+       "n": 113,
+       "alvo": "BDB, רוּחַ",
+       "tipo": "lexico",
+       "por": "a expressão é hebraica (Sl 51.19), não do verbete aramaico"
+      }
+     ],
+     "fonte": [
+      "\"38:8\" por 30:8",
+      "\"Je 48:28\" por 48:38",
+      "\"Is 14:21\" por 14:29",
+      "\"Ez 29:17\" por 29:7"
+     ],
+     "fonte_sha": "dd61d5a70d76e1e4",
+     "pt_antes": "537cf7e4c3f275db",
+     "pt_depois": "537cf7e4c3f275db",
+     "links": 148
+    },
+    {
+     "o": 9933,
+     "r": "C",
+     "nota": "Jr 4.6 prova o gênero; Pv 17.19 estava partido em dois links",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Jeremiah 4:6",
+       "tipo": "emenda",
+       "por": "prova do masculino: Jr 4.6 שבר גדול; 4:5 não tem a palavra"
+      },
+      {
+       "n": 4,
+       "alvo": "Proverbs 17:19",
+       "tipo": "partida",
+       "por": "\"Pr 17; 19\" é Pv 17.19, com a forma pausal שָׁבֶר"
+      },
+      {
+       "n": 5,
+       "alvo": "Proverbs 17:19",
+       "tipo": "partida",
+       "por": "segunda parte de Pv 17.19"
+      }
+     ],
+     "fonte": [
+      "\"Je 4:5\" por 4:6",
+      "\"Pr 17;19\" por 17:19",
+      "\"שְׁכָרֶיהָ\" por שְׁבָרֶיהָ (Sl 60.4)"
+     ],
+     "fonte_sha": "b40f72e1e8019ecb",
+     "pt_antes": "395e95e0d618af94",
+     "pt_depois": "395e95e0d618af94",
+     "links": 53
+    },
+    {
+     "o": 9934,
+     "r": "A",
+     "nota": "calebita de 1Cr 2.48 e três formas gregas conferem",
+     "fonte_sha": "ea76dc50b1872077",
+     "pt_antes": "38cb2f710e947e02",
+     "pt_depois": "38cb2f710e947e02",
+     "links": 1
+    },
+    {
+     "o": 9935,
+     "r": "A",
+     "nota": "remissão ao Qal, Lv 22.22 confere",
+     "fonte_sha": "0be1a494a00695a4",
+     "pt_antes": "31e18546d5b7ed1d",
+     "pt_depois": "31e18546d5b7ed1d",
+     "links": 1
+    },
+    {
+     "o": 9936,
+     "r": "A",
+     "nota": "Ez 21.11 e a emenda em 23.33 (TM שכרון) conferem",
+     "fonte_sha": "87db922bb4d62386",
+     "pt_antes": "c46c18dd89edc4a3",
+     "pt_depois": "c46c18dd89edc4a3",
+     "links": 2
+    },
+    {
+     "o": 9937,
+     "r": "A",
+     "nota": "abertura do útero; 2Rs 19.3 = Is 37.3 e Os 13.13 conferem",
+     "fonte": [
+      "\"בָּנִים מִשְׁבַּר\" com as palavras invertidas; Os 13.13 traz בְּמִשְׁבַּר בָּנִים"
+     ],
+     "fonte_sha": "ae05301e0bed598d",
+     "pt_antes": "60ca24c2f3754bc5",
+     "pt_depois": "60ca24c2f3754bc5",
+     "links": 3
+    },
+    {
+     "o": 9938,
+     "r": "C",
+     "nota": "\"v. i. שֶׁבֶר\" é o homônimo I, não \"ver abaixo\"",
+     "edicoes": [
+      {
+       "de": "‹7› ver abaixo ‹8›",
+       "para": "‹7› ver I. ‹8›",
+       "por": "\"i.\" é o numeral do homônimo I. שֶׁבֶר, que discute Jó 41.17 e vem antes"
+      }
+     ],
+     "fonte_sha": "9dbcd82d3eea2e10",
+     "pt_antes": "f198a601f11523e6",
+     "pt_depois": "30008250a2e7c05b",
+     "links": 8
+    },
+    {
+     "o": 9939,
+     "r": "A",
+     "nota": "\"> Kö\" vertido por preferível a; citações de Gn 42-47 conferem",
+     "fonte_sha": "32223b011fc65161",
+     "pt_antes": "727b61ab514e1451",
+     "pt_depois": "727b61ab514e1451",
+     "links": 15
+    },
+    {
+     "o": 9940,
+     "r": "C",
+     "nota": "versículos soltos pertencem a Gn 42, não a 41 nem 43",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Genesis 42:3",
+       "tipo": "contexto",
+       "por": "segue \"42:2\"; Gn 42.3 traz לשבר"
+      },
+      {
+       "n": 5,
+       "alvo": "Genesis 42:7",
+       "tipo": "contexto",
+       "por": "segue \"42:2\"; Gn 42.7 traz לשבר־אכל"
+      },
+      {
+       "n": 10,
+       "alvo": "Genesis 42:5",
+       "tipo": "contexto",
+       "por": "segue \"42:2\"; Gn 42.5 traz לשבר"
+      },
+      {
+       "n": 11,
+       "alvo": "Genesis 42:7",
+       "tipo": "contexto",
+       "por": "com אֹכֶל: Gn 42.7 traz לשבר־אכל"
+      },
+      {
+       "n": 12,
+       "alvo": "Genesis 42:10",
+       "tipo": "contexto",
+       "por": "com אֹכֶל: Gn 42.10 traz לשבר־אכל"
+      }
+     ],
+     "fonte": [
+      "\"proposes cause to buy grain\" por prop. (= propriamente)"
+     ],
+     "fonte_sha": "a3caaf8b28cb1ef8",
+     "pt_antes": "b545e9b71e4e710b",
+     "pt_depois": "b545e9b71e4e710b",
+     "links": 31
+    },
+    {
+     "o": 9941,
+     "r": "A",
+     "nota": "troncos, cinco acepções do Hifil e remissão ao denominativo conferem",
+     "fonte": [
+      "\"sub מֳהָר\" por טֳהָר (Sl 89.45)",
+      "\"אֶח־ק׳\" por אֶת־ק׳ (Is 30.11)",
+      "parêntese não fechado em \"(= הֵסִיר מִן:\"",
+      "\"הִשְּׁבַּתָּ\" com daguesh indevido no שׁ"
+     ],
+     "fonte_sha": "6fee98d4387db1c4",
+     "pt_antes": "8aec9fcf6054e84b",
+     "pt_depois": "8aec9fcf6054e84b",
+     "links": 78
+    },
+    {
+     "o": 9942,
+     "r": "A",
+     "nota": "Pv 20.3, Êx 21.19 e homônimo I. שֶׁבֶת conferem",
+     "fonte_sha": "933800764372ebe4",
+     "pt_antes": "42b2b59add80214e",
+     "pt_depois": "42b2b59add80214e",
+     "links": 3
+    },
+    {
+     "o": 9943,
+     "r": "C",
+     "nota": "Ez 44.24 estava partido em dois links; demais citações conferem",
+     "refs": [
+      {
+       "n": 46,
+       "alvo": "Ezekiel 44:24",
+       "tipo": "partida",
+       "por": "\"44:24\" partido em \"44\" e \"24\"; Ez 44.24 traz ואת שבתותי יקדשו"
+      },
+      {
+       "n": 47,
+       "alvo": "Ezekiel 44:24",
+       "tipo": "partida",
+       "por": "segunda parte de 44:24; o capítulo não é o 20"
+      }
+     ],
+     "fonte": [
+      "\"44:24\" partido em dois links",
+      "\"סִמָּחְֽרַת\" por מִמָּחֳרַת (Lv 23.11)",
+      "\"ZA iv (1869)\" por 1889",
+      "\"TBL xviii\" por JBL"
+     ],
+     "fonte_sha": "d66103dcc1551fc3",
+     "pt_antes": "8c295ac4383bdc28",
+     "pt_depois": "8c295ac4383bdc28",
+     "links": 102
+    },
+    {
+     "o": 9944,
+     "r": "A",
+     "nota": "acusativo cognato; Lv 25.2 e 23.32 conferem",
+     "fonte_sha": "2f840b7b95d4d226",
+     "pt_antes": "6c064ab46d76b4fe",
+     "pt_depois": "6c064ab46d76b4fe",
+     "links": 3
+    },
+    {
+     "o": 9945,
+     "r": "A",
+     "nota": "quatro usos conferem; Lv 23.39 citado duas vezes, primeiro e oitavo dias",
+     "fonte_sha": "57e25ea53a6be57b",
+     "pt_antes": "caeb76e75cc89f85",
+     "pt_depois": "caeb76e75cc89f85",
+     "links": 13
+    },
+    {
+     "o": 9946,
+     "r": "A",
+     "nota": "levita; três citações de Ed e Ne conferem",
+     "fonte_sha": "f15af563b09a5c13",
+     "pt_antes": "852f28c94d353017",
+     "pt_depois": "852f28c94d353017",
+     "links": 3
+    },
+    {
+     "o": 9947,
+     "r": "A",
+     "nota": "Lm 1.7: leitura grega e conjectura de Marti conferem",
+     "fonte_sha": "80de9d27cdf8594e",
+     "pt_antes": "8bb5b306613f5587",
+     "pt_depois": "8bb5b306613f5587",
+     "links": 1
+    },
+    {
+     "o": 9948,
+     "r": "A",
+     "nota": "remissão ao nome próprio שָׁגֵה confere",
+     "fonte_sha": "524d3de6d1af00e2",
+     "pt_antes": "3e883b9220e155e4",
+     "pt_depois": "3e883b9220e155e4",
+     "links": 1
+    },
+    {
+     "o": 9949,
+     "r": "A",
+     "nota": "Gn 6.3 discute בשגם; preferência sobre as versões bem vertida",
+     "fonte": [
+      "\"error\" por err na acepção 1"
+     ],
+     "fonte_sha": "0260b2c0bac223d8",
+     "pt_antes": "66c3c70b6206d8a0",
+     "pt_depois": "66c3c70b6206d8a0",
+     "links": 9
+    },
+    {
+     "o": 9950,
+     "r": "A",
+     "nota": "1Sm 14.24 é remissão legítima à leitura grega, tratada em שׁגה",
+     "fonte_sha": "759e57297cc321ea",
+     "pt_antes": "861f979fb9ebb0c6",
+     "pt_depois": "861f979fb9ebb0c6",
+     "links": 25
+    },
+    {
+     "o": 9951,
+     "r": "A",
+     "nota": "remissão à p. 993b confere",
+     "fonte_sha": "44c099622683f52b",
+     "pt_antes": "de2c699c9108d3c1",
+     "pt_depois": "de2c699c9108d3c1",
+     "links": 0
+    },
+    {
+     "o": 9952,
+     "r": "A",
+     "nota": "1Sm 14.24 e Jó 12.23 são leituras variantes legítimas",
+     "fonte": [
+      "\"error\" por err no título e na acepção 1",
+      "\"רָ֑ע בְּדֶרֶךְ\" com as palavras invertidas (Pv 28.10)"
+     ],
+     "fonte_sha": "bbbad2f3737fab23",
+     "pt_antes": "7aa40b99f1d1fa94",
+     "pt_depois": "7aa40b99f1d1fa94",
+     "links": 29
+    },
+    {
+     "o": 9953,
+     "r": "A",
+     "nota": "Sl 19.13 e a leitura proposta com interrogação conferem",
+     "fonte_sha": "41af73f7dbcd818a",
+     "pt_antes": "df2f0f7cb1a6fbb4",
+     "pt_depois": "df2f0f7cb1a6fbb4",
+     "links": 1
+    },
+    {
+     "o": 9954,
+     "r": "A",
+     "nota": "engano, Gn 43.12 (J)",
+     "fonte_sha": "d27efc52b9bf02dc",
+     "pt_antes": "f777161b23029442",
+     "pt_depois": "f777161b23029442",
+     "links": 1
+    },
+    {
+     "o": 9955,
+     "r": "A",
+     "nota": "variante de van d. H. e formas gregas conferem",
+     "fonte_sha": "578d7a867a51ad62",
+     "pt_antes": "624d606fc932081c",
+     "pt_depois": "624d606fc932081c",
+     "links": 1
+    },
+    {
+     "o": 9956,
+     "r": "A",
+     "nota": "Eclo 40.29 e 50.5, Sl 33.14 e Ct 2.9 conferem",
+     "fonte_sha": "34ac938486075647",
+     "pt_antes": "7a917c290287f7b3",
+     "pt_depois": "7a917c290287f7b3",
+     "links": 7
+    },
+    {
+     "o": 9957,
+     "r": "A",
+     "nota": "Sl 7.1 e Hc 3.1, títulos; leituras segundo 𝔊 conferem",
+     "fonte_sha": "6818d4118a73ac4c",
+     "pt_antes": "f8917e7342d5d682",
+     "pt_depois": "f8917e7342d5d682",
+     "links": 2
+    },
+    {
+     "o": 9958,
+     "r": "A",
+     "nota": "UXLC traz o Qr; quatro citações Kt legítimas; \"< Qal pass.\" preferível",
+     "fonte_sha": "dbea6e0260038220",
+     "pt_antes": "bb9c6a483896edaa",
+     "pt_depois": "bb9c6a483896edaa",
+     "links": 4
+    },
+    {
+     "o": 9959,
+     "r": "A",
+     "nota": "Jz 5.30 é a conjectura tratada em שלל; não derivação de שָׁגֵל confere",
+     "fonte_sha": "904c8aa47e25e6e1",
+     "pt_antes": "492d47e05a218760",
+     "pt_depois": "492d47e05a218760",
+     "links": 4
+    },
+    {
+     "o": 9960,
+     "r": "A",
+     "nota": "árabe, etíope e assírio junto das glosas; 1Sm 21.15 traz משתגע",
+     "fonte_sha": "7f2a85fa2ae9fbc3",
+     "pt_antes": "25325bdb6118d623",
+     "pt_depois": "25325bdb6118d623",
+     "links": 7
+    },
+    {
+     "o": 9961,
+     "r": "A",
+     "nota": "Dt 28.28, Zc 12.4 e o adverbial de 2Rs 9.20 conferem",
+     "fonte_sha": "a77b98b91aa5c677",
+     "pt_antes": "a254d64a5b8a4475",
+     "pt_depois": "a254d64a5b8a4475",
+     "links": 3
+    },
+    {
+     "o": 9962,
+     "r": "A",
+     "nota": "Targum de Êx 13.12 e glosas latinas do siríaco conferem",
+     "fonte_sha": "5be6b739fd06e742",
+     "pt_antes": "045b7ee88fa3cafb",
+     "pt_depois": "045b7ee88fa3cafb",
+     "links": 2
+    },
+    {
+     "o": 9963,
+     "r": "A",
+     "nota": "Eclo 40.19 e as quatro citações de Dt conferem",
+     "fonte_sha": "d231004311b3ffa1",
+     "pt_antes": "3d8647b14c16da31",
+     "pt_depois": "3d8647b14c16da31",
+     "links": 6
+    },
+    {
+     "o": 9964,
+     "r": "A",
+     "nota": "homônimo II. שֹׁד e remissão a שׁדה conferem",
+     "fonte_sha": "04201d45156e4f6d",
+     "pt_antes": "c5284f73d0cc405d",
+     "pt_depois": "c5284f73d0cc405d",
+     "links": 1
+    },
+    {
+     "o": 9965,
+     "r": "A",
+     "nota": "etimologias assíria, fenícia e árabe e a ressalva de Zim conferem",
+     "fonte_sha": "e0f05174bb6c3545",
+     "pt_antes": "4db260367c08d7ef",
+     "pt_depois": "4db260367c08d7ef",
+     "links": 3
+    },
+    {
+     "o": 9966,
+     "r": "A",
+     "nota": "homônimo I e remissão a שׁדד conferem",
+     "fonte_sha": "b93248ce4bc653c5",
+     "pt_antes": "c5c2428426e4971f",
+     "pt_depois": "c5c2428426e4971f",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

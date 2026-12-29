@@ -1,0 +1,458 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L090",
+   "quando": "2026-12-25T00:01:23+00:00",
+   "resultado": {
+    "A": 39,
+    "C": 3,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 3697,
+     "r": "A",
+     "nota": "cognatos aramaicos e siríacos, Mc 5:41 e três citações conferem",
+     "fonte_sha": "0437e05d18565c12",
+     "pt_antes": "5dbb8b6d99a1e06d",
+     "pt_depois": "5dbb8b6d99a1e06d",
+     "links": 4
+    },
+    {
+     "o": 3698,
+     "r": "C",
+     "nota": "remissão correta; resumo genérico completado",
+     "resumo": "טלטלה: remissão a טוּל.",
+     "fonte_sha": "c417d1c2e5294351",
+     "pt_antes": "e98438c94fb90ce5",
+     "pt_depois": "e98438c94fb90ce5",
+     "links": 1
+    },
+    {
+     "o": 3699,
+     "r": "A",
+     "nota": "denominativos árabe e etíope, com tronco II, conferem",
+     "fonte_sha": "10af8e3270fa21a6",
+     "pt_antes": "e074f400da38def9",
+     "pt_depois": "e074f400da38def9",
+     "links": 0
+    },
+    {
+     "o": 3700,
+     "r": "P",
+     "nota": "Jz 6:13 não traz טל; pausal ocorre em 6:39 e 6:40, destino indeciso",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "II Samuel 1:21",
+       "tipo": "emenda",
+       "por": "1 Sm 1:21 não traz טל; 2 Sm 1:21 traz אַל־טַל, absoluto, citado de novo no artigo"
+      }
+     ],
+     "fonte": [
+      "\"1 S 1:21\" por 2 S 1:21",
+      "\"טָ֑ל Ju 6:13\": o versículo não traz a palavra; provável 6:39"
+     ],
+     "impresso": "o versículo de Juízes citado para a forma pausal טָ֑ל (+ 9 vezes): 6:39 ou 6:40?",
+     "fonte_sha": "ab6be8f123723b05",
+     "pt_antes": "c96899c8483590d7",
+     "pt_depois": "c96899c8483590d7",
+     "links": 40
+    },
+    {
+     "o": 3701,
+     "r": "A",
+     "nota": "Ne 3:3, 3:6 e Gn 19:8 trazem קרוהו e קרתי; paralelos legítimos",
+     "fonte_sha": "aa34562e37f5ef62",
+     "pt_antes": "b5749769a2c2382a",
+     "pt_depois": "b5749769a2c2382a",
+     "links": 5
+    },
+    {
+     "o": 3702,
+     "r": "A",
+     "nota": "correspondência ظ = צ e nomes aramaicos conferem",
+     "fonte_sha": "515d26e3d2fcbd13",
+     "pt_antes": "c6aac91f378e0e18",
+     "pt_depois": "c6aac91f378e0e18",
+     "links": 0
+    },
+    {
+     "o": 3703,
+     "r": "A",
+     "nota": "leituras טֵלָאם e טֵלָם de We e Dr conferem com 1 Sm 15",
+     "fonte_sha": "5a7ca15e446f77b4",
+     "pt_antes": "07f32d13ee3e5c37",
+     "pt_depois": "07f32d13ee3e5c37",
+     "links": 4
+    },
+    {
+     "o": 3704,
+     "r": "A",
+     "nota": "Ne 7:45 traz טלמן; duas acepções e grafia plena conferem",
+     "fonte_sha": "2d11cc78f9323fee",
+     "pt_antes": "001c49af9fa55386",
+     "pt_depois": "001c49af9fa55386",
+     "links": 5
+    },
+    {
+     "o": 3705,
+     "r": "A",
+     "nota": "193 links, troncos e contagens conferem; Jó 18:3 é forma metaplástica",
+     "fonte": [
+      "Hothp.: \"אַהֲרֵי אֲשֶׁר\" por אַחֲרֵי (Dt 24:4)"
+     ],
+     "fonte_sha": "7252c7c53c6fc3ab",
+     "pt_antes": "a05e170d470f8ab1",
+     "pt_depois": "a05e170d470f8ab1",
+     "links": 193
+    },
+    {
+     "o": 3706,
+     "r": "A",
+     "nota": "três acepções, subdivisões a–d e siglas P/H conferem",
+     "fonte_sha": "afa45a9f6f9b7dc4",
+     "pt_antes": "4b3f448eb4b2828d",
+     "pt_depois": "4b3f448eb4b2828d",
+     "links": 86
+    },
+    {
+     "o": 3707,
+     "r": "A",
+     "nota": "cinco acepções, contagens de sufixos e nota de RS conferem",
+     "fonte_sha": "4523b1ee69a3cb07",
+     "pt_antes": "696b6270c2e1ccac",
+     "pt_depois": "696b6270c2e1ccac",
+     "links": 41
+    },
+    {
+     "o": 3708,
+     "r": "A",
+     "nota": "crítica à pontuação de Baer e Mq 2:10 conferem",
+     "fonte_sha": "ae2121830c850210",
+     "pt_antes": "5df1dbc12b8e46ee",
+     "pt_depois": "5df1dbc12b8e46ee",
+     "links": 1
+    },
+    {
+     "o": 3709,
+     "r": "A",
+     "nota": "leituras de 𝔙, 𝔊 e 𝔗 e relação metaplástica conferem",
+     "fonte_sha": "04a8d7052675db01",
+     "pt_antes": "e0db7668ddeb2dee",
+     "pt_depois": "e0db7668ddeb2dee",
+     "links": 1
+    },
+    {
+     "o": 3710,
+     "r": "C",
+     "nota": "laços de מוֹקשׁים estão em Sl 64:6, não 64:5",
+     "refs": [
+      {
+       "n": 36,
+       "alvo": "Psalms 64:6",
+       "tipo": "emenda",
+       "por": "64:6 traz לטמון מוקשים; o próprio artigo cita 64:6 para לִטְמוֹן"
+      }
+     ],
+     "fonte": [
+      "\"ψ 64:5\" por ψ 64:6 na acepção 2"
+     ],
+     "fonte_sha": "179c2df373d89902",
+     "pt_antes": "251ed9928974fc5b",
+     "pt_depois": "251ed9928974fc5b",
+     "links": 40
+    },
+    {
+     "o": 3711,
+     "r": "A",
+     "nota": "formas plurais e aposição de Jr 41:8 conferem",
+     "fonte_sha": "09392a2aadaa9506",
+     "pt_antes": "bc13cb4860d82250",
+     "pt_depois": "bc13cb4860d82250",
+     "links": 10
+    },
+    {
+     "o": 3712,
+     "r": "A",
+     "nota": "sentidos fenícios de טנא segundo DHM conferem",
+     "fonte_sha": "8d3cb2deddec65a4",
+     "pt_antes": "5fc08f57918b829e",
+     "pt_depois": "5fc08f57918b829e",
+     "links": 0
+    },
+    {
+     "o": 3713,
+     "r": "A",
+     "nota": "vaso de metal em hebraico novo e paralelo מִשְׁאֶרֶת conferem",
+     "fonte_sha": "1eb11e948b299060",
+     "pt_antes": "9857ec5260100a18",
+     "pt_depois": "9857ec5260100a18",
+     "links": 5
+    },
+    {
+     "o": 3714,
+     "r": "A",
+     "nota": "Piel de Ct 5:3, cognatos e aramaísmo poético conferem",
+     "fonte_sha": "0f8c9344bf67267a",
+     "pt_antes": "8c5a9db8c1700589",
+     "pt_depois": "8c5a9db8c1700589",
+     "links": 1
+    },
+    {
+     "o": 3715,
+     "r": "A",
+     "nota": "Ct 1:7 traz כעטיה; é a emenda discutida, citação correta",
+     "fonte_sha": "5839a94ce417ef89",
+     "pt_antes": "2d688b9962e66c09",
+     "pt_depois": "2d688b9962e66c09",
+     "links": 3
+    },
+    {
+     "o": 3716,
+     "r": "A",
+     "nota": "formas, três acepções e oração objetiva com כִּי conferem",
+     "fonte": [
+      "parênteses desajustados: \")\" antes de \"Asrb\" e \"(—\" sem fechamento"
+     ],
+     "fonte_sha": "548b839086f585de",
+     "pt_antes": "86e8319cc635910c",
+     "pt_depois": "86e8319cc635910c",
+     "links": 19
+    },
+    {
+     "o": 3717,
+     "r": "A",
+     "nota": "Jr 48:11 já corrigido pela tabela; três acepções conferem",
+     "fonte": [
+      "rótulo \"Jo 48:11\" por Je 48:11"
+     ],
+     "fonte_sha": "d23ab5f047b290df",
+     "pt_antes": "200e4028d5904b7d",
+     "pt_depois": "200e4028d5904b7d",
+     "links": 22
+    },
+    {
+     "o": 3718,
+     "r": "A",
+     "nota": "seis citações de Gn 27 e duas de Pv 23 conferem",
+     "fonte_sha": "51c28515ee65c266",
+     "pt_antes": "81b161d4cce34d53",
+     "pt_depois": "81b161d4cce34d53",
+     "links": 8
+    },
+    {
+     "o": 3719,
+     "r": "A",
+     "nota": "imperativo de Gn 45:17 e sentidos aramaicos conferem",
+     "fonte_sha": "512151679685c084",
+     "pt_antes": "f85e93add7ee795c",
+     "pt_depois": "f85e93add7ee795c",
+     "links": 1
+    },
+    {
+     "o": 3720,
+     "r": "A",
+     "nota": "particípio Pual de Is 14:19 confere com o UXLC",
+     "fonte_sha": "9ec7b9e2ed2fdcc0",
+     "pt_antes": "bc2914ea111bafb5",
+     "pt_depois": "bc2914ea111bafb5",
+     "links": 1
+    },
+    {
+     "o": 3721,
+     "r": "A",
+     "nota": "remissão a טפף com destino correto",
+     "fonte_sha": "14efe8fee1ccac87",
+     "pt_antes": "d5ce4855a5cbe1b0",
+     "pt_depois": "d5ce4855a5cbe1b0",
+     "links": 1
+    },
+    {
+     "o": 3722,
+     "r": "A",
+     "nota": "Piel nas duas acepções e denominativo de טֶפַח conferem",
+     "fonte_sha": "fcf74375e6811724",
+     "pt_antes": "b9b539d0b32e9d34",
+     "pt_depois": "b9b539d0b32e9d34",
+     "links": 5
+    },
+    {
+     "o": 3723,
+     "r": "A",
+     "nota": "plural abstrato e Lm 2:20 conferem",
+     "fonte_sha": "d5d56a313b491b72",
+     "pt_antes": "dd88bb474b6d9595",
+     "pt_depois": "dd88bb474b6d9595",
+     "links": 1
+    },
+    {
+     "o": 3724,
+     "r": "A",
+     "nota": "medida e termo arquitetônico, com variante do Ketiv, conferem",
+     "fonte_sha": "c8d576e5b0d7c3a1",
+     "pt_antes": "2248420a84439e09",
+     "pt_depois": "2248420a84439e09",
+     "links": 4
+    },
+    {
+     "o": 3725,
+     "r": "A",
+     "nota": "medidas da mesa, do côvado e das quatro mesas conferem",
+     "fonte_sha": "778e8115f4123691",
+     "pt_antes": "b3abd481198863c0",
+     "pt_depois": "b3abd481198863c0",
+     "links": 6
+    },
+    {
+     "o": 3726,
+     "r": "A",
+     "nota": "singular de Rt 3:15 e plural de Is 3:22 conferem",
+     "fonte_sha": "0f536ee08a9366c2",
+     "pt_antes": "6d158777209aca3f",
+     "pt_depois": "6d158777209aca3f",
+     "links": 2
+    },
+    {
+     "o": 3727,
+     "r": "A",
+     "nota": "frase assíria com ṭapilti e glosa de Jó 14:17 conferem",
+     "fonte_sha": "a17dfdc003eb6eae",
+     "pt_antes": "5882c73a7a2b87d2",
+     "pt_depois": "5882c73a7a2b87d2",
+     "links": 6
+    },
+    {
+     "o": 3728,
+     "r": "A",
+     "nota": "empréstimo assírio dupsarru e remissão a שֹׁטֵר conferem",
+     "fonte_sha": "5ca9889172e26f31",
+     "pt_antes": "32e8f824926d113b",
+     "pt_depois": "32e8f824926d113b",
+     "links": 4
+    },
+    {
+     "o": 3729,
+     "r": "A",
+     "nota": "cognatos árabes, siríaco e infinitivo de Is 3:16 conferem",
+     "fonte_sha": "ac96bdef269cd4f6",
+     "pt_antes": "03b2418a167e45a0",
+     "pt_depois": "03b2418a167e45a0",
+     "links": 1
+    },
+    {
+     "o": 3730,
+     "r": "A",
+     "nota": "contagens, omissão de 𝔊 e casos que incluem mulheres conferem",
+     "fonte_sha": "86111b7694bacd0c",
+     "pt_antes": "a074a34a3cb3cfce",
+     "pt_depois": "a074a34a3cb3cfce",
+     "links": 42
+    },
+    {
+     "o": 3731,
+     "r": "C",
+     "nota": "colchetes acrescentados ao lema; שׁמן está em Is 6:10",
+     "edicoes": [
+      {
+       "de": "† [טָפַשׁ]",
+       "para": "† טָפַשׁ",
+       "por": "a fonte não põe o lema entre colchetes; a forma ocorre em Sl 119:70"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Isaiah 6:10",
+       "tipo": "emenda",
+       "por": "הַשְׁמֵן ocorre em Is 6:10; 6:11 não traz שׁמן"
+      }
+     ],
+     "fonte": [
+      "\"Is 6:11\" por Is 6:10"
+     ],
+     "fonte_sha": "8b671130de7387d7",
+     "pt_antes": "164977e255e48135",
+     "pt_depois": "e5acb7198e14b885",
+     "links": 2
+    },
+    {
+     "o": 3732,
+     "r": "A",
+     "nota": "Tafate, filha de Salomão, 1 Rs 4:11 confere",
+     "fonte_sha": "40d25beeea4a6450",
+     "pt_antes": "8599ef1c43512104",
+     "pt_depois": "8599ef1c43512104",
+     "links": 1
+    },
+    {
+     "o": 3733,
+     "r": "A",
+     "nota": "troncos árabes ii e viii e dois provérbios conferem",
+     "fonte_sha": "65f5acaad93ec106",
+     "pt_antes": "01a79bcb0d2aba09",
+     "pt_depois": "01a79bcb0d2aba09",
+     "links": 2
+    },
+    {
+     "o": 3734,
+     "r": "A",
+     "nota": "variantes de 𝔊 e parentesco conferem; parêntese órfão vem da fonte",
+     "fonte": [
+      "falta o parêntese de abertura antes de \"𝔊 here, not in Ch\""
+     ],
+     "fonte_sha": "cbfc6faa96c8f24d",
+     "pt_antes": "f690426b3a63a776",
+     "pt_depois": "f690426b3a63a776",
+     "links": 2
+    },
+    {
+     "o": 3735,
+     "r": "A",
+     "nota": "duas formas árabes e etíope conferem",
+     "fonte_sha": "f4095c168d3e346a",
+     "pt_antes": "fa88fdb8b9d239c8",
+     "pt_depois": "fa88fdb8b9d239c8",
+     "links": 0
+    },
+    {
+     "o": 3736,
+     "r": "A",
+     "nota": "feminino טְרִיָּה e divergência de De Che conferem",
+     "fonte_sha": "f8569d0c01f13391",
+     "pt_antes": "2d5711727ebc63b7",
+     "pt_depois": "2d5711727ebc63b7",
+     "links": 2
+    },
+    {
+     "o": 3737,
+     "r": "A",
+     "nota": "Hifil de Jó 37:11 e contraste com o árabe conferem",
+     "fonte_sha": "745c772470456303",
+     "pt_antes": "850e9c7cbec6155b",
+     "pt_depois": "850e9c7cbec6155b",
+     "links": 1
+    },
+    {
+     "o": 3738,
+     "r": "A",
+     "nota": "Is 1:14 e Dt 1:12 e suas glosas conferem",
+     "fonte_sha": "64fa690d72b91df9",
+     "pt_antes": "75e956f7105a8b8a",
+     "pt_depois": "75e956f7105a8b8a",
+     "links": 2
+    },
+    {
+     "o": 3739,
+     "r": "A",
+     "nota": "perfeito e imperfeito, três construções e emenda de Sf 2:2 conferem",
+     "fonte_sha": "62497945516a09e3",
+     "pt_antes": "c764c4595e0d3c7e",
+     "pt_depois": "c764c4595e0d3c7e",
+     "links": 50
+    }
+   ]
+  }
+ ]
+}

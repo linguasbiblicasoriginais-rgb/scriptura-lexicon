@@ -1,0 +1,389 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I04",
+   "quando": "2026-12-24T19:11:16+00:00",
+   "resultado": {
+    "A": 7,
+    "C": 11
+   },
+   "artigos": [
+    {
+     "o": 1419,
+     "r": "A",
+     "nota": "'2 fpl.' é o que está impresso; lapso do próprio livro por 3 fpl.",
+     "escaner": {
+      "pagina": 132,
+      "leitura": "Está impresso '2 fpl. וַתְּבַקַּעְנָה 2 K 2:24'; o '2' é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "daf80a8bfc405043",
+     "pt_antes": "a69eb7dca7bb385e",
+     "pt_depois": "a69eb7dca7bb385e",
+     "links": 100
+    },
+    {
+     "o": 1428,
+     "r": "C",
+     "nota": "redação dos Corrigenda impressos: latitude de Siló, sem o texto antigo misturado",
+     "edicoes": [
+      {
+       "de": "à latitude de Siquém; denominado limite (meridional) de Amom, Shiloh; limite",
+       "para": "à latitude de Siló; limite",
+       "por": "os Corrigenda substituem 'Shechem; called (southern) boundary of Ammon' por 'Shiloh'"
+      },
+      {
+       "de": "de Amom, ‹12›, e (setentrional) dos amorreus (cf. ‹13›), ‹14›; mas há certa confusão (Di, Nm 21.24; Dt 2.37);—moderno",
+       "para": "de Amom, ‹12› (cf. ‹13›), ‹14›; moderno",
+       "por": "trecho antigo suprimido pelos Corrigenda"
+      }
+     ],
+     "fonte": [
+      "a fonte digital mistura o texto da p. 132-133 com a redação que o substitui nos Corrigenda (p. 1121): 'latitude of Shechem; called (southern) boundary of Ammon Shiloh'"
+     ],
+     "escaner": {
+      "pagina": 1121,
+      "leitura": "Os Corrigenda (132b) mandam ler: 'in lat. of Shiloh; N. border of Amorites, Nu 21:24 (v. Di), Ju 11:22; in its upper course it runs S. to N., hence (W.) border of Ammon, Dt 3:16 (cf. 2:37), Jos 12:2; mod. Wady Zerqa Bd Pal 181'; o corpo do livro (p. 132-133) trazia 'in latitude of Shechem; called (southern) boundary of Ammon'.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a5f71424c84e0df5",
+     "pt_antes": "c81eded2b09630ee",
+     "pt_depois": "6bb04e49c3a89766",
+     "links": 14
+    },
+    {
+     "o": 1435,
+     "r": "C",
+     "nota": "palavra antes de ψ 83:17 é שׁמך, com kaf final",
+     "edicoes": [
+      {
+       "de": "שׁמד ‹210›",
+       "para": "שׁמך ‹210›",
+       "por": "o impresso traz שׁמך"
+      }
+     ],
+     "fonte": [
+      "שׁמד por שׁמך antes de ψ 83:17"
+     ],
+     "escaner": {
+      "pagina": 135,
+      "leitura": "Está impresso שׁמך antes de ψ 83:17.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3c79aa71f32b9da6",
+     "pt_antes": "63d56625f0c05709",
+     "pt_depois": "a20983e78dee58ec",
+     "links": 237
+    },
+    {
+     "o": 1436,
+     "r": "A",
+     "nota": "'n.m.' é o que o livro traz, embora a forma seja feminina",
+     "escaner": {
+      "pagina": 135,
+      "leitura": "Está impresso 'n.m. request, entreaty'; o gênero masculino é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "88970e5c5f34b4ce",
+     "pt_antes": "dd425880469bfbf1",
+     "pt_depois": "dd425880469bfbf1",
+     "links": 6
+    },
+    {
+     "o": 1456,
+     "r": "A",
+     "nota": "Gn 17:7, 13, 18, 19 impressos assim; 18 é lapso do livro",
+     "escaner": {
+      "pagina": 137,
+      "leitura": "Está impresso 'Gn 9:16 17:7.13.18.19 Ex 31:16'; o 18 é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1ecbbcb3a493687e",
+     "pt_antes": "3ceeb91cc43422d6",
+     "pt_depois": "3ceeb91cc43422d6",
+     "links": 346
+    },
+    {
+     "o": 1466,
+     "r": "C",
+     "nota": "lema vocalizado בָּרִיחַ no impresso",
+     "edicoes": [
+      {
+       "de": "II. בְּרִיחַ",
+       "para": "II. בָּרִיחַ",
+       "por": "o impresso traz qamets"
+      }
+     ],
+     "fonte": [
+      "lema בְּרִיחַ por בָּרִיחַ"
+     ],
+     "resumo": "בָּרִיחַ: nome próprio masculino, filho de Semaías.",
+     "escaner": {
+      "pagina": 138,
+      "leitura": "O lema II está impresso בָּרִיחַ, com qamets.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5fa5e3d35c04c831",
+     "pt_antes": "07da6a60a7fe876f",
+     "pt_depois": "9a8f28a3b6068507",
+     "links": 1
+    },
+    {
+     "o": 1476,
+     "r": "C",
+     "nota": "duas formas do Piel com bet, conforme o impresso",
+     "edicoes": [
+      {
+       "de": "תְּכָֽרֲכַנִּי",
+       "para": "תְּבָֽרֲכַנִּי",
+       "por": "o impresso traz bet"
+      },
+      {
+       "de": "יְרָֽרֲכוּכָה",
+       "para": "יְבָֽרֲכוּכָה",
+       "por": "o impresso traz bet"
+      }
+     ],
+     "fonte": [
+      "תְּכָֽרֲכַנִּי por תְּבָֽרֲכַנִּי; יְרָֽרֲכוּכָה por יְבָֽרֲכוּכָה"
+     ],
+     "escaner": {
+      "pagina": 138,
+      "leitura": "Estão impressos תְּבָרֲכַנִּי em Gn 27:19.31 e יְבָרֲכוּכָה em ψ 145:10, ambos com bet.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "67bae429bb1002a1",
+     "pt_antes": "6e655028c3a2e02e",
+     "pt_depois": "aec2516d54a5e2c9",
+     "links": 334
+    },
+    {
+     "o": 1477,
+     "r": "C",
+     "nota": "árabe com bā'; siríaco confirmado",
+     "edicoes": [
+      {
+       "de": "رُكْنَةٌ",
+       "para": "رُكْبَةٌ",
+       "por": "o impresso traz bā'"
+      }
+     ],
+     "fonte": [
+      "رُكْنَةٌ por رُكْبَةٌ"
+     ],
+     "escaner": {
+      "pagina": 139,
+      "leitura": "O árabe está impresso رُكْبَةٌ, com bā'; o siríaco ܒܪܽܘܟ está como no texto atual.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "779debc214c22396",
+     "pt_antes": "b520ec8b4ca0bfff",
+     "pt_depois": "76fd51e1f22e5223",
+     "links": 29
+    },
+    {
+     "o": 1478,
+     "r": "A",
+     "nota": "lema com hireq também no impresso",
+     "escaner": {
+      "pagina": 139,
+      "leitura": "O lema I está impresso בִּרָכָה, com hireq sob o bet; a vocalização é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b0691cb5d7e83b80",
+     "pt_antes": "427440d02fd54c9f",
+     "pt_depois": "427440d02fd54c9f",
+     "links": 67
+    },
+    {
+     "o": 1483,
+     "r": "A",
+     "nota": "o 's.' antes de 'Yah abençoa' está no livro",
+     "escaner": {
+      "pagina": 140,
+      "leitura": "Está impresso '(= יְבָרֶכְיָהוּ s. Yah blesseth Ges § 27, 3)'; o 's.' é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "559eb2de2c532765",
+     "pt_antes": "ba833440b8c797bb",
+     "pt_depois": "ba833440b8c797bb",
+     "links": 12
+    },
+    {
+     "o": 1499,
+     "r": "C",
+     "nota": "forma do Hitpael com bet",
+     "edicoes": [
+      {
+       "de": "תִּתְכָּרַר",
+       "para": "תִּתְבָּרַר",
+       "por": "o impresso traz bet"
+      }
+     ],
+     "fonte": [
+      "תִּתְכָּרַר por תִּתְבָּרַר"
+     ],
+     "escaner": {
+      "pagina": 141,
+      "leitura": "Está impresso תִּתְבָּרַר ψ 18:27, com bet.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6791a9581c261acc",
+     "pt_antes": "a2c40b3e237688d3",
+     "pt_depois": "22157b976c4fc1e9",
+     "links": 31
+    },
+    {
+     "o": 1540,
+     "r": "A",
+     "nota": "NH e as duas formas estão assim no livro",
+     "escaner": {
+      "pagina": 143,
+      "leitura": "Está impresso 'NH בְּתוּלָא, ܒܬܽܘܠܴܐ', sem outra língua nomeada antes da forma siríaca.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d4fa2a6127ed1ba9",
+     "pt_antes": "35e5691a80b31275",
+     "pt_depois": "35e5691a80b31275",
+     "links": 57
+    },
+    {
+     "o": 1552,
+     "r": "C",
+     "nota": "siríaco com álef, não lâmed",
+     "edicoes": [
+      {
+       "de": "ܐܶܬܓܰܠܻܝ",
+       "para": "ܐܶܬܓܰܐ̱ܝ",
+       "por": "o impresso traz álef com traço inferior"
+      }
+     ],
+     "fonte": [
+      "ܐܶܬܓܰܠܻܝ por ܐܶܬܓܰܐ̱ܝ; 'Ethiopic' por 'Ethp.'"
+     ],
+     "escaner": {
+      "pagina": 144,
+      "leitura": "A forma siríaca está impressa ܐܶܬܓܰܐ̱ܝ, com álef depois do gamal e um traço sob esse álef.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "07b38a8565cd05ec",
+     "pt_antes": "f8901b2665dbb164",
+     "pt_depois": "d5495f5d0ee2cfd5",
+     "links": 13
+    },
+    {
+     "o": 1564,
+     "r": "C",
+     "nota": "segunda citação de 1.c é Lv 25:33",
+     "refs": [
+      {
+       "n": 29,
+       "alvo": "Leviticus 25:33",
+       "tipo": "emenda",
+       "por": "o impresso traz Lv 25:26.33; a fonte digital trocou 33 por 23"
+      }
+     ],
+     "fonte": [
+      "Lv 25:23 por Lv 25:33 em 1.c"
+     ],
+     "escaner": {
+      "pagina": 145,
+      "leitura": "Está impresso 'redeeming a field Lv 25:26.33 (H)'.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "19c2d008dd9bdfe2",
+     "pt_antes": "c7fe549e6a073c74",
+     "pt_depois": "c7fe549e6a073c74",
+     "links": 105
+    },
+    {
+     "o": 1586,
+     "r": "A",
+     "nota": "'sf.' está no livro, embora as formas sejam plurais",
+     "escaner": {
+      "pagina": 147,
+      "leitura": "Está impresso 'sf. יִגְבְּהוּ Ez 31:14'; a abreviação é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "001705df4811ad96",
+     "pt_antes": "48ea55ba54d5ce6e",
+     "pt_depois": "48ea55ba54d5ce6e",
+     "links": 55
+    },
+    {
+     "o": 1707,
+     "r": "C",
+     "nota": "γμβεθ confirmado; corrigida a forma hebraica de Lag",
+     "edicoes": [
+      {
+       "de": "גֻּבְּדִים",
+       "para": "גֻּבְּרִים",
+       "por": "o impresso traz resh"
+      }
+     ],
+     "fonte": [
+      "גֻּבְּדִים por גֻּבְּרִים"
+     ],
+     "escaner": {
+      "pagina": 155,
+      "leitura": "A forma armênia está impressa em letras gregas, γμβεθ; a leitura de Lag está impressa גֻּבְּרִים, com resh.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "594965d2e8b927e9",
+     "pt_antes": "e0dd917c55b1b031",
+     "pt_depois": "e7cab65c2b2f8d24",
+     "links": 1
+    },
+    {
+     "o": 1753,
+     "r": "C",
+     "nota": "forma atribuída a Du é עֻזִּי",
+     "edicoes": [
+      {
+       "de": "עֻוִּי",
+       "para": "עֻזִּי",
+       "por": "o impresso traz zayin"
+      }
+     ],
+     "fonte": [
+      "עֻוִּי por עֻזִּי"
+     ],
+     "escaner": {
+      "pagina": 159,
+      "leitura": "Está impresso 'Du עֻזִּי', com zayin.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f8e1207ad2e760ef",
+     "pt_antes": "fab2e10420b05989",
+     "pt_depois": "61caaa4e8d0423b6",
+     "links": 3
+    },
+    {
+     "o": 1814,
+     "r": "C",
+     "nota": "etíope ገለደ, sem a letra latina intrusa",
+     "edicoes": [
+      {
+       "de": "ገlለደ",
+       "para": "ገለደ",
+       "por": "o impresso traz só três letras etíopes"
+      }
+     ],
+     "fonte": [
+      "'ገlለደ' com letra latina intrusa, por ገለደ"
+     ],
+     "escaner": {
+      "pagina": 162,
+      "leitura": "A palavra etíope está impressa ገለደ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "72e8b1fc28a4f2aa",
+     "pt_antes": "6c79920396c49271",
+     "pt_depois": "9fa4bcb6bdb9aeb9",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

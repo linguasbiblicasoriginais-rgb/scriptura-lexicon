@@ -1,0 +1,459 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I08",
+   "quando": "2026-12-28T22:21:27+00:00",
+   "resultado": {
+    "A": 21,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 463,
+     "r": "A",
+     "nota": "siríaco, árabe e etíope de \"quem\" conferem",
+     "escaner": {
+      "pagina": 1100,
+      "leitura": "O livro traz ܡܰܢ, منْ (o kasra de مِنْ não se vê na imagem), መኑ, مَنْ, ܡܰܢܽܘ de ܡܰܢ ܗܽܘ e ܡܰܢ ܕ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a1e4f2ac5d833f71",
+     "pt_antes": "2e921bef09450f93",
+     "pt_depois": "2e921bef09450f93",
+     "links": 15
+    },
+    {
+     "o": 477,
+     "r": "A",
+     "nota": "ܡܳܪܶܐ, ܡܳܪܳܐ, ܡܳܪܝܳܐ, ܡܐܪ e مَرْءٌ conferem",
+     "escaner": {
+      "pagina": 1101,
+      "leitura": "O livro traz ܡܳܪܶܐ, enfático ܡܳܪܳܐ, ܡܳܪܝܳܐ, cristão-palestinense ܡܐܪ e árabe مَرْءٌ \"man\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "78e207b36f2fb21c",
+     "pt_antes": "f78697cd0f3c2c71",
+     "pt_depois": "f78697cd0f3c2c71",
+     "links": 4
+    },
+    {
+     "o": 496,
+     "r": "A",
+     "nota": "ܢܰܒܪܶܫܬܳܐ e نِبْرَاس conferem",
+     "escaner": {
+      "pagina": 1102,
+      "leitura": "O livro traz siríaco ܢܰܒܪܶܫܬܳܐ e árabe نِبْرَاس, empréstimo do aramaico.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a10fb2e55046b7a9",
+     "pt_antes": "efc800ae3c15d6a2",
+     "pt_depois": "efc800ae3c15d6a2",
+     "links": 1
+    },
+    {
+     "o": 497,
+     "r": "A",
+     "nota": "ܢܓܰܕ \"puxar, conduzir\" confere",
+     "escaner": {
+      "pagina": 1102,
+      "leitura": "O livro traz siríaco ܢܓܰܕ \"draw along, lead\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1634ca679d252179",
+     "pt_antes": "a250c2fa1f65282b",
+     "pt_depois": "a250c2fa1f65282b",
+     "links": 5
+    },
+    {
+     "o": 501,
+     "r": "A",
+     "nota": "مِدْمَاكٌ confere",
+     "escaner": {
+      "pagina": 1102,
+      "leitura": "O livro traz مِدْمَاكٌ como empréstimo (Frä 12).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4067a98bb8b681f7",
+     "pt_antes": "6aa420b45ed4603f",
+     "pt_depois": "6aa420b45ed4603f",
+     "links": 2
+    },
+    {
+     "o": 505,
+     "r": "A",
+     "nota": "ܢܽܘܗܪܳܐ confere",
+     "escaner": {
+      "pagina": 1102,
+      "leitura": "O livro traz siríaco ܢܽܘܗܪܳܐ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1eb5e092d06a2696",
+     "pt_antes": "033a87f7ad63ffc9",
+     "pt_depois": "033a87f7ad63ffc9",
+     "links": 2
+    },
+    {
+     "o": 510,
+     "r": "A",
+     "nota": "نقص \"prejudicar\" confere",
+     "escaner": {
+      "pagina": 1102,
+      "leitura": "O livro traz árabe نقص \"impair\", sem vogais.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "02298f19e996da40",
+     "pt_antes": "d00159d9e3e7abc6",
+     "pt_depois": "d00159d9e3e7abc6",
+     "links": 4
+    },
+    {
+     "o": 523,
+     "r": "A",
+     "nota": "duas formas siríacas e duas árabes conferem com as glosas",
+     "escaner": {
+      "pagina": 1103,
+      "leitura": "O livro traz ܢܦܰܩ, نَافِقَاءُ \"hole\", ܢܦܰܩܬܳܐ \"outlay\" e نَفَقَةٌ \"household outlay\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "93d412cffac277ca",
+     "pt_antes": "8c4d5b3532ca8efa",
+     "pt_depois": "8c4d5b3532ca8efa",
+     "links": 10
+    },
+    {
+     "o": 538,
+     "r": "A",
+     "nota": "ܢܬܰܪ e نَثَرَ \"espalhar\" conferem",
+     "escaner": {
+      "pagina": 1103,
+      "leitura": "O livro traz siríaco ܢܬܰܪ e árabe نَثَرَ \"scatter\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "438567be330901c5",
+     "pt_antes": "1efe1d29e7c05340",
+     "pt_depois": "1efe1d29e7c05340",
+     "links": 1
+    },
+    {
+     "o": 545,
+     "r": "A",
+     "nota": "ܨܦܽܘܢܝܳܐ confere",
+     "escaner": {
+      "pagina": 1104,
+      "leitura": "O livro traz siríaco ܨܦܽܘܢܝܳܐ id., junto do Qerê סוּפֹּנְיָה.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "abb9e6df43056a37",
+     "pt_antes": "b93d5246ffcb7dd6",
+     "pt_depois": "b93d5246ffcb7dd6",
+     "links": 4
+    },
+    {
+     "o": 553,
+     "r": "A",
+     "nota": "سِرْبَالٌ \"manto\" e زربول \"sapato\" conferem",
+     "escaner": {
+      "pagina": 1104,
+      "leitura": "O livro traz árabe سِرْبَالٌ \"mantle\" e árabe egípcio زربول \"shoe\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ce28ec175288a614",
+     "pt_antes": "3d129d92571c57d4",
+     "pt_depois": "3d129d92571c57d4",
+     "links": 2
+    },
+    {
+     "o": 556,
+     "r": "A",
+     "nota": "ܣܬܰܪ confere",
+     "escaner": {
+      "pagina": 1104,
+      "leitura": "O livro traz siríaco ܣܬܰܪ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f16d0c5f8e18d5cb",
+     "pt_antes": "013733afdc5622dc",
+     "pt_depois": "013733afdc5622dc",
+     "links": 2
+    },
+    {
+     "o": 566,
+     "r": "C",
+     "nota": "siríaco e árabe conferem; assírio e ano da revista corrigidos",
+     "edicoes": [
+      {
+       "de": "<i>(ḫ)adon(n)u, edanu</i>",
+       "para": "<i>(ḫ)adan(n)u, edanu</i>",
+       "por": "o livro traz adan(n)u"
+      },
+      {
+       "de": "ZMG liii (1889), 197",
+       "para": "ZMG liii (1899), 197",
+       "por": "o livro traz 1899"
+      }
+     ],
+     "fonte": [
+      "\"(ḫ)adon(n)u\" por (ḫ)adan(n)u",
+      "\"ZMG liii (1889)\" por 1899"
+     ],
+     "escaner": {
+      "pagina": 1105,
+      "leitura": "O livro traz siríaco ܥܶܕܳܢܳܐ, árabe عدّان, assírio (ḫ)adan(n)u, edanu e ZMG liii (1899); se há fatha sobre o shadda árabe, não se distingue.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cb426a04d697d79a",
+     "pt_antes": "48511ecfd43c5442",
+     "pt_depois": "64b21fbdba3cc8c7",
+     "links": 16
+    },
+    {
+     "o": 570,
+     "r": "C",
+     "nota": "segunda forma árabe é عَائِرٌ; as demais conferem",
+     "edicoes": [
+      {
+       "de": "عَاىِٔرٌ",
+       "para": "عَائِرٌ",
+       "por": "a fonte digital compôs a letra ئ com ى e hamza soltos; o livro traz عَائِرٌ"
+      }
+     ],
+     "fonte": [
+      "\"عَاىِٔرٌ\" por عَائِرٌ"
+     ],
+     "escaner": {
+      "pagina": 1105,
+      "leitura": "O livro traz siríaco ܥܽܘܪܳܐ e árabe عُوَّارٌ, عَائِرٌ \"mote\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "56f29fb04939e061",
+     "pt_antes": "b5d89e95467ff9b1",
+     "pt_depois": "b136d04c51f60ae5",
+     "links": 1
+    },
+    {
+     "o": 577,
+     "r": "A",
+     "nota": "ܥܳܪ \"despertar\" e ܥܺܝܪ \"desperto\" conferem",
+     "escaner": {
+      "pagina": 1105,
+      "leitura": "O livro traz siríaco ܥܳܪ \"wake\" e ܥܺܝܪ \"waking\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d090f0fd900ac231",
+     "pt_antes": "0e8a3c00739c6edc",
+     "pt_depois": "0e8a3c00739c6edc",
+     "links": 3
+    },
+    {
+     "o": 586,
+     "r": "A",
+     "nota": "ܥܶܠ e ܠܥܶܠ \"acima\" conferem",
+     "escaner": {
+      "pagina": 1106,
+      "leitura": "O livro traz siríaco ܥܶܠ em ܠܥܶܠ \"above\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6ffeab0b8de56f45",
+     "pt_antes": "86e3078c58430d18",
+     "pt_depois": "86e3078c58430d18",
+     "links": 2
+    },
+    {
+     "o": 587,
+     "r": "A",
+     "nota": "ܥܶܠܬܳܐ confere",
+     "escaner": {
+      "pagina": 1106,
+      "leitura": "O livro traz siríaco ܥܶܠܬܳܐ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "aae46e45858f2e01",
+     "pt_antes": "bcc4ba3abf33d148",
+     "pt_depois": "bcc4ba3abf33d148",
+     "links": 3
+    },
+    {
+     "o": 589,
+     "r": "C",
+     "nota": "plural siríaco leva seyame; ܡܰܥܰܠ confere",
+     "edicoes": [
+      {
+       "de": "ܡܰܥܳܠܰܝ",
+       "para": "ܡܰܥܳܠܰܝ̈",
+       "por": "o livro traz os dois pontos do plural (seyame)"
+      }
+     ],
+     "fonte": [
+      "\"ܡܰܥܳܠܰܝ\" sem o seyame impresso"
+     ],
+     "escaner": {
+      "pagina": 1106,
+      "leitura": "O livro traz siríaco ܡܰܥܰܠ e o plural ܡܰܥܳܠܰܝ̈, com os dois pontos do plural (seyame).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4921c9f438433d6e",
+     "pt_antes": "3549bd715dc33fad",
+     "pt_depois": "7565ed9c87581a52",
+     "links": 1
+    },
+    {
+     "o": 595,
+     "r": "A",
+     "nota": "ܥܰܡ confere",
+     "escaner": {
+      "pagina": 1107,
+      "leitura": "O livro traz siríaco (ܥܰܡ).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2fdeb2c089238bd8",
+     "pt_antes": "d6179f9799530bb0",
+     "pt_depois": "d6179f9799530bb0",
+     "links": 21
+    },
+    {
+     "o": 609,
+     "r": "A",
+     "nota": "ܥܦܳܐ \"envolver\" e ܥܽܘܦܝܳܐ \"flor\" conferem",
+     "escaner": {
+      "pagina": 1107,
+      "leitura": "O livro traz siríaco ܥܦܳܐ Pa. \"enwrap\" e ܥܽܘܦܝܳܐ \"flower\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6f874c7876bd23eb",
+     "pt_antes": "cef2ff36fbdf5c5f",
+     "pt_depois": "cef2ff36fbdf5c5f",
+     "links": 0
+    },
+    {
+     "o": 616,
+     "r": "A",
+     "nota": "غرد \"soltar um grito\" confere",
+     "escaner": {
+      "pagina": 1107,
+      "leitura": "O livro traz árabe غرد \"give a cry\", sem vogais.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b9377eeeb33c8bb4",
+     "pt_antes": "cd738c8c7b99ca77",
+     "pt_depois": "cd738c8c7b99ca77",
+     "links": 2
+    },
+    {
+     "o": 626,
+     "r": "A",
+     "nota": "consoantes de ܥܬܝܩ ܝܘܡܬܐ conferem; vogal i não se distingue",
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "O livro traz ܥܬܝܩ ܝܘܡܬܐ com as mesmas consoantes e as vogais a e ā; há traços horizontais sobre o ܬ e o ܘ, e a vogal i de ܥܰܬܻܝܩ não se distingue.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c2ec1e8d61e617cd",
+     "pt_antes": "2583678179d90b52",
+     "pt_depois": "2583678179d90b52",
+     "links": 3
+    },
+    {
+     "o": 629,
+     "r": "C",
+     "nota": "ܦܰܚܳܪܳܐ confere; assírio é paḫ(ḫ)âru",
+     "edicoes": [
+      {
+       "de": "<i>paḫâru</i>",
+       "para": "<i>paḫ(ḫ)âru</i>",
+       "por": "o livro traz paḫ(ḫ)âru"
+      }
+     ],
+     "fonte": [
+      "\"paḫâru\" por paḫ(ḫ)âru"
+     ],
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "O livro traz siríaco ܦܰܚܳܪܳܐ e assírio paḫ(ḫ)âru.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "843a29ab7356d16d",
+     "pt_antes": "92c0387eaa3101c2",
+     "pt_depois": "cc575b398187fa33",
+     "links": 1
+    },
+    {
+     "o": 634,
+     "r": "A",
+     "nota": "ܦܠܰܚ confere",
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "O livro traz siríaco ܦܠܰܚ, logo após 𝔗 \"serve\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "31ed0b0622be57fd",
+     "pt_antes": "3ec47020b257fedc",
+     "pt_depois": "3ec47020b257fedc",
+     "links": 10
+    },
+    {
+     "o": 649,
+     "r": "C",
+     "nota": "ܦܫܰܪ e فسّر conferem; lema impresso entre colchetes",
+     "edicoes": [
+      {
+       "de": "† פְּשַׁר ",
+       "para": "† [פְּשַׁר] ",
+       "por": "o livro traz o lema entre colchetes"
+      }
+     ],
+     "fonte": [
+      "lema sem os colchetes do livro"
+     ],
+     "escaner": {
+      "pagina": 1109,
+      "leitura": "O livro traz siríaco ܦܫܰܪ, árabe فسّر (empréstimo) e o lema entre colchetes, [פְּשַׁר].",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "321d5ab3b3a688ee",
+     "pt_antes": "be79753362ffb786",
+     "pt_depois": "b797b29fd1c79408",
+     "links": 2
+    },
+    {
+     "o": 664,
+     "r": "A",
+     "nota": "siríaco, dois árabes e dois etíopes conferem com as glosas",
+     "escaner": {
+      "pagina": 1109,
+      "leitura": "O livro traz ܨܠܴܐ, صَلًا \"middle of the back\", صلا ii. \"pray\", ጸለወ \"bow\" e ጸለየ \"pray\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b35d1546d13a0c03",
+     "pt_antes": "116c2320626aa061",
+     "pt_depois": "116c2320626aa061",
+     "links": 2
+    },
+    {
+     "o": 671,
+     "r": "C",
+     "nota": "formas siríacas conferem; na acepção 2 o livro traz כֹּל",
+     "edicoes": [
+      {
+       "de": "com בֹּל,",
+       "para": "com כֹּל,",
+       "por": "o livro traz כֹּל"
+      }
+     ],
+     "fonte": [
+      "\"בֹּל\" por כֹּל"
+     ],
+     "escaner": {
+      "pagina": 1110,
+      "leitura": "O livro traz ܩܒܽܘܠ, ܩܽܘܒܠܴܐ \"aspect\", ܡܶܢ ܩܒܽܘܠ \"in front\", ܠܽܘܩܒܰܠ e com sufixo ܠܩܽܘܒܠܶܗ; na acepção 2, \"c. כֹּל\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "270d0dc6c910e7f4",
+     "pt_antes": "b58dd5e451e8925a",
+     "pt_depois": "13546cdf9d7c5a52",
+     "links": 31
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1318 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L002",
+   "quando": "2026-12-28T22:05:24+00:00",
+   "resultado": {
+    "A": 74,
+    "C": 31,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 112,
+     "r": "A",
+     "nota": "lugar; remissões ao hebraico e בָּתְרָךְ (= בָּתַר + sufixo) conferem",
+     "fonte_sha": "67394cb091163b81",
+     "pt_antes": "b49e1e9e55907109",
+     "pt_depois": "b49e1e9e55907109",
+     "links": 11
+    },
+    {
+     "o": 113,
+     "r": "A",
+     "nota": "remissão a נְתַר aramaico correta",
+     "fonte_sha": "52bf53b9417adc33",
+     "pt_antes": "c72fa9231904df49",
+     "pt_depois": "c72fa9231904df49",
+     "links": 1
+    },
+    {
+     "o": 114,
+     "r": "A",
+     "nota": "37 citações conferidas; ב de lugar, instrumento e preço combinam",
+     "fonte_sha": "6b63d464ccf028af",
+     "pt_antes": "133df7ef1f1a5e18",
+     "pt_depois": "133df7ef1f1a5e18",
+     "links": 37
+    },
+    {
+     "o": 115,
+     "r": "C",
+     "nota": "remissão levada ao verbo רָעַע, sentido 1 (desagradar)",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, רָעַע",
+       "tipo": "lexico",
+       "por": "o sentido 1 (be displeasing) está no verbo I רָעַע, não na raiz"
+      }
+     ],
+     "fonte_sha": "df037bd36aa1f288",
+     "pt_antes": "f67c94ede5263388",
+     "pt_depois": "f67c94ede5263388",
+     "links": 2
+    },
+    {
+     "o": 116,
+     "r": "A",
+     "nota": "וּבִאישְׁתָּא como Baer; Ed 4.12 traz variante do Kt/Qr",
+     "fonte_sha": "e0fe47b5292178c7",
+     "pt_antes": "975967c8772da197",
+     "pt_depois": "975967c8772da197",
+     "links": 1
+    },
+    {
+     "o": 117,
+     "r": "A",
+     "nota": "remissão a אֲתַר correta",
+     "fonte_sha": "9f501b938539fe88",
+     "pt_antes": "a0f1db6e39e42340",
+     "pt_depois": "a0f1db6e39e42340",
+     "links": 1
+    },
+    {
+     "o": 118,
+     "r": "A",
+     "nota": "contagem 15 Dn e 9 Ed preservada",
+     "fonte_sha": "026db04054864d2f",
+     "pt_antes": "81d9a3af46b6ec0c",
+     "pt_depois": "81d9a3af46b6ec0c",
+     "links": 1
+    },
+    {
+     "o": 119,
+     "r": "A",
+     "nota": "plural enfático substantivado, Ed 4.9",
+     "fonte_sha": "6b77464ffc6abf26",
+     "pt_antes": "27c46e2544221fc4",
+     "pt_depois": "27c46e2544221fc4",
+     "links": 1
+    },
+    {
+     "o": 120,
+     "r": "C",
+     "nota": "vírgula entre 𝔗 e siríaco; imperativo em Dn 4.11 confere",
+     "edicoes": [
+      {
+       "de": "assim 𝔗 siríaco",
+       "para": "assim 𝔗, siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "fonte_sha": "bac0fa0f02a13d4b",
+     "pt_antes": "946f4a13b6d0ec21",
+     "pt_depois": "d742dae224e959a3",
+     "links": 1
+    },
+    {
+     "o": 121,
+     "r": "A",
+     "nota": "formas de Pael, Hitpeel e Hitpaal e onze citações conferem",
+     "fonte_sha": "7bb20d2e66a68868",
+     "pt_antes": "8655b5a2a72c2861",
+     "pt_depois": "8655b5a2a72c2861",
+     "links": 11
+    },
+    {
+     "o": 122,
+     "r": "A",
+     "nota": "בְּב׳ e K§61 preservados; Ed 4.23",
+     "fonte_sha": "531c238454744b74",
+     "pt_antes": "71025aeac55f8280",
+     "pt_depois": "71025aeac55f8280",
+     "links": 1
+    },
+    {
+     "o": 123,
+     "r": "A",
+     "nota": "raiz suposta; Brock, Schulth e Lane preservados",
+     "fonte_sha": "0ca24bd3efcd4de8",
+     "pt_antes": "467d8387c305ee72",
+     "pt_depois": "467d8387c305ee72",
+     "links": 0
+    },
+    {
+     "o": 124,
+     "r": "A",
+     "nota": "glosa mente/coração e regência com infinitivo conferem; forma siríaca suspeita",
+     "impresso": "forma siríaca depois de ܝܗܒ: ܟܠܐ ou ܒܠܐ?",
+     "fonte": [
+      "ܝܗܒ ܟܠܐ, provável erro por ܒܠܐ"
+     ],
+     "fonte_sha": "b8c4352eb2b54db2",
+     "pt_antes": "00d1a88007b7f3ae",
+     "pt_depois": "00d1a88007b7f3ae",
+     "links": 1
+    },
+    {
+     "o": 125,
+     "r": "A",
+     "nota": "Peal do trabalho, Pael com acusativo; citações todas de Ed",
+     "fonte_sha": "9f4e85c706045262",
+     "pt_antes": "86a325beb1612eed",
+     "pt_depois": "86a325beb1612eed",
+     "links": 6
+    },
+    {
+     "o": 126,
+     "r": "A",
+     "nota": "Kt masculino e Qr feminino corretos em Dn 7.8",
+     "fonte_sha": "c89e1bae4b6a7ca7",
+     "pt_antes": "5e8b75821ffab08f",
+     "pt_depois": "5e8b75821ffab08f",
+     "links": 2
+    },
+    {
+     "o": 127,
+     "r": "A",
+     "nota": "glosa e formas de 𝔗 e siríaco conferem",
+     "fonte_sha": "e1cb4ab9a1d20597",
+     "pt_antes": "2b8ce6a8cda294c3",
+     "pt_depois": "2b8ce6a8cda294c3",
+     "links": 1
+    },
+    {
+     "o": 128,
+     "r": "A",
+     "nota": "egípcio = fortaleza, nabateu = templo; siglas intactas",
+     "fonte_sha": "d5942809cd0258e6",
+     "pt_antes": "5145f70a7ee77bba",
+     "pt_depois": "5145f70a7ee77bba",
+     "links": 1
+    },
+    {
+     "o": 129,
+     "r": "C",
+     "nota": "dois destinos corrigidos; demais citações de casa e templo conferem",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Daniel 2:17",
+       "tipo": "contexto",
+       "por": "בַּיְתֵהּ (לְבַיְתֵהּ) está em Dn 2:17; em Ed 2:17 não há a palavra"
+      },
+      {
+       "n": 16,
+       "alvo": "Daniel 4:1",
+       "tipo": "emenda",
+       "por": "casa do rei: בְּבֵיתִי em Dn 4:1 (4:4 na numeração inglesa); Dn 4:4 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "מַלְבוּ por מַלְכוּ (Dn 4:27)",
+      "Dn 4:4 por 4:1"
+     ],
+     "fonte_sha": "18ec34d83bdc8eb4",
+     "pt_antes": "6b9493545c9e094f",
+     "pt_depois": "6b9493545c9e094f",
+     "links": 24
+    },
+    {
+     "o": 130,
+     "r": "A",
+     "nota": "parênteses da glosa e sigla D WB conferem",
+     "fonte_sha": "91eb3d20e41cbd32",
+     "pt_antes": "8f017fa5b0fbe637",
+     "pt_depois": "8f017fa5b0fbe637",
+     "links": 1
+    },
+    {
+     "o": 131,
+     "r": "A",
+     "nota": "remissão a בול aramaico correta",
+     "fonte_sha": "e5e9ace787a0640a",
+     "pt_antes": "84dae48e7e2643cc",
+     "pt_depois": "84dae48e7e2643cc",
+     "links": 1
+    },
+    {
+     "o": 132,
+     "r": "A",
+     "nota": "desgastar; sentido figurado e acusativo de pessoa",
+     "fonte_sha": "174164f7db524428",
+     "pt_antes": "9ce901b5bd6d55b1",
+     "pt_depois": "9ce901b5bd6d55b1",
+     "links": 1
+    },
+    {
+     "o": 133,
+     "r": "A",
+     "nota": "três etimologias e siglas (Scheft, Mey, Buhl) preservadas",
+     "fonte_sha": "15bb931e5c458875",
+     "pt_antes": "b8c46088caaf117f",
+     "pt_depois": "b8c46088caaf117f",
+     "links": 3
+    },
+    {
+     "o": 134,
+     "r": "A",
+     "nota": "p. 117, contagem de 6 e Βαλτασαρ conferem",
+     "fonte_sha": "15cf46e0956347f0",
+     "pt_antes": "9317df12d2a4c342",
+     "pt_depois": "9317df12d2a4c342",
+     "links": 2
+    },
+    {
+     "o": 135,
+     "r": "A",
+     "nota": "grafia בלאשצר em 5.30 e 7.1 confirmada",
+     "fonte_sha": "2ca361a66f4cee9f",
+     "pt_antes": "acef1507b1dddf86",
+     "pt_depois": "acef1507b1dddf86",
+     "links": 7
+    },
+    {
+     "o": 136,
+     "r": "C",
+     "nota": "oito citações de Ed estavam ligadas a Dn; formas conferidas",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Ezra 5:9",
+       "tipo": "contexto",
+       "por": "לְמִבְנְיָה está em Ed 5:9"
+      },
+      {
+       "n": 6,
+       "alvo": "Ezra 5:3",
+       "tipo": "contexto",
+       "por": "לִבְּנֵא está em Ed 5:3"
+      },
+      {
+       "n": 7,
+       "alvo": "Ezra 5:13",
+       "tipo": "contexto",
+       "por": "לִבְּנֵא está em Ed 5:13"
+      },
+      {
+       "n": 8,
+       "alvo": "Ezra 4:12",
+       "tipo": "contexto",
+       "por": "בָּנַיִן está em Ed 4:12"
+      },
+      {
+       "n": 9,
+       "alvo": "Ezra 5:11",
+       "tipo": "contexto",
+       "por": "בְּנֵה está em Ed 5:11"
+      },
+      {
+       "n": 18,
+       "alvo": "Ezra 5:4",
+       "tipo": "contexto",
+       "por": "בִנְיָנָא בָּנַיִן está em Ed 5:4"
+      },
+      {
+       "n": 19,
+       "alvo": "Ezra 5:11",
+       "tipo": "contexto",
+       "por": "בְּנֵה, do templo está em Ed 5:11"
+      },
+      {
+       "n": 20,
+       "alvo": "Ezra 4:12",
+       "tipo": "contexto",
+       "por": "construção da cidade, בָּנַיִן está em Ed 4:12"
+      }
+     ],
+     "fonte": [
+      "'i s.' por '1 s.'",
+      "בֶּנַיְתַהּ por בֱּנַיְתַהּ (Dn 4:27)"
+     ],
+     "fonte_sha": "012aa9ac63d05d48",
+     "pt_antes": "373aeef1e25bb581",
+     "pt_depois": "373aeef1e25bb581",
+     "links": 29
+    },
+    {
+     "o": 137,
+     "r": "C",
+     "nota": "vírgula entre 𝔗 e siríaco; Ed 5.4 confere",
+     "edicoes": [
+      {
+       "de": "assim 𝔗 siríaco",
+       "para": "assim 𝔗, siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "fonte_sha": "ed84b65ea1dbfc2e",
+     "pt_antes": "e3db520617129d69",
+     "pt_depois": "445195ab9b5e1814",
+     "links": 1
+    },
+    {
+     "o": 138,
+     "r": "A",
+     "nota": "בְּנַס וּקְצַף em Dn 2.12; forma samaritana suspeita",
+     "impresso": "primeira letra da forma samaritana: pe (ࠐ) ou bet (ࠁ)?",
+     "fonte": [
+      "samaritano ࠐࠍࠎ com pe, onde se espera bet"
+     ],
+     "fonte_sha": "ec5ff7fcbddeeb03",
+     "pt_antes": "1e01bb863a424452",
+     "pt_depois": "1e01bb863a424452",
+     "links": 1
+    },
+    {
+     "o": 139,
+     "r": "C",
+     "nota": "duas citações de Dn 6 estavam ligadas a Ed",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Daniel 6:13",
+       "tipo": "contexto",
+       "por": "יִבְעֵה מִן־כָּל־אֱלָהּ וֶאֱנָשׁ está em Dn 6:13"
+      },
+      {
+       "n": 19,
+       "alvo": "Daniel 6:12",
+       "tipo": "contexto",
+       "por": "בָּעֵא וּמִתְחַנַּן קֳדָם אֱלָהֵהּ está em Dn 6:12"
+      }
+     ],
+     "fonte_sha": "ed0d72f3b01d3e92",
+     "pt_antes": "02863aff70451f03",
+     "pt_depois": "02863aff70451f03",
+     "links": 23
+    },
+    {
+     "o": 140,
+     "r": "C",
+     "nota": "vírgula entre 𝔗 e siríaco; Dn 6.8 e 6.14 conferem",
+     "edicoes": [
+      {
+       "de": "𝔗 siríaco",
+       "para": "𝔗, siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "fonte_sha": "b8611d52b3be73dd",
+     "pt_antes": "a528bc66e5acc014",
+     "pt_depois": "9bbebd42eb88810f",
+     "links": 2
+    },
+    {
+     "o": 141,
+     "r": "C",
+     "nota": "remissão levada a I. בַּעַל, dono; o alvo era nome próprio",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בַּעַל",
+       "tipo": "lexico",
+       "por": "I. בַּעַל = owner, lord; o alvo atual é II. בַּ֫עַל, nome próprio"
+      }
+     ],
+     "fonte_sha": "025de2bd756c2e98",
+     "pt_antes": "4414815217fbc2c4",
+     "pt_depois": "4414815217fbc2c4",
+     "links": 5
+    },
+    {
+     "o": 142,
+     "r": "A",
+     "nota": "בִּקְעַת דּוּרָא e raízes hebraica e siríaca conferem",
+     "fonte_sha": "72157444896c067c",
+     "pt_antes": "a8a3b0abb8ac4b1d",
+     "pt_depois": "a8a3b0abb8ac4b1d",
+     "links": 1
+    },
+    {
+     "o": 143,
+     "r": "C",
+     "nota": "nove citações de Ed estavam ligadas a Dn",
+     "edicoes": [
+      {
+       "de": "𝔗 siríaco",
+       "para": "𝔗, siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Ezra 4:19",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; וּבַקַּרוּ está em Ed 4:19"
+      },
+      {
+       "n": 2,
+       "alvo": "Ezra 6:1",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; וּבַקַּרוּ está em Ed 6:1"
+      },
+      {
+       "n": 3,
+       "alvo": "Ezra 4:15",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; יְבַקַּר está em Ed 4:15"
+      },
+      {
+       "n": 4,
+       "alvo": "Ezra 7:14",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; לְבַקָּרָא está em Ed 7:14"
+      },
+      {
+       "n": 5,
+       "alvo": "Ezra 7:14",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; לְבַקָּרָא עַל está em Ed 7:14"
+      },
+      {
+       "n": 6,
+       "alvo": "Ezra 4:19",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; וּבַקַּרוּ está em Ed 4:19"
+      },
+      {
+       "n": 7,
+       "alvo": "Ezra 6:1",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; וּבַקַּרוּ está em Ed 6:1"
+      },
+      {
+       "n": 8,
+       "alvo": "Ezra 4:15",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; יְבַקַּר está em Ed 4:15"
+      },
+      {
+       "n": 9,
+       "alvo": "Ezra 5:17",
+       "tipo": "contexto",
+       "por": "artigo só de Ed; יִתְבַּקַּר está em Ed 5:17"
+      }
+     ],
+     "fonte_sha": "6556d18056765667",
+     "pt_antes": "ff7b7122b26de519",
+     "pt_depois": "342c3783d93930d5",
+     "links": 9
+    },
+    {
+     "o": 144,
+     "r": "A",
+     "nota": "sentidos de filho, filho do homem, idade e novilhos; 26 citações conferem",
+     "fonte_sha": "6d1ebc3d72871500",
+     "pt_antes": "9bba66b00f0fdfd9",
+     "pt_depois": "9bba66b00f0fdfd9",
+     "links": 26
+    },
+    {
+     "o": 145,
+     "r": "A",
+     "nota": "remissão a ברר aramaico correta",
+     "fonte_sha": "ed8444c9c4c3cbd1",
+     "pt_antes": "2f5ce01243cacbd8",
+     "pt_depois": "2f5ce01243cacbd8",
+     "links": 1
+    },
+    {
+     "o": 146,
+     "r": "A",
+     "nota": "Peal ativo/passivo e Pael com ל de Deus conferem",
+     "fonte_sha": "c741402553f41804",
+     "pt_antes": "6cf683c599927bdf",
+     "pt_depois": "6cf683c599927bdf",
+     "links": 5
+    },
+    {
+     "o": 147,
+     "r": "A",
+     "nota": "בִּרְכוֹהִי, Dn 6.11",
+     "fonte_sha": "7ef377ee0ab527ba",
+     "pt_antes": "3057adb4c498ef46",
+     "pt_depois": "3057adb4c498ef46",
+     "links": 1
+    },
+    {
+     "o": 148,
+     "r": "A",
+     "nota": "> lido como preferível: transposição antes de √ רכב",
+     "fonte_sha": "1bf23c57442b0f77",
+     "pt_antes": "a7fc8858c28f72e6",
+     "pt_depois": "a7fc8858c28f72e6",
+     "links": 1
+    },
+    {
+     "o": 149,
+     "r": "A",
+     "nota": "Êx 9.16 e 21.21 são lugares do siríaco para אוּלָם e אַךְ",
+     "fonte_sha": "96014e245230ccc4",
+     "pt_antes": "52ff096e82db4691",
+     "pt_depois": "52ff096e82db4691",
+     "links": 7
+    },
+    {
+     "o": 150,
+     "r": "A",
+     "nota": "raiz; בָּר de Jó 39.4 confere",
+     "fonte_sha": "b710b7dadbc2bb4e",
+     "pt_antes": "d6cf3d9c39e0510d",
+     "pt_depois": "d6cf3d9c39e0510d",
+     "links": 1
+    },
+    {
+     "o": 151,
+     "r": "A",
+     "nota": "חֵיוַת בָּרָא e דִּתְאָא conferem nos oito versículos",
+     "fonte_sha": "8390f9ed0799d0b2",
+     "pt_antes": "1ce70937e4fdc412",
+     "pt_depois": "1ce70937e4fdc412",
+     "links": 8
+    },
+    {
+     "o": 152,
+     "r": "A",
+     "nota": "carne, humanidade, criaturas; três citações conferem",
+     "fonte_sha": "7b000806e016e9c5",
+     "pt_antes": "8f325b09717014ab",
+     "pt_depois": "8f325b09717014ab",
+     "links": 3
+    },
+    {
+     "o": 153,
+     "r": "A",
+     "nota": "bato; empréstimo de ii. בַּת; Ed 7.22 duas vezes",
+     "fonte_sha": "cb4be27d12aaffc4",
+     "pt_antes": "21020b7856b01ad8",
+     "pt_depois": "21020b7856b01ad8",
+     "links": 1
+    },
+    {
+     "o": 154,
+     "r": "A",
+     "nota": "forma de Dn 6.19 remetida a בִּית",
+     "fonte_sha": "6ecc9961fc446a8c",
+     "pt_antes": "3ab7dd040c1c0bfd",
+     "pt_depois": "3ab7dd040c1c0bfd",
+     "links": 2
+    },
+    {
+     "o": 155,
+     "r": "A",
+     "nota": "remissão a אֲתַר correta",
+     "fonte_sha": "d65b18e63cb5f717",
+     "pt_antes": "3c500170e3314dbd",
+     "pt_depois": "3c500170e3314dbd",
+     "links": 1
+    },
+    {
+     "o": 156,
+     "r": "A",
+     "nota": "raiz provável; glosa erguer-se",
+     "fonte_sha": "f9d5c95b3d2569b2",
+     "pt_antes": "c81282cc54438b8e",
+     "pt_depois": "c81282cc54438b8e",
+     "links": 0
+    },
+    {
+     "o": 157,
+     "r": "A",
+     "nota": "בְּגֵוָה, Dn 4.34, e K§55 conferem",
+     "fonte_sha": "a88049606e4eb214",
+     "pt_antes": "3746eebb89610d8b",
+     "pt_depois": "3746eebb89610d8b",
+     "links": 1
+    },
+    {
+     "o": 158,
+     "r": "A",
+     "nota": "< lido como preferível: lado; Kt e Qr corretos",
+     "fonte_sha": "2a3580d1b6f4faae",
+     "pt_antes": "152f1a33c185173a",
+     "pt_depois": "152f1a33c185173a",
+     "links": 1
+    },
+    {
+     "o": 159,
+     "r": "A",
+     "nota": "nove citações de Dn 6 conferem; interrogação preservada",
+     "fonte_sha": "293b35e4bb48d064",
+     "pt_antes": "66e7c005a828dc05",
+     "pt_depois": "66e7c005a828dc05",
+     "links": 9
+    },
+    {
+     "o": 160,
+     "r": "A",
+     "nota": "raiz; ser forte",
+     "fonte_sha": "ac05b60a0a2de112",
+     "pt_antes": "fc6f82a06db2fefb",
+     "pt_depois": "fc6f82a06db2fefb",
+     "links": 0
+    },
+    {
+     "o": 161,
+     "r": "A",
+     "nota": "plural = certos homens; doze citações conferem",
+     "fonte": [
+      "נֻּבְרִין por גֻּבְרִין"
+     ],
+     "fonte_sha": "60228b3c27447bbc",
+     "pt_antes": "cbb51132288e0dce",
+     "pt_depois": "cbb51132288e0dce",
+     "links": 12
+    },
+    {
+     "o": 162,
+     "r": "A",
+     "nota": "K e M-A com o contraste mas preservado",
+     "fonte_sha": "f38355ceb6c1b40b",
+     "pt_antes": "17e129548192b052",
+     "pt_depois": "17e129548192b052",
+     "links": 2
+    },
+    {
+     "o": 163,
+     "r": "A",
+     "nota": "גִּבָּרֵי חַיִל, Dn 3.20",
+     "fonte_sha": "f2d798de5bad9048",
+     "pt_antes": "af6acc545e9fa8e3",
+     "pt_depois": "af6acc545e9fa8e3",
+     "links": 1
+    },
+    {
+     "o": 164,
+     "r": "A",
+     "nota": "três hipóteses (tesoureiro, ministros, ditografia) e siglas conferem",
+     "fonte_sha": "5dce99c0156546a2",
+     "pt_antes": "db3bef0ee2ebe380",
+     "pt_depois": "db3bef0ee2ebe380",
+     "links": 3
+    },
+    {
+     "o": 165,
+     "r": "A",
+     "nota": "imperativo plural em Dn 4.11 e 4.20",
+     "fonte_sha": "c8747e3503ab48c8",
+     "pt_antes": "182864e4cf0cc24e",
+     "pt_depois": "182864e4cf0cc24e",
+     "links": 2
+    },
+    {
+     "o": 166,
+     "r": "C",
+     "nota": "remissão levada a II. גֵּו, meio; citações conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, גֵּו²",
+       "tipo": "lexico",
+       "por": "II. גֵּו = midst; o alvo atual é mera remissão a גוה"
+      }
+     ],
+     "fonte_sha": "f2f0d644862d9f81",
+     "pt_antes": "32a5931d5efee23f",
+     "pt_depois": "32a5931d5efee23f",
+     "links": 20
+    },
+    {
+     "o": 167,
+     "r": "A",
+     "nota": "remissão a גאה correta",
+     "fonte_sha": "bb498dbd6d61cd37",
+     "pt_antes": "271aa5d6feb89443",
+     "pt_depois": "271aa5d6feb89443",
+     "links": 1
+    },
+    {
+     "o": 168,
+     "r": "A",
+     "nota": "v. = verbo; particípio feminino plural, ventos, Dn 7.2",
+     "fonte_sha": "e638689293103cfd",
+     "pt_antes": "ef3956f382b54325",
+     "pt_depois": "ef3956f382b54325",
+     "links": 1
+    },
+    {
+     "o": 169,
+     "r": "C",
+     "nota": "vírgulas entre 𝔗, siríaco e hebraico; remissão correta",
+     "edicoes": [
+      {
+       "de": "𝔗 siríaco hebraico bíblico",
+       "para": "𝔗, siríaco, hebraico bíblico",
+       "por": "três testemunhos distintos, lidos como um só"
+      }
+     ],
+     "fonte_sha": "97fc6cfb3cb14a55",
+     "pt_antes": "17f6ad11fde1add9",
+     "pt_depois": "54239392157d5c5c",
+     "links": 2
+    },
+    {
+     "o": 170,
+     "r": "C",
+     "nota": "vírgula entre 𝔗 e siríaco; determinadores e citações conferem",
+     "edicoes": [
+      {
+       "de": "assim 𝔗 siríaco",
+       "para": "assim 𝔗, siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "fonte_sha": "a97d278f6217f7c3",
+     "pt_antes": "2f6966c878b6e587",
+     "pt_depois": "0f9d257d2af3f563",
+     "links": 6
+    },
+    {
+     "o": 171,
+     "r": "A",
+     "nota": "גְּזֵרַת em Dn 4.14 e 4.21",
+     "fonte_sha": "cbdcadcaec83796e",
+     "pt_antes": "f1a4f61b3a32a6f8",
+     "pt_depois": "f1a4f61b3a32a6f8",
+     "links": 2
+    },
+    {
+     "o": 172,
+     "r": "A",
+     "nota": "leitura conjectural בְּגִין em Dn 7.15; remissão a נִדְנֵה correta",
+     "fonte_sha": "53270a6f55d8f238",
+     "pt_antes": "45c72b0b815dae2b",
+     "pt_depois": "45c72b0b815dae2b",
+     "links": 2
+    },
+    {
+     "o": 173,
+     "r": "A",
+     "nota": "cal, reboco; p. 162 preservada",
+     "fonte_sha": "3b54854dc1cc8114",
+     "pt_antes": "504cad2f395d29e6",
+     "pt_depois": "504cad2f395d29e6",
+     "links": 1
+    },
+    {
+     "o": 174,
+     "r": "A",
+     "nota": "remissão a גלל correta",
+     "fonte_sha": "d50230fa1ffcd0d1",
+     "pt_antes": "a9f6810032cbe225",
+     "pt_depois": "a9f6810032cbe225",
+     "links": 1
+    },
+    {
+     "o": 175,
+     "r": "C",
+     "nota": "Peil grafado conforme a norma; citações conferem",
+     "edicoes": [
+      {
+       "de": "<b>P^{e}il</b>",
+       "para": "<b>Peil</b>",
+       "por": "nome do tronco conforme a norma da seção"
+      }
+     ],
+     "fonte_sha": "460df29b10828932",
+     "pt_antes": "40f1cad06a4e028c",
+     "pt_depois": "0edd41c073c3d3f1",
+     "links": 9
+    },
+    {
+     "o": 176,
+     "r": "A",
+     "nota": "בְּנֵי גָלוּתָא nas quatro citações; גּוֹלָה correto",
+     "fonte_sha": "137844916956a659",
+     "pt_antes": "ed80bb1e6267b183",
+     "pt_depois": "ed80bb1e6267b183",
+     "links": 5
+    },
+    {
+     "o": 177,
+     "r": "A",
+     "nota": "raiz; grego λιθίνη e siglas palmirenas intactas",
+     "fonte_sha": "91f40a5b28d907c9",
+     "pt_antes": "36bf154cc96f3841",
+     "pt_depois": "36bf154cc96f3841",
+     "links": 0
+    },
+    {
+     "o": 178,
+     "r": "A",
+     "nota": "אֶבֶן גְּלָל em Ed 5.8 e 6.4",
+     "fonte_sha": "ca8eeb65ce690932",
+     "pt_antes": "1bcadc0da59f65e8",
+     "pt_depois": "1bcadc0da59f65e8",
+     "links": 2
+    },
+    {
+     "o": 179,
+     "r": "C",
+     "nota": "vírgula entre 𝔗 e hebraico; roda, Dn 7.9",
+     "edicoes": [
+      {
+       "de": "𝔗 hebraico bíblico",
+       "para": "𝔗, hebraico bíblico",
+       "por": "𝔗 e hebraico bíblico são dois testemunhos; falta a vírgula"
+      }
+     ],
+     "fonte_sha": "93671c428509ce65",
+     "pt_antes": "075bae3f8d9567aa",
+     "pt_depois": "eabb81bdc4917d55",
+     "links": 1
+    },
+    {
+     "o": 180,
+     "r": "C",
+     "nota": "vírgula entre 𝔗 e hebraico; rolo, Ed 6.2",
+     "edicoes": [
+      {
+       "de": "𝔗 hebraico bíblico",
+       "para": "𝔗, hebraico bíblico",
+       "por": "𝔗 e hebraico bíblico são dois testemunhos; falta a vírgula"
+      }
+     ],
+     "fonte_sha": "7233a8b4c9d3c568",
+     "pt_antes": "7fe68e1275e3f780",
+     "pt_depois": "b2dadff527cd8116",
+     "links": 1
+    },
+    {
+     "o": 181,
+     "r": "C",
+     "nota": "frequente em 𝔗 e em siríaco; Ed 5.7 שְׁלָמָא כֹלָּא confere",
+     "edicoes": [
+      {
+       "de": "frequente em 𝔗 siríaco",
+       "para": "frequente em 𝔗 e em siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "fonte_sha": "cb8e7914bd5ed737",
+     "pt_antes": "06d742986771d6d7",
+     "pt_depois": "ceea3704a80cca5d",
+     "links": 2
+    },
+    {
+     "o": 182,
+     "r": "A",
+     "nota": "remissões a גְּנָזִים e גנז e citações de Ed conferem",
+     "fonte_sha": "abb037f46cf596ca",
+     "pt_antes": "568b36c56cb8547e",
+     "pt_depois": "568b36c56cb8547e",
+     "links": 6
+    },
+    {
+     "o": 183,
+     "r": "C",
+     "nota": "última citação estava ligada a Ed 7.4",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Daniel 7:4",
+       "tipo": "contexto",
+       "por": "גַפַּיהּ está em Dn 7:4"
+      }
+     ],
+     "fonte_sha": "2eef1c837fc92838",
+     "pt_antes": "2bcd6fe087ca353c",
+     "pt_depois": "2bcd6fe087ca353c",
+     "links": 4
+    },
+    {
+     "o": 184,
+     "r": "A",
+     "nota": "גַּרְמֵיהוֹן, Dn 6.25; siríaco cristão palestinense",
+     "fonte_sha": "e973babc32097b03",
+     "pt_antes": "ca17730070c5c604",
+     "pt_depois": "ca17730070c5c604",
+     "links": 1
+    },
+    {
+     "o": 185,
+     "r": "A",
+     "nota": "Kt plural e Qr singular em Dn 3.27-28",
+     "fonte_sha": "5225f4c0dead7960",
+     "pt_antes": "364c3ac0841d82ee",
+     "pt_depois": "364c3ac0841d82ee",
+     "links": 6
+    },
+    {
+     "o": 186,
+     "r": "A",
+     "nota": "דָּא לְדָא = um ao outro; remissões a זֶה e דּוּר corretas",
+     "fonte_sha": "4a1d799b7e7cb2ce",
+     "pt_antes": "f9e99d1da0e0e27f",
+     "pt_depois": "f9e99d1da0e0e27f",
+     "links": 6
+    },
+    {
+     "o": 187,
+     "r": "C",
+     "nota": "vírgula entre 𝔗 e hebraico; urso, Dn 7.5",
+     "edicoes": [
+      {
+       "de": "assim 𝔗 hebraico bíblico",
+       "para": "assim 𝔗, hebraico bíblico",
+       "por": "𝔗 e hebraico bíblico são dois testemunhos; falta a vírgula"
+      }
+     ],
+     "fonte_sha": "6cc4d30491ea7656",
+     "pt_antes": "ce0bf7746658b8d0",
+     "pt_depois": "1c9bc327f9e6dbab",
+     "links": 1
+    },
+    {
+     "o": 188,
+     "r": "A",
+     "nota": "Ed 6.3, particípio com objeto cognato",
+     "fonte_sha": "d0d18bdec75a4525",
+     "pt_antes": "09d8a8d3788739f7",
+     "pt_depois": "09d8a8d3788739f7",
+     "links": 1
+    },
+    {
+     "o": 189,
+     "r": "A",
+     "nota": "דִּבְחִין, Ed 6.3",
+     "fonte_sha": "b67bc02b860f6b24",
+     "pt_antes": "ca32baace293b328",
+     "pt_depois": "ca32baace293b328",
+     "links": 1
+    },
+    {
+     "o": 190,
+     "r": "A",
+     "nota": "מַדְבְּחָא, Ed 7.17",
+     "fonte_sha": "15c6d89c9f51392d",
+     "pt_antes": "884d2982025aa63b",
+     "pt_depois": "884d2982025aa63b",
+     "links": 1
+    },
+    {
+     "o": 191,
+     "r": "A",
+     "nota": "דָּבְקִין, Dn 2.43",
+     "fonte_sha": "d9dedb9eadb6073a",
+     "pt_antes": "e4056ea574aa7a31",
+     "pt_depois": "e4056ea574aa7a31",
+     "links": 1
+    },
+    {
+     "o": 192,
+     "r": "C",
+     "nota": "remissão levada ao substantivo דָּבָר (על דבר)",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דָּבָר",
+       "tipo": "lexico",
+       "por": "a locução עַל דְּבַר é do substantivo, não do verbo"
+      }
+     ],
+     "fonte": [
+      "'read עֶל for עַד': עֶל é provável erro por עַל"
+     ],
+     "fonte_sha": "665ea5cf0975500f",
+     "pt_antes": "f1bbf8f53331c025",
+     "pt_depois": "f1bbf8f53331c025",
+     "links": 3
+    },
+    {
+     "o": 193,
+     "r": "C",
+     "nota": "vírgula entre 𝔗 e siríaco; formas e contagem conferem",
+     "edicoes": [
+      {
+       "de": "assim 𝔗 siríaco",
+       "para": "assim 𝔗, siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "fonte": [
+      "hebraico זָהֶב por זָהָב"
+     ],
+     "fonte_sha": "71b5a685ad3c0933",
+     "pt_antes": "7419f0b83288f890",
+     "pt_depois": "e42c12a987a287e3",
+     "links": 7
+    },
+    {
+     "o": 194,
+     "r": "A",
+     "nota": "preferência por דִּהוּא e siglas conferem",
+     "fonte": [
+      "εἰθίν por εἰσίν"
+     ],
+     "fonte_sha": "55f83695f76ba104",
+     "pt_antes": "3a38eeb78984977c",
+     "pt_depois": "3a38eeb78984977c",
+     "links": 1
+    },
+    {
+     "o": 195,
+     "r": "A",
+     "nota": "Kt/Qr e sujeito feminino צִפֲּרֵי conferem",
+     "fonte_sha": "b40c35939b609e54",
+     "pt_antes": "da22e16c0ca6a655",
+     "pt_depois": "da22e16c0ca6a655",
+     "links": 7
+    },
+    {
+     "o": 196,
+     "r": "A",
+     "nota": "locução com geração e geração, Dn 3.33 e 4.31",
+     "fonte_sha": "2a563f99f688ae66",
+     "pt_antes": "88844463dcd75552",
+     "pt_depois": "88844463dcd75552",
+     "links": 2
+    },
+    {
+     "o": 197,
+     "r": "A",
+     "nota": "três formas com sufixo conferem",
+     "fonte_sha": "39b64314261ed83f",
+     "pt_antes": "d265f9bd25edbcb6",
+     "pt_depois": "d265f9bd25edbcb6",
+     "links": 3
+    },
+    {
+     "o": 198,
+     "r": "A",
+     "nota": "idem = morada; Dn 2.11",
+     "fonte_sha": "05079c5296be50a4",
+     "pt_antes": "80b4629e70bcc45f",
+     "pt_depois": "80b4629e70bcc45f",
+     "links": 1
+    },
+    {
+     "o": 199,
+     "r": "A",
+     "nota": "בִּתְדִירָא, continuamente, Dn 6.17 e 6.21",
+     "fonte_sha": "d7d4c59a5fd07245",
+     "pt_antes": "33b0ea5e0fc743a2",
+     "pt_depois": "33b0ea5e0fc743a2",
+     "links": 2
+    },
+    {
+     "o": 200,
+     "r": "A",
+     "nota": "grego, topônimos e hipótese de Wetzstein conferem",
+     "fonte_sha": "4c0a85f654ae23de",
+     "pt_antes": "cc6ae6bb679df26a",
+     "pt_depois": "cc6ae6bb679df26a",
+     "links": 1
+    },
+    {
+     "o": 201,
+     "r": "A",
+     "nota": "sufixo da terra e sujeito animal, Dn 7.23",
+     "fonte_sha": "d7d3ed697bab55d9",
+     "pt_antes": "a94edc736a75d5ac",
+     "pt_depois": "a94edc736a75d5ac",
+     "links": 1
+    },
+    {
+     "o": 202,
+     "r": "A",
+     "nota": "hipóteses das versões e לְחֵנָן em Dn 5 conferem",
+     "fonte_sha": "1aae9e70f8535817",
+     "pt_antes": "084fd6d2eda7da3c",
+     "pt_depois": "084fd6d2eda7da3c",
+     "links": 4
+    },
+    {
+     "o": 203,
+     "r": "P",
+     "nota": "falta a forma hebraica depois de II.; colchete deslocado",
+     "edicoes": [
+      {
+       "de": "assim 𝔗 siríaco",
+       "para": "assim 𝔗, siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "impresso": "palavra hebraica depois de 'BH II.' (talvez זחל) e posição do colchete",
+     "fonte": [
+      "'BH II. ]' sem a palavra hebraica; colchete fora do lugar"
+     ],
+     "fonte_sha": "2e3acaad784e3275",
+     "pt_antes": "c439987c7cdfb534",
+     "pt_depois": "53f3274fed23198f",
+     "links": 6
+    },
+    {
+     "o": 204,
+     "r": "C",
+     "nota": "140 links conferidos; Ed 6.3 corrigido; verbos de ver desambiguados",
+     "edicoes": [
+      {
+       "de": "ver ‹88›; ‹89›, ouvir ‹90›, etc.",
+       "para": "de ver ‹88›; ‹89›, de ouvir ‹90›, etc.",
+       "por": "'seeing' é um dos verbos regentes; 'ver ‹88›' lia-se como remissão"
+      },
+      {
+       "de": "assim também 𝔗 siríaco",
+       "para": "assim também 𝔗, siríaco",
+       "por": "𝔗 e siríaco são dois testemunhos; sem vírgula lia-se 'Targum siríaco'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "Ezra 6:3",
+       "tipo": "contexto",
+       "por": "דִּי = onde: אֲתַר דִּי־דָבְחִין está em Ed 6:3"
+      }
+     ],
+     "fonte": [
+      "'proposes' por prop. (propriamente)"
+     ],
+     "fonte_sha": "96fa629dfbca913e",
+     "pt_antes": "bc5ffe5f1473a2a2",
+     "pt_depois": "c03b89fc36b8ae94",
+     "links": 140
+    },
+    {
+     "o": 205,
+     "r": "A",
+     "nota": "Kt e Qr, Ed 7.25",
+     "fonte_sha": "e369a59016d680a7",
+     "pt_antes": "495d4825873bc2a4",
+     "pt_depois": "495d4825873bc2a4",
+     "links": 1
+    },
+    {
+     "o": 206,
+     "r": "A",
+     "nota": "justiça, tribunal e leitura conjectural de Dn 7.22 conferem",
+     "fonte_sha": "49594dc719ca37ff",
+     "pt_antes": "036b9697cfe51c1b",
+     "pt_depois": "036b9697cfe51c1b",
+     "links": 6
+    },
+    {
+     "o": 207,
+     "r": "A",
+     "nota": "דַּיָּנִין, Ed 7.25",
+     "fonte_sha": "6da92a6873aeb8a8",
+     "pt_antes": "df3439f8ef8fa5e7",
+     "pt_depois": "df3439f8ef8fa5e7",
+     "links": 1
+    },
+    {
+     "o": 208,
+     "r": "C",
+     "nota": "Ed 4.15 estava ligado a Dn; resumo com lema",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Ezra 4:15",
+       "tipo": "contexto",
+       "por": "וּמְדִנָן está em Ed 4:15"
+      }
+     ],
+     "resumo": "מְדִינָה: substantivo feminino; distrito (judicial), província",
+     "fonte_sha": "5a81e780a22d6aa1",
+     "pt_antes": "5ccf236e6ee5e9f9",
+     "pt_depois": "5ccf236e6ee5e9f9",
+     "links": 11
+    },
+    {
+     "o": 209,
+     "r": "C",
+     "nota": "contagem de 50 preservada; resumo sem o lema",
+     "resumo": "דָּנִיֵּאל: nome próprio masculino; Daniel",
+     "fonte_sha": "612bebc5932b5d0a",
+     "pt_antes": "21d32f99f846fd6e",
+     "pt_depois": "21d32f99f846fd6e",
+     "links": 2
+    },
+    {
+     "o": 210,
+     "r": "C",
+     "nota": "leitura juízes e siglas conferem; resumo sem o lema",
+     "resumo": "דִּינָיֵא: nome próprio gentílico (?); ou \"juízes\", conforme a leitura",
+     "fonte_sha": "ab8210227839f104",
+     "pt_antes": "d7f164c48e3de397",
+     "pt_depois": "d7f164c48e3de397",
+     "links": 1
+    },
+    {
+     "o": 211,
+     "r": "C",
+     "nota": "onze citações de Ed conferem; ponto restituído; resumo com lema",
+     "resumo": "דֵּךְ: pronome demonstrativo masculino (feminino דָּךְ); este, esta",
+     "edicoes": [
+      {
+       "de": "ዝኩ De ",
+       "para": "ዝኩ. De ",
+       "por": "nova frase; a fonte perdeu o ponto"
+      }
+     ],
+     "fonte": [
+      "falta o ponto depois de ዝኩ, antes de 'From'"
+     ],
+     "fonte_sha": "5397a5c89529f54a",
+     "pt_antes": "6a18b17664353aee",
+     "pt_depois": "f1c57376fcf77ad0",
+     "links": 11
+    },
+    {
+     "o": 212,
+     "r": "C",
+     "nota": "três citações de Dn conferem; resumo sem o lema",
+     "resumo": "דִּכֵּן: pronome demonstrativo comum aos dois gêneros; este, aquele",
+     "fonte_sha": "1246b4ff7d30cdd9",
+     "pt_antes": "a35f1e47ce7bed19",
+     "pt_depois": "a35f1e47ce7bed19",
+     "links": 3
+    },
+    {
+     "o": 213,
+     "r": "C",
+     "nota": "carneiro; זָכָר e três citações de Ed conferem; resumo com lema",
+     "resumo": "דְּכַר: substantivo masculino; carneiro",
+     "fonte_sha": "6c4c969c33047ea5",
+     "pt_antes": "184753b9bee7338f",
+     "pt_depois": "184753b9bee7338f",
+     "links": 4
+    },
+    {
+     "o": 214,
+     "r": "C",
+     "nota": "siglas e Ed 6.2 conferem; resumo sem o lema",
+     "resumo": "דִּכְרוֹן: substantivo masculino; memorando, registro",
+     "fonte_sha": "68028120e0432dee",
+     "pt_antes": "c803a015b38c9286",
+     "pt_depois": "c803a015b38c9286",
+     "links": 1
+    },
+    {
+     "o": 215,
+     "r": "C",
+     "nota": "סְפַר דָּכְרָנַיָּא duas vezes em Ed 4.15; resumo com lema",
+     "resumo": "דָּכְרָן: substantivo masculino; memorando, registro",
+     "fonte_sha": "1505d85f6a6a0096",
+     "pt_antes": "2cc261b56979f8aa",
+     "pt_depois": "2cc261b56979f8aa",
+     "links": 1
+    },
+    {
+     "o": 216,
+     "r": "C",
+     "nota": "fogo ardente, Dn 7.9; resumo sem o lema",
+     "resumo": "דְּלַק: verbo; Peal: arder",
+     "fonte_sha": "bef84c64124e8f08",
+     "pt_antes": "02d31632702d962a",
+     "pt_depois": "02d31632702d962a",
+     "links": 1
+    },
+    {
+     "o": 217,
+     "r": "C",
+     "nota": "ל de pessoa e לְדֹב conferem; resumo sem o lema",
+     "resumo": "דְּמָה: verbo; Peal: ser semelhante a",
+     "fonte_sha": "334f06d3fe95f8ee",
+     "pt_antes": "6e172fb99cddeeec",
+     "pt_depois": "6e172fb99cddeeec",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

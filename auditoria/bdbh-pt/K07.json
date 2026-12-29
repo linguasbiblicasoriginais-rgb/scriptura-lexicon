@@ -1,0 +1,454 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K07",
+   "quando": "2026-12-28T22:32:19+00:00",
+   "resultado": {
+    "A": 27,
+    "C": 2,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 6794,
+     "r": "A",
+     "nota": "סמדר com resh final confere",
+     "escaner": {
+      "pagina": 701,
+      "leitura": "“Aram. סמדר”, com dálet e resh final distintos.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fcc3949cc2089e3c",
+     "pt_antes": "61d3f1b9c2a02c91",
+     "pt_depois": "61d3f1b9c2a02c91",
+     "links": 4
+    },
+    {
+     "o": 6830,
+     "r": "A",
+     "nota": "glosa reposta e רוּחַ conferem",
+     "escaner": {
+      "pagina": 704,
+      "leitura": "“—tempest, storm-wind, as instr. of י׳’s wrath” e “(רוּחַ סְעָרָה)” em Ez 1:4.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c4626f1939d03237",
+     "pt_antes": "91f3c3c9c5d849a4",
+     "pt_depois": "91f3c3c9c5d849a4",
+     "links": 24
+    },
+    {
+     "o": 6836,
+     "r": "A",
+     "nota": "sigla 𝔗 confere",
+     "escaner": {
+      "pagina": 705,
+      "leitura": "“collect (rare), 𝔗 סְפִי (rare), Syr.”: sigla do Targum.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7b14bbe279ae8587",
+     "pt_antes": "5ece6e9c4cf83ac8",
+     "pt_depois": "5ece6e9c4cf83ac8",
+     "links": 33
+    },
+    {
+     "o": 6850,
+     "r": "A",
+     "nota": "final do artigo confere",
+     "escaner": {
+      "pagina": 706,
+      "leitura": "“both in sense of צָפוּן [rd. this?], cf. Dr).”, fim do artigo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fc7da579076a8014",
+     "pt_antes": "ad53ed577b5341de",
+     "pt_depois": "ad53ed577b5341de",
+     "links": 7
+    },
+    {
+     "o": 6852,
+     "r": "C",
+     "nota": "texto confere; resumo ainda trazia “;;” e estava cortado",
+     "resumo": "סְפִינָה s. f. embarcação, navio (coberto, com convés); só em Jn 1:5, יַרְכְּתֵי הַסּ׳.",
+     "escaner": {
+      "pagina": 706,
+      "leitura": "“Aram. ܣܦܺܝܢܳܐ; on Ar. سَفِينَةٌ as loan-word v. Frä²¹⁶”: um só ponto e vírgula, nada falta.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9f70f72d6be8da5c",
+     "pt_antes": "d0f9511278133e9c",
+     "pt_depois": "d0f9511278133e9c",
+     "links": 1
+    },
+    {
+     "o": 6855,
+     "r": "C",
+     "nota": "sem “sepo” confere; o próprio livro traz “Ar. sippu”, erro conservado",
+     "edicoes": [
+      {
+       "de": "assírio <i>sippu</i>",
+       "para": "árabe <i>sippu</i>",
+       "por": "o livro traz “Ar.”; erro do próprio livro conserva-se e registra-se em fonte"
+      }
+     ],
+     "fonte": [
+      "“Ar. sippu” está assim no livro; a forma citada de Dl é assíria (erro provável por “As.”)",
+      "2 K 25:8 por 25:18, erro do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 706,
+      "leitura": "“Aram. סִפָּא, ܣܶܦܳܐ, Ar. sippu Dl⁵⁰⁹”, sem “(sepo,)”; “Ar.” com r nítido; as duas formas הַסָּ֑ף iguais; “2 K 25⁸”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "01bf3277888a9c96",
+     "pt_antes": "0422b97677ae014c",
+     "pt_depois": "b818f3be48bb782d",
+     "links": 31
+    },
+    {
+     "o": 6858,
+     "r": "A",
+     "nota": "וַיִּסְפֹּק e lema secundário conferem",
+     "escaner": {
+      "pagina": 706,
+      "leitura": "“סָפַק, [I. שָׂפַק], vb.” sem vogal no qof; “וַיִּסְפֹּק Nu 24¹⁰”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3cde849b9ee6d204",
+     "pt_antes": "112f010c0905d272",
+     "pt_depois": "112f010c0905d272",
+     "links": 17
+    },
+    {
+     "o": 6862,
+     "r": "A",
+     "nota": "as três formas hebraicas conferem",
+     "escaner": {
+      "pagina": 708,
+      "leitura": "“c. כְּמוֹ (q.v.) ψ 73¹⁵”; “Jb 38³⁷ read יִסְפֹּר”; “1 K 3⁸ (‖ לֹא יִמָּנֶה)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "047f0031c612aef0",
+     "pt_antes": "5c2c1c199216078d",
+     "pt_depois": "5c2c1c199216078d",
+     "links": 108
+    },
+    {
+     "o": 6863,
+     "r": "A",
+     "nota": "מֹשְׁכִים com kaf confere",
+     "escaner": {
+      "pagina": 708,
+      "leitura": "“leaders of Isr. מֹשְׁכִים בְּשֵׁבֶט ס׳ Ju 5¹⁴”, com kaf; o holem confunde-se com o ponto do shin.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9dff733449bd676a",
+     "pt_antes": "b795b9730f42caa5",
+     "pt_depois": "b795b9730f42caa5",
+     "links": 69
+    },
+    {
+     "o": 6953,
+     "r": "A",
+     "nota": "leitura de Du confere nos Addenda",
+     "escaner": {
+      "pagina": 1125,
+      "leitura": "Addenda, 721a: “Je 14⁴ < rd. וְעֹבְדֵי הָאֲדָמָה חַתּוּ Du, cf. 𝔊.”; na p. 721 a leitura não consta.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "442f2b4de032cb03",
+     "pt_antes": "881be2a3493f129f",
+     "pt_depois": "881be2a3493f129f",
+     "links": 47
+    },
+    {
+     "o": 7031,
+     "r": "A",
+     "nota": "לַעֲזֹר e vírgula conferem",
+     "escaner": {
+      "pagina": 727,
+      "leitura": "“but < Codd. לַעֲזֹר (cf. v¹⁸·²²·²³, van d. H. v¹⁷·²¹·²²)”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b60b81ec0131087f",
+     "pt_antes": "b51963da61fae953",
+     "pt_depois": "b51963da61fae953",
+     "links": 12
+    },
+    {
+     "o": 7066,
+     "r": "A",
+     "nota": "חמס e os “c.” (com) conferem",
+     "escaner": {
+      "pagina": 731,
+      "leitura": "“‖ חמס Ez 9⁹”; “c. as a condition, בע׳: c. חוללתי … c. גָּוַע expire … c. מות die”, só o primeiro “c.” em negrito.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b92ee534d4961dc2",
+     "pt_antes": "7603e126a9cd30a9",
+     "pt_depois": "7603e126a9cd30a9",
+     "links": 248
+    },
+    {
+     "o": 7072,
+     "r": "A",
+     "nota": "“provavelmente”, parêntese e בְּמָעֻזִּי conferem",
+     "escaner": {
+      "pagina": 732,
+      "leitura": "P. 731: “(rd. prob. מְעוֹזִי, etc.)”; p. 732: “(in v¹⁴ Che prop. מְחוֹזְכֶם your city)” e “יַחֲזֵק בְּמָעֻזִּי Is 27⁵”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "23181b6927f863da",
+     "pt_antes": "889ca1f221e25c40",
+     "pt_depois": "889ca1f221e25c40",
+     "links": 49
+    },
+    {
+     "o": 7144,
+     "r": "A",
+     "nota": "árabe com zāy confere",
+     "escaner": {
+      "pagina": 736,
+      "leitura": "“Ar. عَزَبَ be remote, absent, depart”, com ponto do zāy.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "585fe419af2b246e",
+     "pt_antes": "b2f7a0907692442c",
+     "pt_depois": "b2f7a0907692442c",
+     "links": 171
+    },
+    {
+     "o": 7175,
+     "r": "A",
+     "nota": "siríaco com qof e ponto e vírgula conferem",
+     "escaner": {
+      "pagina": 740,
+      "leitura": "“Aram. עִזְקְתָא, ܥܶܙܩܬܳܐ, ܥܶܙܰܩܬܳܐ ring” com qof nas duas; “مِعْزَقَةٌ; Eth.”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7fb34cb01c4e7c04",
+     "pt_antes": "48d3551dd4e68874",
+     "pt_depois": "48d3551dd4e68874",
+     "links": 1
+    },
+    {
+     "o": 7200,
+     "r": "A",
+     "nota": "מָֽלְאוּ confere",
+     "escaner": {
+      "pagina": 742,
+      "leitura": "“עֲטִינָיו מָֽלְאוּ חָלָב Jb 21²⁴”, com mem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2cd60b141a2e7401",
+     "pt_antes": "3386f65f59be0e5c",
+     "pt_depois": "3386f65f59be0e5c",
+     "links": 1
+    },
+    {
+     "o": 7241,
+     "r": "A",
+     "nota": "parêntese de abertura confere",
+     "escaner": {
+      "pagina": 745,
+      "leitura": "“Ne 11²⁹ (A (εν)Ρεμμιον), prob. = III. עַיִן 2 q.v.”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "82b60feefa22a4ae",
+     "pt_antes": "ad7028732db95701",
+     "pt_depois": "ad7028732db95701",
+     "links": 3
+    },
+    {
+     "o": 7293,
+     "r": "A",
+     "nota": "as sete formas conferem; כן é erro do livro",
+     "escaner": {
+      "pagina": 749,
+      "leitura": "P. 748: מ(ן־ה)מדבר, מִ(תּוֹךְ) הַפַּחַת, (הַ)שָּׁמַיִם; p. 749: “c. כן: †מִ(ן הַ)בּוֹר”, “הע׳ מַס raise a levy”, “למס”, “(cf. Qal 10;”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b343b9660c43e210",
+     "pt_antes": "e47e2943b63d2468",
+     "pt_depois": "e47e2943b63d2468",
+     "links": 467
+    },
+    {
+     "o": 7305,
+     "r": "A",
+     "nota": "(a) e ועשׂה conferem; alfa provável, imagem não o desmente",
+     "escaner": {
+      "pagina": 752,
+      "leitura": "“v. b a, b α. (b) metaph.”: o último sinal parece alfa, mas a imagem mal o distingue de a itálico; p. 751: “(a) Ex 25²⁰” e “ועשׂה פרי למ׳” nítidos.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4def2c73cbd6ffd2",
+     "pt_antes": "70c5b49ee76c6926",
+     "pt_depois": "70c5b49ee76c6926",
+     "links": 110
+    },
+    {
+     "o": 7310,
+     "r": "A",
+     "nota": "עַד e זָ֑בַח conferem",
+     "escaner": {
+      "pagina": 757,
+      "leitura": "“as far as, unto (nearly = עַד) Gn 49¹³”; p. 754: “ψ 50⁵ עֲלֵי זָ֑בַח׃ upon, with sacrifice”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a4124c03d1ecb04e",
+     "pt_antes": "fd143963616b2a70",
+     "pt_depois": "fd143963616b2a70",
+     "links": 1306
+    },
+    {
+     "o": 7314,
+     "r": "A",
+     "nota": "לְפָנָיו confere",
+     "escaner": {
+      "pagina": 759,
+      "leitura": "“ע׳ לְפָנָיו 68⁵”, com pe.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c4a00519af0ac19f",
+     "pt_antes": "ebc7e04dce97eaa7",
+     "pt_depois": "ebc7e04dce97eaa7",
+     "links": 25
+    },
+    {
+     "o": 7376,
+     "r": "A",
+     "nota": "“+ 9 vezes” e citações conferem",
+     "escaner": {
+      "pagina": 766,
+      "leitura": "“defeated by Saul 1 S 14⁴⁸ 15² + 9 t. 1 S 14, 28¹⁸, and by David 30¹⁸”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c0c4897da9f321cb",
+     "pt_antes": "1ba2921aad6cde49",
+     "pt_depois": "1ba2921aad6cde49",
+     "links": 28
+    },
+    {
+     "o": 7402,
+     "r": "A",
+     "nota": "trecho reposto completo; formas, citações e destinos conferem",
+     "fonte": [
+      "“Je 13:13” por 13:18 no próprio livro; destino já corrigido"
+     ],
+     "escaner": {
+      "pagina": 770,
+      "leitura": "Artigo lido inteiro, de “[emêḳu] III. 2 implore” a “opp. הַגְבֵּהַּ)”: nada falta; “as 13¹³” é do próprio livro (o versículo é 13:18).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "583ea84707890799",
+     "pt_antes": "860a093317de5269",
+     "pt_depois": "860a093317de5269",
+     "links": 0
+    },
+    {
+     "o": 7424,
+     "r": "P",
+     "nota": "Targum confere; volume xii ou xli continua indecidível na imagem",
+     "fonte": [
+      "ZMG xii (1887): volume não decidível na imagem; outras citações do BDB dão xli para 1887"
+     ],
+     "escaner": {
+      "pagina": 772,
+      "leitura": "𝔗 עִנְּבָא com bet, nítido; no volume de ZMG, “i” e “l” são indistinguíveis no escâner (o “xii” certo da p. 731 e o “xli” da p. 748 têm o mesmo desenho).",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "8d92fde54a263512",
+     "pt_antes": "c8a17e6169e63f9d",
+     "pt_depois": "c8a17e6169e63f9d",
+     "links": 0
+    },
+    {
+     "o": 7428,
+     "r": "A",
+     "nota": "final do Hitpael completo; destinos conferem",
+     "escaner": {
+      "pagina": 772,
+      "leitura": "“affect languor”; “(all c. עַל־י׳ [שַׁדַּי]); 3 fs. תִּתְעַנַּג Is 55² (ב rei); Imv. ms. הִתְעַנַּג עַל־י׳ ψ 37⁴. 3. c. עַל, in bad sense … עַל־מִי תִּתְעַנָּ֑גוּ Is 57⁴.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "18d0f6a4ac541a99",
+     "pt_antes": "64e337a2d0f501df",
+     "pt_depois": "64e337a2d0f501df",
+     "links": 7
+    },
+    {
+     "o": 7434,
+     "r": "A",
+     "nota": "parêntese confere",
+     "escaner": {
+      "pagina": 773,
+      "leitura": "“de Jong Wild occupies him (II. עָנָה) with the joy, etc.”, fim do artigo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "67eb54aa001bb3e3",
+     "pt_antes": "d24c54321d4c9d41",
+     "pt_depois": "d24c54321d4c9d41",
+     "links": 112
+    },
+    {
+     "o": 7462,
+     "r": "A",
+     "nota": "lema עֲנָיָה confere",
+     "escaner": {
+      "pagina": 777,
+      "leitura": "“†עֲנָיָה n.pr.m. Ne 8⁴ 10²³, Ανανια(ς).”, com nun.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "affab10e7163392c",
+     "pt_antes": "7e432cb728a5ac5c",
+     "pt_depois": "7e432cb728a5ac5c",
+     "links": 2
+    },
+    {
+     "o": 7517,
+     "r": "A",
+     "nota": "trecho reposto completo; hebraico e destino conferem",
+     "escaner": {
+      "pagina": 780,
+      "leitura": "Artigo lido inteiro: “[עָצֵב, >עַצָּב] n.[m.] toiler (prop. sufferer; less well עֶצֶב toil Thes Kö al.) … Is 58³ … money lent on pledge ye exact.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f9a13386ad9671da",
+     "pt_antes": "968982b7599c2d3d",
+     "pt_depois": "968982b7599c2d3d",
+     "links": 0
+    },
+    {
+     "o": 7529,
+     "r": "A",
+     "nota": "עֹז confere",
+     "escaner": {
+      "pagina": 782,
+      "leitura": "“Co מֹאֲסֵי כָל־עֹז, Berthol וּמְאַסֵּף כָּל־עַז”, com zayin.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9b7fb560fa6b595e",
+     "pt_antes": "10e87fce36b6dd4c",
+     "pt_depois": "10e87fce36b6dd4c",
+     "links": 171
+    },
+    {
+     "o": 7551,
+     "r": "A",
+     "nota": "vav final confere",
+     "escaner": {
+      "pagina": 783,
+      "leitura": "“(ה)עצנו 2 S 23⁸, v. I. עָדִין sub I. עדן”: letra final estreita como o vav de עניו e ענו (p. 777), não como o resh de עור (p. 736).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ba9c6508d916e118",
+     "pt_antes": "b0d35eda310d3fd6",
+     "pt_depois": "b0d35eda310d3fd6",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

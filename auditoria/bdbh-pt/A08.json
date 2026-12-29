@@ -1,0 +1,140 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A08",
+   "quando": "2026-12-24T15:35:34+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 7,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 623,
+     "r": "C",
+     "nota": "Êx 19.25 e Jz 17.2 são exceções à regra do objeto direto; demais acepções conferem",
+     "edicoes": [
+      {
+       "de": "as palavras proferidas, ‹74›; ‹75› sendo singular;",
+       "para": "as palavras proferidas, sendo ‹74›; ‹75› casos singulares (excepcionais);",
+       "por": "“being singular” qualifica os dois versículos como exceções (neles não se seguem as palavras ditas); “sendo singular” parecia número gramatical e fazia de Êx 19.25 um exemplo da regra"
+      }
+     ],
+     "fonte": [
+      "חֶאָמַר em Jó 34.31: erro tipográfico por הֶאָמַר (UXLC הֶאָמַ֥ר)",
+      "“command by leter” por “letter”"
+     ],
+     "fonte_sha": "8d6515bc274d9758",
+     "pt_antes": "2d828ee1c263eaa9",
+     "pt_depois": "0a4b973eef5c2052",
+     "links": 279
+    },
+    {
+     "o": 624,
+     "r": "A",
+     "nota": "paralelos ‖, promessa/decreto/ordem/propósito e glosa de Hc 3.9 conferem",
+     "fonte": [
+      "אִמְרֵיישֶׁר sem espaço, por אִמְרֵי יֹשֶׁר (Jó 6.25)"
+     ],
+     "fonte_sha": "7c1f899fe9b2f748",
+     "pt_antes": "15a1c28132ae03e6",
+     "pt_depois": "15a1c28132ae03e6",
+     "links": 67
+    },
+    {
+     "o": 630,
+     "r": "A",
+     "nota": "divisões a–e, siglas J/E/D e contagens conferem; citação de GFM suspeita",
+     "fonte": [
+      "“GFM; Ju 4, 5”: remissão a Moore com pontuação estranha e só capítulos, que não mencionam os amorreus"
+     ],
+     "impresso": "Conferir a citação de GFM (Moore) em Juízes: “Ju 4, 5” parece ter perdido capítulo ou versículo.",
+     "fonte_sha": "0b1527cbc40ef20e",
+     "pt_antes": "66957e8d06979ee1",
+     "pt_depois": "66957e8d06979ee1",
+     "links": 82
+    },
+    {
+     "o": 634,
+     "r": "A",
+     "nota": "Hamurábi, data c. 2100 a.C. e citações de Schr, COT e Dl conferem",
+     "fonte_sha": "ba6667233f7e2761",
+     "pt_antes": "489d71a95e1aae63",
+     "pt_depois": "489d71a95e1aae63",
+     "links": 2
+    },
+    {
+     "o": 639,
+     "r": "A",
+     "nota": "formas אֹן/אוֹן, Heliópolis, Matariye e distâncias de Cairo e Mênfis conferem",
+     "fonte_sha": "3e189dfb46b9c0a8",
+     "pt_antes": "926ece7285acf681",
+     "pt_depois": "926ece7285acf681",
+     "links": 9
+    },
+    {
+     "o": 650,
+     "r": "C",
+     "nota": "classe “n.f. unit.” corrigida; 2Cr 20.36 já emendado confere",
+     "edicoes": [
+      {
+       "de": "<b>s.f. no uso individual: um navio</b>",
+       "para": "<b>s.f. de unidade (nomen unitatis): um navio</b>",
+       "por": "“n.f. unit.” é o termo gramatical nomen unitatis (nome de unidade), não “uso individual”"
+      }
+     ],
+     "fonte_sha": "49d890fbe3343619",
+     "pt_antes": "2747136394e59967",
+     "pt_depois": "86eb4f034b807e79",
+     "links": 38
+    },
+    {
+     "o": 651,
+     "r": "A",
+     "nota": "glosas árabes, regências ל/אֶל e sentido de 2Rs 5.7 conferem",
+     "fonte_sha": "9b7f63a1fcf576ee",
+     "pt_antes": "1c8924bc7d9194ab",
+     "pt_depois": "1c8924bc7d9194ab",
+     "links": 4
+    },
+    {
+     "o": 656,
+     "r": "P",
+     "nota": "forma etiópica ausente na fonte; duas formas com ה por ח",
+     "fonte": [
+      "“Ethiopic cf. Assyrian”: falta a forma etiópica",
+      "particípio נֶאְנָ֑ה em Ez 21.12: UXLC traz נֶאֱנָ֑ח",
+      "aramaico אֲנַה: provavelmente אֲנַח, como o siríaco ܐܶܢܰܚ"
+     ],
+     "impresso": "Ver a forma etiópica após “Ethiopic”, o aramaico אֲנַה (אֲנַח?) e o particípio de Ez 21.12 (נֶאְנָ֑ה ou נֶאֱנָ֑ח).",
+     "fonte_sha": "cf8e8f71bb2a847d",
+     "pt_antes": "4a295ff8d9993909",
+     "pt_depois": "4a295ff8d9993909",
+     "links": 18
+    },
+    {
+     "o": 663,
+     "r": "A",
+     "nota": "estatísticas por livro, fórmulas com אני/אנכי e comparação semítica conferem",
+     "fonte": [
+      "“in reponse” por “response”; “reminiscense” por “reminiscence”"
+     ],
+     "fonte_sha": "c1bc0f6f3ceeb004",
+     "pt_antes": "76ca1edc4dfc8e17",
+     "pt_depois": "76ca1edc4dfc8e17",
+     "links": 100
+    },
+    {
+     "o": 670,
+     "r": "A",
+     "nota": "sujeito YHWH, regência com בְּ e formas do qal e hitpael conferem",
+     "fonte_sha": "5a4661b6465266af",
+     "pt_antes": "0b51e44d49142005",
+     "pt_depois": "0b51e44d49142005",
+     "links": 16
+    }
+   ]
+  }
+ ]
+}

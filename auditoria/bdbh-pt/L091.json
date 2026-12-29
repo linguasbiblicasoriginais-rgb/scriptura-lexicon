@@ -1,0 +1,638 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L091",
+   "quando": "2026-12-25T00:01:23+00:00",
+   "resultado": {
+    "A": 50,
+    "C": 7,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 3740,
+     "r": "A",
+     "nota": "tempos, inf. abs. com Pual/Nifal, REF 20-22 e 29 (ויטר/יטור) conferem",
+     "fonte_sha": "12c9084995e61f73",
+     "pt_antes": "f23186d3b783c6ca",
+     "pt_depois": "f23186d3b783c6ca",
+     "links": 39
+    },
+    {
+     "o": 3741,
+     "r": "A",
+     "nota": "siríaco e 𝔗 'folha fresca' junto de Gn 8:11 conferem",
+     "fonte_sha": "e1363a9758a7f8f6",
+     "pt_antes": "643b0e82859f408c",
+     "pt_depois": "643b0e82859f408c",
+     "links": 1
+    },
+    {
+     "o": 3742,
+     "r": "C",
+     "nota": "sigla do nome divino restaurada; três acepções conferem",
+     "edicoes": [
+      {
+       "de": "descida de י à batalha",
+       "para": "descida de י׳ à batalha",
+       "por": "faltava o geresh da abreviação do nome divino"
+      }
+     ],
+     "fonte": [
+      "'sim. of י’s descending': falta o geresh de י׳"
+     ],
+     "fonte_sha": "63f833d4edb78cf0",
+     "pt_antes": "72266e53114c4d0d",
+     "pt_depois": "7458f033d235fed6",
+     "links": 30
+    },
+    {
+     "o": 3743,
+     "r": "A",
+     "nota": "supressão de We sobre Am 3:12 e Êx 22:30 conferem",
+     "fonte_sha": "093756ddc687b94f",
+     "pt_antes": "754864a152475944",
+     "pt_depois": "754864a152475944",
+     "links": 12
+    },
+    {
+     "o": 3744,
+     "r": "A",
+     "nota": "numerais 11, 12 e remissão a ט conferem; '14 and 15' é da fonte",
+     "fonte": [
+      "'14 and 15, however, are not י״ה, י״ו': os numerais são 15 e 16"
+     ],
+     "fonte_sha": "9e97a65a36682302",
+     "pt_antes": "7f3c5012ff3a2552",
+     "pt_depois": "7f3c5012ff3a2552",
+     "links": 1
+    },
+    {
+     "o": 3745,
+     "r": "A",
+     "nota": "Etpaal, 1.ª sing. e aramaísmo tardio conferem",
+     "fonte_sha": "9bd64c07d8d1fa25",
+     "pt_antes": "c8e5eb26ff00d656",
+     "pt_depois": "c8e5eb26ff00d656",
+     "links": 1
+    },
+    {
+     "o": 3746,
+     "r": "C",
+     "nota": "sujeito de Jr 10:7 esclarecido",
+     "edicoes": [
+      {
+       "de": "<i>a ti</i> (isto é, o temor) <i>convém</i>",
+       "para": "<i>a ti isso</i> (isto é, o temor) <i>convém</i>",
+       "por": "sem 'it', o temor parecia explicar 'a ti'"
+      }
+     ],
+     "fonte_sha": "78b69cecb5ca6680",
+     "pt_antes": "2866c761a85de904",
+     "pt_depois": "52d48e3ef70af729",
+     "links": 2
+    },
+    {
+     "o": 3747,
+     "r": "A",
+     "nota": "remissão a יְאֹר confere",
+     "fonte_sha": "d1ace4c8a225451b",
+     "pt_antes": "1dfc2f30672e0da9",
+     "pt_depois": "1dfc2f30672e0da9",
+     "links": 1
+    },
+    {
+     "o": 3748,
+     "r": "A",
+     "nota": "remissão a אזן, p. 24b, confere",
+     "fonte_sha": "591e341cc2eb4657",
+     "pt_antes": "8da38b9c8c67515d",
+     "pt_depois": "8da38b9c8c67515d",
+     "links": 1
+    },
+    {
+     "o": 3749,
+     "r": "A",
+     "nota": "remissão a אור, p. 22b, confere",
+     "fonte_sha": "ae79a7a516580c6b",
+     "pt_antes": "5211877818f09da5",
+     "pt_depois": "5211877818f09da5",
+     "links": 1
+    },
+    {
+     "o": 3750,
+     "r": "A",
+     "nota": "Nifal, dois sentidos e paralelos de Is 19 e Jr 50 conferem",
+     "fonte_sha": "6f6f73f037d80f18",
+     "pt_antes": "2f592c9aa41eacf9",
+     "pt_depois": "2f592c9aa41eacf9",
+     "links": 10
+    },
+    {
+     "o": 3751,
+     "r": "A",
+     "nota": "três graus de הואיל, leitura וילא em 1Sm 17:39 e שוא/צו conferem",
+     "fonte_sha": "b5842a0b51380833",
+     "pt_antes": "176576ab4ed70ac6",
+     "pt_depois": "176576ab4ed70ac6",
+     "links": 33
+    },
+    {
+     "o": 3752,
+     "r": "P",
+     "nota": "'a. 3,' antes de יְאֹרֵי מִצְרַים não faz sentido; o restante confere",
+     "impresso": "No sentido 2 (plural), o que está impresso entre 'a.' e יְאֹרֵי מִצְרַיִם, onde a fonte traz '3,'.",
+     "fonte": [
+      "'pl.: a. 3, יְאֹרֵי מִצְרַים': '3,' sem sentido, trecho corrompido"
+     ],
+     "fonte_sha": "fc56baf85e49a1ae",
+     "pt_antes": "9d99b163545dc903",
+     "pt_depois": "9d99b163545dc903",
+     "links": 72
+    },
+    {
+     "o": 3753,
+     "r": "A",
+     "nota": "Nifal/Piel, 𝔗 de Ec 2:20 e árabe conferem",
+     "fonte_sha": "6cf4ae397974c0ef",
+     "pt_antes": "8497a831e4a4e5bd",
+     "pt_depois": "8497a831e4a4e5bd",
+     "links": 9
+    },
+    {
+     "o": 3754,
+     "r": "A",
+     "nota": "remissão a אשׁה, p. 78b, confere",
+     "fonte_sha": "cdef7f5c1b233be2",
+     "pt_antes": "6e4b42c2f60d382b",
+     "pt_depois": "6e4b42c2f60d382b",
+     "links": 1
+    },
+    {
+     "o": 3755,
+     "r": "A",
+     "nota": "1Cr 6:26 traz אתני: link 2 correto",
+     "fonte_sha": "2dbcbd6294710b59",
+     "pt_antes": "0304964f1258c149",
+     "pt_depois": "0304964f1258c149",
+     "links": 2
+    },
+    {
+     "o": 3756,
+     "r": "A",
+     "nota": "só Piel; siríaco, etíope e Jz 5:28 conferem",
+     "fonte_sha": "22ae7c7010be7a18",
+     "pt_antes": "16c35dd2d50a47a0",
+     "pt_depois": "16c35dd2d50a47a0",
+     "links": 1
+    },
+    {
+     "o": 3757,
+     "r": "A",
+     "nota": "cinco portadores e grafias gregas com parênteses conferem",
+     "fonte_sha": "29cff4f60ccfb302",
+     "pt_antes": "52ee7728bb2755ac",
+     "pt_depois": "52ee7728bb2755ac",
+     "links": 9
+    },
+    {
+     "o": 3758,
+     "r": "A",
+     "nota": "remissão a בוס, p. 101a, confere",
+     "fonte_sha": "5e7f481f766d46d0",
+     "pt_antes": "a78fa29ced608fbc",
+     "pt_depois": "a78fa29ced608fbc",
+     "links": 1
+    },
+    {
+     "o": 3759,
+     "r": "A",
+     "nota": "remissão a בחר, p. 104b, confere",
+     "fonte_sha": "9b22e35c57b2f57b",
+     "pt_antes": "151a4d930d44fb5f",
+     "pt_depois": "151a4d930d44fb5f",
+     "links": 1
+    },
+    {
+     "o": 3760,
+     "r": "A",
+     "nota": "remissão a בין, p. 108a, confere",
+     "fonte_sha": "e8f61dc8aab2fc8d",
+     "pt_antes": "a71f9fabfd26d1de",
+     "pt_depois": "a71f9fabfd26d1de",
+     "links": 1
+    },
+    {
+     "o": 3761,
+     "r": "C",
+     "nota": "'3 fpl.' de תּוּבַלְנָה recomposto",
+     "edicoes": [
+      {
+       "de": "‹21› תּוּבַלְנָה ‹22›",
+       "para": "‹21›.ª fem. plural תּוּבַלְנָה ‹22›",
+       "por": "'3 fpl.' é indicação gramatical; faltava 'feminino plural'"
+      }
+     ],
+     "fonte": [
+      "o 3 de '3 fpl.' foi marcado como citação"
+     ],
+     "fonte_sha": "457a4491569a1cb1",
+     "pt_antes": "113a7e5c9aa2e690",
+     "pt_depois": "f8bca9b22f7b60eb",
+     "links": 34
+    },
+    {
+     "o": 3762,
+     "r": "C",
+     "nota": "'prop.' mal expandido corrigido",
+     "edicoes": [
+      {
+       "de": "propõe <i>canal</i>",
+       "para": "propriamente <i>canal</i>",
+       "por": "'proposes' é expansão errada de prop. = propriamente"
+      }
+     ],
+     "fonte": [
+      "'proposes conduit' por 'prop. conduit'"
+     ],
+     "fonte_sha": "43f752b278916184",
+     "pt_antes": "0a108e31c8d09e8a",
+     "pt_depois": "8af8504420ed4d37",
+     "links": 2
+    },
+    {
+     "o": 3763,
+     "r": "A",
+     "nota": "Lameque, Ada e formas de 𝔊 e 𝔊L conferem",
+     "fonte_sha": "6bd390a9e914244c",
+     "pt_antes": "bc4692682e2d6196",
+     "pt_depois": "bc4692682e2d6196",
+     "links": 1
+    },
+    {
+     "o": 3764,
+     "r": "A",
+     "nota": "Jr 17:8 e paralelo מים conferem",
+     "fonte_sha": "c1d45283ca6f2df9",
+     "pt_antes": "b9d2960fd7755781",
+     "pt_depois": "b9d2960fd7755781",
+     "links": 1
+    },
+    {
+     "o": 3765,
+     "r": "A",
+     "nota": "inventor de instrumentos e 𝔊 Ιωβαλ conferem",
+     "fonte_sha": "f2ee69a24fd7028d",
+     "pt_antes": "41ff9719faa35c87",
+     "pt_depois": "41ff9719faa35c87",
+     "links": 1
+    },
+    {
+     "o": 3766,
+     "r": "A",
+     "nota": "sufixos, paralelos פרי/יגיע e sujeito האדמה conferem",
+     "fonte_sha": "d1f18072306c82ff",
+     "pt_antes": "d7ed13ce30c69ff2",
+     "pt_depois": "d7ed13ce30c69ff2",
+     "links": 20
+    },
+    {
+     "o": 3767,
+     "r": "A",
+     "nota": "abreviatura ou erro de copista; Jó 40:20 e Is 44:19 conferem",
+     "fonte_sha": "a6536080e4a230c0",
+     "pt_antes": "b85faf884260b930",
+     "pt_depois": "b85faf884260b930",
+     "links": 2
+    },
+    {
+     "o": 3768,
+     "r": "A",
+     "nota": "carneiro/jubileu, blocos H e P de Lv 25 e 27 conferem",
+     "fonte_sha": "c0541df52f9f17ec",
+     "pt_antes": "5ea6e699189d6d5f",
+     "pt_depois": "5ea6e699189d6d5f",
+     "links": 33
+    },
+    {
+     "o": 3769,
+     "r": "A",
+     "nota": "feminino substantivado e lista de Lv 22:22 conferem",
+     "fonte_sha": "b470024867cd8411",
+     "pt_antes": "064131f8a0be1520",
+     "pt_depois": "064131f8a0be1520",
+     "links": 1
+    },
+    {
+     "o": 3770,
+     "r": "A",
+     "nota": "formas האבל e אובל אולי de Dn 8 conferem",
+     "fonte_sha": "1883fbe89a8503f5",
+     "pt_antes": "77e63f809af75b3d",
+     "pt_depois": "77e63f809af75b3d",
+     "links": 3
+    },
+    {
+     "o": 3771,
+     "r": "A",
+     "nota": "48 links, assírio tabalu e Sl 9:9 (ישפט תבל) conferem",
+     "fonte_sha": "862e3c8bdeff1df4",
+     "pt_antes": "bce24f3b281198f4",
+     "pt_depois": "bce24f3b281198f4",
+     "links": 48
+    },
+    {
+     "o": 3772,
+     "r": "A",
+     "nota": "leituras propostas em 2Rs 15:10 e Js 21:25 conferem",
+     "fonte_sha": "d8ff99539c6a75d8",
+     "pt_antes": "e43e54e25a30f157",
+     "pt_depois": "e43e54e25a30f157",
+     "links": 7
+    },
+    {
+     "o": 3773,
+     "r": "A",
+     "nota": "remissão a יַבָּל confere",
+     "fonte_sha": "1ce40c2995dc596c",
+     "pt_antes": "86d01e9944ac83aa",
+     "pt_depois": "86d01e9944ac83aa",
+     "links": 1
+    },
+    {
+     "o": 3774,
+     "r": "A",
+     "nota": "raiz dos seguintes, sentido duvidoso, confere",
+     "fonte_sha": "814fe7f29bf68276",
+     "pt_antes": "f0cb1d25f676fe73",
+     "pt_depois": "f0cb1d25f676fe73",
+     "links": 0
+    },
+    {
+     "o": 3775,
+     "r": "A",
+     "nota": "sufixos de Dt 25 e remissão a Gn 38:8 conferem",
+     "fonte_sha": "755e5103fc9e9a6a",
+     "pt_antes": "e5903ef2a7790b28",
+     "pt_depois": "e5903ef2a7790b28",
+     "links": 4
+    },
+    {
+     "o": 3776,
+     "r": "A",
+     "nota": "cunhada nos dois sentidos, Dt 25 e Rt 1:15, confere",
+     "fonte_sha": "46c84ee5df1b15e0",
+     "pt_antes": "1f2388b21bda8a19",
+     "pt_depois": "1f2388b21bda8a19",
+     "links": 4
+    },
+    {
+     "o": 3777,
+     "r": "A",
+     "nota": "Piel denominativo, três formas e nota de Ges conferem",
+     "fonte_sha": "dc3279cd7ca82a01",
+     "pt_antes": "c94b1f48c4481df4",
+     "pt_depois": "c94b1f48c4481df4",
+     "links": 3
+    },
+    {
+     "o": 3778,
+     "r": "A",
+     "nota": "quatro nomes sob בנה conferem",
+     "fonte_sha": "0a3d1673eac3f115",
+     "pt_antes": "ab0119b7ab493655",
+     "pt_depois": "ab0119b7ab493655",
+     "links": 1
+    },
+    {
+     "o": 3779,
+     "r": "A",
+     "nota": "remissão a בקק, p. 132b, confere",
+     "fonte_sha": "87a850c125151ba7",
+     "pt_antes": "f9c3aa0425e68cf9",
+     "pt_depois": "f9c3aa0425e68cf9",
+     "links": 1
+    },
+    {
+     "o": 3780,
+     "r": "A",
+     "nota": "remissão a ברך, p. 140a, confere",
+     "fonte_sha": "b57182b054530104",
+     "pt_antes": "a5ead0eda0c1bb7f",
+     "pt_depois": "a5ead0eda0c1bb7f",
+     "links": 1
+    },
+    {
+     "o": 3781,
+     "r": "A",
+     "nota": "remissão a בשׂם, p. 142a, confere",
+     "fonte_sha": "1f71e2128cedc4cd",
+     "pt_antes": "ce7e7b35ad4e22c7",
+     "pt_depois": "ce7e7b35ad4e22c7",
+     "links": 1
+    },
+    {
+     "o": 3782,
+     "r": "P",
+     "nota": "formas originais suspeitas no siríaco, Hifil e Pr 17:22; parênteses de (the) restaurados",
+     "edicoes": [
+      {
+       "de": "<i>seca os ossos</i>",
+       "para": "<i>seca</i> (<i>os</i>) <i>ossos</i>",
+       "por": "a fonte põe o artigo entre parênteses, por não estar no hebraico"
+      }
+     ],
+     "impresso": "A forma siríaca (ܢܺܒܶܫ ou ܝܺܒܶܫ), a forma Hifil de Ez 19:12 (חֹבִישׁ ou הֹבִישׁ), a de Pr 17:22 (נָּ֑רֶם ou גָּרֶם) e a pessoa de יָבֵשׁ em Js 9:5.",
+     "fonte": [
+      "siríaco ܢܺܒܶܫ: esperava-se ܝܺܒܶܫ",
+      "'חֹבִישׁ Ez 19:12': esperava-se הֹבִישׁ",
+      "'תְּיַבֶּשׁ־נָּ֑רֶם': o UXLC traz תְּיַבֶּשׁ־גָּֽרֶם",
+      "'2 ms. יָבֵשׁ Jos 9:5': a forma é 3 ms."
+     ],
+     "fonte_sha": "5e6bbc3f937b7942",
+     "pt_antes": "5826c33ae7316363",
+     "pt_depois": "12e4b53a6196dad6",
+     "links": 85
+    },
+    {
+     "o": 3783,
+     "r": "C",
+     "nota": "'meat' em Nm 11:6 é carne",
+     "edicoes": [
+      {
+       "de": "alimento fresco, suculento",
+       "para": "carne fresca e suculenta",
+       "por": "'fresh, juicy meat' é a carne desejada em Nm 11:4-6, não alimento em geral"
+      }
+     ],
+     "fonte_sha": "0344f055eb70fca4",
+     "pt_antes": "008b0c73223b8942",
+     "pt_depois": "f62e01951f277905",
+     "links": 14
+    },
+    {
+     "o": 3784,
+     "r": "A",
+     "nota": "lugar e pessoa separados; formas com ה locativo e pai de Salum conferem",
+     "impresso": "A forma grega de 𝔊L em 1Sm 31:11: Γαλαατίδιτος (fonte) ou Γαλααδίτιδος.",
+     "fonte": [
+      "'uknown' por 'unknown'",
+      "'τῆς Γαλαατίδιτος': genitivo anômalo, provável Γαλααδίτιδος"
+     ],
+     "fonte_sha": "55964ca906fac082",
+     "pt_antes": "35d56db9287443ad",
+     "pt_depois": "35d56db9287443ad",
+     "links": 24
+    },
+    {
+     "o": 3785,
+     "r": "A",
+     "nota": "sabeu/palmireno, mar Vermelho, Jordão e criação conferem",
+     "fonte_sha": "318e0db91f1e65c6",
+     "pt_antes": "5f97bec9fda3ddac",
+     "pt_depois": "5f97bec9fda3ddac",
+     "links": 14
+    },
+    {
+     "o": 3786,
+     "r": "A",
+     "nota": "idem de יַבָּשָׁה; Sl 95:5 e Êx 4:9 conferem",
+     "fonte_sha": "6cb900e84fbf019b",
+     "pt_antes": "edcad0e3379b1bd5",
+     "pt_depois": "edcad0e3379b1bd5",
+     "links": 2
+    },
+    {
+     "o": 3787,
+     "r": "A",
+     "nota": "remissão a גאל I, p. 145b, confere",
+     "fonte_sha": "0fd94569268e30fd",
+     "pt_antes": "a7aa1062cc879e75",
+     "pt_depois": "a7aa1062cc879e75",
+     "links": 1
+    },
+    {
+     "o": 3788,
+     "r": "A",
+     "nota": "Qere/Ketiv de 2Rs 25:12 e remissão a גוב conferem",
+     "fonte_sha": "7575158115806c60",
+     "pt_antes": "7c9dccd78627be30",
+     "pt_depois": "7c9dccd78627be30",
+     "links": 3
+    },
+    {
+     "o": 3789,
+     "r": "A",
+     "nota": "texto duvidoso de Jr 39:10 e remissões conferem",
+     "fonte_sha": "f32fda0849058154",
+     "pt_antes": "426a191ce472dc37",
+     "pt_depois": "426a191ce472dc37",
+     "links": 4
+    },
+    {
+     "o": 3790,
+     "r": "A",
+     "nota": "remissão a גבהּ, p. 147a, confere",
+     "fonte_sha": "7176cd8d0a76109b",
+     "pt_antes": "f9e18ff89f309433",
+     "pt_depois": "f9e18ff89f309433",
+     "links": 1
+    },
+    {
+     "o": 3791,
+     "r": "A",
+     "nota": "remissão a גדל, p. 153b, confere",
+     "fonte_sha": "844694741dbd8510",
+     "pt_antes": "4000761da9f5d221",
+     "pt_depois": "4000761da9f5d221",
+     "links": 1
+    },
+    {
+     "o": 3792,
+     "r": "C",
+     "nota": "colchetes na glosa latina; links REF 1-16 corretos",
+     "edicoes": [
+      {
+       "de": "<i>castravit</i> (castrou)",
+       "para": "<i>castravit</i> [castrou]",
+       "por": "tradução nossa de glosa latina vai entre colchetes"
+      }
+     ],
+     "impresso": "A forma do Hifil perfeito em Lm 1:12 e 3:32: הוֹנָה (fonte) ou הוֹגָה.",
+     "fonte": [
+      "'הוֹנָה La 1:12; 3:32': o UXLC traz הוגה"
+     ],
+     "fonte_sha": "d8a9f8defc1f3aa2",
+     "pt_antes": "858fb0ed12cb958f",
+     "pt_depois": "22e76255263e5a26",
+     "links": 17
+    },
+    {
+     "o": 3793,
+     "r": "C",
+     "nota": "leitura de Co em Ez 23:33 recomposta",
+     "edicoes": [
+      {
+       "de": "mas Co.; שׁברון com os códices",
+       "para": "mas Co שׁברון com os códices",
+       "por": "pontuação intrusa separava Co da leitura que adota, שׁברון"
+      }
+     ],
+     "fonte": [
+      "'but Co.; שׁברון with Codd.': pontuação intrusa por 'but Co שׁברון'"
+     ],
+     "fonte_sha": "1949f76f77ccff17",
+     "pt_antes": "d14c844aef825a23",
+     "pt_depois": "1162b16569d9a44f",
+     "links": 17
+    },
+    {
+     "o": 3794,
+     "r": "A",
+     "nota": "construto de Pr 10:1 e opostos conferem",
+     "fonte_sha": "222ad3d71724959a",
+     "pt_antes": "d1a530af4b6e3d91",
+     "pt_depois": "d1a530af4b6e3d91",
+     "links": 8
+    },
+    {
+     "o": 3795,
+     "r": "A",
+     "nota": "Hifil de 2Sm 20:13 e paralelo do v. 12 conferem",
+     "fonte_sha": "310dbb9defd258a7",
+     "pt_antes": "da0f050aad5c4b50",
+     "pt_depois": "da0f050aad5c4b50",
+     "links": 2
+    },
+    {
+     "o": 3796,
+     "r": "A",
+     "nota": "remissão a גור I, p. 158b, confere",
+     "fonte_sha": "61d956c91656e209",
+     "pt_antes": "35cc6cb5fb353176",
+     "pt_depois": "35cc6cb5fb353176",
+     "links": 1
+    },
+    {
+     "o": 3797,
+     "r": "A",
+     "nota": "remissão a גלה, p. 163b, confere",
+     "fonte_sha": "d76a9a48e0041cd9",
+     "pt_antes": "420356f539314be6",
+     "pt_depois": "420356f539314be6",
+     "links": 1
+    },
+    {
+     "o": 3798,
+     "r": "A",
+     "nota": "árabe 'bater tecido' e derivado lagar conferem",
+     "fonte_sha": "42107279922aa09f",
+     "pt_antes": "6d75d6645ebdac39",
+     "pt_depois": "6d75d6645ebdac39",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

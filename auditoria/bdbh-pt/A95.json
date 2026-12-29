@@ -1,0 +1,157 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A95",
+   "quando": "2026-12-25T11:14:19+00:00",
+   "resultado": {
+    "A": 5,
+    "C": 1,
+    "P": 4
+   },
+   "artigos": [
+    {
+     "o": 4762,
+     "r": "A",
+     "nota": "negação, funções, prefixos e lista dos quinze לוֹ conferem; 4:16→4:10 e 40:23→40:28 corretos",
+     "fonte": [
+      "\"by not-goods\" (Je 5:7) por \"not-gods\"; tradução traz \"não-deuses\"",
+      "Ex 4:16 por 4:10; Is 40:23 por 40:28"
+     ],
+     "fonte_sha": "f06eda09eb9f9688",
+     "pt_antes": "e504cd71df356dc4",
+     "pt_depois": "e504cd71df356dc4",
+     "links": 375
+    },
+    {
+     "o": 4791,
+     "r": "C",
+     "nota": "בלבב ימים está em Jn 2:4; demais acepções e citações conferem",
+     "refs": [
+      {
+       "n": 15,
+       "alvo": "Jonah 2:4",
+       "tipo": "versificacao",
+       "por": "בִּלְבַב יַמִּים ocorre em Jn 2:4 no UXLC; 2:3 é a numeração inglesa"
+      }
+     ],
+     "fonte": [
+      "Jon 2:3 por 2:4 na numeração hebraica",
+      "Is 14:3 por 14:13",
+      "Je 32:41 tem לִבִּי no TM, mas a fonte o lista sob לבב sem ressalva"
+     ],
+     "fonte_sha": "ebf5579818ff4971",
+     "pt_antes": "b472e74136bd8752",
+     "pt_depois": "b472e74136bd8752",
+     "links": 267
+    },
+    {
+     "o": 4808,
+     "r": "A",
+     "nota": "equivalência com לְבָנָה e formas gregas conferem",
+     "fonte_sha": "7faaf9e1255fc980",
+     "pt_antes": "3ad2f312eddd563f",
+     "pt_depois": "3ad2f312eddd563f",
+     "links": 2
+    },
+    {
+     "o": 4826,
+     "r": "A",
+     "nota": "localização de Lida, siglas e quatro citações conferem",
+     "fonte_sha": "1ebd2175506d2330",
+     "pt_antes": "ba2c4336eba46942",
+     "pt_depois": "ba2c4336eba46942",
+     "links": 4
+    },
+    {
+     "o": 4865,
+     "r": "A",
+     "nota": "três sentidos, cognatos e verbos regentes conferem; parêntese solto como na fonte",
+     "fonte": [
+      "\"לוּחֹת (לֻחוֹת), לֻחֹת)\": parêntese a mais na fonte"
+     ],
+     "fonte_sha": "d29019f28cc732f6",
+     "pt_antes": "6fb9ea37ba9dcfd7",
+     "pt_depois": "6fb9ea37ba9dcfd7",
+     "links": 60
+    },
+    {
+     "o": 4873,
+     "r": "A",
+     "nota": "usos singular, coletivo, plural A/B conferem; Jz 17:7, Dt 16:11 e 26:11 corretos",
+     "fonte": [
+      "Ju 17:1 por 17:7; Dt 16:1 por 16:11; Dt 26:10 por 26:11"
+     ],
+     "fonte_sha": "b1400be9d8ba3d3b",
+     "pt_antes": "db020afab071e141",
+     "pt_depois": "db020afab071e141",
+     "links": 167
+    },
+    {
+     "o": 4943,
+     "r": "P",
+     "nota": "fonte truncada logo após a classe; PT reproduz o que há",
+     "fonte": [
+      "artigo termina em \"n.[m.\", sem glosa nem citações"
+     ],
+     "impresso": "Copiar o artigo [מַלְמָד, מַלְמֵד] inteiro: glosa, formas e citações após \"n.[m.]\".",
+     "fonte_sha": "12e548c655faed10",
+     "pt_antes": "ce127a4366081d92",
+     "pt_depois": "ce127a4366081d92",
+     "links": 0
+    },
+    {
+     "o": 5014,
+     "r": "P",
+     "nota": "trecho existente confere; fonte truncada após \"usually\"",
+     "fonte": [
+      "artigo termina em \"of moral stain; usually\"",
+      "lema e forma explicada (\"for מְאוּם\") quase idênticos; vocalização do lema a conferir"
+     ],
+     "impresso": "Ver o fim do artigo após \"of moral stain; usually\" e a vocalização do lema e da forma após \"for\".",
+     "fonte_sha": "3aa5b83002aad5d8",
+     "pt_antes": "b593c5f548b42f66",
+     "pt_depois": "b593c5f548b42f66",
+     "links": 3
+    },
+    {
+     "o": 5425,
+     "r": "P",
+     "nota": "fonte truncada após a classe; \"or\" inglês residual no lema corrigido",
+     "edicoes": [
+      {
+       "de": "[מֶ֫לַח or מָלָח]",
+       "para": "[מֶ֫לַח ou מָלָח]",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "artigo termina em \"n.[m.\", sem glosa nem citações"
+     ],
+     "impresso": "Copiar o artigo I. [מֶ֫לַח ou מָלָח] inteiro: glosa, formas e citações após \"n.[m.]\".",
+     "fonte_sha": "5e65148b57e74b80",
+     "pt_antes": "a18dc2c18abf53cc",
+     "pt_depois": "fcd3ea0bee36f191",
+     "links": 0
+    },
+    {
+     "o": 5438,
+     "r": "P",
+     "nota": "tradução confere; destinos de 2Sm 13:17 e Jz 9:5 seguem sem prova",
+     "fonte": [
+      "2 S 13:17: o versículo não mostra onde 𝔊 inseriria המלך; sem prova do destino",
+      "Ju 9:5: não menciona rei; talvez 9:6, sem prova",
+      "2 Ch 28:4 por 1 Ch 28:4",
+      "\"following a very\" por \"following a verb\"",
+      "מֶלָךְ em \"מֶלָךְ בַּלָּהוֹת\" e \"מֶלָךְ בירושׁלם\": vocalização anômala por מֶלֶךְ"
+     ],
+     "impresso": "Conferir as citações \"2 S 13:17\" (inserção de 𝔊) e \"cf. also Ju 9:5\" (fim da lista de reis de Israel).",
+     "fonte_sha": "4aa270d712f9cf82",
+     "pt_antes": "e7dc82e760b5cb28",
+     "pt_depois": "e7dc82e760b5cb28",
+     "links": 209
+    }
+   ]
+  }
+ ]
+}

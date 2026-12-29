@@ -1,0 +1,397 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L226",
+   "quando": "2026-12-25T16:27:41+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 26,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 9967,
+     "r": "C",
+     "nota": "quatro destinos corrigidos; troncos, sujeitos e siglas conferem",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "BDB, שֹׁד²",
+       "tipo": "lexico",
+       "por": "Ho 10:14 é tratado em I. שֹׁד (devastação)"
+      },
+      {
+       "n": 17,
+       "alvo": "Jeremiah 47:4",
+       "tipo": "contexto",
+       "por": "\"v 4\", sujeito YHWH: שֹׁדֵד יְהוָה אֶת־פְּלִשְׁתִּים"
+      },
+      {
+       "n": 25,
+       "alvo": "Isaiah 33:1",
+       "tipo": "contexto",
+       "por": "passivo, \"v 1\": וְאַתָּה לֹא שָׁדוּד"
+      },
+      {
+       "n": 31,
+       "alvo": "Isaiah 16:4",
+       "tipo": "emenda",
+       "por": "16:1 não tem a raiz; 16:4 traz מִפְּנֵי שׁוֹדֵד"
+      }
+     ],
+     "fonte": [
+      "\"Is 16:1\" por 16:4",
+      "\"‖ בָּנַד\" por בָּגַד (Is 33:1)",
+      "\"מִוְבְּחֹתָם\" por מִזְבְּחֹתָם (Ho 10:2)",
+      "\"בָּל־מִבְצָרֶיךָ\" por כָּל־ (Ho 10:14)",
+      "\"נִשַׁדֻּנוּ\" por נְשַׁדֻּנוּ (Mi 2:4)",
+      "\"v 33\" por Zc 11:3"
+     ],
+     "fonte_sha": "24c1c8aa3e587699",
+     "pt_antes": "6b46385ade708289",
+     "pt_depois": "6b46385ade708289",
+     "links": 64
+    },
+    {
+     "o": 9968,
+     "r": "A",
+     "nota": "acepções 1 e 2, genitivo objetivo e remissões a שׁדד e שׁדה conferem",
+     "fonte": [
+      "\"מִשֹּׁר\" por מִשֹּׁד (Ho 9:6)",
+      "\"יָשֶׁבֶר\" por וָשֶׁבֶר (Is 59:7)",
+      "parêntese não fechado depois de Pr 24:2"
+     ],
+     "fonte_sha": "ae3751c3185e3eef",
+     "pt_antes": "d959a9234aa1a72a",
+     "pt_depois": "d959a9234aa1a72a",
+     "links": 28
+    },
+    {
+     "o": 9969,
+     "r": "A",
+     "nota": "remissão a אַשְׁדּוֹד e preferência contra Thes conferem",
+     "fonte_sha": "0f3e0fb81fb493f6",
+     "pt_antes": "7acbe8f1ff3a2a81",
+     "pt_depois": "7acbe8f1ff3a2a81",
+     "links": 1
+    },
+    {
+     "o": 9970,
+     "r": "A",
+     "nota": "cognatos árabe e aramaico e forma reconstruída שָׁדֶה conferem",
+     "fonte_sha": "023e50edebf8c13e",
+     "pt_antes": "5ae563b6bee01a69",
+     "pt_depois": "5ae563b6bee01a69",
+     "links": 0
+    },
+    {
+     "o": 9971,
+     "r": "A",
+     "nota": "três acepções, dual e \"> del.\" de Ez 23:34 conferem",
+     "fonte_sha": "a275cc10cf588c16",
+     "pt_antes": "6f791d2f32f2f1a9",
+     "pt_depois": "6f791d2f32f2f1a9",
+     "links": 30
+    },
+    {
+     "o": 9972,
+     "r": "A",
+     "nota": "cognato árabe ثُدٌ e usos figurados de Isaías conferem",
+     "fonte_sha": "fd5de275ebd5aa05",
+     "pt_antes": "d4cc1f6ff1cf0fe0",
+     "pt_depois": "d4cc1f6ff1cf0fe0",
+     "links": 3
+    },
+    {
+     "o": 9973,
+     "r": "A",
+     "nota": "cinco citações de Números e leitura שַׁדַּי אוּר conferem",
+     "fonte_sha": "eb55c66899e5b267",
+     "pt_antes": "09e85711f93a756e",
+     "pt_depois": "09e85711f93a756e",
+     "links": 5
+    },
+    {
+     "o": 9974,
+     "r": "C",
+     "nota": "\"v. i.\" é o homônimo I. שָׂרָה, não \"ver abaixo\"",
+     "edicoes": [
+      {
+       "de": "ver abaixo ‹2›",
+       "para": "ver I. ‹2›",
+       "por": "v. I. שָׂרָה \"princesa\"; שׂ precede שׁ no BDB, logo não está abaixo"
+      }
+     ],
+     "fonte": [
+      "\"v. i. שָׂרָה\" por \"v. I. שָׂרָה\""
+     ],
+     "fonte_sha": "137481ba18f5b8d7",
+     "pt_antes": "46cf56103c49088e",
+     "pt_depois": "08553887660eca97",
+     "links": 2
+    },
+    {
+     "o": 9975,
+     "r": "C",
+     "nota": "latim \"dei\" ficara sem tradução; três etimologias conferem",
+     "edicoes": [
+      {
+       "de": "<b>substantivo masculino dei (</b>",
+       "para": "<b>nome masculino de divindade (</b>",
+       "por": "\"n.m. dei\": genitivo latino não traduzido"
+      }
+     ],
+     "fonte_sha": "642f512f79871cdd",
+     "pt_antes": "24810a1cbf9be3f3",
+     "pt_depois": "469097f345b2af3b",
+     "links": 22
+    },
+    {
+     "o": 9976,
+     "r": "A",
+     "nota": "remissão de Jó 19:29 a דין confere",
+     "fonte_sha": "ce7414c33caff791",
+     "pt_antes": "354d8af2fcaffb9d",
+     "pt_depois": "354d8af2fcaffb9d",
+     "links": 2
+    },
+    {
+     "o": 9977,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido; frase completa",
+     "fonte_sha": "a926978075054c2d",
+     "pt_antes": "bf339665a67e6d3c",
+     "pt_depois": "bf339665a67e6d3c",
+     "links": 0
+    },
+    {
+     "o": 9978,
+     "r": "A",
+     "nota": "Qr preferido ao Kt em Jr 31:40 e remissão a שְׁדֵפָה conferem",
+     "fonte_sha": "c5c37e8005a456f3",
+     "pt_antes": "97c8a697f94c9f94",
+     "pt_depois": "97c8a697f94c9f94",
+     "links": 10
+    },
+    {
+     "o": 9979,
+     "r": "A",
+     "nota": "Itpeel, árabe IV e três versículos de Gn 41 conferem",
+     "fonte_sha": "2b0f42a0ba1bd426",
+     "pt_antes": "772b25f0f5983707",
+     "pt_depois": "772b25f0f5983707",
+     "links": 3
+    },
+    {
+     "o": 9980,
+     "r": "A",
+     "nota": "propostas de Th, Kit, We e Che conferem; hebraico de We duvidoso",
+     "fonte": [
+      "\"וּשְׁדֵכָּֽה\" na emenda de We parece corrupção de forma com פ ou מ"
+     ],
+     "impresso": "2 Rs 19:26, emenda de We: conferir a palavra dada como וּשְׁדֵכָּֽה antes de לְפָנַי קֻמְךָ",
+     "fonte_sha": "be4cb16bf42114e8",
+     "pt_antes": "df1d68309f3180fc",
+     "pt_depois": "df1d68309f3180fc",
+     "links": 2
+    },
+    {
+     "o": 9981,
+     "r": "A",
+     "nota": "\"smut\" é a doença carvão; paralelo Rs/Cr confere",
+     "fonte_sha": "508e03b4913a1498",
+     "pt_antes": "17432b2834449b9f",
+     "pt_depois": "17432b2834449b9f",
+     "links": 5
+    },
+    {
+     "o": 9982,
+     "r": "A",
+     "nota": "\"forma e significado duvidosos\" está certo; etimologias conferem",
+     "fonte": [
+      "\"from and meaning\" por \"form and meaning\""
+     ],
+     "fonte_sha": "f18bffa713b82261",
+     "pt_antes": "471839c6fa1739ea",
+     "pt_depois": "471839c6fa1739ea",
+     "links": 1
+    },
+    {
+     "o": 9983,
+     "r": "A",
+     "nota": "formas sabeias, árabes, etíopes e aramaicas nos lugares certos",
+     "fonte_sha": "2a4aa87422d78ab7",
+     "pt_antes": "b51c8b1c085496c7",
+     "pt_depois": "b51c8b1c085496c7",
+     "links": 0
+    },
+    {
+     "o": 9984,
+     "r": "P",
+     "nota": "Êx 28:2 não contém \"seis\"; destino provável 28:10, sem prova",
+     "fonte": [
+      "\"Ex 28:2\" não traz שֵׁשׁ nem שִׁשָּׁה"
+     ],
+     "impresso": "Acepção 1a, \"after n. (late)\": conferir a citação de Êxodo dada como 28:2 (talvez 28:10)",
+     "fonte_sha": "e57714cfac70cc21",
+     "pt_antes": "8280dcb51b310470",
+     "pt_depois": "8280dcb51b310470",
+     "links": 38
+    },
+    {
+     "o": 9985,
+     "r": "A",
+     "nota": "ordinal, fração do him e remissão a שִׁשָּׁה conferem",
+     "fonte_sha": "0a79635e4767b8b7",
+     "pt_antes": "d27006bd6d54208c",
+     "pt_depois": "d27006bd6d54208c",
+     "links": 8
+    },
+    {
+     "o": 9986,
+     "r": "A",
+     "nota": "ordem com unidades e centenas confere; sem ponto final na fonte",
+     "fonte_sha": "9e589767a5326817",
+     "pt_antes": "606e8d4986233706",
+     "pt_depois": "606e8d4986233706",
+     "links": 16
+    },
+    {
+     "o": 9987,
+     "r": "A",
+     "nota": "leitura שִׁשִּׁית preferida e remissão a שִׁשֵּׁא conferem",
+     "fonte": [
+      "\"שִׁשִּׁיה v a\" por שִׁשִּׁית (Ez 45:13a)"
+     ],
+     "fonte_sha": "4dee0a168035760b",
+     "pt_antes": "5656738723d15f81",
+     "pt_depois": "5656738723d15f81",
+     "links": 3
+    },
+    {
+     "o": 9988,
+     "r": "A",
+     "nota": "identificações por autor e lista de pedras conferem",
+     "fonte_sha": "9af156010e7c6f27",
+     "pt_antes": "4808b96efa1c529e",
+     "pt_depois": "4808b96efa1c529e",
+     "links": 13
+    },
+    {
+     "o": 9989,
+     "r": "A",
+     "nota": "levita de 1 Cr 24:27 e formas gregas conferem",
+     "fonte_sha": "8053efae32b2235d",
+     "pt_antes": "d8da5719f2d2b95d",
+     "pt_depois": "d8da5719f2d2b95d",
+     "links": 1
+    },
+    {
+     "o": 9990,
+     "r": "A",
+     "nota": "Ketiv de Jó 15:31 e remissão conferem",
+     "fonte_sha": "f21355c5aa51b861",
+     "pt_antes": "5324f22049e895b7",
+     "pt_depois": "5324f22049e895b7",
+     "links": 2
+    },
+    {
+     "o": 9991,
+     "r": "A",
+     "nota": "calebita e secretário, Qr/Kt e formas gregas conferem",
+     "fonte_sha": "abd5fcfeac9cf270",
+     "pt_antes": "3be99ce88c0f0db1",
+     "pt_depois": "3be99ce88c0f0db1",
+     "links": 3
+    },
+    {
+     "o": 9992,
+     "r": "A",
+     "nota": "árabe med. و e etíope conferem",
+     "fonte_sha": "7dd9538cb2d9a0a6",
+     "pt_antes": "c6d348c9d3ffff24",
+     "pt_depois": "c6d348c9d3ffff24",
+     "links": 0
+    },
+    {
+     "o": 9993,
+     "r": "A",
+     "nota": "três acepções e colchete/parêntese fechados pela tradução conferem",
+     "fonte": [
+      "colchete aberto em \"[MT\" sem fecho",
+      "parêntese solto depois de Ex 20:16"
+     ],
+     "fonte_sha": "01bbeed9a408035c",
+     "pt_antes": "6ac19525bd47faef",
+     "pt_depois": "6ac19525bd47faef",
+     "links": 54
+    },
+    {
+     "o": 9994,
+     "r": "A",
+     "nota": "forma paralela de שׁאה confere",
+     "fonte_sha": "82213d4094b83de6",
+     "pt_antes": "5a21f3ac4d05df44",
+     "pt_depois": "5a21f3ac4d05df44",
+     "links": 0
+    },
+    {
+     "o": 9995,
+     "r": "A",
+     "nota": "conjecturas שַׁאֲגָם e שֹׁאֲגִים e versículos 16 e 17c conferem",
+     "fonte_sha": "3aa41b2fbfa6928a",
+     "pt_antes": "3273fffcb1c298a9",
+     "pt_depois": "3273fffcb1c298a9",
+     "links": 3
+    },
+    {
+     "o": 9996,
+     "r": "C",
+     "nota": "\"v 26\" pertence a Jó 38, não 30",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Job 38:26",
+       "tipo": "contexto",
+       "por": "‖ מִדְבָּר de Jó 38:27: מִדְבָּר לֹא־אָדָם בּוֹ está em 38:26"
+      }
+     ],
+     "fonte_sha": "93609aca941efe34",
+     "pt_antes": "bd097a2280257cbf",
+     "pt_depois": "bd097a2280257cbf",
+     "links": 20
+    },
+    {
+     "o": 9997,
+     "r": "C",
+     "nota": "\"v 19\" é do Salmo 73, onde está שַׁמָּה",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Psalms 73:19",
+       "tipo": "contexto",
+       "por": "אֵיךְ הָיוּ לְשַׁמָּה está em 73:19, contexto de 73:18"
+      }
+     ],
+     "fonte_sha": "c9ad38c757623548",
+     "pt_antes": "ddf102f6aea1ee26",
+     "pt_depois": "ddf102f6aea1ee26",
+     "links": 6
+    },
+    {
+     "o": 9998,
+     "r": "A",
+     "nota": "\"propriamente\" está certo; Kt/Qr de Jó 30:22 conferem",
+     "fonte": [
+      "\"proposes\" por \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "34db4680363c7d67",
+     "pt_antes": "9c36bd14c4f15469",
+     "pt_depois": "9c36bd14c4f15469",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}

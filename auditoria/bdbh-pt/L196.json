@@ -1,0 +1,584 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L196",
+   "quando": "2026-12-25T11:20:26+00:00",
+   "resultado": {
+    "C": 15,
+    "P": 3,
+    "A": 15
+   },
+   "artigos": [
+    {
+     "o": 8002,
+     "r": "C",
+     "nota": "masculino é Ju 16:28 (הַזֶּה); resumo perdera '< Qr fem.'",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Judges 16:28",
+       "tipo": "emenda",
+       "por": "16:23 não tem פעם; o uso masculino הַפַּעַם הַזֶּה, dado como suspeito no próprio artigo (3d), está em 16:28"
+      }
+     ],
+     "resumo": "פַּ֫עַם n.f. batida, passo, pé; bigorna; ocorrência, vez: agora, uma vez, duas vezes, só desta vez, agora enfim",
+     "fonte": [
+      "‹2 Ju 16:23› por 16:28",
+      "3c: 'הַזֹּאת (גַּם) כַּפַּעַם' com palavras fora de ordem e כ por ב; Ex 8:28 traz גַּם בַּפַּעַם הַזֹּאת"
+     ],
+     "fonte_sha": "72f10e4151b79af5",
+     "pt_antes": "b9f0b9117b5c2e47",
+     "pt_depois": "b9f0b9117b5c2e47",
+     "links": 77
+    },
+    {
+     "o": 8007,
+     "r": "C",
+     "nota": "Φαγωρ é listado com Belém, não situado perto dela",
+     "edicoes": [
+      {
+       "de": "junto de Belém",
+       "para": "juntamente com Belém",
+       "por": "'with Bethlehem' = na mesma lista; 'junto de' diria proximidade"
+      }
+     ],
+     "fonte_sha": "1f7ba6bb4f47ce24",
+     "pt_antes": "6079ff21df65f24a",
+     "pt_depois": "384721352b06a780",
+     "links": 10
+    },
+    {
+     "o": 8015,
+     "r": "P",
+     "nota": "fonte termina em 'Hithpōʿ.' sem forma, citação nem glosa",
+     "fonte": [
+      "artigo truncado depois de <b>Hithpōʿ.</b>"
+     ],
+     "impresso": "Texto do Hithpoel que falta no fim do artigo (forma, citação e glosa).",
+     "fonte_sha": "2a7a14b237762787",
+     "pt_antes": "3df08c5c23c0daec",
+     "pt_depois": "3df08c5c23c0daec",
+     "links": 2
+    },
+    {
+     "o": 8021,
+     "r": "C",
+     "nota": "lugar vazio é 1 S 20:25, 27; TM em 1 S 20:19",
+     "edicoes": [
+      {
+       "de": "por MT תֵּרֵד",
+       "para": "em lugar do TM תֵּרֵד",
+       "por": "'for MT' = em lugar do Texto Massorético"
+      }
+     ],
+     "refs": [
+      {
+       "n": 132,
+       "alvo": "I Samuel 20:25",
+       "tipo": "partida",
+       "por": "'v 25, 27' virou 25:27; 20:25 e 20:27 trazem וַיִּפָּקֵד מְקוֹם דָּוִד"
+      }
+     ],
+     "fonte": [
+      "'v 25:27' por 'v 25, 27' (1 S 20)",
+      "'muleted of' por 'mulcted of'",
+      "'Ges § 541' por '§ 54 l'",
+      "Pr 19:23: 'שׂבֵר עָלָיו' sem vogal na primeira letra e 'יָלְין' por יָלִין"
+     ],
+     "impresso": "Niph. 3, Pr 19:23: a forma exata da conjetura de Toy, impressa aqui como 'שׂבֵר עָלָיו'.",
+     "fonte_sha": "ff8ad73b79ab278c",
+     "pt_antes": "d9131a79407db284",
+     "pt_depois": "6a554ed93225ef6f",
+     "links": 183
+    },
+    {
+     "o": 8035,
+     "r": "A",
+     "nota": "glosas pós-bíblicas, árabes e siríacas e Ecclus 46:17 conferem",
+     "fonte_sha": "f8d8990dd6ac2cb9",
+     "pt_antes": "9fc60d37d500c462",
+     "pt_depois": "9fc60d37d500c462",
+     "links": 1
+    },
+    {
+     "o": 8043,
+     "r": "A",
+     "nota": "remissão a פֹּארָה confere",
+     "fonte_sha": "94266caed859bdf0",
+     "pt_antes": "9f111ab06b5438a6",
+     "pt_depois": "9f111ab06b5438a6",
+     "links": 1
+    },
+    {
+     "o": 8044,
+     "r": "A",
+     "nota": "remissão a [פַּרְוָר] confere, colchetes mantidos",
+     "fonte_sha": "35f3e610e7f7d503",
+     "pt_antes": "3ab1cdff1e303059",
+     "pt_depois": "3ab1cdff1e303059",
+     "links": 1
+    },
+    {
+     "o": 8045,
+     "r": "C",
+     "nota": "povos de Gn 10:5, 32, não Provérbios; der. spec. corrigido",
+     "edicoes": [
+      {
+       "de": "em acepção derivada e derivados",
+       "para": "nos troncos derivados e em derivados",
+       "por": "der. spec. = troncos verbais derivados"
+      }
+     ],
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Genesis 10:5",
+       "tipo": "contexto",
+       "por": "herdou Pr; 10:5 נִפְרְדוּ אִיֵּי הַגּוֹיִם"
+      },
+      {
+       "n": 20,
+       "alvo": "Genesis 10:32",
+       "tipo": "contexto",
+       "por": "herdou Pr; 10:32 נִפְרְדוּ הַגּוֹיִם"
+      }
+     ],
+     "fonte": [
+      "Pi.: 'רְפָרֵ֑דוּ' por יְפָרֵדוּ (Os 4:14)"
+     ],
+     "fonte_sha": "6f41c77590fe26d1",
+     "pt_antes": "3fd27820c88fd65c",
+     "pt_depois": "a671f228d50449df",
+     "links": 47
+    },
+    {
+     "o": 8047,
+     "r": "A",
+     "nota": "Φαδουρα e Φερειδα; Ne 7:57 traz פרידא",
+     "fonte_sha": "f9fc3e5594d8c6d7",
+     "pt_antes": "3663c2f44e90fe20",
+     "pt_depois": "3663c2f44e90fe20",
+     "links": 2
+    },
+    {
+     "o": 8049,
+     "r": "C",
+     "nota": "masculino provado em 2 S 18:9; 1 Cr 12:41 no UXLC",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "II Samuel 18:9",
+       "tipo": "emenda",
+       "por": "18:19 não tem פרד; 18:9 traz הַפֶּרֶד três vezes, com verbo masculino"
+      },
+      {
+       "n": 16,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "mulos carregando mantimentos estão em 12:41 no UXLC"
+      }
+     ],
+     "fonte": [
+      "‹1 2 S 18:19› por 18:9"
+     ],
+     "fonte_sha": "cd5d257181b88eba",
+     "pt_antes": "f63562e39b3c5fa7",
+     "pt_depois": "f63562e39b3c5fa7",
+     "links": 19
+    },
+    {
+     "o": 8053,
+     "r": "C",
+     "nota": "Je 12:2, Ct 4:13 e Ez 19:14; 'supr.' ambíguo desfeito",
+     "edicoes": [
+      {
+       "de": "(mas supr. 𝔊 Co al.)",
+       "para": "(mas 𝔊 Co al. o suprimem)",
+       "por": "del. = suprimem; 'supr.' confunde-se com supra"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Jeremiah 12:2",
+       "tipo": "emenda",
+       "por": "12:12 não tem פרי; 12:2 traz a forma pausal פֶּרִי"
+      },
+      {
+       "n": 27,
+       "alvo": "Ezekiel 19:14",
+       "tipo": "emenda",
+       "por": "17:14 não tem פרי; 19:14, da videira em figura, traz פִּרְיָהּ"
+      },
+      {
+       "n": 38,
+       "alvo": "Song of Songs 4:13",
+       "tipo": "emenda",
+       "por": "4:12 não tem פרי; 4:13 traz פְּרִי מְגָדִים"
+      }
+     ],
+     "fonte": [
+      "Je 12:12 por 12:2",
+      "Ez 17:14 sem פרי",
+      "Ct 4:12 por 4:13",
+      "'צְדִּיק' por צַדִּיק (Pr 11:30)"
+     ],
+     "impresso": "Acepção 1: a citação de Ezequiel com '(but del. 𝔊 Co al.)' é 19:14, e não 17:14?",
+     "fonte_sha": "5169aa30ee8cfe48",
+     "pt_antes": "8af59e4fc9448d15",
+     "pt_depois": "0cf83de0c0ab40d3",
+     "links": 76
+    },
+    {
+     "o": 8055,
+     "r": "A",
+     "nota": "remissão a פֶּרֶא confere",
+     "fonte_sha": "7d27e0b6d0db9d58",
+     "pt_antes": "0617740d4b77713b",
+     "pt_depois": "0617740d4b77713b",
+     "links": 1
+    },
+    {
+     "o": 8056,
+     "r": "A",
+     "nota": "Is 2:20 confere; remissão com ת por ח inicial",
+     "fonte": [
+      "'תֲפַרְפָּרָה' por חֲפַרְפָּרָה (p. 344)"
+     ],
+     "fonte_sha": "fd124b8b68f8e21b",
+     "pt_antes": "7d3681fe933540a8",
+     "pt_depois": "7d3681fe933540a8",
+     "links": 2
+    },
+    {
+     "o": 8061,
+     "r": "P",
+     "nota": "fonte para em 'n.[m.'; falta todo o artigo",
+     "fonte": [
+      "artigo truncado depois de <b>n.</b>[<b>m.</b>"
+     ],
+     "impresso": "Artigo inteiro depois de 'n.[m.': glosa, forma e citação.",
+     "fonte_sha": "a0a56702f5019b75",
+     "pt_antes": "dd312fa680273bfb",
+     "pt_depois": "dd312fa680273bfb",
+     "links": 0
+    },
+    {
+     "o": 8063,
+     "r": "A",
+     "nota": "Ez 38:11, Zc 2:8 e oposição a Susã conferem",
+     "fonte": [
+      "'וָשַׁב 4' por יָשַׁב 4"
+     ],
+     "fonte_sha": "b707b97852d1720d",
+     "pt_antes": "3688339de3e676c0",
+     "pt_depois": "3688339de3e676c0",
+     "links": 5
+    },
+    {
+     "o": 8065,
+     "r": "A",
+     "nota": "genitivo objetivo de Bu e crítica a 𝔊 Thes Be conferem",
+     "fonte_sha": "53a870927b77b8d2",
+     "pt_antes": "e715153d3a859c66",
+     "pt_depois": "e715153d3a859c66",
+     "links": 5
+    },
+    {
+     "o": 8067,
+     "r": "A",
+     "nota": "Qal e Hiph.; variante תִּפְרֶה em Hb 3:17 conferem",
+     "fonte_sha": "f8a92f697463a536",
+     "pt_antes": "02b5cc361938d9f4",
+     "pt_depois": "02b5cc361938d9f4",
+     "links": 34
+    },
+    {
+     "o": 8068,
+     "r": "A",
+     "nota": "ornamento do templo e do tabernáculo; forma cstr. defeituosa",
+     "fonte": [
+      "'מְּרַחcstr.' por פֶּ֫רַח cstr. (Na 1:4)"
+     ],
+     "fonte_sha": "a33a886d5124a50b",
+     "pt_antes": "a72a8a7fab831d91",
+     "pt_depois": "a72a8a7fab831d91",
+     "links": 23
+    },
+    {
+     "o": 8069,
+     "r": "C",
+     "nota": "'as' inglês ficou sem traduzir, também no resumo",
+     "edicoes": [
+      {
+       "de": "? as <i>rebento, descendência</i>",
+       "para": "? como <i>rebento, descendência</i>",
+       "por": "inglês residual"
+      }
+     ],
+     "resumo": "† פִּרְחָח n.m.coll. prole (? como rebento, descendência); Jb 30:12, isto é, a multidão miserável",
+     "fonte": [
+      "'crowed' por 'crowd'"
+     ],
+     "fonte_sha": "049de9cc08934e6f",
+     "pt_antes": "89ec4456ff35a46d",
+     "pt_depois": "5754b70dff0b1233",
+     "links": 1
+    },
+    {
+     "o": 8080,
+     "r": "A",
+     "nota": "parrâku e construtos הַמָּסָךְ, הַקֹּדֶשׁ, הָעֵדוּת conferem",
+     "fonte_sha": "8c35f7b47923e5b2",
+     "pt_antes": "5d18d8a0c0f547a6",
+     "pt_depois": "5d18d8a0c0f547a6",
+     "links": 8
+    },
+    {
+     "o": 8081,
+     "r": "A",
+     "nota": "três formas do Qal com siglas H e P conferem",
+     "fonte_sha": "c13335dc94ba7879",
+     "pt_antes": "fa0974f869a61928",
+     "pt_depois": "fa0974f869a61928",
+     "links": 3
+    },
+    {
+     "o": 8084,
+     "r": "C",
+     "nota": "OPers. e NPers. eram siglas inglesas",
+     "edicoes": [
+      {
+       "de": "OPers. <i>Pârsa</i>",
+       "para": "persa antigo <i>Pârsa</i>",
+       "por": "sigla inglesa residual"
+      },
+      {
+       "de": "NPers. پَارْسِ",
+       "para": "persa moderno پَارْسِ",
+       "por": "sigla inglesa residual"
+      }
+     ],
+     "resumo": "פָּרַס n.pr.terr. Pérsia, persa; na literatura tardia (2 Cr, Esdras, Ester, Daniel), muitas vezes com מָדַי; duvidoso em Ez 38:5",
+     "fonte_sha": "3efc9e0cdb466340",
+     "pt_antes": "2d4e0941334dcab0",
+     "pt_depois": "bc663905c3ff2ad0",
+     "links": 19
+    },
+    {
+     "o": 8086,
+     "r": "A",
+     "nota": "grafia com שׂ em Mi 3:3 e La 4:4 é a discutida",
+     "fonte": [
+      "'Nö ZA j, 417' por ZA i. 417; colchete final sem par"
+     ],
+     "fonte_sha": "58c416c4655843fb",
+     "pt_antes": "535d32b9e8771e80",
+     "pt_depois": "535d32b9e8771e80",
+     "links": 21
+    },
+    {
+     "o": 8088,
+     "r": "A",
+     "nota": "𝔗 Onk da pomba em Gn 8:9 é paralelo legítimo",
+     "fonte_sha": "e398e9e8873aa0e4",
+     "pt_antes": "0805613a4f93d778",
+     "pt_depois": "0805613a4f93d778",
+     "links": 21
+    },
+    {
+     "o": 8096,
+     "r": "C",
+     "nota": "objeto de 'unbind' é a cabeça; Jb 15:4 é conjetura",
+     "edicoes": [
+      {
+       "de": "<i>desatar</i> os cabelos da cabeça (retirando",
+       "para": "<i>desatar</i> a cabeça (retirando",
+       "por": "'unbind head': 'os cabelos' foi acrescentado e contradiz o turbante"
+      }
+     ],
+     "fonte_sha": "14052279dfdfaad3",
+     "pt_antes": "739ff0e81b8a397c",
+     "pt_depois": "c8601a035a5b9011",
+     "links": 28
+    },
+    {
+     "o": 8097,
+     "r": "A",
+     "nota": "contagens por livro, Hofra e Neco conferem",
+     "fonte_sha": "d86f7d9eb931f371",
+     "pt_antes": "754acb4ea827a2fa",
+     "pt_depois": "754acb4ea827a2fa",
+     "links": 41
+    },
+    {
+     "o": 8098,
+     "r": "P",
+     "nota": "faltam as letras depois de 'transp. of'",
+     "fonte": [
+      "'on transp. of, v. Hom' sem as letras transpostas",
+      "'26:20 נַפְשִׁי 𝔊 Th We Dr' sem o verbo de leitura"
+     ],
+     "impresso": "As letras depois de 'on transp. of' e o que precede נַפְשִׁי em 1 S 26:20.",
+     "fonte_sha": "79264609d8688039",
+     "pt_antes": "593e3918d6a8cc7e",
+     "pt_depois": "593e3918d6a8cc7e",
+     "links": 2
+    },
+    {
+     "o": 8103,
+     "r": "C",
+     "nota": "Peres-Uzá é 1 Cr 13:11, não 2 Cr",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "I Chronicles 13:11",
+       "tipo": "emenda",
+       "por": "2 Cr 13:11 não trata disso; 1 Cr 13:11 traz פֶּרֶץ עֻזָּא"
+      }
+     ],
+     "fonte": [
+      "'2 Ch 13:11' por 1 Ch 13:11"
+     ],
+     "fonte_sha": "8fec20da666f3d0d",
+     "pt_antes": "a490afd7d9328229",
+     "pt_depois": "a490afd7d9328229",
+     "links": 19
+    },
+    {
+     "o": 8108,
+     "r": "C",
+     "nota": "jugo de Esaú é Gn 27:40; 'Aramaic' é aramaico",
+     "edicoes": [
+      {
+       "de": "(aramaísmo)",
+       "para": "(aramaico)",
+       "por": "a fonte diz 'Aramaic', língua"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Genesis 27:40",
+       "tipo": "emenda",
+       "por": "27:10 não serve; 27:40 וּפָרַקְתָּ עֻלּוֹ מֵעַל צַוָּארֶךָ"
+      }
+     ],
+     "fonte": [
+      "Gn 27:10 por 27:40",
+      "'𝔏 פְּרַק' por 𝔗",
+      "'הַוָּהָב' por הַזָּהָב (Ex 32:3)"
+     ],
+     "fonte_sha": "d882960a295d9b92",
+     "pt_antes": "922415e0e3e59c32",
+     "pt_depois": "e8b27b87d5c2ba23",
+     "links": 14
+    },
+    {
+     "o": 8112,
+     "r": "C",
+     "nota": "ψ 85:5 é o versículo de הָפֵר כַּעַסְךָ; três ajustes",
+     "edicoes": [
+      {
+       "de": "J.Aram פְּרַר",
+       "para": "aramaico judaico פְּרַר",
+       "por": "sigla inglesa residual"
+      },
+      {
+       "de": "Inf. abs>. הָפֵר",
+       "para": "Inf. abs. הָפֵר",
+       "por": "sinal > intruso"
+      },
+      {
+       "de": "de violar, de י׳, a מִצְוָה ‹41› ‹42›, תּוֹרָה ‹43›",
+       "para": "de violar a מִצְוָה ‹41› ‹42›, a תּוֹרָה ‹43› de י׳",
+       "por": "genitivo quebrado: 'breaking י׳’s מִצְוָה'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 61,
+       "alvo": "Psalms 85:5",
+       "tipo": "emenda",
+       "por": "85:4 não tem הפר; 85:5 traz וְהָפֵר כַּעַסְךָ"
+      }
+     ],
+     "fonte": [
+      "'Inf. abs>.'",
+      "ψ 85:4 por 85:5",
+      "'בַּעַסְךָ' por כַּעַסְךָ",
+      "'Phip.' por Pilp. (Jb 16:12)"
+     ],
+     "fonte_sha": "6ae3ddd2e933a8d6",
+     "pt_antes": "5e76d88f0abeb474",
+     "pt_depois": "cac16bb564cfeb5b",
+     "links": 68
+    },
+    {
+     "o": 8115,
+     "r": "C",
+     "nota": "touros como inimigos é ψ 22:13",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Psalms 22:13",
+       "tipo": "emenda",
+       "por": "22:18 não tem פר; 22:13 סְבָבוּנִי פָּרִים רַבִּים"
+      }
+     ],
+     "fonte": [
+      "ψ 22:18 por 22:13"
+     ],
+     "fonte_sha": "1286220f3a573246",
+     "pt_antes": "b0e1ca7766041896",
+     "pt_depois": "b0e1ca7766041896",
+     "links": 62
+    },
+    {
+     "o": 8116,
+     "r": "C",
+     "nota": "'+ 8 times 41' é o capítulo, não 41:41",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "Genesis 41",
+       "tipo": "rotulo",
+       "por": "remete ao capítulo 41 inteiro; 41:41 não fala de vacas"
+      }
+     ],
+     "fonte_sha": "78fc9359a7229111",
+     "pt_antes": "f3f655a5a4d6593f",
+     "pt_depois": "f3f655a5a4d6593f",
+     "links": 23
+    },
+    {
+     "o": 8118,
+     "r": "C",
+     "nota": "der. spec. e 'del. Be' corrigidos; formas defeituosas em Ez",
+     "edicoes": [
+      {
+       "de": "(der. spec.; propriamente",
+       "para": "(nos troncos derivados; propriamente",
+       "por": "uniformidade; abreviação latina/inglesa não desenvolvida"
+      },
+      {
+       "de": "(suprima-se כַּנְפֵי Be)",
+       "para": "(Be suprime כַּנְפֵי)",
+       "por": "del. Be = Be suprime"
+      }
+     ],
+     "fonte": [
+      "'proposes' por prop. (propriamente)",
+      "Niph.: 'יִכָרְ֑שׂזּ' por יִפָּרֵשׂוּ (Ez 17:21)",
+      "'for -שׂוֹת' por -שׁוֹת (Ez 34:12)"
+     ],
+     "fonte_sha": "5df171f0650280eb",
+     "pt_antes": "3bff7e361e9ae013",
+     "pt_depois": "4f5190379fc05016",
+     "links": 83
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I20",
+   "quando": "2026-12-26T02:29:36+00:00",
+   "resultado": {
+    "C": 6,
+    "A": 10
+   },
+   "artigos": [
+    {
+     "o": 7638,
+     "r": "C",
+     "nota": "acepção 3 completada pelos Addenda (p. 1126)",
+     "edicoes": [
+      {
+       "de": "dispostas em fila. ‹18›.*",
+       "para": "dispostas em fila.¶<b>3.</b>  <i>ordem, disposição:</i> בַּמּ׳ ‹18› <i>na disposição</i> (própria ou usual) de um altar, cf. ‹+BDB, עָרַךְ|עָרַךְ› <b>1 a</b> ‹+Numbers 23:4|Nu 23:4› de altar.",
+       "por": "acepção 3 perdida na fonte digital; texto dos Addenda, p. 1126"
+      }
+     ],
+     "escaner": {
+      "pagina": 790,
+      "leitura": "o corpo termina em «Ju 6:26.*»; os Addenda, p. 1126 (790a), acrescentam: 3. order, arrangement: בַּמּ׳ Ju 6:26 in the (proper or usual) arrangement of an altar, cf. עָרַךְ 1 a Nu 23:4 of altar",
+      "situacao": "CONFERIDO"
+     },
+     "resumo": "מַעֲרָכָה, s.f. fila, fileira, linha de batalha; plural, fileiras, exército; lâmpadas dispostas em fila (Êx 39:37); disposição de um altar (Jz 6:26)",
+     "fonte": [
+      "fonte digital truncada: «Ju 6:26.*» sem a acepção 3 dos Addenda, p. 1126"
+     ],
+     "fonte_sha": "4fa6e55783b89331",
+     "pt_antes": "36869149778a2d83",
+     "pt_depois": "97d7ebb5d7da0b81",
+     "links": 18
+    },
+    {
+     "o": 7683,
+     "r": "A",
+     "nota": "išbu e glosa árabe conferem",
+     "escaner": {
+      "pagina": 793,
+      "leitura": "«išbu, perh. = H; Ar. عَشِبَ is be dry»: igual ao texto atual, sem nada perdido",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz «is be dry»"
+     ],
+     "fonte_sha": "8ce46dbcb94c2c2b",
+     "pt_antes": "02f7bf286f32d6e0",
+     "pt_depois": "02f7bf286f32d6e0",
+     "links": 0
+    },
+    {
+     "o": 7685,
+     "r": "A",
+     "nota": "Qal II 3 sem citação após prepare to build",
+     "escaner": {
+      "pagina": 794,
+      "leitura": "«prepare to build (+ ל pers. and inf.).» sem citação no livro",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro não dá a citação de «prepare to build»"
+     ],
+     "fonte_sha": "0c1861b9c4aca929",
+     "pt_antes": "26d8c8d37f118485",
+     "pt_depois": "26d8c8d37f118485",
+     "links": 489
+    },
+    {
+     "o": 7722,
+     "r": "A",
+     "nota": "citação é 1 S 17:25, como na tabela de destinos",
+     "escaner": {
+      "pagina": 799,
+      "leitura": "«n.m.» com sobrescrito «1 S 17, 25»; a emenda de destino já existente está certa",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "«18:17, 25» é leitura errada de «1 S 17, 25»"
+     ],
+     "fonte_sha": "dbdd6d5978258a40",
+     "pt_antes": "f0772e632e8ab400",
+     "pt_depois": "f0772e632e8ab400",
+     "links": 10
+    },
+    {
+     "o": 7764,
+     "r": "A",
+     "nota": "forma árabe vocalizada confere",
+     "escaner": {
+      "pagina": 802,
+      "leitura": "«Ar. (فأى, فأو) فَاأَ cleave, split», como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d595f7dc79142400",
+     "pt_antes": "762e27cd0732f0fe",
+     "pt_depois": "762e27cd0732f0fe",
+     "links": 1
+    },
+    {
+     "o": 7765,
+     "r": "C",
+     "nota": "in plur. do livro restituído; Ne 9:22 confere",
+     "edicoes": [
+      {
+       "de": "na expressão פְּאַת קָדִ֫ים(ה)",
+       "para": "no plural פְּאַת קָדִ֫ים(ה)",
+       "por": "o livro traz «in plur.»; erro do próprio livro se conserva"
+      }
+     ],
+     "escaner": {
+      "pagina": 802,
+      "leitura": "«land (prob.) וַתַּ לְקֵם לְפֵאָה Ne 9:22», com lacuna no lugar do ח; e «in plur. פְּאַת קָדִים(ה)»",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz «in plur.» diante de forma singular (talvez por «in phr.»)",
+      "o próprio livro traz וַתַּ לְקֵם, sem o ח"
+     ],
+     "fonte_sha": "150fb8e6d2ebbdeb",
+     "pt_antes": "5b5e3f4e658f1913",
+     "pt_depois": "6e7673ed747b6560",
+     "links": 34
+    },
+    {
+     "o": 7787,
+     "r": "A",
+     "nota": "última frase confere: Hiph. Inf. abs.",
+     "escaner": {
+      "pagina": 804,
+      "leitura": "«Hiph. Inf. abs. v. Niph.», como na fonte digital",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro traz «Hiph.» na última frase, embora o Niph. diga «Hoph. Inf. abs.»"
+     ],
+     "fonte_sha": "4de6caaaca3bf93d",
+     "pt_antes": "46cbf7739cc383ba",
+     "pt_depois": "46cbf7739cc383ba",
+     "links": 72
+    },
+    {
+     "o": 7806,
+     "r": "A",
+     "nota": "artigo termina na vírgula",
+     "escaner": {
+      "pagina": 806,
+      "leitura": "termina em «rd. prob. פֻּגוֹת),»; segue-se o artigo [פּוּחַ]",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro termina o artigo em vírgula"
+     ],
+     "fonte_sha": "4e1af0d3744ff53e",
+     "pt_antes": "4886c6ebde113e32",
+     "pt_depois": "4886c6ebde113e32",
+     "links": 1
+    },
+    {
+     "o": 7824,
+     "r": "A",
+     "nota": "Hiph. só tem a acepção 1",
+     "escaner": {
+      "pagina": 807,
+      "leitura": "«Hiph. Impf. 1. totter: 3 ms. יָפִיק Je 10:4 (of idol).»; segue-se פּוּקָה, sem acepção 2",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro numera 1 sem trazer 2"
+     ],
+     "fonte_sha": "efb815b909b49961",
+     "pt_antes": "480751bf43b0e54c",
+     "pt_depois": "480751bf43b0e54c",
+     "links": 4
+    },
+    {
+     "o": 7841,
+     "r": "C",
+     "nota": "oposto é כנס; particípio Pual com zayin",
+     "edicoes": [
+      {
+       "de": "opp. כנם = כנשׁ",
+       "para": "opp. כנס = כנשׁ",
+       "por": "o livro traz sâmeque, não mem final"
+      },
+      {
+       "de": "מְפֻוָּר",
+       "para": "מְפֻזָּר",
+       "por": "o livro traz zayin, não vav"
+      }
+     ],
+     "escaner": {
+      "pagina": 808,
+      "leitura": "«(opp. כנס = כנשׁ)», com sâmeque; e Pu. Pt. מְפֻזָּר, com zayin",
+      "situacao": "CONFERIDO"
+     },
+     "resumo": "[פָּזַר] vb. dispersar; Qal pt. pass., ovelha dispersa; Nifal, ser disperso; Piel, dispersar, distribuir dinheiro; Pual, disperso (de Israel)",
+     "fonte": [
+      "«כנם» por כנס",
+      "«מְפֻוָּר» por מְפֻזָּר"
+     ],
+     "fonte_sha": "98243f2045ce41ca",
+     "pt_antes": "0cfc4ccc3ce2e60c",
+     "pt_depois": "42783b4605fd0466",
+     "links": 15
+    },
+    {
+     "o": 7847,
+     "r": "A",
+     "nota": "nada segue BAram.",
+     "escaner": {
+      "pagina": 808,
+      "leitura": "o artigo termina em «—Cf. BAram.», sem mais nada",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "o próprio livro termina em «Cf. BAram.»"
+     ],
+     "fonte_sha": "df99574d41ada9c1",
+     "pt_antes": "011b097b3500683a",
+     "pt_depois": "011b097b3500683a",
+     "links": 32
+    },
+    {
+     "o": 7852,
+     "r": "C",
+     "nota": "nota de Baldensperger completada pelos Addenda (p. 1126)",
+     "edicoes": [
+      {
+       "de": "usado atualmente פ׳ abs.",
+       "para": "usado atualmente para uma armadilha com rede); פ׳ abs.",
+       "por": "fim da nota perdido na fonte digital; Addenda, p. 1126"
+      }
+     ],
+     "escaner": {
+      "pagina": 809,
+      "leitura": "o corpo traz «);* פ׳ abs. Ho 5:1»; Addenda, p. 1126 (809a): «cf. also Baldensperger PEF 1905, 38 (paḥ used now of a trap with a net)»",
+      "situacao": "CONFERIDO"
+     },
+     "resumo": "I. פַּח n.m. armadilha para aves; geralmente fig., de calamidades e ardis; também fonte ou agente de calamidade",
+     "fonte": [
+      "fonte digital truncada: falta «of a trap with a net)» depois de «used now»"
+     ],
+     "fonte_sha": "266a4690e885a1e7",
+     "pt_antes": "2162cfaed53d4574",
+     "pt_depois": "7f86c33fce9517a9",
+     "links": 31
+    },
+    {
+     "o": 7863,
+     "r": "C",
+     "nota": "nota do asterisco completada pelos Addenda (p. 1126)",
+     "edicoes": [
+      {
+       "de": "(em insulto).*",
+       "para": "(em insulto); cf. em siríaco PS^{3098}.",
+       "por": "nota do asterisco perdida na fonte digital; Addenda, p. 1126"
+      }
+     ],
+     "escaner": {
+      "pagina": 809,
+      "leitura": "o corpo termina em «(insultingly).*»; Addenda, p. 1126 (809b): «פָּטַר Hiph.: cf. in Syr. PS 3098» (terceiro algarismo borrado, lido 9)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "fonte digital omite a nota do asterisco: «cf. in Syr. PS 3098»"
+     ],
+     "fonte_sha": "820211e66103e47f",
+     "pt_antes": "e45af6631d7cdd60",
+     "pt_depois": "8ff6633ced0f2545",
+     "links": 17
+    },
+    {
+     "o": 7925,
+     "r": "C",
+     "nota": "sigla é 𝔊, não 𝔅",
+     "edicoes": [
+      {
+       "de": "𝔅 Che",
+       "para": "𝔊 Che",
+       "por": "o livro traz 𝔊 (Septuaginta)"
+      }
+     ],
+     "escaner": {
+      "pagina": 812,
+      "leitura": "«si vera l.; 𝔊 Che מְפַלֵּט deliverer»",
+      "situacao": "CONFERIDO"
+     },
+     "resumo": "† מִפְלָט n.[m.] fuga (Hup Bae) ou lugar de fuga (We Du); ψ 55:9, se a leitura for correta; 𝔊 Che מְפַלֵּט libertador",
+     "fonte": [
+      "«𝔅» por 𝔊"
+     ],
+     "fonte_sha": "901c524f66c168b3",
+     "pt_antes": "ebc791c73226b62b",
+     "pt_depois": "9ef05e5462ac1b8a",
+     "links": 1
+    },
+    {
+     "o": 7956,
+     "r": "A",
+     "nota": "glosa árabe e ausência de > conferem",
+     "escaner": {
+      "pagina": 815,
+      "leitura": "«Ar. فَنِى pass away, banish»; «fig. c. אֶל־י׳» e «cf. הפך Jos 7:8», sem sinal >; a tradução já está assim",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "«c.>» e «cf.>»: o sinal > não existe no livro",
+      "o próprio livro traz «banish»"
+     ],
+     "fonte_sha": "2c072b0e738df504",
+     "pt_antes": "95552e4258797984",
+     "pt_depois": "95552e4258797984",
+     "links": 135
+    },
+    {
+     "o": 7957,
+     "r": "A",
+     "nota": "numerais de עֻמָּה e שָׁנָה conferem",
+     "escaner": {
+      "pagina": 816,
+      "leitura": "«II. עֻמָּה» com numeral em versalete (= ii.) e «II. שָׁנָה Pi.», como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3f9b94597744f1e0",
+     "pt_antes": "ccf11cdbfeca0c57",
+     "pt_depois": "ccf11cdbfeca0c57",
+     "links": 779
+    }
+   ]
+  }
+ ]
+}

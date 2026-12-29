@@ -1,0 +1,242 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L064",
+   "quando": "2026-12-24T19:15:12+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 9,
+    "C": 3
+   },
+   "artigos": [
+    {
+     "o": 2558,
+     "r": "P",
+     "nota": "cinco links corrigidos; \"Jb 1:13\" não traz היתה זאת e segue sem destino provado",
+     "refs": [
+      {
+       "n": 184,
+       "alvo": "Leviticus 13:59",
+       "tipo": "emenda",
+       "por": "fecho da seção: זאת תורת נגע צרעת está em 13:59; 13:50 não tem זאת"
+      },
+      {
+       "n": 185,
+       "alvo": "Numbers 5:29",
+       "tipo": "emenda",
+       "por": "fecho da seção: זאת תורת הקנאת está em 5:29; 5:21 não tem זאת"
+      },
+      {
+       "n": 198,
+       "alvo": "Job 5:27",
+       "tipo": "partida",
+       "por": "citação Jb 5:27 (הנה זאת חקרנוה) partida em dois links"
+      },
+      {
+       "n": 199,
+       "alvo": "Job 5:27",
+       "tipo": "partida",
+       "por": "citação Jb 5:27 partida em dois links; não é Jó 27"
+      },
+      {
+       "n": 268,
+       "alvo": "Genesis 31:41",
+       "tipo": "contexto",
+       "por": "v. 41 segue Gn 31:38; זה לי עשרים שנה está em 31:41"
+      }
+     ],
+     "fonte": [
+      "\"cf. Jb 1:13\" em paralelo a היתה זאת: o versículo não traz a expressão; candidatos Jl 1:2 e Ml 1:9, sem prova",
+      "árabe \"لِهَا ذَا\", equivalente de לָמָּה־זֶּה, deve ser لِمَا ذَا",
+      "\"athe hill of Zion\" por \"the hill of Zion\"",
+      "\"אֵלָּה\" por אֵלֶּה (duas vezes)",
+      "parêntese do siríaco fechado antes de ܗܳܕܶܐ"
+     ],
+     "impresso": "Acepção 1a: qual é a citação impressa como \"Jb 1:13\" junto de ψ 118:23; e, em 4e, a forma árabe impressa como لِهَا ذَا (لِمَا ذَا?).",
+     "fonte_sha": "8f5038db5f0d9209",
+     "pt_antes": "75f8820999649f48",
+     "pt_depois": "75f8820999649f48",
+     "links": 389
+    },
+    {
+     "o": 2559,
+     "r": "A",
+     "nota": "citações de Eclesiastes e remissão a זה 6 c β conferem",
+     "fonte_sha": "35f4be5ac3b96ead",
+     "pt_antes": "2c4f7ed22154bb25",
+     "pt_depois": "2c4f7ed22154bb25",
+     "links": 10
+    },
+    {
+     "o": 2560,
+     "r": "A",
+     "nota": "\"v a\" como versículo a; uso relativo em Sl 132.12 confere",
+     "fonte_sha": "396506703a442cd7",
+     "pt_antes": "64870f19f26de784",
+     "pt_depois": "64870f19f26de784",
+     "links": 3
+    },
+    {
+     "o": 2561,
+     "r": "A",
+     "nota": "exemplos taítas de ذُو e glosas relativas conferem",
+     "fonte": [
+      "árabe \"ذحن ذو فعلنا\", traduzido \"it is we who\": erro evidente por نحن"
+     ],
+     "fonte_sha": "c9200568829d186f",
+     "pt_antes": "270c04286a5344c7",
+     "pt_depois": "270c04286a5344c7",
+     "links": 16
+    },
+    {
+     "o": 2562,
+     "r": "A",
+     "nota": "raiz do seguinte, sentido duvidoso; Lag BN 55 preservado",
+     "fonte_sha": "30731cad0008495d",
+     "pt_antes": "b4e47dc9a2a043bd",
+     "pt_depois": "b4e47dc9a2a043bd",
+     "links": 0
+    },
+    {
+     "o": 2563,
+     "r": "C",
+     "nota": "oito destinos corrigidos; 12 acepções e verbos conferem",
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Genesis 24:35",
+       "tipo": "emenda",
+       "por": "a lista צאן, בקר, כסף, עבדם, שפחת, גמלים, חמרים está em 24:35"
+      },
+      {
+       "n": 27,
+       "alvo": "Hosea 2:10",
+       "tipo": "versificacao",
+       "por": "Os 2:8 da numeração inglesa é 2:10 no hebraico: וכסף הרביתי לה וזהב"
+      },
+      {
+       "n": 38,
+       "alvo": "Psalms 19:11",
+       "tipo": "versificacao",
+       "por": "הנחמדים מזהב está em 19:11 no hebraico"
+      },
+      {
+       "n": 101,
+       "alvo": "I Kings 6",
+       "tipo": "emenda",
+       "por": "\"+ 10 times 1 K 6. 7\" indica os capítulos 6 e 7; 6:7 não fala de ouro"
+      },
+      {
+       "n": 104,
+       "alvo": "II Chronicles 3",
+       "tipo": "emenda",
+       "por": "\"+ 14 times 2 Ch 3. 4\" indica os capítulos 3 e 4, não o versículo 3:4"
+      },
+      {
+       "n": 148,
+       "alvo": "II Chronicles 9:20",
+       "tipo": "emenda",
+       "por": "זהב סגור está em 9:20, paralelo de 1Rs 10:21; 9:21 trata dos navios"
+      },
+      {
+       "n": 261,
+       "alvo": "Numbers 31:22",
+       "tipo": "emenda",
+       "por": "ouro antes de prata em 31:22 (את הזהב ואת הכסף); 31:32 não tem זהב"
+      },
+      {
+       "n": 268,
+       "alvo": "I Kings 10:16",
+       "tipo": "emenda",
+       "por": "ויעש ... צנה זהב está em 10:16; 10:6 não tem ouro"
+      }
+     ],
+     "fonte": [
+      "\"1 K 6:7\" e \"2 Ch 3:4\" após \"+ n times\": são capítulos (6 e 7; 3 e 4), lidos como capítulo:versículo",
+      "Gn 24:34 por 24:35",
+      "2 Ch 9:21 por 9:20",
+      "Nu 31:32 por 31:22",
+      "1 K 10:6 por 10:16"
+     ],
+     "fonte_sha": "4a2e4769b73a98fb",
+     "pt_antes": "c943e4ea3439bd71",
+     "pt_depois": "c943e4ea3439bd71",
+     "links": 314
+    },
+    {
+     "o": 2564,
+     "r": "A",
+     "nota": "sufixo antecipado em Jó 33.20 e 1Sm 21.14 conferem",
+     "fonte_sha": "17ee27d7ec1c9684",
+     "pt_antes": "6fb1171059cc2347",
+     "pt_depois": "6fb1171059cc2347",
+     "links": 2
+    },
+    {
+     "o": 2565,
+     "r": "A",
+     "nota": "filho de Roboão; interrogação da raiz mantida",
+     "fonte_sha": "45a35f78b8949189",
+     "pt_antes": "aee22ccabee300a3",
+     "pt_depois": "aee22ccabee300a3",
+     "links": 1
+    },
+    {
+     "o": 2566,
+     "r": "A",
+     "nota": "Hifil intransitivo e citação de Dn 12.3 conferem",
+     "fonte_sha": "0b188a27f0a68f6d",
+     "pt_antes": "5e6b885f26951dbf",
+     "pt_depois": "5e6b885f26951dbf",
+     "links": 2
+    },
+    {
+     "o": 2567,
+     "r": "A",
+     "nota": "\"v b\" como versículo b; gênero entre colchetes mantido",
+     "fonte_sha": "ca9585b9fae5c005",
+     "pt_antes": "e94e8b0b90382172",
+     "pt_depois": "e94e8b0b90382172",
+     "links": 3
+    },
+    {
+     "o": 2568,
+     "r": "A",
+     "nota": "Hifil/Nifal, Ez 33.5 b e Sl 19.10 (משפטי י׳) conferem",
+     "fonte_sha": "339e7416137ec400",
+     "pt_antes": "c1a0c68c2a8565a7",
+     "pt_depois": "c1a0c68c2a8565a7",
+     "links": 46
+    },
+    {
+     "o": 2569,
+     "r": "C",
+     "nota": "\"v 4\" é numeração da Septuaginta; gregos e etimologia conferem",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"em 𝔊 v. 4\" é a posição grega de 6:37; o 6:4 hebraico trata das janelas"
+      }
+     ],
+     "fonte_sha": "6344fc4c3a7cde9c",
+     "pt_antes": "e7a8f14b05565c43",
+     "pt_depois": "e7a8f14b05565c43",
+     "links": 7
+    },
+    {
+     "o": 2570,
+     "r": "C",
+     "nota": "remissão à p. 262 confere; resumo era genérico",
+     "resumo": "זוֹ, זוּ: remissão aos pronomes demonstrativos e relativos זוֹ e זוּ (p. 262).",
+     "fonte_sha": "25dd92d5e51395fa",
+     "pt_antes": "1cd4ac9b317ca2b6",
+     "pt_depois": "1cd4ac9b317ca2b6",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

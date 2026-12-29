@@ -1,0 +1,315 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L021",
+   "quando": "2026-12-24T15:35:38+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 21
+   },
+   "artigos": [
+    {
+     "o": 955,
+     "r": "C",
+     "nota": "três correções; seções 1–4, (α)–(δ) e 272 remissões conferidas",
+     "edicoes": [
+      {
+       "de": "(mas veja-se ‹7› אִתָּם)",
+       "para": "(mas no versículo ‹7› אִתָּם)",
+       "por": "'v 23' é 'versículo 23' (1 K 20:23), não 'ver'"
+      },
+      {
+       "de": "(terceira^{rd} pessoa)",
+       "para": "(3.ª pessoa)",
+       "por": "resíduo inglês do ordinal '3rd'"
+      },
+      {
+       "de": "«não sabia coisa alguma <i>junto dele</i>, <i>além dele</i>»",
+       "para": "«não sabia coisa alguma <i>com</i> ele, <i>ao lado dele</i>»",
+       "por": "'with him, beside him': 'além dele' daria o sentido de exceção, alheio à acepção (neben)"
+      }
+     ],
+     "fonte_sha": "df6ff01e0e1bf8aa",
+     "pt_antes": "dace139858fdafc4",
+     "pt_depois": "8ac9b81c51c9da31",
+     "links": 272
+    },
+    {
+     "o": 956,
+     "r": "A",
+     "nota": "etimologia, formas gregas de Josefo e nota assíria COT conferem",
+     "fonte_sha": "7ee52fe6f1174e50",
+     "pt_antes": "406cd7f9ab1a1778",
+     "pt_depois": "406cd7f9ab1a1778",
+     "links": 2
+    },
+    {
+     "o": 957,
+     "r": "A",
+     "nota": "dois personagens, ×2 em 2 Sm 15:22 e variante אִיתַי conferem",
+     "fonte_sha": "d9ae8209b2eac03f",
+     "pt_antes": "05d71123454c130c",
+     "pt_depois": "05d71123454c130c",
+     "links": 8
+    },
+    {
+     "o": 958,
+     "r": "A",
+     "nota": "leitura massorética e releitura לָאִיתִי אֵל com glosas conferem",
+     "fonte_sha": "04205b42d6d507a6",
+     "pt_antes": "24897c4b3d15f0b5",
+     "pt_depois": "24897c4b3d15f0b5",
+     "links": 3
+    },
+    {
+     "o": 959,
+     "r": "A",
+     "nota": "remissão a אתת intacta",
+     "fonte_sha": "8ffafa4ede3b5e85",
+     "pt_antes": "d47b3646dacdc23b",
+     "pt_depois": "d47b3646dacdc23b",
+     "links": 1
+    },
+    {
+     "o": 960,
+     "r": "A",
+     "nota": "três formas pronominais e remissão a אנת intactas",
+     "fonte_sha": "c655b3ce05911a24",
+     "pt_antes": "5528954cf9212242",
+     "pt_depois": "5528954cf9212242",
+     "links": 1
+    },
+    {
+     "o": 961,
+     "r": "A",
+     "nota": "parsing de Qal e Hifil, sujeitos de cada citação e regências conferem",
+     "fonte_sha": "e9fab2ae560d5a55",
+     "pt_antes": "2198626568e98809",
+     "pt_depois": "2198626568e98809",
+     "links": 34
+    },
+    {
+     "o": 962,
+     "r": "A",
+     "nota": "Qerê/Ketiv na ordem certa; leitura de Co preservada",
+     "fonte_sha": "2691ffbe36fdfb79",
+     "pt_antes": "84f86e00dd5a8c52",
+     "pt_depois": "84f86e00dd5a8c52",
+     "links": 1
+    },
+    {
+     "o": 963,
+     "r": "A",
+     "nota": "remissão a II. אֵת; forma partida reproduzida como na fonte",
+     "fonte": [
+      "'אִ  (י)תַי': espaço espúrio parte a forma אִ(י)תַי"
+     ],
+     "fonte_sha": "d95b50b41a1d37f0",
+     "pt_antes": "260adc9097758e67",
+     "pt_depois": "260adc9097758e67",
+     "links": 1
+    },
+    {
+     "o": 964,
+     "r": "C",
+     "nota": "'but' não traduzido antes de 𝔊",
+     "edicoes": [
+      {
+       "de": "but 𝔊 Ὀθομ",
+       "para": "mas 𝔊 Ὀθομ",
+       "por": "resíduo em inglês"
+      }
+     ],
+     "fonte_sha": "832ababe6b391fd4",
+     "pt_antes": "822495fd55209acc",
+     "pt_depois": "99d55d28992f4e79",
+     "links": 4
+    },
+    {
+     "o": 965,
+     "r": "A",
+     "nota": "remissão a אנת intacta",
+     "fonte_sha": "f9c70813ca6b0d82",
+     "pt_antes": "9e9a4a51a1b20b92",
+     "pt_depois": "9e9a4a51a1b20b92",
+     "links": 1
+    },
+    {
+     "o": 966,
+     "r": "A",
+     "nota": "remissão a תמל intacta",
+     "fonte_sha": "2b7a75b55f06ffc9",
+     "pt_antes": "1973cd630d0ffb58",
+     "pt_depois": "1973cd630d0ffb58",
+     "links": 1
+    },
+    {
+     "o": 967,
+     "r": "A",
+     "nota": "comparação árabe de Thes e ressalva 'aparentemente' conferem",
+     "fonte_sha": "0c244f1b767b74d7",
+     "pt_antes": "4f6bfc90cd79f35d",
+     "pt_depois": "4f6bfc90cd79f35d",
+     "links": 0
+    },
+    {
+     "o": 968,
+     "r": "C",
+     "nota": "'times' não traduzido em quatro lugares; contagens 8 e 14 conferem",
+     "edicoes": [
+      {
+       "de": "אָתוֹן ‹2› + 10 times",
+       "para": "אָתוֹן ‹2› + 10 ocorrências",
+       "por": "resíduo em inglês"
+      },
+      {
+       "de": "אֲתֹנוֹ ‹5› + 2 times",
+       "para": "אֲתֹנוֹ ‹5› + 2 ocorrências",
+       "por": "resíduo em inglês"
+      },
+      {
+       "de": "אֲתֹנֹת ‹6› + 2 times",
+       "para": "אֲתֹנֹת ‹6› + 2 ocorrências",
+       "por": "resíduo em inglês"
+      },
+      {
+       "de": "אֲתֹנוֹת ‹7› + 12 times",
+       "para": "אֲתֹנוֹת ‹7› + 12 ocorrências",
+       "por": "resíduo em inglês"
+      }
+     ],
+     "fonte_sha": "df43096f6bb4f129",
+     "pt_antes": "c77fabe91f4dfb70",
+     "pt_depois": "fb793dbc60ce4172",
+     "links": 39
+    },
+    {
+     "o": 969,
+     "r": "A",
+     "nota": "remissão a יתן intacta",
+     "fonte_sha": "1e2dac78743ef9c5",
+     "pt_antes": "24e153238b1fbf1b",
+     "pt_depois": "24e153238b1fbf1b",
+     "links": 1
+    },
+    {
+     "o": 970,
+     "r": "A",
+     "nota": "duas formas femininas e remissão a אנת intactas",
+     "fonte_sha": "ca885d5414157b7b",
+     "pt_antes": "0eeaffc78cbd4cbe",
+     "pt_depois": "0eeaffc78cbd4cbe",
+     "links": 1
+    },
+    {
+     "o": 971,
+     "r": "A",
+     "nota": "remissão a תנה intacta",
+     "fonte_sha": "700990ef739ac4c6",
+     "pt_antes": "43a073a1f4b40f72",
+     "pt_depois": "43a073a1f4b40f72",
+     "links": 1
+    },
+    {
+     "o": 972,
+     "r": "C",
+     "nota": "'v 6' é versículo; 1 Cr 6:6 traz יאתרי",
+     "edicoes": [
+      {
+       "de": "יְאָֽתְרַי veja-se ‹2›",
+       "para": "יְאָֽתְרַי, versículo ‹2›",
+       "por": "'v 6' = 'versículo 6', não 'ver'"
+      }
+     ],
+     "fonte_sha": "5d8de83c3d385b46",
+     "pt_antes": "3346b3706c6f58a0",
+     "pt_depois": "cd80db1550c13dba",
+     "links": 2
+    },
+    {
+     "o": 973,
+     "r": "A",
+     "nota": "remissão a II. תנן intacta",
+     "fonte_sha": "898eb4166188a2e9",
+     "pt_antes": "5efc40ce9ede151f",
+     "pt_depois": "5efc40ce9ede151f",
+     "links": 1
+    },
+    {
+     "o": 974,
+     "r": "A",
+     "nota": "nome próprio masculino e citação única conferem",
+     "fonte_sha": "b5ff7578ef6504e3",
+     "pt_antes": "93d0798f515406f6",
+     "pt_depois": "93d0798f515406f6",
+     "links": 1
+    },
+    {
+     "o": 975,
+     "r": "A",
+     "nota": "Ketiv, Qerê e leitura de Co ligados às formas certas",
+     "fonte_sha": "69a3d4cf9e484486",
+     "pt_antes": "8e90dbecc3180c7b",
+     "pt_depois": "8e90dbecc3180c7b",
+     "links": 1
+    },
+    {
+     "o": 976,
+     "r": "C",
+     "nota": "'v 16' é versículo de Ez 41; 'id.' bem desenvolvido",
+     "edicoes": [
+      {
+       "de": "Ketiv; veja-se ‹5› הָאַתִּיקִים",
+       "para": "Ketiv; versículo ‹5› הָאַתִּיקִים",
+       "por": "'v 16' = 'versículo 16', não 'ver'"
+      }
+     ],
+     "fonte_sha": "e8406c8f0f257612",
+     "pt_antes": "9a859215683ef25c",
+     "pt_depois": "97d3e0394fa71cb6",
+     "links": 5
+    },
+    {
+     "o": 977,
+     "r": "A",
+     "nota": "hipótese de Di, versão de 𝔗 𝔖 e objeção final conferem",
+     "fonte_sha": "f20ad98305a54394",
+     "pt_antes": "caf23f0e5f43d44d",
+     "pt_depois": "caf23f0e5f43d44d",
+     "links": 2
+    },
+    {
+     "o": 978,
+     "r": "A",
+     "nota": "proposta de Lag (√ אנה) e termo árabe conferem",
+     "fonte_sha": "b21f92e793ae3e45",
+     "pt_antes": "a601bf187797c183",
+     "pt_depois": "a601bf187797c183",
+     "links": 0
+    },
+    {
+     "o": 979,
+     "r": "A",
+     "nota": "colchetes do gênero, plurais e leitura de Klo em 2 Rs 6:5 conferem",
+     "fonte_sha": "3f1b8ee8bb3f81e0",
+     "pt_antes": "458b12a0b36f9120",
+     "pt_depois": "458b12a0b36f9120",
+     "links": 6
+    },
+    {
+     "o": 980,
+     "r": "A",
+     "nota": "valores 2 e 2000 e negação final conferem",
+     "fonte": [
+      "'ב̈<i>̈</i>': diacrítico duplicado e solto em itálico"
+     ],
+     "fonte_sha": "28a970af67850681",
+     "pt_antes": "3116f641b87dbe45",
+     "pt_depois": "3116f641b87dbe45",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

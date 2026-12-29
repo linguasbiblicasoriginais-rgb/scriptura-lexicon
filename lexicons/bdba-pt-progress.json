@@ -1,0 +1,19 @@
+{
+  "retrospectiva": {
+    "atualizado": "2026-12-28T23:10:51+00:00",
+    "denominador": 863,
+    "traduzidos": 863,
+    "traduzidos_pct": 100.0,
+    "rascunhos_a_rever": 0,
+    "revisao_combinada": 863,
+    "revisao_combinada_pct_dos_traduzidos": 100.0,
+    "revisao_combinada_pct_do_total": 100.0,
+    "auditoria_independente": 142,
+    "pendencia_documentada": 1,
+    "conferir_no_impresso": 0,
+    "criterio_de_complexidade": "fonte com 1.500 caracteres ou mais, ou 40 links ou mais",
+    "proximo_ordinal": null,
+    "fichas": "auditoria/bdba-pt/",
+    "retomada": "node scripts/bdbh-pt/extrair.js PASTA bdba && python3 -I scripts/bdbh-pt/rodada.py preparar PASTA 10"
+  }
+}

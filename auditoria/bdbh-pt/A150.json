@@ -1,0 +1,193 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A150",
+   "quando": "2026-12-25T21:26:44+00:00",
+   "resultado": {
+    "A": 14,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 10315,
+     "r": "A",
+     "nota": "1Sm 2.18, 21 e 26 corretos; Thes, Prät e três homônimos conferem",
+     "fonte": [
+      "'1:18, 21, 26' por 1Sm 2:18, 21, 26; destino já emendado"
+     ],
+     "fonte_sha": "93c2630a13c9a7b5",
+     "pt_antes": "e9778b4b23efd1b3",
+     "pt_depois": "e9778b4b23efd1b3",
+     "links": 19
+    },
+    {
+     "o": 10316,
+     "r": "A",
+     "nota": "glosa interrogativa, forma sabeia e Nm 26.32 conferem",
+     "fonte": [
+      "'Nu 26:22' por Nm 26:32; destino já emendado"
+     ],
+     "fonte_sha": "726c5d20f02565c2",
+     "pt_antes": "fee57da9f582e361",
+     "pt_depois": "fee57da9f582e361",
+     "links": 3
+    },
+    {
+     "o": 10323,
+     "r": "A",
+     "nota": "remissão abre I. שֵׁם 'nome', não o nome próprio Sem",
+     "fonte_sha": "4ee4b7319a4797b6",
+     "pt_antes": "3bed035b74c087cb",
+     "pt_depois": "3bed035b74c087cb",
+     "links": 1
+    },
+    {
+     "o": 10325,
+     "r": "A",
+     "nota": "Nifal e Hifil, aparato de Dt 7.24 e 2Sm 14.16 conferem",
+     "fonte": [
+      "'2 K 14:16' por 2Sm 14:16; destino já emendado",
+      "'bur read' por 'but read'"
+     ],
+     "fonte_sha": "68f0088749f4c800",
+     "pt_antes": "bf55b4a6975d056d",
+     "pt_depois": "bf55b4a6975d056d",
+     "links": 67
+    },
+    {
+     "o": 10330,
+     "r": "P",
+     "nota": "עוף השמים (P): 1.19 não serve; 1.26, 28 e 30 possíveis; restante confere",
+     "fonte": [
+      "'1:19 (P)' para עוֹף הַשּׁ׳: Gn 1:19 não contém a expressão",
+      "'Is 2' solto antes de ψψ é Is² (Segundo Isaías), não citação",
+      "'ZMG xiii (1888)': volume provavelmente xlii"
+     ],
+     "impresso": "Em 1 a, após 'עוֹף הַשּׁ׳ Gn 2:19 (J)', qual versículo de Gn 1 traz '(P)'",
+     "fonte_sha": "07bf486772c64f95",
+     "pt_antes": "c9bb197f0b9bb8d6",
+     "pt_depois": "c9bb197f0b9bb8d6",
+     "links": 177
+    },
+    {
+     "o": 10342,
+     "r": "A",
+     "nota": "troncos, crítica de Ez 35.12 e 36.3 e particípios de Daniel conferem",
+     "fonte_sha": "e6f7c40a2949686b",
+     "pt_antes": "225b6171951cc411",
+     "pt_depois": "225b6171951cc411",
+     "links": 125
+    },
+    {
+     "o": 10347,
+     "r": "A",
+     "nota": "duas acepções, 41 citações e כּוֹס שׁ׳ וּשְׁמָמָה conferem",
+     "fonte_sha": "97ff7467486a7068",
+     "pt_antes": "498ce72b3a5f187f",
+     "pt_depois": "498ce72b3a5f187f",
+     "links": 41
+    },
+    {
+     "o": 10358,
+     "r": "A",
+     "nota": "2Rs 4.2, 6, 7, Ez 16.19 e crítica de Is 10.27 conferem",
+     "fonte": [
+      "'2 K 2:4, 6, 7' por 2Rs 4:2, 6, 7; destino já emendado",
+      "'Est 2:2' por Et 2:12; destino já emendado",
+      "'Ez 16:20' por Ez 16:19; destino já emendado"
+     ],
+     "fonte_sha": "5988bfaff747d6c9",
+     "pt_antes": "d6c30dfaee4bdeb2",
+     "pt_depois": "d6c30dfaee4bdeb2",
+     "links": 126
+    },
+    {
+     "o": 10362,
+     "r": "A",
+     "nota": "numeração de van d. H. e formas gregas conferem",
+     "fonte_sha": "793575f477db4ea0",
+     "pt_antes": "87d4a44805967e0b",
+     "pt_depois": "87d4a44805967e0b",
+     "links": 2
+    },
+    {
+     "o": 10364,
+     "r": "A",
+     "nota": "regência de gênero, 2Rs 8.17, 22.1 e Jr 41.15 conferem",
+     "fonte": [
+      "'1 K 8:17; 22:1' por 2Rs 8:17; 22:1; destino já emendado",
+      "'Je 14:15' por Jr 41:15; destino já emendado"
+     ],
+     "fonte_sha": "b464e06b290ecc1e",
+     "pt_antes": "f725f7dc94c73992",
+     "pt_depois": "f725f7dc94c73992",
+     "links": 49
+    },
+    {
+     "o": 10368,
+     "r": "P",
+     "nota": "'c. ב 1 S 14:6' sem שמע no versículo; restante do artigo confere",
+     "fonte": [
+      "'c. ב 1 S 14:6': o versículo não contém שמע",
+      "'ZMG iiv (1900)': volume provavelmente liv"
+     ],
+     "impresso": "Em Qal 1 a, a citação logo após 'c. ב', antes de שׁ׳ בְּסוֹד י׳ Jb 15:8",
+     "fonte_sha": "2adef34f7eba0d9b",
+     "pt_antes": "bad7072f2e27abb3",
+     "pt_depois": "bad7072f2e27abb3",
+     "links": 265
+    },
+    {
+     "o": 10370,
+     "r": "A",
+     "nota": "quatro homônimos e equivalência com שִׁמְעִי de 1Cr 8.21 conferem",
+     "fonte_sha": "343787c805e2fcff",
+     "pt_antes": "d04e3c935997a555",
+     "pt_depois": "d04e3c935997a555",
+     "links": 6
+    },
+    {
+     "o": 10371,
+     "r": "A",
+     "nota": "Os 7.12 com emenda de Marti e glosa כְּשֵׁמַע conferem",
+     "fonte_sha": "f8a27dcbc6fafed4",
+     "pt_antes": "be397bd11251a7e7",
+     "pt_depois": "be397bd11251a7e7",
+     "links": 21
+    },
+    {
+     "o": 10384,
+     "r": "A",
+     "nota": "dez itens; 1Cr 8.21 correto para o Simei benjamita",
+     "fonte": [
+      "lema 'I. שִׁמְעִי' repetido no início",
+      "item 7: '1 Ch 8:13' por 1Cr 8:21; destino já emendado"
+     ],
+     "fonte_sha": "ba92a2f633ffb31b",
+     "pt_antes": "960438cb8e4f096a",
+     "pt_depois": "960438cb8e4f096a",
+     "links": 35
+    },
+    {
+     "o": 10386,
+     "r": "A",
+     "nota": "onze itens, formas em -יָהוּ e versículos de Ne 12 conferem",
+     "fonte_sha": "95f662bbcd58b2f4",
+     "pt_antes": "401c6f0f2bdb63ce",
+     "pt_depois": "401c6f0f2bdb63ce",
+     "links": 39
+    },
+    {
+     "o": 10394,
+     "r": "A",
+     "nota": "guarda pessoal, súditos de Is 11.14 e forma da Pedra Moabita conferem",
+     "fonte_sha": "d9c60b51e4a52b9b",
+     "pt_antes": "d3013748462b84cb",
+     "pt_depois": "d3013748462b84cb",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}

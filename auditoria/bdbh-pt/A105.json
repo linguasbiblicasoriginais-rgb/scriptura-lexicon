@@ -1,0 +1,44 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A105",
+   "quando": "2026-12-25T11:20:15+00:00",
+   "resultado": {
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 5499,
+     "r": "P",
+     "nota": "955 links e nove seções conferidos; 1 S 24:8 não traz אישׁ מן, destino certo não provado",
+     "edicoes": [
+      {
+       "de": "<b>(</b>Fenício מ;",
+       "para": "<b>(</b>fenício מ;",
+       "por": "maiúscula indevida em nome de língua no meio da frase"
+      },
+      {
+       "de": "e <i>nada</i> da carne <i>permanecerá</i>",
+       "para": "e <i>não</i> permanecerá <i>nada</i> da carne",
+       "por": "o itálico do BDB recai em not e any, não no verbo"
+      }
+     ],
+     "fonte": [
+      "n 408 «1 S 24:8»: citado para אישׁ מן, mas o versículo só tem קם מהמערה; possível troca por 14:28 (ויען אישׁ מהעם), sem prova",
+      "n 385 e n 387: Ez 7:27 citado duas vezes na mesma lista; uma delas pode ser outro versículo",
+      "n 516 «19:19» é do Alcorão; a frase árabe está em 19:98",
+      "«רַב טִן» por רַב מִן (6 d)",
+      "9 a: falta pontuação ou parêntese entre «Siegfr Wild.» e מִלְמַ֫עְלָה",
+      "citações com número errado na fonte, já emendadas na tabela: Nu 21:1 (22:1), ψ 110:1 (110:2), ψ 16:1 (16:4), Jb 16:4 (14:4), Jos 21:43 (21:45)"
+     ],
+     "impresso": "Em 3 a, ler a citação de 1 S após Nu 25:6 (24:8 ou 14:28?); em 2 f, a segunda citação Ez 7:27, entre 16:61 e 35:11.",
+     "fonte_sha": "7d6bfa1462e0b9c5",
+     "pt_antes": "1401472f9ea44a40",
+     "pt_depois": "d00e76be84547081",
+     "links": 955
+    }
+   ]
+  }
+ ]
+}

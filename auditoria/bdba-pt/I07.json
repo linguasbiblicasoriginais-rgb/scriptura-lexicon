@@ -1,0 +1,451 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I07",
+   "quando": "2026-12-28T22:21:27+00:00",
+   "resultado": {
+    "A": 23,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 240,
+     "r": "A",
+     "nota": "duas formas siríacas e três árabes na ordem do livro",
+     "escaner": {
+      "pagina": 1090,
+      "leitura": "ܐܶܢܽܘܢ, ܗܶܢܽܘܢ; árabe هُمُ, هُمْ (este já no alto da coluna direita) e أُولَآءِ, como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c99d824cc766db9b",
+     "pt_antes": "06b17b9fb1329c0e",
+     "pt_depois": "06b17b9fb1329c0e",
+     "links": 11
+    },
+    {
+     "o": 242,
+     "r": "A",
+     "nota": "siríaco ܐܶܢ após 𝔗 Jer אין",
+     "escaner": {
+      "pagina": 1090,
+      "leitura": "“𝔗 Jer אין, Syr. ܐܶܢ”: álef com e, nun final",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6f9ab8bba9f6c268",
+     "pt_antes": "838aa30cd1ad80e9",
+     "pt_depois": "838aa30cd1ad80e9",
+     "links": 17
+    },
+    {
+     "o": 244,
+     "r": "A",
+     "nota": "siríaco ܗܰܪܗܰܪ com a glosa ferir, irritar, brigar",
+     "escaner": {
+      "pagina": 1090,
+      "leitura": "“Syr. ܗܰܪܗܰܪ is injure, irritate, quarrel PS”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "972e84e3eb6be258",
+     "pt_antes": "3ea5220b5e386f45",
+     "pt_depois": "3ea5220b5e386f45",
+     "links": 0
+    },
+    {
+     "o": 248,
+     "r": "A",
+     "nota": "siríaco ܙܒܰܢ após “comprar”",
+     "escaner": {
+      "pagina": 1091,
+      "leitura": "“𝔗 id., buy, Syr. ܙܒܰܢ”: vogal a sobre o bet",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7722e54deff9fee1",
+     "pt_antes": "5fa36abeb5747f04",
+     "pt_depois": "5fa36abeb5747f04",
+     "links": 1
+    },
+    {
+     "o": 251,
+     "r": "A",
+     "nota": "siríaco ܙܳܢ; imperfeito יִתְּזִין",
+     "escaner": {
+      "pagina": 1091,
+      "leitura": "“𝔗 זוּן; Syr. ܙܳܢ; cf. BH”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2a83c5c9ae6597e6",
+     "pt_antes": "8c2653c60e57fe56",
+     "pt_depois": "8c2653c60e57fe56",
+     "links": 1
+    },
+    {
+     "o": 316,
+     "r": "A",
+     "nota": "siríaco ܚܫܰܚܬܳܐ",
+     "escaner": {
+      "pagina": 1093,
+      "leitura": "“thing needed (Syr. ܚܫܰܚܬܳܐ; Nö in K p. 175)”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2ecc62094161c750",
+     "pt_antes": "000f713c2c099e18",
+     "pt_depois": "000f713c2c099e18",
+     "links": 1
+    },
+    {
+     "o": 320,
+     "r": "A",
+     "nota": "ܚܫܰܠ, حَسَلَ e ܡܰܚܫܽܘܠ junto das glosas certas",
+     "escaner": {
+      "pagina": 1094,
+      "leitura": "ܚܫܰܠ forge, furbish; Ar. حَسَلَ thrust, drive away; Syr. ܡܰܚܫܽܘܠ id., como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3e17f6570e3c617d",
+     "pt_antes": "a125a53726366783",
+     "pt_depois": "a125a53726366783",
+     "links": 1
+    },
+    {
+     "o": 327,
+     "r": "C",
+     "nota": "tet, não mem, na forma enfática; sem holam na forma pós-bíblica",
+     "edicoes": [
+      {
+       "de": "חֲסַף מִינָא",
+       "para": "חֲסַף טִינָא",
+       "por": "o livro traz tet, não mem"
+      },
+      {
+       "de": "טִינָֹה",
+       "para": "טִינָה",
+       "por": "o livro não traz holam"
+      }
+     ],
+     "fonte": [
+      "“חֲסַף מִינָא”: o livro traz חֲסַף טִינָא",
+      "“טִינָֹה”: holam espúrio; o livro traz טִינָה"
+     ],
+     "escaner": {
+      "pagina": 1094,
+      "leitura": "“NH טִינָה, Syr. ܛܺܝܢܳܐ, Ar. طِينٌ; emph. חֲסַף טִינָא”; siríaco e árabe conferem nas letras, mas o sinal sobre o ܛ sai borrado",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1cd59f6ddd9b102f",
+     "pt_antes": "3edd8e5fd162c82f",
+     "pt_depois": "91e85115398a689e",
+     "links": 2
+    },
+    {
+     "o": 337,
+     "r": "A",
+     "nota": "ወገረ amontoar e ወግር outeiro na ordem certa",
+     "escaner": {
+      "pagina": 1094,
+      "leitura": "“Syr. ܝܰܓܪܳܐ; cf. Eth. ወገረ: throw together, ወግር: mound”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "81886888b3345414",
+     "pt_antes": "565f9cada4dad6a5",
+     "pt_depois": "565f9cada4dad6a5",
+     "links": 2
+    },
+    {
+     "o": 341,
+     "r": "A",
+     "nota": "duas formas siríacas na ordem do livro",
+     "escaner": {
+      "pagina": 1095,
+      "leitura": "“Syr. ܡܰܕܥܳܐ, ܡܽܘܕܥܳܐ”: ponto do dálat visível sob a letra em ambas",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "55ab77330b70ada1",
+     "pt_antes": "2c06ba673c2af191",
+     "pt_depois": "2c06ba673c2af191",
+     "links": 4
+    },
+    {
+     "o": 342,
+     "r": "A",
+     "nota": "siríaco ܝܗܒ sem vogais",
+     "escaner": {
+      "pagina": 1095,
+      "leitura": "“v. ܝܗܒ 2 Schulth”, sem vogais, como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a8ff585d80698388",
+     "pt_antes": "eca9967926b09f59",
+     "pt_depois": "eca9967926b09f59",
+     "links": 41
+    },
+    {
+     "o": 371,
+     "r": "A",
+     "nota": "siríaco ܝܳܬ (raro)",
+     "escaner": {
+      "pagina": 1096,
+      "leitura": "“Syr. ܝܳܬ (rare)”: vogal o sobre o yod",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3505ab1de9a3c02d",
+     "pt_antes": "a08c11a3a001f155",
+     "pt_depois": "a08c11a3a001f155",
+     "links": 1
+    },
+    {
+     "o": 377,
+     "r": "A",
+     "nota": "ܟܐ, ܠܟܳܐ para cá e ܐܰܝܟܳܐ onde",
+     "escaner": {
+      "pagina": 1096,
+      "leitura": "“Chr-Pal. ܟܐ; Syr. ܠܟܳܐ hither, ܐܰܝܟܳܐ where?”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "87995fcb5656530f",
+     "pt_antes": "6ec34ce5cd242895",
+     "pt_depois": "6ec34ce5cd242895",
+     "links": 3
+    },
+    {
+     "o": 378,
+     "r": "A",
+     "nota": "etíope ክህለ",
+     "escaner": {
+      "pagina": 1096,
+      "leitura": "“Eth. ክህለ: cf. syn. יְכִל”; o livro traz só o separador etíope a mais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "48618620b47539c1",
+     "pt_antes": "fffa0037d22de28f",
+     "pt_depois": "fffa0037d22de28f",
+     "links": 5
+    },
+    {
+     "o": 380,
+     "r": "C",
+     "nota": "falta o asterisco antes da raiz siríaca",
+     "edicoes": [
+      {
+       "de": "(sob ܟܘ)",
+       "para": "(sob *ܟܘ)",
+       "por": "o livro traz asterisco de forma reconstruída"
+      }
+     ],
+     "fonte": [
+      "“(sub ܟܘ)”: a fonte digital perdeu o asterisco de *ܟܘ"
+     ],
+     "escaner": {
+      "pagina": 1096,
+      "leitura": "“Syr. ܟܰܘܬܳܐ, cf. Schulth Lex. 91 (sub *ܟܘ), hence Ar. كُوَّة, كَوَّة id.”; as formas conferem, só faltava o asterisco",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c9b05d375b8b94a7",
+     "pt_antes": "227a80e13d8e5531",
+     "pt_depois": "f6addd08674e60cf",
+     "links": 1
+    },
+    {
+     "o": 387,
+     "r": "A",
+     "nota": "siríaco ܟܶܢ",
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "“𝔗 כֵּן, Syr. ܟܶܢ”: vogal e sobre o kaf",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8f3109753d64372e",
+     "pt_antes": "7e28d33dc0da882e",
+     "pt_depois": "7e28d33dc0da882e",
+     "links": 8
+    },
+    {
+     "o": 389,
+     "r": "A",
+     "nota": "siríaco ܟܢܰܫ",
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "“Syr. ܟܢܰܫ; v. also BH [כָּנַס]”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "488712a9b975bbe0",
+     "pt_antes": "4e447d332d8ad09d",
+     "pt_depois": "4e447d332d8ad09d",
+     "links": 4
+    },
+    {
+     "o": 390,
+     "r": "C",
+     "nota": "siríaco confere; forma com sufixo começa por kaf; siglas M e 66*",
+     "edicoes": [
+      {
+       "de": "בְנָוָתֵהּ",
+       "para": "כְּנָוָתֵהּ",
+       "por": "o livro traz kaf com dagesh, não bet"
+      },
+      {
+       "de": "M-A^{§ 74 c}",
+       "para": "M^{§ 74 c}",
+       "por": "o livro traz só a sigla M"
+      },
+      {
+       "de": "Zim^{M p. 66}",
+       "para": "Zim^{M p. 66*}",
+       "por": "o livro traz asterisco na página"
+      }
+     ],
+     "fonte": [
+      "“בְנָוָתֵהּ”: o livro traz כְּנָוָתֵהּ",
+      "“M-A § 74 c”: o livro traz M",
+      "“Zim M p. 66”: o livro traz 66*"
+     ],
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "“Syr. ܟܢܳܬ; Chr-Pal. [ܟܢܐ, ܟܢܬ]”; “M § 74 c”; “Zim M. p. 66*”; “pl. sf. כְּנָוָתֵהּ”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5eef8c1bb18754e5",
+     "pt_antes": "f466ef7ac9540f82",
+     "pt_depois": "6ada55f0d93ab7f0",
+     "links": 8
+    },
+    {
+     "o": 400,
+     "r": "C",
+     "nota": "siríaco confere; falta o asterisco em M 67*",
+     "edicoes": [
+      {
+       "de": "M ^{67})",
+       "para": "M ^{67*})",
+       "por": "o livro traz asterisco na página"
+      }
+     ],
+     "fonte": [
+      "“M 67”: o livro traz 67*"
+     ],
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "“Syr. ܟܪܙ Af. Ethpe.”, sem vogais; “M 67*”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2c7ef4a7b54bd63c",
+     "pt_antes": "e45258d22a427fe3",
+     "pt_depois": "39115ba80e2d3b5c",
+     "links": 3
+    },
+    {
+     "o": 409,
+     "r": "A",
+     "nota": "siríaco confere; infinitivo de Dn 6.9 com hiriq sob lamed e patah sob he",
+     "escaner": {
+      "pagina": 1098,
+      "leitura": "“Syr. ܠܴܐ”, com a vogal embaixo; “דִּי לָא לִהַשְׁנָיָה”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d577579aa310c59c",
+     "pt_antes": "f9cd87435dbc0808",
+     "pt_depois": "f9cd87435dbc0808",
+     "links": 22
+    },
+    {
+     "o": 421,
+     "r": "A",
+     "nota": "ܠܘܺܝ juntar, ܠܘܳܬ para e ܡܶܢ ܠܘܳܬ",
+     "escaner": {
+      "pagina": 1099,
+      "leitura": "“ܠܘܺܝ join; Syr. ܠܘܳܬ to; cf. ܡܶܢ ܠܘܳܬ, מִלְּוַת”, como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "82a0ad5e45c38a16",
+     "pt_antes": "0466c6a09195ffe3",
+     "pt_depois": "0466c6a09195ffe3",
+     "links": 3
+    },
+    {
+     "o": 423,
+     "r": "A",
+     "nota": "لَخْنَا com khá e لَحْنٌ com há, glosas certas",
+     "escaner": {
+      "pagina": 1099,
+      "leitura": "“Ar. لَخْنَا, indelicate epithet; Batten cp. Ar. لَحْنٌ note, tune, song”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c64f3e134670b5c5",
+     "pt_antes": "e114b613608b037f",
+     "pt_depois": "e114b613608b037f",
+     "links": 4
+    },
+    {
+     "o": 430,
+     "r": "A",
+     "nota": "siríaco ܡܳܐܢ",
+     "escaner": {
+      "pagina": 1099,
+      "leitura": "“Syr. ܡܳܐܢ, so Chr-Pal.”; 𝔗 מָ(א)ן com qamats, igual em desenho ao do texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9eda7ae1b3dce9fd",
+     "pt_antes": "658df34ee631f989",
+     "pt_depois": "658df34ee631f989",
+     "links": 9
+    },
+    {
+     "o": 440,
+     "r": "A",
+     "nota": "ܡܳܐ, مَا e ܕܰܠܡܳܐ",
+     "escaner": {
+      "pagina": 1099,
+      "leitura": "“Syr. ܡܳܐ; Ar. مَا”; “Syr. ܕܰܠܡܳܐ lest”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fad995867d80c782",
+     "pt_antes": "adbb8eff30006514",
+     "pt_depois": "adbb8eff30006514",
+     "links": 14
+    },
+    {
+     "o": 447,
+     "r": "A",
+     "nota": "etíope, siríaco e três formas árabes conferem",
+     "escaner": {
+      "pagina": 1100,
+      "leitura": "“Syr. ܡܛܳܐ; Eth. መጠወ: Ar. أَنْطَى (for أَمْطَى)”; “عَطَى IV give”; o próprio livro traz hiriq sob o mem em יִמִטֵא",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a80d6e66349b51cb",
+     "pt_antes": "cb5b83a9598c8f3e",
+     "pt_depois": "cb5b83a9598c8f3e",
+     "links": 16
+    },
+    {
+     "o": 454,
+     "r": "A",
+     "nota": "siríaco ܐܶܬܡܰܠܰܚ ser íntimo de",
+     "escaner": {
+      "pagina": 1100,
+      "leitura": "“Syr. ܐܶܬܡܰܠܰܚ be intimate with PS 2134”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "17658b6310943895",
+     "pt_antes": "1358d71d351eeca1",
+     "pt_depois": "1358d71d351eeca1",
+     "links": 1
+    },
+    {
+     "o": 459,
+     "r": "A",
+     "nota": "ܡܠܰܟ siríaco e ܡܠܟ cristão-palestinense",
+     "escaner": {
+      "pagina": 1100,
+      "leitura": "“Syr. ܡܠܰܟ, Chr-Pal. ܡܠܟ Schulth 112”, o segundo sem vogais",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "63d4231f4f0f4354",
+     "pt_antes": "077651d793039e38",
+     "pt_depois": "077651d793039e38",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

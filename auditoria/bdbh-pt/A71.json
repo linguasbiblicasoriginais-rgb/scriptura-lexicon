@@ -1,0 +1,124 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A71",
+   "quando": "2026-12-25T01:21:02+00:00",
+   "resultado": {
+    "C": 3,
+    "A": 6
+   },
+   "artigos": [
+    {
+     "o": 4716,
+     "r": "C",
+     "nota": "“COT on” residual traduzido; 86 links, siglas e três emendas de versículo conferem",
+     "edicoes": [
+      {
+       "de": "^{KGF 94 ff.; COT on} ‹2›",
+       "para": "^{KGF 94 ff.; COT sobre} ‹2›",
+       "por": "inglês residual: “on” = “sobre”"
+      }
+     ],
+     "fonte": [
+      "Kt כַּשְׁדִּיִּים (Ez 23:14) com šin; o esperado é śin, כַּשְׂדִּיִּים, como no lema",
+      "“Dl^{… Assyrian Gr}”: expansão digital de “As Gr” (Assyrische Grammatik)"
+     ],
+     "fonte_sha": "16c2115e29893b6e",
+     "pt_antes": "5a2eb0c2797b746a",
+     "pt_depois": "180250beeeb2b13a",
+     "links": 86
+    },
+    {
+     "o": 4718,
+     "r": "A",
+     "nota": "remissão abre I. כּוּשָׁי, adj. gent., cujo artigo traz כֻּשִׁיִּים",
+     "fonte_sha": "5b7651ace2760d44",
+     "pt_antes": "5b7651ace2760d44",
+     "pt_depois": "5b7651ace2760d44",
+     "links": 1
+    },
+    {
+     "o": 4719,
+     "r": "A",
+     "nota": "troncos, Kt/Qr, leituras de Gie e Co e 101 links conferem; Is 8:16 correto",
+     "fonte_sha": "31c407da9ecdf738",
+     "pt_antes": "9c2e2537a45bc61a",
+     "pt_depois": "9c2e2537a45bc61a",
+     "links": 101
+    },
+    {
+     "o": 4729,
+     "r": "C",
+     "nota": "“2d ed.” residual; distâncias, direções e formas gregas conferem",
+     "edicoes": [
+      {
+       "de": "^{Onom. 218. 91, 3; 2d ed. 239}",
+       "para": "^{Onom. 218. 91, 3; 2ª ed. 239}",
+       "por": "inglês residual: “2d ed.” = “2ª ed.”"
+      }
+     ],
+     "fonte_sha": "8a75600ca54c344f",
+     "pt_antes": "8134a897503b79df",
+     "pt_depois": "597d4178fbb37357",
+     "links": 5
+    },
+    {
+     "o": 4730,
+     "r": "A",
+     "nota": "Qal e Hiph., glosas de Et 8:5, Ec 11:6 e 10:10 conferem",
+     "fonte_sha": "80b90c3b243d31f4",
+     "pt_antes": "2723a74b45c44d4f",
+     "pt_depois": "2723a74b45c44d4f",
+     "links": 3
+    },
+    {
+     "o": 4733,
+     "r": "A",
+     "nota": "roca e volante do fuso distintos; formas do 𝔗, Pr 3:8 e remissão פֶּלֶךְ conferem",
+     "fonte_sha": "4217769e9d3eb80f",
+     "pt_antes": "baa120d645973cd3",
+     "pt_depois": "baa120d645973cd3",
+     "links": 3
+    },
+    {
+     "o": 4734,
+     "r": "C",
+     "nota": "imperativo plural em Je 22:30; contagens, preposições e emendas de Je 36 conferem",
+     "edicoes": [
+      {
+       "de": "<i>registra este homem como sem filhos;</i>",
+       "para": "<i>registrai este homem como sem filhos;</i>",
+       "por": "Je 22:30 traz כִּתְבוּ, imperativo plural; “register” inglês é ambíguo"
+      }
+     ],
+     "fonte_sha": "21627eddac4e6c74",
+     "pt_antes": "7d9c455e1f5e4693",
+     "pt_depois": "51394a509a2b691d",
+     "links": 135
+    },
+    {
+     "o": 4740,
+     "r": "A",
+     "nota": "raiz; كَتَلَ e كَتِلَ com as glosas certas, Frey preservado",
+     "fonte_sha": "613d279c4df20356",
+     "pt_antes": "f90b3b9a327d42d3",
+     "pt_depois": "f90b3b9a327d42d3",
+     "links": 0
+    },
+    {
+     "o": 4750,
+     "r": "A",
+     "nota": "acepções 1a–3, (×2)/(×3), Ez 29:7b כַּף e 72 links conferem",
+     "fonte": [
+      "נְחשֶׁת (1 S 17:6) sem o holem: נְחֹשֶׁת"
+     ],
+     "fonte_sha": "8cd5e875fc80f2a0",
+     "pt_antes": "228cc20ff2943217",
+     "pt_depois": "228cc20ff2943217",
+     "links": 72
+    }
+   ]
+  }
+ ]
+}

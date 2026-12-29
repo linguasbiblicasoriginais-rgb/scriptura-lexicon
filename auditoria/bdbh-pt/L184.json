@@ -1,0 +1,552 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L184",
+   "quando": "2026-12-25T11:20:20+00:00",
+   "resultado": {
+    "C": 15,
+    "A": 11
+   },
+   "artigos": [
+    {
+     "o": 7081,
+     "r": "C",
+     "nota": "paralelo com עֲלִילָה está em Sl 14.1, não 14.2",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "Psalms 14:1",
+       "tipo": "emenda",
+       "por": "הִתְעִיבוּ עֲלִילָה está em Sl 14:1 no UXLC; 14:2 não tem a expressão"
+      }
+     ],
+     "fonte": [
+      "ψ 14:2 por 14:1"
+     ],
+     "fonte_sha": "5a0d8da263b5b6b0",
+     "pt_antes": "6b6ddb6381d82347",
+     "pt_depois": "6b6ddb6381d82347",
+     "links": 25
+    },
+    {
+     "o": 7083,
+     "r": "A",
+     "nota": "três acepções e formas עוֹלָה, עַוְלָתָה, עֹלָתָה conferem com os versículos",
+     "fonte": [
+      "לשׁונכס: erro tipográfico por לשׁונכם (Is 59:3)"
+     ],
+     "fonte_sha": "9db3b073766e134d",
+     "pt_antes": "47cd71d5edfb4fcd",
+     "pt_depois": "47cd71d5edfb4fcd",
+     "links": 47
+    },
+    {
+     "o": 7093,
+     "r": "C",
+     "nota": "𝔊 de Jz 10.12 é dos códices BA; '8 miles' não é citação",
+     "edicoes": [
+      {
+       "de": "𝔊^{Biblical Aramaic}",
+       "para": "𝔊^{BA}",
+       "por": "BA são os códices Vaticano e Alexandrino da LXX, não 'Biblical Aramaic'"
+      },
+      {
+       "de": "possivelmente entendido pelo autor como",
+       "para": "possivelmente pretendido pelo autor como",
+       "por": "intended = pretendido, não entendido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "'8 miles S. of Hebron' é distância, não versículo"
+      }
+     ],
+     "fonte": [
+      "𝔊^{Biblical Aramaic}: expansão errada de 𝔊^{BA}",
+      "8 (milhas) ligado como 1 S 25:8"
+     ],
+     "fonte_sha": "6b0d87ccd32597fa",
+     "pt_antes": "2b69931efc13435d",
+     "pt_depois": "b9b3ce895d19ee34",
+     "links": 11
+    },
+    {
+     "o": 7106,
+     "r": "A",
+     "nota": "estado construto מְעוּף צוּקָה e leitura מוּעַף de Che conferem",
+     "fonte_sha": "810eeca43678162d",
+     "pt_antes": "1be47db69cfe14f7",
+     "pt_depois": "1be47db69cfe14f7",
+     "links": 1
+    },
+    {
+     "o": 7112,
+     "r": "C",
+     "nota": "remissão a עוּק abria o próprio verbete",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "עוּק aqui é o verbo aramaico comparado; o link abre o próprio artigo hebraico e não há verbete aramaico"
+      }
+     ],
+     "fonte": [
+      "link de עוּק aramaico aponta para o próprio artigo"
+     ],
+     "fonte_sha": "6c6fe1a7d8ea53ce",
+     "pt_antes": "dd3a8eba18c18bce",
+     "pt_depois": "dd3a8eba18c18bce",
+     "links": 3
+    },
+    {
+     "o": 7119,
+     "r": "C",
+     "nota": "siríaco são substantivos; Hifil 2 é 'despertar'; homônimos חֲנִית e ערר",
+     "edicoes": [
+      {
+       "de": "siríaco ܥܝܳܪܳܐ <i>odiar, vingar</i>",
+       "para": "siríaco ܥܝܳܪܳܐ <i>ódio, vingança</i>",
+       "por": "ܥܝܳܪܳܐ é substantivo (hate, revenge)"
+      },
+      {
+       "de": "<i>agir de maneira desperta, estar acordado</i>",
+       "para": "<i>agir de maneira desperta, despertar</i>",
+       "por": "awake é aqui ação (imperativos הָעִירָה וְהָקִיצָה), não estado"
+      }
+     ],
+     "refs": [
+      {
+       "n": 58,
+       "alvo": "BDB, חֲנִית",
+       "tipo": "lexico",
+       "por": "חֲנִית² só remete a חנה; a acepção 1 está no verbete principal"
+      },
+      {
+       "n": 63,
+       "alvo": "BDB, עָרַר",
+       "tipo": "lexico",
+       "por": "Is 23:13 (עוֹרְרוּ) é tratado em II. עָרַר, não na raiz I. ערר"
+      }
+     ],
+     "fonte": [
+      "𝔊 ἓως por ἕως (Mal 2:12)"
+     ],
+     "fonte_sha": "884551dcdd6496bc",
+     "pt_antes": "ba32e20b95a6bad6",
+     "pt_depois": "3830417ac582b35c",
+     "links": 113
+    },
+    {
+     "o": 7131,
+     "r": "A",
+     "nota": "sufixo de מַעֲרֻמֵּיהֶם e crítica a Barth conferem",
+     "fonte_sha": "20f536dc2c4309fc",
+     "pt_antes": "979328cc51f17557",
+     "pt_depois": "979328cc51f17557",
+     "links": 1
+    },
+    {
+     "o": 7133,
+     "r": "C",
+     "nota": "pele humana e couro de animais conferem; Lamentações é 3.4",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Lamentations 3:4",
+       "tipo": "emenda",
+       "por": "עוֹרִי está em Lm 3:4 (בִּלָּה בְשָׂרִי וְעוֹרִי); 3:8 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "La 3:8 por 3:4"
+     ],
+     "fonte_sha": "c6f9d0f667c25a65",
+     "pt_antes": "536f57ccadac0a69",
+     "pt_depois": "536f57ccadac0a69",
+     "links": 49
+    },
+    {
+     "o": 7134,
+     "r": "A",
+     "nota": "remissão de עורים (Is 30.6) a עַיִר confere",
+     "fonte_sha": "01aa6975079a7b36",
+     "pt_antes": "a2a1e183cd093a21",
+     "pt_depois": "a2a1e183cd093a21",
+     "links": 2
+    },
+    {
+     "o": 7144,
+     "r": "C",
+     "nota": "três citações emendadas, dois homônimos e 'pregnante'; árabe suspeito",
+     "edicoes": [
+      {
+       "de": "‹50› em sentido pleno",
+       "para": "‹50› em construção pregnante",
+       "por": "pregn. = construção pregnante"
+      }
+     ],
+     "refs": [
+      {
+       "n": 21,
+       "alvo": "Deuteronomy 32:36",
+       "tipo": "emenda",
+       "por": "עָזוּב está em Dt 32:36 (עָצוּר וְעָזוּב); 32:26 não tem o lema"
+      },
+      {
+       "n": 30,
+       "alvo": "II Kings 8:6",
+       "tipo": "emenda",
+       "por": "2 Rs 8:6: עָזְבָה אֶת־הָאָרֶץ, acusativo de lugar; 1 Rs 8:6 não tem o lema"
+      },
+      {
+       "n": 31,
+       "alvo": "Jeremiah 25:38",
+       "tipo": "emenda",
+       "por": "Jr 25:38: עָזַב כַּכְּפִיר סֻכּוֹ, o leão que deixa a toca"
+      },
+      {
+       "n": 88,
+       "alvo": "BDB, אִשָּׁה",
+       "tipo": "lexico",
+       "por": "אִשָּׁה² só remete a אנשׁ; o artigo é אִשָּׁה"
+      },
+      {
+       "n": 101,
+       "alvo": "BDB, חֶ֫סֶד",
+       "tipo": "lexico",
+       "por": "o sentido é bondade de Deus, חֶ֫סֶד seção II, não o verbo II. חָסַד"
+      }
+     ],
+     "fonte": [
+      "Dt 32:26 por 32:36",
+      "1 K 8:6 por 2 K 8:6",
+      "Je 25:28 por 25:38",
+      "'a man his + parents': sinal + deslocado",
+      "árabe عَرَبَ 'be remote, absent' parece erro por عَزَبَ"
+     ],
+     "impresso": "Na etimologia, ver se o árabe 'be remote, absent, depart' é عَزَبَ (com zāy) em vez de عَرَبَ.",
+     "fonte_sha": "585fe419af2b246e",
+     "pt_antes": "6ee55fcf2a3d3d7a",
+     "pt_depois": "8c148cc4f74ec17a",
+     "links": 171
+    },
+    {
+     "o": 7147,
+     "r": "C",
+     "nota": "versículos de Ez 27 conferem; 'sub ערב' é o II, permutar",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, עָרַב",
+       "tipo": "lexico",
+       "por": "מַעֲרָב 'mercadoria' deriva de II. עָרַב (permutar), não de V. ערב (pôr do sol)"
+      }
+     ],
+     "fonte": [
+      "גָֽתְנוּ: erro tipográfico por נָֽתְנוּ (Ez 27:19)"
+     ],
+     "fonte_sha": "7a4b3f64eaa70413",
+     "pt_antes": "766fc5ba1e33b9da",
+     "pt_depois": "766fc5ba1e33b9da",
+     "links": 12
+    },
+    {
+     "o": 7152,
+     "r": "C",
+     "nota": "sinal < de crítica resolvido; Qal e Hifil conferem",
+     "edicoes": [
+      {
+       "de": "&lt; עוֹז הָא׳",
+       "para": "preferível: עוֹז הָא׳",
+       "por": "< no BDB indica que a leitura seguinte é preferível"
+      }
+     ],
+     "fonte": [
+      "חֵעֵז por הֵעֵז (Pr 21:29)",
+      "הֵעֵ֫וָה por הֵעֵ֫זָה (Pr 7:13)"
+     ],
+     "fonte_sha": "d8100a5989955cb2",
+     "pt_antes": "7d8c71ff7e5ad8c0",
+     "pt_depois": "b282b1d839fc59af",
+     "links": 22
+    },
+    {
+     "o": 7153,
+     "r": "C",
+     "nota": "fronteira em Nm 21.24: 'was times border' corrompido",
+     "edicoes": [
+      {
+       "de": "<i>Jazer era vezes fronteira;</i>",
+       "para": "<i>Jazer era a fronteira;</i>",
+       "por": "'times' é expansão errada de abreviação; 'vezes' não faz sentido"
+      }
+     ],
+     "fonte": [
+      "'Yaʾzer was times border': 'times' é expansão indevida de 't.'"
+     ],
+     "impresso": "Em Nu 21:24, ver as palavras exatas entre 'was' e 'border' na tradução de יַעְזֵר.",
+     "fonte_sha": "029856a165098c52",
+     "pt_antes": "ce2051fc05b296f3",
+     "pt_depois": "f6344bf5c08ae924",
+     "links": 33
+    },
+    {
+     "o": 7154,
+     "r": "C",
+     "nota": "sinal < em Ec 8.1 resolvido; citações dos Salmos conferem",
+     "edicoes": [
+      {
+       "de": "&lt; ler עַז פ׳",
+       "para": "preferível ler עַז פ׳",
+       "por": "< no BDB indica que a leitura seguinte é preferível"
+      }
+     ],
+     "fonte": [
+      "טִבְטֶחָ֑ה por מִבְטֶחָ֑ה (Pr 21:22)",
+      "'changed by wisdom. De Wild al.': ponto por vírgula"
+     ],
+     "fonte_sha": "c34f9940d90670c3",
+     "pt_antes": "e45b2c62dd5232ec",
+     "pt_depois": "58dfa757f6cadcac",
+     "links": 112
+    },
+    {
+     "o": 7158,
+     "r": "A",
+     "nota": "alternância עֻזָּא/עֻזָּה em 2 Sm 6 e 1 Cr 13 confere",
+     "fonte_sha": "e14cd0522cda1270",
+     "pt_antes": "1b45ef5ac8ee2e81",
+     "pt_depois": "1b45ef5ac8ee2e81",
+     "links": 13
+    },
+    {
+     "o": 7161,
+     "r": "A",
+     "nota": "dois levitas e um benjamita; dúvidas de Kit preservadas",
+     "fonte_sha": "8a1aa9b12f1648dd",
+     "pt_antes": "e70caa5572d0e3cb",
+     "pt_depois": "e70caa5572d0e3cb",
+     "links": 3
+    },
+    {
+     "o": 7162,
+     "r": "C",
+     "nota": "levitas e demais nomes conferem; remissão final abria יְזִיאֵל",
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "BDB, (וְ)יַעֲזִיאֵל",
+       "tipo": "lexico",
+       "por": "o verbete (וְ)יַעֲזִיאֵל trata de erro por עֻזִּיאֵל; יְזִיאֵל é outro nome"
+      }
+     ],
+     "fonte": [
+      "'2. 2. Simeonite': número repetido"
+     ],
+     "fonte_sha": "11af47eee8188b29",
+     "pt_antes": "076eed679eac9588",
+     "pt_depois": "076eed679eac9588",
+     "links": 18
+    },
+    {
+     "o": 7174,
+     "r": "A",
+     "nota": "identificações de Tristram, Dr e Di conferem",
+     "fonte": [
+      "פֶּרֶם: erro tipográfico por פֶּרֶס (Dt 14:12; Lv 11:13)"
+     ],
+     "fonte_sha": "fa57651d5ea84a1f",
+     "pt_antes": "76c0b74c62def675",
+     "pt_depois": "76c0b74c62def675",
+     "links": 4
+    },
+    {
+     "o": 7177,
+     "r": "C",
+     "nota": "numeração de 1 Cr 12 acertada; deuses falsos em Dt 32.38",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "numeração: o UXLC tem um versículo a mais em 1 Cr 12; לְעָזְרֵנִי está em 12:18"
+      },
+      {
+       "n": 32,
+       "alvo": "I Chronicles 12:18",
+       "tipo": "versificacao",
+       "por": "numeração: o UXLC tem um versículo a mais em 1 Cr 12; 17 de van d. H. = 12:18"
+      },
+      {
+       "n": 33,
+       "alvo": "I Chronicles 12:20",
+       "tipo": "versificacao",
+       "por": "numeração: o UXLC tem um versículo a mais em 1 Cr 12; 19 de van d. H. = 12:20"
+      },
+      {
+       "n": 34,
+       "alvo": "I Chronicles 12:23",
+       "tipo": "versificacao",
+       "por": "numeração: o UXLC tem um versículo a mais em 1 Cr 12; 22 de van d. H. = 12:23"
+      },
+      {
+       "n": 50,
+       "alvo": "Deuteronomy 32:38",
+       "tipo": "emenda",
+       "por": "Dt 32:38: יָקוּמוּ וְיַעְזְרֻכֶם, dos deuses falsos; 32:8 não tem o lema"
+      },
+      {
+       "n": 58,
+       "alvo": "I Chronicles 12:22",
+       "tipo": "versificacao",
+       "por": "numeração: o UXLC tem um versículo a mais em 1 Cr 12; 21 de van d. H. = 12:22 (עָזְרוּ עִם־דָּוִיד)"
+      }
+     ],
+     "fonte": [
+      "Dt 32:8 por 32:38",
+      "parêntese aberto antes de 'subj. false gods)' faltante"
+     ],
+     "fonte_sha": "65e797a3a6af6ab7",
+     "pt_antes": "b654a7cce859040a",
+     "pt_depois": "b654a7cce859040a",
+     "links": 85
+    },
+    {
+     "o": 7178,
+     "r": "C",
+     "nota": "beth essentiae e Sl 146.5 acertados",
+     "edicoes": [
+      {
+       "de": "(בְּ essencial,",
+       "para": "(בְּ essentiae,",
+       "por": "essent. = beth essentiae, termo gramatical, não 'essencial'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "BDB, בְּ",
+       "tipo": "lexico",
+       "por": "I 7 b é acepção da preposição בְּ, não da letra ב"
+      },
+      {
+       "n": 27,
+       "alvo": "Psalms 146:5",
+       "tipo": "emenda",
+       "por": "Sl 146:5: שֶׁאֵל יַעֲקֹב בְּעֶזְרוֹ; 146:4 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "ψ 146:4 por 146:5",
+      "'read; נֵזֶר': ponto e vírgula intruso",
+      "בּשֶׁת por בֹּשֶׁת"
+     ],
+     "fonte_sha": "1577df2557356224",
+     "pt_antes": "455c655f6a7d1b79",
+     "pt_depois": "fef5dcf7aaccb06c",
+     "links": 28
+    },
+    {
+     "o": 7180,
+     "r": "A",
+     "nota": "efraimita e sacerdote, com as formas gregas, conferem",
+     "fonte_sha": "a72718450a75ba55",
+     "pt_antes": "3f140617f760fced",
+     "pt_depois": "3f140617f760fced",
+     "links": 2
+    },
+    {
+     "o": 7187,
+     "r": "A",
+     "nota": "doze grupos de homônimos e citações de Ne e Cr conferem",
+     "fonte": [
+      "עֲוַרְיָהוּ e עֲוַרְיָה por עֲזַרְיָהוּ e עֲזַרְיָה (n.º 1)"
+     ],
+     "fonte_sha": "725e37987674ae90",
+     "pt_antes": "2d28e42902c738d8",
+     "pt_depois": "2d28e42902c738d8",
+     "links": 46
+    },
+    {
+     "o": 7190,
+     "r": "A",
+     "nota": "Nm 21.24 é leitura proposta de עַז; Js 21 confere",
+     "fonte": [
+      "אֶרֶץ יַצ׳: erro tipográfico por יַע׳ (Nu 32:1)"
+     ],
+     "fonte_sha": "52af5bc7b40bab02",
+     "pt_antes": "93464a7de01b646d",
+     "pt_depois": "93464a7de01b646d",
+     "links": 15
+    },
+    {
+     "o": 7194,
+     "r": "C",
+     "nota": "estilete de ferro e pena de junco conferem; Salmo é 45.2",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Psalms 45:2",
+       "tipo": "versificacao",
+       "por": "לְשׁוֹנִי עֵט סוֹפֵר מָהִיר está em Sl 45:2 no UXLC; 45:1 é o título"
+      }
+     ],
+     "fonte": [
+      "ψ 45:1 é numeração inglesa"
+     ],
+     "fonte_sha": "26ffac43e91aff4e",
+     "pt_antes": "24c2a4e2df8bd65f",
+     "pt_depois": "24c2a4e2df8bd65f",
+     "links": 8
+    },
+    {
+     "o": 7195,
+     "r": "C",
+     "nota": "glosa literal de Sl 89.46 restaurada; homônimo de עיט",
+     "edicoes": [
+      {
+       "de": "<i>envolveste-o em vergonha</i> (cobriste-o de vergonha)",
+       "para": "<i>envolveste vergonha sobre ele</i> (envolveste-o em vergonha)",
+       "por": "glosa literal 'wrapped shame upon him' perdida"
+      }
+     ],
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "BDB, עִיט²",
+       "tipo": "lexico",
+       "por": "a forma וַיַּעַט (1 Sm 14:32) está em עִיט², arremeter"
+      }
+     ],
+     "fonte": [
+      "parêntese de '(Baer יַעְ׳' não fechado",
+      "'מְעֻטָּה, v. מדט': erro por מרט (cf. verbete מִעֻטָּה, Ez 21:20)",
+      "'robe of rightness' por righteousness"
+     ],
+     "fonte_sha": "2d8ee84e3c9995d1",
+     "pt_antes": "fb188ef048f39008",
+     "pt_depois": "801909a5a36ad8bc",
+     "links": 31
+    },
+    {
+     "o": 7197,
+     "r": "A",
+     "nota": "crítica a Thes e 'catou piolhos' em Jr 43.12 conferem",
+     "fonte": [
+      "'roll the tight': erro por 'roll thee tight'",
+      "lema [עַטָה] por [עָטָה]"
+     ],
+     "fonte_sha": "3d416fb1627d8175",
+     "pt_antes": "59a97e06e14eddd0",
+     "pt_depois": "59a97e06e14eddd0",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

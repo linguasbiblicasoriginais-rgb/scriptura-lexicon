@@ -1,0 +1,86 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A56",
+   "quando": "2026-12-25T00:05:12+00:00",
+   "resultado": {
+    "A": 3,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 3806,
+     "r": "A",
+     "nota": "formas de Qal, Piel e Hifil, paralelos e Is 47.12 conferem",
+     "fonte_sha": "b5dcb25c8e55e4ef",
+     "pt_antes": "bed6ca6d75f73190",
+     "pt_depois": "bed6ca6d75f73190",
+     "links": 45
+    },
+    {
+     "o": 3814,
+     "r": "C",
+     "nota": "523 links, seções 1–5 conferidas; preposição final corrigida",
+     "edicoes": [
+      {
+       "de": "e sob ‹517›. por מִתַּחַת יַד, ‹518›",
+       "para": "e sob ‹517›. para מִתַּחַת יַד, ‹518›",
+       "por": "\"for מִתַּחַת יַד\" introduz as ocorrências da expressão (para), não causa nem substituição (por)"
+      }
+     ],
+     "fonte": [
+      "אִטֵּד / אטד por אִטֵּר / אטר (Jz 3.15)",
+      "אֲשֶׁד עָשָׂה por אֲשֶׁר עָשָׂה (Êx 14.31)",
+      "‖ משׁת por משׁח (Nm 3.3)",
+      "números soltos: \"אַצִּילוֹת יָדֶיךָ 9\" e \"17:2 11\"",
+      "rótulos errados: 1 S 14:12 (24.12); 2 K 17:18, 28 (17.13, 23)"
+     ],
+     "impresso": "Em 1b, o que há em lugar do \"9\" após אַצִּילוֹת יָדֶיךָ; em 1e(1), em lugar do \"11\" após 2 S 17:2.",
+     "fonte_sha": "a4102aeb49f35249",
+     "pt_antes": "b810f4d3f3e85ae9",
+     "pt_depois": "e6943de1f8704f24",
+     "links": 523
+    },
+    {
+     "o": 3819,
+     "r": "A",
+     "nota": "três acepções, plural abstrato de Sl 45.1 e forma siríaca conferem",
+     "fonte_sha": "4650a35da714bc0c",
+     "pt_antes": "c1429590f0666db6",
+     "pt_depois": "c1429590f0666db6",
+     "links": 16
+    },
+    {
+     "o": 3828,
+     "r": "C",
+     "nota": "Ed 2.40 confirmado; relação com Ed 3.9 corrigida",
+     "edicoes": [
+      {
+       "de": "(substituir por יְהוּדָה, ‹4›)",
+       "para": "(substituído por יְהוּדָה, ‹4›)",
+       "por": "Ed 3.9 traz de fato בְּנֵי־יְהוּדָה no lugar de Hodavias: é constatação (repl. = replaced), não instrução de emenda"
+      }
+     ],
+     "fonte": [
+      "\"replace by\" por \"replaced by\" (abreviação mal expandida)",
+      "Ezr 2:10 por Ezr 2:40"
+     ],
+     "fonte_sha": "8314b1a751ef3fee",
+     "pt_antes": "fb74b45609a188e3",
+     "pt_depois": "328bba93d9d654c5",
+     "links": 5
+    },
+    {
+     "o": 3830,
+     "r": "A",
+     "nota": "grafias com yod, títulos de salmos e remissões a Asafe, Hemã e Etã conferem",
+     "fonte_sha": "7ea3e6fa6177cb27",
+     "pt_antes": "6544109646d8e76e",
+     "pt_depois": "6544109646d8e76e",
+     "links": 22
+    }
+   ]
+  }
+ ]
+}

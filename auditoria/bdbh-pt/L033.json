@@ -1,0 +1,439 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L033",
+   "quando": "2026-12-24T15:40:00+00:00",
+   "resultado": {
+    "A": 27,
+    "C": 5,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 1429,
+     "r": "A",
+     "nota": "sentidos com לְ, בֵּין, acusativo e בְּ; leitura de Klo em 1 Rs 3:21",
+     "fonte_sha": "ae6ed25232c7dd2f",
+     "pt_antes": "b8e30c8a9502ddf4",
+     "pt_depois": "b8e30c8a9502ddf4",
+     "links": 13
+    },
+    {
+     "o": 1430,
+     "r": "C",
+     "nota": "dois links de 1 Cr 12:40 são 12:41 no hebraico; demais 128 conferidos",
+     "refs": [
+      {
+       "n": 64,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "12:40 inglês = 12:41 hebraico, que traz וּֽבַבָּקָר (carga) e וּבָקָר; 12:40 não traz בקר"
+      },
+      {
+       "n": 69,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "12:40 inglês = 12:41 hebraico, que traz וּֽבַבָּקָר (carga) e וּבָקָר; 12:40 não traz בקר"
+      }
+     ],
+     "fonte_sha": "024495b19cbfd111",
+     "pt_antes": "2980589d2ee4104b",
+     "pt_depois": "2980589d2ee4104b",
+     "links": 130
+    },
+    {
+     "o": 1431,
+     "r": "A",
+     "nota": "boiadeiro; paralelo נֹקְדִים em Am 1:1",
+     "fonte_sha": "6a5d7d9cb85762cd",
+     "pt_antes": "d57702add7387e3c",
+     "pt_depois": "d57702add7387e3c",
+     "links": 2
+    },
+    {
+     "o": 1432,
+     "r": "C",
+     "nota": "três destinos em Salmos e Daniel; siglas JE/P/H e 211 links conferidos",
+     "refs": [
+      {
+       "n": 51,
+       "alvo": "Psalms 59:17",
+       "tipo": "emenda",
+       "por": "oração e louvor de manhã: 59:17 traz וארנן לבקר חסדך; 50:17 não traz בקר nem oração"
+      },
+      {
+       "n": 57,
+       "alvo": "Daniel 6:11",
+       "tipo": "versificacao",
+       "por": "três horas de oração (וזמנין תלתה ביומא) estão em 6:11 hebraico = 6:10 inglês"
+      },
+      {
+       "n": 58,
+       "alvo": "Daniel 6:14",
+       "tipo": "versificacao",
+       "por": "וזמנין תלתה ביומא está em 6:14 hebraico = 6:13 inglês"
+      }
+     ],
+     "fonte": [
+      "«ψ 50:17» por ψ 59:17"
+     ],
+     "fonte_sha": "21d38c7a8d960629",
+     "pt_antes": "f6e07299cae76fd7",
+     "pt_depois": "f6e07299cae76fd7",
+     "links": 211
+    },
+    {
+     "o": 1433,
+     "r": "A",
+     "nota": "substantivo verbal; Ez 34:12",
+     "fonte_sha": "25984df06d9ad2c4",
+     "pt_antes": "bdd32282ca249881",
+     "pt_depois": "bdd32282ca249881",
+     "links": 1
+    },
+    {
+     "o": 1434,
+     "r": "A",
+     "nota": "punição, inquirição e flagelação distintas; autoridades judaicas",
+     "fonte_sha": "df54e5aabcebf3b6",
+     "pt_antes": "3faae61389fd387a",
+     "pt_depois": "3faae61389fd387a",
+     "links": 1
+    },
+    {
+     "o": 1435,
+     "r": "C",
+     "nota": "forma בִּקְשָׁה é de Ec 7:28; regências das seis acepções conferidas",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Ecclesiastes 7:28",
+       "tipo": "emenda",
+       "por": "בִּקְשָׁה נַפְשִׁי está em Ec 7:28; Êx 7:28 não traz בקשׁ"
+      }
+     ],
+     "fonte": [
+      "«Ex 7:28» por Ec 7:28",
+      "«+ 3 times בַּקְּשׁוּ;»: ponto e vírgula deslocado"
+     ],
+     "fonte_sha": "3c79aa71f32b9da6",
+     "pt_antes": "63d56625f0c05709",
+     "pt_depois": "63d56625f0c05709",
+     "links": 237
+    },
+    {
+     "o": 1436,
+     "r": "A",
+     "nota": "três formas com sufixo; gênero masculino segue a fonte",
+     "fonte": [
+      "«n.m.» para בַּקָּשָׁה, de forma feminina: provável erro por n.f.; mantido no PT",
+      "«בַּקָּשָׁתֵךְ;» com ponto e vírgula antes da citação"
+     ],
+     "impresso": "conferir se o gênero de [בַּקָּשָׁה] é n.f. e não n.m.",
+     "fonte_sha": "88970e5c5f34b4ce",
+     "pt_antes": "dd425880469bfbf1",
+     "pt_depois": "dd425880469bfbf1",
+     "links": 6
+    },
+    {
+     "o": 1437,
+     "r": "A",
+     "nota": "leituras de Sl 2:12 por versão e emenda de Lag",
+     "fonte_sha": "f44dc9766616c8a5",
+     "pt_antes": "df1ef8f60f5c17e9",
+     "pt_depois": "df1ef8f60f5c17e9",
+     "links": 5
+    },
+    {
+     "o": 1438,
+     "r": "A",
+     "nota": "remissões a ברר; cereal e puro",
+     "fonte_sha": "6de485a21ab5e030",
+     "pt_antes": "f117b549184893ad",
+     "pt_depois": "f117b549184893ad",
+     "links": 1
+    },
+    {
+     "o": 1439,
+     "r": "C",
+     "nota": "«Is 2» é Is², Segundo Isaías; línguas e troncos conferidos",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías (citações de 40–65); Isaías 2 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "«Is 2» por Is² (sobrescrito perdido)",
+      "parêntese aberto em «(‖ חִדֵּשׁ;» sem fechamento"
+     ],
+     "fonte_sha": "17ad3950e4056bab",
+     "pt_antes": "b4fe5b57b4f0647c",
+     "pt_depois": "b4fe5b57b4f0647c",
+     "links": 71
+    },
+    {
+     "o": 1440,
+     "r": "A",
+     "nota": "acusativo cognato; remissões Qal 3 e Nifal 3",
+     "fonte_sha": "4366f0c26f547196",
+     "pt_antes": "a07654181476f1fa",
+     "pt_depois": "a07654181476f1fa",
+     "links": 2
+    },
+    {
+     "o": 1441,
+     "r": "A",
+     "nota": "nome teofórico; benjamita de 1 Cr 8:21",
+     "fonte_sha": "f5520a8eaf133830",
+     "pt_antes": "fc4807fb6b07adfb",
+     "pt_depois": "fc4807fb6b07adfb",
+     "links": 1
+    },
+    {
+     "o": 1442,
+     "r": "A",
+     "nota": "árabe 'livre de doença, dívida'; Hifil reflexivo em 1 Sm 2:29",
+     "fonte_sha": "5a8c3eb0310a4429",
+     "pt_antes": "406c00d14ea35503",
+     "pt_depois": "406c00d14ea35503",
+     "links": 2
+    },
+    {
+     "o": 1443,
+     "r": "A",
+     "nota": "variante בִּרְיָה de Ez 34:20 e formas femininas",
+     "fonte": [
+      "marcação HTML «<span dir=\"rtl\">» solta no texto da fonte; sem efeito no PT"
+     ],
+     "fonte_sha": "c05f70c8de7740e5",
+     "pt_antes": "aec49d3d04fbd6d5",
+     "pt_depois": "aec49d3d04fbd6d5",
+     "links": 23
+    },
+    {
+     "o": 1444,
+     "r": "A",
+     "nota": "remissão a מְרֹדַךְ",
+     "fonte_sha": "cfc360af82017254",
+     "pt_antes": "dda145f557142e00",
+     "pt_depois": "dda145f557142e00",
+     "links": 1
+    },
+    {
+     "o": 1445,
+     "r": "A",
+     "nota": "remissão a בית בראי sob בית",
+     "fonte_sha": "bb6527b5e1b5a8fd",
+     "pt_antes": "fb077cf6092602e4",
+     "pt_depois": "fb077cf6092602e4",
+     "links": 2
+    },
+    {
+     "o": 1446,
+     "r": "A",
+     "nota": "remissão a ברר",
+     "fonte_sha": "e8cc130514ce4825",
+     "pt_antes": "ff962ebdb3be9c0c",
+     "pt_depois": "ff962ebdb3be9c0c",
+     "links": 1
+    },
+    {
+     "o": 1447,
+     "r": "A",
+     "nota": "raiz árabe, ser ou tornar-se frio",
+     "fonte_sha": "1c5ded21b68d1f7e",
+     "pt_antes": "66f5c3e547203cce",
+     "pt_depois": "66f5c3e547203cce",
+     "links": 0
+    },
+    {
+     "o": 1448,
+     "r": "A",
+     "nota": "pragas de Êx 9–10; 2 Sm 22:13 omite por erro, Sl 18:14 suprimir",
+     "fonte": [
+      "«in theoph» sem ponto de abreviação: = teofania"
+     ],
+     "fonte_sha": "3b591066ff0828e6",
+     "pt_antes": "9763fe0301e0e113",
+     "pt_depois": "9763fe0301e0e113",
+     "links": 33
+    },
+    {
+     "o": 1449,
+     "r": "A",
+     "nota": "consecutivo de Is 32:19",
+     "fonte_sha": "ca6133ba71be2547",
+     "pt_antes": "e1cc6c3a7d5b1fcb",
+     "pt_depois": "e1cc6c3a7d5b1fcb",
+     "links": 1
+    },
+    {
+     "o": 1450,
+     "r": "A",
+     "nota": "ovelhas, cabras e cavalos; siríaco e glosa latina/francesa",
+     "fonte_sha": "b9bf7c610bfc8a29",
+     "pt_antes": "6f16a0e7c06cf343",
+     "pt_depois": "6f16a0e7c06cf343",
+     "links": 4
+    },
+    {
+     "o": 1451,
+     "r": "A",
+     "nota": "lugar perto de Cades e efraimita separados",
+     "fonte_sha": "da1de7d8c773e2b0",
+     "pt_antes": "5b3b2c3136756be0",
+     "pt_depois": "5b3b2c3136756be0",
+     "links": 2
+    },
+    {
+     "o": 1452,
+     "r": "A",
+     "nota": "Qal, Piel e Hifil; erro de copista em 1 Sm 17:8",
+     "fonte": [
+      "«בחדו לכם» por בחרו לכם (1 Rs 18:25 traz בַּחֲרוּ): ד por ר, mantido no PT"
+     ],
+     "fonte_sha": "7a1185244a9f28a1",
+     "pt_antes": "e165b0ce43887d45",
+     "pt_depois": "e165b0ce43887d45",
+     "links": 8
+    },
+    {
+     "o": 1453,
+     "r": "A",
+     "nota": "alimento em 2 Sm 13; Ez 34:20 remete a בָּרִיא",
+     "fonte_sha": "1d4caf357a16b480",
+     "pt_antes": "58d197a79f95b6d4",
+     "pt_depois": "58d197a79f95b6d4",
+     "links": 5
+    },
+    {
+     "o": 1454,
+     "r": "A",
+     "nota": "'em (ou como) meu alimento', Sl 69:22",
+     "fonte_sha": "324a2cc0a5aa782c",
+     "pt_antes": "53d3c5639c04985a",
+     "pt_depois": "53d3c5639c04985a",
+     "links": 1
+    },
+    {
+     "o": 1455,
+     "r": "A",
+     "nota": "assírio ligar, grilhão, tratado",
+     "fonte_sha": "d1a8901851cf4ef4",
+     "pt_antes": "4eeda95f096188d9",
+     "pt_depois": "4eeda95f096188d9",
+     "links": 0
+    },
+    {
+     "o": 1456,
+     "r": "P",
+     "nota": "Gn 17:18 não traz ברית; falta decidir o versículo; outros seis destinos corrigidos",
+     "refs": [
+      {
+       "n": 162,
+       "alvo": "Psalms 89:35",
+       "tipo": "versificacao",
+       "por": "לא אחלל בריתי está em 89:35 hebraico = 89:34 inglês"
+      },
+      {
+       "n": 163,
+       "alvo": "Psalms 89:40",
+       "tipo": "versificacao",
+       "por": "נארתה ברית עבדך está em 89:40 hebraico = 89:39 inglês"
+      },
+      {
+       "n": 190,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías (citações de 40–65); Isaías 2 não traz a palavra"
+      },
+      {
+       "n": 339,
+       "alvo": "Psalms 89:40",
+       "tipo": "versificacao",
+       "por": "נאר ברית está em 89:40 hebraico = 89:39 inglês"
+      },
+      {
+       "n": 340,
+       "alvo": "Psalms 89:35",
+       "tipo": "versificacao",
+       "por": "חלל ברית está em 89:35 hebraico = 89:34 inglês"
+      },
+      {
+       "n": 345,
+       "alvo": "Deuteronomy 4:31",
+       "tipo": "emenda",
+       "por": "שׁכח ברית: 4:31 traz ולא ישכח את ברית אבתיך; 4:21 não traz ברית"
+      }
+     ],
+     "fonte": [
+      "«Is 2» por Is² (sobrescrito perdido)",
+      "«Dt 4:23, 21» por 4:23, 31",
+      "ברית עולם «Gn 17:7, 13, 18, 19»: 17:18 não traz ברית; a expressão só ocorre em 17:7, 13, 19"
+     ],
+     "impresso": "III.2, lista de ברית עולם: ver quais versículos de Gn 17 são citados (7, 13, 18?, 19)",
+     "fonte_sha": "1ecbbcb3a493687e",
+     "pt_antes": "3ceeb91cc43422d6",
+     "pt_depois": "3ceeb91cc43422d6",
+     "links": 346
+    },
+    {
+     "o": 1457,
+     "r": "A",
+     "nota": "duas formas e remissão a ברשׁ",
+     "fonte_sha": "ebd28903cdfa898c",
+     "pt_antes": "7e384fa13ceb7f13",
+     "pt_depois": "7e384fa13ceb7f13",
+     "links": 1
+    },
+    {
+     "o": 1458,
+     "r": "A",
+     "nota": "remissão a I. ברה",
+     "fonte_sha": "03029944d09bb320",
+     "pt_antes": "035ac75731e92eed",
+     "pt_depois": "035ac75731e92eed",
+     "links": 1
+    },
+    {
+     "o": 1459,
+     "r": "A",
+     "nota": "três formas e remissão a באר",
+     "fonte_sha": "4237b3fdb30bbb61",
+     "pt_antes": "a8afb32b17edafb9",
+     "pt_depois": "a8afb32b17edafb9",
+     "links": 1
+    },
+    {
+     "o": 1460,
+     "r": "A",
+     "nota": "interrogação inicial; aramaico e árabe",
+     "fonte_sha": "023daac8207f45d9",
+     "pt_antes": "bbf22f4aa44dc8a9",
+     "pt_depois": "bbf22f4aa44dc8a9",
+     "links": 0
+    },
+    {
+     "o": 1461,
+     "r": "C",
+     "nota": "retirada glosa acrescentada a foramen",
+     "edicoes": [
+      {
+       "de": "<i>foramen</i> (orifício), Thes",
+       "para": "<i>foramen</i>, Thes",
+       "por": "«(orifício)» não está na fonte"
+      }
+     ],
+     "fonte_sha": "907176e243df0a64",
+     "pt_antes": "fba70d786bc49de2",
+     "pt_depois": "a28d1cf430096cd2",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,752 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L199",
+   "quando": "2026-12-25T11:26:29+00:00",
+   "resultado": {
+    "A": 14,
+    "C": 25
+   },
+   "artigos": [
+    {
+     "o": 8408,
+     "r": "A",
+     "nota": "'6' solto após ظُلْمَةٌ sem obra citada; 18 citações conferem",
+     "fonte": [
+      "\"cf. ظُلْمَةٌ 6\": número sem obra ou contexto"
+     ],
+     "impresso": "Ver o que segue ظُلْمَةٌ no parêntese inicial: a fonte traz só \"6\".",
+     "fonte_sha": "4ac739a032e55969",
+     "pt_antes": "33f6dfbdade81b0e",
+     "pt_depois": "33f6dfbdade81b0e",
+     "links": 18
+    },
+    {
+     "o": 8414,
+     "r": "C",
+     "nota": "versículo de Gn 1 corrigido; 'del. We' é supressão",
+     "edicoes": [
+      {
+       "de": "We omite como glosa",
+       "para": "We suprime como glosa",
+       "por": "del. = suprimir, não omitir"
+      }
+     ],
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Genesis 1:27",
+       "tipo": "emenda",
+       "por": "בצלמו / בצלם אלהים ברא está em 1:27; 27:27 é a bênção de Isaac"
+      }
+     ],
+     "fonte": [
+      "\"v 27:27\" por v 27 (Gn 1:27)"
+     ],
+     "fonte_sha": "6efd019128f7cd94",
+     "pt_antes": "263ba00810cbc93b",
+     "pt_depois": "09052a9384d2a035",
+     "links": 27
+    },
+    {
+     "o": 8415,
+     "r": "A",
+     "nota": "Ερμων errôneo e Σελμων junto dos montes certos",
+     "fonte_sha": "3b40a7c9796cbac6",
+     "pt_antes": "9c468794a0ec04b0",
+     "pt_depois": "9c468794a0ec04b0",
+     "links": 2
+    },
+    {
+     "o": 8421,
+     "r": "C",
+     "nota": "plural צלעות em 1 Rs 6:5; siglas e paralelos de Êx conferem",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "I Kings 6:5",
+       "tipo": "emenda",
+       "por": "ויעש צלעות סביב está em 6:5; 6:3 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "\"צְלָעוֹת v 3\" por v 5 (1 K 6:5)"
+     ],
+     "fonte_sha": "6f7c6013bc8fd53e",
+     "pt_antes": "3885cf0b3dfadc94",
+     "pt_depois": "3885cf0b3dfadc94",
+     "links": 43
+    },
+    {
+     "o": 8424,
+     "r": "C",
+     "nota": "Jó 18:12 partido em dois links; remissão a צֵלָע 'costela'",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Job 18:12",
+       "tipo": "partida",
+       "por": "citação única Jb 18:12: נכון לצלעו"
+      },
+      {
+       "n": 5,
+       "alvo": "Job 18:12",
+       "tipo": "partida",
+       "por": "segunda metade de Jb 18:12"
+      },
+      {
+       "n": 6,
+       "alvo": "BDB, צֵלָע",
+       "tipo": "lexico",
+       "por": "o cstr. צֶלַע pertence a צֵלָע (costela), que remete de volta; o link abria o topônimo"
+      }
+     ],
+     "fonte_sha": "d21780b8c04d42a9",
+     "pt_antes": "1089f6d32f2a02c6",
+     "pt_depois": "1089f6d32f2a02c6",
+     "links": 6
+    },
+    {
+     "o": 8431,
+     "r": "C",
+     "nota": "צמאו está em Is 48:21, não 28:21",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Isaiah 48:21",
+       "tipo": "emenda",
+       "por": "ולא צמאו está em 48:21; a mesma citação reaparece adiante como 48:21"
+      }
+     ],
+     "fonte": [
+      "\"Is 28:21\" por Is 48:21"
+     ],
+     "fonte_sha": "e8a47eeceef46feb",
+     "pt_antes": "72ea782cf98cac29",
+     "pt_depois": "72ea782cf98cac29",
+     "links": 20
+    },
+    {
+     "o": 8436,
+     "r": "C",
+     "nota": "'lions' é erro por 'loins' (מתניו, 2 Sm 20:8)",
+     "edicoes": [
+      {
+       "de": "sobre (עַל) seus leões",
+       "para": "sobre (עַל) seus lombos",
+       "por": "fonte 'lions' por 'loins'; 2 Sm 20:8 traz על מתניו"
+      }
+     ],
+     "fonte": [
+      "\"upon (עַל) his lions\" por \"loins\""
+     ],
+     "fonte_sha": "c49d8c7dc123c83f",
+     "pt_antes": "e65c453b7a3df3c2",
+     "pt_depois": "7d47b0998417f17f",
+     "links": 8
+    },
+    {
+     "o": 8441,
+     "r": "C",
+     "nota": "pessoa '3ª f. pl.' e 'sim.' = símile",
+     "edicoes": [
+      {
+       "de": "‹4› f. pl. תִּצְמַחְנָה",
+       "para": "‹4›ª f. pl. תִּצְמַחְנָה",
+       "por": "o 3 é a pessoa verbal: 3ª f. pl."
+      },
+      {
+       "de": "‹46› (semelhantemente)",
+       "para": "‹46› (símile)",
+       "por": "sim. = simile, não 'similarmente'"
+      }
+     ],
+     "fonte": [
+      "\"יִצַמַּח\" por יְצַמַּח (2 S 10:5)",
+      "\"3 fpl.\" partido, com 3 lido como citação"
+     ],
+     "fonte_sha": "58421d8973cc23e8",
+     "pt_antes": "930ef2c53268e70b",
+     "pt_depois": "bd1b2487eb1dd2d4",
+     "links": 49
+    },
+    {
+     "o": 8449,
+     "r": "C",
+     "nota": "v 40 de van d. H. abre 12:41",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Chronicles 12:41",
+       "tipo": "versificacao",
+       "por": "v 40 de van d. H. = 12:41 no UXLC"
+      }
+     ],
+     "fonte_sha": "31563218346c1fe3",
+     "pt_antes": "2c4cbc52af7106be",
+     "pt_depois": "2c4cbc52af7106be",
+     "links": 6
+    },
+    {
+     "o": 8455,
+     "r": "A",
+     "nota": "propriamente = prop.; [não] de Jó 23:17 mantido",
+     "fonte": [
+      "\"proposes\" por prop.",
+      "\"צִמְּחַתְנִי\" por צִמְּתַתְנִי (ψ 119:139)"
+     ],
+     "impresso": "Conferir a forma do Piel em ψ 119:139: a fonte traz צִמְּחַתְנִי, com ח em lugar de ת.",
+     "fonte_sha": "06ba520681b69e1f",
+     "pt_antes": "7a32595822d7d3a1",
+     "pt_depois": "7a32595822d7d3a1",
+     "links": 19
+    },
+    {
+     "o": 8458,
+     "r": "C",
+     "nota": "três links abriam raízes deslocadas em um número",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, צנן",
+       "tipo": "lexico",
+       "por": "I. צנן; o link abria צנם"
+      },
+      {
+       "n": 2,
+       "alvo": "BDB, צנן²",
+       "tipo": "lexico",
+       "por": "II. צנן; o link abria I. צנן"
+      },
+      {
+       "n": 3,
+       "alvo": "BDB, צנן³",
+       "tipo": "lexico",
+       "por": "III. צנן; o link abria II. צנן"
+      }
+     ],
+     "fonte_sha": "1801a15f6f5f5589",
+     "pt_antes": "7e5987e1c6e7d747",
+     "pt_depois": "7e5987e1c6e7d747",
+     "links": 4
+    },
+    {
+     "o": 8467,
+     "r": "A",
+     "nota": "Pr 25:13 e a citação hebraica do Eclesiástico conferem",
+     "fonte_sha": "96df28a7f2e6cfce",
+     "pt_antes": "74a307290c32c8b9",
+     "pt_depois": "74a307290c32c8b9",
+     "links": 2
+    },
+    {
+     "o": 8469,
+     "r": "C",
+     "nota": "três versículos de van d. H. em 1 Cr 12 ajustados ao UXLC",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "I Chronicles 12:25",
+       "tipo": "versificacao",
+       "por": "v 24 de van d. H. = 12:25 no UXLC"
+      },
+      {
+       "n": 13,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "v 8 de van d. H. = 12:9 no UXLC"
+      },
+      {
+       "n": 21,
+       "alvo": "I Chronicles 12:35",
+       "tipo": "versificacao",
+       "por": "v 34 de van d. H. = 12:35 no UXLC"
+      }
+     ],
+     "fonte_sha": "8b229767d9ab40a3",
+     "pt_antes": "a9cd220e1a69b58d",
+     "pt_depois": "a9cd220e1a69b58d",
+     "links": 24
+    },
+    {
+     "o": 8484,
+     "r": "C",
+     "nota": "צעדו está em Jr 10:23",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Jeremiah 10:23",
+       "tipo": "emenda",
+       "por": "להכין את צעדו está em 10:23, citado adiante; 10:3 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "\"Je 10:3\" por Je 10:23"
+     ],
+     "fonte_sha": "5c44e972236c28c6",
+     "pt_antes": "4135f151c958b91f",
+     "pt_depois": "4135f151c958b91f",
+     "links": 21
+    },
+    {
+     "o": 8497,
+     "r": "C",
+     "nota": "três citações da Torá com versículo errado; objetos e siglas conferem",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Exodus 22:22",
+       "tipo": "emenda",
+       "por": "צעק יצעק אלי está em 22:22; 23:22 não traz o verbo"
+      },
+      {
+       "n": 14,
+       "alvo": "Numbers 11:2",
+       "tipo": "emenda",
+       "por": "ויצעק העם אל משה está em 11:2"
+      },
+      {
+       "n": 25,
+       "alvo": "Exodus 8:8",
+       "tipo": "emenda",
+       "por": "ויצעק משה אל יהוה על דבר הצפרדעים está em 8:8"
+      }
+     ],
+     "fonte": [
+      "\"Ex 23:22\" por Ex 22:22",
+      "\"Nu 11:3\" por Nu 11:2",
+      "\"Ex 8:3\" por Ex 8:8"
+     ],
+     "fonte_sha": "173e566227211ca3",
+     "pt_antes": "481035f218e7b7c2",
+     "pt_depois": "481035f218e7b7c2",
+     "links": 65
+    },
+    {
+     "o": 8501,
+     "r": "A",
+     "nota": "Qr/Kt de Jr e supressão de ממני לימים em Jó 30:1 conferem",
+     "fonte_sha": "4d3535f4d82360cd",
+     "pt_antes": "9dd37ac1d9fe3a51",
+     "pt_depois": "9dd37ac1d9fe3a51",
+     "links": 32
+    },
+    {
+     "o": 8510,
+     "r": "A",
+     "nota": "Qal/Pi. separados; צפו/צפוי de Jó 15:22 confere",
+     "fonte_sha": "b4adfdfc6801fbc9",
+     "pt_antes": "dbb2dbb60e7fe24d",
+     "pt_depois": "dbb2dbb60e7fe24d",
+     "links": 41
+    },
+    {
+     "o": 8519,
+     "r": "C",
+     "nota": "remissão a צָפִית abria só entrada de reenvio",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, צָפִית",
+       "tipo": "lexico",
+       "por": "verbete do substantivo 'tapete'; o link abria mera remissão de volta a II. צפה"
+      }
+     ],
+     "fonte_sha": "b226353eb54938e5",
+     "pt_antes": "4edc9f7f0d8aefc6",
+     "pt_depois": "4edc9f7f0d8aefc6",
+     "links": 28
+    },
+    {
+     "o": 8521,
+     "r": "A",
+     "nota": "tapete contra vigia (I. צפה) na ordem da fonte",
+     "fonte_sha": "8fd1f3dcc9932802",
+     "pt_antes": "c311fbd17a48877f",
+     "pt_depois": "c311fbd17a48877f",
+     "links": 1
+    },
+    {
+     "o": 8524,
+     "r": "A",
+     "nota": "concordância masc. de חסר em 1 Rs 17:16 confere",
+     "fonte": [
+      "\"צַפּ֑חַתּ\" por צַפָּ֑חַת (1 K 17:12)"
+     ],
+     "fonte_sha": "976c19609ad3da29",
+     "pt_antes": "35ea9ba01d66c5d1",
+     "pt_depois": "35ea9ba01d66c5d1",
+     "links": 10
+    },
+    {
+     "o": 8529,
+     "r": "C",
+     "nota": "olhos de YHWH, preciosos de YHWH e 'suj.' ajustados",
+     "edicoes": [
+      {
+       "de": "<i>estar escondido</i> de diante de (מִנֶּגֶד) י׳ — seus olhos",
+       "para": "<i>estar escondido</i> de diante dos (מִנֶּגֶד) olhos de י׳",
+       "por": "genitivo quebrado: from before י׳’s eyes"
+      },
+      {
+       "de": "pl. de י׳, os seus <i>preciosos</i>, seus santos",
+       "para": "pl. dos <i>preciosos</i> de י׳, seus santos",
+       "por": "of י׳’s treasured ones"
+      },
+      {
+       "de": "(subj. י׳; de propósitos secretos)",
+       "para": "(suj. י׳; de propósitos secretos)",
+       "por": "subj. = sujeito"
+      },
+      {
+       "de": "‹22›, subj. י׳ ‹23›",
+       "para": "‹22›, suj. י׳ ‹23›",
+       "por": "subj. = sujeito"
+      }
+     ],
+     "fonte": [
+      "ψ 17:14 aparece como Kt para צָפוּן e, adiante, como Qr (Kt צפינך)"
+     ],
+     "impresso": "Conferir em Pt. pass. se ψ 17:14 traz Kt ou Qr depois de צָפוּן.",
+     "fonte_sha": "899bdffd9a10d90c",
+     "pt_antes": "00ec89db38015890",
+     "pt_depois": "ceaf32a5e1cfd1ab",
+     "links": 43
+    },
+    {
+     "o": 8531,
+     "r": "C",
+     "nota": "v 20 depois de Ez 40:23 é Ez 40:20",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "Ezekiel 40:20",
+       "tipo": "contexto",
+       "por": "דרך הצפון está em 40:20, capítulo da citação anterior; 42:20 não traz צפון"
+      }
+     ],
+     "fonte_sha": "86c9be2084837940",
+     "pt_antes": "60cce7386b49ee0d",
+     "pt_depois": "60cce7386b49ee0d",
+     "links": 76
+    },
+    {
+     "o": 8535,
+     "r": "C",
+     "nota": "Sofonias sacerdote em Jr 29:25.29",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Jeremiah 29:25",
+       "tipo": "emenda",
+       "por": "צפניה בן מעשיה הכהן está em 29:25; 22:25 não o cita"
+      },
+      {
+       "n": 3,
+       "alvo": "Jeremiah 29:29",
+       "tipo": "contexto",
+       "por": "ויקרא צפניה הכהן está em 29:29"
+      }
+     ],
+     "fonte": [
+      "\"22:25\" por 29:25 (Jeremias)"
+     ],
+     "fonte_sha": "32e8218d5c4b49b0",
+     "pt_antes": "9fbc0e93642cc199",
+     "pt_depois": "9fbc0e93642cc199",
+     "links": 10
+    },
+    {
+     "o": 8536,
+     "r": "A",
+     "nota": "sufixo plural de Ob 6 confere",
+     "fonte_sha": "b96a8df332f1015e",
+     "pt_antes": "e1dc2a4f5efddbcb",
+     "pt_depois": "e1dc2a4f5efddbcb",
+     "links": 1
+    },
+    {
+     "o": 8544,
+     "r": "A",
+     "nota": "dúvida e paralelo הצאצאים mantidos",
+     "fonte_sha": "0b84c440254bf2eb",
+     "pt_antes": "297d3f9590a1c6c4",
+     "pt_depois": "297d3f9590a1c6c4",
+     "links": 1
+    },
+    {
+     "o": 8545,
+     "r": "A",
+     "nota": "1ª s. bem formado; todas as citações de Isaías trazem צפצף",
+     "fonte_sha": "47e8390a4dc1443c",
+     "pt_antes": "06dfedaff1231657",
+     "pt_depois": "06dfedaff1231657",
+     "links": 9
+    },
+    {
+     "o": 8549,
+     "r": "A",
+     "nota": "contagens, gênero duplo e coletivos conferem",
+     "fonte_sha": "795cac1907d7f80b",
+     "pt_antes": "bb6348594687dca5",
+     "pt_depois": "bb6348594687dca5",
+     "links": 38
+    },
+    {
+     "o": 8553,
+     "r": "C",
+     "nota": "'coming round' é o giro de دَوْرٌ, não 'sobrevir'",
+     "edicoes": [
+      {
+       "de": "(como algo que <i>sobrevém</i> a alguém",
+       "para": "(como algo que <i>chega em seu giro</i> a alguém",
+       "por": "coming round explica a glosa pelo árabe دَوْرٌ, giro"
+      }
+     ],
+     "fonte": [
+      "\"תִּפְאָרַה\" por תִּפְאָרָה (Is 28:5)"
+     ],
+     "fonte_sha": "389c5f26bc40d924",
+     "pt_antes": "b5c435b4b4f0f459",
+     "pt_depois": "b7ce68cc6c127ee2",
+     "links": 8
+    },
+    {
+     "o": 8565,
+     "r": "C",
+     "nota": "forma בצקלג com tifcha é de 2 Sm 1:1",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "II Samuel 1:1",
+       "tipo": "emenda",
+       "por": "a forma צִקְלָ֖ג, com esse acento, está em 1:1; 2:1 não cita a cidade"
+      },
+      {
+       "n": 17,
+       "alvo": "I Chronicles 12:21",
+       "tipo": "versificacao",
+       "por": "v 20 de van d. H. = 12:21 no UXLC"
+      }
+     ],
+     "fonte": [
+      "\"2 S 2:1\" por 2 S 1:1"
+     ],
+     "fonte_sha": "1be14ae2d1dac2c5",
+     "pt_antes": "5441ce0a5662e4ad",
+     "pt_depois": "5441ce0a5662e4ad",
+     "links": 17
+    },
+    {
+     "o": 8569,
+     "r": "C",
+     "nota": "resíduos 'or' e 'and'; raiz de צֹר 'sílex' é V. צרר",
+     "edicoes": [
+      {
+       "de": "leia-se לָצוּד or לָצַיִד",
+       "para": "leia-se לָצוּד ou לָצַיִד",
+       "por": "inglês residual"
+      },
+      {
+       "de": "28 ff., and Pl. xiii–xviii",
+       "para": "28 ff., e Pl. xiii–xviii",
+       "por": "inglês residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 43,
+       "alvo": "BDB, צרר",
+       "tipo": "lexico",
+       "por": "צֹר 'sílex' está sob V. צרר (ser afiado); o link abria III. צרר, hostilizar"
+      }
+     ],
+     "fonte": [
+      "\"ii. צֹר (flint, knife) v. III. צרר\", mas o verbete está sob V. צרר"
+     ],
+     "impresso": "Conferir o numeral de צרר na remissão final de ii. צֹר (III ou V).",
+     "fonte_sha": "943638574e48b4e9",
+     "pt_antes": "641c7251752de650",
+     "pt_depois": "a0985adb195b37ac",
+     "links": 43
+    },
+    {
+     "o": 8587,
+     "r": "A",
+     "nota": "2 Cr 2:15 e aramaico conferem",
+     "fonte_sha": "0dd9ccecf3e06f5f",
+     "pt_antes": "e994b49dc323dffd",
+     "pt_depois": "e994b49dc323dffd",
+     "links": 2
+    },
+    {
+     "o": 8598,
+     "r": "C",
+     "nota": "COT 1 Rs 17, 9 era citação partida",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Kings 17:9",
+       "tipo": "partida",
+       "por": "COT comenta 1 K 17:9, צרפתה"
+      },
+      {
+       "n": 2,
+       "alvo": "I Kings 17:9",
+       "tipo": "partida",
+       "por": "segunda metade de 1 K 17:9; não é capítulo 9"
+      }
+     ],
+     "fonte_sha": "79cbaadda034413e",
+     "pt_antes": "15313992ce8e0c1d",
+     "pt_depois": "15313992ce8e0c1d",
+     "links": 5
+    },
+    {
+     "o": 8602,
+     "r": "C",
+     "nota": "III. צַר 'adversário' pertence a III. צרר",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "BDB, צָרַר³",
+       "tipo": "lexico",
+       "por": "III. צַר (adversário) segue III. צָרַר, hostilizar; II. é o denominativo de angústia"
+      }
+     ],
+     "fonte": [
+      "\"צ׳־רוּהִי\" por רוּחִי (Jb 7:11)",
+      "\"לִוֹ Qr\" por לוֹ (Is 63:9)",
+      "\"III. צַר v. II. צָרַר\", mas o verbete está sob III. צרר"
+     ],
+     "impresso": "Conferir o numeral de צרר na remissão final de III. צַר (II ou III).",
+     "fonte_sha": "34c3dd503f9de154",
+     "pt_antes": "6abea1cf9a048db6",
+     "pt_depois": "6abea1cf9a048db6",
+     "links": 33
+    },
+    {
+     "o": 8603,
+     "r": "C",
+     "nota": "ψ 34:7, par de 34:18, traz ומכל צרותיו",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Psalms 34:7",
+       "tipo": "emenda",
+       "por": "ומכל צרותיו הושיעו está em 34:7; 34:17 não traz צרה"
+      }
+     ],
+     "fonte": [
+      "\"34:17, 18\" por 34:7, 18"
+     ],
+     "fonte_sha": "72fd77d1edad6eaa",
+     "pt_antes": "6082c953b033b97d",
+     "pt_depois": "6082c953b033b97d",
+     "links": 63
+    },
+    {
+     "o": 8607,
+     "r": "C",
+     "nota": "'der. spec.' são troncos derivados; Lv 18:18 é IV. צרר",
+     "edicoes": [
+      {
+       "de": "em espécie derivada e derivados",
+       "para": "nos troncos derivados e em derivados",
+       "por": "in der. spec. and deriv."
+      }
+     ],
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "BDB, צָרַר⁴",
+       "tipo": "lexico",
+       "por": "Lv 18:18 לצרר é o denominativo IV. צרר, sob II. צָרָה"
+      }
+     ],
+     "fonte_sha": "d901788a36202ee5",
+     "pt_antes": "ec2a976e7d9de4bc",
+     "pt_depois": "111f6030237e4caf",
+     "links": 35
+    },
+    {
+     "o": 8609,
+     "r": "C",
+     "nota": "37:11 é do Eclesiástico, não de Ezequiel",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "ausente-uxlc",
+       "por": "a citação é de Eclesiástico 37:11 (Ecclus), fora do UXLC; o link abria Ezequiel"
+      }
+     ],
+     "fonte_sha": "c7b6a1518755377d",
+     "pt_antes": "4cf8411d350d7c29",
+     "pt_depois": "4cf8411d350d7c29",
+     "links": 2
+    },
+    {
+     "o": 8613,
+     "r": "C",
+     "nota": "fim de frase de We antes de 2 Sm 2:16; homônimo de חלקה",
+     "edicoes": [
+      {
+       "de": "We deixa sem tradução ‹6›",
+       "para": "We deixa sem tradução. ‹6›",
+       "por": "2 Sm 2:16 abre outra frase; não é o texto que We deixa sem tradução"
+      }
+     ],
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, חֶלְקָה",
+       "tipo": "lexico",
+       "por": "2 Sm 2:16 está em I. חֶלְקָה (porção de terreno); o link abria II., lisura"
+      }
+     ],
+     "fonte": [
+      "falta pontuação entre \"untransl.\" e 2 S 2:16"
+     ],
+     "fonte_sha": "df9bebdea1465e36",
+     "pt_antes": "58292dc16502df48",
+     "pt_depois": "b00111613325901f",
+     "links": 11
+    },
+    {
+     "o": 8628,
+     "r": "A",
+     "nota": "conjecturas de Jó 5:3 e imperativos com לִי conferem",
+     "fonte_sha": "41bccfd34317b791",
+     "pt_antes": "ed1b181b2c4bfb35",
+     "pt_depois": "ed1b181b2c4bfb35",
+     "links": 21
+    },
+    {
+     "o": 8631,
+     "r": "C",
+     "nota": "v 18 de van d. H. abre 12:19 nas duas ocorrências",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "I Chronicles 12:19",
+       "tipo": "versificacao",
+       "por": "v 18 de van d. H. = 12:19 no UXLC"
+      },
+      {
+       "n": 16,
+       "alvo": "I Chronicles 12:19",
+       "tipo": "versificacao",
+       "por": "v 18 de van d. H. = 12:19 no UXLC"
+      }
+     ],
+     "fonte_sha": "453eaef552006cb6",
+     "pt_antes": "794c7b7f56f16590",
+     "pt_depois": "794c7b7f56f16590",
+     "links": 23
+    }
+   ]
+  }
+ ]
+}

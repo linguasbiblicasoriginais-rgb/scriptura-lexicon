@@ -1,0 +1,353 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L054",
+   "quando": "2026-12-24T19:11:18+00:00",
+   "resultado": {
+    "A": 25,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 2363,
+     "r": "A",
+     "nota": "parentesco, fenício e indicação P conferem",
+     "fonte_sha": "d3d195cf7c0442f4",
+     "pt_antes": "d5863e7a1fd9fe4c",
+     "pt_depois": "d5863e7a1fd9fe4c",
+     "links": 2
+    },
+    {
+     "o": 2364,
+     "r": "A",
+     "nota": "remissão a יְהוּכַל confere",
+     "fonte_sha": "ed0638c80144d575",
+     "pt_antes": "ed0638c80144d575",
+     "pt_depois": "ed0638c80144d575",
+     "links": 1
+    },
+    {
+     "o": 2365,
+     "r": "A",
+     "nota": "remissão a יְהוֹנָדָב confere",
+     "fonte_sha": "6252074f5b25bcce",
+     "pt_antes": "6252074f5b25bcce",
+     "pt_depois": "6252074f5b25bcce",
+     "links": 1
+    },
+    {
+     "o": 2366,
+     "r": "A",
+     "nota": "remissão a יְהוֹנָתָן confere",
+     "fonte_sha": "9d0934d07b11c778",
+     "pt_antes": "9d0934d07b11c778",
+     "pt_depois": "9d0934d07b11c778",
+     "links": 1
+    },
+    {
+     "o": 2367,
+     "r": "A",
+     "nota": "glosa 'é testemunha' e Ne 11.7 conferem",
+     "fonte_sha": "b3396b8ea75fc27e",
+     "pt_antes": "4a78b259a78c7e8c",
+     "pt_depois": "4a78b259a78c7e8c",
+     "links": 1
+    },
+    {
+     "o": 2368,
+     "r": "A",
+     "nota": "quatro nomes comparados e três formas gregas conferem",
+     "fonte_sha": "24cf6d9847211428",
+     "pt_antes": "fa63d8e3420e9773",
+     "pt_depois": "fa63d8e3420e9773",
+     "links": 5
+    },
+    {
+     "o": 2369,
+     "r": "A",
+     "nota": "interrogação, árabe e sabeu junto dos termos certos",
+     "fonte_sha": "09779edb6d33d6cf",
+     "pt_antes": "903734214502a04d",
+     "pt_depois": "903734214502a04d",
+     "links": 2
+    },
+    {
+     "o": 2370,
+     "r": "A",
+     "nota": "remissão a יְהוֹצָדָק confere",
+     "fonte_sha": "033f4a4c433caac9",
+     "pt_antes": "033f4a4c433caac9",
+     "pt_depois": "033f4a4c433caac9",
+     "links": 1
+    },
+    {
+     "o": 2371,
+     "r": "A",
+     "nota": "remissão a יְהוֹיָקִים confere",
+     "fonte_sha": "9f8831c4c8714b7d",
+     "pt_antes": "9f8831c4c8714b7d",
+     "pt_depois": "9f8831c4c8714b7d",
+     "links": 1
+    },
+    {
+     "o": 2372,
+     "r": "A",
+     "nota": "remissão a יְהוֹרָם confere",
+     "fonte_sha": "0c536e901d3d0e8c",
+     "pt_antes": "0c536e901d3d0e8c",
+     "pt_depois": "0c536e901d3d0e8c",
+     "links": 1
+    },
+    {
+     "o": 2373,
+     "r": "A",
+     "nota": "remissão a יְהוֹשָׁפָט confere",
+     "fonte_sha": "84a1bdb612c02553",
+     "pt_antes": "84a1bdb612c02553",
+     "pt_depois": "84a1bdb612c02553",
+     "links": 1
+    },
+    {
+     "o": 2374,
+     "r": "C",
+     "nota": "três portadores conferem; 3.12 e 5.17 são de 1 Crônicas",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "I Chronicles 3:12",
+       "tipo": "contexto",
+       "por": "'Ch 3:12': יותם בנו está em 1 Cr 3:12"
+      },
+      {
+       "n": 9,
+       "alvo": "I Chronicles 5:17",
+       "tipo": "contexto",
+       "por": "בימי יותם מלך יהודה está em 1 Cr 5:17"
+      }
+     ],
+     "fonte": [
+      "'Ch 3:12; 5:17' sem o numeral: 1 Ch"
+     ],
+     "fonte_sha": "02dd7053701e39f1",
+     "pt_antes": "c8c4aa1028837b59",
+     "pt_depois": "c8c4aa1028837b59",
+     "links": 24
+    },
+    {
+     "o": 2375,
+     "r": "A",
+     "nota": "remissão a יְהוֹשׁוּעַ confere",
+     "fonte_sha": "443faf087dcb4486",
+     "pt_antes": "443faf087dcb4486",
+     "pt_depois": "443faf087dcb4486",
+     "links": 1
+    },
+    {
+     "o": 2376,
+     "r": "A",
+     "nota": "rei de Hebrom em Js 10.3 confere",
+     "fonte_sha": "6c2784cce7edab3a",
+     "pt_antes": "0a7adb91d898c4c3",
+     "pt_depois": "0a7adb91d898c4c3",
+     "links": 1
+    },
+    {
+     "o": 2377,
+     "r": "A",
+     "nota": "regências com כי, אל, על, ל e 37 citações conferem",
+     "fonte_sha": "b00c6fd8e97e79d1",
+     "pt_antes": "542812f9436285dc",
+     "pt_depois": "542812f9436285dc",
+     "links": 37
+    },
+    {
+     "o": 2378,
+     "r": "C",
+     "nota": "três troncos e emendas conferem; v. 18 é de Sl 55",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Psalms 55:18",
+       "tipo": "contexto",
+       "por": "אֶהֱמֶה está em Sl 55:18, salmo do lema; 77:18 não traz o verbo"
+      }
+     ],
+     "fonte_sha": "d058cee0c73b8a6b",
+     "pt_antes": "1a18bf59c30bc209",
+     "pt_depois": "1a18bf59c30bc209",
+     "links": 11
+    },
+    {
+     "o": 2379,
+     "r": "A",
+     "nota": "duas acepções, paralelos e remissões internas a 1 Sm 14 conferem",
+     "fonte_sha": "7b72815e993e1aa1",
+     "pt_antes": "d859d6d796903cca",
+     "pt_depois": "d859d6d796903cca",
+     "links": 21
+    },
+    {
+     "o": 2380,
+     "r": "C",
+     "nota": "remissão devia ir à raiz המם, não à letra מ",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, הָמַם",
+       "tipo": "lexico",
+       "por": "o artigo הֵימָם do BDB remete 'v. הוֹמָם sub המם'"
+      }
+     ],
+     "fonte": [
+      "'sub מם' por 'sub המם'"
+     ],
+     "fonte_sha": "3c99f5b2a375864f",
+     "pt_antes": "ebd189bf50d37707",
+     "pt_depois": "ebd189bf50d37707",
+     "links": 1
+    },
+    {
+     "o": 2381,
+     "r": "C",
+     "nota": "Hifil de Dt 1.41 confere; v. 43 é de Deuteronômio",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Deuteronomy 1:43",
+       "tipo": "contexto",
+       "por": "o texto diz 'in Dt is v 43'; ותזדו ותעלו ההרה em Dt 1:43"
+      }
+     ],
+     "fonte_sha": "6364b74ba7c7ee93",
+     "pt_antes": "56a21d1f412c6d9b",
+     "pt_depois": "56a21d1f412c6d9b",
+     "links": 4
+    },
+    {
+     "o": 2382,
+     "r": "A",
+     "nota": "três acepções, opostos e 'de preço' (pretii) conferem",
+     "fonte_sha": "2d5a1f11505508e0",
+     "pt_antes": "73652295fc27d325",
+     "pt_depois": "73652295fc27d325",
+     "links": 39
+    },
+    {
+     "o": 2383,
+     "r": "A",
+     "nota": "conjectura de Thes sobre Gn 49.26 e preferência conferem",
+     "fonte_sha": "bb4e5be19072ec12",
+     "pt_antes": "3f031e8a0f3f1f9e",
+     "pt_depois": "3f031e8a0f3f1f9e",
+     "links": 3
+    },
+    {
+     "o": 2384,
+     "r": "C",
+     "nota": "segunda remissão devia ir ao verbo היה",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, הָיָה",
+       "tipo": "lexico",
+       "por": "'sub היה' é a raiz verbal de יהוה, não o substantivo [הַיָּה]"
+      }
+     ],
+     "fonte_sha": "ad86668f4162fe4b",
+     "pt_antes": "01940193236022bb",
+     "pt_depois": "01940193236022bb",
+     "links": 2
+    },
+    {
+     "o": 2385,
+     "r": "A",
+     "nota": "duas formas e remissão a ישׁע conferem",
+     "fonte_sha": "d94dd44c2ec89aa4",
+     "pt_antes": "ae10af040b83ee39",
+     "pt_depois": "ae10af040b83ee39",
+     "links": 1
+    },
+    {
+     "o": 2386,
+     "r": "A",
+     "nota": "remissão a ישׁע confere",
+     "fonte_sha": "4c76ee5fd2a331d9",
+     "pt_antes": "7f49fac14654beb6",
+     "pt_depois": "7f49fac14654beb6",
+     "links": 1
+    },
+    {
+     "o": 2387,
+     "r": "C",
+     "nota": "árabe, damasceno e atribuição a התת conferem; Po. é Poel",
+     "edicoes": [
+      {
+       "de": "¶<b>Polel</b>  imperfeito תְּהוֹתֲתוּ עַל־אִישׁ ‹2›",
+       "para": "¶<b>Poel</b>  imperfeito תְּהוֹתֲתוּ עַל־אִישׁ ‹2›",
+       "por": "a fonte traz Po. = Poel"
+      }
+     ],
+     "fonte_sha": "078db17574afd5b2",
+     "pt_antes": "c90dcc4c65dbca37",
+     "pt_depois": "f379aed851d433ca",
+     "links": 3
+    },
+    {
+     "o": 2388,
+     "r": "A",
+     "nota": "remissão a יתר, sem link também na fonte",
+     "fonte_sha": "52e632e45069fbbf",
+     "pt_antes": "82b9bc929fe05a2b",
+     "pt_depois": "82b9bc929fe05a2b",
+     "links": 0
+    },
+    {
+     "o": 2389,
+     "r": "A",
+     "nota": "cães como metáfora dos falsos profetas; nota הַט confere",
+     "fonte_sha": "b03d3ae8e844188e",
+     "pt_antes": "ad1cb1e6c94fe3ae",
+     "pt_depois": "ad1cb1e6c94fe3ae",
+     "links": 2
+    },
+    {
+     "o": 2390,
+     "r": "A",
+     "nota": "Ez 2.10, queda do נ e emenda de Ol conferem",
+     "fonte_sha": "51463b656e78db9c",
+     "pt_antes": "59ebdc63e2ccd388",
+     "pt_depois": "59ebdc63e2ccd388",
+     "links": 4
+    },
+    {
+     "o": 2391,
+     "r": "A",
+     "nota": "remissão a הוּא confere",
+     "fonte_sha": "cf816655b56d203d",
+     "pt_antes": "cf816655b56d203d",
+     "pt_depois": "cf816655b56d203d",
+     "links": 1
+    },
+    {
+     "o": 2392,
+     "r": "A",
+     "nota": "remissão a הדד confere",
+     "fonte_sha": "3ac197f2e3ace348",
+     "pt_antes": "9dd4f5c782c36b5b",
+     "pt_depois": "9dd4f5c782c36b5b",
+     "links": 1
+    },
+    {
+     "o": 2393,
+     "r": "A",
+     "nota": "remissão a ידה confere",
+     "fonte_sha": "215f1a7ce4759960",
+     "pt_antes": "982bca030809f9cc",
+     "pt_depois": "982bca030809f9cc",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

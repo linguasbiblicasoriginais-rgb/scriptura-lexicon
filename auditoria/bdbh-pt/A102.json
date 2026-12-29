@@ -1,0 +1,150 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A102",
+   "quando": "2026-12-25T11:14:16+00:00",
+   "resultado": {
+    "A": 9,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 6533,
+     "r": "A",
+     "nota": "acepções Qal 1–3, Niph. a Hiph., 479 links e remissão a II. מַשָּׂא conferem",
+     "fonte": [
+      "\"standard (נֵם)\": erro de digitalização por נֵס (Is 5:26, UXLC נֵס)",
+      "\"נ׳ קִונָה\" por קִינָה",
+      "\"MT וְנָשָׂא v. Baer Ginsb … read rather וְנָשָׂא\": as duas formas saíram iguais; o UXLC traz ונשא com qamets sob o shin (וְנָֽשָׁא) em 1 K 8:31 e 2 Ch 6:22, logo a primeira deve ser וְנָשָׁא",
+      "Hiph. \"Pf. 3 ms. consec.\", mas a forma dada, וְהִשִּׂ֫יאוּ, é 3 mpl.",
+      "Niph. 1 a: \"judment on Babylon reaching up to the sky (עַד)\" sem citação; provavelmente Je 51:9, citado no início do Niph.",
+      "rótulo duplicado \"ψ 25:18 ψ 25:18\"",
+      "\"prosate\" por prostrate"
+     ],
+     "impresso": "Qal 1 b (6), 1 K 8:31 = 2 Ch 6:22: ver se a forma do TM é וְנָשָׁא, distinta da leitura proposta וְנָשָׂא",
+     "fonte_sha": "a07647c9029e2fa1",
+     "pt_antes": "5b8f916e5b820480",
+     "pt_depois": "5b8f916e5b820480",
+     "links": 479
+    },
+    {
+     "o": 6536,
+     "r": "A",
+     "nota": "oito acepções, contagens e destinos de Êx 22:27, 16:22, 34:31 e Nm 17:17 conferem",
+     "fonte": [
+      "\"of Hittites Gn 34:2\": o versículo traz הַחִוִּי (heveu), não heteu; tradução segue a fonte",
+      "\"מֶלָךְ\" por מֶלֶךְ",
+      "\"35:27\" (Ex) sem link"
+     ],
+     "impresso": "acepção 3: ver se o livro traz Hittites ou Hivites antes de Gn 34:2",
+     "fonte_sha": "6e13d91428d114aa",
+     "pt_antes": "6b998bcda52c216b",
+     "pt_depois": "6b998bcda52c216b",
+     "links": 70
+    },
+    {
+     "o": 6539,
+     "r": "A",
+     "nota": "remissão 'v. i.' abre I. מַשָּׂא; jogo de palavras de Jr 23 e Pr 30:1 conferem",
+     "fonte_sha": "53f9ed3554224821",
+     "pt_antes": "0b5169b73b18fe73",
+     "pt_depois": "0b5169b73b18fe73",
+     "links": 35
+    },
+    {
+     "o": 6546,
+     "r": "A",
+     "nota": "sentidos 1–3, Eclesiástico, Is 51:11 e remissão a I. סוּג em Jó 24:2 conferem",
+     "fonte": [
+      "\"Pt. מַשִּׂין\" por מַשִּׂיג (1 S 14:26, UXLC מַשִּׂיג)"
+     ],
+     "fonte_sha": "dba11357057063cc",
+     "pt_antes": "a1b4213943054348",
+     "pt_depois": "a1b4213943054348",
+     "links": 61
+    },
+    {
+     "o": 6550,
+     "r": "A",
+     "nota": "credor em 1 S 22:2 e Is 24:2, Kt/Qr de Ne 5:7 e Hiph. conferem",
+     "fonte": [
+      "remete 1 K 8:31 a נשׂא \"Qal 1 b (5)\", mas ali o texto está em 1 a e 1 b (6)"
+     ],
+     "fonte_sha": "e6cbed3bbf4d2774",
+     "pt_antes": "5a4995285236d874",
+     "pt_depois": "5a4995285236d874",
+     "links": 6
+    },
+    {
+     "o": 6563,
+     "r": "A",
+     "nota": "transcrições gregas e destinos 1 Cr 12:7 e 23:20 conferem",
+     "fonte": [
+      "\"one of those strange wives\" por \"one of those with strange wives\"; traduzido pelo sentido",
+      "\"1 Ch 23:26\" por 23:20"
+     ],
+     "fonte_sha": "9fd0776f315c5f99",
+     "pt_antes": "1b1fc4a9018466ce",
+     "pt_depois": "1b1fc4a9018466ce",
+     "links": 7
+    },
+    {
+     "o": 6564,
+     "r": "C",
+     "nota": "restituído o 'a' de Gn 32:33a, omitido na tradução",
+     "edicoes": [
+      {
+       "de": "‹1› <i>o tendão da veia da coxa</i>",
+       "para": "‹1›a <i>o tendão da veia da coxa</i>",
+       "por": "a fonte cita Gn 32:33 a, em par com 33b; a letra fora omitida"
+      }
+     ],
+     "fonte": [
+      "parêntese aberto em \"(or thigh-nerve,\" não se fecha"
+     ],
+     "fonte_sha": "3fb0e0439f06385d",
+     "pt_antes": "b56da2ae4c693af8",
+     "pt_depois": "21044098d79e45bb",
+     "links": 2
+    },
+    {
+     "o": 6581,
+     "r": "A",
+     "nota": "cognatos, comparações do abutre-grifo e destino Ez 10:14 conferem",
+     "fonte": [
+      "\"10:4\" por 10:14 (Ezequiel)"
+     ],
+     "fonte_sha": "569677b7af327dc0",
+     "pt_antes": "907012db30e2b60a",
+     "pt_depois": "907012db30e2b60a",
+     "links": 35
+    },
+    {
+     "o": 6588,
+     "r": "A",
+     "nota": "contagens, versículos a/b e destino Ez 24:6 conferem; emenda de Ez 24:5 correta",
+     "fonte": [
+      "\"v 6:6\" por v 6 (Ez 24:6)"
+     ],
+     "fonte_sha": "8a4255a4cf58cad4",
+     "pt_antes": "da99446f5cb32d37",
+     "pt_depois": "da99446f5cb32d37",
+     "links": 18
+    },
+    {
+     "o": 6589,
+     "r": "A",
+     "nota": "Qal, Niph., Hiph., Hoph. e paralelo 2 Cr 34:17 conferem",
+     "fonte": [
+      "\"2 Ch 34:12 infr.\" por 34:17"
+     ],
+     "fonte_sha": "f7655b232f14d464",
+     "pt_antes": "24159ec60a0ae870",
+     "pt_depois": "24159ec60a0ae870",
+     "links": 33
+    }
+   ]
+  }
+ ]
+}

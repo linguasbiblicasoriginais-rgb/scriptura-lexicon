@@ -1,0 +1,139 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S15",
+   "quando": "2026-12-25T21:22:22+00:00",
+   "resultado": {
+    "C": 7
+   },
+   "artigos": [
+    {
+     "o": 7348,
+     "r": "C",
+     "nota": "remissão ao verbete principal",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עוֹלָם²",
+       "tipo": "lexico",
+       "por": "עוֹלָם 7089 é só remissão; o substantivo está em עוֹלָם²"
+      }
+     ],
+     "fonte_sha": "260501876c9dd519",
+     "pt_antes": "260501876c9dd519",
+     "pt_depois": "260501876c9dd519",
+     "links": 1
+    },
+    {
+     "o": 7685,
+     "r": "C",
+     "nota": "פרץ aponta ao substantivo I. פֶּרֶץ",
+     "refs": [
+      {
+       "n": 256,
+       "alvo": "BDB, פֶּ֫רֶץ",
+       "tipo": "lexico",
+       "por": "expressão עָשָׂה פֶּרֶץ בְּ, Ju 21:15, tratada em I. פֶּרֶץ 4"
+      }
+     ],
+     "fonte_sha": "0c1861b9c4aca929",
+     "pt_antes": "26d8c8d37f118485",
+     "pt_depois": "26d8c8d37f118485",
+     "links": 489
+    },
+    {
+     "o": 7753,
+     "r": "C",
+     "nota": "עָתֵק aponta ao adjetivo",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, עָתֵק²",
+       "tipo": "lexico",
+       "por": "mesma glosa do adjetivo: eminent, surpassing"
+      }
+     ],
+     "fonte_sha": "3ed47c1a675219e3",
+     "pt_antes": "2dc099bf09922c5c",
+     "pt_depois": "2dc099bf09922c5c",
+     "links": 2
+    },
+    {
+     "o": 7800,
+     "r": "C",
+     "nota": "שׁמר aponta ao verbo guardar",
+     "refs": [
+      {
+       "n": 68,
+       "alvo": "BDB, שָׁמַר",
+       "tipo": "lexico",
+       "por": "ψ 39:2 guardar a boca: I. שָׁמַר, não borras (II.)"
+      }
+     ],
+     "fonte_sha": "0d1fe4969eb69d4b",
+     "pt_antes": "1c3b5effe28299a3",
+     "pt_depois": "1c3b5effe28299a3",
+     "links": 247
+    },
+    {
+     "o": 7957,
+     "r": "C",
+     "nota": "עַז e תֹּפֶת apontam aos verbetes principais",
+     "refs": [
+      {
+       "n": 210,
+       "alvo": "BDB, עַז²",
+       "tipo": "lexico",
+       "por": "adjetivo עַז, com עַז פָּנִים; o atual é só remissão"
+      },
+      {
+       "n": 220,
+       "alvo": "BDB, תֹּ֫פֶת",
+       "tipo": "lexico",
+       "por": "תֹּפֶת לְפָנִים, Jb 17:6: I. תֹּפֶת, cuspir no rosto"
+      }
+     ],
+     "fonte_sha": "3f9b94597744f1e0",
+     "pt_antes": "ccf11cdbfeca0c57",
+     "pt_depois": "ccf11cdbfeca0c57",
+     "links": 779
+    },
+    {
+     "o": 8020,
+     "r": "C",
+     "nota": "remissão ao verbete principal",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, פִּיק",
+       "tipo": "lexico",
+       "por": "פִּיק, פִּק substantivo, Na 2:11; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "b414713030821f0a",
+     "pt_antes": "b414713030821f0a",
+     "pt_depois": "b414713030821f0a",
+     "links": 1
+    },
+    {
+     "o": 8022,
+     "r": "C",
+     "nota": "עֵת aponta ao substantivo tempo",
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "BDB, עֵת",
+       "tipo": "lexico",
+       "por": "עֵת com פָּקַד, Je 6:15, citado no substantivo; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "88d73da4b3bf69f6",
+     "pt_antes": "41b49d5a7e4c1e7f",
+     "pt_depois": "41b49d5a7e4c1e7f",
+     "links": 35
+    }
+   ]
+  }
+ ]
+}

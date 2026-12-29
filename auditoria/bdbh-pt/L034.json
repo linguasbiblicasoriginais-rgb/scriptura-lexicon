@@ -1,0 +1,564 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L034",
+   "quando": "2026-12-24T18:58:23+00:00",
+   "resultado": {
+    "A": 48,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 1462,
+     "r": "A",
+     "nota": "três sentidos, formas cognatas e fig. de juízo e aflição conferem",
+     "fonte_sha": "ce73956f942c26a2",
+     "pt_antes": "7d6f1c91da702ad6",
+     "pt_depois": "7d6f1c91da702ad6",
+     "links": 74
+    },
+    {
+     "o": 1463,
+     "r": "A",
+     "nota": "três homens; segundo Barzilai de Ed 2:61 é o gileadita",
+     "fonte": [
+      "A citação de Ed 2:61 na fonte omite אִשָּׁה depois de הַגִּלְעָדִי"
+     ],
+     "fonte_sha": "414657ed69c755d2",
+     "pt_antes": "7e9b6b53da8580a5",
+     "pt_depois": "7e9b6b53da8580a5",
+     "links": 12
+    },
+    {
+     "o": 1464,
+     "r": "C",
+     "nota": "três destinos corrigidos: Gn 35:1, 1 Sm 21:11, 1 Cr 12:16",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Genesis 35:1",
+       "tipo": "emenda",
+       "por": "בְּבָרְחֲךָ está em Gn 35:1; 31:5 não traz o verbo"
+      },
+      {
+       "n": 54,
+       "alvo": "I Samuel 21:11",
+       "tipo": "emenda",
+       "por": "וַיִּבְרַח ... מִפְּנֵי שָׁאוּל está em 1 Sm 21:11"
+      },
+      {
+       "n": 84,
+       "alvo": "I Chronicles 12:16",
+       "tipo": "versificacao",
+       "por": "וַיַּבְרִיחוּ está em 12:16 no UXLC"
+      }
+     ],
+     "fonte": [
+      "Gn 31:5 por 35:1 (בָּרְחֲךָ)",
+      "2 S 21:11 por 1 S 21:11"
+     ],
+     "fonte_sha": "a13deda558a488c7",
+     "pt_antes": "24f1efefc954d95b",
+     "pt_depois": "24f1efefc954d95b",
+     "links": 91
+    },
+    {
+     "o": 1465,
+     "r": "A",
+     "nota": "dragão do eclipse, assírios e fugitivos conferem; remissão a בְּרִיחַ correta",
+     "fonte_sha": "797d735cbc8eab5d",
+     "pt_antes": "a204e7f803edc4af",
+     "pt_depois": "a204e7f803edc4af",
+     "links": 5
+    },
+    {
+     "o": 1466,
+     "r": "A",
+     "nota": "filho de Semaías confere; vogal do lema suspeita na fonte",
+     "fonte": [
+      "Lema בְּרִיחַ; em 1 Cr 3:22 o UXLC traz בָּרִיחַ (וּבָרִיחַ)"
+     ],
+     "impresso": "Vocalização do lema II: בָּרִיחַ ou בְּרִיחַ?",
+     "fonte_sha": "5fa5e3d35c04c831",
+     "pt_antes": "07da6a60a7fe876f",
+     "pt_depois": "07da6a60a7fe876f",
+     "links": 1
+    },
+    {
+     "o": 1467,
+     "r": "A",
+     "nota": "Ketiv/Qere de Êx 35:11 e 39:33 e uso singular/plural das trancas conferem",
+     "fonte_sha": "857b4c72468a5fe8",
+     "pt_antes": "6e953df87295526d",
+     "pt_depois": "6e953df87295526d",
+     "links": 71
+    },
+    {
+     "o": 1468,
+     "r": "C",
+     "nota": "glosa 'luta' corrigida para 'fuga'",
+     "edicoes": [
+      {
+       "de": "(Luta) fugitivo",
+       "para": "(Fuga) fugitivo",
+       "por": "'fight' é erro evidente por 'flight'; derivado de ברח, fugir"
+      }
+     ],
+     "fonte": [
+      "'(fight) fugitive' por '(flight) fugitive'"
+     ],
+     "fonte_sha": "b4f67c536b4ab696",
+     "pt_antes": "e42f6d5c9ab081e8",
+     "pt_depois": "36fe18efed7ad3ab",
+     "links": 1
+    },
+    {
+     "o": 1469,
+     "r": "A",
+     "nota": "variantes de 2 Sm 23:31 e 1 Cr 11:33 e leitura proposta conferem",
+     "fonte_sha": "ec4def1df1d4413a",
+     "pt_antes": "4cf9482e7a3aaa62",
+     "pt_depois": "4cf9482e7a3aaa62",
+     "links": 3
+    },
+    {
+     "o": 1470,
+     "r": "A",
+     "nota": "remissão a באר, p. 92, confere",
+     "fonte_sha": "21c5d21efffe0e89",
+     "pt_antes": "97b8580b4f7f5b1b",
+     "pt_depois": "97b8580b4f7f5b1b",
+     "links": 1
+    },
+    {
+     "o": 1471,
+     "r": "A",
+     "nota": "remissão a רִי sob רוה confere",
+     "fonte_sha": "99246a3147fd08a1",
+     "pt_antes": "ed73e579e9fb321d",
+     "pt_depois": "ed73e579e9fb321d",
+     "links": 3
+    },
+    {
+     "o": 1472,
+     "r": "A",
+     "nota": "remissão a בָּרִיא sob II ברא confere",
+     "fonte_sha": "891a3319577e7e2a",
+     "pt_antes": "f2f764da00ad4077",
+     "pt_depois": "f2f764da00ad4077",
+     "links": 2
+    },
+    {
+     "o": 1473,
+     "r": "A",
+     "nota": "leituras de 𝔙 e de Klo/𝔊 atribuídas corretamente",
+     "fonte_sha": "409df0e1fd3788a9",
+     "pt_antes": "16b8342be2d1ad2e",
+     "pt_depois": "16b8342be2d1ad2e",
+     "links": 1
+    },
+    {
+     "o": 1474,
+     "r": "A",
+     "nota": "três remissões com números de seção 3 e 4 conferem",
+     "fonte_sha": "b9034c50550bdff8",
+     "pt_antes": "c429610ff375e8fa",
+     "pt_depois": "c429610ff375e8fa",
+     "links": 3
+    },
+    {
+     "o": 1475,
+     "r": "A",
+     "nota": "remissão a ברר confere",
+     "fonte_sha": "8a7a41a140fddf36",
+     "pt_antes": "5bcadc2b4ea4b8aa",
+     "pt_depois": "5bcadc2b4ea4b8aa",
+     "links": 1
+    },
+    {
+     "o": 1476,
+     "r": "A",
+     "nota": "todas as acepções e grafias conferem; duas formas Piel defeituosas na fonte",
+     "fonte": [
+      "תְּכָֽרֲכַנִּי (Gn 27:19): o UXLC traz תְּבָרֲכַנִּי (כ por ב)",
+      "יְרָֽרֲכוּכָה (Sl 145:10): o UXLC traz יְבָרֲכוּכָה (ר por ב)"
+     ],
+     "impresso": "Formas Piel de Gn 27:19 e Sl 145:10, com ב no lugar de כ e ר.",
+     "fonte_sha": "67bae429bb1002a1",
+     "pt_antes": "6e655028c3a2e02e",
+     "pt_depois": "6e655028c3a2e02e",
+     "links": 334
+    },
+    {
+     "o": 1477,
+     "r": "A",
+     "nota": "joelhos em adoração, oração, terror e jejum conferem; Is 66:12 certo",
+     "fonte": [
+      "Árabe رُكْنَةٌ: a palavra para 'joelho' é رُكْبَةٌ (ن por ب)"
+     ],
+     "impresso": "Forma árabe de 'joelho' (رُكْبَةٌ?) e vocalização da siríaca.",
+     "fonte_sha": "779debc214c22396",
+     "pt_antes": "b520ec8b4ca0bfff",
+     "pt_depois": "b520ec8b4ca0bfff",
+     "links": 29
+    },
+    {
+     "o": 1478,
+     "r": "C",
+     "nota": "Pr 10:6 em lugar de 10:16; acepções conferem",
+     "refs": [
+      {
+       "n": 40,
+       "alvo": "Proverbs 10:6",
+       "tipo": "emenda",
+       "por": "Pr 10:6 בְּרָכוֹת לְרֹאשׁ צַדִּיק; 10:16 não traz a palavra"
+      }
+     ],
+     "fonte": [
+      "Lema בִּרָכָה: a forma correta é בְּרָכָה (Gn 12:2; cf. II. בְּרָכָה)",
+      "Pr 10:16 não traz a palavra; o versículo é Pr 10:6"
+     ],
+     "impresso": "Vocalização do lema I: בְּרָכָה?",
+     "fonte_sha": "b0691cb5d7e83b80",
+     "pt_antes": "427440d02fd54c9f",
+     "pt_depois": "427440d02fd54c9f",
+     "links": 67
+    },
+    {
+     "o": 1479,
+     "r": "A",
+     "nota": "vale junto a Tecoa e guerreiro de Davi conferem",
+     "fonte_sha": "2bdf689aca5e717b",
+     "pt_antes": "90e55266e5729313",
+     "pt_depois": "90e55266e5729313",
+     "links": 2
+    },
+    {
+     "o": 1480,
+     "r": "A",
+     "nota": "três Baruques e filiações conferem",
+     "fonte_sha": "0c144e6eae035869",
+     "pt_antes": "3b0eb1ac42ebfd75",
+     "pt_depois": "3b0eb1ac42ebfd75",
+     "links": 11
+    },
+    {
+     "o": 1481,
+     "r": "A",
+     "nota": "cognatos árabe, sabeu, aramaico e formas construtas conferem",
+     "fonte_sha": "5371c4f43601dfbc",
+     "pt_antes": "a249e09f95fdf943",
+     "pt_depois": "a249e09f95fdf943",
+     "links": 16
+    },
+    {
+     "o": 1482,
+     "r": "A",
+     "nota": "El abençoa; paralelos fenício, palmireno e babilônico conferem",
+     "fonte_sha": "65b901f0ca255c84",
+     "pt_antes": "7a65b332b2ffa60e",
+     "pt_depois": "7a65b332b2ffa60e",
+     "links": 2
+    },
+    {
+     "o": 1483,
+     "r": "A",
+     "nota": "seis homônimos e forma abreviada conferem; 's.' mantido",
+     "fonte": [
+      "'s. Yah blesseth': 's.' sem sentido claro, talvez 'i.e.'"
+     ],
+     "impresso": "O que está impresso antes de 'Yah blesseth', onde a fonte traz 's.'.",
+     "fonte_sha": "559eb2de2c532765",
+     "pt_antes": "ba833440b8c797bb",
+     "pt_depois": "ba833440b8c797bb",
+     "links": 12
+    },
+    {
+     "o": 1484,
+     "r": "A",
+     "nota": "remissão acima confere",
+     "fonte_sha": "82373f9de4a2a2f7",
+     "pt_antes": "4561f9347a0a79dd",
+     "pt_depois": "4561f9347a0a79dd",
+     "links": 1
+    },
+    {
+     "o": 1485,
+     "r": "A",
+     "nota": "glosa árabe da corda de dois fios confere",
+     "fonte_sha": "399375ad58548106",
+     "pt_antes": "a9551ef0c78acb10",
+     "pt_depois": "a9551ef0c78acb10",
+     "links": 0
+    },
+    {
+     "o": 1486,
+     "r": "A",
+     "nota": "tecido variegado; birmu, burmu e burūmu conferem",
+     "fonte_sha": "b606f879669b00ca",
+     "pt_antes": "99c2c0ed1d1802e4",
+     "pt_depois": "99c2c0ed1d1802e4",
+     "links": 1
+    },
+    {
+     "o": 1487,
+     "r": "A",
+     "nota": "remissão a קדשׁ ב׳ confere",
+     "fonte_sha": "e4f60949242cd2f2",
+     "pt_antes": "2a0956c16f3da241",
+     "pt_depois": "2a0956c16f3da241",
+     "links": 0
+    },
+    {
+     "o": 1488,
+     "r": "A",
+     "nota": "rei de Sodoma e forma grega conferem",
+     "fonte_sha": "a920e797e5ba5a4b",
+     "pt_antes": "7bd7b2d62d8f83ac",
+     "pt_depois": "7bd7b2d62d8f83ac",
+     "links": 1
+    },
+    {
+     "o": 1489,
+     "r": "A",
+     "nota": "quatro pessoas conferem; parêntese aberto como na fonte",
+     "fonte_sha": "b20c401a4d0ce785",
+     "pt_antes": "76ea15771f70e31f",
+     "pt_depois": "76ea15771f70e31f",
+     "links": 10
+    },
+    {
+     "o": 1490,
+     "r": "A",
+     "nota": "artigo e uso coletivo conferem",
+     "fonte_sha": "200e5b6db79afccc",
+     "pt_antes": "619811cab681acc1",
+     "pt_depois": "619811cab681acc1",
+     "links": 1
+    },
+    {
+     "o": 1491,
+     "r": "A",
+     "nota": "leitura de 2 Sm 22:15 e acusativo cognato conferem",
+     "fonte_sha": "6948b401d91d54f9",
+     "pt_antes": "c4d01e5b70252445",
+     "pt_depois": "c4d01e5b70252445",
+     "links": 3
+    },
+    {
+     "o": 1492,
+     "r": "A",
+     "nota": "emenda בְּרָקִים בָּרַק e brilho de armas conferem",
+     "fonte_sha": "6a75e7c9ba8136da",
+     "pt_antes": "b2df8f57f8ef2b62",
+     "pt_depois": "b2df8f57f8ef2b62",
+     "links": 30
+    },
+    {
+     "o": 1493,
+     "r": "C",
+     "nota": "nome do cartaginês corrigido",
+     "edicoes": [
+      {
+       "de": "cognome de Hamilear",
+       "para": "cognome de Amílcar",
+       "por": "'Hamilear' é erro tipográfico por Hamilcar, como na própria citação de Nepos"
+      }
+     ],
+     "fonte": [
+      "'Hamilear' por 'Hamilcar'"
+     ],
+     "fonte_sha": "eb9b24465aa09d5a",
+     "pt_antes": "de9719f7df345488",
+     "pt_depois": "fcd3102dc31abc11",
+     "links": 12
+    },
+    {
+     "o": 1494,
+     "r": "A",
+     "nota": "remissão a בני ברק confere",
+     "fonte_sha": "bfd35597c288b10b",
+     "pt_antes": "bfd35597c288b10b",
+     "pt_depois": "bfd35597c288b10b",
+     "links": 0
+    },
+    {
+     "o": 1495,
+     "r": "A",
+     "nota": "esmeralda; sânscrito e grego conferem",
+     "fonte_sha": "f5ec8d638a4f67b7",
+     "pt_antes": "c51a0c4822b98ba6",
+     "pt_depois": "c51a0c4822b98ba6",
+     "links": 2
+    },
+    {
+     "o": 1496,
+     "r": "A",
+     "nota": "idem e siglas Ges e Pinsk conferem",
+     "fonte_sha": "5e1fc8a1c107989f",
+     "pt_antes": "6f2f63482f318fe8",
+     "pt_depois": "6f2f63482f318fe8",
+     "links": 1
+    },
+    {
+     "o": 1497,
+     "r": "A",
+     "nota": "Ne 7:55 contém ברקוס; destino da tabela correto",
+     "fonte_sha": "64d5a88c6329dfa0",
+     "pt_antes": "b0386f9e3480a0d0",
+     "pt_depois": "b0386f9e3480a0d0",
+     "links": 2
+    },
+    {
+     "o": 1498,
+     "r": "A",
+     "nota": "espinheiros, trenós de debulha e emenda וַיָּדָשׁ conferem",
+     "fonte_sha": "f8555484b70c1414",
+     "pt_antes": "c7a8ff4177e1a4f3",
+     "pt_depois": "c7a8ff4177e1a4f3",
+     "links": 3
+    },
+    {
+     "o": 1499,
+     "r": "A",
+     "nota": "Qal a Hitpael conferem; forma de Sl 18:27 defeituosa na fonte",
+     "fonte": [
+      "תִּתְכָּרַר (Sl 18:27): o UXLC traz תִּתְבָּרָר (כ por ב)"
+     ],
+     "impresso": "Forma Hithp. de Sl 18:27: תִּתְבָּרַר ou תִּתְכָּרַר?",
+     "fonte_sha": "6791a9581c261acc",
+     "pt_antes": "a2c40b3e237688d3",
+     "pt_depois": "a2c40b3e237688d3",
+     "links": 31
+    },
+    {
+     "o": 1500,
+     "r": "A",
+     "nota": "puro, limpo e uso adverbial em Sl 2:12 conferem",
+     "fonte_sha": "933c3a6420b19ce2",
+     "pt_antes": "c218510bc16afa4e",
+     "pt_depois": "c218510bc16afa4e",
+     "links": 16
+    },
+    {
+     "o": 1501,
+     "r": "A",
+     "nota": "grão; cognato árabe e sigla E conferem",
+     "fonte_sha": "4a9b19bf1d953d04",
+     "pt_antes": "5d7d57306e406147",
+     "pt_depois": "5d7d57306e406147",
+     "links": 13
+    },
+    {
+     "o": 1502,
+     "r": "A",
+     "nota": "leitura כַּכֻּר e nota sobre lixívia conferem; parêntese como na fonte",
+     "fonte_sha": "b1eb0db0a2faaa12",
+     "pt_antes": "58c70cb871c87979",
+     "pt_depois": "58c70cb871c87979",
+     "links": 5
+    },
+    {
+     "o": 1503,
+     "r": "A",
+     "nota": "mãos, minha limpeza e paralelos de Sl 18 conferem",
+     "fonte_sha": "c19a6921684e2508",
+     "pt_antes": "44fe355d9173d243",
+     "pt_depois": "44fe355d9173d243",
+     "links": 5
+    },
+    {
+     "o": 1504,
+     "r": "A",
+     "nota": "quatro equivalentes e uso na lavagem conferem",
+     "fonte_sha": "82378f8d68343870",
+     "pt_antes": "58e349902bbf703b",
+     "pt_depois": "58e349902bbf703b",
+     "links": 2
+    },
+    {
+     "o": 1505,
+     "r": "A",
+     "nota": "cognatos e Jó 39:4 conferem",
+     "fonte_sha": "453f255807b70470",
+     "pt_antes": "1c8b2cf6af67a983",
+     "pt_depois": "1c8b2cf6af67a983",
+     "links": 1
+    },
+    {
+     "o": 1506,
+     "r": "A",
+     "nota": "capões, gansos, cisnes e galinhas-d'angola com autores certos",
+     "fonte_sha": "daf57db9bf87e9b4",
+     "pt_antes": "d781c73b32343968",
+     "pt_depois": "d781c73b32343968",
+     "links": 2
+    },
+    {
+     "o": 1507,
+     "r": "A",
+     "nota": "raiz de significado desconhecido confere",
+     "fonte_sha": "d2a16e44d40ab5ee",
+     "pt_antes": "c4bafb07b5b9ec0a",
+     "pt_depois": "c4bafb07b5b9ec0a",
+     "links": 0
+    },
+    {
+     "o": 1508,
+     "r": "A",
+     "nota": "argumentos por cipreste e abeto e siglas conferem",
+     "fonte_sha": "3783ebf558e9c797",
+     "pt_antes": "5398ef2151b0aca1",
+     "pt_depois": "5398ef2151b0aca1",
+     "links": 34
+    },
+    {
+     "o": 1509,
+     "r": "A",
+     "nota": "forma aramaica norte-palestina e caramanchão conferem",
+     "fonte_sha": "5a852dc812e25f57",
+     "pt_antes": "48fed78db2fcd58a",
+     "pt_depois": "48fed78db2fcd58a",
+     "links": 2
+    },
+    {
+     "o": 1510,
+     "r": "A",
+     "nota": "rei de Gomorra confere",
+     "fonte_sha": "5ef40787157f0e88",
+     "pt_antes": "1941650419429c6c",
+     "pt_depois": "1941650419429c6c",
+     "links": 1
+    },
+    {
+     "o": 1511,
+     "r": "A",
+     "nota": "três variantes e p. 92 conferem",
+     "fonte_sha": "597d7ae74c2a88e1",
+     "pt_antes": "e296ec6f24cfcb51",
+     "pt_depois": "e296ec6f24cfcb51",
+     "links": 1
+    },
+    {
+     "o": 1512,
+     "r": "A",
+     "nota": "cognatos aramaico, palmireno e assírio conferem",
+     "fonte_sha": "e29a27a2e96a671a",
+     "pt_antes": "67d61809eeee7abd",
+     "pt_depois": "67d61809eeee7abd",
+     "links": 0
+    },
+    {
+     "o": 1513,
+     "r": "A",
+     "nota": "remissão a בֹּשֶׂם confere",
+     "fonte_sha": "e49c2a021adf0b15",
+     "pt_antes": "f5d76b8806c960c9",
+     "pt_depois": "f5d76b8806c960c9",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

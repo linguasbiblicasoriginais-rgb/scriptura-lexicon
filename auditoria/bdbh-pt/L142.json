@@ -1,0 +1,864 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L142",
+   "quando": "2026-12-25T01:32:45+00:00",
+   "resultado": {
+    "C": 6,
+    "A": 80
+   },
+   "artigos": [
+    {
+     "o": 7335,
+     "r": "C",
+     "nota": "duas correções; siglas, links e troncos conferem",
+     "edicoes": [
+      {
+       "de": "mas v. I. ‹27›",
+       "para": "mas v. abaixo ‹27›",
+       "por": "v. i. = vide infra, não o numeral I"
+      },
+      {
+       "de": "ou <i>praticar ocultação</i> (= ocultar-te)?",
+       "para": "ou <i>praticas ocultação</i> (= te ocultas)?",
+       "por": "continua a pergunta na 2.ª pessoa; 'ocultar-te' é agramatical"
+      }
+     ],
+     "fonte": [
+      "'a bride' por 'a bribe' (1 S 12:3, כֹּפֶר); traduzido 'suborno'"
+     ],
+     "fonte_sha": "f8a05d4fdf609e20",
+     "pt_antes": "7b3146c00a960bd9",
+     "pt_depois": "7f4d41c20f72a495",
+     "links": 36
+    },
+    {
+     "o": 7336,
+     "r": "A",
+     "nota": "variante gráfica de van d. H./Baer e três links conferem",
+     "fonte_sha": "aa62f380830a7af0",
+     "pt_antes": "c1005ab1d3362c0b",
+     "pt_depois": "c1005ab1d3362c0b",
+     "links": 3
+    },
+    {
+     "o": 7337,
+     "r": "A",
+     "nota": "formas gregas e 1 Cr 6:45 (עלמת) conferem",
+     "fonte_sha": "2af97776368da688",
+     "pt_antes": "565314b2bbfce1b0",
+     "pt_depois": "565314b2bbfce1b0",
+     "links": 2
+    },
+    {
+     "o": 7338,
+     "r": "A",
+     "nota": "grafia grega e remissão a בֵּית ד׳ conferem",
+     "fonte_sha": "54de627080c3c2d0",
+     "pt_antes": "9b0a893d0c6b0c43",
+     "pt_depois": "9b0a893d0c6b0c43",
+     "links": 2
+    },
+    {
+     "o": 7340,
+     "r": "A",
+     "nota": "benjamita e lugar separados; variante עַלֶּמֶת intacta",
+     "fonte_sha": "b3645227a1f77b77",
+     "pt_antes": "9cf687c2c27175b4",
+     "pt_depois": "9cf687c2c27175b4",
+     "links": 4
+    },
+    {
+     "o": 7341,
+     "r": "A",
+     "nota": "quatro citações e forma grega conferem",
+     "fonte_sha": "68d1f76bf39438a4",
+     "pt_antes": "5cc776a3a653f28f",
+     "pt_depois": "5cc776a3a653f28f",
+     "links": 4
+    },
+    {
+     "o": 7342,
+     "r": "A",
+     "nota": "cognatos aramaico, árabe, fenício e palmireno junto das glosas certas",
+     "fonte_sha": "a46cab9822a82da5",
+     "pt_antes": "0380aa189774f22e",
+     "pt_depois": "0380aa189774f22e",
+     "links": 0
+    },
+    {
+     "o": 7343,
+     "r": "A",
+     "nota": "1 Sm 16:12 é emenda de עִם; contexto confere",
+     "fonte_sha": "e53426f6d6e9495d",
+     "pt_antes": "1f0a0b77a69efb85",
+     "pt_depois": "1f0a0b77a69efb85",
+     "links": 3
+    },
+    {
+     "o": 7344,
+     "r": "A",
+     "nota": "Sl 49:1 é o destino da transposição; contexto confere",
+     "fonte": [
+      "colchete aberto em '[for עַל־מוּת לַבֵּן' não é fechado"
+     ],
+     "fonte_sha": "d07347d6850bff9a",
+     "pt_antes": "3c2da249078dbf9c",
+     "pt_depois": "3c2da249078dbf9c",
+     "links": 12
+    },
+    {
+     "o": 7345,
+     "r": "A",
+     "nota": "Qr/Kt de Jó 20:11 e quatro sufixos conferem",
+     "fonte_sha": "408e825dc6f346af",
+     "pt_antes": "a96a48ea1d396359",
+     "pt_depois": "a96a48ea1d396359",
+     "links": 4
+    },
+    {
+     "o": 7346,
+     "r": "A",
+     "nota": "cognatos e hipóteses de Thes, Lag, Ew, Ba conferem",
+     "fonte_sha": "622700874b13c1e0",
+     "pt_antes": "12bdf392d6a62597",
+     "pt_depois": "12bdf392d6a62597",
+     "links": 0
+    },
+    {
+     "o": 7348,
+     "r": "A",
+     "nota": "remissão simples a עוֹלָם",
+     "fonte_sha": "260501876c9dd519",
+     "pt_antes": "260501876c9dd519",
+     "pt_depois": "260501876c9dd519",
+     "links": 1
+    },
+    {
+     "o": 7351,
+     "r": "A",
+     "nota": "Qal negado, Nifal do avestruz e Hitpael conferem",
+     "fonte_sha": "1284cf6545db1e91",
+     "pt_antes": "b7c508cfc8221262",
+     "pt_depois": "b7c508cfc8221262",
+     "links": 3
+    },
+    {
+     "o": 7352,
+     "r": "A",
+     "nota": "leitura proposta יְלַעְלְעוּ e raiz conferem",
+     "fonte_sha": "26c033927d5a45fb",
+     "pt_antes": "9351a7c921f60d1c",
+     "pt_depois": "9351a7c921f60d1c",
+     "links": 1
+    },
+    {
+     "o": 7354,
+     "r": "A",
+     "nota": "remissão ao artigo precedente confere",
+     "fonte_sha": "00a3deec715ccceb",
+     "pt_antes": "9a17ff17d9ba90a3",
+     "pt_depois": "9a17ff17d9ba90a3",
+     "links": 1
+    },
+    {
+     "o": 7356,
+     "r": "A",
+     "nota": "glosa de Hc 3:14 confere",
+     "fonte_sha": "f78a4418725b54ad",
+     "pt_antes": "6b8d77a27305b2e0",
+     "pt_depois": "6b8d77a27305b2e0",
+     "links": 1
+    },
+    {
+     "o": 7357,
+     "r": "A",
+     "nota": "formas árabes e nome de unidade conferem",
+     "fonte_sha": "ee2e72d249444868",
+     "pt_antes": "1d7b05659e56fc38",
+     "pt_depois": "1d7b05659e56fc38",
+     "links": 0
+    },
+    {
+     "o": 7358,
+     "r": "A",
+     "nota": "sinal > e hipóteses (demônio, sábio) conferem",
+     "fonte_sha": "f077f192ca67d44f",
+     "pt_antes": "724223cace84499c",
+     "pt_depois": "724223cace84499c",
+     "links": 1
+    },
+    {
+     "o": 7359,
+     "r": "A",
+     "nota": "remissão a עַוְלָה sob עָוַל confere",
+     "fonte_sha": "4a5a77d0827de028",
+     "pt_antes": "3b4739a34b16cf05",
+     "pt_depois": "3b4739a34b16cf05",
+     "links": 3
+    },
+    {
+     "o": 7360,
+     "r": "A",
+     "nota": "remissão a I. עמם confere",
+     "fonte_sha": "71fe8b3d88d15215",
+     "pt_antes": "6ce1b0160aaa0279",
+     "pt_depois": "6ce1b0160aaa0279",
+     "links": 1
+    },
+    {
+     "o": 7362,
+     "r": "A",
+     "nota": "nove citações e equivalência com תַּחְתָּם conferem",
+     "fonte_sha": "b669fa25a7fab9d1",
+     "pt_antes": "53694708a6697142",
+     "pt_depois": "53694708a6697142",
+     "links": 9
+    },
+    {
+     "o": 7363,
+     "r": "A",
+     "nota": "sufixo de Mq 1:11 e dúvida textual conferem",
+     "fonte_sha": "f9e3262b7e8da128",
+     "pt_antes": "6f33ae2dfedad75a",
+     "pt_depois": "6f33ae2dfedad75a",
+     "links": 1
+    },
+    {
+     "o": 7365,
+     "r": "A",
+     "nota": "três acepções e paralelo 1 Rs/2 Cr conferem",
+     "fonte_sha": "8183318fb05e0bf0",
+     "pt_antes": "380067be2e718917",
+     "pt_depois": "380067be2e718917",
+     "links": 5
+    },
+    {
+     "o": 7366,
+     "r": "A",
+     "nota": "sentido figurado de Sl 69:3 confere",
+     "fonte_sha": "262945fe8e710137",
+     "pt_antes": "3fe6f598bf347797",
+     "pt_depois": "3fe6f598bf347797",
+     "links": 1
+    },
+    {
+     "o": 7367,
+     "r": "A",
+     "nota": "remissão adiante, sob עמם, confere",
+     "fonte_sha": "259b1d19b6b18e61",
+     "pt_antes": "56234ed839692248",
+     "pt_depois": "56234ed839692248",
+     "links": 2
+    },
+    {
+     "o": 7368,
+     "r": "A",
+     "nota": "assírio emû/emûtu e siglas NH/BH conferem",
+     "fonte_sha": "89debdf978ece0a1",
+     "pt_antes": "f749594888316b62",
+     "pt_depois": "f749594888316b62",
+     "links": 0
+    },
+    {
+     "o": 7369,
+     "r": "A",
+     "nota": "recíproco, gênero e 13 links conferem",
+     "fonte_sha": "3eaab9c1e1c6e63b",
+     "pt_antes": "72341936a5b5b879",
+     "pt_depois": "72341936a5b5b879",
+     "links": 13
+    },
+    {
+     "o": 7370,
+     "r": "A",
+     "nota": "remissão a I. עמם confere",
+     "fonte_sha": "4ddc8969727aeb8a",
+     "pt_antes": "5fcbc97e4d4344f5",
+     "pt_depois": "5fcbc97e4d4344f5",
+     "links": 1
+    },
+    {
+     "o": 7372,
+     "r": "A",
+     "nota": "59 links e três acepções conferidos na ordem",
+     "fonte_sha": "8853e7717b4ca8ca",
+     "pt_antes": "3e422f2e9df879b1",
+     "pt_depois": "3e422f2e9df879b1",
+     "links": 59
+    },
+    {
+     "o": 7373,
+     "r": "A",
+     "nota": "nome em Aser e formas gregas conferem",
+     "fonte_sha": "4fba823ef9a5ec0d",
+     "pt_antes": "ffab3b005afbc2b4",
+     "pt_depois": "ffab3b005afbc2b4",
+     "links": 1
+    },
+    {
+     "o": 7374,
+     "r": "A",
+     "nota": "duas acepções e contagem + 2 conferem",
+     "fonte_sha": "5aa37897f2466188",
+     "pt_antes": "b3f5a378ded17053",
+     "pt_depois": "b3f5a378ded17053",
+     "links": 7
+    },
+    {
+     "o": 7375,
+     "r": "A",
+     "nota": "uso predicativo e cinco citações conferem",
+     "fonte_sha": "4db676a175e6c929",
+     "pt_antes": "c8af77aaa577dcbd",
+     "pt_depois": "c8af77aaa577dcbd",
+     "links": 5
+    },
+    {
+     "o": 7377,
+     "r": "A",
+     "nota": "Jz 1:16 é emenda de הָעָם; contexto confere",
+     "fonte_sha": "c6544c1262cea560",
+     "pt_antes": "e2571f79724ea5b7",
+     "pt_depois": "e2571f79724ea5b7",
+     "links": 14
+    },
+    {
+     "o": 7378,
+     "r": "C",
+     "nota": "abreviação inglesa Sab. desfeita; árabe e siglas conferem",
+     "edicoes": [
+      {
+       "de": "Sab. עם ou",
+       "para": "sabeu עם ou",
+       "por": "abreviação inglesa de Sabean; em português lê-se Sabedoria"
+      }
+     ],
+     "fonte_sha": "8281241c6c980841",
+     "pt_antes": "9e9f486a5f6d26f7",
+     "pt_depois": "5b97d66a5896cf4c",
+     "links": 0
+    },
+    {
+     "o": 7382,
+     "r": "A",
+     "nota": "citações com עמנו אל/עמנו conferem no UXLC",
+     "fonte_sha": "4401945a0be96853",
+     "pt_antes": "ce2ec5647728fbc7",
+     "pt_depois": "ce2ec5647728fbc7",
+     "links": 7
+    },
+    {
+     "o": 7383,
+     "r": "C",
+     "nota": "resíduo inglês na sigla de edição; 44 links conferem",
+     "edicoes": [
+      {
+       "de": "RS^{K 58; 2nd ed. 72}",
+       "para": "RS^{K 58; 2.ª ed. 72}",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "'kinsman* kinsman' duplicado; '1עַם' por 'I. עַם'"
+     ],
+     "fonte_sha": "0ef20d96eb4fde7c",
+     "pt_antes": "e2d08dc1418d349b",
+     "pt_depois": "a493f0f332250ebf",
+     "links": 44
+    },
+    {
+     "o": 7384,
+     "r": "A",
+     "nota": "cinco acepções, 32 links e v b conferem",
+     "fonte_sha": "5893c7c9519fdf94",
+     "pt_antes": "51660ef8e73bff49",
+     "pt_depois": "51660ef8e73bff49",
+     "links": 32
+    },
+    {
+     "o": 7385,
+     "r": "A",
+     "nota": "remissão a עַכּוֹ confere",
+     "fonte_sha": "535fd9943de03388",
+     "pt_antes": "535fd9943de03388",
+     "pt_depois": "535fd9943de03388",
+     "links": 2
+    },
+    {
+     "o": 7386,
+     "r": "A",
+     "nota": "exceções, contagens e pontos cardeais conferem",
+     "fonte_sha": "654207fc131a644b",
+     "pt_antes": "3faee32836d97f08",
+     "pt_depois": "3faee32836d97f08",
+     "links": 36
+    },
+    {
+     "o": 7388,
+     "r": "A",
+     "nota": "quatro pessoas e equivalência com אֱלִיעָם conferem",
+     "fonte_sha": "3f4d3b9c3a0e2e8b",
+     "pt_antes": "c62027f597ea6f50",
+     "pt_depois": "c62027f597ea6f50",
+     "links": 7
+    },
+    {
+     "o": 7390,
+     "r": "A",
+     "nota": "cinco nomes comparados e formas gregas conferem",
+     "fonte_sha": "5d61df76e0f55e90",
+     "pt_antes": "f4dd746cc41ec761",
+     "pt_depois": "f4dd746cc41ec761",
+     "links": 6
+    },
+    {
+     "o": 7392,
+     "r": "A",
+     "nota": "sogro de Arão e dois levitas conferem",
+     "fonte_sha": "273b945fa12a046d",
+     "pt_antes": "a3ea4a060ac2cbf0",
+     "pt_depois": "a3ea4a060ac2cbf0",
+     "links": 12
+    },
+    {
+     "o": 7393,
+     "r": "A",
+     "nota": "cinco citações e formas gregas conferem",
+     "fonte_sha": "bd8bc504ce0e728b",
+     "pt_antes": "f4be826cd8f6ce3f",
+     "pt_depois": "f4be826cd8f6ce3f",
+     "links": 5
+    },
+    {
+     "o": 7394,
+     "r": "A",
+     "nota": "negação de Ez 31:8 e passiva de Ez 28:3 conferem",
+     "fonte_sha": "5b7cdd81a910af61",
+     "pt_antes": "4f78e4a2731d27b1",
+     "pt_depois": "4f78e4a2731d27b1",
+     "links": 3
+    },
+    {
+     "o": 7395,
+     "r": "A",
+     "nota": "remissão a I. עַם confere",
+     "fonte_sha": "f2355d1a6112a85e",
+     "pt_antes": "2dd3ff3200917be3",
+     "pt_depois": "2dd3ff3200917be3",
+     "links": 1
+    },
+    {
+     "o": 7396,
+     "r": "A",
+     "nota": "remissão a עִם confere",
+     "fonte_sha": "78128d824a324e4e",
+     "pt_antes": "a0b2c93f75086c3a",
+     "pt_depois": "a0b2c93f75086c3a",
+     "links": 1
+    },
+    {
+     "o": 7397,
+     "r": "A",
+     "nota": "Ne 4:11 confere no UXLC; duas acepções conferem",
+     "fonte_sha": "774e20bb72142fe5",
+     "pt_antes": "c668d0868b3a6adb",
+     "pt_depois": "c668d0868b3a6adb",
+     "links": 14
+    },
+    {
+     "o": 7398,
+     "r": "A",
+     "nota": "sete citações de Amós conferem",
+     "fonte_sha": "dd5765530107f63b",
+     "pt_antes": "003d59f9e1fed481",
+     "pt_depois": "003d59f9e1fed481",
+     "links": 7
+    },
+    {
+     "o": 7399,
+     "r": "A",
+     "nota": "nomes fenícios e formas gregas conferem",
+     "fonte_sha": "3294fde72ccbbd61",
+     "pt_antes": "057068545a78929c",
+     "pt_depois": "057068545a78929c",
+     "links": 1
+    },
+    {
+     "o": 7400,
+     "r": "A",
+     "nota": "glosa de Zc 12:3 confere",
+     "fonte_sha": "e0fd9ddfa146b2f9",
+     "pt_antes": "9c977c82656a1d71",
+     "pt_depois": "9c977c82656a1d71",
+     "links": 1
+    },
+    {
+     "o": 7401,
+     "r": "A",
+     "nota": "três formas gregas conferem",
+     "fonte_sha": "9544f97b4cd62575",
+     "pt_antes": "72d2f86cf607a210",
+     "pt_depois": "72d2f86cf607a210",
+     "links": 1
+    },
+    {
+     "o": 7404,
+     "r": "A",
+     "nota": "Pv 9:18 e forma construta conferem",
+     "fonte_sha": "f3f18e6b10c5d62f",
+     "pt_antes": "35efe314ef90076e",
+     "pt_depois": "35efe314ef90076e",
+     "links": 2
+    },
+    {
+     "o": 7405,
+     "r": "A",
+     "nota": "remissão de Pv 9:18 a עֹמֶק confere",
+     "fonte_sha": "7c3bc58b99d47e8e",
+     "pt_antes": "0716bab3ed465427",
+     "pt_depois": "0716bab3ed465427",
+     "links": 5
+    },
+    {
+     "o": 7406,
+     "r": "A",
+     "nota": "taça, fosso e variantes de Jó 12:22 conferem",
+     "fonte_sha": "62733b6b3464d6e3",
+     "pt_antes": "5d5f99627b59ca84",
+     "pt_depois": "5d5f99627b59ca84",
+     "links": 11
+    },
+    {
+     "o": 7407,
+     "r": "A",
+     "nota": "sacerdote e forma grega conferem",
+     "fonte_sha": "6df1759c9ecfaf75",
+     "pt_antes": "d0f24b36c0c17a19",
+     "pt_depois": "d0f24b36c0c17a19",
+     "links": 2
+    },
+    {
+     "o": 7408,
+     "r": "A",
+     "nota": "cinco citações conferem no UXLC",
+     "fonte_sha": "867563eb2f4b4fec",
+     "pt_antes": "536b78066bfdd6e2",
+     "pt_depois": "536b78066bfdd6e2",
+     "links": 5
+    },
+    {
+     "o": 7409,
+     "r": "A",
+     "nota": "árabe غَمُرَ e equivalências do Targum conferem",
+     "fonte_sha": "4340bfb53c78ff08",
+     "pt_antes": "da7305f5745600bc",
+     "pt_depois": "da7305f5745600bc",
+     "links": 0
+    },
+    {
+     "o": 7410,
+     "r": "C",
+     "nota": "título alemão de Wetzstein mal desenvolvido como siríaco",
+     "edicoes": [
+      {
+       "de": "(siríaco Dreschtafel)",
+       "para": "(Syr. Dreschtafel)",
+       "por": "título alemão (Syrische Dreschtafel), não a língua siríaca"
+      }
+     ],
+     "fonte": [
+      "'Syriac Dreschtafel' é expansão errada de 'Syr. Dreschtafel' (título alemão de Wetzstein)"
+     ],
+     "fonte_sha": "44a93014e32e6c14",
+     "pt_antes": "0633a6580af7d052",
+     "pt_depois": "23339f3884e4612a",
+     "links": 9
+    },
+    {
+     "o": 7411,
+     "r": "A",
+     "nota": "medida e quantidade medida separadas; 1/10 de efa confere",
+     "fonte_sha": "41ea9f8de719c215",
+     "pt_antes": "d8b3fb773b97889d",
+     "pt_depois": "d8b3fb773b97889d",
+     "links": 8
+    },
+    {
+     "o": 7412,
+     "r": "A",
+     "nota": "feno segundo Vogelstein e quatro contextos conferem",
+     "fonte_sha": "b490030ce676da84",
+     "pt_antes": "6cc3f32b7c54bbcc",
+     "pt_depois": "6cc3f32b7c54bbcc",
+     "links": 5
+    },
+    {
+     "o": 7413,
+     "r": "A",
+     "nota": "Targum de Sl 129:7 e particípio conferem",
+     "fonte_sha": "5b198b9d500e0c99",
+     "pt_antes": "17ea1306993c2e75",
+     "pt_depois": "17ea1306993c2e75",
+     "links": 2
+    },
+    {
+     "o": 7414,
+     "r": "A",
+     "nota": "tronco árabe III e duas formas do Hitpael conferem",
+     "fonte_sha": "a5d8d7d5ecd0a3a8",
+     "pt_antes": "33ebbca9b444509a",
+     "pt_depois": "33ebbca9b444509a",
+     "links": 2
+    },
+    {
+     "o": 7415,
+     "r": "A",
+     "nota": "contagem + 8 e usos figurados conferem",
+     "fonte": [
+      "ponto e vírgula duplicado em 'Γ = غ;;'"
+     ],
+     "fonte_sha": "52c9eaa061c2bfae",
+     "pt_antes": "03e541dedcb14aef",
+     "pt_depois": "03e541dedcb14aef",
+     "links": 11
+    },
+    {
+     "o": 7416,
+     "r": "A",
+     "nota": "propõe traduz verbo real, com sujeito RS; confere",
+     "fonte_sha": "dbbe31d3188b80cb",
+     "pt_antes": "85f533874407b870",
+     "pt_depois": "85f533874407b870",
+     "links": 0
+    },
+    {
+     "o": 7417,
+     "r": "A",
+     "nota": "rei e três homônimos; 1 Cr 27:18 confere",
+     "fonte": [
+      "'MI 4:5, 7' são as linhas 4, 5 e 7 da Estela de Mesa, não capítulo e versículo"
+     ],
+     "fonte_sha": "30ce90785137bdf7",
+     "pt_antes": "78838e04de172a3f",
+     "pt_depois": "78838e04de172a3f",
+     "links": 7
+    },
+    {
+     "o": 7418,
+     "r": "A",
+     "nota": "etimologias e contagens P/Cr conferem",
+     "fonte_sha": "1efa5bbec8752a53",
+     "pt_antes": "4da27ed31a24f63f",
+     "pt_depois": "4da27ed31a24f63f",
+     "links": 5
+    },
+    {
+     "o": 7419,
+     "r": "A",
+     "nota": "gentílico da acepção 1 confere",
+     "fonte_sha": "9996b85eee9ff966",
+     "pt_antes": "257659c10eed2462",
+     "pt_depois": "257659c10eed2462",
+     "links": 2
+    },
+    {
+     "o": 7420,
+     "r": "A",
+     "nota": "remissão a עמס confere",
+     "fonte_sha": "eafad88d5e84e8e7",
+     "pt_antes": "eafad88d5e84e8e7",
+     "pt_depois": "eafad88d5e84e8e7",
+     "links": 1
+    },
+    {
+     "o": 7421,
+     "r": "A",
+     "nota": "emenda עַמִּשַׂי e contagem + 8 conferem",
+     "fonte_sha": "2af50785c8329913",
+     "pt_antes": "1310d2fa01ce996a",
+     "pt_depois": "1310d2fa01ce996a",
+     "links": 9
+    },
+    {
+     "o": 7423,
+     "r": "A",
+     "nota": "1 Cr 9:12 traz מעשי; paralelo confere",
+     "fonte_sha": "c90eb26a8bddcd54",
+     "pt_antes": "74d339efc25949fb",
+     "pt_depois": "74d339efc25949fb",
+     "links": 2
+    },
+    {
+     "o": 7424,
+     "r": "A",
+     "nota": "tradução confere; forma do Targum suspeita na fonte",
+     "fonte": [
+      "𝔗 'עִנְּכָא' parece erro por 'עִנְּבָא' (raiz ענב)",
+      "'ZMG xii (1887)' parece erro por 'xli' (xl = 1886)"
+     ],
+     "impresso": "Conferir se a forma do Targum é עִנְּבָא (com bet) e se o volume de ZMG é xli.",
+     "fonte_sha": "8d92fde54a263512",
+     "pt_antes": "a586cc419119b37a",
+     "pt_depois": "a586cc419119b37a",
+     "links": 0
+    },
+    {
+     "o": 7427,
+     "r": "A",
+     "nota": "formas gregas conferem",
+     "fonte_sha": "52ed6e7e1e7a3018",
+     "pt_antes": "40c6d7f944fc7115",
+     "pt_depois": "40c6d7f944fc7115",
+     "links": 1
+    },
+    {
+     "o": 7429,
+     "r": "A",
+     "nota": "duas citações conferem",
+     "fonte_sha": "6f1f3909417ffbfc",
+     "pt_antes": "ff9c1ad61d050016",
+     "pt_depois": "ff9c1ad61d050016",
+     "links": 2
+    },
+    {
+     "o": 7430,
+     "r": "A",
+     "nota": "homem, mulher e Babilônia conferem",
+     "fonte_sha": "175e336e93fb18fc",
+     "pt_antes": "c9ea769b86a439c0",
+     "pt_depois": "c9ea769b86a439c0",
+     "links": 3
+    },
+    {
+     "o": 7431,
+     "r": "C",
+     "nota": "abreviação ambígua e frase truncada de Mq 2:9",
+     "edicoes": [
+      {
+       "de": "sf. בְּנֵי תַּעֲנוּגָ֑יִךְ ‹3› <i>teus filhos delicados;</i>",
+       "para": "suf. בְּנֵי תַּעֲנוּגָ֑יִךְ ‹3› <i>teus filhos delicados;</i>",
+       "por": "sf. = sufixo; em português lê-se substantivo feminino"
+      },
+      {
+       "de": "<i>dela</i> (deles) <i>casa delicada</i> (<i>casas</i>)",
+       "para": "<i>a casa delicada</i> (<i>as casas delicadas</i>) <i>dela</i> (deles)",
+       "por": "ordem inglesa, ininteligível em português"
+      }
+     ],
+     "fonte_sha": "7d3643d50c5756b5",
+     "pt_antes": "6a600a248b41d5c4",
+     "pt_depois": "68093b0d1b4fda2a",
+     "links": 6
+    },
+    {
+     "o": 7432,
+     "r": "C",
+     "nota": "tradução acrescentada ao latim passa a colchetes",
+     "edicoes": [
+      {
+       "de": "(faltou, esteve ausente)",
+       "para": "[faltou, esteve ausente]",
+       "por": "tradução nossa vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "5d4b3f13be4ed6b1",
+     "pt_antes": "69351bfd4481c11d",
+     "pt_depois": "e3cb858fbea0265d",
+     "links": 3
+    },
+    {
+     "o": 7433,
+     "r": "A",
+     "nota": "metátese de ענד e remissão à p. 588 conferem",
+     "fonte_sha": "30fc6dfe70564614",
+     "pt_antes": "e4eab7e7a08a1ad9",
+     "pt_depois": "e4eab7e7a08a1ad9",
+     "links": 3
+    },
+    {
+     "o": 7435,
+     "r": "A",
+     "nota": "hipóteses etimológicas de SS, Ba e Thes conferem",
+     "fonte_sha": "44809a26580c1423",
+     "pt_antes": "f176cbeef0c5986f",
+     "pt_depois": "f176cbeef0c5986f",
+     "links": 3
+    },
+    {
+     "o": 7437,
+     "r": "A",
+     "nota": "ה locativo e fronteira de Zebulom conferem",
+     "fonte_sha": "cbbeac5e8e20c63c",
+     "pt_antes": "6823a7e6248e7802",
+     "pt_depois": "6823a7e6248e7802",
+     "links": 1
+    },
+    {
+     "o": 7440,
+     "r": "A",
+     "nota": "grego ὡραῖος e Lv 16:21 conferem",
+     "fonte_sha": "739d8043539d9183",
+     "pt_antes": "b99cebb9e1abfc13",
+     "pt_depois": "b99cebb9e1abfc13",
+     "links": 1
+    },
+    {
+     "o": 7442,
+     "r": "A",
+     "nota": "citação única confere",
+     "fonte_sha": "b12891da99c01464",
+     "pt_antes": "33d911ea372219c9",
+     "pt_depois": "33d911ea372219c9",
+     "links": 1
+    },
+    {
+     "o": 7443,
+     "r": "A",
+     "nota": "dez links e sentido de Pv 16:4 conferem",
+     "fonte_sha": "bc3b79caf0d7cb34",
+     "pt_antes": "a30dd0cbae62e2a7",
+     "pt_depois": "a30dd0cbae62e2a7",
+     "links": 10
+    },
+    {
+     "o": 7445,
+     "r": "A",
+     "nota": "siríaco, árabe e nota marginal de Eclo conferem",
+     "fonte_sha": "e032e820f7a885a2",
+     "pt_antes": "17a550cebc98ed63",
+     "pt_depois": "17a550cebc98ed63",
+     "links": 2
+    },
+    {
+     "o": 7446,
+     "r": "A",
+     "nota": "construto massorético e sentido atenuado conferem",
+     "fonte_sha": "d89d0b4299f33246",
+     "pt_antes": "c3dc2dbb4c8f76a2",
+     "pt_depois": "c3dc2dbb4c8f76a2",
+     "links": 9
+    },
+    {
+     "o": 7447,
+     "r": "A",
+     "nota": "Kt/Qr e corrupção de 1 Sm 14:14 conferem",
+     "fonte_sha": "798807565ca366ae",
+     "pt_antes": "e3fd013dc6b546a3",
+     "pt_depois": "e3fd013dc6b546a3",
+     "links": 2
+    },
+    {
+     "o": 7448,
+     "r": "A",
+     "nota": "Qere e remissão ao precedente conferem",
+     "fonte_sha": "8d5948375adf903e",
+     "pt_antes": "fb9860e0d5656858",
+     "pt_depois": "fb9860e0d5656858",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

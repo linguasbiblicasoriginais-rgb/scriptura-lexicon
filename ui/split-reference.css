@@ -1,0 +1,102 @@
+/* Leitura em tela dividida: verbete à esquerda, conteúdo da referência à direita.
+   Em telas estreitas, verbete em cima e referência embaixo. */
+.split-pane { display: none; }
+
+html.scriptura-dividida { overflow: hidden; }
+html.scriptura-dividida body {
+    box-sizing: border-box;
+    width: 50%;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+html.scriptura-dividida .container { width: min(1100px, calc(100% - 32px)); }
+html.scriptura-dividida .back-to-top { right: calc(50% + 24px); }
+
+html.scriptura-dividida .split-pane {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 95;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    width: 50%;
+    color: var(--text-primary);
+    background: var(--bg-main);
+    border-left: 2px solid var(--border);
+}
+.split-pane-bar {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+}
+.split-pane-title {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    font: 600 1rem/1.6 var(--font-hebrew);
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.split-pane-bar button {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    color: var(--interactive);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font: 400 1.4rem/1 var(--font-main);
+    cursor: pointer;
+}
+.split-pane-bar button:hover:not(:disabled) { color: var(--interactive-hover); background: var(--surface-3); }
+.split-pane-bar button:focus-visible { outline: 2px solid var(--interactive); outline-offset: 1px; }
+.split-pane-bar button:disabled { opacity: .3; cursor: default; }
+.split-pane-body { position: relative; flex: 1; min-height: 0; }
+.split-pane-body iframe { display: block; width: 100%; height: 100%; border: 0; }
+.split-pane.is-pending iframe { visibility: hidden; }
+.split-pane-status {
+    position: absolute;
+    inset: 0 0 auto;
+    margin: 0;
+    padding: 32px 24px;
+    color: var(--text-secondary);
+    text-align: center;
+}
+.split-pane:not(.is-pending) .split-pane-status { display: none; }
+
+/* A referência aberta fica assinalada no verbete. */
+html.scriptura-dividida .split-origin {
+    outline: 2px solid var(--interactive);
+    outline-offset: 3px;
+    border-radius: 3px;
+}
+
+@media (max-width: 760px) {
+    html.scriptura-dividida body { width: 100%; height: 50vh; height: 50dvh; }
+    html.scriptura-dividida .split-pane {
+        top: auto;
+        width: 100%;
+        height: 50vh;
+        height: 50dvh;
+        border-top: 2px solid var(--border);
+        border-left: 0;
+    }
+    html.scriptura-dividida .back-to-top { right: 20px; bottom: calc(50dvh + 14px); }
+    .split-pane-bar { padding: 2px 8px; }
+}
+
+/* Dentro do painel: só o conteúdo referido, sem cabeçalho nem pesquisa. */
+html.scriptura-painel :is(.header, .dictionary-context, .entry-navigation) { display: none !important; }
+html.scriptura-painel .container { width: calc(100% - 24px); padding: 14px 0 40px; }
+html.scriptura-painel:has(.entry-card:not([hidden])) .search-section { display: none; }

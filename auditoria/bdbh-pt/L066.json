@@ -1,0 +1,439 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L066",
+   "quando": "2026-12-24T19:15:13+00:00",
+   "resultado": {
+    "A": 26,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 2633,
+     "r": "A",
+     "nota": "puro/limpo/justo; oposições e siglas P e H conferem",
+     "fonte_sha": "2e08ae2b73802482",
+     "pt_antes": "a110994f1ef8c5d8",
+     "pt_depois": "a110994f1ef8c5d8",
+     "links": 15
+    },
+    {
+     "o": 2634,
+     "r": "A",
+     "nota": "vidro; variante de van d. H. e ressalva de Frä conferem",
+     "fonte_sha": "aeba89882b790222",
+     "pt_antes": "bc3a87df836792fe",
+     "pt_depois": "bc3a87df836792fe",
+     "links": 1
+    },
+    {
+     "o": 2635,
+     "r": "A",
+     "nota": "formas gregas de 𝔊, A e 𝔊L junto dos versículos certos",
+     "fonte_sha": "846ed81094102ebb",
+     "pt_antes": "fb1f6c0591c25bd0",
+     "pt_depois": "fb1f6c0591c25bd0",
+     "links": 3
+    },
+    {
+     "o": 2636,
+     "r": "C",
+     "nota": "seis destinos corrigidos; concordância de Hup Bae; 296 links na ordem",
+     "edicoes": [
+      {
+       "de": "donde Hup Bae propõe נַגְבִּיר",
+       "para": "donde Hup Bae propõem נַגְבִּיר",
+       "por": "sujeito são dois autores, Hupfeld e Baethgen"
+      }
+     ],
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Psalms 88:6",
+       "tipo": "emenda",
+       "por": "a forma זכרתם está em Sl 88.6, não em 86.6"
+      },
+      {
+       "n": 35,
+       "alvo": "Jeremiah 31:20",
+       "tipo": "emenda",
+       "por": "o infinitivo זָכֹר está em Jr 31.20 (זכר אזכרנו), não em 31.30"
+      },
+      {
+       "n": 52,
+       "alvo": "Psalms 137:5",
+       "tipo": "contexto",
+       "por": "v. 5 de Sl 137, onde está שׁכח, paralelo do v. 6; herdou Sl 77"
+      },
+      {
+       "n": 62,
+       "alvo": "Ezekiel 36:31",
+       "tipo": "emenda",
+       "por": "lembrar os maus caminhos (וזכרתם) está em Ez 36.31, não em 36.21"
+      },
+      {
+       "n": 105,
+       "alvo": "Jonah 2:8",
+       "tipo": "contexto",
+       "por": "Jo é Jonas: 'lembrei-me de YHWH' (זכרתי) está em Jn 2.8, não em Joel"
+      },
+      {
+       "n": 177,
+       "alvo": "Exodus 6:5",
+       "tipo": "emenda",
+       "por": "lembrar a aliança (ואזכר את בריתי) está em Êx 6.5, não em 6.25"
+      }
+     ],
+     "fonte": [
+      "palmireno דרכנא, evidente troca por דכרנא",
+      "כְּזָכְרֵנִי em Sl 137.1, onde o texto traz בזכרנו",
+      "שׁכה (Jó 11.16) e שׁבח (Gn 40.23) por שׁכח",
+      "עשׂזת חסד por עשׂות חסד (Sl 109.16)",
+      "שׂמר por שׁמר (Dt 5.12)",
+      "בִּי por כִּי em Jó 7.7",
+      "יִזָּֽכְדוּ por יִזָּֽכְרוּ (Os 2.19)",
+      "זְהִזְכַּרְתַּנִי por וְהִזְכַּרְתַּנִי (Gn 40.14)",
+      "rótulos errados: ψ 86:6, Je 31:30, Ez 36:21, Is 46:48, Ex 6:25"
+     ],
+     "fonte_sha": "3a533c78afd8c8ac",
+     "pt_antes": "f5fd44b64d8b57f9",
+     "pt_depois": "cf290702b6a860f9",
+     "links": 296
+    },
+    {
+     "o": 2637,
+     "r": "A",
+     "nota": "equivalência com זכריה e nome fenício conferem",
+     "fonte_sha": "0161cee00eabcd94",
+     "pt_antes": "9fa662dd3bb00914",
+     "pt_depois": "9fa662dd3bb00914",
+     "links": 2
+    },
+    {
+     "o": 2638,
+     "r": "A",
+     "nota": "remissão ao verbete seguinte; Êx 17.14 confere",
+     "fonte_sha": "0f286b3bf6de5d0c",
+     "pt_antes": "f57479b8f583c6bb",
+     "pt_depois": "f57479b8f583c6bb",
+     "links": 1
+    },
+    {
+     "o": 2639,
+     "r": "A",
+     "nota": "verbos paralelos מחה, השׁבית, הכרית e אבד junto dos links certos",
+     "fonte": [
+      "יִמֵי הַפּוּרִים por יְמֵי הַפּוּרִים (Et 9.28)"
+     ],
+     "fonte_sha": "88376903e8620d74",
+     "pt_antes": "6680de0aa1d2da7b",
+     "pt_depois": "6680de0aa1d2da7b",
+     "links": 31
+    },
+    {
+     "o": 2640,
+     "r": "C",
+     "nota": "leitura de Êx 34.19 corrigida; grupos P, H e JE conferem",
+     "edicoes": [
+      {
+       "de": "leia-se הַזָּכָר pelo texto massorético תִּזָּכָר",
+       "para": "leia-se הַזָּכָר em lugar do texto massorético תִּזָּכָר",
+       "por": "'read X for MT Y' = ler X em lugar de Y; 'pelo' sugeria seguir o TM"
+      }
+     ],
+     "fonte_sha": "27f9ddb45c74ec3c",
+     "pt_antes": "5c1b17565b377398",
+     "pt_depois": "2f7a77877d7cce93",
+     "links": 82
+    },
+    {
+     "o": 2641,
+     "r": "C",
+     "nota": "regência da ordem de matar em Dt 20.13 corrigida",
+     "edicoes": [
+      {
+       "de": "‹4› ordenados a serem mortos",
+       "para": "‹4› cuja morte é ordenada",
+       "por": "'commanded to be slain': construção agramatical em português"
+      }
+     ],
+     "fonte_sha": "96be345b85e438e0",
+     "pt_antes": "e2dc0dd46760ceb1",
+     "pt_depois": "3f2377353a6379db",
+     "links": 5
+    },
+    {
+     "o": 2642,
+     "r": "C",
+     "nota": "Ne 11.17: emenda proposta, não leitura do texto",
+     "edicoes": [
+      {
+       "de": "onde se lê זכרי",
+       "para": "onde se deve ler זכרי",
+       "por": "'where read' é instrução de emenda; o texto traz זבדי"
+      }
+     ],
+     "fonte_sha": "e4bd4623c4544ce2",
+     "pt_antes": "4b0a3218003ede08",
+     "pt_depois": "14df4ce2f3b12b98",
+     "links": 14
+    },
+    {
+     "o": 2643,
+     "r": "C",
+     "nota": "pontuação da remissão a זכרי 3 c corrigida",
+     "edicoes": [
+      {
+       "de": "cf. ‹7› acima. <b>3 c.</b>",
+       "para": "cf. ‹7› acima, <b>3 c.</b>",
+       "por": "ponto da abreviação supr. partia a remissão"
+      }
+     ],
+     "fonte_sha": "5360b05e6ce08b78",
+     "pt_antes": "749c83be8e290c16",
+     "pt_depois": "ad941b87acd44261",
+     "links": 11
+    },
+    {
+     "o": 2644,
+     "r": "A",
+     "nota": "objetos memoriais, Di/Che/Du e grupos P conferem; asterisco solto",
+     "fonte": [
+      "^{*} depois de Jó 13.12 sem nota correspondente"
+     ],
+     "impresso": "Ver se o asterisco depois de Jó 13.12 (fim da acepção 1) remete a nota de rodapé omitida.",
+     "fonte_sha": "99e7eee098a9079a",
+     "pt_antes": "862c8a6e126fee9f",
+     "pt_depois": "862c8a6e126fee9f",
+     "links": 32
+    },
+    {
+     "o": 2645,
+     "r": "A",
+     "nota": "doze grupos de homônimos; 'v. i.' é remissão a I. [זכר]",
+     "fonte_sha": "46d9959507b980d2",
+     "pt_antes": "eb99f1649fab9a12",
+     "pt_depois": "eb99f1649fab9a12",
+     "links": 45
+    },
+    {
+     "o": 2646,
+     "r": "A",
+     "nota": "infinitivo aramaico; olíbano, farinha e exceções com אשׁה conferem",
+     "fonte_sha": "20c8956bf5880f8b",
+     "pt_antes": "26408afeba2dc7dc",
+     "pt_depois": "26408afeba2dc7dc",
+     "links": 11
+    },
+    {
+     "o": 2647,
+     "r": "A",
+     "nota": "cronista; remissão ao Hifil de זכר",
+     "fonte_sha": "499571c54743b417",
+     "pt_antes": "a5cea50660ccc0c8",
+     "pt_depois": "a5cea50660ccc0c8",
+     "links": 1
+    },
+    {
+     "o": 2648,
+     "r": "A",
+     "nota": "raiz do seguinte, sentido desconhecido",
+     "fonte_sha": "62bc7a22e92d9924",
+     "pt_antes": "123960c8d52ca3e4",
+     "pt_depois": "123960c8d52ca3e4",
+     "links": 0
+    },
+    {
+     "o": 2649,
+     "r": "A",
+     "nota": "benjamita de 1Cr 8.18; três formas gregas intactas",
+     "fonte_sha": "5e77174695f6610a",
+     "pt_antes": "47aa3b79e522b2dd",
+     "pt_depois": "47aa3b79e522b2dd",
+     "links": 1
+    },
+    {
+     "o": 2650,
+     "r": "A",
+     "nota": "glosas árabes da flecha e do ferrolho, aramaico das lágrimas",
+     "fonte_sha": "5116dd6cebe17d19",
+     "pt_antes": "55649616eab2a59b",
+     "pt_depois": "55649616eab2a59b",
+     "links": 0
+    },
+    {
+     "o": 2651,
+     "r": "A",
+     "nota": "garfo de três dentes; 1Sm 2.13-14 e Driver",
+     "fonte_sha": "6dcc0de121e99a73",
+     "pt_antes": "a2000b6c637aeafc",
+     "pt_depois": "a2000b6c637aeafc",
+     "links": 2
+    },
+    {
+     "o": 2652,
+     "r": "A",
+     "nota": "plurais e distinção entre altar do tabernáculo e templo",
+     "fonte_sha": "15f6048e8ddf1312",
+     "pt_antes": "0a8cea89b456e326",
+     "pt_depois": "0a8cea89b456e326",
+     "links": 10
+    },
+    {
+     "o": 2653,
+     "r": "A",
+     "nota": "Nifal de זלל frente a נזל; três versículos legítimos",
+     "fonte_sha": "dd65342d6dfdb14c",
+     "pt_antes": "222be930a59f3bfe",
+     "pt_depois": "222be930a59f3bfe",
+     "links": 3
+    },
+    {
+     "o": 2654,
+     "r": "A",
+     "nota": "gavinhas trêmulas; figura da destruição dos assírios",
+     "fonte_sha": "15dd54705f07418e",
+     "pt_antes": "474514bc8a50f70b",
+     "pt_depois": "474514bc8a50f70b",
+     "links": 1
+    },
+    {
+     "o": 2655,
+     "r": "A",
+     "nota": "Qal 1 e 2, Hifil causativo; crítica à atribuição a זול",
+     "fonte_sha": "35ac3cfefdb6789e",
+     "pt_antes": "a738917098f7d1fa",
+     "pt_depois": "a738917098f7d1fa",
+     "links": 12
+    },
+    {
+     "o": 2656,
+     "r": "A",
+     "nota": "Sl 12.9 e variante de van d. H. conferem",
+     "fonte_sha": "3dbad9b4e281b5c7",
+     "pt_antes": "347e9fc8ab349d9f",
+     "pt_depois": "347e9fc8ab349d9f",
+     "links": 1
+    },
+    {
+     "o": 2657,
+     "r": "A",
+     "nota": "raiz quadrilítera; remissão às referências abaixo",
+     "fonte_sha": "ebaaa719b6ec73a2",
+     "pt_antes": "4c0525797bd1ca93",
+     "pt_depois": "4c0525797bd1ca93",
+     "links": 0
+    },
+    {
+     "o": 2658,
+     "r": "A",
+     "nota": "fome, vento e zelo com os versículos certos",
+     "fonte_sha": "1f561bf3537f1654",
+     "pt_antes": "894448115c55f587",
+     "pt_depois": "894448115c55f587",
+     "links": 6
+    },
+    {
+     "o": 2659,
+     "r": "A",
+     "nota": "Pael aramaico, siríaco, hebraico novo e árabe na ordem certa",
+     "fonte_sha": "01049ad020806688",
+     "pt_antes": "420dbcc4edf731e6",
+     "pt_depois": "420dbcc4edf731e6",
+     "links": 0
+    },
+    {
+     "o": 2660,
+     "r": "A",
+     "nota": "serva de Lia; grupos J e P conferem",
+     "fonte_sha": "55cf272f608b3245",
+     "pt_antes": "6789c3ea69bae465",
+     "pt_depois": "6789c3ea69bae465",
+     "links": 7
+    },
+    {
+     "o": 2661,
+     "r": "A",
+     "nota": "Sl 17.3 com as três leituras; Pv 30.32 e remissão a נבל",
+     "fonte_sha": "4841d4450727707d",
+     "pt_antes": "c8684e3efb44b226",
+     "pt_depois": "c8684e3efb44b226",
+     "links": 29
+    },
+    {
+     "o": 2662,
+     "r": "A",
+     "nota": "sentido mau; paralelo de Sl 140.9",
+     "fonte_sha": "f64cbaff2e119f43",
+     "pt_antes": "501eb0f1f7b47540",
+     "pt_depois": "501eb0f1f7b47540",
+     "links": 1
+    },
+    {
+     "o": 2663,
+     "r": "C",
+     "nota": "seis versículos de Ez 22 e 23 religados; colchete final",
+     "edicoes": [
+      {
+       "de": "[Em ‹35›, ‹36›; ‹37› suprimidos por Co,",
+       "para": "[Em ‹35›, ‹36›; ‹37› suprimido por Co,",
+       "por": "'suprimidos' não concorda: o suprimido é o termo זמה nesses versículos"
+      }
+     ],
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Ezekiel 22:11",
+       "tipo": "contexto",
+       "por": "segue 22:9; בזמה טמא está em Ez 22.11"
+      },
+      {
+       "n": 29,
+       "alvo": "Ezekiel 23:29",
+       "tipo": "contexto",
+       "por": "segue 23:21, 27; זמה está em Ez 23.29"
+      },
+      {
+       "n": 30,
+       "alvo": "Ezekiel 23:35",
+       "tipo": "contexto",
+       "por": "segue 23:21, 27; זמה está em Ez 23.35"
+      },
+      {
+       "n": 31,
+       "alvo": "Ezekiel 23:44",
+       "tipo": "contexto",
+       "por": "segue 23:21, 27; זמה está em Ez 23.44"
+      },
+      {
+       "n": 32,
+       "alvo": "Ezekiel 23:48",
+       "tipo": "contexto",
+       "por": "segue 23:21, 27; זמה está em Ez 23.48"
+      },
+      {
+       "n": 33,
+       "alvo": "Ezekiel 23:49",
+       "tipo": "contexto",
+       "por": "segue 23:21, 27; זמה está em Ez 23.49"
+      }
+     ],
+     "fonte_sha": "a9c103c5014e6267",
+     "pt_antes": "1388f1019ef0ceb5",
+     "pt_depois": "a7b75ce3d28f0a28",
+     "links": 37
+    },
+    {
+     "o": 2664,
+     "r": "A",
+     "nota": "três levitas gersonitas; 1Cr 6 na numeração hebraica",
+     "fonte_sha": "05d903e3030e73a6",
+     "pt_antes": "4041bbd7f4b95c52",
+     "pt_depois": "4041bbd7f4b95c52",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

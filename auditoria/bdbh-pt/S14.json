@@ -1,0 +1,99 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S14",
+   "quando": "2026-12-25T21:22:21+00:00",
+   "resultado": {
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 6992,
+     "r": "C",
+     "nota": "link de בִּלְתִּי passa do verbete remissivo ao artigo completo",
+     "refs": [
+      {
+       "n": 84,
+       "alvo": "BDB, בֵ֫לֶת",
+       "tipo": "lexico",
+       "por": "art. 1286 só remete; o artigo com עַד־בִּלְתִּי ad fin. é o 1256"
+      }
+     ],
+     "fonte_sha": "3c8e0b353af179a2",
+     "pt_antes": "b8b6652cfa062bf4",
+     "pt_depois": "b8b6652cfa062bf4",
+     "links": 286
+    },
+    {
+     "o": 7052,
+     "r": "C",
+     "nota": "link de כֹּל passa do verbete remissivo ao artigo completo",
+     "refs": [
+      {
+       "n": 46,
+       "alvo": "BDB, כֹּל²",
+       "tipo": "lexico",
+       "por": "art. 4479 só remete; a seção 1 f está no artigo do substantivo"
+      }
+     ],
+     "fonte_sha": "5f35a3b209add2f4",
+     "pt_antes": "337dd0131653f874",
+     "pt_depois": "337dd0131653f874",
+     "links": 193
+    },
+    {
+     "o": 7091,
+     "r": "C",
+     "nota": "link de מַעְיָן passa do verbete remissivo ao artigo completo",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "BDB, מַעְיָן²",
+       "tipo": "lexico",
+       "por": "art. 5621 só remete; Sl 87:7 é tratado no artigo do substantivo"
+      }
+     ],
+     "fonte_sha": "33c27f89d6cbf66a",
+     "pt_antes": "0b5a84eb14554bdc",
+     "pt_depois": "0b5a84eb14554bdc",
+     "links": 4
+    },
+    {
+     "o": 7101,
+     "r": "C",
+     "nota": "link de צַלְמָוֶת passa do verbete remissivo ao artigo completo",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "BDB, צַלְמָ֫וֶת",
+       "tipo": "lexico",
+       "por": "art. 8417 só remete; Jó 16:16 é tratado no artigo do substantivo"
+      }
+     ],
+     "fonte_sha": "0e3adc76cb50238a",
+     "pt_antes": "5608a89c12e70c3b",
+     "pt_depois": "5608a89c12e70c3b",
+     "links": 16
+    },
+    {
+     "o": 7144,
+     "r": "C",
+     "nota": "link de עַל passa do verbete remissivo ao artigo completo",
+     "refs": [
+      {
+       "n": 150,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "art. 7287 só remete; a seção II 1 d está no artigo da preposição"
+      }
+     ],
+     "fonte_sha": "585fe419af2b246e",
+     "pt_antes": "8c148cc4f74ec17a",
+     "pt_depois": "8c148cc4f74ec17a",
+     "links": 171
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L194",
+   "quando": "2026-12-25T11:20:25+00:00",
+   "resultado": {
+    "A": 6,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 7890,
+     "r": "A",
+     "nota": "troncos Nifal a Hitpael, glosas e citações curtas de Je, 1 Ch, ψ e Jb conferem",
+     "fonte": [
+      "\"Ges§ 7500\" (duas vezes): número de parágrafo corrompido, provavelmente § 75 oo"
+     ],
+     "fonte_sha": "e5b979b4f1639f5b",
+     "pt_antes": "a078342fd5c5e218",
+     "pt_depois": "a078342fd5c5e218",
+     "links": 64
+    },
+    {
+     "o": 7904,
+     "r": "C",
+     "nota": "concubina; 1 K 11:13 corrigido para 11:3",
+     "refs": [
+      {
+       "n": 25,
+       "alvo": "I Kings 11:3",
+       "tipo": "emenda",
+       "por": "1 Rs 11.3 traz פִּלַגְשִׁים שְׁלֹשׁ מֵאוֹת; 11.13 não tem a palavra"
+      }
+     ],
+     "fonte": [
+      "\"1 K 11:13\" por 11:3",
+      "\"פִּילַנְשׁוֹ\" por פִּילַגְשׁוֹ (Gn 22:24)",
+      "\"proposes young girl\" por prop. (= propriamente)"
+     ],
+     "fonte_sha": "f95c0b26bc0d8916",
+     "pt_antes": "9ddde9ce6fc5af37",
+     "pt_depois": "9ddde9ce6fc5af37",
+     "links": 30
+    },
+    {
+     "o": 7907,
+     "r": "A",
+     "nota": "homônimo com פלא, emendas de ψ 4:4 e 139:14 e regência conferem",
+     "fonte_sha": "9788da51ba342f83",
+     "pt_antes": "6e0248fc7f8f5f82",
+     "pt_depois": "6e0248fc7f8f5f82",
+     "links": 13
+    },
+    {
+     "o": 7909,
+     "r": "A",
+     "nota": "fender, perfurar, dar à luz; emenda תְּפַלַּטְנָה com Jb 21:10 confere",
+     "fonte": [
+      "\"פֹּלֵהַ\" por פֹּלֵחַ (ψ 141:7)"
+     ],
+     "fonte_sha": "ebe88ecfb485c6df",
+     "pt_antes": "9ebacc1e7085a167",
+     "pt_depois": "9ebacc1e7085a167",
+     "links": 6
+    },
+    {
+     "o": 7916,
+     "r": "C",
+     "nota": "\"supr.\" ambíguo desfeito; citações curtas de Ez, Ju e Je conferem",
+     "edicoes": [
+      {
+       "de": "(supr. no v. ‹17›",
+       "para": "(suprimir no v. ‹17›",
+       "por": "del. = suprimir; \"supr.\" lê-se como supra"
+      }
+     ],
+     "fonte": [
+      "\"פְּלְיטָיו\" por פְּלִיטָיו (Ob 14)"
+     ],
+     "fonte_sha": "cedc9e2012a2d1c9",
+     "pt_antes": "f43f5c6a40cf502b",
+     "pt_depois": "f9ff6ca0f3d38374",
+     "links": 23
+    },
+    {
+     "o": 7929,
+     "r": "C",
+     "nota": "Ez 10:1 era Esdras; imperativo recuperado; letra intrusa retirada",
+     "edicoes": [
+      {
+       "de": "etc.; ei. הִתְפַּלֵּל ‹11›",
+       "para": "etc.; Imv. הִתְפַּלֵּל ‹11›",
+       "por": "\"ei.\" é corrupção de Imv.; Nm 21.7 traz o imperativo"
+      },
+      {
+       "de": "‹45›;s ‹46›",
+       "para": "‹45›; ‹46›",
+       "por": "letra \"s\" intrusa da fonte digital"
+      }
+     ],
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Ezra 10:1",
+       "tipo": "emenda",
+       "por": "Ed 10.1 traz וּכְהִתְפַּלֵּל עֶזְרָא, infinitivo construto; Ez 10.1 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"Ez 10:1\" por Ezr 10:1",
+      "\"ei. הִתְפַּלֵּל\" por Imv.",
+      "\"2 S 7:27;s\": letra intrusa"
+     ],
+     "fonte_sha": "34f81705ab0a5dbe",
+     "pt_antes": "b0166a6d6660aa02",
+     "pt_depois": "861bbce0e0754add",
+     "links": 69
+    },
+    {
+     "o": 7939,
+     "r": "A",
+     "nota": "gentílico errôneo; emendas הַפַּלְטִי e הַגִּלֹנִי conferem com 2 S 23",
+     "fonte_sha": "5d1cd0e125a6ccf5",
+     "pt_antes": "76b2ba12f80efe82",
+     "pt_depois": "76b2ba12f80efe82",
+     "links": 7
+    },
+    {
+     "o": 7942,
+     "r": "A",
+     "nota": "pesar e nivelar; destino Pr 5:21 da tabela confere",
+     "fonte": [
+      "\"Pt. מְפַלֵּס 5:11\" por 5:21"
+     ],
+     "fonte_sha": "25b5ce4bf0b7bf2f",
+     "pt_antes": "af87b5598339ff53",
+     "pt_depois": "af87b5598339ff53",
+     "links": 10
+    },
+    {
+     "o": 7949,
+     "r": "A",
+     "nota": "Ketiv e Qere de Mi 1:10, línguas cognatas e versões conferem",
+     "fonte_sha": "328ee1c8d69b351a",
+     "pt_antes": "85f3258f6e0b6502",
+     "pt_depois": "85f3258f6e0b6502",
+     "links": 5
+    },
+    {
+     "o": 7951,
+     "r": "C",
+     "nota": "\"17\" é o capítulo 17 de 1 Samuel, não o versículo 17",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Samuel 17",
+       "tipo": "contexto",
+       "por": "+ 27 vezes em 1 S 17: capítulo inteiro; 17.17 não menciona o filisteu"
+      }
+     ],
+     "fonte_sha": "d57d7710f122d19c",
+     "pt_antes": "7df6d4e8d37a2ccc",
+     "pt_depois": "7df6d4e8d37a2ccc",
+     "links": 32
+    },
+    {
+     "o": 7954,
+     "r": "C",
+     "nota": "quatro citações de Dt haviam herdado Gênesis",
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "Deuteronomy 4:9",
+       "tipo": "contexto",
+       "por": "\"especially in Dt\": Dt 4.9 הִשָּׁמֶר לְךָ … פֶּן"
+      },
+      {
+       "n": 28,
+       "alvo": "Deuteronomy 4:23",
+       "tipo": "contexto",
+       "por": "Dt 4.23 הִשָּׁמְרוּ לָכֶם פֶּן"
+      },
+      {
+       "n": 29,
+       "alvo": "Deuteronomy 6:12",
+       "tipo": "contexto",
+       "por": "Dt 6.12 הִשָּׁמֶר לְךָ פֶּן"
+      },
+      {
+       "n": 30,
+       "alvo": "Deuteronomy 8:11",
+       "tipo": "contexto",
+       "por": "Dt 8.11 הִשָּׁמֶר לְךָ פֶּן"
+      }
+     ],
+     "fonte": [
+      "\"הִששָּׁמֶר־לְךָ\" com ש duplicado, por הִשָּׁמֶר",
+      "\"פֶּזִ־\" em 1 b, por פֶּן־",
+      "\"proposes subst. cstr.\" por prop."
+     ],
+     "fonte_sha": "3ff3ec0e5acb45eb",
+     "pt_antes": "38ecdc4a57e4e7b2",
+     "pt_depois": "38ecdc4a57e4e7b2",
+     "links": 55
+    },
+    {
+     "o": 7956,
+     "r": "C",
+     "nota": "\"except\" era \"expect\" (esperar, Hg 1:9); sinais e letra intrusos retirados",
+     "edicoes": [
+      {
+       "de": "= exceto ‹105›",
+       "para": "= <i>esperar</i> ‹105›",
+       "por": "a fonte traz \"except\" por \"expect\": Ag 1.9 פָּנֹה אֶל־הַרְבֵּה, esperar muito"
+      },
+      {
+       "de": "com > אֶל־י׳ (no culto)",
+       "para": "com אֶל־י׳ (no culto)",
+       "por": "sinal > intruso"
+      },
+      {
+       "de": "(cf.> הפך ‹127›)",
+       "para": "(cf. הפך ‹127›)",
+       "por": "sinal > intruso"
+      },
+      {
+       "de": "‹54›;s ‹55›",
+       "para": "‹54›; ‹55›",
+       "por": "letra \"s\" intrusa da fonte digital"
+      }
+     ],
+     "fonte": [
+      "\"= except Hg 1:9\" por \"= expect\"",
+      "\"c.> אֶל־י׳\" e \"cf.> הפך\": sinal > sem sentido",
+      "\"Ju 18:21;s\": letra intrusa",
+      "\"47:9\" por Ez 47:2",
+      "glosa árabe \"banish\" de فَنِى, provavelmente \"vanish\"",
+      "parêntese aberto em \"turn (with the back\""
+     ],
+     "impresso": "No início do artigo, ver se a glosa do árabe فَنِى é \"pass away, vanish\" ou \"banish\".",
+     "fonte_sha": "2c072b0e738df504",
+     "pt_antes": "5986156f2c30e57b",
+     "pt_depois": "95552e4258797984",
+     "links": 135
+    }
+   ]
+  }
+ ]
+}

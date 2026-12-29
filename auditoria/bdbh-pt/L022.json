@@ -1,0 +1,282 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L022",
+   "quando": "2026-12-24T15:35:38+00:00",
+   "resultado": {
+    "P": 1,
+    "C": 5,
+    "A": 10
+   },
+   "artigos": [
+    {
+     "o": 981,
+     "r": "P",
+     "nota": "1 S 17:11 não traz בְּ e ψ 109:25 não traz בְּ; destinos certos não provados",
+     "edicoes": [
+      {
+       "de": "בַּקּשְׁרִיםestá",
+       "para": "בַּקּשְׁרִים está",
+       "por": "espaço faltante"
+      },
+      {
+       "de": "meu auxílio; veja-se ‹112›",
+       "para": "meu auxílio, versículo ‹112›",
+       "por": "v = versículo (35:16), não 'veja-se'"
+      },
+      {
+       "de": "para invadir, (עָלָה)",
+       "para": "para invadir (עָלָה)",
+       "por": "vírgula intrusa"
+      },
+      {
+       "de": "propõe uma advertência enérgica",
+       "para": "propriamente, protestar em voz alta",
+       "por": "prop. = propriamente; sentido 'to protest loudly'"
+      },
+      {
+       "de": "(דָּם); veja-se ‹160›",
+       "para": "(דָּם), versículo ‹160›",
+       "por": "v = versículo (1 K 2:44), não 'veja-se'"
+      },
+      {
+       "de": "הֵרִיחַ בְּ, cheirar <i>a</i>",
+       "para": "הֵרִיחַ בְּ aspirar o cheiro <i>de</i>",
+       "por": "'cheirar a' significa ter cheiro de; o EN é 'smell at'; vírgula intrusa"
+      },
+      {
+       "de": "em lugar de «<i>com</i> infortúnio estava isso em sua casa»",
+       "para": "«pois <i>com</i> infortúnio estava isso em sua casa»",
+       "por": "'for' traduz כִּי (pois), não 'em lugar de'"
+      },
+      {
+       "de": "em lugar de «<i>com</i> terror [estavam] sob ameaça dos povos das terras»",
+       "para": "«pois <i>com</i> terror (estava isso) sobre eles, da parte dos povos das terras»",
+       "por": "'for' traduz כִּי; restituído 'upon them from the peoples'"
+      }
+     ],
+     "refs": [
+      {
+       "n": 100,
+       "alvo": "Psalms 54:6",
+       "tipo": "emenda",
+       "por": "o predicado plural com בְּ é בְּסֹמְכֵי נַפְשִׁי, em 54:6; 54:5 não o tem"
+      },
+      {
+       "n": 164,
+       "alvo": "Ezekiel 11:21",
+       "tipo": "contexto",
+       "por": "a frase diz 'often in Ez'; Ez 11:21 traz דרכם בראשם נתתי; 1 K 11:21 não serve"
+      }
+     ],
+     "fonte": [
+      "'proposes to protest loudly' é má expansão de prop. (= propriamente)",
+      "formas com erro tipográfico: הִכָּהַ (הִכָּה), שָׁחַק (שִׂחֵק, Jb 40:29), בְּהֹדֶשׁ (בְּחֹדֶשׁ, 1 Ch 27:1), רֹאֹשׁ (רֹאשׁ)",
+      "'54:5' em vez de 54:6 (numeração hebraica)",
+      "1 S 17:11 citado como Beth essentiae, mas o versículo não tem בְּ",
+      "ψ 109:25 citado para הֵנִיעַ בְּרֹאשׁ, mas o UXLC traz יְנִיעוּן רֹאשָׁם, sem בְּ (Je 18:16 traz וְיָנִיד בְּרֹאשׁוֹ, outro verbo)"
+     ],
+     "impresso": "Conferir as citações '1 S 17:11' (I.7.b, fim) e 'ψ 109:25' (III.4, הֵנִיעַ בְּרֹאשׁ).",
+     "fonte_sha": "6e8bb37a81aabd53",
+     "pt_antes": "16c4a06f7fa91cf3",
+     "pt_depois": "62849a98915e9df9",
+     "links": 431
+    },
+    {
+     "o": 982,
+     "r": "C",
+     "nota": "sigla Kt repetida em Is 25:10; Qerê/Ketiv conferidos",
+     "edicoes": [
+      {
+       "de": "< Ketiv < Kt <span dir=\"rtl\">",
+       "para": "< Ketiv <span dir=\"rtl\">",
+       "por": "sigla duplicada, com 'Kt' não traduzido"
+      }
+     ],
+     "fonte_sha": "daf2e1bd02f51ab5",
+     "pt_antes": "6548e4c519085365",
+     "pt_depois": "6976b9a65acfd038",
+     "links": 11
+    },
+    {
+     "o": 983,
+     "r": "A",
+     "nota": "abreviação de בֶּן־ e בֵּית em nomes próprios; q.v. aplicado aos dois",
+     "fonte_sha": "dbb4e723ad8ffde2",
+     "pt_antes": "0dbe8bb49bf74eba",
+     "pt_depois": "0dbe8bb49bf74eba",
+     "links": 0
+    },
+    {
+     "o": 984,
+     "r": "A",
+     "nota": "remissão a בּוֹא",
+     "fonte_sha": "01586d35a2a53882",
+     "pt_antes": "f503d1e2db43fe2b",
+     "pt_depois": "f503d1e2db43fe2b",
+     "links": 1
+    },
+    {
+     "o": 985,
+     "r": "A",
+     "nota": "formas do Piel e glosas de Dt 1:5, 27:8 e Hb 2:2",
+     "fonte": [
+      "'Lag prop. for Qal': prop. pode ser 'propõe' ou 'propriamente'; mantido 'propõe'"
+     ],
+     "fonte_sha": "08e507722cb84b47",
+     "pt_antes": "bfaba03ab7169c71",
+     "pt_depois": "bfaba03ab7169c71",
+     "links": 6
+    },
+    {
+     "o": 986,
+     "r": "C",
+     "nota": "frase de שָׁאַב truncada e parêntese sem abertura",
+     "edicoes": [
+      {
+       "de": "retira-se água dele por meio de (שָׁאַב)",
+       "para": "a água é retirada dele, tirando-a com vasilha (שָׁאַב)",
+       "por": "frase truncada: EN 'taken from it by drawing'"
+      },
+      {
+       "de": "‹38›); cf. também ‹39›",
+       "para": "‹38›); (cf. também ‹39›",
+       "por": "parêntese de abertura omitido"
+      }
+     ],
+     "fonte_sha": "20332de051c8010a",
+     "pt_antes": "363a1e1e548d5112",
+     "pt_depois": "bd5afb80ee6d3d17",
+     "links": 62
+    },
+    {
+     "o": 987,
+     "r": "A",
+     "nota": "remissão a בְּאֵר 3. a",
+     "fonte_sha": "6a046eab1a1ee63d",
+     "pt_antes": "f5106c12d9ab6ee7",
+     "pt_depois": "f5106c12d9ab6ee7",
+     "links": 1
+    },
+    {
+     "o": 988,
+     "r": "C",
+     "nota": "glosa de לְחִי malformada; demais siglas conferem",
+     "edicoes": [
+      {
+       "de": "<i>queixada</i>(-<i>osso</i>)",
+       "para": "<i>queixada</i> (<i>osso da queixada</i>)",
+       "por": "decalque agramatical de 'Jaw(-bone)'"
+      }
+     ],
+     "fonte_sha": "8156c87319f3fe6c",
+     "pt_antes": "befe978b1880f31c",
+     "pt_depois": "8b8938e4146437e5",
+     "links": 5
+    },
+    {
+     "o": 989,
+     "r": "A",
+     "nota": "contagens 13 e 18, 20 milhas, 12 horas e fórmulas Dã–Berseba",
+     "fonte_sha": "c5ff6b14caee484f",
+     "pt_antes": "ef12c4c20d80c8b7",
+     "pt_depois": "ef12c4c20d80c8b7",
+     "links": 45
+    },
+    {
+     "o": 990,
+     "r": "A",
+     "nota": "homem de Aser, 1 Ch 7:37",
+     "fonte_sha": "d8680dc5c2ddaf78",
+     "pt_antes": "3eecbe0fcd4fd8eb",
+     "pt_depois": "3eecbe0fcd4fd8eb",
+     "links": 1
+    },
+    {
+     "o": 991,
+     "r": "A",
+     "nota": "rubenita, 1 Ch 5:6",
+     "fonte_sha": "191e141a4846ed20",
+     "pt_antes": "2c5d2b7afef22fe9",
+     "pt_depois": "2c5d2b7afef22fe9",
+     "links": 1
+    },
+    {
+     "o": 992,
+     "r": "A",
+     "nota": "grafia massorética de 2 S 4:2 e בארות em Ne 7:29",
+     "fonte_sha": "47ab2727bb65bb83",
+     "pt_antes": "e0331e3d01394385",
+     "pt_depois": "e0331e3d01394385",
+     "links": 7
+    },
+    {
+     "o": 993,
+     "r": "C",
+     "nota": "corpo confere; gentílico do resumo errado",
+     "resumo": "בְאֵרֹתִי: Adjetivo gentílico: beerotita, sempre com artigo; plural הַבְּאֵרֹתִים.",
+     "fonte_sha": "a66cc1ef4ccf10d2",
+     "pt_antes": "af31eed16edd096a",
+     "pt_depois": "af31eed16edd096a",
+     "links": 6
+    },
+    {
+     "o": 994,
+     "r": "A",
+     "nota": "בני יעקן em Nu 33:31-32; região dos horeus",
+     "fonte_sha": "c8b214dd59f5099e",
+     "pt_antes": "0599fff09a733ca7",
+     "pt_depois": "0599fff09a733ca7",
+     "links": 3
+    },
+    {
+     "o": 995,
+     "r": "A",
+     "nota": "dúvida 'o homem de Beer?' e os dois portadores do nome",
+     "fonte_sha": "f96a819b0d465877",
+     "pt_antes": "c36479dc2518405d",
+     "pt_depois": "c36479dc2518405d",
+     "links": 2
+    },
+    {
+     "o": 996,
+     "r": "C",
+     "nota": "v = versículo em 2 S 23; 'for' = em lugar de; link Je 13",
+     "edicoes": [
+      {
+       "de": "<b>cisterna, cova, poço (</b>para בְּאֹר, cf.",
+       "para": "<b>cisterna, cova, poço (</b>em lugar de בְּאֹר, cf.",
+       "por": "'for' indica a forma substituída"
+      },
+      {
+       "de": "<i>poço</i>; veja-se o versículo ‹7›",
+       "para": "<i>poço</i> nos versículos ‹7›",
+       "por": "v = versículo: localiza o sentido, não é remissão"
+      },
+      {
+       "de": "<i>cova</i>; veja-se o versículo ‹9›",
+       "para": "<i>cova</i> no versículo ‹9›",
+       "por": "v = versículo: localiza o sentido, não é remissão"
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Jeremiah 2:13",
+       "tipo": "contexto",
+       "por": "'Je 2, 13' é Je 2:13, que traz בֹּארוֹת, citado no fim do artigo"
+      }
+     ],
+     "fonte": [
+      "'Je 2, 13' por Je 2:13 (provável sobrescrito do gênero)"
+     ],
+     "fonte_sha": "5b7cf33e650a69bb",
+     "pt_antes": "fb9564c02b710c76",
+     "pt_depois": "4d219ddfd1496ff2",
+     "links": 10
+    }
+   ]
+  }
+ ]
+}

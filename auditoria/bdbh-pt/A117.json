@@ -1,0 +1,50 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A117",
+   "quando": "2026-12-25T21:17:44+00:00",
+   "resultado": {
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 7310,
+     "r": "C",
+     "nota": "glosa duplicada em יעץ (‹757›) e remissão interna ‹1174›; 1.306 links e citações conferidos no UXLC",
+     "edicoes": [
+      {
+       "de": "com יעץ aconselhar, deliberar <i>sobre</i> ‹757›",
+       "para": "com יעץ deliberar <i>sobre</i> ‹757›",
+       "por": "EN traz uma só glosa, \"to counsel upon\"; a segunda era acréscimo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1174,
+       "alvo": "BDB, עַל²",
+       "tipo": "lexico",
+       "por": "\"cf. כתב על ספר above\" remete ao próprio artigo, II.1 (\"כתב על to write on a book\", ‹49›), não ao verbo כתב"
+      }
+     ],
+     "fonte": [
+      "‹937›: \"as far as, unto (nearly = עַל)\"; o sentido pede עַד",
+      "‹358›: עֲלֵי זָ֑נַח com a glosa \"sacrifice\"; UXLC Sl 50:5 זָבַח",
+      "‹496›: עַלאפְּנֵי por עַל־פְּנֵי (Jó 16:14)",
+      "‹623›: עַל־חַלֶּהֶם por עַל־הַלֶּחֶם",
+      "‹1048›: עֲלֵיבֶם e בְּעֵינֵיבֶם por עֲלֵיכֶם e בְּעֵינֵיכֶם",
+      "‹1075›: עַל אַהֲרֵי por עַל אַחֲרֵי; ‹1282›: מֵעֲלֵיחֶם por מֵעֲלֵיהֶם",
+      "‹459›: אּשֶׁר por אֲשֶׁר; vogais trocadas em עַלֵינוּ ‹103›, עַלָיו ‹109›, עַלַי ‹110›, יַשִּׁים ‹221›, נְהְפַּךְ ‹217›",
+      "‹651›: \"proposes leaning\" por prop. (= propriamente); PT já traz o sentido certo",
+      "erros tipográficos do inglês sem efeito no PT: \"in out idiom\" ‹63›, \"ortree\" ‹659›, \"giref\" ‹749›, \"prophecy over\" ‹750›"
+     ],
+     "impresso": "Confirmar no impresso, em II.7.c, \"nearly = עַד\" (não עַל) antes de Gn 49:13, e em II.1.f.(e) עֲלֵי זָבַח (não זָנַח) em Sl 50:5.",
+     "fonte_sha": "a4124c03d1ecb04e",
+     "pt_antes": "3446ad8fcfc79d90",
+     "pt_depois": "9f8c430b5a595375",
+     "links": 1306
+    }
+   ]
+  }
+ ]
+}

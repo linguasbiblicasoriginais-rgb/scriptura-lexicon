@@ -1,0 +1,396 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L089",
+   "quando": "2026-12-25T00:01:22+00:00",
+   "resultado": {
+    "C": 2,
+    "A": 37
+   },
+   "artigos": [
+    {
+     "o": 3658,
+     "r": "C",
+     "nota": "duas glosas corrigidas; Js 21:45, Sl 25:8 e 1Sm 29:10 𝔊 conferem",
+     "edicoes": [
+      {
+       "de": "טובה בעיניו <i>belo aos seus olhos</i>",
+       "para": "טובה בעיניו <i>bela aos seus olhos</i>",
+       "por": "Et 8:5: feminino, Ester fala de si mesma"
+      },
+      {
+       "de": "(ה)טוב(ים) = (<i>o</i>) <i>bem</i>",
+       "para": "(ה)טוב(ים) = (<i>os</i>) <i>bons</i>",
+       "por": "trata de pessoas (acepção 'do próprio homem'; Sl 125:4; Pv 2:20), não do bem abstrato"
+      }
+     ],
+     "fonte_sha": "a2f2e294511f864a",
+     "pt_antes": "6a61419fdbd4b578",
+     "pt_depois": "325a3d85debc7604",
+     "links": 395
+    },
+    {
+     "o": 3659,
+     "r": "A",
+     "nota": "objetos verbais, Je 7:6 e 25:7 (לרע לכם) e Ec 3:12 conferem",
+     "fonte_sha": "f6cd5b50e3e091a4",
+     "pt_antes": "5676762ea1c2b299",
+     "pt_depois": "5676762ea1c2b299",
+     "links": 98
+    },
+    {
+     "o": 3660,
+     "r": "A",
+     "nota": "lista de 2Cr 17:8 e variantes gregas conferem",
+     "fonte_sha": "d93397ce2c34f682",
+     "pt_antes": "2fa76cefa50fac14",
+     "pt_depois": "2fa76cefa50fac14",
+     "links": 1
+    },
+    {
+     "o": 3661,
+     "r": "A",
+     "nota": "exclusão H P Cr Ez, abstratos 3a-d e remissões a I e II טוֹב conferem",
+     "fonte_sha": "9e35ad3d4af55144",
+     "pt_antes": "fe25ce297003bf40",
+     "pt_depois": "fe25ce297003bf40",
+     "links": 41
+    },
+    {
+     "o": 3662,
+     "r": "A",
+     "nota": "formas, Sl 16:2 interrogativo e sentido 3 conferem; erro gráfico na fonte",
+     "fonte": [
+      "«טוֹבָחֶ֑ךָ» em Sl 65:12: erro por טוֹבָתֶ֑ךָ (ח por ת)"
+     ],
+     "fonte_sha": "f0d06656b3393444",
+     "pt_antes": "0dcc5f6c6def66f8",
+     "pt_depois": "0dcc5f6c6def66f8",
+     "links": 72
+    },
+    {
+     "o": 3663,
+     "r": "A",
+     "nota": "quatro portadores do nome, 𝔊 e Ne 7:62 conferem",
+     "fonte_sha": "b09f20de4007049d",
+     "pt_antes": "cc3dc9e33a996fce",
+     "pt_depois": "cc3dc9e33a996fce",
+     "links": 17
+    },
+    {
+     "o": 3664,
+     "r": "A",
+     "nota": "Τούβιον, Conder e distância de Taiyibeh conferem",
+     "fonte_sha": "6b991ee6cae5549b",
+     "pt_antes": "04ade6c3875bcf37",
+     "pt_depois": "04ade6c3875bcf37",
+     "links": 5
+    },
+    {
+     "o": 3665,
+     "r": "A",
+     "nota": "cognatos, 𝔗 de Jó 8:14 e pelo de cabra conferem",
+     "fonte_sha": "9a495b660786d5f5",
+     "pt_antes": "6fb45e2fb6eedd4f",
+     "pt_depois": "6fb45e2fb6eedd4f",
+     "links": 3
+    },
+    {
+     "o": 3666,
+     "r": "A",
+     "nota": "glosa e classe com gênero entre colchetes conferem",
+     "fonte_sha": "c830d5745437624b",
+     "pt_antes": "e77a02143b40d7f6",
+     "pt_depois": "e77a02143b40d7f6",
+     "links": 1
+    },
+    {
+     "o": 3667,
+     "r": "A",
+     "nota": "acusativos de Ez 13, latim e 'caiam' dos profetas conferem",
+     "fonte_sha": "ed5bb6a2f0cb02e9",
+     "pt_antes": "f29ffea64f7a2e59",
+     "pt_depois": "f29ffea64f7a2e59",
+     "links": 20
+    },
+    {
+     "o": 3668,
+     "r": "A",
+     "nota": "citação única de Ez 13:12 confere",
+     "fonte_sha": "511ccff8a3924489",
+     "pt_antes": "ee52962fb01f7d74",
+     "pt_depois": "ee52962fb01f7d74",
+     "links": 1
+    },
+    {
+     "o": 3669,
+     "r": "A",
+     "nota": "rejeição de 'rins' e preferência por camadas de nuvens conferem",
+     "fonte_sha": "79cb27b83e041bc9",
+     "pt_antes": "fb7387320cb62bf6",
+     "pt_depois": "fb7387320cb62bf6",
+     "links": 2
+    },
+    {
+     "o": 3670,
+     "r": "A",
+     "nota": "raiz sem significado conhecido, conforme a fonte",
+     "fonte_sha": "87f58bbb0dd7b235",
+     "pt_antes": "030cc7a053c57a0b",
+     "pt_depois": "030cc7a053c57a0b",
+     "links": 0
+    },
+    {
+     "o": 3671,
+     "r": "A",
+     "nota": "assírio ṭîṭu, símiles de rua e argila de oleiro conferem",
+     "fonte_sha": "06b45203a5769b1b",
+     "pt_antes": "61a8e56cd1e25dc3",
+     "pt_depois": "61a8e56cd1e25dc3",
+     "links": 14
+    },
+    {
+     "o": 3672,
+     "r": "A",
+     "nota": "remissão a טטף confere",
+     "fonte_sha": "c5d94ab5e3aefacf",
+     "pt_antes": "ebc8004dabf1cf4a",
+     "pt_depois": "ebc8004dabf1cf4a",
+     "links": 1
+    },
+    {
+     "o": 3673,
+     "r": "C",
+     "nota": "citação de Jeremias corrigida; demais formas e regências conferem",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "Jeremiah 16:13",
+       "tipo": "emenda",
+       "por": "16:13 traz והטלתי אתכם מעל הארץ הזאת על הארץ, a construção descrita; 16:3 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "«Je 16:3» por Je 16:13 (o próprio artigo cita 16:13 na lista de formas)"
+     ],
+     "fonte_sha": "388a043c210ed302",
+     "pt_antes": "a62520480fe8b7ef",
+     "pt_depois": "a62520480fe8b7ef",
+     "links": 26
+    },
+    {
+     "o": 3674,
+     "r": "A",
+     "nota": "conjectura de Du e infinitivo absoluto conferem",
+     "fonte_sha": "861610ca1329670f",
+     "pt_antes": "f83933eb7d30d73d",
+     "pt_depois": "f83933eb7d30d73d",
+     "links": 1
+    },
+    {
+     "o": 3675,
+     "r": "A",
+     "nota": "duas formas árabes e glosas conferem",
+     "fonte_sha": "ddaf86863b98775e",
+     "pt_antes": "5a0b9f04a22964be",
+     "pt_depois": "5a0b9f04a22964be",
+     "links": 0
+    },
+    {
+     "o": 3676,
+     "r": "A",
+     "nota": "pedras, vigas, colunas, romãs e הבקר errôneo por הפקעים conferem",
+     "fonte_sha": "dd913080a059b73a",
+     "pt_antes": "d256c6af08d01d29",
+     "pt_depois": "d256c6af08d01d29",
+     "links": 29
+    },
+    {
+     "o": 3677,
+     "r": "A",
+     "nota": "siríaco, ἔπαυλις e três sentidos conferem",
+     "fonte_sha": "4294d9ac3b6880a9",
+     "pt_antes": "a9475aaacb887bd0",
+     "pt_depois": "a9475aaacb887bd0",
+     "links": 14
+    },
+    {
+     "o": 3678,
+     "r": "A",
+     "nota": "Estrabão, Josefo, Lucas 3:1 e Itureia conferem",
+     "fonte_sha": "d02a5982e4c2d45d",
+     "pt_antes": "06f2a4eb7c962767",
+     "pt_depois": "06f2a4eb7c962767",
+     "links": 4
+    },
+    {
+     "o": 3679,
+     "r": "A",
+     "nota": "símile de Jó 9:26 confere; forma aramaica suspeita na fonte",
+     "fonte": [
+      "aramaico «טוּם» provavelmente por טוּס (cf. siríaco ܛܳܣ)"
+     ],
+     "impresso": "ver se a forma aramaica depois de ܛܳܣ é טוּס, e não טוּם",
+     "fonte_sha": "0c358ee5ab1bd409",
+     "pt_antes": "e9bbe4dfc0929341",
+     "pt_depois": "e9bbe4dfc0929341",
+     "links": 1
+    },
+    {
+     "o": 3680,
+     "r": "A",
+     "nota": "particípio Paʿlēl de Gn 21:16 e tiro de arco conferem",
+     "fonte_sha": "ae17700131e9f3f7",
+     "pt_antes": "18d72851e19db717",
+     "pt_depois": "18d72851e19db717",
+     "links": 1
+    },
+    {
+     "o": 3681,
+     "r": "A",
+     "nota": "singular com sujeito plural e alternativa טָח de טוח conferem",
+     "fonte_sha": "f11f32c23ba66413",
+     "pt_antes": "36f5910da958944a",
+     "pt_depois": "36f5910da958944a",
+     "links": 1
+    },
+    {
+     "o": 3682,
+     "r": "A",
+     "nota": "formas do Qal, dentes molares e léxicos siríacos conferem",
+     "fonte_sha": "a185d0b60092be3d",
+     "pt_antes": "d74705a071542761",
+     "pt_depois": "d74705a071542761",
+     "links": 16
+    },
+    {
+     "o": 3683,
+     "r": "A",
+     "nota": "Lm 5:13 e parêntese explicativo conferem",
+     "fonte_sha": "1083d0b98240e348",
+     "pt_antes": "ee1f9bf0d5465f97",
+     "pt_depois": "ee1f9bf0d5465f97",
+     "links": 1
+    },
+    {
+     "o": 3684,
+     "r": "A",
+     "nota": "Ec 12:4 e remissão ao versículo 3 conferem",
+     "fonte_sha": "12e361bff517887d",
+     "pt_antes": "1c71da1b10530a3a",
+     "pt_depois": "1c71da1b10530a3a",
+     "links": 2
+    },
+    {
+     "o": 3685,
+     "r": "A",
+     "nota": "árabe, aramaico e siríaco com glosas próprias conferem",
+     "fonte_sha": "3e05051a8c16f7fd",
+     "pt_antes": "1e3dc9f15c024747",
+     "pt_depois": "1e3dc9f15c024747",
+     "links": 0
+    },
+    {
+     "o": 3686,
+     "r": "A",
+     "nota": "Qere/Ketiv e as duas entradas no Ketiv (1Sm 6:11, 17) conferem",
+     "fonte_sha": "5799ab9619f35120",
+     "pt_antes": "a6b8b18736fb9500",
+     "pt_depois": "a6b8b18736fb9500",
+     "links": 9
+    },
+    {
+     "o": 3687,
+     "r": "A",
+     "nota": "hipóteses טוף e טפף e respectivos autores conferem",
+     "fonte_sha": "991a5c6010e11d05",
+     "pt_antes": "e8b3efe924776b0a",
+     "pt_depois": "e8b3efe924776b0a",
+     "links": 0
+    },
+    {
+     "o": 3688,
+     "r": "A",
+     "nota": "sentido figurado, filactérios e Êx 13:9 (זכרון) conferem",
+     "fonte_sha": "95e768ef2d46f954",
+     "pt_antes": "b13383a4e1bd8408",
+     "pt_depois": "b13383a4e1bd8408",
+     "links": 5
+    },
+    {
+     "o": 3689,
+     "r": "A",
+     "nota": "remissão a טוּחַ confere",
+     "fonte_sha": "6eb5013ff79fcfce",
+     "pt_antes": "3e5769d5ad8ec21d",
+     "pt_depois": "3e5769d5ad8ec21d",
+     "links": 1
+    },
+    {
+     "o": 3690,
+     "r": "A",
+     "nota": "remissão a טוּט confere",
+     "fonte_sha": "0a918939266e9a2b",
+     "pt_antes": "d1dfac282bf7c411",
+     "pt_depois": "d1dfac282bf7c411",
+     "links": 1
+    },
+    {
+     "o": 3691,
+     "r": "A",
+     "nota": "remissão a טוּר confere",
+     "fonte_sha": "115a9e4d48364c61",
+     "pt_antes": "1af7c314cf7dd476",
+     "pt_depois": "1af7c314cf7dd476",
+     "links": 1
+    },
+    {
+     "o": 3692,
+     "r": "A",
+     "nota": "remissão a I. טלל confere",
+     "fonte_sha": "ade96f169534dad6",
+     "pt_antes": "9778bd66cac5e2b5",
+     "pt_depois": "9778bd66cac5e2b5",
+     "links": 1
+    },
+    {
+     "o": 3693,
+     "r": "A",
+     "nota": "paralelos נקד e עקדים, santuários de Ez 16:16 e Pual conferem",
+     "fonte_sha": "f13b21363b708cc9",
+     "pt_antes": "c653b62f43a423e7",
+     "pt_depois": "c653b62f43a423e7",
+     "links": 13
+    },
+    {
+     "o": 3694,
+     "r": "A",
+     "nota": "artigo, 1Sm 15:4 e equivalência com טֶלֶם conferem",
+     "fonte_sha": "6f6daee31a75e41b",
+     "pt_antes": "e3d8ff7c985147d7",
+     "pt_depois": "e3d8ff7c985147d7",
+     "links": 1
+    },
+    {
+     "o": 3695,
+     "r": "A",
+     "nota": "remissão ao artigo seguinte confere",
+     "fonte_sha": "e52f03d596195fae",
+     "pt_antes": "e11811856cf10ec3",
+     "pt_depois": "e11811856cf10ec3",
+     "links": 0
+    },
+    {
+     "o": 3696,
+     "r": "A",
+     "nota": "árabe, siríaco, denominativos e armênio de Lag conferem",
+     "fonte_sha": "735f8ce755735de3",
+     "pt_antes": "bccb6ad389cc699b",
+     "pt_depois": "bccb6ad389cc699b",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

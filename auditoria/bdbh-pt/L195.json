@@ -1,0 +1,372 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L195",
+   "quando": "2026-12-25T11:20:25+00:00",
+   "resultado": {
+    "C": 6,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 7957,
+     "r": "C",
+     "nota": "citações herdadas, homônimos das remissões e contrações corrigidos; demais acepções conferem",
+     "edicoes": [
+      {
+       "de": "<i>diante de</i> o templo",
+       "para": "<i>diante do</i> templo",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>antes de</i> o terremoto",
+       "para": "<i>antes do</i> terremoto",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>antes de</i> ele não houve",
+       "para": "<i>antes dele</i> não houve",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>antes de</i> isto ‹500›",
+       "para": "<i>antes disto</i> ‹500›",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>diante de</i> os sacerdotes",
+       "para": "<i>diante dos</i> sacerdotes",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>de diante de</i> eles, ‹573›",
+       "para": "<i>de diante deles</i>, ‹573›",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>por causa de</i> eles (isto é",
+       "para": "<i>por causa deles</i> (isto é",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>por causa de</i> as filhas",
+       "para": "<i>por causa das</i> filhas",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>por causa de</i> a maldade",
+       "para": "<i>por causa da</i> maldade",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>diante de</i> o vento",
+       "para": "<i>diante do</i> vento",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>à frente de</i> ele, ‹668›",
+       "para": "<i>à frente dele</i>, ‹668›",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "<i>à frente de</i> o firmamento",
+       "para": "<i>à frente do</i> firmamento",
+       "por": "contração obrigatória em português"
+      },
+      {
+       "de": "מִן só é preferido",
+       "para": "מִן sozinho é preferido",
+       "por": "\"מִן alone is preferred\": sozinho, não \"somente\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 77,
+       "alvo": "BDB, לֶ֫חֶם",
+       "tipo": "lexico",
+       "por": "לֶחֶם הַפָּנִים é o substantivo \"pão\""
+      },
+      {
+       "n": 114,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "UXLC tem um versículo a mais; וּפְנֵי אַרְיֵה פְּנֵיהֶם está em 12.9"
+      },
+      {
+       "n": 165,
+       "alvo": "BDB, פָּנֶה",
+       "tipo": "lexico",
+       "por": "לִפְנֵי d infr. é a seção II 4 d deste mesmo artigo"
+      },
+      {
+       "n": 176,
+       "alvo": "BDB, אוֹר",
+       "tipo": "lexico",
+       "por": "אוֹר verbo, Hifil 5"
+      },
+      {
+       "n": 177,
+       "alvo": "BDB, אוֹר²",
+       "tipo": "lexico",
+       "por": "אוֹר substantivo, acepção 10"
+      },
+      {
+       "n": 179,
+       "alvo": "BDB, בֹ֫שֶׁת",
+       "tipo": "lexico",
+       "por": "בֹּשֶׁת, vergonha, p. 102; o link abria בשׁס"
+      },
+      {
+       "n": 188,
+       "alvo": "BDB, חָלָה²",
+       "tipo": "lexico",
+       "por": "II. חלה Piel com פְּנֵי, aplacar"
+      },
+      {
+       "n": 194,
+       "alvo": "BDB, כּוּן",
+       "tipo": "lexico",
+       "por": "verbo כּוּן Hifil; o link abria o topônimo"
+      },
+      {
+       "n": 199,
+       "alvo": "BDB, מוּל",
+       "tipo": "lexico",
+       "por": "I. מוּל, em frente de; o link abria circuncidar"
+      },
+      {
+       "n": 202,
+       "alvo": "BDB, נֶ֫גֶד",
+       "tipo": "lexico",
+       "por": "preposição נֶגֶד 1, 2 c, não o verbo"
+      },
+      {
+       "n": 213,
+       "alvo": "BDB, עֻמָּה",
+       "tipo": "lexico",
+       "por": "לְעֻמַּת com פָּנִים (Ez 3.8); II. עֻמָּה é topônimo"
+      },
+      {
+       "n": 218,
+       "alvo": "BDB, שִׁית",
+       "tipo": "lexico",
+       "por": "verbo שִׁית, não \"veste\""
+      },
+      {
+       "n": 219,
+       "alvo": "BDB, שָׁנָה",
+       "tipo": "lexico",
+       "por": "Piel com פָּנִים é do verbo \"mudar\" (I. שָׁנָה); II. שׁנה é só raiz"
+      },
+      {
+       "n": 356,
+       "alvo": "Deuteronomy 12:12",
+       "tipo": "contexto",
+       "por": "\"rejoice\": Dt 12.12 וּשְׂמַחְתֶּם לִפְנֵי י׳"
+      },
+      {
+       "n": 357,
+       "alvo": "Deuteronomy 12:18",
+       "tipo": "contexto",
+       "por": "\"rejoice\": Dt 12.18 וְשָׂמַחְתָּ לִפְנֵי י׳"
+      },
+      {
+       "n": 462,
+       "alvo": "Micah 2:13",
+       "tipo": "emenda",
+       "por": "Mq 2.13 וַיַּעֲבֹר מַלְכָּם לִפְנֵיהֶם; 1.13 não tem a locução"
+      },
+      {
+       "n": 559,
+       "alvo": "II Chronicles 33:12",
+       "tipo": "emenda",
+       "por": "humilhar-se: 2 Cr 33.12 וַיִּכָּנַע מְאֹד מִלִּפְנֵי"
+      },
+      {
+       "n": 560,
+       "alvo": "II Chronicles 33:23",
+       "tipo": "emenda",
+       "por": "2 Cr 33.23 וְלֹא נִכְנַע מִלִּפְנֵי י׳"
+      },
+      {
+       "n": 699,
+       "alvo": "Genesis 25:18",
+       "tipo": "contexto",
+       "por": "Gn 25.18 עַל־פְּנֵי מִצְרַיִם; 49.18 é impossível"
+      },
+      {
+       "n": 742,
+       "alvo": "Genesis 11:4",
+       "tipo": "contexto",
+       "por": "Gn 11.4 פֶּן־נָפוּץ עַל־פְּנֵי כָל־הָאָרֶץ"
+      },
+      {
+       "n": 743,
+       "alvo": "Genesis 11:8",
+       "tipo": "contexto",
+       "por": "Gn 11.8, dispersão sobre a terra"
+      },
+      {
+       "n": 744,
+       "alvo": "Genesis 11:9",
+       "tipo": "contexto",
+       "por": "Gn 11.9, dispersão sobre a terra"
+      }
+     ],
+     "fonte": [
+      "\"Mi 1:13\" por 2:13",
+      "\"2 Ch 32:12, 23\" por 33:12, 23",
+      "\"וָעַם\" e \"וָעַף\" por זָעַם e זָעַף na lista I 7",
+      "\"ii. עֻמָּה\" e \"II. שָׁנָה\": o sentido pede os homônimos I",
+      "\"לִפְנֵי, proposes\" por prop.",
+      "\"הָיָה לְפְנֵי\" por לִפְנֵי"
+     ],
+     "impresso": "Na lista I 7, ver os numerais de עֻמָּה (\"ii.\") e שָׁנָה (\"II.\").",
+     "fonte_sha": "3f9b94597744f1e0",
+     "pt_antes": "6e69280a49a984b8",
+     "pt_depois": "ccf11cdbfeca0c57",
+     "links": 779
+    },
+    {
+     "o": 7968,
+     "r": "C",
+     "nota": "Jb 38:9 corrigido para 38:6; Neemias e 2 Crônicas conferem",
+     "edicoes": [
+      {
+       "de": "(em lugar de MT שׁ׳ הַפּוֹנֶה)",
+       "para": "(em lugar do TM שׁ׳ הַפּוֹנֶה)",
+       "por": "MT = TM em português"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Job 38:6",
+       "tipo": "emenda",
+       "por": "פִּנָּתָהּ está em Jó 38.6"
+      },
+      {
+       "n": 20,
+       "alvo": "Job 38:6",
+       "tipo": "emenda",
+       "por": "אֶבֶן פִּנָּתָהּ está em Jó 38.6"
+      }
+     ],
+     "fonte": [
+      "\"Jb 38:9\" (duas vezes) por 38:6"
+     ],
+     "fonte_sha": "809752b0785a1641",
+     "pt_antes": "542330ecb8e2e885",
+     "pt_depois": "f8b07ec8604bfe44",
+     "links": 36
+    },
+    {
+     "o": 7971,
+     "r": "A",
+     "nota": "Piel, tronco árabe ii. e particípio de Pr 29:21 conferem",
+     "fonte_sha": "76b3d8ffba8d9654",
+     "pt_antes": "24257740807f342b",
+     "pt_depois": "24257740807f342b",
+     "links": 2
+    },
+    {
+     "o": 7975,
+     "r": "C",
+     "nota": "4:19 corrigido para Dt 4:49; formas gregas conferem",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Deuteronomy 4:49",
+       "tipo": "emenda",
+       "por": "תַּחַת אַשְׁדֹּת הַפִּסְגָּה está em Dt 4.49"
+      }
+     ],
+     "fonte": [
+      "\"4:19\" por 4:49"
+     ],
+     "fonte_sha": "a08bddb64da1261d",
+     "pt_antes": "d4643e271801f7d0",
+     "pt_depois": "d4643e271801f7d0",
+     "links": 13
+    },
+    {
+     "o": 7978,
+     "r": "C",
+     "nota": "assírio pašâḫu é \"ser aplacado\", não \"coberto de fuligem\"",
+     "edicoes": [
+      {
+       "de": "<i>ser coberto de fuligem</i>",
+       "para": "<i>ser aplacado</i>",
+       "por": "\"sooted\" é erro por \"soothed\"; Piel transitivo = acalmar, aplacar"
+      }
+     ],
+     "fonte": [
+      "\"be sooted\" por \"be soothed\""
+     ],
+     "impresso": "Na etimologia, confirmar \"be soothed\" depois de \"soothe, placate [deity]\".",
+     "fonte_sha": "d7c60ed6dfd81ea3",
+     "pt_antes": "b7cb306dbfda9e76",
+     "pt_depois": "6cec68145cc67783",
+     "links": 71
+    },
+    {
+     "o": 7981,
+     "r": "A",
+     "nota": "nome próprio \"coxo\", três portadores e formas gregas conferem",
+     "fonte_sha": "c569607f1d4d6125",
+     "pt_antes": "2031bb357e2d1e31",
+     "pt_depois": "2031bb357e2d1e31",
+     "links": 4
+    },
+    {
+     "o": 7995,
+     "r": "C",
+     "nota": "\"der. spec.\" são os troncos derivados; objetos e preposições conferem",
+     "edicoes": [
+      {
+       "de": "siríaco em sentido derivado especial e derivados",
+       "para": "siríaco nos troncos derivados e em palavras derivadas",
+       "por": "der. spec. and deriv. = troncos derivados e derivados"
+      }
+     ],
+     "resumo": "פָּעַל vb. fazer, realizar (poético por עָשָׂה): atos de Deus e dos homens, esp. praticar o mal; fazer, produzir algo.",
+     "fonte": [
+      "\"פֹּעַלִ\" (ψ 44:2, Hb 1:5) por פֹּעַל"
+     ],
+     "fonte_sha": "f973d4389f629770",
+     "pt_antes": "2aaec304f4683556",
+     "pt_depois": "de65698e50bc07a4",
+     "links": 51
+    },
+    {
+     "o": 7996,
+     "r": "C",
+     "nota": "Hb 1:1 e 1 Ch 11:32 corrigidos; quatro acepções conferem",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Habakkuk 1:5",
+       "tipo": "emenda",
+       "por": "פֹעַל absoluto está em Hc 1.5"
+      },
+      {
+       "n": 25,
+       "alvo": "I Chronicles 11:22",
+       "tipo": "emenda",
+       "por": "paralelo de 2 S 23.20, רַב־פְּעָלִים"
+      }
+     ],
+     "fonte": [
+      "\"Hb 1:1\" por 1:5",
+      "\"1 Ch 11:32\" por 11:22"
+     ],
+     "fonte_sha": "a029e0783dc84316",
+     "pt_antes": "833b867785f7b517",
+     "pt_depois": "833b867785f7b517",
+     "links": 42
+    }
+   ]
+  }
+ ]
+}

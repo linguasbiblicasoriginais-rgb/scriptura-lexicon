@@ -1,0 +1,402 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L060",
+   "quando": "2026-12-24T19:11:20+00:00",
+   "resultado": {
+    "C": 1,
+    "A": 33,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2466,
+     "r": "C",
+     "nota": "turn over estava como 'virar do avesso'; demais acepções e links conferem",
+     "edicoes": [
+      {
+       "de": "<i>virar, volver, virar do avesso</i>",
+       "para": "<i>virar, volver, revirar</i>",
+       "por": "turn over = virar/revirar (prato, bolo, mão); 'do avesso' seria inside out"
+      }
+     ],
+     "fonte_sha": "f8a74d9948631b62",
+     "pt_antes": "4a302baf04b7182c",
+     "pt_depois": "1149f895e108b9e4",
+     "links": 149
+    },
+    {
+     "o": 2467,
+     "r": "A",
+     "nota": "três citações de Ez 16:34 e Is 29:16 junto das glosas certas",
+     "fonte_sha": "fff79f3818bd8e96",
+     "pt_antes": "ef96eb6209c24047",
+     "pt_depois": "ef96eb6209c24047",
+     "links": 6
+    },
+    {
+     "o": 2468,
+     "r": "A",
+     "nota": "assírio abiktu e remissão a הָפַךְ 1 b conservados",
+     "fonte_sha": "ebdbc2ea45685351",
+     "pt_antes": "566828d4b7e84048",
+     "pt_depois": "566828d4b7e84048",
+     "links": 3
+    },
+    {
+     "o": 2469,
+     "r": "A",
+     "nota": "glosa de Pr 21:8 confere",
+     "fonte_sha": "4340e37d6059034d",
+     "pt_antes": "9ce878306edddb84",
+     "pt_depois": "9ce878306edddb84",
+     "links": 1
+    },
+    {
+     "o": 2470,
+     "r": "A",
+     "nota": "exceção de Is 1:7, leitura סְדֹם e 'provavelmente glosa' conferem",
+     "fonte_sha": "0f656960fc8efe08",
+     "pt_antes": "246e18bf0521ff08",
+     "pt_depois": "246e18bf0521ff08",
+     "links": 8
+    },
+    {
+     "o": 2471,
+     "r": "A",
+     "nota": "ordem das versões gregas confere; erros gregos da fonte mantidos",
+     "fonte": [
+      "εἰς ρὴν ἐσωτέραν por εἰς τὴν ἐσωτέραν (Atos 16:24)",
+      "εἰς τὸ ζύλον por εἰς τὸ ξύλον (Atos 16:24)"
+     ],
+     "fonte_sha": "34c1a82fc25b59b6",
+     "pt_antes": "929da96b75fbabb5",
+     "pt_depois": "929da96b75fbabb5",
+     "links": 4
+    },
+    {
+     "o": 2472,
+     "r": "A",
+     "nota": "Pr e Dt 32:20; paralelos נִרְגָּן e עֲשׂוֹת רָע conferem",
+     "fonte_sha": "5ff2ff8aeed82745",
+     "pt_antes": "240d0256feb225a3",
+     "pt_depois": "240d0256feb225a3",
+     "links": 14
+    },
+    {
+     "o": 2473,
+     "r": "A",
+     "nota": "'duvidoso; talvez erro textual' e remissão a נצב conferem",
+     "fonte_sha": "20fe73185218f4fc",
+     "pt_antes": "9a7a56b60a3f2797",
+     "pt_depois": "9a7a56b60a3f2797",
+     "links": 2
+    },
+    {
+     "o": 2474,
+     "r": "A",
+     "nota": "duas remissões, נצל e III צלל, conferem",
+     "fonte_sha": "308541b2c2b71252",
+     "pt_antes": "ccf9d2b757090800",
+     "pt_depois": "ccf9d2b757090800",
+     "links": 2
+    },
+    {
+     "o": 2475,
+     "r": "A",
+     "nota": "Hi Hifil de צנן, Ew ombro, assírio êṣin conferem; Ez 26:7 apoia מִצָּפוֹן",
+     "fonte_sha": "d862d2505c06d4ab",
+     "pt_antes": "06b7e708bfc9e655",
+     "pt_depois": "06b7e708bfc9e655",
+     "links": 2
+    },
+    {
+     "o": 2476,
+     "r": "A",
+     "nota": "remissão a הרר",
+     "fonte_sha": "efe2374d7848a9d6",
+     "pt_antes": "23daa5d797d8a703",
+     "pt_depois": "23daa5d797d8a703",
+     "links": 1
+    },
+    {
+     "o": 2477,
+     "r": "A",
+     "nota": "pontos cardeais e identificações dos dois montes conferem",
+     "fonte_sha": "bd924f84de6b235d",
+     "pt_antes": "c206c69d18142e7c",
+     "pt_depois": "c206c69d18142e7c",
+     "links": 13
+    },
+    {
+     "o": 2478,
+     "r": "A",
+     "nota": "paralelos de 2 Rs trazem ערי מדי, legítimos",
+     "fonte_sha": "366699cf08e46e10",
+     "pt_antes": "cd431588e4e4b011",
+     "pt_depois": "cd431588e4e4b011",
+     "links": 3
+    },
+    {
+     "o": 2479,
+     "r": "A",
+     "nota": "remissão a אֲרִאֵיל sob II ארה confere",
+     "fonte_sha": "2abf4e0eb68cfc2c",
+     "pt_antes": "c56dbd7ac27935c4",
+     "pt_depois": "c56dbd7ac27935c4",
+     "links": 3
+    },
+    {
+     "o": 2480,
+     "r": "A",
+     "nota": "remissão a I רָבָה confere",
+     "fonte_sha": "0236a228ddbb4f2c",
+     "pt_antes": "1bcbdf1ad878a03a",
+     "pt_depois": "1bcbdf1ad878a03a",
+     "links": 2
+    },
+    {
+     "o": 2481,
+     "r": "P",
+     "nota": "cinco destinos corrigidos por prova; Jz 9:26 não traz הרג e segue sem destino",
+     "refs": [
+      {
+       "n": 75,
+       "alvo": "I Samuel 24:19",
+       "tipo": "versificacao",
+       "por": "v. 19 hebraico: ולא הרגתני; os vizinhos 11 e 12 já seguem a numeração hebraica"
+      },
+      {
+       "n": 98,
+       "alvo": "II Chronicles 24:22",
+       "tipo": "emenda",
+       "por": "ויהרג את בנו está no v. 22; o v. 23 não traz o verbo"
+      },
+      {
+       "n": 156,
+       "alvo": "II Kings 11:18",
+       "tipo": "emenda",
+       "por": "paralelo de 2 Cr 23:17: הרגו לפני המזבחות"
+      },
+      {
+       "n": 175,
+       "alvo": "Numbers 22:33",
+       "tipo": "emenda",
+       "por": "גם אתכה הרגתי, dito pelo anjo; o v. 23 não traz o verbo"
+      },
+      {
+       "n": 177,
+       "alvo": "Isaiah 26:21",
+       "tipo": "partida",
+       "por": "'26; 21' é Is 26:21 partido: הרוגיה, os mortos"
+      },
+      {
+       "n": 178,
+       "alvo": "Isaiah 26:21",
+       "tipo": "partida",
+       "por": "'26; 21' é Is 26:21 partido: הרוגיה, os mortos"
+      }
+     ],
+     "fonte": [
+      "cf. Ju 9:26 (1 b, depois de Ez 26:8, 11): o versículo não traz הרג",
+      "2 Ch 24:23 por 24:22; 2 K 11:8 por 11:18; Nu 22:23 por 22:33; Is 26:21 partido em '26' e '21'",
+      "רִצֵּתַ por רִצֵּחַ (ψ 94:6)",
+      "בֶּחָהרֵגּ הֶרֶג por בֵּהָרֵג הֶרֶג (Ez 26:15)",
+      "כְּעֹאן por כְּצֹאן (ψ 44:23)",
+      "אַהֱרוֹג por אֶהֱרוֹג (Am 2:3)",
+      "הֹרֱג֑ךָ por הֹרְגֶ֑ךָ (Ez 28:9)"
+     ],
+     "impresso": "Em Qal 1 b, a citação lida 'cf. Ju 9:26' depois de Ez 26:8, 11; e, no Nifal, a forma de Ez 26:15 lida בֶּחָהרֵגּ.",
+     "fonte_sha": "dc7b48a8d9f1965f",
+     "pt_antes": "7c66a5cc33de1422",
+     "pt_depois": "7c66a5cc33de1422",
+     "links": 220
+    },
+    {
+     "o": 2482,
+     "r": "A",
+     "nota": "judeus como agentes da matança em Est 9:5; Is 30:26 legítimo pelo paralelo citado",
+     "fonte_sha": "624249831ef3c41c",
+     "pt_antes": "f6bc223d5265a220",
+     "pt_depois": "f6bc223d5265a220",
+     "links": 10
+    },
+    {
+     "o": 2483,
+     "r": "A",
+     "nota": "vale, dia e ovelhas da matança com citações certas",
+     "fonte_sha": "5707d0cf902d3a08",
+     "pt_antes": "2765d2bef6bca730",
+     "pt_depois": "2765d2bef6bca730",
+     "links": 5
+    },
+    {
+     "o": 2484,
+     "r": "A",
+     "nota": "Qal, Pual e Poel, com leituras propostas em Is 59:13, conferem",
+     "fonte": [
+      "'i s.' por '1 s.' antes de הָרִיתִי"
+     ],
+     "fonte_sha": "848eb5de1c03ac62",
+     "pt_antes": "5431d0f0ce39e960",
+     "pt_depois": "5431d0f0ce39e960",
+     "links": 62
+    },
+    {
+     "o": 2485,
+     "r": "A",
+     "nota": "atributo, predicativo e substantivo distinguidos; Jr 20:17 do ventre confere",
+     "fonte_sha": "afb24a9d14c11e8b",
+     "pt_antes": "f267f167e09281b9",
+     "pt_depois": "f267f167e09281b9",
+     "links": 21
+    },
+    {
+     "o": 2486,
+     "r": "A",
+     "nota": "remissão a הֵרָיוֹן",
+     "fonte_sha": "333b718daeb502d7",
+     "pt_antes": "28b33ef0a426596e",
+     "pt_depois": "28b33ef0a426596e",
+     "links": 1
+    },
+    {
+     "o": 2487,
+     "r": "A",
+     "nota": "Os 14:1 e assírio êriiâtê conferem",
+     "fonte_sha": "f786c65e7ee142fc",
+     "pt_antes": "b29781a54ccf9dbe",
+     "pt_depois": "b29781a54ccf9dbe",
+     "links": 1
+    },
+    {
+     "o": 2488,
+     "r": "A",
+     "nota": "alternativa contração/erro por הריונך do Samaritano confere",
+     "fonte_sha": "5801ebf7b1f04bd3",
+     "pt_antes": "5d211e7b7cda9a8f",
+     "pt_depois": "5d211e7b7cda9a8f",
+     "links": 6
+    },
+    {
+     "o": 2489,
+     "r": "A",
+     "nota": "2 Sm 23:25 traz החרדי, paralelo legítimo",
+     "fonte_sha": "d9237bd8f80f9fce",
+     "pt_antes": "8706e65af0344ad4",
+     "pt_depois": "8706e65af0344ad4",
+     "links": 2
+    },
+    {
+     "o": 2490,
+     "r": "A",
+     "nota": "rei cananeu de Gezer, Js 10:33",
+     "fonte_sha": "c1e00f9b61c4f36b",
+     "pt_antes": "1f7c2130b0d36779",
+     "pt_depois": "1f7c2130b0d36779",
+     "links": 1
+    },
+    {
+     "o": 2491,
+     "r": "A",
+     "nota": "nomes sabeus e árabe nas línguas certas",
+     "fonte_sha": "bbff5439f1a36641",
+     "pt_antes": "b017f0757a4b2c54",
+     "pt_depois": "b017f0757a4b2c54",
+     "links": 1
+    },
+    {
+     "o": 2492,
+     "r": "A",
+     "nota": "remissão a בֵּית הָרָם, p. 111",
+     "fonte_sha": "05d6537e68b8319b",
+     "pt_antes": "d050e19d8eff0b95",
+     "pt_depois": "d050e19d8eff0b95",
+     "links": 1
+    },
+    {
+     "o": 2493,
+     "r": "A",
+     "nota": "conjecturas de Hi, AV, Hi-St e Ew conferem; 2 Rs 5:18 trata de Rimom",
+     "fonte": [
+      "'perhaphs' por 'perhaps'"
+     ],
+     "fonte_sha": "fd7a2bdf17400cf3",
+     "pt_antes": "49ab8f62056638ff",
+     "pt_depois": "49ab8f62056638ff",
+     "links": 2
+    },
+    {
+     "o": 2494,
+     "r": "A",
+     "nota": "remissão a אֲרַמִּי, p. 74",
+     "fonte_sha": "06ace3857b7e6840",
+     "pt_antes": "df1736481155e983",
+     "pt_depois": "df1736481155e983",
+     "links": 1
+    },
+    {
+     "o": 2495,
+     "r": "A",
+     "nota": "parentesco com Terá, Abrão, Ló, Milca e Iscá confere",
+     "fonte_sha": "91264ad2dafc973a",
+     "pt_antes": "b69dd196fa340c21",
+     "pt_depois": "b69dd196fa340c21",
+     "links": 7
+    },
+    {
+     "o": 2496,
+     "r": "A",
+     "nota": "Qal, Nifal e Piel com objetos e oposições conferem",
+     "fonte": [
+      "אֶהֱרֹם por אֶהֱרֹס (Jr 24:6)"
+     ],
+     "fonte_sha": "f077083306eb3698",
+     "pt_antes": "183e9dc2c63a3613",
+     "pt_depois": "183e9dc2c63a3613",
+     "links": 88
+    },
+    {
+     "o": 2497,
+     "r": "A",
+     "nota": "sinal < antes de 𝔊 corretamente vertido 'menos provável que'",
+     "fonte": [
+      "marca <span dir=\"rtl\"> residual antes de עִיר הַצֶּדֶק"
+     ],
+     "fonte_sha": "f0db3e9454bc4f23",
+     "pt_antes": "2bad221648b343ea",
+     "pt_depois": "2bad221648b343ea",
+     "links": 1
+    },
+    {
+     "o": 2498,
+     "r": "A",
+     "nota": "Am 9:11, ruínas da tenda de Davi",
+     "fonte_sha": "cb116ba1ec1b26fb",
+     "pt_antes": "14f58e132e46ebc8",
+     "pt_depois": "14f58e132e46ebc8",
+     "links": 1
+    },
+    {
+     "o": 2499,
+     "r": "A",
+     "nota": "Is 49:19, 'tua terra arruinada', confere",
+     "fonte_sha": "77b24c1eac5f85cf",
+     "pt_antes": "c910c1a8f64c3d85",
+     "pt_depois": "c910c1a8f64c3d85",
+     "links": 1
+    },
+    {
+     "o": 2500,
+     "r": "A",
+     "nota": "raiz do seguinte, sentido duvidoso",
+     "fonte_sha": "12bc593d2aae3484",
+     "pt_antes": "968fa5f36281cada",
+     "pt_depois": "968fa5f36281cada",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

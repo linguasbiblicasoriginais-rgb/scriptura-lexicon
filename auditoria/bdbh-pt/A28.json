@@ -1,0 +1,147 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A28",
+   "quando": "2026-12-24T19:11:14+00:00",
+   "resultado": {
+    "P": 3,
+    "A": 6,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 2168,
+     "r": "P",
+     "nota": "376 links conferem; falta confirmar no impresso a palavra lida por Baer em Ez 9.9",
+     "fonte": [
+      "Ez 9:9: 'חָמָם (Bear)': a forma חָמָם não existe no versículo (UXLC דָּמִים) e 'Bear' é Baer; a frase parece ter trocado a palavra",
+      "Os 4:2: נָנָ֑עוּ por נָגָעוּ (UXLC)",
+      "Dt 32:14: תִּשְׁתֶּה־הָ֑מֶר por תִּשְׁתֶּה־חָמֶר (UXLC)",
+      "Lv 14:14: דּם הָאָשָׁם sem a vogal de דַּם",
+      "Parênteses não fechados em '(H & דִּמְכֶם' e em '(‖ רִדְתִּי אֶל־שַׁחַת'"
+     ],
+     "impresso": "2 f, em Ez 9:9: qual palavra hebraica o BDB dá como leitura de Baer (fonte digital: חָמָם); de passagem, Os 4:2 e Dt 32:14.",
+     "fonte_sha": "525b0dfe24736ade",
+     "pt_antes": "b09907fd720d2bb8",
+     "pt_depois": "b09907fd720d2bb8",
+     "links": 376
+    },
+    {
+     "o": 2169,
+     "r": "A",
+     "nota": "Qal, Piel e Hitpael, regências e siglas conferem",
+     "fonte": [
+      "'of external a appearance': 'a' intruso"
+     ],
+     "fonte_sha": "94a753a431bc51a4",
+     "pt_antes": "17efdcf61e8fe527",
+     "pt_depois": "17efdcf61e8fe527",
+     "links": 55
+    },
+    {
+     "o": 2172,
+     "r": "A",
+     "nota": "o '3' de '3 fpl. juss.' é pessoa gramatical, corretamente lido na tradução",
+     "fonte": [
+      "'‹3› fpl. juss.': número da pessoa gramatical marcado como citação"
+     ],
+     "fonte_sha": "f0be24f01544d371",
+     "pt_antes": "4c5c7f3a892a18a3",
+     "pt_depois": "4c5c7f3a892a18a3",
+     "links": 30
+    },
+    {
+     "o": 2174,
+     "r": "A",
+     "nota": "Jó 31.34 confirmado para וָאֶדֹּם; Poel e Hifil conferem",
+     "fonte": [
+      "'Jb 31:14' por Jb 31:34"
+     ],
+     "fonte_sha": "a6a5599c3875d22a",
+     "pt_antes": "da8b96adc1cc2167",
+     "pt_depois": "da8b96adc1cc2167",
+     "links": 48
+    },
+    {
+     "o": 2188,
+     "r": "A",
+     "nota": "grafias דרמשק de Crônicas, coordenadas e siglas conferem; Is 17.3 sem link na fonte",
+     "fonte_sha": "e2065841ab06ae01",
+     "pt_antes": "6fda0c7c8756f74f",
+     "pt_depois": "6fda0c7c8756f74f",
+     "links": 45
+    },
+    {
+     "o": 2194,
+     "r": "A",
+     "nota": "Js 15.49, Quiriate-Sana = Debir e grego Ῥεννα conferem",
+     "fonte_sha": "f13164174aee93ae",
+     "pt_antes": "13a2cdc0b02b5101",
+     "pt_depois": "13a2cdc0b02b5101",
+     "links": 1
+    },
+    {
+     "o": 2199,
+     "r": "P",
+     "nota": "בעדו não corresponde à Septuaginta (ἐξεκαύθησαν); provável בערו, falta confirmar no impresso",
+     "fonte": [
+      "Sl 118:12: 'read perhaps בעדו with 𝔊': provável troca de ר por ד (בערו, 'arderam')",
+      "'(poet. & especially Wisd. lit.' sem fechar o parêntese"
+     ],
+     "impresso": "Pual, Sl 118:12: se a emenda atribuída à Septuaginta é בערו ou בעדו.",
+     "fonte_sha": "8c7220546b825901",
+     "pt_antes": "fbcf18aef110f37b",
+     "pt_depois": "fbcf18aef110f37b",
+     "links": 12
+    },
+    {
+     "o": 2209,
+     "r": "P",
+     "nota": "falta o número em '+ times' após Êx 16.14; restante confere",
+     "fonte": [
+      "'Ex 16:14 + times': número de ocorrências perdido"
+     ],
+     "impresso": "Linha das formas: número entre '+' e 't.' depois de Ex 16:14.",
+     "fonte_sha": "1f77096610b1fe35",
+     "pt_antes": "75f75baa5226291d",
+     "pt_depois": "75f75baa5226291d",
+     "links": 24
+    },
+    {
+     "o": 2211,
+     "r": "A",
+     "nota": "1Sm 31.4a/4b e paralelo de 1Cr 10.4, Nifal e Pual conferem",
+     "fonte": [
+      "'1 S 31:4› b': letra b fora do link"
+     ],
+     "fonte_sha": "ffc3f2fa70edd0c7",
+     "pt_antes": "fc91c5574bcaa1d1",
+     "pt_depois": "fc91c5574bcaa1d1",
+     "links": 18
+    },
+    {
+     "o": 2228,
+     "r": "C",
+     "nota": "retirada glosa «pisou», ausente da fonte; tronco Hifil e citações conferem",
+     "edicoes": [
+      {
+       "de": "(de <i>calcavit</i>, «pisou», Di)",
+       "para": "(de <i>calcavit</i>, Di)",
+       "por": "glosa do latim acrescentada; não está na fonte"
+      }
+     ],
+     "fonte": [
+      "Jr 51:3: 'כתיב ולא קוי' por 'כתיב ולא קרי'",
+      "'cf. v וְאֶדְרְכֵם בְּאַפִּי' sem número de versículo; é o próprio Is 63:3",
+      "'truimph' por 'triumph'"
+     ],
+     "fonte_sha": "5f510f163ed9c3a8",
+     "pt_antes": "e67ff8828582bca4",
+     "pt_depois": "9e9f0b43af53dac3",
+     "links": 95
+    }
+   ]
+  }
+ ]
+}

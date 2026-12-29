@@ -1,0 +1,255 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A130",
+   "quando": "2026-12-25T21:22:15+00:00",
+   "resultado": {
+    "A": 19,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 8632,
+     "r": "A",
+     "nota": "máquina de ataque, forma ḳobolló e leitura בְּיִבְלְעָם conferem",
+     "fonte_sha": "2b91f3bb177f8fe3",
+     "pt_antes": "926a8740d6ef466f",
+     "pt_depois": "926a8740d6ef466f",
+     "links": 4
+    },
+    {
+     "o": 8633,
+     "r": "A",
+     "nota": "regências do Qal e variante עָקַב de 𝔊 We conferem",
+     "fonte": [
+      "וְקָבֵע em Pr 22:23: o texto bíblico traz וְקָבַע"
+     ],
+     "fonte_sha": "7fee905d1b368998",
+     "pt_antes": "3eae84ea812205d0",
+     "pt_depois": "3eae84ea812205d0",
+     "links": 7
+    },
+    {
+     "o": 8635,
+     "r": "A",
+     "nota": "cinco troncos, 152 links e regências conferem; Ez 16:31 é emenda לִקְבֹּץ",
+     "fonte_sha": "ad6dcaa0832ede96",
+     "pt_antes": "05bcb786998cbe1a",
+     "pt_depois": "05bcb786998cbe1a",
+     "links": 152
+    },
+    {
+     "o": 8638,
+     "r": "A",
+     "nota": "etimologia 'ou El reúne' e quatro passagens conferem",
+     "fonte": [
+      "'of Ēl gathereth' por 'or Ēl gathereth'; o PT já traz 'ou'"
+     ],
+     "fonte_sha": "9df2a51e2533d757",
+     "pt_antes": "f62a46657eb5ddac",
+     "pt_depois": "f62a46657eb5ddac",
+     "links": 4
+    },
+    {
+     "o": 8640,
+     "r": "A",
+     "nota": "cognatos, contagens e Ez 29:5 como leitura proposta conferem",
+     "fonte": [
+      "וּקְבַרִתַּנְי em Gn 47:30, por וּקְבַרְתַּנִי",
+      "עִם־אֲבוֹתַיו no Niph., por אֲבוֹתָיו"
+     ],
+     "fonte_sha": "007eb9f836f603eb",
+     "pt_antes": "fada1559a5abdfb8",
+     "pt_depois": "fada1559a5abdfb8",
+     "links": 68
+    },
+    {
+     "o": 8642,
+     "r": "A",
+     "nota": "nome grego, glosa e Nu 33:16-17 conferem",
+     "fonte_sha": "d7329c9686510836",
+     "pt_antes": "04ddfc67253e4382",
+     "pt_depois": "04ddfc67253e4382",
+     "links": 6
+    },
+    {
+     "o": 8645,
+     "r": "A",
+     "nota": "adoração, homenagem e numeração Gi 1 S 24:8 conferem",
+     "fonte_sha": "a85731fc11c610e2",
+     "pt_antes": "16e0fed028f71509",
+     "pt_depois": "16e0fed028f71509",
+     "links": 17
+    },
+    {
+     "o": 8647,
+     "r": "A",
+     "nota": "Dt 28:35 confirmado; Nu 24:17 é emenda de וְקַרְקַר",
+     "fonte": [
+      "Dt 28:25 por Dt 28:35 (já corrigido na tabela)"
+     ],
+     "fonte_sha": "b57df4c60ac5cd9b",
+     "pt_antes": "2f6e8d993f453386",
+     "pt_depois": "2f6e8d993f453386",
+     "links": 18
+    },
+    {
+     "o": 8653,
+     "r": "A",
+     "nota": "acepções locais e temporais e inserção em Is 2:6 conferem",
+     "fonte": [
+      "יַרְחֵי קֹ em Jb 29:2: abreviação por ק׳ (קֶדֶם)",
+      "(3) da enumeração foi lido como link"
+     ],
+     "fonte_sha": "38f78f943f51dd66",
+     "pt_antes": "8dc18b5fc5d33c8c",
+     "pt_depois": "8dc18b5fc5d33c8c",
+     "links": 66
+    },
+    {
+     "o": 8654,
+     "r": "A",
+     "nota": "Kt/Qr de ψ 59:11, Hiph. e ψ 68:26 conferem",
+     "fonte": [
+      "תְּקַדְּמַךָּ em ψ 88:14, por תְקַדְּמֶךָּ",
+      "ψ 68:28 por 68:26 (já corrigido na tabela)",
+      "'1 s.' partido pelo link"
+     ],
+     "fonte_sha": "b81cc182c853e436",
+     "pt_antes": "d68699c7b2ed7ae1",
+     "pt_depois": "d68699c7b2ed7ae1",
+     "links": 34
+    },
+    {
+     "o": 8655,
+     "r": "C",
+     "nota": "'i.' residual desenvolvido; Nu 3:38 confirmado",
+     "edicoes": [
+      {
+       "de": "com ה loc. i. קִ֫דְמָה",
+       "para": "com ה loc., isto é, קִ֫דְמָה",
+       "por": "'i.' é 'i.e.' truncado na fonte; sem sentido em português"
+      }
+     ],
+     "fonte": [
+      "'i.' por 'i.e.'",
+      "קִ֫דְמָה por קֵ֫דְמָה, conforme o próprio lema",
+      "פְּאַח por פְּאַת (Ex 27:13)",
+      "Nu 3:28 por 3:38 (já corrigido na tabela)"
+     ],
+     "fonte_sha": "86ff94368132b220",
+     "pt_antes": "75f32cd0c174ef3f",
+     "pt_depois": "cc57f6ea3e415f53",
+     "links": 25
+    },
+    {
+     "o": 8659,
+     "r": "A",
+     "nota": "GASm 'propõe' é verbo; usos de Ezequiel e pontos cardeais conferem",
+     "fonte_sha": "23d82c8f3b9619ae",
+     "pt_antes": "e48aae54c02da25c",
+     "pt_depois": "e48aae54c02da25c",
+     "links": 58
+    },
+    {
+     "o": 8660,
+     "r": "A",
+     "nota": "leituras de 𝔊 e AV conferem; lema com ר por ד na fonte",
+     "fonte": [
+      "lema קְרוּמִים por קְדוּמִים: Jz 5:21 traz קדומים, e 𝔊 Καδημειμ e a remissão a קָדַם confirmam"
+     ],
+     "impresso": "confirmar o lema קְדוּמִים (ד, não ר)",
+     "fonte_sha": "44cfd041a2db4d4d",
+     "pt_antes": "716311be9b32e628",
+     "pt_depois": "716311be9b32e628",
+     "links": 1
+    },
+    {
+     "o": 8662,
+     "r": "A",
+     "nota": "Jb 18:20 com interpretações rivais e colchetes confere",
+     "fonte_sha": "1ca98afa8e8f14bf",
+     "pt_antes": "a361bf7077a9173b",
+     "pt_depois": "a361bf7077a9173b",
+     "links": 18
+    },
+    {
+     "o": 8665,
+     "r": "A",
+     "nota": "glosa 'Ēl é o Antigo', sabeu e oito passagens conferem",
+     "fonte_sha": "4677f3494b8fcb5a",
+     "pt_antes": "a02d833439ade297",
+     "pt_depois": "a02d833439ade297",
+     "links": 8
+    },
+    {
+     "o": 8673,
+     "r": "A",
+     "nota": "seis acepções, contagens e nota de Dt 33:2 conferem",
+     "fonte": [
+      "הַר קם אלהים em Ez 28:14, por הַר ק׳ אלהים",
+      "'Is 2:3' por Is², Is³ (partes de Isaías); link já desfeito"
+     ],
+     "fonte_sha": "0db97f4237874907",
+     "pt_antes": "e4468b4331ca8209",
+     "pt_depois": "e4468b4331ca8209",
+     "links": 249
+    },
+    {
+     "o": 8674,
+     "r": "A",
+     "nota": "nome divino, bet essentiae e vocalização duvidosa em 2a conferem",
+     "fonte": [
+      "'Is 2' por Is² (parte de Isaías); link já desfeito",
+      "קָדשׁ, קְדשׁ, קְדשִׁי, קְדשִׁים, קְדשָׁיו sem o ḥolem visível"
+     ],
+     "fonte_sha": "bb6c673fd3ddf383",
+     "pt_antes": "710e7590ef874268",
+     "pt_depois": "710e7590ef874268",
+     "links": 128
+    },
+    {
+     "o": 8675,
+     "r": "A",
+     "nota": "troncos conferem; Ez 37:28 e Nu 3:13 confirmados; 'propõe' é verbo",
+     "fonte": [
+      "Ex 37:28 por Ez 37:28 e Nu 3:18 por 3:13 (já corrigidos na tabela)",
+      "Hithp. 'Impf. 3 ms. יִתְקַדְּשׁוּ': a forma é 3 mpl.",
+      "מִטֻּמְאֹה em Lv 16:19, por מִטֻּמְאֹת"
+     ],
+     "fonte_sha": "b93d10193d4ebac4",
+     "pt_antes": "d11b15c4b8118383",
+     "pt_depois": "d11b15c4b8118383",
+     "links": 204
+    },
+    {
+     "o": 8676,
+     "r": "A",
+     "nota": "masculino e feminino distinguidos; 1 Rs 15:12 confirmado",
+     "fonte": [
+      "1 K 15:2 por 15:12 (já corrigido na tabela)"
+     ],
+     "fonte_sha": "437465148778030e",
+     "pt_antes": "0a97bbc356645d73",
+     "pt_depois": "0a97bbc356645d73",
+     "links": 10
+    },
+    {
+     "o": 8679,
+     "r": "A",
+     "nota": "emendas de Ez 45:4 e Nu 18:29 conferem; Lv 16:33 confirmado",
+     "fonte": [
+      "מְבוֹן מ׳ em Dn 8:11, por מְכוֹן",
+      "מִקְּדַּשׁ por מִקְדַּשׁ; Lv 16:23 por 16:33 (já corrigido na tabela)",
+      "Ges § 9300 Anm., por § 93 oo Anm."
+     ],
+     "fonte_sha": "4812c9d05b8a9063",
+     "pt_antes": "647de6200963d035",
+     "pt_depois": "647de6200963d035",
+     "links": 35
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A125",
+   "quando": "2026-12-25T21:17:49+00:00",
+   "resultado": {
+    "A": 7,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 7957,
+     "r": "A",
+     "nota": "remissões do § 7 abrem verbetes certos; seções I e II conferem",
+     "fonte": [
+      "וָעַם e וָעַף por זָעַם e זָעַף no § 7",
+      "'proposes' por prop.",
+      "2 Ch 32:12 por 33:12; Mi 1:13 por 2:13; Gn 23:3 por 23:8; Ez 42:3 por 42:8; Jos 21:42 por 21:44"
+     ],
+     "fonte_sha": "3f9b94597744f1e0",
+     "pt_antes": "ccf11cdbfeca0c57",
+     "pt_depois": "ccf11cdbfeca0c57",
+     "links": 779
+    },
+    {
+     "o": 7968,
+     "r": "A",
+     "nota": "Jó 38:6 confirmado nas duas citações; pontos cardeais de Ne 3 conferem",
+     "fonte": [
+      "Jb 38:9 por 38:6 (duas vezes)"
+     ],
+     "fonte_sha": "809752b0785a1641",
+     "pt_antes": "f8b07ec8604bfe44",
+     "pt_depois": "f8b07ec8604bfe44",
+     "links": 36
+    },
+    {
+     "o": 7971,
+     "r": "A",
+     "nota": "Piel, árabe II e glosa de Pv 29:21 conferem",
+     "fonte_sha": "76b3d8ffba8d9654",
+     "pt_antes": "24257740807f342b",
+     "pt_depois": "24257740807f342b",
+     "links": 2
+    },
+    {
+     "o": 7975,
+     "r": "A",
+     "nota": "Dt 4:49 confirmado; margens nordeste e noroeste distinguidas",
+     "fonte": [
+      "Dt 4:19 por 4:49"
+     ],
+     "fonte_sha": "a08bddb64da1261d",
+     "pt_antes": "d4643e271801f7d0",
+     "pt_depois": "d4643e271801f7d0",
+     "links": 13
+    },
+    {
+     "o": 7978,
+     "r": "A",
+     "nota": "etimologias, vítimas de Êx 12 e datas da festa conferem",
+     "fonte": [
+      "'be sooted' por be soothed"
+     ],
+     "fonte_sha": "d7c60ed6dfd81ea3",
+     "pt_antes": "6cec68145cc67783",
+     "pt_depois": "6cec68145cc67783",
+     "links": 71
+    },
+    {
+     "o": 7981,
+     "r": "A",
+     "nota": "três homônimos e formas gregas conferem",
+     "fonte_sha": "c569607f1d4d6125",
+     "pt_antes": "2031bb357e2d1e31",
+     "pt_depois": "2031bb357e2d1e31",
+     "links": 4
+    },
+    {
+     "o": 7995,
+     "r": "C",
+     "nota": "J Aram. estava sem tradução; acusativos e sujeitos conferem",
+     "edicoes": [
+      {
+       "de": "cf. J Aram.;",
+       "para": "cf. aramaico judaico;",
+       "por": "abreviação inglesa (Jewish Aramaic) não traduzida"
+      }
+     ],
+     "fonte": [
+      "פֹּעַלִ por פֹּעַל em ψ 44:2",
+      "'disregarding—֑': sinal do atnah solto"
+     ],
+     "fonte_sha": "f973d4389f629770",
+     "pt_antes": "de65698e50bc07a4",
+     "pt_depois": "eafafa937266ce90",
+     "links": 51
+    },
+    {
+     "o": 7996,
+     "r": "A",
+     "nota": "Hc 1:5 e 1 Cr 11:22 confirmados; leitura בעלו de Is 1:31 confere",
+     "fonte": [
+      "Hb 1:1 por 1:5",
+      "1 Ch 11:32 por 11:22"
+     ],
+     "fonte_sha": "a029e0783dc84316",
+     "pt_antes": "833b867785f7b517",
+     "pt_depois": "833b867785f7b517",
+     "links": 42
+    }
+   ]
+  }
+ ]
+}

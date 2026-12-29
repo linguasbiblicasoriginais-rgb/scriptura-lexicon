@@ -1,0 +1,605 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L232",
+   "quando": "2026-12-25T16:27:46+00:00",
+   "resultado": {
+    "C": 13,
+    "A": 33
+   },
+   "artigos": [
+    {
+     "o": 10265,
+     "r": "C",
+     "nota": "numeral I. do homônimo e falso-link sabeu; troncos e regências conferem",
+     "edicoes": [
+      {
+       "de": "(mas ver i. ‹50›)",
+       "para": "(mas ver I. ‹50›)",
+       "por": "\"i.\" é o número do verbete I. שִׁלֵּם"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "palavra sabeia סלם \"paz\", não o verbete hebraico סֻלָּם \"escada\""
+      }
+     ],
+     "fonte": [
+      "\"proposes submission\" por \"prop.\" (propriamente)",
+      "\"v. i. שִׁלֵּם\" por \"v. I. שִׁלֵּם\""
+     ],
+     "fonte_sha": "fda1b81be4ac6fcf",
+     "pt_antes": "3b12b2842a4fd5fc",
+     "pt_depois": "4314bc595ca1d143",
+     "links": 74
+    },
+    {
+     "o": 10266,
+     "r": "A",
+     "nota": "sete acepções, alianças, citações curtas e regências conferem",
+     "fonte_sha": "d0c1c6870e66d9d2",
+     "pt_antes": "2cbbf99b0142af09",
+     "pt_depois": "2cbbf99b0142af09",
+     "links": 141
+    },
+    {
+     "o": 10267,
+     "r": "C",
+     "nota": "\"16:13\" é 2 Reis; remissão é ao substantivo זֶבַח",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "BDB, זֶ֫בַח",
+       "tipo": "lexico",
+       "por": "trata-se do substantivo \"sacrifício\", não do verbo"
+      },
+      {
+       "n": 39,
+       "alvo": "II Kings 16:13",
+       "tipo": "emenda",
+       "por": "1 Rs 16:13 não fala de sacrifício; 2 Rs 16:13 traz דַּם־הַשְּׁלָמִים"
+      }
+     ],
+     "fonte": [
+      "falta \"2 K\" antes de 16:13",
+      "\"זבהים\" por זבחים"
+     ],
+     "fonte_sha": "b237866d1ab8adb3",
+     "pt_antes": "d0a7ced1cc7dc673",
+     "pt_depois": "d0a7ced1cc7dc673",
+     "links": 67
+    },
+    {
+     "o": 10268,
+     "r": "A",
+     "nota": "regências אֶת, עִם, אֶל e propostas para Is 42:19 conferem",
+     "fonte_sha": "efef05af46450260",
+     "pt_antes": "e196e784d1cc2cf6",
+     "pt_depois": "e196e784d1cc2cf6",
+     "links": 20
+    },
+    {
+     "o": 10269,
+     "r": "C",
+     "nota": "1 Cr 12:38 corresponde a 12:39 no UXLC",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "I Chronicles 12:39",
+       "tipo": "versificacao",
+       "por": "בְּלֵבָב שָׁלֵם está em 12:39 do UXLC"
+      }
+     ],
+     "fonte_sha": "794fdb643909c5dc",
+     "pt_antes": "9e75d0076936a9b7",
+     "pt_depois": "9e75d0076936a9b7",
+     "links": 36
+    },
+    {
+     "o": 10270,
+     "r": "A",
+     "nota": "abreviação de Jerusalém, arcaísmo e formas gregas conferem",
+     "fonte_sha": "ae63cd5016ffcdf7",
+     "pt_antes": "3ce09ed88f97430a",
+     "pt_depois": "3ce09ed88f97430a",
+     "links": 2
+    },
+    {
+     "o": 10271,
+     "r": "A",
+     "nota": "leitura לְיוֹם e Is 59:18 (Du) conferem",
+     "fonte_sha": "d4de82874b24e4a1",
+     "pt_antes": "bb6c63e3d3ce56b2",
+     "pt_depois": "bb6c63e3d3ce56b2",
+     "links": 2
+    },
+    {
+     "o": 10272,
+     "r": "A",
+     "nota": "Naftali, duas citações e formas gregas conferem",
+     "fonte_sha": "2325f3487f3e7d15",
+     "pt_antes": "3b7b0e11308d2a7f",
+     "pt_depois": "3b7b0e11308d2a7f",
+     "links": 2
+    },
+    {
+     "o": 10273,
+     "r": "A",
+     "nota": "gentílico coletivo de Nm 26:49 confere",
+     "fonte_sha": "547d985686de9545",
+     "pt_antes": "3b5ef19f2b648ace",
+     "pt_depois": "3b5ef19f2b648ace",
+     "links": 1
+    },
+    {
+     "o": 10274,
+     "r": "A",
+     "nota": "plural de Is 1:23, ‖ שֹׁחַד, confere",
+     "fonte_sha": "c570a4dcd428e0f0",
+     "pt_antes": "d884076801fd87f2",
+     "pt_depois": "d884076801fd87f2",
+     "links": 1
+    },
+    {
+     "o": 10275,
+     "r": "A",
+     "nota": "formas de Mq, Os e Is e duas acepções conferem",
+     "fonte_sha": "f24ef6a16ef79f2f",
+     "pt_antes": "2d4bb25770be37b5",
+     "pt_depois": "2d4bb25770be37b5",
+     "links": 6
+    },
+    {
+     "o": 10276,
+     "r": "A",
+     "nota": "construto de Sl 91:8 confere",
+     "fonte_sha": "903cb13d24312264",
+     "pt_antes": "ec9cca69bbf1fd11",
+     "pt_depois": "ec9cca69bbf1fd11",
+     "links": 1
+    },
+    {
+     "o": 10277,
+     "r": "A",
+     "nota": "treze homônimos conferem; \"v 42\" é Ed 10:42",
+     "fonte": [
+      "parêntese sobrando em \"(מְשֶׁלֶמְיָה(וּ)\""
+     ],
+     "fonte_sha": "d4d59b9cde60ea8e",
+     "pt_antes": "0a62fe78c2c9d103",
+     "pt_depois": "0a62fe78c2c9d103",
+     "links": 26
+    },
+    {
+     "o": 10278,
+     "r": "A",
+     "nota": "construtor do muro e equivalência com שַׁלּוּם (Thes) conferem",
+     "fonte_sha": "bffb4dae3a69b110",
+     "pt_antes": "dbbc2e8a83a3b9f9",
+     "pt_depois": "dbbc2e8a83a3b9f9",
+     "links": 1
+    },
+    {
+     "o": 10279,
+     "r": "C",
+     "nota": "três destinos corrigidos entre benjamitas, sacerdotes e levitas",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "I Chronicles 9:8",
+       "tipo": "contexto",
+       "por": "\"v 8\" segue 9:7; מְשֻׁלָּם בֶּן־שְׁפַטְיָה está em 9:8"
+      },
+      {
+       "n": 17,
+       "alvo": "Nehemiah 12:16",
+       "tipo": "emenda",
+       "por": "sacerdote לְגִנְּתוֹן מְשֻׁלָּם está em 12:16; 12:6 não tem o nome"
+      },
+      {
+       "n": 22,
+       "alvo": "Nehemiah 8:4",
+       "tipo": "emenda",
+       "por": "זְכַרְיָה מְשֻׁלָּם está em 8:4; 8:14 não tem o nome"
+      }
+     ],
+     "fonte": [
+      "\"Ne 12:6\" por 12:16",
+      "\"Ne 8:14\" por 8:4"
+     ],
+     "fonte_sha": "75c629b59a59eacd",
+     "pt_antes": "daf0a97c1dec93ad",
+     "pt_depois": "daf0a97c1dec93ad",
+     "links": 24
+    },
+    {
+     "o": 10280,
+     "r": "A",
+     "nota": "efraimita e sacerdote = מְשִׁלֵּמִית conferem",
+     "fonte_sha": "8a78d76bfdad456a",
+     "pt_antes": "b9a17adb220b0512",
+     "pt_depois": "b9a17adb220b0512",
+     "links": 3
+    },
+    {
+     "o": 10281,
+     "r": "C",
+     "nota": "\"v 9\" é de 1 Cr 26, não 9",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Chronicles 26:9",
+       "tipo": "contexto",
+       "por": "וְלִמְשֶׁלֶמְיָהוּ בָּנִים וְאַחִים está em 26:9"
+      }
+     ],
+     "fonte_sha": "98d6278662be6b11",
+     "pt_antes": "529f2409852b400b",
+     "pt_depois": "529f2409852b400b",
+     "links": 4
+    },
+    {
+     "o": 10282,
+     "r": "A",
+     "nota": "remissão a מְשִׁלֵּמוֹת confere",
+     "fonte_sha": "aaae3c7259e7245e",
+     "pt_antes": "d17237eaec11efed",
+     "pt_depois": "d17237eaec11efed",
+     "links": 1
+    },
+    {
+     "o": 10283,
+     "r": "C",
+     "nota": "mãe de Amom está em 2 Rs 21:19",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "II Kings 21:19",
+       "tipo": "emenda",
+       "por": "וְשֵׁם אִמּוֹ מְשֻׁלֶּמֶת está em 21:19"
+      }
+     ],
+     "fonte": [
+      "\"2 K 21:9\" por 21:19"
+     ],
+     "fonte_sha": "f4809bf2ac9360f8",
+     "pt_antes": "c2267e14f19f5aa8",
+     "pt_depois": "c2267e14f19f5aa8",
+     "links": 1
+    },
+    {
+     "o": 10284,
+     "r": "C",
+     "nota": "templo de Salomão: 1 Cr 5:36, não 5:26",
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "I Chronicles 5:36",
+       "tipo": "emenda",
+       "por": "בַּבַּיִת אֲשֶׁר־בָּנָה שְׁלֹמֹה está em 5:36; 5:26 trata da Assíria"
+      }
+     ],
+     "fonte": [
+      "\"1 Ch 5:26\" por 5:36",
+      "\"בְּנֵי עַדֵי\" por בְּנֵי עַבְדֵי (Ezr 2:55)"
+     ],
+     "fonte_sha": "df124dc51bd754e4",
+     "pt_antes": "af05be86a5891ad0",
+     "pt_depois": "af05be86a5891ad0",
+     "links": 65
+    },
+    {
+     "o": 10285,
+     "r": "C",
+     "nota": "numeral I. do homônimo; formas Kt/Qr conferem",
+     "edicoes": [
+      {
+       "de": "שְׁלֹמוֹת  i. שְׁלֹמִית",
+       "para": "שְׁלֹמוֹת  I. שְׁלֹמִית",
+       "por": "\"i.\" é o número do homônimo; segue-se II. שְׁלֹמִית"
+      }
+     ],
+     "fonte": [
+      "\"i. שְׁלֹמִית\" por \"I. שְׁלֹמִית\""
+     ],
+     "fonte_sha": "7eb9c2a1d9a2a34c",
+     "pt_antes": "1ed840c9cc620cb9",
+     "pt_depois": "fe638a93af6ea2fe",
+     "links": 9
+    },
+    {
+     "o": 10286,
+     "r": "A",
+     "nota": "israelita de Lv 24:11 e filha de Zorobabel conferem",
+     "fonte_sha": "ac43e1a421ed63ec",
+     "pt_antes": "b6fda447c92adf9c",
+     "pt_depois": "b6fda447c92adf9c",
+     "links": 2
+    },
+    {
+     "o": 10287,
+     "r": "A",
+     "nota": "Aser, Nm 34:27 e forma grega conferem",
+     "fonte_sha": "511822dd68703005",
+     "pt_antes": "db5d2ea386dc3335",
+     "pt_depois": "db5d2ea386dc3335",
+     "links": 1
+    },
+    {
+     "o": 10288,
+     "r": "A",
+     "nota": "remissão à página 1002 confere",
+     "fonte_sha": "4a16b53fdb2dd95e",
+     "pt_antes": "a5d176dae6941200",
+     "pt_depois": "a5d176dae6941200",
+     "links": 0
+    },
+    {
+     "o": 10289,
+     "r": "A",
+     "nota": "cinco citações de Números conferem",
+     "fonte_sha": "c9b510e3daccb824",
+     "pt_antes": "260b2fef92198f85",
+     "pt_depois": "260b2fef92198f85",
+     "links": 5
+    },
+    {
+     "o": 10290,
+     "r": "A",
+     "nota": "quatro contemporâneos de Jeremias, levita e pós-exílicos conferem",
+     "fonte_sha": "5f3cd21bd574fd8f",
+     "pt_antes": "db5a10d5dec4cd2a",
+     "pt_depois": "db5a10d5dec4cd2a",
+     "links": 10
+    },
+    {
+     "o": 10291,
+     "r": "A",
+     "nota": "nomes palmireno, fenício e assírio e hipóteses conferem",
+     "fonte_sha": "a8ed63107a2edb60",
+     "pt_antes": "ebd9ba32b82ebda8",
+     "pt_depois": "ebd9ba32b82ebda8",
+     "links": 2
+    },
+    {
+     "o": 10292,
+     "r": "A",
+     "nota": "\"propriamente\" está certo; datas de Salmaneser V conferem",
+     "fonte": [
+      "\"proposes\" por \"prop.\" (propriamente)"
+     ],
+     "fonte_sha": "eab203426149f01e",
+     "pt_antes": "dd59ccaa585fe385",
+     "pt_depois": "dd59ccaa585fe385",
+     "links": 2
+    },
+    {
+     "o": 10293,
+     "r": "C",
+     "nota": "numeral II. do homônimo na remissão",
+     "edicoes": [
+      {
+       "de": "ver ii. ‹1›",
+       "para": "ver II. ‹1›",
+       "por": "número do homônimo; o verbete é II. שֵׁלָה"
+      }
+     ],
+     "fonte": [
+      "\"ii.\" por \"II.\""
+     ],
+     "fonte_sha": "bdab895a9cf7162d",
+     "pt_antes": "adfefe1590643c66",
+     "pt_depois": "934132f2f8b15a69",
+     "links": 1
+    },
+    {
+     "o": 10294,
+     "r": "A",
+     "nota": "remissão a שִׁלוֹ confere",
+     "fonte_sha": "a4f9384919b4f0cd",
+     "pt_antes": "09c259b42d17e59c",
+     "pt_depois": "09c259b42d17e59c",
+     "links": 1
+    },
+    {
+     "o": 10295,
+     "r": "C",
+     "nota": "\"ח׳ 2\" remete ao verbo חָלַף, não à letra",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "BDB, חָלַף",
+       "tipo": "lexico",
+       "por": "ח׳ abrevia חלף, citado logo antes (Sl 90:5-6)"
+      }
+     ],
+     "fonte_sha": "bb88b3896a60d383",
+     "pt_antes": "3de602bf85a964a8",
+     "pt_depois": "3de602bf85a964a8",
+     "links": 34
+    },
+    {
+     "o": 10296,
+     "r": "A",
+     "nota": "tribo árabe سُلَف e autores conferem",
+     "fonte_sha": "42ea333ad54ab503",
+     "pt_antes": "cc035fd3ea60fa1e",
+     "pt_depois": "cc035fd3ea60fa1e",
+     "links": 2
+    },
+    {
+     "o": 10297,
+     "r": "A",
+     "nota": "raiz desconhecida e conjecturas de Dietr conferem",
+     "fonte_sha": "a1318a5e0ce67f60",
+     "pt_antes": "4e0f81d464502fc2",
+     "pt_depois": "4e0f81d464502fc2",
+     "links": 0
+    },
+    {
+     "o": 10298,
+     "r": "C",
+     "nota": "referência de Ges corrompida e falso-link \"3\"; demais numerais conferem",
+     "edicoes": [
+      {
+       "de": "(Ges^{se}⃜jct; ^{134 o})",
+       "para": "(Ges^{§ 134 o})",
+       "por": "resíduo digital; o mesmo uso em שֵׁשׁ cita Ges § 134 o"
+      }
+     ],
+     "refs": [
+      {
+       "n": 58,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "é o numeral \"3 (e) 4\", não versículo"
+      }
+     ],
+     "fonte": [
+      "\"Ges^{se}⃜jct; ^{134 o}\" por Ges § 134 o",
+      "\"= 42 times\" por \"+ 42 times\"",
+      "\"נוֹרָל\" por גּוֹרָל (1 Ch 24:13)",
+      "\"ZMG xiii (1888)\" por xlii"
+     ],
+     "fonte_sha": "99779a3a213d993e",
+     "pt_antes": "8b98ba35f0f6e396",
+     "pt_depois": "bf219104f73a639a",
+     "links": 65
+    },
+    {
+     "o": 10299,
+     "r": "A",
+     "nota": "Piel, Pual e emendas de 1 Sm 1:24 e 20:20 conferem",
+     "fonte_sha": "1b12448f6d1e53d3",
+     "pt_antes": "3d0384630fdcd6b3",
+     "pt_depois": "3d0384630fdcd6b3",
+     "links": 11
+    },
+    {
+     "o": 10300,
+     "r": "A",
+     "nota": "frações, emendas de 1 Sm 20 e Ez 21:19 conferem",
+     "fonte": [
+      "\"Ges § 911\" por § 91 l"
+     ],
+     "fonte_sha": "268809a8e86348da",
+     "pt_antes": "416d8c8af8e4d9b0",
+     "pt_depois": "416d8c8af8e4d9b0",
+     "links": 16
+    },
+    {
+     "o": 10301,
+     "r": "C",
+     "nota": "numeral III. do homônimo na remissão; locuções com תְּמוֹל conferem",
+     "edicoes": [
+      {
+       "de": "(ver iii. ‹26›)",
+       "para": "(ver III. ‹26›)",
+       "por": "número do homônimo; o verbete é III. שָׁלִישׁ"
+      }
+     ],
+     "fonte": [
+      "\"iii.\" por \"III.\""
+     ],
+     "fonte_sha": "d59d96c59345f9c2",
+     "pt_antes": "a39f789962d2bb46",
+     "pt_depois": "e7b84fbb1fdd9de7",
+     "links": 26
+    },
+    {
+     "o": 10302,
+     "r": "A",
+     "nota": "ordem com unidades, ordinais e emendas dos valentes conferem",
+     "fonte_sha": "b2c3d984fd54b7d3",
+     "pt_antes": "71bbc8bb7407650c",
+     "pt_depois": "71bbc8bb7407650c",
+     "links": 29
+    },
+    {
+     "o": 10303,
+     "r": "A",
+     "nota": "medida em Is 40:12 e Sl 80:6 confere",
+     "fonte_sha": "f0048cae103f9f0f",
+     "pt_antes": "496259e26916dd97",
+     "pt_depois": "496259e26916dd97",
+     "links": 2
+    },
+    {
+     "o": 10304,
+     "r": "A",
+     "nota": "três hipóteses de forma, 𝔙 e RVm conferem",
+     "fonte_sha": "fde2195dc03da512",
+     "pt_antes": "0b0c71390b78f50d",
+     "pt_depois": "0b0c71390b78f50d",
+     "links": 1
+    },
+    {
+     "o": 10305,
+     "r": "C",
+     "nota": "v 18 de van d. H. é 12:19 no UXLC",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "I Chronicles 12:19",
+       "tipo": "versificacao",
+       "por": "mesmo versículo: רֹאשׁ הַשָּׁלִישִׁים está em 12:19 do UXLC"
+      }
+     ],
+     "fonte_sha": "8e0ca56070091479",
+     "pt_antes": "219f1c1c62050628",
+     "pt_depois": "219f1c1c62050628",
+     "links": 16
+    },
+    {
+     "o": 10306,
+     "r": "A",
+     "nota": "netos, bisnetos e quatro citações do Decálogo conferem",
+     "fonte_sha": "cd6788c021f866bb",
+     "pt_antes": "35ca012138acdb08",
+     "pt_depois": "35ca012138acdb08",
+     "links": 6
+    },
+    {
+     "o": 10307,
+     "r": "A",
+     "nota": "Aser, 1 Cr 7:35 e formas gregas conferem",
+     "fonte_sha": "6a6c0e1febab7475",
+     "pt_antes": "545d018684a34f36",
+     "pt_depois": "545d018684a34f36",
+     "links": 1
+    },
+    {
+     "o": 10308,
+     "r": "A",
+     "nota": "terra de Salisa e remissão a בַּעַל שָׁלִשָׁה conferem",
+     "fonte_sha": "98bfbbbc4eb5766e",
+     "pt_antes": "cfcb39cab8f4f84d",
+     "pt_depois": "cfcb39cab8f4f84d",
+     "links": 3
+    },
+    {
+     "o": 10309,
+     "r": "A",
+     "nota": "Aser, 1 Cr 7:37 e formas gregas conferem",
+     "fonte_sha": "77bb26d51202410b",
+     "pt_antes": "5e0b4a6bd34ca14f",
+     "pt_depois": "5e0b4a6bd34ca14f",
+     "links": 1
+    },
+    {
+     "o": 10310,
+     "r": "A",
+     "nota": "pai de Zorobabel; três citações de Ageu conferem",
+     "fonte_sha": "7d300d739444d197",
+     "pt_antes": "fe421c8ddf629119",
+     "pt_depois": "fe421c8ddf629119",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

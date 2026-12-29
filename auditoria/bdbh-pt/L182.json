@@ -1,0 +1,485 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L182",
+   "quando": "2026-12-25T11:20:19+00:00",
+   "resultado": {
+    "A": 9,
+    "C": 13
+   },
+   "artigos": [
+    {
+     "o": 6854,
+     "r": "A",
+     "nota": "Hb 2:15 com emenda מִסַּף; Zc 12:2 e utensílios do templo conferem",
+     "fonte_sha": "95e61e8124c26ef7",
+     "pt_antes": "a07b575479e12700",
+     "pt_depois": "a07b575479e12700",
+     "links": 8
+    },
+    {
+     "o": 6855,
+     "r": "C",
+     "nota": "sippu é assírio (Dl HWB 509); 2 Rs 25:8 não traz סף",
+     "edicoes": [
+      {
+       "de": "árabe <i>sippu</i>",
+       "para": "assírio <i>sippu</i>",
+       "por": "sippu é forma assíria citada de Dl (HWB 509); \"As.\" expandido como Arabic"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "II Kings 25:18",
+       "tipo": "emenda",
+       "por": "25:8 não tem סף; em 2 Reis só 25:18 (שֹׁמְרֵי הַסַּֽף, em pausa) serve no cap. 25"
+      }
+     ],
+     "resumo": "II. סַף s. m. soleira, limiar; שֹׁמֵר הַסַּף = porteiro, oficial do templo; também do palácio persa e do tabernáculo.",
+     "fonte": [
+      "\"Arabic sippu\" por Assyrian",
+      "\"הַסָּ֑ף 2 K 25:8\" por 25:18"
+     ],
+     "impresso": "Conferir a citação \"2 K 25:8\" (25:18?) e a vocalização de הסף nas duas formas pausais.",
+     "fonte_sha": "01bf3277888a9c96",
+     "pt_antes": "e9fd97d9815495b6",
+     "pt_depois": "2d7c7b0065308e8b",
+     "links": 31
+    },
+    {
+     "o": 6858,
+     "r": "A",
+     "nota": "três sentidos do Qal e emenda de Is 2:6 conferem; Nm 24:10 serve",
+     "fonte": [
+      "\"הִסְפֹּק\" em Nu 24:10, onde o texto traz וַיִּסְפֹּק",
+      "\"[I. שָׂפַקִ]\" com hireq final espúrio"
+     ],
+     "impresso": "Conferir a forma dada para Nu 24:10 (fonte digital: הִסְפֹּק; texto bíblico: וַיִּסְפֹּק).",
+     "fonte_sha": "3cde849b9ee6d204",
+     "pt_antes": "680f088f6ec8a7fa",
+     "pt_depois": "680f088f6ec8a7fa",
+     "links": 17
+    },
+    {
+     "o": 6860,
+     "r": "C",
+     "nota": "\"sign\" é assinar; Is 34:16, Jr 36, 2 Sm 11:14 e קרית ספר corrigidos",
+     "edicoes": [
+      {
+       "de": "כָּתַב בְּ׳ = <i>sinal</i>",
+       "para": "כָּתַב בְּ׳ = <i>assinar</i>",
+       "por": "sign é verbo: subscrever o documento (Jr 32:10, 12, 44)"
+      },
+      {
+       "de": "suprima-se segundo 𝔊 Gie cf. Gf",
+       "para": "suprimido por 𝔊 Gie cf. Gf",
+       "por": "\"del. 𝔊 Gie\" informa quem suprime"
+      }
+     ],
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "II Samuel 11:14",
+       "tipo": "emenda",
+       "por": "כתב ספר sem preposição está em 11:14 (וַיִּכְתֹּב דָּוִד סֵפֶר); 11:15 tem בַּסֵּפֶר, citado a seguir"
+      },
+      {
+       "n": 73,
+       "alvo": "Jeremiah 36",
+       "tipo": "emenda",
+       "por": "\"+ 6 times Je 36\": o capítulo do rolo; 3:6 não tem ספר"
+      },
+      {
+       "n": 76,
+       "alvo": "Isaiah 34:16",
+       "tipo": "emenda",
+       "por": "סֵפֶר יְהוָה está em 34:16; 34:4 traz כַּסֵּפֶר"
+      },
+      {
+       "n": 166,
+       "alvo": "BDB, קִרְיַת־סֵ֫פֶר",
+       "tipo": "lexico",
+       "por": "ק׳ abrevia קִרְיַת ס׳, não קָסַם"
+      }
+     ],
+     "fonte": [
+      "\"2 S 11:15\" por 11:14 em כָּתַב ס׳",
+      "\"Je 3:6\" por Je 36",
+      "\"סֵפֶר י׳ Is 34:4\" por 34:16",
+      "\"הַסִּקְנָה\" por הַמִּקְנָה (Je 32:11)",
+      "\"הַמְּלָבִים\" por הַמְּלָכִים (2 Ch 24:27)",
+      "\"תִוֹרַת מֹשֶׁה\" por תּוֹרַת"
+     ],
+     "fonte_sha": "681b4483557757b0",
+     "pt_antes": "3d65ce092c6d2e1b",
+     "pt_depois": "c7d3e93ac5f2eb8e",
+     "links": 166
+    },
+    {
+     "o": 6862,
+     "r": "C",
+     "nota": "\"take account\" é levar em conta; צמו מספר não é remissão",
+     "edicoes": [
+      {
+       "de": "<i>de meus passos tomas conta</i>",
+       "para": "<i>meus passos levas em conta</i>",
+       "por": "\"tomar conta de\" significa cuidar; aqui é take account of"
+      }
+     ],
+     "refs": [
+      {
+       "n": 83,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "é a citação hebraica עָצְמוּ מִסַּפֵּר de Sl 40:6, não um verbete"
+      }
+     ],
+     "fonte": [
+      "\"צְמוּ מִסַּפֵּר\" por עָצְמוּ מִסַּפֵּר (ψ 40:6)",
+      "\"לֹא יִסָּנֶה\" por לֹא יִמָּנֶה (1 K 3:8)",
+      "\"בְּמוֹ ψ 73:15\" por כְּמוֹ",
+      "\"יִסְפִּר\" por יִסְפֹּר (Jb 38:37, fim do Pi.)"
+     ],
+     "fonte_sha": "047f0031c612aef0",
+     "pt_antes": "4f41e7b93a9001e7",
+     "pt_depois": "fd73e0b5a9d4c37f",
+     "links": 108
+    },
+    {
+     "o": 6867,
+     "r": "C",
+     "nota": "concordância em Jó 25:3; sinal \">\" intruso; 1 Cr 12:24 no UXLC",
+     "edicoes": [
+      {
+       "de": "<i>podem ser contados as suas tropas?</i>",
+       "para": "<i>podem ser contadas as suas tropas?</i>",
+       "por": "concordância"
+      },
+      {
+       "de": "número, conta>;",
+       "para": "número, conta;",
+       "por": "\">\" é resto de marcação da fonte digital"
+      }
+     ],
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Chronicles 12:24",
+       "tipo": "versificacao",
+       "por": "מִסְפְּרֵי רָאשֵׁי הֶחָלוּץ está em 12:24 no UXLC"
+      }
+     ],
+     "resumo": "I. מִסְפָּר s. m. número, conta; אֵין מ׳ = inumerável; מְתֵי מ׳ = poucos homens; também narração, relato (Ju 7:15).",
+     "fonte": [
+      "\"number, tale>\" com \">\" espúrio"
+     ],
+     "fonte_sha": "7d7b58d3f803be15",
+     "pt_antes": "54f7bac743b12506",
+     "pt_depois": "13588e03f449d81b",
+     "links": 65
+    },
+    {
+     "o": 6870,
+     "r": "A",
+     "nota": "formas gregas de Esd 2:55 e Ne 7:57 conferem",
+     "fonte_sha": "e7c45b82c38ab40c",
+     "pt_antes": "799553ff72eda5ef",
+     "pt_depois": "799553ff72eda5ef",
+     "links": 2
+    },
+    {
+     "o": 6872,
+     "r": "C",
+     "nota": "2 Rs 17:14 não traz Sefarvaim; o versículo é 17:24",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "II Kings 17:24",
+       "tipo": "emenda",
+       "por": "וּסְפַרְוַיִם está em 17:24, citado adiante no próprio artigo; 17:14 não a menciona"
+      }
+     ],
+     "resumo": "סְפַרְוַ֫יִם n. pr. loc. Sefarvaim, cidade conquistada pelo rei da Assíria; usualmente identificada com Sippara, o que é contestado.",
+     "fonte": [
+      "\"2 K 17:14\" por 17:24",
+      "\"king of Assyrian\" por king of Assyria"
+     ],
+     "fonte_sha": "846b5a802dfa99ef",
+     "pt_antes": "572710fba8efda8d",
+     "pt_depois": "572710fba8efda8d",
+     "links": 10
+    },
+    {
+     "o": 6876,
+     "r": "A",
+     "nota": "glosa siríaca, emenda de Co Berthol e AV RV em Ez 2:6 conferem",
+     "fonte": [
+      "\"Pa. סְרַב\" não tem vocalização de Pael",
+      "\"NH Pi. סֵרֵב = BH\", embora o verbo não ocorra no hebraico bíblico"
+     ],
+     "impresso": "Conferir na etimologia a sigla antes de סְרַב (\"Pa.\"?) e o que segue NH Pi. סֵרֵב (\"= BH\"?).",
+     "fonte_sha": "008109ba799b951a",
+     "pt_antes": "1f663f2e51fe59b0",
+     "pt_depois": "1f663f2e51fe59b0",
+     "links": 3
+    },
+    {
+     "o": 6883,
+     "r": "A",
+     "nota": "proposes já vertido propriamente; Am 6:4, 7 e Jr 49:7 conferem",
+     "fonte": [
+      "\"proposes\" por prop. (propriamente)",
+      "\"וּסְרֻהִים\" por וּסְרֻחִים (Am 6:4)"
+     ],
+     "fonte_sha": "7d53e41decdd6665",
+     "pt_antes": "a88cfab12a1fc2ad",
+     "pt_depois": "a88cfab12a1fc2ad",
+     "links": 14
+    },
+    {
+     "o": 6885,
+     "r": "A",
+     "nota": "paralelo de שִׁרְיוֹן; Jr 51:3 e 46:4 conferem",
+     "fonte_sha": "d73dcf118c38f901",
+     "pt_antes": "1aa69cfb7c8f6c3d",
+     "pt_depois": "1aa69cfb7c8f6c3d",
+     "links": 2
+    },
+    {
+     "o": 6886,
+     "r": "C",
+     "nota": "1:10, 12, 15 são de Ester, não de Daniel; Dt 23:2",
+     "refs": [
+      {
+       "n": 36,
+       "alvo": "Esther 1:10",
+       "tipo": "contexto",
+       "por": "\"king of Persia in Est\": הַסָּרִיסִים está em Et 1:10"
+      },
+      {
+       "n": 37,
+       "alvo": "Esther 1:12",
+       "tipo": "contexto",
+       "por": "Et 1:12 בְּיַד הַסָּרִיסִים"
+      },
+      {
+       "n": 38,
+       "alvo": "Esther 1:15",
+       "tipo": "contexto",
+       "por": "Et 1:15 בְּיַד הַסָּרִיסִים"
+      },
+      {
+       "n": 47,
+       "alvo": "Deuteronomy 23:2",
+       "tipo": "versificacao",
+       "por": "Dr comenta 23:1 da numeração inglesa, 23:2 no hebraico (פְּצוּעַ דַּכָּא)"
+      }
+     ],
+     "fonte_sha": "c6196a4698557288",
+     "pt_antes": "e030bc4d957a2cb7",
+     "pt_depois": "e030bc4d957a2cb7",
+     "links": 47
+    },
+    {
+     "o": 6897,
+     "r": "C",
+     "nota": "frase das trevas reordenada; Is 16:4 traz סֵתֶר com מִפְּנֵי",
+     "edicoes": [
+      {
+       "de": "como י׳ tendo por <i>esconderijo</i> as trevas (em teofania)",
+       "para": "como <i>esconderijo</i> de י׳ (em teofania)",
+       "por": "\"as י׳’s hiding-place\": frase embaralhada"
+      }
+     ],
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Isaiah 16:4",
+       "tipo": "emenda",
+       "por": "הֱוִי־סֵתֶר לָמוֹ מִפְּנֵי שׁוֹדֵד está em 16:4; 16:6 não tem סתר"
+      }
+     ],
+     "fonte": [
+      "\"Is 16:6\" por 16:4",
+      "\"בְּנָפֶיךָ\" por כְּנָפֶיךָ (ψ 61:5)",
+      "\"shiding-place\", \"thundur\""
+     ],
+     "fonte_sha": "17be92dc4106bcf3",
+     "pt_antes": "f34c211ec0349583",
+     "pt_depois": "9dc0819d0eb484ad",
+     "links": 45
+    },
+    {
+     "o": 6901,
+     "r": "C",
+     "nota": "remissão deve abrir o substantivo סֵתֶר, não o verbo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, סֵ֫תֶר",
+       "tipo": "lexico",
+       "por": "סֵתֶר é o substantivo que cita Is 32:2"
+      }
+     ],
+     "fonte_sha": "677c8c2d90bb159b",
+     "pt_antes": "b5b61baffff9b57d",
+     "pt_depois": "b5b61baffff9b57d",
+     "links": 3
+    },
+    {
+     "o": 6906,
+     "r": "A",
+     "nota": "conjecturas dos autores e das versões inglesas conferem",
+     "fonte": [
+      "\"וְעַסֻּדִים\" por וְעַמֻּדִים (1 K 7:6)"
+     ],
+     "fonte_sha": "19ba7416cc0f5389",
+     "pt_antes": "68ca4f507561cb67",
+     "pt_depois": "68ca4f507561cb67",
+     "links": 3
+    },
+    {
+     "o": 6908,
+     "r": "C",
+     "nota": "citações conferem; עבר Hiph. remete ao verbo principal",
+     "refs": [
+      {
+       "n": 230,
+       "alvo": "BDB, עָבַר",
+       "tipo": "lexico",
+       "por": "as emendas de Gn 47:21 e 2 S 12:31 estão no fim do Hiph. de עָבַר, \"passar\""
+      },
+      {
+       "n": 236,
+       "alvo": "BDB, עָבַר",
+       "tipo": "lexico",
+       "por": "a emenda de Je 15:14 está no fim do Hiph. de עָבַר, \"passar\""
+      }
+     ],
+     "fonte_sha": "16f942d9ff99ab1d",
+     "pt_antes": "ba6154215b4e65d2",
+     "pt_depois": "ba6154215b4e65d2",
+     "links": 245
+    },
+    {
+     "o": 6913,
+     "r": "C",
+     "nota": "Obede-Edom é gitita (הַגִּתִּי), não heteu",
+     "edicoes": [
+      {
+       "de": "o heteu que acolheu a arca",
+       "para": "o gitita que acolheu a arca",
+       "por": "2 Sm 6:10 הַגִּתִּי"
+      }
+     ],
+     "refs": [
+      {
+       "n": 2,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "nome fenício citado do CIS 295, não o verbete אדם"
+      }
+     ],
+     "fonte": [
+      "\"the Hittite\" por the Gittite (2 S 6:10 הַגִּתִּי)"
+     ],
+     "fonte_sha": "ca96f19c4996c31e",
+     "pt_antes": "2171bf8c29263b6b",
+     "pt_depois": "4cf97a97d24a38a3",
+     "links": 19
+    },
+    {
+     "o": 6920,
+     "r": "C",
+     "nota": "\"20 Codd.\" é número de códices, não versículo",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"20 Codd.\" = vinte códices que leem עַבְדֹּן em Js 19:28"
+      }
+     ],
+     "fonte": [
+      "\"Guérin Gal 2:37\" é volume e página (Galilée ii. 37), não versículo"
+     ],
+     "fonte_sha": "f15a40862ba4d1b7",
+     "pt_antes": "bc8ebefeec7b30e1",
+     "pt_depois": "bc8ebefeec7b30e1",
+     "links": 13
+    },
+    {
+     "o": 6921,
+     "r": "C",
+     "nota": "citações são de Esdras 9:8, 9, não de Ezequiel",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Ezra 9:8",
+       "tipo": "emenda",
+       "por": "בְּעַבְדֻתֵנוּ está em Esd 9:8"
+      },
+      {
+       "n": 2,
+       "alvo": "Ezra 9:9",
+       "tipo": "contexto",
+       "por": "וּבְעַבְדֻתֵנוּ está em Esd 9:9"
+      }
+     ],
+     "resumo": "[עַבְדוּת] s. f. servidão, cativeiro; só com sufixo: עַבְדֻתֵנוּ (Esdras 9), עַבְדֻתָם (Neemias 9).",
+     "fonte": [
+      "\"Ez 9:8\" por Ezr 9:8"
+     ],
+     "fonte_sha": "0abe2e5865ac92d1",
+     "pt_antes": "db720158fa62a911",
+     "pt_depois": "db720158fa62a911",
+     "links": 3
+    },
+    {
+     "o": 6924,
+     "r": "C",
+     "nota": "doze pessoas e formas gregas conferem; gadita em 1 Cr 12:10",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "I Chronicles 12:10",
+       "tipo": "versificacao",
+       "por": "עֹבַדְיָה הַשֵּׁנִי está em 12:10 no UXLC"
+      }
+     ],
+     "fonte_sha": "782f6d3b297e9f7e",
+     "pt_antes": "0af60552389c8d6c",
+     "pt_depois": "0af60552389c8d6c",
+     "links": 20
+    },
+    {
+     "o": 6926,
+     "r": "A",
+     "nota": "1 Rs 12:10 e Dt 32:15 conferem; forma árabe suspeita",
+     "fonte": [
+      "\"أَغُبَى\" com vocalização impossível"
+     ],
+     "impresso": "Conferir a forma árabe glosada \"dense foliage\" (fonte digital: أَغُبَى).",
+     "fonte_sha": "364f9d310c88ec5d",
+     "pt_antes": "dbe694d93a16bfc7",
+     "pt_depois": "dbe694d93a16bfc7",
+     "links": 3
+    },
+    {
+     "o": 6928,
+     "r": "A",
+     "nota": "emenda \"vau de Adamá\" nos dois textos confere",
+     "fonte": [
+      "\"אֲדָבָה\" por אֲדָמָה"
+     ],
+     "fonte_sha": "d05bae7a6bc6abdf",
+     "pt_antes": "a112b80355eb9c27",
+     "pt_depois": "a112b80355eb9c27",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

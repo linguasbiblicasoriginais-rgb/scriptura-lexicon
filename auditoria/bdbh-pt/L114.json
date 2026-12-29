@@ -1,0 +1,536 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L114",
+   "quando": "2026-12-25T01:17:06+00:00",
+   "resultado": {
+    "A": 39,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 4719,
+     "r": "A",
+     "nota": "Qal/Niph./Hiph. e emendas Kt/Qr conferem; Je 25:20 (הערב) serve ao contexto",
+     "fonte": [
+      "erro tipográfico 'v. alo Hiph.' por 'v. also'"
+     ],
+     "fonte_sha": "31c407da9ecdf738",
+     "pt_antes": "9c2e2537a45bc61a",
+     "pt_depois": "9c2e2537a45bc61a",
+     "links": 101
+    },
+    {
+     "o": 4720,
+     "r": "A",
+     "nota": "𝔗 Je 46:22 é o Targum, legítimo; Frä 74 e ψ 74:6 conferem",
+     "fonte_sha": "4d04484549de92a0",
+     "pt_antes": "254d0f39a28a9b4b",
+     "pt_depois": "254d0f39a28a9b4b",
+     "links": 2
+    },
+    {
+     "o": 4721,
+     "r": "A",
+     "nota": "glosa, 'calamidade' e Pr 16:18 conferem",
+     "fonte_sha": "b4c769752656eb4d",
+     "pt_antes": "52e589cf9eab7f1e",
+     "pt_depois": "52e589cf9eab7f1e",
+     "links": 1
+    },
+    {
+     "o": 4722,
+     "r": "A",
+     "nota": "leitura Hoph. de Co Da, 𝔊 οἱ ἀσθενοῦντες e refs de Ez conferem",
+     "fonte_sha": "208d3f17eaf8877f",
+     "pt_antes": "a7cfb8837596d3d4",
+     "pt_depois": "a7cfb8837596d3d4",
+     "links": 20
+    },
+    {
+     "o": 4723,
+     "r": "A",
+     "nota": "proposta de Schwally וְכִשַּׁלְתִּי e dúvida sobre Zp 1:3 mantidas",
+     "fonte_sha": "31d9ee51dcdc14e9",
+     "pt_antes": "755713f414111007",
+     "pt_depois": "755713f414111007",
+     "links": 3
+    },
+    {
+     "o": 4725,
+     "r": "A",
+     "nota": "assírio kišpu; Jezabel e Nínive com paralelos corretos",
+     "fonte_sha": "ca49464fc119de18",
+     "pt_antes": "5239ca8188d8ba04",
+     "pt_depois": "5239ca8188d8ba04",
+     "links": 12
+    },
+    {
+     "o": 4726,
+     "r": "A",
+     "nota": "denominativo Pi.; particípios m., f. e pl. com as citações certas",
+     "fonte_sha": "0e2be85237466b5f",
+     "pt_antes": "9e0ab6c8d240e7f4",
+     "pt_depois": "9e0ab6c8d240e7f4",
+     "links": 6
+    },
+    {
+     "o": 4727,
+     "r": "A",
+     "nota": "kaššapu/kaššaptu distinguidos; citação de Je 27:9 íntegra",
+     "fonte_sha": "de730e53230e5048",
+     "pt_antes": "e2bf2095310c1952",
+     "pt_depois": "e2bf2095310c1952",
+     "links": 1
+    },
+    {
+     "o": 4728,
+     "r": "A",
+     "nota": "remissão de raiz ao verbete seguinte confere",
+     "fonte_sha": "f976460dc5492e27",
+     "pt_antes": "58580e8914cd8b3c",
+     "pt_depois": "58580e8914cd8b3c",
+     "links": 0
+    },
+    {
+     "o": 4729,
+     "r": "C",
+     "nota": "'much too far NE' perdia o excesso",
+     "edicoes": [
+      {
+       "de": "mas muito ao nordeste para ‹4›",
+       "para": "mas situado demasiado a nordeste para ‹4›",
+       "por": "'much too far NE.' indica excesso"
+      }
+     ],
+     "fonte_sha": "8a75600ca54c344f",
+     "pt_antes": "7dc685f0e5d6eee5",
+     "pt_depois": "8134a897503b79df",
+     "links": 5
+    },
+    {
+     "o": 4730,
+     "r": "C",
+     "nota": "Hiph. causativo de Ec 10:10 corrigido",
+     "edicoes": [
+      {
+       "de": "<i>uma vantagem para alcançar êxito é a sabedoria</i>",
+       "para": "<i>uma vantagem para dar êxito é a sabedoria</i>",
+       "por": "'giving success' é causativo, não 'alcançar'"
+      }
+     ],
+     "fonte_sha": "80b90c3b243d31f4",
+     "pt_antes": "1f141f0c3c448ab6",
+     "pt_depois": "2723a74b45c44d4f",
+     "links": 3
+    },
+    {
+     "o": 4731,
+     "r": "A",
+     "nota": "duas acepções e glosas de Ec 2:21, 4:4 e 5:10 conferem",
+     "fonte_sha": "51a16c32dd5e6afd",
+     "pt_antes": "6e0a68a42c369c70",
+     "pt_depois": "6e0a68a42c369c70",
+     "links": 3
+    },
+    {
+     "o": 4732,
+     "r": "A",
+     "nota": "plural intensivo e glosa de ψ 68:7 conferem",
+     "fonte_sha": "d06d73a644b760bd",
+     "pt_antes": "2a527c8a599c4fe9",
+     "pt_depois": "2a527c8a599c4fe9",
+     "links": 1
+    },
+    {
+     "o": 4733,
+     "r": "C",
+     "nota": "'industry' é diligência; 'whirl' é volante do fuso, como em פֶּלֶךְ",
+     "edicoes": [
+      {
+       "de": "<i>indústria;</i>",
+       "para": "<i>diligência;</i>",
+       "por": "'industry' = laboriosidade"
+      },
+      {
+       "de": "פָּֽלָךְ׃ <i>roldana</i> do fuso",
+       "para": "פָּֽלָךְ׃ <i>volante</i> do fuso",
+       "por": "'whirl of spindle' é o volante, não roldana"
+      },
+      {
+       "de": "RobGes <i>roldana</i> do fuso",
+       "para": "RobGes <i>volante</i> do fuso",
+       "por": "idem"
+      }
+     ],
+     "fonte_sha": "4217769e9d3eb80f",
+     "pt_antes": "679ad1c19077b08a",
+     "pt_depois": "baa120d645973cd3",
+     "links": 3
+    },
+    {
+     "o": 4734,
+     "r": "C",
+     "nota": "glosa do Pi. e sete citações de Dt, Je e Est corrigidas",
+     "edicoes": [
+      {
+       "de": "<i>escritores atarefados que fazem da escrita um ofício</i> de opressão",
+       "para": "<i>escritores atarefados que fazem ofício de escrever</i> opressão",
+       "por": "opressão é objeto de escrever, não qualifica o ofício"
+      }
+     ],
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "Deuteronomy 31:19",
+       "tipo": "emenda",
+       "por": "o imperativo כִּתְבוּ está em 31:19; 31:9 tem וַיִּכְתֹּב"
+      },
+      {
+       "n": 33,
+       "alvo": "Jeremiah 36:6",
+       "tipo": "emenda",
+       "por": "Je 38:6 não tem מגלה nem כתב; 36:6 traz במגלה אשר כתבת"
+      },
+      {
+       "n": 91,
+       "alvo": "Jeremiah 36:4",
+       "tipo": "emenda",
+       "por": "36:2 não tem מפי; 36:4 traz ויכתב ברוך מפי ירמיהו"
+      },
+      {
+       "n": 93,
+       "alvo": "Jeremiah 36:6",
+       "tipo": "emenda",
+       "por": "Je 38 não trata de escrita; Je 36:6 traz כתב com מפי"
+      },
+      {
+       "n": 94,
+       "alvo": "Jeremiah 36:17",
+       "tipo": "emenda",
+       "por": "Je 38 não trata de escrita; Je 36:17 traz כתב com מפי"
+      },
+      {
+       "n": 95,
+       "alvo": "Jeremiah 36:27",
+       "tipo": "emenda",
+       "por": "Je 38 não trata de escrita; Je 36:27 traz כתב com מפי"
+      },
+      {
+       "n": 119,
+       "alvo": "Esther 9:32",
+       "tipo": "emenda",
+       "por": "Nifal com בספר está em 9:32 (ונכתב בספר); 9:23 é Qal"
+      }
+     ],
+     "fonte": [
+      "Dt 31:9 por 31:19",
+      "Je 38:6 (duas vezes), 38:17 e 38:27 por Je 36",
+      "Je 36:2 por 36:4 na lista de כ׳ מפי",
+      "Est 9:23 por 9:32 no Niph.",
+      "כַּל־הַכָּתוּב por כָּל־ em Is 4:3"
+     ],
+     "fonte_sha": "21627eddac4e6c74",
+     "pt_antes": "08fe527f9b818818",
+     "pt_depois": "7d9c455e1f5e4693",
+     "links": 135
+    },
+    {
+     "o": 4736,
+     "r": "A",
+     "nota": "latim scriptio stigmatis preservado; 'talvez de tatuagem' mantido",
+     "fonte_sha": "c9d36b7c54b45d2c",
+     "pt_antes": "64de0843b18c9359",
+     "pt_depois": "64de0843b18c9359",
+     "links": 1
+    },
+    {
+     "o": 4737,
+     "r": "A",
+     "nota": "três acepções; 2 Cr 36:22 = Ed 1:1 e remissão a כְּתָב 4 conferem",
+     "fonte_sha": "5cdc16912bc87d54",
+     "pt_antes": "ecb588078bdbe05f",
+     "pt_depois": "ecb588078bdbe05f",
+     "links": 11
+    },
+    {
+     "o": 4738,
+     "r": "A",
+     "nota": "Cítio, Kheta, Javã e uso adjetival em Dn 11:30 conferem",
+     "fonte_sha": "9c3b95bf7e735e3a",
+     "pt_antes": "90f3bca288cbd260",
+     "pt_depois": "90f3bca288cbd260",
+     "links": 8
+    },
+    {
+     "o": 4739,
+     "r": "A",
+     "nota": "remissão a כתת confere",
+     "fonte_sha": "75bf56c542ba8adc",
+     "pt_antes": "ff4519b4cb0700c3",
+     "pt_depois": "ff4519b4cb0700c3",
+     "links": 1
+    },
+    {
+     "o": 4740,
+     "r": "C",
+     "nota": "concordância da glosa de كَتِلَ corrigida",
+     "edicoes": [
+      {
+       "de": "<i>ser unidos</i>",
+       "para": "<i>ser unido</i>",
+       "por": "erro de concordância"
+      }
+     ],
+     "fonte_sha": "613d279c4df20356",
+     "pt_antes": "71d04c6bf0ea50a1",
+     "pt_depois": "f90b3b9a327d42d3",
+     "links": 0
+    },
+    {
+     "o": 4741,
+     "r": "A",
+     "nota": "formas NH e aramaica e sufixo de Ct 2:9 conferem",
+     "fonte_sha": "60905f5032ff82f3",
+     "pt_antes": "0e2b14e399fdb0d9",
+     "pt_depois": "0e2b14e399fdb0d9",
+     "links": 1
+    },
+    {
+     "o": 4742,
+     "r": "A",
+     "nota": "três formas gregas de 𝔊B, A e 𝔊L intactas",
+     "fonte_sha": "1c45dca499bce824",
+     "pt_antes": "3a3dc481ff31e5b8",
+     "pt_depois": "3a3dc481ff31e5b8",
+     "links": 1
+    },
+    {
+     "o": 4743,
+     "r": "A",
+     "nota": "Targum Is 1:18 legítimo; árabe, assírio e Zinj. nos lugares certos",
+     "fonte_sha": "493b6ae7088c40c9",
+     "pt_antes": "025ac9a09f97dc0a",
+     "pt_depois": "025ac9a09f97dc0a",
+     "links": 3
+    },
+    {
+     "o": 4744,
+     "r": "A",
+     "nota": "raiz II, sentido desconhecido, confere",
+     "fonte_sha": "505c50c3adea048a",
+     "pt_antes": "be2b09c315802faa",
+     "pt_depois": "be2b09c315802faa",
+     "links": 0
+    },
+    {
+     "o": 4745,
+     "r": "A",
+     "nota": "ordem מ׳ לדוד / לדוד מ׳ e seis salmos conferem",
+     "fonte_sha": "bb0ef20b5d8186c4",
+     "pt_antes": "3b9c49a7aaafee7e",
+     "pt_depois": "3b9c49a7aaafee7e",
+     "links": 6
+    },
+    {
+     "o": 4746,
+     "r": "A",
+     "nota": "Ofir/Ufaz, fenício, sabeu e egípcio conferem",
+     "fonte_sha": "5201ac2407aa6ddd",
+     "pt_antes": "d7bc0b6618dfdfad",
+     "pt_depois": "d7bc0b6618dfdfad",
+     "links": 13
+    },
+    {
+     "o": 4747,
+     "r": "A",
+     "nota": "interrogação em 'vestir?', kitinnê e formas árabe e aramaicas conferem",
+     "fonte_sha": "1d9c83570f497929",
+     "pt_antes": "1e814113ea070420",
+     "pt_depois": "1e814113ea070420",
+     "links": 0
+    },
+    {
+     "o": 4749,
+     "r": "A",
+     "nota": "raiz de sentido desconhecido confere",
+     "fonte_sha": "4a5e22e99d41192f",
+     "pt_antes": "2102f397ced2f463",
+     "pt_depois": "2102f397ced2f463",
+     "links": 0
+    },
+    {
+     "o": 4750,
+     "r": "C",
+     "nota": "concordância de 'opposite side(s)'; demais acepções e refs conferem",
+     "edicoes": [
+      {
+       "de": "<i>lado</i>(<i>s</i>) opostos",
+       "para": "<i>lado</i>(<i>s</i>) <i>oposto</i>(<i>s</i>)",
+       "por": "concordância e itálico da glosa"
+      }
+     ],
+     "fonte_sha": "8cd5e875fc80f2a0",
+     "pt_antes": "a4a107d881ba45c6",
+     "pt_depois": "228cc20ff2943217",
+     "links": 72
+    },
+    {
+     "o": 4751,
+     "r": "A",
+     "nota": "Hiph. duvidoso em ψ 142:8 e Pr 14:18, com denominativo, confere",
+     "fonte": [
+      "erro tipográfico 'posses it' por 'possess it'"
+     ],
+     "fonte_sha": "467cd743f50197c1",
+     "pt_antes": "e2bf32469b9b3f35",
+     "pt_depois": "e2bf32469b9b3f35",
+     "links": 8
+    },
+    {
+     "o": 4752,
+     "r": "A",
+     "nota": "empréstimo persa, corcova árabe e três citações de Ester conferem",
+     "fonte_sha": "09d8adc34a196c2b",
+     "pt_antes": "494b761f165401ee",
+     "pt_depois": "494b761f165401ee",
+     "links": 3
+    },
+    {
+     "o": 4753,
+     "r": "A",
+     "nota": "contagens e multiplicadores dos capitéis de Jaquim e Boaz conferem",
+     "fonte": [
+      "ponto espúrio em 'Je 52:22c.;'"
+     ],
+     "fonte_sha": "c605727b07edd408",
+     "pt_antes": "e6808e67381135ad",
+     "pt_depois": "e6808e67381135ad",
+     "links": 11
+    },
+    {
+     "o": 4754,
+     "r": "A",
+     "nota": "siríaco, Zinj. e glosa de Pr 27:22 conferem",
+     "fonte_sha": "42fbd430682acb1e",
+     "pt_antes": "25c1d184393148a9",
+     "pt_depois": "25c1d184393148a9",
+     "links": 1
+    },
+    {
+     "o": 4755,
+     "r": "A",
+     "nota": "palmireno contundens, Jz 15:19 e Sf 1:11 conferem",
+     "fonte_sha": "5151a0cd02d66d1d",
+     "pt_antes": "501189f5976318f0",
+     "pt_depois": "501189f5976318f0",
+     "links": 3
+    },
+    {
+     "o": 4756,
+     "r": "A",
+     "nota": "troncos Qal a Hoph. e REF de כתת conferem; todas legítimas",
+     "fonte": [
+      "'Impf. i s.' por '1 s.'",
+      "וְכִּתְּתוּ com daguexe no kaf; Is 2:4 traz וְכִתְּתוּ"
+     ],
+     "fonte_sha": "ce82312d8971ee97",
+     "pt_antes": "963f904dff8929b1",
+     "pt_depois": "963f904dff8929b1",
+     "links": 25
+    },
+    {
+     "o": 4757,
+     "r": "A",
+     "nota": "azeite batido, cinco citações e 'Hex somente P' conferem",
+     "fonte_sha": "3469283994cb49b1",
+     "pt_antes": "d3ff348a296a4261",
+     "pt_depois": "d3ff348a296a4261",
+     "links": 5
+    },
+    {
+     "o": 4758,
+     "r": "A",
+     "nota": "sentido coletivo e 'versículo a' de Is 30:14 conferem",
+     "fonte_sha": "10edfd5104e691fd",
+     "pt_antes": "472413fe44119dab",
+     "pt_depois": "472413fe44119dab",
+     "links": 1
+    },
+    {
+     "o": 4759,
+     "r": "A",
+     "nota": "numeral 30 no hebraico pós-bíblico confere",
+     "fonte_sha": "22a3200dab4eb26f",
+     "pt_antes": "7ef57f93e84ce716",
+     "pt_depois": "7ef57f93e84ce716",
+     "links": 0
+    },
+    {
+     "o": 4761,
+     "r": "A",
+     "nota": "forma poética de לְ e quatro citações de Jó conferem",
+     "fonte_sha": "ddecdac0b0847380",
+     "pt_antes": "7d7b5ef14d8242b9",
+     "pt_depois": "7d7b5ef14d8242b9",
+     "links": 5
+    },
+    {
+     "o": 4763,
+     "r": "A",
+     "nota": "grafias לֹא/לוֹ/לִדְבִר e formas de 𝔊 conferem; REF legítimas",
+     "fonte_sha": "26819470160f06a6",
+     "pt_antes": "21c2b0413ef04946",
+     "pt_depois": "21c2b0413ef04946",
+     "links": 6
+    },
+    {
+     "o": 4764,
+     "r": "A",
+     "nota": "Os 2:1.3 e 2:25 na numeração hebraica conferem",
+     "fonte_sha": "ce3aabedb3aced27",
+     "pt_antes": "8298fc21ec6aa73e",
+     "pt_depois": "8298fc21ec6aa73e",
+     "links": 5
+    },
+    {
+     "o": 4765,
+     "r": "A",
+     "nota": "Os 1:6.8, 2:25 e 2:3 (רחמה) conferem",
+     "fonte_sha": "b004f0747650e632",
+     "pt_antes": "2c839656cfc1d00b",
+     "pt_depois": "2c839656cfc1d00b",
+     "links": 4
+    },
+    {
+     "o": 4766,
+     "r": "A",
+     "nota": "Kt/Qr de 2 Sm 18:12 e remissão a לוּ conferem",
+     "fonte_sha": "ca9c0a56b12a0f13",
+     "pt_antes": "3c062f369ae2a50a",
+     "pt_depois": "3c062f369ae2a50a",
+     "links": 2
+    },
+    {
+     "o": 4767,
+     "r": "A",
+     "nota": "formas árabes de sede e terreno pedregoso conferem",
+     "fonte_sha": "0f46b4e00fbfd178",
+     "pt_antes": "a065c25411d992c8",
+     "pt_depois": "a065c25411d992c8",
+     "links": 0
+    },
+    {
+     "o": 4768,
+     "r": "A",
+     "nota": "plural intensivo e Os 13:5 conferem",
+     "fonte_sha": "e608a4ed6909361a",
+     "pt_antes": "4f5ce6a4460240bb",
+     "pt_depois": "4f5ce6a4460240bb",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

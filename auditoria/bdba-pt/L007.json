@@ -1,0 +1,1138 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L007",
+   "quando": "2026-12-28T22:05:24+00:00",
+   "resultado": {
+    "A": 101,
+    "C": 7,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 671,
+     "r": "A",
+     "nota": "prep./conj., duas séries (לקבל, כל־קבל) e remissão I. עֻמָּה conferidas",
+     "fonte": [
+      "\"c. בֹּל\" por \"c. כֹּל\""
+     ],
+     "fonte_sha": "270d0dc6c910e7f4",
+     "pt_antes": "b58dd5e451e8925a",
+     "pt_depois": "b58dd5e451e8925a",
+     "links": 31
+    },
+    {
+     "o": 672,
+     "r": "A",
+     "nota": "Pael \"receber\", três formas e glosa alemã conferidas",
+     "fonte": [
+      "\"proposes\" por prop. (propriamente)"
+     ],
+     "fonte_sha": "a0dbfb9bb6d6751b",
+     "pt_antes": "239b7ea6c45bbe22",
+     "pt_depois": "239b7ea6c45bbe22",
+     "links": 3
+    },
+    {
+     "o": 673,
+     "r": "C",
+     "nota": "destino de 3:29 corrigido; Dn 5:23 (×2) com קרי segue duvidoso",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Daniel 3:29",
+       "tipo": "rotulo",
+       "por": "rótulo 3:29; Dn 3:29 traz ומני שים טעם"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" por prop. (propriamente)",
+      "\"קֱרִי ק׳ Ezr 4:18, 23; 5:23(×2)\": Dn 5:23 não traz קרי e Esdras 5 não tem v. 23"
+     ],
+     "impresso": "Citação depois de \"קֱרִי ק׳ Ezr 4:18, 23\": a fonte digital traz 5:23 (×2), que não combina.",
+     "fonte_sha": "30eab4b88977d733",
+     "pt_antes": "c8c2dffc902c3c7d",
+     "pt_depois": "c8c2dffc902c3c7d",
+     "links": 42
+    },
+    {
+     "o": 674,
+     "r": "A",
+     "nota": "duas citações da expressão e paralelos do Targum conferidos",
+     "fonte_sha": "d31576a45d2b691a",
+     "pt_antes": "4f29267ca733cac6",
+     "pt_depois": "4f29267ca733cac6",
+     "links": 5
+    },
+    {
+     "o": 675,
+     "r": "A",
+     "nota": "três formas enfáticas e concordância das glosas conferidas",
+     "fonte_sha": "e5ccf21bc8f1e0e1",
+     "pt_antes": "5cdc931347c22036",
+     "pt_depois": "5cdc931347c22036",
+     "links": 3
+    },
+    {
+     "o": 676,
+     "r": "A",
+     "nota": "raiz e línguas citadas conferidas",
+     "fonte_sha": "cfa1e1d0e43e7de3",
+     "pt_antes": "e0f24c732959a687",
+     "pt_depois": "e0f24c732959a687",
+     "links": 0
+    },
+    {
+     "o": 677,
+     "r": "A",
+     "nota": "deuses, anjos e Israel separados como na fonte",
+     "fonte_sha": "ca072c6da2d62ffb",
+     "pt_antes": "bdda2275a0dae2e2",
+     "pt_depois": "bdda2275a0dae2e2",
+     "links": 17
+    },
+    {
+     "o": 678,
+     "r": "A",
+     "nota": "raiz e formas hebraicas conferidas",
+     "fonte_sha": "b59509b61da47294",
+     "pt_antes": "bc0b7dd91051e45b",
+     "pt_depois": "bc0b7dd91051e45b",
+     "links": 0
+    },
+    {
+     "o": 679,
+     "r": "A",
+     "nota": "voz, som de palavras e de instrumento conferidos",
+     "fonte_sha": "543981c82eaff3dc",
+     "pt_antes": "6618b5d2070f03c6",
+     "pt_depois": "6618b5d2070f03c6",
+     "links": 8
+    },
+    {
+     "o": 680,
+     "r": "C",
+     "nota": "destino de 2:39 e falso-link \"2 acc.\" corrigidos",
+     "edicoes": [
+      {
+       "de": "‹55›, ‹56› com duplo acusativo ‹57›",
+       "para": "‹55›, com ‹56› acusativos ‹57›",
+       "por": "\"2 acc.\" é número de acusativos, não versículo; o rótulo visível é \"2\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "Daniel 2:39",
+       "tipo": "rotulo",
+       "por": "rótulo 2:39; Dn 2:39 traz תקום מלכו"
+      },
+      {
+       "n": 56,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"2 acc.\" = dois acusativos"
+      }
+     ],
+     "fonte": [
+      "\"2 acc.\" convertido em citação de Ed 6:2",
+      "\"ordinace\", \"appopint\" por ordinance, appoint",
+      "קֱדָם por קֳדָם"
+     ],
+     "fonte_sha": "37ac9b2e5e6a988b",
+     "pt_antes": "040c9fc1b8f80f43",
+     "pt_depois": "a8fea1ccfaae7b06",
+     "links": 62
+    },
+    {
+     "o": 681,
+     "r": "A",
+     "nota": "absoluto e construto de estatuto conferidos",
+     "fonte_sha": "e57e6bcd8c663fa9",
+     "pt_antes": "838b4e6c76ddbea7",
+     "pt_depois": "838b4e6c76ddbea7",
+     "links": 2
+    },
+    {
+     "o": 682,
+     "r": "A",
+     "nota": "formas nabateias e parêntese de SAC conferidos",
+     "fonte_sha": "cca5e25a918183a0",
+     "pt_antes": "cf11f93521fada7f",
+     "pt_depois": "cf11f93521fada7f",
+     "links": 2
+    },
+    {
+     "o": 683,
+     "r": "A",
+     "nota": "Peal, Peil, Pael, Hitpeel e gerundivo conferidos",
+     "fonte_sha": "20d29c4f6d22ca33",
+     "pt_antes": "2bf5278ceaec5f23",
+     "pt_depois": "2bf5278ceaec5f23",
+     "links": 7
+    },
+    {
+     "o": 684,
+     "r": "A",
+     "nota": "remissão a II. קטר (atar) correta",
+     "fonte_sha": "eab8ccfd22867c70",
+     "pt_antes": "b9ae92933fe95a0e",
+     "pt_depois": "b9ae92933fe95a0e",
+     "links": 2
+    },
+    {
+     "o": 685,
+     "r": "A",
+     "nota": "juntas literais e sentido figurado de encantamentos conferidos",
+     "fonte_sha": "9962a0e40230131f",
+     "pt_antes": "05c44e368e5230aa",
+     "pt_depois": "05c44e368e5230aa",
+     "links": 4
+    },
+    {
+     "o": 686,
+     "r": "A",
+     "nota": "remissão à raiz II. קיץ (verão) correta",
+     "fonte_sha": "108a50243b4900f4",
+     "pt_antes": "4bc8370d9d05b373",
+     "pt_depois": "4bc8370d9d05b373",
+     "links": 2
+    },
+    {
+     "o": 687,
+     "r": "A",
+     "nota": "remissão aramaica a קום correta",
+     "fonte_sha": "f493b3f4b30a7501",
+     "pt_antes": "2ed21d560022d448",
+     "pt_depois": "2ed21d560022d448",
+     "links": 1
+    },
+    {
+     "o": 688,
+     "r": "A",
+     "nota": "Ketiv, Qere e empréstimo grego conferidos",
+     "fonte_sha": "e8f44e88959306b2",
+     "pt_antes": "9aa6dff20e9efd4a",
+     "pt_depois": "9aa6dff20e9efd4a",
+     "links": 4
+    },
+    {
+     "o": 689,
+     "r": "A",
+     "nota": "remissão aramaica a קול correta",
+     "fonte_sha": "6e687a19d05fb903",
+     "pt_antes": "beaa108478940855",
+     "pt_depois": "beaa108478940855",
+     "links": 1
+    },
+    {
+     "o": 690,
+     "r": "A",
+     "nota": "remissão a I. קנה e regência conferidas",
+     "fonte_sha": "95611f066405d8fb",
+     "pt_antes": "4d0e0f5f6be9fa84",
+     "pt_depois": "4d0e0f5f6be9fa84",
+     "links": 2
+    },
+    {
+     "o": 691,
+     "r": "A",
+     "nota": "remissões a I. קצה e קָצֶה corretas",
+     "fonte_sha": "e68c9d5849edf361",
+     "pt_antes": "764d47cc392ac9b1",
+     "pt_depois": "764d47cc392ac9b1",
+     "links": 2
+    },
+    {
+     "o": 692,
+     "r": "C",
+     "nota": "remissão ao hebraico bíblico abria o verbete aramaico",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, קְצָת",
+       "tipo": "lexico",
+       "por": "\"cf. BH קְצָת 2\" é o verbete hebraico"
+      }
+     ],
+     "fonte_sha": "767c73db18a6f0d1",
+     "pt_antes": "178a6cb2e5703359",
+     "pt_depois": "178a6cb2e5703359",
+     "links": 5
+    },
+    {
+     "o": 693,
+     "r": "A",
+     "nota": "remissão a I. קצף (irar-se) correta",
+     "fonte_sha": "3798c7258d1d639e",
+     "pt_antes": "0a4e1728d34424e2",
+     "pt_depois": "0a4e1728d34424e2",
+     "links": 2
+    },
+    {
+     "o": 694,
+     "r": "A",
+     "nota": "glosa siríaca e ressalva \"somente\" conferidas",
+     "fonte_sha": "0197bb369fa4f1a5",
+     "pt_antes": "4c941de5d798416e",
+     "pt_depois": "4c941de5d798416e",
+     "links": 1
+    },
+    {
+     "o": 695,
+     "r": "A",
+     "nota": "remissão à página 1126 preservada",
+     "fonte_sha": "78dc344147a5fe64",
+     "pt_antes": "9f02cec0faf5cbc0",
+     "pt_depois": "9f02cec0faf5cbc0",
+     "links": 0
+    },
+    {
+     "o": 696,
+     "r": "A",
+     "nota": "remissão aramaica a קצא correta",
+     "fonte_sha": "6367f465570a46a0",
+     "pt_antes": "26575a52aea1cbe5",
+     "pt_depois": "26575a52aea1cbe5",
+     "links": 1
+    },
+    {
+     "o": 697,
+     "r": "A",
+     "nota": "chamar, ler, Peil e Hitpeel com citações conferidos",
+     "fonte": [
+      "בְּהַיִל por בְּחַיִל"
+     ],
+     "fonte_sha": "1ec7657becb1342f",
+     "pt_antes": "1951afcb8be790b4",
+     "pt_depois": "1951afcb8be790b4",
+     "links": 18
+    },
+    {
+     "o": 698,
+     "r": "A",
+     "nota": "Peal, Pael, Hafel e preposições conferidos; I. קרב correto",
+     "fonte_sha": "395217afd935524b",
+     "pt_antes": "65f7e636fccdf0f2",
+     "pt_depois": "65f7e636fccdf0f2",
+     "links": 10
+    },
+    {
+     "o": 699,
+     "r": "A",
+     "nota": "línguas e aramaísmo hebraico conferidos",
+     "fonte_sha": "72bad0c9e0f730cd",
+     "pt_antes": "c330c00ab743e4e2",
+     "pt_depois": "c330c00ab743e4e2",
+     "links": 1
+    },
+    {
+     "o": 700,
+     "r": "A",
+     "nota": "sete versículos de Esdras 4 e raiz קרה conferidos",
+     "fonte_sha": "c295b3148cd46356",
+     "pt_antes": "291b6efbf39e5b24",
+     "pt_depois": "291b6efbf39e5b24",
+     "links": 9
+    },
+    {
+     "o": 701,
+     "r": "A",
+     "nota": "dual, instrumento e chifres da visão conferidos",
+     "fonte_sha": "fe998171637e7fba",
+     "pt_antes": "a3be3002c256de66",
+     "pt_depois": "a3be3002c256de66",
+     "links": 16
+    },
+    {
+     "o": 702,
+     "r": "A",
+     "nota": "expressão de calúnia, assírio, árabe e etíope conferidos",
+     "fonte_sha": "250547227700eaae",
+     "pt_antes": "6ad4cc3f34b2c090",
+     "pt_depois": "6ad4cc3f34b2c090",
+     "links": 3
+    },
+    {
+     "o": 703,
+     "r": "A",
+     "nota": "remissão a קשְׁטְ e as duas citações conferidas",
+     "fonte_sha": "48efadb08cc6133b",
+     "pt_antes": "41137a4f39557a9b",
+     "pt_depois": "41137a4f39557a9b",
+     "links": 3
+    },
+    {
+     "o": 704,
+     "r": "A",
+     "nota": "remissão a קיתרס correta",
+     "fonte_sha": "58aa4b5c42d14d35",
+     "pt_antes": "6ff0ebbb75b7e93f",
+     "pt_depois": "6ff0ebbb75b7e93f",
+     "links": 1
+    },
+    {
+     "o": 705,
+     "r": "A",
+     "nota": "raiz não aramaica; ressalva preservada",
+     "fonte_sha": "41ee9b9a7ff5a05b",
+     "pt_antes": "0fea07932e2f9d8a",
+     "pt_depois": "0fea07932e2f9d8a",
+     "links": 0
+    },
+    {
+     "o": 706,
+     "r": "A",
+     "nota": "duas citações de aparência conferidas",
+     "fonte_sha": "9e58eb8000cf352c",
+     "pt_antes": "84123963895a5241",
+     "pt_depois": "84123963895a5241",
+     "links": 2
+    },
+    {
+     "o": 707,
+     "r": "A",
+     "nota": "quatro acepções e Nes (princípio) conferidos",
+     "fonte": [
+      "הֶזְוֵי por חֶזְוֵי"
+     ],
+     "fonte_sha": "6d8646a4da39c587",
+     "pt_antes": "d5ef1c469f3f427d",
+     "pt_depois": "d5ef1c469f3f427d",
+     "links": 24
+    },
+    {
+     "o": 708,
+     "r": "A",
+     "nota": "três remissões hebraicas abrem os homônimos certos",
+     "fonte_sha": "e6d85c31cfd0cea6",
+     "pt_antes": "64c5ad6a48873554",
+     "pt_depois": "64c5ad6a48873554",
+     "links": 3
+    },
+    {
+     "o": 709,
+     "r": "A",
+     "nota": "três acepções, reis, Deus e chefias conferidos",
+     "fonte_sha": "833f9e796d734bd7",
+     "pt_antes": "397640f4530ec2a8",
+     "pt_depois": "397640f4530ec2a8",
+     "links": 31
+    },
+    {
+     "o": 710,
+     "r": "A",
+     "nota": "Ketiv, Qere e leitura proposta conferidos",
+     "fonte_sha": "e30a12a9008197b0",
+     "pt_antes": "f724cb45528359a0",
+     "pt_depois": "f724cb45528359a0",
+     "links": 1
+    },
+    {
+     "o": 711,
+     "r": "A",
+     "nota": "sufixos de Nabucodonosor, Belsazar e Dario conferidos",
+     "fonte_sha": "8db604fb29a5a42d",
+     "pt_antes": "cd6e6e3c8e6a5e51",
+     "pt_depois": "cd6e6e3c8e6a5e51",
+     "links": 8
+    },
+    {
+     "o": 712,
+     "r": "A",
+     "nota": "preferência Ketiv sobre Qere no sentido certo",
+     "fonte_sha": "991a7333cfb285fc",
+     "pt_antes": "ef8f20660cd0b64a",
+     "pt_depois": "ef8f20660cd0b64a",
+     "links": 10
+    },
+    {
+     "o": 713,
+     "r": "A",
+     "nota": "grandeza de rei e de reino conferida",
+     "fonte_sha": "6ac1b83aae15ace4",
+     "pt_antes": "9ac6c3c9c337d150",
+     "pt_depois": "9ac6c3c9c337d150",
+     "links": 8
+    },
+    {
+     "o": 714,
+     "r": "C",
+     "nota": "três remissões ao hebraico bíblico abriam verbetes aramaicos",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אַרְבַּע²",
+       "tipo": "lexico",
+       "por": "\"v. BH\": numeral hebraico quatro"
+      },
+      {
+       "n": 2,
+       "alvo": "BDB, רְבִיעִי",
+       "tipo": "lexico",
+       "por": "\"v. BH\": ordinal hebraico"
+      },
+      {
+       "n": 3,
+       "alvo": "BDB, רבע",
+       "tipo": "lexico",
+       "por": "raiz hebraica I. רבע; o link apontava para o próprio artigo"
+      }
+     ],
+     "fonte_sha": "19bc21ee6c3ad71a",
+     "pt_antes": "85a6c77b67d0fe6d",
+     "pt_depois": "85a6c77b67d0fe6d",
+     "links": 3
+    },
+    {
+     "o": 715,
+     "r": "A",
+     "nota": "gênero do numeral e posição dos substantivos conferidos",
+     "fonte_sha": "2301824f4addf8af",
+     "pt_antes": "538f1b0f2a0feb23",
+     "pt_depois": "538f1b0f2a0feb23",
+     "links": 8
+    },
+    {
+     "o": 716,
+     "r": "A",
+     "nota": "Ketiv, Qere e enfático conferidos",
+     "fonte_sha": "d64dbfc8941f28fa",
+     "pt_antes": "7f12654db8ac8caf",
+     "pt_depois": "7f12654db8ac8caf",
+     "links": 6
+    },
+    {
+     "o": 717,
+     "r": "A",
+     "nota": "remissão aramaica a רַב correta",
+     "fonte_sha": "567cf7591177758d",
+     "pt_antes": "51bcac30b979d2cd",
+     "pt_depois": "51bcac30b979d2cd",
+     "links": 1
+    },
+    {
+     "o": 718,
+     "r": "A",
+     "nota": "remissão aramaica a רבב correta",
+     "fonte_sha": "6efd5cbd9cc4b7a0",
+     "pt_antes": "c372275e355e57f8",
+     "pt_depois": "c372275e355e57f8",
+     "links": 1
+    },
+    {
+     "o": 719,
+     "r": "A",
+     "nota": "Hafel e complemento de Esdras 5.12 conferidos",
+     "fonte_sha": "9c290593cc55e4f0",
+     "pt_antes": "3451232207d81337",
+     "pt_depois": "3451232207d81337",
+     "links": 1
+    },
+    {
+     "o": 720,
+     "r": "A",
+     "nota": "fúria do rei, Daniel 3.13, conferida",
+     "fonte_sha": "8cf908d1d978867f",
+     "pt_antes": "3dac8bcf9a8ad4d2",
+     "pt_depois": "3dac8bcf9a8ad4d2",
+     "links": 1
+    },
+    {
+     "o": 721,
+     "r": "A",
+     "nota": "pés da imagem e do animal separados corretamente",
+     "fonte": [
+      "רבליה por רגליה (Ketiv)"
+     ],
+     "fonte_sha": "565725efca3e7789",
+     "pt_antes": "5008c1dddcdac3fd",
+     "pt_depois": "5008c1dddcdac3fd",
+     "links": 14
+    },
+    {
+     "o": 722,
+     "r": "A",
+     "nota": "Hafel com עַל e uso absoluto conferidos",
+     "fonte_sha": "599e1020c22e6a95",
+     "pt_antes": "74bb15a7fc6c65a0",
+     "pt_depois": "74bb15a7fc6c65a0",
+     "links": 3
+    },
+    {
+     "o": 723,
+     "r": "A",
+     "nota": "remissão a רֵו sob ראה correta",
+     "fonte_sha": "8a8e3b69bbea02c0",
+     "pt_antes": "b5a7099805c35349",
+     "pt_depois": "b5a7099805c35349",
+     "links": 1
+    },
+    {
+     "o": 724,
+     "r": "A",
+     "nota": "raiz e cognatos hebraicos conferidos",
+     "fonte_sha": "e0c9feb9520c8cc9",
+     "pt_antes": "1cfe34429f4c69e8",
+     "pt_depois": "1cfe34429f4c69e8",
+     "links": 0
+    },
+    {
+     "o": 725,
+     "r": "A",
+     "nota": "vento, espírito humano e divino conferidos",
+     "fonte_sha": "9a157cc56b570a21",
+     "pt_antes": "e56bb176661a9fa4",
+     "pt_depois": "e56bb176661a9fa4",
+     "links": 19
+    },
+    {
+     "o": 726,
+     "r": "A",
+     "nota": "construto com נוּר conferido",
+     "fonte_sha": "7f7ee11f97a103ea",
+     "pt_antes": "6442c8d6189dd4af",
+     "pt_depois": "6442c8d6189dd4af",
+     "links": 1
+    },
+    {
+     "o": 727,
+     "r": "A",
+     "nota": "Peal, Poel, Hafel e Hitpoel conferidos",
+     "fonte_sha": "caa61fcaeb09162d",
+     "pt_antes": "21c72114f9fd0448",
+     "pt_depois": "21c72114f9fd0448",
+     "links": 4
+    },
+    {
+     "o": 728,
+     "r": "A",
+     "nota": "templo, imagem e árvore com citações conferidos",
+     "fonte_sha": "2336ccdf1cb5ac34",
+     "pt_antes": "d82b6b95e9c52d5d",
+     "pt_depois": "d82b6b95e9c52d5d",
+     "links": 6
+    },
+    {
+     "o": 729,
+     "r": "A",
+     "nota": "singular, plural e formas persas conferidos",
+     "fonte_sha": "346e717d3511e96c",
+     "pt_antes": "df896171c591603e",
+     "pt_depois": "df896171c591603e",
+     "links": 10
+    },
+    {
+     "o": 730,
+     "r": "A",
+     "nota": "etimologia de Scheftelowitz e página 933 conferidas",
+     "fonte_sha": "2427d6ea980e8dd3",
+     "pt_antes": "506811aa693b72d1",
+     "pt_depois": "506811aa693b72d1",
+     "links": 1
+    },
+    {
+     "o": 731,
+     "r": "A",
+     "nota": "plural intensivo e Daniel 2.18 conferidos",
+     "fonte_sha": "297990243d32360c",
+     "pt_antes": "58a557019b971dee",
+     "pt_depois": "58a557019b971dee",
+     "links": 1
+    },
+    {
+     "o": 732,
+     "r": "A",
+     "nota": "tronco II árabe e cognato assírio conferidos",
+     "fonte_sha": "e3ddc5820d8ff8ef",
+     "pt_antes": "a037722ba62d966f",
+     "pt_depois": "a037722ba62d966f",
+     "links": 1
+    },
+    {
+     "o": 733,
+     "r": "A",
+     "nota": "remissões a רָחַק e רָחֹק corretas",
+     "fonte_sha": "b2631a6986ccdaf0",
+     "pt_antes": "f38d0ca52945ad73",
+     "pt_depois": "f38d0ca52945ad73",
+     "links": 2
+    },
+    {
+     "o": 734,
+     "r": "A",
+     "nota": "\"mantende-vos afastados\" cabe em Esdras 6.6",
+     "fonte_sha": "0155c5b4fb097775",
+     "pt_antes": "63b26ab4a7c04de9",
+     "pt_depois": "63b26ab4a7c04de9",
+     "links": 1
+    },
+    {
+     "o": 735,
+     "r": "A",
+     "nota": "remissão aramaica a רוח correta",
+     "fonte_sha": "15181b3552a6787e",
+     "pt_antes": "da7ed1ab5cf997e7",
+     "pt_depois": "da7ed1ab5cf997e7",
+     "links": 1
+    },
+    {
+     "o": 736,
+     "r": "A",
+     "nota": "lançar, tributo, Peil dos tronos e Hitpeel conferidos",
+     "fonte_sha": "a71198467400257c",
+     "pt_antes": "79f278b2da42d3e8",
+     "pt_depois": "79f278b2da42d3e8",
+     "links": 19
+    },
+    {
+     "o": 737,
+     "r": "A",
+     "nota": "remissão a III. רעה (ter prazer) correta",
+     "fonte_sha": "7e32f107c677ca0d",
+     "pt_antes": "edd56d97491de55d",
+     "pt_depois": "edd56d97491de55d",
+     "links": 1
+    },
+    {
+     "o": 738,
+     "r": "A",
+     "nota": "vontade do rei e de Deus conferidas",
+     "fonte_sha": "c1ebc82cbf893f91",
+     "pt_antes": "c1c9617d3b06d220",
+     "pt_depois": "c1c9617d3b06d220",
+     "links": 2
+    },
+    {
+     "o": 739,
+     "r": "A",
+     "nota": "sufixos e citações de Daniel conferidos",
+     "fonte_sha": "38ce0b36bafdb7ba",
+     "pt_antes": "500d7da434797f76",
+     "pt_depois": "500d7da434797f76",
+     "links": 7
+    },
+    {
+     "o": 740,
+     "r": "A",
+     "nota": "Daniel 4.1 e Salmo 92.15 trazem o lema",
+     "fonte_sha": "a21c22e8abda3f69",
+     "pt_antes": "224bb17c564f399f",
+     "pt_depois": "224bb17c564f399f",
+     "links": 2
+    },
+    {
+     "o": 741,
+     "r": "A",
+     "nota": "Peal e Pael no mesmo versículo conferidos",
+     "fonte_sha": "2e7aec9027311c0a",
+     "pt_antes": "591e8276f43a41f8",
+     "pt_depois": "591e8276f43a41f8",
+     "links": 3
+    },
+    {
+     "o": 742,
+     "r": "A",
+     "nota": "particípio com acusativo em Daniel 7.7 e 19 conferido",
+     "fonte": [
+      "רָֽסְפָה por רָֽפְסָה"
+     ],
+     "fonte_sha": "9cec42b0cdf1e125",
+     "pt_antes": "94f40a8c3548b077",
+     "pt_depois": "94f40a8c3548b077",
+     "links": 2
+    },
+    {
+     "o": 743,
+     "r": "A",
+     "nota": "assinar, inscrever e Peil conferidos",
+     "fonte_sha": "16daee89c81d66c8",
+     "pt_antes": "ffc2d90779b94501",
+     "pt_depois": "ffc2d90779b94501",
+     "links": 11
+    },
+    {
+     "o": 744,
+     "r": "A",
+     "nota": "preferência sobre van d. H. e etimologia grega conferidas",
+     "fonte_sha": "8523a45bcb63ee31",
+     "pt_antes": "cc597d11624429e6",
+     "pt_depois": "cc597d11624429e6",
+     "links": 5
+    },
+    {
+     "o": 745,
+     "r": "A",
+     "nota": "citações e remissão שָׂגָא conferidas; siríaco parece incompleto",
+     "fonte": [
+      "rótulo \"שׂנא\" por שׂגא",
+      "siríaco \"ܣܐ\" provavelmente incompleto"
+     ],
+     "impresso": "Forma siríaca depois de \"𝔗 ס׳\": a fonte digital traz só ܣܐ.",
+     "fonte_sha": "be8d715fa4eb7ae0",
+     "pt_antes": "485df1ab6efb6475",
+     "pt_depois": "485df1ab6efb6475",
+     "links": 4
+    },
+    {
+     "o": 746,
+     "r": "A",
+     "nota": "três acepções e uso adverbial conferidos",
+     "fonte_sha": "07ccdab7f926f5f3",
+     "pt_antes": "092939bb0b49f7ec",
+     "pt_depois": "092939bb0b49f7ec",
+     "links": 16
+    },
+    {
+     "o": 747,
+     "r": "A",
+     "nota": "Gênesis 31.47 e cognatos conferidos",
+     "fonte_sha": "a94924ef3d6f4583",
+     "pt_antes": "0a1d425736008953",
+     "pt_depois": "0a1d425736008953",
+     "links": 1
+    },
+    {
+     "o": 748,
+     "r": "A",
+     "nota": "decreto, nomeação, atenção, Peil e Hitpeel conferidos",
+     "fonte_sha": "60be8d8177ba8913",
+     "pt_antes": "ff2aaf55a726d43e",
+     "pt_depois": "ff2aaf55a726d43e",
+     "links": 32
+    },
+    {
+     "o": 749,
+     "r": "A",
+     "nota": "cognatos e glosa árabe \"metade\" conferidos",
+     "fonte_sha": "548c5203d56ed638",
+     "pt_antes": "2e7597c548f446a9",
+     "pt_depois": "2e7597c548f446a9",
+     "links": 1
+    },
+    {
+     "o": 750,
+     "r": "A",
+     "nota": "particípio \"anciãos\" em Esdras 5 e 6 conferido",
+     "fonte_sha": "a08a223ba0b45bc3",
+     "pt_antes": "07892f7c8b4ef58c",
+     "pt_depois": "07892f7c8b4ef58c",
+     "links": 5
+    },
+    {
+     "o": 751,
+     "r": "A",
+     "nota": "Hitpaal com ב; remissão I. שׂכל correta",
+     "fonte_sha": "478b7b4c4034855a",
+     "pt_antes": "0f3351619d17f3fa",
+     "pt_depois": "0f3351619d17f3fa",
+     "links": 2
+    },
+    {
+     "o": 752,
+     "r": "A",
+     "nota": "três citações de Daniel 5 conferidas",
+     "fonte_sha": "4ee3dc10a9b7bfae",
+     "pt_antes": "c36b5a6ec140b230",
+     "pt_depois": "c36b5a6ec140b230",
+     "links": 3
+    },
+    {
+     "o": 753,
+     "r": "A",
+     "nota": "particípio \"inimigos\" e siglas MI, Sab conferidos",
+     "fonte_sha": "6215ec68afca8df3",
+     "pt_antes": "7d52a6bd7a734c5f",
+     "pt_depois": "7d52a6bd7a734c5f",
+     "links": 2
+    },
+    {
+     "o": 754,
+     "r": "A",
+     "nota": "citações e remissão I. שׂער conferidas; siríaco parece incompleto",
+     "fonte": [
+      "siríaco \"ܣܐ\" provavelmente incompleto",
+      "שַׁעְרֵהּ por שַׂעְרֵהּ (Dn 4:30)"
+     ],
+     "impresso": "Forma siríaca depois de \"𝔗 ס׳\": a fonte digital traz só ܣܐ.",
+     "fonte_sha": "eb811164bf368ab0",
+     "pt_antes": "31230b6810fb575e",
+     "pt_depois": "31230b6810fb575e",
+     "links": 5
+    },
+    {
+     "o": 755,
+     "r": "A",
+     "nota": "pedir e indagar com regências conferidos",
+     "fonte_sha": "dc9efdec72832c6b",
+     "pt_antes": "6105004334bcd7ed",
+     "pt_depois": "6105004334bcd7ed",
+     "links": 12
+    },
+    {
+     "o": 756,
+     "r": "A",
+     "nota": "enfraquecimento de sentido e Daniel 4.14 conferidos",
+     "fonte_sha": "07b9568e87481e09",
+     "pt_antes": "1ff3b0c76ab243bb",
+     "pt_depois": "1ff3b0c76ab243bb",
+     "links": 1
+    },
+    {
+     "o": 757,
+     "r": "A",
+     "nota": "coisa, cidades, pessoas e animais conferidos",
+     "fonte_sha": "ebc26eedd9678e59",
+     "pt_antes": "e921d52bca18d57b",
+     "pt_depois": "e921d52bca18d57b",
+     "links": 18
+    },
+    {
+     "o": 758,
+     "r": "A",
+     "nota": "remissão a II. שׁבב (arder) correta",
+     "fonte_sha": "12c87a6e1a562614",
+     "pt_antes": "4ac4d37540419a96",
+     "pt_depois": "4ac4d37540419a96",
+     "links": 1
+    },
+    {
+     "o": 759,
+     "r": "A",
+     "nota": "enfático e plural com נוּר conferidos",
+     "fonte_sha": "ff9f273bdcbef38f",
+     "pt_antes": "875f7eec1f77795c",
+     "pt_depois": "875f7eec1f77795c",
+     "links": 2
+    },
+    {
+     "o": 760,
+     "r": "A",
+     "nota": "louvor a Deus e a ídolos separado corretamente",
+     "fonte": [
+      "שַׁבַּ֑הְתָּ por שַׁבַּ֑חְתָּ (Dn 5:23)"
+     ],
+     "fonte_sha": "563022417ff6675f",
+     "pt_antes": "b8202c2ba45fe20b",
+     "pt_depois": "b8202c2ba45fe20b",
+     "links": 11
+    },
+    {
+     "o": 761,
+     "r": "A",
+     "nota": "construto plural de Esdras 6.17 conferido",
+     "fonte_sha": "b67bb9e8e19c63f3",
+     "pt_antes": "9c59357f2f23f3b5",
+     "pt_depois": "9c59357f2f23f3b5",
+     "links": 1
+    },
+    {
+     "o": 762,
+     "r": "C",
+     "nota": "I. שֶׁבַע é o numeral, não o verbo jurar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שֶׁ֫בַע",
+       "tipo": "lexico",
+       "por": "I. שֶׁבַע = sete; o link abria שָׁבַע, jurar"
+      }
+     ],
+     "fonte_sha": "8ee9619592cf7c08",
+     "pt_antes": "1d36afd9cef00b95",
+     "pt_depois": "1d36afd9cef00b95",
+     "links": 9
+    },
+    {
+     "o": 763,
+     "r": "A",
+     "nota": "Peal, Hitpeel e \"ל gent.\" conferidos",
+     "fonte_sha": "f2bd36c6effa2e85",
+     "pt_antes": "2e60da35190d7f70",
+     "pt_depois": "2e60da35190d7f70",
+     "links": 5
+    },
+    {
+     "o": 764,
+     "r": "A",
+     "nota": "tronco Hitpaal, assírio e árabe conferidos",
+     "fonte": [
+      "\"Hithp.\" sem distinguir o tronco; a forma é Hitpaal"
+     ],
+     "fonte_sha": "a1d9f0d92877bd6b",
+     "pt_antes": "63c8ce97e9a5fc5f",
+     "pt_depois": "63c8ce97e9a5fc5f",
+     "links": 1
+    },
+    {
+     "o": 765,
+     "r": "A",
+     "nota": "parêntese \"real\" e conjectura de Hpt conferidos",
+     "fonte_sha": "a4c0df0806716ed1",
+     "pt_antes": "3dbdfb05411a53d0",
+     "pt_depois": "3dbdfb05411a53d0",
+     "links": 3
+    },
+    {
+     "o": 766,
+     "r": "A",
+     "nota": "Pael e Itpaal do Targum conferidos",
+     "fonte_sha": "3d31032b7c141f87",
+     "pt_antes": "8a21fa489f6808a6",
+     "pt_depois": "8a21fa489f6808a6",
+     "links": 1
+    },
+    {
+     "o": 767,
+     "r": "A",
+     "nota": "duas citações de Esdras 4 conferidas",
+     "fonte_sha": "36f7c4d8be027bc9",
+     "pt_antes": "cdbc1a32a512af6c",
+     "pt_depois": "cdbc1a32a512af6c",
+     "links": 2
+    },
+    {
+     "o": 768,
+     "r": "C",
+     "nota": "\"11 times Dn 3\" é o capítulo, não o versículo 3",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Daniel 3",
+       "tipo": "rotulo",
+       "por": "\"+ 11 times 3\" remete ao capítulo 3 de Daniel"
+      }
+     ],
+     "fonte_sha": "bc9e07b3c741553c",
+     "pt_antes": "e5276f4368f4986e",
+     "pt_depois": "e5276f4368f4986e",
+     "links": 3
+    },
+    {
+     "o": 769,
+     "r": "A",
+     "nota": "raiz e cognatos hebraicos conferidos",
+     "fonte_sha": "4d59f8d9d811ea6c",
+     "pt_antes": "ea8ef794b4edede4",
+     "pt_depois": "ea8ef794b4edede4",
+     "links": 0
+    },
+    {
+     "o": 770,
+     "r": "A",
+     "nota": "posição após feminino e ano sexto conferidos",
+     "fonte_sha": "a1876105a8dfd043",
+     "pt_antes": "0317a52a502db285",
+     "pt_depois": "0317a52a502db285",
+     "links": 2
+    },
+    {
+     "o": 771,
+     "r": "A",
+     "nota": "medidas e idade em Daniel 6.1 conferidas",
+     "fonte_sha": "58c2478197b7cf16",
+     "pt_antes": "4275275f97afb7e9",
+     "pt_depois": "4275275f97afb7e9",
+     "links": 3
+    },
+    {
+     "o": 772,
+     "r": "P",
+     "nota": "\"v. וְ foll.\" pode ser \"w. ו foll.\"; preferência pelo Qere conferida",
+     "fonte": [
+      "\"v. וְ foll.\": provável \"w. ו foll.\" (a palavra seguinte em Dn 5:21 é וְעִם)"
+     ],
+     "impresso": "Texto do parêntese depois de \"שַׁוִּיו Qr\": \"v. וְ foll.\" ou \"w. ו foll.\"?",
+     "fonte_sha": "c5d1e04d502a240c",
+     "pt_antes": "41d6c89de97a9aba",
+     "pt_depois": "41d6c89de97a9aba",
+     "links": 2
+    },
+    {
+     "o": 773,
+     "r": "A",
+     "nota": "remissão II. שָׁוָה (pôr) correta",
+     "fonte_sha": "715e4963567f945c",
+     "pt_antes": "b7de1069386540fa",
+     "pt_depois": "b7de1069386540fa",
+     "links": 3
+    },
+    {
+     "o": 774,
+     "r": "A",
+     "nota": "raiz e cognatos hebraicos conferidos",
+     "fonte_sha": "8d7b5a6b9c6ebabb",
+     "pt_antes": "ce15edda2758f3bd",
+     "pt_depois": "ce15edda2758f3bd",
+     "links": 0
+    },
+    {
+     "o": 775,
+     "r": "A",
+     "nota": "plural com sufixo de Daniel 2.33 conferido",
+     "fonte_sha": "3b9b16323cb797dd",
+     "pt_antes": "f21675a419dc0417",
+     "pt_depois": "f21675a419dc0417",
+     "links": 1
+    },
+    {
+     "o": 776,
+     "r": "A",
+     "nota": "remissão II. שׁוּר (muro) e emenda do Qere conferidas",
+     "fonte_sha": "acd81ff136735256",
+     "pt_antes": "b6308287390344ac",
+     "pt_depois": "b6308287390344ac",
+     "links": 4
+    },
+    {
+     "o": 777,
+     "r": "A",
+     "nota": "siglas, formas elamitas e remissão דהוא conferidas",
+     "fonte_sha": "2de825b0f65a2e39",
+     "pt_antes": "feb95cd116417377",
+     "pt_depois": "feb95cd116417377",
+     "links": 2
+    },
+    {
+     "o": 778,
+     "r": "A",
+     "nota": "adjetivo, substantivo e paralelos do Targum conferidos",
+     "fonte_sha": "320fffd5fd1f7fe5",
+     "pt_antes": "afb8f5f338d243cc",
+     "pt_depois": "afb8f5f338d243cc",
+     "links": 4
+    },
+    {
+     "o": 779,
+     "r": "C",
+     "nota": "regência \"ל acc. pers.\" corrigida; demais formas e citações conferidas",
+     "edicoes": [
+      {
+       "de": "ל com acusativo de pessoa v. ‹10›",
+       "para": "ל de acusativo de pessoa v. ‹10›",
+       "por": "ל introduz o acusativo de pessoa, não o acompanha"
+      }
+     ],
+     "fonte_sha": "d9e02660b06a298d",
+     "pt_antes": "ae6e771b2e575e8b",
+     "pt_depois": "e8f8e940e5ca4846",
+     "links": 18
+    },
+    {
+     "o": 780,
+     "r": "P",
+     "nota": "artigo termina truncado em \"Pf. pass. Be-Ry\"; o restante confere",
+     "fonte": [
+      "fim truncado: \"> Pf. pass. Be-Ry\""
+     ],
+     "impresso": "Fim do artigo depois de \"> Pf. pass. Be-Ry\".",
+     "fonte_sha": "24eb99b7177c9f74",
+     "pt_antes": "640f92576a7bd942",
+     "pt_depois": "640f92576a7bd942",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,717 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L016",
+   "quando": "2026-12-24T15:35:35+00:00",
+   "resultado": {
+    "C": 12,
+    "A": 39
+   },
+   "artigos": [
+    {
+     "o": 712,
+     "r": "C",
+     "nota": "\"v\" = versículo lido como \"veja-se\"; \"so forms with suff.\"",
+     "edicoes": [
+      {
+       "de": "quanto às formas com sufixo abaixo, veja-se Ba",
+       "para": "assim também as formas com sufixo abaixo; veja-se Ba",
+       "por": "\"so forms with suff. infr.\" = assim também as formas com sufixo"
+      },
+      {
+       "de": "construto אִסַּר, veja-se ‹3›",
+       "para": "construto אִסַּר ‹3›",
+       "por": "\"v\" é \"versículo\", não \"veja-se\""
+      },
+      {
+       "de": "אֱסָרָהּ, veja-se ‹4›",
+       "para": "אֱסָרָהּ ‹4›",
+       "por": "\"v\" é \"versículo\", não \"veja-se\""
+      },
+      {
+       "de": "אֱסָרֶיהָ, veja-se ‹5›",
+       "para": "אֱסָרֶיהָ ‹5›",
+       "por": "\"v\" é \"versículo\", não \"veja-se\""
+      },
+      {
+       "de": "אֱסָרֶהָ, veja-se ‹7›",
+       "para": "אֱסָרֶהָ ‹7›",
+       "por": "\"v\" é \"versículo\", não \"veja-se\""
+      },
+      {
+       "de": "אִסַּר נַפְשָׁהּ, veja-se ‹16›",
+       "para": "אִסַּר נַפְשָׁהּ ‹16›",
+       "por": "\"v\" é \"versículo\", não \"veja-se\""
+      },
+      {
+       "de": "<i>juramento vinculante</i>, veja-se ‹17›",
+       "para": "<i>juramento vinculante</i> ‹17›",
+       "por": "\"v\" é \"versículo\", não \"veja-se\""
+      }
+     ],
+     "fonte": [
+      "\"Biblical Aramaic אֱבָר\": o esperado é אֱסָר (ב por ס)"
+     ],
+     "impresso": "forma do aramaico bíblico no início: אֱבָר ou אֱסָר",
+     "fonte_sha": "ce0bd8b65d768043",
+     "pt_antes": "79a6091e15b16d34",
+     "pt_depois": "e48f809fec1d4a92",
+     "links": 17
+    },
+    {
+     "o": 713,
+     "r": "A",
+     "nota": "Lag, Co e 𝔖 preservados; Ez 20:37 e remissão a יסר conferem",
+     "fonte_sha": "085e196468b6d9dc",
+     "pt_antes": "b9559101bda52d5a",
+     "pt_depois": "b9559101bda52d5a",
+     "links": 2
+    },
+    {
+     "o": 714,
+     "r": "A",
+     "nota": "sequência de formas, Jó 12:18 e os quatro paralelos de שָׁבַר עֹל conferem",
+     "fonte": [
+      "\"cstr. מוּסַר (so Di Hoffm al. for מוּסַר)\": as duas formas saíram iguais; o próprio artigo dá adiante מוֹסַר",
+      "\"Ethiopic ማእሰr\": letra latina dentro da palavra etíope"
+     ],
+     "impresso": "construto em Jó 12:18 (מוּסַר ou מוֹסַר) e a última letra da palavra etíope",
+     "fonte_sha": "d67a800c8242b445",
+     "pt_antes": "39e61859d5bcbcdd",
+     "pt_depois": "39e61859d5bcbcdd",
+     "links": 22
+    },
+    {
+     "o": 715,
+     "r": "A",
+     "nota": "monte Hor em Nm 20:22 e 33:37; morte de Arão em Dt 10:6",
+     "fonte_sha": "6fe97d5325c1ea55",
+     "pt_antes": "f7cdd2be3a06ee35",
+     "pt_depois": "f7cdd2be3a06ee35",
+     "links": 3
+    },
+    {
+     "o": 716,
+     "r": "A",
+     "nota": "id. = mesmo lugar; Nm 33:30, 31",
+     "fonte_sha": "f59d9749e36c6fe4",
+     "pt_antes": "1afd7385ab584f9e",
+     "pt_depois": "1afd7385ab584f9e",
+     "links": 2
+    },
+    {
+     "o": 717,
+     "r": "A",
+     "nota": "glosa assíria, datas 681–668 e variante van d. H. conferem",
+     "fonte_sha": "b86064cebc1e4f5b",
+     "pt_antes": "92b4abcab23cf52f",
+     "pt_depois": "92b4abcab23cf52f",
+     "links": 3
+    },
+    {
+     "o": 718,
+     "r": "A",
+     "nota": "parentesco, Assuero/Vasti e \"+ 47\" conferem",
+     "fonte_sha": "e104fd75dc3755ac",
+     "pt_antes": "c3a1a64a2725dc42",
+     "pt_depois": "c3a1a64a2725dc42",
+     "links": 7
+    },
+    {
+     "o": 719,
+     "r": "C",
+     "nota": "remissão a אנף correta; resumo genérico substituído",
+     "resumo": "I. אַף: verbete remissivo; ver sob a raiz אנף.",
+     "fonte_sha": "a1c52603ecd49d17",
+     "pt_antes": "17c71e846645e67e",
+     "pt_depois": "17c71e846645e67e",
+     "links": 1
+    },
+    {
+     "o": 720,
+     "r": "C",
+     "nota": "\"v 24\" = versículo; tempo de אָמַר em 2Rs 5:13; Is² não é capítulo",
+     "edicoes": [
+      {
+       "de": "<i>realmente destruirás o justo juntamente com o ímpio?</i>; veja-se o versículo ‹56›",
+       "para": "<i>realmente destruirás o justo juntamente com o ímpio?</i>; versículo ‹56›",
+       "por": "\"v\" é \"versículo\", não \"veja-se\""
+      },
+      {
+       "de": "<i>quando ele te disser</i>",
+       "para": "<i>quando ele te disse</i>",
+       "por": "\"when he hath said\": fato passado, não futuro"
+      }
+     ],
+     "refs": [
+      {
+       "n": 28,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías (25 ocorrências em 40:24–48:15); não é Isaías 2"
+      }
+     ],
+     "fonte": [
+      "\"rhetoric of Is 2\": é Is² (sobrescrito perdido)",
+      "\"e.q.\" por \"e.g.\""
+     ],
+     "fonte_sha": "15d02c732d1d0020",
+     "pt_antes": "8dd1261c6407316e",
+     "pt_depois": "49fe4a007d8f6f07",
+     "links": 69
+    },
+    {
+     "o": 721,
+     "r": "C",
+     "nota": "glosa latina de Ges sem acréscimo; Pv 11:31 e 1Rs 8:27 conferem",
+     "edicoes": [
+      {
+       "de": "<i>quin imo, quin etiam</i>, <i>antes, até mesmo</i>",
+       "para": "<i>quin imo, quin etiam</i>",
+       "por": "tradução do latim ausente da fonte, atribuída a Ges"
+      }
+     ],
+     "fonte_sha": "ba2dbb84b1ff2056",
+     "pt_antes": "cb197dd10c155bb2",
+     "pt_depois": "fdd9f881905c94d9",
+     "links": 22
+    },
+    {
+     "o": 722,
+     "r": "A",
+     "nota": "Thes MV e Lag conferem; árabe وفد corretamente nomeado",
+     "fonte": [
+      "vírgula dupla em \"proposes وفد,,\""
+     ],
+     "fonte_sha": "0ab9255ed07371bb",
+     "pt_antes": "d5745bbe4d15e7d0",
+     "pt_depois": "d5745bbe4d15e7d0",
+     "links": 0
+    },
+    {
+     "o": 723,
+     "r": "C",
+     "nota": "consulta de י׳, versículos, dependência de \"in view of\" e 1Sm 2:18",
+     "edicoes": [
+      {
+       "de": "<i>veste de aproximação</i> de Deus",
+       "para": "<i>veste de aproximação</i> a Deus",
+       "por": "\"approach to God\""
+      },
+      {
+       "de": "ou manto.<b>a.</b>",
+       "para": "ou manto. <b>a.</b>",
+       "por": "espaço faltante"
+      },
+      {
+       "de": "ornamentado com pedras",
+       "para": "ornamentada com pedras",
+       "por": "concordância com \"peça\""
+      },
+      {
+       "de": "<i>Éfode usado para consulta</i>: י׳ ‹34›, א׳ levado",
+       "para": "<i>Éfode usado para consultar</i> י׳: ‹34›, א׳ levado",
+       "por": "י׳ é o objeto de \"consulting\""
+      },
+      {
+       "de": "veja-se o versículo ‹35›",
+       "para": "versículo ‹35›",
+       "por": "\"v\" é \"versículo\", não \"veja-se\""
+      },
+      {
+       "de": "veja-se também ‹39›, נֹשֵׂא segundo",
+       "para": "e, no versículo ‹39›, leia-se também נֹשֵׂא segundo",
+       "por": "\"& v 18b also נֹשֵׂא\": outra leitura, não remissão"
+      },
+      {
+       "de": "MV, Di, ‹40› e outros",
+       "para": "MV, Di em ‹40› e outros",
+       "por": "Di é o comentário a Êx 28:6"
+      },
+      {
+       "de": "e versículo ‹42›",
+       "para": "e veja-se ‹42›",
+       "por": "\"v.\" com ponto = veja-se; remissão a verbete"
+      },
+      {
+       "de": "exceto em ‹46›, e ‹47›,",
+       "para": "exceto em ‹46›, e tendo em vista também ‹47›,",
+       "por": "\"in view of … & of 23:6\": 23:6 não é exceção"
+      },
+      {
+       "de": "(<i>sine controversia</i>, <i>sem controvérsia</i>)",
+       "para": "(«sine controversia»)",
+       "por": "tradução do latim ausente da fonte"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "I Samuel 2:18",
+       "tipo": "emenda",
+       "por": "2:18 traz Samuel נַעַר חָגוּר אֵפוֹד בָּד; 2:8 é do cântico de Ana"
+      }
+     ],
+     "fonte": [
+      "\"Samuel … 2:8\": é 1Sm 2:18"
+     ],
+     "fonte_sha": "dcac749fc2122d2d",
+     "pt_antes": "39f2af4c10a54edf",
+     "pt_depois": "e433c640090eaa8c",
+     "links": 56
+    },
+    {
+     "o": 724,
+     "r": "A",
+     "nota": "pai de um chefe de Manassés, Nm 34:23",
+     "fonte_sha": "cb7143662eeb6af4",
+     "pt_antes": "4817b54444915187",
+     "pt_depois": "4817b54444915187",
+     "links": 1
+    },
+    {
+     "o": 725,
+     "r": "A",
+     "nota": "Êx 29:5 e Lv 8:7, paralelo חגר, conferem",
+     "fonte_sha": "024120174caed98a",
+     "pt_antes": "e357179fee00e972",
+     "pt_depois": "e357179fee00e972",
+     "links": 2
+    },
+    {
+     "o": 726,
+     "r": "A",
+     "nota": "função supletiva de construto e sufixo; Is 30:22 confere",
+     "fonte_sha": "986bf530fced3c04",
+     "pt_antes": "374c70c7f63e7134",
+     "pt_depois": "374c70c7f63e7134",
+     "links": 4
+    },
+    {
+     "o": 727,
+     "r": "A",
+     "nota": "oposição palácio/tesouraria/sala do trono e Dieulafoy conferem",
+     "fonte_sha": "870ba11ad29f69e2",
+     "pt_antes": "97948bf0f3712563",
+     "pt_depois": "97948bf0f3712563",
+     "links": 2
+    },
+    {
+     "o": 728,
+     "r": "C",
+     "nota": "Jr 37:21 invertido; \"3 fpl\" separado",
+     "edicoes": [
+      {
+       "de": "<i>fora da rua dos padeiros</i>",
+       "para": "<i>da rua dos padeiros</i>",
+       "por": "\"out of\" = procedência do pão; \"fora da\" inverte o sentido"
+      },
+      {
+       "de": "‹39›; ‹40›; feminino plural: תֵּאָפֶינָה",
+       "para": "‹39›; ‹40›ª pessoa feminina plural: תֵּאָפֶינָה",
+       "por": "\"3 fpl.\" é uma só indicação gramatical"
+      }
+     ],
+     "fonte": [
+      "\"3 fpl.\": o 3 virou link de versículo"
+     ],
+     "fonte_sha": "3b9146f3af64fa5e",
+     "pt_antes": "43bfa85717fafeb6",
+     "pt_depois": "5ad75cfc2d8ba8ab",
+     "links": 44
+    },
+    {
+     "o": 729,
+     "r": "A",
+     "nota": "construto מַאֲפֵה e Lv 2:4 conferem",
+     "fonte_sha": "932aaefe197c51b5",
+     "pt_antes": "9d79323c22531315",
+     "pt_depois": "9d79323c22531315",
+     "links": 1
+    },
+    {
+     "o": 730,
+     "r": "A",
+     "nota": "Targuns com פּוֹן, apódose e três usos conferem",
+     "fonte": [
+      "\"similary\" por \"similarly\""
+     ],
+     "fonte_sha": "4356fc97eb9f54cb",
+     "pt_antes": "6af86af3569277c7",
+     "pt_depois": "6af86af3569277c7",
+     "links": 27
+    },
+    {
+     "o": 731,
+     "r": "A",
+     "nota": "ancestral de Saul, 1Sm 9:1; dúvida etimológica mantida",
+     "fonte_sha": "c1b481a2114af9b1",
+     "pt_antes": "83efe9e379116281",
+     "pt_depois": "83efe9e379116281",
+     "links": 1
+    },
+    {
+     "o": 732,
+     "r": "A",
+     "nota": "glosas árabes de أَفَلَ conferem",
+     "fonte_sha": "29ffb6da2728b4b4",
+     "pt_antes": "ef64ae03cc535c0e",
+     "pt_depois": "ef64ae03cc535c0e",
+     "links": 0
+    },
+    {
+     "o": 733,
+     "r": "A",
+     "nota": "paralelos e opostos de Jó, Sl 91:6 e Is 29:18 conferem",
+     "fonte": [
+      "\"א׳ עֵיפָפָה\": Jó 10:22 traz עֵיפָתָה"
+     ],
+     "impresso": "paralelo de Jó 10:22: עֵיפָפָה ou עֵיפָתָה",
+     "fonte_sha": "a0e06409066349fa",
+     "pt_antes": "e1d5629990f8c60b",
+     "pt_depois": "e1d5629990f8c60b",
+     "links": 9
+    },
+    {
+     "o": 734,
+     "r": "A",
+     "nota": "Am 5:20, paralelo חשׁך e oposto נֹגַהּ conferem",
+     "fonte_sha": "7fca08ce8ae36858",
+     "pt_antes": "6470685dab35e60b",
+     "pt_depois": "6470685dab35e60b",
+     "links": 2
+    },
+    {
+     "o": 735,
+     "r": "A",
+     "nota": "paralelos de Jl 2:2, Sf 1:15 e Is 59:9 conferem",
+     "fonte_sha": "0c88a10277550d42",
+     "pt_antes": "86ac24a1a4aa13aa",
+     "pt_depois": "86ac24a1a4aa13aa",
+     "links": 14
+    },
+    {
+     "o": 736,
+     "r": "A",
+     "nota": "passagem de escurecido a tardio; trigo e espelta",
+     "fonte_sha": "b4a43d5e5ddd4377",
+     "pt_antes": "49cd82f12427909e",
+     "pt_depois": "49cd82f12427909e",
+     "links": 1
+    },
+    {
+     "o": 737,
+     "r": "A",
+     "nota": "Js 24:7 (E), entre hebreus e egípcios",
+     "fonte_sha": "35ef06d75cf5aab1",
+     "pt_antes": "ff9b577e5710cf6d",
+     "pt_depois": "ff9b577e5710cf6d",
+     "links": 1
+    },
+    {
+     "o": 738,
+     "r": "A",
+     "nota": "leituras de Ew, Sta e Jäger distintas e intactas",
+     "fonte_sha": "c181acab3842b658",
+     "pt_antes": "5f76e934d2d42f47",
+     "pt_depois": "5f76e934d2d42f47",
+     "links": 3
+    },
+    {
+     "o": 739,
+     "r": "C",
+     "nota": "remissão a פלל correta; resumo genérico substituído",
+     "resumo": "אֶפְלָל: verbete remissivo; ver sob a raiz פלל.",
+     "fonte_sha": "24842419ff4c67bd",
+     "pt_antes": "1e14e45d637b815f",
+     "pt_depois": "1e14e45d637b815f",
+     "links": 1
+    },
+    {
+     "o": 740,
+     "r": "A",
+     "nota": "dúvida e remissão a פנה mantidas",
+     "fonte_sha": "b6ad4fb919283bf5",
+     "pt_antes": "2d3ec1b6c19f9159",
+     "pt_depois": "2d3ec1b6c19f9159",
+     "links": 1
+    },
+    {
+     "o": 741,
+     "r": "A",
+     "nota": "multiplicadores de Ez 1 e 10 e supressão de Co conferem",
+     "fonte_sha": "89e649018fb987ec",
+     "pt_antes": "7110e4e0de3f8f17",
+     "pt_depois": "7110e4e0de3f8f17",
+     "links": 32
+    },
+    {
+     "o": 742,
+     "r": "A",
+     "nota": "dual/plural, \"right\" entre parênteses e Orelli conferem",
+     "fonte": [
+      "\"Ewigkelt\" por \"Ewigkeit\" no título de Orelli"
+     ],
+     "fonte_sha": "8ba18ef92cede7a3",
+     "pt_antes": "9364fc1cdfab0583",
+     "pt_depois": "9364fc1cdfab0583",
+     "links": 1
+    },
+    {
+     "o": 743,
+     "r": "C",
+     "nota": "árabe أَفَنَ na nota de GFM é verbo, ordenhar",
+     "edicoes": [
+      {
+       "de": "significa <i>leite</i> (de camela etc.) <i>seco, esgotado;</i>",
+       "para": "significa <i>ordenhar</i> (uma camela etc.) <i>até secar, esvaziar;</i>",
+       "por": "\"milk (camel, etc.) dry, empty\" é verbo: ordenhar até secar"
+      }
+     ],
+     "fonte_sha": "d988e14cb5de7860",
+     "pt_antes": "37fa6b1435e3afbc",
+     "pt_depois": "72d94a0b265052b4",
+     "links": 1
+    },
+    {
+     "o": 744,
+     "r": "A",
+     "nota": "sujeitos e paralelos de Gn 47, Is 16, 29 e Sl 77 conferem",
+     "fonte_sha": "f6180368a312bf2a",
+     "pt_antes": "80e2e48c826f9f57",
+     "pt_depois": "80e2e48c826f9f57",
+     "links": 6
+    },
+    {
+     "o": 745,
+     "r": "C",
+     "nota": "prop. = propriamente; sufixo em disputa em Sf 2:15; Is 45:14",
+     "edicoes": [
+      {
+       "de": "<b>s.m.</b> provavelmente <b>cessação</b>",
+       "para": "<b>s.m.</b> propriamente <b>cessação</b>",
+       "por": "prop. = propriamente"
+      },
+      {
+       "de": "negação, provavelmente <i>cessação de</i>",
+       "para": "negação, propriamente <i>cessação de</i>",
+       "por": "prop. = propriamente"
+      },
+      {
+       "de": "<i>não há ninguém</i> além de mim»",
+       "para": "<i>não há mais ninguém</i>»",
+       "por": "\"there is none besides\": \"de mim\" contradiz o י paragógico"
+      }
+     ],
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "Isaiah 45:14",
+       "tipo": "contexto",
+       "por": "continua Is 45:6; 45:14 traz אֶפֶס אֱלֹהִים; 43:14 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" (duas vezes) por prop. = properly"
+     ],
+     "fonte_sha": "22186c2b9c55be49",
+     "pt_antes": "73d398c7f02e7413",
+     "pt_depois": "eb53c8d3ed743752",
+     "links": 56
+    },
+    {
+     "o": 746,
+     "r": "A",
+     "nota": "plantas/tornozelos com os testemunhos certos; Ez 47:3, 4",
+     "fonte_sha": "757274f947df3f8c",
+     "pt_antes": "aae7967a7d7aa3f8",
+     "pt_depois": "aae7967a7d7aa3f8",
+     "links": 2
+    },
+    {
+     "o": 747,
+     "r": "A",
+     "nota": "16 milhas a sudoeste; crítica ao aramaísmo de Lag confere",
+     "fonte_sha": "616f43653773747e",
+     "pt_antes": "0f624bfa1ee612cd",
+     "pt_depois": "0f624bfa1ee612cd",
+     "links": 2
+    },
+    {
+     "o": 748,
+     "r": "A",
+     "nota": "erro textual por מֵאָפֶס em Is 41:24; testemunhos completos",
+     "fonte_sha": "4e2889fb54b720d5",
+     "pt_antes": "a07976b25b71b84e",
+     "pt_depois": "a07976b25b71b84e",
+     "links": 2
+    },
+    {
+     "o": 749,
+     "r": "A",
+     "nota": "remissão a פעה confere",
+     "fonte_sha": "74716bcc0ccdf8e0",
+     "pt_antes": "77da77681d2abccc",
+     "pt_depois": "77da77681d2abccc",
+     "links": 1
+    },
+    {
+     "o": 750,
+     "r": "A",
+     "nota": "sujeitos מַיִם, רָעוֹת, מִשְׁבְּרֵי e הֶבְלֵי nos versículos certos",
+     "fonte_sha": "2579691f067f8bcd",
+     "pt_antes": "ff8341a89bfaa275",
+     "pt_depois": "ff8341a89bfaa275",
+     "links": 7
+    },
+    {
+     "o": 751,
+     "r": "C",
+     "nota": "glosa latina sem acréscimo; Hitpael e Is 63:15 conferem",
+     "edicoes": [
+      {
+       "de": "<i>multum valuit [foi muito forte];</i>",
+       "para": "<i>multum valuit;</i>",
+       "por": "tradução editorial ausente da fonte"
+      }
+     ],
+     "fonte": [
+      "\"וְיִּתְאַפַּק\": Gn 43:31 traz וַיִּתְאַפַּק"
+     ],
+     "impresso": "vocalização da forma de Gn 43:31: וְיִּתְאַפַּק ou וַיִּתְאַפַּק",
+     "fonte_sha": "abfdabb173fa9ae7",
+     "pt_antes": "80a998e3af9f6180",
+     "pt_depois": "a54d1a4230607e00",
+     "links": 13
+    },
+    {
+     "o": 752,
+     "r": "A",
+     "nota": "Jó 12:21, hipopótamo, crocodilo e Sl 18:16/2Sm 22:16 conferem",
+     "fonte_sha": "7ca13950263a19f4",
+     "pt_antes": "52e0c6640fe8f4e5",
+     "pt_depois": "52e0c6640fe8f4e5",
+     "links": 28
+    },
+    {
+     "o": 753,
+     "r": "C",
+     "nota": "\"and N.\" em inglês; quatro lugares e 𝔊L conferem",
+     "edicoes": [
+      {
+       "de": "Buhl^{Geogr. 212 (and N.)}",
+       "para": "Buhl^{Geogr. 212 (e N.)}",
+       "por": "inglês residual"
+      }
+     ],
+     "fonte": [
+      "\"אֲכֵּ֑קָה\": Js 13:4 traz אֲפֵ֑קָה"
+     ],
+     "impresso": "forma citada em Js 13:4: אֲכֵּקָה ou אֲפֵקָה",
+     "fonte_sha": "40ea6279768b195b",
+     "pt_antes": "32e898d89bdf57bc",
+     "pt_depois": "491de07aa116487e",
+     "links": 22
+    },
+    {
+     "o": 754,
+     "r": "A",
+     "nota": "id. e grupo de Hebrom, Js 15:53",
+     "fonte_sha": "eee77766c178d3ac",
+     "pt_antes": "bc5771c78e329eb5",
+     "pt_depois": "bc5771c78e329eb5",
+     "links": 1
+    },
+    {
+     "o": 755,
+     "r": "A",
+     "nota": "glosas árabes saltar/ser ágil e remissão a אבק",
+     "fonte_sha": "d598c721a0fe0b45",
+     "pt_antes": "3b30266272162744",
+     "pt_depois": "3b30266272162744",
+     "links": 1
+    },
+    {
+     "o": 756,
+     "r": "A",
+     "nota": "paralelos שַׂק, צוֹם, עפר e usos figurados conferem",
+     "fonte_sha": "bc838d02fbf9cb4c",
+     "pt_antes": "f056e9bbc436c12f",
+     "pt_depois": "f056e9bbc436c12f",
+     "links": 25
+    },
+    {
+     "o": 757,
+     "r": "A",
+     "nota": "Dl, Thes e MV com a língua certa; dúvida mantida",
+     "fonte": [
+      "\"√ (غ)פּ׳ ע\": raiz embaralhada; o contexto pede עפר (غ)"
+     ],
+     "impresso": "grafia da raiz na frase final: (غ)פּ׳ ע ou עפר (غ)",
+     "fonte_sha": "36b94bcccf6cb6e5",
+     "pt_antes": "c3e9e455782efca8",
+     "pt_depois": "c3e9e455782efca8",
+     "links": 0
+    },
+    {
+     "o": 758,
+     "r": "A",
+     "nota": "ipru e êpartu com Zim e Dl; 1Rs 20:38, 41",
+     "fonte_sha": "35e78b108d9e15e7",
+     "pt_antes": "70f31f12e854f78a",
+     "pt_depois": "70f31f12e854f78a",
+     "links": 2
+    },
+    {
+     "o": 759,
+     "r": "A",
+     "nota": "remissão a פרח confere",
+     "fonte_sha": "61d19b2893f8fcb2",
+     "pt_antes": "44ee1baa8ecda8e6",
+     "pt_depois": "44ee1baa8ecda8e6",
+     "links": 1
+    },
+    {
+     "o": 760,
+     "r": "A",
+     "nota": "sânscrito, grego, siríaco e talmúdico nos termos certos",
+     "fonte": [
+      "\"ܦܽܘܪܝܳܐ (and ܦܽܘܪܝܳܐ)\": as duas formas siríacas saíram iguais"
+     ],
+     "impresso": "as duas formas siríacas, que saíram idênticas",
+     "fonte_sha": "bd53c1391dceafd7",
+     "pt_antes": "b123de130a6a5a95",
+     "pt_depois": "b123de130a6a5a95",
+     "links": 1
+    },
+    {
+     "o": 761,
+     "r": "C",
+     "nota": "sete acepções conferem; 1Cr 12:30(31) na numeração hebraica",
+     "refs": [
+      {
+       "n": 28,
+       "alvo": "I Chronicles 12:31",
+       "tipo": "versificacao",
+       "por": "בְּנֵי אֶפְרַיִם está em 12:31 no UXLC; 12:30 trata de Benjamim"
+      }
+     ],
+     "fonte_sha": "b5e78fba2f5c650e",
+     "pt_antes": "d8b6bec43afae1e7",
+     "pt_depois": "d8b6bec43afae1e7",
+     "links": 93
+    },
+    {
+     "o": 762,
+     "r": "A",
+     "nota": "remissão a אפרתה intacta",
+     "fonte_sha": "b038d55b4be8792d",
+     "pt_antes": "099f90438684916d",
+     "pt_depois": "099f90438684916d",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

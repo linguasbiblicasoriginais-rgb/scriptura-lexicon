@@ -1,0 +1,250 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I03",
+   "quando": "2026-12-28T22:15:53+00:00",
+   "resultado": {
+    "A": 6,
+    "C": 5,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 450,
+     "r": "A",
+     "nota": "Dn 2.35: o livro traz מְלַאת, com patah",
+     "escaner": {
+      "pagina": 1100,
+      "leitura": "“Pf. 3 fs. מְלַאת Dn 2:35”: patah sob o lamed e álef escrito, como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c8c0d78fcaf2d806",
+     "pt_antes": "7e4c7254d1409a98",
+     "pt_depois": "7e4c7254d1409a98",
+     "links": 2
+    },
+    {
+     "o": 500,
+     "r": "C",
+     "nota": "infinitivo de Ed 7.16 tem patah sob o nun",
+     "edicoes": [
+      {
+       "de": "הִתְנִדָּבוּת",
+       "para": "הִתְנַדָּבוּת",
+       "por": "o livro traz patah, não hiriq, sob o nun"
+      }
+     ],
+     "fonte": [
+      "“הִתְנִדָּבוּת”: a fonte digital traz hiriq; o livro, הִתְנַדָּבוּת"
+     ],
+     "escaner": {
+      "pagina": 1102,
+      "leitura": "“Inf. הִתְנַדָּבוּת v 16”: patah sob o nun, qamats sob o dálet",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "532e2122ea47a6c9",
+     "pt_antes": "07f5772ed920fdff",
+     "pt_depois": "44ac52b1221ad69e",
+     "links": 8
+    },
+    {
+     "o": 536,
+     "r": "A",
+     "nota": "Dn 2.16: o livro traz יִנְתִּן־, com hiriq",
+     "escaner": {
+      "pagina": 1103,
+      "leitura": "“Impf. 3 ms. יִנְתִּן־ (K§ 42) Dn 2:16”: um só ponto (hiriq) sob o tav, como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "91e8e6f7de1a4516",
+     "pt_antes": "32cb333cf94c1f17",
+     "pt_depois": "32cb333cf94c1f17",
+     "links": 12
+    },
+    {
+     "o": 540,
+     "r": "A",
+     "nota": "Ed 6.3: o livro traz מְסוֹבְלִים, com mem final",
+     "escaner": {
+      "pagina": 1103,
+      "leitura": "“Pt. pass. אֻשֹּׁ֫הִי מְסוֹבְלִים”: mem final nítido (o UXLC tem nun); o artigo termina na p. 1104",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c02635911df77742",
+     "pt_antes": "1f273a774772335e",
+     "pt_depois": "1f273a774772335e",
+     "links": 1
+    },
+    {
+     "o": 561,
+     "r": "C",
+     "nota": "artigo completado pelo livro: glosa, paralelos e Dn 4.34",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> [<b>masculino</b>",
+       "para": "<b>substantivo</b> [<b>masculino</b>] <b>obra (</b>hebraico bíblico [‹+BDB, מַעְבָּד²|מַעְבָּד›] †‹+Job 34:25|Jb 34:25›; †𝔗^{Ib.}; siríaco ܡܰܥܒܳܕ, de <i>obras</i> mágicas<b>)</b>;—plural com sufixo מַעֲבָדוֹ֫הִי ‹+Daniel 4:34|Dn 4:34› (sufixo referente a Deus).",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "[מַעֲבַד]: substantivo masculino; obra (plural com sufixo, as obras de Deus, Dn 4.34)",
+     "fonte": [
+      "artigo truncado na fonte digital depois de “n.[m.”"
+     ],
+     "escaner": {
+      "pagina": 1105,
+      "leitura": "“n.[m.] work (BH [מַעְבָּד] †Jb 34:25; †𝔗 Ib.; Syr. ܡܰܥܒܳܕ of magic works);—pl. sf. מַעֲבָדוֹ֫הִי Dn 4:34 (sf. of God)”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a258a6ebefca70d5",
+     "pt_antes": "ff7ed83e0becf5f1",
+     "pt_depois": "4fe2066239a32c1a",
+     "links": 0
+    },
+    {
+     "o": 603,
+     "r": "C",
+     "nota": "raiz do verbete “cabra” é ענז, com záin",
+     "edicoes": [
+      {
+       "de": "ענן",
+       "para": "ענז",
+       "por": "o livro traz záin final, não nun"
+      }
+     ],
+     "resumo": "ענז: raiz do verbete seguinte, עֵז, \"cabra\"",
+     "fonte": [
+      "lema “ענן”: a fonte digital troca o záin final do livro (ענז) por nun"
+     ],
+     "escaner": {
+      "pagina": 1107,
+      "leitura": "“ענז (√ of following; v. BH ענז, עֵז)”: záin final no lema",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a0aa0855268b744a",
+     "pt_antes": "3bd54ae6a6b2032d",
+     "pt_depois": "3b2c6683bba734c2",
+     "links": 2
+    },
+    {
+     "o": 605,
+     "r": "C",
+     "nota": "artigo completado pelo livro: glosa, remissão e Dn 7.13",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> [<b>masculino</b>",
+       "para": "<b>substantivo</b> [<b>masculino</b>] <b>nuvem (</b>ver hebraico bíblico I. ‹+BDB, ענן|ענן›<b>)</b>;—plural construto עֲנָנֵי שְׁמַיָּא ‹+Daniel 7:13|Dn 7:13›.",
+       "por": "trecho perdido na fonte digital, copiado do livro"
+      }
+     ],
+     "resumo": "[עֲנָן]: substantivo masculino; nuvem (plural construto, \"nuvens do céu\", Dn 7.13)",
+     "fonte": [
+      "artigo truncado na fonte digital depois de “n.[m.”"
+     ],
+     "escaner": {
+      "pagina": 1107,
+      "leitura": "“n.[m.] cloud (v. BH I. ענן);—pl. cstr. עֲנָנֵי שְׁמַיָּא Dn 7:13”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "939c0906b18408fa",
+     "pt_antes": "ecad1f58b2b244fa",
+     "pt_depois": "d9adf3a800442393",
+     "links": 0
+    },
+    {
+     "o": 618,
+     "r": "A",
+     "nota": "numerais II. antes de צָרַר e III. antes de צַר confirmados",
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "“cf. BH II. צָרַר, III. צַר” (o segundo numeral em versalete)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d2877c30470f92f4",
+     "pt_antes": "7f13d460925e0596",
+     "pt_depois": "7f13d460925e0596",
+     "links": 2
+    },
+    {
+     "o": 628,
+     "r": "C",
+     "nota": "plural enfático tem het: פַּחֲוָתָא",
+     "edicoes": [
+      {
+       "de": "פַּתֲוָתָא",
+       "para": "פַּחֲוָתָא",
+       "por": "o livro traz het, não tav"
+      }
+     ],
+     "fonte": [
+      "“פַּתֲוָתָא”: a fonte digital troca o het do livro (פַּחֲוָתָא) por tav"
+     ],
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "“pl. emph. פַּחֲוָתָא Dn 3:2.3.27 6:8”: het com hatef-patah",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0d27b4225950cfb9",
+     "pt_antes": "76c202a7ec776904",
+     "pt_depois": "dd267b4cfb5b63fa",
+     "links": 10
+    },
+    {
+     "o": 633,
+     "r": "P",
+     "nota": "shevá sob o tav corrigido; guímel ou nun não se decide na imagem",
+     "edicoes": [
+      {
+       "de": "פְּלֻנָּֽתִהוֹן",
+       "para": "פְּלֻנָּֽתְהוֹן",
+       "por": "o livro traz shevá, não hiriq, sob o tav"
+      }
+     ],
+     "fonte": [
+      "“פְּלֻנָּֽתִהוֹן”: a fonte digital traz hiriq onde o livro traz shevá; o nun, onde o lema e Ed 6.18 (UXLC) têm guímel, pode vir do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "a letra antes do tav tem daguesh e base reta, mais parecida com nun, mas o escâner não permite excluir guímel; sob o tav há dois pontos (shevá)",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "e6c23b615ab68ab4",
+     "pt_antes": "7738c652552f10b7",
+     "pt_depois": "5a8e917612baa058",
+     "links": 1
+    },
+    {
+     "o": 647,
+     "r": "A",
+     "nota": "o livro não traz forma aramaica depois de “Pt. pass.”",
+     "escaner": {
+      "pagina": 1109,
+      "leitura": "“Pa. Pt. pass. Ezr 4:18 made distinct (BH Ne 8:8; 𝔗 NH)”: nenhuma forma escrita, como no texto atual",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "081b41bdd4d7452c",
+     "pt_antes": "c75bfcf4d046fee3",
+     "pt_depois": "c75bfcf4d046fee3",
+     "links": 2
+    },
+    {
+     "o": 648,
+     "r": "A",
+     "nota": "o próprio livro traz “Ar.” antes de frasasti",
+     "fonte": [
+      "“Arabic frasasti”: o livro traz “Ar.”, provável lapso do próprio livro numa lista de formas iranianas"
+     ],
+     "escaner": {
+      "pagina": 1109,
+      "leitura": "“Ar. frasasti, command”: a abreviatura “Ar.” (árabe) está no livro; é estranha entre formas iranianas, mas foi conservada",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "538dc4a292104949",
+     "pt_antes": "a9076fea85947b83",
+     "pt_depois": "a9076fea85947b83",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

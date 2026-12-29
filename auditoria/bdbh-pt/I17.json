@@ -1,0 +1,426 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I17",
+   "quando": "2026-12-26T02:21:53+00:00",
+   "resultado": {
+    "C": 13,
+    "A": 3
+   },
+   "artigos": [
+    {
+     "o": 6652,
+     "r": "C",
+     "nota": "os três '6' são a glosa 'dog-collar'; וַיִּתְּנֻהוּ com nun",
+     "edicoes": [
+      {
+       "de": "סוּגָר 6 ou <i>corrente</i>",
+       "para": "סוּגָר <i>coleira de cão</i> ou <i>corrente</i>",
+       "por": "glosa perdida, restituída do impresso"
+      },
+      {
+       "de": "(<i>grilhão de</i>) 6 de onde árabe سَاجُورٌ 6 (como",
+       "para": "(<i>grilhão de</i>) <i>coleira de cão</i>; de onde árabe سَاجُورٌ <i>coleira de cão</i> (como",
+       "por": "glosas perdidas, restituídas do impresso"
+      },
+      {
+       "de": "וַיִּתְּגֻהוּ",
+       "para": "וַיִּתְּנֻהוּ",
+       "por": "o impresso traz nun, não guímel"
+      }
+     ],
+     "resumo": "סוּגַר subst. [m.] jaula, prisão; possível empréstimo do assírio šigaru, jaula (Ez 19.9).",
+     "fonte": [
+      "três '6' no lugar de “dog-collar”",
+      "וַיִּתְּגֻהוּ por וַיִּתְּנֻהוּ"
+     ],
+     "escaner": {
+      "pagina": 689,
+      "leitura": "O livro traz “NH סוּגָר dog-collar or chain = Syr. (clog of) dog-collar; whence Ar. سَاجُورٌ dog-collar (as loan-word)” e “וַיִּתְּנֻהוּ בַסּוּגַר”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7665d76392d7d137",
+     "pt_antes": "a94185161c60ff18",
+     "pt_depois": "a16d2ce7f110d370",
+     "links": 1
+    },
+    {
+     "o": 6660,
+     "r": "C",
+     "nota": "o '2' ocupa o lugar da glosa 'row, battle-line'",
+     "edicoes": [
+      {
+       "de": "<i>sidru, sidirtu</i>, 2 hebraico",
+       "para": "<i>sidru, sidirtu</i>, <i>fileira, linha de batalha</i>; hebraico",
+       "por": "glosa perdida, restituída do impresso"
+      }
+     ],
+     "resumo": "סדר (√ do seguinte) cf. assírio sadâru, dispor em ordem; hebraico pós-bíblico e aramaico: dispor, ordenar.",
+     "fonte": [
+      "'2' no lugar de “row, battle-line;”"
+     ],
+     "escaner": {
+      "pagina": 690,
+      "leitura": "O livro traz “sidru, sidirtu, row, battle-line; NH סָדַר arrange, order”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "8b77c7e15e4b0b53",
+     "pt_antes": "998956ee0981bfb9",
+     "pt_depois": "ba45d221374eda7d",
+     "links": 0
+    },
+    {
+     "o": 6686,
+     "r": "C",
+     "nota": "lema entre colchetes: סְוֵן, < סְוָן, com vav",
+     "edicoes": [
+      {
+       "de": "[סְרֵן, סְוָן]",
+       "para": "[סְוֵן, ou, melhor, סְוָן]",
+       "por": "o impresso traz vav, não resh, e o sinal < (preferível) antes da segunda forma"
+      }
+     ],
+     "resumo": "[סְוֵן, סְוָן], סְוֵנֵה n. pr. loc. Siene, cidade na fronteira meridional do Egito, em direção à Etiópia (mod. Assuã).",
+     "fonte": [
+      "סְרֵן por סְוֵן; sinal “<” omitido antes de סְוָן"
+     ],
+     "escaner": {
+      "pagina": 692,
+      "leitura": "O livro traz “[סְוֵן, < סְוָן], סְוֵנֵה”: vav nas duas formas, tsere na primeira, qamats na segunda, com o sinal < antes desta.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "758c15050eb9fa00",
+     "pt_antes": "303cc8522a3361d3",
+     "pt_depois": "565e16026f3a378d",
+     "links": 3
+    },
+    {
+     "o": 6711,
+     "r": "C",
+     "nota": "glosas do targum (Addenda) e forma siríaca perdidas",
+     "edicoes": [
+      {
+       "de": "𝔗 סְחַר, אַסְחַר 4 PS^{2593}",
+       "para": "𝔗 סְחַר, אַסְחַר <i>circular</i>, סְחוֹר = hebraico סָבִיב; siríaco ܣܚܰܪ <i>circular como mendigo, ser mendigo</i> PS^{2593}",
+       "por": "trecho perdido, restituído do impresso (p. 695 e Addenda, p. 1125)"
+      }
+     ],
+     "resumo": "[סָחַר] v. andar em redor, circular, percorrer; part. = subst. negociante, comerciante; Pealal: palpitar (o coração).",
+     "fonte": [
+      "'4' no lugar de “go about, סְחוֹר = Heb. סָבִיב; Syr. ܣܚܰܪ go about as beggar, be beggar”"
+     ],
+     "escaner": {
+      "pagina": 695,
+      "leitura": "O livro traz “(Jastr); Syr. ܣܚܰܪ go about as beggar, be beggar PS 2593 (rare)”; a p. 1125 (695a) manda acrescentar “𝔗 סְחַר, אַסְחַר go about, סְחוֹר = Heb. סָבִיב”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6cd0d151b4046b0c",
+     "pt_antes": "0d0a254fa301ba24",
+     "pt_depois": "b7ce296e01a43d10",
+     "links": 36
+    },
+    {
+     "o": 6794,
+     "r": "C",
+     "nota": "forma aramaica é סמדר, com resh final",
+     "edicoes": [
+      {
+       "de": "aramaico סמדד",
+       "para": "aramaico סמדר",
+       "por": "o impresso traz resh final, não dálet"
+      }
+     ],
+     "resumo": "[סְמָדֵר ?], também סְמָדַר s. m. flor da videira, somente em Ct.",
+     "fonte": [
+      "סמדד por סמדר"
+     ],
+     "escaner": {
+      "pagina": 701,
+      "leitura": "O livro traz “Aram. סמדר”, com resh final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fcc3949cc2089e3c",
+     "pt_antes": "bc10890f44fa89cc",
+     "pt_depois": "61d3f1b9c2a02c91",
+     "links": 4
+    },
+    {
+     "o": 6830,
+     "r": "C",
+     "nota": "o '4' ocupa o lugar de 'tempest, storm-wind'",
+     "edicoes": [
+      {
+       "de": ";—4, como instrumento",
+       "para": ";—<i>tempestade, vento de tempestade</i>, como instrumento",
+       "por": "glosa perdida, restituída do impresso"
+      },
+      {
+       "de": "רִוּחַ",
+       "para": "רוּחַ",
+       "por": "vogal espúria; o impresso traz רוּחַ"
+      }
+     ],
+     "resumo": "סְעָרָה s. f. tempestade, vento de tempestade; instrumento e figura da ira de YHWH, teofania, trasladação de Elias.",
+     "fonte": [
+      "'4' no lugar de “tempest, storm-wind”",
+      "רִוּחַ por רוּחַ"
+     ],
+     "escaner": {
+      "pagina": 704,
+      "leitura": "O livro traz “—tempest, storm-wind, as instr. of י׳’s wrath” e, em Ez 1:4, “רוּחַ סְעָרָה”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c4626f1939d03237",
+     "pt_antes": "4075b5745f383e72",
+     "pt_depois": "91f3c3c9c5d849a4",
+     "links": 24
+    },
+    {
+     "o": 6836,
+     "r": "C",
+     "nota": "sigla antes de סְפִי é 𝔗",
+     "edicoes": [
+      {
+       "de": "𝔊 סְפִי",
+       "para": "𝔗 סְפִי",
+       "por": "o impresso traz a sigla do Targum"
+      }
+     ],
+     "fonte": [
+      "𝔊 por 𝔗 antes de סְפִי"
+     ],
+     "escaner": {
+      "pagina": 705,
+      "leitura": "O livro traz “𝔗 סְפִי (rare)”: Targum, não Septuaginta.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7b14bbe279ae8587",
+     "pt_antes": "18447a2d0a6aa0ff",
+     "pt_depois": "5ece6e9c4cf83ac8",
+     "links": 33
+    },
+    {
+     "o": 6850,
+     "r": "C",
+     "nota": "final do artigo: '], cf. Dr).'",
+     "edicoes": [
+      {
+       "de": "צָפוּן [leia-se isto?",
+       "para": "צָפוּן [leia-se isto?], cf. Dr).",
+       "por": "final perdido, restituído do impresso"
+      }
+     ],
+     "resumo": "[סָפַן] v. cobrir, fechar com cobertura, revestir com painéis; סָפוּן = reservado, oculto (Dt 33.19, 21).",
+     "fonte": [
+      "fonte digital truncada: falta “], cf. Dr).”"
+     ],
+     "escaner": {
+      "pagina": 706,
+      "leitura": "O livro termina “both in sense of צָפוּן [rd. this?], cf. Dr).”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fc7da579076a8014",
+     "pt_antes": "d2d25606cb10f2aa",
+     "pt_depois": "ad53ed577b5341de",
+     "links": 7
+    },
+    {
+     "o": 6852,
+     "r": "C",
+     "nota": "nenhuma palavra perdida; só ponto e vírgula duplicado",
+     "edicoes": [
+      {
+       "de": "ܣܦܺܝܢܳܐ;; sobre",
+       "para": "ܣܦܺܝܢܳܐ; sobre",
+       "por": "pontuação duplicada"
+      }
+     ],
+     "fonte": [
+      "“;;” por “;”"
+     ],
+     "escaner": {
+      "pagina": 706,
+      "leitura": "O livro traz “Aram. ܣܦܺܝܢܳܐ; on Ar. سَفِينَةٌ as loan-word”: nada falta entre os dois.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9f70f72d6be8da5c",
+     "pt_antes": "85d1958cb8f2dd1d",
+     "pt_depois": "d0f9511278133e9c",
+     "links": 1
+    },
+    {
+     "o": 6855,
+     "r": "C",
+     "nota": "o livro traz 2 K 25:8, por 25:18; sem 'sepo'",
+     "edicoes": [
+      {
+       "de": " ܣܶܦܳܐ, (<i>sepo</i>,) assírio",
+       "para": " ܣܶܦܳܐ, assírio",
+       "por": "transliteração ausente do impresso"
+      }
+     ],
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "II Kings 25:18",
+       "tipo": "emenda",
+       "por": "25:8 não traz a palavra; 25:18 termina em שֹׁמְרֵי הַסַּף, citado adiante no artigo"
+      }
+     ],
+     "fonte": [
+      "2 K 25:8 por 25:18, erro do próprio livro",
+      "“(sepo,)” não está no livro",
+      "“Ar. sippu” por “As. sippu”, erro do próprio livro"
+     ],
+     "escaner": {
+      "pagina": 706,
+      "leitura": "O livro traz “הַסָּ֑ף Ju 19:27 + 3 t. (Baer Ginsb), הַסָּ֑ף 2 K 25:8”, as duas formas com qamats e atnah: o erro de citação é do próprio livro. Não traz “(sepo,)” depois da forma siríaca.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "01bf3277888a9c96",
+     "pt_antes": "2d7c7b0065308e8b",
+     "pt_depois": "0422b97677ae014c",
+     "links": 31
+    },
+    {
+     "o": 6858,
+     "r": "C",
+     "nota": "Nu 24:10 é וַיִּסְפֹּק; lema secundário שָׂפַק",
+     "edicoes": [
+      {
+       "de": "הִסְפֹּק",
+       "para": "וַיִּסְפֹּק",
+       "por": "forma do impresso e do texto de Nu 24:10"
+      },
+      {
+       "de": "שָׂפַקִ",
+       "para": "שָׂפַק",
+       "por": "vogal espúria no qof"
+      }
+     ],
+     "resumo": "סָפַק [I. שָׂפַק] v. esbofetear, bater (palmas, na coxa); castigar; respingar.",
+     "fonte": [
+      "הִסְפֹּק por וַיִּסְפֹּק",
+      "שָׂפַקִ por שָׂפַק"
+     ],
+     "escaner": {
+      "pagina": 706,
+      "leitura": "O livro traz “וַיִּסְפֹּק Nu 24:10” e, no lema, “[I. שָׂפַק]”, sem hiriq no qof.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3cde849b9ee6d204",
+     "pt_antes": "680f088f6ec8a7fa",
+     "pt_depois": "112f010c0905d272",
+     "links": 17
+    },
+    {
+     "o": 6862,
+     "r": "C",
+     "nota": "ψ 73:15 com כְּמוֹ; Jb 38:37 יִסְפֹּר; 1 K 3:8 יִמָּנֶה",
+     "edicoes": [
+      {
+       "de": "c. בְּמוֹ (q.v.)",
+       "para": "c. כְּמוֹ (q.v.)",
+       "por": "o impresso traz kaf"
+      },
+      {
+       "de": "יִסְפִּר",
+       "para": "יִסְפֹּר",
+       "por": "o impresso traz holem"
+      },
+      {
+       "de": "לֹא יִסָּנֶה",
+       "para": "לֹא יִמָּנֶה",
+       "por": "o impresso traz mem"
+      }
+     ],
+     "fonte": [
+      "בְּמוֹ por כְּמוֹ",
+      "יִסְפִּר por יִסְפֹּר",
+      "יִסָּנֶה por יִמָּנֶה",
+      "צְמוּ por עָצְמוּ"
+     ],
+     "escaner": {
+      "pagina": 708,
+      "leitura": "O livro traz “c. כְּמוֹ (q.v.) ψ 73:15”, “Jb 38:37 read יִסְפֹּר” e, em 1 K 3:8, “לֹא יִמָּנֶה”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "047f0031c612aef0",
+     "pt_antes": "fd73e0b5a9d4c37f",
+     "pt_depois": "5c2c1c199216078d",
+     "links": 108
+    },
+    {
+     "o": 6863,
+     "r": "C",
+     "nota": "Jz 5:14 é מֹשְׁכִים, com kaf",
+     "edicoes": [
+      {
+       "de": "משְׁבִים",
+       "para": "מֹשְׁכִים",
+       "por": "o impresso traz kaf, como o texto de Jz 5:14"
+      }
+     ],
+     "fonte": [
+      "משְׁבִים por מֹשְׁכִים"
+     ],
+     "escaner": {
+      "pagina": 708,
+      "leitura": "O livro traz “מֹשְׁכִים בְּשֵׁבֶט ס׳ Ju 5:14”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9dff733449bd676a",
+     "pt_antes": "bef92fe1b87a5d19",
+     "pt_depois": "b795b9730f42caa5",
+     "links": 69
+    },
+    {
+     "o": 6874,
+     "r": "A",
+     "nota": "סֹלְקָה confirmado no próprio livro",
+     "fonte": [
+      "סֹלְקָה (lámed-qof) está assim no próprio livro; esperar-se-ia סֹקְלָה"
+     ],
+     "escaner": {
+      "pagina": 709,
+      "leitura": "O livro traz “(> rdg. however mostly סֹלְקָה, Qal Pt.)”, com lámed antes de qof: a troca por סֹקְלָה, se for erro, é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3dff65e05657f165",
+     "pt_antes": "064e3b6b613df648",
+     "pt_depois": "064e3b6b613df648",
+     "links": 36
+    },
+    {
+     "o": 6876,
+     "r": "A",
+     "nota": "'Pa. סְרַב' e '= BH' confirmados",
+     "escaner": {
+      "pagina": 709,
+      "leitura": "O livro traz “tell lies; Pa. סְרַב and NH Pi. סֵרֵב = BH; cf. סרב Ecclus 41:2d”, igual à fonte digital.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "008109ba799b951a",
+     "pt_antes": "1f663f2e51fe59b0",
+     "pt_depois": "1f663f2e51fe59b0",
+     "links": 3
+    },
+    {
+     "o": 6926,
+     "r": "A",
+     "nota": "árabe أَغُبَى confirmado",
+     "escaner": {
+      "pagina": 716,
+      "leitura": "O livro traz أَغُبَى com hamza e fatha no álef, damma no ghayn e fatha no ba, “dense foliage”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "364f9d310c88ec5d",
+     "pt_antes": "dbe694d93a16bfc7",
+     "pt_depois": "dbe694d93a16bfc7",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

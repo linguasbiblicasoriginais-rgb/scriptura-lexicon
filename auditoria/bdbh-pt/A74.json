@@ -1,0 +1,363 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A74",
+   "quando": "2026-12-25T01:26:06+00:00",
+   "resultado": {
+    "C": 5,
+    "A": 27
+   },
+   "artigos": [
+    {
+     "o": 5131,
+     "r": "C",
+     "nota": "sujeito de 'del.' em 1Sm 9:12; demais 89 links e formas conferem",
+     "edicoes": [
+      {
+       "de": "(mas suprimido 𝔊 We Dr Kit Bu HPS)",
+       "para": "(mas 𝔊 We Dr Kit Bu HPS o suprimem)",
+       "por": "'del. 𝔊 We…' diz que essas testemunhas suprimem; faltava a relação com o agente"
+      }
+     ],
+     "fonte_sha": "f40f81f15505b39d",
+     "pt_antes": "947746058d18c7cc",
+     "pt_depois": "c1b428ee2b23a6a4",
+     "links": 89
+    },
+    {
+     "o": 5132,
+     "r": "A",
+     "nota": "leitura הַמְּהֵרָה contra o TM de 1Sm 23:22 e remissão a I. מהר conferem",
+     "fonte_sha": "b702082150309362",
+     "pt_antes": "ce8477a71a4ec2fe",
+     "pt_depois": "ce8477a71a4ec2fe",
+     "links": 3
+    },
+    {
+     "o": 5133,
+     "r": "A",
+     "nota": "inf. abs. adverbial, posposto ao verbo; quatro salmos com מ׳ anteposto conferem",
+     "fonte_sha": "dfde970c4e4906c3",
+     "pt_antes": "6d758eb5d53260cb",
+     "pt_depois": "6d758eb5d53260cb",
+     "links": 17
+    },
+    {
+     "o": 5144,
+     "r": "A",
+     "nota": "emendas Gn 36:35 e Nm 21:20 confirmadas por שדה מואב no UXLC",
+     "fonte": [
+      "Gn 36:25 por 36:35; Nu 15:20 por 21:20"
+     ],
+     "fonte_sha": "a2092756cba31285",
+     "pt_antes": "7a2b5830772b5f35",
+     "pt_depois": "7a2b5830772b5f35",
+     "links": 51
+    },
+    {
+     "o": 5146,
+     "r": "A",
+     "nota": "remissão abre I. מוּל, 'frente', conforme Ne 12:38",
+     "fonte_sha": "a2770e18a6a67190",
+     "pt_antes": "a2770e18a6a67190",
+     "pt_depois": "a2770e18a6a67190",
+     "links": 1
+    },
+    {
+     "o": 5148,
+     "r": "A",
+     "nota": "3 f. pl. é falso-link; críticas a Is 64:6 e Hc 3:6 conferem",
+     "fonte": [
+      "'3 fpl.' (pessoa gramatical) marcado como link Sl 107:3"
+     ],
+     "fonte_sha": "df6518b85d82586a",
+     "pt_antes": "b13c6981f8f2faac",
+     "pt_depois": "b13c6981f8f2faac",
+     "links": 36
+    },
+    {
+     "o": 5150,
+     "r": "A",
+     "nota": "Sl 16:5 TM תומיך, Lv 6:13 em aposição e Nm 28:3 conferem",
+     "fonte": [
+      "אֲרֻחַת מ׳: a abreviatura do lema deveria ser ת׳ (2Rs 25:30 אֲרֻחַת תָּמִיד)",
+      "לְעוֹלָם וָעֶֽך׃ por וָעֶד (Sl 119:44)"
+     ],
+     "fonte_sha": "c7033a44c3ada3b2",
+     "pt_antes": "34b3489c494492d0",
+     "pt_depois": "34b3489c494492d0",
+     "links": 107
+    },
+    {
+     "o": 5153,
+     "r": "A",
+     "nota": "Qere Niph./Ketiv Hiph. em Sl 140:11 e contagens de negação conferem",
+     "fonte": [
+      "'3 fpl.' (pessoa gramatical) marcado como link Is 54:3"
+     ],
+     "fonte_sha": "f8d395cceda61d20",
+     "pt_antes": "1402a662a9b14304",
+     "pt_depois": "1402a662a9b14304",
+     "links": 53
+    },
+    {
+     "o": 5157,
+     "r": "A",
+     "nota": "Ne 12:31 לימין e Êx 28:37 confirmados; prefixos אל־ e מִן conferem",
+     "fonte_sha": "7b21180648ead513",
+     "pt_antes": "048297319873e37f",
+     "pt_depois": "048297319873e37f",
+     "links": 37
+    },
+    {
+     "o": 5158,
+     "r": "C",
+     "nota": "'elsewhere of pers.' e 'Comm.'; homônimo III. מלל e formas do Niph. conferem",
+     "edicoes": [
+      {
+       "de": "em outros casos de pessoa ‹46›",
+       "para": "nos demais lugares, de pessoas ‹46›",
+       "por": "'elsewhere of pers.' = nos demais lugares, dito de pessoas"
+      },
+      {
+       "de": "e Comm.) ‹3›",
+       "para": "e os comentários) ‹3›",
+       "por": "abreviação inglesa de 'Commentaries' não traduzida"
+      }
+     ],
+     "fonte_sha": "096907430a3397ec",
+     "pt_antes": "365ecf403cd2b966",
+     "pt_depois": "c90d1bb574a294cf",
+     "links": 61
+    },
+    {
+     "o": 5175,
+     "r": "A",
+     "nota": "remissão abre I. פזז, 'ser refinado', o de 1Rs 10:18",
+     "fonte_sha": "10ab9dfb31b3cd7f",
+     "pt_antes": "10ab9dfb31b3cd7f",
+     "pt_depois": "10ab9dfb31b3cd7f",
+     "links": 1
+    },
+    {
+     "o": 5189,
+     "r": "A",
+     "nota": "remissão conjunta com I. מוֹרָה ao verbo יָרֵא confere",
+     "fonte_sha": "413418593f778b4b",
+     "pt_antes": "413418593f778b4b",
+     "pt_depois": "413418593f778b4b",
+     "links": 1
+    },
+    {
+     "o": 5192,
+     "r": "A",
+     "nota": "numeral I. e remissão ao verbo יָרֵא, não ao adjetivo, conferem",
+     "fonte_sha": "87a4dd619f04e37a",
+     "pt_antes": "87a4dd619f04e37a",
+     "pt_depois": "87a4dd619f04e37a",
+     "links": 1
+    },
+    {
+     "o": 5204,
+     "r": "A",
+     "nota": "três acepções; 'morte martirial' de Is 53:9 e siglas J/P/JE/D conferem",
+     "fonte_sha": "a838b9a42d63c62a",
+     "pt_antes": "892f35b9afc234f1",
+     "pt_depois": "892f35b9afc234f1",
+     "links": 60
+    },
+    {
+     "o": 5222,
+     "r": "A",
+     "nota": "id. remete a מֵזַח, 'cinto', artigo anterior; Jó 12:21 confere",
+     "fonte_sha": "f9120e97a585305a",
+     "pt_antes": "08976359e465840f",
+     "pt_depois": "08976359e465840f",
+     "links": 1
+    },
+    {
+     "o": 5223,
+     "r": "A",
+     "nota": "remissão a אָזַן, dar ouvidos, confere",
+     "fonte_sha": "3067eb8d58a4c8d8",
+     "pt_antes": "3067eb8d58a4c8d8",
+     "pt_depois": "3067eb8d58a4c8d8",
+     "links": 1
+    },
+    {
+     "o": 5224,
+     "r": "A",
+     "nota": "remissão ao verbo זָכַר, não ao substantivo 'macho', confere",
+     "fonte_sha": "b01189dd1d7a05aa",
+     "pt_antes": "b01189dd1d7a05aa",
+     "pt_depois": "b01189dd1d7a05aa",
+     "links": 1
+    },
+    {
+     "o": 5240,
+     "r": "A",
+     "nota": "remissão a I. זָרַע, 'semear', nos dois links confere",
+     "fonte_sha": "ae359e9d95af3ce6",
+     "pt_antes": "ae359e9d95af3ce6",
+     "pt_depois": "ae359e9d95af3ce6",
+     "links": 2
+    },
+    {
+     "o": 5248,
+     "r": "A",
+     "nota": "2Rs 21:13, emenda de Pv 31:3 e dúvida de Gie sobre o Hiph. conferem",
+     "fonte_sha": "59bf03a596f8e613",
+     "pt_antes": "4680764598eae6b5",
+     "pt_depois": "4680764598eae6b5",
+     "links": 51
+    },
+    {
+     "o": 5252,
+     "r": "A",
+     "nota": "remissão ao verbo חוּג, 'traçar círculo', confere",
+     "fonte_sha": "f0abd58b91739de5",
+     "pt_antes": "f0abd58b91739de5",
+     "pt_depois": "f0abd58b91739de5",
+     "links": 1
+    },
+    {
+     "o": 5254,
+     "r": "A",
+     "nota": "variantes gregas Μαιηλ/Μαουιηλ/Μαιουιαηλ e etimologias divergentes conferem",
+     "fonte_sha": "b6977a2e55b1eb2f",
+     "pt_antes": "c2b6bc4e3b341bf3",
+     "pt_depois": "c2b6bc4e3b341bf3",
+     "links": 2
+    },
+    {
+     "o": 5283,
+     "r": "A",
+     "nota": "variantes gregas de A, 𝔊 e 𝔊L nas duas passagens conferem",
+     "fonte_sha": "00b78dd8081c2fe6",
+     "pt_antes": "17c3a5f925b43eef",
+     "pt_depois": "17c3a5f925b43eef",
+     "links": 2
+    },
+    {
+     "o": 5284,
+     "r": "A",
+     "nota": "leitura emendada de Sl 55:22 com מִן comparativo confere",
+     "fonte_sha": "e98fb43c36ff1019",
+     "pt_antes": "e7e625739329d90e",
+     "pt_depois": "e7e625739329d90e",
+     "links": 1
+    },
+    {
+     "o": 5287,
+     "r": "A",
+     "nota": "remissão a I. חָמֵץ, 'fermentar', e não a II., confere",
+     "fonte_sha": "ff8e8d84b8af1bc1",
+     "pt_antes": "ff8e8d84b8af1bc1",
+     "pt_depois": "ff8e8d84b8af1bc1",
+     "links": 1
+    },
+    {
+     "o": 5324,
+     "r": "A",
+     "nota": "paralelos ‖ e símiles de Dt 32:2 a Is 4:6 conferem",
+     "fonte_sha": "ddfccc7323a13eaa",
+     "pt_antes": "5c0b34263498203a",
+     "pt_depois": "5c0b34263498203a",
+     "links": 42
+    },
+    {
+     "o": 5325,
+     "r": "A",
+     "nota": "Êx 9:23 confirmado por וימטר; correção de Am 4:7 confere",
+     "fonte": [
+      "Ex 9:3 por 9:23"
+     ],
+     "fonte_sha": "1f3d80dd54f7c062",
+     "pt_antes": "866010e26971f78f",
+     "pt_depois": "866010e26971f78f",
+     "links": 30
+    },
+    {
+     "o": 5329,
+     "r": "A",
+     "nota": "250 links; Gn 7:18-19 e 9:15 corrigidos; fig. a–m conferem",
+     "fonte": [
+      "4 c: 'or rushing nations' por 'of rushing nations'; tradução traz o sentido certo",
+      "בִּי מָרִים הֵם por כִּי (Êx 15:23)"
+     ],
+     "fonte_sha": "c701a089d7911dc3",
+     "pt_antes": "e117f3d9f281a202",
+     "pt_depois": "e117f3d9f281a202",
+     "links": 250
+    },
+    {
+     "o": 5339,
+     "r": "C",
+     "nota": "resumo era só 'nome próprio'; três portadores conferem",
+     "fonte": [
+      "'1. a. cousin of Moses': artigo inglês 'a' lido como letra de subdivisão; tradução correta"
+     ],
+     "resumo": "מִישָׁאֵל: Misael, n. pr. m.; primo de Moisés; companheiro de Daniel; personagem de Ne 8:4.",
+     "fonte_sha": "3358c7c552973708",
+     "pt_antes": "436fd2eccebc9549",
+     "pt_depois": "436fd2eccebc9549",
+     "links": 9
+    },
+    {
+     "o": 5353,
+     "r": "A",
+     "nota": "distinção entre representação (פֶּסֶל) e aparência de י׳ confere",
+     "fonte_sha": "6c5f384a42dc413a",
+     "pt_antes": "1b06f5fc145efbf1",
+     "pt_depois": "1b06f5fc145efbf1",
+     "links": 13
+    },
+    {
+     "o": 5391,
+     "r": "C",
+     "nota": "sujeito de 'del. Co' em Ez 30:12; Lv 25:50 confirmado por המכרו",
+     "edicoes": [
+      {
+       "de": "(supr. Co, seguindo B e outros)",
+       "para": "(Co o suprime, seguindo B e outros)",
+       "por": "'del. Co' = Co suprime; 'supr.' confunde-se com supra"
+      }
+     ],
+     "fonte": [
+      "Lv 25:20 por 25:50"
+     ],
+     "fonte_sha": "99c48a13bc70bfa9",
+     "pt_antes": "e0cc45a4d1f75cdd",
+     "pt_depois": "1a62dde3e85714b7",
+     "links": 102
+    },
+    {
+     "o": 5393,
+     "r": "C",
+     "nota": "acento grave solto antes de Amiel; genealogia e Jz 5:14 conferem",
+     "edicoes": [
+      {
+       "de": "filho de `Amiel ‹18›",
+       "para": "filho de Amiel ‹18›",
+       "por": "sinal gráfico intruso (transliteração do ayin) no nome em português"
+      }
+     ],
+     "fonte_sha": "70e6baf3b7b1c1e4",
+     "pt_antes": "4c20ce232d91ed13",
+     "pt_depois": "88d037fc4b6033b3",
+     "links": 20
+    },
+    {
+     "o": 5396,
+     "r": "A",
+     "nota": "venda versus coisa vendida; duas remissões a מֶכֶר conferem",
+     "fonte_sha": "6369177f0bdcc546",
+     "pt_antes": "dc062a2b75284e8c",
+     "pt_depois": "dc062a2b75284e8c",
+     "links": 18
+    }
+   ]
+  }
+ ]
+}

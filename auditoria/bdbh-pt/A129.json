@@ -1,0 +1,476 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A129",
+   "quando": "2026-12-25T21:22:14+00:00",
+   "resultado": {
+    "A": 34,
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 8408,
+     "r": "A",
+     "nota": "Leitura צַלְמוּת dos modernos, três acepções e ψ 44:20 conferem",
+     "fonte": [
+      "'ظُلْمَةٌ 6': o algarismo 6 solto não tem sentido claro"
+     ],
+     "impresso": "Conferir o que segue ظُلْمَةٌ na glosa 'death-shadow' (o '6' solto).",
+     "fonte_sha": "4ac739a032e55969",
+     "pt_antes": "33f6dfbdade81b0e",
+     "pt_depois": "33f6dfbdade81b0e",
+     "links": 18
+    },
+    {
+     "o": 8414,
+     "r": "A",
+     "nota": "Três acepções, ב essentiae e supressão de We em Am 5:26 conferem",
+     "fonte": [
+      "'v 27:27' por Gn 1:27"
+     ],
+     "fonte_sha": "6efd019128f7cd94",
+     "pt_antes": "09052a9384d2a035",
+     "pt_depois": "09052a9384d2a035",
+     "links": 27
+    },
+    {
+     "o": 8415,
+     "r": "C",
+     "nota": "Salmon do salmo está em ψ 68:15, não 68:14",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Psalms 68:15",
+       "tipo": "emenda",
+       "por": "UXLC 68:15 traz תשלג בצלמון; 68:14 não tem o lema"
+      }
+     ],
+     "fonte": [
+      "'ψ 68:14' por ψ 68:15"
+     ],
+     "fonte_sha": "3b40a7c9796cbac6",
+     "pt_antes": "9c468794a0ec04b0",
+     "pt_depois": "9c468794a0ec04b0",
+     "links": 2
+    },
+    {
+     "o": 8421,
+     "r": "C",
+     "nota": "'fir' é abeto; demais acepções e citações conferem",
+     "edicoes": [
+      {
+       "de": "de cedro e cipreste, isto é,",
+       "para": "de cedro e abeto, isto é,",
+       "por": "'fir' é abeto; o BDB distingue 'cypress' de 'fir'"
+      }
+     ],
+     "fonte_sha": "6f7c6013bc8fd53e",
+     "pt_antes": "3885cf0b3dfadc94",
+     "pt_depois": "5d1963a8fcebce47",
+     "links": 43
+    },
+    {
+     "o": 8424,
+     "r": "A",
+     "nota": "Jó 18:12 partido em dois links resolvido; שֹׁמְרֵי e אֵיד conferem",
+     "fonte": [
+      "'Jb 18;12' por Jb 18:12"
+     ],
+     "fonte_sha": "d21780b8c04d42a9",
+     "pt_antes": "1089f6d32f2a02c6",
+     "pt_depois": "1089f6d32f2a02c6",
+     "links": 6
+    },
+    {
+     "o": 8431,
+     "r": "A",
+     "nota": "Formas do Qal e emenda Is 48:21 conferem",
+     "fonte": [
+      "'Is 28:21' por Is 48:21 (צָֽמְאוּ)"
+     ],
+     "fonte_sha": "e8a47eeceef46feb",
+     "pt_antes": "72ea782cf98cac29",
+     "pt_depois": "72ea782cf98cac29",
+     "links": 20
+    },
+    {
+     "o": 8436,
+     "r": "A",
+     "nota": "Nifal com Baal-Peor, Pual em 2 S 20:8 e crítica de Gerber conferem",
+     "fonte": [
+      "'upon his lions' por 'loins' (2 S 20:8, מתניו); traduzido 'lombos'"
+     ],
+     "fonte_sha": "c49d8c7dc123c83f",
+     "pt_antes": "7d47b0998417f17f",
+     "pt_depois": "7d47b0998417f17f",
+     "links": 8
+    },
+    {
+     "o": 8441,
+     "r": "A",
+     "nota": "Qal, Piel, Hifil e distribuição de sujeitos e objetos conferem",
+     "fonte": [
+      "'5:6, 3 fpl.': o 3 é pessoa verbal, não citação"
+     ],
+     "fonte_sha": "58421d8973cc23e8",
+     "pt_antes": "bd1b2487eb1dd2d4",
+     "pt_depois": "bd1b2487eb1dd2d4",
+     "links": 49
+    },
+    {
+     "o": 8449,
+     "r": "A",
+     "nota": "Glosa das uvas secas e numeração de 1 Cr 12 conferem",
+     "fonte_sha": "31563218346c1fe3",
+     "pt_antes": "2c4cbc52af7106be",
+     "pt_depois": "2c4cbc52af7106be",
+     "links": 6
+    },
+    {
+     "o": 8455,
+     "r": "A",
+     "nota": "Qal, Nifal, Piel, Pilel e sujeitos do Hifil conferem",
+     "fonte": [
+      "'proposes' por prop.; traduzido 'propriamente'",
+      "'צִמְּחַתְנִי' em ψ 119:139; o UXLC traz צִמְּתַתְנִי"
+     ],
+     "impresso": "Conferir a forma do Piel em ψ 119:139 (צמחתני ou צמתתני).",
+     "fonte_sha": "06ba520681b69e1f",
+     "pt_antes": "7a32595822d7d3a1",
+     "pt_depois": "7a32595822d7d3a1",
+     "links": 19
+    },
+    {
+     "o": 8458,
+     "r": "A",
+     "nota": "As três remissões abrem as raízes I, II e III צנן",
+     "fonte_sha": "1801a15f6f5f5589",
+     "pt_antes": "7e5987e1c6e7d747",
+     "pt_depois": "7e5987e1c6e7d747",
+     "links": 4
+    },
+    {
+     "o": 8467,
+     "r": "A",
+     "nota": "Glosa de Pr 25:13 e citação de Eclo 43:20 conferem",
+     "fonte_sha": "96df28a7f2e6cfce",
+     "pt_antes": "74a307290c32c8b9",
+     "pt_depois": "74a307290c32c8b9",
+     "links": 2
+    },
+    {
+     "o": 8469,
+     "r": "A",
+     "nota": "Escudo maior que מָגֵן; numeração dupla de 1 Cr 12 confere",
+     "fonte_sha": "8b229767d9ab40a3",
+     "pt_antes": "a9cd220e1a69b58d",
+     "pt_depois": "a9cd220e1a69b58d",
+     "links": 24
+    },
+    {
+     "o": 8484,
+     "r": "A",
+     "nota": "Sentido literal e figurado; Je 10:23 confere com צעדו",
+     "fonte": [
+      "'Je 10:3' por Je 10:23"
+     ],
+     "fonte_sha": "5c44e972236c28c6",
+     "pt_antes": "4135f151c958b91f",
+     "pt_depois": "4135f151c958b91f",
+     "links": 21
+    },
+    {
+     "o": 8497,
+     "r": "A",
+     "nota": "Regências com אֶל, ל, עַל, מִן e Nifal militar conferem",
+     "fonte": [
+      "'Ex 23:22' por Ex 22:22",
+      "'Nu 11:3' por Nu 11:2",
+      "'Ex 8:3' por Ex 8:8"
+     ],
+     "fonte_sha": "173e566227211ca3",
+     "pt_antes": "481035f218e7b7c2",
+     "pt_depois": "481035f218e7b7c2",
+     "links": 65
+    },
+    {
+     "o": 8501,
+     "r": "A",
+     "nota": "Emenda de Dn 8:9, Qr/Kt e ordem etária conferem",
+     "fonte_sha": "4d3535f4d82360cd",
+     "pt_antes": "9dd37ac1d9fe3a51",
+     "pt_depois": "9dd37ac1d9fe3a51",
+     "links": 32
+    },
+    {
+     "o": 8510,
+     "r": "A",
+     "nota": "Qal, uso substantivado e Piel conferem; Jó 15:22 com צָפוּי",
+     "fonte": [
+      "'the town which looketh' em Ct 7:5, onde o hebraico traz מגדל (torre)"
+     ],
+     "impresso": "Conferir se em Ct 7:5 está 'town' ou 'tower'.",
+     "fonte_sha": "b4adfdfc6801fbc9",
+     "pt_antes": "dbb2dbb60e7fe24d",
+     "pt_depois": "dbb2dbb60e7fe24d",
+     "links": 41
+    },
+    {
+     "o": 8519,
+     "r": "A",
+     "nota": "Contagens de 1 Rs 6 e Êx 25–38 e acusativos omitidos conferem",
+     "fonte_sha": "b226353eb54938e5",
+     "pt_antes": "4edc9f7f0d8aefc6",
+     "pt_depois": "4edc9f7f0d8aefc6",
+     "links": 28
+    },
+    {
+     "o": 8521,
+     "r": "A",
+     "nota": "Crítica '>' da leitura 'vigia' (Ges De) confere",
+     "fonte_sha": "8fd1f3dcc9932802",
+     "pt_antes": "c311fbd17a48877f",
+     "pt_depois": "c311fbd17a48877f",
+     "links": 1
+    },
+    {
+     "o": 8524,
+     "r": "A",
+     "nota": "Usos para água e azeite e leitura חָסֵ֑רָה conferem",
+     "fonte": [
+      "'צַפּ֑חַתּ' em 1 K 17:12: vocalização defeituosa, sem qamats"
+     ],
+     "impresso": "Conferir a vocalização da forma absoluta de 1 K 17:12.",
+     "fonte_sha": "976c19609ad3da29",
+     "pt_antes": "35ea9ba01d66c5d1",
+     "pt_depois": "35ea9ba01d66c5d1",
+     "links": 10
+    },
+    {
+     "o": 8529,
+     "r": "A",
+     "nota": "Qal transitivo e intransitivo, Nifal, Hifil e Jó 17:4 conferem",
+     "fonte": [
+      "'מִשַּׁי' em Jb 24:1; o UXLC traz מִשַּׁדַּי"
+     ],
+     "impresso": "Conferir a forma hebraica citada em Jb 24:1 (מִשַּׁי ou מִשַּׁדַּי).",
+     "fonte_sha": "899bdffd9a10d90c",
+     "pt_antes": "ceaf32a5e1cfd1ab",
+     "pt_depois": "ceaf32a5e1cfd1ab",
+     "links": 43
+    },
+    {
+     "o": 8531,
+     "r": "A",
+     "nota": "Direções, contagens por livro, invasores e selêucidas conferem",
+     "fonte_sha": "86c9be2084837940",
+     "pt_antes": "60cce7386b49ee0d",
+     "pt_depois": "60cce7386b49ee0d",
+     "links": 76
+    },
+    {
+     "o": 8535,
+     "r": "A",
+     "nota": "Quatro personagens conferem; Je 29:25 e 29:29 provados pelo texto",
+     "fonte": [
+      "'22:25' por Je 29:25"
+     ],
+     "fonte_sha": "32e8218d5c4b49b0",
+     "pt_antes": "9fbc0e93642cc199",
+     "pt_depois": "9fbc0e93642cc199",
+     "links": 10
+    },
+    {
+     "o": 8536,
+     "r": "A",
+     "nota": "Forma única de Ob 6 com sufixo plural confere",
+     "fonte_sha": "b96a8df332f1015e",
+     "pt_antes": "e1dc2a4f5efddbcb",
+     "pt_depois": "e1dc2a4f5efddbcb",
+     "links": 1
+    },
+    {
+     "o": 8544,
+     "r": "A",
+     "nota": "Dúvida e sentido contextual de Is 22:24 conferem",
+     "fonte_sha": "0b84c440254bf2eb",
+     "pt_antes": "297d3f9590a1c6c4",
+     "pt_depois": "297d3f9590a1c6c4",
+     "links": 1
+    },
+    {
+     "o": 8545,
+     "r": "A",
+     "nota": "Pilpel de aves e de espíritos confere; '1 s.' é pessoa verbal",
+     "fonte_sha": "47e8390a4dc1443c",
+     "pt_antes": "06dfedaff1231657",
+     "pt_depois": "06dfedaff1231657",
+     "links": 9
+    },
+    {
+     "o": 8549,
+     "r": "A",
+     "nota": "Contagens, gênero, uso singular e coletivo conferem",
+     "fonte": [
+      "'Lv 14:5 + 10 times Ps. 84:4': falta separação, talvez 'Lv 14', antes do salmo"
+     ],
+     "impresso": "Conferir o que vem entre '+ 10 t.' e ψ 84:4 na acepção 1.",
+     "fonte_sha": "795cac1907d7f80b",
+     "pt_antes": "bb6348594687dca5",
+     "pt_depois": "bb6348594687dca5",
+     "links": 38
+    },
+    {
+     "o": 8553,
+     "r": "A",
+     "nota": "Ez 7:7 e 7:10 distinguidos; crítica à AV confere",
+     "fonte_sha": "389c5f26bc40d924",
+     "pt_antes": "b7ce68cc6c127ee2",
+     "pt_depois": "b7ce68cc6c127ee2",
+     "links": 8
+    },
+    {
+     "o": 8565,
+     "r": "A",
+     "nota": "Judá, Simeão, distâncias de Zuheilikah e 2 S 1:1 conferem",
+     "fonte": [
+      "'2 S 2:1' por 2 S 1:1 (בצקלג)"
+     ],
+     "fonte_sha": "1be14ae2d1dac2c5",
+     "pt_antes": "5441ce0a5662e4ad",
+     "pt_depois": "5441ce0a5662e4ad",
+     "links": 17
+    },
+    {
+     "o": 8569,
+     "r": "C",
+     "nota": "'Ph.' estava sem tradução; cerco, reis e profecias conferem",
+     "edicoes": [
+      {
+       "de": "Ph. צר;",
+       "para": "fenício צר;",
+       "por": "abreviação inglesa residual de Phoenician"
+      }
+     ],
+     "resumo": "† I. צֹר, צוֹר n.pr.loc. Τυρος: Tiro, célebre cidade fenícia (fenício צר; assírio Ṣurru, assim TelAm; egípcio Ḏa-(ï̥)rạ, Ḏa-ru̥ WMMAs. u. Eur. 185);—צֹר 2 S 24:7 + 32 vezes, צוֹר 1 K 5:15 + 8 vezes",
+     "fonte": [
+      "'v. III. צרר': a raiz de צֹר 'sílex' é V. צרר; o link já abre a certa"
+     ],
+     "fonte_sha": "943638574e48b4e9",
+     "pt_antes": "a0985adb195b37ac",
+     "pt_depois": "c4786b4a20319d24",
+     "links": 43
+    },
+    {
+     "o": 8587,
+     "r": "C",
+     "nota": "'Ecclus' é sigla inglesa; glosa de 2 Cr 2:15 confere",
+     "edicoes": [
+      {
+       "de": "cf. Ecclus ‹2›",
+       "para": "cf. Eclo ‹2›",
+       "por": "sigla inglesa residual de Eclesiástico"
+      }
+     ],
+     "resumo": "† [צֹ֫רֶךְ] n.[m.] necessidade (aramaico);—sf. כְּכָל־צָרְכֶּ֑ךָ 2 Ch 2:15 conforme toda a tua necessidade, cf. Eclo 8:9 + frequentemente.",
+     "fonte_sha": "0dd9ccecf3e06f5f",
+     "pt_antes": "e994b49dc323dffd",
+     "pt_depois": "1a737e8acd73551b",
+     "links": 2
+    },
+    {
+     "o": 8598,
+     "r": "A",
+     "nota": "Localização, etimologia duvidosa e variante Gi/Baer conferem",
+     "fonte": [
+      "'1 K 17, 9' por 1 K 17:9"
+     ],
+     "fonte_sha": "79cbaadda034413e",
+     "pt_antes": "15313992ce8e0c1d",
+     "pt_depois": "15313992ce8e0c1d",
+     "links": 5
+    },
+    {
+     "o": 8602,
+     "r": "A",
+     "nota": "Is 63:9, ל com sufixo e a remissão ao adversário conferem",
+     "fonte": [
+      "'צ׳־רוּהִי' em Jb 7:11, por רוּחִי",
+      "'III. צַר v. II. צָרַר': a raiz de III. צַר é III. צָרַר"
+     ],
+     "impresso": "Conferir רוחי em Jb 7:11 e o número da raiz na remissão final de III. צַר.",
+     "fonte_sha": "34c3dd503f9de154",
+     "pt_antes": "6abea1cf9a048db6",
+     "pt_depois": "6abea1cf9a048db6",
+     "links": 33
+    },
+    {
+     "o": 8603,
+     "r": "A",
+     "nota": "ψψ traduzido 'nos Salmos'; emendas de Zc 10:11 conferem",
+     "fonte": [
+      "'ψ 34:17' por ψ 34:7"
+     ],
+     "fonte_sha": "72fd77d1edad6eaa",
+     "pt_antes": "6082c953b033b97d",
+     "pt_depois": "6082c953b033b97d",
+     "links": 63
+    },
+    {
+     "o": 8607,
+     "r": "A",
+     "nota": "Cognatos, particípio substantivado e remissão a Lv 18:18 conferem",
+     "fonte_sha": "d901788a36202ee5",
+     "pt_antes": "111f6030237e4caf",
+     "pt_depois": "111f6030237e4caf",
+     "links": 35
+    },
+    {
+     "o": 8609,
+     "r": "C",
+     "nota": "'Ecclus' é sigla inglesa; glosa de 1 S 1:6 confere",
+     "edicoes": [
+      {
+       "de": "também Ecclus ‹1›",
+       "para": "também Eclo ‹1›",
+       "por": "sigla inglesa residual de Eclesiástico"
+      }
+     ],
+     "resumo": "† II. [צָרָה] s.f. atormentadora, esposa rival (veja as referências sob a √; também Eclo 37:11);—sf. צָרָתָהּ 1 S 1:6.",
+     "fonte_sha": "c7b6a1518755377d",
+     "pt_antes": "4cf8411d350d7c29",
+     "pt_depois": "67e298b3d22294ad",
+     "links": 2
+    },
+    {
+     "o": 8613,
+     "r": "A",
+     "nota": "ψ 89:44, duas interpretações e We conferem; חֶלְקָה abre 'porção'",
+     "fonte_sha": "df9bebdea1465e36",
+     "pt_antes": "b00111613325901f",
+     "pt_depois": "b00111613325901f",
+     "links": 11
+    },
+    {
+     "o": 8628,
+     "r": "A",
+     "nota": "Conjecturas de Jó 5:3 e dativo com לִי conferem",
+     "fonte_sha": "41bccfd34317b791",
+     "pt_antes": "ed1b181b2c4bfb35",
+     "pt_depois": "ed1b181b2c4bfb35",
+     "links": 21
+    },
+    {
+     "o": 8631,
+     "r": "A",
+     "nota": "Cognatos, três acepções do Piel e Hifil conferem",
+     "fonte_sha": "453eaef552006cb6",
+     "pt_antes": "794c7b7f56f16590",
+     "pt_depois": "794c7b7f56f16590",
+     "links": 23
+    }
+   ]
+  }
+ ]
+}

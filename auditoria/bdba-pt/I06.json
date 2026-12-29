@@ -1,0 +1,445 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I06",
+   "quando": "2026-12-28T22:21:27+00:00",
+   "resultado": {
+    "A": 23,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 126,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܒܰܝܢܰܝ, ܒܰܝܢܳܬ, como no texto",
+     "escaner": {
+      "pagina": 1084,
+      "leitura": "o livro traz siríaco ܒܰܝܢܰܝ, ܒܰܝܢܳܬ, como no texto",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c89e1bae4b6a7ca7",
+     "pt_antes": "5e8b75821ffab08f",
+     "pt_depois": "5e8b75821ffab08f",
+     "links": 2
+    },
+    {
+     "o": 127,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܒܽܘܝܳܢܳܐ, como no texto; na forma do Targum o daguesh",
+     "escaner": {
+      "pagina": 1084,
+      "leitura": "o livro traz siríaco ܒܽܘܝܳܢܳܐ, como no texto; na forma do Targum o daguesh do yod não se distingue",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e1cb4ab9a1d20597",
+     "pt_antes": "2b8ce6a8cda294c3",
+     "pt_depois": "2b8ce6a8cda294c3",
+     "links": 1
+    },
+    {
+     "o": 141,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܒܥܶܠ, usado de modo semelhante",
+     "escaner": {
+      "pagina": 1085,
+      "leitura": "o livro traz siríaco ܒܥܶܠ, usado de modo semelhante",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "025de2bd756c2e98",
+     "pt_antes": "4414815217fbc2c4",
+     "pt_depois": "4414815217fbc2c4",
+     "links": 5
+    },
+    {
+     "o": 142,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܦܩܰܥܬܳܐ, √ ܦܩܰܥ",
+     "escaner": {
+      "pagina": 1085,
+      "leitura": "o livro traz siríaco ܦܩܰܥܬܳܐ, √ ܦܩܰܥ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "72157444896c067c",
+     "pt_antes": "a8a3b0abb8ac4b1d",
+     "pt_depois": "a8a3b0abb8ac4b1d",
+     "links": 1
+    },
+    {
+     "o": 144,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܒܰܪ",
+     "escaner": {
+      "pagina": 1085,
+      "leitura": "o livro traz siríaco ܒܰܪ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6d1ebc3d72871500",
+     "pt_antes": "9bba66b00f0fdfd9",
+     "pt_depois": "9bba66b00f0fdfd9",
+     "links": 26
+    },
+    {
+     "o": 148,
+     "r": "A",
+     "nota": "forma e glosa conferem: aramaico palestinense cristão ܐܪܟܘܒܬܐ; árabe رُكْبَةٌ, idem",
+     "escaner": {
+      "pagina": 1085,
+      "leitura": "o livro traz aramaico palestinense cristão ܐܪܟܘܒܬܐ; árabe رُكْبَةٌ, idem",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1bf23c57442b0f77",
+     "pt_antes": "a7fc8858c28f72e6",
+     "pt_depois": "a7fc8858c28f72e6",
+     "links": 1
+    },
+    {
+     "o": 149,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܒܪܰܡ; aramaico palestinense cristão ܒܪܢ, ܒܪܝܢ",
+     "escaner": {
+      "pagina": 1085,
+      "leitura": "o livro traz siríaco ܒܪܰܡ; aramaico palestinense cristão ܒܪܢ, ܒܪܝܢ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "96014e245230ccc4",
+     "pt_antes": "52ff096e82db4691",
+     "pt_depois": "52ff096e82db4691",
+     "links": 7
+    },
+    {
+     "o": 152,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܒܣܰܪ",
+     "escaner": {
+      "pagina": 1085,
+      "leitura": "o livro traz siríaco ܒܣܰܪ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7b000806e016e9c5",
+     "pt_antes": "8f325b09717014ab",
+     "pt_depois": "8f325b09717014ab",
+     "links": 3
+    },
+    {
+     "o": 158,
+     "r": "A",
+     "nota": "forma e glosa conferem: árabe جَنْبٌ side; siríaco ܓܰܒܴ݁ܐ side (ponto acima e zqapha abaixo",
+     "escaner": {
+      "pagina": 1085,
+      "leitura": "o livro traz árabe جَنْبٌ side; siríaco ܓܰܒܴ݁ܐ side (ponto acima e zqapha abaixo do beth), √ ܓܢܒ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2a3580d1b6f4faae",
+     "pt_antes": "152f1a33c185173a",
+     "pt_depois": "152f1a33c185173a",
+     "links": 1
+    },
+    {
+     "o": 159,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܓܽܘܒ pit",
+     "escaner": {
+      "pagina": 1085,
+      "leitura": "o livro traz siríaco ܓܽܘܒ pit",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "293b35e4bb48d064",
+     "pt_antes": "66e7c005a828dc05",
+     "pt_depois": "66e7c005a828dc05",
+     "links": 9
+    },
+    {
+     "o": 166,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܓܰܘ",
+     "escaner": {
+      "pagina": 1086,
+      "leitura": "o livro traz siríaco ܓܰܘ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f2f0d644862d9f81",
+     "pt_antes": "32a5931d5efee23f",
+     "pt_depois": "32a5931d5efee23f",
+     "links": 20
+    },
+    {
+     "o": 170,
+     "r": "C",
+     "nota": "corrigido pelo livro: xiii (1885)",
+     "edicoes": [
+      {
+       "de": "xlii (1885)",
+       "para": "xiii (1885)",
+       "por": "o livro traz o volume xiii"
+      }
+     ],
+     "fonte": [
+      "fonte digital traz xlii (1885); o livro, xiii (1885)"
+     ],
+     "escaner": {
+      "pagina": 1086,
+      "leitura": "o livro traz árabe جزّار, com shadda; RS JPhil. xiii (1885), 781, e não xlii",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a97d278f6217f7c3",
+     "pt_antes": "0f9d257d2af3f563",
+     "pt_depois": "6625d09aac943d30",
+     "links": 6
+    },
+    {
+     "o": 171,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܓܙܺܝܪܳܐ",
+     "escaner": {
+      "pagina": 1086,
+      "leitura": "o livro traz siríaco ܓܙܺܝܪܳܐ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cbdcadcaec83796e",
+     "pt_antes": "f1a4f61b3a32a6f8",
+     "pt_depois": "f1a4f61b3a32a6f8",
+     "links": 2
+    },
+    {
+     "o": 179,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܓܺܝܓܰܠ",
+     "escaner": {
+      "pagina": 1086,
+      "leitura": "o livro traz siríaco ܓܺܝܓܰܠ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "93671c428509ce65",
+     "pt_antes": "eabb81bdc4917d55",
+     "pt_depois": "eabb81bdc4917d55",
+     "links": 1
+    },
+    {
+     "o": 183,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܓܶܦܳܐ; árabe جَذَفَ, جَدَفَ, nessa ordem, fly, row",
+     "escaner": {
+      "pagina": 1086,
+      "leitura": "o livro traz siríaco ܓܶܦܳܐ; árabe جَذَفَ, جَدَفَ, nessa ordem, fly, row",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2eef1c837fc92838",
+     "pt_antes": "2bcd6fe087ca353c",
+     "pt_depois": "2bcd6fe087ca353c",
+     "links": 4
+    },
+    {
+     "o": 184,
+     "r": "A",
+     "nota": "forma e glosa conferem: aramaico palestinense cristão ܓܪܡ",
+     "escaner": {
+      "pagina": 1086,
+      "leitura": "o livro traz aramaico palestinense cristão ܓܪܡ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e973babc32097b03",
+     "pt_antes": "ca17730070c5c604",
+     "pt_depois": "ca17730070c5c604",
+     "links": 1
+    },
+    {
+     "o": 185,
+     "r": "C",
+     "nota": "corrigido pelo livro: גֶּשְׁמֵיהוֹן",
+     "edicoes": [
+      {
+       "de": "גֶּשְׁמֵיהוּן",
+       "para": "גֶּשְׁמֵיהוֹן",
+       "por": "o livro traz holem, não shureq"
+      }
+     ],
+     "fonte": [
+      "fonte digital traz גֶּשְׁמֵיהוּן; o livro, גֶּשְׁמֵיהוֹן"
+     ],
+     "escaner": {
+      "pagina": 1086,
+      "leitura": "o livro traz siríaco ܓܽܘܫܡܳܐ body, self; Kt גֶּשְׁמֵיהוֹן, com holem",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5225f4c0dead7960",
+     "pt_antes": "364c3ac0841d82ee",
+     "pt_depois": "1609c911075bbe55",
+     "links": 6
+    },
+    {
+     "o": 187,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܕܶܒܳܐ",
+     "escaner": {
+      "pagina": 1087,
+      "leitura": "o livro traz siríaco ܕܶܒܳܐ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6cc4d30491ea7656",
+     "pt_antes": "1c9bc327f9e6dbab",
+     "pt_depois": "1c9bc327f9e6dbab",
+     "links": 1
+    },
+    {
+     "o": 200,
+     "r": "C",
+     "nota": "corrigido pelo livro: בִּקְעַת",
+     "edicoes": [
+      {
+       "de": "בִּקְעֶת",
+       "para": "בִּקְעַת",
+       "por": "o livro traz patah sob o ayin"
+      }
+     ],
+     "fonte": [
+      "fonte digital traz בִּקְעֶת; o livro, בִּקְעַת"
+     ],
+     "escaner": {
+      "pagina": 1087,
+      "leitura": "o livro traz árabe زور zôr, depression; hebraico בִּקְעַת ד׳, com patah",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4c0a85f654ae23de",
+     "pt_antes": "cc6ae6bb679df26a",
+     "pt_depois": "7cc7b41a1d4a98cb",
+     "links": 1
+    },
+    {
+     "o": 202,
+     "r": "A",
+     "nota": "forma e glosa conferem: árabe دَحَى, no sentido obsceno",
+     "escaner": {
+      "pagina": 1087,
+      "leitura": "o livro traz árabe دَحَى, no sentido obsceno",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1aae9e70f8535817",
+     "pt_antes": "084fd6d2eda7da3c",
+     "pt_depois": "084fd6d2eda7da3c",
+     "links": 4
+    },
+    {
+     "o": 204,
+     "r": "A",
+     "nota": "forma e glosa conferem: samaritano ࠃ; siríaco ܕ (duas vezes) e ܟܕ; etíope ዘ za",
+     "escaner": {
+      "pagina": 1087,
+      "leitura": "o livro traz samaritano ࠃ; siríaco ܕ (duas vezes) e ܟܕ; etíope ዘ za; árabe ذُو possessor of",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "96fa629dfbca913e",
+     "pt_antes": "16bf5bac1ce538ba",
+     "pt_depois": "16bf5bac1ce538ba",
+     "links": 140
+    },
+    {
+     "o": 211,
+     "r": "A",
+     "nota": "forma e glosa conferem: árabe ذَاكَ e ذَا; etíope ዝኩ",
+     "escaner": {
+      "pagina": 1088,
+      "leitura": "o livro traz árabe ذَاكَ e ذَا; etíope ዝኩ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5397a5c89529f54a",
+     "pt_antes": "f1c57376fcf77ad0",
+     "pt_depois": "f1c57376fcf77ad0",
+     "links": 11
+    },
+    {
+     "o": 213,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܕܶܟܪܳܐ idem, também male",
+     "escaner": {
+      "pagina": 1088,
+      "leitura": "o livro traz siríaco ܕܶܟܪܳܐ idem, também male",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6c4c969c33047ea5",
+     "pt_antes": "184753b9bee7338f",
+     "pt_depois": "184753b9bee7338f",
+     "links": 4
+    },
+    {
+     "o": 218,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܗܳܐ ecce, ܗܳܢܳܐ, ܗܳܕܶܐ; sabeu ذن; etíope ዝንቱ e ዛቲ",
+     "escaner": {
+      "pagina": 1088,
+      "leitura": "o livro traz siríaco ܗܳܐ ecce, ܗܳܢܳܐ, ܗܳܕܶܐ; sabeu ذن; etíope ዝንቱ e ዛቲ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3af2f73139b9e076",
+     "pt_antes": "79e46d13599cd2d7",
+     "pt_depois": "79e46d13599cd2d7",
+     "links": 28
+    },
+    {
+     "o": 229,
+     "r": "A",
+     "nota": "forma e glosa conferem: siríaco ܗܳܐ e ܗܰܘ (por hā-hū); árabe هَا",
+     "escaner": {
+      "pagina": 1089,
+      "leitura": "o livro traz siríaco ܗܳܐ e ܗܰܘ (por hā-hū); árabe هَا",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9c3fd46c5f3cd7f2",
+     "pt_antes": "3432ec78e1ba964c",
+     "pt_depois": "3432ec78e1ba964c",
+     "links": 1
+    },
+    {
+     "o": 230,
+     "r": "C",
+     "nota": "corrigido pelo livro: הָא כְמַיָּא, 𝔗^{Jon}, D^{(2) § 45. 1}",
+     "edicoes": [
+      {
+       "de": "הָא כְמַוָּא",
+       "para": "הָא כְמַיָּא",
+       "por": "o livro traz yod, não waw"
+      },
+      {
+       "de": "𝔗^{jor}",
+       "para": "𝔗^{Jon}",
+       "por": "o livro traz Jon"
+      },
+      {
+       "de": "D^{§ 45. 1}",
+       "para": "D^{(2) § 45. 1}",
+       "por": "o livro indica a 2.ª edição"
+      }
+     ],
+     "fonte": [
+      "fonte digital traz הָא כְמַוָּא; o livro, הָא כְמַיָּא",
+      "fonte digital traz 𝔗^{jor}; o livro, 𝔗^{Jon}",
+      "fonte digital traz D^{§ 45. 1}; o livro, D^{(2) § 45. 1}"
+     ],
+     "escaner": {
+      "pagina": 1089,
+      "leitura": "o livro traz 𝔖 ܐܰܝܟ ܕ; 𝔗^O הָא כְמַיָּא, com yod; 𝔗^Jon; D^(2) § 45. 1",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "18cc45b1b8b8bec1",
+     "pt_antes": "f11fb64ad892e299",
+     "pt_depois": "752a67ad8034f9df",
+     "links": 16
+    },
+    {
+     "o": 232,
+     "r": "A",
+     "nota": "forma e glosa conferem: persa هَنْدَام, أَنْدَام idem",
+     "escaner": {
+      "pagina": 1089,
+      "leitura": "o livro traz persa هَنْدَام, أَنْدَام idem",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "12a2fb4690e219d0",
+     "pt_antes": "64e416fda53bf711",
+     "pt_depois": "64e416fda53bf711",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

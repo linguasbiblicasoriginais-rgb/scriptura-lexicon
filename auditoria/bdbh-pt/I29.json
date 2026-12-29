@@ -1,0 +1,312 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I29",
+   "quando": "2026-12-26T02:29:41+00:00",
+   "resultado": {
+    "A": 11,
+    "C": 5
+   },
+   "artigos": [
+    {
+     "o": 10368,
+     "r": "A",
+     "nota": "citação 1 S 14:6 confirmada no impresso",
+     "fonte": [
+      "o próprio livro traz 1 S 14:6 depois de 'c. ב', onde o versículo não tem שׁמע"
+     ],
+     "escaner": {
+      "pagina": 1033,
+      "leitura": "c. ב 1 S 14:6, שׁ׳ בְּסוֹד י׳ Jb 15:8 26:14 37:2",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2adef34f7eba0d9b",
+     "pt_antes": "bad7072f2e27abb3",
+     "pt_depois": "bad7072f2e27abb3",
+     "links": 265
+    },
+    {
+     "o": 10371,
+     "r": "A",
+     "nota": "Os 7.12 impresso só com לַעֲדָתָם; nada falta",
+     "escaner": {
+      "pagina": 1034,
+      "leitura": "c. ל genit. Is 23:5; לַעֲדָתָם Ho 7:12, sem כְּשֵׁמַע antes",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f8a27dcbc6fafed4",
+     "pt_antes": "be397bd11251a7e7",
+     "pt_depois": "be397bd11251a7e7",
+     "links": 21
+    },
+    {
+     "o": 10444,
+     "r": "A",
+     "nota": "2 Ch 22:2 confirmado na seção 3",
+     "escaner": {
+      "pagina": 1041,
+      "leitura": "2 + 10 (etc.) Nu 1:35 (P), 2 Ch 22:2 + 18 t.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2867c81d31b3aacf",
+     "pt_antes": "02fa4c0e06a8ac6e",
+     "pt_depois": "02fa4c0e06a8ac6e",
+     "links": 82
+    },
+    {
+     "o": 10451,
+     "r": "A",
+     "nota": "o livro não traz citação no fim de 1 b",
+     "fonte": [
+      "o próprio livro termina 1 b em 'shattered by י׳.' sem citação"
+     ],
+     "escaner": {
+      "pagina": 1042,
+      "leitura": "of Isr. shattered by י׳. c. tooth of a fork, sem citação",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "496a9034fea3022e",
+     "pt_antes": "6a58af3aa80f300b",
+     "pt_depois": "6a58af3aa80f300b",
+     "links": 59
+    },
+    {
+     "o": 10493,
+     "r": "A",
+     "nota": "1 Ch 9:16 confirmado no impresso",
+     "fonte": [
+      "o próprio livro traz 1 Ch 9:16, versículo sem רחוב שׁער"
+     ],
+     "escaner": {
+      "pagina": 1045,
+      "leitura": "appar. = רְחוֹב שׁ׳ Gn 19:2 (J) Ne 8:16 1 Ch 9:16 + (v. I. ר׳)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f26398b0ee170772",
+     "pt_antes": "b57a5a42531591c5",
+     "pt_depois": "b57a5a42531591c5",
+     "links": 217
+    },
+    {
+     "o": 10524,
+     "r": "A",
+     "nota": "lista com Dt 23:6 e forma com círculo confirmadas",
+     "fonte": [
+      "o próprio livro traz Dt 23:6, que não fala de torcer o direito"
+     ],
+     "escaner": {
+      "pagina": 1049,
+      "leitura": "wrest right, so Dt 16:19 23:6 24:17 27:19; na p. 1048, לְ°ִשְׁפָּט Ez 44:24, com círculo no lugar do מ",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9c223cd396c71f12",
+     "pt_antes": "1ed06fd9148b9b75",
+     "pt_depois": "1ed06fd9148b9b75",
+     "links": 263
+    },
+    {
+     "o": 10533,
+     "r": "C",
+     "nota": "parênteses do imperativo recolocados",
+     "edicoes": [
+      {
+       "de": "(הַשְׁפִּילֵ הוּ ‹23›",
+       "para": "הַשְׁפִּילֵ(הוּ) ‹23›",
+       "por": "o livro põe só o sufixo הוּ entre parênteses"
+      }
+     ],
+     "fonte": [
+      "parêntese deslocado: '(הַשְׁפִּילֵ הוּ' por 'הַשְׁפִּילֵ(הוּ)'"
+     ],
+     "escaner": {
+      "pagina": 1050,
+      "leitura": "Imv. mpl. (sf.) הַשְׁפִּילֵ(הוּ) Jb 40:11 Je 13:18",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9c5fd9c0541eaf96",
+     "pt_antes": "ddf346307cd50f8c",
+     "pt_depois": "b91c18bf6bd11fd2",
+     "links": 49
+    },
+    {
+     "o": 10568,
+     "r": "C",
+     "nota": "artigo truncado completado pelo impresso",
+     "edicoes": [
+      {
+       "de": "[<b>masculino</b>",
+       "para": "[<b>masculino</b>] duvidoso, Thes <i>esplendor</i> <b>(</b>√ שׁפר; Dl^{Prol. 126} compara o verbo assírio <i>šuparruru</i>, <i>estender</i> (Idem^{HWB 684})<b>)</b>; aparentemente de <i>pavilhão, dossel</i> real (<i>de cores vivas?</i>), ou possivelmente <i>tapete</i>, com sufixo נָטָה שׁפרורו ‹+Jeremiah 43:10|Je 43:10› (Qere שַׁפְרִי־וֹ).",
+       "por": "texto perdido na fonte digital"
+      }
+     ],
+     "resumo": "שׁפרור / שַׁפְרִיר: substantivo masculino, duvidoso; esplendor; pavilhão, dossel real ou talvez tapete (Jr 43.10)",
+     "fonte": [
+      "fonte digital truncada depois de 'n.[m.'"
+     ],
+     "escaner": {
+      "pagina": 1051,
+      "leitura": "n.[m.] doubtful, Thes splendour (√ שפר; Dl Prol. 126 cp. As. vb. šuparruru, spread out (Id HWB 684)); appar. of (brightly-coloured?) royal pavilion, canopy, or poss. carpet, sf. נָטָה שׁפרורו Je 43:10 (Qr שַׁפְרִי־וֹ)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2fe5ab3e6753b2e2",
+     "pt_antes": "08c73b48d17169bf",
+     "pt_depois": "9a86b2f341d96a18",
+     "links": 0
+    },
+    {
+     "o": 10580,
+     "r": "A",
+     "nota": "versículo 5 com a sigla (P) confirmado",
+     "escaner": {
+      "pagina": 1053,
+      "leitura": "Jos 11:23 14:15 (D?), cf. v 5 (P)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "89b485a3e65eb004",
+     "pt_antes": "cc7b853fb6c324cf",
+     "pt_depois": "cc7b853fb6c324cf",
+     "links": 66
+    },
+    {
+     "o": 10621,
+     "r": "C",
+     "nota": "remissão comum a ישׁר recuperada",
+     "edicoes": [
+      {
+       "de": "<b>nome próprio de lugar</b>",
+       "para": "<b>nome próprio de lugar</b> ver ‹+BDB, יָשַׁר|ישׁר›.",
+       "por": "no livro, a remissão vale para שָׁרוֹן e שָׁרוֹנִי"
+      }
+     ],
+     "resumo": "שָׁרוֹן: nome próprio de lugar; Sarom; remissão a ישׁר",
+     "fonte": [
+      "a fonte dividiu a linha em dois artigos e deixou a remissão a ישׁר só em שָׁרוֹנִי"
+     ],
+     "escaner": {
+      "pagina": 1056,
+      "leitura": "שָׁרוֹן n.pr.loc. שָׁרוֹנִי adj.gent. († 1 Ch 27:29) v. ישׁר",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "211f94482f75a759",
+     "pt_antes": "f72a80884baaed0f",
+     "pt_depois": "3d24707f290f0e1a",
+     "links": 0
+    },
+    {
+     "o": 10634,
+     "r": "A",
+     "nota": "siglas (P) e (J) e ponto confirmados",
+     "fonte": [
+      "o próprio livro traz (J) depois de Lv 11:46"
+     ],
+     "escaner": {
+      "pagina": 1056,
+      "leitura": "Gn 7:21 Lv 11:29 (P). 41.42.46 (J) (all עַל־הָאָרֶץ), v 43",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "aedbd2877033b249",
+     "pt_antes": "e8013ddc580d9ff4",
+     "pt_depois": "e8013ddc580d9ff4",
+     "links": 20
+    },
+    {
+     "o": 10636,
+     "r": "A",
+     "nota": "parêntese impresso depois de 1 K 9:8",
+     "fonte": [
+      "o próprio livro põe (+ חָרַק שֵׁן) depois de 1 K 9:8; a expressão está em La 2:16"
+     ],
+     "escaner": {
+      "pagina": 1056,
+      "leitura": "abs. Zp 2:15 La 2:16 1 K 9:8 (+ חָרַק שֵׁן)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ec2994cb5a035adf",
+     "pt_antes": "3a2c50c351c91790",
+     "pt_depois": "3a2c50c351c91790",
+     "links": 18
+    },
+    {
+     "o": 10676,
+     "r": "C",
+     "nota": "forma pós-bíblica corrigida para שִׁית",
+     "edicoes": [
+      {
+       "de": "שִׁיה",
+       "para": "שִׁית",
+       "por": "o livro traz ת final"
+      }
+     ],
+     "fonte": [
+      "'NH שִׁיה' por 'NH שִׁית'"
+     ],
+     "escaner": {
+      "pagina": 1059,
+      "leitura": "cf. NH שִׁית, Aram. ܫܰܬ foundation",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "fdd79294748e5926",
+     "pt_antes": "4d91057209e77463",
+     "pt_depois": "0c4ff285cd3d4b15",
+     "links": 3
+    },
+    {
+     "o": 10706,
+     "r": "A",
+     "nota": "verbete termina em Jr 46.20; nada falta",
+     "escaner": {
+      "pagina": 1061,
+      "leitura": "Je 11:16 (Du יְפֵיפֵה ת׳, v. 46:20). Fim do artigo",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7ff1d8063b1beb34",
+     "pt_antes": "65da0133b925f8cd",
+     "pt_depois": "65da0133b925f8cd",
+     "links": 23
+    },
+    {
+     "o": 10775,
+     "r": "C",
+     "nota": "'subj.' do impresso restituído",
+     "edicoes": [
+      {
+       "de": "cf. particípio como substantivo",
+       "para": "cf. particípio como sujeito",
+       "por": "o livro traz 'as subj.'"
+      }
+     ],
+     "fonte": [
+      "o próprio livro traz 'Pt. as subj.', talvez por 'subst.'"
+     ],
+     "escaner": {
+      "pagina": 1064,
+      "leitura": "cf. Pt. as subj. explorers, spies Nu 14:6 (all P)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "99b89577239ee0ad",
+     "pt_antes": "bf51679c59b32346",
+     "pt_depois": "970d7f198c257857",
+     "links": 36
+    },
+    {
+     "o": 10803,
+     "r": "A",
+     "nota": "as duas citações Gn 1:7 confirmadas",
+     "fonte": [
+      "o próprio livro traz Gn 1:7 para מִתַּחַת הַשָּׁמַיִם, expressão de Gn 1:9"
+     ],
+     "escaner": {
+      "pagina": 1066,
+      "leitura": "מִתַּחַת הַשָּׁמַיִם † Gn 1:7; Rarely = תַּחַת or מִתַּחַת לְ׳, Gn 1:7 (P)",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "33cbf5bb4ccbb56a",
+     "pt_antes": "99ba5c8f5174fc5b",
+     "pt_depois": "99ba5c8f5174fc5b",
+     "links": 235
+    }
+   ]
+  }
+ ]
+}

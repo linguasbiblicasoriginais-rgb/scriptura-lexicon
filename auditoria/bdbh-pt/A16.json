@@ -1,0 +1,132 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A16",
+   "quando": "2026-12-24T18:58:21+00:00",
+   "resultado": {
+    "P": 2,
+    "A": 8
+   },
+   "artigos": [
+    {
+     "o": 1122,
+     "r": "P",
+     "nota": "tradução confere; resta ‹117› ψ 135:5, que não fala de escolha",
+     "fonte": [
+      "‹117 5›: ψ 135:5 não tem בחר nem Jacó; o UXLC só apoia 135:4, e o destino certo não se prova",
+      "בָּהֳרִי (Ez 20:5): o UXLC traz בָּחֳרִי; ה por ח",
+      "números errados na fonte, já com destino corrigido: Dt 23:7 (23:17), 1 Ch 21:20 (21:10), 2 Ch 6:1 (2 S 6:1)"
+     ],
+     "impresso": "Na acepção Qal 3.a, ver que versículo segue ψ 135:4 depois de Jacó.",
+     "fonte_sha": "fddee52a7b145bf5",
+     "pt_antes": "d972a5b649d642fa",
+     "pt_depois": "d972a5b649d642fa",
+     "links": 182
+    },
+    {
+     "o": 1123,
+     "r": "A",
+     "nota": "Ez 23:6, 12, 23 e Is 9:16 servem; glosas e plural intensivo conferem",
+     "fonte": [
+      "Ez 33:6, 12, 23 por 23:6, 12, 23"
+     ],
+     "fonte_sha": "00d644b2c4d4b03c",
+     "pt_antes": "666097b46ca48958",
+     "pt_depois": "666097b46ca48958",
+     "links": 47
+    },
+    {
+     "o": 1134,
+     "r": "A",
+     "nota": "regências בְּ, עַל, אֶל, divisões i e ii e árabe conferem",
+     "fonte_sha": "e8d3777a001b053c",
+     "pt_antes": "585fb0dc606bcfeb",
+     "pt_depois": "585fb0dc606bcfeb",
+     "links": 130
+    },
+    {
+     "o": 1135,
+     "r": "A",
+     "nota": "locuções com ישׁב, שׁכן, הלך e notas de Is 30:15 e Ez 30:9 conferem",
+     "fonte_sha": "e766f41b8bb3fc0e",
+     "pt_antes": "1e665000ce0e08d3",
+     "pt_depois": "1e665000ce0e08d3",
+     "links": 43
+    },
+    {
+     "o": 1145,
+     "r": "P",
+     "nota": "tradução confere; Nm 5:25 sem בטן; 5:21 e 5:27 provam ambos o feminino",
+     "fonte": [
+      "‹1 Nu 5:25›: versículo sem בטן; o feminino aparece em 5:21 (בטנך צבה) e em 5:27 (וצבתה בטנה), sem prova de qual foi citado",
+      "לֵרָה (Ho 9:11): erro por לֵדָה, ר por ד"
+     ],
+     "impresso": "No cabeçalho de I. בֶּטֶן, ver o versículo de Números 5 em sobrescrito após n.f.",
+     "fonte_sha": "ff6f5863bb7703e8",
+     "pt_antes": "f440778043d7cf2d",
+     "pt_depois": "f440778043d7cf2d",
+     "links": 84
+    },
+    {
+     "o": 1152,
+     "r": "A",
+     "nota": "troncos, regências e glosas conferem; Is 5:21 tem נבנים",
+     "fonte": [
+      "Is 5:22 por 5:21"
+     ],
+     "fonte_sha": "06ecbdc77da0f68b",
+     "pt_antes": "072d99ddf2442031",
+     "pt_depois": "072d99ddf2442031",
+     "links": 198
+    },
+    {
+     "o": 1154,
+     "r": "A",
+     "nota": "construções a–d, preposições compostas e dual conferem; Pr 22:13 tem בתוך",
+     "fonte": [
+      "\"proposes\" é expansão errada de prop. (propriamente); a tradução já traz o sentido certo",
+      "מוֹב (2 S 19:36): erro por טוֹב",
+      "אוּלַי בֵּין (Dn 8:16): ordem invertida; o texto bíblico é בֵּין אוּלָי",
+      "Pr 23:13 por 22:13",
+      "Il. 19. 10: a frase citada está em Ilíada 19.110"
+     ],
+     "fonte_sha": "6d700f73c983bcb4",
+     "pt_antes": "b31dc7d4bd966fa4",
+     "pt_depois": "b31dc7d4bd966fa4",
+     "links": 102
+    },
+    {
+     "o": 1156,
+     "r": "A",
+     "nota": "ato, faculdade, objeto e personificação conferem; Pr 2:3 tem לבינה",
+     "fonte": [
+      "Pr 2:8 por 2:3"
+     ],
+     "fonte_sha": "1516323cfb450640",
+     "pt_antes": "7e8cd332eeb33be5",
+     "pt_depois": "7e8cd332eeb33be5",
+     "links": 43
+    },
+    {
+     "o": 1159,
+     "r": "A",
+     "nota": "Kt/Qr de Jó 26:12, תְּבוּנָם e nota de Ob 8 conferem; ψ 27:5 remete a Delitzsch",
+     "fonte_sha": "b87fed275fc75756",
+     "pt_antes": "79a05b5454a23549",
+     "pt_depois": "79a05b5454a23549",
+     "links": 49
+    },
+    {
+     "o": 1162,
+     "r": "A",
+     "nota": "remissão a בור sob באר confere, com os dois links",
+     "fonte_sha": "e9158ffbe0517961",
+     "pt_antes": "7bb7925f794a6afd",
+     "pt_depois": "7bb7925f794a6afd",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

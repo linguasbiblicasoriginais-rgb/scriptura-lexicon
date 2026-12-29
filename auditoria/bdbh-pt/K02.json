@@ -1,0 +1,488 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K02",
+   "quando": "2026-12-28T22:32:16+00:00",
+   "resultado": {
+    "A": 24,
+    "C": 6
+   },
+   "artigos": [
+    {
+     "o": 1225,
+     "r": "A",
+     "nota": "ἐπὶ confere",
+     "escaner": {
+      "pagina": 114,
+      "leitura": "Lê-se τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθηλ, com pi.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9c370ca48927a7e4",
+     "pt_antes": "490c2c0b8ecf3989",
+     "pt_depois": "490c2c0b8ecf3989",
+     "links": 7
+    },
+    {
+     "o": 1263,
+     "r": "A",
+     "nota": "ordem בלט שׁ[ר] אצר confere",
+     "escaner": {
+      "pagina": 117,
+      "leitura": "Da direita para a esquerda: בלט שׁ[ר] אצר, seguido de Balaṭ (= god Saturn?).",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a08b515144fb9aec",
+     "pt_antes": "b83c41cdd9464b2e",
+     "pt_depois": "b83c41cdd9464b2e",
+     "links": 4
+    },
+    {
+     "o": 1319,
+     "r": "A",
+     "nota": "3 Esdras 5.26 confere; sem Ne 9:5",
+     "escaner": {
+      "pagina": 125,
+      "leitura": "Lê-se “as 3 Ezr 5:26 Καδμιηλου καὶ Βαννου”; nenhuma citação de Ne 9:5 nesse ponto.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7c0b2538e48afce2",
+     "pt_antes": "ec1850d9fab7b52b",
+     "pt_depois": "ec1850d9fab7b52b",
+     "links": 20
+    },
+    {
+     "o": 1389,
+     "r": "A",
+     "nota": "بَصَّلَ: sinal sobre o ṣād borrado, compatível com xadá",
+     "escaner": {
+      "pagina": 130,
+      "leitura": "Fatha no bā’ e no lām; sobre o ṣād há um sinal compacto e borrado, compatível com xadá e fatha, sem forma de tanwin. A imagem não separa os dois traços.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "64b5c2c43fd1310f",
+     "pt_antes": "e9903eb3b7ac6f00",
+     "pt_depois": "e9903eb3b7ac6f00",
+     "links": 0
+    },
+    {
+     "o": 1422,
+     "r": "A",
+     "nota": "corpo reposto e destinos conferem",
+     "escaner": {
+      "pagina": 132,
+      "leitura": "Lê-se “n.[m.] fissure, breach, Am 6:11 בְּקִעִים, into which the small house is to be smitten (‖ רְסִיסִים); בְּקִיעֵי עִיר־דָּוִד Is 22:9.”; o trecho reposto está completo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ffe3ab65ebea1639",
+     "pt_antes": "d2c8638e449e205e",
+     "pt_depois": "d2c8638e449e205e",
+     "links": 0
+    },
+    {
+     "o": 1435,
+     "r": "A",
+     "nota": "שׁמך com kaf final confere",
+     "escaner": {
+      "pagina": 135,
+      "leitura": "Lê-se שׁמך ψ 83:17; a haste longa da última letra é de kaf final.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3c79aa71f32b9da6",
+     "pt_antes": "a20983e78dee58ec",
+     "pt_depois": "a20983e78dee58ec",
+     "links": 237
+    },
+    {
+     "o": 1466,
+     "r": "A",
+     "nota": "lema בָּרִיחַ confere",
+     "escaner": {
+      "pagina": 138,
+      "leitura": "O lema II traz qamets sob o bet: בָּרִיחַ, son of Shemaiah 1 Ch 3:22.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5fa5e3d35c04c831",
+     "pt_antes": "9a8f28a3b6068507",
+     "pt_depois": "9a8f28a3b6068507",
+     "links": 1
+    },
+    {
+     "o": 1476,
+     "r": "A",
+     "nota": "as duas formas com bet conferem",
+     "escaner": {
+      "pagina": 138,
+      "leitura": "Lê-se תְּבָרֲכַנִּי Gn 27:19.31 e יְבָרֲכוּכָה ψ 145:10, ambas com bet.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "67bae429bb1002a1",
+     "pt_antes": "aec2516d54a5e2c9",
+     "pt_depois": "aec2516d54a5e2c9",
+     "links": 334
+    },
+    {
+     "o": 1477,
+     "r": "A",
+     "nota": "árabe رُكْبَةٌ e siríaco conferem",
+     "escaner": {
+      "pagina": 139,
+      "leitura": "O árabe tem um ponto abaixo (bā’) e sukun no kāf; no siríaco leem-se ܒ ܪ ܘ ܟ, com sinal vocálico acima do rish.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "779debc214c22396",
+     "pt_antes": "76fd51e1f22e5223",
+     "pt_depois": "76fd51e1f22e5223",
+     "links": 29
+    },
+    {
+     "o": 1499,
+     "r": "A",
+     "nota": "תִּתְבָּרַר confere",
+     "escaner": {
+      "pagina": 141,
+      "leitura": "Lê-se תִּתְבָּרַר ψ 18:27 = תִּתָּבָר 2 S 22:27, com bet.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6791a9581c261acc",
+     "pt_antes": "22157b976c4fc1e9",
+     "pt_depois": "22157b976c4fc1e9",
+     "links": 31
+    },
+    {
+     "o": 1552,
+     "r": "A",
+     "nota": "siríaco com álef e traço inferior confere",
+     "escaner": {
+      "pagina": 144,
+      "leitura": "Lê-se ܐܬܓܐܝ, com álef vertical depois do gamal, traço sob ele e sinais vocálicos sobre o primeiro álef e o gamal.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "07b38a8565cd05ec",
+     "pt_antes": "d5495f5d0ee2cfd5",
+     "pt_depois": "d5495f5d0ee2cfd5",
+     "links": 13
+    },
+    {
+     "o": 1564,
+     "r": "A",
+     "nota": "Lv 25:26.33 confere",
+     "escaner": {
+      "pagina": 145,
+      "leitura": "Lê-se “redeeming a field Lv 25:26.33 (H) Ru 4:4.6”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "19c2d008dd9bdfe2",
+     "pt_antes": "c7fe549e6a073c74",
+     "pt_depois": "c7fe549e6a073c74",
+     "links": 105
+    },
+    {
+     "o": 1642,
+     "r": "C",
+     "nota": "corpo reposto confere; שׂק sem vogal no livro",
+     "edicoes": [
+      {
+       "de": "(‖ שַׂק)",
+       "para": "(‖ שׂק)",
+       "por": "o livro imprime שׂק sem vogal"
+      }
+     ],
+     "escaner": {
+      "pagina": 151,
+      "leitura": "O trecho reposto está completo e as citações conferem; a última palavra está impressa שׂק, sem patah.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "65c7be9e9398ebbd",
+     "pt_antes": "18cd6dbd0566d56d",
+     "pt_depois": "cdc0021e2380ace3",
+     "links": 0
+    },
+    {
+     "o": 1707,
+     "r": "A",
+     "nota": "גֻּבְּרִים com resh confere",
+     "escaner": {
+      "pagina": 155,
+      "leitura": "Lê-se גֻּבְּרִים (Pers. گنبد, Armen. γμβεθ); a quarta letra tem o canto arredondado de resh.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "594965d2e8b927e9",
+     "pt_antes": "e7cab65c2b2f8d24",
+     "pt_depois": "e7cab65c2b2f8d24",
+     "links": 1
+    },
+    {
+     "o": 1753,
+     "r": "C",
+     "nota": "עֻזִּי confere; reposto parêntese depois de idem",
+     "edicoes": [
+      {
+       "de": "<i>idem</i>;—",
+       "para": "<i>idem</i>);—",
+       "por": "o livro fecha aqui o parêntese aberto em “(De Che”"
+      }
+     ],
+     "escaner": {
+      "pagina": 159,
+      "leitura": "Lê-se “Du עֻזִּי”: a letra média tem cabeça dos dois lados da haste (zayin), com dagesh. Antes, “Talm. גְּזָא id.);—txt. and mng. dub.”, com parêntese de fechamento.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "falta o parêntese de fechamento depois de “Talm. גְּזָא id.”"
+     ],
+     "fonte_sha": "f8e1207ad2e760ef",
+     "pt_antes": "61caaa4e8d0423b6",
+     "pt_depois": "112fce3042de4eee",
+     "links": 3
+    },
+    {
+     "o": 1814,
+     "r": "C",
+     "nota": "ገለደ confere; glosa nossa posta em colchetes",
+     "edicoes": [
+      {
+       "de": "(cobrir, revestir)",
+       "para": "[cobrir, revestir]",
+       "por": "tradução nossa de glosa latina vai entre colchetes; os parênteses são do BDB"
+      }
+     ],
+     "escaner": {
+      "pagina": 162,
+      "leitura": "A palavra etíope tem só três letras, ገለደ; “obducere, inducere” vem sem tradução.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "72e8b1fc28a4f2aa",
+     "pt_antes": "9fa4bcb6bdb9aeb9",
+     "pt_depois": "ec6b929b98ea9ee6",
+     "links": 0
+    },
+    {
+     "o": 1816,
+     "r": "C",
+     "nota": "II. ገለየ confere; glosa nossa posta em colchetes",
+     "edicoes": [
+      {
+       "de": "(cobrir, velar)",
+       "para": "[cobrir, velar]",
+       "por": "tradução nossa de glosa latina vai entre colchetes; os parênteses são do BDB"
+      }
+     ],
+     "escaner": {
+      "pagina": 162,
+      "leitura": "Lê-se “& II. ገለየ: in deriv. (rare) Di 1141”, com numeral romano.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5914b143a5fdf85e",
+     "pt_antes": "852209a001affac6",
+     "pt_depois": "93f3384b93ded253",
+     "links": 206
+    },
+    {
+     "o": 1827,
+     "r": "C",
+     "nota": "Ethp. confere; glosas nossas postas em colchetes",
+     "edicoes": [
+      {
+       "de": "<i>rota</i> (roda)",
+       "para": "<i>rota</i> [roda]",
+       "por": "tradução nossa de glosa latina vai entre colchetes; os parênteses são do BDB"
+      },
+      {
+       "de": "<i>fluctus</i> (onda)",
+       "para": "<i>fluctus</i> [onda]",
+       "por": "tradução nossa de glosa latina vai entre colchetes; os parênteses são do BDB"
+      }
+     ],
+     "escaner": {
+      "pagina": 164,
+      "leitura": "Lê-se “cf. ܓܰܠ Ethp., Ethpalp. (v. PS), ܓܺܓܰܠ rota, … fluctus, etc.”; Ethp. é tronco siríaco.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3e35fbb1e3b67e06",
+     "pt_antes": "87c7536bf47ca918",
+     "pt_depois": "60156ed3d081a3cd",
+     "links": 33
+    },
+    {
+     "o": 1884,
+     "r": "A",
+     "nota": "Ethp. confere",
+     "escaner": {
+      "pagina": 170,
+      "leitura": "Lê-se “ܓܢܙ Ethp. be hidden, Eth. ገነዘ enwrap”: Ethp. e Eth. são abreviações distintas.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "64698961940d20ff",
+     "pt_antes": "70b4d8e7db559d56",
+     "pt_depois": "70b4d8e7db559d56",
+     "links": 0
+    },
+    {
+     "o": 1981,
+     "r": "A",
+     "nota": "remissão a יגן confere; destino é Gate",
+     "escaner": {
+      "pagina": 178,
+      "leitura": "A entrada coletiva traz “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9b9e5a4e27fef0f8",
+     "pt_antes": "1fcdf778dd30304a",
+     "pt_depois": "1fcdf778dd30304a",
+     "links": 0
+    },
+    {
+     "o": 1982,
+     "r": "A",
+     "nota": "remissão a יגן confere; destino é o gentílico geteu",
+     "escaner": {
+      "pagina": 178,
+      "leitura": "A entrada coletiva traz “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6a5c7a331c497423",
+     "pt_antes": "32909f6a0c519bc7",
+     "pt_depois": "32909f6a0c519bc7",
+     "links": 0
+    },
+    {
+     "o": 1983,
+     "r": "A",
+     "nota": "remissão a יגן confere; destino é Gitaim",
+     "escaner": {
+      "pagina": 178,
+      "leitura": "A entrada coletiva traz “גַּת wine-press. גַּת n.pr. גִּתִּי adj.gent. גִּתַּיִם n.pr.loc. גִּתִּית adj. v. sub יגן.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3b67886bd10ed7fc",
+     "pt_antes": "a63edd25a4a4031e",
+     "pt_depois": "a63edd25a4a4031e",
+     "links": 0
+    },
+    {
+     "o": 2050,
+     "r": "A",
+     "nota": "ordem das citações e transferência de Je 25:23 conferem",
+     "escaner": {
+      "pagina": 187,
+      "leitura": "Na p. 187: “also Je 25:23;* south-Arabian tribe”, “cf. Di Gn 10:7”, “Gn 25:3.3 … = 1 Ch 1:32; Je 49:8 יֹשְׁבֵי ד׳”; na p. 1122: “187a. דְּדָן 1: Je 25:23, transfer to 2.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c7b06780094b42c0",
+     "pt_antes": "5940dceece741677",
+     "pt_depois": "5940dceece741677",
+     "links": 15
+    },
+    {
+     "o": 2093,
+     "r": "A",
+     "nota": "ordem e formas dos Addenda conferem",
+     "escaner": {
+      "pagina": 189,
+      "leitura": "Na p. 189: “circle וְחָנִיתִי כַּדּוּר עליך Is 29:3 (> 𝔊 Brd כְּדָוִד)”; na p. 1122: “Du Is 29:3 thinks noun here also is כַּדּוּר (or כִּדּוֹר)=כִּידוֹר onset of combatants; Marti כְּדָוִד as 𝔊 Lo Brd al.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "384c4295db660446",
+     "pt_antes": "1234782cec8fa7b6",
+     "pt_depois": "1234782cec8fa7b6",
+     "links": 7
+    },
+    {
+     "o": 2120,
+     "r": "A",
+     "nota": "nota de Gn 6:3 e acréscimo dos Addenda conferem",
+     "escaner": {
+      "pagina": 192,
+      "leitura": "A nota termina em “is not justified.*”; na p. 1122: “192b, l. 6: on יָדוֹן Gn 6:3 cp. perh. دان continue, do something continually, in mod. Eg. Ar.”",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "254a010127e7c119",
+     "pt_antes": "978b561a1e8a7b2d",
+     "pt_depois": "978b561a1e8a7b2d",
+     "links": 34
+    },
+    {
+     "o": 2128,
+     "r": "A",
+     "nota": "Μαρρων e vírgula conferem",
+     "escaner": {
+      "pagina": 193,
+      "leitura": "Lê-se “𝔊 Μαρρων, Μαδων, Λαμορων;= Madîn, close to Hattîn”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cd8dd7cf38bc259b",
+     "pt_antes": "f6f878de9ea5f00f",
+     "pt_depois": "f6f878de9ea5f00f",
+     "links": 2
+    },
+    {
+     "o": 2168,
+     "r": "A",
+     "nota": "חָמָס, נָגָעוּ e חָמֶר conferem",
+     "escaner": {
+      "pagina": 196,
+      "leitura": "Em Ez 9:9 há samekh nas duas ocorrências; em Os 4:2 a segunda letra está falhada, mas o que resta é compatível com guímel; na p. 197, תִּשְׁתֶּה־חָ֑מֶר com hete e “.—” antes de בְּדָמְךָ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "525b0dfe24736ade",
+     "pt_antes": "234792754e419115",
+     "pt_depois": "234792754e419115",
+     "links": 376
+    },
+    {
+     "o": 2199,
+     "r": "C",
+     "nota": "בערו confere; reposto parêntese depois de sapiencial",
+     "edicoes": [
+      {
+       "de": "literatura sapiencial <b>(</b>",
+       "para": "literatura sapiencial) <b>(</b>",
+       "por": "o livro fecha o parêntese depois de “Wisd. lit.”"
+      }
+     ],
+     "escaner": {
+      "pagina": 200,
+      "leitura": "Lê-se “but rd. perh. בערו with 𝔊 Bae & Che”; no início, “(poet. & esp. Wisd. lit.) (Aram.”, com o primeiro parêntese fechado.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte": [
+      "falta o parêntese de fechamento depois de “Wisd. lit.”"
+     ],
+     "fonte_sha": "8c7220546b825901",
+     "pt_antes": "7e3a5798d0c6aff5",
+     "pt_depois": "341865bd5c47dc3d",
+     "links": 12
+    },
+    {
+     "o": 2209,
+     "r": "A",
+     "nota": "+ 4 vezes confere",
+     "escaner": {
+      "pagina": 201,
+      "leitura": "Lê-se “abs. m. דּ׳ Ex 16:14 + 4 t.; דָּ֑ק Lv 13:30”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1f77096610b1fe35",
+     "pt_antes": "460989ae79f11a0d",
+     "pt_depois": "460989ae79f11a0d",
+     "links": 24
+    },
+    {
+     "o": 2229,
+     "r": "A",
+     "nota": "דַּרְכָּם, כְּרָמִים e La 1:5 conferem",
+     "escaner": {
+      "pagina": 202,
+      "leitura": "Lê-se דַּרְכָּם 1 K 2:4 e “Je 6:25 La 1:5 Ez 21:24.25”; na p. 203, לֹא־יִפְנֶה דֶּרֶךְ כְּרָמִים Jb 24:18, com kaf.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "9cb104ec0edb3f18",
+     "pt_antes": "05cba4a4ee90c034",
+     "pt_depois": "05cba4a4ee90c034",
+     "links": 596
+    }
+   ]
+  }
+ ]
+}

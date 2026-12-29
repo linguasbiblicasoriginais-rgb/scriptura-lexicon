@@ -1,0 +1,298 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A140",
+   "quando": "2026-12-25T21:26:37+00:00",
+   "resultado": {
+    "A": 16,
+    "C": 4,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 9431,
+     "r": "A",
+     "nota": "três acepções, 130 links, paralelos e siglas J/E/H/D conferem",
+     "fonte": [
+      "'רֵעֵחוּ' na acepção 3, erro por רֵעֵהוּ",
+      "'Gi v 13:14' é 'versículos 13, 14' na numeração de Ginsburg, não capítulo 13"
+     ],
+     "fonte_sha": "fccb8bb0611e90c5",
+     "pt_antes": "5ab77232ac9fcbce",
+     "pt_depois": "5ab77232ac9fcbce",
+     "links": 130
+    },
+    {
+     "o": 9436,
+     "r": "A",
+     "nota": "expressão recíproca, aves de Is 34 e remissões a II. רֵעַ conferem",
+     "fonte_sha": "7b260d564179020c",
+     "pt_antes": "7bc98e3010c6dfcf",
+     "pt_depois": "7bc98e3010c6dfcf",
+     "links": 9
+    },
+    {
+     "o": 9458,
+     "r": "A",
+     "nota": "formas gregas, árabe رجمة, sabeu e preferência pelo sudoeste conferem",
+     "fonte_sha": "6a2ae54cc62cf327",
+     "pt_antes": "b7d68512630d2fb7",
+     "pt_depois": "b7d68512630d2fb7",
+     "links": 4
+    },
+    {
+     "o": 9465,
+     "r": "A",
+     "nota": "dez acepções, supressões de Co e homônimos conferem",
+     "fonte": [
+      "'טטוב עד רע', erro por מטוב",
+      "'הָשַׁב מַחֲשֶׁבֶת', erro por חשׁב",
+      "'רַע כְּעֵינֵי י׳', erro por בְּעֵינֵי"
+     ],
+     "fonte_sha": "0073a1d94c23a000",
+     "pt_antes": "907f17985ed5e21c",
+     "pt_depois": "907f17985ed5e21c",
+     "links": 172
+    },
+    {
+     "o": 9466,
+     "r": "A",
+     "nota": "acepções 1 a 3, 1Rs 22 e paralelos de 2Cr 18 conferem",
+     "fonte": [
+      "'לֹא יִתְנַכֵּא', erro por יִתְנַבֵּא (1Rs 22:8)"
+     ],
+     "fonte_sha": "74c597a6e27abccc",
+     "pt_antes": "5a63b6d2ccb1af20",
+     "pt_depois": "5a63b6d2ccb1af20",
+     "links": 97
+    },
+    {
+     "o": 9467,
+     "r": "C",
+     "nota": "conjunção latina 'et' não traduzida; Gn 44:29 e 1Sm 24 conferem",
+     "edicoes": [
+      {
+       "de": "+ אֶל et על ‹23›",
+       "para": "+ אֶל e על ‹23›",
+       "por": "'et' é a conjunção latina, resíduo não traduzido"
+      }
+     ],
+     "fonte": [
+      "'Je 44:29 (J)' por Gn 44:29",
+      "'ברעותיכם' em Sl 141:5, onde o texto traz ברעותיהם"
+     ],
+     "fonte_sha": "28542faf57c431c2",
+     "pt_antes": "306618d6b4a6886f",
+     "pt_depois": "c955a0adcdc89ba3",
+     "links": 132
+    },
+    {
+     "o": 9468,
+     "r": "A",
+     "nota": "troncos Qal, Nifal, Hifil, regências e 98 versículos conferem",
+     "fonte_sha": "ad2fae0c688bfd33",
+     "pt_antes": "e1b763a7744951e2",
+     "pt_depois": "e1b763a7744951e2",
+     "links": 98
+    },
+    {
+     "o": 9472,
+     "r": "A",
+     "nota": "numerais de pessoa em falso-link, causais e Ez 31:16 conferem",
+     "fonte": [
+      "'3 fpl.' e '1 s.' tomados como citações nos links 7 e 34",
+      "parêntese aberto em '(‖ רגז = ψ 18:8'"
+     ],
+     "fonte_sha": "73e391b4f8cb86ca",
+     "pt_antes": "95cc2e38bca595dc",
+     "pt_depois": "95cc2e38bca595dc",
+     "links": 45
+    },
+    {
+     "o": 9474,
+     "r": "A",
+     "nota": "Hitpael para לְהִתְרַפֵּא, Ez 34:4 e regências conferem",
+     "fonte": [
+      "'Hiph.' antes de לְהִתְרַפֵּא: a forma é Hitpael",
+      "'Ez 34:14' por 34:4",
+      "'DHMZMG' por DHM^{ZMG}"
+     ],
+     "fonte_sha": "03a67007efd439a7",
+     "pt_antes": "bedcc525ab1528d0",
+     "pt_depois": "bedcc525ab1528d0",
+     "links": 102
+    },
+    {
+     "o": 9475,
+     "r": "A",
+     "nota": "benjamita de 1Cr 8:2, grego e remissão a II. conferem",
+     "fonte_sha": "f534b34708979392",
+     "pt_antes": "3ec95ea39ecbd3a3",
+     "pt_depois": "3ec95ea39ecbd3a3",
+     "links": 2
+    },
+    {
+     "o": 9476,
+     "r": "A",
+     "nota": "remissão de I e II רְפָאִים à raiz רפה confere",
+     "fonte_sha": "e6e08d513ceb176f",
+     "pt_antes": "07bd789cfa2d7c0a",
+     "pt_depois": "07bd789cfa2d7c0a",
+     "links": 1
+    },
+    {
+     "o": 9477,
+     "r": "A",
+     "nota": "linhagem de Saul, 𝔊L Αραχα e duas remissões conferem",
+     "fonte_sha": "afac82372825fb91",
+     "pt_antes": "133a43bb479d4296",
+     "pt_depois": "133a43bb479d4296",
+     "links": 3
+    },
+    {
+     "o": 9484,
+     "r": "A",
+     "nota": "Ec 10:4 partido, Jr 14:19 a/b e glosa de Toy conferem",
+     "fonte": [
+      "'Ec 10, 4' é uma só citação, Ec 10:4, partida em dois links"
+     ],
+     "fonte_sha": "f35497bf6d2ec75f",
+     "pt_antes": "f95db7176ecb11e3",
+     "pt_depois": "f95db7176ecb11e3",
+     "links": 22
+    },
+    {
+     "o": 9485,
+     "r": "A",
+     "nota": "crocodilo de Jó 41:22, sabeu רפדת e ארפד conferem",
+     "fonte_sha": "a1ff9e65b8d78724",
+     "pt_antes": "81413364a09a9cb4",
+     "pt_depois": "81413364a09a9cb4",
+     "links": 4
+    },
+    {
+     "o": 9488,
+     "r": "C",
+     "nota": "Nifal נִרְפִּים: citação Êx 5:18 deve ser 5:8",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Exodus 5:8",
+       "tipo": "emenda",
+       "por": "Êx 5:8 traz נרפים הם; 5:18 não tem a forma, e 5:17 já vem citado a seguir"
+      }
+     ],
+     "fonte": [
+      "'Ex 5:18' por 5:8",
+      "'Dr 18 15, 16' por Dr 1 S 15:16"
+     ],
+     "fonte_sha": "cb235d35b3ff2086",
+     "pt_antes": "be6db7c35d177bfb",
+     "pt_depois": "be6db7c35d177bfb",
+     "links": 68
+    },
+    {
+     "o": 9491,
+     "r": "A",
+     "nota": "versículos 20 e 22 de 2Sm 21 e paralelos de 1Cr 20 conferem",
+     "fonte": [
+      "'v 20:22' é 'versículos 20, 22' de 2 S 21",
+      "'1. רָפָה' por 'I. רָפָה'"
+     ],
+     "fonte_sha": "2d452f1efc79f9b0",
+     "pt_antes": "6a356a39c1497295",
+     "pt_depois": "6a356a39c1497295",
+     "links": 13
+    },
+    {
+     "o": 9498,
+     "r": "P",
+     "nota": "artigo truncado após o gênero; faltam sentido, citação e remissão",
+     "fonte": [
+      "o texto termina em 'n.[m.', sem fechar o colchete"
+     ],
+     "impresso": "ler o verbete [מַרְפֵּשׂ ?] inteiro: vocalização do lema, sentido, citação e remissão",
+     "fonte_sha": "eaf8d26183cea6b0",
+     "pt_antes": "4945a59126db24d2",
+     "pt_depois": "4945a59126db24d2",
+     "links": 0
+    },
+    {
+     "o": 9499,
+     "r": "A",
+     "nota": "2Cr 2:15, 1Rs 5:23 e uso pós-bíblico 'banco' conferem",
+     "fonte_sha": "32c98a9858b2be00",
+     "pt_antes": "096daff0ecfc700c",
+     "pt_depois": "096daff0ecfc700c",
+     "links": 2
+    },
+    {
+     "o": 9503,
+     "r": "P",
+     "nota": "glosa siríaca 'slay, refuse' incoerente; tradução segue a fonte",
+     "fonte": [
+      "'slay, refuse' como glosa de ܪܶܦܬܶܐ; talvez 'slag, refuse'"
+     ],
+     "impresso": "ver a glosa inglesa da palavra siríaca ܪܶܦܬܶܐ: 'slay' ou 'slag', e a própria forma siríaca",
+     "fonte_sha": "26c9a15824829819",
+     "pt_antes": "c948c467344d346b",
+     "pt_depois": "c948c467344d346b",
+     "links": 0
+    },
+    {
+     "o": 9510,
+     "r": "A",
+     "nota": "acepção 4, crítica 'preferível Hifil' e conjectura de Os 4:10 conferem",
+     "fonte": [
+      "ܪܥܳܐ aparece duas vezes na lista aramaica",
+      "'1 s.' e '3 fpl.' tomados como citações nos links 4 e 9"
+     ],
+     "fonte_sha": "7f79d48042e87d6e",
+     "pt_antes": "f1916f1e8b1edd63",
+     "pt_depois": "f1916f1e8b1edd63",
+     "links": 80
+    },
+    {
+     "o": 9511,
+     "r": "C",
+     "nota": "glosa 'obstinação' acrescentada em Gn 49:6; demais acepções conferem",
+     "edicoes": [
+      {
+       "de": "= vontade própria, obstinação ‹61›",
+       "para": "= vontade própria ‹61›",
+       "por": "a fonte traz só 'self-will'; segunda glosa acrescentada"
+      }
+     ],
+     "fonte": [
+      "'תּוֹעֵכָה', erro por תּוֹעֵבָה"
+     ],
+     "fonte_sha": "b324ab33e6839aeb",
+     "pt_antes": "f1b37173b424cfb7",
+     "pt_depois": "692b8863a3eba540",
+     "links": 61
+    },
+    {
+     "o": 9512,
+     "r": "C",
+     "nota": "'early cap.' não é 'primeira capital'; 1Rs 15:33 confere",
+     "edicoes": [
+      {
+       "de": "primeira capital do norte de Israel",
+       "para": "antiga capital do norte de Israel",
+       "por": "'early' indica época antiga, não a primeira da série"
+      }
+     ],
+     "resumo": "תִּרְצָה: nome próprio; 1. filha de Zelofeade; 2. Tirza, antiga cidade cananeia, capital do reino do norte até Onri",
+     "fonte": [
+      "'15:21, 23' por 1 K 15:21, 33"
+     ],
+     "fonte_sha": "075d9e7aa08744ba",
+     "pt_antes": "453cf231e269a3f9",
+     "pt_depois": "e0a3467f1e8343c1",
+     "links": 18
+    }
+   ]
+  }
+ ]
+}

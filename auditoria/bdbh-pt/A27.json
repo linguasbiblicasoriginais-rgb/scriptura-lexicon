@@ -1,0 +1,250 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A27",
+   "quando": "2026-12-24T19:11:13+00:00",
+   "resultado": {
+    "A": 17,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 2030,
+     "r": "A",
+     "nota": "emenda הָלַךְ דְּבֹרוֹ, siglas JE/H/P/D e 62 links conferem",
+     "fonte_sha": "2e0b256299e02ab5",
+     "pt_antes": "bb01b7d2a1c0753e",
+     "pt_depois": "bb01b7d2a1c0753e",
+     "links": 62
+    },
+    {
+     "o": 2032,
+     "r": "A",
+     "nota": "leituras do TM, 𝔊 e proposta בני אביע׳ conferem",
+     "fonte": [
+      "marca HTML <span dir=\"rtl\"> aberta e não fechada antes de אלה בני אביע׳, repetida na tradução"
+     ],
+     "fonte_sha": "2cbd4a403c84401d",
+     "pt_antes": "414a503834398c6a",
+     "pt_depois": "414a503834398c6a",
+     "links": 2
+    },
+    {
+     "o": 2044,
+     "r": "A",
+     "nota": "primícias, dízimo e empréstimo a juros nos links certos; contagens conferem",
+     "fonte_sha": "e8ea129baff36a7f",
+     "pt_antes": "31b5b61cc43e725b",
+     "pt_depois": "31b5b61cc43e725b",
+     "links": 64
+    },
+    {
+     "o": 2050,
+     "r": "A",
+     "nota": "dois ramos de Dedã; link 11 em Gn 25:3 combina com filho de Jocsã",
+     "fonte": [
+      "\"Gn 10:7 (×2)\" na acepção 2 por Gn 25:3, onde Dedã ocorre duas vezes; já emendado",
+      "\"; . south-Arabian tribe\": pontuação solta",
+      "יֹשְׁבֵי ד׳ está junto de 1 Ch 1:32, mas a expressão ocorre em Je 49:8"
+     ],
+     "fonte_sha": "c7b06780094b42c0",
+     "pt_antes": "a8c654f9a8afba43",
+     "pt_depois": "a8c654f9a8afba43",
+     "links": 15
+    },
+    {
+     "o": 2062,
+     "r": "A",
+     "nota": "amado, tio e plural abstrato amor; patruus/avunculus e Ct 5:1 conferem",
+     "fonte_sha": "8faf00941bfe3bac",
+     "pt_antes": "11c58316cf9fe642",
+     "pt_depois": "11c58316cf9fe642",
+     "links": 75
+    },
+    {
+     "o": 2067,
+     "r": "A",
+     "nota": "174 links, expressões a–j e notas textuais finais conferem",
+     "fonte": [
+      "כְּלְי־שִׁיר por כְּלֵי־שִׁיר (Ne 12:36)"
+     ],
+     "fonte_sha": "824be31861466695",
+     "pt_antes": "fbb3c5ab4a6806b6",
+     "pt_depois": "fbb3c5ab4a6806b6",
+     "links": 174
+    },
+    {
+     "o": 2072,
+     "r": "A",
+     "nota": "\"+ 3 vezes\" corrige o sinal da fonte; acepções conferem",
+     "fonte": [
+      "\"Lv 15:33 = 3 times\" por \"+ 3 times\""
+     ],
+     "fonte_sha": "9c55e85ed3839193",
+     "pt_antes": "3c0adf8d32771388",
+     "pt_depois": "3c0adf8d32771388",
+     "links": 7
+    },
+    {
+     "o": 2094,
+     "r": "A",
+     "nota": "\"+ 36 vezes\" correto; Sl 22:31-32 e acepção 4 conferem",
+     "fonte": [
+      "\"+ 36 textual\" por \"36 t.\" (vezes)",
+      "marca HTML <span dir=\"rtl\"> aberta e não fechada antes de לדור, repetida na tradução"
+     ],
+     "fonte_sha": "27d5ae65f128578c",
+     "pt_antes": "42da461c4ba555db",
+     "pt_depois": "42da461c4ba555db",
+     "links": 154
+    },
+    {
+     "o": 2100,
+     "r": "A",
+     "nota": "pigargo, cabra-montês e derivação de דושׁ segundo Hommel conferem",
+     "fonte_sha": "9bf09f083a945a97",
+     "pt_antes": "e82b92234cb0b9b2",
+     "pt_depois": "e82b92234cb0b9b2",
+     "links": 2
+    },
+    {
+     "o": 2112,
+     "r": "C",
+     "nota": "הָשִׁיב em Lv 25:28 é recuperar, não resgatar (גאל)",
+     "edicoes": [
+      {
+       "de": "דֵּי הָשִׁיב לוֹ <i>o bastante para</i> resgatá-lo",
+       "para": "דֵּי הָשִׁיב לוֹ <i>o bastante para</i> recuperá-lo",
+       "por": "EN \"recovering it\" traduz השיב; \"resgatar\" confunde com גאל, traduzido por resgate em Lv 25:26"
+      }
+     ],
+     "fonte": [
+      "עֵד־בְּלִי־דָֽי por עַד־בְּלִי־דָֽי (Mal 3:10)",
+      "parêntese de \"(β in the abundance of\" não fechado"
+     ],
+     "fonte_sha": "de5002f9cacd636d",
+     "pt_antes": "b095b35504af903c",
+     "pt_depois": "47ec22511cf9f905",
+     "links": 38
+    },
+    {
+     "o": 2120,
+     "r": "C",
+     "nota": "forma verbal em Gn 49:16 e ordem da nota sobre יָדוֹן",
+     "edicoes": [
+      {
+       "de": "<i>Dã julgará</i> (vindicar como guerreiro) <i>seu povo</i>",
+       "para": "<i>Dã julgará</i> (vindicará como guerreiro) <i>seu povo</i>",
+       "por": "a glosa explica \"julgará\"; o infinitivo quebra a concordância"
+      },
+      {
+       "de": "‹33› compare-se talvez دان <i>continuar, fazer</i> algo <i>continuamente</i>, no árabe egípcio moderno (So^{SK lxvii (1894), 211 f.}). é difícil. (1)",
+       "para": "‹33› é difícil. (1)",
+       "por": "acréscimo intercalado pela edição digital entre o sujeito e \"é difícil\"; vai para o fim, junto de יָדוֹן"
+      },
+      {
+       "de": "(cf. <b>6</b> acima) não se justifica. יָדוֹן",
+       "para": "(cf. <b>6</b> acima) não se justifica. יָדוֹן compare-se talvez دان <i>continuar, fazer</i> algo <i>continuamente</i>, no árabe egípcio moderno (So^{SK lxvii (1894), 211 f.}).",
+       "por": "recompõe a frase, cujo início יָדוֹן ficou solto no fim da nota"
+      }
+     ],
+     "fonte": [
+      "Nota final embaralhada: \"Gn 6:3 cp. perhaps دان ... .is difficult\" e יָדוֹן solto no fim",
+      "\"througout\" por \"throughout\""
+     ],
+     "impresso": "posição da frase \"cp. perhaps دان\" e do יָדוֹן final na nota sobre Gn 6:3",
+     "fonte_sha": "254a010127e7c119",
+     "pt_antes": "558b322358124f55",
+     "pt_depois": "1ed0d3418d44cd1b",
+     "links": 34
+    },
+    {
+     "o": 2123,
+     "r": "A",
+     "nota": "pessoa, tribo, cidade e três emendas de 2 S 24:6 conferem",
+     "fonte": [
+      "מִבְּאֵר שֶׁכַע por שֶׁבַע (1 Ch 21:2)",
+      "\"(Bear)\" por \"(Baer)\", já certo na tradução"
+     ],
+     "fonte_sha": "a3a414677cff0bbd",
+     "pt_antes": "f1d9ce8f923d8243",
+     "pt_depois": "f1d9ce8f923d8243",
+     "links": 76
+    },
+    {
+     "o": 2124,
+     "r": "A",
+     "nota": "coletivo com artigo; 1 Cr 12:36 é a numeração do UXLC",
+     "fonte_sha": "100c623ea7b2ff40",
+     "pt_antes": "1133d2026a2461bd",
+     "pt_depois": "1133d2026a2461bd",
+     "links": 5
+    },
+    {
+     "o": 2130,
+     "r": "A",
+     "nota": "reis de Midiã em Jz 8:5, 12 e 26 confirmados pelo texto",
+     "fonte": [
+      "\"Ju 5:5, 12, 26\" por Ju 8:5, 12, 26; já emendado"
+     ],
+     "fonte_sha": "b52d8104074e2b86",
+     "pt_antes": "1d29af0cc8177d09",
+     "pt_depois": "1d29af0cc8177d09",
+     "links": 34
+    },
+    {
+     "o": 2132,
+     "r": "A",
+     "nota": "distritos de Acabe, Babilônia e Pérsia; formas palmirenas conferem",
+     "fonte_sha": "dda7acd6323d08d6",
+     "pt_antes": "1a30e251d70e49fc",
+     "pt_depois": "1a30e251d70e49fc",
+     "links": 17
+    },
+    {
+     "o": 2137,
+     "r": "A",
+     "nota": "sujeitos e objetos do Piel e leitura de Baer em Jó 19:2 conferem",
+     "fonte": [
+      "דִּבִּאתָ por דִּכִּאתָ (ψ 89:11, confirmado no UXLC)"
+     ],
+     "fonte_sha": "7e6d42e8008a3730",
+     "pt_antes": "0732c0e9a4813b1d",
+     "pt_depois": "0732c0e9a4813b1d",
+     "links": 36
+    },
+    {
+     "o": 2153,
+     "r": "A",
+     "nota": "porta de casa, aposento, cidade e usos figurados; 111 links conferem",
+     "fonte_sha": "c79945463556857a",
+     "pt_antes": "a73a65e6046eabc8",
+     "pt_depois": "a73a65e6046eabc8",
+     "links": 111
+    },
+    {
+     "o": 2154,
+     "r": "A",
+     "nota": "cinco homônimos; pai de contemporâneo de Neemias em Ne 6:10 confere",
+     "fonte_sha": "d26e6958fb2b524a",
+     "pt_antes": "247b0778c1c5a239",
+     "pt_depois": "247b0778c1c5a239",
+     "links": 7
+    },
+    {
+     "o": 2157,
+     "r": "A",
+     "nota": "oposições עָשִׁיר, הוֹן, שׁוֹעַ e paralelos conferem",
+     "fonte": [
+      "\"<b>a</b> poor (man)\": artigo inglês em negrito, como se fosse letra de subdivisão"
+     ],
+     "fonte_sha": "6673d1c76ba8294a",
+     "pt_antes": "340309a51274ddac",
+     "pt_depois": "340309a51274ddac",
+     "links": 51
+    }
+   ]
+  }
+ ]
+}

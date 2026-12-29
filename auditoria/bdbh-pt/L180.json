@@ -1,0 +1,308 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L180",
+   "quando": "2026-12-25T11:14:23+00:00",
+   "resultado": {
+    "C": 9,
+    "P": 1,
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 6941,
+     "r": "C",
+     "nota": "430 links conferidos; Ex 12:2 é 12:12; semen em português",
+     "edicoes": [
+      {
+       "de": "a saber, <i>semen</i>",
+       "para": "a saber, <i>sêmen</i>",
+       "por": "palavra inglesa não traduzida"
+      }
+     ],
+     "refs": [
+      {
+       "n": 143,
+       "alvo": "Exodus 12:12",
+       "tipo": "emenda",
+       "por": "Ex 12:12 traz וְעָבַרְתִּי בְאֶרֶץ־מִצְרַיִם (Qal com בְּ de terra, P); 12:2 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "‹143› «Ex 12:2» por Ex 12:12",
+      "Qal 5 c: «עַל־פְּנֵו» por עַל־פְּנֵי (2 S 15:18)",
+      "Piel 1: «proposes» por prop. (= propriamente)",
+      "Qal 6, fim: «hailstons» por hailstones"
+     ],
+     "fonte_sha": "bfa5d467512e8a12",
+     "pt_antes": "b2782bf8754e5844",
+     "pt_depois": "3b5f4b1aec9e5445",
+     "links": 430
+    },
+    {
+     "o": 6942,
+     "r": "P",
+     "nota": "Jos 24:4 não contém עֵבֶר; destino sem prova (24:2, 24:3 ou outro)",
+     "impresso": "Citação do estado construto no início do artigo: «cstr. Jos 24:4» (versículo sem עֵבֶר); ver o número impresso.",
+     "edicoes": [
+      {
+       "de": "1. 7 from below;",
+       "para": "l. 7 de baixo para cima;",
+       "por": "inglês residual; «1.» é l. (= linha)"
+      },
+      {
+       "de": "ainda מִשְּׁנֵי עִבְרֵיהֶם",
+       "para": "até mesmo מִשְּׁנֵי עִבְרֵיהֶם",
+       "por": "even = até mesmo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 80,
+       "alvo": "I Kings 14:15",
+       "tipo": "emenda",
+       "por": "1Rs 14:15 traz וְזֵרָם מֵעֵבֶר לַנָּהָר; 14:5 não tem a expressão"
+      },
+      {
+       "n": 49,
+       "alvo": "I Chronicles 12:38",
+       "tipo": "versificacao",
+       "por": "no UXLC, וּמֵעֵבֶר לַיַּרְדֵּן está em 12:38"
+      }
+     ],
+     "resumo": "I. עֵ֫בֶר, s.m. região do outro lado ou além (de rio, uádi, mar; sobretudo do Jordão e do Eufrates); lado, lado oposto",
+     "fonte": [
+      "‹3› «Jos 24:4»: versículo sem עֵבֶר",
+      "‹80› «1 K 14:5» por 1 K 14:15",
+      "«1. 7 from below» por l. 7 (linha 7)",
+      "«מִזְרַח הַששֶּׁמֶשׁ» por מִזְרַח הַשֶּׁמֶשׁ"
+     ],
+     "fonte_sha": "9b755e9af6ce5add",
+     "pt_antes": "91a27b0343defaac",
+     "pt_depois": "f7c1f2c7a627d85a",
+     "links": 105
+    },
+    {
+     "o": 6947,
+     "r": "C",
+     "nota": "dia do furor de YHWH; v 21 é Ez 22:21; infr./supr. desenvolvidos",
+     "edicoes": [
+      {
+       "de": "<i>dia de</i> י׳, de <i>furor</i>",
+       "para": "<i>dia do furor de</i> י׳",
+       "por": "regência: day of Y.’s fury"
+      },
+      {
+       "de": "‹17› infr.)",
+       "para": "‹17› abaixo)",
+       "por": "infr. = abaixo"
+      },
+      {
+       "de": "‹35› supr.)",
+       "para": "‹35› acima)",
+       "por": "supr. = acima"
+      },
+      {
+       "de": "(del. Co Berthol, seguindo",
+       "para": "(suprimem Co Berthol, seguindo",
+       "por": "del. = suprimem"
+      }
+     ],
+     "refs": [
+      {
+       "n": 32,
+       "alvo": "Ezekiel 22:21",
+       "tipo": "contexto",
+       "por": "segue Ez 22:31; 22:21 traz בְּאֵשׁ עֶבְרָתִי; 21:21 não tem a palavra"
+      }
+     ],
+     "resumo": "† עֶבְרָה, s.f. transbordamento, excesso; arrogância (de Moabe); ira transbordante, furor, dos homens e de YHWH (dia do furor)",
+     "fonte_sha": "a40bedcf2d57c2d0",
+     "pt_antes": "09be7b7faf8a07b1",
+     "pt_depois": "0e64354054e193cb",
+     "links": 44
+    },
+    {
+     "o": 6949,
+     "r": "A",
+     "nota": "Nm 33:47–48, noroeste de Moabe e formas gregas conferem",
+     "fonte": [
+      "«proposes» por prop. (= propriamente)"
+     ],
+     "fonte_sha": "c9f524eb572af92e",
+     "pt_antes": "4949d8cb2dddb947",
+     "pt_depois": "4949d8cb2dddb947",
+     "links": 8
+    },
+    {
+     "o": 6950,
+     "r": "C",
+     "nota": "q.v. truncado em v.; Js 19:38 é 19:28",
+     "edicoes": [
+      {
+       "de": "עַבְדֹּן v.",
+       "para": "עַבְדֹּן, ver esse verbete.",
+       "por": "q.v. traduzido só como «v.»"
+      }
+     ],
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Joshua 19:28",
+       "tipo": "emenda",
+       "por": "Js 19:28 traz וְעֶבְרֹן וּרְחֹב; 19:38 não tem o nome"
+      }
+     ],
+     "resumo": "עֶבְרֹן, n.pr.loc., cidade em Js 19:28; leia-se provavelmente עַבְדֹּן",
+     "fonte": [
+      "‹1› «Jos 19:38» por Jos 19:28"
+     ],
+     "fonte_sha": "21a4c6e920ab3f54",
+     "pt_antes": "2599e84adb4553f7",
+     "pt_depois": "516996e594461c1e",
+     "links": 1
+    },
+    {
+     "o": 6953,
+     "r": "C",
+     "nota": "sinal < aparecia como código; forma וְעֹבְדֵר suspeita em Je 14:4",
+     "edicoes": [
+      {
+       "de": "‹27› &lt; leia-se",
+       "para": "‹27›, preferível: leia-se",
+       "por": "código de marcação visível; < do BDB indica que a leitura seguinte é preferível"
+      }
+     ],
+     "impresso": "Em 1 a, Je 14:4, leitura de Du: confirmar as palavras «הָאֲדָמָה חַתּוּ וְעֹבְדֵר» (provável וְעֹבְדֵי e outra ordem).",
+     "resumo": "II. [עָבוּר], s. só em בַּעֲבוּר, prep. e conj.: por causa de, em razão de; com infinitivo ou imperfeito, a fim de (que)",
+     "fonte": [
+      "Je 14:4: «וְעֹבְדֵר» não é forma hebraica; provável עֹבְדֵי",
+      "Jb 20:2: «וּבַעְבוּרָהּ» por וּבַעֲבוּרָהּ"
+     ],
+     "fonte_sha": "442f2b4de032cb03",
+     "pt_antes": "9925420cd50154d0",
+     "pt_depois": "2fb3dae2fd8975df",
+     "links": 47
+    },
+    {
+     "o": 6954,
+     "r": "C",
+     "nota": "o 4 de עָבַר 4 c é número de acepção, não Is 30:4",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "remete à acepção 4 c do verbo עָבַר (passar varrendo), não a versículo"
+      }
+     ],
+     "resumo": "† [מַעֲבָר], s.[m.] vau (do Jaboque); desfiladeiro (de Micmás); passagem, golpe da vara",
+     "fonte_sha": "4c529fd6635d9e86",
+     "pt_antes": "651c9d390bb4c4d0",
+     "pt_depois": "651c9d390bb4c4d0",
+     "links": 4
+    },
+    {
+     "o": 6974,
+     "r": "C",
+     "nota": "Js 15:34 não traz Eglom; é 15:39",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Joshua 15:39",
+       "tipo": "emenda",
+       "por": "Js 15:39 traz לָכִישׁ וּבָצְקַת וְעֶגְלוֹן; 15:34 não tem o nome; o próprio artigo cita 15:39 adiante"
+      }
+     ],
+     "resumo": "עֶגְלוֹן, n.pr. 1. Eglom, rei de Moabe (Jz 3); 2. Eglom, cidade (Js 10; 12:12; 15:39)",
+     "fonte": [
+      "‹10› «15:34» por 15:39",
+      "«Telel-Ḥesy» por Tell el-Ḥesy"
+     ],
+     "fonte_sha": "8e291f12b377ba11",
+     "pt_antes": "e7096ccd6cc87646",
+     "pt_depois": "e7096ccd6cc87646",
+     "links": 15
+    },
+    {
+     "o": 6976,
+     "r": "C",
+     "nota": "forma ־תֶיהָ está em Pv 2:18, não em 2:12",
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "Proverbs 2:18",
+       "tipo": "emenda",
+       "por": "Pv 2:18 traz מַעְגְּלֹתֶיהָ; 2:12 não tem a palavra"
+      }
+     ],
+     "resumo": "† מַעְגָּל, s.m. 1. circunvalação, entrincheiramento; 2. trilha (de carro), só figurado: curso de ação ou de vida, bom ou mau",
+     "fonte": [
+      "‹10› «2:12» por 2:18",
+      "«proposes» por prop. (= propriamente)"
+     ],
+     "fonte_sha": "9ffbb8f92091ae58",
+     "pt_antes": "4f03a7c7a261b6e6",
+     "pt_depois": "4f03a7c7a261b6e6",
+     "links": 29
+    },
+    {
+     "o": 6986,
+     "r": "A",
+     "nota": "menstruação, propriamente período; Is 64:5 e paralelo טָמֵא conferem",
+     "fonte": [
+      "«proposes» por prop. (= propriamente)"
+     ],
+     "fonte_sha": "9be8f95b41a7ee33",
+     "pt_antes": "55a219711fec666d",
+     "pt_depois": "55a219711fec666d",
+     "links": 1
+    },
+    {
+     "o": 6989,
+     "r": "C",
+     "nota": "texto confere; resumo truncado refeito; בֶּגֶר é erro da fonte",
+     "resumo": "† I. עָדָה, v. passar adiante, avançar; Qal: o leão não avançou sobre o caminho (Jó 28:8); Hifil: retirar uma veste (Pv 25:20)",
+     "fonte": [
+      "Hiph.: «מַעֲדֶה בֶּגֶר» por מַעֲדֶה בֶּגֶד (Pr 25:20)"
+     ],
+     "fonte_sha": "63490337252dc1f9",
+     "pt_antes": "b95e594c346d2edd",
+     "pt_depois": "b95e594c346d2edd",
+     "links": 4
+    },
+    {
+     "o": 6990,
+     "r": "C",
+     "nota": "três remissões a עולם devem abrir o verbete com acepções, não a remissiva",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, עוֹלָם²",
+       "tipo": "lexico",
+       "por": "acepção 1 está no substantivo; עוֹלָם é só remissão a עלם"
+      },
+      {
+       "n": 12,
+       "alvo": "BDB, עוֹלָם²",
+       "tipo": "lexico",
+       "por": "acepção 2 c está no substantivo"
+      },
+      {
+       "n": 33,
+       "alvo": "BDB, עוֹלָם²",
+       "tipo": "lexico",
+       "por": "acepção 2 m está no substantivo"
+      }
+     ],
+     "resumo": "† I. עַד, s.m. perpetuidade: do passado (montes antigos); do futuro, לָעַד, עֲדֵי עַד, עוֹלָם וָעֶד, para sempre",
+     "fonte_sha": "516a1eb87d585f6f",
+     "pt_antes": "4ee51e398563942e",
+     "pt_depois": "4ee51e398563942e",
+     "links": 52
+    }
+   ]
+  }
+ ]
+}

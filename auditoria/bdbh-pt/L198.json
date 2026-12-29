@@ -1,0 +1,612 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L198",
+   "quando": "2026-12-25T11:26:28+00:00",
+   "resultado": {
+    "C": 21,
+    "A": 9
+   },
+   "artigos": [
+    {
+     "o": 8250,
+     "r": "C",
+     "nota": "Is 58:3 não tem צדק ‖ כבוד; o par está em 58:8",
+     "refs": [
+      {
+       "n": 110,
+       "alvo": "Isaiah 58:8",
+       "tipo": "emenda",
+       "por": "‖ כָּבוֹד: 58:8 traz צדקך e כבוד יהוה; 58:3 não tem nenhum dos dois"
+      }
+     ],
+     "fonte": [
+      "58:3 por 58:8 (‖ כָּבוֹד)"
+     ],
+     "fonte_sha": "e13b33a2423397d9",
+     "pt_antes": "f52c9a96f61e5c32",
+     "pt_depois": "f52c9a96f61e5c32",
+     "links": 115
+    },
+    {
+     "o": 8251,
+     "r": "C",
+     "nota": "ברכה ‖ צדקה está em Sl 24:5; Is² não é citação",
+     "refs": [
+      {
+       "n": 91,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = segunda parte de Isaías"
+      },
+      {
+       "n": 92,
+       "alvo": "Psalms 24:5",
+       "tipo": "emenda",
+       "por": "ברכה ‖ צדקה está no v. 5; o v. 6 não tem os termos"
+      }
+     ],
+     "fonte": [
+      "ψ 24:6 por 24:5",
+      "'Is 2' por Is²"
+     ],
+     "fonte_sha": "c3112c69d50d1e04",
+     "pt_antes": "f03f3221ed11b31b",
+     "pt_depois": "f03f3221ed11b31b",
+     "links": 131
+    },
+    {
+     "o": 8252,
+     "r": "C",
+     "nota": "Aboth 5:26-27 não é Daniel; troncos e regências conferem",
+     "refs": [
+      {
+       "n": 63,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Pirqê Aboth 5:26, não Daniel"
+      },
+      {
+       "n": 64,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Pirqê Aboth 5:27, não Daniel"
+      }
+     ],
+     "fonte_sha": "849e843d62c229f1",
+     "pt_antes": "a163302cd8eb9c26",
+     "pt_depois": "a163302cd8eb9c26",
+     "links": 65
+    },
+    {
+     "o": 8256,
+     "r": "A",
+     "nota": "מֻצְהָב em Ed 8:27; 𝔗 de 2 Cr 4:16 confere",
+     "fonte_sha": "5f014dd9e0a3df9b",
+     "pt_antes": "2b009b003d5248ce",
+     "pt_depois": "2b009b003d5248ce",
+     "links": 2
+    },
+    {
+     "o": 8261,
+     "r": "C",
+     "nota": "Eclesiástico 43:3 estava ligado a Salmos",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Eclesiástico 43:3, não Salmos 43:3"
+      }
+     ],
+     "fonte": [
+      "falta pontuação entre a forma siríaca e 'MI:15'"
+     ],
+     "fonte_sha": "6cc86bd9415e20e2",
+     "pt_antes": "8d4753aed16399b5",
+     "pt_depois": "8d4753aed16399b5",
+     "links": 1
+    },
+    {
+     "o": 8275,
+     "r": "C",
+     "nota": "pontuação entre línguas, TM e remissão de Os 9:13 a Tiro",
+     "edicoes": [
+      {
+       "de": "= hebraico bíblico assírio",
+       "para": "= hebraico bíblico; assírio",
+       "por": "sem o ponto e vírgula, lê-se 'hebraico bíblico assírio'"
+      },
+      {
+       "de": "ܨܳܕ) aramaico antigo",
+       "para": "ܨܳܕ); aramaico antigo",
+       "por": "separa o siríaco do aramaico antigo"
+      },
+      {
+       "de": "em vez de MT לְצוֹר",
+       "para": "em vez de TM לְצוֹר",
+       "por": "uniformidade: MT = TM"
+      }
+     ],
+     "refs": [
+      {
+       "n": 22,
+       "alvo": "BDB, צֹר",
+       "tipo": "lexico",
+       "por": "o verbete de צֹר, Tiro, é o que discute לְצוֹר de Os 9:13; צֹר² é 'pederneira'"
+      }
+     ],
+     "fonte": [
+      "falta pontuação em 'BH Assyrian' e antes de 'Old Aramaic'"
+     ],
+     "fonte_sha": "288d0f059ca3adf8",
+     "pt_antes": "61623988d7b0e56d",
+     "pt_depois": "9788e50551f051a5",
+     "links": 25
+    },
+    {
+     "o": 8278,
+     "r": "C",
+     "nota": "1 Cr 12 na numeração do UXLC; 'supr.' ambíguo",
+     "edicoes": [
+      {
+       "de": "supr. Co Oort Toy",
+       "para": "suprimem Co Oort Toy",
+       "por": "del.; 'supr.' se confunde com supra"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "I Chronicles 12:17",
+       "tipo": "emenda",
+       "por": "forma מְצָד: 12:17 tem לַמְצָד; 12:6 não tem o lema"
+      },
+      {
+       "n": 4,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "לַמְצַד está em 12:9 no UXLC"
+      },
+      {
+       "n": 14,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "12:8(9): לַמְצַד em 12:9"
+      },
+      {
+       "n": 16,
+       "alvo": "I Chronicles 12:17",
+       "tipo": "versificacao",
+       "por": "12:16(17): לַמְצָד em 12:17"
+      }
+     ],
+     "fonte": [
+      "12:6 por 12:16 (= 12:17)",
+      "segundo '19' de 1 S 23 por 29"
+     ],
+     "fonte_sha": "972d1fa1ee02c144",
+     "pt_antes": "85fbae33dc11aaec",
+     "pt_depois": "0b1e89ae61093dcc",
+     "links": 22
+    },
+    {
+     "o": 8284,
+     "r": "C",
+     "nota": "TM em lugar de MT; numeração de Ginsburg em 1 Sm 24",
+     "edicoes": [
+      {
+       "de": "em vez de MT מְעָרַת",
+       "para": "em vez de TM מְעָרַת",
+       "por": "uniformidade: MT = TM"
+      }
+     ],
+     "refs": [
+      {
+       "n": 10,
+       "alvo": "I Samuel 24:23",
+       "tipo": "versificacao",
+       "por": "v. 22 na numeração de Gi = 24:23 no UXLC, onde está הַמְּצוּדָה"
+      }
+     ],
+     "fonte": [
+      "Dy חִזְקִ sem o yod final (חִזְקִי)"
+     ],
+     "fonte_sha": "38aa0b08bd00fe30",
+     "pt_antes": "0241713fd614bb68",
+     "pt_depois": "72193ffc6d69691a",
+     "links": 28
+    },
+    {
+     "o": 8289,
+     "r": "C",
+     "nota": "imperativo de 2 Rs 20:1 e passivo do Pual",
+     "edicoes": [
+      {
+       "de": "<i>dar instruções à família</i>",
+       "para": "<i>dá instruções à família</i>",
+       "por": "traduz o imperativo צַו"
+      },
+      {
+       "de": "<i>receber ordem</i>, i.e. receber mandamento",
+       "para": "<i>ser mandado</i>, i.e. receber ordem",
+       "por": "'be commanded, i.e. receive command': glosa passiva perdida"
+      }
+     ],
+     "fonte": [
+      "אשׁר ע׳ por אשׁר צ׳ (Dt 13:6)"
+     ],
+     "fonte_sha": "1fc2e95e1fb290be",
+     "pt_antes": "b23d46b460f0e2b5",
+     "pt_depois": "a069cebdee2b7bdc",
+     "links": 186
+    },
+    {
+     "o": 8291,
+     "r": "A",
+     "nota": "combinações (1)-(3), siglas e contagens conferem",
+     "fonte": [
+      "עשׂח המ׳ por עשׂה המ׳",
+      "ערות por עדות (Ne 9:34)"
+     ],
+     "fonte_sha": "8c76deea8ba3d837",
+     "pt_antes": "c780d641d5d3cadd",
+     "pt_depois": "c780d641d5d3cadd",
+     "links": 103
+    },
+    {
+     "o": 8313,
+     "r": "C",
+     "nota": "ח׳ (p. 355) remete a חֲרַכִּים",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, חֲרַכִּים",
+       "tipo": "lexico",
+       "por": "ח׳ abrevia הַחֲרַכִּים, citado logo antes; o link abria חרל"
+      }
+     ],
+     "fonte_sha": "a17c0d1208da9adf",
+     "pt_antes": "3b3e486f70e91e88",
+     "pt_depois": "3b3e486f70e91e88",
+     "links": 2
+    },
+    {
+     "o": 8314,
+     "r": "C",
+     "nota": "Jó 32:18 na numeração de Ginsburg",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Job 32:18",
+       "tipo": "versificacao",
+       "por": "v. 19 em Gi = 32:18 no UXLC, onde está הֱצִיקַתְנִי"
+      }
+     ],
+     "fonte_sha": "393adfd202e74c8d",
+     "pt_antes": "02a9e556f49783c1",
+     "pt_depois": "02a9e556f49783c1",
+     "links": 20
+    },
+    {
+     "o": 8315,
+     "r": "A",
+     "nota": "Dn 9:25-27: leitura de Gr e omissão do וְ conferem",
+     "fonte_sha": "835fa18e60d48e62",
+     "pt_antes": "68d2e476b77a45ca",
+     "pt_depois": "68d2e476b77a45ca",
+     "links": 3
+    },
+    {
+     "o": 8317,
+     "r": "A",
+     "nota": "três citações e remissão a יצק conferem",
+     "fonte": [
+      "'forzen' por 'frozen'"
+     ],
+     "fonte_sha": "4edb95725c81ea07",
+     "pt_antes": "9a4d598708e4d7a9",
+     "pt_depois": "9a4d598708e4d7a9",
+     "links": 4
+    },
+    {
+     "o": 8325,
+     "r": "C",
+     "nota": "cerco com עַל está em Jr 39:1, não 39:9",
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "Jeremiah 39:1",
+       "tipo": "emenda",
+       "por": "וַיָּצֻרוּ עָלֶיהָ está em 39:1; 39:9 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "Je 39:9 por 39:1"
+     ],
+     "fonte_sha": "c121940af949e2da",
+     "pt_antes": "01211cd9df9f1744",
+     "pt_depois": "01211cd9df9f1744",
+     "links": 39
+    },
+    {
+     "o": 8327,
+     "r": "A",
+     "nota": "imperativo de Na 2:2 e plurais de 2 Cr conferem",
+     "fonte_sha": "4d649b8fa1fc409c",
+     "pt_antes": "63567efc98ad9b38",
+     "pt_depois": "63567efc98ad9b38",
+     "links": 12
+    },
+    {
+     "o": 8333,
+     "r": "C",
+     "nota": "plural de 'We lê', Gi em 1 Sm 24 e raiz de צֹר",
+     "edicoes": [
+      {
+       "de": "Dy Perles^{Anal. 34} We lê צוּף",
+       "para": "Dy Perles^{Anal. 34} We leem צוּף",
+       "por": "sujeito plural: Dy, Perles e We"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "I Samuel 24:3",
+       "tipo": "versificacao",
+       "por": "v. 2 em Gi = 24:3 no UXLC (צוּרֵי הַיְּעֵלִים)"
+      },
+      {
+       "n": 25,
+       "alvo": "I Samuel 24:3",
+       "tipo": "versificacao",
+       "por": "v. 2 em Gi = 24:3 no UXLC"
+      },
+      {
+       "n": 94,
+       "alvo": "BDB, צרר",
+       "tipo": "lexico",
+       "por": "a raiz de צֹר 'pederneira' é o verbete numerado V. צרר na edição digital, não 'vexar'"
+      }
+     ],
+     "fonte": [
+      "'III. צרר' corresponde a V. צרר na numeração digital"
+     ],
+     "fonte_sha": "e5bef6d1229f48de",
+     "pt_antes": "4d78e8bd132e3986",
+     "pt_depois": "3190ed7468c102c3",
+     "links": 97
+    },
+    {
+     "o": 8337,
+     "r": "C",
+     "nota": "Tiro remetia ao homônimo 'pederneira'",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, צֹר",
+       "tipo": "lexico",
+       "por": "Tiro é I. צֹר; צֹר² é 'pederneira'"
+      }
+     ],
+     "fonte_sha": "caee5b90e7428f06",
+     "pt_antes": "ccd8ef8b615f9479",
+     "pt_depois": "ccd8ef8b615f9479",
+     "links": 1
+    },
+    {
+     "o": 8341,
+     "r": "A",
+     "nota": "remissão a צִיחָא correta",
+     "fonte_sha": "7e8702907ac0eae4",
+     "pt_antes": "50901030d20223c7",
+     "pt_depois": "50901030d20223c7",
+     "links": 1
+    },
+    {
+     "o": 8345,
+     "r": "A",
+     "nota": "quatro glosas e plural adverbial de Is 32:4 conferem",
+     "fonte": [
+      "חֹם צַת por חֹם צַח (Is 18:4)"
+     ],
+     "fonte_sha": "53c84f839b45fbf9",
+     "pt_antes": "7b2be24faea3621a",
+     "pt_depois": "7b2be24faea3621a",
+     "links": 5
+    },
+    {
+     "o": 8350,
+     "r": "A",
+     "nota": "Jl 2:20 ‖ באשו e Eclesiástico 11:12 conferem",
+     "fonte_sha": "eb2017fdd0bd4d28",
+     "pt_antes": "60ad2ea0ba2e69c4",
+     "pt_depois": "60ad2ea0ba2e69c4",
+     "links": 2
+    },
+    {
+     "o": 8351,
+     "r": "C",
+     "nota": "regência de 'make sport for' em Jz 16:25",
+     "edicoes": [
+      {
+       "de": "<i>divertir</i> para ‹21›",
+       "para": "<i>fazer diversão</i> para ‹21›",
+       "por": "'make sport for': 'divertir para' é agramatical"
+      }
+     ],
+     "fonte_sha": "9300abb32728d372",
+     "pt_antes": "8b41cd06978cab49",
+     "pt_depois": "930c456fc2b255bb",
+     "links": 24
+    },
+    {
+     "o": 8353,
+     "r": "C",
+     "nota": "Isaque está em 2 Rs 13:23, não 2 Cr 13:23",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "II Kings 13:23",
+       "tipo": "emenda",
+       "por": "2 Rs 13:23 traz אברהם יצחק ויעקב; 2 Cr 13:23 narra a morte de Abias"
+      }
+     ],
+     "fonte": [
+      "2 Ch 13:23 por 2 K 13:23",
+      "יִצְּחָק com daguesh indevido"
+     ],
+     "fonte_sha": "cbf60c6dd7b88e9e",
+     "pt_antes": "13221e634f2744ca",
+     "pt_depois": "13221e634f2744ca",
+     "links": 28
+    },
+    {
+     "o": 8361,
+     "r": "C",
+     "nota": "9, 16 e 19 são capítulos de 2 Samuel",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "II Samuel 9",
+       "tipo": "contexto",
+       "por": "'14 times 9, 16, 19' são capítulos, como já corrigido em 16 e 19"
+      }
+     ],
+     "fonte_sha": "bf2b6bceb689308f",
+     "pt_antes": "c4170f7c929ea1bd",
+     "pt_depois": "c4170f7c929ea1bd",
+     "links": 5
+    },
+    {
+     "o": 8362,
+     "r": "C",
+     "nota": "Gn 49:13, nome português e resíduos de abreviação",
+     "edicoes": [
+      {
+       "de": "<b>n. pr. loc. Sîdôn</b>",
+       "para": "<b>n. pr. loc. Sidom</b>",
+       "por": "nome próprio na forma portuguesa"
+      },
+      {
+       "de": "Ph. צדן",
+       "para": "fen. צדן",
+       "por": "Ph. = fenício, abreviação inglesa"
+      },
+      {
+       "de": "18 ff., and Pl. vi–xi",
+       "para": "18 ff., e Pl. vi–xi",
+       "por": "'and' residual"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Genesis 49:13",
+       "tipo": "emenda",
+       "por": "צִידֹן está em 49:13; 49:3 trata de Rúben"
+      }
+     ],
+     "fonte": [
+      "Gn 49:3 por 49:13"
+     ],
+     "fonte_sha": "14d86f9e398268cf",
+     "pt_antes": "9cd1aff83f2aee5e",
+     "pt_depois": "b50d0d3970a668bc",
+     "links": 31
+    },
+    {
+     "o": 8367,
+     "r": "C",
+     "nota": "Sião ‖ monte de Samaria está em Am 6:1",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Amos 6:1",
+       "tipo": "emenda",
+       "por": "בְּצִיּוֹן ‖ בְּהַר שֹׁמְרוֹן está em 6:1; 6:7 não tem Sião"
+      }
+     ],
+     "fonte": [
+      "Am 6:7 por 6:1",
+      "יֶהוֹדָה por יְהוּדָה (ψ 48:12)"
+     ],
+     "fonte_sha": "0e3348a5bc692842",
+     "pt_antes": "ad81d3b2498269b4",
+     "pt_depois": "ad81d3b2498269b4",
+     "links": 76
+    },
+    {
+     "o": 8380,
+     "r": "A",
+     "nota": "remissão a צִקְלַג correta",
+     "fonte_sha": "990a27cd36550a0b",
+     "pt_antes": "de5923aaa72e44ba",
+     "pt_depois": "de5923aaa72e44ba",
+     "links": 1
+    },
+    {
+     "o": 8390,
+     "r": "C",
+     "nota": "sujeito de Is 55:11 e 'del.' traduzido como omissão",
+     "edicoes": [
+      {
+       "de": "(duvidoso; omitem 𝔊 Co Toy;",
+       "para": "(duvidoso; suprimem 𝔊 Co Toy;",
+       "por": "del. = suprimir, não omitir"
+      },
+      {
+       "de": "י׳ (sua palavra) ‹67›",
+       "para": "a palavra de י׳ ‹67›",
+       "por": "o sujeito é a palavra de YHWH"
+      }
+     ],
+     "fonte": [
+      "מַזְלִיחַ por מַצְלִיחַ (Gn 24:42)"
+     ],
+     "fonte_sha": "eb992d35c43b18ce",
+     "pt_antes": "43860a09db0cf9d8",
+     "pt_depois": "cc7b6b0c91be5aff",
+     "links": 67
+    },
+    {
+     "o": 8404,
+     "r": "C",
+     "nota": "'del.' de Ez 31:3 estava como omissão",
+     "edicoes": [
+      {
+       "de": "(mas omitem 𝔊 Co Toy Krae)",
+       "para": "(mas suprimem 𝔊 Co Toy Krae)",
+       "por": "del. = suprimir, não omitir"
+      }
+     ],
+     "fonte": [
+      "etiópico ጸlለለ com 'l' latino intruso (ጸለለ)"
+     ],
+     "fonte_sha": "5c3e31a78027b233",
+     "pt_antes": "e6fe4ea1808acabb",
+     "pt_depois": "1d71c998bd23e396",
+     "links": 2
+    },
+    {
+     "o": 8407,
+     "r": "C",
+     "nota": "numeração de van d. H. em 1 Cr 12",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "I Chronicles 12:21",
+       "tipo": "versificacao",
+       "por": "v. 20 em van d. H. = 12:21 no UXLC, onde está וְצִלְּתַי"
+      }
+     ],
+     "fonte_sha": "79856c7151ea4fdc",
+     "pt_antes": "185aa908d4b0f197",
+     "pt_depois": "185aa908d4b0f197",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

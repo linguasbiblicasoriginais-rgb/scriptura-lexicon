@@ -1,0 +1,175 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A58",
+   "quando": "2026-12-25T00:05:13+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 6,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 3880,
+     "r": "P",
+     "nota": "833 links testados; três remissões lexicais e um falso-link corrigidos; restam ‹134› e ‹304›",
+     "refs": [
+      {
+       "n": 207,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "em \"v. RS Proph. 396 f. Dr Is 28\" trata-se do livro de Driver sobre Isaías, p. 28, em série bibliográfica, não de Isaías 28"
+      },
+      {
+       "n": 485,
+       "alvo": "BDB, בְּ",
+       "tipo": "lexico",
+       "por": "remete à preposição בְּ (I); בְּ² é a abreviação em nomes próprios"
+      },
+      {
+       "n": 751,
+       "alvo": "BDB, קֵץ²",
+       "tipo": "lexico",
+       "por": "מִקֵּץ é tratado no substantivo קֵץ²; o primeiro verbete é só remissão a קצץ"
+      },
+      {
+       "n": 833,
+       "alvo": "BDB, טוֹב²",
+       "tipo": "lexico",
+       "por": "o texto diz \"טוֹב adj.\"; o adjetivo é טוֹב², e טוֹב é o verbo"
+      }
+     ],
+     "fonte": [
+      "1 K 8:40 (‹304›) não tem שְׂבַע יָמִים; Gn 35:29 e 1 Ch 29:28 têm, sem prova de qual era",
+      "Ex 12:10 (‹134›) não traz dia do mês; no capítulo só 12:3 (בעשר לחדש) omite יוֹם",
+      "7 d (3): \"c. perp.\" por \"c. prep.\"",
+      "7 j: remissão \"e. (4)\" sem item 4; a locução está em 6 c",
+      "7 k-m: \"1.\" por \"l.\"",
+      "7 l: remissão \"c. supr.\" para o infinitivo, que está em 7 d"
+     ],
+     "impresso": "Em 4 a, a citação após שְׂבַע יָמִים Jb 42:17 (digital: 1 K 8:40); em 2 e, a citação de Êxodo após Gn 8:5, 13 (digital: Ex 12:10).",
+     "fonte_sha": "35e1643f209b4c7d",
+     "pt_antes": "c51542aa109ae15e",
+     "pt_depois": "c51542aa109ae15e",
+     "links": 833
+    },
+    {
+     "o": 3881,
+     "r": "A",
+     "nota": "acepções subst./adv., letras de versículo e emenda de ψ 13:3 conferem",
+     "fonte": [
+      "\"cf. 𝔊 בְּיֵמָם\" atribui forma aramaica à Septuaginta; parece ser 𝔗, como em \"𝔗 יֵמָם\" acima"
+     ],
+     "impresso": "Na acepção 1, a sigla antes de בְּיֵמָם 1 S 25:16 Jb 5:14: 𝔊 ou 𝔗.",
+     "fonte_sha": "c5ce65ce8f511284",
+     "pt_antes": "9efbdd446fca136b",
+     "pt_depois": "9efbdd446fca136b",
+     "links": 35
+    },
+    {
+     "o": 3885,
+     "r": "C",
+     "nota": "v 12 da série dos olhos de pombas é Ct 5:12, não 4:12",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "Song of Songs 5:12",
+       "tipo": "emenda",
+       "por": "Ct 4:12 (גן נעול) não tem pomba; Ct 5:12 traz עיניו כיונים, a mesma imagem"
+      }
+     ],
+     "fonte": [
+      "\"4:1, v. also v 12\": o versículo é 5:12",
+      "יוֹנַח por יוֹנַת no título de ψ 56:1",
+      "\"retun\" por \"return\""
+     ],
+     "fonte_sha": "89565df5bacf49fe",
+     "pt_antes": "5d315642bd37ffc4",
+     "pt_depois": "5d315642bd37ffc4",
+     "links": 38
+    },
+    {
+     "o": 3888,
+     "r": "A",
+     "nota": "povos associados, passagens de Daniel e formas gregas e assírias conferem",
+     "fonte": [
+      "𝔊 Ιωυναν parece erro por Ιωυαν"
+     ],
+     "impresso": "A forma grega de 𝔊 em Gn 10:2, 4: Ιωυναν ou Ιωυαν.",
+     "fonte_sha": "c69cba57f9388fbe",
+     "pt_antes": "9260e061598bc7db",
+     "pt_depois": "9260e061598bc7db",
+     "links": 17
+    },
+    {
+     "o": 3897,
+     "r": "A",
+     "nota": "raiz do primeiro elemento do nome seguinte; árabe وَزَى e glosa latina conferem",
+     "fonte_sha": "3ef54487f591fd1a",
+     "pt_antes": "6b5a656c27f6df91",
+     "pt_depois": "6b5a656c27f6df91",
+     "links": 0
+    },
+    {
+     "o": 3904,
+     "r": "A",
+     "nota": "árabe وَذَعَ, glosa fluxit aqua e remissão aos derivados conferem",
+     "fonte_sha": "c19bdbd803a5fea7",
+     "pt_antes": "780224bd8ce20897",
+     "pt_depois": "780224bd8ce20897",
+     "links": 0
+    },
+    {
+     "o": 3905,
+     "r": "A",
+     "nota": "Ez 44:18 confere; del. Co traduzido como supressão por Co",
+     "fonte_sha": "e172c9fbeff4b7dd",
+     "pt_antes": "2443c640c5ccd0ca",
+     "pt_depois": "2443c640c5ccd0ca",
+     "links": 2
+    },
+    {
+     "o": 3912,
+     "r": "A",
+     "nota": "divisões (1)-(4), a-c e versificação de 1 Cr 12 conferem",
+     "fonte": [
+      "\"stars of God\" em Jb 38:7, onde o hebraico citado diz כּוֹכְבֵי בֹקֶר"
+     ],
+     "fonte_sha": "1a86b6c83db2d022",
+     "pt_antes": "eb21427e755d054b",
+     "pt_depois": "eb21427e755d054b",
+     "links": 48
+    },
+    {
+     "o": 3913,
+     "r": "C",
+     "nota": "J. é Yahweh em ψ 19:10; remissão a יחד é ao advérbio",
+     "edicoes": [
+      {
+       "de": "(das ordenanças de J.)",
+       "para": "(das ordenanças de Yahweh)",
+       "por": "\"J.’s ordinances\" é משפטי יהוה em ψ 19:10; \"J.\" se confunde com a fonte J"
+      }
+     ],
+     "refs": [
+      {
+       "n": 61,
+       "alvo": "BDB, יַ֫חַד",
+       "tipo": "lexico",
+       "por": "compara o uso adverbial de יחד em Dt 33:5, tratado em יַ֫חַד; יָחַד é o verbo"
+      }
+     ],
+     "fonte": [
+      "\"proposes\" por prop. (= propriamente)",
+      "\"J.’s\" abrevia o nome divino"
+     ],
+     "fonte_sha": "c8fca4feb20232d0",
+     "pt_antes": "9e8f314eaf31aacf",
+     "pt_depois": "2369569ae43849c8",
+     "links": 76
+    }
+   ]
+  }
+ ]
+}

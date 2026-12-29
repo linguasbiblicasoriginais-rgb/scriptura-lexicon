@@ -1,0 +1,519 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-S04",
+   "quando": "2026-12-25T01:26:02+00:00",
+   "resultado": {
+    "C": 29
+   },
+   "artigos": [
+    {
+     "o": 1165,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 268,
+       "alvo": "BDB, בּוּץ",
+       "tipo": "lexico",
+       "por": "1 Cr 4:21 הבץ: byssus, não a raiz"
+      },
+      {
+       "n": 362,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "בני, \"filhos\", não o levita"
+      }
+     ],
+     "fonte_sha": "e22b384201b19025",
+     "pt_antes": "3bb262c5d7fd0843",
+     "pt_depois": "3bb262c5d7fd0843",
+     "links": 524
+    },
+    {
+     "o": 1176,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, גִּלְגָּל²",
+       "tipo": "lexico",
+       "por": "topônimo Guilgal, não \"roda\""
+      }
+     ],
+     "fonte_sha": "f8d026a5c1b7e20c",
+     "pt_antes": "800530bd72f37607",
+     "pt_depois": "800530bd72f37607",
+     "links": 2
+    },
+    {
+     "o": 1247,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 25,
+       "alvo": "BDB, בָּלַל",
+       "tipo": "lexico",
+       "por": "Sl 92:11 é tratado em I בלל"
+      }
+     ],
+     "fonte_sha": "5766e49ad233613a",
+     "pt_antes": "489bfaf67de2e131",
+     "pt_depois": "489bfaf67de2e131",
+     "links": 25
+    },
+    {
+     "o": 1256,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "BDB, כִּי אִם־",
+       "tipo": "lexico",
+       "por": "locução כי אם tem verbete próprio"
+      }
+     ],
+     "fonte_sha": "b71cc2c93c2377eb",
+     "pt_antes": "136b416519eff4a8",
+     "pt_depois": "136b416519eff4a8",
+     "links": 75
+    },
+    {
+     "o": 1262,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בָּלָה²",
+       "tipo": "lexico",
+       "por": "raiz verbal \"gastar-se\", não topônimo"
+      }
+     ],
+     "fonte_sha": "b8cf0f981415d19e",
+     "pt_antes": "c3ed09a67c20a600",
+     "pt_depois": "c3ed09a67c20a600",
+     "links": 1
+    },
+    {
+     "o": 1264,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בָּלָה²",
+       "tipo": "lexico",
+       "por": "raiz verbal \"gastar-se\", não topônimo"
+      }
+     ],
+     "fonte_sha": "e94880d78d344852",
+     "pt_antes": "911b09a951c41ec6",
+     "pt_depois": "911b09a951c41ec6",
+     "links": 1
+    },
+    {
+     "o": 1279,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בָּלָה²",
+       "tipo": "lexico",
+       "por": "raiz verbal \"gastar-se\", não topônimo"
+      }
+     ],
+     "fonte_sha": "79b16d7e026664f2",
+     "pt_antes": "34fd0095b4a5ae1d",
+     "pt_depois": "34fd0095b4a5ae1d",
+     "links": 1
+    },
+    {
+     "o": 1285,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "nome composto com \"filho\""
+      }
+     ],
+     "fonte_sha": "9c7a5f7835e381b8",
+     "pt_antes": "fc9394296301ced9",
+     "pt_depois": "fc9394296301ced9",
+     "links": 3
+    },
+    {
+     "o": 1290,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בְּ",
+       "tipo": "lexico",
+       "por": "forma poética da preposição ב"
+      }
+     ],
+     "fonte_sha": "cf958dcd3f4507c2",
+     "pt_antes": "3350384f3771112e",
+     "pt_depois": "3350384f3771112e",
+     "links": 1
+    },
+    {
+     "o": 1292,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 197,
+       "alvo": "BDB, לֵוִי",
+       "tipo": "lexico",
+       "por": "Nm 16:7,8 listado em I לוי, nome próprio"
+      }
+     ],
+     "fonte_sha": "0f71b89e49ed0a5a",
+     "pt_antes": "50fa1020d67e272f",
+     "pt_depois": "50fa1020d67e272f",
+     "links": 667
+    },
+    {
+     "o": 1298,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 27,
+       "alvo": "BDB, הֲדַד",
+       "tipo": "lexico",
+       "por": "verbete Hadad remete a Ben-Hadad"
+      }
+     ],
+     "fonte_sha": "2d812d552e5e4649",
+     "pt_antes": "941689194ee67949",
+     "pt_depois": "941689194ee67949",
+     "links": 27
+    },
+    {
+     "o": 1311,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 248,
+       "alvo": "BDB, בָּלָה²",
+       "tipo": "lexico",
+       "por": "raiz verbal de בליעל, não topônimo"
+      }
+     ],
+     "fonte_sha": "79003f647915e148",
+     "pt_antes": "187e292f143203c8",
+     "pt_depois": "187e292f143203c8",
+     "links": 269
+    },
+    {
+     "o": 1316,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 191,
+       "alvo": "BDB, בְּ",
+       "tipo": "lexico",
+       "por": "preposição I בְּ, \"construir em\""
+      },
+      {
+       "n": 192,
+       "alvo": "BDB, בְּ",
+       "tipo": "lexico",
+       "por": "seção I 2 b da preposição"
+      }
+     ],
+     "fonte_sha": "07391a2f8d49318e",
+     "pt_antes": "3ab209658b6cd42d",
+     "pt_depois": "3ab209658b6cd42d",
+     "links": 306
+    },
+    {
+     "o": 1369,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בְּ²",
+       "tipo": "lexico",
+       "por": "II בְּ, abreviação de בן em nomes"
+      }
+     ],
+     "fonte_sha": "f447d90388d571b7",
+     "pt_antes": "0b6a9047f175fd72",
+     "pt_depois": "0b6a9047f175fd72",
+     "links": 2
+    },
+    {
+     "o": 1381,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, מַעֲשֵׂיָהוּ",
+       "tipo": "lexico",
+       "por": "verbete do nome Maaseias"
+      }
+     ],
+     "fonte_sha": "017af3e03c743f0e",
+     "pt_antes": "2af04b6a1963ad12",
+     "pt_depois": "2af04b6a1963ad12",
+     "links": 3
+    },
+    {
+     "o": 1415,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בָּקַק²",
+       "tipo": "lexico",
+       "por": "derivados de בקבק seguem II בקק"
+      }
+     ],
+     "fonte_sha": "faa84eaf2c04a4dd",
+     "pt_antes": "b84b0168e5b617c4",
+     "pt_depois": "b84b0168e5b617c4",
+     "links": 1
+    },
+    {
+     "o": 1420,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, בֶּ֫קַע",
+       "tipo": "lexico",
+       "por": "substantivo de Êx 38:26, não o verbo"
+      }
+     ],
+     "fonte_sha": "77791e2f01d9fcba",
+     "pt_antes": "016d9d81d99f941f",
+     "pt_depois": "016d9d81d99f941f",
+     "links": 3
+    },
+    {
+     "o": 1430,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 55,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "בני בקר: \"filho\", não o levita"
+      }
+     ],
+     "fonte_sha": "024495b19cbfd111",
+     "pt_antes": "2980589d2ee4104b",
+     "pt_depois": "2980589d2ee4104b",
+     "links": 130
+    },
+    {
+     "o": 1474,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, אֵל⁴",
+       "tipo": "lexico",
+       "por": "II אל, \"deus\", com El-Berite"
+      }
+     ],
+     "fonte_sha": "b9034c50550bdff8",
+     "pt_antes": "c429610ff375e8fa",
+     "pt_depois": "c429610ff375e8fa",
+     "links": 3
+    },
+    {
+     "o": 1547,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "בת deriva de \"filho\", não do levita"
+      }
+     ],
+     "fonte_sha": "e358b3047a00464c",
+     "pt_antes": "2f414e2894bd3b4a",
+     "pt_depois": "2f414e2894bd3b4a",
+     "links": 16
+    },
+    {
+     "o": 1641,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "BDB, גַּד³",
+       "tipo": "lexico",
+       "por": "Gn 30:11 está em II גד, fortuna"
+      }
+     ],
+     "fonte_sha": "09543a3e7dee6b43",
+     "pt_antes": "bdfd9a35e738dd07",
+     "pt_depois": "bdfd9a35e738dd07",
+     "links": 38
+    },
+    {
+     "o": 1648,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חצר²",
+       "tipo": "lexico",
+       "por": "II חצר, povoado: topônimo Hazar-Gada"
+      }
+     ],
+     "fonte_sha": "22ab67094466125c",
+     "pt_antes": "33fcf553d0fb85ff",
+     "pt_depois": "33fcf553d0fb85ff",
+     "links": 1
+    },
+    {
+     "o": 1651,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, חֹר",
+       "tipo": "lexico",
+       "por": "I חֹר, só em Hor-Hagidgade"
+      }
+     ],
+     "fonte_sha": "ddd00947bd477d83",
+     "pt_antes": "8d2f7c26b19afcd9",
+     "pt_depois": "8d2f7c26b19afcd9",
+     "links": 1
+    },
+    {
+     "o": 1652,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "BDB, חֹר",
+       "tipo": "lexico",
+       "por": "I חֹר, só em Hor-Hagidgade"
+      }
+     ],
+     "fonte_sha": "2a30419bd2eeb7ee",
+     "pt_antes": "a08c4b4fd037d88f",
+     "pt_depois": "a08c4b4fd037d88f",
+     "links": 3
+    },
+    {
+     "o": 1789,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 80,
+       "alvo": "BDB, תֹּ֫פֶת³",
+       "tipo": "lexico",
+       "por": "Tofete, lugar no vale de Hinom"
+      }
+     ],
+     "fonte_sha": "321a0dde570e7b80",
+     "pt_antes": "ae7aa384717fdf39",
+     "pt_depois": "ae7aa384717fdf39",
+     "links": 80
+    },
+    {
+     "o": 1809,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, גָּלַל",
+       "tipo": "lexico",
+       "por": "II גלל \"rolar\", raiz dos derivados"
+      }
+     ],
+     "fonte_sha": "9747691627888b51",
+     "pt_antes": "f3bd2454fc117976",
+     "pt_depois": "f3bd2454fc117976",
+     "links": 1
+    },
+    {
+     "o": 1813,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, גָּלַל",
+       "tipo": "lexico",
+       "por": "II גלל \"rolar\", raiz dos derivados"
+      }
+     ],
+     "fonte_sha": "de24b4c0df336a05",
+     "pt_antes": "12418b74b3e81418",
+     "pt_depois": "12418b74b3e81418",
+     "links": 1
+    },
+    {
+     "o": 1823,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, גָּלַל",
+       "tipo": "lexico",
+       "por": "II גלל \"rolar\", raiz dos derivados"
+      }
+     ],
+     "fonte_sha": "050afba4d4348ba1",
+     "pt_antes": "b2e347cbe12caeae",
+     "pt_depois": "b2e347cbe12caeae",
+     "links": 1
+    },
+    {
+     "o": 1938,
+     "r": "C",
+     "nota": "remissão interna corrigida para o homônimo pretendido pelo BDB",
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "BDB, עֶ֫צֶם",
+       "tipo": "lexico",
+       "por": "I עצם, sentido \"self\" (cf. גרם 3)"
+      }
+     ],
+     "fonte_sha": "b4064d82d4ff60a0",
+     "pt_antes": "ae9bbe7dacf83294",
+     "pt_depois": "ae9bbe7dacf83294",
+     "links": 9
+    }
+   ]
+  }
+ ]
+}

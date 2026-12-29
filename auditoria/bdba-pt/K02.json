@@ -1,0 +1,336 @@
+{
+ "fases": [
+  {
+   "fase": "segunda-leitura",
+   "agente": "auditor-K02",
+   "quando": "2026-12-28T22:32:23+00:00",
+   "resultado": {
+    "A": 21,
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 400,
+     "r": "A",
+     "nota": "asterisco de M 67* confere",
+     "escaner": {
+      "pagina": 1097,
+      "leitura": "O livro traz M 67* com asterisco e siríaco ܟܪܙ sem vogais, seguido de Af. Ethpe.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "2c7ef4a7b54bd63c",
+     "pt_antes": "39115ba80e2d3b5c",
+     "pt_depois": "39115ba80e2d3b5c",
+     "links": 3
+    },
+    {
+     "o": 408,
+     "r": "A",
+     "nota": "papiro H confere; BA do livro traduzido como BH",
+     "fonte": [
+      "“BA לְ”, no livro e na fonte digital, por “BH לְ”"
+     ],
+     "escaner": {
+      "pagina": 1098,
+      "leitura": "O livro traz S-C Pap. H 12, 14+; também Dn 4:16.18 e, por erro do próprio livro, BA (por BH) antes de לְ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b009fdecb6199f0d",
+     "pt_antes": "68443284f3a82ee2",
+     "pt_depois": "68443284f3a82ee2",
+     "links": 115
+    },
+    {
+     "o": 500,
+     "r": "A",
+     "nota": "patah sob o nun confere",
+     "escaner": {
+      "pagina": 1102,
+      "leitura": "O livro traz הִתְנַדָּבוּת v 16, com patah sob o nun e qamats sob o dálet.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "532e2122ea47a6c9",
+     "pt_antes": "44ac52b1221ad69e",
+     "pt_depois": "44ac52b1221ad69e",
+     "links": 8
+    },
+    {
+     "o": 561,
+     "r": "A",
+     "nota": "trecho reposto, tradução e destinos conferem",
+     "escaner": {
+      "pagina": 1105,
+      "leitura": "O livro traz n.[m.] work, BH [מַעְבָּד] †Jb 34:25, †𝔗 Ib., siríaco ܡܰܥܒܳܕ of magic works, pl. sf. מַעֲבָדוֹ֫הִי Dn 4:34 (sf. of God); o trecho reposto está completo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a258a6ebefca70d5",
+     "pt_antes": "4fe2066239a32c1a",
+     "pt_depois": "4fe2066239a32c1a",
+     "links": 0
+    },
+    {
+     "o": 566,
+     "r": "A",
+     "nota": "adan(n)u e 1899 conferem",
+     "escaner": {
+      "pagina": 1105,
+      "leitura": "O livro traz (ḫ)adan(n)u, edanu e ZMG liii (1899), 197; ܥܶܕܳܢܳܐ confere; sobre o dal árabe vê-se o shadda, e uma fatha não se distingue.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cb426a04d697d79a",
+     "pt_antes": "64b21fbdba3cc8c7",
+     "pt_depois": "64b21fbdba3cc8c7",
+     "links": 16
+    },
+    {
+     "o": 570,
+     "r": "A",
+     "nota": "forma عَائِرٌ confere",
+     "escaner": {
+      "pagina": 1105,
+      "leitura": "O livro traz ܥܽܘܪܳܐ, عُوَّارٌ e عَائِرٌ, com hamza sobre a base do ya.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "56f29fb04939e061",
+     "pt_antes": "b136d04c51f60ae5",
+     "pt_depois": "b136d04c51f60ae5",
+     "links": 1
+    },
+    {
+     "o": 589,
+     "r": "A",
+     "nota": "seyame do plural siríaco confere",
+     "escaner": {
+      "pagina": 1106,
+      "leitura": "O livro traz ܡܰܥܰܠ e ܡܰܥܳܠܰܝ̈, com os dois pontos do seyame visíveis no fim da palavra.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4921c9f438433d6e",
+     "pt_antes": "7565ed9c87581a52",
+     "pt_depois": "7565ed9c87581a52",
+     "links": 1
+    },
+    {
+     "o": 603,
+     "r": "A",
+     "nota": "záin final do lema confere",
+     "escaner": {
+      "pagina": 1107,
+      "leitura": "O lema impresso é ענז, com záin final, seguido de v. BH ענז, עֵז.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a0aa0855268b744a",
+     "pt_antes": "3b2c6683bba734c2",
+     "pt_depois": "3b2c6683bba734c2",
+     "links": 2
+    },
+    {
+     "o": 605,
+     "r": "A",
+     "nota": "trecho reposto, tradução e destinos conferem",
+     "escaner": {
+      "pagina": 1107,
+      "leitura": "O livro traz n.[m.] cloud (v. BH I. ענן);—pl. cstr. עֲנָנֵי שְׁמַיָּא Dn 7:13; o trecho reposto está completo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "939c0906b18408fa",
+     "pt_antes": "d9adf3a800442393",
+     "pt_depois": "d9adf3a800442393",
+     "links": 0
+    },
+    {
+     "o": 628,
+     "r": "A",
+     "nota": "het do plural enfático confere",
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "O livro traz פַּחֲוָתָא, com het e hatef-patah.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0d27b4225950cfb9",
+     "pt_antes": "dd267b4cfb5b63fa",
+     "pt_depois": "dd267b4cfb5b63fa",
+     "links": 10
+    },
+    {
+     "o": 629,
+     "r": "A",
+     "nota": "paḫ(ḫ)âru confere",
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "O livro traz paḫ(ḫ)âru, dividido entre linhas, e siríaco ܦܰܚܳܪܳܐ.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "843a29ab7356d16d",
+     "pt_antes": "cc575b398187fa33",
+     "pt_depois": "cc575b398187fa33",
+     "links": 1
+    },
+    {
+     "o": 633,
+     "r": "A",
+     "nota": "pendência resolvida: o livro imprime nun, com shevá sob o tav",
+     "fonte": [
+      "o livro imprime פְּלֻנָּֽתְהוֹן, com nun por guímel; Ed 6:18 no UXLC tem בִּפְלֻגָּתְהוֹן"
+     ],
+     "escaner": {
+      "pagina": 1108,
+      "leitura": "O livro traz פְּלֻנָּֽתְהוֹן: shevá completo sob o tav e, antes dele, letra de base reta e contínua, isto é nun, diferente do guímel do lema e do de הַרְגִּ֫שׁוּ (p. 1112); lapso do próprio livro por פְּלֻגָּֽתְהוֹן, conservado.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e6c23b615ab68ab4",
+     "pt_antes": "5a8e917612baa058",
+     "pt_depois": "5a8e917612baa058",
+     "links": 1
+    },
+    {
+     "o": 649,
+     "r": "A",
+     "nota": "colchetes do lema conferem",
+     "escaner": {
+      "pagina": 1109,
+      "leitura": "O lema está entre colchetes, [פְּשַׁר]; ܦܫܰܪ e فسّر conferem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "321d5ab3b3a688ee",
+     "pt_antes": "b797b29fd1c79408",
+     "pt_depois": "b797b29fd1c79408",
+     "links": 2
+    },
+    {
+     "o": 671,
+     "r": "A",
+     "nota": "kaf de כֹּל confere",
+     "escaner": {
+      "pagina": 1110,
+      "leitura": "Na acepção 2 o livro traz c. כֹּל, com kaf; as formas siríacas conferem, e em Dn 3:22 o próprio livro imprime דִּנָה com hiriq.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "270d0dc6c910e7f4",
+     "pt_antes": "13546cdf9d7c5a52",
+     "pt_depois": "13546cdf9d7c5a52",
+     "links": 31
+    },
+    {
+     "o": 707,
+     "r": "A",
+     "nota": "het de חֶזְוֵי e sobrescrito conferem",
+     "escaner": {
+      "pagina": 1112,
+      "leitura": "O livro traz חֶזְוֵי רֵאשָׁךְ com het e K com sobrescrito §§ 53, Anm. b); 63, seguido de Gu Hpt ad loc.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6d8646a4da39c587",
+     "pt_antes": "a55d9f0745a08571",
+     "pt_depois": "a55d9f0745a08571",
+     "links": 24
+    },
+    {
+     "o": 745,
+     "r": "A",
+     "nota": "abreviatura siríaca confere",
+     "escaner": {
+      "pagina": 1113,
+      "leitura": "O livro traz Syr. ܣ׳, semkath com sinal de abreviação, sem alaph.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "be8d715fa4eb7ae0",
+     "pt_antes": "864832c77d587108",
+     "pt_depois": "864832c77d587108",
+     "links": 4
+    },
+    {
+     "o": 754,
+     "r": "A",
+     "nota": "abreviatura siríaca confere",
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "O livro traz Syr. ܣ׳, semkath com sinal de abreviação, sem alaph; שַׁעְרֵהּ com shin confere.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eb811164bf368ab0",
+     "pt_antes": "2c62a57b07a2b8a8",
+     "pt_depois": "2c62a57b07a2b8a8",
+     "links": 5
+    },
+    {
+     "o": 764,
+     "r": "A",
+     "nota": "variante (šabasu) confere",
+     "escaner": {
+      "pagina": 1114,
+      "leitura": "O livro traz šabâšu (šabasu), turn about; ܫܰܒܶܫ e شَوَّشَ conferem; no mandeu שבש há um sinal de duplicação sobre o bet.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a1d9f0d92877bd6b",
+     "pt_antes": "195c3dd7cc3e9dee",
+     "pt_depois": "195c3dd7cc3e9dee",
+     "links": 1
+    },
+    {
+     "o": 780,
+     "r": "A",
+     "nota": "fim do artigo e ponto conferem",
+     "escaner": {
+      "pagina": 1115,
+      "leitura": "O artigo termina em > Pf. pass. Be-Ry., com ponto final; cristão-palestinense ܫܝܨܝ confere.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "24eb99b7177c9f74",
+     "pt_antes": "2494a7b6f203f96b",
+     "pt_depois": "2494a7b6f203f96b",
+     "links": 1
+    },
+    {
+     "o": 808,
+     "r": "A",
+     "nota": "yod do Hafel e sobrescrito conferem",
+     "escaner": {
+      "pagina": 1116,
+      "leitura": "O livro traz יְהַשְׁנֵא Ezr 6:11, com yod, e K com sobrescrito § 47 e), and Beisp. 3.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e0b799cbee3cd66a",
+     "pt_antes": "8f3a743ed9fc5f70",
+     "pt_depois": "8f3a743ed9fc5f70",
+     "links": 41
+    },
+    {
+     "o": 812,
+     "r": "C",
+     "nota": "asterisco confere; corrigida a frase sobre Buhl",
+     "edicoes": [
+      {
+       "de": "Buhl chama as formas árabes de empréstimos do etíope",
+       "para": "Buhl chama as formas árabes e etíopes de empréstimos",
+       "por": "“Ar. Eth. loan-words” enumera as duas línguas; o livro não diz que o árabe tomou do etíope"
+      }
+     ],
+     "escaner": {
+      "pagina": 1116,
+      "leitura": "O livro traz conj. *שׁיע com asterisco e “Buhl calls Ar. Eth. loan-words”, lista de duas línguas sem “and”; árabe e siríaco conferem; a vogal do ʿayn etíope em ሰዓት não se distingue.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cb9bbb4b454801a1",
+     "pt_antes": "0367670510b7ba6c",
+     "pt_depois": "2aabc3d9632d1a59",
+     "links": 5
+    },
+    {
+     "o": 840,
+     "r": "A",
+     "nota": "M 88* confere duas vezes",
+     "escaner": {
+      "pagina": 1118,
+      "leitura": "O livro traz M 88* nas duas ocorrências, com asterisco; siríaco e árabe conferem.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "afec3fa7c1b1591f",
+     "pt_antes": "fc9df9d90abcce9f",
+     "pt_depois": "fc9df9d90abcce9f",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

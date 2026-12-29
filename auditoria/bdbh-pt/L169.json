@@ -1,0 +1,303 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L169",
+   "quando": "2026-12-25T06:25:16+00:00",
+   "resultado": {
+    "A": 6,
+    "C": 8,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 6079,
+     "r": "A",
+     "nota": "troncos, siglas J/E/P e emendas de Am 9:10 e Jb 40:19 conferem",
+     "fonte": [
+      "Hoph.: «הֻנַּ֑שׁוּ» (e Ginsb «הֻנָּ֑שׁוּ») por הֻגַּשׁוּ, conforme 2 S 3:34 no UXLC",
+      "parêntese final «q.v.).» sem abertura correspondente"
+     ],
+     "fonte_sha": "e10f8f98095d6ddf",
+     "pt_antes": "ac76a582e1b6aac0",
+     "pt_depois": "ac76a582e1b6aac0",
+     "links": 156
+    },
+    {
+     "o": 6098,
+     "r": "C",
+     "nota": "citação é Ez 16:33, não Ex 16:33",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Ezekiel 16:33",
+       "tipo": "emenda",
+       "por": "o UXLC traz לכל זנות יתנו נדה em Ez 16:33; Ex 16:33 fala do maná"
+      }
+     ],
+     "resumo": "† נֶ֑דֶה, n.m. dádiva, presente dado a prostitutas; só em Ez 16:33 (‖ נְדָנִים)",
+     "fonte": [
+      "«Ex 16:33» por Ez 16:33"
+     ],
+     "fonte_sha": "83af0ccf5ccb2d61",
+     "pt_antes": "fa932831fbaa61f8",
+     "pt_depois": "fa932831fbaa61f8",
+     "links": 1
+    },
+    {
+     "o": 6099,
+     "r": "C",
+     "nota": "sentido do Hiph. 1 em 2 S 15:14; v. 15 é de Jr 27",
+     "edicoes": [
+      {
+       "de": "<i>repelir, mover, impelir</i>, fig., obj. רָעָה",
+       "para": "<i>lançar, mover, impelir</i>, fig., obj. רָעָה",
+       "por": "thrust com obj. רעה e עַל é lançar o mal sobre alguém; repelir inverte o sentido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 62,
+       "alvo": "Jeremiah 27:15",
+       "tipo": "contexto",
+       "por": "v. 15 segue 27:10; Jr 27:15 traz הדיחי אתכם ואבדתם (‖ אבד)"
+      }
+     ],
+     "fonte": [
+      "parêntese não fechado em «(‖ קִבֵּץ, הֵשִׁיב, so 32:37»"
+     ],
+     "fonte_sha": "293ce70e44f6fea0",
+     "pt_antes": "4666ceea031c1255",
+     "pt_depois": "313ef9570838caae",
+     "links": 76
+    },
+    {
+     "o": 6100,
+     "r": "A",
+     "nota": "«v a» é o versículo 14a de Lm 2; glosas conferem",
+     "fonte_sha": "587da9d12873ff8c",
+     "pt_antes": "fc834064478047c3",
+     "pt_depois": "fc834064478047c3",
+     "links": 1
+    },
+    {
+     "o": 6107,
+     "r": "C",
+     "nota": "«drive away» não é afugentar em Gn 31:18 e 31:26",
+     "edicoes": [
+      {
+       "de": "<i>afugentar, levar embora</i>, (obj. מִקְנֶה)",
+       "para": "<i>tanger para longe, levar embora</i>, (obj. מִקְנֶה)",
+       "por": "drive away gado que se leva consigo; afugentar é espantar"
+      },
+      {
+       "de": "<i>afugentar, levar embora</i>, seguido de acus., filhas de Labão",
+       "para": "<i>levar para longe, levar embora</i>, seguido de acus., filhas de Labão",
+       "por": "Jacó levou as filhas de Labão, não as afugentou"
+      }
+     ],
+     "fonte": [
+      "parêntese duplicado em «(‖ הֵבִיא אֶל־))»"
+     ],
+     "fonte_sha": "7bccd9e7ed065196",
+     "pt_antes": "bf49a1dd810a7702",
+     "pt_depois": "ddc6d00de85661cd",
+     "links": 41
+    },
+    {
+     "o": 6115,
+     "r": "C",
+     "nota": "falso cognato «deliberately» no Hithp.",
+     "edicoes": [
+      {
+       "de": "(i.e. deliberadamente, com família e gado)",
+       "para": "(i.e. pausadamente, com família e gado)",
+       "por": "deliberately = devagar, sem pressa (viagem por etapas), não de propósito"
+      }
+     ],
+     "fonte": [
+      "«two √ √ proposes by RDWilson» por «prop. by» (propostas por); a tradução já traz o sentido certo"
+     ],
+     "fonte_sha": "dc90fc90b5dcd6bb",
+     "pt_antes": "58321cf816de1821",
+     "pt_depois": "7ae1b8c63cff8a38",
+     "links": 20
+    },
+    {
+     "o": 6124,
+     "r": "C",
+     "nota": "itálico deslocado na acepção 2; Jó 38:16, não 36:16",
+     "edicoes": [
+      {
+       "de": "como correntes (<i>subterrâneas</i>) <i>;</i>",
+       "para": "como <i>correntes</i> (<i>subterrâneas</i>)<i>;</i>",
+       "por": "itálico da glosa deslocado e ponto e vírgula solto"
+      }
+     ],
+     "refs": [
+      {
+       "n": 64,
+       "alvo": "Job 38:16",
+       "tipo": "emenda",
+       "por": "נבכי ים, base da conjectura נבכי נהרות, está em Jó 38:16"
+      }
+     ],
+     "fonte": [
+      "«cf. 36:16» por 38:16",
+      "«Szold Gr and Perles proposes» por «propose»"
+     ],
+     "fonte_sha": "551da0fd133a6470",
+     "pt_antes": "3a142fa4e52ab8ef",
+     "pt_depois": "8fb28b477269c8c2",
+     "links": 67
+    },
+    {
+     "o": 6133,
+     "r": "A",
+     "nota": "Qr de Baer, van d. H. e Ginsb e paralelo palmireno conferem",
+     "fonte": [
+      "parêntese aberto em «(Baer;» não se fecha"
+     ],
+     "fonte_sha": "b9f80077e7544194",
+     "pt_antes": "e5744eae992679b2",
+     "pt_depois": "e5744eae992679b2",
+     "links": 1
+    },
+    {
+     "o": 6148,
+     "r": "A",
+     "nota": "onze citações de נאות conferidas; ψ 73:6 apoia a leitura גאוה",
+     "fonte_sha": "190fc229e04587ef",
+     "pt_antes": "e35b3b8c16ab60ac",
+     "pt_depois": "e35b3b8c16ab60ac",
+     "links": 21
+    },
+    {
+     "o": 6150,
+     "r": "C",
+     "nota": "Vrss desenvolvido; imperativo הַנַּח é de Os 4:17",
+     "edicoes": [
+      {
+       "de": "Vrss Lo Ew Brd",
+       "para": "versões Lo Ew Brd",
+       "por": "abreviação inglesa de Versions não traduzida"
+      }
+     ],
+     "refs": [
+      {
+       "n": 116,
+       "alvo": "Hosea 4:17",
+       "tipo": "emenda",
+       "por": "הנח לו está em Os 4:17, citado também na acepção B 5; Os 4:7 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "«Ho 4:7» por Ho 4:17",
+      "«בִּקְהַל וְפָאִים» por רְפָאִים (Pr 21:16)",
+      "«shall be settle down» por «shall he settle down»",
+      "«וִינִיהֶ֑ךָ» por וִינִיחֶךָ (Pr 29:17)",
+      "«וַיַּנַּה» por וַיַּנַּח (Ju 2:23)",
+      "«weak it upon» por «wreak it upon»",
+      "falta pontuação entre «appease me» e «GASm»; falta fechar o parêntese em 1 S 22:4"
+     ],
+     "fonte_sha": "0f140173c0679644",
+     "pt_antes": "151668a98564c45f",
+     "pt_depois": "e75662bd5f10bc8f",
+     "links": 201
+    },
+    {
+     "o": 6155,
+     "r": "A",
+     "nota": "Ez 20:41 fora do total de P e formas sufixadas conferem",
+     "fonte_sha": "cf746d33083ca3d2",
+     "pt_antes": "95da9a5f06b7f803",
+     "pt_depois": "95da9a5f06b7f803",
+     "links": 19
+    },
+    {
+     "o": 6156,
+     "r": "C",
+     "nota": "prop. = propriamente; oração de Et 2:18 com o rei como sujeito",
+     "edicoes": [
+      {
+       "de": "<b>Hiph. A;)</b> propõe Inf.,",
+       "para": "<b>Hiph. A;)</b> propriamente Inf.,",
+       "por": "proposes é expansão errada de prop. (properly)"
+      },
+      {
+       "de": "<i>e que se institua um feriado para as províncias</i>",
+       "para": "<i>e ele instituiu um feriado para as províncias</i>",
+       "por": "עָשָׂה é perfeito com o rei como sujeito; be enacted é erro por he enacted"
+      }
+     ],
+     "resumo": "† הֲנָחָה, n.f. concessão de repouso, talvez celebração de feriado (Et 2:18); segundo outros, isenção de tributos ou anistia",
+     "fonte": [
+      "«cf. jwn Hiph. A» corrompido, provavelmente נוח",
+      "«proposes Inf.» por «prop. Inf.»",
+      "«be enacted» por «he enacted»"
+     ],
+     "impresso": "Ver a palavra hebraica impressa em lugar de «jwn» antes de Hiph. A (provavelmente נוח).",
+     "fonte_sha": "53ce324336983e58",
+     "pt_antes": "a2e130361a4e0064",
+     "pt_depois": "1cd1b60b77d5142f",
+     "links": 1
+    },
+    {
+     "o": 6166,
+     "r": "C",
+     "nota": "sld. = seldom; plural de Ol We",
+     "edicoes": [
+      {
+       "de": "<i>assustar</i>, sld., Levy",
+       "para": "<i>assustar</i>, raro, Levy",
+       "por": "sld. é abreviação inglesa de seldom"
+      },
+      {
+       "de": "Ol We propõe תָּמוּג",
+       "para": "Ol We propõem תָּמוּג",
+       "por": "dois autores: verbo no plural"
+      }
+     ],
+     "resumo": "† [נוּט], vb. pender, sacudir-se; Qal: que a terra trema, ψ 99:1 (‖ רָגַז); Ol We propõem תָּמוּג",
+     "fonte": [
+      "«Ol We proposes» por «propose»"
+     ],
+     "fonte_sha": "d426c372d7bacd45",
+     "pt_antes": "cdc0bd10c4e4d797",
+     "pt_depois": "6f7e7fcc132fa9e1",
+     "links": 1
+    },
+    {
+     "o": 6176,
+     "r": "A",
+     "nota": "acepções 1 a 4, Poʿlel de Is 59:19 e Hiph. conferem",
+     "fonte_sha": "3b1473af3d76627f",
+     "pt_antes": "d1736349ab1fc780",
+     "pt_depois": "d1736349ab1fc780",
+     "links": 83
+    },
+    {
+     "o": 6179,
+     "r": "P",
+     "nota": "particípio נָעִים citado em Pr 22:19, onde não ocorre; destino sem prova",
+     "edicoes": [
+      {
+       "de": "(de ramos), v. commotus fuit",
+       "para": "(de ramos), tronco V commotus fuit",
+       "por": "v. após forma árabe é o tronco V, não veja"
+      }
+     ],
+     "fonte": [
+      "«נָעִים Pr 22:19»: a forma não está no versículo; Pr 22:18 tem נעים, mas como adjetivo (agradável)",
+      "colchete «[v. also Ecclus» fechado sem o parêntese externo"
+     ],
+     "impresso": "Ver a citação que acompanha o particípio plural נָעִים no Qal (a fonte digital traz Pr 22:19).",
+     "fonte_sha": "9e3042d3154ef68a",
+     "pt_antes": "8e527581f81a7160",
+     "pt_depois": "81082ca0c53003be",
+     "links": 64
+    }
+   ]
+  }
+ ]
+}

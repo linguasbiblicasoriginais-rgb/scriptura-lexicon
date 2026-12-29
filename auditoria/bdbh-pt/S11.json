@@ -1,0 +1,31 @@
+{
+ "fases": [
+  {
+   "fase": "remissao",
+   "agente": "revisor-S11",
+   "quando": "2026-12-25T21:22:19+00:00",
+   "resultado": {
+    "C": 1
+   },
+   "artigos": [
+    {
+     "o": 5541,
+     "r": "C",
+     "nota": "remissão a נעם passa da raiz II (cantar) para I (ser agradável)",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, נָעֵם",
+       "tipo": "lexico",
+       "por": "o BDB traz מַנְעַמִּים, iguarias, sob I. נעם (art. 6397), antes de II. נעם"
+      }
+     ],
+     "fonte_sha": "dab7483d72dd96c1",
+     "pt_antes": "dab7483d72dd96c1",
+     "pt_depois": "dab7483d72dd96c1",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

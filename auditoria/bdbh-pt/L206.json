@@ -1,0 +1,511 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L206",
+   "quando": "2026-12-25T11:26:33+00:00",
+   "resultado": {
+    "C": 10,
+    "A": 23
+   },
+   "artigos": [
+    {
+     "o": 9104,
+     "r": "C",
+     "nota": "troncos, listas do Hifil e infinitivo absoluto conferem; quatro remissões corrigidas",
+     "refs": [
+      {
+       "n": 13,
+       "alvo": "Deuteronomy 11:21",
+       "tipo": "emenda",
+       "por": "11:21 traz ירבו ימיכם; 11:31 não tem o verbo"
+      },
+      {
+       "n": 18,
+       "alvo": "BDB, רָבָה²",
+       "tipo": "lexico",
+       "por": "II. רבה, atirar (particípio רֹבֶה, Gn 21:20), não o aramaico bíblico"
+      },
+      {
+       "n": 116,
+       "alvo": "Leviticus 25:16",
+       "tipo": "emenda",
+       "por": "25:16 opõe תרבה a תמעיט; 26:16 não tem o verbo"
+      },
+      {
+       "n": 194,
+       "alvo": "Ecclesiastes 12:12",
+       "tipo": "contexto",
+       "por": "segue 12:9; הרבה ocorre duas vezes em 12:12"
+      }
+     ],
+     "fonte": [
+      "\"Dt 11:31\" por Dt 11:21",
+      "\"Lv 26:16\" por Lv 25:16",
+      "וְדַרְבֵּה e דַרְבֵּה por וְהַרְבֵּה e הַרְבֵּה",
+      "לִפִשֹׁעַ por לִפְשֹׁעַ",
+      "הַרְ בֵּה com espaço intruso"
+     ],
+     "fonte_sha": "dc5db258be2d433f",
+     "pt_antes": "e2ec205aa6122752",
+     "pt_depois": "e2ec205aa6122752",
+     "links": 213
+    },
+    {
+     "o": 9105,
+     "r": "A",
+     "nota": "espécies paralelas, símiles e remissão a II. נער conferem",
+     "fonte_sha": "44f41b5017ac067f",
+     "pt_antes": "7942e8d6349afaba",
+     "pt_depois": "7942e8d6349afaba",
+     "links": 27
+    },
+    {
+     "o": 9106,
+     "r": "A",
+     "nota": "ditografia de לם e leitura רַבָּה conferem; leitura de Du igual à massorética na fonte",
+     "impresso": "Is 9:6, fim da acepção 2: vocalização da leitura de Du, que na fonte digital (לְמַרְבֵּה) é igual à forma do texto",
+     "fonte": [
+      "leitura de Du לְמַרְבֵּה idêntica à forma que deveria emendar"
+     ],
+     "fonte_sha": "111892e644d679a4",
+     "pt_antes": "7efbef3f0d861ae9",
+     "pt_depois": "7efbef3f0d861ae9",
+     "links": 2
+    },
+    {
+     "o": 9107,
+     "r": "A",
+     "nota": "\"much to contain\" e emenda Hifil conferem",
+     "fonte_sha": "4f4b41fdd276db39",
+     "pt_antes": "67f92550099c020b",
+     "pt_depois": "67f92550099c020b",
+     "links": 1
+    },
+    {
+     "o": 9108,
+     "r": "C",
+     "nota": "acepções conferem; versículo 29 de van d. H. é 12:30 no UXLC",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "I Chronicles 12:30",
+       "tipo": "versificacao",
+       "por": "מרביתם está em 12:30 no UXLC; 29 é a numeração de van d. H."
+      }
+     ],
+     "fonte_sha": "a634893ed711d44c",
+     "pt_antes": "4c9d7b0c9c0f5ca0",
+     "pt_depois": "4c9d7b0c9c0f5ca0",
+     "links": 9
+    },
+    {
+     "o": 9109,
+     "r": "A",
+     "nota": "glosa depreciativa e paralelo מרבית de 1Sm 2.33 conferem",
+     "fonte_sha": "eab149b1e2eef040",
+     "pt_antes": "53554813685587fa",
+     "pt_depois": "53554813685587fa",
+     "links": 3
+    },
+    {
+     "o": 9110,
+     "r": "A",
+     "nota": "formas árabes, tronco IV e siríaco conferem",
+     "fonte_sha": "aed8cb12922706f8",
+     "pt_antes": "bec9beb3f1cb33a1",
+     "pt_depois": "bec9beb3f1cb33a1",
+     "links": 7
+    },
+    {
+     "o": 9111,
+     "r": "A",
+     "nota": "emendas de Gn 21.20 e homônimos II. רבב, I. רמה conferem",
+     "fonte_sha": "31d9871085cc29d9",
+     "pt_antes": "f006ea67c7f2de62",
+     "pt_depois": "f006ea67c7f2de62",
+     "links": 3
+    },
+    {
+     "o": 9112,
+     "r": "A",
+     "nota": "remissão coletiva a I. רבב confere",
+     "fonte_sha": "c5328d17168431fd",
+     "pt_antes": "d5d0cd323ef212c7",
+     "pt_depois": "d5d0cd323ef212c7",
+     "links": 1
+    },
+    {
+     "o": 9113,
+     "r": "A",
+     "nota": "Hofal e formas pós-bíblica e targúmica conferem",
+     "fonte_sha": "a665f7c7e5a063a2",
+     "pt_antes": "f57474382260d1f3",
+     "pt_depois": "f57474382260d1f3",
+     "links": 3
+    },
+    {
+     "o": 9114,
+     "r": "A",
+     "nota": "Ribla 1 e 2, leitura em Ez 6.14 e grego conferem",
+     "fonte": [
+      "\"י׳ in land of Hamath\" por ר׳ (abreviatura do lema)"
+     ],
+     "fonte_sha": "628907a48edf806e",
+     "pt_antes": "ccc94e42b5d61eb4",
+     "pt_depois": "ccc94e42b5d61eb4",
+     "links": 14
+    },
+    {
+     "o": 9115,
+     "r": "C",
+     "nota": "remissão ajustada para o verbete II. רב",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רַב⁴",
+       "tipo": "lexico",
+       "por": "II. רַב, chefe, é רַב⁴; רַב só remete a רבב"
+      }
+     ],
+     "fonte_sha": "308a345ffbe7e0ac",
+     "pt_antes": "e62449b7f752b5f1",
+     "pt_depois": "e62449b7f752b5f1",
+     "links": 1
+    },
+    {
+     "o": 9116,
+     "r": "A",
+     "nota": "raiz e remissão ao verbo denominativo conferem",
+     "fonte_sha": "19ba6d5579ca07d9",
+     "pt_antes": "c043e79b34ad95d1",
+     "pt_depois": "c043e79b34ad95d1",
+     "links": 1
+    },
+    {
+     "o": 9117,
+     "r": "C",
+     "nota": "gêneros e subdivisões do numeral conferem; duas remissões corrigidas",
+     "refs": [
+      {
+       "n": 85,
+       "alvo": "Leviticus 23:5",
+       "tipo": "emenda",
+       "por": "23:5 traz בארבעה עשר לחדש; 23:15 não tem o numeral"
+      },
+      {
+       "n": 94,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "\"4 + 20 + n. s.\" é o numeral 4, não versículo"
+      }
+     ],
+     "fonte": [
+      "\"Lv 23:15\" por Lv 23:5",
+      "רַנְלָ֑יִם por רַגְלָ֑יִם",
+      "\"(I)\" por \"(1)\" em 2 a",
+      "\"4\" de \"4 + 20\" virou link"
+     ],
+     "fonte_sha": "a973461a38998fa3",
+     "pt_antes": "ecd68e2e86d7ed0c",
+     "pt_depois": "ecd68e2e86d7ed0c",
+     "links": 114
+    },
+    {
+     "o": 9118,
+     "r": "A",
+     "nota": "Arba, inferência do topônimo e três citações conferem",
+     "fonte_sha": "8b054467daa8a478",
+     "pt_antes": "fe92dad2dbe0e381",
+     "pt_depois": "fe92dad2dbe0e381",
+     "links": 3
+    },
+    {
+     "o": 9119,
+     "r": "C",
+     "nota": "somas com unidades e centenas conferem; duas remissões ajustadas",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": "BDB, אַמָּה³",
+       "tipo": "lexico",
+       "por": "sentido de côvado é II. אַמָּה; אַמָּה só remete a אמם"
+      },
+      {
+       "n": 25,
+       "alvo": "I Chronicles 12:37",
+       "tipo": "versificacao",
+       "por": "ארבעים אלף está em 12:37 no UXLC; 36 é a numeração de van d. H."
+      }
+     ],
+     "fonte_sha": "42fb0347871ca833",
+     "pt_antes": "d00368f6f336ca17",
+     "pt_depois": "d00368f6f336ca17",
+     "links": 81
+    },
+    {
+     "o": 9120,
+     "r": "C",
+     "nota": "particípios conferem; citações do peitoral corrigidas para Êxodo",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Exodus 28:16",
+       "tipo": "emenda",
+       "por": "peitoral: 28:16 traz רבוע יהיה כפול; 30:2 é do altar, já citado"
+      },
+      {
+       "n": 7,
+       "alvo": "Exodus 39:9",
+       "tipo": "contexto",
+       "por": "peitoral: Ex 39:9 traz רבוע היה כפול; Ezequiel foi herdado por engano"
+      }
+     ],
+     "fonte": [
+      "\"breastplate 30:2\" por Ex 28:16"
+     ],
+     "fonte_sha": "b53b244aebdf5d22",
+     "pt_antes": "9c707ebc94f72d2b",
+     "pt_depois": "9c707ebc94f72d2b",
+     "links": 14
+    },
+    {
+     "o": 9121,
+     "r": "A",
+     "nota": "quarta parte, quatro lados e formas com sufixo de Ezequiel conferem",
+     "fonte_sha": "c7fbd76a2f64cc0b",
+     "pt_antes": "824364a3342737e0",
+     "pt_depois": "824364a3342737e0",
+     "links": 8
+    },
+    {
+     "o": 9122,
+     "r": "C",
+     "nota": "Israel e medida ḳab conferem; parêntese nosso trocado por colchete",
+     "edicoes": [
+      {
+       "de": "de um cabo (<i>ḳab</i>) ‹2›",
+       "para": "de um ḳab [cabo] ‹2›",
+       "por": "os parênteses não são do BDB; tradução acrescentada vai entre colchetes"
+      }
+     ],
+     "fonte_sha": "dd14ac76bb88b91e",
+     "pt_antes": "878c149384b1dfc7",
+     "pt_depois": "0334e0cbd9cab32b",
+     "links": 2
+    },
+    {
+     "o": 9123,
+     "r": "C",
+     "nota": "formas plenas e defectivas conferem; três remissões corrigidas",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "Leviticus 19:24",
+       "tipo": "emenda",
+       "por": "19:24 traz ובשנה הרביעת; 19:29 não tem o ordinal"
+      },
+      {
+       "n": 32,
+       "alvo": "I Chronicles 12:11",
+       "tipo": "versificacao",
+       "por": "משמנה הרביעי está em 12:11 no UXLC"
+      },
+      {
+       "n": 41,
+       "alvo": "Ezekiel 10:14",
+       "tipo": "emenda",
+       "por": "Ez 10:14 traz והרביעי פני נשר; Ed 10:14 não tem o ordinal"
+      }
+     ],
+     "fonte": [
+      "\"Lv 19:29\" por Lv 19:24",
+      "\"Ezr 10:14\" por Ez 10:14",
+      "מְזֻוֹת por מְזֻזוֹת"
+     ],
+     "fonte_sha": "5e25e8e04b5b636a",
+     "pt_antes": "3d83cdb367cf8f20",
+     "pt_depois": "3d83cdb367cf8f20",
+     "links": 69
+    },
+    {
+     "o": 9124,
+     "r": "A",
+     "nota": "terceira e quarta gerações e siglas J, E, JE conferem",
+     "fonte_sha": "513765369773c28d",
+     "pt_antes": "ea3aa472b0aa65ec",
+     "pt_depois": "ea3aa472b0aa65ec",
+     "links": 4
+    },
+    {
+     "o": 9125,
+     "r": "A",
+     "nota": "emendas de Lv 20.16 e 18.23 e Hifil conferem",
+     "fonte_sha": "f4bcbd2a88c84c26",
+     "pt_antes": "0d99e290f2fddeeb",
+     "pt_depois": "0d99e290f2fddeeb",
+     "links": 5
+    },
+    {
+     "o": 9126,
+     "r": "A",
+     "nota": "rei de Midiã, citações e formas gregas conferem",
+     "fonte": [
+      "\"n.m.\" por n.pr.m.",
+      "formas gregas sem a sigla 𝔊"
+     ],
+     "fonte_sha": "cdc29a31ddce9ea7",
+     "pt_antes": "cd2a1cce4a7cac04",
+     "pt_depois": "cd2a1cce4a7cac04",
+     "links": 2
+    },
+    {
+     "o": 9127,
+     "r": "C",
+     "nota": "cognatos e usos conferem; Isaías restituído e pessoa verbal completada",
+     "edicoes": [
+      {
+       "de": "‹12› feminino plural תִּרְבַּצְנָה",
+       "para": "‹12›.ª pessoa feminina plural תִּרְבַּצְנָה",
+       "por": "\"3 fpl.\" é 3.ª pessoa feminina plural; o 3 virou link na fonte"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": "Isaiah 11:7",
+       "tipo": "contexto",
+       "por": "Is 11:7 traz ירבצו ילדיהן; Nm 11:7 não tem o verbo"
+      },
+      {
+       "n": 9,
+       "alvo": "Isaiah 14:30",
+       "tipo": "contexto",
+       "por": "Is 14:30 traz לבטח ירבצו; Nm 14:30 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "\"3\" de \"3 fpl.\" virou link",
+      "\"(Je;\" por \"(JE;\" em Nm 22:27",
+      "לַפֶּתַה por לַפֶּתַח",
+      "מַרְבֹּצֹים por מַרְבִּצִים"
+     ],
+     "fonte_sha": "6ef0bc8d89288986",
+     "pt_antes": "855c76b73e580f00",
+     "pt_depois": "e6768c3152d37fa7",
+     "links": 51
+    },
+    {
+     "o": 9128,
+     "r": "A",
+     "nota": "leitura de Du em Is 35.7 e paralelos נוה conferem",
+     "fonte": [
+      "צַדְּיק por צַדִּיק"
+     ],
+     "fonte_sha": "7ff715f68ec5ba51",
+     "pt_antes": "f0ada1ec3b529ce7",
+     "pt_depois": "f0ada1ec3b529ce7",
+     "links": 4
+    },
+    {
+     "o": 9129,
+     "r": "A",
+     "nota": "\"idem\" remete a רבץ; animais selvagens e rebanho conferem",
+     "fonte_sha": "17a78c840f6597cf",
+     "pt_antes": "fb1af99f5ba9cc87",
+     "pt_depois": "fb1af99f5ba9cc87",
+     "links": 2
+    },
+    {
+     "o": 9130,
+     "r": "A",
+     "nota": "raiz, árabe e targúmico conferem",
+     "fonte_sha": "e4dadb2a4022c41a",
+     "pt_antes": "90534795a288694c",
+     "pt_depois": "90534795a288694c",
+     "links": 0
+    },
+    {
+     "o": 9131,
+     "r": "A",
+     "nota": "bezerro cevado e símiles de Ml e Jr conferem",
+     "fonte_sha": "5bb0e6f7969a06d0",
+     "pt_antes": "d5ebcfe457f23616",
+     "pt_depois": "d5ebcfe457f23616",
+     "links": 4
+    },
+    {
+     "o": 9132,
+     "r": "C",
+     "nota": "parentesco e citações conferem; quatro números são capítulos de Gênesis",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Genesis 24",
+       "tipo": "contexto",
+       "por": "\"+ 24 times 24, 25, 26, 27\" enumera capítulos; 24 é Gn 24"
+      },
+      {
+       "n": 4,
+       "alvo": "Genesis 25",
+       "tipo": "contexto",
+       "por": "\"+ 24 times 24, 25, 26, 27\" enumera capítulos; 25 é Gn 25"
+      },
+      {
+       "n": 5,
+       "alvo": "Genesis 26",
+       "tipo": "contexto",
+       "por": "\"+ 24 times 24, 25, 26, 27\" enumera capítulos; 26 é Gn 26"
+      },
+      {
+       "n": 6,
+       "alvo": "Genesis 27",
+       "tipo": "contexto",
+       "por": "\"+ 24 times 24, 25, 26, 27\" enumera capítulos; 27 é Gn 27"
+      }
+     ],
+     "fonte_sha": "daa9f9832128fde5",
+     "pt_antes": "c8d52db1937c8500",
+     "pt_depois": "c8d52db1937c8500",
+     "links": 10
+    },
+    {
+     "o": 9133,
+     "r": "A",
+     "nota": "remissões a II. רב e רבב conferem",
+     "fonte_sha": "b2f9144618946a35",
+     "pt_antes": "7baa3d7383f3bdd6",
+     "pt_depois": "7baa3d7383f3bdd6",
+     "links": 2
+    },
+    {
+     "o": 9134,
+     "r": "A",
+     "nota": "raiz sem glosa, como na fonte",
+     "fonte_sha": "178d3080dfc5ac9b",
+     "pt_antes": "49ec7a382e5aa4c1",
+     "pt_depois": "49ec7a382e5aa4c1",
+     "links": 0
+    },
+    {
+     "o": 9135,
+     "r": "A",
+     "nota": "torrões em Jó 38.38 e 21.33 conferem",
+     "fonte_sha": "dc2d491724615ea4",
+     "pt_antes": "0d90131d9f6cfecf",
+     "pt_depois": "0d90131d9f6cfecf",
+     "links": 2
+    },
+    {
+     "o": 9136,
+     "r": "A",
+     "nota": "leituras propostas em 1Sm 20.19 e 20.41 e grego conferem",
+     "fonte_sha": "c748f8e41872762c",
+     "pt_antes": "4de2455f8fba7971",
+     "pt_depois": "4de2455f8fba7971",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

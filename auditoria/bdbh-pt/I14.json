@@ -1,0 +1,383 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I14",
+   "quando": "2026-12-26T02:21:51+00:00",
+   "resultado": {
+    "A": 3,
+    "C": 13
+   },
+   "artigos": [
+    {
+     "o": 5203,
+     "r": "A",
+     "nota": "Jz 13:21.22 está no livro; conservado, embora o verbo só ocorra no v. 22",
+     "escaner": {
+      "pagina": 560,
+      "leitura": "O livro traz \"Ju 13^{21.22}\" entre Gn 20:7 (E) e 2 S 12:14; a citação dupla é do próprio BDB.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "77d5d459193a4463",
+     "pt_antes": "fd6f12b6019b5797",
+     "pt_depois": "fd6f12b6019b5797",
+     "links": 417
+    },
+    {
+     "o": 5235,
+     "r": "C",
+     "nota": "sigla antes de 𝔙 é 𝔖, não 𝔊",
+     "edicoes": [
+      {
+       "de": "𝔊 𝔙 <i>emboscada</i>",
+       "para": "𝔖 𝔙 <i>emboscada</i>",
+       "por": "o impresso traz 𝔖 (Peshitta)"
+      }
+     ],
+     "fonte": [
+      "\"𝔊 𝔙 ambush\": a fonte digital trocou 𝔖 por 𝔊"
+     ],
+     "escaner": {
+      "pagina": 561,
+      "leitura": "O livro traz \"𝔊 (ἔνεδρα), 𝔖 𝔙 ambush\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "16384f2b1b447f04",
+     "pt_antes": "0de057705c2bf175",
+     "pt_depois": "d577e5755e07c189",
+     "links": 2
+    },
+    {
+     "o": 5237,
+     "r": "C",
+     "nota": "lema de Jó 38:32 é מַזָּרוֹת, com ר",
+     "edicoes": [
+      {
+       "de": "† מַזָּלוֹת",
+       "para": "† מַזָּרוֹת",
+       "por": "o impresso traz o lema com ר"
+      }
+     ],
+     "resumo": "מַזָּרוֹת (Jó 38:32), subst. fem. pl.; prov. = מַזָּלוֹת, constelações; talvez uma estrela ou constelação específica",
+     "fonte": [
+      "lema \"מַזָּלוֹת\": o livro traz מַזָּרוֹת"
+     ],
+     "escaner": {
+      "pagina": 561,
+      "leitura": "O lema impresso é מַזָּרוֹת, com ר: \"prob. = מַזָּלוֹת q.v. supr. (on ר = ל ...)\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d60d72bca316e2a8",
+     "pt_antes": "d6f39b8b5ff9f5b3",
+     "pt_depois": "064b81daaba9a90d",
+     "links": 1
+    },
+    {
+     "o": 5388,
+     "r": "C",
+     "nota": "segunda forma do lema é מִכְסָה",
+     "edicoes": [
+      {
+       "de": "מֶ֫כֶס  [מִנְסָה]",
+       "para": "מֶ֫כֶס, [מִכְסָה]",
+       "por": "o impresso traz מִכְסָה, precedido de vírgula"
+      }
+     ],
+     "fonte": [
+      "\"[מִנְסָה]\": o livro traz [מִכְסָה]"
+     ],
+     "escaner": {
+      "pagina": 569,
+      "leitura": "O livro traz \"מֶ֫כֶס, [מִכְסָה] v. כסס\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "d408c4c1c07db55f",
+     "pt_antes": "d408c4c1c07db55f",
+     "pt_depois": "1ce27ad3236715e8",
+     "links": 1
+    },
+    {
+     "o": 5407,
+     "r": "C",
+     "nota": "proposta de Giesebrecht em Jr 51:11 é מִרְטוּ",
+     "edicoes": [
+      {
+       "de": "מִדְטוּ",
+       "para": "מִרְטוּ",
+       "por": "o impresso traz ר, não ד"
+      }
+     ],
+     "fonte": [
+      "\"מִדְטוּ\": o livro traz מִרְטוּ"
+     ],
+     "escaner": {
+      "pagina": 570,
+      "leitura": "O livro traz \"Gie prop. מִרְטוּ הַשּׁ׳ polish\", com ר.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "b5259bcc84a1475c",
+     "pt_antes": "2a424f366ea7dd9f",
+     "pt_depois": "317896b33d2e1f08",
+     "links": 257
+    },
+    {
+     "o": 5425,
+     "r": "C",
+     "nota": "artigo truncado completado: trapo, plural מְלָחִים, Jr 38:11.12",
+     "edicoes": [
+      {
+       "de": "<b>substantivo</b> [<b>masculino</b>",
+       "para": "<b>substantivo</b> [<b>masculino</b>] <b>trapo</b>; somente pl. מְלָחִים ‹+Jeremiah 38:11|Je 38:11›, ‹+Jeremiah 38:12|12› (‖ סְחָבוֹת).",
+       "por": "trecho perdido, copiado do impresso"
+      }
+     ],
+     "resumo": "I. מֶ֫לַח ou מָלָח: substantivo masculino; trapo (somente plural, Jr 38:11-12)",
+     "fonte": [
+      "artigo truncado depois de \"n.[m.\""
+     ],
+     "escaner": {
+      "pagina": 571,
+      "leitura": "\"† I. [מֶ֫לַח or מָלָח] n.[m.] rag; only pl. מְלָחִים Je 38^{11.12} (‖ סְחָבוֹת).\"",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5e65148b57e74b80",
+     "pt_antes": "fcd3ea0bee36f191",
+     "pt_depois": "73dfffa19fd32c02",
+     "links": 0
+    },
+    {
+     "o": 5438,
+     "r": "C",
+     "nota": "2 S 13:17 confirmado; a outra citação é Jz 9:6",
+     "refs": [
+      {
+       "n": 83,
+       "alvo": "Judges 9:6",
+       "tipo": "emenda",
+       "por": "o impresso traz Ju 9^6; em Jz 9:6 Abimeleque é feito rei"
+      }
+     ],
+     "fonte": [
+      "\"Ju 9:5\": o livro traz Ju 9:6"
+     ],
+     "escaner": {
+      "pagina": 573,
+      "leitura": "O livro traz \"ins. also 2 S 13^{17} 𝔊 Th We Dr Kit Bu\" e \"cf. also Ju 9^6\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4aa270d712f9cf82",
+     "pt_antes": "e7dc82e760b5cb28",
+     "pt_depois": "e7dc82e760b5cb28",
+     "links": 209
+    },
+    {
+     "o": 5447,
+     "r": "A",
+     "nota": "לָכַד está no livro, embora Dn 11:21 traga הֶחֱזִיק",
+     "escaner": {
+      "pagina": 574,
+      "leitura": "O livro traz \"c. לָכַד Dn 11^{21}\"; a divergência em relação ao texto bíblico é do próprio BDB.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "cc5c26582ec64367",
+     "pt_antes": "aca2cbba891d4805",
+     "pt_depois": "aca2cbba891d4805",
+     "links": 94
+    },
+    {
+     "o": 5499,
+     "r": "C",
+     "nota": "Ez 7:27 repetido no livro; 1 S 24:28 impresso, erro por 14:28",
+     "refs": [
+      {
+       "n": 408,
+       "alvo": "I Samuel 14:28",
+       "tipo": "emenda",
+       "por": "o impresso traz 1 S 24:28, inexistente; 14:28 traz אִישׁ מֵהָעָם, a construção citada, ausente de 24:8"
+      }
+     ],
+     "fonte": [
+      "\"1 S 24:8\": o livro traz 24:28, erro do próprio BDB por 14:28",
+      "Ez 7:27 aparece duas vezes também no livro"
+     ],
+     "escaner": {
+      "pagina": 580,
+      "leitura": "Em 2 f, \"Ez 7^{27} (...), 16^{61} 7^{27} 35^{11}\". Em 3 a, \"Nu 25^6 1 S 24^{28}+\", versículo inexistente.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7d6bfa1462e0b9c5",
+     "pt_antes": "d00e76be84547081",
+     "pt_depois": "d00e76be84547081",
+     "links": 955
+    },
+    {
+     "o": 5546,
+     "r": "C",
+     "nota": "segunda citação de Reis é 2 Rs 21:1",
+     "refs": [
+      {
+       "n": 121,
+       "alvo": "II Kings 21:1",
+       "tipo": "emenda",
+       "por": "o impresso traz 21:1; Manassés está no versículo"
+      }
+     ],
+     "fonte": [
+      "\"20:21\" repetido: o livro traz 21:1"
+     ],
+     "escaner": {
+      "pagina": 586,
+      "leitura": "O livro traz \"2 K 20^{21} 21^1 + 9 t. Kings, 12 t. Chr\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0bf39b902d19d5c6",
+     "pt_antes": "b4b37b7124605922",
+     "pt_depois": "b4b37b7124605922",
+     "links": 124
+    },
+    {
+     "o": 5602,
+     "r": "C",
+     "nota": "árabe: uma só palavra com duas vocalizações, مَعًى e مِعًى",
+     "edicoes": [
+      {
+       "de": "مّعَّى / مِعٍى",
+       "para": "مَعًى / مِعًى",
+       "por": "vogais conforme o impresso"
+      }
+     ],
+     "fonte": [
+      "\"مّعَّى / مِعٍى\": o livro traz مَعًى / مِعًى, em grafia única com dupla vocalização"
+     ],
+     "escaner": {
+      "pagina": 588,
+      "leitura": "O livro traz uma só palavra árabe, com fatha e kasra no mīm e tanwin fatha no ʿayn: مَعًى / مِعًى, sem shadda.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "f4768eb02a9cff82",
+     "pt_antes": "91579bcf05208279",
+     "pt_depois": "4ae72ffd8a6e1539",
+     "links": 41
+    },
+    {
+     "o": 6001,
+     "r": "A",
+     "nota": "Gn 37:27 confirmado entre Gn 18:30 e Nm 12:12",
+     "escaner": {
+      "pagina": 609,
+      "leitura": "O livro traz \"18^{30} אַל־נָא יִחַר לַאדֹנָי, 37^{27} Nu 12^{12}\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "1612ac5c538e767f",
+     "pt_antes": "e85bb133c97c6146",
+     "pt_depois": "e85bb133c97c6146",
+     "links": 98
+    },
+    {
+     "o": 6019,
+     "r": "C",
+     "nota": "paralelo de Sl 89:39 é מָאַס",
+     "edicoes": [
+      {
+       "de": "מָאַם",
+       "para": "מָאַס",
+       "por": "o impresso traz ס final, não ם"
+      }
+     ],
+     "fonte": [
+      "\"מָאַם\": o livro traz מָאַס"
+     ],
+     "escaner": {
+      "pagina": 611,
+      "leitura": "O livro traz \"and זָנַח, מָאַס v^{39}\", com samekh.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "dfa4bc629f573bc9",
+     "pt_antes": "bef979478446aa4e",
+     "pt_depois": "aaa2752f1a687df5",
+     "links": 4
+    },
+    {
+     "o": 6036,
+     "r": "C",
+     "nota": "o livro traz \"Mand. denom.\", não \"demon\"",
+     "edicoes": [
+      {
+       "de": "compara o demônio mandeu ܢܒܰܙ",
+       "para": "compara o denominativo mandeu ܢܒܰܙ",
+       "por": "o impresso traz \"denom.\", abreviação de denominativo"
+      }
+     ],
+     "fonte": [
+      "\"Mand. denom.\" é do próprio livro; talvez erro por \"demon\", não corrigido"
+     ],
+     "escaner": {
+      "pagina": 613,
+      "leitura": "O livro traz \"Thes comp. Mand. denom. ܢܒܰܙ = נבאז (Cod. Nasar. Norberg.)\".",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "5729760bae35eeab",
+     "pt_antes": "68f798191f577dec",
+     "pt_depois": "f1b30c5157db43c8",
+     "links": 1
+    },
+    {
+     "o": 6037,
+     "r": "C",
+     "nota": "119:6 não existe no livro nesse ponto; link desativado",
+     "edicoes": [
+      {
+       "de": "ה—ָloc., ‹23›‹24›",
+       "para": "ה—ָ loc., ‹23›, ‹24›",
+       "por": "separação dos termos"
+      }
+     ],
+     "refs": [
+      {
+       "n": 23,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "número intruso da fonte digital, ausente do impresso"
+      }
+     ],
+     "fonte": [
+      "\"119:6\" antes de Gn 15:5 é intruso: não está no livro"
+     ],
+     "escaner": {
+      "pagina": 613,
+      "leitura": "O livro traz \"sq. ה—ָ loc., Gn 15^5 (שָׁמַ֫יְמָה)\", sem 119:6; Sl 119:6 só aparece na acepção 2.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "a741e6416b23d1c5",
+     "pt_antes": "681333680247542e",
+     "pt_depois": "016a4bb1036bb4a8",
+     "links": 82
+    },
+    {
+     "o": 6041,
+     "r": "C",
+     "nota": "forma igualada a נבעי é מַבֻּעֵי",
+     "edicoes": [
+      {
+       "de": "מַכֻּעֵי",
+       "para": "מַבֻּעֵי",
+       "por": "o impresso traz ב, não כ"
+      }
+     ],
+     "fonte": [
+      "\"מַכֻּעֵי\": o livro traz מַבֻּעֵי"
+     ],
+     "escaner": {
+      "pagina": 614,
+      "leitura": "O livro traz \"Bu suggests נבעי = מַבֻּעֵי as poss.\", com ב.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0a60a0cc37d5709d",
+     "pt_antes": "ade9e3003e69f6a8",
+     "pt_depois": "040b0de3ea04b338",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

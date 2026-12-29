@@ -1,0 +1,195 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L049",
+   "quando": "2026-12-24T19:01:45+00:00",
+   "resultado": {
+    "A": 11,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 2240,
+     "r": "A",
+     "nota": "mirra de fluxo, jubileu e ano sabático conferem; dez links no lugar",
+     "fonte_sha": "1ab713c7cb4df50c",
+     "pt_antes": "a48424db3ef3bc12",
+     "pt_depois": "a48424db3ef3bc12",
+     "links": 10
+    },
+    {
+     "o": 2241,
+     "r": "A",
+     "nota": "símile de Che com elipse e maldição de Pr 26.2 conferem",
+     "fonte_sha": "e8731de1eee5acc2",
+     "pt_antes": "3aabc2530c13c17c",
+     "pt_depois": "3aabc2530c13c17c",
+     "links": 3
+    },
+    {
+     "o": 2242,
+     "r": "C",
+     "nota": "\"del. 𝔖 Co\" indica quem suprime; Ez 42.10 é a leitura emendada, link certo",
+     "edicoes": [
+      {
+       "de": "(suprima-se 𝔖 Co no v. ‹4› b;",
+       "para": "(𝔖 Co suprimem no v. ‹4› b;",
+       "por": "del. 𝔖 Co = a Siríaca e Cornill suprimem a palavra; o PT mandava suprimir 𝔖 Co"
+      }
+     ],
+     "fonte": [
+      "parênteses desequilibrados: \"12 times more in Ezek.) of wh. Co del. 2, cf. supr.)\""
+     ],
+     "fonte_sha": "36ec0584f1210466",
+     "pt_antes": "11c91792b045d4a6",
+     "pt_depois": "c9eb222a462d5fbe",
+     "links": 22
+    },
+    {
+     "o": 2243,
+     "r": "A",
+     "nota": "árabe دردار e etíope ደንደር junto das línguas certas; Gn 3.18 e Os 10.8",
+     "fonte_sha": "2b23bcd3c51bba51",
+     "pt_antes": "3f3a344a1c72766f",
+     "pt_depois": "3f3a344a1c72766f",
+     "links": 2
+    },
+    {
+     "o": 2244,
+     "r": "C",
+     "nota": "gênero em Jó 3.4; Is 58.2 e Lm 4.4 (אין + ל) conferem",
+     "edicoes": [
+      {
+       "de": "<i>não cuide dela Eloah</i> ‹162›",
+       "para": "<i>não cuide dele Eloah</i> ‹162›",
+       "por": "o objeto é \"o dia\" (הַיּוֹם הַהוּא, Jó 3.4), masculino"
+      }
+     ],
+     "fonte": [
+      "\"Is 55:2\" para יִדְרְשׁוּן: a forma está em Is 58.2 (link já corrigido pela tabela)",
+      "parêntese não fechado em \"(cf. Qal 5\" no Nifal 3"
+     ],
+     "fonte_sha": "f3439d737c708c0b",
+     "pt_antes": "6f0c870b2db1f7f0",
+     "pt_depois": "ff6d7e7d6b19404f",
+     "links": 185
+    },
+    {
+     "o": 2245,
+     "r": "A",
+     "nota": "midraxe dos Reis e de Ido, 2Cr 24.27 e 13.22, conferem",
+     "fonte_sha": "8f5a24df84c2da01",
+     "pt_antes": "a53cb71b4c70bb57",
+     "pt_depois": "a53cb71b4c70bb57",
+     "links": 2
+    },
+    {
+     "o": 2246,
+     "r": "A",
+     "nota": "assírio dišû Pi e jussivo תַּדְשֵׁא conferem; Je 50.11 remete a דּוּשׁ",
+     "fonte": [
+      "דָּשָׁא em Je 50:11: o UXLC traz דָשָׁה"
+     ],
+     "fonte_sha": "efe6cbde02b260af",
+     "pt_antes": "d0a56b823386d881",
+     "pt_depois": "d0a56b823386d881",
+     "links": 5
+    },
+    {
+     "o": 2247,
+     "r": "A",
+     "nota": "sabeu, aramaico e siríaco no lugar; símiles de 2Rs 19.26 e Sl 37.2 conferem",
+     "fonte_sha": "3a7f6f88d65f199f",
+     "pt_antes": "cf83c5274771b19a",
+     "pt_depois": "cf83c5274771b19a",
+     "links": 16
+    },
+    {
+     "o": 2248,
+     "r": "C",
+     "nota": "substantivo דֶּשֶׁן glosado como adjetivo; Piel denominativo e Hotpael conferem",
+     "edicoes": [
+      {
+       "de": "cf. hebraico pós-bíblico דֶּשֶׁן <i>gordo</i>",
+       "para": "cf. hebraico pós-bíblico דֶּשֶׁן <i>gordura</i>",
+       "por": "דֶּשֶׁן é substantivo (fat = gordura); o adjetivo é דָּשֵׁן"
+      }
+     ],
+     "fonte": [
+      "מֵחֶלֶב em Is 34:6: o UXLC traz מֵחֵלֶב"
+     ],
+     "fonte_sha": "2b1e5c2969e480c5",
+     "pt_antes": "f658e1c822f4c4f8",
+     "pt_depois": "bf16d8e6afa25fb3",
+     "links": 20
+    },
+    {
+     "o": 2249,
+     "r": "C",
+     "nota": "citação do Sl 63 corrigida; cinzas de Lv 1.16, 4.12 e 6.3-4 conferem",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "Psalms 63:6",
+       "tipo": "emenda",
+       "por": "o símile כְּמוֹ חֵלֶב וָדֶשֶׁן está em Sl 63.6, que o próprio artigo cita no link 1; 63.5 não tem דשן"
+      }
+     ],
+     "fonte": [
+      "\"ψ 63:5\" na acepção 1, contra \"ψ 63:6\" no início do artigo"
+     ],
+     "fonte_sha": "e6923f7da66e49b0",
+     "pt_antes": "3015fb6f8dadd659",
+     "pt_depois": "3015fb6f8dadd659",
+     "links": 18
+    },
+    {
+     "o": 2250,
+     "r": "A",
+     "nota": "Sl 92.15 e 22.30, emendas de Brüll e Renan conferem",
+     "fonte_sha": "f5fe0b750b205ad7",
+     "pt_antes": "d8bc7780662e5221",
+     "pt_depois": "d8bc7780662e5221",
+     "links": 5
+    },
+    {
+     "o": 2251,
+     "r": "A",
+     "nota": "Dt 33.2 e emendas de Di conferem; לַפִּידִם está em Êx 20.18",
+     "fonte_sha": "9686dd69e38c5b4d",
+     "pt_antes": "e019814b9c7b26a8",
+     "pt_depois": "e019814b9c7b26a8",
+     "links": 35
+    },
+    {
+     "o": 2252,
+     "r": "A",
+     "nota": "Datã, rubenita filho de Eliabe; repetições de Nm 16.27 e 26.9 conferem",
+     "fonte_sha": "602d71adad47a34f",
+     "pt_antes": "513720f66073adb5",
+     "pt_depois": "513720f66073adb5",
+     "links": 8
+    },
+    {
+     "o": 2253,
+     "r": "A",
+     "nota": "Δωθαειμ e as duas formas de Gn 37.17 conferem",
+     "fonte_sha": "60e48bff1d09089f",
+     "pt_antes": "01104ee24001ce3e",
+     "pt_depois": "01104ee24001ce3e",
+     "links": 3
+    },
+    {
+     "o": 2254,
+     "r": "A",
+     "nota": "quinta letra, numeral 5 só no hebraico pós-bíblico",
+     "fonte_sha": "992c8e6095651d8f",
+     "pt_antes": "f9388acc52785246",
+     "pt_depois": "f9388acc52785246",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

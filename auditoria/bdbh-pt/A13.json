@@ -1,0 +1,98 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A13",
+   "quando": "2026-12-24T15:39:55+00:00",
+   "resultado": {
+    "A": 6,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 955,
+     "r": "A",
+     "nota": "272 links, críticas textuais, 1 d α–δ e nota sobre מֵעִם conferidos; REF adequadas",
+     "fonte": [
+      "שָׁכֵב na remissão, por שָׁכַב",
+      "מֵאתִּי, com vocalização defeituosa, junto de 1 K 22:24"
+     ],
+     "fonte_sha": "df6ff01e0e1bf8aa",
+     "pt_antes": "8ac9b81c51c9da31",
+     "pt_depois": "8ac9b81c51c9da31",
+     "links": 272
+    },
+    {
+     "o": 964,
+     "r": "A",
+     "nota": "hipótese egípcia Chetem, grafias gregas e três citações de Números conferem",
+     "fonte_sha": "832ababe6b391fd4",
+     "pt_antes": "99d55d28992f4e79",
+     "pt_depois": "99d55d28992f4e79",
+     "links": 4
+    },
+    {
+     "o": 968,
+     "r": "A",
+     "nota": "contagens de Quis (8) e Balaão (14) somadas e exatas",
+     "fonte_sha": "df43096f6bb4f129",
+     "pt_antes": "fb793dbc60ce4172",
+     "pt_depois": "fb793dbc60ce4172",
+     "links": 39
+    },
+    {
+     "o": 972,
+     "r": "A",
+     "nota": "יְאָֽתְרַי confirmado em 1 Cr 6:6; antepassado de Asafe em 6:26",
+     "fonte_sha": "5d8de83c3d385b46",
+     "pt_antes": "cd80db1550c13dba",
+     "pt_depois": "cd80db1550c13dba",
+     "links": 2
+    },
+    {
+     "o": 976,
+     "r": "A",
+     "nota": "id. remete a galeria/pórtico; Qerê, Ketiv e supressão de Co corretos",
+     "fonte_sha": "e8406c8f0f257612",
+     "pt_antes": "97d3e0394fa71cb6",
+     "pt_depois": "97d3e0394fa71cb6",
+     "links": 5
+    },
+    {
+     "o": 981,
+     "r": "P",
+     "nota": "destinos 118 e 302 seguem sem prova; restante conferido, uma pontuação corrigida",
+     "edicoes": [
+      {
+       "de": "‹377› e outros. בְּעֶרְכְּךָ",
+       "para": "‹377› e outros: בְּעֶרְכְּךָ",
+       "por": "o ponto de al. virou ponto final e separava a citação de sua expressão hebraica"
+      }
+     ],
+     "fonte": [
+      "1 S 17:11 (I.7 b): o versículo não traz בְּ",
+      "ψ 109:25 (III.4): o texto traz יְנִיעוּן רֹאשָׁם, sem בְּ",
+      "גָּעַר: proposes to protest loudly, por prop. (propriamente)",
+      "חֹדֶשׁ בְּהֹדֶשׁ, por בְּחֹדֶשׁ",
+      "הִכָּהַ, שָׁחַק, עָשָׁה בַזָּהָב, רֹאֹשׁ: pontuação defeituosa por הִכָּה, שָׂחַק, עָשָׂה, רֹאשׁ",
+      "Ju 8:57, por 9:57 (destino já corrigido)"
+     ],
+     "impresso": "Em I.7 b, a citação entre Dt 33:26 e Na 3:9 (digital: 1 S 17:11); em III.4, a primeira citação de הֵנִיעַ בְּרֹאשׁ (digital: ψ 109:25).",
+     "fonte_sha": "6e8bb37a81aabd53",
+     "pt_antes": "62849a98915e9df9",
+     "pt_depois": "e723bb57db901989",
+     "links": 431
+    },
+    {
+     "o": 982,
+     "r": "A",
+     "nota": "sinais < e > preservados; Ketiv/Qerê de Is 25:10 e Jó 9:30 corretos",
+     "fonte_sha": "daf2e1bd02f51ab5",
+     "pt_antes": "6976b9a65acfd038",
+     "pt_depois": "6976b9a65acfd038",
+     "links": 11
+    }
+   ]
+  }
+ ]
+}

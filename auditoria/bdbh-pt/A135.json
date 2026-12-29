@@ -1,0 +1,158 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A135",
+   "quando": "2026-12-25T21:26:33+00:00",
+   "resultado": {
+    "A": 9,
+    "C": 1,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 9046,
+     "r": "A",
+     "nota": "538 links, troncos e emendas (Ex 34:35, 2 Sm 17:17, Dt 5:24) conferem",
+     "fonte": [
+      "\"רְלֹא יִרְאוּ\" por ולא (Ne 4:5)",
+      "\"1 S 17:17\" por 2 S 17:17",
+      "\"Ex 34:25\" por 34:35",
+      "\"Dt 34; 1 b\" por Dt 34:1 b"
+     ],
+     "fonte_sha": "7215399be04d02ca",
+     "pt_antes": "a5ab0bb7a6c89f33",
+     "pt_depois": "a5ab0bb7a6c89f33",
+     "links": 538
+    },
+    {
+     "o": 9058,
+     "r": "A",
+     "nota": "Jó 41:1, I. מַרְאָה e variante de 2 Sm 23:21 conferem",
+     "fonte": [
+      "\"v. i. מַרְאָה supr.\": \"i.\" é o numeral I. do homônimo"
+     ],
+     "fonte_sha": "83238eb4740bf285",
+     "pt_antes": "f693a6d3ddfbfb71",
+     "pt_depois": "f693a6d3ddfbfb71",
+     "links": 77
+    },
+    {
+     "o": 9061,
+     "r": "C",
+     "nota": "Js 18:7 não traz בֶן־ראובן; a pedra de Boã está em 18:17",
+     "refs": [
+      {
+       "n": 47,
+       "alvo": "Joshua 18:17",
+       "tipo": "emenda",
+       "por": "בֶן־ר׳ como tribo: UXLC 18:17 traz אבן בהן בן ראובן, como 15:6; 18:7 traz só וגד וראובן"
+      }
+     ],
+     "fonte": [
+      "\"18:7\" por 18:17 em \"בֶן־ר׳ as tribe Jos 15:6; 18:7\"",
+      "\"7:20\" por 7:30 em Números"
+     ],
+     "fonte_sha": "188d4758f49f2365",
+     "pt_antes": "55c4ae0492f99af2",
+     "pt_depois": "55c4ae0492f99af2",
+     "links": 48
+    },
+    {
+     "o": 9062,
+     "r": "A",
+     "nota": "coletivo com artigo, 1 Cr 12:38 e siglas D/P conferem",
+     "fonte": [
+      "parêntese final sem abertura em \"cf. Dt 4:43.)\""
+     ],
+     "fonte_sha": "4a28ae92f94f9b9a",
+     "pt_antes": "39f92f01c3f53ff9",
+     "pt_depois": "39f92f01c3f53ff9",
+     "links": 18
+    },
+    {
+     "o": 9067,
+     "r": "A",
+     "nota": "cognatos, 𝔊 ἁδροί/μονόκερως, 𝔙 e figuras de José e Edom conferem",
+     "fonte": [
+      "\"כְּתוֹעֲפוֹה\" por כתועפת (Nu 23:22)",
+      "\"רַתָּרֶם\" por ותרם (Sl 92:11)"
+     ],
+     "fonte_sha": "a09093f7f0af5fd4",
+     "pt_antes": "a8a4eaf5d1dcd933",
+     "pt_depois": "a8a4eaf5d1dcd933",
+     "links": 19
+    },
+    {
+     "o": 9068,
+     "r": "A",
+     "nota": "concubina de Naor, Gn 22:24 e formas gregas conferem",
+     "fonte": [
+      "\"Gn 22:23\" por 22:24"
+     ],
+     "fonte_sha": "b689575c87a35321",
+     "pt_antes": "41a4b643b6981628",
+     "pt_depois": "41a4b643b6981628",
+     "links": 1
+    },
+    {
+     "o": 9070,
+     "r": "A",
+     "nota": "II. רמה é o topônimo sob רום; destinos corretos e ordem igual à fonte",
+     "fonte_sha": "abc1fe96fbfa65fb",
+     "pt_antes": "17a39eb5dcf1e0c7",
+     "pt_depois": "17a39eb5dcf1e0c7",
+     "links": 2
+    },
+    {
+     "o": 9071,
+     "r": "A",
+     "nota": "remissão abre o verbo רוּשׁ, \"ser pobre\", como pedido",
+     "fonte_sha": "7a6a950cb47f9d40",
+     "pt_antes": "f20884955f2ce218",
+     "pt_depois": "f20884955f2ce218",
+     "links": 1
+    },
+    {
+     "o": 9072,
+     "r": "A",
+     "nota": "oito acepções, Os 4:13, 2 Sm 2:25, Jr 18:16 e I. חול conferem",
+     "fonte": [
+      "\"Ho 7:13\" por 4:13",
+      "\"2 S 8:25\" por 2:25",
+      "\"Je 8:16\" por 18:16"
+     ],
+     "fonte_sha": "b0671070edf9a4ec",
+     "pt_antes": "7f9eae354043f996",
+     "pt_depois": "7f9eae354043f996",
+     "links": 233
+    },
+    {
+     "o": 9075,
+     "r": "P",
+     "nota": "Jz 20:37 não traz o lema; 20:39 (הָרִאשֹׁנָה) e 20:32 (כְּבָרִאשֹׁנָה) são ambos possíveis",
+     "fonte": [
+      "\"f. רִאשֹׁנָה Ju 20:37\": versículo sem o lema",
+      "\"Ho 2:19\" por 2:9",
+      "\"Ec 17:10\" por 7:10",
+      "\"Jb 15:17\" por 15:7"
+     ],
+     "impresso": "número do versículo de Juízes 20 logo após \"f. רִאשֹׁנָה\", na lista de formas de רִאשׁוֹן",
+     "fonte_sha": "c314da7a43412670",
+     "pt_antes": "da30d71063137e62",
+     "pt_depois": "da30d71063137e62",
+     "links": 131
+    },
+    {
+     "o": 9077,
+     "r": "A",
+     "nota": "remissão abre o verbete completo de מְרַאֲשׁוֹת, 1 Sm 26:12",
+     "fonte_sha": "492641daa889f608",
+     "pt_antes": "8c7488b60069c4f2",
+     "pt_depois": "8c7488b60069c4f2",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

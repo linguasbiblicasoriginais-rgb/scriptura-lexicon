@@ -1,0 +1,520 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L102",
+   "quando": "2026-12-25T00:05:16+00:00",
+   "resultado": {
+    "C": 4,
+    "A": 35,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 4224,
+     "r": "C",
+     "nota": "onze destinos corrigidos; 'and' residual, abreviação 'coll.' e marca intrusa sanados",
+     "edicoes": [
+      {
+       "de": "351, and n. 9",
+       "para": "351, e n. 9",
+       "por": "inglês residual"
+      },
+      {
+       "de": "abs. יוֹשֵׁב (coll.) ‹278›",
+       "para": "abs. יוֹשֵׁב (colet.) ‹278›",
+       "por": "abreviação inglesa; o artigo usa 'colet.'"
+      },
+      {
+       "de": "(< <span dir=\"rtl\">נִשְׁבַּתְּ",
+       "para": "(< נִשְׁבַּתְּ",
+       "por": "marca HTML intrusa"
+      }
+     ],
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "Ezra 9:3",
+       "tipo": "emenda",
+       "por": "וָאֵשְׁבָה está em Ed 9:3; Ez 9:3 não tem o verbo"
+      },
+      {
+       "n": 38,
+       "alvo": "Joshua 2:15",
+       "tipo": "emenda",
+       "por": "a forma pausal יוֹשָׁבֶת está em Js 2:15"
+      },
+      {
+       "n": 90,
+       "alvo": "Proverbs 31:23",
+       "tipo": "emenda",
+       "por": "בְּשִׁבְתּוֹ עִם־זִקְנֵי־אָרֶץ está em Pv 31:23"
+      },
+      {
+       "n": 124,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "remete à construção com עַל acima, no próprio artigo, não ao verbete"
+      },
+      {
+       "n": 140,
+       "alvo": "Isaiah 37:27",
+       "tipo": "contexto",
+       "por": "fim do v. 27 de Is 37, igualado na fonte a 2 Rs 19:26"
+      },
+      {
+       "n": 159,
+       "alvo": "II Samuel 19:33",
+       "tipo": "emenda",
+       "por": "בְּשִׁיבָתוֹ está em 2 Sm 19:33, como no verbete שִׁיבָה"
+      },
+      {
+       "n": 177,
+       "alvo": "Psalms 125:1",
+       "tipo": "emenda",
+       "por": "הַר־צִיּוֹן ... לְעוֹלָם יֵשֵׁב está em Sl 125:1"
+      },
+      {
+       "n": 270,
+       "alvo": "Exodus 23:31",
+       "tipo": "emenda",
+       "por": "יֹשְׁבֵי הָאָרֶץ está em Êx 23:31"
+      },
+      {
+       "n": 284,
+       "alvo": "Isaiah 6:11",
+       "tipo": "emenda",
+       "por": "מֵאֵין יוֹשֵׁב está em Is 6:11"
+      },
+      {
+       "n": 326,
+       "alvo": "Jeremiah 6:8",
+       "tipo": "emenda",
+       "por": "אֶרֶץ לוֹא נוֹשָׁבָה está em Jr 6:8"
+      },
+      {
+       "n": 338,
+       "alvo": "Leviticus 23:43",
+       "tipo": "emenda",
+       "por": "הוֹשַׁבְתִּי está em Lv 23:43"
+      }
+     ],
+     "fonte": [
+      "'Ez 9:3' por Ezr 9:3",
+      "'Jos 2:5' por 2:15",
+      "'Pr 31:22' por 31:23",
+      "'2 S 19:25' por 19:33",
+      "'ψ 121:1' por 125:1",
+      "'Ex 23:21' por 23:31",
+      "'Is 6:4' por 6:11",
+      "'Je 6:3' por 6:8",
+      "'Lv 23:33' por 23:43",
+      "'proposes give a dwelling' por prop. = propriamente",
+      "parêntese sem abertura depois de 'La 4:21'"
+     ],
+     "fonte_sha": "74fac57191df814a",
+     "pt_antes": "59416c596fc03387",
+     "pt_depois": "0a53bec889e10385",
+     "links": 398
+    },
+    {
+     "o": 4225,
+     "r": "C",
+     "nota": "'del.' com siglas é relato, não ordem; glosas e seis citações conferem",
+     "edicoes": [
+      {
+       "de": "mas suprima-se שׁ׳ We Dr Bu",
+       "para": "mas We Dr Bu suprimem שׁ׳",
+       "por": "del. com siglas informa quem suprime"
+      }
+     ],
+     "fonte_sha": "d48d654d18f87d9a",
+     "pt_antes": "2c9190a873b6ab95",
+     "pt_depois": "0823c3aa13614a1d",
+     "links": 7
+    },
+    {
+     "o": 4226,
+     "r": "A",
+     "nota": "emenda בְּשִׁבְתּוֹ e remissões a ישב e שוב conferem",
+     "fonte_sha": "e94cec5bbcad95df",
+     "pt_antes": "27756d3858cf90c7",
+     "pt_depois": "27756d3858cf90c7",
+     "links": 2
+    },
+    {
+     "o": 4227,
+     "r": "A",
+     "nota": "14.ª turma e variantes gregas Γελβα e Ιεσβααλ conferem",
+     "fonte_sha": "987cd865610f1e6a",
+     "pt_antes": "8a5a3a002044227f",
+     "pt_depois": "8a5a3a002044227f",
+     "links": 1
+    },
+    {
+     "o": 4228,
+     "r": "A",
+     "nota": "paralelo יָשָׁבְעָם e leitura אִישׁ־בֹּשֶׁת conferem",
+     "fonte_sha": "cd5771c624e13397",
+     "pt_antes": "3b564b92047b3f6f",
+     "pt_depois": "3b564b92047b3f6f",
+     "links": 2
+    },
+    {
+     "o": 4229,
+     "r": "A",
+     "nota": "Ketiv/Qere, leitura בְגֹב e transposição para o v. 15 conferem",
+     "fonte_sha": "d1ca6c07267857e5",
+     "pt_antes": "ac9449efabfeb34a",
+     "pt_depois": "ac9449efabfeb34a",
+     "links": 2
+    },
+    {
+     "o": 4230,
+     "r": "A",
+     "nota": "filho de Hemã, 1 Cr 25:4 e 25:24, e formas gregas conferem",
+     "fonte_sha": "0af7597fb7fddd63",
+     "pt_antes": "7f52709c2582e69c",
+     "pt_depois": "7f52709c2582e69c",
+     "links": 2
+    },
+    {
+     "o": 4231,
+     "r": "A",
+     "nota": "glosa do nome e paralelo fenício ישבעל conferem",
+     "fonte_sha": "d9cdfd71e32dde98",
+     "pt_antes": "159758a808a407c6",
+     "pt_depois": "159758a808a407c6",
+     "links": 1
+    },
+    {
+     "o": 4232,
+     "r": "A",
+     "nota": "cinco acepções, siglas P/H e Êx 12:19 legítimo conferem",
+     "fonte": [
+      "'ביה v 19' por בית (Ex 12:19 tem בָּתֵּיכֶם)"
+     ],
+     "fonte_sha": "66f7e038798a8e7f",
+     "pt_antes": "781de78a67addd00",
+     "pt_depois": "781de78a67addd00",
+     "links": 55
+    },
+    {
+     "o": 4233,
+     "r": "P",
+     "nota": "plural תּוֹשָׁבִים 'v 6': pode ser Lv 25:23 ou 25:45; falta prova",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "Leviticus 25:6",
+       "tipo": "contexto",
+       "por": "הַגָּרִים עִמָּךְ com תושב está em Lv 25:6; o contexto é Lv 25"
+      }
+     ],
+     "fonte": [
+      "'pl. תּוֹשָׁבִים v 6': Lv 25:6 tem singular com sufixo; o plural está em 25:23 e 25:45"
+     ],
+     "impresso": "número do versículo depois de 'pl. תּוֹשָׁבִים v' (6, 23 ou 45?)",
+     "fonte_sha": "4afa6325cde4c3ad",
+     "pt_antes": "db16c1bf7fb8b616",
+     "pt_depois": "db16c1bf7fb8b616",
+     "links": 21
+    },
+    {
+     "o": 4234,
+     "r": "A",
+     "nota": "remissão a שׁבח confere",
+     "fonte_sha": "e9000fcf11680bdd",
+     "pt_antes": "008ee74dd56264a0",
+     "pt_depois": "008ee74dd56264a0",
+     "links": 0
+    },
+    {
+     "o": 4235,
+     "r": "A",
+     "nota": "quatro lemas remetidos a שׁוב conferem",
+     "fonte": [
+      "vírgula indevida em 'יָשֻׁ֫בִי, לָ֑חֶם', nome único"
+     ],
+     "fonte_sha": "ff4633eb791177e4",
+     "pt_antes": "ff4633eb791177e4",
+     "pt_depois": "ff4633eb791177e4",
+     "links": 1
+    },
+    {
+     "o": 4236,
+     "r": "A",
+     "nota": "remissão a שׁבק confere",
+     "fonte_sha": "7b73a12133293a57",
+     "pt_antes": "7b73a12133293a57",
+     "pt_depois": "7b73a12133293a57",
+     "links": 1
+    },
+    {
+     "o": 4237,
+     "r": "A",
+     "nota": "formas árabes أسا, آسا, واسا e sentido secundário de igualar conferem",
+     "fonte_sha": "a6ba8c7970f6c6d6",
+     "pt_antes": "d23dba55ce35a0d8",
+     "pt_depois": "d23dba55ce35a0d8",
+     "links": 1
+    },
+    {
+     "o": 4238,
+     "r": "A",
+     "nota": "'propriamente progresso' certo; acepções a e b e Mq 6:9 conferem",
+     "fonte": [
+      "'proposes advancement' por prop. = propriamente"
+     ],
+     "fonte_sha": "e39c67e22edf18c0",
+     "pt_antes": "a1c1946c0037779c",
+     "pt_depois": "a1c1946c0037779c",
+     "links": 15
+    },
+    {
+     "o": 4239,
+     "r": "A",
+     "nota": "simeonita; יוֹשָׁה legítimo em 1 Cr 4:34, com prefixo ו",
+     "fonte_sha": "df0d5d207ce78f1b",
+     "pt_antes": "d49f6400c2dd6a0a",
+     "pt_depois": "d49f6400c2dd6a0a",
+     "links": 1
+    },
+    {
+     "o": 4240,
+     "r": "A",
+     "nota": "herói em 1 Cr 11:46 e formas gregas conferem",
+     "fonte_sha": "05656d37bc41381a",
+     "pt_antes": "fbf53f54e235d1a3",
+     "pt_depois": "fbf53f54e235d1a3",
+     "links": 1
+    },
+    {
+     "o": 4241,
+     "r": "A",
+     "nota": "remissão a שׁוב confere",
+     "fonte_sha": "e9b8cc50e2a69ec5",
+     "pt_antes": "e9b8cc50e2a69ec5",
+     "pt_depois": "e9b8cc50e2a69ec5",
+     "links": 1
+    },
+    {
+     "o": 4242,
+     "r": "A",
+     "nota": "remissão a שׁוה, sem link também na fonte",
+     "fonte_sha": "1baea27f7711310c",
+     "pt_antes": "1baea27f7711310c",
+     "pt_depois": "1baea27f7711310c",
+     "links": 0
+    },
+    {
+     "o": 4243,
+     "r": "A",
+     "nota": "remissão a שׁוח confere",
+     "fonte_sha": "796171632f4c384b",
+     "pt_antes": "796171632f4c384b",
+     "pt_depois": "796171632f4c384b",
+     "links": 1
+    },
+    {
+     "o": 4244,
+     "r": "A",
+     "nota": "remissão a i. שׁוה confere",
+     "fonte_sha": "1daef6a162889513",
+     "pt_antes": "1daef6a162889513",
+     "pt_depois": "1daef6a162889513",
+     "links": 1
+    },
+    {
+     "o": 4245,
+     "r": "A",
+     "nota": "remissão a יהושוע, p. 221, confere",
+     "fonte_sha": "aed518053c1add54",
+     "pt_antes": "ef666900452f6483",
+     "pt_depois": "ef666900452f6483",
+     "links": 1
+    },
+    {
+     "o": 4246,
+     "r": "A",
+     "nota": "'si vera l.' traduzido; raiz do verbete seguinte",
+     "fonte_sha": "dde371858afc549f",
+     "pt_antes": "427765d700f3e77e",
+     "pt_depois": "427765d700f3e77e",
+     "links": 0
+    },
+    {
+     "o": 4247,
+     "r": "A",
+     "nota": "gênero duvidoso entre colchetes e Mq 6:14 conferem",
+     "fonte_sha": "f9444280a94f4415",
+     "pt_antes": "16d58c44e189740a",
+     "pt_depois": "16d58c44e189740a",
+     "links": 1
+    },
+    {
+     "o": 4248,
+     "r": "A",
+     "nota": "cognatos e interrogação antes do assírio conferem; três citações de Ester",
+     "fonte_sha": "75daeb5087773e1d",
+     "pt_antes": "0318129d113dc0e8",
+     "pt_depois": "0318129d113dc0e8",
+     "links": 3
+    },
+    {
+     "o": 4249,
+     "r": "C",
+     "nota": "1 Cr 12:18 corrigido para a numeração do UXLC; 1 Sm 14:49 legítimo",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "I Chronicles 12:19",
+       "tipo": "versificacao",
+       "por": "וְעִמְּךָ בֶן־יִשַׁי está em 12:19 no UXLC"
+      }
+     ],
+     "fonte_sha": "fbb075f1cc6f3da9",
+     "pt_antes": "560c76b935680538",
+     "pt_depois": "560c76b935680538",
+     "links": 32
+    },
+    {
+     "o": 4250,
+     "r": "A",
+     "nota": "remissão a יָשׁוּב sob שׁוב confere",
+     "fonte_sha": "0c4e9543187d7012",
+     "pt_antes": "42198844e41a65ca",
+     "pt_depois": "42198844e41a65ca",
+     "links": 2
+    },
+    {
+     "o": 4251,
+     "r": "A",
+     "nota": "remissão a נשׁה confere",
+     "fonte_sha": "1a556a9f640b0ae3",
+     "pt_antes": "1a556a9f640b0ae3",
+     "pt_depois": "1a556a9f640b0ae3",
+     "links": 1
+    },
+    {
+     "o": 4252,
+     "r": "A",
+     "nota": "'3' é pessoa verbal, já falso-link; sujeitos ארץ, אדמה, במות conferem",
+     "fonte": [
+      "'‹3› fpl.' é a pessoa '3 fpl.', não citação"
+     ],
+     "fonte_sha": "372b0cb72f8e36dc",
+     "pt_antes": "82e11f9b6f0f35a5",
+     "pt_depois": "82e11f9b6f0f35a5",
+     "links": 10
+    },
+    {
+     "o": 4253,
+     "r": "A",
+     "nota": "Ketiv/Qere de Sl 55:16 e glosa do Qere conferem",
+     "fonte_sha": "8511e0777689d7e2",
+     "pt_antes": "de79eaf09f156623",
+     "pt_depois": "de79eaf09f156623",
+     "links": 3
+    },
+    {
+     "o": 4254,
+     "r": "A",
+     "nota": "uso com e sem artigo, Pisga e Peor conferem; Nm 33:49 legítimo",
+     "fonte_sha": "1797024822d4548a",
+     "pt_antes": "5970fc2a884cb580",
+     "pt_depois": "5970fc2a884cb580",
+     "links": 19
+    },
+    {
+     "o": 4255,
+     "r": "A",
+     "nota": "nome em Judá e três formas gregas conferem",
+     "fonte_sha": "029a60582df7d187",
+     "pt_antes": "f982ff21d6a65e95",
+     "pt_depois": "f982ff21d6a65e95",
+     "links": 1
+    },
+    {
+     "o": 4256,
+     "r": "A",
+     "nota": "dois nomes remetidos a שׁמע conferem",
+     "fonte_sha": "605284526cc21e72",
+     "pt_antes": "605284526cc21e72",
+     "pt_depois": "605284526cc21e72",
+     "links": 1
+    },
+    {
+     "o": 4257,
+     "r": "A",
+     "nota": "remissão a שׁמר confere",
+     "fonte_sha": "df201f6baa6319e8",
+     "pt_antes": "df201f6baa6319e8",
+     "pt_depois": "df201f6baa6319e8",
+     "links": 1
+    },
+    {
+     "o": 4258,
+     "r": "A",
+     "nota": "Qal, Nifal e Piel conferem; 2 Sm 4:6 legítimo pela 𝔊",
+     "fonte_sha": "58ed6882bb2aab18",
+     "pt_antes": "78d7dd4dac560c8d",
+     "pt_depois": "78d7dd4dac560c8d",
+     "links": 28
+    },
+    {
+     "o": 4259,
+     "r": "A",
+     "nota": "Os 7:6, com as duas leituras e a preferência por We, confere",
+     "fonte_sha": "c680425500c579dd",
+     "pt_antes": "3aa54331beb3ee78",
+     "pt_depois": "3aa54331beb3ee78",
+     "links": 16
+    },
+    {
+     "o": 4260,
+     "r": "C",
+     "nota": "'del.' com siglas é relato; paralelo הָשֵׁם em 1 Cr 11:34 legítimo",
+     "edicoes": [
+      {
+       "de": "(em ambos suprima-se בְּנֵי como ditografia, We Dr Bu)",
+       "para": "(em ambos We Dr Bu suprimem בְּנֵי como ditografia)",
+       "por": "del. com siglas informa quem suprime"
+      }
+     ],
+     "fonte_sha": "988ab5b05cfef851",
+     "pt_antes": "130bbaa71c89c970",
+     "pt_depois": "a6837fbee0e1163a",
+     "links": 4
+    },
+    {
+     "o": 4261,
+     "r": "A",
+     "nota": "sentido original 'murcho, flácido' e colheita antiga conferem",
+     "fonte_sha": "d06eec48a01ee31e",
+     "pt_antes": "28efb0343bac95ef",
+     "pt_depois": "28efb0343bac95ef",
+     "links": 9
+    },
+    {
+     "o": 4262,
+     "r": "A",
+     "nota": "leitura em 1 Sm 7:12 por הַשֵּׁן e localização moderna conferem",
+     "fonte_sha": "41c8a8ea40cf8461",
+     "pt_antes": "0bab97468e0ed20f",
+     "pt_depois": "0bab97468e0ed20f",
+     "links": 2
+    },
+    {
+     "o": 4263,
+     "r": "A",
+     "nota": "glosa de Sl 127:2, 'durante o sono', e sono da morte conferem",
+     "fonte_sha": "61db4c6799cf160c",
+     "pt_antes": "616fbee97904cc7d",
+     "pt_depois": "616fbee97904cc7d",
+     "links": 35
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-S03",
+   "quando": "2026-12-25T01:26:01+00:00",
+   "resultado": {
+    "C": 25
+   },
+   "artigos": [
+    {
+     "o": 491,
+     "r": "C",
+     "nota": "דְּעוּאֵל aponta ao verbete próprio",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, דְּעוּאֵל²",
+       "tipo": "lexico",
+       "por": "nome próprio; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "0d46fd5535637447",
+     "pt_antes": "55c2944b9b0ded8b",
+     "pt_depois": "55c2944b9b0ded8b",
+     "links": 6
+    },
+    {
+     "o": 499,
+     "r": "C",
+     "nota": "עַמִּיאֵל aponta ao verbete próprio",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, עַמִּיאֵל²",
+       "tipo": "lexico",
+       "por": "n.pr. que cita 1 Ch 3:5 = אֱלִיעָם; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "91f0873b89e6f4d7",
+     "pt_antes": "4de29eaa31f63fcf",
+     "pt_depois": "4de29eaa31f63fcf",
+     "links": 4
+    },
+    {
+     "o": 511,
+     "r": "C",
+     "nota": "יִשְׁמָעֵאל aponta ao verbete próprio",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, יִשְׁמָעֵאל²",
+       "tipo": "lexico",
+       "por": "n.pr. 'Ēl heareth', Sab. יסמעאל; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "98b56a488b54cd43",
+     "pt_antes": "61de84a8e16f8be2",
+     "pt_depois": "61de84a8e16f8be2",
+     "links": 18
+    },
+    {
+     "o": 564,
+     "r": "C",
+     "nota": "שִׁנְאָן aponta ao substantivo",
+     "refs": [
+      {
+       "n": 89,
+       "alvo": "BDB, שִׁנְאָן²",
+       "tipo": "lexico",
+       "por": "verbete que trata ψ 68:18; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "744444ea055ee9f9",
+     "pt_antes": "e4467a2ea6ef4896",
+     "pt_depois": "e4467a2ea6ef4896",
+     "links": 111
+    },
+    {
+     "o": 575,
+     "r": "C",
+     "nota": "נָא partícula e כִּי conjunção",
+     "refs": [
+      {
+       "n": 48,
+       "alvo": "BDB, נָא",
+       "tipo": "lexico",
+       "por": "אִם־נָא Gn 18:3: partícula de súplica, não 'cru'"
+      },
+      {
+       "n": 123,
+       "alvo": "BDB, כִּי²",
+       "tipo": "lexico",
+       "por": "conjunção em juramento, não 'queimadura'"
+      }
+     ],
+     "fonte_sha": "ed3fa5ccc71ca0eb",
+     "pt_antes": "fe263554839f2b1a",
+     "pt_depois": "fe263554839f2b1a",
+     "links": 220
+    },
+    {
+     "o": 624,
+     "r": "C",
+     "nota": "אֱמֶת aponta ao substantivo",
+     "refs": [
+      {
+       "n": 57,
+       "alvo": "BDB, אֱמֶת",
+       "tipo": "lexico",
+       "por": "substantivo 'verdade'; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "7c1f899fe9b2f748",
+     "pt_antes": "15a1c28132ae03e6",
+     "pt_depois": "15a1c28132ae03e6",
+     "links": 67
+    },
+    {
+     "o": 650,
+     "r": "C",
+     "nota": "אבה aponta a אֵבֶה, junco",
+     "refs": [
+      {
+       "n": 37,
+       "alvo": "BDB, אֵבֶ֫ה",
+       "tipo": "lexico",
+       "por": "אֳנִיּוֹת אֵבֶה Jb 9:26 é tratado em אֵבֶה"
+      }
+     ],
+     "fonte_sha": "49d890fbe3343619",
+     "pt_antes": "86eb4f034b807e79",
+     "pt_depois": "86eb4f034b807e79",
+     "links": 38
+    },
+    {
+     "o": 662,
+     "r": "C",
+     "nota": "I. אנה em vez de II.",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אָנָה",
+       "tipo": "lexico",
+       "por": "numeral I: verbo 'lamentar'"
+      },
+      {
+       "n": 2,
+       "alvo": "BDB, אָנָה",
+       "tipo": "lexico",
+       "por": "numeral I: verbo 'lamentar'"
+      }
+     ],
+     "fonte_sha": "4acbebda4c647559",
+     "pt_antes": "b04d960398f44638",
+     "pt_depois": "b04d960398f44638",
+     "links": 2
+    },
+    {
+     "o": 681,
+     "r": "C",
+     "nota": "I. אנשׁ em vez de II.",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, אָנַשׁ",
+       "tipo": "lexico",
+       "por": "numeral I: verbo 'ser fraco'"
+      }
+     ],
+     "fonte_sha": "0de7ff7485605d69",
+     "pt_antes": "1e975db7c75e0216",
+     "pt_depois": "1e975db7c75e0216",
+     "links": 2
+    },
+    {
+     "o": 686,
+     "r": "C",
+     "nota": "אַתָּה aponta ao pronome",
+     "refs": [
+      {
+       "n": 7,
+       "alvo": "BDB, אַתָּ֫ה",
+       "tipo": "lexico",
+       "por": "verbete do pronome; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "0323e7d652e00c7e",
+     "pt_antes": "346a8bec0810c5ca",
+     "pt_depois": "346a8bec0810c5ca",
+     "links": 7
+    },
+    {
+     "o": 698,
+     "r": "C",
+     "nota": "צרע aponta ao verbo 'ser leproso'",
+     "refs": [
+      {
+       "n": 84,
+       "alvo": "BDB, צָרַע",
+       "tipo": "lexico",
+       "por": "leproso de 2 K 5:11 é tratado no verbo denominativo"
+      }
+     ],
+     "fonte_sha": "c02c16e301c179bd",
+     "pt_antes": "2cc53c2fac216ad1",
+     "pt_depois": "2cc53c2fac216ad1",
+     "links": 192
+    },
+    {
+     "o": 730,
+     "r": "C",
+     "nota": "רִבּוֹא aponta a רִבּוֹ, miríade",
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "BDB, רִבּוֹ",
+       "tipo": "lexico",
+       "por": "verbete רִבּוֹ, רִבּוֹא; o atual é só remissão"
+      }
+     ],
+     "fonte_sha": "4356fc97eb9f54cb",
+     "pt_antes": "6af86af3569277c7",
+     "pt_depois": "6af86af3569277c7",
+     "links": 27
+    },
+    {
+     "o": 788,
+     "r": "C",
+     "nota": "I. aponta a I. אֲרִיאֵל",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אֲרִיאֵל",
+       "tipo": "lexico",
+       "por": "o numeral I pertence a אֲרִיאֵל, como o link 2"
+      }
+     ],
+     "fonte_sha": "3e004e5abcd87868",
+     "pt_antes": "417d19c38701a9c0",
+     "pt_depois": "417d19c38701a9c0",
+     "links": 3
+    },
+    {
+     "o": 798,
+     "r": "C",
+     "nota": "בֵּית אַרְבֵאל deixa de abrir o próprio verbete",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בֵּית אַֽרְבֵֿאל",
+       "tipo": "lexico",
+       "por": "n.pr.loc. sob בית; o atual abre o próprio verbete"
+      }
+     ],
+     "fonte_sha": "ab6b46f3372632ec",
+     "pt_antes": "38cbd983b1fb2286",
+     "pt_depois": "38cbd983b1fb2286",
+     "links": 1
+    },
+    {
+     "o": 801,
+     "r": "C",
+     "nota": "יַעֲרֵי ארגים aponta ao nome próprio",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "BDB, יַעֲרֵי אֹרְגִים",
+       "tipo": "lexico",
+       "por": "n.pr.m. de 2 S 21:19, não a cidade יִתְנָן"
+      }
+     ],
+     "fonte_sha": "da44bf4f47455f3a",
+     "pt_antes": "32c409549613939b",
+     "pt_depois": "32c409549613939b",
+     "links": 19
+    },
+    {
+     "o": 821,
+     "r": "C",
+     "nota": "אֲרִיאֵיל aponta a II. אֲרִאֵיל, lareira do altar",
+     "refs": [
+      {
+       "n": 9,
+       "alvo": "BDB, אֲרִאֵיל",
+       "tipo": "lexico",
+       "por": "sentido 'altar-hearth', que cita אראל MI 12"
+      }
+     ],
+     "fonte_sha": "ee83e1809b4634b8",
+     "pt_antes": "1e495b4f7e7479db",
+     "pt_depois": "1e495b4f7e7479db",
+     "links": 13
+    },
+    {
+     "o": 851,
+     "r": "C",
+     "nota": "רום aponta à raiz verbal",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, רוּם",
+       "tipo": "lexico",
+       "por": "raiz comparada com raiz: verbo 'ser alto'"
+      }
+     ],
+     "fonte_sha": "b5604345845de6c7",
+     "pt_antes": "9f8794a4c3ebe0ba",
+     "pt_depois": "9f8794a4c3ebe0ba",
+     "links": 1
+    },
+    {
+     "o": 955,
+     "r": "C",
+     "nota": "עם aponta à preposição",
+     "refs": [
+      {
+       "n": 70,
+       "alvo": "BDB, עִם",
+       "tipo": "lexico",
+       "por": "'com a ajuda de', 1 S 14:45: preposição, não 'parente'"
+      }
+     ],
+     "fonte_sha": "df6ff01e0e1bf8aa",
+     "pt_antes": "8ac9b81c51c9da31",
+     "pt_depois": "8ac9b81c51c9da31",
+     "links": 272
+    },
+    {
+     "o": 973,
+     "r": "C",
+     "nota": "II. תנן em vez de I.",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, תנן²",
+       "tipo": "lexico",
+       "por": "numeral II, raiz de אֶתְנַן"
+      }
+     ],
+     "fonte_sha": "898eb4166188a2e9",
+     "pt_antes": "5efc40ce9ede151f",
+     "pt_depois": "5efc40ce9ede151f",
+     "links": 1
+    },
+    {
+     "o": 981,
+     "r": "C",
+     "nota": "גלל, אמה e דבר corrigidos pelo sentido",
+     "refs": [
+      {
+       "n": 357,
+       "alvo": "BDB, גְּלַל",
+       "tipo": "lexico",
+       "por": "בִּגְלַל 'por causa de', não n.pr."
+      },
+      {
+       "n": 384,
+       "alvo": "BDB, אַמָּה³",
+       "tipo": "lexico",
+       "por": "côvado, Dt 3:11"
+      },
+      {
+       "n": 396,
+       "alvo": "BDB, דָּבַר",
+       "tipo": "lexico",
+       "por": "דִּבֶּר é Piel do verbo 'falar', não 'peste'"
+      }
+     ],
+     "fonte_sha": "6e8bb37a81aabd53",
+     "pt_antes": "fbbf34a2e93d6ae1",
+     "pt_depois": "fbbf34a2e93d6ae1",
+     "links": 431
+    },
+    {
+     "o": 997,
+     "r": "C",
+     "nota": "באר aponta a בֹאר, cisterna",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "BDB, בֹאר",
+       "tipo": "lexico",
+       "por": "Kt de 2 S 23:20 tratado em בֹאר, logo acima"
+      },
+      {
+       "n": 9,
+       "alvo": "BDB, בֹאר",
+       "tipo": "lexico",
+       "por": "Kt de 2 S 23:15, 16 tratado em בֹאר, logo acima"
+      }
+     ],
+     "fonte_sha": "dbb728793ba8b555",
+     "pt_antes": "7ad58e9f0dbdda34",
+     "pt_depois": "7ad58e9f0dbdda34",
+     "links": 85
+    },
+    {
+     "o": 1043,
+     "r": "C",
+     "nota": "בֵּן 'filho' em vez do nome próprio",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, בֵּן",
+       "tipo": "lexico",
+       "por": "a nota de בֵּן 'filho' cita בִּדְקַר = בֶּן־דקר"
+      }
+     ],
+     "fonte_sha": "430606d34fc1812f",
+     "pt_antes": "4775ebce7b7069c5",
+     "pt_depois": "4775ebce7b7069c5",
+     "links": 2
+    },
+    {
+     "o": 1060,
+     "r": "C",
+     "nota": "אלה aponta a 'juramento'",
+     "refs": [
+      {
+       "n": 136,
+       "alvo": "BDB, אָלָה²",
+       "tipo": "lexico",
+       "por": "בּוֹא בְאָלָה: substantivo 'juramento'"
+      }
+     ],
+     "fonte_sha": "87d443a3a4ebffb1",
+     "pt_antes": "3b97520c1b25f0c1",
+     "pt_depois": "3b97520c1b25f0c1",
+     "links": 516
+    },
+    {
+     "o": 1092,
+     "r": "C",
+     "nota": "בֹּר aponta a 'pureza'",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, בֹּר²",
+       "tipo": "lexico",
+       "por": "glosa 'cleanness'"
+      }
+     ],
+     "fonte_sha": "0fd8e2adfcdc0959",
+     "pt_antes": "faefb1162e611b99",
+     "pt_depois": "faefb1162e611b99",
+     "links": 2
+    },
+    {
+     "o": 1105,
+     "r": "C",
+     "nota": "מהר aponta a I. מָהַר",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "BDB, מָהַר",
+       "tipo": "lexico",
+       "por": "verbo 'apressar', que trata Is 8:1, 3"
+      }
+     ],
+     "fonte_sha": "2638c4bf7c5d9719",
+     "pt_antes": "31ed233ea9513646",
+     "pt_depois": "31ed233ea9513646",
+     "links": 34
+    }
+   ]
+  }
+ ]
+}

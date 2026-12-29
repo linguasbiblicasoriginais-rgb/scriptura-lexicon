@@ -1,0 +1,342 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A128",
+   "quando": "2026-12-25T21:22:13+00:00",
+   "resultado": {
+    "A": 28,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 8250,
+     "r": "A",
+     "nota": "seis acepções e glosas conferem; REF 110 é Is 58:8, já na tabela",
+     "fonte": [
+      "‹110› «58:3» por 58:8"
+     ],
+     "fonte_sha": "e13b33a2423397d9",
+     "pt_antes": "f52c9a96f61e5c32",
+     "pt_depois": "f52c9a96f61e5c32",
+     "links": 115
+    },
+    {
+     "o": 8251,
+     "r": "A",
+     "nota": "‹91› é Is² (parte de Isaías), falso-link; «D. executed» = Davi",
+     "fonte": [
+      "«Is 2» por Is²"
+     ],
+     "fonte_sha": "c3112c69d50d1e04",
+     "pt_antes": "f03f3221ed11b31b",
+     "pt_depois": "f03f3221ed11b31b",
+     "links": 131
+    },
+    {
+     "o": 8252,
+     "r": "A",
+     "nota": "tronco por tronco; «rather than God», críticas com < e Aboth conferem",
+     "fonte_sha": "849e843d62c229f1",
+     "pt_antes": "a163302cd8eb9c26",
+     "pt_depois": "a163302cd8eb9c26",
+     "links": 65
+    },
+    {
+     "o": 8256,
+     "r": "A",
+     "nota": "glosa «gleaming ware» e paralelo 𝔗 de 2 Cr 4:16 conferem",
+     "fonte_sha": "5f014dd9e0a3df9b",
+     "pt_antes": "2b009b003d5248ce",
+     "pt_depois": "2b009b003d5248ce",
+     "links": 2
+    },
+    {
+     "o": 8261,
+     "r": "A",
+     "nota": "cognatos junto das línguas certas; MI:15 é a estela de Mesa",
+     "fonte_sha": "6cc86bd9415e20e2",
+     "pt_antes": "8d4753aed16399b5",
+     "pt_depois": "8d4753aed16399b5",
+     "links": 1
+    },
+    {
+     "o": 8275,
+     "r": "A",
+     "nota": "Os 9:13 remete a צֹר, Tiro; Pōʿl. com três formas confere",
+     "fonte_sha": "288d0f059ca3adf8",
+     "pt_antes": "9788e50551f051a5",
+     "pt_depois": "9788e50551f051a5",
+     "links": 25
+    },
+    {
+     "o": 8278,
+     "r": "A",
+     "nota": "versificação de 1 Sm 24:1 e 1 Cr 12 confere; ‹12› remete a 29",
+     "fonte": [
+      "‹12› «19» repetido por 29 (v. supr.)"
+     ],
+     "fonte_sha": "972d1fa1ee02c144",
+     "pt_antes": "0b1e89ae61093dcc",
+     "pt_depois": "0b1e89ae61093dcc",
+     "links": 22
+    },
+    {
+     "o": 8284,
+     "r": "A",
+     "nota": "emendas de Sl 144:2 e leitura מְצֻדַת עֲדֻלָּם conferem",
+     "fonte": [
+      "חִזְקִ sem o yod final"
+     ],
+     "fonte_sha": "38aa0b08bd00fe30",
+     "pt_antes": "72193ffc6d69691a",
+     "pt_depois": "72193ffc6d69691a",
+     "links": 28
+    },
+    {
+     "o": 8289,
+     "r": "A",
+     "nota": "contagens, regências עַל/לְ/אֶל e Pual conferem; siríaco «amontoar» correto",
+     "fonte": [
+      "«head up stones» por «heap up»",
+      "הַדֶּרֶךְ אשׁר ע׳ por צ׳"
+     ],
+     "fonte_sha": "1fc2e95e1fb290be",
+     "pt_antes": "a069cebdee2b7bdc",
+     "pt_depois": "a069cebdee2b7bdc",
+     "links": 186
+    },
+    {
+     "o": 8291,
+     "r": "A",
+     "nota": "combinações (1)-(3), contagens e siglas D/P/H/R conferem",
+     "fonte": [
+      "עשׂח המ׳ por עשׂה",
+      "ערות por עדות em Ne 9:34"
+     ],
+     "fonte_sha": "8c76deea8ba3d837",
+     "pt_antes": "c780d641d5d3cadd",
+     "pt_depois": "c780d641d5d3cadd",
+     "links": 103
+    },
+    {
+     "o": 8313,
+     "r": "A",
+     "nota": "חֲרַכִּים é o destino certo de ח׳; glosas conferem",
+     "fonte_sha": "a17c0d1208da9adf",
+     "pt_antes": "3b3e486f70e91e88",
+     "pt_depois": "3b3e486f70e91e88",
+     "links": 2
+    },
+    {
+     "o": 8314,
+     "r": "A",
+     "nota": "emenda de Is 7:6 e cognatos conferem; Gi v 19 é Jó 32:18",
+     "fonte_sha": "393adfd202e74c8d",
+     "pt_antes": "02a9e556f49783c1",
+     "pt_depois": "02a9e556f49783c1",
+     "links": 20
+    },
+    {
+     "o": 8315,
+     "r": "A",
+     "nota": "leitura de Gr e omissão de וְ em Dn 9:26 conferem",
+     "fonte_sha": "835fa18e60d48e62",
+     "pt_antes": "68d2e476b77a45ca",
+     "pt_depois": "68d2e476b77a45ca",
+     "links": 3
+    },
+    {
+     "o": 8317,
+     "r": "A",
+     "nota": "Jó 37:10 «congelada» correto; I. מוּצָק remete a יצק",
+     "fonte": [
+      "«forzen» por «frozen»"
+     ],
+     "fonte_sha": "4edb95725c81ea07",
+     "pt_antes": "9a4d598708e4d7a9",
+     "pt_depois": "9a4d598708e4d7a9",
+     "links": 4
+    },
+    {
+     "o": 8325,
+     "r": "C",
+     "nota": "«after עֲלִי» é posição, não «segundo»",
+     "edicoes": [
+      {
+       "de": "(segundo עֲלִי Kö",
+       "para": "(depois de עֲלִי Kö",
+       "por": "«after»: em Is 21:2 צוּרִי vem depois de עֲלִי, que lhe explica o acento; עֲלִי não é autoridade citada"
+      }
+     ],
+     "fonte": [
+      "«Je 39:9» por 39:1"
+     ],
+     "fonte_sha": "c121940af949e2da",
+     "pt_antes": "01211cd9df9f1744",
+     "pt_depois": "55f7bfc8213a4eb1",
+     "links": 39
+    },
+    {
+     "o": 8327,
+     "r": "A",
+     "nota": "derivação de נצר (We Now) e cidades fortificadas conferem",
+     "fonte_sha": "4d649b8fa1fc409c",
+     "pt_antes": "63567efc98ad9b38",
+     "pt_depois": "63567efc98ad9b38",
+     "links": 12
+    },
+    {
+     "o": 8333,
+     "r": "A",
+     "nota": "listas de 1a-d e 2a-b, צֹר de Sl 89:44 e remissões conferem",
+     "fonte": [
+      "«III. צרר»: na obra digital, צֹר está sob V. צרר"
+     ],
+     "fonte_sha": "e5bef6d1229f48de",
+     "pt_antes": "3190ed7468c102c3",
+     "pt_depois": "3190ed7468c102c3",
+     "links": 97
+    },
+    {
+     "o": 8337,
+     "r": "A",
+     "nota": "remissão abre צֹר, Tiro",
+     "fonte_sha": "caee5b90e7428f06",
+     "pt_antes": "ccd8ef8b615f9479",
+     "pt_depois": "ccd8ef8b615f9479",
+     "links": 1
+    },
+    {
+     "o": 8341,
+     "r": "A",
+     "nota": "remissão abre צִיחָא",
+     "fonte_sha": "7e8702907ac0eae4",
+     "pt_antes": "50901030d20223c7",
+     "pt_depois": "50901030d20223c7",
+     "links": 1
+    },
+    {
+     "o": 8345,
+     "r": "A",
+     "nota": "glosas de Is 18:4, Jr 4:11 e Ct 5:10 conferem",
+     "fonte": [
+      "חֹם צַת por חֹם צַח (UXLC, Is 18:4)"
+     ],
+     "fonte_sha": "53c84f839b45fbf9",
+     "pt_antes": "7b2be24faea3621a",
+     "pt_depois": "7b2be24faea3621a",
+     "links": 5
+    },
+    {
+     "o": 8350,
+     "r": "A",
+     "nota": "paralelo בָּאְשׁוֹ e Eclo 11:12 conferem",
+     "fonte_sha": "eb2017fdd0bd4d28",
+     "pt_antes": "60ad2ea0ba2e69c4",
+     "pt_depois": "60ad2ea0ba2e69c4",
+     "links": 2
+    },
+    {
+     "o": 8351,
+     "r": "A",
+     "nota": "sentidos do Piel e regências אֶת/ב/לִפְנֵי conferem",
+     "fonte_sha": "9300abb32728d372",
+     "pt_antes": "930c456fc2b255bb",
+     "pt_depois": "930c456fc2b255bb",
+     "links": 24
+    },
+    {
+     "o": 8353,
+     "r": "A",
+     "nota": "‹19› é 2 Rs 13:23; grafias com שׂ nos quatro versículos conferem",
+     "fonte": [
+      "«2 Ch 13:23» por 2 K 13:23",
+      "יִצְּחָק com daguesh no צ"
+     ],
+     "fonte_sha": "cbf60c6dd7b88e9e",
+     "pt_antes": "13221e634f2744ca",
+     "pt_depois": "13221e634f2744ca",
+     "links": 28
+    },
+    {
+     "o": 8361,
+     "r": "A",
+     "nota": "grafia צִבָא em 2 Sm 16:4 confere; 9, 16, 19 são capítulos",
+     "fonte_sha": "bf2b6bceb689308f",
+     "pt_antes": "c4170f7c929ea1bd",
+     "pt_depois": "c4170f7c929ea1bd",
+     "links": 5
+    },
+    {
+     "o": 8362,
+     "r": "C",
+     "nota": "texto confere; resumo trazia «Sîdôn» e «Ph.» do inglês",
+     "resumo": "† צִידוֹן, צִידֹן n. pr. loc. Sidom, antiga cidade fenícia, na costa ao N. de Tiro; «primogênito» de Canaã; limite setentrional dos cananeus",
+     "fonte": [
+      "«49:3» por Gn 49:13"
+     ],
+     "fonte_sha": "14d86f9e398268cf",
+     "pt_antes": "b50d0d3970a668bc",
+     "pt_depois": "b50d0d3970a668bc",
+     "links": 31
+    },
+    {
+     "o": 8367,
+     "r": "A",
+     "nota": "todas as citações trazem Sião, exceto vv. paralelos; Am 6:1 já corrigido",
+     "fonte": [
+      "«Am 6:7» por 6:1"
+     ],
+     "fonte_sha": "0e3348a5bc692842",
+     "pt_antes": "ad81d3b2498269b4",
+     "pt_depois": "ad81d3b2498269b4",
+     "links": 76
+    },
+    {
+     "o": 8380,
+     "r": "A",
+     "nota": "remissão abre צִקְלַג",
+     "fonte_sha": "990a27cd36550a0b",
+     "pt_antes": "de5923aaa72e44ba",
+     "pt_depois": "de5923aaa72e44ba",
+     "links": 1
+    },
+    {
+     "o": 8390,
+     "r": "A",
+     "nota": "Qal e Hifil, objetos e regências conferem",
+     "fonte": [
+      "מַזְלִיחַ por מַצְלִיחַ",
+      "יחָ֫ה—ִ: terminação deslocada de הַצְלִיחָ֫ה"
+     ],
+     "fonte_sha": "eb992d35c43b18ce",
+     "pt_antes": "cc7b6b0c91be5aff",
+     "pt_depois": "cc7b6b0c91be5aff",
+     "links": 67
+    },
+    {
+     "o": 8404,
+     "r": "A",
+     "nota": "cognatos e supressão de Ez 31:3 conferem",
+     "fonte": [
+      "ጸlለለ com «l» latino intruso"
+     ],
+     "fonte_sha": "5c3e31a78027b233",
+     "pt_antes": "1d71c998bd23e396",
+     "pt_depois": "1d71c998bd23e396",
+     "links": 2
+    },
+    {
+     "o": 8407,
+     "r": "A",
+     "nota": "dois homens, gregos e versificação de 1 Cr 12:21 conferem",
+     "fonte_sha": "79856c7151ea4fdc",
+     "pt_antes": "185aa908d4b0f197",
+     "pt_depois": "185aa908d4b0f197",
+     "links": 3
+    }
+   ]
+  }
+ ]
+}

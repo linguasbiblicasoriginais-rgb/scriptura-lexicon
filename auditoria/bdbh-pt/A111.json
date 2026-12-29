@@ -1,0 +1,522 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A111",
+   "quando": "2026-12-25T21:17:40+00:00",
+   "resultado": {
+    "A": 40,
+    "C": 3,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 6705,
+     "r": "A",
+     "nota": "Qal, formas de MI, sujeito dos 'cativos' e Niph. suposto conferem; 22:19 correto",
+     "fonte": [
+      "'22:7–9' por 22:19"
+     ],
+     "fonte_sha": "d24e33310ac02302",
+     "pt_antes": "7f5e92d7555a21eb",
+     "pt_depois": "7f5e92d7555a21eb",
+     "links": 10
+    },
+    {
+     "o": 6707,
+     "r": "A",
+     "nota": "três formas aramaicas e Pi. de Ez 26:4 conferem",
+     "fonte_sha": "6d55ceefc45ef3a2",
+     "pt_antes": "dc6d408c7043ff95",
+     "pt_depois": "dc6d408c7043ff95",
+     "links": 1
+    },
+    {
+     "o": 6713,
+     "r": "A",
+     "nota": "constr. de Ez 27:15 e remissão a סחר conferem",
+     "fonte": [
+      "סְחֹוַת por סְחֹרַת (Ez 27:15)"
+     ],
+     "fonte_sha": "d1ccb53e4b737196",
+     "pt_antes": "e57d062bce14adb6",
+     "pt_depois": "e57d062bce14adb6",
+     "links": 2
+    },
+    {
+     "o": 6715,
+     "r": "A",
+     "nota": "emenda de Klo e leitura de Benz para as duas palavras conferem",
+     "fonte": [
+      "מִסְהַר por מִסְחַר (1Rs 10:15)"
+     ],
+     "fonte_sha": "627fa4ae8edde512",
+     "pt_antes": "9abc781599ab70a6",
+     "pt_depois": "9abc781599ab70a6",
+     "links": 2
+    },
+    {
+     "o": 6720,
+     "r": "A",
+     "nota": "contagens, siglas JE/R/P e destinos em Josué e Juízes 11 conferem",
+     "fonte": [
+      "'Ju 2:10' e '+ 4 times Ju (D)' por Js"
+     ],
+     "fonte_sha": "5f5bf9a68164e843",
+     "pt_antes": "e3a58db1ce132bfd",
+     "pt_depois": "e3a58db1ce132bfd",
+     "links": 17
+    },
+    {
+     "o": 6721,
+     "r": "A",
+     "nota": "Sim/Pelúsio, Siene em Ez 30:16 e etimologia egípcia conferem",
+     "fonte_sha": "5359e0c01d990df0",
+     "pt_antes": "49989ca681a0fbd5",
+     "pt_depois": "49989ca681a0fbd5",
+     "links": 4
+    },
+    {
+     "o": 6724,
+     "r": "A",
+     "nota": "adj. gent., 𝔊, Siânu e Estrabão conferem",
+     "fonte_sha": "fe5fa00d75e72f68",
+     "pt_antes": "c57c93cf391e04b7",
+     "pt_depois": "c57c93cf391e04b7",
+     "links": 2
+    },
+    {
+     "o": 6727,
+     "r": "A",
+     "nota": "dois homônimos, nomes hititas e Ne 7:55 conferem",
+     "fonte_sha": "b1d70b66e0f1d2d0",
+     "pt_antes": "b4dcbc3371fa23fb",
+     "pt_depois": "b4dcbc3371fa23fb",
+     "links": 11
+    },
+    {
+     "o": 6728,
+     "r": "A",
+     "nota": "variantes gregas de Ne e Ezr junto das siglas certas",
+     "fonte_sha": "a74c2f75c8ff4a01",
+     "pt_antes": "16d2127df4a5c0af",
+     "pt_depois": "16d2127df4a5c0af",
+     "links": 2
+    },
+    {
+     "o": 6730,
+     "r": "A",
+     "nota": "espinhos, anzóis e remissões סָבַךְ, דּוּגָה, צֵן² conferem",
+     "fonte": [
+      "סִירִיס por סִירִים",
+      "בּוּגָה por דּוּגָה (Am 4:2)",
+      "'ZMG xivi' por xlvi",
+      "'realtion' por relation"
+     ],
+     "fonte_sha": "647a22b06921d284",
+     "pt_antes": "6f18e935a493fc96",
+     "pt_depois": "6f18e935a493fc96",
+     "links": 10
+    },
+    {
+     "o": 6735,
+     "r": "A",
+     "nota": "regências de Qal e Hiph., eufemismo de Jz 3:24 e סוּךְ² conferem",
+     "fonte": [
+      "'Je 3:24' por Ju 3:24"
+     ],
+     "fonte_sha": "d358e94f746b1acf",
+     "pt_antes": "b00f32c793103bba",
+     "pt_depois": "b00f32c793103bba",
+     "links": 35
+    },
+    {
+     "o": 6736,
+     "r": "A",
+     "nota": "três anteparos do tabernáculo e série de citações conferem; 4:26 é Números",
+     "fonte_sha": "8fe1f07b5adf1399",
+     "pt_antes": "5ab61a6bf7577646",
+     "pt_depois": "5ab61a6bf7577646",
+     "links": 28
+    },
+    {
+     "o": 6740,
+     "r": "A",
+     "nota": "'propriamente' resolve a expansão errada; palavra duvidosa mantida",
+     "fonte": [
+      "'proposes' por prop. (= propriamente)"
+     ],
+     "fonte_sha": "58bf21c4ab96b997",
+     "pt_antes": "e06e79e5f68fb278",
+     "pt_depois": "e06e79e5f68fb278",
+     "links": 1
+    },
+    {
+     "o": 6741,
+     "r": "A",
+     "nota": "Qr/Kt de Sl 27:5 e conjecturas סֻבְּכוֹ conferem",
+     "fonte_sha": "e64a501d943f352c",
+     "pt_antes": "16b944ed3f9a3bea",
+     "pt_depois": "16b944ed3f9a3bea",
+     "links": 6
+    },
+    {
+     "o": 6742,
+     "r": "A",
+     "nota": "três sentidos, símiles e série da festa das cabanas conferem",
+     "fonte": [
+      "'proposes' por prop. (= propriamente)"
+     ],
+     "fonte_sha": "db0b5c952bcf6b9d",
+     "pt_antes": "2da4687feb886175",
+     "pt_depois": "2da4687feb886175",
+     "links": 40
+    },
+    {
+     "o": 6746,
+     "r": "A",
+     "nota": "sentidos opostos em aramaico, troncos derivados e Is 44:25 conferem",
+     "fonte": [
+      "'der. species' por der. spec."
+     ],
+     "fonte_sha": "85fd6d11f315d169",
+     "pt_antes": "5621d00462d8d9a9",
+     "pt_depois": "5621d00462d8d9a9",
+     "links": 9
+    },
+    {
+     "o": 6750,
+     "r": "A",
+     "nota": "Qal com לְ/עַל, Hiph. de hábito e Nu 22:30 conferem",
+     "fonte": [
+      "'Nu 22:20' por 22:30 em הִסְכַּנְתִּי"
+     ],
+     "fonte_sha": "51a468e4c4f89e31",
+     "pt_antes": "fe7efee24da52111",
+     "pt_depois": "fe7efee24da52111",
+     "links": 21
+    },
+    {
+     "o": 6751,
+     "r": "A",
+     "nota": "cidades-armazém e עִיר³ conferem; '7' final é a contagem de ocorrências",
+     "fonte": [
+      "'7.' solto no fim: total de ocorrências"
+     ],
+     "fonte_sha": "9c772f412233418c",
+     "pt_antes": "8cc0237a9613cab3",
+     "pt_depois": "8cc0237a9613cab3",
+     "links": 8
+    },
+    {
+     "o": 6755,
+     "r": "A",
+     "nota": "cognatos, Niph./Pi. e remissões סָגַר e מָגַן conferem",
+     "fonte_sha": "2fc6ac23d2cb97b1",
+     "pt_antes": "85aaac5555f5b458",
+     "pt_depois": "85aaac5555f5b458",
+     "links": 5
+    },
+    {
+     "o": 6757,
+     "r": "A",
+     "nota": "Hiph. declarativo e distinção árabe/siríaco conferem",
+     "fonte": [
+      "תַסְכֵּת por הַסְכֵּת (Dt 27:9)"
+     ],
+     "fonte_sha": "ad52993f1151633e",
+     "pt_antes": "0b77664ec5fe2bf0",
+     "pt_depois": "0b77664ec5fe2bf0",
+     "links": 2
+    },
+    {
+     "o": 6765,
+     "r": "A",
+     "nota": "remissão a סָלַל correta",
+     "fonte_sha": "bb7ac26fb0730e8f",
+     "pt_antes": "3364682fffa6bbc9",
+     "pt_depois": "3364682fffa6bbc9",
+     "links": 1
+    },
+    {
+     "o": 6775,
+     "r": "A",
+     "nota": "estrada, caminho, cântico, Pilp. e Hithpôʿ. conferem",
+     "fonte": [
+      "ארה por ארח (Jó 30:12)"
+     ],
+     "fonte_sha": "c6c691e5475b475d",
+     "pt_antes": "d38348578d7ac228",
+     "pt_depois": "d38348578d7ac228",
+     "links": 20
+    },
+    {
+     "o": 6776,
+     "r": "C",
+     "nota": "sigla de Teodocião uniformizada; séries de salmos e contagens dos saltérios conferem",
+     "edicoes": [
+      {
+       "de": "(Teod. também ‹10›)",
+       "para": "(Theod. também ‹10›)",
+       "por": "sigla de autor preservada; o mesmo artigo traz 'Sym Theod'"
+      }
+     ],
+     "fonte_sha": "3c01874b3d476cf1",
+     "pt_antes": "ff0e7ae3036a2d55",
+     "pt_depois": "1e6e428293fc9050",
+     "links": 97
+    },
+    {
+     "o": 6777,
+     "r": "A",
+     "nota": "fórmula do cerco e as duas listas sem עַל/sem verbo conferem",
+     "fonte_sha": "bfc8f9d3a614d570",
+     "pt_antes": "2c2a85b3ed81e8d1",
+     "pt_depois": "2c2a85b3ed81e8d1",
+     "links": 15
+    },
+    {
+     "o": 6784,
+     "r": "A",
+     "nota": "citação de Wetzstein em Delitzsch Is³ restaurada corretamente",
+     "fonte": [
+      "marcação corrompida em 'De Is 3:696-707\">Is 3:696–707'; é De Is³ 696–707"
+     ],
+     "fonte_sha": "48377fedaf9e1564",
+     "pt_antes": "a446c8d00e44850c",
+     "pt_depois": "a446c8d00e44850c",
+     "links": 0
+    },
+    {
+     "o": 6785,
+     "r": "A",
+     "nota": "penhascos nomeados, Jó 39:1, 1Sm 23:28 e צוּר⁴ conferem",
+     "fonte": [
+      "'1 S 23:23' por 23:28"
+     ],
+     "fonte_sha": "6e6167f00bcf57f5",
+     "pt_antes": "220703f04457e638",
+     "pt_depois": "220703f04457e638",
+     "links": 60
+    },
+    {
+     "o": 6789,
+     "r": "A",
+     "nota": "abs. de Pr 15:4 e constr. de 11:3 conferem",
+     "fonte_sha": "5b940fbe66504418",
+     "pt_antes": "8afef64ea30a424e",
+     "pt_depois": "8afef64ea30a424e",
+     "links": 3
+    },
+    {
+     "o": 6793,
+     "r": "A",
+     "nota": "ditografia de רב מג e divisão de נבו segundo Gie conferem",
+     "fonte_sha": "ac6ac2fd76d3acce",
+     "pt_antes": "5d2091730d1dae57",
+     "pt_depois": "5d2091730d1dae57",
+     "links": 2
+    },
+    {
+     "o": 6794,
+     "r": "C",
+     "nota": "predicado ousado de Ct 2:13 restituído: 'são flor', não 'em flor'",
+     "edicoes": [
+      {
+       "de": "<i>as videiras estão</i> (todas) <i>em flor;</i>",
+       "para": "<i>as videiras são</i> (todas) <i>flor;</i>",
+       "por": "EN 'the vines are (all) blossom'; o BDB comenta logo depois o predicado audacioso, que 'em flor' apaga"
+      }
+     ],
+     "fonte": [
+      "aramaico סמדד, provável erro por סמדר",
+      "sinais de cantilação soltos em סְמָדַ֔ר֖"
+     ],
+     "impresso": "a forma aramaica depois de 'Aramaic': סמדד ou סמדר",
+     "fonte_sha": "fcc3949cc2089e3c",
+     "pt_antes": "d342fcdfda35c7cd",
+     "pt_depois": "bc10890f44fa89cc",
+     "links": 4
+    },
+    {
+     "o": 6795,
+     "r": "A",
+     "nota": "imposição de mãos, Ez 24:2, Niph. reflexivo e Pi. conferem",
+     "fonte_sha": "3f36fa611734695b",
+     "pt_antes": "1a5da4d4e5986f03",
+     "pt_depois": "1a5da4d4e5986f03",
+     "links": 58
+    },
+    {
+     "o": 6798,
+     "r": "A",
+     "nota": "Ez 8:5 como prova do gênero; estátua do ciúme confere",
+     "fonte": [
+      "פֶּסֶלּ por פֶּסֶל (Dt 4:16)",
+      "הַקִּנְאָת por הַקִּנְאָה (Ez 8:3)"
+     ],
+     "fonte_sha": "10984f97aba614fe",
+     "pt_antes": "a9cf6f9175a21e71",
+     "pt_depois": "a9cf6f9175a21e71",
+     "links": 12
+    },
+    {
+     "o": 6799,
+     "r": "A",
+     "nota": "hipótese do árabe com שׂ e empréstimo conferem",
+     "fonte_sha": "77116d87634a7b90",
+     "pt_antes": "9482af8389bcf2a5",
+     "pt_depois": "9482af8389bcf2a5",
+     "links": 1
+    },
+    {
+     "o": 6805,
+     "r": "A",
+     "nota": "leitura סְנֻאָה de Mey e 𝔊 conferem",
+     "fonte": [
+      "'Jeruslem' por Jerusalem"
+     ],
+     "fonte_sha": "eb3ef42f1ea9ed55",
+     "pt_antes": "242402834b78f1ac",
+     "pt_depois": "242402834b78f1ac",
+     "links": 4
+    },
+    {
+     "o": 6812,
+     "r": "A",
+     "nota": "remissão a קִרְיַת־סַנָּה correta",
+     "fonte_sha": "64bc4078bbaeafea",
+     "pt_antes": "a654a4ef4aaccf07",
+     "pt_depois": "a654a4ef4aaccf07",
+     "links": 1
+    },
+    {
+     "o": 6816,
+     "r": "A",
+     "nota": "cognatos, armênio e derivação segundo Bo e Lewy conferem",
+     "fonte": [
+      "יֹאכְלֵס por יֹאכְלֵם (Is 51:8)"
+     ],
+     "fonte_sha": "e301c7d7e7a44b54",
+     "pt_antes": "793a47bc8d521492",
+     "pt_depois": "793a47bc8d521492",
+     "links": 1
+    },
+    {
+     "o": 6818,
+     "r": "A",
+     "nota": "coração com alimento, trono e auxílio de YHWH conferem; לֵב² correto",
+     "fonte": [
+      "יִסְעָ֑ד sem citação própria (Sl 104:15)"
+     ],
+     "fonte_sha": "47c615f2e13aea8e",
+     "pt_antes": "727f5da3fd07a045",
+     "pt_depois": "727f5da3fd07a045",
+     "links": 23
+    },
+    {
+     "o": 6822,
+     "r": "A",
+     "nota": "fenda/ramo e divisão de Is 17:6 conferem; v. 11 é Is 27",
+     "fonte_sha": "85e612ce303b7773",
+     "pt_antes": "cb9890aeca88b3a5",
+     "pt_depois": "cb9890aeca88b3a5",
+     "links": 7
+    },
+    {
+     "o": 6825,
+     "r": "A",
+     "nota": "ר infixado e Ez 31:5 conferem",
+     "fonte": [
+      "סַרְעַפֹּתֶיּו por סַרְעַפֹּתָיו (Ez 31:5)"
+     ],
+     "fonte_sha": "4cc1f5e6b467ef9b",
+     "pt_antes": "d5ebc247dec04f32",
+     "pt_depois": "d5ebc247dec04f32",
+     "links": 1
+    },
+    {
+     "o": 6828,
+     "r": "C",
+     "nota": "Zc 7:14 e Os 13:3: duas glosas mal construídas corrigidas",
+     "edicoes": [
+      {
+       "de": "(arremessá-los por um vento tempestuoso)",
+       "para": "(eu os arremessarei por um vento tempestuoso)",
+       "por": "'hurl them' depende de 'I will'; o infinitivo deixa a frase truncada"
+      },
+      {
+       "de": "é arrebatada pela tempestade de uma eira",
+       "para": "é arrebatada de uma eira pela tempestade",
+       "por": "'storm-driven from a threshing-floor': a eira é a origem, não a tempestade 'de uma eira'"
+      }
+     ],
+     "fonte_sha": "7f0090d91361ad43",
+     "pt_antes": "74303fad1a58d49b",
+     "pt_depois": "07611c970201a0a5",
+     "links": 10
+    },
+    {
+     "o": 6829,
+     "r": "A",
+     "nota": "fig. das paixões humanas, ira de YHWH e מִסּ׳ sem ו conferem",
+     "fonte_sha": "24dd11d2d8cfbf88",
+     "pt_antes": "6b9d31d8a74c8c97",
+     "pt_depois": "6b9d31d8a74c8c97",
+     "links": 12
+    },
+    {
+     "o": 6830,
+     "r": "A",
+     "nota": "instrumento da ira, Elias, teofania e salmos tardios conferem",
+     "fonte": [
+      "'—4, as instr.' com '4' solto",
+      "רִוּחַ por רוּחַ (Ez 1:4)"
+     ],
+     "impresso": "o que está no lugar do '4' solto antes de 'as instr. of י׳'s wrath'",
+     "fonte_sha": "c4626f1939d03237",
+     "pt_antes": "4075b5745f383e72",
+     "pt_depois": "4075b5745f383e72",
+     "links": 24
+    },
+    {
+     "o": 6834,
+     "r": "A",
+     "nota": "regências לְ/עַל/לִפְנֵי e emenda שָׂדִים de Is 32:12 conferem",
+     "fonte": [
+      "'Je 6:16' por 16:6"
+     ],
+     "fonte_sha": "b027ed4f824ec969",
+     "pt_antes": "458ede450fa361a3",
+     "pt_depois": "458ede450fa361a3",
+     "links": 50
+    },
+    {
+     "o": 6837,
+     "r": "A",
+     "nota": "cinco troncos, מִסַּף de Hc 2:15 e Niph. de Bu conferem",
+     "fonte": [
+      "וגק׳ por וגו׳ (1Sm 2:36)"
+     ],
+     "fonte_sha": "5e679bcfc800f49c",
+     "pt_antes": "912c0773bfbb90c8",
+     "pt_depois": "912c0773bfbb90c8",
+     "links": 5
+    },
+    {
+     "o": 6850,
+     "r": "P",
+     "nota": "fim cortado em '[read this?'; todo o restante confere",
+     "fonte": [
+      "texto termina em 'both in sense of צָפוּן [read this?'"
+     ],
+     "impresso": "o fim do artigo depois de 'צָפוּן [read this?'",
+     "fonte_sha": "fc7da579076a8014",
+     "pt_antes": "d2d25606cb10f2aa",
+     "pt_depois": "d2d25606cb10f2aa",
+     "links": 7
+    }
+   ]
+  }
+ ]
+}

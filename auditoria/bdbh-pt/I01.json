@@ -1,0 +1,435 @@
+{
+ "fases": [
+  {
+   "fase": "impresso",
+   "agente": "conferente-I01",
+   "quando": "2026-12-24T19:11:15+00:00",
+   "resultado": {
+    "A": 4,
+    "C": 14
+   },
+   "artigos": [
+    {
+     "o": 8,
+     "r": "A",
+     "nota": "livro confirma “v. also Co 38:14”",
+     "escaner": {
+      "pagina": 2,
+      "leitura": "Traz “but Co 3 ms.; v. also Co 38^{14}”, isto é, o comentário de Cornill em 38,14, igual ao texto atual.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3289cf527b0309ea",
+     "pt_antes": "ca299579ab29e2f0",
+     "pt_depois": "ca299579ab29e2f0",
+     "links": 225
+    },
+    {
+     "o": 13,
+     "r": "C",
+     "nota": "sigla da versão siríaca corrigida para 𝔖",
+     "edicoes": [
+      {
+       "de": "ܐܰܒܕܳܢܳܐ 𝔊 ‹2›",
+       "para": "ܐܰܒܕܳܢܳܐ 𝔖 ‹2›",
+       "por": "o impresso traz 𝔖"
+      }
+     ],
+     "fonte": [
+      "𝔊 em lugar de 𝔖 depois da forma siríaca"
+     ],
+     "escaner": {
+      "pagina": 2,
+      "leitura": "Traz a forma siríaca ܐܰܒܕܳܢܳܐ seguida de 𝔖 Jb 28^{22}.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "eb7730436646a0c4",
+     "pt_antes": "d996aa112c7d8f93",
+     "pt_depois": "1cab26dc76574fb8",
+     "links": 11
+    },
+    {
+     "o": 65,
+     "r": "C",
+     "nota": "segunda forma siríaca duplicada na fonte; sigla de Löw",
+     "edicoes": [
+      {
+       "de": "ܝܰܒܠܴܐ, ܝܰܒܠܴܐ;",
+       "para": "ܝܰܒܠܴܐ;",
+       "por": "o impresso traz a forma uma só vez"
+      },
+      {
+       "de": "Löw^{Nö 141}",
+       "para": "Löw^{No. 141}",
+       "por": "o impresso traz “No.” (número), não a sigla Nö"
+      }
+     ],
+     "fonte": [
+      "ܝܰܒܠܴܐ repetido",
+      "“Nö 141” por “No. 141”"
+     ],
+     "escaner": {
+      "pagina": 1119,
+      "leitura": "Adendo à p. 5b: “Syr. ܝܺܒܶܠ, ܝܰܒܠܴܐ, Talm. יַבְלָא”, com uma só forma em -ܐ; e “Löw^{No. 141}”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "4f704acd91e4d693",
+     "pt_antes": "812f9ff6a1f3f1e4",
+     "pt_depois": "6b7f1bdda55450a1",
+     "links": 0
+    },
+    {
+     "o": 112,
+     "r": "C",
+     "nota": "árabe corrigido para a forma com nun",
+     "edicoes": [
+      {
+       "de": "إِجَّاذَةٌ",
+       "para": "إِجَّانَةٌ",
+       "por": "forma do impresso"
+      }
+     ],
+     "fonte": [
+      "إِجَّاذَةٌ em lugar de إِجَّانَةٌ"
+     ],
+     "escaner": {
+      "pagina": 8,
+      "leitura": "Traz Ar. إِجَّانَةٌ, com nun.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7f8a8225fce0a87d",
+     "pt_antes": "de43903e79942aaa",
+     "pt_depois": "48963a1c6df4b75f",
+     "links": 3
+    },
+    {
+     "o": 196,
+     "r": "C",
+     "nota": "as duas formas árabes de “calamidade” restauradas",
+     "edicoes": [
+      {
+       "de": "إِيَاد (ou أَوَى)",
+       "para": "مُؤْيِد (ou مُؤْيَد)",
+       "por": "formas do impresso, sem a nunação final, pouco legível"
+      }
+     ],
+     "fonte": [
+      "إِيَاد e أَوَى, que são de outros artigos (אֵד e I. אוה), em lugar das duas formas de مؤيد"
+     ],
+     "escaner": {
+      "pagina": 1119,
+      "leitura": "Adendo à p. 15b: “whence مؤيد (or مؤيد) calamity”, a primeira com kasra e a segunda com fatha no ya; a nunação final não se lê com segurança e foi omitida.",
+      "situacao": "ILEGIVEL"
+     },
+     "fonte_sha": "c9b0bcbc6c8b5358",
+     "pt_antes": "261a2bbdbaf73b3e",
+     "pt_depois": "4e819e757adc0151",
+     "links": 35
+    },
+    {
+     "o": 198,
+     "r": "C",
+     "nota": "árabe corrigido",
+     "edicoes": [
+      {
+       "de": "مُؤْيَدٌ",
+       "para": "أَوَى",
+       "por": "forma do impresso"
+      }
+     ],
+     "fonte": [
+      "مُؤْيَدٌ, que é do adendo a אֵיד, em lugar de أَوَى"
+     ],
+     "escaner": {
+      "pagina": 15,
+      "leitura": "Traz “1. Ar. أَوَى betake oneself to a place”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ed686ab4d4d6bfbb",
+     "pt_antes": "139669926f7cdee2",
+     "pt_depois": "3116d8dbf2f112cb",
+     "links": 0
+    },
+    {
+     "o": 264,
+     "r": "C",
+     "nota": "árabe corrigido",
+     "edicoes": [
+      {
+       "de": "اذوار",
+       "para": "انوار",
+       "por": "forma do impresso"
+      }
+     ],
+     "fonte": [
+      "اذوار em lugar de انوار"
+     ],
+     "escaner": {
+      "pagina": 21,
+      "leitura": "Traz Ar. انوار = lights & flowers, com nun e sem vogais.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0a22b0b0e726df98",
+     "pt_antes": "94598ad4693ed4cc",
+     "pt_depois": "72a775ea741c83cd",
+     "links": 6
+    },
+    {
+     "o": 352,
+     "r": "A",
+     "nota": "livro traz Am 2:5, como o texto atual",
+     "escaner": {
+      "pagina": 28,
+      "leitura": "Traz “אָחִיד, e.g. 𝔗 Am 2^{5}”; o número 5 está claro. Se a passagem pretendida era outra, o engano é do próprio livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "120c7798b2967ad5",
+     "pt_antes": "834a61db718ac229",
+     "pt_depois": "834a61db718ac229",
+     "links": 105
+    },
+    {
+     "o": 355,
+     "r": "C",
+     "nota": "formas árabes do adendo corrigidas; sequência do item 2 confirmada",
+     "edicoes": [
+      {
+       "de": "árabe احّ na VIII forma e إِخّ = <i>adotar</i>",
+       "para": "árabe اخذ na VIII forma + وَلَدًا = <i>adotar</i>",
+       "por": "formas e ligação do impresso"
+      }
+     ],
+     "refs": [
+      {
+       "n": 19,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "o impresso traz só as siglas dos livros, 2 K e 1 Ch, sem capítulo"
+      }
+     ],
+     "fonte": [
+      "احّ e إِخّ, que são de אחח e II. אָח, em lugar de اخذ e وَلَدًا",
+      "“2 K 1 Ch” é “2 K, 1 Ch”; o 1 não é capítulo de 2 Reis"
+     ],
+     "escaner": {
+      "pagina": 1120,
+      "leitura": "Adendo à p. 28b: “cf. Ar. اخذ VIII, + وَلَدًا = adopt”; no item 2 (p. 28), “2 Ch 22^{1} + 2 K 1 Ch (all אֲחַזְיָהוּ)”: apenas os livros 2 Reis e 1 Crônicas, sem capítulo.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "0df8dadbd726bb43",
+     "pt_antes": "1c90fc74250c5b49",
+     "pt_depois": "66f26bf6adee92a9",
+     "links": 26
+    },
+    {
+     "o": 358,
+     "r": "C",
+     "nota": "árabe corrigido",
+     "edicoes": [
+      {
+       "de": "اخذ",
+       "para": "احّ",
+       "por": "forma do impresso"
+      }
+     ],
+     "fonte": [
+      "اخذ, que é do adendo a אֲחַזְיָהוּ, em lugar de احّ"
+     ],
+     "escaner": {
+      "pagina": 28,
+      "leitura": "Traz “cf. Ar. احّ”, com ḥa sem ponto e shadda.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "7b4689c6908f3e75",
+     "pt_antes": "6de110fd1e807522",
+     "pt_depois": "92a40fcfc2fb4682",
+     "links": 0
+    },
+    {
+     "o": 361,
+     "r": "C",
+     "nota": "árabe, lema e final do adendo restaurados",
+     "edicoes": [
+      {
+       "de": "árabe وَلَدًا,",
+       "para": "árabe إِخّ,",
+       "por": "forma do impresso"
+      },
+      {
+       "de": "um erro; <i>braseiro</i>",
+       "para": "um erro; אָח <i>braseiro</i>",
+       "por": "lema presente no impresso"
+      },
+      {
+       "de": "^{OLZ 3, 51}<b>)</b>sempre",
+       "para": "^{OLZ 3, 51}; em Jr 36.22, ler וְאֵשׁ הָאָח<b>)</b> sempre",
+       "por": "final do adendo, omitido na fonte digital"
+      }
+     ],
+     "fonte": [
+      "وَلَدًا, que é do adendo a אֲחַזְיָהוּ, em lugar de إِخّ",
+      "falta אָח antes de “fire-pot is loan-word”",
+      "falta “Je 36:22 rd. וְאֵשׁ הָאָח”"
+     ],
+     "escaner": {
+      "pagina": 1120,
+      "leitura": "P. 28: “Ar. إِخّ, in Thes, is an error”; adendo à p. 28b: “אָח fire-pot is loan-word fr. Eg. ʿḫ acc. to WMM; Je 36^{22} rd. וְאֵשׁ הָאָח”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "06618d56f4c857e2",
+     "pt_antes": "f77f543c80a10102",
+     "pt_depois": "961e0146b2766ff2",
+     "links": 5
+    },
+    {
+     "o": 370,
+     "r": "C",
+     "nota": "Afel siríaco corrigido",
+     "edicoes": [
+      {
+       "de": "ܐܰܘܚܰܕ",
+       "para": "ܐܰܘܚܰܪ",
+       "por": "rish no impresso"
+      }
+     ],
+     "fonte": [
+      "ܐܰܘܚܰܕ em lugar de ܐܰܘܚܰܪ"
+     ],
+     "escaner": {
+      "pagina": 29,
+      "leitura": "Traz Aph. ܐܰܘܚܰܪ, com o ponto do rish acima da letra.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "c940f748877d20ca",
+     "pt_antes": "a4a856199b8f41eb",
+     "pt_depois": "529b36706c50e30b",
+     "links": 22
+    },
+    {
+     "o": 400,
+     "r": "A",
+     "nota": "livro confirma (K³ אֵיכֹה) Kt",
+     "escaner": {
+      "pagina": 32,
+      "leitura": "Traz “only 2 K 6^{13} (K^{3} אֵיכֹה) Kt Ct 1^{7.7}”, igual ao texto atual.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "6ba19400eb761ccc",
+     "pt_antes": "fbd0dcee97b21580",
+     "pt_depois": "fbd0dcee97b21580",
+     "links": 17
+    },
+    {
+     "o": 430,
+     "r": "C",
+     "nota": "forma assíria corrigida",
+     "edicoes": [
+      {
+       "de": "iûnu",
+       "para": "iânu",
+       "por": "forma do impresso"
+      }
+     ],
+     "fonte": [
+      "iûnu em lugar de iânu"
+     ],
+     "escaner": {
+      "pagina": 34,
+      "leitura": "Traz “As. iânu”.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "e1d45b327dab30b4",
+     "pt_antes": "dccda27d35db9e2d",
+     "pt_depois": "f94de014c20cb33c",
+     "links": 170
+    },
+    {
+     "o": 449,
+     "r": "C",
+     "nota": "citação entre Lv 10.2 e Jz 9.15 é Nm 16.35",
+     "refs": [
+      {
+       "n": 119,
+       "alvo": "Numbers 16:35",
+       "tipo": "emenda",
+       "por": "dezena 3 no impresso; Nm 16:35 traz ואש יצאה מאת יהוה ותאכל, o sentido exato da alínea"
+      }
+     ],
+     "fonte": [
+      "“Lv 16:25”: o impresso traz 16^{35} ou 16^{36} e omite a sigla de Números"
+     ],
+     "escaner": {
+      "pagina": 37,
+      "leitura": "Traz “Lv 10^{2} 16^{3–} Ju 9^{15 f}”, sem sigla de livro antes de 16; a dezena é 3 e a unidade, borrada, é 5 ou 6. Levítico 16 só tem 34 versículos; Nm 16.35 traz o fogo que sai de Yahweh e consome.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "3c8a38fef18f195a",
+     "pt_antes": "9763440b52d4f20e",
+     "pt_depois": "9763440b52d4f20e",
+     "links": 244
+    },
+    {
+     "o": 471,
+     "r": "C",
+     "nota": "última sigla do grupo é 𝔓, não 𝔅",
+     "edicoes": [
+      {
+       "de": "𝔗 e 𝔅 consideram",
+       "para": "𝔗 e 𝔓 consideram",
+       "por": "sigla do impresso"
+      }
+     ],
+     "fonte": [
+      "𝔅 em lugar de 𝔓"
+     ],
+     "escaner": {
+      "pagina": 39,
+      "leitura": "Traz “Capp 𝔊 𝔙 𝔗 𝔓”; a última sigla é um P gótico com haste descendente, distinto do 𝔙 da mesma linha.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ef1c4de9f69be450",
+     "pt_antes": "6e71a3ec96016e65",
+     "pt_depois": "142ec53d3148ce8c",
+     "links": 45
+    },
+    {
+     "o": 499,
+     "r": "C",
+     "nota": "leitura do adendo corrigida para Ēl",
+     "edicoes": [
+      {
+       "de": "Etl é parente",
+       "para": "Ēl é parente",
+       "por": "forma do impresso"
+      }
+     ],
+     "fonte": [
+      "“Etl” em lugar de “Ēl”"
+     ],
+     "escaner": {
+      "pagina": 1120,
+      "leitura": "Adendo à p. 45b: “< = Ēl is kinsman (v. Gray…)”; o sinal “<” está no livro.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "91f0873b89e6f4d7",
+     "pt_antes": "b4c95b01671554e2",
+     "pt_depois": "97aee71d282fb329",
+     "links": 4
+    },
+    {
+     "o": 520,
+     "r": "A",
+     "nota": "livro confirma a forma sabeia",
+     "escaner": {
+      "pagina": 46,
+      "leitura": "Traz Sab. אלעת (אלעז), com um pequeno sinal em v sobre o ת, que o texto atual representa por ת֡.",
+      "situacao": "CONFERIDO"
+     },
+     "fonte_sha": "ae1b09b120c60a26",
+     "pt_antes": "4a5ab76e9ca6484e",
+     "pt_depois": "4a5ab76e9ca6484e",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}
