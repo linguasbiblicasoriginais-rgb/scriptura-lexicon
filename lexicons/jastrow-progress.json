@@ -3457,5 +3457,23 @@
     "evidence": "https://github.com/linguasbiblicasoriginais-rgb/scriptura-lexicon/actions/runs/38118125003",
     "status": "TRIAGEM_CONCLUIDA_REVISÃO_FILOLÓGICA_INTEGRAL_PENDENTE",
     "limitations": "A triagem de 600 não certifica os 504 sem sinal. 5 entradas foram comparadas manualmente com o XML, mas confirmação de todos os testemunhos e estudos externos não foi feita. Browser não testado."
+  },
+  "edicao_integral_pt": {
+    "denominador": 32512,
+    "pacotes": 150,
+    "traduzidos": 4521,
+    "pacotes_T": 15,
+    "resultado_T": {
+      "T": 2951,
+      "tabela": 1570
+    },
+    "revisados": 0,
+    "pacotes_R": 0,
+    "resultado_R": {},
+    "auditados": 0,
+    "pacotes_A": 0,
+    "resultado_A": {},
+    "atualizado": "2026-12-29T04:23:03+00:00",
+    "retomada": "scripts/jastrow-pt/ciclo.py"
   }
 }
