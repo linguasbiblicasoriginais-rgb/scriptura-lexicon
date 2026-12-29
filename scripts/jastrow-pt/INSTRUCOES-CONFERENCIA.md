@@ -11,7 +11,7 @@ Leia antes `INSTRUCOES-TRADUCAO.md`: as convenções de lá são a norma. Você 
 3. **Gramática**: classe, gênero, número, tronco, estado.
 4. **Grau de certeza** e atribuição: hipóteses continuam hipóteses.
 5. **Português**: concordância, regência, crase, naturalidade; nenhum inglês sobrando.
-6. **Síntese**: verdadeira, curta, com os sentidos principais e sem ambiguidade.
+6. **Síntese**: verdadeira, curta, com os sentidos principais e sem ambiguidade. "remissão" só serve a verbete de pura remissão: se o verbete define algo ou diz "o mesmo", dê o sentido.
 7. **Convenções** de abreviatura e de vocabulário.
 
 Corrija só o que está errado ou é obscuro. Trocar uma boa solução por sinônimo é proibido.
@@ -26,5 +26,7 @@ S nova síntese                     (só se mudar)
 P A02731 dúvida que só o livro impresso resolve, e o que olhar nele
 ```
 Um `P` também aceita linhas de correção. Todo verbete do pacote aparece uma vez em A, C ou P. Use `P` só com motivo concreto (forma ilegível ou truncada, citação impossível, trecho que não faz sentido); erro evidente da fonte cuja leitura certa é inequívoca é `C` ou `A`.
+
+O número é o da linha `=` dentro do verbete (1 = a primeira). Este modelo basta: não abra saídas de outros pacotes.
 
 Escreva a saída em partes à medida que lê. No fim rode o comando de validação do cabeçalho até sair `VALIDO`. Responda apenas: nome do pacote, VALIDO ou não, quantos A, C e P.
