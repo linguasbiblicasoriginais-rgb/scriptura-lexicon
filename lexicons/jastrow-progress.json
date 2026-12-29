@@ -3467,13 +3467,17 @@
       "T": 21556,
       "tabela": 10956
     },
-    "revisados": 0,
-    "pacotes_R": 0,
-    "resultado_R": {},
+    "revisados": 3803,
+    "pacotes_R": 12,
+    "resultado_R": {
+      "A": 3722,
+      "C": 70,
+      "P": 11
+    },
     "auditados": 0,
     "pacotes_A": 0,
     "resultado_A": {},
-    "atualizado": "2026-12-29T18:56:42+00:00",
+    "atualizado": "2026-12-29T18:59:06+00:00",
     "retomada": "scripts/jastrow-pt/ciclo.py"
   }
 }
