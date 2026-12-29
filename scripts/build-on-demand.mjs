@@ -454,10 +454,14 @@ function compactRow(record) {
     const cells = Array.from(record.row.matchAll(/<td\b[^>]*>[\s\S]*?<\/td>/gi), match => match[0]);
     if (cells.length < 4) throw Error("Linha sem quatro colunas: " + record.target);
     const raw = textOnly(cells[2]).replace(/\s+/gu, " ").trim();
-    const lead = raw.split(/\s*[;|]\s*/u, 1)[0].trim() || raw;
+    // No BDB o resumo começa pela categoria ("substantivo; fruto"): cortar no
+    // primeiro ponto e vírgula esconderia o significado.
+    const isBdb = record.source === "BDB" || record.source === "BDBA";
+    const lead = isBdb ? raw : raw.split(/\s*[;|]\s*/u, 1)[0].trim() || raw;
     const limit = 118;
     let meaning = lead.length > limit ?
         lead.slice(0, limit + 1).replace(/\s+\S*$/u, "").trim() : lead;
+    if (isBdb && meaning.length < raw.length) meaning = meaning.replace(/[\s,;:]+$/u, "");
     if (!meaning) meaning = raw.slice(0, limit);
     if (meaning.length < raw.length) meaning += "…";
     const escaped = meaning.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
