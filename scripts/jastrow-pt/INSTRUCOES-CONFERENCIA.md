@@ -21,6 +21,7 @@ Corrija só o que está errado ou é obscuro. Trocar uma boa solução por sinô
 A A02727 A02728 A02729            aprovados sem mudança (vários por linha; só o que você de fato leu)
 C A02730 motivo curto da correção
 S nova síntese                     (só se mudar)
+? nova nota                        (só se a nota `?` ficou errada; `? -` a apaga)
 2 trecho exato atual => trecho corrigido      (2 = segunda linha do verbete; trecho único nela)
 2 = linha inteira nova             (quando a linha precisa ser refeita)
 P A02731 dúvida que só o livro impresso resolve, e o que olhar nele

@@ -84,6 +84,7 @@ def saida_C(txt):
             if k in out: raise ValueError(f'{k} repetido')
             out[k] = {'r': m.group(1), 'm': m.group(3), 'e': []}
         elif k and ln.startswith('S '): out[k]['s'] = ln[2:].strip()
+        elif k and ln.startswith('? '): out[k]['q'] = ln[2:].strip()
         elif k and re.match(r'\d+ = ', ln): a, b = ln.split(' = ', 1); out[k]['e'].append([int(a), None, b.strip()])
         elif k and re.match(r'\d+ .*=>', ln): a, b = ln.split(' ', 1); d, p = b.split('=>', 1); out[k]['e'].append([int(a), d.strip(), p.strip()])
         else: raise ValueError(f'linha {n} não reconhecida: {ln[:70]}')
@@ -91,6 +92,8 @@ def saida_C(txt):
 def aplicar(v, x, c):
     y = dict(x); y['l'] = list(x['l']); p = []
     if 's' in c: y['s'] = c['s']
+    if 'q' in c: y['q'] = c['q']
+    if y.get('q') == '-': del y['q']
     for i, d, n in c.get('e', []):
         if not 1 <= i <= len(y['l']): p.append(f'linha {i} não existe'); continue
         if d is None: y['l'][i-1] = n
