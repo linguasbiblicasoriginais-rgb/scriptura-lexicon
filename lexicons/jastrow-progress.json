@@ -3459,25 +3459,25 @@
     "limitations": "A triagem de 600 não certifica os 504 sem sinal. 5 entradas foram comparadas manualmente com o XML, mas confirmação de todos os testemunhos e estudos externos não foi feita. Browser não testado."
   },
   "edicao_integral_pt": {
-    "denominador": 32512,
-    "pacotes": 150,
+    "denominador": 33502,
+    "pacotes": 152,
     "traduzidos": 32512,
     "pacotes_T": 150,
     "resultado_T": {
       "T": 21556,
       "tabela": 10956
     },
-    "revisados": 22627,
-    "pacotes_R": 98,
+    "revisados": 23520,
+    "pacotes_R": 102,
     "resultado_R": {
-      "A": 21720,
-      "C": 873,
+      "A": 22575,
+      "C": 911,
       "P": 34
     },
     "auditados": 0,
     "pacotes_A": 0,
     "resultado_A": {},
-    "atualizado": "2026-12-30T00:02:50+00:00",
+    "atualizado": "2026-12-30T00:05:44+00:00",
     "retomada": "scripts/jastrow-pt/ciclo.py"
   }
 }

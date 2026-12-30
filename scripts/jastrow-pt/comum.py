@@ -13,6 +13,10 @@ def fonte():
     for f in sorted(glob.glob(os.path.join(RAIZ, 'lexicons', 'jastrow-source-lote-*.json'))):
         for r in next(v for v in json.load(open(f, encoding='utf-8')).values() if isinstance(v, list)):
             out.append({'o': r['ordinal'], 'id': re.search(r'id="([^"]+)"', r['source_xml']).group(1), 'xml': r['source_xml'], 'sha': hashlib.sha256(r['source_xml'].encode()).hexdigest(), 'lote': f[-9:-5]})
+    f = os.path.join(RAIZ, 'lexicons', 'jastrow-addenda-fonte.json')
+    if os.path.exists(f):
+        for r in json.load(open(f, encoding='utf-8'))['records']:
+            out.append({'o': r['ordinal'], 'id': re.search(r'id="([^"]+)"', r['source_xml']).group(1), 'xml': r['source_xml'], 'sha': hashlib.sha256(r['source_xml'].encode()).hexdigest(), 'lote': 'adenda'})
     return out
 
 def _limpar(xml):

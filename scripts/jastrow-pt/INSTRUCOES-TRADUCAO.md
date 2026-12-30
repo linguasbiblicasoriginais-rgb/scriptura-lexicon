@@ -37,3 +37,10 @@ S virar, mudar, inverter, derrubar
 
 ## Trabalho
 Leia o pacote inteiro. Escreva a saída em partes (heredoc com `<<'FIM'`, acrescentando ao arquivo), cerca de 40 verbetes por vez. No fim rode o comando de validação do cabeçalho e corrija até sair `VALIDO`. Depois releia sua tradução contra a fonte nos verbetes longos. Responda apenas: nome do pacote, VALIDO ou não, e nada mais.
+
+## Addenda et Corrigenda (IDs `Z…`)
+São as adendas e correções do próprio Jastrow, impressas no fim do livro. Cada registro é um verbete novo ou uma instrução sobre o verbete de mesmo lema.
+- `for` X `read` Y = _em vez de_ X, _leia-se_ Y · `add` = _acrescente-se_ · `insert` = _insira-se_ · `after`/`before` X = _depois de_/_antes de_ X · `strike out` = _suprima-se_ · `under` 1) = _sob_ 1) · `prob. to be read` = provavelmente deve-se ler. Mantenha os itálicos na mesma quantidade.
+- Trechos ingleses citados do corpo do dicionário (por exemplo _after_ their stables.) vão em português, no sentido da tradução.
+- A síntese `S` diz o que o registro faz: `adenda: abundância; oratória` (acrescenta sentido), `adenda: nova citação`, `correção de citação`, `correção de leitura`, `correção do texto: …`; em verbete novo com definição, a definição; em verbete novo que só remete, `remissão`.
+- Erros de digitação da fonte (Y. Rer., Mekb., Matt. K.) dentro ou fora de marcador: traduza o que está e anote em `?` a leitura provável.
